@@ -1,0 +1,14 @@
+# idea: the shade is there before the sheet: the flute gives the answer before anybody has asked, and afterwards everything the accordion throws over the street is caught on the other side
+# plan: 0 the answer, alone; 2 a puzzled bass; 5 the question: canon, two bars apart; 17.5 the cat lies down, the bass stops to look; 22 D major, all haul, one bar apart; 37 the table: no canon, B flat, long lines side by side; 45 canon again, closer; 54 the answer once more, nobody asked
+# tune: a dotted step up to the third, a drop down to the fifth below; then a skip that lands on A sharp
+key B minor
+meter 4/4
+tempo 112
+start 0.4
+chords: | N | N | Bm | Em F#7 | Bm | Em F#7 | Bm | Em F#7 | Bm | Em F#7 | D | D | G | A7 | F#7 | F#7 | N | Bb | F/A | Gm | C#m7b5 F#7 | Bm | Em F#7 | Bm | F#7 | Bm |
+f: mf | ( B4q. C#5e ) D5q' F#4q' | Z3 | ( B4q. C#5e ) D5q' F#4q' | ze ( G4e B4e E5e ) ( C#5q A#4q ) | ( F#5q. E5e ) D5q' B4q' | ( E5q. D5e C#5q ) zq | zq F#4e' B4e' ( F#5q D5q ) | ( G5h F#5e E5e ) C#5q' | Z | ( D5q. E5e ) F#5q' A5q' | ( B5h G5q ) zq | ( D5q. E5e ) ( C#5q E5q ) |
+f: mf | Z | ( A#4q. B4e ) C#5q' E5q' | zh. ( E5e F5e ) | ( D5h F5q D5q ) | ( C5q. D5e C5h ) | ( Bb4h D5h ) | cresc ( E5q. D5e C#5q A#4q ) | zh ( F#5q D5q ) | ( E5q. D5e C#5h ) | ( F#5q. E5e ) D5q' B4q' | ( C#5q E5q C#5h ) | p ( B4q. C#5e ) D5q' zq |
+a: mf | Z2 | ( B4q. C#5e ) D5q' F#4q' | ze ( G4e B4e E5e ) ( C#5q A#4q ) | ( F#4q. E4e ) D4q' B3q' | ( E4q. D4e C#4q ) zq | zq F#3e' B3e' ( F#4q D4q ) | ( G4h F#4e E4e ) C#4q' | ( D4h. ) zq | p zq ( B3q A#3q ) zq | mf ( D4q. E4e ) F#4q' A4q' | ( F#4q. G4e A4h ) | ( G4q. A4e ) B4q' D5q' | ( G4h E4q C#4q ) |
+a: mf | ( A#3q. B3e ) C#4q' E4q' | ( F#4h E4h ) | Z | mp ( F4h. Bb4q ) | ( A4h F4q. G4e ) | ( G4q. A4e Bb4h ) | ( G4h F#4h ) | mf ( B4q. C#5e ) D5q' F#4q' | ze ( G4e B4e G4e ) ( F#4q A#4q ) | ( D5q. C#5e ) B4q' F#4q' | ( A#4q C#5q A#4h ) | B4q' zh. |
+b: mp | Z | zq F#2q' B2q' zq | B2q D3q F#3q D3q | E3q G2q F#2q A#2q | B2q F#2q B2q C#3q | E3q B2q F#2q C#3q | B2q D3q F#3q B2q | E3q G2q F#2q A#2q | B2q' zh. | zq E2q' F#2q' zq | D3q A2q D2q zq | D3q F#3q A3q F#3q | G3q D3q G2q B2q | A2q E3q A2q C#3q |
+b: mp | F#2q C#3q F#3q zq | F#2q A#2q C#3q E3q | F#3q' zq ( C3e D3e ) zq | Bb2h F3h | A2h C3h | G2h D3q Bb2q | C#3h F#2h | B2q D3q F#3q D3q | E3q G2q F#2q A#2q | B2q A2q G2q E2q | F#2q C#3q F#2q A#2q | B2q' zh B1q' |

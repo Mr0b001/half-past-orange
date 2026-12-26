@@ -1,0 +1,23 @@
+# idea: thirty-nine phrases have a door; one bar is always missing, there only two small ticks answer; the fortieth key opens the missing bar
+# plan: 0 two chords, shut and shut; 2 a chanson in C minor that stops one bar before its end; 16 again, higher, the same hole; 30 winding: a figure turns in the lock, the bass climbs by semitones; 46.1 the clock goes: the tune in E flat with its ending; 53 the first bar again, alone
+# tune: an upbeat, a dotted lean from E flat, then from G; seven bars where eight should be
+key Eb major
+meter 3/4
+tempo 103
+start 0.5
+hit 46.1 = 27.1
+rit 2
+chords: | Cm G7 | N | Cm | Cm/Bb | Ab | Fm7 | Bb7 | Eb | G7 | N | Cm | Cm/Bb | Fm/Ab | C7/G | Fm | G7 | N | Fm | F#dim7 | Cm/G | Ab7 | Ab7 | Am7b5 | Bb7 | Bb7 | Bb7 | Eb | Ab | Bb7 | Eb | Cm | Eb |
+p: mf | [Eb4 G4 C5]q'> zq [F4 G4 B4]q'> | zh ( G4e C5e ) | ( Eb5q. D5e C5q ) | ( G5q. F5e Eb5q ) | ( C5q. D5e Eb5q ) | Ab5h ( G5e F5e ) | ( F5q. Eb5e D5q ) | ( G5q. F5e Eb5q ) | ( D5q. Eb5e F5q' ) | zh ( G4e C5e ) |
+p: mf | ( Eb5q. D5e C5q ) | ( G5q. Ab5e Bb5q ) | ( C6q. Bb5e Ab5q ) | ( G5q. E5e C5q ) | ( F5q. G5e Ab5q ) | ( B4q. C5e D5q' ) | Z |
+p: mp | ( F4e Ab4e C5e Ab4e ) C5q' | ( F#4e A4e C5e A4e ) C5q' | ( G4e C5e Eb5e C5e ) Eb5q' | ( Ab4e C5e Eb5e C5e ) Gb5q'> | zh ( Eb5e Gb5e ) | ( A4e C5e Eb5e C5e ) G5q' | cresc ( Bb4e D5e F5e D5e ) Ab5q' | ( D5e F5e Ab5e F5e ) Bb5q'> | [D5 Ab5]q'> zh |
+p: f | ( Bb5q. Ab5e G5q ) | ( C6q. Bb5e Ab5q ) | ( F5q. G5e D5q ) | Eb5q'> zq ( G4e C5e ) | p ( Eb5q. D5e C5q ) | Bb4q' zh |
+p2: p | [C3 G3]q'> zq [G2 D3]q'> | Z | zq [G3 Eb4]q' [G3 Eb4]q' | zq [G3 Eb4]q' zq | zq [Ab3 C4]q' [Ab3 C4]q' | zq [Ab3 C4 Eb4]q' zq | zq [Ab3 D4]q' [Ab3 D4]q' | zq [G3 Bb3 Eb4]q' zq | zq [F3 B3]q' zq | Z |
+p2: p | zq [G3 Eb4]q' [G3 Eb4]q' | zq [G3 Eb4]q' zq | zq [Ab3 C4 F4]q' [Ab3 C4 F4]q' | zq [G3 Bb3 E4]q' zq | zq [Ab3 C4]q' [Ab3 C4]q' | zq [F3 B3]q' zq | Z |
+p2: p | F3h. | F#3h. | G3h. | Ab3h. | Z | A3h. | Bb3h. | Bb3h. | Z |
+p2: mp | zq [G3 Bb3 Eb4]q' [G3 Bb3 Eb4]q' | zq [Ab3 C4 Eb4]q' zq | zq [Ab3 D4]q' [Ab3 D4]q' | [G3 Bb3]q' zh | p zq [G3 Eb4]q' zq | [G3 Eb4]q' zh |
+b: mp | Z | Z | C2q zq G2q' | Bb1q zh | Ab1q zq Eb2q' | F2q zh | Bb1q zq F2q' | Eb2q zh | G1q zq D2q' | Z | C2q zq G2q' | Bb1q zh | Ab1q zq F2q' | G1q zq E2q' | F2q zh | G1q zq D2q' | Z |
+b: mp | F2q zh | F#2q zh | G2q zh | Ab2q zh | Z | A2q zh | cresc Bb2q zq F2q' | Bb1q Bb1q Bb1q | Bb1q'> zh | mf Eb2q zq Bb2q' | Ab2q zq Eb2q' | Bb1q zq F2q' | Eb2q' zh | Z | p Eb2q' zh |
+# the clock; it has two notes until it is wound
+g: p | Z | C6q' Eb6q' zq | Z7 | C6q' Eb6q' zq | Z6 | C6q' Eb6q' C6q' | Z4 | zq C6q' zq | Z4 |
+g: mp | G6q' zq Eb6q' | Ab6q' zq Eb6q' | F6q' zq D6q' | G6q' Eb6q' zq | Z2 |

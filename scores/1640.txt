@@ -1,0 +1,22 @@
+# idea: he asks with a tango, and two mirrors repeat every phrase of it, higher and sweeter; the third one plays the same question without any gestures, in B minor, and it takes a hat to make it change its mind
+# plan: 0 tango; 2.5 accordion, the man, G minor, the piano flatters in his rests; 18.9 sales talk in thirds, B flat; 23 the middle mirror: B minor, bassoon alone over a slow habanera; 31.5 he tries again, smaller; 38 he thinks, the bass goes down; 44.4 one breath; 46.5 the hat: G major, accordion and bassoon together in sixths; 55 hm. Yes
+# tune: a proud long step, up, up, a sixth too high, and a little bow
+key G minor
+meter 4/4
+tempo 116
+start 0.5
+hit 23.0 = 12.1
+hit 46.5 = 23.1
+chords: | Gm | Gm | Gm | Cm6 | D7 | Gm | G7 | Cm6 | Gm/D D7 | Bb | Eb D7 | Bm | Gmaj7 | Em7 | F#7 | Bm | G | Em7b5 | Ebmaj7 | Cm6 | D7 | D7 | G | C | A7 D7 | G C | G |
+a: mf | zh zq ( D4e F#4e | G4q.> A4e ) Bb4q' D5q' | ( Eb5q. D5e D5q' ) zq | C5q.> Bb4e ( A4e G4e ) Eb4q' | ( A4q. F#4e D4q' ) ( D4e F#4e | G4q.> A4e ) Bb4q' D5q' | ( F5q. D5e B4q' ) ( B4e D5e | Eb5e D5e C5q' ) ( A4e C5e Eb5q' | D5q. Bb4e ) ( A4e C5e F#4e A4e | G4q' ) zh. | Z |
+a: p | Z | zh. ( D5e C#5e | B4q' ) zh. | Z | mp ( B4q. C#5e ) D5q' zq | ( E5q. D5e D5q' ) zq | ( Bb4q. A4e ) G4q' zq | Z | zh ( Eb4e D4e C4q' ) | zh ( A4e G4e F#4q' ) | Z |
+a: f | ( G4q.> A4e ) B4q' D5q' | ( E5q. D5e D5q' ) ( B4e D5e | C#5q. B4e ) ( A4e C5e F#4e A4e | G4q' ) zq mp ( E5q. D5e | D5q' ) zh. |
+r: p | Z4 | zq ( Eb3q D3q' ) zq | Z | Z | Z | zh. ( Eb3q | D3q' ) zh. | Z |
+r: mf | ( B2q. C#3e D3q F#3q | G3h F#3q' ) zq | ( E3q. D3e B2q G2q | C#3h A#2q' ) zq | p zh ( F#3e E3e D3q' ) | zh ( B3e A3e G3q' ) | zh ( Bb3e A3e G3q' | mp ( G3q. F3e D3q Bb2q | Eb3h. ) zq | ( D3h C3q A2q | D3q' ) zh. |
+r: mf | ( B2q. C3e ) D3q' B3q' | ( C4q. B3e B3q' ) ( G3e B3e | E3q. G3e ) ( F#3e A3e D3q' | G3q' ) zq mp ( C3q. C#3e | D3q' ) zq p D3q' G2q' |
+p: p | zq [Bb3 D4]q' [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 D4]q' zq [Bb3 D4]q' | zh mp ze ( G5s Eb5s D5e' ) ze | p zq [Eb4 G4]q' zq [C4 Eb4]q' | zq [C4 F#4]q' ze ( A5s F#5s D5e' ) ze | zq [Bb3 D4]q' zq [Bb3 G4]q' | zh ze ( B5s G5s F5e' ) ze | zq [C4 Eb4]q' zq [Eb4 G4]q' | zq [Bb3 D4]q' zq [A3 D4]q' | mf ( [D5 F5]q.> [Eb5 G5]e ) [F5 Bb5]q' [D5 F5]q' | ( [G5 Bb5]q. [Eb5 G5]e ) [D5 F#5]q' zq |
+p: pp | zq [D4 F#4]q' zq [B3 D4]q' | zq [B3 D4]q' zq [B3 D4]q' | zq [B3 G4]q' zh | zq [A#3 E4]q' zq [C#4 E4]q' | zh [B3 F#4]q' zq | zq [B3 G4]q' zq [D4 G4]q' | zq [Bb3 D4]q' zq [Bb3 E4]q' | p zq ( D5q Bb4q G4q ) | zq ( C5q A4q G4q ) | zq [C4 F#4]q' zq [C4 F#4]q' | zq [A3 C4 F#4]q' zh |
+p: mp | zq [B3 G4]q' ze ( G5s B5s D6e' ) ze | zq [C4 G4]q' ze ( E5s G5s B5e' ) ze | zq [C#4 G4]q' zq [C4 F#4]q' | mf ( [B4 D5]q. [C5 E5]e [E5 G5]q' ) zq | p [B4 D5 G5]q'> zh. |
+p2: mp | G2q.> D3e' G2q' ( F#2s G2s ) ze | G2q.> D3e' Bb2q' zq | G2q. D3e' Bb2q' zq | C3q. G2e' Eb2q' zq | D2q. A2e' F#2q' ( C#2s D2s ) ze | G2q.> D3e' Bb2q' zq | B2q. F2e' G2q' zq | C3q. G2e' Eb2q' zq | D2q. A2e' D2q' F#2q' | Bb1q. F2e' Bb2q' F2q' | Eb2q. Bb2e' D2q' zq |
+p2: p | B1q. F#2e B2h | G1q. D2e G2h | E2q. B2e G2h | ( F#1q C#2q F#2h ) | B1q. F#2e B2h | G1h D2h | E2q. Bb2e G2h | Eb2h. zq | C2q. G2e Eb3h | D2q. A2e D2q' C2q' | D2q' zh. |
+p2: mp | G1q.> D2e' G2q' B2q' | C2q. G2e' C3q' zq | A1q. E2e' D2q' A2q' | G2q' zq C2q' zq | p [G1 D2]q'> zh. |

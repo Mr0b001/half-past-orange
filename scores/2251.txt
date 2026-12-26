@@ -1,0 +1,22 @@
+# idea: the plucked bass has the tune, it always turns the corner one bar before him; the bassoon sings what the rails have already decided and nods; only once does he decide himself, to wait for somebody running
+# plan: 0 rails: bass alone, swing, F minor; 5 bassoon sings along; 10 the bass bends into A flat, he agrees; 15 bends into C minor, he agrees; lamps go by high in the piano; 25.5 brake; 28.1 somebody runs, F sharp minor, quick small steps, the bass stands still, his own tune waits half-way up for her; 37.8 she is in; 40.2 F major, broad and warm; 52.5 the rails go on, he nods
+# tune: a slow swing up a dark chord, a lean at the top, and down to a nod
+key F minor
+meter 4/4
+tempo 96
+swing .62
+start 0.3
+hit 28.1 = 12.1
+hit 40.2 = 17.1
+ped half
+chords: | Fm | Fm7 | Fm7 | Bbm7 | Ab | Ab6 | Cm7 | Cm7 | Db7 | C7 | Fm | F#m | F#m | D | Bm6 | C#7 C7 | F | Bb F/A | Gm7 | C7 | F | F |
+b: mf | F2q' Ab2q' C3q. Bb2e' | Ab2q' F2q' C2q' Eb2q' | F2q' Ab2q' C3q' Ab2q' | Bb2q. Ab2e' F2q' G2q' | Ab2q' C3q' Eb3q. Db3e' | C3q' Ab2q' Eb2q' F2q' | G2q' C3q' Eb3q. D3e' | C3q' G2q' Eb2q' C2q' | Db2q. Ab2e' B2q' Ab2q' | C2q' G2q' Bb2q' G2q' | F2q' zq C2q' zq |
+b: p | F#1h zh | F#1h zq ze F#1e' | D2h zh | B1h zh | C#2q' zq C2q' ze C2e' |
+b: mf | F2q' A2q' C3q. Bb2e' | Bb2q' D3q' A2q' F2q' | G2q' Bb2q' D3q. Db3e' | C3q' G2q' E2q' C2q' | F2q' A2q' C3q. Bb2e' | p F2q' zh. |
+r: mf | Z | zh ze C3e' F3q' | ( F3q. G3e Ab3q. C4e | Db4q. Bb3e F3q' ) zq | zh ze ( Eb3e Ab3e Bb3e | C4q. Bb3e Ab3q' ) ze F3e' | ( G3q. Bb3e Eb4q. D4e | C4q. Bb3e G3q' ) zq | ( Ab3q. F3e Db3q' ) ( F3e Ab3e | Bb3q. G3e E3q' ) zq | F3q' zq ze C3e' F3q' |
+r: mp | zh zq. C#3e | ( F#3q. G#3e A3h | F#3q' ) zq zq. F#3e | ( B3q. C#4e D4q' ) ze ( B3e | G#3q F3q ) ( G3q. C4e |
+r: mf | A3q. G3e F3q. C4e | D4q. Bb3e C4q' ) zq | ( Bb3q. A3e G3q. Bb3e | dim E3q. G3e C3q' ) zq | zh. p C3e' ze | F3q' zh. |
+p: p | Z | zh zq ( C6e G5e | Eb5q' ) zq [Ab3 Eb4]q' zq | zq [Ab3 Db4]q' zh | ( Eb6e C6e Ab5q' ) zh | zq [C4 Eb4]q' zq [C4 F4]q' | zh ( G5e Eb5e C5q' ) | zq [Bb3 Eb4]q' zq [Bb3 Eb4]q' | zq [Cb4 F4]q' ze [Cb4 F4]e' zq | zh ( Bb5e G5e E5q' ) | [Ab3 C4]q' zh. |
+p: pp | ze C#5e' E5e' ze F#5e' ze C#5e' E5e' | ze C#5e' A5e' G#5e' ze E5e' zq | p ze D5e' F#5e' ze A5e' ze F#5e' A5e' | cresc zq G#5e' ze D5e' F#5e' G#5e' B5e' | mp ( C#6q. B5e ) Bb5q' zq |
+p: p | zq [A3 C4 F4]q' zq [A3 C4]q' | zq [D4 F4]q' ze ( F5e A5e C6e | D6q. Bb5e G5q' ) zq | zq [Bb3 E4]q' zq [Bb3 E4]q' | zh ( C6e A5e F5q' ) | zq pp ~[A3 C4 F4]h zq |
+# heard: a night tram rolls along, lamps go by, it brakes, small steps come running, and on it rolls, warmer than before

@@ -1,0 +1,30 @@
+# idea: she peeps in half sentences, downwards; from across the road somebody has been finishing them, upwards; put together they are one tune, and it opens like a pair of binoculars
+# plan: 0 pizzicato bossa, C; now and then a faint flute from nowhere; 11 seven plants get a small bow each; 19.5 the conductor in his underpants: F, piano, pomp; 27.5 the lens: the flute has her tune upside down, close; 33.3 caught! up to the moon, A flat, only a heart in the bass; 45.7 she dares: both tunes at once; 54 two small waves
+# tune: a note, a hole, two steps down, a hole, and back - as somebody who looks and looks away
+key C major
+transpose 1
+meter 4/4
+tempo 116.4
+start 0.5
+hit 33.3 = 17.1
+hit 45.7 = 23.1
+chords: | C | Bb/C | F/C | C | C7/E | Am | Dm7 | Bm7b5 | E7 | F | C/E | D7 | G7 | Cmaj7 | C/Bb | F#m7b5 | Ab | Dbmaj7 | Ab/C | Fm | Db7 | G7sus4 G7 | C | Bb6 | Fm6 | G7sus4 G7 | Bb/C C | C |
+v: mp | E5e' ze D5e' C5e' ze D5q'> ze | Bb4q' zq G4e' Bb4e' zq | C5e' ze Bb4e' A4e' ze Bb4q'> ze | G4q' zh. | mf E5e' ze F5e' G5e' ze F5q'> ze | E5q' zq C5e' E5e' zq | p zq. A4e' D5q' zq | zh. F5q' | E5e' ze D5e' B4e' ze G#4q' ze |
+v: p | zh ze A4e' C5q' | zh ze C5e' E5q' | zq F#5e' D5e' zh | B4q' zq G4e' B4e' zq | mp E5e' ze D5e' C5e' zh | Z | zh. ze E5e' | f [Eb5 G#5]q'> zh. | Z4 | p zh. G4e' B4e' |
+v: mf | E5e' ze D5e' C5e' ze D5q'> ze | Bb4q' zq G4e' Bb4e' zq | C5e' ze D5e' Ab4e' ze F4q'> ze | G4q' zq B4e' D5e' zq | p E5e' ze D5e' C5e' zh | Z |
+f: pp | Z3 | zq ( G4q A4e B4q. ) | Z3 | zq ( A4q B4e D5q. ) | Z4 | zh. ( D5e F5e |
+f: mp | G4q A4e B4q A4q. ) | ( C5q. D5e E5h ) | cresc ( E5q D5e E5q C5e A4q | Eb5q'> ) zh. | Z4 | pp zq. ( C5e B4h ) |
+f: mf | ( G5q A5e C6q B5q. ) | ( D6q. Bb5e G5h ) | ( F5q Ab5e C6q D6q. ) | dim ( C6q. A5e B5h ) | p zh ze ( G5e E5q_ | E5h. ) zq |
+p: p | ze [G3 E4]e' zq ze [G3 E4]e' zq | ze [G3 D4]e' zq ze [G3 D4]e' ze [G3 D4]e' | ze [A3 F4]e' zq ze [A3 F4]e' zq | zq [G3 E4]e' ze zh | ze [Bb3 E4]e' zq ze [Bb3 E4]e' ze [Bb3 E4]e' |
+p: p | ( E4e C4e ) zq ( A4e E4e ) zq | ( F4e D4e ) zq ( A4e F4e ) zq | ( D4e B3e ) zq ( F4e D4e ) zq | ~[G#3 D4 E4]h zh |
+p: mf | [A4 C5 F5]q.> [A4 C5 F5]e' [C5 F5]q' [C5 A5]q' | [C5 G5]q.> [C5 E5]e' [G4 C5]q' zq | [A4 C5 F#5]q.> [A4 C5 F#5]e' [C5 F#5]q' [D5 A5]q' | dim ( G5q. F5e D5q B4q ) |
+p: pp | zq [G3 E4]e' ze zq. [G3 E4]e' | zq [G3 E4]e' ze zq. [G3 E4]e' | cresc zq [A3 E4]e' ze ze [A3 E4]e' [A3 E4]e' [A3 E4]e' | f ze ( Ab4s C5s Eb5s Ab5s C6s Eb6s dim Ab6q. ) ze |
+p: p | ( Ab5q. F5e Eb5q. C5e | Eb5h. ) ( C5e Bb4e | Ab4q. C5e F5q. Eb5e | Db5q. Cb5e Ab4h ) | [G3 C4 F4]h [G3 B3 F4]q' zq |
+p: p | ze [G3 E4]e' zq ze [G3 E4]e' ze [G3 E4]e' | ze [G3 D4]e' zq ze [G3 D4]e' zq | ze [Ab3 F4]e' zq ze [Ab3 F4]e' ze [Ab3 F4]e' | ze [A3 F4]e' zq ze [G3 F4]e' zq | [G3 D4]q zq pp ~[G3 E4 C5]h_ | [G3 E4 C5]h. zq |
+p2: pp | Z4 | Z | A2q' zq C3q' zq | D3q' zq C3q' zq | B2q' zq A2q' zq | [E2 B2]h zh |
+p2: mp | F2q' [C3 A3]q' C2q' [C3 A3]q' | E2q' [C3 G3]q' G2q' zq | D2q' [C3 A3]q' F#2q' [C3 A3]q' | G2q' zq zh | Z3 |
+p2: pp | Ab2w | Db3h Ab3h | C3h Ab3h | F2h C3h | Db3h Cb3h | G2h G2h | Z4 | zh [C2 G2]h_ | [C2 G2]h. zq |
+b: mp | C2q. G2e G1q. G1e | C2q. G2e Bb2q. G2e | C2q. F2e A2q. F2e | C2q. G1e C2q' zq | E2q. C3e Bb2q. G2e | p A1q' zq E2q' zq | D2q' zq A1q' zq | B1q' zq F2q' zq | E2q. B1e E1q' zq |
+b: mp | F1q' zq C2q' zq | E2q' zq C2q' zq | D2q' zq A1q' zq | G1q. B1e D2q. F2e | p C2q. G2e B2q. G2e | Bb1q. G2e C2q. Bb1e | F#1q. C2e E2q F#2q | mf Ab1q' zq p Ab1e' Ab1e' zq |
+b: pp | Db2e' Db2e' zq Db2e' Db2e' zq | C2e' C2e' zq C2e' C2e' zq | F1e' F1e' zq F1e' F1e' zq | Db2e' Db2e' zq Ab1e' Ab1e' zq | G1e' G1e' zq p G1q. B1e |
+b: mp | C2q. G2e E2q. G2e | Bb1q. F2e D2q. Bb1e | F1q. C2e Ab1q. C2e | G1q. D2e G1q. B1e | p C2q' zq C2q' zq | Z |

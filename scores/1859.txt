@@ -1,0 +1,20 @@
+# idea: at closing time she plays a quick jig; when he is there the same jig takes twice as long, and nobody mentions it
+# plan: 0 the closing cadence first; 4 flute jig, piano pump; 15 she peeps out: A flat, a tritone door; 27 his steps in the bass; 31 the same tune at half speed over rolling chords; 47 the shutter comes down step by step; 53 a wrong note, then the right one
+# tune: long-short, long-short up to the sixth, and a skipping turn; slow, it becomes a love song
+key Bb major
+meter 6/8
+tempo 176
+start 0.5
+hit 31.0 = 31.1
+chords: | Cm7 | B7 | Bb | Bb | Bb | Eb | F7 | Bb | Bb | Eb | F7 | Bb | Gm | Cm7 | F7 | D7 | Gm | C7 | Cm7 | B7 | Bb | Eb | F7 | Bb | N | N | Cm7 | Cm7 | F7 | F7 | Bb | Bb | Eb | Eb | F7/A | F7/A | Bb | Bb7/D | Eb | Ebm6 | Bb/F | G7 | Cm7 | Cm7 | F7 | B7 | Bb | Bb | Ebm6 | Ebm6 | Cm7 | B7 | N | N | N |
+f: mf | ( G5e F5e Eb5e ) ( D5e C5e Eb5e ) | ( D#5q F#5e ) A5q'> ze | Bb5q.> zq. | zq. zq F5e' | ( D5q F5e Bb5q A5e | G5e Bb5e G5e ) Eb5q' ze | ( C5q Eb5e A5q G5e | F5e G5e F5e ) D5q' F5e' | ( D5q F5e Bb5q C6e | D6e C6e Bb5e ) G5q' ze | ( A5q G5e F5q Eb5e | D5q. Bb4q ) ze |
+f: mf | ( G5q D5e Bb4q D5e | Eb5e F5e Eb5e ) C5q' ze | ( F5q C5e A4q C5e | D5e Eb5e D5e ) F#5q' ze | ( G5q Bb5e A5q G5e | E5e G5e E5e ) C5q' ze | ( Eb5e G5e Bb5e ) G5q' Eb5e' | ( D#5e F#5e A5e ) B5q'> ze | ( Bb5q F5e D5q F5e | G5e Bb5e G5e ) Eb5q' ze | ( C5e D5e Eb5e A4e C5e Eb5e ) | Bb4q'> ze zq. |
+f: mp | Z | zq. zq F5e' | ( D5q F5e G5q. ) | Z | zq. zq F5e_ | F5h. | mf ( D5h F5q | Bb5h A5q ) | ( G5h Bb5q | Eb5h. ) | ( C5h Eb5q | A5h G5q | F5h. ) | zq. zq F5e | ( G5h Bb5q | C6h Bb5q ) | ( D6h. | B5q. G5q. ) | dim ( Bb5h G5q | Eb5h. ) |
+f: p | ( C5h Eb5q | D#5h. ) | D5h._ | D5q. zq. | ( Gb5h Eb5q | C5h. ) | ( Eb5h D5q | D#5h. ) | pp B4h.* | Bb4h. | Z |
+p: p | [G3 Bb3 Eb4]q. zq. | [A3 D#4 F#4]q. zq. | [F3 Bb3 D4]q. zq. | ze [F3 Bb3 D4]e' ze zq. | zq [F3 Bb3 D4]e' zq. | zq [G3 Bb3 Eb4]e' zq. | zq [A3 Eb4]e' zq. | zq [F3 Bb3 D4]e' zq. | zq [F3 Bb3 D4]e' zq. | zq [G3 Bb3 Eb4]e' zq. | zq [A3 Eb4]e' zq. | zq [F3 Bb3 D4]e' ( D4e F4e Bb4e ) |
+p: p | [Bb3 D4]q. zq. | zq. [Bb3 Eb4]q' ze | [A3 Eb4]q. zq. | zq. [F#3 C4]q' ze | [G3 Bb3 D4]q. zq. | zq. [G3 Bb3 E4]q' ze | zq [G3 Bb3 Eb4]e' zq. | zq [A3 D#4 F#4]e' zq. | zq [F3 Bb3 D4]e' zq. | zq [G3 Bb3 Eb4]e' zq. | [A3 Eb4]q' ze zq. | [F3 D4]q'> ze zq. |
+p: pp | Z3 | [G3 Bb3 Eb4]h. | zh. | [A3 Eb4]h. | p ze ( F4e Bb4e D5q. ) | Z | ze ( Eb4e G4e Bb4q. ) | zq. ( G4q Bb4e ) | ze ( Eb4e A4e C5q. ) | Z | ze ( F4e Bb4e D5e Bb4e F4e ) | ( Ab4e D5e F5e Ab5q. ) | ze ( G4e Bb4e Eb5q. ) | ze ( Gb4e C5e Eb5q. ) | ze ( F4e Bb4e D5e F5e D5e ) | ( F4e B4e D5e F5q. ) | ze ( G4e Bb4e Eb5q. ) | zq. ( C5q Bb4e ) |
+p: pp | ( A4e Eb4e A4e C5q. ) | [A4 D#5]h. | ze ( F4e Bb4e D5e Bb4e F4e ) | zq. ( F5q D5e ) | [Gb4 C5]h. | Z | [Eb4 G4 Bb4]h. | [D#4 F#4 A4]h. | Z | Z | pp ~[D4 F4 Bb4]h. |
+p2: mp | C3q. zq. | B2q. zq. | Bb2q. F2q' ze | Bb2q' ze zq. | Bb2q' ze F2q' ze | Eb3q' ze Bb2q' ze | F2q' ze C3q' ze | Bb2q' ze zq. | Bb2q' ze D3q' ze | Eb3q' ze C3q' ze | F2q' ze A2q' ze | Bb2q' ze zq. | G2q' ze D3q' ze | C3q' ze G2q' ze | F2q' ze C3q' ze | D3q' ze D2q' ze | G2q' ze D3q' ze | C3q' ze zq. | C3q' ze G2q' ze | B2q' ze F#2q' ze | Bb2q' ze F2q' ze | Eb2q' ze G2q' ze | F2q' ze zq. | Bb1q'> ze zq. |
+# his steps
+p2: mp | F2q. F2q. | Z | C2q. C2q. | zq. C2q. | F2q. zq. | F2h. | p Bb1h. | F2h. | Eb2h. | Bb2h. | A2h. | F2h. | Bb1h. | D2h. | Eb2h. | Eb2h. | F2h. | G2h. | C2h. | G2h. | F2h. | B1h. | Bb1h. | F2h. | Eb2h. | Eb2h. | C2h. | B1h. | Z | Z | pp Bb1h. |

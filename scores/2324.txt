@@ -1,0 +1,23 @@
+# idea: he has only the first line of a shanty and uses it as bait; the star bites because it knows the rest, sings it to him, and he lets it swim
+# plan: 0 bassoon shanty over a rolling three-three-two; 11 the line sinks, minor four; 21 two tugs, he hauls, it slips, he hauls again; 32.8 the star in his hands: A major, kalimba sings the whole song, he hums below; 44 D minor six, he thinks; 46 gone, D flat: he sings it, now he knows how it goes on; 54 a question on the fifth
+# tune: a push up the scale in long-short, a hop, then a held note above it; the second line comes down the same stairs
+key Db major
+meter 4/4
+tempo 104
+start 0.5
+hit 21.0 = 10.1
+hit 32.7 = 15.1
+hit 46.0 = 21.1
+chords: | Db | Db | Gb | Ab7 | Db | Db/F | Gb | Gbm6 | Db/Ab | Bbm | C7 | Fm | D7 | E7 | A | F#m | Bm7 | E7 | A | Dm6 | Db/Ab | Gb Gbm6 | Db/Ab Ab7 | Db |
+r: mf | zh. Ab2e' Ab2e' | ( Db3q. Eb3e F3q ) Ab3q' | ( Bb3q Gb3h ) Bb3q' | ( Ab3q. Gb3e Eb3q ) Gb3q' | ( F3h Ab2h ) | ( Db3q. Eb3e F3q ) Ab3q' | ( Db4q Bb3h ) Gb3q' | ( A3q. Gb3e Eb3q ) Db3q' | ( F3h Ab2h ) |
+r: f | ( Bb2q. C3e Db3q ) F3q' | ( C3q. D3e E3q ) G3q' | ( Ab3e F3e C3q ) zh | ( D3q. E3e F#3q ) A3q' | ( E3q. F#3e G#3q ) B3q' | p zq ( E3h C#3q ) | ( F#3h. ) zq | zq ( D3h F#3q ) | ( E3h. ) zq | zq ( C#3q E3q A3q ) | ( B3h A3h ) |
+r: mf | ( Db3q. Eb3e F3q ) Ab3q' | ( Bb3q Gb3q A3q Gb3q ) | ( F3q. Eb3e C3q ) Eb3q' | p Ab3h. zq |
+k: p | Z2 | zh zq Db5e' Bb4e' | Z | zq F4e' Ab4e' Db5q' zq | Z2 | zh. Eb4e' A4e' | zq F4e' Ab4e' Db5q' zq | mf zq Bb4e' Bb4e' zh | zq C5e' C5e' zh | zh ( C5e Ab4e F4e C4e ) | zq D5e' D5e' zh | zq E5e' E5e' zh |
+k: f | ( A4q. B4e C#5q ) E5q' | ( F#5q C#5h ) A4q' | ( B4q. A4e F#4q ) D4q' | ( E4q G#4h ) B4q' | ( C#5q. B4e A4q ) C#5q' | dim ( B4q. A4e F4q ) D4q' | mp ( Ab4e Db5e F5q ) zh | zh Eb5e' C#5e' A4q' | zq Ab4e' Db5e' Eb4q' zq | p zq Db5e' Ab4e' Eb5q' zq |
+b: mp | Db2q. Ab2q. Db3q' | Db2q. Ab2q. F2q' | Gb2q. Db3q. Gb2q' | Ab2q. Eb2q. Ab2q' | Db2q. Ab2q. C3q' | F2q. Db3q. Ab2q' | Gb2q. Db3q. Bb2q' | A2q. Gb2q. Eb2q' | Ab2q. F2q. Db2q' | mf Bb1q' zq Bb1q' F2q' | C2q' zq C2q' G2q' | F2q zh. | D2q' zq D2q' A2q' | E2q' zq E2q' zq |
+b: p | A1h. E2q | F#2h. C#2q | B1h. F#2q | E2h. B1q | A1h. E2q | D2h F2h | mp Ab1q. F2q. Db2q' | Gb2q. Db2q. A2q' | Ab2q. F2q. Ab1q' | Db2h. zq |
+p: p | zq. [F4 Ab4]e' zq [F4 Ab4]q' | zq. [F4 Ab4]e' zh | zh ( Db5e Gb5e Bb5q ) | zq. [Gb4 C5]e' zh | zh ( F5e Db5e Ab4q ) | zq. [Ab4 Db5]e' zh | zh ( Gb5e Bb5e Db6q ) | zq. [Eb4 A4]e' zh | zh ( F5e Db5e Ab4e F4e ) |
+p: mp | [Db4 F4]q' zq [Db4 F4]q' zq | [E4 Bb4]q' zq [E4 Bb4]q' zq | ze ( Ab5e F5e C5e ) zh | [F#4 C5]q' zq [F#4 C5]q' zq | [G#4 D5]q' zq ( G#4e B4e D5e G#5e ) |
+p: pp | ze C#5e E5e A5e zh | zh ze A5e F#5e C#5e | ze D5e F#5e A5e zh | zh ze G#5e E5e B4e | ze C#5e E5e A5e zh | zh ze D5e B4e F4e | p zq. [F4 Ab4]e' zh | zh ( Eb5e Gb5e A5q ) | zq. [F4 Db5]e' zq [Gb4 C5]q' | ~[F4 Ab4 Db5]h. zq |
+p2: p | Z4 | Z5 | mp [Bb2 F3]q' zq [Bb2 F3]q' zq | [C3 G3]q' zq [C3 G3]q' zq | Z | [D3 A3]q' zq [D3 A3]q' zq | [E3 B3]q' zq [E3 B3]q' zq |
+p2: pp | A2e E3e C#4e E3e A3h | F#2e C#3e A3e C#3e F#3h | B2e F#3e D4e F#3e A3h | E2e B2e G#3e B2e D3h | A2e E3e C#4e E3e A3h | D3e A3e F4e A3e B3h | Z4 |

@@ -1,0 +1,21 @@
+# idea: a barcarolle without water: every note is dry and short, until at second 41 a tired foot goes in, and it turns out that the pavement can swim
+# plan: 0 the girl's boat song in the kalimba, B flat, everything secco; 14.8 the man, accordion, the same song in G minor with sore feet, sits; 25 one sock, a long pull and a pop; 29 the other, a longer pull; 33 G flat: toes in the air; 39 waiting on a foreign seventh; 41.4 D major, the left hand begins to flow and the accordion sings; 49.6 B flat, both, three rings in the water, a minor four; 55.7 there
+# tune: long short long short up to a sigh, and it sits down on the next bar; again, one step lower
+key Bb major
+meter 6/8
+tempo 88
+start 0.5
+hit 41.4 = 21.1
+chords: | Bb | Eb | F7 | Bb | Bb/D | Eb | F7 | Bb | Gm | Cm7 | D7 | Gm | Eb | Cm7 F7 | Bb/D | Cm7 F7 | Gbmaj7 | Ebm6 | Ebm6/Gb | A7 | D | Gmaj7 | A7 | D F7 | Bb/F | Ebm6 | F7 | Bb |
+k: mf | D4q' F4e' ( Bb4q A4e ) | G4q' ze zq F4e' | C4q' Eb4e' ( A4q G4e ) | F4q' ze zq. | D4q' F4e' ( D5q C5e ) | Bb4q' G4e' Eb4q' ze | F4q' A4e' ( C5e Bb4e A4e ) | Bb4q' ze zq. |
+k: p | Z | zq. ze G4e' F4e' | Z | zq. ze D4e' F4e' | Z | Z | D5e' zq zq. | Z | F4e' zq ze Db5e' Bb4e' | Z | zq. ze Eb4e' Gb4e' | Z | Z | zq. ze D4e F#4e | Z | zq. zq C4e |
+k: mf | ( D4q F4e D5q C5e | Bb4q Gb4e Eb4q. ) | ( F4q A4e C5e Bb4e A4e | Bb4h. ) |
+a: mp | Z4 | Z3 | zq. zq A3e | ( Bb3q D4e G4q F4e | Eb4q. ) zq G3e | ( A3q C4e F#4q Eb4e | D4q. ) zq. | p ze ( F4e F#4e G4q. | cresc G#4e* A4e Bb4e_ Bb4q' ) ze | p zq. ze ( D4e Eb4e | cresc E4e* F4e F#4e* G4q A4e | mp Bb4h. ) | p ze ( Gb4q C4q Eb4e | Bb3h. ) | zq. ( C#4q E4e |
+a: mf | F#4q A4e D5q C#5e | B4q. ) zq A4e | ( E4q G4e C#5q B4e | A4q. ) pp ( A3q. | Bb3q D4e F4q. | Gb4h. | Eb4q. C4q Eb4e | D4h. ) |
+p: p | zq [Bb3 D4]e' zq [Bb3 D4]e' | zq [Bb3 Eb4]e' zq. | zq [A3 Eb4]e' zq [A3 Eb4]e' | zq [Bb3 D4]e' ze ( F5e' D5e' ) | zq [Bb3 F4]e' zq [Bb3 F4]e' | zq [G3 Bb3]e' zq [G3 Bb3]e' | zq [A3 Eb4]e' zq. | [D4 F4]e' zq [Bb3 D4]e' zq |
+p: pp | zq. ze [G3 D4]e' ze | [G3 Bb3]e' zq zq. | zq. ze [F#3 C4]e' ze | [G3 Bb3]e' zq ze Bb4e' D5e' | [Bb3 Eb4]q. zq. | zq. [A3 Eb4]q. | [F4 Bb4]e'> zq zq. | ze ( Bb4e G4e A4q. ) | ( Db5e F5e Bb5e F5q. ) | ze ( C5e Eb5e Gb5q. ) | ze ( Bb4e C5e Eb5q. ) | ( E5q. G5q ) ze |
+p: p | ze ( F#5e A5e D6q A5e ) | ze ( D5e F#5e B5q. ) | ze ( E5e G5e C#6q G5e ) | ze ( D5e F#5e A5e Eb5e C5e ) | pp ( F5e Bb5e D6e Bb5q. ) | ze ( C5e Eb5e Gb5e Eb5e C5e ) | ze ( Eb5e A5e C6q. ) | ze ( D5e F5e Bb5q. ) |
+p2: p | Z4 | Z4 | G2q' D3e' Bb2q' ze | C3q' zq. ze | D3q' A2e' F#2q' ze | G2q' ze zq. | [Eb2 Bb2]q. zq. | [C2 G2]q. [F2 C3]q. | [D2 Bb2]e'> zq zq. | [C2 G2]q. [F2 Eb3]q. | [Gb2 Db3]h. | [Eb2 C3]h. | [Gb2 Eb3]h. | [A1 A2]h. |
+p2: p | D2e A2e F#3e A3e F#3e A2e | G2e D3e B3e F#3e D3e B2e | A1e E2e C#3e G3e C#3e E2e | D2e A2e F#3e F2e C3e A3e | F2e D3e Bb3e F3e D3e Bb2e | Eb2e Bb2e Gb3e C4e Gb3e Bb2e | F2e C3e A3e Eb3e C3e A2e | Bb1e F2e D3e F3q. |
+b: mp | Bb1q' F2e' Bb1q' ze | Eb2q' Bb1e' Eb2q' ze | F2q' C2e' A1q' ze | Bb1q' F2e' Bb1q' ze | D2q' Bb1e' F2q' ze | Eb2q' Bb1e' G1q' ze | F1q' C2e' F2q' ze | Bb1q' zq zq |
+b: p | Z4 | Eb2q' ze zq. | Z | D2q'> ze zq. | Z4 | Z | D2h. | G1h. | A1h. | D2q. F2q. | F2h. | Eb2h. | F1h. | Bb1h. |

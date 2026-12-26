@@ -1,0 +1,34 @@
+# idea: father runs after the child in the same tune, always half a bar late; the first time he catches up, the trousers are on his own head
+# plan: 0 two doors slam; 2.6 the child (kalimba) runs, the bassoon answers late, tarantella in C sharp minor; 11 one beat late; 19.5 round the corner, piano; 23.9 both stop and pant in turn; 27.9 again, F major; 32 they pass, the cat takes four calm steps, A minor; 36 back, D major, he is gaining; 45 level at last; 47.1 cloth comes down over everything, A, silence, a giggle; 51 the chase tune very slow, in his voice; 55.7 C sharp major
+# tune: three patters on one note, a hop of a third, back; the same lower; a zigzag, and a skid on the leading note
+key C# minor
+meter 12/8
+tempo 168
+start 0.5
+hit 23.9 = 12.1
+hit 27.9 = 14.1
+hit 47.1 = 23.1
+chords: | G#7 | C#m | A | D#m7b5 | G#7 | C#m | E | F#m7 B7 | E | C#m | G#7 | C#m | G#7 | F | Dm | A7b9 | A7 | D | B7 | E | A F#m | G#7 | A | D#m7b5 | C#m/G# | G#7 | C# |
+k: f | zh. zq. zq G#4e' | C#5e' C#5e' C#5e' ( E5q D#5e ) C#5q.' zq. | A4e' A4e' A4e' ( C#5q B4e ) A4q.' zq. | ( F#4q A4e C#5q E5e ) ( D#5q. C#5q. ) | ( B#4q D#5e G#4q' ) ze zq. zq G#4e' |
+k: f | C#5e' C#5e' C#5e' ( E5q D#5e ) C#5q' C#5e' ( E5q F#5e ) | ( E5q D#5e B4q G#4e ) E4q.' zq. | ( A4q C#5e ) F#5q' E5e' ( D#5q B4e A4q' ) ze | ( G#4q B4e E5q.' ) zh. | Z | Z |
+k: p | zq. zq G#4e' zq. zq G#4e' | zh. zq. ( G#4e A4e B4e ) |
+k: mf | Z | Z | Z | p cresc zh. ( A4q C#5e E5q G5e ) | f F#5e' F#5e' F#5e' ( G5q F#5e ) D5q.' zq. | ( F#5q D#5e B4q A4e ) F#4q.' zq. | E5e' E5e' E5e' ( F#5q E5e ) B4q.' zq. | ( C#5q A4e E5q C#5e ) ( F#5q C#5e A4q F#4e ) | cresc G#4e' B#4e' D#5e' ( F#5q D#5e ) B#4e' D#5e' F#5e' ( G#4q B#4e ) |
+k: p | Z | zq. C#5e' C#5e' C#5e' zh. | Z | zh. ( B#4q D#5e G#4q.' ) | zq. pp C#5e' C#5e' C#5e' zh. |
+r: mf | Z | zh. C#3e' C#3e' C#3e' ( E3q D#3e ) | C#3q' ze zq. A2e' A2e' A2e' ( C#3q B2e ) | A2q' ze zq. ( F#2q A2e C#3q A2e ) | G#2q' ze zq. ( B#2q D#3e G#3q' ) ze |
+r: mf | zq. C#3e' C#3e' C#3e' ( E3q D#3e ) C#3q.' | zq. ( E3q D#3e B2q G#2e ) E2q.' | ( F#2q A2e ) C#3q' E3e' ( D#3q B2e F#3q' ) ze | ( E3q B2e G#2q.' ) zq. zq B2e' | zh. C#3e' C#3e' C#3e' G#2q.' | zh. G#2e' B#2e' D#3e' G#2q.' |
+r: p | E3q.' zq. C#3q.' zq. | zq. D#3q.' zh. |
+r: mf | zh. C3e' C3e' C3e' ( F3q E3e ) | dim C3q' ze zq. A2e' A2e' A2e' ( D3q C3e ) | A2q' ze zq. zh. | Z | mf zq. D3e' D3e' D3e' ( F#3q E3e ) D3q.' | zq. ( F#3q D#3e B2q A2e ) F#2q.' | zq. E3e' E3e' E3e' ( G#3q F#3e ) E3q.' | ( A2q C#3e E3q A3e ) ( F#3q A3e C#4q A3e ) | cresc G#3e' B#3e' D#4e' ( F#4q D#4e ) B#3e' D#4e' F#4e' ( G#3q B#3e ) |
+r: mp | Z | zh. zq. C#3q.' | ( E3q. D#3q. ) ( C#3q. G#2q. ) | ( B#2q D#3e G#2q.' ) zh. | p C#3q.' zq. zh. |
+v: p | Z | zh. zq. zq G#4e' | Z | Z | zh. zq. D#4e' D#4e' ze | Z | Z | Z | Z | Z | Z | Z | Z |
+v: p | Z | zh. zq. zq G#4e' | mp A4q.' Bb4q.' A4q.' C#5q.'> | p A4q.' zq. zh. | Z | Z | Z | Z | Z | Z | pp zh. F#4q.' G4q.' | F#4q.' zq. zh. | Z | Z |
+p: mf | [B#3 F#4 G#4]e' zq [B#3 F#4 G#4]e' zq zh. |
+p: p | Z | zh. zq. ( C#6e A5e E5e ) | Z | zq. ( D#6e B#5e G#5e ) zh. | Z | zh. ( B5e G#5e E5e ) B4q.' | Z | cresc zh. ( G#5e B5e E6e ) ( D#6e B5e G#5e ) |
+p: mf | ( C#5e E5e G#5e ) ( C#6q G#5e ) E5q.' zq. | ( B#5q G#5e ) ( F#5e D#5e F#5e ) ( D#5q B#4e ) G#4q.' |
+p: pp | [E4 G#4 C#5]q. zq. zh. | Z | mp C5e' C5e' C5e' ( F5q E5e ) C5q.' zq. | dim A4e' A4e' A4e' ( D5q C5e ) A4q.' zq. | Z | Z | p zh. zq. ( A5e F#5e D5e ) | zh. ( A5e F#5e D#5e ) zq. | zh. ( E6e B5e G#5e ) zq. | Z | cresc zq. [B#3 F#4]q' ze zq. [B#3 F#4]q' ze |
+p: mf | ~[C#5 E5 A5]q. dim ( E5q C#5e A4q E4e' ) zq. | Z | pp Z | zq. [D#4 F#4]q. zh. | ~[E#4 G#4 C#5]h._ [E#4 G#4 C#5]h. |
+p2: mf | [G#1 G#2]e' zq [G#1 G#2]e' zq zh. |
+p2: p | C#2q' ze [E3 G#3]q' ze G#2q' ze zq. | A1q' ze [E3 A3]q' ze E2q' ze zq. | D#2q' ze [F#3 A3]q' ze C#2q' ze [F#3 A3]q' ze | G#1q' ze [F#3 B#3]q' ze G#2q' ze zq. | C#2q' ze [E3 G#3]q' [E3 G#3]e' G#2q' ze zq. | E2q' ze [G#3 B3]q' ze B1q' ze zq. | F#2q' ze [E3 A3]q' ze B1q' ze [A3 B3]q' ze | E2q' ze [G#3 B3]q' ze E2e' D#2e' B1e' G#1q' ze | C#2q' ze [E3 G#3]q' ze zq. [E3 G#3]q' ze | G#1q' ze [F#3 B#3]q' ze zq. [F#3 B#3]q' [F#3 B#3]e' |
+p2: pp | C#2q.' zq. G#2q.' zq. | G#1q.' zq. zh. |
+p2: p | F2q' ze [A3 C4]q' ze C2q' ze zq. | D2q' ze [F3 A3]q' ze A1q' ze zq. | pp A1q' ze zq. zq. [G3 C#4]q' ze | cresc A1q' ze [G3 C#4]q' ze E2q' ze zq. | D2q' ze [F#3 A3]q' ze A1q' ze zq. | B1q' ze [D#3 A3]q' ze F#2q' ze zq. | E2q' ze [G#3 B3]q' ze B1q' ze [G#3 B3]q' [G#3 B3]e' | A1q' ze [E3 C#4]q' ze F#2q' ze zq. | cresc G#1q' ze G#2q' ze G#1q' ze G#2q' ze |
+p2: mp | [A1 E2]h. zh. | p D#2q.' zq. zh. | G#2h. zh. | G#1h. zh. | pp [C#2 G#2]h._ [C#2 G#2]h. |
+# heard: quick little feet, heavy late feet, a cat who does not care, a collision with cloth, and a man who gives up with dignity

@@ -1,0 +1,24 @@
+# idea: hunger in evening dress: elegant waltz, but the tune cannot wait for the bar line and bites one beat too early
+# plan: 0 two bars of left hand; 2.5 flute bites, piano wipes its mouth off the beat; 18 the piano chews the tune; 28 one drop of sauce hangs in the air: everything stops; 31 G flat major, a real slow-dance line, the train of the dress; 43 bites again, higher, quicker; one wrong note, the right one
+# tune: two short notes and a long one tied over the bar line, a step and a drop; always the flat second just before home
+key Bb phrygian
+meter 3/4
+tempo 176
+start 0.4
+hit 28.0 = 28.1
+hit 31.3 = 31.1
+ped beat
+chords: | Bbm | Bbm | Bbm | Cb | Bbm | Ebm | Ebm | Ab7 | F7 | Bbm | Bbm | Cb | Bbm/Db | Ebm | Cb | F7 | Bbm | Bbm | Gb | Gb | Cb | Cb | Ebm | Ebm | F7 | F7 | F7 | N | N | N |
+chords: | Gb | Gb | Db7/F | Db7 | Ebm | Gb7/Db | Cb | D | D | Gb/Db | Db7 | F7 | Bbm | Cb | Bbm | Ebm | Cb | F7 | Bbm | Cb | F7 | Bbm | N | Bbm |
+f: mf | Z2 | Db5q' Db5q' F5q_ | F5q Eb5q' Cb5q' | Db5q' Db5q' Gb5q_ | Gb5q F5q' Db5q' | Eb5q' Eb5q' Ab5q_ | Ab5q Gb5q' C5q' | A4q' zq Eb5q | Db5q' zh | Db5q' Db5q' Bb5q_ | Bb5q Ab5q' Eb5q' | F5q' F5q' Bb5q_ | Bb5q Gb5q' Eb5q' | Cb6q' Bb5q' Gb5q' | Eb5q. C5e A4q' | Bb4q' zh | Z |
+f: mp | Z2 | zh Eb5q_ | Eb5q Db5q' Cb5q' | Z | zq zq Gb5q_ | Gb5q F5q' Eb5q' | cresc C5q' A5q' C6q_ | C6h. | f F6q'> zh | Z | p zh Db5q |
+f: mf | ( Bb5h. | Ab5q Gb5q Db5q ) | ( F5h. | Ab4h Cb5q ) | ( Bb4h Eb5q | Gb5h Fb5q ) | ( Eb5h. | Db5h Fb5q ) | ( A5h. | Bb5h Gb5q ) | ( F5q Ab5q Cb6q | A5q ) F5q' Eb5q' |
+f: f | Db5q' Db5q' F5q_ | F5q Eb5q' Cb5q' | F5q' F5q' Bb5q_ | Bb5q Gb5q' Eb5q' | ( Cb6q Bb5q Gb5q | A5h ) C5q' | Db5q' Db5q' F5q_ | F5q Eb5q' Cb5q' | A4q' C5q' Eb5q' | Bb4q' zh | p zh B5q'* | mf Bb5q' zh |
+p: p | Z2 | zq [Db4 F4]q' zq | zh [Eb4 Gb4]q' | zq [Db4 F4]q' [Db4 F4]q' | zh [Bb3 Eb4]q' | zq [Bb3 Eb4]q' zq | zq [C4 Gb4]q' [C4 Gb4]q' | zq [A3 Eb4]q' zq | zq ( F4e Db4e ) Bb3q' | zq [Db4 F4]q' zq | zh [Eb4 Gb4]q' | zq [Db4 F4]q' [Db4 F4]q' | zq [Bb3 Eb4]q' zq | zq [Eb4 Gb4]q' zq | zh [A3 Eb4]q' | zq ( F4e Db4e ) Bb3q' | zh Bb4q' |
+p: mf | Db4q' Db4q' Bb4q_ | Bb4q Ab4q' Gb4q' | Eb4q' Eb4q' Gb4q_ | Gb4q F4q' Eb4q' | Bb4q' Bb4q' Eb5q_ | Eb5q Db5q' Bb4q' | p zq [A3 Eb4]q' zq | [A3 Eb4]q' zq [A3 Eb4]q' | [A3 Eb4 F4]q' zh | Z3 |
+p: p | zq [Db4 Gb4]q [Db4 Gb4]q | zq [Bb3 Db4]q zq | zq [Cb4 F4]q [Cb4 F4]q | zq [Cb4 F4]q zq | zq [Bb3 Gb4]q [Bb3 Gb4]q | zq [Bb3 Fb4]q zq | zq [Cb4 Gb4]q [Cb4 Gb4]q | zq [A3 F#4]q zq | zq [A3 D4 F#4]q [A3 D4]q | zq [Bb3 Db4]q zq | zq [Cb4 F4]q' [Cb4 F4]q' | [A3 Eb4]q' zh |
+p: mf | zq [Db4 F4]q' [F4 Bb4]q' | zh [Eb4 Gb4]q' | zq [Db4 F4]q' [F4 Bb4]q' | zq [Bb3 Eb4]q' zq | [Eb4 Gb4]q' zq [Eb4 Gb4]q' | zh [A3 Eb4]q' | zq [Db4 F4]q' [Db4 F4]q' | zq [Eb4 Gb4]q' zq | [A3 Eb4]q' zq [A3 Eb4]q' | [Db4 F4]q' zh | Z | [Bb3 Db4 F4]q' zh |
+p2: p | Bb1q' F2q' F2q' | Bb1q' F2q' zq | Bb1q' zh | Cb2q' zh | Bb1q' zh | Eb2q' zq Bb1q' | Eb2q' zh | Ab1q' zh | F2q' zq C2q' | Bb1q' zh | Bb1q' zh | Cb2q' zh | Db2q' zh | Eb2q' zq Db2q' | Cb2q' zh | F2q' zh | Bb1q' zh | Bb1q' Ab1q' zq |
+p2: mp | Gb1q' [Db3 Gb3]q' zq | Gb2q' [Db3 Gb3]q' [Db3 Gb3]q' | Cb2q' [Gb2 Eb3]q' zq | Cb2q' [Gb2 Eb3]q' [Gb2 Eb3]q' | Eb2q' [Bb2 Gb3]q' zq | Eb2q' [Bb2 Gb3]q' [Bb2 Gb3]q' | F2q' zh | F2q' zq F2q' | F1q' zh | Z3 |
+p2: p | Gb1h. | Gb2h. | F2h. | Db2h. | Eb2h. | Db2h. | Cb2h. | D2h. | A1h. | Db2h. | Db2h Ab1q | F1q' zh |
+p2: mp | Bb1q' zh | Cb2q' zq Gb2q' | Db2q' zh | Eb2q' zh | Cb2q' zh | F2q' zq C2q' | Bb1q' zq F1q' | Cb2q' zh | F2q' zq F1q' | Bb1q' zh | Z | Bb1q' zh |

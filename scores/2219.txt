@@ -1,0 +1,27 @@
+# idea: a walking tune gets wound round four legs: every round is one beat shorter, four, three, two, one, until nobody can move; standing so close, two people hear what a good tune it was; unwinding it runs backwards
+# plan: 0 bassoon, the dachshund, walks his tune in F minor; 8.5 flute, the tall one, has the same tune in A flat; 18.5 round and round, loops of four beats, three, two, one; 30.5 the knot, two small tugs; 32.5 hush: cello and piano, D flat, the tune at half speed; 40.5 backwards, the loops grow again; 46.5 F major, everybody walks on together; 54.5 a last tug
+# tune: down on the root, a jump of a fifth with a wag, three steps home
+key F minor
+meter 4/4
+tempo 120
+start 0.5
+hit 30.5 = 16.1
+hit 40.5 = 21.1
+ped half
+chords: | Fm | Bbm C7 | Fm | C7 | Ab | Db Eb7 | Ab | C7 | Fm | Fm | C7 | Fm Bbm | Bbm | G7 | C7 | Bdim7 | Db | Ab/C | Bbm7 | C7 | C7 | C7 | Fm | F | Bb C7 | F | C7 | F |
+r: mf | F3q' C4e' Bb3e' ( Ab3e G3e ) F3q' | ( Db3e F3e Bb3q' ) ( Ab3e G3e ) E3q' | F3q' C4e' Db4e' ( C4e Bb3e ) Ab3q' | ( G3q. Bb3e C3q' ) zq | Z | zh zq ze Eb3e' | Ab3q' Eb4e' F4e' ( Eb4e Db4e ) C4q' | ( Bb3q. G3e E3q' ) zq | F3q' zq ze C3e' F3q' |
+r: mf | F3q' C4e' Bb3e' ( Ab3e G3e ) F3q' | G3q' C4e' Bb3e' ( Ab3e G3e ) Ab3q' | C4e' Bb3e' ( Ab3e G3e ) Bb3q' Db4e' C4e' | cresc ( Bb3e Ab3e ) Bb3q' Db4e' C4e' ( Bb3e Ab3e ) | B3q' D4e' C4e' B3q' D4e' C4e' | C4q' E4e' Db4e' C4e' E4e' C4e' E4e' | f F4q'> zq zq p D3e' ze | Z4 |
+r: mp | E4e' C4e' E4e' C4e' C4q' Bb3e' Ab3e' | ( G3e Ab3e ) Bb3e' C4e' G3q' zq | F3q' ( G3e Ab3e ) Bb3e' C4e' F3q' | mf F3q' C4e' Bb3e' ( A3e G3e ) F3q' | ( D3e F3e Bb3q' ) ( A3e G3e ) E3q' | F3q' C4e' D4e' ( C4e Bb3e ) A3q' | ( G3q. Bb3e C3q' ) zq | F3q' zq ze C3e' F3q' |
+f: mf | Z4 | Ab4q' Eb5e' Db5e' ( C5e Bb4e ) Ab4q' | ( Db5e F5e Ab5q' ) ( G5e F5e ) Eb5q' | zh zq ( Ab5e G5e | F5e' ) E5e' ze ( C5e E5e G5e ) Bb5q' | ( Ab5q. G5e F5q' ) zq |
+f: mp | zh C5q' F5e' Eb5e' | zq C5q' E5e' Db5e' zq | zh zq F5q' | cresc ( Ab5e F5e ) Db5q' zq F5e' Ab5e' | zq G5e' F5e' zq G5e' F5e' | zq Bb5e' Ab5e' G5e' Bb5e' G5e' Bb5e' | f Ab5q'> zq p Ab5e' ze zq | Z4 |
+f: mp | zh zq E5e' G5e' | zh Bb5e' G5e' E5q' | zh zq ( C5e Eb5e | mf F5q. E5e C5q' ) ( A5e G5e | F5q D5q ) ( E5q G5q' ) | ( A5q. G5e F5q' ) ( F5e A5e | Bb5q. G5e E5q' ) zq | zq p A5e' F5e' zh |
+s: mf | Z16 | ( Db3q Ab3h Gb3e F3e | Ab3q. Bb3e Ab3q' ) zq | ( F3q Db4h C4e Bb3e | C4q. Bb3e G3q' ) zq | Z8 |
+p: p | zq [Ab3 C4]q' zh | zq [Db4 F4]q' zq [Bb3 E4]q' | zq [Ab3 C4]q' ze [Ab3 C4]e' zq | zh ( G4e Bb4e E5q' ) | zq [C4 Eb4]q' zh | zq [Db4 F4]q' zq [Db4 G4]q' | zq [C4 Eb4]q' ze [C4 Eb4]e' zq | zq [Bb3 E4]q' zh | [Ab3 C4]q' zh. |
+p: p | zq [Ab3 C4]q' zh | zq [Bb3 E4]q' zh | zq [Ab3 F4]q' zq [Bb3 F4]q' | zh [Bb3 F4]q' zq | zh zq [G4 B4]q' | zh [G4 Bb4]q' [G4 Bb4]q' | f [F4 Ab4 D5]q'> zh. |
+p: pp | zq ( Db5e F5e Ab5q' ) zq | zh zq ( Eb5e C5e | F5q' ) zq zq ( Db5e F5e | G5q. E5e C5q' ) zq | p zh [E4 Bb4]q' zq | zq [E4 G4]q' zh | zq [Ab3 C4]q' zq [Ab3 C4]q' |
+p: p | zq [A3 C4]q' zh | zq [D4 F4]q' zq [Bb3 E4]q' | zq [A3 F4]q' ze [C4 F4]e' zq | zq [Bb3 E4]q' zh | [A3 C4]q' zq zq [A3 F4]q' |
+p2: p | F2q' zq C3q' zq | Bb2q' zq C3q' zq | F2q' zq C3q' E2q' | C2q' zq zh | Ab2q' zq Eb3q' zq | Db2q' F2q' Eb2q' zq | Ab2q' zq Eb2q' G2q' | C2q' zq zh | F2q' zh. |
+p2: p | F2q' zq C3q' zq | E2q' zq zq F2q' | zh Bb2q' zq | zq Bb2q' zh | G2q' zq G2q' zq | C2q' zq C2q' C2q' | f [B1 B2]q'> zh. |
+p2: pp | Db2h zh | C2h Eb2q' zq | Bb1q F2q zh | C2q G2q zh | p C2q' zq zh | C2q' zq zq G2q' | F2q' zq C2q' zq |
+p2: p | F2q' zq C3q' zq | Bb2q' zq C3q' zq | F2q' zq D3q' zq | C2q' zq C3q' zq | F2q' zq zq F1q' |
+# heard: a small dog and a tall one walk, run rings that get tighter and tighter, a knot, a tender hush, and all is unwound

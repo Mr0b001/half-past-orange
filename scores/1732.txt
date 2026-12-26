@@ -1,0 +1,18 @@
+# idea: every time she looks up after him her highest note stands a step lower; when it will not come up any more she looks down, and there somebody is snoring
+# plan: 0 A minor waltz, flute: C, B, A, G sharp, four looks; 7 a bumblebee, bassoon, turns round himself under her long notes; 17.6 he has the same tune and is perfectly happy with it, C major; 26.2 the sparrows leave one by one in the piano, she sinks; 34.8 petals: F, the piano has the tune upside down, the bee snores; 45.5 she looks once more, not high; 52 she bows over B flat; 54 A major, very low, and one last turn of the bee
+# tune: a look aside and back, then up to one long note; each time the long note is one step lower
+key A minor
+meter 3/4
+tempo 84
+start 0.5
+hit 26.2 = 13.1
+hit 45.5 = 22.1
+chords: | Am | F | Am/C | E7/B | Dm | D7/F# | Am/E | E7 | C | F/A | C/G | G7 | A7 | Dm | Bb | E7 | F | C/E | Dm7 | Bbm6/Db | C7 | Am | Fmaj7 | Dm/F | Bb | A |
+f: mf | ( E5q. F5e E5q | C6h. ) | ( E5q. F5e E5q | B5h. ) | ( D5q. E5e D5q | A5h. ) | dim ( C5q. D5e C5q | G#5h ) zq | Z | p zq ( A5q G5e F5e | E5h ) zq | zq ( F5q G5e B5e |
+f: mf | A5h. | dim F5h. | D5h. | B4h ) zq | Z | Z | Z | Z | p zh ( G4e Bb4e | mp E5q. F5e E5q | A5h. ) | dim ( D5q. E5e D5q | p F4h. | pp E4h. ) |
+r: p | Z | Z | Z | zq ( E3e F3e E3e D#3e | D3q' ) zh | zq ( F#3e G3e F#3e F3e | E3q' ) zh | ( E3e F#3e E3h ) | mf ( E3q. F3e E3q | C4h. ) | ( E3q. F3e E3q | B3q. A3e G3q ) |
+r: p | ( E3h. | D3h. ) | zh D3q' | ( G#2h. ) | Z | pp ( G2e Ab2e G2h ) | Z | ( Db3e D3e Db3h ) | Z | zh C3q' | Z | zq ( A2e Bb2e A2q ) | ( D3h. | C#3h. ) |
+p: p | zq [A4 C5]q' zq | ze ( A4e C5e F5e C5q ) | zq [A4 C5]q' zq | ze ( G#4e B4e E5e ) zq | zq [F4 A4]q' zq | ze ( A4e C5e F#5e C5q ) | zq [E4 A4]q' zq | [D4 E4 B4]h zq | mp ze G4e' C5e' G4e' E5q' | ze ( A4e C5e F5e ) zq | ze G4e' C5e' G4e' E5q' | [D4 F4]q' zh |
+p: mp | ( E5e3 A5e3 C#6e3 E6e3 A6e3' ) ze3 zq | zq ( D5e3 F5e3 A5e3 D6e3 F6e3' ) ze3 | zh p ( F5e3 Bb5e3 D6e3' ) | [D4 G#4]h zq | p ( A4q. G4e A4q | E4h. ) | ( F4q. E4e F4q | Db4h. ) | ( E4q. D4e E4q ) | pp zq [A4 C5]q' zq | ze ( A4e C5e E5e C5q ) | zq [F4 A4]q' zq | zq ( D5q Bb4q | ~[A3 C#4 A4]h. ) |
+p2: p | A2q E3q zq | F2q C3q A3q | C3q E3q zq | B2q G#3q zq | D2q A2q F3q | F#2q D3q zq | E2q C3q zq | E2q B2q G#2q | C2q G2q E3q | A2q F3q zq | G2q E3q zq | G2q D3q B2q |
+p2: p | A2q E3q G3q | D2q A2q F3q | Bb1q F2q D3q | E2h zq | pp F2e C3e A3e C3e F3q | E2e C3e G3q zq | D2e A2e F3e A2e C3q | Db2e Bb2e G3q zq | C2q Bb2q G2q | A1q E2q C3q | F1q C2q A2q | F2q D3q zq | Bb1q F2q zq | [A1 E2]h. |

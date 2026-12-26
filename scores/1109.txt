@@ -1,0 +1,13 @@
+# idea: the surgeon's bass walks the same four bars, stitch by stitch; the bear is a kalimba and is brave: each time it asks, it dares a wider jump
+# plan: 0 the thread: bass, pulled through off the beat; 10 the bear asks, a third, a sixth; 20 piano, the owner holds on, higher; 29 both at once, tight; 39 done? the bass stops for the first time; 48.6 the hug: B major, the bear's tune with a new bass; 54 one wrong note, then the right one
+# tune: two small steps back and forth, then a jump that grows: third, sixth, sixth from below
+key B minor
+meter 4/4
+tempo 100
+start 0.6
+hit 48.6 = 21.1
+chords: | Bm | F#m/A | G | F#7 | Bm | F#m/A | G | F#7 | Bm | F#m/A | G | F#7 | Bm | F#m/A | G | F#7 | Em | F#7 | N | F#7 | B | E/G# | Em/G F#7 | B |
+b: mf | B2q. F#2e zq B2q | A2q. F#2e zq A2q | G2q. D2e zq G2q | F#2q C#3q F#2q zq | B2q. F#2e zq B2q | A2q. F#2e zq A2q | G2q. D2e zq G2q | F#2q C#3q F#2q zq | B2q. F#2e zq B2q | A2q. F#2e zq A2q | G2q. D2e zq G2q | F#2q C#3q F#2q zq | B2q. F#2e B2q D3q | A2q. F#2e A2q C#3q | G2q. D2e G2q B2q | F#2q C#3q F#2q E2q | p E2q. B2e zq G2q | F#2q zh. | Z | zh F#2q zq | mp B1q. F#2e B2q zq | G#2q. E2e B2q zq | G2q zq F#2q zq | B1h zh |
+k: mf | Z4 | D4e C#4e D4q F#4h | C#4e B3e C#4q A4h | B3e A3e B3q G4q F#4q | E4q C#4q F#4h | Z4 | Z3 | zh zq F#4q | G4h. zq | F#4e E4e F#4q zh | Z2 | f D#4e C#4e D#4q F#4h | E4e D#4e E4q B4h | G4q E4q C#4h | D4q'* D#4h zq |
+p: p | Z | zh ze C#5e F#5q | zh ze B4e D5q | ze A#4e E5q zh | ze F#3e B3q zh | ze F#3e A3q zh | ze G3e B3q zh | ze A#3e C#4q zh | mf ( D5e C#5e D5q F#5h ) | ( C#5e B4e C#5q A5h ) | ( B4e A4e B4q G5q F#5q ) | ( E5q C#5q A#4h ) | f ( D5e C#5e D5q ) ( B5q A5q ) | ( C#5e B4e C#5q ) ( A5q F#5q ) | ( B4e A4e B4q ) ( G5q E5q ) | dim ( C#5q E5q A#4h ) | pp zq B4q zh | [A#3 E4]q' zh. | Z | pp zq E5e' C#5e' A#4h | pp ze F#3e D#4q ze F#4e B4q | ze G#3e E4q ze G#4e E5q | zq [B3 G4]q' zq [A#3 E4]q' | ~[F#3 B3 F#4]h zh |
+p2: p | Z8 | zq [F#3 D4]q' zh | zq [F#3 C#4]q' zh | zq [G3 D4]q' zh | zq [E3 A#3]q' zh | zq [F#3 D4]q' ze [F#3 D4]e' zq | zq [F#3 C#4]q' ze [F#3 C#4]e' zq | zq [G3 D4]q' ze [G3 B3]e' zq | [E3 A#3]h zh | Z8 |

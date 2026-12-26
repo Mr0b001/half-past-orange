@@ -1,0 +1,29 @@
+# idea: a gavotte for two who both insist that the other one begins; the tune gets only as far as its first bow, until they turn round each other and it can go on
+# plan: 0 flute, D major, the whole gavotte; 7 bassoon offers itself; 12.2 both begin at once, stop; both wait; both begin, a tone apart; 27 a horn; 29.5 excuses, D minor; 39.5 the turn: bassoon has the tune, the flute goes round it; 49 they part, bows from farther and farther; 55 after you
+# tune: two polite steps, a long bow; two steps lower, a bow; two steps lower, a small run and the hat goes on
+key D major
+meter 4/4
+tempo 102
+start 0.5
+hit 12.2 = 6.1
+hit 27.0 = 12.1
+hit 39.5 = 17.1
+ped beat
+chords: | D | A7 | Bm | Em7 A7 | D | A7 | A7 | Bm | B7 | Em | A7 | Bb7 | Dm | Gm6 | Bb | A7 | D | A7 | Bm F#m | G A7 | D | G Gm6 | D |
+f: mf | zh F#5q' F#5q' | ( A5q. G5e ) E5q' E5q' | ( G5q. F#5e ) D5q' D5q' | ( E5e F#5e G5e E5e ) C#5q' A4q' | D5q' zq F#5q' F#5q' |
+f: mf | ( A5q.> G5e' ) zh | zh zq E5q' | ( G5q.> F#5e' ) zh | zq F#5q' ( A5e G5e F#5e D#5e ) | ( B5q.> G5e' ) zh | p zh zq A5q' | mf Z |
+f: p | ( F5q. E5e' ) zh | ( G5q. E5e' ) zh | ( Bb5q. A5e ) F5q' D5q' | ( E5e F5e G5e E5e ) C#5q' zq |
+f: mp | zq ( D5e F#5e A5e D6e A5e F#5e ) | E5q' zq ( G5e A5e C#6e E6e ) | ( D6q. B5e ) A5q' ( C#5e F#5e ) | mf ( B5e A5e G5e B5e ) A5q' C#6q' | D6q' zq p F#5q' F#5q' | ( B5q. G5e' ) zq ( Bb5e G5e ) | pp zq F#5q' zh |
+r: mp | Z2 | zh zq B2q' | ( G3q. F#3e ) E3q' A2q' | D3q' zq mf F#3q' F#3q' |
+r: mf | ( A3q.> G3e' ) zh | zh zq E3q' | ( G3q.> F#3e' ) zh | zq D#3q' ( B2e D#3e F#3e A3e ) | ( A3q.> G3e' ) zh | p zh zq C#3q' | mf Ab2q'> zq Ab2q'> zq |
+r: p | zh ( D4q. C#4e' ) | zh ( Bb3q. G3e' ) | zh ( D4q. Bb3e | A3q' ) zq mf F#3q' F#3q' |
+r: mf | ( A3q. G3e ) E3q' E3q' | ( G3q. E3e ) C#3q' C#3q' | ( F#3e G3e F#3e D3e ) C#3q' A3q' | ( B3q. D4e C#4e A3e ) E3q' | D3q' zh. | p zh D3q' D3q' | pp zh D3q' zq |
+p: p | Z | zq [G4 C#5]e' ze zq [G4 C#5]e' ze | zq [F#4 B4]e' ze zq [F#4 B4]e' ze | zq [G4 B4]e' ze [E4 G4]q' [C#4 G4]q' | [D4 F#4]q' ( A4e D5e ) zh |
+p: p | zh zq [G4 C#5]e' [G4 C#5]e' | ( E4e G4e C#5q' ) zh | zh zq [F#4 B4]e' [F#4 B4]e' | [D#4 A4]q' zq [D#4 A4]q' zq | zh zq [G4 B4]e' [G4 B4]e' | ( C#5e E5e G5q' ) zh | f [D4 Ab4 E5]e'>* ze zq [D4 Ab4 E5]e'>* ze zq |
+p: pp | zq ( A4e D5e A4q' ) zq | zq ( Bb4e E5e Bb4q' ) zq | zq ( D4e F4e Bb4q' ) zq | zq [C#4 G4]q' ( A4e B4e C#5e E5e ) |
+p: p | [A4 D5]e' ze [F#4 A4]e' ze zq [F#4 A4]e' ze | zq [G4 C#5]e' ze [E4 G4]e' ze [G4 C#5]e' ze | zq [F#4 B4]e' ze [A4 C#5]e' ze zq | [G4 B4]q' zq [G4 C#5]q' zq | [F#4 D5]q' ( A4e F#4e ) D4q' zq | zq [G4 B4]e' ze zq [G4 Bb4]e' ze | pp zh zq ~[A4 D5 F#5]q |
+p2: p | D2q' zq zh | A2q' zq E2q' zq | B2q' zq F#2q' zq | E2q' zq A2q' A1q' | D2q' zq D3q' C#3q' |
+p2: p | A2q' zh. | E2q' zq A2q' zq | B2q' zh. | B1q' zq F#2q' zq | E2q' zh. | A2q' zq E2q' zq | mf [Bb1 Bb2]q'> zq [Bb1 Bb2]q'> zq |
+p2: pp | D3h zh | [G2 E3]h zh | [Bb2 F3]h zh | [A2 E3]q' zh. |
+p2: p | D2q' zq A2q' zq | A1q' zq E2q' A2q' | B1q' zq F#2q' zq | G2q' zq A2q' zq | D2q' zq A2q' zq | G2q' zq G2q' zq | pp zh zq [D2 A2]q |
+# heard: two polite people start at the same time, stop at the same time, get hooted at, apologise, dance round each other and bow from a distance

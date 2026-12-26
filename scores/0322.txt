@@ -1,0 +1,28 @@
+# idea: every phrase is a stitch that pulls the thread a little longer; when the tune wants to walk off, it finds that it has sewn itself to its own bass and is pulled back like elastic
+# plan: 0 threading; 2.4 twelve neat stitches, G flat: needle in the piano, thread in the flute; 10 the bass sews along; 18 the stitches grow proud, E flat minor, higher; 26.6 the knot, bitten off; 35 he rises and leaves for G major in a proud little march; 40.2 snap: back to G flat, everything on the floor, silence; two more tugs, each smaller; 51 he lies down by the case and they hum it together, low; 55 one last tug, a half step, no
+# tune: two short pricks downward, then the thread drawn up a fifth and let sink
+key Gb major
+meter 4/4
+tempo 119
+start 0.4
+ped beat
+hit 26.6 = 14.1
+hit 40.2 = 21.1
+hit 51.0 = 26.1
+chords: | N | Gb | Abm7 | Gb/Bb | Db7 | Gb | Abm7 | Bb7 | Ebm | Ebm/Db | Cb | Ebm/Bb | Ab7 | Db7 | Db7 | N | D7 | G | D7/A | G/B D7 | Gb | G Gb | D7 Gb | Gb | Cb Cbm | Gb | Abm7 Db7 | Gb |
+p: mp | Db4q' zq Bb4e' Gb4e' Db5q' | Bb4e' Gb4e' zq zq [Bb3 Db4]q' | Cb5e' Ab4e' zq zq [Cb4 Eb4]e' ze | Db5e' Bb4e' zq [Db4 Gb4]q' zq | ( C5e Db5e ) Ab4q' zq [Cb4 F4]q' |
+p: p | zq [Bb3 Db4]e' ze zq [Bb3 Db4]e' ze | zq [Cb4 Eb4]e' ze zh | zq [D4 Ab4]e' ze zq [D4 Ab4]e' ze | zq [Bb3 Gb4]e' ze ( Gb5e Eb5e Bb4q' ) |
+p: mf | Eb5e' Bb4e' zq zq [Bb3 Gb4]q' | Gb5e' Eb5e' zq [Cb4 Eb4 Gb4]q' zq | Bb5e' Gb5e' zq zq [Bb3 Eb4]e' ze | ( D5e Eb5e ) C5q' zq [C4 Gb4]q' |
+p: mp | ( Db5s Eb5s Db5s C5s ) Db5q' ( Db5s Eb5s Db5s C5s ) Db5q' | ( Db5s Eb5s Db5s C5s Db5e ) ze F5q> zq | zh F5s'> ze. zq | p zq [C4 F#4]q' zq [C4 F#4]q' |
+p: mf | B4e' G4e' zq [B3 D4]q' [B3 D4]q' | cresc C5e' A4e' zq [C4 F#4]q' [C4 F#4]q' | [B4 D5]e' [G4 B4]e' zq [C5 D5 F#5]q' [C5 D5 F#5]q' | f ( Gb5s Db5s Bb4s Gb4s Db4s Bb3s Gb3s Db3s ) [Bb2 Gb3]q'> zq | Z | p zq [C4 F#4]e' ze [Bb3 Db4]q' zq | Z | zq [Cb4 Eb4 Gb4]q' zq [D4 Gb4]q' |
+p: p | Bb4e' Gb4e' ( Db5q. Eb5e Db5q ) | ( Cb5e Ab4e Eb4q ) ( F4q Db4q ) | pp ~[Bb3 Db4 Gb4]h. zq |
+f: mp | Z | ze Db5e_ ( Db5q. Eb5e ) Db5q' | ze Ab4e ( Eb5q. F5e ) Eb5q' | ze Bb4e ( Gb5q. F5e Eb5e Db5e ) | zh Eb5q'> zq |
+f: p | Z4 | mf ze ( Bb4e Gb5q. Ab5e ) Gb5q' | ze ( Eb5e Bb5q. Ab5e Gb5e Eb5e ) | ze ( Gb5e Db6q.> Cb6e Bb5e Gb5e ) | zq ( Ab5e Gb5e ) Eb5q' zq |
+f: p | Z4 | mf ze ( G4e D5q. E5e ) D5q' | cresc ze ( A4e E5q. F#5e ) E5q' | f ( D5e E5e F#5e G5e A5q B5q'> ) | Z | mf ( G5e. A5s B5e' ) ze Gb5q' zq | mp ( D5e. E5s F#5e' ) ze Db5q' zq | Z | p ( Eb5q. Db5e D5q Cb5q ) |
+f: p | Z | zh zq ( G4q* | Gb4h. ) zq |
+b: mp | Z | Gb1q' zq Db2q' zq | Ab1q' zq Eb2q' zq | Bb1q' zq Db2q' Bb1q' | Db2q' Ab1q' Db2e' Eb2e' F2q' |
+b: mf | Bb2e' Gb2e' ( Db3q. Eb3e ) Db3q' | Cb3e' Ab2e' ( Eb3q. F3e ) Eb3q' | D3e' Bb2e' ( Ab3q. F3e ) D3q' | ( Eb3e D3e ) Eb3q' Bb2q' Eb2q' |
+b: mp | Db2q' zq Bb1q' Db2q' | Cb2q' Gb2q' Cb2q' zq | Bb1q' zq Eb2q' Gb2q' | Ab1q' Eb2q' Gb2q' Ab2q' | Db2q' zh. | Z | Z | p zh A1q' D2q' |
+b: mf | G1q' D2q' G2q' D2q' | A1q' D2q' F#2q' D2q' | B1q' G2q' D2q' F#2q' | f Gb1q'> zq zh | mp zq D2e' ze Gb1q'> zq | p zh. ( Gb2e Db2e | Gb1q' ) zh. | Cb2q' Gb2q' Cb2q' zq |
+b: p | Gb2e' Db2e' ( Bb1q. Db2e Gb2q ) | Ab1q' Eb2q' Db2q' Ab1q' | Gb1h. zq |
+# heard: neat stitches, a knot, a bite; somebody marches off and is yanked back to the floor by his own thread, tugs twice, and stays

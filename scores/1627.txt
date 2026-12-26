@@ -1,0 +1,33 @@
+# idea: she whistles the waltz of the clean floor; every step of the cat puts a hole into it, and on his way back he walks so exactly in his own holes that they belong to the waltz
+# plan: 0 flute whistles, piano swings the mop, B flat; 16.4 four plucked steps, a slide, a thud, again, a scramble; 24.5 the mop stands still; 27 he looks back at his work, G minor, the tune with paw prints in it; 36.4 he sits and washes, G flat, slow; 45.4 back by the same prints, both together; 55 she stops before the last note, he puts it down
+# tune: the mop: a long pull, a short turn, and a little push to the corner; the cat: three short steps and a stop, a semitone up
+key Bb major
+meter 3/4
+tempo 132
+start 0.5
+hit 16.4 = 13.1
+hit 24.5 = 19.1
+hit 36.4 = 28.1
+hit 45.4 = 34.1
+ped half
+chords: | Bb | Eb | F7 | Bb | Bb | C7 | F7 | Bb | Eb | Bb/D | C7 | F7 | N | N | N | N | N | N | D7 | D7 | Gm | Cm | D7 | Gm | Eb | Am7b5 | D7 | Gb | Gb | Abm7 | Db7 | Gb | F7 | Bb | Eb | F7 | Bb | Bb D7 | Eb Ebm | F7 | Bb |
+f: mf | ( D5q. F5e Bb5e A5e | G5q. Eb5e ) C5q'* | ( C5q. Eb5e A5e G5e* | F5q ) D5q' zq | ( D5q. F5e Bb5e D6e | C6q. Bb5e ) G5q' | ( F5e D5e* C5e Eb5e ) A4q' | Bb4q' zq ze D5e | ( Eb5q. G5e Bb5q' ) | ( D5q. F5e Bb5q' ) | ( C5e. D5s E5q G5q | F5q ) zh |
+f: p | Z6 | Z | zh ( D6e. C6s | mp Bb5q ) G5q' zq | Z | zq ( C6e. A5s F#5q' ) | Z | Z | zh ( C6e. Bb5s | A5q' ) zh |
+f: pp | Z | zh ( Db5e. Eb5s | Gb5q ) Eb5q' zq | Z | zq ( Db5e. Eb5s Gb5q' ) | Z |
+f: mf | ( D5q. F5e Bb5e A5e | G5q. Eb5e ) C5q'* | ( C5q. Eb5e A5e G5e* | F5q ) D5q' zq | ( D5q. F5e F#5e A5e | Bb5q. Gb5e ) Eb5q' | dim ( F5e D5e* C5e Eb5e ) A4q' | Z |
+v: mp | Z8 | Z4 |
+v: mf | D5e' Eb5e' D5e' ze F#5q'> | Z | D5e' Eb5e' D5e' ze G5q'> | zq A5g E5e' Bb4g F#4e' zq | mp A4e' ze Bb4e' A4e' ze C#5e' | D5e' Eb5e' zh |
+v: p | Z | zh Eb5e' ze | Z | zq G4e' Ab4e' G4e' ze | B4q' zh | zq D5e' Eb5e' D5e' ze | F#5q' zh | zq G4e' Bb4e' zq | F#4e' ze zh |
+v: p | zq Db5e' C5e'* Db5e' ze | zq Db5e' C5e'* Db5e' ze | F5q' zh | zq Ab4e' G4e'* Ab4e' ze | Bb4q' zh | zq C5e' D5e'* Eb5e' ze |
+v: mf | zq D5e' Eb5e'* D5e' ze | zq G4e' Ab4e'* G4e' ze | zq A4e' Bb4e'* A4e' ze | B4q'* zh | zq D5e' Eb5e'* D5e' ze | zq Bb4e' B4e'* Bb4e' ze | zh Eb4e' ze | p zq A4e' A4e'* Bb4q' |
+p: p | ( Bb3e F4e D4e F4e ) D4q' | ze ( G4e Eb4e Bb3e ) zq | ( A3e Eb4e C4e Eb4e ) F4q' | ze ( D4e F4e D4e ) Bb3q' | ( D4e F4e Bb4e F4e ) zq | ze ( E4e Bb4e G4e ) E4q' | ( A3e Eb4e F4e Eb4e ) zq | ze ( D4e F4e Bb4e ) F4q' | ( G4e Bb4e G4e Eb4e ) zq | ze ( F4e Bb4e F4e ) D4q' | ( G4e Bb4e E4e G4e ) zq | ( Eb4e F4e A4e ) ze zq |
+p: mf | Z | ( F#5s F5s E5s Eb5s D5s Db5s C5s B4s ) Bb3q'> | Z | ( G5s F#5s F5s E5s Eb5s D5s ) A3e'> zq | p zh ze ( C#4s E4s | G4s Bb4s C#5s E5s G5e' ) ze zq |
+p: pp | [A3 C4 F#4]h.* | Z | p ( Bb3q. D4e G4e F4e* | Eb4q ) C4q' zq | ( C4q. A3e D4e F#4e | G4q ) zh | ( Bb3q. Eb4e G4e Bb4e | A4q. G4e ) Eb4q' | ( D4e C4e F#4e A4e ) zq |
+p: pp | zq [Bb3 Gb4]q' ze [Bb3 Gb4]e' | zq [Bb3 Gb4]q' zq | zq [B3 Gb4]q' [B3 Eb4]e' ze | zq [B3 F4]q' zq | zq [Bb3 Gb4]e' ze [Bb3 Db4]q' | zq [A3 Eb4]q' zq |
+p: p | ( Bb3e F4e D4e F4e ) zq | ze ( G4e Eb4e Bb3e ) Eb4q' | ( A3e Eb4e C4e Eb4e ) zq | ze ( D4e F4e D4e ) Bb3q' | ( D4e F4e Bb4e F4e ) C4q' | ze ( G4e Bb4e Gb4e ) Eb4q' | ( Eb4e C4e A3q ) zq | pp zh [D4 F4]q |
+p2: p | Bb2q' zh | Eb3q' zq Bb2q' | F2q' zh | Bb2q' zq F2q' | Bb2q' zh | C3q' zq G2q' | F2q' zq C3q' | Bb2q' zh | Eb3q' zq G2q' | D3q' zh | C3q' zq C2q' | F2q' zh |
+p2: mf | Z | zh D2q'> | Z | zq. F1e'> zq | Z | Z |
+p2: pp | [D2 A2]h. | Z | p G2q' zq D3q' | C3q' zh | D2q' zq A2q' | G2q' D3q' zq | Eb2q' zq Bb2q' | A2q' zh | D2q' zh |
+p2: pp | Gb2q' zh | Db3q' zh | Ab2q' zh | Db2q' zq Ab2q' | Gb2q' zh | F2q' zq C3q' |
+p2: p | Bb2q' zh | Eb3q' zq Bb2q' | F2q' zq C3q' | Bb2q' zh | Bb2q' zq D3q' | Eb3q' zh | F2q' zh | pp zh Bb1q |
+# heard: a mop swings to a whistled waltz, four paws slide into it, sit down, wash, and leave in step

@@ -1,0 +1,17 @@
+# idea: heave-ho: four notes up and a wall, always a semitone short of the landing; what is needed is not another door but tea
+# plan: 0 the joke: heave, bang; 5 the aria of the sofa through all the fifths, very noble; 22.5 stuck, three knocks, two more heaves; 32.3 they sit: hush; 39.6 the flute brings tea and the same aria in major; 52 she breaks off, the sofa heaves once more, and fits
+# tune: a dotted fall through the broken chord, and a dotted climb that answers it one step lower each time
+key B minor
+meter 4/4
+tempo 98
+start 0.5
+transpose -1
+hit 32.3 = 14.1
+hit 39.6 = 17.1
+chords: | N | N | Bm | E7 | A7 | Dmaj7 | Gmaj7 | C#m7b5 | F#7 | F#7 | N | N | F#7 | Em7 | Em7 | F#7 | B | E | F#7 | B | E C#m7 | F#7 | B |
+r: mf | ( F#2e B2e D3e F#3e ) A#3q'> zq | zh zq. F#3e' | ( B3q. A3e F#3q ) D3q' | ( E3q. F#3e G#3q' ) zq | ( A3q. G3e E3q ) C#3q' | ( D3q. E3e F#3q' ) zq | ( G3q. B3e D4q ) B3q' | ( G3q. F#3e E3q' ) zq | cresc ( F#3q. A#3e C#4q ) E4q' | f A#3q'> A#3q'> A#3q'> zq |
+r: mf | ( F#2e B2e D3e F#3e ) A#3q'> zq | ( F#2e A#2e C#3e E3e ) A#3q'> zq | dim A#3e' G3e' ( E3e C#3e F#2q' ) zq | p ( E3h. B2q | D3h ) zh | Z | p B2q' zq F#2q' zq | E3q' zq B2q' zq | F#2q' zq C#3q' zq | B2q' zq zq. F#3e' | ( G#3q. A3e B3q ) G#3q' | A#3q' zh. | mf ( F#2e B2e D#3e F#3e ) B3q'> zq |
+f: p | Z14 | Z | zh zq. F#5e' | mf ( B5q. A#5e F#5q ) D#5q' | ( E5q. F#5e G#5q' ) zq | ( F#5q. E5e C#5q ) A#4q' | ( B4q. C#5e D#5q' ) zq | ( E5q. F#5e G#5q ) E5q' | ( D#5q. C#5e A#4q' ) zq | Z |
+p: mf | zh [E3 A#3 C#4]q'> zq | zh [E3 A#3 C#4]q'> zq | p zq [D4 F#4]q' zq [D4 F#4]q' | zq [D4 E4]q' zq mf [B3 D4 G#4]q'> | p zq [C#4 G4]q' zq [C#4 E4]q' | zq [C#4 F#4]q' zq mf [A3 D4 F#4]q'> | p ze [D4 F#4]q. zq [D4 G4]q' | zq [B3 E4]q' zq mf [B3 C#4 G4]q'> | p zq [E4 A#4]q' zq [E4 A#4]q' | f [E4 A#4]q'> [E4 A#4]q'> [E4 A#4]q'> zq |
+p: mf | zh [E3 A#3 C#4]q'> zq | zh [E3 A#3 C#4]q'> zq | Z | pp ~[D4 G4 B4]h. zq | zq ( B4e G4e D4h ) | [C#4 E4 A#4]h. zq | p zq [D#4 F#4]q' zq [D#4 F#4]q' | zq [B3 E4]q' zq [B3 E4 G#4]q' | zq [C#4 E4]q' zq [C#4 E4]q' | zq [D#4 F#4]q' zq [D#4 F#4]q' | zq [B3 E4]q' zq [C#4 E4]q' | [C#4 E4]q' zq zh | zh mf [D#4 F#4 B4]q'> zq |
+p2: p | Z2 | B2q' zq F#2q' zq | E2q' zq B2q' zq | A2q' zq E2q' zq | D2q' zq A2q' zq | G2q' zq D2q' zq | C#2q' zq G2q' zq | F#2q' zq C#3q' zq | F#2q' F#2q' F#2q' zq | Z3 | pp [E2 B2]w | E2q B2q G3h | F#2h C#3h | p [B1 B2]q' zq F#2q' zq | E2q' zq B2q' zq | F#2q' zq C#3q' zq | B1q' zq F#2q' zq | E2q' zq C#2q' zq | F#2q' zq zh | zh [B1 B2]q'> zq |

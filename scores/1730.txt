@@ -1,0 +1,28 @@
+# idea: the toothpaste song sits inside the plaster head all day and sounds like a double bass; when the head comes off it is a flute, and a boy has known it by heart for a long time
+# plan: 0 swing, the tune deep in the bass, two taps of a lollipop in its hole; 20.6 head off: A flat, flute, two octaves up; 31 she floats in D flat, the boy tries it wrong twice and is corrected; 44 hush; 46.5 he sings it right; the bass has the last three notes
+# tune: C D F – A, a hole; C D F – A, a hole; only the third time it goes on; the hole belongs to somebody else
+key F major
+meter 4/4
+tempo 96
+swing .62
+start 0.5
+hit 20.6 = 9.1
+hit 46.5 = 19.1
+ped beat
+chords: | F | F | F Dm7 | C7 | F | F7 | Bb C7 | F Eb7 | Ab | Ab | Ab F7 | Bbm7 Eb7 | Db | Dbm6 | Cm7 | Bbm7 | C7sus4 | C7 | F | F F7/Eb | F/C F/C Gm7 C7 | F |
+# the voice inside the plaster
+b: mf | F2q. A2e' zq C2e' D2e' | F2q. A2e' zq A2e' Bb2e' | C3q A2e' F2e' ze D2q. | C2h zq C2e' D2e' | F2q. A2e' zq C3e' D3e' | Eb3q. C3e' zq A2e' F2e' | D3q. C3e' Bb2q' G2e' E2e' | F2h Eb2q' zq |
+b: mp | Ab2q Eb2q C2q Eb2q | Ab2q G2q F2q Eb2q | Ab2q Bb2q A2q F2q | Bb2q F2q Eb2q G2q | Db2q. Ab2e Db3q Ab2q | E2q. Ab2e Db3h | C2q. G2e C3h | Bb1q. F2e Bb2h | C2q. G2e C3q Bb2q | C2q' zh. |
+b: mp | F2q C2q F2q A2q | F2q A2q Eb2q F2q | C2q A1q G1q C2q | F2q' C2e' D2e' f F2q'> zq |
+# her own voice, in the open air
+f: mf | Z7 | zh zq ( Eb5e F5e ) | ( Ab5q. C6e' ) zq ( Eb5e F5e ) | ( Ab5q. C6e' ) zq ( C6e Db6e ) | ( Eb6q C6e Ab5e ) ze ( F5q. | Eb5h ) zq ( C5e Eb5e ) |
+f: mf | ( F5q. Ab5e C6q Ab5q ) | ( E5q. F5e Ab5h ) | p zh ze ( Eb5e G5q ) | zh ze ( F5e Ab5q ) | ( G5q. F5e C5h ) | Z |
+f: p | zh ( A5q C6e' ) ze | zh zq ( C5e D5e ) | zh ( D5q E5q ) | F5q' zh. |
+# the boy: first only two taps, at the end everything
+k: mp | zh C5e' A4e' zq | zh ze C5e' zq | Z | zq E4e' G4e' zh | zh C5e' A4e' zq | zh ze Eb4e' zq | Z | zq A4e' C5e' zh | zh C4e' Eb4e' zq | Z | Z | zh ze Db4e' zq |
+k: mp | Z2 | ze C4e' Eb4e' G4e' zh | ze Bb3e' Db4e' F4e' zh | zh ze C4e' D4e' F4e' | zh p zq C4e' D4e' |
+k: f | F4q. A4e' zq C4e' D4e' | F4q. A4e' zq A4e' Bb4e' | C5q A4e' F4e' ze D4e' C4e' E4e' | F4q' zh. |
+p: p | zq. [A3 C4]e' zh | [A3 C4 F4]q' zh. | zq. [A3 C4 F4]e' zq [A3 C4 F4]q' | zq. [Bb3 E4]e' zh | [A3 C4 F4]q' zq. [A3 C4]e' zq | zq. [A3 Eb4]e' zh | [Bb3 D4 F4]q' zq [Bb3 E4]q' zq | [A3 C4]q' zq [Bb3 Db4 G4]q' zq |
+p: p | [C4 Eb4 Ab4]q. [C4 Eb4 Ab4]e' zh | zq. [C4 Eb4]e' zq [C4 Eb4 Ab4]q' | [C4 Eb4]q' zq [C4 Eb4 A4]q. ze | [Db4 F4 Ab4]q. [Db4 F4]e' zq [Db4 G4]q' |
+p: pp | ze Ab3e Db4e F4e Ab4h | ze Ab3e Db4e E4e Bb4h | [Bb3 Eb4 G4]h. zq | [Ab3 Db4 F4]h. zq | ~[Bb3 F4 G4]h. zq | [Bb3 E4 G4]q' zh. |
+p: p | zq [A3 C4 F4]q' zq [A3 C4 F4]q' | zq [A3 C4 F4]q' zq [A3 C4 F4]q' | [A3 C4 F4]q. ze [Bb3 F4]q' [Bb3 E4]q' | [A3 C4 F4]q' zh. |

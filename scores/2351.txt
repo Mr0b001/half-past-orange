@@ -1,0 +1,23 @@
+# idea: the tune is a flight of stairs, limping, two and two; every floor stands a little higher and has one bar more than the last; the cat takes the same stairs without any effort; at the top the tune lies down flat and is a wide, quiet song
+# plan: 0.9 accordion, F minor, four bars and a puff; 9.5 G minor, five bars; 22.6 landing: he breathes, the cat runs the stairs in B flat minor; 26.6 he goes after it, six bars, louder; 40 two steps, a stop, one step; 44.9 the dial, F major: the same steps at a quarter of the speed, a cloth goes round in the piano; 54 the cat says the last three
+# tune: a dotted limp of two steps and a stamp, twice; the third time it gets a step further and holds on to the railing
+key F minor
+meter 4/4
+tempo 110
+start 0.9
+hit 22.6 = 11.1
+hit 26.6 = 13.1
+hit 44.9 = 21.1
+chords: | Fm | Bbm Fm | Ab Fm | C7 | Gm | Cm Gm | Cm7 F7 | Bb Gm | D7 | Gm | Bbm | Ebm F7 | Bbm | Ebm Bbm | Ab7 | Db Bbm | Gb | C7 | Fm | C7 | F | Bb/F | F/A | Bbm6 C7 | F |
+a: mf | ( F4e. G4s ) Ab4q' ( F4e. G4s ) Ab4q' | ( Bb4e. C5s ) Db5q> C5h | ( Ab4e. Bb4s ) C5q' ( Ab4e. G4s ) F4q' | G4q' E4q' zh | ( G4e. A4s ) Bb4q' ( G4e. A4s ) Bb4q' | ( C5e. D5s ) Eb5q> D5h | ( C5e. Eb5s ) G5q' ( F5e. Eb5s ) C5q' | ( Bb4e. C5s ) D5q' ( Bb4e. A4s ) G4q' | A4q' F#4q' zh | dim G4h. zq |
+a: p | ( Db4h F4h ) | ( Gb4h Eb4h ) | f ( Bb4e. C5s ) Db5q' ( Bb4e. C5s ) Db5q' | ( Eb5e. F5s ) Gb5q> F5h | ( C5e. Eb5s ) Gb5q' ( F5e. Eb5s ) C5q' | ( Db5e. Eb5s ) F5q' ( Db5e. C5s ) Bb4q' | dim ( Bb4e. C5s ) Db5q' ( Bb4e. Ab4s ) Gb4q' | ( G4e. Bb4s ) E5q> C5h | mp ( F4e. G4s ) Ab4q' zh | p G4q' zh. |
+a: mp | ( F4q. G4e A4h ) | ( Bb4q. C5e D5h ) | ( C5q. D5e F5h ) | dim ( Db5q. C5e Bb4q G4q ) | pp F4h. zq |
+v: p | Z3 | zh C5e' Db5e' E5q' | Z4 | zh D5e' Eb5e' F#5q' | zh ze D5e' G4q' | mf Bb4e.' C5s' Db5q' Bb4e.' C5s' Db5q' | Eb5e.' F5s' Gb5q'> F5q' ze F5e' | p Z | Z | Z | Z |
+v: mp | zh ze Db5e' Bb4q' | zh E5e' F5e' G5q' | zh F5e.' G5s' Ab5q' | zh G5e.' Ab5s' Bb5q' | Z | Z | Z | Z | p zq A4e.' C5s' F5q' zq |
+b: mf | F2q' C2q' F2q' G2q' | Bb2q' Bb1q' F2q' C2q' | Ab2q' Eb2q' F2q' F1q' | C2q' E2q' G2q' zq | G2q' D2q' G2q' A2q' | C3q' C2q' G2q' D2q' | C2q' G2q' F2q' A2q' | Bb2q' F2q' G2q' G1q' | D2q' F#2q' A2q' zq | G2q' D2q' Bb1q' G1q' |
+b: p | Bb1q' zq F2q' zq | Eb2q' zq F2q' A2q' | mf Bb2q' F2q' Bb1q' C2q' | Eb2q' Gb2q' Bb2q' F2q' | Ab2q' Eb2q' Ab1q' C2q' | Db2q' F2q' Bb2q' Bb1q' | Gb2q' Db2q' Gb1q' Db2q' | C2q' G2q' C3q' G2q' | mp F2q' C2q' zh | p C2q' zh. |
+b: p | F1h zh | Z | A1h zh | Bb1h C2h | F2q' C2q' F1h |
+p: p | zq [Ab3 C4]q' zq [Ab3 C4]q' | zq [Bb3 Db4]q' zq [Ab3 C4]q' | zq [C4 Eb4]q' zq [Ab3 C4]q' | zq [Bb3 C4]q' zh | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [C4 Eb4]q' ze ( Bb3e D4e G4e ) | zq [Bb3 Eb4]q' zq [A3 Eb4]q' | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [A3 C4]q' zh | zq [Bb3 D4]q' zh |
+p: pp | zh ze [Db4 F4]e' zq | zh ze [Eb4 A4]e' zq | mp zq [Db4 F4]q' ze [Db4 F4]e' [Db4 F4]q' | zq [Eb4 Gb4]q' ze ( Db4e F4e Bb4e ) | zq [C4 Gb4]q' ze [C4 Gb4]e' [C4 Gb4]q' | zq [F4 Ab4]q' ze [Db4 F4]e' [Db4 F4]q' | zq [Bb3 Db4]q' zq [Bb3 Db4]q' | zq [Bb3 E4]q' ze ( G4e Bb4e E5e ) | p zq [Ab3 C4]q' zh | Z |
+p: pp | ze ( C5e F5e A5e G5e F5e C5e A4e ) | ze ( D5e F5e Bb5e A5e F5e D5e Bb4e ) | ze ( C5e F5e A5e C6e A5e F5e C5e ) | ze ( Db5e F5e G5e ) ( E5e C5e Bb4q ) | ~[A3 C4 F4]w |
+p2: pp | Z4 | Z4 | Z4 | Z4 | Z4 | [F2 C3]w | [F2 D3]w | [A2 F3]w | [Bb2 F3]h [C3 G3]h | [F2 C3]w |

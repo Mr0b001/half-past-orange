@@ -1,0 +1,26 @@
+# idea: seven roofs, seven neighbours and one clockmaker's waltz with a tooth missing; whoever lifts his hat puts the missing beat in
+# plan: 0 the joke: four ticks, one absent; 5 accordion waltz in B; 13 flute birds answer; 24 the sweep greets: D major, the hole is filled; 36 hush: only piano in two against three, a held flute; 45 the bass climbs step by step, waltz wide; 53 the first ticks, slower, alone
+# tune: hangs on the fifth, swings down and up a sixth, always leaves the first beat of its fourth bar empty
+key B major
+meter 3/4
+tempo 174
+start 0.6
+hit 24.0 = 24.1
+hit 36.0 = 35.1
+rit 2
+chords: | N | N | N | N | B | B/D# | E | E#dim7 | B/F# | G#m | C#m7 | F#7 | B | B/D# | E | E#dim7 | B/F# | G#7 | C#m7 | F#7 | B | F#m7 | A7 | D | D | G | G | A7 | A7 | D | D | Bm7 | Em7 | F#7 | B | B | G#m | G#m | E | E | C#m7 | F#7 | B | B/D# | E | E#dim7 | B/F# | G#m7 | C#m7 | F#7 | B | B | N | N |
+p: mp | F#5q' F#5q' zq | F#5q' F#5q' zq | F#5q' zq F#5q' | Z | zq [D#4 F#4 B4]q' [D#4 F#4 B4]q' | zq [D#4 F#4 B4]q' zq | zq [E4 G#4 B4]q' [E4 G#4]q' | zq [D4 G#4 B4]q' zq | zq [D#4 F#4 B4]q' [D#4 F#4]q' | zq [D#4 G#4 B4]q' zq | zq [C#4 E4 B4]q' [C#4 E4]q' | zq [C#4 E4 A#4]q' zq |
+p: mp | zq [D#4 F#4 B4]q' [D#4 F#4 B4]q' | zq zq [D#4 F#4]q' | zq [E4 G#4 B4]q' [E4 G#4]q' | zq zq [D4 G#4]q' | zq [D#4 F#4 B4]q' [D#4 F#4]q' | zq [D#4 F#4 B#4]q' zq | zq [C#4 E4 B4]q' [C#4 E4]q' | zq [C#4 E4 A#4]q' zq | [D#4 F#4 B4]q' zh | zq [C#4 E4 A4]h | [C#4 G4 A4]h zq |
+p: mp | [D4 F#4 A4]h [F#4 A4]q_ | [F#4 A4]q [D4 F#4 A4]h | [D4 G4 B4]h [G4 B4]q_ | [G4 B4]q [D4 G4 B4]h | [C#4 G4 A4]h [G4 A4]q_ | [G4 A4]q [E4 G4 A4]h | Z | zq [F#4 A4 D5]q' zq | zq [D4 F#4 A4]h | [E4 G4 B4]h. | [C#4 E4 A#4]h zq |
+p: pp | ( D#5h F#5q_ | F#5q B4h ) | ( D#5h B5q_ | B5q A#5h ) | ( G#5h E5q_ | E5q B4h ) | ( C#5h E5q_ | E5q C#5h ) | D#5h. | Z |
+p: mf | zq [E4 G#4 B4]q' [E4 G#4]q' | zq [D4 G#4 B4]h | zq [D#4 F#4 B4]q' [D#4 F#4 B4]q' | zq [D#4 F#4 B4]q' zq | zq [C#4 E4 B4]q' [C#4 E4]q' | zq [C#4 E4 A#4]q' zq | zq [D#4 F#4 B4]q' zq | Z | p F#5q' F#5q' zq | F#5q' zh |
+a: mf | Z3 | zq zq F#4q | ( F#5h. | D#5q B4q F#4q ) | ( G#4q E5h ) | zq ( D5q B4q ) | ( F#5h. | D#5q B4q G#4q ) | ( E5h C#5q ) | zq A#4q' F#4q' | ( F#5h. | D#5q F#5q G#5q ) |
+a: mf | ( G#5h E5q ) | zq ( D5q G#5q ) | ( F#5h D#5q ) | ( B#4q D#5q F#5q ) | ( E5q G#5h ) | zq ( E5q A#4q ) | B4h. | zq ( A4q C#5q ) | ( E5h G4q ) |
+a: mf | ( F#4q A4q D5q ) | ( F#5h E5q ) | ( D5q B4q G4q ) | ( B4h D5q ) | ( C#5q E5q A5q ) | ( G5h E5q ) | ( F#5h. | D5h ) zq | ( D5h B4q ) | ( G4h E4q ) | F#4h zq |
+a: p | Z8 | zh F#4q | ( F#5h. ) | cresc ( G#5h E5q | D5q G#5q B4q ) | f ( F#5h. | D#5q F#5q G#5q ) | ( E5h C#5q ) | zq A#4q' F#4q' | B4h._ | dim B4q zh | Z2 |
+b: mp | Z4 | B1q zh | D#2q zh | E2q zh | E#2q zh | F#2q zh | G#1q zh | C#2q zh | F#1q zh | B1q zh | D#2q zh | E2q zh | E#2q zh | F#2q zh | G#1q zh | C#2q zh | F#1q zh | B1q zq F#2q | F#1q zh | A1q zq C#2q | D2q zh | Z | G1q zh | Z | A1q zh | Z | D2q zq A1q | D2q zh | B1q zh | E2q zh | F#1q zh |
+b: pp | B1h. | Z | G#1h. | Z | E2h. | Z | C#2h. | F#1h. | mp B1q zh | D#2q zh | mf E2q zh | E#2q zh | F#2q zh | G#1q zh | C#2q zh | F#1q zh | B1q zh | Z3 |
+# birds: they know the missing tick
+f: p | Z7 | F#5q' zh | Z | Z | Z | zh ( G#5s A#5s B5e ) | Z | zq zq ( G#5e B5e | E6q ) zh | Z3 | zh ( B5s C#6s E6e ) | Z3 | zh ( E5e G5e ) |
+f: mf | A5h. | zq ( A5q D6q ) | ( B5h. | G5h ) zq | ( E5h A5q ) | ( C#6h. ) | ( D6q A5q F#5q ) | zq A5q' D6q' | ( B5h. ) | Z | zq zq A#5q' | pp F#5h._ | F#5h._ | F#5h. | Z | B5h._ | B5h. | Z3 |
+f: mp | Z | zh C#6q | ( B5h. ) | mf ( D#6h B5q ) | ( B5q D#6h ) | ( E6h C#6q ) | ( A#5h. | B5h. ) | zq zq ( D#6e E6e ) | D#6q' zh | Z |

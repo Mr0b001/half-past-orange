@@ -1,0 +1,24 @@
+# idea: the clock has a tidy little tune one bar long; each wave stretches the very same notes like honey, twice, then four times as long, until the clock itself stands; then it snaps back and the whole tune is over in three seconds
+# plan: 0 the tune, quick, dry, F minor, with two ticks; 3.6 twice as slow over the first wave; 15.9 quick again; 19 four times as slow, long waves, flute breathes; 31.6 E major, flute, under the warm lamp; 38 F major, both, twice as slow, the last note hangs; 46 the ticks come later and later; 53 snap: the tune in three seconds
+# tune: a dotted knock on one note, a jump of a sixth, two steps down and rest
+key F minor
+meter 4/4
+tempo 78
+start 0.5
+hit 19.0 = 7.1
+hit 38.0 = 13.1
+hit 53.0 = 18.1
+chords: | Fm | Db | Bbm7 | Fm/Ab | C7/G | Fm | Dbmaj7 | Gm7b5 | Bbm7 | C7 | E | A6 C7 | F | Dm7 | Bbmaj7 | C7 | C7 | Fm |
+p: mp | C5e.' C5s' ( Ab5e G5e ) F5q' zq | p ( C5q. C5e Ab5q G5q | F5h C5q Db5q ) | ( C5q. C5e Bb5q Ab5q | G5h. ) zq | mp C5e.' C5s' ( Ab5e G5e ) F5q' zq |
+p: p | ( C5h. C5q | Ab5h G5h ) | F5h. ( Ab4e Bb4e | C5h Db5q E5q ) | pp zq ( B4e E5e G#4q ) zq | zq ( C#5e E5e Bb4q ) zq |
+p: mp | ( C5q. C5e A5q G5q | F5h C5q D5q ) | ( C5q. C5e Bb5q A5q | dim G5h. ) zq | Z | p C5e.' C5s' ( Ab5e G5e ) F5q' ze pp C4e' |
+p2: p | [F3 C4]e' zq. [F3 Ab3]q' zq | pp ( Db2e3 Ab2e3 F3e3 Ab3q F3e3 Ab2e3 Db2e3 Ab2e3 F3e3 Ab3e3 | Bb1e3 F2e3 Db3e3 Ab3q F3e3 Db3e3 Bb2e3 ) zq | ( Ab1e3 F2e3 C3e3 Ab3q C3e3 F2e3 Ab1e3 F2e3 C3e3 F3e3 | G1e3 E2e3 C3e3 Bb3q G3q ) zq | p [F3 C4]e' zq. [F3 Ab3]q' zq |
+p2: pp | ( Db2e3 Ab2e3 F3e3 C4q Ab3q F3q | G1e3 F2e3 Db3e3 Bb3q ) ( F3e3 Db3e3 Bb2e3 G2q | Bb1e3 F2e3 Db3e3 Ab3q F3q Db3q | C2e3 G2e3 E3e3 Bb3q ) ( G3e3 E3e3 C3e3 G2q ) | ( E2e B2e G#3e B3e G#3q ) zq | ( A1e E2e C#3e F#3e ) ( C2e G2e E3q ) |
+p2: p | ( F1e3 C2e3 A2e3 F3q C3e3 A2e3 F2e3 C3e3 A3e3 C4e3 | D2e3 A2e3 F3e3 C4q ) ( A3e3 F3e3 D3e3 A2q ) | ( Bb1e3 F2e3 D3e3 A3q F3e3 D3e3 Bb2e3 F2q ) | dim ( C2e3 G2e3 E3e3 Bb3q ) zh | Z | p [F3 C4]e' zq. [F3 Ab3]q' ze pp F2e' |
+f: p | Z4 | zh zq C5e' C5e' | Z |
+f: pp | zh ( Ab4q F4q | Bb4q. C5e Db5q ) zq | zq ( Db5q C5q ) zq | zh zq mp B4e.' B4s' | ( G#5q. F#5e E5q ) B4e.' B4s' | ( A5q G#5e F#5e E5q ) zq |
+f: p | Z | zh ( A4q Bb4q | D5h. C5q | Bb4q. C5e E5q ) zq | Z | Z |
+g: pp | zq zq C6e' ze zq | Z4 | zq zq C6e' ze C6e' ze |
+g: pp | Z6 |
+g: pp | Z | Z | Z | zh. C6q | zh C6h | zh. zq |
+# heard: a tidy clock tune is pulled longer and longer until it nearly stops, and then, all at once, it is simply over

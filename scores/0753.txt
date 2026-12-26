@@ -1,0 +1,30 @@
+# idea: the flute locks the door in four bars and two clicks; the bassoon needs only two notes, a semitone apart, to make it do everything again
+# plan: 0 the lock tune, C sharp minor, flute over a dry tango; 9 click click; 10 the doubt; 12 the bassoon tries the tune itself; 19 both rattle the handle; 24 the doubt, now in the flute; 26 D major, half way down the stairs, piano; 30.8 round two, bassoon half a bar behind; 40 C sharp major, she believes it; 51.5 the doubt; two very small clicks; an open chord
+# tune: a long lean and two steps back, a dip and a tick; three times, each one step higher; it turns over and clicks twice
+key C# minor
+meter 4/4
+tempo 104
+start 0.5
+hit 19.0 = 9.1
+hit 30.8 = 14.1
+hit 40.0 = 18.1
+hit 51.5 = 23.1
+ped beat
+chords: | C#m | G#7 | A F#m | G#7 C#m | N | F#m | C#7 | D Bm | C#7 | C#7 F#m | N | D | Dm6 G#7 | C#m | G#7 | A F#m | G#7 C#m | C# | F# | G#7 | G#7 C# | C# | N | N |
+f: mf | ( E5q. D#5e C#5e ) G#4e' C#5e' ze | ( F#5q. E5e D#5e ) G#4e' D#5e' ze | ( G#5q. F#5e E5e ) C#5e' A5q' | ( G#5e F#5e D#5e B#4e ) C#5e' C#5e'> zq | Z | p zh zq ( A5e G#5e | E#5q' ) zq zh | zh zq ( F#5e D5e ) |
+f: mf | E#5e' E#5s' E#5s' G#5e'> ze E#5e' E#5s' E#5s' B5e'> ze | G#5e' G#5s' B5s' ( G#5e E#5e ) F#5e' F#5e'> zq | p zq ( C#5e D5q.> ) zq | Z | Z |
+f: mf | ( E5e. D#5s E5e D#5e C#5e ) G#4e' C#5e' E5e' | ( F#5e. E5s F#5e E5e D#5e ) G#4e' D#5e' F#5e' | cresc ( G#5e. F#5s G#5e F#5e E5e ) C#5e' A5q'> | ( G#5e F#5e D#5e B#4e ) C#5e' C#5e'> zq |
+f: mp | ( E#5q. D#5e C#5e ) G#4e' C#5e' ze | ( A#5q. G#5e F#5e ) C#5e' F#5e' ze | cresc ( B#5q. A#5e G#5e ) D#5e' F#5q' | mf ( G#5e F#5e D#5e B#4e ) C#5e' C#5e' zq | Z | Z | pp C#5e' C#5e' zq zh |
+r: mp | Z2 | zh zq C#3e' A2e' | G#2q' zq zh | mf zq ( G#3e A3q.> ) zq | ( A3q. G#3e F#3e ) C#3e' F#3e' ze | ( B3q. A3e G#3e ) C#3e' G#3e' ze | ( C#4q. B3e A3e ) F#3e' D4q' |
+r: mf | zq C#3e' C#3e' zq C#3e' C#3e' | zq C#3e' C#3e' F#3e' F#3e'> zq | Z | zh p ( A3q. G3e | F3q' ) zq zh |
+r: mp | zh ( E3q. D#3e | C#3e ) G#2e' C#3e' ze ( F#3q. E3e | D#3e ) A2e' C#3e' ze ( F#3q. E3e | D#3q' ) zq C#3e' C#3e'> zq |
+r: mp | zh zq ( G#3e E#3e | F#3q' ) zq zq ( A#3e C#4e | D#4q. C#4e B#3e ) G#3e' D#4q' | ( B#3e D#4e B#3e G#3e ) E#3e' E#3e' zq | Z | p zq ( G#3e A3h> ) ze | pp zh. A3q |
+p: p | zq [E4 G#4]e' ze zq [E4 G#4]e' ze | zq [D#4 F#4]e' ze zq [B#3 F#4]e' [B#3 F#4]e' | zq [C#4 E4]e' ze zq [C#4 F#4]e' ze | [D#4 F#4]q' zq [E4 G#4]e' [E4 G#4]e' zq | Z | zq [F#4 A4]e' ze zq [F#4 C#5]e' ze | zq [E#4 B4]e' ze zq B4e' G#4e' | zq [F#4 A4]e' ze zq [F#4 B4]e' ze |
+p: mp | zq [G#4 B4]e' ze zq [G#4 B4]e' ze | zq [E#4 B4]e' ze [F#4 A4]e' [F#4 A4]e' zq | Z | p ( F#5q. E5e D5e ) A4e' D5e' ze | ( F5q. E5e D5e ) B4e' ( G#4e B#4e ) |
+p: p | zq [E4 G#4]e' ze zq ( G#4s C#5s E5e' ) | zq [D#4 F#4]e' ze zq ( F#4s B#4s D#5e' ) | zq [C#4 E4]e' ze zq [F#4 C#5]e' [F#4 C#5]e' | [D#4 F#4]q' zq [E4 G#4]e' [E4 G#4]e' zq |
+p: p | ze ( G#4e C#5e E#5e ) C#5q' zq | ze ( A#4e C#5e F#5e ) C#5q' ( A#4e C#5e ) | ze ( G#4e B#4e D#5e ) B#4q' zq | [D#4 F#4]q' zq [E#4 G#4]e' [E#4 G#4]e' zq | dim ( E#5q. C#5e G#4e ) E#4e' C#4e' ze | Z | pp zh ~[C#4 E4 G#4]h |
+p2: p | C#2q. G#2e' C#3q' G#2q' | B#1q. G#2e' D#3q' zq | A1q. E2e' F#2q' C#3q' | G#2q' zq [C#2 G#2]e' [C#2 G#2]e' zq | Z | F#2q. C#3e' A2q' zq | E#2q. C#3e' G#2q' zq | D2q. A2e' B1q' F#2q' |
+p2: mp | C#2q' zq C#2q' zq | C#2q' zq [F#2 C#3]e' [F#2 C#3]e' zq | Z | p D2q ( A2e D3e F#3q ) zq | D2q ( A2q B2q ) G#2q' |
+p2: p | C#2q. G#2e' C#3e' G#2e' E2e' ze | B#1q. G#2e' D#3e' ze G#2q' | A1q. E2e' F#2e' ze C#3q' | G#2q' zq [C#2 G#2]e' [C#2 G#2]e' zq |
+p2: p | C#2h G#2q' zq | F#2h C#3q' zq | G#2h D#2q' zq | G#2q' zq [C#2 G#2]e' [C#2 G#2]e' zq | dim zh ( G#3q E#3e C#3e' ) | Z | pp zh [A1 E2]h |
+# heard: somebody locks a door with a firm double click, hesitates, tries it, rattles it, locks it again, is happy, and stops on the stairs: is it?

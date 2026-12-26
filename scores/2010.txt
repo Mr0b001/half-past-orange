@@ -1,0 +1,28 @@
+# idea: in the film two voices come nearer to each other step by step to kiss; each time one note short somebody pulls the cloth away, and the kiss takes place in the old woman's window
+# plan: 0 cinema waltz, E flat, cello and piano, the yard sighs in the accordion; 12.8 second strain, C minor, piano; 24.2 the kiss: cello climbs, piano comes down, G flat, nearer and nearer; 38.2 a pull: the waltz jumps up a half step and has lost its beginning; 43.5 again, shorter still; 47.6 the last pull: two bare notes on the wall, silence; 53.6 she hums the close of the song, dry, and there is the kiss
+# tune: an upbeat, a leap of a sixth, a dotted step back; it leans on every bar as if on a balcony
+key Eb major
+meter 3/4
+tempo 120
+start 0.5
+hit 24.2 = 17.1
+hit 38.2 = 26.1
+hit 47.6 = 32.1
+chords: | Eb | Eb | Cm7 | Fm7 | Bb7 | Eb/G | Cm | Fm7 Bb7 | Eb | Cm | G7/B | Cm/Bb | Ab | Fm | Cm/G | Adim7 | Bb7 | Gb | Gb/F | Ebm7 | Cb | Abm7 | Gb/Db | Db7 | D7 | E | C#m7 | F#m7 | B7 | F | Gm7 C7 | N | N | N | Bb7 | Eb | Eb |
+s: mf | zh ( Bb3q | G4h> F4e Eb4e | D4q* C4q. Eb4e ) | ( Ab4q.> G4e F4q | D4q' ) zq ( Bb3q | G4q. Ab4e Bb4q | G4q Eb4q' ) ( C4q | Ab4q. G4e D4q | Eb4q' ) zh |
+s: p | Z | zh ( B3q | C4q. D4e Eb4q' ) | Z | zq ( Ab3q C4q | Eb4q. D4e C4q' ) | zh ( C4q | mp D4q. C4e Bb3q' ) |
+s: p | ( Bb3q. Cb4e Db4q | Db4q.* Eb4e Db4q' ) | ( Db4q. Eb4e Gb4q | Gb4q. F4e* Eb4q' ) | cresc ( Eb4q. Gb4e Ab4q | Bb4q. Ab4e Bb4q' ) | mf ( Ab4q. Bb4e Cb5q | C5h.> ) |
+s: mf | zq [G#4]e' ze ( F#4e E4e | E4q. D#4e C#4q' ) | zq ( A4q F#4q | D#4q' ) zh | zq A4e' ze ( G4e F4e | F4q E4q' ) zq | Z | Z | Z | Z | Z | Z |
+a: p | Z | Z | zh Eb4e' G4e' | zq [Ab4 C5]e' ze zq | zq ( [Ab4 D5]q [Ab4 C5]e' ) ze | Z | zh Eb5e' D5e' | Z | zq ( [G4 Bb4]q G4e' ) ze |
+a: p | Z | zq [F4 B4]e' ze zq | zh ( G4e C5e | mp Eb5q. D5e C5q' ) | Z | zq ( [Eb4 G4]q G4e' ) ze | Z | zq [Ab4 D5]e' ze zq |
+a: pp | Z | Z | Z | zq [Eb4 Gb4]e' ze zq | Z | Z | zq [F4 Ab4]e' ze zq | Z |
+a: mf | D5s B4s D5s E5s G#5e' ze zq | Z | p zq [C#5 E5]e' ze zq | mf C5s A4s C5s Eb5s ze zq. | A5e' ze zq zq | p zq Bb4e' ze zq | mf D5s Bb4s D5s F5s Ab5e' ze zq | Z | Z | p ( F4q. G4e D4q | [Eb4 D5]q* [Eb4 Eb5]e' ) ze zq | Z |
+p: p | zq [G3 Eb4]q' [G3 Eb4]q' | zq [G3 Bb3]q' [G3 Bb3]q' | zq [G3 Bb3]q' zq | zq [Ab3 C4]q' [Ab3 C4]q' | zq [Ab3 D4]q' ( F5s Eb5s D5e' ) | zq [Bb3 Eb4]q' [Bb3 Eb4]q' | zq [G3 C4]q' zq | zq [Ab3 C4]q' [Ab3 D4]q' | [G3 Bb3]q' zq ( Eb5e F5e |
+p: mp | G5q. Ab5e G5q | F5q.> D5e B4q' ) | ( C5q. D5e Eb5e G5e | C6q.> Bb5e Ab5q' ) | ( Ab5q. G5e F5q | Eb5q G4q' ) ( G5e F5e | Gb5q. Eb5e C5q' ) | ( Bb4q D5q F5e Ab5e |
+p: p | Db6q. Cb6e Bb5q | Ab5q.* Bb5e Db5q' ) | ( Bb5q. Ab5e Gb5q | Gb5q.> Ab5e Eb5q' ) | cresc ( Gb5q. F5e Eb5q | Db5q. Eb5e Db5q' ) | mf ( Db5q. Eb5e Db5q | D5h.> ) |
+p: p | zq [G#3 B3]q' [G#3 B3]q' | zq [G#3 B3]q' zq | zq [A3 C#4]q' [A3 C#4]q' | zq [A3 D#4]q' zq | zq [A3 C4]q' [A3 C4]q' | zq [Bb3 D4]q' [Bb3 E4]q' | Z | pp zh Bb4q | G5h. | Z | Z | pp zq ~[G4 Bb4]h |
+p2: p | Eb2q' zh | Eb2q' zq Bb2q' | C2q' zq G2q' | F2q' zq C3q' | Bb1q' zq F2q' | G2q' zq Eb2q' | C2q' zq G2q' | F2q' zq Bb1q' | Eb2q' zh |
+p2: p | ( C2q G2q Eb3q ) | ( B1q G2q F3q ) | ( Bb1q G2q Eb3q ) | ( Ab1q Eb2q C3q ) | ( F2q C3q Ab3q ) | ( G2q Eb3q G2q ) | ( A2q Eb3q Gb3q ) | Bb1q' zh |
+p2: pp | ( Gb2e Db3e Bb3e Db3e Gb2q ) | ( F2e Db3e Bb3e Db3e F2q ) | ( Eb2e Bb2e Gb3e Bb2e Eb2q ) | ( Cb2e Gb2e Eb3e Gb2e Cb2q ) | cresc ( Ab1e Eb2e Cb3e Gb3e Ab2q ) | ( Db2e Gb2e Db3e Gb3e Db3q ) | ( Db2e Ab2e F3e Ab3e Db3q ) | mf ( D2e A2e F#3e A3e F#3e D3e ) |
+p2: p | E2q' zh | C#2q' zq G#2q' | F#2q' zq C#3q' | B1q' zh | F2q' zq C3q' | G2q' zq C2q' | Z | Z | Z | pp Bb1h. | Eb2h zq | [Eb2 Bb2]h. |
+# heard: an old film waltz, two voices creeping towards a kiss, a pull, a pull, and an old lady who has it all for herself

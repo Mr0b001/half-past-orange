@@ -1,0 +1,26 @@
+# idea: for us the watch hangs on its head, and so does the music: the tune lies in the cellar and the bass hangs from the ceiling; when she turns the dial to her eyes everything swings round and stands on its feet
+# plan: 0 seven strokes of the tower, one a bar; bassoon has Nina's tired falling thirds, piano hangs above, G minor; 18 the day nurse yawns: E flat, flute; 28.4 the dial turns: flute has the tune, piano rocks below, bassoon walks against it; 37 E flat minor, the corridor grows dark; 45 the lamp: tune in halves; 53 the third goes up instead of down
+# tune: a third down and back to a long note, the same one step lower, then four steps up to the note she has been waiting for
+key G minor
+meter 6/8
+tempo 85.7
+start 1.2
+hit 13.8 = 7.1
+hit 28.4 = 14.1
+ped bar
+chords: | Gm | Gm | F | Eb | Gm/D | Cm | Gm | D7 | Gm | Ebmaj7 | Bb/D | Cbmaj7 | D7 | Gm | F/A | Eb/G | Gm | Cm | Ebm6 | Bb/D | D7/F# | Gm | F | Cm7 | D7 | G |
+r: mp | zq. zq D3e | ( D3q Bb2e D3q. ) | ( C3q A2e C3q. ) | ( Bb2e C3e D3e G3q Eb3e ) | D3q. zq D3e | ( Eb3q C3e Eb3q. ) | ( D3q Bb2e D3q G2e ) | ( A2e Bb2e C3e F#3q A2e ) | G2q. zq. |
+r: p | zq. ( G3q F3e | D3q. F3q. | Eb3q. Bb2q. ) | ( A2e C3e F#3e A3q C4e | Bb3q. ) zq D3e | ( C3e D3e Eb3e F3q. ) | ( G3e F3e Eb3e Bb2q. ) | zq. ( Bb3e A3e G3e ) | ( G3q. Eb3q C3e ) | ( Eb3q. Gb3q. | F3q. ) zq. |
+r: p | ( A3q. C4q. ) | ( Bb3q G3e Bb3q. ) | Z | ( G3q Eb3e G3q. ) | zq. ( C4e A3e F#3e ) | p G3h. |
+f: p | Z | Z | Z | Z | zq. ( G4e A4e Bb4e | C5q. ) zq. | Z | Z | zq. zq ( G4e |
+f: mp | Bb4e Eb5e G5e_ G5q. ) | ( F5q. D5q. ) | ( Eb5q. Gb5q Bb4e ) | ( A4q. ) zq. |
+f: mf | ( D5q Bb4e D5q. ) | ( C5q A4e C5q. ) | ( Bb4e C5e D5e G5q Eb5e ) | D5q. zq D5e | cresc ( Eb5q C5e Eb5q G5e ) | ( Bb5q. Gb5q Eb5e ) | dim ( D5q Bb4e F5q D5e ) | ( C5e D5e Eb5e F#4q. ) |
+f: p | Z | ( C5q A4e C5q. ) | zq. ( Bb4e C5e D5e | Eb5q D5e C5q A4e ) | ( B4q G4e D5q. ) |
+p: pp | ( G5e D5e Bb4e ) G5q. | ( G5e D5e Bb4e ) D5q. | ( A5e F5e C5e ) zq. | G5q. ( Eb5e Bb4e G4e ) | ( D6e Bb5e G5e ) D5q. | ( C6e G5e Eb5e ) G5q. | ( Bb5e G5e D5e ) zq. | A5q. ( F#5e D5e C5e ) | ( G5e D5e Bb4e G4e D4e Bb3e ) |
+p: p | zq. ze ( Bb3e G4e ) | zq. ze ( Bb3e F4e ) | zq. ze ( Bb3e Gb4e ) | zq. ze ( C4e F#4e ) |
+p: pp | zq [Bb3 D4]e zq [Bb3 D4]e | zq [A3 C4]e zq. | zq [Bb3 Eb4]e zq [Bb3 Eb4]e | zq. ( Bb4e A4e G4e ) | zq [G3 Eb4]e zq [G3 Eb4]e | ze ( Gb4e Bb4e C5q. ) | ze ( F4e Bb4e ) zq. | ze ( F#4e C5e ) zq. |
+p: p | zq [Bb3 D4]e zq [Bb3 D4]e | zq [A3 C4]e zq. | ze ( G4e Bb4e ) zq. | ze ( F#4e C5e ) zq. | pp ze ( G3e B3e D4e G4e B4e ) |
+p2: pp | Z9 |
+p2: p | Eb2e Bb2e G3e Bb2q. | D2e Bb2e F3e Bb2q. | Cb2e Gb2e Eb3e Gb2q. | D2e A2e F#3e A2q. |
+p2: p | G2e D3e G3e D3q. | A2e F3e A3e C3q. | G2q. Bb2q. | G2e D3e Bb3e D3q. | C2e G2e Eb3e G2q. | Eb2e Bb2e Gb3e C3q. | D2q. F2q. | F#2e C3e A3e D3q. |
+p2: p | G2e D3e Bb3e D3q. | F2e C3e A3e C3q. | C2e G2e Eb3e Bb2q. | D2e A2e F#3e A2q. | [G1 D2]h. |

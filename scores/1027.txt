@@ -1,0 +1,29 @@
+# idea: the tune has a bar it cannot get out of, like a wheel in a tram rail; each time the harmony below moves on and the bar does not, and the man behind her, who hums in the bass, falls into the same rail
+# plan: 0 milonga in E minor, flute; 8.8 the page: stop; 11 the one bar, stuck, four chords below it, shorter each time; 17.5 it slips out, G major, a long line; 28 stuck again; 31.5 the plucked bass follows her one bar behind; 36.5 she looks round, nobody was humming; 39 the long line over the stuck bar; 49 last time, she stops for a bell, he finishes the sentence
+# tune: short, long, short, and two dry steps back to where it began; and once more; and once more
+key E minor
+meter 2/4
+tempo 100
+start 0.4
+hit 8.8 = 8.1
+hit 31.5 = 27.1
+ped half
+chords: | Em | Em | Em/D | Am/C | B7 | Em | Em/D | C#m7b5 | N | Cmaj7 | A7/C# | F#m7b5 | B7 | D7 | G | Em7 | Am7 | D7 | G/B | C | A7 | D7 | G | E7/G# | Am | B7 | Em | Em | Em | B7 | N | N | D7 | G | Em7 | Am7 | D7 | G/B | C | A7 | B7 | Em | Cmaj7 | F#m7b5 B7 | N | Em |
+f: mf | Z | B4s E5e> G5s F#5e' E5e' | B4s E5e> G5s F#5e' E5e' | ( C5e. D5s E5e A5e | G5e F#5e D#5q ) | B4s E5e> G5s F#5e' E5e' | cresc B4s E5e> G5s F#5e' E5e' | f B4s' E5s'> ze zq | Z |
+f: p | B4s E5e> G5s F#5e' E5e' | B4s E5e> G5s F#5e' E5e' | B4s E5e> G5s F#5e' ze | B4s E5e'> zs zq | zq ( D5e F#5e |
+f: mf | G5q. F#5s E5s | D5q B4q ) | ( C5e. E5s A5e G5e | F#5q. ) ( F#5e | G5q. A5s B5s | C6e B5e G5e E5e ) | ( A5e. G5s E5e C#5e | D5q ) zq |
+f: p | B4s D5e> G5s F#5e' E5e' | B4s E5e> G#5s F#5e' E5e' | C5s E5e> A5s G5e' E5e' | ( F#5e D#5e B4q ) | Z | B4s E5e> G5s F#5e' E5e' | B4s E5e> G5s F#5e' E5e' | ( D#5e. E5s F#5e A5e ) | B4s' E5e'> zs zq | zq ze pp B4s' E5s' | zq mf ( D5e F#5e |
+f: mf | G5q. F#5s E5s | D5e G5e B5q ) | ( A5e. G5s E5e C5e | F#5q. ) ( A5e | B5q. A5s G5s | E5e G5e C6e B5e ) | ( A5e. G5s E5e C#5e | dim D#5q F#5q ) |
+f: p | B4s E5e> G5s F#5e' E5e' | B4s E5e> G5s F#5e' E5e' | ( C5e. B4s A4e F#4e ) | B4s E5e> G5s F#5e' ze | Z |
+b: mp | E2e. B1s E2q' | E2e. B1s E2q' | D2e. B1s D2q' | C2e. A1s E2q' | B1e. F#2s B1q' | E2e. B1s E2q' | D2e. B1s D2q' | C#2q'> zq | zq ze p B1e' |
+b: p | C2e. G2s C2q' | C#2e. G2s C#2q' | C2e. A1s C2q' | B1q' zq | D2e' D2e' F#2e' A2e' | G1e. D2s G2q' | E2e. B1s E2q' | A1e. E2s A2q' | D2e. A1s D2e' C2e' | B1e. D2s G2q' | C2e. G1s C2q' | A1e. E2s G2q' | D2e. A1s F#2q' |
+b: p | G1e. D2s G2q' | G#1e. E2s G#2q' | A1e. E2s A2q' | B1q' zq | mf B1s E2e> G2s F#2e' E2e' | B1s E2e> G2s F#2e' E2e' | B1s E2e> G2s F#2e' E2e' | ( B1e. C2s D#2e F#2e ) | Z | Z | pp D2e' zq. |
+b: mf | D2s G2e> B2s A2e' G2e' | B1s E2e> G2s F#2e' E2e' | E2s A2e> C3s B2e' A2e' | A1s D2e> F#2s E2e' D2e' | B1e. D2s G2q' | C2e. G2s E2q' | A1e. E2s G2e' E2e' | dim B1e. F#2s B1q' |
+b: p | E2e. B1s E2q' | C2e. G2s C2q' | A1e' A1e' B1e' B1e' | Z | mp ze B1e' E2q' |
+p: p | ze [G3 E4]e' ze [G3 E4]e' | ze [G3 E4]e' ze [G3 E4]e' | ze [G3 E4]e' zq | ze [A3 E4]e' ze [A3 E4]e' | ze [A3 D#4]e' zq | ze [G3 E4]e' ze ( E5s G5s | B5e' ) ze ze [G3 E4]e' | [G3 B3 E4]q'> zq | zq pp ( B5s A5s F#5s D#5s ) |
+p: pp | ( E4h | G4h | A4h | A4q ) zq | [F#4 C5]e' zq. | p ze [B3 D4]e' ze ( G4e | B4e ) [B3 D4]e' zq | ze [C4 E4]e' ze [C4 E4]e' | ze [C4 F#4]e' ze ( A4s C5s | D5e' ) [B3 D4]e' zq | ze [C4 E4]e' ze [C4 G4]e' | ze [C#4 G4]e' zq | ze [C4 F#4]e' [C4 F#4]e' ze |
+p: pp | ( D4h | D4h | E4h | D#4q ) zq | zq [G4 B4]e' ze | zq [G4 B4]e' ze | zq [G4 B4]e' ze | zq [A4 D#5]e' ze | Z | Z | p ze [F#4 C5]e' [F#4 C5]e' ze |
+p: p | ze [B3 D4]e' ze [B3 D4]e' | ze [B3 G4]e' ze [B3 G4]e' | ze [C4 G4]e' ze [C4 G4]e' | ze [C4 F#4]e' ze [C4 F#4]e' | ze [D4 G4]e' ze [D4 G4]e' | ze [E4 G4]e' ze [E4 G4]e' | ze [C#4 G4]e' ze [C#4 G4]e' | dim [D#4 A4]e' zq. |
+p: pp | ( G4e E4e B3q ) | ( G4e E4e B3q ) | ze [A3 E4]e' ze [A3 D#4]e' | Z | zq ~[G3 B3 F#4]q |
+p2: p | Z4 | Z3 | [C#3 B3]q'> zq | Z | pp C3q E3q | C#3q E3q | C3q F#3q | B2q zq | Z | Z4 | Z4 | pp G2q B2q | G#2q B2q | A2q C3q | B2q zq | p E3e' ze zq | D3e' ze zq | C#3e' ze zq | C3e' ze B2e' ze | Z3 |
+p2: p | Z4 | Z4 | pp ( E3e G3e ) zq | ( C3e G3e ) zq | Z | Z | zq [E2 B2]q |

@@ -1,0 +1,25 @@
+# idea: one quiet song about a wall; with every click of the switch, in the middle of a word, the same song goes on in the other light, major or minor, and it never minds; at last the cat plays it without the one note they quarrel about
+# plan: 0 piano, F major, the lamp is on; 7.4 click, F minor; 13.6 father, bassoon, major, he is right; 21 the child, kalimba, minor, too short twice; 27.6 grandmother, D flat, slow and warm; 33.4 34.6 35.8 click click click, dark; 38 the wall alone, few notes; 47.2 the cat: open fifths, sly; 54 neither
+# tune: a lullaby that leans down three steps, walks up a chord, leans again from one higher; the click is two short notes, up for light, down for dark
+key F minor
+meter 3/4
+tempo 96
+start 0.5
+hit 7.4 = 4.3
+hit 13.6 = 8.1
+hit 21.0 = 12.1
+hit 27.6 = 15.3
+hit 33.4 = 18.3
+hit 35.8 = 20.1
+hit 47.2 = 26.1
+chords: | F | F | Bb | F F Fm | Bbm | Fm | C7 | F | F | Bb | C7 | Fm | Bbm | C7 | Fm Fm Db | Gb | Db/Ab | Ab7 Ab7 F | F Fm Fm | Fm | Fm | Bbm | Fm | Db | C7 | F5 | C5 | F5 | N | Fsus2 |
+p: mp | ( C5q. Bb4e A4q ) | ( F4q A4q C5q ) | ( D5q. C5e Bb4q ) | ( A4q G4q ) Ab4q | p ( Db5q. C5e Bb4q ) | ( Ab4q F4q C5q ) | ( Bb4q. Ab4e G4q' ) |
+p: p | zq [A4 C5]q' zq | zq [F4 C5]h | zq ( D5e F5e Bb5q ) | zq [E4 Bb4]q' zq | zq [Ab4 C5]q' zq | zq ( Db5e F5e ) zq | zq [E4 Bb4]q' zq | zh mp ( Ab4q | Db5q. C5e Bb4q ) | ( Ab4q F4q Ab4q ) | ( Gb4q. F4e ) A4q' | zq Ab4q' zq |
+p: pp | ( C5h. | zq Ab4q F4q ) | ( Db5q. C5e Bb4q ) | Ab4h. | zh ( F4q | G4q. F4e E4q ) | Z | zq [G4 C5]q' zq | Z | Z | ~[F4 G4 C5]h. |
+p2: p | F2q ( C3e F3e A3q ) | A2q ( F3q C3q ) | Bb2q ( F3e Bb3e D4q ) | F2q C3q zq | Bb2q ( F3e Bb3e ) zq | Ab2q ( F3q C3q ) | C2q ( G2e E3e ) zq |
+p2: p | F2q zh | A2q zh | Bb1q ( F2e D3e ) zq | C2q [G2 E3]q' zq | F2q ( C3q F3q ) | Bb1q ( F2q Db3q ) | C2q G2q zq | F2q zq Db2q | ( Gb2q Db3q Bb3q ) | ( Ab2q F3q Db3q ) | Ab1q ( Eb3q ) F2q' | zq F2q' zq |
+p2: pp | [F1 C2]h. | Z | [Bb1 F2]h. | ( F2q C3h ) | [Db2 Ab2]h. | C2h. | F2q' zq C3q' | C2q' zh | F2q' zq C3q' | Z | [F1 C2]h. |
+k: p | Z3 | zh C5s' C4s' ze | Z3 | C4s' C5s' ze zh | Z3 | mp C5s' C4s' ze ( F4e Ab4e ) C5q' | ze ( F4e Bb4e ) Db5q' ze | zq ( G4e Bb4e ) C5q' | Ab4q' zq p C4s' C5s' ze | Z | Z | zh C4s' C5s' ze | zq C5s' C4s' ze zq | C4s' C5s' C4e' zh | Z5 | mp C4s' C5s' ze zh | Z4 |
+r: mp | Z7 | zq ( F3q G3q ) | ( A3q. Bb3e C4q ) | ( D4q. C4e Bb3q ) | ( G3q. A3e E3q' ) | Z3 | Z | p zh ( F3q | F3q. Eb3e Db3q ) | C3q' zh | Z | Z | Z5 | Z5 |
+v: p | Z5 | Z5 | Z4 | Z5 | Z | Z | Z4 | ( zq G4e' ) C5q' ze | G4q' C5e' D5e' C5q' | F4q' G4q' C5q' | D5q. C5e' G4q' | ze F4e' zh |
+# heard: a quiet song on a wall; somebody keeps switching it from major to minor; when all have gone, a cat turns it on and leaves the question open

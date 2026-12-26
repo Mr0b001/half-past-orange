@@ -1,0 +1,24 @@
+# idea: the sun is an old singer; his aria comes back each time a step lower until he sings into the sea; the applause claps the rhythm of the aria and he has to come up again
+# plan: 0 bassoon, D major, dotted sway; 9.8 the sea gives it back, flute; 19 down to C, 24 B flat, 28.5 A flat, the piano has it, 33 G minor, the lowest; 38 gone, a bare D, one clap, two, then everybody claps the dotted sway; 48.4 encore in G major, flute and bassoon together; 53 enough; one last clap and a deep bow
+# tune: a dotted sway on one note, a sixth up that leans over the edge, and down again in three
+key D major
+meter 6/8
+tempo 77
+start 0.5
+hit 38.0 = 17.1
+hit 48.4 = 22.1
+hit 55.1 = 25.1
+chords: | D | G D/F# | Em7 | A7 | D | G D/F# | Em7 | A7 | C | F C/E | Bb | Eb Bb/D | Ab | Db Ab/C | Gm | Cm Gm/Bb | D5 | D5 | D5 | D7 | D7 | G | Em G | D7 | G |
+r: mf | ( A3e. B3s A3e F#4q E4e | D4q B3e A3q. ) | ( G3e. A3s G3e E4q D4e | C#4q A3e G3q. ) | mp zq. ( F#3q A3e | B3q.' ) zq. | zq. ( G3q B3e | A3q.' ) zq. | Z | zq. ( A3q G3e |
+r: mf | F3e. G3s F3e D4q C4e | Bb3q G3e F3q. ) | Z | p zq. ( F3q Eb3e | mp D3e. Eb3s D3e Bb3q A3e | dim G3q Eb3e D3q. ) | Z | Z | Z | p cresc zq. ( A2e C3e F#3e | A3q' ) ze A3e' B3e' C4e' |
+r: mf | ( B3e. C4s B3e D4q C4e | B3q G3e D3q. ) | p zq. ( F#3e. G3s F#3e | G3q D3e G2q. ) |
+f: p | Z | zq. ( D5e. E5s D5e' ) | Z | zq. ( E5e. F#5s E5e' ) | mf ( A4e. B4s A4e F#5q E5e | D5q B4e A4q. ) | ( B4e. C#5s B4e G5q F#5e | E5q C#5e A4q. ) | mp ( G4e. A4s G4e E5q D5e | C5q A4e G4q. ) | Z | p zq. ( Bb4e. C5s Bb4e' ) | Z4 | Z4 |
+f: f | cresc zq. ( A4e C5e F#5e | ( D5e. E5s D5e B5q A5e | G5q E5e D5q. ) | dim ( C5e. D5s C5e A4q' ) ze | Z |
+v: p | Z16 | zq. zq A4e' | zq A4e' zq A4e' | A4e. A4s A4e' zq A4e' | mp cresc A4e. A4s A4e' C5q' A4e' | mf A4e. C5s D5e' C5e' D5e' F#5e' | p ze G4e' B4e' zq. | ze C5e' E5e' zq B4e' | p zq. zq A4e' | Z |
+p: p | ze ( A4e D5e ) [A4 D5]q' ze | ze ( B4e D5e ) zq. | ze ( B4e E5e ) [B4 E5]q' ze | ze ( A4e C#5e ) zq. | ze ( D4e F#4e ) zq [D4 F#4]e' | ze ( D4e G4e ) zq. | ze ( D4e G4e ) zq [D4 G4]e' | ze ( C#4e G4e ) zq. | ze ( C4e E4e ) zq [C4 E4]e' | ze ( C4e F4e ) zq. |
+p: p | ze ( Bb4e D5e F5q' ) ze | ze ( G4e Eb5e ) zq. | mp ( Eb4e. F4s Eb4e C5q Bb4e | Ab4q F4e Eb4q. ) | pp Z | ze ( G4e C5e ) zq. | Z | Z | Z | mp cresc [C4 F#4]e' ze [C4 F#4]e' [C4 F#4]q' ze | [C4 F#4]e' [C4 F#4]e' ze [C4 F#4]e' [D4 F#4]e' [D4 A4]e' |
+p: mp | B3e D4e G4e B4e G4e D4e | ze ( E4e G4e ) [B3 D4 G4]q' ze | p [C4 F#4]q' ze zq. | zq. ~[B3 D4 G4]q. |
+p2: p | D2e A2e F#3e D3q. | G2e D3e G3e F#2q. | E2e B2e G3e E3q. | A2e E3e G3e E3q. | D2e A2e D3e zq. | G2e D3e G3e F#2q.' | E2e B2e E3e zq. | A2e E3e G3e zq. | C2e G2e E3e G3q. | F2e C3e A3e E2q.' |
+p2: p | Bb1e F2e D3e F2q. | Eb2e Bb2e G3e D2q.' | Ab1e Eb2e C3e Eb3q. | Db2e Ab2e F3e C2q.' | pp G1e D2e Bb2e D2q. | C2e G2e Eb3e Bb1q.' | [D2 A2]h. | [D2 A2]h. | D2q. A2q. | mp cresc D2q' ze A2q' ze | D2q' ze D2e' E2e' F#2e' |
+p2: mf | G2e D3e G3e B2q D3e | E2e B2e E3e G2q. | p D2q. zq. | zq. [G1 D2]q. |
+# heard: a grand old voice sinks step by step into the water, people clap until it comes up again, and it bows

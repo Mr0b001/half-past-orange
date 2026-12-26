@@ -1,0 +1,19 @@
+# idea: the tune starts every time from one step higher and rolls back; only behind the crest does it learn that the end it began with was a landing in the major
+# plan: 0 the last two bars come first; 4 bossa, the triplet a step higher each time; 16 the piano pushes along; 24 the hill: bass climbs in semitones, the flute has breath for two notes only; 43 the crest, one breath; 45 B major, she flies; 53 the same last bars, now in the light
+# tune: a triplet that arrives early, a long note, three syncopated steps; it rolls back into C natural and then home
+key B minor
+meter 4/4
+tempo 119
+start 0.4
+hit 45.0 = 23.1
+chords: | C7 | Bm7 | Bm7 | Bm7 | Em7 | Em7 | C#m7b5 | C7 | Bm7 | G | Em7 | F#7 | G | G#dim7 | D/A | A#dim7 | Bm | Cdim7 | F#7/C# | F#7/C# | F#7 | F#7 | B | Bmaj7 | E | C7 | Bmaj7 | B |
+f: mf | ( E5q. D5e ) zq C5e' D5e_ | D5h zq ( F#4e3 A4e3 C#5e3 | D5q. C#5e ) B4e' F#5q'> E5e | ( D5e B4e ) zh ( G4e3 B4e3 D5e3 | E5q. D5e ) B4e' G5q'> F#5e | ( E5e B4e ) zh ( B4e3 C#5e3 E5e3 | G5q. F#5e ) E5e' B5q'> A5e | ( G5q. E5e ) zq C5e' D5e_ | D5h zh |
+f: p | zh ( D5h | G5q. F#5e E5q ) zq | zh ( A#4q C#5q ) | mp zq B4e' D5e' zh | zq B4e' D5e' zq F5q' | zq D5e' F#5e' zh | zq E5e' G5e' zq C#5q' | cresc zq D5e' F#5e' zq B5q'> | zq D#5e' A5e' zq F#5q' |
+f: mf | ( A#5h. ) F#5e' A#5e' | ( C#6q. A#5e ) F#5q' zq | zq ( F#5e A#5e E6h ) | zh zq f ( F#5e3 A#5e3 C#6e3 | D#6q. C#6e ) B5e' F#5q'> G#5e | ( A#5q. F#5e D#5h ) | ( G#5q. F#5e ) E5e' B5q'> A5e | ( G5q. E5e ) zq C5e' D#5e_ | D#5h zq ( F#4e3 B4e3 C#5e3 | D#5q' ) zq B5q' zq |
+b: mp | C2q. G2e G2q. C2e | B1q. F#2e B2q zq | B1q. F#2e F#2q. B1e | B1q. F#2e A2q G2q | E2q. B2e B2q. E2e | E2q. B2e E3q B2q | C#2q. G2e G2q. C#2e | C2q. G2e G2q. C2e | B1q. F#2e B2h | G2q. D2e D2q. G2e | E2q. B2e B2q. E2e | F#2q. C#3e F#2q ( F#2e F#2e ) |
+b: mf | G2q' G2q' zq G2q' | G#2q' G#2q' zq G#2q' | A2q' A2q' zq A2q' | A#2q' A#2q' zq A#2q' | B2q' B2q' zq B2q' | C3q' C3q' zq C3q' | C#3q' C#3q' zq C#3q' | C#3q' zq F#2q' zq | F#2q' zh. | Z |
+b: mf | B1q. F#2e F#2q. B1e | B1q. F#2e B2q F#2q | E2q. B2e B2q. E2e | C2q. G2e G2q. C2e | B1q. F#2e B2h | B1q' zq B1q'> zq |
+p: p | Z | Z | [A3 D4]e' zq [A3 D4]e' zq [A3 D4]e' ze | zq [A3 D4 F#4]q' ze [A3 D4]e' zq | [G3 D4]e' zq [G3 D4]e' zq [G3 B3]e' ze | zq [G3 B3 D4]q' ze [G3 D4]e' zq | [G3 B3 E4]e' zq [G3 B3]e' zq [G3 B3]e' ze | ze [Bb3 E4]e' zq ze [Bb3 E4]q' ze |
+p: mf | zh zq ( F#4e3 A4e3 C#5e3 | D5q. C#5e ) B4e' G4q'> D4e | ( E4e B4e ) zh ( G4e3 B4e3 D5e3 | C#5q. A#4e ) F#4q' zq |
+p: p | ze [B3 D4]e' zq ze [B3 D4]e' zq | ze [B3 D4]e' zq [B3 F4]q' zq | ze [A3 D4]e' zq ze [A3 D4]e' zq | ze [C#4 E4]e' zq [C#4 G4]q' zq | cresc ze [B3 D4 F#4]e' zq ze [B3 D4 F#4]e' zq | ze [C4 D#4 F#4]e' zq [C4 D#4 A4]q' zq | mp ze [C#4 E4 F#4]e' zq ze [A#3 E4]e' [C#4 F#4]q' | ze [C#4 E4 F#4]e' [A#3 E4]q' zh | ~[A#3 E4 F#4 C#5]h. zq | Z |
+p: mp | [D#4 F#4]e' zq [D#4 F#4]e' zq [B3 F#4]e' ze | zq [A#3 D#4 F#4]q' ze [D#4 F#4]e' zq | [B3 E4 G#4]e' zq [B3 E4]e' zq [B3 G#4]e' ze | ze [Bb3 E4]e' zq ze [Bb3 E4]q' ze | zq [A#3 D#4 F#4]q' ze [A#3 D#4]e' zq | [B3 D#4 G#4]q' zq [B3 D#4 F#4]q' zq |

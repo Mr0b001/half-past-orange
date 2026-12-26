@@ -1,0 +1,32 @@
+# idea: the neighbours play a tarantella as if it were a funeral, every note twice too long; the broom is the only one in the house who knows the tempo
+# plan: 0 the bass drags the tune through the floors, the accordion taps its foot in the holes; 13.5 knock-knock, KNOCK: silence; 15.5 she remembers how it went, B flat, soft, and gets faster by herself; 26.5 again, still a funeral; 32.5 knock; 33.5 she dictates, the bass copies too slowly, then almost; 43.5 at last, exactly twice as fast, everybody; 49 major; 55 the broom, softly: once more?
+# tune: a fourth up and stand, a step, a step, and turn back; the same a third higher - long short, long short, as limping feet
+key D minor
+transpose 1
+meter 6/8
+tempo 180
+start 0.5
+chords: | Dm | Dm | Dm/F | Bb | Gm | Dm | A7 | A7 | Dm | Dm | Dm/F | D7/F# | Gm | N | N | Bb | Bb | Gm | Gm | Eb | F7 | A7 | Dm | Dm | A7 | N | N | Gm | Gm | Gm/Bb | Eb | A7 | N | Dm | Dm | Dm | Dm | Gm | Gm A7 | Dm | A7 | N | A7 | Dm | Dm | Gm | A7 | D | F#7 | Bb | A7 | D | Eb | A7 | D | N | N |
+a: p | Z3 | ze A4e' A4e' D5q.'> | Z3 | ze E4e' E4e' A4q.'> | Z3 | mp ze A4e' A4e' D5e' D5e' D5e' | Bb4e' Bb4e' Bb4e' D5q.'> |
+a: p | Z | Z | ( F4h Bb4q | Bb4q. A4e Bb4e C5e | D5h Bb4q | G4h. ) | ( Eb5h D5q | C5q Bb4e A4q C5e | C#5h. ) | pp A4q D5e' D5q E5e' | mp F5q E5e' D5q.' | cresc E5q D5e' C#5e' A4e' A4e' | Z | Z |
+a: p | Z3 | mp ze G4e' G4e' Eb5e' Eb5e' Eb5e' | C#5e' C#5e' C#5e' E5q.'> | Z |
+a: mf | A4q D5e' D5q E5e' | F5q E5e' D5q.'> | Z | Z | G5q F5e' E5q D5e' | D5q Bb4e' C#5q.'> | Z | ze A4e' A4e' E5q.'> | Z | ze A4e' B4e' C#5e' D5e' E5e' |
+a: f | [D4 A4]q D5e' D5q E5e' | F5q E5e' D5q.> | G5q F5e' E5q D5e' | C#5q B4e' A4q.> |
+a: f | [F#4 A4]q D5e' D5q E5e' | F#5q G5e' E5q C#5e' | F5q D5e' Bb4q D5e' | E5q C#5e' A4q G5e' | F#5q D5e' A4q D5e' | G5q Eb5e' Bb4q G5e' | E5q C#5e' G4q C#5e' | D5q.' zq. | Z | Z |
+p: p | zq. [D4 F4 A4]q. | zq. [D4 F4 A4]q.' | zq. [D4 F4 A4]q. | zh. | zq. [D4 G4 Bb4]q. | zq. [D4 F4 A4]q.' | zq. [C#4 G4]q. | zh. |
+p: p | zq. [D4 F4 A4]q. | zq. [D4 F4 A4]q.' | zq. [D4 F4 A4]q. | Z | Z | mf [A3 A4]e'> [A3 A4]e' ze [D3 D4]q.'> | Z |
+p: pp | ze ( D4e F4e ) ze ( D4e F4e ) | ze ( D4e F4e ) zq. | ze ( D4e G4e ) ze ( D4e Bb3e ) | ze ( D4e G4e Bb4q. ) | ze ( G4e Bb4e ) ze ( G4e Eb4e ) | ze ( Eb4e F4e ) zq. | ~[E4 G4 A4]h. | zq. [F4 A4]e' zq | zq. [F4 A4]e' [F4 A4]e' ze | [G4 C#5]e' zq zq. | Z |
+p: mf | [A3 A4]e'> [A3 A4]e' ze [D3 D4]q.'> | mp zq. [D4 G4 Bb4]q. | zq. [D4 G4 Bb4]q.' | zq. [D4 G4 Bb4]q. | Z | Z | mf [A3 A4]e'> [A3 A4]e' ze [D3 D4]q.'> |
+p: p | Z | zq. ze [F4 A4]e' [F4 A4]e' | zq. [D4 F4]q. | zq. [D4 F4]q. | Z | Z | mp ze [F4 A4]e' zq [F4 A4]e' ze | Z | mf [A3 A4]e'> [A3 A4]e' ze [D3 D4]q.'> | Z |
+p: mp | ze [F4 A4]e' [F4 A4]e' ze [F4 A4]e' [F4 A4]e' | ze [F4 A4]e' [F4 A4]e' ze ( A5e F5e' ) | ze [Bb4 D5]e' [Bb4 D5]e' ze [Bb4 D5]e' [Bb4 D5]e' | ze [G4 A4]e' [G4 A4]e' ze ( G5e E5e' ) |
+p: mf | A5q D6e' D6q E6e' | F#6q E6e' C#6q A#5e' | [D5 F5]e' zq [D5 Bb5]e' zq | [C#5 G5]e' zq zq. | A5q D6e' D6q F#6e' | Eb6q Bb5e' G5q Eb5e' | [C#5 G5]e' zq [C#5 G5]e' zq | [F#4 A4 D5]q.' zq. | pp [A3 A4]e' [A3 A4]e' ze [D3 D4]q. | Z |
+p2: mp | D2h. | D2h. | F2h. | Bb1h. | G1h. | D2h. | A1h. | A1h. | D2h. | D2h. | F2h. | F#2h. | G2h. | mf [D1 D2]e'> [D1 D2]e' ze [D1 D2]q.'> | Z |
+p2: pp | Bb2h. | F2h. | G2h. | D2h. | Eb2h. | F2h. | A2h. | D3e' zq zq. | D3e' zq zq. | A2e' zq zq. | Z |
+p2: mf | [D1 D2]e'> [D1 D2]e' ze [D1 D2]q.'> | G1h. | G1h. | Bb1h. | Eb2h. | A1h. | [D1 D2]e'> [D1 D2]e' ze [D1 D2]q.'> |
+p2: p | Z | D3e' zq zq. | D2h. | D2h. | Z | Z | D2e' zq A2e' zq | A1e' zq zq. | mf [D1 D2]e'> [D1 D2]e' ze [D1 D2]q.'> | Z |
+p2: mp | D2e' zq A2e' zq | D2e' zq F2e' zq | G2e' zq D3e' zq | A2e' zq E2e' zq | F#2e' [D3 A3]e' [D3 A3]e' zq. | F#2e' [C#3 A#3]e' [C#3 A#3]e' zq. | Bb2e' [D3 Bb3]e' [D3 Bb3]e' zq. | A2e' [E3 A3]e' [E3 A3]e' zq. | D2e' zq A2e' zq | Eb2e' zq Bb2e' zq | A1e' zq A2e' zq | [D2 A2]q.' zq. | pp [D1 D2]e' [D1 D2]e' ze [D1 D2]q. | Z |
+b: mf | A2h D3q | D3h E3q | F3h E3q | D3h. | G3h F3q | E3h D3q | C#3h. | A2h. | A2h D3q | D3h E3q | F3h G3q | A3h. | G3h F3q' | Z | Z |
+b: p | Z4 | Z3 | D2e' zq A2e' zq | D2e' zq F2e' zq | A1e' zq zq. | Z | Z |
+b: mf | D3h G3q | G3h A3q | Bb2h A2q | G2h. | A2h E2q' | Z |
+b: mp | Z | Z | A2h D3q | D3h E3q' | Z | Z | A2q D3e' D3q E3e' | F3e' zq zq. | Z | Z |
+b: mf | D2q. A2q. | D2q. F2q A2e | G2q. D2q. | A1q. C#2q E2e | D2q. F#2q. | F#1q. A#1q C#2e | Bb1q. F2q. | A1q. E2q A1e | D2q. A1q. | Eb2q. Bb1q. | A1q. A2q. | D2q.' zq. | Z | Z |

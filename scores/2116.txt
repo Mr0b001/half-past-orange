@@ -1,0 +1,25 @@
+# idea: the waltz climbs one stair higher in every line and turns back each time before the top; the man at the lever, who has only two dry notes, stops it on the very last note before it; the top itself comes at the end, when nobody is looking
+# plan: 0 cello waltz in C minor over the turning wheel, bassoon clunks at the cadence; 17.5 again, higher; 27.2 the leading note; 29.1 clunk, stop: E major under the same note, two people who come a third nearer; 42.1 one chord, everybody looks away; 47.6 clunk, C major: the bassoon hums the waltz; 55 the cello has the top; two dry notes
+# tune: an upbeat, three steps on the spot like somebody looking up, a hop to the next stair, and quickly a hole
+key C minor
+meter 3/4
+tempo 96
+start 0.5
+hit 29.1 = 16.1
+hit 42.1 = 23.1
+hit 47.6 = 26.1
+chords: | Cm | Cm | Cm | G/B | Fm/Ab | Cm/Eb | D7b5 | Cm/Eb | G7 | Cm | Cm/Bb | Abmaj7 | Fm | D7/F# | G7 | E | E | B/D# | C#m | G#m/B | A | B7 | C | C | G7 | C | C/E | Fm6 | G7 | C |
+s: mp | zh G3q' | ( C4q. B3e C4q | Eb4q' ) zq G3q' | ( D4q. C#4e D4q | F4q' ) zq G3q' | ( Eb4q. D4e Eb4q | Ab4q. F#4e D4q | Eb4q D4q C4q | B3h ) G3q' |
+s: mf | ( C4q. B3e C4q | G4q' ) zq G3q' | ( C4q. B3e C4q | Ab4q' ) zq C4q' | cresc ( A4q. G#4e A4q | B4h._ |
+s: pp | B4h._ | B4h ) zq | Z | p ( G#3q. C#4e E4q | D#4h B3q ) | ( E4q. A3e C#4q | F#4h D#4q | pp E4h._ | E4h ) zq | Z |
+s: p | Z | ( G4h E4q | Ab4h F4q ) | ( B4h. | p C5h ) zq |
+r: mp | Z4 | Z4 | zh p G2q' | C2q' zh | Z4 | mf zh G2q' | C2q'> zh | Z4 | Z4 | zh mp G2q' |
+r: mf | C2q' zq G3q' | ( C4q. B3e C4q | D4q. C#4e D4q | F4q' ) zq G3q' | zq p G2q' C2q' |
+p: p | zq ( G4e Eb4e C5e G4e ) | zq ( Eb4e C4e G4e Eb4e ) | zq [Eb4 G4]q' [Eb4 G4]q' | zq [D4 G4]q' zq | zq [C4 F4]q' [C4 F4]q' | zq ( G4e Eb4e C5e G4e ) | zq [C4 F#4 Ab4]q' zq | zq [Eb4 G4]q' [Eb4 G4]q' | ze ( D4e F4e B4e D5q ) |
+p: p | zq ( G4e Eb4e C5e G4e ) | zq ( Bb4e G4e Eb5e Bb4e ) | zq [C5 Eb5]q' [C5 Eb5]q' | zq ( C5e Ab4e F5e C5e ) | mp cresc zq [C5 D5]q' [C5 D5]q' | ze ( D5e B4e G4e F4q ) |
+p: pp | zq ~[E4 B4]h | mp ( B4q. E5e G#5q | F#5h B4q ) | pp zq [E4 G#4]h | zq ( B4q. D#5e | mp C#5q. E5e A5q | A5q F#5h ) | pp ~[C4 G4 B4]h. | Z | zq ( B4e D5e F5q ) |
+p: p | zq ( G4e E4e C5e G4e ) | zq ( C5e G4e E5e C5e ) | zq [Ab4 D5]q' [Ab4 D5]q' | zq [F4 B4]q' zq | [E4 G4]q' zh |
+p2: p | C2h. | ( C2q G2h ) | C2h. | B1h. | Ab1q C3h | Eb2q G2h | D2h. | Eb2q C3h | G1q F2h |
+p2: p | C2h. | Bb1h. | Ab1q Eb2h | F2h. | F#1q D2h | G1h. |
+p2: pp | Z | [E2 B2]h. | [D#2 B2]h. | C#2q G#2h | B1q G#2h | A1q E2h | B1q A2h | Z | Z | G1h. |
+p2: p | C2h. | E2h. | F2h. | G1q D2h | [C2 G2]h. |

@@ -1,0 +1,23 @@
+# idea: every phrase leads to the two famous notes, and every time he sings only the first and closes his beak; the bass, down among the weights, thinks the second one; asleep he lets it slip
+# plan: 0 soft-shoe of piano and bass, E flat; 3 flute hums, lazily; 13.2 cuck, and a hole; 18 again, higher; 25.2 the works rattle: G minor, up, slippers, tune in short steps; 30.3 he looks through the door: B major, a hall full of people breathing; 37 back; 42.2 the chair; 47 the phrases lose their ends; 53 the two notes, in his sleep
+# tune: two swung steps up, a long lean over the beat, a curl down; and at the end one single high note with a hole after it
+key Eb major
+meter 4/4
+tempo 97
+swing .64
+start 0.5
+hit 25.2 = 11.1
+hit 42.2 = 18.1
+chords: | Eb6 | Eb6 | Cm7 | Fm7 | Bb7 | Eb6 Eb7/G | Ab | Abm6 | Eb/Bb C7 | F7 Bb7 | Gm | Gm/F | B/F# | B/F# | Emaj7/G# | Cm7 | F7 Bb7 | Eb6 | Cm7 | Fm7 Abm6 | Eb/Bb | Bb7sus4 Eb | Eb6 |
+f: mp | zh. ( Bb4e C5e | Eb5q. G5e_ G5q ) ( F5e Eb5e | C5q. Bb4e ) zq ( G4e Bb4e | C5q. Eb5e_ Eb5q ) ( D5e C5e | D5q. F5e ) zq G5q' | zh. ( Bb4e C5e |
+f: mp | Eb5q. C6e_ C6q ) ( Bb5e Ab5e | F5q. Eb5e ) zq ( Eb5e F5e | G5q. Bb5e ) ( G5q E5q | Eb5q. D5e ) zq G5q' |
+f: p | zq Bb4e' C5e' D5e' ze G5e' D5e' | zq Bb4e' G4e' A4e' ze D5q' | zq pp ( F#4e G#4e B4h_ | B4q. D#5e_ D#5h ) | ( B4q. G#4e D#5h ) | p zq G4e' Bb4e' C5e' ze Eb5e' C5e' | A4q' zq Ab4e' F4e' D4q' |
+f: p | zh. ( Bb4e C5e | Eb5q. G5e_ G5q ) ( F5e Eb5e | C5h ) zh | pp zh ( Bb4e C5e Eb5q ) | zh ( G5q. Eb5e_ | Eb5h. ) zq |
+p: p | ze [G4 C5]e' zq ze [G4 C5]e' zq | [G4 C5]q' zq [G4 Bb4]e' ze zq | zq [G4 Bb4]e' ze zh | ze [Ab4 C5]e' zq zq [Ab4 C5]q' | zq [Ab4 D5]e' ze ( F4e Ab4e ) zq | zq [G4 C5]q' [Bb4 Db5]q ( Bb4e Db5e |
+p: p | C5q' ) zh. | [Cb5 F5]q' zq ze ( Cb5e Ab4e F4e ) | zq [G4 Bb4]e' ze zq [E4 Bb4]e' ze | zq [Eb4 A4]e' ze [D4 Ab4]q' zq |
+p: mp | D4s' G4s' D4s' G4s' ze D4e' zq D4s' G4s' D4e' | zq D4s' G4s' D4s' G4s' zq ( Bb3e D4e ) | pp ~[D#4 F#4 B4]w | zh ( F#5q. D#5e ) | ~[D#4 G#4 B4]h. ( C#5e B4e ) | p zq [Eb4 G4]e' ze zq [Eb4 Bb4]e' ze | [Eb4 A4]q' zq [D4 Ab4]q' zq |
+p: p | ze [G4 C5]e' zq ze [G4 C5]e' ( D5e C5e | Bb4q' ) zq [G4 Bb4]e' ze zq | zh ( G5q Eb5e Cb5e | Bb4q. G4e_ G4h ) | pp [Ab4 C5]h zh | ~[G4 C5 F5]h. zq |
+b: mp | Eb2q. Bb1e Eb2q zq | Eb2q. Bb1e Eb2q G2q | C2q. G2e C3q Bb2q | F2q. C2e F2q A2q | Bb2q. F2e Bb1q D2q | Eb2q. Bb2e G2q Bb2q |
+b: mp | Ab2q. Eb2e Ab1q C2q | Ab1q. Eb2e Ab2q Cb3q | Bb2q. G2e C3q G2q | F2q C3q Bb2q' zq |
+b: mp | G1e' G1e' zq G1e' ze D2q' | F2e' F2e' zq D2q' zq | pp F#1w | Z | G#1h. zq | p C2q. G2e C3q Bb2q | A2q' F2q' Bb1q' D2q' |
+b: p | Eb2q. Bb1e Eb2q G2q | C2q. G2e C3q G2q | F2h Ab2q Ab1q | pp Bb1h. zq | Bb1h zh | Eb2h. zq |

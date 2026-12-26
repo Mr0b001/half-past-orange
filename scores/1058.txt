@@ -1,0 +1,35 @@
+# idea: the tune is the sheet: four bars for each of them, then two, then one, then half, until there is only one note left, and they stand on it together, as for fifty-one years
+# plan: 0 flute four bars, accordion four bars from the other end; 12 two and two; 17 one and one; 18.7 they meet on D; 21.5 again, E minor, already nearer; 32 a gust, A flat, both are pulled apart; 39 one, one, half, half, a breath; 45.4 the same D, but E flat under it: the hug; 48 the dance, tune in two voices; 53 the cat has the basket
+# tune: a leap of a sixth and a swaying way down, a long step, a short one; the answer climbs what the question came down
+key G major
+meter 6/8
+tempo 126
+start 0.5
+hit 18.7 = 14.1
+hit 45.4 = 33.1
+ped half
+chords: | G | Em7 | Am7 | D7 | G/B | Em | D7/A | G | G | Em7 | G/B | Em | Am7 | G | G | Em | Am | F#m7b5 | B7 | Em | A7 | C | Em | Ab | Ab/C | Db | Eb7 | G/D | Em | Am7 | D7 | D7sus4 | Ebmaj7 | G | G | Em7 | Am7 | D7 | G | G |
+f: mf | ( D5q B5e A5q G5e | E5q. G5q ) D5e' | ( C5q A5e G5q E5e | F#5q. D5q' ) ze | Z4 |
+f: mf | ( D5q B5e A5q G5e | E5q. G5q' ) ze | Z2 | ( C5q A5e' ) zq. | p ( D5h._ | D5q. ) zq. |
+f: p | Z4 | mp ( G5q B4e C#5q E5e | G5q. E5q' ) ze | Z2 |
+f: mf | cresc ( C5q Ab5e G5q F5e | Eb5q. C6q ) Ab5e' | ( Db6q Bb5e Ab5q F5e ) | dim ( G5e F5e G5e Bb5q' ) ze |
+f: mp | ( D5q B5e A5q G5e' ) | Z | ( C5q A5e' ) zq. | ( F#5q D5e' ) zq. | p E5e' zq E5e' zq | ( D5h._ | D5h ) ze D5e' |
+f: mf | ( D5q B5e A5q G5e | E5q. G5q ) D5e' | ( C5q A5e G5q E5e | F#5q. D5q' ) ze | G5q' ze zq. | Z |
+a: mf | Z4 | ( B4q D4e E4q F#4e | G4q. E4q ) B4e' | ( C5q E4e F#4q A4e | G4q. B4q' ) ze |
+a: mp | Z2 | ( B4q D4e E4q F#4e | G4q. E4q' ) ze | zq. ( A4q F#4e | p D4h. | Z |
+a: mp | ( B4q G5e F#5q E5e | C5q. E5q ) B4e' | ( A4q F#5e E5q C5e | D#5q. B4q' ) ze | Z2 | ( E4q C5e B4q A4e | G4q. E4q' ) ze |
+a: mf | cresc zq. ( C4e Eb4e Ab4e ) | ( G4q F4e Eb4q' ) ze | zq. ( F4e Db4e Bb3e ) | dim ( Db4q. Eb4q' ) ze |
+a: mp | Z | ( B4q D4e E4q F#4e' ) | zq. ( C5q E4e' ) | zq. ( C5q A4e' ) | p C5e' zq C5e' zq | ( Bb4q. G4q. | B4q. ) zq. |
+a: mp | ( B4q D5e C5q B4e | C5q. E5q ) B4e' | ( A4q C5e B4q G4e | A4q. C5q' ) ze | B4q' ze zq. | Z |
+p: p | ze B3e' D4e' zq D4e' | zq [G3 D4]e' ze D4e' ze | ze C4e' E4e' zq E4e' | zq [F#3 C4]e' zq. | zq G3e' zq. | ze G3e' B3e' zq. | zq [F#3 C4]e' zq C4e' | ze B3e' D4e' ze ( G5e B5e |
+p: p | D6q' ) ze zq D4e' | zq [G3 D4]e' ze ( E5e G5e | D5q' ) ze zq. | ze G3e' B3e' zq. | zq [G3 E4]e' zq. | ( G4e B4e D5e G5e D5e B4e | G4q ) zq zq |
+p: p | ze G3e' E4e' zq E4e' | zq [A3 E4]e' zq. | ze A3e' C4e' zq E4e' | zq [A3 D#4]e' ze A3e' ze | ze [G3 B3]e' ze zq B3e' | zq [G3 C#4]e' zq C#4e' | ze G3e' C4e' zq. | zq [G3 B3]e' ze ( E4e F4e |
+p: mp | Ab4e C5e Eb5e Ab5e Eb5e C5e | Ab4e ) ze C5e' ( Eb5e C5e Ab4e | F4e Ab4e Db5e F5e Db5e Ab4e | G4q' ) ze ( Bb4e G4e Eb4e | D4q' ) ze zq. |
+p: p | zq [G3 B3]e' zq. | ze [G3 C4]e' ze zq. | ze [F#3 C4]e' ze zq. | Z | ~[G4 Bb4 D5]h. | ( G4e B4e D5e G5q. ) |
+p: mp | ze [G3 B3]e' D4e' zq [G3 B3]e' | ze [G3 D4]e' ze zq [G3 D4]e' | ze [G3 C4]e' E4e' zq [G3 C4]e' | ze [F#3 C4]e' ze zq. | [B3 D4]q' ze zq. | zq. p [B3 D4 G4]q. |
+p2: p | G2q. D3q. | E2q. B2q ze | A2q. E3q. | D3q. A2q ze | B2q. zq. | E2q. B2q ze | A2q. D3q. | G2q. zq. |
+p2: p | G2q. D3q. | E2q. B2q ze | B2q. zq. | E2q. zq. | A2q. D2q. | G2h. | zq. D2q. | E2q. B2q ze | A2q. E3q. | F#2q. C3q ze | B1q. F#2q. | E2q. B2q ze | A2q. E2q. | C2q. G2q ze | E2q. zq. |
+p2: mp | Ab1q. Eb2q. | C2q. Ab2q. | Db2q. Ab2q. | Eb2q. zq. | dim D2q. zq. | p E2q. zq. | A2q' ze zq. | D2q' ze zq. | Z | Eb2h. | G1h. |
+p2: mp | G2q. D3q. | E2q. B2q ze | A2q. E3q. | D3q. A2q ze | G2q' ze zq. | zq. G1q. |
+v: p | Z32 | Z2 | Z2 | Z | zh ze A4e' | mp D5e' E5e' D5e' zq F#5e' | ze G5e' ze zq. |
+# heard: two people pass a tune to and fro in ever smaller pieces until they stand on one note; then they dance, and a cat goes off with the washing

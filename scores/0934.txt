@@ -1,0 +1,19 @@
+# idea: a dog in pieces: his own three notes (a fifth up, one step back) drift about singly, in the wrong order, until they find each other and at once begin to run; one blink of hers and he is three drops again, but now she knows him by heart
+# plan: 0 water, C sharp minor, the kalimba hums while it looks; 3 the bassoon has only an ear, only a nose, only two paws; 14 the pieces come nearer; 23 the name, once, slowly; 28 E major, he runs, tail and all; 36.5 the ball is the same tune one bar ahead of him; 44.8 blink: cut; 47.5 three drops, three long notes in the wrong order; 51 she draws him from memory; 55 two wags
+# tune: a fifth up, one step back; running, it gets a tail: three quick notes and a stamp
+key C# minor
+meter 6/8
+tempo 117
+start 0.4
+hit 28.0 = 19.1
+hit 44.8 = 30.1
+chords: | C#m | C#m | A | A | F#m7 | F#m7 | C#m/G# | G#7 | C#m | C#m/B | A | A#dim7 | F#m/A | D#m7b5 | B7sus4 | B7 | A | B7 | E | E | A | B7 | E/G# | C#m | C | G/B | A | F#7/A# | B7 | N | A | F#m7 | Am6 | E | A | B7 | E |
+k: mf | zq. zq G#3e | ( C#4q D#4e E4q G#4e | E4q. ) zq. | zq. zq A3e | ( C#4q E4e G#4q* F#4e | E4q. ) zq. | ( D#4q* E4e C#4q. | C4q. ) zq G#3e | ( C#4q D#4e E4q B4e | G#4q. ) zq. | zq. zq E4e | ( G4q F#4e E4q. ) | zq. C#4e' ze E4e' | ( F#4q E4e C#4q. ) | zq. zq B3e | ( F#4q E4e D#4q. ) | Z2 |
+k: mp | G#4e' zq zq. | zq. ze B4e' G#4e' | E4e' zq zq. | zq. ze A4e' F#4e' | G#4e' zq zq. | zq. ( E4q B4e | A4q ) B4e' C5e' B4e' G4e' | mf ( D4q B4e A4q ) B4e' | C#5e' B4e' A4e' E4q' ze | ( F#4q C#5e B4q ) C#5e' | D#5e' C#5e' A4e' F#4q' ze | Z | Z | Z2 | mp zq. zq B3e | ( E4q B4e A4q. | G#4e F#4e E4e D#4q. ) | Z |
+r: mp | Z | Z | zq. ( B3q A3e | A3q. ) zq. | zq. E3e' ze ze | Z | zq. G#3e' F#3e' ze | Z | zq. zq. | ( E4q. B3q ) ze | zq. ( B3q A3e | G3q. ) zq. | ( E3q. C#4q. ) | zq. zq A3e' | ( B3q. F#3q ) ze | zq. ( F#3q B3e | E3q. B3q. | A3q. ) zq. |
+r: f | ( E3q B3e A3q ) B3e' | C#4e' B3e' G#3e' E3q' ze | ( E3q C#4e B3q ) C#4e' | D#4e' C#4e' A3e' F#3q' ze | ( G#3q E4e D#4q ) E4e' | C#4e' B3e' G#3e' E3q' ze | mf ( E3q B3e A3q ) B3e' | C4e' B3e' G3e' D3q' ze | ( E3q B3e A3q ) B3e' | cresc C#4e' A#3e' F#3e' E3q' ze | f ( F#3q C#4e B3q D#4e ) | Z |
+r: p | Z | ( A3h. | C4q. A3q. | E3q. ) zq. | zq. ( C#3q E3e | A3q G#3e F#3q. ) | mf E3e' ze B2e' zq. |
+p: pp | ze G#4e zq C#5e ze | zq. zq G#4e | ze ( A4e E5e C#5q. ) | zq. zq A4e | ze ( A4e E5e C#5q. ) | zq. ze ( F#4e A4e ) | zq. ( C#5q G#4e | F#4q. ) zq. | ze G#4e zq C#5e ze | ze ( E4e G#4e B4q. ) | zq. ( C#5q A4e | G4q. ) zq. | zq. ( C#5q A4e ) | zq. ( F#5q C#5e ) | [E4 A4]q. [E4 B4]q. | [D#4 A4]q. zq. | pp ze ( E4e A4e C#5q. ) | cresc [D#4 F#4 A4]q. [D#4 A4 B4]q' ze |
+p: mp | zq [G#4 B4]e' zq [G#4 B4]e' | zq [G#4 B4]e' zq. | zq [A4 C#5]e' zq [A4 C#5]e' | zq [F#4 A4]e' zq. | zq [E4 B4]e' zq [E4 B4]e' | zq [E4 G#4]e' zq. | p ze ( C4e E4e ) zq [C4 E4]e' | zq [B3 D4]e' zq [B3 D4]e' | zq [C#4 E4]e' zq. | zq [C#4 E4]e' zq [C#4 E4]e' | mf [D#4 F#4 A4]q' ze [D#4 F#4 A4]q' ze | Z | p zq. ( C#6q. | A5q. ) ( E5q. | F#5q. ) zq. | pp ze ( B4e G#4e E4q. ) | ze ( A4e E4e C#4q. ) | ze [D#4 A4]q zq. | mf [G#3 B3 E4]e' ze [G#3 B3 E4]e' zq. |
+p2: p | C#2q G#2e E3q. | C#2q G#2e E3q G#2e | A1q E2e C#3q. | A1q E2e C#3q E2e | F#2q C#3e A3q. | F#2q C#3e E3q. | G#1q E2e C#3q. | G#1q D#2e C3q. | C#2q G#2e E3q. | B1q G#2e E3q. | A1q E2e C#3q E2e | A#1q E2e C#3q. | A1q F#2e C#3q. | D#2q A2e C#3q. | B1q F#2e E3q. | B1q F#2e D#3q. | A1q E2e C#3q. | B1q. B2q' ze |
+p2: p | E2q' ze B2q' ze | E2q' ze zq. | A2q' ze E2q' ze | B1q' ze ze D#2e' F#2e' | G#2q' ze E2q' ze | C#2q' ze zq. | p C2q' ze G2q' ze | B1q' ze zq G2e' | A1q' ze E2q' ze | A#1q' ze F#2q' ze | mf B1q' ze F#2q' ze | Z | p A1h. | F#2h. | A1q E2e C3q. | E2q. B2q. | A1q. E2q. | B1q. B2q. | mf E2e' ze E1e' zq. |

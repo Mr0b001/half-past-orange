@@ -1,0 +1,20 @@
+# idea: he whistles his rag softly, because he has a secret; only the gull is told what the odd chord of the first bar was: wind
+# plan: 0.5 a gust in B flat, unexplained; 2 stride; 4.7 the whistled rag; 16 the piano has a strain in C; 27 something is coming; 30.2 the gull sits down: the gust again, now long and wide; 44 hush; 46 she leaves, the rag goes home; the bass knows and keeps quiet almost to the end
+# tune: a flick over the flat sixth, skips down, a syncopated step that hangs over the bar, and up again
+key A minor
+meter 2/4
+tempo 85
+start 0.5
+hit 30.2 = 22.1
+hit 46.0 = 33.1
+ped beat
+chords: | Bb | Am | Am | Am | Em Am | Am | Em Am | Am | C Am | F Bb | E7 Am | C | G7 | C | E7 | F | Fm | C G7 | C E7 | Dm | E7 | Bb | Bb | Bb | Am | Am | Bb | F | Dm | Dm | E7 | E7 | Am | Em Am | Am | Em Am | Bb | E7 | Am |
+f: mp | Z3 | ( E5s F5s ) E5e' C5s' A4e' B4s_ | B4e C5s' E5e' A5s' G5e' | ( E5s F5s ) E5e' C5s' A4e' G4s_ | G4e A4s' C5e' B4s' A4e' | ( E5s F5s ) E5e' C5s' E5e' G5s_ | G5e E5s' C5e' B4s' A4e' | ( A5s Bb5s ) A5e' F5s' D5e' E5s_ | E5e D5s' B4e' G#4s' A4e' |
+f: p | Z | zq. ( G5s A5s | G5e' ) zq. | Z2 | zq. ( C6s D6s | C6e' ) zq. | Z | zq ( F5e. E5s_ | E5q. ) ze | mf ( F5q. D5e | Bb5h ) | ( A5e. F5s D5q ) | ( E5q. C5e | A5q ) zq | ( F5e. E5s D5e F5e | C6q. A5e ) | ( F5q. E5e | D5q A4q ) | ( B4e D5e G#5q ) | Z |
+f: mf | ( E5s F5s ) E5e' C5s' A4e' B4s_ | B4e C5s' E5e' A5s' G5e' | ( E5s F5s ) E5e' C5s' E5e' A5s_ | A5e G5s' E5e' D5s' C5e' | ( Bb5s A5s ) F5e' D5s' F5e' E5s_ | E5e D5s' B4e' G#4s' A4e' | Z |
+p: mf | ( F5s D5s Bb4s F4s ) D4e' ze | p ze [C4 E4]e' ze [A3 E4]e' | ze [A3 C4 E4]e' ze [A3 C4]e' | ze [A3 C4 E4]e' ze [A3 C4]e' | ze [G3 B3]e' ze [A3 C4 E4]e' | ze [A3 C4 E4]e' zq | ze [G3 B3]e' ze [A3 C4]e' | ze [A3 C4 E4]e' ze [A3 C4]e' | ze [G3 C4 E4]e' zq | ze [F3 A3 C4]e' ze [F3 Bb3 D4]e' | ze [G#3 D4]e' [A3 C4]e' ze |
+p: mf | G4e' C5s' E5e' ( G5s E5e' ) | F5e' D5s' B4e' G4s' A4e' | G4e' C5s' E5e' ( A5s G5e' ) | G#4e' B4s' D5e' B4s' E5e' | A5e' F5s' C5e' ( D5s C5e' ) | Ab5e' F5s' C5e' ( Db5s C5e' ) | E5e' C5s' G4e' B4s' D5e' | C5q' [G#4 D5]q' | p ze [A3 D4]e' ze [A3 D4]e' | ze [G#3 D4]e' zq |
+p: p | ( F4s Bb4s D5s F5s ) zq | ( D5s Bb4s F4s D4s ) zq | ze ( F4s Bb4s D5e ) ze | ( E4s A4s C5s E5s ) zq | ze ( C5s A4s E4e ) ze | ( F4s Bb4s D5s F5s ) zq | ( C5s A4s F4s C4s ) zq | ze ( D4s F4s A4e ) ze | ( D5s A4s F4s D4s ) zq | ze [G#3 D4]e' zq | Z |
+p: mp | ze [C4 E4]e' ze [A3 E4]e' | ze [G3 B3]e' ze [A3 C4 E4]e' | ze [A3 C4 E4]e' ze [A3 C4]e' | ze [G3 B3]e' ze [A3 C4]e' | ze [F3 Bb3 D4]e' ze [F3 Bb3]e' | ze [G#3 D4]e' zq | Z |
+b: mp | Bb1q' zq | A2q' E2q' | A2q' E2e' G2e' | A2q' E2q' | B1q' A1q' | A2q' E2q' | B1q' A1q' | A2q' E2q' | C3q' A2q' | F2q' Bb2q' | E2q' A2q' | C2q' G2q' | D2q' G2q' | C2q' G2e' F2e' | E2q' B2q' | F2q' C3q' | F2q' C3q' | G2q' G1q' | C3q' E2q' | D2q' A2q' | E2q' zq |
+b: mf | Bb1q. F2e | Bb2q F2q | Bb1q. F2e | A2q. E2e | A2q E2q | Bb2q. F2e | F2q. C3e | D3q. A2e | D2q F2q | E2q' zq | Z | mp A2q' E2q' | B1q' A1q' | A2q' E2q' | B1q' C2q' | Bb1q' F2q' | E2q' E2q' | mf zs E2s' F2s' E2s' A1q' |

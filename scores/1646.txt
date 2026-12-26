@@ -1,0 +1,21 @@
+# idea: every step he takes on the wet sand is answered from below, upside down and a beat late; only when he climbs off it does the reflection learn to dance in time
+# plan: 0 flute waltz in F, the piano's left hand is the reflection; 23 gulls: D flat, the reflection has a tune of its own, the flute only cries; 34 rung by rung, D minor, a long dominant; 42.9 he sits: the whole waltz, piano mirrored against flute, A major on the way; 55 a dry foot
+# tune: a dotted step on a high note, then it puts one foot down a fifth into the water and out again
+key F major
+meter 3/4
+tempo 132
+start 0.6
+hit 42.9 = 32.1
+chords: | C7 | F | F | Gm7 | Gm7 | C7 | C7 | F | F7 | Bb | Bdim7 | F/C | D7 | Gm7 | C7 | F | F | Db | Db | Ab/C | Ab | Bbm | Gb | Ebm7 | Ab7 | A7 | A7 | Dm | G7 | C7sus4 | C7 | F | F | Gm7 | C7 | A7/C# | Dm | Bbm6 | C7 | F | F |
+f: mf | zh C5q | ( A5q. G5e C5q | F5h ) C5q | ( Bb5q. A5e D5q | G5h ) D5q | ( C6q. Bb5e E5q | A5q G5q E5q | F5h. ) | zh F5q | ( D6q. C6e F5q | B5h ) F5q | ( C6q A5q F5q | F#5q. A5e C6q | Bb5q G5q D5q | E5q. G5e Bb5q | A5q' ) ze ( F5e C5q | F5q' ) zh |
+f: p | zh Ab5e' F5e' | Z | zq C6e' Ab5e' zq | zh. | ze ( F5e Db5h ) | zh Gb5e' Bb5e' | ( Db6q. Bb5e Gb5q | C5h. ) |
+f: mp | ( A4q C#5q E5q | G5h. ) | ( F5q A5q D5q | F5q. E5e D5q | G5h. ) | zh mf C5q |
+f: mf | ( A5q. G5e C5q | F5h ) C5q | ( Bb5q. A5e D5q | G5h E5q ) | ( A5q. B5e C#6q | D6h A5q ) | ( Db6q. Bb5e G5q | E5h C5q ) | F5q' zh | zq F5q' zq |
+p: p | Z | zq [A3 F4]q' zq | zq [A3 F4]q' [A3 F4]q' | zq [Bb3 F4]q' zq | zq [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 E4]q' zq | zq [Bb3 E4]q' zq | zq C4e F4e A4q | zq [A3 Eb4]q' [A3 Eb4]q' | zq [Bb3 F4]q' zq | zq [Ab3 D4]q' [Ab3 D4]q' | zq [A3 F4]q' zq | zq [C4 F#4]q' zq | zq [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 E4]q' zq | zq [A3 C4]q' zq | [A3 F4]q' zh |
+p: pp | zq ( F4e Ab4e F4q ) | zq ( F4e Db4e ) zq | zq ( Eb4e Ab4e Eb4q ) | zq ( C4e Eb4e ) zq | zq ( F4e Bb4e F4q ) | zq ( Db4e Bb4e ) zq | zq ( Gb4e Bb4e Gb4q ) | zq ( C4e Gb4e C5q ) |
+p: p | zq [C#4 G4]q' zq | zq [C#4 G4]q' [C#4 G4]q' | zq [D4 F4]q' zq | zq [B3 F4]q' [B3 F4]q' | zq [Bb3 F4]q [Bb3 F4]q | [Bb3 E4]q' zh |
+p: mf | ( C4q. D4e A4q | F4h ) A4q | ( D4q. E4e Bb4q | F4h Bb4q ) | ( G4q. F4e E4q | F4h A4q ) | ( G4q. Bb4e Db5q | Bb4h E4q ) | [A4 C5]q' zh | zq [A3 C4]q' zq |
+p2: p | C3q zq E3q' | ( F3q. G3e C4q | A2h ) zq | ( G2q. A2e D3q | Bb2h ) zq | ( C3q. D3e G3q | E3q D3q C3q ) | F2q zq C3q | Eb3q zh | Bb2q zq F2q | B2q zh | C3q zq A2q | D3q zq C3q | Bb2q zh | C3q zq G2q | F2q zq A2q | F2q' zh |
+p2: mf | ( Ab3q. F3e Db3q | F3h Ab3q ) | ( C4q. Ab3e Eb3q | Ab3h Eb3q ) | ( F3q. Gb3e Db4q | Bb3h Gb3q ) | ( Gb3q. F3e Eb3q | Ab2h Gb3q ) |
+p2: p | A2q zq E3q | C#3q zh | D3q zq A2q | B2q zq G2q | C3q C3q C3q | C3q' zh |
+p2: p | F2q C3q A3q | A2q zq F3q | G2q D3q Bb3q | Bb2q zq G3q | C#3q A2q E3q | D3q zq C3q | Bb2q F3q Db4q | C3q zq C2q | F2q' zh | zq F2q' zq |

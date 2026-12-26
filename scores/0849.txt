@@ -1,0 +1,26 @@
+# idea: the moon is a chord as wide as the whole keyboard and does not fit through the door; turned sideways it becomes a melody, one note behind the other, and slips in
+# plan: 0 heave-ho, flute and bassoon in sixths, a rocking barcarolle; 13.5 bump: the wide chord, twice; 18.5 they think: B minor, piano alone with a tune in the tenor over a falling bass; 32 the chord is taken apart, note by note; 34.5 the same notes as a tune, B flat, bassoon hands them to the flute; 44.5 it sits: the first tune, home; 55 flute breaks off, bassoon finishes
+# tune: two pulls upwards on long–short, a stop at the top; a dotted swing back over the flat seventh
+key D mixolydian
+meter 6/8
+tempo 90
+start 0.5
+hit 13.5 = 7.4
+hit 34.4 = 18.1
+chords: | D | C/D | Em7 | D | D/F# | C | Gm6 | A7 | A7b9 | Bm | F#7/A# | Bm/A | G#m7b5 | Gmaj7 | F#7 | Bm | A7sus4 | Bb | F/A | Gm7 | Eb | A7sus4 | D | C/D | Em7 | D/F# G | A7 | D |
+f: mf | ( A4q D5e F#5q. ) | ( E5e. F#5s E5e C5q. ) | ( B4q E5e G5q. ) | ( F#5e. E5s D5e A4q. ) | ( A4q D5e F#5q A5e ) | ( G5e. A5s G5e E5q. ) | ( D5q G5e Bb5q'> ) ze | zq. zq ( E5e | Bb5q'> ) ze zq. |
+f: p | Z2 | zq. zq ( E5e | F#5q. ) zq. | Z | zq. zq ( E5e | D5q. ) zq. | mp A4q' D5e' E5q' G5e' |
+f: mp | zq. ( F5q. | A5q. C6q. ) | ( Bb5e. A5s G5e D5q. ) | ( G5q Bb5e Eb5q. ) | ( D5q. E5q. ) |
+f: mf | ( A4q D5e F#5q. ) | ( E5e. F#5s E5e C5q. ) | ( B4q E5e G5q B5e ) | ( A5e. F#5s D5e B4q. ) | ( C#5q E5e G5q'> ) ze | Z |
+r: mf | ze zq F#3q ( A3e | G3e. A3s G3e E3q. ) | ( D3q G3e B3q. ) | ( A3e. G3s F#3e D3q. ) | ( F#3q A3e D4q. ) | ( C4e. D4s C4e G3q. ) | ( Bb3q D4e E4q'> ) ze | mp zq. ( E3e C#3e A2e ) | ( C#3q G3e' ) zq. |
+r: p | zq. zq ( F#3e | E3q. ) zq. | Z | zq. ( B3q G#3e | B3q. ) zq. | Z | Z | mp D3q' A3e' D4q' E4e' |
+r: mf | ( Bb2q F3e D4q. ) | ( C4e. D4s C4e A3q. ) | ( D3q. Bb3q. ) | ( G3e. Ab3s G3e Eb3q. ) | ( G3q. A3q. ) |
+r: mf | ( F#3q. A3q. ) | ( G3e. A3s G3e E3q. ) | ( G3q B3e E4q. ) | ( D4e. A3s F#3e D3q. ) | zq. zq ( C#3e | D3q. ) D2e' zq |
+p: p | zq [F#4 A4]e zq. | zq [E4 G4]e zq [E4 G4]e | zq [G4 B4]e zq. | zq [D4 F#4]e zq [D4 F#4]e | zq [F#4 A4]e zq. | zq [E4 G4]e zq [E4 G4]e | [Bb3 E4]q. f ~[Bb3 E4 G4 D5]q.> | p zq. zq. | zq. f ~[C#4 G4 Bb4 E5]q.> |
+p: mp | ( B3q. D4q F#4e | E4e. F#4s E4e C#4q. ) | ( D4q. F#4q B4e | D5e. C#5s B4e G#4q. ) | ( F#4q B4e D5q A4e | A#4q. C#5q E4e | D4e. C#4s D4e B3q. ) | ( D4q. E4q. ) |
+p: p | ze [F4 Bb4]e ze zq. | ze [F4 A4]e ze ze [F4 A4]e ze | ze [F4 Bb4]e ze zq. | ze [G4 Bb4]e ze ze [G4 Bb4]e ze | ze [D4 G4]q ze [C#4 G4]q |
+p: p | ze ( F#4e A4e D5q. ) | zq [E4 G4]e zq [E4 G4]e | ze ( G4e B4e E5q. ) | zq [F#4 A4]e zq [G4 B4]e | zq [E4 G4]e zq. | pp zq. ~[F#4 A4 D5]q. |
+p2: p | D2e A2e D3e F#3q A2e | D2q. G2q. | E2e B2e D3e G3q B2e | D2q. A2q. | F#2e D3e F#3e A3q D3e | C2q. G2q. | G2q. f [G1 G2]q.> | p A1q. zq. | zq. f [A1 A2]q.> |
+p2: p | B1e F#2e B2e D3q. | A#1e F#2e C#3e E3q. | A1e F#2e B2e D3q. | G#1e D2e B2e D3q. | G1e D2e B2e D3q. | F#1e C#2e A#2e E3q. | B1q. F#2q. | A1q. zq. |
+p2: p | Bb1e F2e Bb2e D3q. | A1q. F2q. | G1e D2e Bb2e D3q. | Eb2q. Bb2q. | A1e E2e A2e D3q. |
+p2: p | D2e A2e D3e F#3q A2e | D2q. G2q. | E2e B2e D3e G3q B2e | F#2q. G2q. | A1q. E2q. | pp D2h. |

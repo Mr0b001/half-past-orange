@@ -1,0 +1,23 @@
+# idea: a waltz with a hole where the second beat should be; the first leg puts a wooden knock into it, the second an elegant curl, and the one with flowers simply steps
+# plan: 0 the bass limps; 3 accordion, E major, one, nothing, three; 6 the wooden knock; 13.5 G major, the piano with too much lace; 24 no; quiet; 28 the hole gets one soft note; 33 she stands, one-two-three comes to life; 39.7 the whole waltz, no hole any more; 50 C major, a turn round the lamp; 54.5 she stops on the second beat, on that leg
+# tune: a short step, a hole, two quick notes up; a short step, a hole, two quick notes down; when the hole is filled it is the highest note of all
+key E major
+meter 3/4
+tempo 138
+start 0.5
+hit 32.9 = 26.1
+hit 39.7 = 31.1
+ped beat
+chords: | E | E | E | E | E/G# | F#m | B7 | B7/D# | B7 | E | G | G | G/B | Am | D7 | D7/F# | D7 | G | N | A | F#m7b5 | E/B | C#m | F#7/A# | B7 | E | E | E/G# | A | B7 | E | E | E/G# | F#m | B7 | B7/A | E/G# C#7 | F#m7 B7 | C | G7 | B7 | E | E |
+a: mf | Z2 | B4q' zq ( C#5e D#5e | E5q' ) zq ( D#5e C#5e | B4q' ) zq G#4q' | ( A4h. | A4q' ) zq ( B4e C#5e | D#5q' ) zq ( C#5e B4e | A4q' ) zq F#4q' | ( G#4h. ) |
+a: p | Z4 | ( F#4h. | C5h A4q | F#4h. | G4q' ) zh | Z2 | zq zq ( A4e C5e | mp B4q ) G#5q ( C#5e D#5e | E5q ) G#5q ( D#5e C#5e | A#4q ) E5q C#5q | ( D#5h. ) |
+a: p | Z4 | mf zq zq ( B4e A4e |
+a: f | B4q ) G#5q> ( C#5e D#5e | E5q ) G#5q> ( D#5e C#5e | B4q ) E5q> G#4q | ( A4q C#5h ) | ( A4q ) F#5q> ( B4e C#5e | D#5q ) A5q> ( G#5e F#5e | E5q ) G#5q> ( E5e E#5e | F#5q A4q D#5q ) | ( E5q G5q> C5q | B4q F5q> D5q ) | cresc ( F#5q D#5q B4q | E5q' ) G#5q'> zq | Z |
+p: p | zq zq [G#3 B3]q' | zq zq [G#3 B3]q' | zq zq [G#3 E4]q' | zq zq [G#3 E4]q' | zq mp [G#2 E3]q'> p [B3 E4]q' | zq mp [F#2 C#3]q'> p [A3 C#4]q' | zq mp [B1 F#2]q'> p [A3 D#4]q' | zq mp [D#2 A2]q'> p [A3 F#4]q' | zq mp [B1 F#2]q'> p [A3 D#4]q' | zq [E2 B2]q'> [G#3 E4]q' |
+p: mf | D5q' ( G5e3 F#5e3 G5e3 ) ( E5e F#5e | G5q' ) ( B5e3 A5e3 G5e3 ) ( F#5e E5e | D5q' ) ( G5e3 F#5e3 D5e3 ) B4q' | ( C5q E5h ) | C5q' ( F#5e3 E#5e3 F#5e3 ) ( D5e E5e | F#5q' ) ( A5e3 G5e3 F#5e3 ) ( E5e D5e | C5q' ) ( F#5e3 E5e3 C5e3 ) A4q' | dim ( B4q D5q B4q | G4q' ) zh |
+p: pp | zq ( C#4q E4q ) | zq ( C4q E4q ) | zq [B3 E4]q zq | zq [C#4 E4]q zq | zq [C#4 F#4]q zq | zq [D#4 A4]q [D#4 A4]q' | p zq [G#3 B3 E4]q' [G#3 B3 E4]q' | zq [G#3 B3 E4]q' [G#3 B3 E4]q' | cresc zq [B3 E4]q' [B3 E4]q' | zq [C#4 E4 A4]q' [C#4 E4 A4]q' | zq [D#4 A4]q' [D#4 F#4]q' |
+p: mp | zq [E4 G#4]q' [E4 G#4]q' | zq [E4 G#4]q' [E4 G#4]q' | zq [E4 G#4]q' [E4 G#4]q' | zq ( C#5e E5e F#5q' ) | zq [D#4 A4]q' [D#4 A4]q' | zq [D#4 A4]q' [D#4 A4]q' | zq [E4 G#4]q' [E#4 B4]q' | zq [E4 A4]q' [D#4 A4]q' | mf zq [E4 G4]q' [E4 G4]q' | zq [D4 F4]q' [D4 F4]q' | [D#4 A4]q' [D#4 A4]q' [D#4 A4]q' | [G#3 E4]q' [B3 G#4]q'> zq | zq p ~[B3 E4 G#4]h |
+b: mf | E2q' zq B1q' | E2q' zq B1q' | E2q' zq B2q' | E2q' zq B2q' | G#2q' zq E2q' | F#2q' zq C#2q' | B1q' zq F#2q' | D#2q' zq B1q' | B1q' zq A1q' | E2q' zq zq |
+b: p | G2q' zq D2q' | G2q' zq D2q' | B2q' zq G2q' | A2q' zq E2q' | D2q' zq A1q' | F#2q' zq D2q' | D2q' zq F#1q' | G1q' zq zq | Z | A1h E2q | A1h E2q | B1h zq | C#2h zq | A#1h zq | B1q zq B1q' |
+b: mp | E2q' zq zq | E2q' zq B1q' | G#2q' zq E2q' | cresc A2q' zq E2q' | B1q' C#2q' D#2q' |
+b: mf | E2h B2q' | E2h B2q' | G#2h E2q' | F#2h C#2q' | B1h F#2q' | A1h F#2q' | G#1h C#2q' | F#2q' zq B1q' | C2h G2q' | G2h D2q' | B1q' C#2q' D#2q' | E2q' B2q'> zq | zq p E1h |

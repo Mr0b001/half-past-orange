@@ -1,0 +1,22 @@
+# idea: his left eye is out, and so the pianist's left hand is missing; the tune limps on the right hand alone over the bass, and at the blink the left hand comes in and all the notes stand where they belong
+# plan: 0 right hand and bass, F sharp minor, the toy answers from the shelf; 15.8 the tin melts: high broken light, the double bass sings below, everything sinks in half steps; 38.8 the eye: A major, left hand at last, the toy has the tune, the piano answers; one bar of F; home
+# tune: it starts after the beat, turns once, and leans down long–short to a long note; each line one step lower
+key F# minor
+meter 12/8
+tempo 95
+ped half
+start 0.5
+hit 15.8 = 5.1
+hit 38.8 = 11.1
+chords: | F#m | C#m7 | D | C#7 | Dmaj7 | Dm6 | C#m7 | C7 | Bm7 | E7sus4 E7 | A | F#m7 D | Bm7 E7 | A F | A |
+p: mf | ze ( C#5e D5e C#5q A4e F#4q. ) zq. | ze ( B4e C#5e B4q G#4e E4q. ) zq. | ze ( A4e B4e A4q F#4e D4q. ) ( D4e F#4e A4e ) | ( B4q. G#4q F4e C#4q. ) zq. |
+p: p | ~[F#4 A4 C#5]q. ze ( C#6e A5e F#5e C#5e A4e F#4q. ) | ~[F4 A4 B4]q. ze ( B5e A5e F5e D5e B4e F4q. ) | ze ( G#4e B4e E5q B4e G#4q. ) ( B4q E5e ) | ( G4q. ) ze ( E5e C5e Bb4e G4e E4e G4q. ) | ze ( F#4e A4e D5q A4e F#4q. ) ( B4q D5e ) | ( A4q. B4q D5e G#4q. ) zq. |
+p: pp | zh. zq. ( A4e C#5e E5e ) | zq. zq [E4 A4]e' zq. zq [F#4 A4]e' | zq. zq ( D5e B4q. ) zq. | ze ( C#5e E5e A5q E5e ) ( F5q. C5q. ) | ~[E4 A4 C#5]h. zh. |
+k: mp | zh. zq. ( A3e C#4e E4e ) | C#4e' zq zq. zq. ( G#3e C#4e E4e ) | D4e' zq zh. zq. | zh. zq. ( F3e G#3e B3e ) |
+k: p | A3e' zq zh. zq. | zh. zq. ze ( D4e F4e ) | E4e' zq zh. zq. | zh. zq. ( G3e Bb3e C4e ) | D4e' zq zh. zq. | zh. ( E4q D4e B3q. ) |
+k: mf | ze ( E4e F#4e E4q C#4e A3q. ) zq. | ze ( C#4e D4e C#4q A3e F#3q. ) ( A3e D4e F#4e ) | ( F#4q. D4q B3e G#3q. ) ( B3e D4e E4e ) | ( A4q. E4q C#4e C4q. ) ( F4q C4e ) | ze ( C#4e E4e A4q. ) zh. |
+b: p | F#2q. zq C#3e A2q. zq G#2e | C#2q. zq G#2e B2q. zq A2e | D2q. zq A2e D3q. zq B2e | C#2q. G#2q. C#3q B2e G#2q E2e |
+b: mf | ( D3q. C#3q A2e F#2q. ) zq A2e | ( D3q. B2q A2e F2q. ) zq D2e | ( C#2q. G#2q B2e C#3q. ) zq G#2e | ( C2q. G2q Bb2e C3q. ) zq G2e | ( B1q. F#2q A2e B2q. ) zq F#2e | E2q. B2q. E2q. ( E2e G#2e B2e ) |
+b: pp | A2q. zq. A1q. zq. | F#2q. zq. D2q. zq. | B1q. zq. E2q. zq. | A1q. zq. F2q. zq. | A1h. zh. |
+# the left hand
+p2: pp | Z10 | A2e E3e C#4e E3q C#3e A2q E3e C#4q. | F#2e C#3e A3e C#3q A2e D2e A2e F#3e A3q A2e | B1e F#2e D3e F#3q D3e E2e B2e G#3e D3q B2e | A2e E3e C#4e E3q. F2e C3e A3e C4q A3e | ~[A2 E3]h. zh. |

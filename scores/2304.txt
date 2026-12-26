@@ -1,0 +1,24 @@
+# idea: she asks, he answers before she has finished; the waiter counts chairs under them and is not there for them, until he brings a light and puts his steps into their tune
+# plan: 0 the waiter's steps in the bass, slow swing, A flat; 2 flute asks; 6 bassoon answers high, into her last note; clack, a chair, in the piano; 17 F minor, a confidence, quieter, closer; 26 she says it again and laughs, D flat; 37.5 he comes nearer, they stop, only steps; 46.8 candle: one bright chord with a raised fourth; 50 a chair comes down again; the bass has the tune, both listen; hers is the last word
+# tune: a leap up that arrives too early and leans on, three steps down like a shrug; the answer turns it round
+key Ab lydian
+meter 4/4
+tempo 83
+swing .64
+start 0.5
+hit 46.8 = 17.1
+hit 54.6 = 20.1
+chords: | Ab | Ab | Bb7/Ab | Eb7 | Ab | Fm | Bb7 | Cm Db | Fm | Db7 | Bbm7 Eb7 | Ab | Fm Bb7 | Eb7sus4 | N | Eb7 | Abmaj9 | Ab | Eb7 | Ab |
+f: mp | zh zq ze ( Eb5e | C6q.> Bb5e G5e Eb5e ) zq | zq ( F5e Ab5e D6q. C6e | Bb5q' ) zq zh | zh zq ze ( Eb5e | C6q.> Bb5e Ab5e F5e ) zq | zh ze ( D5e F5e Ab5e | G5q. Eb5e F5q' ) zq |
+f: p | zh zq ( C5e Eb5e | F5q. Eb5e Cb5q' ) zq | zh zq ze mp ( Eb5e | C6e' ) C6e' ( Bb5e3 Ab5e3 G5e3 Eb5q' ) zq | zq ( Ab5e C6e D6q. Bb5e | Ab5q F5q' ) zh | Z | Z |
+f: p | zh zq ( G5q | Eb5q C5q' ) zh | zh zq ze ( Eb5e | C6q. Bb5e Ab5q' ) zq |
+r: mp | Z | zh zq ( C4e3 Bb3e3 G3e3 | F3q.> Ab3e D4q' ) zq | zq ( Db4e Bb3e G3q. F3e | Eb3e G3e C4q' ) zh | zh zq ( C4e Ab3e | F3e D3q.> F3e Ab3e ) zq | zh zq ( Ab3e Bb3e |
+r: p | C4q.> Bb3e Ab3e F3e ) zq | zh zq ( Ab3e F3e | Db3e F3e Ab3q' ) zh | zh zq mp ( Eb3e3 G3e3 Bb3e3 | C4q. Ab3e F3q' ) zq | zh zq ( Bb3e Ab3e | G3q' ) zq zh | Z |
+r: p | zh ze ( C4e Bb3e G3e | Ab3q G3q' ) zh | Z | Z |
+b: p | Ab1q' zq Eb2q' Eb2e' G2e' | Ab2q' zq Eb2q' zq | Ab1q' zq D2q' F2q' | Eb2q' zq ze C3e' Bb2q' | Ab2q' zq C2q' Eb2q' | F2q' zq C2q' zq | Bb1q' zq D2q' F2q' | C2q' zq Db2q. F2e' |
+b: p | F2q' zq C2q' zq | Db2q' zq Ab2q' zq | Bb1q' F2q' Eb2q' zq | Ab1q' Eb2q' C2q' Eb2e' G2e' | F2q' zq Bb2q' D2q' | Eb2q' zq Eb2q' Eb2q' | mp Eb2q' G2q' Ab2q' Bb2q' | Db3q' Bb2q' G2q' zq |
+b: mp | Ab1q zq zq ze Eb2e | C3q.> Bb2e G2e Eb2e zq | Eb2e G2e C3q. Bb2e G2q' | Ab2q' Eb2q' Ab1q zq |
+p: p | ze [G4 C5]e' zh ze [G4 C5]e' | zq [Eb4 G4]q' ze [Eb4 C5]e' zq | zq [D4 Ab4]e' ze zh | mp G5s' Bb5s' ze zq zq [Db4 G4]q' | p ze [C4 G4]e' zq zq [C4 G4]e' ze | zq [C4 Eb4]q' zh | mp Ab5s' D6s' ze zq p [D4 Ab4]q' zq | zq [Eb4 G4]e' ze ze [F4 Ab4]e' zq |
+p: pp | zq ( Eb4e G4e Ab4q ) zq | zq [F4 Cb5]q' zh | ze [Db4 Ab4]e' zq zq [Db4 G4]e' ze | mp ( G5e3 Ab5e3 G5e3 ) zq ze [C4 Eb4]e' zq | p zq [C4 Ab4]e' ze ze [D4 Ab4]e' zq | zq [Db4 Ab4]q' zq [Db4 Bb4]e' ze | zh mp G5s' Bb5s' ze zq | p ze [Db4 G4]e' zh [Db4 G4 Bb4]q' |
+p: p | ~[C4 G4 D5 G5]h. zq | zq [C4 Eb4]q' ze [C4 Ab4]e' zq | [Db4 G4]q' zq ze [Db4 G4]e' zq | zq p [C4 Eb4 G4]q zh |
+# heard: two people talk over each other late in the evening while somebody goes round with slow steps and clacks chairs; he comes close, they fall silent, a small light, and he sits down into their conversation

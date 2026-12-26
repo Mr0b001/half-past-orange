@@ -1,0 +1,17 @@
+# idea: a noble siciliana for four strategists; each tile lands like a full stop in the wrong place, and only at the end do the stops fall on the beat, too late
+# plan: 0 one note and its echo; 5 first slam; the slams cut the tune at a different eighth each time; 26 bass has the tune, piano comments; 32 slams on every first beat, louder; 47 freeze; 49 slippers, the tune in the cellar; 54.5 cadence
+# tune: dotted lilt up to the fifth, a proud short note, dotted lilt down to the dorian sixth
+key A dorian
+meter 6/8
+tempo 73
+start 0.1
+transpose -1
+hit 47.0 = 20.1
+chords: | N | Am | Am7 | D | Am7 | Bm7 C | D | Am | Em7 | F | C | D | Em7 | Am | G | Fmaj7 | Em | Bb | E7 | N | N | Am N | E7 Am |
+p: mp | E5q. zq. | ( A4e. B4s C5e ) E5q' D5e' | E5e' zq ( C5e. B4s A4e ) | ( F#4e. G4s A4e ) D5q' ze | ( A4e. B4s C5e ) ( G5e. F#5s E5e ) | ze ( D5s F#5s A5e ) G5q' E5e' | ( F#5e. E5s D5e ) A4q' ze | ( C5e. B4s A4e ) E4q' G4e' |
+p: p | ( B4e. A4s G4e ) zq. | zq ( F5e. E5s D5e ) C5e' | zq [E4 G4]e' zq [E4 G4]e' | zq [F#4 A4]e' ze ( A5e' F#5e' ) | zq [G4 B4]e' [G4 D5]q' ze |
+p: mf | [A4 E5 A5]q'> ze ( E5e. D5s C5e ) | [G4 D5 G5]q'> ze ( D5e. C5s B4e ) | [A4 C5 F5]q'> ze ( C5e. B4s A4e ) | [G4 B4 E5]q'> ze ( B4e. A4s G4e ) | f [F4 Bb4 D5]q'> ze ( D5e. E5s F5e ) | [G#4 E5]q'> D5e' ( B4e. C5s D5e ) | Z | Z | pp ( A4e. B4s C5e ) E5q' ze | mp ze ze [G#4 D5]e' [A4 C5]q'> ze |
+p2: p | zq. pp E4q. | p A2e E3e C4e E4q' C4e' | [A1 A2]e'> zq [G3 C4]q' ze | D2e A2e F#3e A3q' ze | A2e E3e C4e [G3 C4]q' ze | B2e'> [F#3 D4]e' ze C3e G3e E4e' | D2e A2e F#3e zq ze | A2e E3e C4e zq. | E2q'> ze [G3 D4]q' ze | F2e C3e A3e zq. | Z | Z | Z |
+p2: mp | A2q' [E3 C4]e' zq [E3 C4]e' | G2q' [D3 B3]e' zq [D3 B3]e' | F2q' [C3 A3]e' zq [C3 A3]e' | E2q' [B2 G3]e' zq [B2 G3]e' | Bb1q' [F2 D3]e' zq [F2 D3]e' | E2q' [B2 G#3]e' [B2 G#3]q' ze | Z | pp ze zq ( E3e. D3s C3e ) | B2e' zq A2e' zq | mp zq E2e' [A1 A2]q'> ze |
+b: mp | Z | A1q. zq. | A1e'> zq E2q. | D2q. zq E2e'> | A1q. E2q. | ze B1e'> ze C2q G2e | D2q. zq E2e'> | A1q. C2q D2e | ze E2e'> ze ( B1q D2e ) | F2q. A2e'> G2e' F2e' | mf ( C2e. D2s E2e ) G2e'> zq | ( D2e. E2s F#2e ) A2q' C3e'> | ( B2e. A2s G2e ) E2q' G2e' |
+b: f | A1q'> E2e' A2q' G2e' | G1q'> D2e' G2q' F2e' | F1q'> C2e' F2q' E2e' | E2q'> B1e' E2q' F2e' | Bb1q'> F2e' Bb2q' A2e' | E2q'> E2e' B1q' G#1e' | Z | pp A1e' zq B1e' zq | C2e' zq zq. | mp ze zq A1q'> ze |

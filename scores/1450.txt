@@ -1,0 +1,34 @@
+# idea: the number on the envelope is twenty-seven: two long strokes and seven quick ones; the rain smears them into each other, a thumb keeps them dry, and at the door it is the number itself that knocks
+# plan: 0 boots, plucked bass; 2.4 rag in E minor, two and seven, a drop rubs a half step against every last stroke; 17.5 ink runs: legato, everything slides down in half steps, more and more drops; 25 the thumb: one B, dry, repeated above, the number in G major safe below it; 32.5 trot, tune on top, pizzicato runs beside it; 40 the path to the door, only the two strokes, climbing; 47.4 two knocks, and seven tiny steps inside; 51.6 the flap; E major
+# tune: ONE, TWO, and then a stumbling seven that comes in off the beat and lands before the bar is ready
+key E minor
+meter 4/4
+tempo 127
+start 0.5
+hit 25.0 = 14.1
+hit 47.4 = 26.1
+chords: | Em | Em | Am6 B7 | Am | D7 G | Em/G | F#7 B7 | C B7 | Em | Em7 | Ebm7 | Dm7 G7 | B7 | G | G | C | D7 | G | E7/G# | Am | D7 | G/B | C | C#dim7 | B7/D# | N | N | N | E | E |
+p: mf | Z | B4q'> E5q'> ze G5e' ( F#5e E5e | D#5e ) E5e' C5e' B4e_ B4h | C5q'> E5q'> ze A5e' ( G5e E5e | D5e ) E5e' F#5e' G5e_ G5h | D5q'> G5q'> ze B5e' ( A5e G5e | F#5e ) E5e' C#5e' D#5e_ D#5h | mp G5q'> C5q'> ze E5e' ( D#5e C5e | A4e ) G4e' F#4e' E4e_ E4q zq |
+p: p | ( B4q E5h G5q | Bb4q Eb5h Gb5q | A4q D5q F5q B4q | dim A4h D#4q ) zq |
+p: p | B4q' B4q' ze B4e' ze B4e' | ze B4e' ze B4e' ze B4e' B4q' | B4q' B4q' ze B4e' ze B4e' | ze B4e' ze C5e' ze C5e' C5q' |
+p: mf | B4q'> G5q'> ze B5e' ( A5e G5e | G#5e ) E5e' D5e' B4e_ B4h | C5q'> A5q'> ze C6e' ( B5e A5e | F#5e ) E5e' D5e' C5e_ C5h |
+p: mp | [G4 B4]q'> [B4 D5]q'> zh | [G4 C5]q'> [C5 E5]q'> zh | cresc [G4 C#5]q'> [Bb4 E5]q'> zq ( G5q | f F#5q. D#5e A5q ) zq |
+p: p | Z | Z | mp ( B5s G5s E5s C5s B4s G4s E4s C4s ) A3q' zq | p B4q E5q. G#5e ( F#5e E5e | D#5e C#5e ) E5h. |
+p2: p | Z | zq [G3 B3]q' zq [G3 B3]q' | zq [F#3 C4]q' zq [A3 D#4]q' | zq [A3 C4]q' zq [A3 C4]q' | zq [F#3 C4]q' zq [G3 B3]q' | zq [G3 E4]q' zq [G3 B3]q' | zq [A#3 E4]q' zq [A3 D#4]q' | zq [G3 E4]q' zq [A3 D#4]q' | zq [G3 B3]q' zq [G3 B3]q' |
+p2: pp | zq [G3 D4]h. | zq [Gb3 Db4]h. | zq [F3 C4]q zq [F3 B3]q | [D#3 A3]h. zq |
+p2: mf | D3q> G3q> ze B3e' ( A3e G3e | F#3e ) G3e' E3e' D3e_ D3h | E3q> G3q> ze C4e' ( B3e G3e | F#3e ) A3e' G3e' F#3e_ F#3h |
+p2: p | zq [G3 D4]q' zq [G3 D4]q' | zq [E3 B3 D4]q' ze [E3 B3 D4]e' zq | zq [A3 E4]q' zq [A3 E4]q' | zq [A3 C4]q' ze [A3 C4]e' [A3 C4]q' |
+p2: p | zh zq [G3 D4]q' | zh zq [G3 E4]q' | zh [Bb3 E4]q' zq | [A3 B3]h. zq |
+p2: mf | B2q'> E3q'> zh | Z | Z | p zq [G#3 B3]q' zq [A3 C#4]q' | pp ~[E3 B3 G#4]w |
+v: p | Z | Z | zh zq C5q'* | Z | zh ze Ab5e'* zq | Z | zh zq E5q'* | Z | zh zq F4q'* |
+v: mp | zh. Bb4q'* | zq D5e'* ze zh | zq Ab4e'* E5e'* zq Bb4e'* F#5e'* | C5e'* ze A4e' ze F#4q' zq |
+v: p | Z | zh. ze D5e' | ze G5e' zq zh | zh. ze F#5e' |
+v: mp | ze D5e' B4e' D5e' zh | zh ze G#4e' B4e' D5e' | ze E5e' C5e' E5e' zh | zh ze A4e' C5e' F#5e' |
+v: mp | zh D5e' B4e' G4q' | zh E5e' C5e' G4q' | zh. E5q' | Z |
+v: p | Z | ze G5e' ( F#5e E5e D#5e ) E5e' C5e' B4e' | Z | Z | zq B4q' E5q' zq |
+b: mp | E2q' B1q' E2q' B1q' | E2q' B1q' E2q' G2q' | A2q' E2q' B1q' F#2q' | A2q' E2q' A2q' C3q' | D3q' A2q' G2q' D2q' | G2q' D2q' G2q' E2q' | F#2q' C#2q' B1q' D#2q' | C2q' G2q' B1q' F#2q' | E2q' B1q' E1q' zq |
+b: p | E2h. B2q | Eb2h. Bb2q | D2h G1h | B1h. zq |
+b: p | G2q' zq D2q' zq | G2q' zq B1q' zq | C2q' zq G2q' zq | D2q' zq A1q' zq |
+b: mp | G2q' D2q' G2q' B2q' | G#2q' E2q' G#2q' B2q' | A2q' E2q' A2q' C3q' | D3q' A2q' F#2q' D2q' |
+b: mp | B1q' D2q' G2q' B2q' | C3q' G2q' E2q' C2q' | cresc C#2q' E2q' G2q' Bb2q' | f D#3q' B2q' F#2q' zq |
+b: mf | Z | Z | zq zq E1q' zq | p E2q' zq A1q' zq | pp B1q E2h. |

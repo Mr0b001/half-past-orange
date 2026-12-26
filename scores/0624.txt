@@ -1,0 +1,24 @@
+# idea: he digs with both feet on the beat; the lady he pulls out keeps every step crossed over the beat, and in the end his own stamp has to carry her
+# plan: 0 bassoon stamps, G sharp minor; robin comments; 9.6 first pull, it slips; 16 again; 18.6 second pull; one empty beat; 25.4 plop: B major, the flute dances with crossed legs, the bassoon bows; 34.8 his stamp goes under her dance and it fits; 44.2 a cabbage leaf, hush; 53.6 she crosses the other leg
+# tune: his: two knocks, a dotted stumble, a stamp; hers: the same notes, one half beat late, one leg hanging over the bar's middle
+key G# minor
+meter 4/4
+tempo 106
+start 0.5
+hit 25.4 = 12.1
+hit 44.2 = 20.1
+chords: | G#m | G#m D#7 | G#m | D#7 | C#m | C#m | A D#7 | G#m | E | C#m | D#7 | B | B | F#7 | F#7 B | G#m | E | C#m7 F#7 | B D#7 | G#m | E | A D#7 | G#m | B |
+r: mf | G#2q' D#3q' ( E3e. D#3s ) B2q' | G#2q' D#3q' ( F##3e. G#3s ) A#3q'> | ( B3e. A#3s ) G#3q' ( E3e. D#3s ) B2q' | ( A#2e. B2s ) C#3q' D#3q' zq | cresc ( C#3h E3h | G#3h. ) ze B3e'> | p ( A3e. G#3s ) E3q' F##3q' zq | mf G#2q' D#3q' ( E3e. D#3s ) B2q' | cresc ( E3h G#3h | C#4h E4h | D#4h> ) D#4e' ze zq |
+r: p | Z | zh. ( D#3e. B2s ) | F#2q' zq zh | zh ( D#3e. E3s ) F#3q' | mf G#2q' D#3q' ( E3e. D#3s ) B2q' | E2q' B2q' ( C#3e. B2s ) G#2q' | C#3q' G#3q' ( A#3e. G#3s ) F#3q' | B2q' F#3q' ( G3e. F#3s ) D#3q' |
+r: p | G#2q' zq zh | zh ( B2e. C#3s ) E3q' | ( E3e. D#3s ) C#3q' ( A#2e. B2s ) C#3q' | G#2q' D#3q' ( E3e. D#3s ) B2q' | zh B2q' zq |
+f: p | Z3 | zh. A#5s' A#5s' ze | Z | zh. ( G#5s E5s ) C#5e' | zh zq D#5s' D#5s' F##5e' | Z4 |
+f: mf | ( D#5s F#5s ) B5q'> zq. ( D#5e E5e ) | ze F#5q> ( G#5e_ G#5e F#5e ) D#5q' | ze E5q> ( F#5e_ F#5e E5e ) C#5q' | ze C#5q> ( A#5e_ A#5e G#5e ) F#5q' | ze D#5q> ( B5e_ B5e A#5e ) G#5q' | ze G#5q> ( C#6e_ C#6e B5e ) G#5q' | ze E5q> ( G#5e_ G#5e F#5e ) A#5q' | ( B5q. F#5e ) D#5q' zq |
+f: p | ze D#5q ( G#5e_ G#5q ) zq | ze B4q ( G#5e_ G#5e F#5e ) E5q' | ( C#5q. E5e ) D#5q' zq | zh zq ( B4e D#5e ) | ze F#5q ( D#5e_ D#5q ) zq |
+p: p | zq [B3 D#4]e' ze zq [B3 D#4]e' ze | zq [B3 D#4]e' ze zq [C#4 F##4]e' ze | zq [B3 D#4]e' ze zq [B3 D#4]e' ze | zq [C#4 F##4]e' ze [C#4 F##4]e' ze zq | ze [E4 G#4]e' ze [E4 G#4]e' ze [E4 G#4]e' ze [E4 G#4]e' | ze [E4 G#4]e' ze [E4 G#4]e' zq ( G#5s E5s C#5s G#4s ) | [E4 A4]q' zq [C#4 F##4]q' zq | zq [B3 D#4]e' ze zq [B3 D#4]e' ze |
+p: pp cresc | ze [G#4 B4]e' ze [G#4 B4]e' ze [G#4 B4]e' ze [G#4 B4]e' | ze [G#4 C#5]e' ze [G#4 C#5]e' ze [G#4 E5]e' ze [G#4 E5]e' | [A#4 C#5 F##5]e' ze [A#4 C#5 F##5]e' ze zh |
+p: mp | [D#4 F#4 B4]e'> ze zq zq [D#4 F#4]e' ze | zq [D#4 F#4]e' ze zq ( B4s D#5s F#5e' ) | zq [E4 A#4]e' ze zq [E4 A#4]e' ze | zq [E4 A#4]e' ze [D#4 B4]e' ze zq | zq [D#4 G#4]e' ze zq [D#4 G#4]e' ze | zq [E4 G#4]e' ze zq [E4 G#4]e' ze | zq [E4 G#4]e' ze zq [E4 A#4]e' ze | zq [D#4 F#4]e' ze [C#4 F##4]q' zq |
+p: pp | zq ( B4e. G#4s D#4q ) zq | zq [E4 G#4]e' ze zq [E4 G#4]e' ze | [E4 A4]q' zq [C#4 F##4]q' zq | zq [B3 D#4]e' ze zh | zh zq ~[D#4 F#4 B4]q |
+b: mp | G#1q' zq D#2q' zq | G#1q' zq A#1q' zq | G#1q' zq B1q' zq | D#2q' A#1q' D#2q' zq | C#2h G#1h | C#2q' zq G#1q' zq | A1q' zq D#2q' zq | G#1q' zq D#2q' zq | E2h B1h | C#2h G#1h | D#2q' D#2q' zh |
+b: mp | B1q.> F#2e B2q' F#2q' | B1q. F#2e D#2q' F#2q' | F#1q. C#2e F#2q' C#2q' | F#1q. C#2e B1q' D#2q' | G#1q. D#2e G#2q' D#2q' | E1q. B1e E2q' B1q' | C#2q. G#1e F#1q' A#1q' | B1q. F#1e D#2q' zq |
+b: p | G#1q' zq zh | E2q' zq B1q' zq | A1q' zq D#2q' zq | G#1q' zq zh | B1q' zq zh |
+# heard: heavy boots stamp and pull, something slips, pulls again, plop, and out comes a lady who dances with one leg over the other

@@ -1,0 +1,26 @@
+# idea: the whole school leans on the wind, and its tune leans on the bar line; whenever the wind lets go, all the notes fall over, and only Solia's small skipping tune is still standing
+# plan: 0 flute, G major, a tune that hangs over the edge; Solia skips calmly below; 15.4 the wind lets go, tumble; 17 kalimba alone, four notes; 23 the wind again, B flat, higher; 32.7 the second fall, softer; 36 she goes on, plucked steps come nearer; 47 two kalimba voices together, and the wind plays her tune for her
+# tune: two quick steps and a long lean over the edge; Solia: a skipping fourth, up and down
+key G major
+meter 6/8
+tempo 114
+start 0.4
+hit 15.4 = 11.1
+hit 32.7 = 22.1
+hit 47.0 = 31.1
+chords: | G | C6/G | G | Em | Am7 | G/B | Am7 | D7 | G | Em7 A7 | N | G | C6/G | Em | D7sus4 | Bb | Eb6/Bb | Bb/D | Gm7 | Cm7 | D7 | N | G | Em | Am7 | G/B | C6 | Em | Am7 | D7 | G | C6/G | Em7 | Am7 D7 | G6 | G |
+f: mf | ze D5e' E5e' ( G5q._ | G5e A5e G5e ) E5q' D5e' | ze D5e' E5e' ( G5q._ | G5e B5e A5e ) G5q' E5e' | ze G5e' A5e' ( C6q._ | C6e B5e G5e ) D5q' G5e' | ( A5q. E5q G5e | F#5q ) D5e' zq ze | ze D5e' E5e' ( G5q. | B5q. C#6q. ) |
+f: f | ( D6s B5s G5s E5s D5e' ) zq. | Z | Z | Z | p zq. ( D5e E5e F#5e | mf G5e' ) F5e' G5e' ( Bb5q._ | Bb5e C6e Bb5e ) G5q' F5e' | ze F5e' G5e' ( Bb5q._ | Bb5e D6e C6e ) Bb5q' G5e' | ( Eb5e G5e C6e ) Bb5q' G5e' | ( A5q. C6q. ) |
+f: mp | ( C6s A5s F#5s Eb5s C5e' ) zq. | Z | Z | Z | Z | Z | Z | Z | pp zq. ze D5e' E5e' | ( G5q. B5q. | A5q. ) zq G5e' | ( G5q. D5q B4e | C5q. A4q. ) | pp D5q ( G5e D5q E5e | G5q. ) zq. |
+k: mp | Z | zq. ( D4q G4e' | D4q E4e' ) zq. | Z | Z | Z | zq. ( D4q G4e' | D4q E4e' F#4q' ) ze | Z | Z |
+k: mp | Z | zq. ( D4q G4e' | D4q E4e' G4q' ) E4e' | ( D4q G4e' B4q A4e | G4q' ) ze zq. | Z | zq. ( F4q Bb4e' | F4q G4e' ) zq. | Z | Z | Z |
+k: mp | Z | ( D4q G4e' D4q E4e' | G4q. ) zq E4e' | ( E4q A4e' E4q G4e' | D4q. ) zq G4e' | ( E4q A4e' G4q E4e' | B3q E4e' G4q. ) | ( C4q E4e' A4q G4e' | F#4q. ) zq. |
+k: mf | ( D4q G4e' D4q E4e' | G4q. ) zq E4e' | ( D4q G4e' B4q A4e | G4q E4e' F#4q' ) ze | D4q G4e' D4q E4e' | Z |
+k2: p | Z8 | Z8 | Z8 | Z4 | zq. zq D4e' | A3q. zq. | B3q' ze B3q C4e' | E4q. zq. | B3q' ze G4q F#4e | E4q C4e' D4q' ze | Z | Z |
+b: mp | G2q. D2q' ze | G2q. zq. | G2q. D2q' ze | E2q. B1q' ze | A2q. E2q' ze | B1q. G2q' ze | A2q. E2q' ze | D2q. D2e' E2e' F#2e' | G2q. D2q' ze | E2q. A1q' ze |
+b: p | Z | Z | Z | Z | zq. D2q' ze | mp Bb1q. F2q' ze | Bb1q. zq. | D2q. Bb1q' ze | G1q. D2q' ze | C2q. G2q' ze | D2q. D2q. |
+b: p | Z | Z | Z | A1q' ze E2q' ze | B1q' ze D2q' ze | C2q' ze G2q' ze | E2q' ze B1q' ze | A1q' ze C2q' ze | D2q' ze zq. | G1q. D2q' ze | G2q. zq. | E2q. B1q' ze | A1q. D2q' ze | G1q. zq. | zq. G1q. |
+p: p | zq [B3 G4]e' ze [B3 G4]e' ze | zq. ze [E4 A4]e' ze | zq [B3 G4]e' zq. | zq [G4 B4]e' ze [G4 B4]e' ze | zq [E4 G4]e' ze ( E4e G4e ) | zq [D4 G4]e' zq. | ze ( G4e C5e ) E5q' ze | zq. ( C5e A4e F#4e ) | zq [B3 G4]e' ze [B3 G4]e' ze | cresc ze ( G4e B4e ) ( C#5e E5e G5e ) |
+p: mf | zq ( B4s G4s E4s D4s ) B3e' ze | pp Z | ~[C4 E4]q. zq. | ze ( B4e G4e ) zq. | p ( C5e A4e G4e D4e G4e A4e ) | mp zq [D4 F4]e' ze [D4 F4]e' ze | zq. ze ( G4e C5e ) | zq [D4 F4]e' zq. | zq [F4 Bb4]e' ze ( D5e Bb4e ) | cresc ze ( Eb4e G4e C5e Eb5e ) ze | ze ( F#4e A4e ) ( C5e D5e F#5e ) |
+p: p | zq ( A4s F#4s Eb4s C4s ) A3e' ze | Z | pp ze ( B4e G4e E4q. ) | Z | ze ( B4e G4e ) zq. | ze ( G4e C5e E5q. ) | Z | ze ( C5e E5e ) zq. | ze ( F#4e A4e C5q. ) | pp ze ( D5e B4e ) zq. | ze ( C5e E5e ) zq. | ze ( D5e B4e ) zq. | ze ( E5e C5e ) zq. | Z | zq. ~[E4 B4]q. |
+# heard: a crowd leans on the wind and falls over, twice, and a girl goes on skipping until somebody comes and skips beside her

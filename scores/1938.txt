@@ -1,0 +1,22 @@
+# idea: he hums a march with one bag and every two bars one note drops out of the tune; whoever finds it plays it from then on, so that at the end the followers have the whole march and he has nothing left but the beginning
+# plan: 0 accordion, march in F with a habanera step; 4.0, 9.5, 15, 20.5, 26, 31.5 a note falls, plop, and somebody has it: piano, bassoon, pizzicato; 33 the followers have the tune, he hums two notes; 41.8 stop, D flat; 45.4 he turns round; 47 everybody gives his note back, one by one; 52 the march complete; one lemon rolls after it
+# tune: a dotted strut down the chord to a long note; and where the second stamp should be, nothing
+key F major
+meter 4/4
+tempo 87.3
+start 0.56
+chords: | F | C7 | Gm7 | C7 | Dm | G7 | Bb | F/A | Gm7 | C7 | F | Edim7 A7 | Dm | Bb6 C7 | F C7 | Db | Db | Gm7 C7 | F/A Bdim7 | F/C C7 | F |
+a: mf | ( C5e. Bb4s ) A4e' F4e' ( C5q. D5e ) | C5q' zq ( Bb4e A4e ) G4q' | ( D5e. C5s ) Bb4e' G4e' ( D5q. E5e ) | D5q' zq ( C5e B4e ) C5q' | ( F5e. E5s ) D5e' A4e' ( F5q. E5e ) | D5q' zq ( B4e C5e ) D5q' | ( F5e. E5s ) D5e' ze ( Bb4q. D5e ) | C5q' zq ( A4e Bb4e ) C5q' |
+a: mf | ( D5e. C5s ) Bb4e' ze ( D5q. E5e ) | D5q' zq ze ( Bb4e G4q' ) | ( C5e. Bb4s ) A4e' ze C5q' zq | Bb4q' zq zh | p ( F5e. E5s ) D5e' ze zh | Z | ( C5e. Bb4s ) zq zh | zh p Ab4q' zq | zh ( Db5e. C5s ) Ab4q' |
+a: f | zh. ( C5e E5e ) | f ( F5e. E5s ) D5e' C5e' ( F5q. D5e ) | ( C5e. A4s ) C5e' F5e' ( E5e D5e C5e Bb4e ) | A4q' C5e' ze F4q' zq |
+r: mp | Z | zq C#3e'> ze zh | Z | zq zh F3e' E3e' | D3e' ze A2e' ze D3e' ze zq | zq G2e'> ze zq B2e' D3e' | Bb2e' ze F3e' Bb3e'> ze ze D3e' ze | A2e' ze zq zh |
+r: mp | ze ze G3e' Bb3e'> ze ze zq | zq C3e'> ze C3e' E3e' zq | F3e' ze C3e' F3e'> zh | zq E2e'> ze ( E3e. F3s ) G3e' C#3e' | ( F3e. E3s ) D3e' A2e' ( F3q. E3e ) | D3e' F3e' G3e' D3e' ( E3e. F3s G3e E3e ) | f ( C4e. Bb3s ) A3e' F3e' ( G3q. Bb3e ) | Z |
+r: p | Z | mf zq ( Bb3e. A3s ) zh | ( A2e C3e F3e ) ze ( D4e. C4s ) B3e' G#3e' | ( A3e. F3s ) A3e' C4e' ( Bb3e G3e ) E3e' C3e' | F3q' C3e' ze F2q' zq |
+v: mp | Z7 | zq ( F4s C4s ) G3e' zh | Z | zh. zq | ze A4e' ze C5e' zq ze A4e' |
+v: f | zq ze G4e' ( E5e C#5e ) A4q' | ze F4e' ze A4e' ze A4e' C#5e' D5e' | Bb4e' D5e' ze F5e' ( E5e C5e ) Bb4e' G4e' | ze C5e' A4e' C5e' ze Bb4e' E5e' C5e' | Z | Z | p zh ( E5e. D5s ) zq | mf ze C5e' ze A4e' ze D5e' ze F5e' | A4e' ze C5e' ze G4e' ze E4e' ze | F4q' A4e' ze zq p D5g C5q' |
+p: p | ze [A3 F4]e' zq ze [A3 F4]e' zq | zh ze [E4 Bb4]e' zq | ze [Bb3 F4]e' zq zh | ze mp Bb4e' ze zq [E4 Bb4]e' zq | ze [A3 F4]e' ze ( C5s A4s ) zh | ze B4e' ze zq [B3 F4]e' zq | ze [Bb3 F4]e' ze A4e' ze [Bb3 F4]e' zq | ze A4e' ze zq [C4 F4]e' ( G4e A4e ) |
+p: mp | Bb4e' ze ze G4e' zh | ze Bb4e' ze zq [E4 Bb4]e' ze ( D5e | C5e' ) ze ze F4e' ze [C4 F4]e' ( C5e D5e ) | C#5q' zq zh | mp ze [A3 F4]e' zq ze [A3 F4]e' zq | ze [D4 G4]e' zq ze [E4 Bb4]e' zq | ze [C4 F4]e' zq ze [E4 Bb4]e' [E4 G4 C5]q'> | pp ~[F4 Ab4 Db5]h zh | Z |
+p: mp | ( D5e. C5s ) zq zh | p ze [C4 F4]e' zq ze [D4 F4 G#4]e' zq | mf ze [C4 F4 A4]e' zq [E4 Bb4]e' ze [E4 Bb4]e' ze | [C4 F4 A4]q' [E4 Bb4]e' ze [C4 F4 A4]q' zq |
+p2: p | F2e. C3s F3q' F2q' F3q' | C2e. G2s ( A4s E3s A2e' ) C2q' zq | G2e. D3s Bb3q' G2q' G3q' | C2e. G2s ( B4s F3s B2e' ) C2q' E3q' | D2e. A2s F3q' D2q' zq | G1e. D2s ( C5s E3s C2e' ) G1q' F3q' | Bb1e. F2s D3q' Bb1q' D3q' | A1e. F2s ( G4s B3s G2e' ) A1q' zq |
+p2: p | G1e. D2s Bb2q' G1q' Bb2q' | C2e. G2s ( F4s A3s F2e' ) C2q' zq | F2e. C3s A3q' F2q' A3q' | E2e. Bb2s ( D4s F3s D2e' ) A1q' C#3q' | mp D2e. A2s F3q' D2q' zq | Bb1e. F2s D3q' C2q' E3q' | F2e. C3s A3q' C2q' E3q'> | pp [Db2 Ab2]w_ | [Db2 Ab2]h zh |
+p2: p | G2e. D3s zq C2e. G2s zq | A1e. F2s C3q' B1q' zq | mf C2e. F2s A2q' C2q' E3q' | F2q' C2e' ze F1q' zq |

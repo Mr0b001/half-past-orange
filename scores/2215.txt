@@ -1,0 +1,34 @@
+# idea: the ladle asks the same thing every time, the bowl is larger every time and so is the bar: the music gets slower the more goes in; and every guest says thank you with a slurp as long as his bowl
+# plan: 0 the pot bubbles, E flat; 3.9 first bowl, bassoon, short; 10.9 a small slurp in the flute; 15.1 second bowl, A flat, six ladles, heavier; 23 a middle slurp; 28.2 the biggest one, C major, ladles like buckets, flute puts toppings on; 38 a green one from far away, A flat; 43 the slurp of the night; 47.3 the cook's elbow: his own tune, low and slow, with tea
+# tune: dip, scrape along the bottom, up and over with a leap of a sixth, and plop
+key Eb major
+meter 2/4
+tempo 76
+start 0.7
+hit 3.9 = 3.1
+hit 9.5 = 7.1
+hit 15.1 = 11.1
+hit 21.5 = 15.1
+hit 28.2 = 19.1
+hit 33.8 = 22.1
+hit 47.3 = 30.1
+ped half
+chords: | Eb | Bb7 | Eb | Ab | Bb7 | Eb | Eb | F7 | Bb7 | Eb7 | Ab | Db | Eb7 | Ab | Fm | Bbm7 Eb7 | Ab | G7 | C | F | G7 | C | Am | Dm7 G7 | Ab | Fm7 Bb7 | Eb/G | Bb7 | N | Cm | Ab | Fm7 Bb7 | Eb | Eb |
+# the ladle
+r: mf | Z | zq ze Bb2e' | ( Eb3e. D3s Eb3s F3s ) Eb4e'> | C4e' ( Ab3s Bb3s ) C4e' Eb3e' | ( D3e. Eb3s F3s G3s ) D4e'> | Bb3e' G3e' zq | ( G3s F3s D3s F3s ) Eb3q' | Z | Z | zq ze Eb3e' |
+r: mf | ( Ab3e. G3s Ab3s Bb3s ) F4e'> | Db4e' ( Bb3s C4s ) Db4e' F3e' | ( G3e. Ab3s Bb3s C4s ) Db4e'> | C4e' Ab3e' ze ( F3s G3s | Ab3e' ) ( C4s Ab3s F3e' ) C3e' | ( Db3e. F3s G3s Bb3s ) G3e' | Ab3e' ze zq | zq ze G2e' |
+r: f | ( C3e. B2s C3s D3s ) A3e'> | F3e' ( C3s D3s ) F3e' A2e' | ( B2e. C3s D3s E3s ) B3e'> | G3e' ( E3s G3s ) C4q'> | A3e' ( E3s G3s ) A3e' C3e' | ( D3e. F3s A3e' ) B2e' | mp ( Eb3e. D3s Eb3s F3s ) C4e' | ( Ab3e. F3s D3e' ) F3e' | mf G3e' Eb3e' ze Bb2e' | Z | Z |
+r: p | ( Eb3e. D3s Eb3s F3s ) C4e' | ( Ab3e. Bb3s C4e' ) ze | ( F3e. Eb3s D3e' ) ze | Eb3q zq | Z |
+f: mp | Z2 | Z | Z | Z | zq zs ( Eb5s G5s Bb5s | C6e' ) ze zq | mf zq ze ( F5t G5t A5t Bb5t | C6e' ) A5e' zq | Z |
+f: mp | Z2 | Z | zq ze ( Eb5s C5s | F5q ) zq | Z | mf C5t D5t Eb5t F5t G5t Ab5t Bb5t C6t Db6e' ) ze | zq B5e' G5e' |
+f: mp | zh | ze ( A5s C6s ) A5e' ze | zq ze ( D5s F5s ) | E5e' ( G5s E5s ) C5q | ze ( C6s B5s A5e' ) E5e' | ( F5s A5s ) D6e' ( B5s G5s F5e' ) | pp ( Eb5q. C5e | F5q ) Ab5e' F5e' | G5e' Eb5e' zq | mf ( Bb4e D5s F5s ) ( G5t Ab5t Bb5t C6t D6e' ) | zh |
+f: p | Z2 | Z | zq G5e' ( Bb4s C5s | Eb5e' ) ze zq |
+p: p | ( G4s Bb4s G4e' ) ze ( Bb4s Eb5s | D5e' ) ze ( Ab4s D5s ) F5e' | ze [G4 Bb4]e' ze [G4 Bb4]e' | ze [C5 Eb5]e' zq | ze [Ab4 D5]e' zq | zq ze Eb5e' | ze [G4 Bb4]e' zq | [A4 Eb5]e' ze zq | ze ( D5s F5s Ab5e' ) F5e' | ( G4s Bb4s Db5e' ) G4e' ze |
+p: p | ze [C5 Eb5]e' ze [C5 Eb5]e' | ze [F4 Bb4]e' zq | zq [Bb4 Db5]e' ze | Z | ze [Ab4 C5]e' zq | [Ab4 Db5]e' ze [G4 Db5]e' ze | [Ab4 C5]e' ze zq | ze ( B4s D5s F5e' ) D5e' |
+p: mp | [E4 G4]e' [G4 C5]e' ze [G4 C5]e' | [F4 A4]e' ze ze [A4 C5]e' | zq ze [F4 G4]e' | [G4 C5]e' ze ( C5s E5s G5e' ) | zq ze [A4 C5]e' | [F4 A4]e' ze [F4 B4]e' ze | pp ~[Eb4 Ab4 C5]h | ~[Eb4 Ab4 C5]q ~[D4 Ab4 Bb4]q | mp [Eb4 G4]e' ze ( G4s Bb4s Eb5e' ) | [D4 Ab4]q' zq | zh |
+p: pp | zq ze ( G4s Eb5s | C5q ) ze ( Ab4s Eb5s | C5q ) [D4 Ab4]e' ze | zq ~[G4 Bb4 Eb5]q_ | [G4 Bb4 Eb5]h |
+b: mp | Eb2q' Bb1q' | F2q' Bb1q' | Eb2q' Bb1q' | Ab1q' Eb2q' | Bb1q' F2q' | Eb2q' G2q' | Eb2q' zq | F2e' ze zq | Bb1q' F2q' | Eb2q' G2e' Bb2e' |
+b: mp | Ab2q' Eb2q' | Db2q' Ab2q' | Eb2q' G2q' | Ab2q' Eb2q' | F2q' C2q' | Bb1q' Eb2q' | Ab1e' ze zq | G2q' D2e' B1e' |
+b: mf | C2q> G2e' E2e' | F2q> C2q' | G2q> D2q' | C2q> G1q' | A1q> E2q' | D2q' G1q' | p Ab1h | F2q Bb1q | mp G2q' Eb2q' | Bb1e' ze zq | zh |
+b: p | C2q. G2e | Ab1q. Eb2e | F2q Bb1q | Eb2h | zq Eb2e' ze |
+# heard: a ladle fills three bowls, each larger and slower, each ends in a longer slurp; then the cook sits down

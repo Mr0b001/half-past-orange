@@ -1,0 +1,30 @@
+# idea: the plank is one tune long: twice it carries her to its last note and there is no more tune, only air; after the water she sings the same tune a step higher and it does not end there any more
+# plan: 0 bare feet, bass, and the wall clock; kalimba, A minor; 9.7 the edge: she stops, the piano looks down, five notes deep; 14.5 small steps back, 20 she sits, legs swing, flute, F major; 27.3 again, flute with her, walking bass; 36.5 on tiptoe, a shiver; 39.5 breath; 41.3 five notes down, soft splash; 43.7 under water, bubbles; 46.1 B major, light, everybody; 55.7 the bass has the last word
+# tune: two steps and a stand, three steps and up; at the edge a shiver on two notes
+key A minor
+meter 4/4
+tempo 100
+start 0.5
+hit 14.5 = 7.1
+hit 27.3 = 12.1
+hit 41.3 = 18.1
+hit 46.1 = 20.1
+ped half
+chords: | Am | Am G | Am C | Dm | E7 | E7 | Am | G | Dm Am | F | Bb/F E7 | Am | F G | C | Dm F | Dm7b5/F | E7 | A5 | A5 | B | E F#7 | G#m E | F#7 | B |
+k: mp | zq A3e' B3e' C4q'> ze B3e' | C4e' E4e' ( D4q. C4e ) B3e' ze | A3e' B3e' C4q'> ze C4e' E4e' G4e' | F4e' E4e' D4q' ze D4e' E4e' F4e' | G#4q'> zq p ( F4s E4s F4s E4s ) E4e' ze | Z |
+k: mf | E4e' ze C4e' B3e' ze A3e' zq | ze D4e' B3e' ze G3e' ze zq | F3e' ze A3e' ze C4e' A3e' zq | p ( C4e A3e ) zq ( C4e A3e ) zq | ( D4e Bb3e ) zq zh |
+k: f | A3e' B3e' C4q'> ze B3e' C4e' E4e' | F4e' E4e' ( D4q. E4e ) G4e' ze | E4e' G4e' C5q'> ze B4e' G4e' E4e' | F4e' G4e' A4q' ze G4e' A4e' C5e' | dim B4e' ze ( B4s A4s B4s A4s ) zh | p ( G#4s A4s G#4s A4s ) zq cresc E4e' G#4e' B4e' ze |
+k: f | Z | Z | B3e' C#4e' D#4q'> ze C#4e' D#4e' F#4e' | G#4e' F#4e' ( E4q. F#4e ) A#4e' ze | B4e' A#4e' G#4q'> ze F#4e' G#4e' B4e' | ( C#5q. A#4e ) F#4q' zq | mp B4e' ze zq zh |
+f: pp | Z4 | Z2 | Z | zh ze ( D5e B4e G4e' ) | Z | p zq ( A5q. G5e F5e. C5s | D5q. F5e E5q' ) zq |
+f: pp | zh. ( E5e C5e | A5q. G5e B5q' ) zq | ( G5q. E5e ) zq ( D5e E5e | F5q. A5e C6q' ) zq | ( D6q. B5e Ab5q' ) zq | Z |
+f: p | Z | Z | ( F#5q. D#5e B5q. A#5e | B5e G#5e ) E5q' ze ( C#6e A#5e F#5e' ) | ( D#6q. B5e G#5q' ) zq | mp ( E5e F#5e A#5e C#6e E6q' ) zq | p ( D#6q. B5e F#5q' ) zq |
+b: mp | A2q' zq E2q' zq | A2q' C3q' G2q' zq | A2q' E2q' C3q' G2q' | D2q' F2q' A2q' zq | E2q' zq zh | Z |
+b: pp | A2q' zq E2e' A2e' zq | G2q' D2q' B1q' zq | D2q' zq A1q' zq | F2q. C3e' zh | F2q. D2e' E2q' zq |
+b: mp | A2q' E2q' C3q' A2q' | F2q' A2q' G2q' D2q' | C2q' G2q' E2q' C2q' | D2q' A2q' F2q' C2q' | dim F2q' zq F2q' zq | p E2q' zq zh |
+b: mf | Z | pp A1q zq zh | mp B1q' F#2q' B2q' F#2q' | E2q' G#2q' F#2q' C#2q' | G#2q' D#2q' E2q' G#2q' | mp F#2q' C#2q' F#2e' G#2e' A#2e' ze | p zq B1h. |
+p: p | zh. [C4 E4]e' ze | Z | zq [E4 A4]e' ze zq [E4 C5]e' ze | zq [F4 A4]e' ze zh | zh. pp ( B5q | G#5q E5q B4q E3q ) |
+p: pp | ze [E4 C5]e' zq ze [E4 A4]e' zq | zq [G4 B4]e' ze zh | ze [F4 A4]e' zq ze [E4 A4]e' zq | ( F3e C4e A4e C4e ) ( F3e C4e G4e C4e ) | ( F3e D4e Bb4e D4e ) ( E3e D4e G#4e' ) ze |
+p: p | zq [E4 A4]e' ze [E4 A4]e' ze zq | ze ( A4e C5e F5e ) ze ( B4e D5e G5e ) | ze ( G4e C5e E5e ) G5e' ze [E4 G4]e' ze | ze ( A4e D5e F5e ) ze ( A4e C5e F5e ) | pp zq [Ab4 C5]e' ze zq [Ab4 D5]e' ze | Z |
+p: mf | ( E7e3 C#7e3 A6e3 E6e3 A5e3 ) ze3 f ( E3s A2s E2s A1s ) zq | pp ( A3e E4e B4e* E5e ) ( A4e3 E5e3 B5e3* E6e3 A6e3 ) ze3 | p ( B4e3 D#5e3 F#5e3 B5e3 F#5e3 D#5e3 ) zq [D#4 F#4]e' ze | ( B4e3 E5e3 G#5e3 ) zq ( A#4e3 C#5e3 E5e3 ) zq | ze ( G#4e B4e D#5e ) ( E4e3 G#4e3 B4e3 E5e3 B4e3 G#4e3 ) | mp zq [E4 A#4]e' ze ( C#5e A#4e E4e' ) ze | p ~[D#4 F#4 B4]h zh |
+g: pp | zq E6e' ze zq E6e' ze | Z4 | zq E6e' ze zq E6e' ze | Z10 | zq E6e' ze zh | Z7 |
+# heard: bare feet go to the end of a plank and come back, go again, fall five notes, and come up singing a step higher

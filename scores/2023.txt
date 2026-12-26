@@ -1,0 +1,22 @@
+# idea: two drivers insult each other in a tango; from the balconies it is an excellent duet, and the handshake is a disappointment
+# plan: 0 the small car (flute) insults, the big one (bassoon) returns it upside down; two bars each, one bar, half a bar, both at once; 29 they look up: applause, embarrassed; the same words very politely in C major; 40.6 handshake, sixths, a real song nobody asked for; 48 the balconies (piano) ask softly for the first line; 53 one of them cannot resist, then both
+# tune: a breath, two knocks, a semitone jab and back; then a jump on the bonnet
+key C minor
+meter 4/4
+tempo 126
+start 0.5
+hit 29.0 = 16.1
+hit 40.6 = 22.1
+ped beat
+chords: | Cm | Fm | G7 | Cm | Cm | Ab7 | D7 | G7 | Fm6 | C7/E | Bbm/Db | C7 | Fm Db7 | C7 B7 | Bb7 G7 | N | C | Dm7 | G7 | C | G7 | C | C/B | Am | Fm/Ab G7 | Cm | Fm6 G7 | Cm | C |
+# the gentleman in the small car
+f: f | zq G5e' G5e' Ab5q'> G5q' | ( C6q. Ab5e ) F5q' zq | Z | zh zq C5s' D5s' Eb5s' F5s' | G5q'> G5e' G5e' Ab5q'> G5q' | ( Eb6q. C6e ) Ab5q' F#5q' | Z | zh zq ( G5e B5e ) | D6e' D6e' D6q'> C6q' zq | Z | Db6e' Db6e' Db6q'> Bb5q' zq | Z | C6e' C6e' Ab5q'> zh | Bb5e' G5e' E5q'> zh | D5e' F5e' Ab5e' Bb5e' ( B5e D6e F6q'> ) |
+f: mp | Z | zq G5e' G5e' ( A5q G5q ) | Z | zq F5e' F5e' ( G5q F5q ) | E5q' zh. | zh ( D5e F5e B5q ) | mf ( E5q. G5e C6q. B5e | G5h ) zq ( G5e A5e | C6q. B5e A5q E5q | F5q. Ab5e G5q ) zq | Z | Z | f zq G5e' G5e' Ab5q'> G5q' | [C6]q'> zh. |
+# the gentleman in the big one
+r: f | Z | Z | zq G3e' G3e' F#3q'> G3q' | ( C3q. Eb3e ) G3q' zq | Z | Z | zq A3e' A3e' G#3q'> A3q' | ( D3q. F3e ) B3q' zq | Z | G3e' G3e' G3q'> Bb3q' zq | Z | E3e' E3e' E3q'> G3q' zq | zh Db4e' Db4e' B3q'> | zh A3e' F#3e' D#3q'> | Bb2e' D3e' F3e' Ab3e' ( G3e F3e D3q'> ) |
+r: mp | Z | Z | zq A3e' A3e' ( G3q F3q ) | zh zq D3q' | zq G3e' G3e' ( A3q G3q ) | ( F3q. G3e ) D3q' zq | mf ( G3q. E3e E4q. D4e | B3h ) ( D4q B3q ) | ( A3q. G3e C4h | Ab3q. C4e B3q ) zq | Z | zh zq G2q' | f zq Eb3e' Eb3e' F3q'> Eb3q' | C3q'> zh. |
+p: mf | [Eb4 G4]q'> [Eb4 G4]q' zq [Eb4 G4]q' | zq [C4 Ab4]q' zq [C4 Ab4]q' | [B3 F4]q'> [B3 F4]q' zq [B3 F4]q' | zq [Eb4 G4]q' zh | [Eb4 G4]q'> [Eb4 G4]q' zq [Eb4 G4]q' | zq [C4 F#4]q' zq [C4 F#4]q' | [C4 F#4]q'> [C4 F#4]q' zq [C4 F#4]q' | zq [B3 F4]q' zh | zq [D4 Ab4]q' zq [D4 Ab4]q' | zq [E4 Bb4]q' [E4 Bb4]q' zq | zq [F4 Bb4]q' zq [F4 Bb4]q' | zq [E4 Bb4]q' ze [E4 Bb4]q'> ze | zq [F4 Ab4]q' zq [F4 Ab4]q' | zq [E4 Bb4]q' zq [D#4 A4]q' | zq [D4 Ab4]q' zq [F4 B4]q'> |
+# the balconies
+p: f | [E5 G5]e' [E5 G5]e' ze [E5 G5]e' [E5 G5]e' ze [E5 G5]q'> | mp zh zq [E4 G4]q' | zq [F4 A4]q' zh | zh zq [F4 B4]q' | zq [E4 G4]q' [E4 G4]q' zq | zh zq [F4 B4]q' | p ze G4e C5e E5e C5e G4e E4q | ze G4e B4e D5e B4e G4e D4q | ze E4e A4e C5e A4e E4e C4q | ze F4e Ab4e C5e B4q [F4 B4]q' | mp zq G4e' G4e' ( Ab4q G4q ) | ( C5q. Ab4e ) ( F4q B3q ) | zh zq [Eb4 G4]q' | f [G4 C5 E5]q'> zh. |
+p2: mf | C2q'> zq G2q' C2q' | F1q'> zq C2q' F2q' | G1q'> zq D2q' G2q' | C2q' G2q' C3q' Bb2q' | C2q'> zq G2q' C2q' | Ab1q'> zq Eb2q' Ab2q' | D2q'> zq A2q' D2q' | G2q' F2q' Eb2q' D2q' | F1q'> zq C2q' F2q' | E1q'> zq C2q' E2q' | Db2q'> zq Bb1q' Db2q' | C2q'> zq G1q' C2q' | F1q' F2q' Db2q' Db3q' | C2q' C3q' B1q' B2q' | Bb1q' Bb2q' G1q' G2q'> |
+p2: mp | Z | C2q' zh. | D2q' zq A2q' zq | G1q' zh. | C2q' zq G2q' zq | G1q' zq G2q' zq | p C2h G2h | B1h G2h | A1h E2h | Ab1h G1q' zq | mp C2q' zh. | F1q' zq G1q' zq | f C2q'> zq G2q' G1q' | C1q'> zh. |

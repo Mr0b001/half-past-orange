@@ -1,0 +1,22 @@
+# idea: the chest is always the same polonaise; only the little answer comes out of another face: a tight one, a skipping one, a grey-haired one that suddenly sings; and the noblest face of all is a gull
+# plan: 0 drum rhythm in the piano; 4.4 bassoon, B flat, the man with glasses answers in thin piano; 11 flash; 18.1 E flat, a child, kalimba hops; 24 flash; 28 G minor, the old lady, accordion, a real melody; 37 flash, G flat; 39 the chest without a face, a hole in every bar; 45.1 clonk; 47 the gull has the tune, in full dignity; 53 flash; the chest breathes out
+# tune: dotted run-up and a proud stamp, a flick and a step down, two notes with the heels together
+key Bb major
+meter 3/4
+tempo 92
+start 0.5
+hit 45.1 = 24.1
+hit 53.0 = 28.1
+chords: | Bb | F7 | Bb | F7 | Eb | F7 | Bb | Gm | Bb7 | Eb | Bb/D | Cm7 | F7 | Bb | D7 | Gm | Cm7 | F7 | Gb | Bb | F7 | Ebm | F7 | N | Bb | Eb Edim7 | Bb/F F7 | Gb | Bb |
+r: mf | Z | zh ( F2e. F2s ) | ( F3e. Bb3s ) D4q'> ( C4s D4s ) Bb3e' | ( C4e A3e ) F3q'> zq | zh Eb3e' zs Eb3s' | F3e' zq. zq | ( Bb2e. D3s ) F3q'> ( Eb3s D3s ) Bb2e' | ( G3e. A3s ) Bb3q'> ( A3s G3s ) D3e' | ( F3e D3e ) Bb2q'> zq |
+r: mf | ( G3e. Bb3s ) Eb4q'> ( D4s Eb4s ) Bb3e' | ( D4e Bb3e ) F3q'> zq | zh Eb3e' C3e' | F2e' zq. zq | ( D3e. F3s ) Bb3q'> ( A3s Bb3s ) F3e' | p ( F#3h D3q ) | ( G3h D3q ) | ( Eb3h G3q ) | ( A3h Eb3q ) | Db3e' zq. zq |
+r: mf | ( F3e. Bb3s ) D4q'> ( C4s D4s ) Bb3e' | ( C4e A3e ) F3q'> zq | mp ( Eb3e. Gb3s ) Bb3q' zq | p ( A3e F3e ) Eb3q' zq | ff E2q'> zq zq | p Bb2q' zq D3q' | Eb3q' zq E3q' | mf ( F3e. Bb3s ) D4q' ( C4e A3e ) | Bb3e' zq. zq | p ( D3e Bb2e ) Bb2q' zq |
+p: p | [D4 F4]e' [D4 F4]s' [D4 F4]s' [D4 F4]e' zq. | [Eb4 A4]e' [Eb4 A4]s' [Eb4 A4]s' [Eb4 A4]e' [Eb4 A4]e' zq | zh [D4 F4]e' ze | zq [Eb4 A4]e' [Eb4 A4]s' [Eb4 A4]s' [Eb4 A4]e' ze | mf ( Bb5e. G5s ) Eb5e' ze ze F5s' G5s' | Eb5e' f ze ~[Eb5 A5 C6 F6]q.> ze | p ze [D4 F4]s' [D4 F4]s' [D4 F4]e' zq. | ze [D4 G4]s' [D4 G4]s' [D4 G4]e' zq. | zq [D4 Ab4]e' [D4 Ab4]s' [D4 Ab4]s' [D4 Ab4]e' ze |
+p: p | ze [Bb3 G4]s' [Bb3 G4]s' [Bb3 G4]e' zq. | Z | ze [C4 G4]e' ze [C4 G4]e' zq | f ~[Eb5 A5 C6 F6]q.> ze zq | p ze [D4 F4]s' [D4 F4]s' [D4 F4]e' zq. | ( D4e A4e C5e A4e F#4e A4e ) | ( D4e G4e Bb4e G4e D4e G4e ) | ( Eb4e G4e C5e G4e Eb4e G4e ) | ( Eb4e A4e C5e A4e ) zq | zq zq f ~[Db5 Gb5 Bb5 F6]q> |
+p: p | ze [D4 F4]s' [D4 F4]s' [D4 F4]e' zq. | Z | zh pp [Gb4 Bb4]q' | Z | ff [E4 F4 B4]q'> zq zq | p ze [D4 F4]s' [D4 F4]s' [D4 F4]e' [D4 F4]e' ze [D4 F4]e' | ze [Eb4 G4]s' [Eb4 G4]s' [Eb4 G4]e' ze [E4 G4]e' ze | ze [D4 F4]e' ze [D4 F4]e' [Eb4 A4]e' ze | f ~[Db5 Gb5 Bb5 F6]q.> ze zq | pp zq ~[Bb3 D4 F4]h |
+p2: p | Bb1q' F2q' Bb1q' | F2q' C2q' F1q' | Bb1q' F2q' Bb1q' | F2q' C2q' F2q' | Eb2q' Bb2q' zq | F2q' zq zq | Bb1q' F2q' Bb1q' | G1q' D2q' G2q' | Bb1q' F2q' Bb2q' |
+p2: p | Eb2q' Bb2q' G2q' | D2q' Bb2q' zq | C2q' G2q' zq | F2q' zq zq | Bb1q' F2q' Bb1q' | D2q A2q C3q | G2q D3q Bb2q | C2q G2q Bb2q | F2q C3q zq | [Gb1 Db2]q' zq zq |
+p2: p | Bb1q' F2q' zq | F2q' C2q' zq | pp Eb2q' zq zq | F2q' zq zq | ff [F1 B1]q'> zq zq | p Bb1q' F2q' Bb1q' | Eb2q' Bb2q' E2q' | F2q' D2q' F2q' | [Gb1 Db2]q.> ze zq | pp [Bb1 F2]h. |
+k: mf | Z9 | Z | zq ze F4e' D4e' ze | ( G4e. A4s ) Bb4e' ze ( G4s A4s ) Eb4e' | C4e' zq. zq | zq ze D4e' F4e' ze | Z5 | Z4 | Z | Z | zq ze G4e' ze G4e' | Z | Z | Z |
+a: mp | Z7 | zq ( D4e G4e Bb4q | Ab4h ) zq | Z | Z | Z | Z | Z | mf ( A3q D4e. F#4s A4q ) | ( Bb4q. A4e G4q ) | ( Eb4e. G4s C5q Bb4e G4e ) | ( A4q. G4e F4e Eb4e ) | ( Db4q Bb3e' ) ze zq | Z4 | Z | Z | Z | mp ( D4q F4q Eb4q ) | Db4e' zq. zq | pp ( F4h. ) |
+f: p | zq ze ( F5e D5q' ) | Z | Z | Z | Z | Z4 | Z | Z4 | Z4 | Z | zh ( F5e D5e' ) | zq zq ( Eb5e C5e' ) | zq ( Bb5q Gb5e Eb5e | C5q. A4e Gb4e F4e' ) | f F5s' F5s' F5e' zh | mf ( F5e. Bb5s ) D6q'> ( C6s D6s ) Bb5e' | ( G5e. A5s ) Bb5q'> ( A5s G5s ) Db5e' | ( D5e. F5s ) Bb5q' ( A5e C5e ) | Bb4e' zq. zq | Z |

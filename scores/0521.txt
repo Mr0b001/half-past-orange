@@ -1,0 +1,18 @@
+# idea: the piano ties a riff, and the riff comes undone because its last note is missing; the bass puts one finger on that note, and then nobody can get the bass out
+# plan: 0.5 only the rhythm of the string; 4.3 the riff, pulled tight; 9 it springs open; 11 second try, tighter, open again at 19; 25 the bass presses the missing note: it holds, both swing; 38.4 tug of war, one bar you, one bar me, E flat against C; 47.8 scissors: silence, a snip; 50 the riff, freed; 54 unison with the finger's note
+# tune: charleston: a chord, a late chord, then a loop of four swung quavers that wants to end on G
+key C major
+meter 4/4
+tempo 128
+swing .64
+start 0.5
+transpose -1
+hit 38.4 = 21.1
+hit 47.6 = 26.1
+ped beat
+chords: | C6 | F9 | C6 | F9 | C6 | N | C6 | F9 | C6 | F9 | N | N | N | C6 | F9 | C6 | F9 | C6 | F9 | C6 | C6 | Eb7 | C6 | Eb7 | Eb7 | N | C6 | F9 | N |
+p: mp | [E4 A4]q'> zq ze [E4 A4]e' zq | [Eb4 A4]q' zq ze [Eb4 A4]e' zq | f ze C5e' D#5e' E5e' A5q' E5e' C5e' | ze C5e' Eb5e' F5e' ze A5e' zq | ze C5e' D#5e' E5e' f [G#5 C6]q'> E5s' C5s' G4e' | zh mp G4e' zq. | f ze C5e' D#5e' E5e' A5q' E5e' C5e' | ze C5e' Eb5e' F5e' ze A5e' F5e' Eb5e' | E5q' zq ze A4e' C5e' D#5e' | E5e' C5e' zq f [Eb5 A5]q'> zq |
+p: mf | zq E5e' Eb5e' D5e' C5e' A4q' | zq ze G4e' zq E4q' | f ze C5e' D#5e' E5e' A5q' E5e' C5e' | G5q'> zq ze [E4 A4 C5]e' zq | ze C5e' Eb5e' F5e' A5q' F5e' Eb5e' | G5q'> zq ze [E4 A4 C5]e' zq | [Eb4 G4 A4]q. [Eb4 G4 A4]e' zq C5e' Eb5e' | E5q' G5q' A5e' G5e' E5e' C5e' | ze F5e' zq Eb5e' C5e' A4q' | G4q' zq [E4 A4 C5]q' zq |
+p: f | zq [E4 G4 C5]q'> [E4 G4 C5]q'> zq | zh. [Db5 Eb5]q'> | zq [E4 G4 C5]q'> [E4 A4 D5]q'> [E4 G4 C5]q'> | zq ze [Db5 G5]e' [Db5 G5]q'> zq | ff [Eb5 G5 Db6]q'> [Eb5 G5 Db6]q'> [Eb5 G5 Db6]q'> zq | zq mp D6e' G5e' zh | f ze C5e' D#5e' E5e' A5q' E5e' C5e' | ze C5e' Eb5e' F5e' A5q' F#5q' | G5q'> zq [G4 G5]q'> zq |
+b: p | zq C2q' zq G2q' | zq F2q' zq C2q' | C2q E2q G2q A2q | F2q A2q C3q Eb3q | C3q' zq zh | zh. G1q' | C2q E2q G2q A2q | F2q A2q C3q A2q | C3q A2q G2q E2q | F2q' zq zh | Z | zh. mf F#2q' | G2q'> zh. | G2q> zq p E2q A2q | F2q A2q C3q F#2q | G2q> E2q G2q A2q | F2q A2q C3q Eb3q | E3q C3q A2q G2q | F2q Eb2q C2q F#2q | G2q E2q C2q' zq |
+b: f | C2q'> zq zq C2q' | Eb2q'> G2q' Bb2q' Db3q' | C3q'> zh. | Eb3q'> Db3q' Bb2q' G2q' | Eb2q' zh. | Z | mf C2q E2q G2q A2q | F2q A2q C3q F#2q | G2q'> zq G1q'> zq |

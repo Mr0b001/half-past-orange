@@ -1,0 +1,19 @@
+# idea: the wind makes her slip on one side, so she slips exactly as much on the other: the wrong note, answered by its mirror image, becomes the rule
+# plan: 0 habanera, B minor, accordion; 4.4 slip: F natural, stop; 7 the same phrase upside down, slip number two; 12 the wrong note is given a chord of its own; 15 the flute (wind) runs off with the tune; 29.4 she laughs, D major, no habanera; 35 the piano alone, both hands from one note outwards, true mirror; 43 B major: accordion up, flute down, meeting in the middle; 53 one slip each, together; right
+# tune: a curl of three, a dotted walk upwards and a bang on the note next door
+key B minor
+meter 2/4
+tempo 62
+start 0.5
+ped beat
+hit 29.4 = 16.1
+hit 43.1 = 23.1
+chords: | Bm | Bm | N | Em/B | G/B | N | C#7 | F#7 | Bm | G | Em | C#7/F | F#7 | Bm/D | F#7/C# | D | A7/C# | D7/C G/B | N | N | N | F#7 | B | D#m/A# | E | C#7/F F#7 | B | F#7 | B |
+a: mf | zq ( F#4e3 G4e3 F#4e3 | B4e. C#5s D5e E5e | F5e'>* ) ze zq | zq ( F#4e3 E4e3 F#4e3 | B3e. A3s G3e F#3e | F3e'>* ) ze zq | mp ( G#4e. F4s C#4e F4e | E4q. ) ze | Z | p zs D4s' ze zs G4s' B4s' zs | zs E4s' ze zs G4s' B4s' zs | mp ( G#4e. F4s C#4e G#4e | F#4q C#4q ) | p ( D4e F#4e B4q | A#4q ) zq |
+a: mp | [F#4 A4]s' [F#4 A4]s' ze [F#4 A4]s' [D4 F#4]s' ze | [E4 G4]s' [E4 G4]s' ze ( E4s F#4s G4s A4s | C5e.> B4s A4e G4e ) | Z | Z | Z | p zq cresc ( F#4e3 G4e3 F#4e3 | f B4e. C#5s D#5e E5e | F#5q ) ( D#5e B4e | B4e. A4s G#4e E4e | F4q ) ( E4e C#4e | dim D#4q ) mp ( F#4e3 E4e3 F#4e3 | G4e'>* ) ze zq | mf [D#4 F#4]e'> ze zq |
+f: mp | Z | zq ( A5s B5s C#6s D6s | F5e'>* ) ze zq | Z | zq ( C#5s B4s A4s G4s | F4e'>* ) ze zq | Z | zq mf ( F#5e3 G5e3 F#5e3 | B5e. C#6s D6e B5e | G5e ) ( A5s G5s F#5e D5e | G5e. A5s B5e G5e | F5e'> ) ze ( C#5s F5s G#5s B5s | A#5e. G5s E5e C#5e | dim D5q. C#5s B4s | p C#5q ) zq |
+f: f | ze A5s' F#5s' D5e' ze | ze G5s' E5s' C#5e' A5s' G5s' | F#5s' D5s' C5e' B4s' D5s' G5e' | Z | Z | Z | Z | f ( B5e. A#5s G#5e F#5e | D#5q ) ( F#5e A#5e | G#5e. A5s B5e G#5e | F5q ) ( A#5e F#5e | dim B5q ) zq | mp ze. A#5s' F5e'>* ze | mf F#5e'> ze zq |
+p: p | ze [B3 D4]e' ze [B3 D4]e' | ze [B3 D4 F#4]e' zq | Z | ze [B3 E4]e' ze [B3 E4]e' | ze [B3 D4]e' zq | Z | ze [B3 F4]e' ( B4s G#4s F4s C#4s ) | ze [A#3 C#4 E4]e' zq | ze [B3 D4 F#4]e' ze [D4 F#4]e' | ze [B3 D4]e' zq | ze [B3 E4]e' ze [B3 E4]e' | ze [B3 C#4]e' zq | ze [A#3 E4]e' ze [A#3 E4]e' | ze [B3 F#4]e' zq | [A#3 E4]q zq |
+p: p | D5s' ze. A4s' F#4s' ze | E5s' ze. zq | zq ze D5s' B4s' | mf ( D4s E4s F#4e A4e G4e | B4e. A4s G4e E4e | F5e'> ) ze zq | p ( E4s A#4s C#5s E5s F#5q ) | mp ze [D#4 F#4]e' ze [D#4 F#4]e' | ze [D#4 F#4]e' zs ( A#4s D#5s F#5s ) | ze [E4 G#4]e' ze [E4 G#4]e' | ze [C#4 G#4]e' ze [C#4 E4]e' | ( B4s F#4s D#4s B3s ) zq | ze [A#3 E4]e' zq | mf [B3 D#4 F#4]e'> ze zq |
+p2: p | B1e. F#2s B2e F#2e | B1e. F#2s B2e ze | Z | B1e. G2s B2e G2e | B1e. G2s B2e ze | Z | C#2e. G#2s C#3e G#2e | F#2e. C#3s F#3e ze | B1e. F#2s B2e D3e | G1e. D2s G2q | E2e. B2s E3e B2e | F2e. C#3s G#3e ze | F#2e. C#3s F#3e C#3e | D2e. B2s F#3q | C#2q ze C#3s' C#3s' |
+p2: p | D3e' ze A2e' ze | C#3e' ze A2e' ze | C3e' ze B2e' ze | mf ( D4s C4s Bb3e G3e A3e | F3e. G3s A3e C4e | B2e'> ) ze zq | p F#2e. C#3s F#3e C#3e | mp B1e. F#2s B2e F#2e | A#1e. F#2s D#3e ze | E2e. B2s E3e B2e | F2e. C#3s F#2e C#3e | p B1e. F#2s B2e ze | F#1e' ze zq | mf [B1 F#2]e'> ze zq |

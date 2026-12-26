@@ -1,0 +1,29 @@
+# idea: seven in a bar, because one step of the stairs is gone; the tune climbs three steps and lands on the fifth, and only the cat knows that there is a fourth
+# plan: 0 the limp in the bass; 4 flute climbs, G major, the cat puts his paws into the holes; 11 the same low in the piano; 18 she stops and bows; 23 feeling for the next step: E minor, bits; 32 it holds: B flat, long lines over running tenths; 48 the top, G again; 53 the cat plays the missing note, and it is right
+# tune: three quick steps up, a jump over the gap onto a long note; then a proud slow walk down in two, two and three
+key G major
+meter 7/8
+tempo 120
+start 0.5
+ped none
+transpose -1
+hit 23.4 = 14.1
+hit 32.0 = 19.1
+hit 48.0 = 28.1
+chords: | G | G | G | C/E | Am7 | D7 | G | Em | Am7 | D7 | Bm7 | C | D7sus4 | Em | Em/D | C#m7b5 | C | F7 | Bb | Eb | Cm7 | F7 | Bb/D | Gm | Ebmaj7 | Cm7 | D7 | G | C/E | Am7 | D7 | G |
+f: mf | Z2 | G4e A4e B4e D5h> | ( E5q D5q B4q. ) | A4e B4e C5e E5h> | ( F#5q E5q D5q. ) | Z | p zq ( B4q E5q. | C5q. ) zh | zq ( A4q F#5q. ) | mf ( D5e E5e F#5e A5h> | G5q E5q C5q. | D5h ) zq. |
+f: p | zh ( G4e A4e B4e | D5h ) zq. | Z | zh ( G4e A4e C5e | Eb5h ) zq. |
+f: mf | ( Bb4e C5e D5e F5h> | G5q F5q Eb5q. ) | ( C5e D5e Eb5e G5h> | A5q G5q F5q. ) | ( D5h F5q. | D5q Bb4q G4q. ) | dim ( G5q F5q D5q. | Eb5h C5q. ) | F#4e A4e C5e zh |
+f: mf | G4e A4e B4e D5h> | ( E5q D5q C5q. ) | p A4e B4e C5e E5h | ( D5q C5q A4q. ) | zq ze D5h |
+v: p | Z | zh G5e' ze D5e' | zh. ze | zh. E5e' | zh G5e' ze C5e' | zh. A5e' | zq D5e' ze B4e' G4e' ze | zh. B4e' | zh E5e' ze C5e' | zq D5e' ze C5e' A4e' ze | zh. A5e' | zh E5e' ze G5e' | zq A5e' G5e' zq. |
+v: pp | Z | zh. A5e' | zh E5e' ze G5e' | Z | zh A5e' ze C6e' |
+v: p | Z | zh Bb5e' ze G5e' | Z | zh A5e' ze F5e' | zh. Bb5e' | zh. D5e' | Z | zh Eb5e' ze G5e' | zh A5e' ze D5e' |
+v: mp | zh G5e' ze D5e' | zh. E5e' | zh G5e' ze C5e' | zh F#5e' ze A5e' | zq. C5e'> zq. |
+p: p | zq [B3 D4]q' zq. | zq [B3 D4]q' [B3 D4]e' zq | zq [B3 D4]q' zq. | zq [C4 G4]q' [C4 G4]e' zq | zq [C4 E4]q' zq. | zq [C4 F#4]q' [C4 F#4]e' zq |
+p: mf | G3e A3e B3e D4h> | ( E4q D4q B3q. ) | A3e B3e C4e E4h> | ( F#4q E4q D4q. ) | p zq [A3 D4]q' zq. | zq [C4 E4]q' [C4 E4]e' zq | [C4 G4]h zq. |
+p: p | E4e F#4e G4e zh | Z | E4e G4e A#4e zh | ( B4q G4q E4q. ) | F4e G4e A4e zh |
+p: p | F3e Bb3e D4e F4e D4e Bb3e F3e | G3e Bb3e Eb4e G4q. ze | G3e C4e Eb4e G4e Eb4e C4e G3e | A3e C4e Eb4e F4q. ze | Bb3e D4e F4e Bb4e F4e D4e Bb3e | Bb3e D4e G4e Bb4q. ze | [G4 Bb4]q [F4 Bb4]q [D4 G4]q. | zq [Eb4 G4]q [C4 Eb4]q. | [A3 C4]h zq. |
+p: mf | G3e A3e B3e D4h> | p zq [C4 G4]q' [C4 G4]e' zq | zq [C4 E4]q' zq. | [C4 F#4]q' [C4 F#4]q' zq. | G4e A4e B4e zq zq |
+p2: p | G2q D3q G2q. | G2q D3q B2q. | G2q D3q G2q. | E2q G2q C3q. | A2q E3q A2q. | D2q A2q D3q. | G2h D2q. | E2h B2q. | A2h E2q. | D2h D3q. | B2q F#3q B2q. | C3q G3q C3q. | D3h zq. |
+p2: pp | E2h B2q. | D2h B2q. | C#2h G2q. | C2h G2q. | F2h C3q. | mp Bb2h F2q. | Eb2h Bb2q. | C2h G2q. | F2q C3q F2e C3q' | D2h Bb2q. | G2h D3q. | Eb2h Bb2q. | C2h G2q. | D2h zq. |
+p2: p | G2q D3q G2q. | E2q G2q C3q. | A2q E3q A2q. | D2q A2q D2q. | zq. [G1 G2]q' zq |

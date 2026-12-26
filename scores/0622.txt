@@ -1,0 +1,22 @@
+# idea: a gavotte for an orange: the tune rolls, every pair of shoes lifts politely; the small shoes do not reach the floor, so their verse has no bass at all
+# plan: 0 upbeat, flute rolls, bassoon lifts its feet; 21 dark window: bassoon has the tune, the keys roll on by fifths as far as D; 38 five notes up like a small sun; 40.4 the piano, high and small, with no bass under it; 47.5 flute and shoes together; a crisp bow
+# tune: two short upbeats, a dotted note that rolls over its neighbours and stops at a foot
+key B major
+meter 4/4
+tempo 102
+start 0.6
+hit 40.4 = 18.1
+ped beat
+chords: | B | B | C#m | F#7 | B | B7/D# | E | C#7/E# | F#7 | G#m | C#7 | F#7 | B | E | A | D | F#7sus4 F#7 | B | C#m | F#7 | B | B7/A | E/G# Em/G | F#7 B |
+f: mf | zh B4q' B4q' | ( D#5q. E5e F#5e D#5e ) B4q' | ( G#5q. F#5e E5e C#5e ) G#4q' | ( A#4e C#5e E5e F#5e ) C#5q' zq | D#5q' zq B4q' B4q' | ( D#5q. E5e F#5e A5e ) F#5q' | ( G#5q. A5e B5e G#5e ) E5q' | ( C#5e E#5e G#5e B5e ) G#5q' zq | ( A#5q F#5q' ) zh |
+f: p | zh D#5e' D#5e' zq | zq G#5e' G#5e' zh | zh zq E5e' F#5e' | zh mf F#5q' F#5q' | ( G#5q. F#5e E5e G#5e ) B5q' | ( C#6q. B5e A5e E5e ) C#5q' | ( F#5q. E5e D5e F#5e ) A5q' | cresc ( C#5e F#5e A#5e C#6e ) E6q'> zq |
+f: mp | Z | Z | ( A#4e C#5e E5e F#5e ) C#5q' zq | D#5q' zq mf B4q' B4q' | f ( D#5q. E5e F#5e A5e ) F#5q' | ( G#5q B5q ) ( G5e F#5e ) E5q' | ( C#5e E5e A#4e C#5e ) B4q'> zq |
+r: mp | Z | zh zq F#3e' B3e' | zq E3e' G#3e' zh | zh zq F#3e' A#3e' | zq F#3e' B3e' zh | zh zq A3e' B3e' | zq G#3e' B3e' zh | zh zq G#3e' C#4e' | zh mf G#3q' G#3q' |
+r: f | ( B3q. C#4e D#4e B3e ) G#3q' | ( E#3q. F#3e G#3e B3e ) C#4q' | ( C#4q. B3e A#3e F#3e ) C#3q' | D#3q' B2q' zh | mp zh zq G#3e' B3e' | zq A3e' C#4e' zh | zh zq F#3e' A3e' | F#3q' zq zh |
+r: p | Z | zh zq C#3e' E3e' | Z | zh B2q' B2q' | mf ( B3q. C#4e D#4e F#4e ) D#4q' | ( E4q G#3q ) ( G3e A3e ) B3q' | F#3q' F#3q' B2q'> zq |
+p: p | zq [D#4 F#4]q' zh | zq [D#4 F#4]q' zq [D#4 F#4]q' | zq [C#4 E4]q' zq [C#4 E4]q' | zq [A#3 E4]q' zq [A#3 E4]q' | zq [B3 D#4]q' zh | zq [B3 D#4]q' zq [A3 D#4]q' | zq [B3 E4]q' zq [B3 E4]q' | zq [B3 E#4]q' zq [B3 E#4]q' | [A#3 E4]q' zh. |
+p: p | zq [D#4 G#4]q' zq [D#4 G#4]q' | zq [E#4 B4]q' zq [E#4 B4]q' | zq [E4 A#4]q' zq [E4 A#4]q' | [D#4 F#4]q' zh. | zq [B3 E4]q' zq [B3 E4]q' | zq [A3 E4]q' zq [A3 E4]q' | zq [A3 D4 F#4]q' zq [A3 D4 F#4]q' | [B3 E4]q' zq [A#3 E4]q' zq |
+p: mp | ( D#6q. E6e F#6e D#6e ) B5q' | ( E6q. D#6e C#6e G#5e ) E5q' | p zh zq ( F#5e A#5e ) | B5q' zq zh | p zq [B3 D#4]q' zq [B3 D#4]q' | zq [B3 E4]q' zq [B3 E4]q' | [A#3 E4]q' zq [B3 D#4]q'> zq |
+p2: mp | B2q' zq zh | B2q' zq F#2q' zq | C#3q' zq G#2q' zq | F#2q' zq C#3q' A#2q' | B2q' zq F#2q' zq | D#2q' zq B2q' D#2q' | E2q' zq B2q' zq | E#2q' zq C#3q' zq | F#2q' zq F#1q' zq |
+p2: mp | G#2q' zq D#2q' zq | C#2q' zq G#2q' E#2q' | F#2q' zq C#2q' zq | B1q' zq F#2q' zq | E2q' zq B1q' zq | A1q' zq E2q' C#2q' | D2q' zq A1q' zq | F#1q' zq F#2q' zq |
+p2: pp | zq [F#4 B4]q' zq [F#4 B4]q' | zq [E4 G#4]q' zh | zq [E4 A#4]q' zh | zh mp B1q' zq | A1q' zq F#2q' zq | G#1q' zq G1q' zq | F#1q' zq B1q'> zq |

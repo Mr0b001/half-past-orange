@@ -1,0 +1,20 @@
+# idea: the wind plays the tuba better than the band ever did, because nobody blows; and the moment the tenant shows her head, the tuba holds its breath
+# plan: 0 burps without a tune; 4 the tuba's strut deep in the piano, flute curls in the rests; 19.7 the bird comes out: C major, no bass at all; 30.3 trust: bird sings, tuba struts in G; 39 it all climbs; 47.6 landed, one breath; 50 the strut on tiptoe, a wink
+# tune: a cocky hop up the fifth and the octave, a grace over the top, a slide back down that never quite gets home
+key B phrygian
+meter 4/4
+tempo 113
+start 0.5
+hit 19.7 = 10.1
+hit 30.3 = 15.1
+hit 47.6 = 23.1
+ped half
+chords: | N | N | Bm | G | Em | F#7 | Bm | G | Em Bm | C | C | Am7 | C | D7 | G | G | C | D7 | Em | Am | F#7 | F#7 | N | Bm | G | B5 | N |
+p2: mf | B1q' zq ze B1e' C2q' | B1q' zq zh | B1e' F#2e' B2q ( C3e B2e ) A2q' | ( G2q. A2e ) F#2q' zq | E2e' B2e' E3q ( F#3e E3e ) D3q' | ( C#3q. E3e ) A#2q' zq | B1e' F#2e' B2q ( C3e B2e ) A2q' | ( G2q. A2e ) F#2q' zq | E2q' G2q' B1q'> zq | Z5 |
+p2: mf | G1e' D2e' G2q ( A2e G2e ) E2q' | ( D2q. E2e ) B1q' zq | C2e' G2e' C3q ( D3e C3e ) A2q' | ( F#2q. A2e ) D2q' zq | E2e' B2e' E3q ( F#3e E3e ) D3q' | ( C3q. B2e ) A2q' zq | cresc F#2e' C#3e' E3q ( G3e E3e ) C#3q' | f A#2q'> zq F#2q'> zq | Z | p B1e' F#2e' B2q ( C3e B2e ) A2q' | ( G2q. A2e ) F#2q' zq | mf B1q'> zh. | Z |
+p: p | Z2 | zq zq zq [D4 F#4]q' | zh zq [B3 D4]q' | zh zq [E4 G4]q' | zh zq [C#4 E4]q' | zq. [D4 F#4]e' zq [D4 F#4]q' | zq. [B3 D4]e' zh | zq [E4 G4]q' [D4 F#4]q'> zq |
+p: p | ~[E4 G4]h zh | zq [C4 E4]q' zq [C4 E4]q' | zq [C4 E4]q' zq [C4 G4]q' | zq [C4 E4]q' zh | ze [C4 F#4]e' [C4 F#4]q zh |
+p: p | zq [B3 D4]q' zq [B3 D4]q' | zq. [B3 D4]e' [B3 G4]q' zq | zq [E4 G4]q' zq [E4 G4]q' | zq. [C4 F#4]e' [C4 F#4]q' zq | zq [G4 B4]q' zq [G4 B4]q' | zq. [E4 G4]e' [E4 A4]q' zq | [A#3 E4]q' [A#3 E4]q' [C#4 E4]q' [C#4 G4]q' | [C#4 F#4]q'> zq [C#4 F#4]q'> zq | Z | zh zq [D4 F#4]q' | zh zq [B3 D4]q' | Z2 |
+f: mp | Z2 | Z | zh zq ( F#5e3 G5e3 F#5e3 | E5q' ) zq zh | zh zq ( E5e3 F#5e3 G5e3 | F#5h. ) zq | zh ( D5e3 E5e3 D5e3 C5q | B4q' ) zq zh |
+f: mf | zq G5q' ( C6q. B5e ) | A5q' ( G5q. E5e ) C5q' | ( A5q. G5e ) E5q' D5q' | ( E5h. ) zq | zh ( A4e B4e C5e C#5e |
+f: mf | D5h. B4q | G5h. ) F#5e' E5e' | ( E5h. C5q | A5h F#5q ) zq | ( G5q. F#5e E5h ) | ( C5q. D5e E5h ) | cresc ( C#5e E5e G5q. F#5e E5q ) | f F#5q'> zq A#4q'> zq | p ( B4w | F#5h. ) zq | zh ( D5e3 E5e3 D5e3 C5q ) | mp ze F#5e' G5e' F#5e' zh | Z |

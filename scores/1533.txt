@@ -1,0 +1,18 @@
+# idea: the rain has eaten his work, so he eats his lunch; and with every bite the tune he whistles is shorter by a piece, until only its first note is left on the bread
+# plan: 0 a drip in the bass; 2.5 he whistles the disaster, D minor swing; 12.5 the umbrella, F major, the same tune with better weather; 17.5 bite: each time on the first beat, 22.5, 27.5 (D flat, mustard), 32.5, 37.5, the piano chews what is missing; 40 full mouth: the piano dreams, D flat; 45 the cradle goes up by half steps; 50 finger on the glass: an eye, an eye, and one long bent line
+# tune: a long note that slides down a chord and stamps, twice; two quick steps up to look, and down again
+key F major
+meter 4/4
+tempo 96
+start 0
+swing .64
+chords: | Dm | Dm | Bb7 | Dm/A | A7 | F | D7 | Gm7 C7 | F | F7/A | Bb C7 | Db | Gb7 C7 | F/A | Gm7 C7 | F | Dbmaj7 | Bbm7 | Eb7 | G7 C7 | F | Bbm6 | F |
+f: mf | zh. zq | ( A5q. F5e ) D5q' zq | ( Ab5q. F5e ) D5q' ze ( C5e | D5e F5e ) A5e' G5e' ( F5e D5q. | E5h C#5q' ) zq | ( A5q. F5e ) C5q' zq | ( A5q. F#5e ) C5q' ze ( A4e |
+f: mf | Bb4e D5e ) F5e' D5e' ( E5e G5e ) Bb5e' G5e' | ( A5q. F5e ) C5q' ( D5e F5e | zq ( A5q F5e ) C5e' ( D5e Eb5e | D5e F5e ) D5e' Bb4e' E5q' zq | zq ( Ab5q F5e ) Db5e' ( Eb5e F5e | Gb5q' ) zq zh | zq ( A5q F5e ) C5e' zq | Z | p zq A5q' zh |
+f: p | Z | Z | zh. ze Bb4e | ( B4q. D5e E5q. ) ze | mp A5e' zq. A5e' zq. | ( F5q3 Db5q3 Bb4q3 G4q3 Bb4q3 Db5q3 | F5e' ) ze zq zh |
+p: p | zh ze [F4 A4]e' zq | zh. ze [F4 A4]e' | zh. ze [F4 Ab4]e' | zq [F4 A4]e' ze zh | zq ze [C#4 G4]e' zq A4e' G4e' | zh. ze [A4 C5]e' | zq ze [F#4 C5]e' zh | [D4 F4]q' zq [E4 Bb4]q' zq | zh. ze [A4 C5]e' |
+p: mp | f [Eb4 A4 C5]e'> ze zq zh | p zq [D4 F4]e' ze zq mp C4e' E4e' | f [F4 Ab4 C5]e'> ze zq zh | mp zq ( Gb4e Fb4e ) G4e' E4e' C4e' E4e' | f [F4 A4 C5]e'> ze zq zq mp D4e' F4e' | ( G4q. D4e ) E4e' G4e' ze Bb4e' | f [A3 F4 A4]e'> ze zq zq p ( G4e Ab4e |
+p: mp | C5h Ab4q. F4e | Db5h Bb4q. Ab4e | cresc G4q Bb4e Db5e+q. Eb5e ) | [B3 F4]q' [B3 F4]q' p [Bb3 E4]q zq | zq [A3 C4 F4]e' ze zq [C4 F4]e' ze | pp ~[Db4 G4]h zh | zq mp ( C4e A3e ) F3q' zq |
+b: mp | D2q' zq A2e' ze D2q' | D2q F2q A2q C3q | Bb1q D2q F2q Ab2q | A2q F2q D2q B1q | A1q C#2q E2q G2q | F2q A2q C3q A2q | D2q F#2q A2q F#2q | G2q Bb2q C2q E2q | F2q C2q A1q F1q |
+b: mf | A1e'> zq. C2q Eb2q | Bb1q D2q C2q E2q | Db2e'> zq. Ab2q F2q | Gb2q Db2q C2q E2q | A1e'> zq. C2q F2q | G2q D2q C2q G1q | F1e'> zq. zh |
+b: p | Db2h Ab2h | Bb1h F2h | cresc Eb2h Db2q F2q | G2q Ab2q Bb2q C3q | mp F2q' zq C2q' zq | Bb1h zh | zh zq C2e' F1e' |

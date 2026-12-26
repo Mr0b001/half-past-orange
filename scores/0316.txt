@@ -1,0 +1,29 @@
+# idea: the courier only knows his whistle in major and the house is asleep in minor; every stop of his is a wrong note, until a window opens and the house turns out to be in E major after all
+# plan: 0 pizzicato: two quick, one, and a wrong stop, a rag on tiptoe, the flute corrects him in her sleep; 14 C major, she dreams a sixth; 26.4 he sits; 29 knocks the wrong note on the glass, three times; 32.3 the gutter! F major, scramble; 40.6 five notes, an orange, E major, she sings, he may keep his G sharp; 52 whistle; the house pretends it did not like it; the bass closes the shutter
+# tune: two quick, one, and a stop on the wrong step
+key E minor
+transpose -1
+meter 2/4
+tempo 84
+start 0.5
+ped beat
+hit 32.3 = 23.1
+hit 40.6 = 29.1
+hit 52.0 = 37.1
+chords: | Em | Em | Am | Am | B7 | B7 | Em | C7 | B7 | Em | C | Am | D7 | G | C | F | B7 | B7 | N | Em | N | E7 | F | C7 | F | Bbmaj7 | C#dim7 | B7 | E | E | E | C#m | A | Am6 | E/B | B7 | E | Em | E |
+v: mf | E5s' F#5s' E5e' G#5q'>* | Z | A4s' B4s' A4e' C#5q'>* | Z | ze F#5e' ze D#5e' | A5s' F#5s' D#5e' ze B4e' | E5s' F#5s' G5e' B5e' G5e' | ze E5e' A#4q'> | A4s' F#4s' A4e' B4e' D#5e' | E5s' F#5s' E5e' G#5q'>* |
+v: p | Z | zq E5s' F5s' E5e' | Z | zq B4s' C5s' B4e' | Z | zq ze C5e' | Z | mp B4s' B4s' D#5e' zq |
+v: mp | E5e' ze zq | Z | G#5e' G#5e' zq | cresc G#5e' G#5e' G#5q'> | f F5s' G5s' F5e' A5q'> | ze G5e' E5e' C5e' | C5s' D5s' C5e' F5e' A5e' | ze D5e' F5e' Bb4e' | A#4s' B4s' A#4e' E5e' G5e' | dim F#5e' D#5e' B4q' |
+v: p | Z | zq ze G#5e' | Z | B4s' C#5s' B4e' G#4q' | Z | zq A4s' B4s' C5e' | zq ze G#4e' | A4s' B4s' A4e' D#5e' ze | mf E5s' F#5s' E5e' G#5q'> | Z | p E5e' ze zq |
+f: mp | Z | ( G5e. F#5s E5q' ) | Z | ( C5e. B4s A4q' ) | Z | Z | Z | zq ( G5e. E5s | D#5q' ) zq | ze ( B4e G5e. F#5s |
+f: mp | E5q' ) ( G4e E5e_ | E5e D5e C5q ) | ( A4e F#5q E5e | D5q. B4e ) | ( G4e E5q G5e | F5e D5e A4q ) | ( F#4e D#5q C5e | B4q' ) zq |
+f: p | Z | ( B4e. A#4s B4q' ) | Z | Z | zq mf ( C6e. A5s | G5q' ) zq | zq ( F5e. A5s | D6q' ) zq | zq ( G5e. E5s | dim D#5h ) |
+f: mp | ( E5e G#5e B5e C#6e | E6q. ) ze | ( B4e G#5q F#5e | E5q. C#5e ) | cresc ( E5e C#6q B5e | dim A5q. F#5e ) | ( E5e G#5q B4e | C#5e F#5q. ) | Z | p ( G5e. F#5s E5q' ) | Z |
+p: p | ze [G4 B4]e' zq | ze [G4 B4]e' ze [G4 B4]e' | ze [C4 E4]e' zq | ze [E4 A4]e' ze [E4 A4]e' | [A4 D#5]e' ze [A4 B4]e' ze | zq [F#4 A4]e' ze | ze [G4 B4]e' ze [G4 B4]e' | [G4 Bb4]e' ze zq | ze [D#4 A4]e' ze [D#4 A4]e' | [G4 B4]e' ze zq |
+p: pp | ze ( G4e C5e G4e ) | ze ( E4e A4e E4e ) | ze ( F#4e C5e F#4e ) | ze ( G4e B4e ) ze | ze ( G4e C5e E5e ) | ze ( A4e C5e A4e ) | ze ( A4e D#5e A4e ) | [F#4 A4]e' ze zq |
+p: p | Z | Z | Z | zq mf [D4 G#4]q'> | F4s A4s C5s F5s C5s A4s F4e' | [G4 Bb4]e' ze ze [G4 Bb4]e' | A4s C5s F5s A5s F5s C5s A4e' | [F4 A4]e' ze ze [F4 A4]e' | G4s Bb4s C#5s E5s C#5s Bb4s G4e' | dim [D#4 A4]q' zq |
+p: pp | ze ( G#4e B4e E5e ) | ze ( B4e E5e G#5e ) | ze ( G#4e B4e G#4e ) | ze ( G#4e C#5e ) ze | ze ( A4e C#5e E5e ) | ze ( A4e C5e A4e ) | ze ( G#4e B4e E5e ) | [D#4 A4]e' ze zq | ze [G#4 B4]e' ze [G#4 B4]e' | mp ze [G3 B3 E4]e' zq | p [G#3 B3 E4]e' ze zq |
+b: mp | E2e' ze B1e' ze | E2e' ze G2e' ze | A1e' ze E2e' ze | A2e' ze G2e' ze | F#2e' ze B1e' ze | B2e' ze A2e' ze | G2e' ze E2e' ze | C2e' ze C3e' ze | B1e' ze F#2e' ze | E2e' ze zq |
+b: p | C2q G2q | A1q E2q | D2q A2q | G1q B1q | C2q E2q | F2q C2q | B1q F#2q | B1e' ze zq |
+b: p | Z | Z | Z | E2e' E2e' E2q'> | mf F2e' ze C2e' ze | C2e' ze E2e' ze | F2e' ze A2e' ze | Bb2e' ze D2e' ze | C#2e' ze E2e' ze | dim B1q' zq |
+b: p | Z | zq E2q | E2q B1q | C#2q G#2q | A1q E2q | A2q F#2q | B1q G#2q | B1q F#2q | E2e' ze B1e' ze | E2e' ze zq | mp zq E2e' ze |

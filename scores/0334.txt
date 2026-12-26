@@ -1,0 +1,22 @@
+# idea: every sentence stops at the same gap; the flute tries words that all begin right and jump wrong: a tritone, a seventh, almost a sixth; when he has stopped asking, the sixth comes in by itself
+# plan: 0 piano, B minor, the sentence, first gap; wrong words at 4 and 8 and 15; 18 he chews on two notes; 22.8 the pencil falls; G major, he hums half asleep, a moth (plucked) at the lamp; 34.5 the word: D major, flute; then the sentence again, with its word, and again; 52 one last time, low, quite calm
+# tune: two dry taps on one note, a leap and a dotted climb, three steps back, a gap; the word: one jump of a sixth
+key B minor
+transpose -1
+meter 3/4
+tempo 96
+start 0.5
+hit 22.8 = 13.1
+hit 34.5 = 19.1
+chords: | Bm | Bm/A | Em7 | A7 | G | Em | C#m7b5 | F#7 | Bm | Bm/A | Cmaj7 | F#7 | N | G | Em7 | Cmaj7 | Am7 | A7sus4 | D | A7/C# | Bm7 | D7/F# | G | Gmaj7 | Gm6 | D/A | A7 | D | Gm/D | D |
+p: mf | F#4e' F#4e' ( B4q. C#5e ) | ( D5e C#5e B4q' ) zq | E4e' E4e' ( A4q. B4e ) | ( C#5e B4e A4q' ) zq | D4e' D4e' ( G4q. A4e ) | ( B4e A4e G4q ) ( G4e A4e ) | B4e' B4e' ( E5q. D5e ) | ( C#5e A#4e F#4q' ) zq | mp F#4e' F#4e' zq ( B4e C#5e ) | F#4e' F#4e' zh | cresc G4e' G4e' ( C5q. B4e ) | ( A#4e C#5e E5q' ) F#4e' F#4e' |
+p: mf | F#5s> D5s A#4s G4s E4s C#4s ze zq | pp ( D4h G4q | B4q. A4e G4q ) | ( E4h G4q | C5q. B4e A4q ) | [D4 G4]h zq |
+p: mp | ~[F#4 A4 D5]h. | zq [E4 G4]q' zq | zq zq ( F#4e B4e | mf A4e' ) A4e' ( D5q. E5e ) | ( F#5e E5e D5q' ) zq | zq ze ( D4e G4e B4e | D5e' ) D5e' ( G5q. F#5e ) | ( E5e. F#5s D5q' ) zq | mp zq [C#4 G4]q' zq | p F#4e' F#4e' ( A4q. B4e | Bb4e A4e G4q' ) zq | pp ~[A3 D4 F#4]h. |
+p2: p | B2q ( F#3q D4q' ) | A2q ( F#3q B3q' ) | G2q ( E3q B3q' ) | A2q ( G3q C#4q' ) | G2q D3e B3q. | E2q B2e G3q. | C#3q ( G3q B3q' ) | F#2q ( C#3q A#3q' ) | B2h zq | A2h zq | C3q ( G3q E3q ) | F#2q C#3q zq |
+p2: pp | zq zq B1q' | G2q D3e B3q D3e | E2q B2e G3q. | C3q G3e E4q G3e | A2q E3e C4q. | A2q ( E3q D4q' ) |
+p2: p | D2q A2e F#3e A3q | C#3q ( A3q E3q ) | B2q F#3e D4q. | F#2q ( C3q A3q' ) | G2q D3e B3q D3e | G2q D3e B3q. | G2q ( Bb2q E3q ) | A2q F#3e D4q. | A2q ( E3q G3q ) | D2q ( A2q F#3q ) | D2q ( Bb2q G3q ) | [D2 A2]h. |
+f: mp | Z | zh A4q | ( D#5q.> E5e' ) zq | zh A4q | ( G5q.> F#5e' ) zq | Z | Z | zh A4q | ( F5q.> E5e' ) zq | zh ( G4e A4e' ) | Z | Z | Z4 | Z | pp zh ( A4q |
+f: mf | F#5h> E5e D5e | C#5e B4e A4q' ) ( A4q | F#5q. G5e F#5e E5e | D5h ) zq | zh ( A4q | F#5h> E5e D5e | Bb4q' ) zq ( D5q | B5h> A5e F#5e | E5q. C#5e A4q' ) | Z | p zh ( A4q | F#5h ) zq |
+v: p | Z2 | zh B4e' A#4e' | Z | zh D5e' C#5e' | zq zq B4q' | zq G4q' zq | Z | zh D5e' C#5e' | zh E5e' D#5e' | zq E4q' G4q' | zq A#4e' C#5e' zq |
+v: p | ze zs zs zq zq | zh E5e' F#5e' | D5e' zq. zq | zq zq G5e' F#5e' | E5e' zs C5s' E5q' zq | Z | zq D5q' A4q' | zq A4q' zq | zq D5q' B4q' | zq C5q' zq | zq B4q' zq | zq B4q' D5q' | zq Bb4q' G4q' | zq D5q' zq | zq G4q' E4q' | zq D5e' E5e' zq | zq G4q' zq | Z |
+# heard: a sentence stops before a word, wrong words are tried and rubbed out, the pencil drops, he dozes; and there the word stands in the doorway, a sixth wide, all light

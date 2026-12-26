@@ -1,0 +1,27 @@
+# idea: two apples sing everything side by side; when a hand takes the upper one away, the lower discovers that what it sang was never the tune
+# plan: 0.5 two chords like a door; 3.2 flute and bassoon, one gavotte in two storeys; 14 under the awnings, C, A flat; 23.2 the crate is tipped, all down the piano; 28.5 a face: F and D flat, both hold their breath; 34 the hand hesitates, semitones; 41 the flute is gone: the bassoon goes on with the lower voice and its holes; 49.5 she is back, the tune is a tune; 55 the bassoon breaks off, the piano ends it
+# tune: a dotted turn and a hop up, two steps back to a dry landing
+key E phrygian
+meter 2/4
+tempo 90
+start 0.5
+transpose -1
+hit 23.2 = 18.1
+hit 41.0 = 31.1
+chords: | Em F | Em | Em | Dm Em | F | Em | Em | Dm | F | Em | C | G | Ab | Eb | C | Dm | B7 | N | N | F5 | N | F | F | Db | Db | Em | F | F#m7b5 | B7 | B7 | N | Em | Dm Em | N | F | Em | B7 | Em | Dm Em | F Fm | E | E |
+f: mf | Z2 | ( B4e. C5s B4e ) E5e' | ( D5e C5e ) B4q' | ( A4e. B4s C5e ) A4e' | B4q' zq | ( B4e. C5s B4e ) E5e' | ( F5e E5e ) D5q' | ( C5e. B4s A4e ) F4e' | E4q' zq |
+f: mf | ( G5e. F5s E5e ) C5e' | ( D5e C5e ) B4q' | ( Eb5e. Db5s C5e ) Ab4e' | ( Bb4e Ab4e ) G4q' | ( C5e. D5s E5e ) G5e' | ( F5e E5e ) D5q' | ( D#5q B4q ) | f E5e' zq. | Z3 |
+f: p | zq ze C5e | ( F5q. C5e | Db5q. Ab4e | Db5q ) zq | zq B4e' B4e' | C5e' zq. | zq C5e' C5e' | D#5q' zq | cresc D#5e' D#5e' F#5e' A5e' | f ( B5s C6s D6s E6s_ E6e' ) ze | Z6 |
+f: f | ( B4e. C5s B4e ) E5e' | ( D5e C5e ) B4q' | ( A4e. B4s C5e ) F5e' | mf ( E5q G#5q | B5q' ) zq |
+r: mp | Z2 | ( G3e. A3s G3e ) G3e' | ( F3e E3e ) G3q' | ( F3e. G3s A3e ) F3e' | G3q' ze B2e' | ( G3e. A3s G3e ) G3e' | ( A3e G3e ) F3q' | ( A3e. G3s F3e ) D3e' | E3q' zq |
+r: mp | ( E4e. D4s C4e ) E3e' | ( B3e A3e ) G3q' | ( C4e. Bb3s Ab3e ) C3e' | ( G3e F3e ) Eb3q' | ( E3e. F3s G3e ) E4e' | ( D4e C4e ) A3q' | ( F#3q A3q ) | f G3e' zq. | Z | F2q'> zq | Z |
+r: p | Z | zq ze A3e | ( Ab3q. F3e | Ab3q ) zq | zq G3e' G3e' | A3e' zq. | zq A3e' A3e' | F#3q' zq | cresc F#3e' F#3e' A3e' C4e' | B3e' zq. |
+r: mf | ( G3e. A3s G3e ) G3e' | ( F3e E3e ) G3q' | Z | p ( F3e. G3s A3e ) F3e' | G3q' zq | zq B2e' B2e' | mp ( G3e. A3s G3e ) G3e' | ( F3e E3e ) G3q' | ( F3e. G3s A3e ) C4e' | mf ( B3q D4q' ) | Z |
+p: mp | [E4 G4 B4]q' [F4 A4 C5]q' | [E4 G4 B4]q'> zq | p Z | ze [A3 D4]e' zq | ze [A3 C4]e' zq | ze ( E4s G4s B4e' ) ze | ze [G3 B3]e' zq | ze [A3 D4]e' zq | ze [A3 C4]e' zq | ze ( E4s G4s B4e' ) E5e' |
+p: p | ze [G4 C5]e' ze [G4 C5]e' | ze [G4 B4]e' zq | ze [Ab4 C5]e' zq | ze [G4 Bb4]e' zq | ze [G4 C5]e' zq | ze [A4 D5]e' zq | mp ze [A4 D#5]e' zq | f ( E5e3 D5e3 B4e3 ) ( G4e3 F4e3 D4e3 ) | dim ( B3e3 G3e3 F3e3 ) ( D3e3 B2e3 G2e3 ) | Z | Z |
+p: pp | [F4 A4]h | [A4 C5]h | [F4 Ab4]h | [Db4 F4]h | ze [E4 G4]e' zq | ze [F4 A4]e' zq | ze [E4 A4]e' zq | ze [D#4 A4]e' zq | Z | Z |
+p: p | ze [B3 E4]e' zq | ze [A3 D4]e' zq | pp ze B4e' ze B4e' | p ze [A3 C4]e' zq | ze [B3 E4]e' zq | cresc ( B4e. C5s B4e ) D#5e' | mp ze [B3 E4]e' zq | ze [A3 D4]e' zq | ze [A3 C4]e' ze [Ab3 C4]e' | f ( E5e. D5s B4e ) G#4e' | [G#4 B4 E5]q'> zq |
+p2: mp | E2q' F2q' | E2q'> zq | p E2q' B2q' | D3q' E3q' | F2q' C3q' | E2q' B1q' | E2q' B2q' | D3q' A2q' | F2q' D2q' | E2q' zq |
+p2: p | C3q' G2q' | G2q' B2q' | Ab2q' Eb2q' | Eb2q' Bb2q' | C3q' B2q' | D3q' F2q' | B1q' B2q' | f E2q' zq | Z | [F1 F2]q> zq | Z |
+p2: pp | [F2 C3]h | C3h | [Db2 Ab2]h | Ab2h | E2q' zq | F2q' zq | F#2q' zq | B1q' zq | B1q' B2q' | Z |
+p2: p | E2q' B2q' | D3q' E3q' | Z | F2q' C3q' | E2q' zq | B1q' B1q' | mf E2q' B2q' | D3q' E3q' | F2q' Ab2q' | E2q' zq | [E2 B2]q'> zq |

@@ -1,0 +1,21 @@
+# idea: the line between them is a knot of half steps; she pulls at it with one small question; his breath is two soft chords, and when he says her question back to her the knot is a plain open string
+# plan: 0 flute asks, the piano is tangled, D major, bass sinks by half steps; breath in, breath out in the holes; 26 his only sentence, bassoon, B minor; 32 her questions get shorter, he ends them; 44.8 both say it together, the piano lies wide open; 48 a cloud in B flat; 54 in, out
+# tune: two spoken notes, a leap of a sixth, two steps back
+# heard: someone asks into the dark, hears breathing, and after a long time the same words come back
+key D major
+meter 5/4
+tempo 95
+start 0.5
+transpose -1
+hit 26.0 = 9.1
+hit 44.8 = 15.1
+chords: | D | D/C# | Bm7 | Gm6/Bb | D/A | G#m7b5 | Gmaj7 | A7sus4 | Bm | Em7 | A7 | F#m7 | G | Gm6 | D | Bb | Gm6 | D |
+f: mp | zq ( A4e A4e F#5h E5q | D5q' ) zh zh | ( B4e D5e F#5q. E5e ) zh | ( D5q. Bb4e G4q' ) zh | zq ( A4e A4e G5q. F#5e ) zq | ( E5q. D5e B4q' ) zh | ( B4e B4e A5q. G5e ) zh | ( E5q. D5e A4q' ) zh |
+f: mp | Z | zh. zq ( A4e A4e | G5q. E5e C#5q' ) zh | zh. zq ( A4e B4e | D5h ) zh. | Z | mf ( A4e A4e F#5h E5q ) D5q' | p ( D5q. F5e D5q' ) zh | zh. ( Bb4q A4q_ | A4q' ) zh zh |
+r: mp | Z4 | Z4 | zq ( F#3e F#3e D4q. A3e ) zq | ( B3q. G3e E3q' ) zh | zh. ( C#3e E3e A3q_ | A3e F#3e C#3q' ) zh. | zh ( B3e B3e D4q. ) ze | zh ( E4q D4e Bb3e G3q' ) | ( F#3e F#3e D4h C#4q ) A3q' | Z | zh ( Bb3q. G3e ) zq | Z |
+p: pp | ( F#4e G4e F4e F#4e ) zq ( C#4e D4e ) zq | ze ( F#4e G4e E#4e F#4q' ) zq ( A4e G#4e | A4e F#4e ) zq ( D4e C#4e D4q' ) zq | zh. ( E4e Eb4e D4e C#4e ) | ( D4e F#4e ) zq ( E4e F4e F#4q' ) zq |
+p: pp | zh. ( F#4e E4e D4q' ) | ( D4e F#4e ) zq zq ( D4e B4e F#4q' ) | zh. ( D4e E4e G4q' ) | [B4 D5]q' zh [A4 D5]q zq | zh. ( G4e B4e D5q' ) | zh. ( C#5e G4e E4q' ) |
+p: p | ( E4e A4e C#5q ) zh. | zq. ( G4e B4e D5e ) zh | ( Bb4e D5e ) zh zh | mp zq ( D5e A5e F#5e D5e ) ( A4q F#4q' ) | p zq. ( Bb4e D5e F5e ) zh | [Bb4 E5]q. zh. ze | pp [A4 D5]h [F#4 A4]h. |
+p2: pp | zh. [F#3 A3]q [E3 A3]q | zh [F#3 A3]q [E3 A3]q zq | zh. [D3 A3]q [D3 F#3]q | zh [D3 G3]q [E3 G3]q zq | zh. zq [F#3 A3]q | zh [D3 F#3]q [B2 F#3]q zq | zh. [D3 B3]q [D3 A3]q | zh [E3 A3]q [D3 G3]q zq |
+p2: p | ( B2e F#3e ) zh zh | zh ( E2e B2e G3q ) zq | ( A2e E3e G3e E3e ) zh. | zh ( F#2e C#3e A3q ) zq | ( G2e D3e B3e D3e ) zh. | ( G2e D3e Bb3q ) zh. | ( D2e A2e F#3e A3e ) zh ( F#3e A3e ) | ( Bb1e F2e D3e F3e ) zh. | G2q. D3e zh. | [D3 A3]h [D2 A2]h. |
+b: p | D2q zh D2q' zq | C#2q zh. A1q' | B1q zh F#2q' zq | Bb1q zh. G1q' | A1q zh A2q' zq | G#1q zh. D2q' | G1q zh D2q' zq | A1q zq E2q' zh | B1q zh F#2q' zq | E2q' zh zh | A1q zh E2q' zq | F#2q' zh C#2q' zq | G2q zh D2q' zq | G1q zh zh | D2q A2q zq F#2q' zq | Bb1q zh F2q' zq | G1q' zh zh | Z |

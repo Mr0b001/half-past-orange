@@ -1,0 +1,29 @@
+# idea: the birthday song has five notes, because five fingers are as wide as this feast; only the wish does not fit into a hand
+# plan: 0 somebody hums the beginning in the dark; 4.2 the match; 8 bassoon, high and tender, by one flame; 19 both sing, a chorale for two; 27 the wish: E flat, leaps of an octave, wide piano; 40 puff, dark, the smoke ties a loop; 43.8 laughing, the song in canon; 48.4 exactly eleven notes of confetti; the last word comes late and under a strange chord, then home
+# tune: a dotted skip up inside one hand, a hop to the edge; it stops before its last word
+# heard: two people sing for one candle, wish something enormous, blow it out and giggle
+key G major
+transpose 1
+meter 2/4
+tempo 65
+start 0.5
+hit 19.0 = 11.1
+hit 27.0 = 15.1
+hit 40.0 = 22.1
+hit 43.8 = 24.1
+hit 48.4 = 26.2
+chords: | G | D7 | D7 | D7 | G | Am7 D7 | G | D7/F# | Em7 A7 | D7 G | G | Am7 D/F# | Em7 A7 | D7 G | Eb | Cm7 | Abmaj7 | Fm7 | Eb/G | Am7b5 | D7 | N | N | G | Am7 D7 | G | Em7 D7 | D7 | Eb | G |
+p: p | ( G4e. A4s B4e D5e' ) | ( C5e A4e D5q' ) | mp ze ( F#5t A5t D6e. ) ze | pp zq [F#4 C5]q' | zq [D4 G4]e' ze | ze ( E5s C5s A4q' ) | zq ze ( G5s D5s | C5e' ) ze [D4 A4]q' | ze [E4 G4]e' ze [C#4 G4]e' | [C4 F#4]e' ze ( B4s D5s G5e' ) |
+p: p | [B3 D4]q [D4 G4]q | [C4 E4]q [A3 F#4]q | [B3 E4]q [C#4 E4]q | [C4 F#4]q [B3 D4]e' ze |
+p: p | ze ( Bb3s Eb4s G4e ) Bb4e | ze ( C4s Eb4s Bb4e G4e ) | mp ze ( C4s Eb4s G4s C5s Eb5e ) | ze ( Ab3s C4s Eb4e C4e ) | ze ( Bb3s Eb4s G4e. Eb4s ) | p ze ( C4s Eb4s G4q ) | [C4 F#4]q' zq |
+p: pp | zq ( F5s Eb5s D5s Eb5s | C#5s D5s Bb4e A4e' ) ze | mp zq [B3 D4]e' [B3 D4]e' | ze [C4 E4]e' [C4 F#4]e' ze | [B3 G4]e' ze zq | zq [C4 F#4]e' ze | Z | p zq ~[G3 Bb3 Eb4]q | pp ~[G3 B3 D4 G4]h |
+p2: pp | Z | Z | Z | D2h | G2q D3e' ze | A2q D3q | G2q. B2e | F#2q D3e' ze | E2q A2q | D3e' D2e' G2q |
+p2: pp | G2q B2q | A2q F#2q | E2q A2q | D3e D2e G2q |
+p2: p | Eb2e Bb2e zq | C2e G2e Eb3e' ze | Ab1e Eb2e C3q | F2e C3e Ab3e' ze | G2e Eb3e zq | A2e Eb3e zq | D2q' zq | pp G1q' zq | Z | p G2e' ze D3e' ze | A2e' ze D3e' ze | G2e' ze zq | E2e' ze D2e' ze | Z | Eb2h | G1h |
+r: p | Z4 | mp ( G3e. A3s B3e D4e' ) | ( C4e A3e D4q ) | ( G3e. A3s B3e D4e' ) | ( A3q. G3s A3s ) | ( B3e. C4s A3e C#4e' ) | ( B3s A3s F#3e G3e' ) ze |
+r: p | ( G3q B3q | A3e C4e A3q' ) | ( G3e. A3s G3e E3e | F#3s G3s A3e B3e' ) ze | Z | zq ( G3e Bb3e | C4e. Eb4s C4q ) | zq ( F3e Ab3e | Bb3e. Ab3s G3e Eb3e' ) | zq ( G3e A3e | D3q' ) zq | Z | Z |
+r: mp | zq G3e.' A3s' | B3e' D4e' C4e' A3e' | D4e' ze ( G3e. A3s | B3e' G3e' ) C4e' ze | Z | p G3h | Z |
+f: p | Z6 | Z | zq zs ( F#5s A5e' ) | Z | Z | mp ( G4e. A4s B4e D5e' ) | ( C5e A4e D5q ) | ( B4e. C5s A4e C#5e' ) | ( B4e A4e G4e' ) ze |
+f: mp | ( G4e. Bb4s G5q_ | G5e F5e Eb5e C5e' ) | mf ( Ab4e. C5s C6q_ | C6e Bb5e Ab5e F5e' ) | dim ( G5e. F5s Eb5e Bb4e | C5q. Eb5e | D5q. ) ze | Z2 |
+f: mp | ( G4e. A4s ) B4e' D5e' | C5e' A4e' D5e' ze | zh | ( B4e. C5s A4e D5e' ) | dim ( B4e A4e' ) zq | Z | Z |
+g: p | Z4 | Z6 | Z4 | Z7 | Z2 | Z2 | zq D6s G6s B5s A6s | E6s D6s ze B5s G6s zs D6s | zs C6s ze A5e' ze | Z2 |

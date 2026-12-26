@@ -1,0 +1,33 @@
+# idea: a minuet waits in the dark with one step too few; the sun sticks to the water on that very step, comes loose, and the missing step was the light
+# plan: 0 kalimba asks, no chords, third bar a foot in the air; 7 bass climbs in half steps, cello holds its breath; 12 stuck: the same bar three times; 16.4 loose: E major, cello sings, piano in wide waves, flute above; 34 four friends dance the minuet small, A minor shade over it; 44 again full, over C and A; 54 a chord with too much light in it
+# tune: an upbeat, a leap of a sixth, a dotted step back, two sinking steps; answer goes up and stays
+key E major
+meter 3/4
+tempo 124
+start 0.4
+hit 16.4 = 12.1
+hit 44.0 = 31.1
+ped bar
+chords: | N | N | N | N | E/B | C7 | C#m | D7 | B7/D# | B7/D# | B7/D# | E | E/G# | A | A#dim7 | E/B | C#m | F#m7 | B7 | E | E7/D | A/C# | Am/C | E/B B7 | E | Am | G | F | E | B7 | E | C | A | Am6 | E/B | B7 | E | Emaj9 | Emaj9 |
+k: mp | zq zq B3q | ( G#4q. F#4e E4q ) | ( C#4q. E4e F#4q ) | zq zq B3q | ( G#4q. F#4e E4q ) | ( E4q. G4e Bb4q ) | zq E4q' G#4q' | zq F#4q' A4q' | zq F#4e' A4e' zq | zq F#4e' A4e' zq | zq F#4e' A4e' B4q' |
+k: mp | [G#4 B4]q' zh | Z11 | zh B3q |
+k: mf | ( G#4q. F#4e E4q ) | ( C4q. E4e A4q ) | ( B4q. A4e G4q ) | ( A4q F4q ) C4q' | ( B3q. C#4e E4q ) | ( D#4q F#4q A4q ) |
+k: mp | [E4 G#4]q' zh | Z5 | mf ( G#4q. F#4e E4q ) | ( B3q. E4e F#4q ) | Z |
+s: p | Z4 | B3h. | ( Bb3h. | C#4h. | D4h. ) | cresc ( D#4h F#4q ) | ( D#4h F#4q ) | ( D#4q F#4q ) B3q |
+s: f | ( G#4h_ G#4e F#4e | E4h ) B3q | ( C#4q A4h_ | A4q G4e F#4e E4q ) | ( G#4h_ G#4e F#4e | E4q C#4q G#3q ) | ( A3q. C#4e F#4q | A4h D#4q ) | ( E4q B4h_ | B4q. G#4e E4q ) | ( C#4e E4e A4h_ | A4q. G4e E4q ) | ( G#4h F#4q ) |
+s: p | E4h zq | Z | ( B3q. C4e D4q ) | ( C4h A3q ) | ( G#3h. ) | cresc ( A3h F#4q ) |
+s: f | ( G#4h_ G#4e F#4e | E4q C5h ) | ( C#5h_ C#5e B4e | A4h F#4q ) | ( G#4h. | F#4q. E4e D#4q ) | E4h._ | dim E4h. | Z |
+f: mp | Z8 | Z | zq zq B5q' | zh cresc ( F#5e B5e ) |
+f: mf | ( E6h. | B5h E5q ) | ( C#6h. | E6q C#6q G5q ) | ( B5h. | G#5q. B5e E6q ) | ( C#6h A5q | D#6h. ) | ( E6h_ E6e B5e | D6h B5q ) | ( E6h. | C6h E6q ) | ( B5h A5q ) |
+f: p | G#5q zh | ( C6e B5e A5q ) zq | ( D6e C6e B5q ) zq | zh ( A5e C6e | B5h. ) | cresc ( A5q B5q D#6q ) |
+f: mf | ( E6h. | C6h G5q ) | ( E6h C#6q | C6h. ) | ( B5h E5e G#5e | A5h B5q ) | G#5h._ | dim G#5h. | Z |
+b: mp | Z | E2q' zh | A2q' zh | Z | B1h. | C2h. | C#2h. | D2h. | mf D#2q' zq D#2q' | D#2q' zq D#2q' | D#2q' D#2q' D#2q' |
+b: mf | E2h B2q | G#2h E2q | A2h E2q | A#2h G2q | B2h G#2q | C#3h G#2q | F#2h C#3q | B2h F#2q | E2h G#2q | D3h B2q | C#3h A2q | C3h A2q | B2h B1q |
+b: p | E2q' zh | A2q' zh | G2q' zh | F2q' zh | E2q' zq G#2q' | cresc B2q A2q F#2q |
+b: mf | E2h B2q | C2h G2q | A2h E2q | F#2h C3q | B2h G#2q | B1h F#2q | E2h. | E1h. | Z |
+p: p | Z4 | zq [E4 G#4]q' zq | zq [E4 G4]q' zq | zq [E4 G#4]q' zq | zq [F#4 C5]q' zq | [F#4 A4]q' [F#4 A4]q' zq | [F#4 A4]q' [F#4 A4]q' zq | [F#4 A4]q' [F#4 A4]q' [A4 B4]q' |
+p: mp | G#4e3 B4e3 E5e3 B4e3 G#4e3 E4e3 B4q | G#4e3 B4e3 E5e3 B4q G#4q | A4e3 C#5e3 E5e3 C#5e3 A4e3 E4e3 C#5q | G4e3 C#5e3 E5e3 C#5q G4q | G#4e3 B4e3 E5e3 B4e3 G#4e3 E4e3 B4q | G#4e3 C#5e3 E5e3 C#5q G#4q | F#4e3 A4e3 C#5e3 A4e3 F#4e3 E4e3 A4q | F#4e3 A4e3 D#5e3 A4q F#4q | [E4 G#4 B4]q B4e3 E5e3 G#5e3 E5q | [E4 G#4 B4]q B4e3 D5e3 G#5e3 D5q | [E4 A4]q A4e3 C#5e3 E5e3 C#5q | [E4 A4]q A4e3 C5e3 E5e3 C5q | [G#4 B4 E5]h [F#4 A4 D#5]q |
+p: p | [E4 G#4]q' zh | zq [C4 E4]q' [C4 E4]q' | zq [B3 D4]q' zq | zq [C4 F4]q' [C4 F4]q' | zq [B3 E4]q' zq | ( D#4e F#4e A4e B4e D#5e F#5e ) |
+p: mp | G#4e3 B4e3 E5e3 B4e3 G#4e3 E4e3 B4q | G4e3 C5e3 E5e3 C5q G4q | A4e3 C#5e3 E5e3 C#5e3 A4e3 E4e3 C#5q | F#4e3 A4e3 C5e3 A4q F#4q | [G#4 B4 E5]h B4q | [F#4 A4 D#5]h B4q | p B4e3 E5e3 G#5e3 B5h | ~[G#4 D#5 F#5 B5]h. | Z |
+# the fourth witness sits with them and comes in one beat late
+r: mp | Z26 | zq ( D3e C3e B2q' ) | zq ( C3e B2e A2q' ) | ( G#2q. F#2e E2q ) | ( D#3q F#3q ) B2q' | E3q' zh | Z5 | p E3h._ | dim E3h. | Z |

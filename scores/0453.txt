@@ -1,0 +1,32 @@
+# idea: he digs all night towards the great world, puts his nose out, and somebody up there is whistling his own digging song
+# plan: 0 bassoon digs, dry piano, plucked steps; 18.6 the treasures: A minor, the same song at half speed, water in the piano; 27 up: two scoops from him, two from the piano, a semitone higher each time; 33.5 breath held; 34.6 outside: E flat, wide and high, the flute whistles the digging song; 39 he finishes the sentence for it, relieved; 44 back down in C, minor four; 53 two scoops and no shove
+# tune: scoop, scoop, SHOVE, and the earth rolls back in two small notes
+key C major
+transpose -1
+meter 4/4
+tempo 104
+start 0.5
+hit 34.6 = 16.1
+chords: | C | F | C/E | G7 | C | Dm7 | C/G G7 | C | Am | F | Dm | E7 | F | F#dim7 | G7 | Eb | Ab | Eb/Bb | Bb7 G7 | C | Fm | C/G G7 | C | C |
+r: mf | E3e' E3e' G3q'> ( A3e G3e ) E3q' | F3e' F3e' A3q'> ( C4e A3e ) F3q' | ( G3q. E3e ) D3e' E3e' C3q' | ( D3q. E3e ) D3q' zq |
+r: mf | E3e' E3e' G3q'> ( A3e G3e ) E3q' | F3e' F3e' A3q'> ( D4e C4e ) A3q' | ( E4q. D4e ) B3q' ( A3s G3s F3e' ) | E3q' zq C3e' G2e' C3q' |
+r: mp | ( A3q A3q' C4q. B3e ) | ( A3q F3q' ) zh | ( F3q F3q' A3q. C4e ) | ( B3q. A3e G#3q' ) zq |
+r: mp | F3e' F3e' A3q'> zh | F#3e' F#3e' A3q'> zh | cresc G3e' G3e' B3q'> zh | Z |
+r: mp | Z | zq. Eb3e ( G3q. Eb3e ) | ( D3q. Eb3e ) D3q' ( F3e D3e ) |
+r: mf | E3e' E3e' G3q'> ( A3e G3e ) E3q' | F3e' F3e' Ab3q'> ( C4e Ab3e ) F3q' | ( E4q. D4e ) ( B3e G3e ) A3e' B3e' | C4q' zh. | p E3e' E3e' zh. |
+f: mp | Z15 | G4e' G4e' Bb4q'> ( C5e Bb4e ) G4q' | Ab4e' Ab4e' C5q'> ( F5e Eb5e ) C5q' | ( Bb4q. G4e ) zh | zh zq ( B4e D5e ) |
+f: p | E5q' zq ze ( E5s F5s G5e' ) ze | zh. ( Ab5e F5e ) | ( G5q. F5e D5q' ) zq | zq ( E5e D5e ) G4q' zq | Z |
+p: p | zq [E4 G4]q' zq [E4 G4]q' | zq [F4 A4]q' ze [F4 A4]e' zq | zq [G4 C5]q' zq [E4 G4]q' | zq [F4 B4]q' ze G4e' B4e' D5e' |
+p: p | [E4 G4 C5]e' zq. zq [E4 G4]q' | zq [F4 A4]q' ze [F4 C5]e' ze [F4 C5]e' | zq [E4 G4]q' zq [F4 G4]q' | mp ze G4e' C5e' ( E5s D5s C5q' ) zq |
+p: p | ( E4e A4e E5e A4e ) ( D#5e E5e ) C5q' | ( A4e C5e F5e ) A5q ( G5e F5q' ) | ( D4e A4e F5e A4e ) ( E5e D5e ) A4q' | ( G#4e B4e E5e ) G#5q' ( F5e E5e D5e ) |
+p: mp | zh F4e' F4e' C5q'> | zh F#4e' F#4e' C5q'> | cresc zh G4e' G4e' zq |
+p: p | ~[Eb5 G5 Bb5]q. Eb6e zq ( G5e Bb5e ) | ~[Eb5 Ab5 C6]q. Eb6e zh | ze ( Bb5e G5e Eb5e ) zq [G4 Bb4]q' | [F4 Ab4]q' zq [F4 G4]q' zq |
+p: p | zq [E4 G4]q' ze [E4 G4]e' zq | zq [F4 Ab4]q' zq [F4 Ab4]q' | zq [E4 G4]q' ze [F4 G4]e' zq | [E4 G4]q' zh. | pp zh ~[E4 G4 C5]h |
+p2: p | Z8 | A2h ( E3q C3q ) | F2h ( C3q A2q ) | D2h ( A2q F2q ) | E2h B2q' zq |
+p2: mp | F2q' C3q' F2q' zq | F#2q' C3q' F#2q' zq | cresc G2q' D3q' zh |
+p2: p | ( Eb3e Bb3e G4e Bb3e Eb3q ) zq | ( Ab2e Eb3e C4e Eb3e Ab3q ) zq | ( Bb2e G3e Eb4q ) zh | Bb2q' zq G2q' zq |
+p2: p | Z4 | zh C3h |
+b: mp | C2q' zq G2q' zq | F2q' zq A2e' G2e' F2q' | E2q' zq C2q' zq | G1q' B1q' D2q' G2q' | C2q' zq G2q' E2q' | D2q' zq A2q' zq | G2q' E2q' G1q' zq | C2q' zq G1q' C2q' |
+b: p | A1h zh | F1h zq C2q' | D2h zh | E2q' zq zh | mp F1q' zq zh | F#1q' zq zh | G1q' zh. | Z3 |
+b: mp | zh G1q' B1q' | C2q' zq G2q' E2q' | F2q' zq C2e' F2e' Ab2q' | G2q' zq G1q' zq | C2q' G1q' C2q' zq | Z |
+# heard: a small clumsy digger works his way up, holds his breath, hears his own tune whistled under a wide sky, and trots home content

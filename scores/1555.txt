@@ -1,0 +1,28 @@
+# idea: the puddles are single drops of the plucked violin, far apart; the bicycle draws its line from one drop to the next; when the last one is joined the drops play the tune all by themselves, and you hear what the drawing was
+# plan: 0 bass and pedals, bossa; 4 first drop, and from it the tune in the piano, from drop to drop, G; 29 in the bends the two wheels disagree: E flat, the back wheel is a bar late; 40 one line without lifting the pen; 47.3 the last drop, everything stops; 49 the flute, a gull, glides in over the tune in dots; two pecks
+# tune: a drop, three steps up to a long lean, over the top and down to the next puddle
+key G major
+meter 4/4
+tempo 132
+start 0.5
+hit 4.0 = 3.1
+hit 47.3 = 27.1
+ped half
+chords: | G6 | D7 | G | Em | Am7 | D7 | Bm7 | E7 | Am7 | D7 | G | G7 | C | Cm6 | G/B | Bb7 | Eb | Cm7 | Fm7 | Bb7 | Gm | C7 | Am7 | D7 | Am7 | D7 | G | Em | Am7 | D7 | G6 |
+v: mf | Z | Z | D5q'> zh. | zh. B4e' ze | C5q'> zh. | Z | B4q'> zh. | zh zq ze B4e' | E5q'> zh. | Z | D5q'> zh. | Z | C5q'> zh. | zh zq ze Eb5e' | D5q'> zh. | Z |
+v: mf | Bb4q'> zh. | Z | C5q'> zh. | Z | D5q'> zh. | Z | E5q'> zh. | Z | C5q'> zh. | Z | G5q'> zh. |
+v: mp | ze G4e' A4e' B4e' zq D5q' | E5q' zq C5q' ze E5e' | F#5q' ze C5e' A4q' zq | p zq G4e' ze zh |
+p: mf | Z | zh zq ze D4e' | zq ( G4e A4e B4q. D5e | E5q. D5e B4q' ) zq | zq ( A4e B4e C5q. E5e | F#5q. E5e C5q' ) zq | zq ( D5e F#5e A5q. F#5e | G#5q. F#5e E5e' ) ze zq |
+p: mf | ( E5e D5e C5q ) ze E5e' D5e' C5e' | ( B4q. A4e F#4q' ) zq | zq ( G4e A4e B4q. D5e | F5q. E5e D5q' ) ze B4e' | zq ( E5e G5e B5q. A5e | G5q. Eb5e C5q' ) zq | zq B4e' A4e' ( G4q. A4e | Ab4q. F4e D4q' ) zq |
+p: mp | zq ( Eb5e F5e G5q. Bb5e | C6q. Bb5e G5q' ) zq | zq ( F5e G5e Ab5q. C6e | D6q. C6e Ab5q' ) ze F5e' | Bb5q. A5e G5e' D5e' ze G5e' | ( E5q. D5e C5e Bb4e ) zq |
+p: mf | ze ( G4e A4e C5e E5e G5e E5e C5e | F#5e E5e D5e C5e A4q' ) zq | cresc ze ( G4e A4e C5e E5e G5e A5e C6e | B5e A5e F#5e D5e C5e A4e ) zq | Z | Z | Z | Z | p zh ~[G4 B4 E5]h |
+p2: p | [B3 E4]e' ze ze [B3 E4]e' zq [B3 D4]q' | ze [C4 F#4]e' zq ze [C4 F#4]e' zq | zq [G3 D4]e' ze ze [G3 D4]e' zq | [G3 B3]e' ze ze [G3 B3]e' zh | zq [G3 C4]q' ze [G3 C4]e' zq | ze [F#3 C4]e' zq [F#3 C4]q' zq | zq [A3 D4]e' ze ze [A3 D4]e' zq | [G#3 D4]e' ze ze [G#3 D4]e' zq [G#3 D4]q' |
+p2: p | zq [G3 C4]q' zh | ze [F#3 C4]e' zq ze [F#3 C4]e' zq | zq [G3 D4]e' ze ze [G3 D4]e' zq | [F3 B3]e' ze zq [F3 B3]q' zq | zq [G3 C4]q' ze [G3 C4]e' zq | ze [Eb3 A3]e' zq [Eb3 A3]q' zq | zq [G3 D4]q' zh | ze [F3 Ab3]e' zq zh |
+p2: mp | Z | zq ( Eb4e F4e G4q. Bb3e | C4q. Bb3e Ab3q' ) zq | zq ( F3e Ab3e D4q. C4e | Bb3q. A3e G3q' ) zq | ze [Bb3 E4]e' zq [Bb3 E4]q' zq |
+p2: p | zq [G3 C4]q' zh | ze [F#3 C4]e' zq ze [F#3 C4]e' zq | zq [G3 C4]q' ze [G3 C4]e' zq | [F#3 C4]e' ze [F#3 C4]e' ze [F#3 C4]e' ze zq | Z | Z | Z | Z | Z |
+b: mp | G2q. D2e D2q' G2q' | D2q. A2e A2q' D2e' F#2e' | G2q. D2e D2q' zq | E2q. B2e E2q' zq | A2q. E2e A1q' E2q' | D2q. A2e D2q' zq | B1q. F#2e B2q' zq | E2q. B2e E2q' G#2q' |
+b: mp | A2q. E2e A1q' zq | D2q. A2e D2q' F#2q' | G2q. D2e G1q' zq | G2q. F2e D2q' B1q' | C2q. G2e C3q' zq | C2q. G2e Eb2q' zq | B1q. D2e G2q' zq | Bb1q. F2e Bb2q' zq |
+b: mp | Eb2q. Bb2e Eb2q' zq | C2q. G2e C2q' zq | F2q. C2e F2q' zq | Bb1q. F2e Bb2q' zq | G2q. D2e G1q' zq | C2q. G2e C2q' zq |
+b: mp | A1q. E2e A2q' zq | D2q. A2e D2q' zq | A1q. E2e A2q' C3q' | D3q. A2e D2q' zq | Z | E2q' zh. | A1q' zh E2q' | D2q' zh. | zh G1h |
+f: p | Z4 | Z4 | Z4 | Z4 | Z4 | Z4 | Z | Z | mp zh ( D6q. B5e | G5h ) zh | ( C6q. B5e A5q' ) zq | zh ze F#5s' F#5s' zq | Z |
+# heard: drops far apart, a wheel running from one to the next, and at the end the drops alone play the picture that was drawn

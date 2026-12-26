@@ -1,0 +1,21 @@
+# idea: the bass is the tram, four steps to the bar, it never waits; the tune is always one eighth behind it; for one single bar the bass stands still
+# plan: 0 upbeat alone; 2.5 swing in E, tune late; 18 the middle in A, with a worried minor; 26.9 it leaves: F major, half a step away, faster hands; 39 E, out of breath; 47 the bass stops, one bar, the man jumps; 49 together, on the beat for the first time; 53 the first bar, slower
+# tune: three steps of a run-up, a long high note off the beat, a fall of a third, and again out of breath
+key E major
+meter 4/4
+tempo 118
+swing .62
+start 0.5
+hit 26.9 = 14.1
+hit 47.0 = 24.1
+ped beat
+chords: | N | E | C#7 | F#m7 | F7 B7 | E | C#7 | F#7 B7 | E E7 | A | Am6 | E/B | C#7 | F | F7 | Bb | Bbm6 | F/C | C7 B7 | E | C#7 | F#m7 | F7 B7 | N | E | F7 | E | E |
+p: f | ze B4e' ze B4e' ze B4e C#5e D#5e | ze E5q.> C#5e B4e zq | ze F5q.> C#5e G#4e zq | ze A4e C#5e E5q C#5e A4q' | C5e A4e' zq ze B4e C#5e D#5e | ze E5q.> G#5e E5e zq | ze F5q.> G#5e F5e zq | ze E5e C#5e A#4e D#5q' A4q' | G#4q' zq ze E5e F#5e G5e |
+p: f | ze A5q.> E5e C#5e zq | ze F#5q.> E5e C5e zq | ze G#5e E5e B4e C#5e E5q. | F5q' C#5q' ze C5e D5e E5e | f ze F5q.> D5e C5e ( A4e C5e ) | ze Eb5e C5e A4e F5q' ze C5e | ze D5e F5e Bb5q F5e D5q' | ze Db5e F5e Bb5q G5e F5e Db5e | ze C5e F5e A5q F5e C5q' | Bb4e C5e E5e G5e A5q' ( D#5e B4e ) |
+p: f | ze E5q.> C#5e B4e zq | ze F5e zq ze G#4e zq | ze A4e zq ze C#5e zq | ze A4e zq A4q'> zq | zq mf G#5e' B5e' zq ( B4e D#5e ) | E5q> G#5q B5q> G#5q | A5q> F5q Eb5q> C5q | B4q' zq ze p B4e C#5e D#5e | E5h zh |
+p2: pp | Z | zq [D4 G#4]q' zq [D4 G#4]e' ze | zq [B3 F4]q' zq [B3 F4]e' ze | zq [A3 E4]q' zh | [Eb4 A4]q' zq [A3 D#4]q' zq | zq [B3 G#4]q' zq [B3 G#4]e' ze | zq [B3 F4]q' zq [B3 F4]e' ze | [A#3 E4]q' zq [A3 D#4]q' zq | [G#3 E4]q' zq [G#3 D4]q' zq |
+p2: pp | zq [C#4 E4]q' zq [C#4 E4]e' ze | zq [C4 F#4]q' zq [C4 F#4]e' ze | zq [G#3 E4]q' zh | [B3 F4]q' zq [B3 F4]q' zq | mp zq [A3 F4]q' zq [A3 F4]q' | zq [A3 Eb4]q' zq [A3 Eb4]q' | [Bb3 D4]q' zq [Bb3 F4]q' zq | [Bb3 Db4]q' zq [G3 Db4]q' zq | zq [A3 F4]q' zq [A3 F4]q' | [Bb3 E4]q' zq [A3 D#4]q' zq |
+p2: pp | zq [G#3 D4]q' zq [G#3 D4]e' ze | zq [B3 F4]q' zq [B3 F4]e' ze | zq [A3 E4]q' zq [A3 E4]e' ze | [Eb4 A4]q' zq [A3 D#4]q' zq | Z | mp [G#3 E4]q' zq [G#3 E4]q' zq | [A3 Eb4]q' zq [A3 Eb4]q' zq | [G#3 D4]q' zh. | Z |
+b: p | Z | E2q G#2q B2q C#3q | C#3q B2q G#2q F2q | F#2q A2q C#3q A2q | F2q A2q B2q D#2q | E2q B2q G#2q E2q | C#2q F2q G#2q B2q | A#2q C#3q B2q A2q | G#2q E2q D2q B1q |
+b: p | A1q C#2q E2q F#2q | A2q F#2q E2q C2q | B1q E2q G#2q B2q | C#3q B2q G#2q G2q | mp F2q A2q C3q D3q | Eb3q C3q A2q F2q | Bb1q D2q F2q G2q | Db3q Bb2q G2q F2q | C2q F2q A2q C3q | E2q G2q B1q D#2q |
+b: p | E2q G#2q B2q D3q | C#3q G#2q F2q C#2q | F#2q E2q C#2q A1q | F2q C2q B1q'> zq | Z | mp E2q> B2q E3q> B2q | F2q> C3q F3q> C3q | E3q' zh. | Z |

@@ -1,0 +1,18 @@
+# idea: a stadium fanfare hummed by a tired man with a broom: small, dark, over a nocturne; when the ball is in the net it is suddenly the real thing
+# plan: 0 one note and its echo; 4 bassoon hums in B flat minor over wide triplets; 28 piano takes the tune, the bass walks up; 38 he waits for silence, two steps; 42 goal: B flat major, loud, sprinklers clap; 51 home on tired legs, crisp
+# tune: two knocks on one note and a leap of a sixth, then leaning down again; in major the same leap wins
+key Bb minor
+meter 4/4
+tempo 78
+start 0.6
+hit 42.2 = 14.1
+chords: | N | Bbm | Bbm | Gb | Ebm7 | F7 | Bbm | Db/Ab | Gbmaj7 | F7 | Gb | Ab7 | N | Bb | Eb | Cm7 F7 | Bb Ebm6 | Bb |
+r: mf | Z2 | ( F3q. F3e Db4h ) | ( Bb3q. Ab3e Gb3h ) | ( Eb3q. F3e Gb3q Bb3q ) | ( A3h. Eb3q ) | ( F3q. F3e Db4q. Eb4e | F4q. Eb4e Db4q Ab3q ) | ( Bb3q. Db4e F3q Bb3q ) | ( A3q. C4e F3h ) |
+r: p | zh ( Db3q Bb2q ) | ( C3h Eb3q Gb3q ) | F3q.' F3e' zh | f ( F3q. F3e D4h ) | ( G4q. F4e Eb4q D4q ) | ( C4q. D4e Eb4q A3q ) | dim ( D4q. Bb3e Gb3h ) | mp F3q' F3e' ze Bb2q' zq |
+p: p | F4q zq F5h | F4q zq F5q zq | zh ze ( F5e Db5e F5e ) | zq ( Db5q Gb4h ) | zh zq ( Db5e Gb4e ) | ( C5q Eb5q Gb5q A4q ) | zh. ( Bb4e Db5e ) | zq ( Ab4q F5h ) | zh ( Db5q F5q ) | ( Eb5h C5e A4e Eb4q ) |
+p: mf cresc | ( Bb4q. Bb4e Gb5h ) | ( Eb5q. Db5e C5q Ab4q ) | p [Eb4 A4]q' zh. |
+p: mf | [D4 F4 Bb4]q F5e3 D6e3 Bb5e3 zq D6e3 F5e3 Bb5e3 | [G4 Bb4 Eb5]q G5e3 Eb6e3 Bb5e3 zq G5e3 Bb5e3 Eb6e3 | [G4 C5]q Eb5e3 G5e3 C6e3 [A4 Eb5]q zq | p ze3 F5e3 D5e3 Bb4q ze3 Eb5e3 C5e3 Bb4q | zq [D4 F4]q' [D4 F4 Bb4]q' zq |
+p2: pp | Z | Bb1e3 F2e3 Db3e3 F3e3 Db3e3 F2e3 Bb2h | Bb1e3 F2e3 Db3e3 F3e3 Db3e3 F2e3 Bb1e3 F2e3 Db3e3 F2q | Gb1e3 Db2e3 Bb2e3 Db3e3 Bb2e3 Db2e3 Gb2h | Eb2e3 Bb2e3 Gb3e3 Db3e3 Bb2e3 Gb2e3 Eb2h | F1e3 C2e3 A2e3 Eb3e3 C3e3 A2e3 F2q Eb2q |
+p2: p | Bb1e3 F2e3 Db3e3 F3e3 Db3e3 F2e3 Bb1q F2q | Ab1e3 F2e3 Db3e3 F3e3 Db3e3 Ab2e3 Ab1h | Gb1e3 Db2e3 Bb2e3 F3e3 Db3e3 Bb2e3 Gb2e3 Db2e3 Bb1e3 Gb1q | F1e3 C2e3 A2e3 Eb3e3 C3e3 A2e3 F2h |
+p2: mp cresc | Gb2e3 Bb2e3 Db3e3 Gb3e3 Db3e3 Bb2e3 Gb2q Bb2q | Ab2e3 C3e3 Eb3e3 Gb3e3 Eb3e3 C3e3 Ab2q A2q | Z |
+p2: mf | [Bb1 Bb2]q F3e3 D3e3 F3e3 Bb2h | [Eb2 Eb3]q Bb2e3 G3e3 Bb3e3 Eb3h | C2e3 G2e3 Eb3e3 G3q F1e3 C2e3 A2e3 Eb3q | p [Bb1 F2]h [Eb2 C3]h | Bb1q F2q [Bb1 Bb2]q' zq |

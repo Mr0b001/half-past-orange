@@ -1,0 +1,24 @@
+# idea: a sales talk in swing whose every cadence lands in a softer place than promised; after six bars the salesman is asleep, and the bass snores the same tune, correct in every note
+# plan: 0 upbeat; 1 his patter in the piano, the bass nods; 12.6 a jump, a sigh, he lies: bass has the tune, slow, piano breathes; 25 she walks round the bed: B flat, high, light steps; 35 the blanket: one warm long line; 47 he goes on talking in his sleep, exactly where he stopped; 54 sold
+# tune: a pushed upbeat, a sixth down and back, a gabbled triplet; the end always sinks into the wrong chord
+key F# minor
+meter 4/4
+tempo 98
+swing .64
+start 0.4
+hit 12.6 = 6.1
+ped beat
+chords: | F#m6 | D9 C#7 | F#m6 | G#m7b5 C#7 | D | F#m7 | B7 | Bm7 | C#7 | Dmaj7 | Bbmaj7 | Gm7 | C7 | A7 | Dmaj7 | Dm6 | A/C# | Cdim7 | Bm7 E7 | F#m6 | D9 C#7 | F#m6 | C#7 F#m |
+p: mf | C#5q'> E4e C#5e_ C#5e A4e' ( G#4e3 A4e3 B4e3 | C5q' ) A4e F#4e' zq ( E#4e G#4e | C#5q'> E4e C#5e_ C#5e D#5e' ( E5e3 D#5e3 C#5e3 | B4q' ) D5e B4e' zq ( G#4e B4e | A4q'> ) zq ( F#5q D5e A4e ) |
+p: p | ~[E4 A4 C#5]h. zq | zq [D#4 A4]q' zh | zq [D4 A4]h zq | zq [B3 E#4]q' ze ( C#5e B4e G#4e ) | [C#4 F#4 A4]h zq ( C5e D5e |
+p: mf | F5q' ) D5e A5e_ A5q' ( G5e F5e | D5q' ) Bb4e G5e' zq ( F5e D5e | E5q' ) C5e Bb5e_ Bb5q' ( A5e G5e | E5e C#5e ) G5q' zq p ( A4e C#5e |
+p: mp | F#5q. E5e C#5q A4e C#5e | F5q. E5e D5q ) ( B4e D5e | E5q. C#5e A4h ) | zq ( F#4e A4e ) C5q. A4e | ( D5q. B4e G#4q ) zq |
+p: mf | C#5q'> E4e C#5e_ C#5e A4e' ( G#4e3 A4e3 B4e3 | C5q' ) A4e F#4e' zq ( E#4e G#4e | C#5q'> E4e C#5e_ C#5e D#5e' ( E5e3 D#5e3 C#5e3 | B4q' ) E#4q' F#4q'> zq |
+p2: p | zq [A3 D#4]q' zq [A3 D#4]q' | [F#3 C4]q' zq [E#3 B3]q' zq | zq [A3 D#4]q' zq [A3 D#4]q' | [F#3 B3]q' zq [E#3 B3]q' zq | [F#3 A3]q' zq zh |
+p2: pp | Z5 | zq [A3 D4]q' zq [A3 D4]q' | zq [Bb3 D4]q' zh | zq [Bb3 E4]q' zq [Bb3 E4]q' | [G3 C#4]q' zh. |
+p2: p | D3e A3e C#4e A3e F#4q zq | D3e A3e B3e A3e F4q zq | C#3e A3e C#4e E4e A3q zq | C3e A3e Eb4e A3e F#3q zq | [B2 A3]q' zq [E3 G#3]q' zq |
+p2: p | zq [A3 D#4]q' zq [A3 D#4]q' | [F#3 C4]q' zq [E#3 B3]q' zq | zq [A3 D#4]q' zq [A3 D#4]q' | [E#3 B3]q' zq [F#3 A3]q'> zq |
+b: mp | F#2q A2q C#3q D#3q | D3q A2q C#3q G#2q | F#2q A2q C#3q A2q | G#2q D2q C#2q E#2q | D2q'> zq A2q' zq |
+b: mf | C#3q'> E2e C#3e_ C#3e A2e' ( G#2e3 A2e3 B2e3 | B2q' ) A2e F#2e' zq ( E2e F#2e | D3q'> F#2e D3e_ D3e B2e' ( A2e3 B2e3 A2e3 | G#2q' ) E#2e C#2e' zh | D2q A2h zq |
+b: mp | Bb2q D3q F2q A2q | G2q Bb2q D3q G2q | C3q G2q E2q G2q | A2q E2q A2q C#3q | D2h A2h | D2h F2h | C#2h E2h | C2h A2h | B2q F#2q E2q G#2q |
+b: mp | F#2q A2q C#3q D#3q | D3q A2q C#3q G#2q | F#2q A2q C#3q A2q | G#2q' C#2q' F#2q'> zq |

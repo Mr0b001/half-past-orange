@@ -1,0 +1,23 @@
+# idea: the painted lady may sing only while somebody snores; her three sharp notes at the beginning are what she will say to the finger
+# plan: 0.5 hands off! nobody knows to whom; 2 habanera, the attendant (bassoon) nods; 4 the portrait hums, lydian; 15 a duet, he dreams along; 23.1 the ice cream walks in, high piano, quick and sticky; she stands still as paint; 33.8 hands off! in E flat; 41 together again, warmer; 52 a face as if nothing had happened, the dominant stays in the air
+# tune: a small dip behind the beat, a sixth up, a dotted slide past the raised fourth
+key G major
+meter 2/4
+tempo 65
+start 0.5
+hit 23.1 = 13.1
+hit 33.8 = 19.1
+chords: | N | G | G | A/G | G | Em | A7 | D | G | G#dim7 | Am7 | D7 | C | G/B | Am7 | B7 | C | C#dim7 | Eb | Eb | Ab | D7 | G | A/G | C/G | Cm6/G | G/D | E7 | A7 D7 | G | D7 |
+f: mf | D5s' D5s' D5e'> zq | Z | ze ( D5s B4s ) ( G5e. F#5s | E5q. C#5e | D5q B4e ) ze | ze ( E5s B4s ) ( B5e. A5s | G5q. E5e | F#5q D5q ) | ze ( D5s B4s ) D5e' ze | ( F5q. D5e | E5e. C5s A4q ) | zq ( F#5s E5s D5s C5s ) | B4e' ze zq | Z3 |
+f: mp | zq ze G5e' | zq cresc G5e' G5e' | f Eb5s' Eb5s' Eb5e'> zq | Bb5s' Bb5s' Bb5e'> zq | mp ( C6q. Ab5e | F#5q D5q ) |
+f: mf | ze ( D5s B4s ) ( G5e. F#5s | E5q. C#5e ) | ( E5e G5e_ G5q | Eb5q. C5e ) | ( B4e. D5s ) ( B5e. A5s | G#5q. E5e ) | ( G5e E5e ) ( F#5e C5e ) | D5q' zq | p D5s' D5s' D5e' zq |
+r: mp | Z | ( B2e. C3s D3q ) | G2q' zq | Z | zq ( D3e B2e ) | G2q' zq | zq ( E3s G3s ) C#3e' | D3q' zq | mf ( G3q. B3e | D4q B3q ) | ( C4e. A3s E3q ) | ( F#3q A3q ) | p ( G3q E3q ) | D3q' zq | Z6 |
+r: mp | zq ( Eb3e C3e ) | ( D3q. A3e ) | mf ( B3q. D4e | C#4q. A3e ) | ( C4q E4q | Eb4e. D4s C4q ) | ( B3q D4q ) | ( D4q B3q ) | ( C#4e A3e ) ( C4e A3e ) | mp B3e' ze ( D3e. B2s ) | G2q' zq |
+p: p | Z | ze [G4 B4]e' ze [G4 B4]e' | ze [G4 B4]e' zq | ze [E4 A4]e' zq | ze [D4 G4]e' ze [D4 G4]e' | ze [G4 B4]e' zq | ze [E4 A4]e' zq | ze [F#4 A4]e' ze [F#4 A4]e' | zq [D4 G4]e' ze | zq [D4 F4]e' ze | zq [E4 G4]e' ze | zq [F#4 A4]e' ze |
+p: mp | ( G5s E5s ) C5e' ze G5e' | ( G5s D5s ) B4e' zq | ( A5s E5s ) C5e' ze A5e' | ( B5s F#5s ) D#5e' zq | ze E5e' ze E5e' | cresc ze E5e' E5e' E5e' |
+p: f | [G4 Bb4]s' [G4 Bb4]s' [G4 Bb4]e'> zq | Z | p ze [Ab4 C5]e' ze [Ab4 C5]e' | ze [F#4 C5]e' zq |
+p: p | ze D4s G4s B4e G4e | ze E4s A4s C#5e A4e | ze E4s G4s C5e G4e | ze [Eb4 A4]e' zq | ze D4s G4s B4e G4e | ze [D4 G#4]e' ze [D4 G#4]e' | ze [G4 C#5]e' ze [F#4 C5]e' | ze [G4 B4]e' zq | pp ~[C4 F#4 A4]h |
+p2: p | Z | G2e. D3s B2e D3e | G2e. D3s B2q | G2e. E3s C#3e E3e | G2e. D3s B2e G2e | E2e. B2s G3e B2e | A2e. E3s C#3q | D2e. A2s F#3e A2e | G2e. D3s B2e D3e | G#2e. D3s B2q | A2e. E3s C3e E3e | D2e. A2s F#2q |
+p2: pp | C3e' ze G2e' ze | B2e' ze G2e' ze | A2e' ze E2e' ze | B2e' ze B1e' ze | C2q G2q | C#2q G2q |
+p2: f | [Eb2 Bb2]q'> zq | [Eb2 Bb2]q'> zq | p Ab2e. Eb3s C3e Eb3e | D2e. A2s F#2e A2e |
+p2: p | G2q D3q | G2q E3q | G2q E3q | G2e. Eb3s C3e Eb3e | D2q B2q | E2e. B2s G#3e B2e | A2q D2q | G2e. D3s B2q | pp D2h |

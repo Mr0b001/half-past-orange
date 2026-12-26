@@ -1,0 +1,26 @@
+# idea: the owner always puts his foot down one beat after the hat has left; the day he stands still, the hat has nobody to run away from
+# plan: 0 the bass one beat late; 2.2 flute, tarantella, B minor; 18 both freeze on the wrong chord; 21.8 now he runs with the tune himself, D major, the hat teases in his rests; 28.7 G major, piano has it, the flute climbs; 35.6 the wind takes it: B flat, long waves, the feet hardly touch; 47.6 he stops; silence; the hat asks, slowly; 54.5 B major
+# tune: three quick steps up the chord to a held note, a hop down, a little spin
+key B minor
+meter 12/8
+tempo 206
+start 0.5
+hit 18.0 = 11.1
+hit 21.8 = 13.1
+hit 47.6 = 28.1
+ped half
+chords: | Bm | Bm D/A | Bm F#7 | Bm A | D | Em A7 | F#7 | Em F#7 | Bm | Em F#7 | G | N | D A7 | D A7 | D E7 | A7 | G D/F# | Em A7 | F#7 | Gm F7 | Bb | F/A | Eb | Bb/D | Cm7 F7 | Gm Em7b5 | F#7 | Bm | N | D | Em6 F#7 | B |
+f: mf | zh. zq. zq F#4e' | B4e' D5e' F#5e' B5q.> A5q' F#5e' ( G5e F#5e E5e ) | F#5q. D5q' B4e' C#5q. zq F#4e' | B4e' D5e' F#5e' B5q.> C#6q' A5e' ( B5e A5e G5e ) | F#5h. zh. | mp G5q' E5e' ( F#5e E5e D5e ) E5q' C#5e' ( D5e C#5e B4e ) | C#5q. A#4q' F#4e' F#5q. zq F#5e' | ( G5e F#5e E5e ) ( B5e A5e G5e ) ( F#5e E5e D5e ) A#4q' C#5e' | B4q. zq. zh. | cresc ( G5e F#5e E5e B5q. ) ( C#6q. A#5q. ) |
+f: f | B5h.> zh. | pp zq. zq B4e' D5q' ze zq. | Z | mp zh. zq. ze A5e' G5e' | F#5q' ze zq. zq G#5e' E5q' ze | zq ( E5e A5q. ) ( G5e F#5e E5e ) C#5q' E5e' |
+f: p | ( B5h. A5h. ) | ( G5h. E5h. ) | cresc ( C#6h. A#5h. ) | ( Bb5h. C6h. ) | f ( D6h. Bb5h. | A5q. G5q. F5h. ) | mf ( G5h. Eb5q. G5q. | F5h. D5h. ) | cresc ( Eb5q. F5q. G5q. A5q. | Bb5h. G5h. ) | ( F#5h. C#5h. ) |
+f: f | B5q.'> zq. zh. | p B4e' D5e' F#5e' B5h._ B5q. | ( A5q F#5e G5e F#5e E5e F#5h. ) | ( E5q. D5q. C#5h. ) | D#5h._ D#5h. |
+p: p | Z | zq [B3 D4]e' zq. zq D4e' zq. | zq [B3 D4]e' zq. zq [A#3 E4]e' zq. | zq [B3 F#4]e' zq. zq E4e' zq. | zq. mp ( D5e F#5e A5e D6q' ) ze zq. | p zq [B3 G4]e' zq. zq C#4e' zq. | zq [A#3 E4]e' zq. zq C#4e' E4q' ze | zq [B3 G4]e' zq. zq A#3e' zq. | mf B4e' D5e' F#5e' B5q.> A5q' F#5e' G5q. | cresc ( E5e G5e B5e E6q' ) ze [E5 A#5]q.' [E5 A#5]q.' |
+p: f | [G4 B4 D5]q.'> zq. zh. | Z | mp zq. [F#4 A4]e' zq zq. G4e' zq | zq. A4e' zq zq. G4e' zq | zq. [F#4 A4]e' zq zq. G#4e' zq | zq. [G4 C#5]e' zq G4q' ze zq. |
+p: f | G4e' B4e' D5e' G5q.> F#5q' D5e' E5q. | E5q. B4q. A4q. C#5q. | F#4e' A#4e' C#5e' F#5q.> E5q' C#5e' D5q. | cresc Bb4q. D5q. A4q. C5q. |
+p: p | ( Bb3e D4e F4e Bb4q. ) zh. | ( A3e C4e F4e A4q. ) C5h. | ( Bb3e Eb4e G4e Bb4q. ) zh. | ( Bb3e D4e F4e Bb4q. ) D4h. | ( C4e Eb4e G4e Bb4q. ) ( A4q. C5q. ) | ( Bb3e D4e G4e Bb4q. ) G4h. | cresc A#3q.' E4q.' [C#4 A#4]q.' [E4 C#5]q.' |
+p: f | [D4 F#4 B4]q.'> zq. zh. | Z | pp zh. ( D4e F#4e A4h ) | G4h. [E4 A#4]h. | ~[D#4 F#4 B4]h._ [D#4 F#4 B4]h. |
+p2: p | Z | B2q.' zq. zh. | B2q.' zq. zh. | B2q.' zq. zh. | D3q.' zq. zh. | E3q.' zq. zh. | F#2q.' zq. zh. | E3q.' zq. zh. | Z | Z | f D3q.'> zq. zh. | Z | Z15 | F#2q.'> zq. zh. | Z3 | pp [B1 F#2]h._ [B1 F#2]h. |
+b: mf | B1q. zq. F#2q. zq. | zq. B1q.' zq. A1q.' | zq. B1q.' zq. F#2q.' | zq. B1q.' zq. A1q.' | zq. D2q' ze F#2q' ze A2q' ze | zq. E2q.' zq. A1q.' | zq. F#2q.' zq. F#1q.' | zq. E2q.' zq. F#2q.' | B1q' ze F#2q' ze B2q' ze F#2q' ze | cresc E2q' E2e' E2q' ze F#2q' F#2e' F#2q' ze |
+b: f | G2q.'> zq. zh. | Z | mf D2e' F#2e' A2e' D3q.> C#3q' A2e' B2e' A2e' G2e' | A2q. F#2q' D2e' E2q. zq A1e' | D2e' F#2e' A2e' D3q.> E3q' C#3e' D3e' C#3e' B2e' | A2h. zq. A2q' ze |
+b: mp | G1q. D2q. F#1h. | E2h. A1q. E2q. | F#1q. C#2q. F#2h. | G1h. F1q. C2q. | Bb1h. zh. | A1h. F1h. | Eb2h. Bb1h. | D2h. Bb1h. | C2h. F1h. | G1h. E2h. | cresc F#1q.' F#1q.' F#2q.' F#1q.' |
+b: f | B1q.'> zq. zh. | Z | p zh. D2q. F#2q. | E2h. F#2h. | B1h. zh. |

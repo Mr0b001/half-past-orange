@@ -1,0 +1,24 @@
+# idea: the smell sings a habanera through the letter slot and the queue can only answer with its nose: two short breaths in, never one out; when the shutter goes up, everybody breathes out at last, in the major
+# plan: 0 the cat, first in the queue, sniffs; 3.7 the smell: flute, C minor; 18.7 Omar kneads the same song, bassoon, the flute curls round him; 26 round the corner: A flat, piano sings; 37 noses only, over one low G, each closer to the next; 46.4 the whole street holds its breath; 48.5 shutter: C major, one long breath out; the cat goes in first
+# tune: a curl of a half step under a long note, a lean, and a hole for the nose; the third time it opens to the sixth
+key C minor
+transpose -1
+meter 2/4
+tempo 66
+start 0.5
+hit 48.5 = 27.1
+chords: | Cm | Cm | Cm | G7/D | G7/B | Cm | Fm/Ab | Cm/G | G7 | Cm | Cm | G7/D | G7/B | Cm C7 | Ab | Ab7/Gb | Db/F | Dbm6/E | Ab/Eb | Eb7 | G7 | Ab/G | G7 | Cm/G | Ddim7 | G7 | C | F | Dm7 G7 | C | C |
+f: mp | Z | zq ze ( G4e | C5e. B4s C5e Eb5e | D5q. ) ( G4e | B4e. A4s B4e D5e | C5q. ) ( C5e | cresc Eb5e. D5s Eb5e Ab5e | G5q F5e Eb5e | dim D5e. C5s B4e D5e | C5q ) zq |
+f: pp | zq ( G5e3 Ab5e3 G5e3 | F5q. ) ze | zq ( F5e3 G5e3 F5e3 | Eb5q E5q ) | ( Eb5h | Gb5q. ) ze | zq ( F5e. Eb5s | Db5q. ) ze | zq ( Eb5e. F5s | G5q ) zq |
+f: p | Z | zq ( F5s Ab5s ) C6e' | Z | ze ( Eb5s G5s ) C6e' ze | ( Ab5s B5s ) D6e' ze ( Ab5s B5s | cresc D6e' ) ze zq | ff ( G5q.> E5e | A5e. G#5s A5e C6e | dim B5e A5e G5e F5e | p E5h | E5q ) zq |
+r: mp | Z | Z | zq zs ( Eb3s G3e' ) | zq zs ( F3s Ab3e' ) | zq zs ( D3s F3e' ) | zq zs ( Eb3s G3e' ) | ( C3h | Eb3q G3q ) | F3q' zq | zq ze ( G3e |
+r: mf | C4e. B3s C4e Eb4e | D4q. ) ( G3e | B3e. A3s B3e D4e | C4q Bb3q ) | p ( Ab3q. Eb3e | Gb3q. ) ze | ( Ab3q. F3e | E3q. ) ze | ( Eb3q. C3e | Db3q. ) ze |
+r: p | zq ( B2s D3s ) F3e' | Z | zs ( D3s F3s ) zs zq | ( Eb3s G3s ) C4e' ze ( Eb3s G3s | C4e' ) ze ( F3s Ab3s ) C4e' | cresc ( B3s D4s ) F4e' zq | f ( E4q.> C4e | F4e. E4s F4e A4e | dim G4e F4e D4e B3e | p C4h | G3q ) zq |
+v: mp | zq zs ( C4s Eb4e' ) | zs ( C4s Eb4s ) zs G4e' ze | Z | zq zs B4s' D5e' | Z | zq zs C5s' Eb5e' | Z | Z | zq G4s' B4s' D5e' | Z4 | Z | Z | zq zs Ab4s' C5e' | Z | zq zs Ab4s' B4e' | Z | zq zs G4s' Bb4e' |
+v: mp | ( G4s B4s ) D5e' zq | zq ze ( F4s Ab4s | C5e' ) ze ( G4s B4s ) D5e' | zq ze ( G4s C5s | Eb5e' ) ze zq | cresc zq zq | Z | Z | Z | p zs ( E4s G4s ) zs C5e' ze | zq C4e' ze |
+p: p | zq [Eb4 G4]e' ze | zq [Eb4 G4]e' ze | ze G4e' zq | ze F4e' zq | ze F4e' zq | ze Eb4e' zq | ~[C4 F4 Ab4]q. ze | ~[C4 Eb4 G4]q. ze | [B3 F4]e' ze [B3 F4]e' ze | ze ( G4s C5s Eb5e' ) ze |
+p: p | ze Eb4e' ze Eb4e' | ze [F4 B4]e' zq | ze F4e' ze D4e' | Eb4e' ze [E4 Bb4]e' ze | mf ( C5e. B4s C5e Eb5e | Db5q. ) ( Bb4e | Ab4e. G4s Ab4e Db5e | Bb4q. ) ( Ab4e | C5e. Bb4s Ab4e C5e | Bb4q G4q ) |
+p: pp | ze [D4 F4]e' zq | [C4 Eb4]e' ze zq | ze [B3 F4]e' zq | [C4 Eb4]e' ze zq | [D4 F4 Ab4]e' ze zq | cresc [D4 F4 B4]e' ze zq | f ~[G4 C5 E5]q. G4e' | ~[A4 C5 F5]q. A4e' | dim [F4 A4 D5]q [F4 B4]q | p ze ( G4s C5s E5e G5e | C5q ) zq |
+p2: p | C2e. G2s C3e' G2e' | C2e. G2s C3e' G2e' | C2e. G2s C3e' G2e' | D2e. G2s B2e' G2e' | B1e. G2s B2e' G2e' | C2e. G2s C3e' Eb3e' | Ab1e. F2s C3e' F2e' | G1e. Eb2s C3e' G2e' | G1e. D2s B2e' G2e' | C2e. G2s C3e' ze |
+p2: p | C2e. G2s C3e' G2e' | D2e. G2s B2e' G2e' | B1e. G2s D3e' G2e' | C2q' Bb1q' | Ab1e Eb2e C3q | Gb1e Eb2e C3q | F1e Db2e Ab2e Db3e | E2e Bb2e Db3q | Eb2e C3e Ab3q | Eb2e Bb2e Db3q |
+p2: pp | G1e. G2s zq | G1e. G2s zq | G1e. G2s zq | G1e. G2s zq | G1e. G2s zq | cresc G1e' ze zq | mp C2e. G2s E3e C3e | F2e. C3s A3e F3e | dim D2q G2q | p C2e. G2s E3e C3e | [C2 G2]q zq |

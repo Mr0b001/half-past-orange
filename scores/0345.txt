@@ -1,0 +1,34 @@
+# idea: five toes, five beats in the bar; the mosquito tastes one beat after the other until she has found her favourite
+# plan: 0 she whines and touches down, flute over five plucked toes, E flat minor; 13 she sits; 17.3 she sniffs, darts and dry toes, C, A, F, B flat; 29 the same toe again and again; 33.5 the drink: a long note, chords that grow fat; 37.6 the toes curl: a rush down, a hole; 39.6 blanket: the tune in the left hand, muffled, she looks a semitone beside it; 50 five toes peep out one by one; 54 she is still there
+# tune: a long whine, three wobbling notes and a landing; the second landing is higher
+# heard: a mosquito inspects five toes, drinks, they hide, they come back too early
+key E minor
+transpose -1
+meter 5/4
+tempo 145
+start 0.5
+ped beat
+hit 33.5 = 17.1
+hit 39.6 = 20.1
+hit 50.0 = 25.1
+chords: | Em | Em | Am | B7 | Em | C | F#7 | B7 | C | A7 | F | Bb | D7 | G | F#7 | B7 | Em | Em9 | N | Fm | Fm | Dbmaj7 | C7 | B7 | Em | Em | E |
+f: mf | ( B4q. C5e B4e A#4e ) E5q' zq | ( B4q. C5e B4e A#4e ) G5q'> zq | ( C5e. B4s C5e E5e ) A5q' ( G5e F#5e ) E5q' | ( F#5q D#5q ) B4q' zh | ( B4q. C5e B4e A#4e ) E5q' B5q'> | ( C6e B5e G5q ) E5q' zh | mp ( A#4e. B4s C#5e E5e ) G5q' F#5q' zq | ( D#5e E5e F#5e D#5e ) B4q' zh |
+f: mf | zq ( G5s A5s G5e' ) zq ( E5s F5s E5e' ) zq | zq ( G5s A5s G5e' ) ze A5e' ( C#6s B5s A5e' ) zq | ( C5q. Db5e C5e B4e ) F5q' zq | zq ( D5s Eb5s D5e' ) zq ( F5s G5s F5e' ) Bb5q' | ( A4q. Bb4e A4e G#4e ) D5q' F#5q'> | ( B5e A5e G5q ) D5q' zh | p ze C#5e' zq ( E5s F#5s E5e' ) zh | ( D#5e E5e D#5e' ) ze zh. |
+f: mf | B5w_ B5q_ | dim B5h. ( C6e B5e' ) zq | ff E6e'> ze zw |
+f: p | zq ze ( C5e B4e' ) ze zh | ( C5q. Db5e C5e B4e ) F5q' zq | zh ( Ab4e Bb4e C5q' ) zq | ( E5q G4q ) Bb4q' zh | ( D#5e E5e D#5q' ) zh. |
+f: p | Z | ( B4q. C5e B4e A#4e ) E5q' zq | Z |
+p: p | zq [E4 G4]q' zh [E4 G4]q' | zq [E4 G4]q' zq [B3 E4]q' zq | zq [E4 A4]q' zh [C4 E4]q' | zq [D#4 A4]q' zq D#4q' F#4q' | zq [E4 G4]q' zh [E4 G4]q' | zq [E4 G4]q' zq [E4 C5]q' [E4 G4]q' | zq [E4 A#4]q' zh [E4 A#4]q' | zq [D#4 A4]q' zq A4e' F#4e' D#4q' |
+p: mf | C4q' zq E4q' zq G4q' | C#4q' zq E4q' zq G4q' | zq [A3 F4]q' zq [A3 F4]q' C5q' | D4q' zq F4q' zq zq | zq [C4 F#4]q' zq [C4 F#4]q' A4q' | zq [B3 G4]q' zq B4e' D5e' G5q' | A#4q' zq A#4q' A#4q' zq | A4q' zq A4q' zh |
+p: p | zq [E4 G4]q' zq [E4 G4]q' zq | cresc [E4 G4 B4]q' zq [E4 F#4 G4 B4]q' ze [E4 G4 B4]e' [E4 G4 B4]q'> | mf ze ( D5s B4s G4s E4s D4s B3s ) G3q'> zh |
+p: pp | zq [Ab3 C4]q' zq [Ab3 C4]q' zq | Z | zq [Ab3 F4]q' zq [Ab3 F4]q' zq | zh. [Bb3 E4]q' zq | zq [A3 D#4]q' zh. |
+p: p | E4q' G4q' B4q' D5q' E5q' | zh. zq G4q' | zq ~[G#3 B3 E4]w |
+p2: p | E2q' zq B2q' zh | E2q' zq B2q' zq G2q' | A2q' zq E3q' zh | B2q' zq F#2q' zh | E2q' zq B2q' zh | C3q' zq G2q' zh | F#2q' zq C#3q' zh | B2q' zq F#2q' zh |
+p2: p | Z | Z | F2q' zq C3q' zh | mf ( F2q. Gb2e F2e E2e ) Bb2q' zq | p D2q' zq A2q' zh | G2q' zq D3q' zh | F#2q' zh. zq | B1q' zh. zq |
+p2: p | E2h. zh | E2h. zh | zh ze E2e'> zh |
+p2: mp | ( C3q. Db3e C3e B2e ) F3q' zq | ( C3q. Db3e C3e B2e ) Ab3q' zq | ( Db3e. C3s Db3e F3e ) Bb3q' ( Ab3e Gb3e' ) zq | ( G3q E3q ) C3q' zh | p ( B2e C3e B2e A2e ) F#2q' zh |
+p2: p | Z | E2q' zh. zq | [E2 B2]h. zh |
+b: mp | E2q' G2q' B2q' zq E2q' | E2q' zq G2q' B2q' zq | A2q' zq C3q' E2q' zq | B1q' zq zq F#2q' A2q' | E2q' G2q' B2q' zq D3q' | C3q' zq G2q' zq E2q' | F#2q' zq A#2q' C#3q' zq | B2q' zq F#2q' zq B1q' |
+b: mp | C2q' zh. zq | A1q' zh. zq | F2q' zq A2q' C3q' zq | Bb1q' zh. zq | D2q' zq F#2q' A2q' zq | G2q' zq B2q' zq D2q' | F#2q' zh. zq | B1q' zh. zq |
+b: mf | E2q' zq ( E2e G2e' ) zq ( G2e B2e' ) | zq ( G2e B2e' ) zq ( B2e E3e' ) zq | Z |
+b: p | Z | F2q' zh. zq | Db2q' zh. zq | C2q' zh. zq | B1q' zh. zq |
+b: p | Z | zh. zq E2q' | E2q' zw |

@@ -1,0 +1,17 @@
+# idea: gossip is a tune that chatters on one note and then leaps to the interesting part; in the fog the same gossip becomes a secret, and coming out nobody remembers who began
+# plan: 0 two chords, a door; 5 bassoon tells it, each time a little higher; 17 the fog closes: long lines, a diminished door; 28 piano, D flat, very soft: what they really say; 42 out of the water, briskly; 51 a wrong note, then the right one
+# tune: two short notes, a turn, and a leap of a sixth to a note that is enjoyed
+key F major
+meter 4/4
+tempo 105
+start 0.5
+transpose -1
+hit 17.0 = 8.1
+hit 42.3 = 19.1
+chords: | F6 | F#dim7 | F | C/E | Gm7 | F/A | Bb | F/C | C#dim7 | Dm7 | G7 | C7sus4 | Db | Db/F | Ebm7 | Db/Ab | Gm7b5 | C7 | F | C/E | Bb | C7 | F | F |
+r: mf | Z2 | zq C3e' C3e' ( D3e C3e A3q | G3h. ) zq | zq D3e' D3e' ( E3e D3e Bb3q | A3h. ) zq | zq F3e' F3e' ( G3e F3e D4q | C4h. A3q ) | ( Bb3h G3h ) | ( A3h. F3q ) | ( F3q. G3e A3q B3q ) | dim C4h. zq |
+r: pp | Z | zh zq ( Ab3q | Gb3h Eb3h ) | F3h. zq | ( Db3h. Bb2q ) | C3h zh | mf zq C3e' C3e' ( D3e C3e A3q | G3h. ) zq | zq F3e' F3e' ( G3e F3e D4q | C4h Bb3q G3q ) | G#3h.* A3q_ | A3h zh |
+p: p | ~[A4 C5 D5]h. zq | ~[A4 C5 Eb5]h. zq | zq. [A4 C5]e' zh | zq. [G4 C5]e zq [G4 C5]q | zq. [G4 D5]e' zh | zq. [A4 C5]e zq [A4 F5]q | zq. [Bb4 D5]e' zh | pp ~[A4 C5 F5]h. zq | zq ~[G4 C#5 E5]h. | zh ~[F4 C5]h | zq ~[F4 B4]h. | zh ~[F4 Bb4]h |
+p: mp | zq Ab4e Ab4e ( Bb4e Ab4e F5q | Eb5h Db5h ) | zq Bb4e Bb4e ( Db5e Bb4e Gb5q | F5h. ) zq | ( F5q. Eb5e Db5q Bb4q ) | dim ( E5h Bb4h ) | p zq. [A4 C5]e' zq [A4 C5]e' ze | zq. [G4 C5]e zh | zq. [Bb4 D5]e' zq [Bb4 D5]e' ze | zq. [E4 Bb4]e zh | Z | zq ~[A4 C5 F5]h. |
+p2: p | F2w | F#2w | F2q. C3q. F2q | E2q. C3q. zq | G2q. D3q. G2q | A2q. F3q. zq | Bb2q. F3q. Bb2q | C2w | C#2w | D2h. A2q | G2w | C2h. zq |
+p2: pp | Db2q. Ab2q. F3q | F2q. Db3q. zq | Eb2q. Bb2q. Gb3q | Ab2q. F3q. zq | G2h. Db3q | C2h. zq | p F2q. C3q. F2q | E2q. C3q. zq | Bb2q. F3q. Bb2q | C3q. G2q. C2q | F2h. zq | zh. F2q |

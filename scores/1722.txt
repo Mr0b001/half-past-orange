@@ -1,0 +1,35 @@
+# idea: the shade is the bass: under a lazy bossa it creeps nearer by half steps, and whenever it has arrived she moves her tune a minor third along; four such moves go once round the roof and she lies where she began, only now the bass has the tune, and it is quite pleasant there
+# plan: 0 D major, flute; 7.2 the bass creeps; 9.3 F major; 21.4 A flat: the piano drags the tune, flute answers from the mattress; 32.6 the last strip, B major, hardly a breath; 40.6 smoke, D minor: the bass sings; 48.7 D major, she joins him
+# tune: a long note that slips down two steps, two lazy notes from below, a long one again
+key D major
+meter 4/4
+tempo 114
+start 0.5
+hit 9.3 = 5.1
+hit 21.4 = 11.1
+hit 32.6 = 16.1
+hit 40.6 = 20.1
+chords: | Dmaj7 | Bm7 | Em7 | A7 | Fmaj7 | Dm7 | Gm7 | C7 | F | Eb7 | Abmaj7 | Fm7 | Bbm7 | Eb7 | F#7 | B | G#m7 | C#m7 | A7 | Dm | Bb | Gm6 | A7 | Dmaj7 | Em7 A7 | Bbmaj7 | D |
+f: mf | ( F#5q.> E5e D5q ) ( A4e B4e | D5q. B4e ) zq ( A4e B4e | D5e E5q D5e F#5q. E5e_ | dim E5h. ) zq |
+f: mf | ( A5q.> G5e F5q ) ( C5e D5e | F5q. D5e ) zq ( C5e D5e | F5e G5q F5e A5q. G5e_ | G5q. ) ( E5e G5e Bb5q A5e_ | A5q. G5e ) ( F5e C5e F5q' ) | Z |
+f: p | Z | zh ze ( F5e Ab5e C6e | Db6q. Bb5e ) zh | zh ze ( Eb5e G5e Bb5e | A#5h. ) zq |
+f: pp | ( D#5q. C#5e B4q ) ( F#4e G#4e | B4q. G#4e ) zq ( F#4e G#4e | B4e C#5q B4e D#5q. C#5e_ | C#5h. ) zq |
+f: p | Z2 | zh ze ( D5e E5e G5e | E5h. ) zq | mp ( F#5q.> E5e D5q ) ( A4e B4e | D5e E5q D5e F#5q E5q | dim D5w_ | D5h. ) zq |
+b: mp | D2q. A2e A2q. D2e | B1q. F#2e F#2q. B1e | E2q. B2e B2q. E2e | cresc A2q Bb2q B2q C3q |
+b: mp | F2q. C3e C3q. F2e | D2q. A2e A2q. D2e | G2q. D3e D3q. G2e | C2q. G2e G2q. C2e | F2q. C3e A2q. F2e | cresc E2q F2q F#2q G2q |
+b: mp | Ab2q. Eb3e Eb3q. Ab2e | F2q. C3e C3q. F2e | Bb1q. F2e F2q. Bb1e | Eb2q. Bb2e Bb2q. Eb2e | cresc F#2q G2q G#2q A#2q |
+b: pp | B1h. zq | G#1h. zq | C#2h. zq | cresc A1q A#1q B1q C#2q |
+b: f | ( F3q.> E3e D3q ) ( A2e Bb2e | D3q. Bb2e ) zq ( A2e Bb2e | D3e E3q D3e F3q. E3e_ | dim E3q ) A2q G2q E2q |
+b: mp | D2q. A2e A2q. D2e | E2q. B2e A2q C#3q | Bb1h zq ( A2e B2e | D3h. ) zq |
+p: p | ze [C#4 F#4]e' zq ze [C#4 F#4]e' zq | [D4 F#4]e' zq [D4 F#4]e' zh | ze [D4 G4]e' zq ze [D4 G4]e' zq | [C#4 G4]e' zq [C#4 G4]e' ( E4e G4e C#5q' ) |
+p: p | ze [E4 A4]e' zq ze [E4 A4]e' zq | zh. [F4 A4]q' | ze [F4 Bb4]e' zq ze [F4 Bb4]e' zq | zh. [E4 Bb4]q' | ze [F4 C5]e' zh. | mf ( Db5e Bb4e G4e Db4e ) ( Eb4e G4e Bb4e Db5e ) |
+p: f | ( C5q.> Bb4e Ab4q ) ( Eb4e F4e | Ab4q. F4e ) zq ( Eb4e F4e | Ab4e Bb4q Ab4e C5q. Bb4e_ | Bb4q. ) ze zh | zq ( E4e F#4e A#4e C#5e E5q' ) |
+p: pp | ~[D#4 F#4]h. zq | ~[B3 D#4 F#4]h. zq | ~[E4 G#4]h. zq | [C#4 G4]h zh |
+p: pp | zh ( D5e3 F5e3 A5e3 D6e3 A5e3 F5e3 ) | zh ( D5e3 F5e3 Bb5e3 F5e3 D5e3 Bb4e3 ) | ( Bb4e3 E5e3 G5e3 ) zq zh | zh ( G4e3 C#5e3 E5e3 G5q' ) |
+p: p | ze [C#4 F#4]e' zq ze [C#4 F#4]e' zq | [D4 G4]e' zq [D4 G4]e' [C#4 G4]e' zq. | pp ~[D4 F4 A4]h zh | ~[F#4 A4]h. zq |
+p2: p | zh A3q F#3q | A3h. zq | zh B3q G3q | zq ( G3q G#3q A3q ) |
+p2: p | zh C4q A3q | C4h. zq | zh D4q Bb3q | Bb3h. zq | zh C4q A3q | [G3 Bb3]h zh |
+p2: p | ze [G3 C4]e' zq ze [G3 C4]e' zq | [Ab3 C4]e' zq [Ab3 C4]e' zh | ze [Ab3 Db4]e' zq ze [Ab3 Db4]e' zq | [G3 Db4]e' zq [G3 Db4]e' zh | [E3 A#3]h zh |
+p2: pp | [F#2 D#3]h. zq | [D#3 B3]h. zq | [G#2 E3]h. zq | [E3 G3]h zh |
+p2: pp | [A3 D4]w | [Bb3 D4]w | [Bb3 E4]w | [G3 C#4]h zh |
+p2: p | zh A3q F#3q | B3h A3h | pp [F3 A3]h zh | [D3 A3]h. zq |

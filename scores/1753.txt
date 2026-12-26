@@ -1,0 +1,21 @@
+# idea: the band stops exactly when the tape does; what goes on is two heartbeats, and from them the two invent the song again, half as loud and better
+# plan: 0 bass and off-beats, no tune; 4 pizzicato swing, an octave jump; 28 the tape is over: heartbeat only; 33 single notes, his and hers, flute; 45 they smile: the tune again, tiny, walking bass; a wrong E flat, then D
+# tune: a lazy D, an octave jump off the beat, a fall through the blue note
+key D minor
+meter 4/4
+tempo 134
+swing .62
+start 0.5
+hit 28.0 = 16.1
+hit 45.0 = 25.1
+chords: | Dm7 | Dm7 | Dm7 | Dm7 | Em7b5 | Eb7 | Dm7 | F7 | Bbmaj7 | A7 | Dm7 | Dm7 | Gm7 | Eb7 | Dm7 | N | N | N | Dm | Dm | Bbmaj7 | Bbmaj7 | Em7b5 | A7 | Dm7 | F7 | Bbmaj7 | Eb7 | Dm | Dm6 |
+b: mf | D2q A2q C3q A2q | D3q C3q A2q F2q | D2q F2q A2q B2q | C3q A2q G2q F2q | E2q G2q Bb2q A2q | Eb2q G2q Bb2q Eb2q | D2q F2q A2q D3q | F2h C3q B2q | Bb2q F2q D2q Bb1q | A1q C#2q E2q A2q | D2h zq A2q | D3q C3q A2q Ab2q | G2q Bb2q D3q G2q | Eb2h Bb2q E2q | D2q A2q D2q zq |
+b: p | Z | D2e' D2q. zh | Z | D2e' D2q. zh | zh D2e' D2q. | Bb1e' Bb1q. zh | Z | E2e' E2q. zh | A1e' A1q. zq C#2q |
+b: p | D2q F2q A2q D3q | F2h C3q zq | Bb2q F2q D2q Bb1q | Eb2h zq E2q | D2q A2q zh | D2h zh |
+v: mf | zq. A4e' zh | zq F4e' A4e' zq. G4e' | D4q' ze D5e' zq C5e' A4e' | ze Ab4e' G4e' F4e' D4q' zq | G4q' ze G5e' zq F5e' D5e' | ze Db5e' Bb4e' G4e' Eb4q' zq | D4e' F4e' A4e' D5e' zq F5q' | Eb5e' C5e' zq A4q' zq | D5q' ze D4e' zq F4e' A4e' | C#5e' E5e' ze G5e' zh | D4q' ze D5e' zq C5e' A4e' | ze Ab4e' G4e' F4e' A4q' zq | Bb4q' ze Bb5e' zq A5e' F5e' | ze Db5e' Bb4e' G4e' zh | F4e' E4e' D4q' zh |
+v: p | Z3 | zh. D4e' D5e' | Z2 | zh ze D4e' D5q' | Z2 |
+v: p | D4q' ze D5e' zq C5e' A4e' | ze Ab4e' G4e' F4e' zh | D5q' ze D4e' zq F4e' A4e' | G4e' Bb4e' Db5q' zh | zq A4e' F4e' zq Eb4q'>* | D4q' zq zh |
+p: p | Z2 | zq. [F3 C4 E4]e' zh | [F3 C4 E4]q. [F3 B3 E4]e' zh | zq [G3 Bb3 D4]q' zh | [G3 Db4 F4]q. [G3 Db4 F4]e' zh | zq [F3 C4 E4]q' zq. [F3 C4 E4]e' | zq. [A3 Eb4 G4]e' zh | [A3 D4 F4]q' zq zq [A3 D4 F4]q' | zq. [G3 C#4 E4]e' zq [G3 C#4 E4]q' | [F3 C4 E4]q. [F3 C4 E4]e' zh | zh zq. [F3 C4 E4]e' | zq [Bb3 D4 F4]q' zq [Bb3 D4 F4]q' | [G3 Db4 F4]q. [G3 Db4 F4]e' zh | [F3 A3 E4]q' zq zh |
+p: pp | Z4 | Z | ~[F3 A3 D4]w | Z | ~[G3 Bb3 D4]w | zh [G3 C#4 E4]h |
+p: pp | zq. [F3 C4 E4]e' zh | zh zq [A3 Eb4]q' | [A3 D4 F4]q. [A3 D4 F4]e' zh | zq [G3 Db4 F4]h zq | Z | zq ~[F3 B3 D4 A4]h. |
+f: p | Z17 | zh ( A5q. F5e | D5h ) zh | zh ( F5q. E5e | D5h. ) zq | zh ( D5q. F5e | Bb5h A5q G5q | E5h ) zh | Z | zh zq ( Eb5e C5e | D5h ) zh | Z3 |

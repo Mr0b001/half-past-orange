@@ -1,0 +1,29 @@
+# idea: the bass tangos for its supper and stamps on four so that the coins jump; everything worth having tonight arrives exactly on four too
+# plan: 0 bass has the tango, B flat minor, the kalimba is the coins; 15.2 on four the orange lands, five notes up like a sun, silence, a few coins roll; 19.5 A major, the accordion walks home happy; 32.4 on four a button and a sweet; the kalimba makes a tango of them, D flat; 40.5 the bass again in the great shadow, accordion against it; 49 on four the bow knocks: real? the orange answers, the bass tries it itself
+# tune: one long, a snap of two, a step, and a stamp on four
+key Bb minor
+meter 4/4
+tempo 126
+start 0.5
+hit 15.2 = 8.4
+hit 32.4 = 17.4
+hit 49.0 = 26.4
+chords: | Bbm | Gb | Cm7b5 | Bbm F7 | Bbm | Ebm7 | Ab7 | Db | Db6 | Db6 | A | C#m/G# | F#m | D Dm | A/E | Ab7 | Db |
+chords: | Db | Bbm7 | Gb F#m | Ab7 | Bbm | Gb7 | F7/A | Bbm C7 | Ebm7 Ab7 | Db | Db6 | Db6 |
+b: mf | Bb2q. ( A2s Bb2s ) Db3q' F2q'> | Gb2q. ( F2s Gb2s ) Bb2q' Db2q'> | C2q. ( Db2s Eb2s ) Gb2q' A2q'> | ( Bb2e A2e Ab2e G2e ) Gb2q' F2q'> | Bb2q. ( A2s Bb2s ) Db3q' Ab2q'> | Gb2q. ( Ab2s Bb2s ) Eb3q' Bb2q'> | Ab2q. Gb2e F2q' Eb2q'> | Db2q F2q Ab2q' zq |
+b: mp | Z | zq Db2q' zq F2e' G2e' | A2q. E2e C#2q' E2q'> | G#2q. E2e C#2q' G#1q'> | F#2q. C#2e A2q' F#2q' | D2q. A2e F2q' D2q'> | E2q. C#2e A1q' B1q' | C2q. Eb2e Gb2q' Ab2q' | Db2q' zh. |
+b: p | Db2q zq Ab2q' zq | Bb1q zq F2q' Ab2q' | Gb2q zq F#2q' C#2q' | Ab2q' Gb2q' F2q' Eb2q' |
+b: f | Bb1q. ( A1s Bb1s ) Db2q' F2q'> | Gb2q. ( F2s Gb2s ) Bb2q' E2q'> | A1q. ( C2s Eb2s ) F2q' A2q'> | ( Bb2e A2e Ab2e G2e ) Gb2e' F2e' E2q' | Eb2q' zh Ab1q'> |
+b: mp | Z | zq ( Db2e F2e Ab2e Bb2e ) Db3q | zh. Db2q'> |
+k: mp | zh. F5s' Db5s' ze | zh. Db5s' Bb4s' ze | zh. Eb5s' C5s' Gb4s' zs | zh. A4e' C5s' zs | zh. F5s' Db5s' Ab4s' zs | zh. Eb5s' Gb5s' ze | zh. C5s' Eb5s' ze | Z |
+k: p | zh ( Ab4e3 F4e3 Ab4e3 ) ( F4e3 Db4e3 Ab3e3 ) | Z | zh. E4s' C#4s' ze | Z | zh. A4s' F#4s' C#4s' zs | Z | zh. ( C#4e E4e | Gb4q' ) zh. | mp zh. Ab3e' F4e' |
+k: mf | Db4q. ( C4s Db4s ) F4q' Ab3q'> | Bb3q. ( C4s Db4s ) F4q' Db4q'> | ( Bb4q. Ab4e ) Gb4q' A3q'> | ( C4e Eb4e Gb4e C5e ) Eb4q' zq |
+k: mp | zh. F5s' Db5s' ze | zh. E5s' Db5s' Bb4s' zs | zh. Eb5s' C5s' A4s' zs | Z | Z | Z | Z | zh. F5s' Db5s' ze |
+a: mp | Z | zh ( Db5e Bb4e ) zq | Z | Z | zh ( F4e Ab4e Db5q_ | Db5q. C5e Bb4q Gb4q ) | ( C5q. Bb4e Ab4q ) ( Gb4e F4e | F4q ) zh. |
+a: mf | Z | zh. ze E4e | ( A4q. B4e C#5q E5q | G#4h. ) ( G#4e B4e | A4q. C#5e F#5q E5q | D5q. C#5e A4q F4q | E4q ) zq ( C#5e B4e A4q | Gb4q. Eb4e C4q ) zq | Z |
+a: p | Z | zh ( Ab4q F4q | Db4h ) ( C#5q A4q | Gb4h. ) zq |
+a: mf | ( Bb4q. C5e Db5q F5q | E5q. Db5e Bb4q ) zq | ( Eb5q. C5e A4q F4q | cresc G4q. Bb4e C5q E5q | Gb5q' ) zh. | Z | Z | p [F4 Ab4]q' zh. |
+p: p | zq [Db4 F4]e' ze [Db4 F4]q' zq | zq [Bb3 Db4]e' ze [Bb3 Db4]q' zq | zq [Eb4 Gb4]e' ze [Eb4 Gb4]e' [Eb4 Gb4]e' zq | [Db4 F4]q' zq [A3 Eb4]q' zq | zq [Db4 F4]e' ze [Db4 F4]q' zq | zq [Bb3 Db4]e' ze zh | zq [C4 Gb4]e' ze [C4 Gb4]q' zq | mf zh. ( Db5e3 F5e3 Ab5e3 |
+p: mf | Bb5e Db6e_ Db6h ) zq | Z | p zq [C#4 E4]e' ze zq [C#4 E4]e' ze | zq [B3 E4]e' ze zh | zq [A3 C#4]e' ze zq [A3 C#4]e' ze | zq [A3 D4]q' [A3 D4]q' zq | zq [C#4 E4]e' ze zh | zq [Gb3 C4]e' ze [Gb3 C4]q' zq | Z |
+p: pp | zq ~[F4 Ab4 Db5]q zh | zq ( F5e Db5e Ab4q ) zq | zq [Bb3 Db4]q' zq [A3 C#4]q' | zq [C4 Gb4]q' zh |
+p: mp | zq [Db4 F4]e' ze [Db4 F4]q' zq | zq [Bb3 E4]e' ze [Bb3 E4]q' zq | zq [C4 Eb4]e' ze [C4 Eb4]q' zq | [Db4 F4]q' zq [Bb3 E4]q' [Bb3 E4]q' | [Bb3 Db4 Gb4]q' zh. | mp zq ( Db5e F5e Ab5e Bb5e Db6q ) | zh. ~[F4 Bb4]q | zh. [Ab3 F4]q' |

@@ -1,0 +1,22 @@
+# idea: the belt limps in five and stamps the same bar on every rabbit; one of them turns its bar round and plays it backwards, that is, looks back, and the belt has to wait for it
+# plan: 0 bass, two bars; 4.7 the belt: two violins with a hole that moves; flute, one bar for every rabbit; 18 B minor, ears are put on; 31 the hero under the glove: the belt stops, the flute turns the bar round, D major; 40 passed! A major, the backwards tune over the belt; 51 everybody stops, the violin goes on for a bar
+# tune: long, short, a hop, two small steps, in five; backwards it becomes the prettier one
+key F# minor
+meter 5/4
+tempo 133
+start 0.3
+hit 31.0 = 15.1
+hit 40.0 = 19.1
+chords: | F#m | F#m | F#m | Bsus2 | F#m | E | D | C#7sus4 | Bm | A | Gmaj7 | F#sus4 | G#m7b5 | C#7 | N | D | Bm7 | E7sus4 | A | D | F#m | Bm7 | E7sus4 E7 | A | A |
+b: mf | F#2q' zq C#3q' F#2q' zq | F#2q' zq C#3q' E3e' C#3e' zq | F#2q' zq C#3q' F#2q' zq | B2q' zq F#2q' B2q' zq | F#2q' zq C#3q' A2q' F#2q' | E2q' zq B2q' E2q' zq | D2q' zq A2q' D3q' zq | C#2q' zq G#2q' C#3q' C#2q' |
+b: mf | B1q' zq F#2q' B2q' zq | A1q' zq E2q' A2q' E2q' | G2q' zq D2q' G2q' zq | F#2q' zq C#2q' F#2q' zq | G#2q' zq D2q' G#2q' B2q' | C#3q'> zq G#2q'> C#2q'> zq |
+b: p | Z | D2w zq | B1h zq F#2h | E2h. zh |
+b: mf | A1q' zq E2q' A2q' zq | D2q' zq A2q' F#2q' zq | F#2q' zq C#3q' F#2q' zq | B1q' zq F#2q' B2q' zq | E2q' zq B2q' E2q' E2q' | A1q'> zq E2q' A2q'> zq | Z |
+v: p | Z2 | A4e' C#5e' zq F#5e' C#5e' A4e' ze C#5q' | B4e' C#5e' F#5e' zq C#5e' B4e' ze F#4q' | zq A4e' C#5e' F#5e' ze C#5e' A4e' zq | G#4e' B4e' E5e' B4e' zq G#4e' B4e' E5q' | A4e' D5e' zq F#5e' D5e' ze A4e' D5q' | G#4e' C#5e' F#5e' ze C#5e' G#4e' zh |
+v: p | B4e' D5e' F#5e' D5e' ze B4e' D5q' zq | A4e' C#5e' ze E5e' C#5e' A4e' zq E5q' | ze B4e' D5e' F#5e' zq D5e' B4e' G4q' | F#4e' B4e' C#5e' ze F#5e' C#5e' zq B4q' | cresc B4e' D5e' F#5e' B5e' ze F#5e' D5e' ze B4q' | mf [B4 E#5]q'> zq [B4 E#5]q'> [B4 E#5]q'> zq |
+v: p | Z | zh. F#4q' A4q' | zh. F#4q' D5q' | zh E4e' G#4e' B4e' D5e' E5q' |
+v: mp | C#5e' E5e' zq A5e' E5e' C#5e' ze E5q' | D5e' F#5e' A5e' zq F#5e' D5e' ze A4q' | A4e' C#5e' F#5e' C#5e' zq A4e' C#5e' F#5q' | B4e' D5e' zq F#5e' D5e' ze B4e' D5q' | B4e' E5e' A5e' ze G#5e' E5e' ze D5e' B4q' | C#5q'> zq E5q' A5q'> zq | C#5e' E5e' zq A5e' E5e' C#5e' A4e' zq |
+f: mf | Z2 | F#5q. A5e' C#6q' ( B5e A5e ) G#5q' | F#5q. B5e' C#6q' ( B5e F#5e ) C#5q' | F#5q. A5e' C#6q' ( B5e A5e ) G#5q' | E5q. G#5e' B5q' ( A5e G#5e ) E5q' | F#5q. A5e' D6q' ( C#6e A5e ) F#5q' | ( G#5h F#5q ) C#5q' zq |
+f: mf | D5q. F#5e' B5q' ( A5e F#5e ) D5q' | C#5q. E5e' A5q' ( G#5e E5e ) C#5q' | B4q. D5e' G5q' ( F#5e D5e ) B4q' | ( C#5h B4q ) F#4q' zq | cresc D5q. F#5e' B5q' ( D6e B5e ) G#5q' | f B5q'> zq G#5q'> E#5q'> zq |
+f: mp | zq ( G#5q A5e B5e C#6q' ) zq | ( A5q F#5e A5e D6q'> ) A5e' F#5q. | zq ( F#5q A5e B5e D6h ) | ( B5q A5e B5e E6q'> ) B5e' G#5e' E5q' |
+f: f | ( G#5q A5e B5e C#6q'> ) A5e' F#5q. | zq ( F#5e A5e D6q'> ) A5e' ( F#5q. | A5q ) ( G#5e A5e C#6q'> ) A5e' ( F#5q. | D5q ) ( F#5e A5e B5q'> ) D6e' ( B5q. | A5q ) ( B5e A5e G#5q' ) B5e' ( E5q. | A5q'> ) zq C#6q' A5q'> zq | Z |

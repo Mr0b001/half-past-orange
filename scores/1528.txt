@@ -1,0 +1,23 @@
+# idea: the poet has practised his sob, a half step down, for a hundred years and plays it as a tango; the sparrow sings the same half step the other way round, and there it is a smile
+# plan: 0 accordion, D minor, the sob and three proud steps; 9 sparrow (flute) copies him, far too quick; 23.3 a drop falls off the nose, straight into his pause; 25 he begins again, bigger, B flat, G minor; 33.4 a second drop, on the top note: nothing; 35 the sparrow, slowly, F major, a half step up; 42 he tries it, low; 46 he looks down, the two together; 55 a small bow
+# tune: a long sigh of a half step, a breath, three short proud steps up to the next sigh
+key D minor
+meter 4/4
+tempo 117
+start 0.5
+hit 23.3 = 12.1
+hit 33.4 = 17.1
+ped half
+chords: | Dm | A7 | Dm/F | A7 | Gm | E7/G# | A7 | Dm | F/A | Bb | A7 | N | Bb | Bb/D Gm | Em7b5 | A7 | N | F | Bb/F | F | Db/F | F | Bb | G7/B | F/C | C7 | F | F |
+a: mf | ( Bb4q.> A4e ) ze A4e' D5e' F5e' | ( F5q.> E5e ) ze C#5e' D5e' E5e' | ( G5q.> F5e ) ze D5e' E5e' F5e' | ( C#5h. ) zq | ( C5q.> Bb4e ) ze G4e' Bb4e' D5e' | ( A4q.> G#4e ) ze B4e' D5e' F5e' | ( E5q. F5e G5e E5e C#5e A4e ) | D5q' A4q' D4q' zq |
+a: mf | ( Bb4q.> A4e ) ze C5e' F5e' A5e' | ( Gb5q.> F5e ) ze D5e' C5e' Bb4e' | ( A4q. G4e E4q' ) zq | Z | cresc ( Eb5q.> D5e ) ze D5e' F5e' Bb4e' | ( G5q.> F5e ) ze D5e' G5e' Bb4e' | f ( D5q.> C#5e ) ze E5e' G5e' Bb4e' | ( Bb4e A4e C#5e E5e A5q.> ) ze |
+a: mp | Z | Z | Z | Z | pp ( Ab4h. F4q ) | mp ( E4q. F4e ) ze A4e' C5e' F4e' | ( C#4q. D4e ) ze F4e' Bb4e' D5e' | ( F#4q. G4e ) ze B4e' D5e' F5e' | ( E5q. F5e C5q A4q | Bb4q. C5e G4q E4q | F4h. ) C4e' E4e' | F4q' zh. |
+f: mp | Z | Z | Z | Z | zq. ze ze D5e' ze G5e' | zh. ze ( F5s E5s ) | Z | zh. ze ( Bb5s A5s ) |
+f: mp | zq ze ( Bb5s A5s ) ze C6s' F5s' zq | zq ze ( Gb5s F5s ) ze D6s' Bb5s' zq | Z | zh ze ( G#5s A5s ) zq | Z | zq ze Bb5s' D6s' zh | Z | zh. ze ( G#5s A5s |
+f: mp | A5e' ) ze zh. | ( G#4q. A4e ) ze C5e' F5e' A5e' | ( A5q. Bb5e ) ( F5q D5q | E5q. F5e C5h ) | ( C5q. Db5e F5h ) | p ze C5e' A4e' ze zh | ( E5q. F5e D5h ) | ( C#5q. D5e B4h ) | mp ( G#5q. A5e F5q C5q | D5q. E5e Bb4q G4q | A4h. ) zq | zh. zq |
+p: p | zq [F3 A3 D4]q' [F3 A3 D4]q' [F3 A3 D4]q' | zq [G3 C#4]q' [G3 C#4]q' [G3 C#4]q' | zq [A3 D4]q' [A3 D4]q' [A3 D4]q' | zq [G3 E4]q' ( G4e E4e C#4e A3e ) | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [B3 D4]q' zq [B3 E4]q' | zq [G3 C#4]q' zq [G3 C#4]q' | [A3 D4]q' zq [F3 A3]q' zq |
+p: p | zq [A3 C4]q' [A3 C4]q' [A3 C4]q' | zq [Bb3 D4]q' [Bb3 D4]q' [Bb3 D4]q' | zq [C#4 E4]q' [C#4 E4]q' zq | D5e'> ze zh. | mp zq [Bb3 F4]q' [Bb3 F4]q' [Bb3 F4]q' | zq [Bb3 F4]q' zq [Bb3 D4]q' | cresc zq [Bb3 D4 G4]q' [Bb3 D4 G4]q' [Bb3 D4 G4]q' | mf [G3 C#4 E4]q' zq [G3 C#4 E4]q' zq |
+p: p | zh. zq | pp zq [A3 C4]h zq | zq [Bb3 D4]h zq | zq ( A3q C4q F4q ) | [Ab3 Db4]h. zq | p zq [A3 C4]q' zq [A3 C4]q' | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [B3 D4]q' zq [B3 F4]q' | mp zq [A3 F4]q' [A3 F4]q' [A3 F4]q' | zq [Bb3 E4]q' zq [Bb3 E4]q' | zq [A3 C4]q' zq [Bb3 C4]e' [Bb3 C4]e' | p [A3 C4 F4]h zh |
+b: mf | D2q'> zq A1q' ( C#2s D2s ) ze | E2q'> zq A1q' G1q' | F1q'> zq D2q' ( G#1s A1s ) ze | A1q'> zq E2q' zq | G1q'> zq D2q' ( F#2s G2s ) ze | G#2q'> zq E2q' B1q' | A1q'> zq C#2q' E2q' | D2q' A1q' D2q' zq |
+b: mp | A1q'> zq F2q' ( E2s F2s ) ze | Bb1q'> zq F2q' Bb1q' | A1q' zq A1q' zq | Z | mf Bb1q'> zq F2q' ( A1s Bb1s ) ze | D2q'> zq G2q' D2q' | cresc E2q'> zq Bb1q' ( D#2s E2s ) ze | f A1q' E2q' A1q' zq |
+b: p | Z | F1h. zq | F1h. zq | F1h C2h | F1h. zq | F1q' zq C2q' ( E2s F2s ) ze | Bb1q' zq F2q' zq | B1q' zq G2q' zq | mp C2q'> zq A1q' ( B1s C2s ) ze | C2q' zq C2q' G1q' | F1q' zq C2q' zq | F1q' zh. |

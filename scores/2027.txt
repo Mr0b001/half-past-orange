@@ -1,0 +1,19 @@
+# idea: five hundred birds have one thought and two voices; the man with the broom knew the piece already and hums the bass
+# plan: 0 two chords like a door; 3.5 the subject, bassoon; 9 flute answers, F minor walking down to C; 14 the ribbon: they swap half bars through the fifths; 29 the curtain closes: entries on top of each other; 37 opens in Ab; 46 they sit down one after the other; 53 the first bar, slower, alone
+# tune: a leap of a fifth and a tumble; the second half leans over the top and folds to the leading note
+key F minor
+meter 4/4
+tempo 82
+start 0.5
+hit 14.2 = 6.1
+hit 29.0 = 11.1
+hit 46.0 = 17.1
+rubato 4
+chords: | Db C | Fm Eb | Db C | Fm Eb | Db C | Bbm Eb7 | Ab Db | Gm7b5 C7 | Fm Bbm | Gm7b5 C7 | Fm Eb | Db C7 | Fm Bbm | Ab Eb7/G | Ab Db | Bbm7 Eb7 | Ab | Db | C5 | Fm |
+r: mf | Z | ( F3e C4e ) Bb3e' Ab3e' ( G3e Bb3e Eb3q ) | ( F3e Ab3e Db4e C4e ) ( Bb3e G3e E3q ) | mp ( Ab3q. F3e Eb3q G3q ) | ( F3q Ab3q G3h ) | mf ( Bb2e F3e ) Eb3e' Db3e' G3q' Bb3q' | ( Ab2e Eb3e ) Db3e' C3e' F3q' Ab3q' | ( G3e Bb3e Db4e Bb3e ) ( E3q C3q ) | F3q' Ab3q' ( F3e Bb3e ) Ab3e' G3e' | ( Bb3q. G3e C3q ) zq |
+r: mf | ( F3e C4e ) Bb3e' Ab3e' ( G3e Bb3e Eb3q ) | ( F3e Ab3e Db4e C4e ) ( Bb3e G3e E3q ) | ( Ab3q C4q ) ( Db4q. Bb3e ) | f ( C4e Ab3e ) Bb3e' C4e' ( Eb4e Bb3e G3q ) | mf ( C4q. Bb3e Ab3q F3q ) | ( Db3q F3q G3h ) | p Ab3h zh | pp zh zq F3e' Ab3e' | G3q' zq zh | mp ( F3q C4q Bb3e Ab3q. ) |
+f: mf | Z3 | ( F5e C6e ) Bb5e' Ab5e' ( G5e Bb5e Eb5q ) | ( F5e Ab5e Db6e C6e ) ( Bb5e G5e E5q ) | Db5q' F5q' ( Eb5e Bb5e ) Ab5e' G5e' | C5q' Eb5q' ( Db5e Ab5e ) G5e' F5e' | ( Bb5q. G5e E5e G5e Bb5q ) | ( Ab5e C6e ) Bb5e' Ab5e' Db5q' F5q' | ( Db5q. Bb4e E5q ) zq |
+f: mf | zh ( Bb4e Eb5e ) Db5e' C5e' | ( Ab4q F5q ) ( E5e G5e Bb5q ) | ( F5e C6e ) Bb5e' Ab5e' ( F5e Bb5e Db5q ) | f ( Eb5q Ab5q ) ( G5q. Bb5e ) | ( Eb6q. Db6e C6e Ab5e F5q ) | ( Db5e F5e Bb5e Ab5e G5q Eb5q ) | mp C5h zq ( Eb5e Ab5e ) | F5q' zq Db5q' zq | pp C5q zq zh | Z |
+# the man on the quay
+s: pp | Z10 | F2h Eb2h | Db2h C2h | Z | p Ab2h G2h | F2h Db3h | Bb2h Eb2h | Ab2w | Db2w | C2w | Z |
+p: mp | ~[F3 Ab3 Db4]q' zq ~[E3 G3 C4]q' zq | Z3 | Z | pp zq [Db4 F4]q' zq [Db4 G4]q' | zq [C4 Eb4]q' zq [Db4 F4]q' | zq [Bb3 F4]q' zq [Bb3 E4]q' | zq [C4 Ab4]q' zq [Db4 F4]q' | Z | p ze [Ab3 C4]q' [Ab3 C4]e' ze [G3 Bb3]q' [G3 Bb3]e' | ze [Ab3 F4]q' [Ab3 F4]e' ze [G3 E4]q' [G3 E4]e' | Z | mp ze [Ab4 C5]q' [Ab4 C5]e' ze [G4 Db5]q' [G4 Db5]e' | ze [Ab4 C5]q' [Ab4 C5]e' ze [Ab4 Db5]q. | zq [F4 Ab4 Db5]q' zq [G4 Db5]q' | pp ~[C4 Eb4 Ab4]q zq zh | Z | ~[E3 G3 C4]q' zq zh | Z |

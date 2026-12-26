@@ -1,0 +1,25 @@
+# idea: he begs in F sharp minor and eats in A major; it is the same tune, only fuller, and nobody notices that it is the same cat
+# plan: 0–13 walking bass, the beggar's tune in the minor; 13 the bowl: everybody on tiptoe; 21 he eats: the tune in the major, fat piano octaves; 40 full, stop; 44 one small low secret; 45 thin again, in the minor; 49 the next hand: major; the bass walks on alone, one chord
+# tune: three short swung steps and a stop on a half step up; it asks twice, then sobs down a chord
+key A major
+meter 4/4
+tempo 114
+start 0.5
+swing .62
+hit 21.5 = 11.1
+hit 49.6 = 24.1
+chords: | F#m | F#m | C#7 | F#m | D | C#7 | D | B7 | E7 | E7 | A6 | D7 | A6 | F#7 | B7 | E7 | A | D D#dim7 | A/E E7 | A | N | F#m | C#7 | D | E7 | N | A6/9 |
+# the poor thing
+v: mf | Z | zh ze C#5e' D5e' C#5e' | F5q'> zq ze C#5e' D5e' C#5e' | F#5q'> zq ze A4e' B4e' A4e' | ( A5q. F#5e ) D5q' zq | ( G#5q. F5e ) C#5q' ze C#5e' |
+v: p | D5e' zq. F#5e' zq. | D#5e' zq. A5e' zq. | G#5e' zq G#5e' B5e' G#5e' zq | ze G#5e' B5e' zq. zq |
+v: p | zq E5e' zq E5e' zq | ze F#5e' A5e' zq F#5e' zq | Z | zh zq C#5e' A#4e' |
+v: mf | D#5q'> zq ze B4e' C#5e' B4e' | ( B5q. G#5e ) E5q' ze E5e' | ( C#6q. A5e ) E5q' zq | ze F#5e' A5e' D6e' ( C6q A5q ) | E5e' C#5e' zq G#5e' B5e' zq | A5q'> zh. |
+v: mp | E5e' zq. zh | zh ze C#5e' D5e' C#5e' | F5q'> zq ze C#5e' D5e' C#5e' | mf F#5q'> zq ze D5e' E5e' D5e' | ( B5q. G#5e ) E5q' D5q' | Z | [E4 C#5]q'> zh. |
+p: p | Z2 | [F3 B3]q. [F3 B3]e' zh | zq [F#3 A3 E4]e' zq [A3 C#4]e' zq | [F#3 A3 D4]q. [F#3 A3]e' zh | zq. [F3 B3 C#4]e' zh | zq ( A4e D5e F#5h ) | zq ( A4e D#5e F#5h ) | zq ( B4e D5e G#5h ) | mf zh ze C#5e' D5e' C#5e' |
+p: f | [E4 E5]q'> zq ze [C#4 C#5]e' [D4 D5]e' [C#4 C#5]e' | [F#4 F#5]q'> zq ze [D4 D5]e' [E4 E5]e' [D4 D5]e' | ( [A4 A5]q. F#5e ) E5q' ze C#5e' | ( E5q. C#5e ) A#4q' zq |
+p: p | [D#4 A4]q. [D#4 A4]e' zh | zq [D4 G#4]e' zq [D4 G#4]e' zq | [C#4 E4]q. [C#4 E4]e' zh | zq [D4 F#4]q' zq [C4 F#4]q' | [C#4 E4 A4]q' zq [D4 G#4]q' zq | mf [C#4 E4 A4]q'> zh. | Z |
+p: p | ze [A3 C#4]e' zh. | [F3 B3]q. [F3 B3]e' zh | zq [F#3 A3 D4]e' zq [F#3 A3]e' zq | [G#3 D4]q. [G#3 D4]e' zh | Z | mf [C#4 F#4 B4]q'> zh. |
+p2: p | Z10 | zq [C#3 F#3 A3]e' zq [C#3 F#3 A3]e' zq | zq [C3 F#3 A3]e' zq. zq | ze [C#3 A3]e' zh. | zq [E3 A#3]q' zh | Z13 |
+b: mf | F#2q A2q C#3q C3q | B2q A2q G#2q C#2q | C#2q F2q G#2q B2q | A2q G#2q F#2q E2q | D2q F#2q A2q D3q | C#3q B2q G#2q C#2q | mp D2q' zh. | D#2q' zh. | E2q' zh E2q' | zh E2e F#2e G#2q |
+b: mf | A2q C#3q E3q C#3q | D3q C3q A2q F#2q | E2q A2q C#3q E3q | A#2q C#3q F#2q E2q | D#2q F#2q B2q A2q | G#2q B2q E2q D2q | C#2q E2q A2q G2q | F#2q D2q D#2q F#2q | E2q C#3q E2q G#2q | A2q'> zh. |
+b: mp | zh A#1q zq | F#2q A2q C#3q A2q | C#2q F2q G#2q B2q | mf D3q A2q F#2q D2q | E2q B2q D3q G#2q | A2q C#3q E3q G#2q | A2q'> zh. |

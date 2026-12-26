@@ -1,0 +1,28 @@
+# idea: an office of five beats: Green has two, Yellow one, Red the last two, always the same two stamps; when Red goes for tea the bar keeps an empty chair for him, and everyone walks round it
+# plan: 0 the two stamps alone, then flute and stamps, swinging; 13.7 tea: the bassoon has a song after all, D major, long, over a lazy left hand, the flute fidgets on his chair; 29.4 nobody at the lamp, G seven, running; 40 he is back, they swap places; 53 the two stamps in major
+# tune: a syncopated hop up and down inside two and a half beats; the end of the bar belongs to two dry low notes
+key F# minor
+meter 5/4
+tempo 136
+start 0.5
+swing .58
+hit 13.7 = 7.1
+hit 29.4 = 14.1
+hit 39.9 = 19.1
+chords: | F#m | F#m | Bm7 | E7 | Amaj7 | C#7 | D | Bm7 | G | A7 | F | C | C#7 | G7 | F#7 | B7 | E7 | C#7 | F#m | Bm7 | E7 | A | D Dm | C#7 | F# |
+r: mf | zh zq F#3q' C#3q' | zh zq F#3q' A3q' | zh zq B3q' F#3q' | zh zq E3q' G#3q' | zh zq A3q' E3q' | zh zq ( G#3e F3e C#3q ) |
+r: mf | ( F#3q. A3e D4h. ) | ( C#4q B3q F#3h ) zq | ( G3q. B3e D4h. ) | ( E4q C#4q A3h ) zq | ( A3q. C4e F4h. ) | ( E4q C4q G3h ) zq | dim ( F3q. G#3e B3q C#4h ) |
+r: mf | Z4 | zh zq C#3q' C#3q' |
+r: mf | zh zq F#3q' C#3q' | f ( B3e D4q B3e F#3q ) zh | mf zh zq E3q' G#3q' | ( C#4e E4q D4e C#4q ) A3q' E3q' | zh zq ( A3q F3q ) | zh zq G#3q' C#3q' | zh zq F#3q' F#2q'> |
+f: mf | Z | ( C#5e E5q C#5e A4q ) zh | ( B4e D5q F#5e B5q ) zh | ( G#5e E5q D5e B4q ) zh | ( C#5e E5q G#5e A5q ) zh | ( G#5e F5q C#5e B4q ) zh |
+f: p | Z | zh zq ( F#5e D5q. ) | Z | zh zq ( G5e E5q. ) | Z | zh zq ( C6e G5q. ) | Z |
+f: f | ze D5e' F5e' D5e' B5q'> zq D5e' F5e' | ze C#5e' E5e' C#5e' A#5q'> zq E5e' F#5e' | A5e' F#5e' D#5e' F#5e' A5q'> B5q' zq | G#5e' E5e' D5e' E5e' B5q'> D6q' zq | C#6q'> zh zh |
+f: f | ( C#5e E5q C#5e A4q ) zh | mf zh zq B5q' F#5q' | f ( G#5e E5q D5e B4q ) zh | ( A5e C#6q B5e A5q ) zh | ( F#5e A5q F5e D5q ) zh | ( E5e G#5q F5e C#5q ) zh | mf ( C#5h A#4q ) zh |
+p: p | Z | zq [A3 C#4]e' ze [C#4 F#4]q' zh | zq [D4 F#4]e' ze D4q' zh | zq [B3 D4]e' ze G#4q' zh | zq [C#4 G#4]e' ze C#4q' zh | [B3 F4]q' zh zh |
+p: p | ze F#4e A4e D5e zq [F#4 A4]h | ze F#4e A4e D5e B4q zh | ze D4e G4e B4e zq [G4 B4]h | ze C#4e E4e A4e G4q zh | ze F4e A4e C5e zq [A4 C5]h | ze E4e G4e C5e E5q zh | [F4 B4]h. zh |
+p: mp | zq [B3 F4]q' zq [B3 F4]q' zq | zq [A#3 E4]q' zq [A#3 E4]q' zq | zq [A3 D#4]q' zq A3q' A3q' | zq [G#3 D4]q' zq G#3q' G#3q' | [B3 F4]q'> zh zh |
+p: p | zq [A3 C#4]e' ze [C#4 F#4]q' zh | zq [D4 F#4]e' ze D4q' ( F#4e A4e B4q' ) | zq [B3 D4]e' ze G#4q' zh | zq [C#4 E4]e' ze E4q' zh | [D4 F#4]h ze [D4 F4]h ze | [B3 F4]q' zh zh | ~[A#3 C#4 F#4]h zh zq |
+p2: mp | F#2q' zq C#2q' zh | F#2q' zh zq C#2q' | B1q' zq F#2q' zh | E2q' zh zq B1q' | A1q' zq E2q' zh | C#2q' zh zh |
+p2: p | D2h A2h. | B1h F#2h. | G1h D2h. | A1h E2h. | F2h C2h. | C2h G2h. | C#2h G#2h. |
+p2: mp | G2q' zq D2q' zq G2q' | F#2q' zq C#2q' zq F#2q' | B1q' zq F#2q' zq B1q' | E2q' zq B1q' zq E2q' | C#2q'> zh zh |
+p2: mp | F#2q' zq C#2q' zh | B1q' zq F#2q' zh | E2q' zh zq B1q' | A1q' zq C#2q' zh | D2h ze D2h ze | C#2q' zh zh | F#2q' zh zh |

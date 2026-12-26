@@ -1,0 +1,34 @@
+# idea: the steps are written for an elephant, the voice for a hedgehog; he believes the steps
+# plan: 0 stamping bass and low piano, a tiny flute, C; 9.8 stop, two sniffs; 12.4 on, E flat, prouder; 23 the steps have the tune themselves; 31 the thief, three plucked steps and a stop; 34 nobody breathes; 36.4 after you, no, after you: the same tune as a minuet, the flute bows, the string bows, both start, both stop; 46.6 side by side, the thief in his off-beats; away down the road, 54.5 the voice is still there when the steps are gone
+# tune: a dotted hop down the chord and two small stamps; one step higher, two small stamps; then a turn, very pleased
+key C major
+transpose 1
+meter 3/4
+tempo 138
+start 0.5
+hit 9.8 = 8.1
+hit 31.0 = 24.1
+hit 46.6 = 36.1
+chords: | C | C | F | G7 | C | C | D7 | G7 | N | Eb | Ab | Bb7 | Eb | Cm | F7 | Bb7 | G7 | C | F | D7 | G7 | Ab7 | G7 | E7 | E7 | N | N | F | Bb/F | Gm7 | C7 | F | N | Bb | G7 | C | F | G7 | C | Fm | G7 | C | C |
+f: mf | Z | G5e.' E5s' C5q' C5q' | A5e.' F5s' C5q' C5q' | ( G5e F5e ) D5q' B4q' | ( C5q. D5e ) E5q' | G5e.' E5s' C5q' C5q' | A5e.' F#5s' C5q' C5q' | B4q'> zh | zq D5s' E5s' ze D5s' F5s' ze |
+f: f | Bb5e.' G5s' Eb5q' Eb5q' | C6e.' Ab5s' Eb5q' Eb5q' | ( Bb5e Ab5e ) F5q' D5q' | ( Eb5q. F5e ) G5q' | G5e.' Eb5s' C5q' C5q' | A5e.' F5s' C5q' C5q' | ( Bb5e Ab5e F5e D5e ) Bb4q' | B4q'> zq ( G5e B5e |
+f: f | C6h. | A5h. | ( F#5q. A5e ) C6q' | ( B5q. A5e ) G5q' | ( Ab5e Gb5e Eb5e C5e ) Eb5q' | D5q'> zh | Z | Z | Z | Z |
+f: p | ( A5e. F5s C5q C5q | D5q ) zh | Z | ( Bb5e. G5s E5q ) zq | mf A5e.' F5s' C5q'> zq | Z | pp ( F5e. D5s Bb4q Bb4q ) | ( D5e. F5s G5q ) zq |
+f: f | G5e.' E5s' C5q' C5q' | A5e.' F5s' C5q' C5q' | ( G5e F5e ) D5q' B4q' | ( C5q. D5e ) E5q' | dim ( Ab5e F5e ) C5q' C5q' | ( G5e F5e ) D5q' B4q' | p G5e.' E5s' C5q' C5q' | pp ( D5q. E5e ) C5q |
+v: mp | Z4 | Z4 | Z4 | Z4 | Z4 | Z3 | E5q' F5q' E5q' | G#5q'> zh | Z | zh pp E5q' |
+v: p | Z | zq ze F5e' D5e.' Bb4s' | G4q' G4q' zq | zh C5q' | mf A4e.' C5s' F4q'> zq | Z | pp zq zq D5q' | zq zq B4q' |
+v: mp | ze C5e' ze E5e' ze G4e' | ze C5e' ze F5e' ze A4e' | ze B4e' ze D5e' zq | ze E5e' ze C5e' zq | dim ze C5e' ze Ab4e' zq | ze B4e' ze D5e' zq | pp ze E5e' ze C5e' zq | Z |
+p: mp | [C3 E3 G3]q'> [C3 E3 G3]q'> zq | [C3 E3 G3]q'> [C3 E3 G3]q' zq | [C3 F3 A3]q'> [C3 F3 A3]q' zq | [B2 F3 G3]q'> [B2 F3 G3]q' zq | [C3 E3 G3]q'> [C3 E3 G3]q' zq | [C3 E3 G3]q'> [C3 E3 G3]q' zq | [C3 F#3 A3]q'> [C3 F#3 A3]q' zq | [B2 F3 G3]q'> zh | Z |
+p: mp | [Eb3 G3 Bb3]q'> [Eb3 G3 Bb3]q' zq | [Eb3 Ab3 C4]q'> [Eb3 Ab3 C4]q' zq | [D3 Ab3 Bb3]q'> [D3 Ab3 Bb3]q' zq | [Eb3 G3 Bb3]q'> [Eb3 G3 Bb3]q' [Eb3 G3 Bb3]q' | zh ( Eb4e D4e | C4q' ) zq ( C4e Eb4e | D4q' ) zq [D3 F3 Ab3]q' | cresc [D3 F3 G3]q'> [D3 F3 G3]q' [D3 F3 G3]q' |
+p: f | G3e.' E3s' C3q'> C3q'> | A3e.' F3s' C3q'> C3q'> | A3e.' F#3s' D3q'> D3q'> | ( B3e A3e ) G3q'> F3q'> | [C3 Eb3 Gb3]q'> [C3 Eb3 Gb3]q'> zq | [B2 F3 G3]q'> [B2 F3 G3]q' [B2 F3 G3]q' | mp [B2 D3 G#3]q'> zh | Z | Z | Z |
+p: pp | ze ( C4e F4e A4e F4e C4e ) | ze ( D4e F4e Bb4e ) zq | ze ( D4e G4e Bb4e G4e D4e ) | ze ( E4e G4e C5e ) zq | mf [F4 A4]q' [C4 F4]q'> zq | Z | pp ze ( D4e F4e Bb4e ) zq | ze ( F4e B4e D5e ) zq |
+p: mp | [C3 E3 G3]q'> [C3 E3 G3]q' zq | [C3 F3 A3]q'> [C3 F3 A3]q' zq | p [B2 F3 G3]q'> [B2 F3 G3]q' zq | [C3 E3 G3]q' [C3 E3 G3]q' zq | dim [C3 F3 Ab3]q' [C3 F3 Ab3]q' zq | [B2 F3 G3]q' [B2 F3 G3]q' zq | pp [C3 E3 G3]q' [C3 E3 G3]q' zq | zh [G3 E4]q |
+p2: f | C1q'> G1q'> zq | C1q'> G1q' zq | F1q'> C2q' zq | G1q'> D2q' zq | C2q'> G1q' zq | C1q'> G1q' zq | D1q'> A1q' zq | G1q'> zh | Z |
+p2: f | Eb1q'> Bb1q' zq | Ab1q'> Eb2q' zq | Bb1q'> F2q' zq | Eb2q'> Bb1q' G1q' | C1q'> zh | F1q'> zh | Bb1q'> zq F1q' | G1q'> G1q' G1q' |
+p2: f | C1q'> C2q' zq | F1q'> C2q' zq | D1q'> D2q' zq | G1q'> D2q' zq | Ab1q'> Eb1q' zq | G1q'> G1q' G1q' | mp E1q'> zh | Z | Z | Z |
+p2: pp | F2h A3q | F2h Bb3q | G2h D3q | C3h E3q | mf F2q' F2q'> zq | Z | pp Bb2h F3q | G2h zq |
+p2: mf | C1q'> G1q' zq | F1q'> C2q' zq | mp G1q'> D2q' zq | C2q' G1q' zq | dim F1q' C2q' zq | G1q' G1q' zq | pp C1q' G1q' zq | zh [C2 G2]q |
+b: mf | C2q'> G1q' zq | C2q'> G1q' zq | F1q'> C2q' zq | G1q'> D2q' zq | C2q'> G1q' zq | C2q'> G1q' zq | D2q'> A1q' zq | G1q'> zh | Z |
+b: mf | Eb2q'> Bb1q' zq | Ab1q'> Eb2q' zq | Bb1q'> F2q' zq | Eb2q'> Bb1q' G1q' | C2q'> zq G1q' | F1q'> zq C2q' | Bb1q'> zq F1q' | G1q'> G1q' G1q' |
+b: f | C2q'> C2q' zq | F1q'> C2q' zq | D2q'> D2q' zq | G1q'> D2q' zq | Ab1q'> Eb2q' zq | G1q'> G1q' G1q' | Z | Z | Z2 |
+b: p | Z4 | Z4 | mf C2q'> G1q' zq | F1q'> C2q' zq | mp G1q'> D2q' zq | C2q' G1q' zq | dim F1q' C2q' zq | G1q' G1q' zq | pp C2q' G1q' zq | Z |

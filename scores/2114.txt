@@ -1,0 +1,16 @@
+# idea: a one-man band tiptoes home in five; each verse he takes one thing off, and the tune loses exactly that note, only the little bell on his foot stays on
+# plan: 0 whole tune, limping bass; 11 first note gone; 21 the long note gone, C minor, the bass has the tune; 31 he sits down, balances: two voices one eighth apart; 41 lies down, major, slow half of the tune; 52 the foot sticks out: bass, last word
+# tune: two short steps up, a dotted leaning note, two hops down; three beats and then two
+key C mixolydian
+meter 5/4
+tempo 118
+start 0.4
+hit 41.0 = 17.1
+chords: | C7 | Bb | C | Gm7 | C7 | Bb | F | Gm C | Cm | Bb | Ab | Gm | Eb | F | Ab | G7 | C | Bb/C | F | Bb | Bb | C |
+k: mf | G4e' Bb4e' ( C5q. Bb4e ) G4q' E4q' | F4e' A4e' ( Bb4q. A4e ) F4q' D4q' | E4e' G4e' ( A4q. G4e ) E4q' C4q' | D4e' F4e' ( G4q. F4e ) D4q' Bb3q' | ze Bb4e' ( C5q. Bb4e ) G4q' E4q' | ze A4e' ( Bb4q. A4e ) F4q' D4q' | ze F4e' ( A4q. G4e ) F4q' C4q' | ze F4e' G4q' D4q' ( E4q. C4e ) |
+k: mp | Z4 | Bb4e' zs G4s' zh G4q' Eb4q' | A4e' zs F4s' zh F4q' C4q' | cresc Ab4e' Eb4e' C5e' Ab4e' zq G4q' Eb4q' | f F4e' G4e' B4e' D5e' F5e' ze D5q'> zq |
+k: mp | ( G4e Bb4e C5h. ) G4q' | ( F4e A4e Bb4h ) F4q' D4q' | ( A4e C5e D5h ) A4q' F4q' | dim ( F4e A4e Bb4h. ) zq | p ( F4e D4e Bb3h. ) E4q' | C4q' zh. zq |
+p: p | Z6 | zh. zq [C5 F5]q' | zh. zq [C5 E5]q' | zh. zq [Eb5 G5]q' | zh. zq [D5 F5]q' | zq. C6e' zq zq [C5 Eb5]q' | zh. mp ( Bb5e G5e ) D5q' | p zq. [G4 Bb4]e' zq zh | zq. [A4 C5]e' zq zh | cresc zq. [Ab4 C5]e' zq [Ab4 Eb5]q' zq | f zh. zq [F5 B5]q'> | p ze [E5 G5]e' zh. zq | ze [D5 F5]e' zh. zq | ze [C5 F5]e' zh. [C5 A5]q' | ze [D5 F5]e' zh. zq | zh. zq [E4 G4]q' | [E4 G4]q' zh. zq |
+b: mf | C3q' zq G2q' C2q' zq | Bb2q' zq F2q' Bb1q' zq | C3q' zq G2q' C2q' E2q' | G2q' zq D2q' G2q' Bb2q' | C3q. G2e Bb2q' C2q' C2q' | Bb2q. F2e A2q' Bb1q' D2q' | F2q. C3e A2q' F2q' A2q' | G2q' zq Bb2q' C3q' C2q' |
+b: f | G2e' Bb2e' ( C3q. Bb2e ) G2q' Eb2q' | F2e' Ab2e' ( Bb2q. Ab2e ) F2q' D2q' | Eb2e' G2e' ( Ab2q. G2e ) Eb2q' C2q' | D2e' F2e' ( G2q. F2e ) D2q' Bb1q' | mf ze Eb2e' zs Bb2s' G2e' Eb2q' G2q' Bb2q' | ze F2e' zs C3s' A2e' F2q' A2q' C3q' | cresc ze Ab2e' zs Eb3s' C3e' Ab2q' C3q' Ab2q' | f G2q' G2q' zq zh |
+b: p | C3h. G2q' zq | C3h. Bb2q' zq | F2h. C3q' zq | Bb2h. F2q' zq | Bb1h. zh | mf G2e' Bb2e' C3q' zq C2q'> zq |

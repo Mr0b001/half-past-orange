@@ -1,0 +1,23 @@
+# idea: the lady strolls in four; the fifth beat of every bar belongs to whoever is at the other end of the leash, and each time it pulls a semitone more
+# plan: 0 flute strolls, the cello tugs on five; 11 a second verse, the piano tugs along; 25.3 at the far end: C minor, the cello has the walk, dark, now the flute flutters on five; 39 the bass creeps up, taut; 44 the pull: high, everything runs, the accent is still on five; 53 she lands on the fifth beat herself, major
+# tune: a dotted stroll up a third and down a fourth, neat, four beats long; and then something pulls
+key E minor
+meter 5/4
+tempo 118
+start 0.5
+transpose -1
+hit 25.3 = 11.1
+hit 44.0 = 18.1
+chords: | Em | D/F# | G | B7/D# | Em | C | G/B | Am6 | F#m7b5 | B7 | Cm | Bb/D | Ab/Eb | G7 | Cm | Fm/Ab | F#dim7/A | Em/B | C | Am7 | B7 | E |
+f: mf | ( E5q. F#5e G5q B4q ) zq | ( A5q. G5e F#5q D5q ) zq | ( G5q. A5e B5q D5q ) zq | ( F#5h. B4q ) zq | ( E5q. F#5e G5q B5q ) zq | ( C6q. B5e G5q E5q ) zq | ( D5q. E5e G5q B4q ) zq | ( C5q. E5e F#5h ) zq | ( E5q. D5e C5q A4q ) zq | B4h. zh |
+f: p | zw C6e' Eb6e' | zw Bb5e' D6e' | zw Ab5e' C6e' | zh ( G5h. | Ab5h G5q F5q Eb5q ) | ( F5h. Eb5q C5q ) | cresc ( D#5h F#5h A5q ) |
+f: f | ( B5q. C6e B5q G5q ) E5q'> | ( C6q. B5e G5q E5q ) G5q'> | ( A5q. G5e E5q C5q ) E5q'> | dim ( F#5h. D#5q ) B4q | p ( E5q. F#5e G#5q ) zq B5q' |
+s: mp | zw B3q>_ | B3e zh. ze C4q>_ | C4e' zh. ze C#4q*>_ | C#4e' zh. ze D#4q>_ | D#4e' zq. ( G3q B3q ) E4q>_ | E4e' zq. ( G3q C4q ) E4q>_ | E4e' zq. ( D4q B3q ) F4q*> | E4e' zq. ( A3h ) F#4q> | zh. zq G4q*> | ( F#4h D#4q ) B3q G3q |
+s: mf | ( C3q. D3e Eb3q G2q ) zq | ( F3q. Eb3e D3q Bb2q ) zq | ( Eb3q. F3e Ab3q C3q ) zq | ( D3h. G2q ) zq | ( C3q. D3e Eb3q G3q ) C4q> | ( Ab3q. G3e F3q C3q ) F3q> | cresc ( A3h C4h Eb4q> ) |
+s: mf | ( E4h. B3q ) G3q'> | ( E4h. C4q ) B3q'> | ( C4h. A3q ) G3q'> | dim ( A3h. F#3q ) D#3q | p ( G#3h. ) zq E3q' |
+p: p | zq [G3 B3]q' zq [G3 B3]q' zq | zq [A3 D4]q' zq [A3 D4]q' zq | zq [B3 D4]q' zq [B3 D4]q' zq | zq [A3 B3]q' [A3 D#4]q' zh | zq ( G3e B3e E4q ) zq [G4 B4]q' | zq ( G3e C4e E4q ) zq [G4 C5]q' | zq ( G3e B3e D4q ) zq [F4 B4]q' | zq [A3 E4]q' zq [A3 E4]q' zq | zq [A3 E4]q' [A3 E4]q' zq [G4 C5]q' | zq [A3 D#4]q' zh. |
+p: pp | ( G4e Eb4e C4e Eb4e G4q ) zh | ( F4e D4e Bb3e D4e F4q ) zh | ( Eb4e C4e Ab3e C4e Eb4q ) zh | zq [B3 F4]q' [B3 F4]q' zh | ze C4e Eb4e G4e Eb4e C4e zh | ze C4e F4e Ab4e F4e C4e zh | cresc ze C4e Eb4e F#4e A4e F#4e Eb4e F#4e A4e C5e |
+p: mp | [G4 B4]e' E4e G4e B4e G4e E4e zq [B4 E5]q'> | [G4 C5]e' E4e G4e C5e G4e E4e zq [B4 E5]q'> | [A4 C5]e' E4e A4e C5e A4e E4e zq [G4 C5]q'> | dim zq [A4 D#5]q' [A4 D#5]q' zh | p zq [G#3 B3]q' zq zq [G#3 B3 E4]q' |
+p2: p | E2h B2h zq | F#2h A2h zq | G2h B2h zq | D#2h B2h zq | E2h B2h E2q | C3h G2h C3q | B2h G2h B2q | A2h E2h zq | F#2h C3h F#2q | B2h B1h zq |
+p2: p | C2h. G2h | D2h. Bb2h | Eb2h. Ab2h | G2h D2h zq | C3h. G2h | Ab2h. F2h | A2h. A2h |
+p2: mf | B1q' E2q' B2q' E2q' G2q'> | C2q' G2q' C3q' G2q' B2q'> | A1q' E2q' A2q' E2q' G2q'> | dim B1h F#2h B1q | p E2h B2q zq E2q' |

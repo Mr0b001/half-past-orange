@@ -1,0 +1,21 @@
+# idea: Hanna talks a whole tango through, Jozef has pins in his mouth and can only hum his two notes, yes, yes; in her dream he suddenly sings like a tenor, and at the end he says yes once too often
+# plan: 0 tango at once; 2 she chatters, he hums into the hole, each time higher, as the hem; 20 G major, the ball: he sings, she answers, long lines; 32 the piano climbs down to earth; 36.8 the mirror: nothing but his yes; 39 she again, small and quick; 50 cadence; he goes on
+# tune: hers: in after the beat, a long note with a quick turn, dry steps down; his: a fourth up, short, long
+key F# minor
+meter 4/4
+tempo 124
+start 0.5
+hit 36.8 = 20.1
+chords: | F#m | F#m | F#m/E | Bm/D | C#7 | F#m | A/E | Bm | G#m7b5 C#7 | F#m | G | G/B | D/F# | Em7 | A7 | D | D#dim7 | A/E | C#7 | N | F#m | F#m/E | D#dim7 | D | Bm C#7 | F#m | N | F# |
+a: mf | Z | zq ( C#5q. D5s C#5s B4e A4e | G#4e' A4e' F#4q' ) zh | zq ( D5q. E5s D5s C#5e B4e | A#4e' B4e' G#4q' ) zh | zq ( E5q. F#5s E5s D5e C#5e | B4e' C#5e' A4q' ) zh | ( F#5q. E5e D5q ) C#5e' B4e' | ( B4q. A4e G#4q' ) zq | F#4q' zh. |
+a: mp | Z2 | ( A4e F#5q. E5q D5q | C#5q. B4e G4h ) | zh ( C#5q E5q | F#5h. D5q ) | ( C5h. A4q | C#5h. A4q ) | ( B4q. A4e G#4q' ) F5q'> | Z |
+a: mp | zq C#5e' D5s' C#5s' B4e' A4e' G#4e' A4e' | F#4q' ( C#5e D5s C#5s B4e A4e ) C#5q' | ( D#5e E5s D#5s C5e A4e ) F#5q' zq | ( F#5q. E5e D5q C#5q ) | mf ( B4e D5e F#5e D5e E#5q' ) G#5q' | F#5q'> zh. | Z2 |
+r: mf | Z2 | zh C#3e' F#3q' ze | Z | zh C#3e' G#3q' ze | Z | zh C#3e' A3q' ze | Z | zh zq. C#3e' | F#3q' zh. |
+r: mf | ( D3e B3q. A3q G3q | F#3q. G3e D3h ) | Z | zh ( E3q G3q | E3e C#4q. B3q A3q | F#3q. E3e D3h ) | ( D#3h F#3h | E3h A3h ) | ( C#3q. D#3e E#3q' ) zq | zq C#3e' F#3q' ze zq |
+r: mp | Z | zh. C#3e' F#3e' | zq ze C#3e' F#3q' zq | zh C#3e' A3q' ze | ( D3q. B2e C#3q' ) zq | F#2q'> zq C#3e' F#3q' ze | zh p C#3e' F#3q' ze | zq C#3e' F#3q' ze zq |
+p: p | zq [F#3 A3 C#4]q' zq [F#3 A3 C#4]q' | zh. [F#3 A3 C#4]q' | zq [A3 C#4]q' zh | zh. [F#3 B3 D4]q' | zq [B3 E#4]q' zh | zh. [A3 C#4]q' | zq [A3 E4]q' zh | zq [B3 D4]q' [B3 D4]q' zq | zq [B3 D4]q' zq [B3 E#4]q' | zq ( C#4e F#4e A4e C#5e ) D5q |
+p: p | ze B4e D5e G5e zq B4q | ze A4e D5e G5e zq B4q | ze [A4 D5]e' zq [A4 D5]q' zq | ze [G4 B4]e' zq [G4 B4]q' zq | ze [G4 C#5]e' zq [G4 C#5]q' zq | ze A4e D5e F#5e zq D5q | mp ( A5q. F#5e D#5q C5q | E5q. C#5e A4q E4q ) | zq [B3 E#4]q' [B3 E#4]q' zq | Z |
+p: p | [A3 C#4]q' zh. | zq [A3 C#4]q' zh | zq [A3 C4]q' zq [A3 C4]q' | zq [A3 D4]q' zh | zq [B3 D4]q' zq [B3 E#4]q' | [A3 C#4]q'> zh. | Z | zh zq ~[A#3 C#4 F#4]q' |
+p2: p | F#2q> C#3q' F#2q' ( E#3s F#3s ) ze | F#2q> C#3q' F#2q' zq | E2q> C#3q' E2q' ( C#3s D3s ) ze | D2q> B2q' F#2q' zq | C#2q> G#2q' C#2q' ( E#3s F#3s ) ze | F#2q> C#3q' F#2q' zq | E2q> C#3q' A2q' zq | D2q> B2q' D2q' zq | G#2q zq C#2q zq | F#2q> zh. |
+p2: pp | G2q. D3e G3q D3q | B2q. D3e G3q D3q | F#2q. D3e A3q D3q | E2q. B2e G3q B2q | A2q. E3e G3q E3q | D2q. A2e F#3q A2q | D#2q. A2e F#3q C3q | E2q. A2e E3q C#3q | C#2q> G#2q' C#2q' zq | Z |
+p2: p | F#2q' C#3q' zh | E2q' C#3q' zh | D#2q' A2q' F#2q' zq | D2q' A2q' zq C#2q' | B1q' F#2q' C#2q' G#2q' | F#1q'> zh. | Z | zh zq F#1q' |

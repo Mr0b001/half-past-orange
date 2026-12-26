@@ -1,0 +1,18 @@
+# idea: two polite people: every time they begin at the same moment, stop, and say after you; the only time they do not stop is the eight bars in which they forget to be sad
+# plan: 0 both begin, stop, twice; 7 the flute goes first, long waves of the piano; 21 bassoon says the same; 35 A major, one overlaps the other; 46 a breath; 48.9 both begin again at the same moment; 52 one wrong note, then the right one, together
+# tune: three quick notes falling, then a leap of a sixth that stays; the next phrase is the same goodbye one step lower
+key A minor
+meter 6/8
+tempo 104
+start 0.5
+transpose -1
+hit 48.9 = 29.1
+chords: | Am | Am | F | E7 | Am | C/G | G | G7 | F | Am/E | Bm7b5/D | E7 | Am | Am/G | G | Em | F | F | E7 | A | A | A/G# | D/F# | F#m | D | E7 | E7sus4 | N | Am | N | E7b9 | Am |
+f: mf | ( E5e D5e C5e' ) zq. | Z | ( E5e D5e C5e' ) zq. | Z | ( E5e D5e C5e A5q. ) | ( G5q E5e C5q. ) | ( D5e C5e B4e G5q. ) | ( F5q D5e B4q. ) | ( C5e B4e A4e F5q. ) | ( E5q D5e C5q. ) | ( B4q C5e D5q F5e ) | E5h. | Z4 | p C5h. | ( A4q. C5q. ) | ( B4q. D5q. ) | C#5q. zq. |
+f: mf | ( E5e D5e C#5e A5q. ) | ( G#5q E5e C#5q. ) | ( F#5q. A5q. ) | ( E5e D5e C#5e F#5q. ) | ( D5q E5e F#5q A5e ) | dim ( G#5q. E5q. ) | D5h. | Z | mf ( E5e D5e C5e' ) zq. | Z | mp Bb4q'* ze zq A4e_ | A4q. zq. |
+r: mf | ( C4e B3e A3e' ) zq. | Z | ( A3e G#3e F3e' ) zq. | Z | Z3 | Z4 | zq. ( E3q G#3e ) | ( C4e B3e A3e E4q. ) | ( D4q C4e A3q. ) | ( B3e A3e G3e D4q. ) | ( C4q B3e G3q. ) | ( A3e G3e F3e C4q. ) | ( B3q A3e F3q. ) | ( G#3q A3e B3q D4e ) | C#4q. zq. |
+r: mp | A3h. | ( C#4e B3e A3e E4q. ) | ( D4q B3e A3q. ) | ( C#4q. A3q. ) | ( B3e A3e F#3e D4q. ) | ( B3q. G#3q. ) | E3h. | Z | mf ( C4e B3e A3e' ) zq. | Z | mp G#3q'* ze zq A3e_ | A3q. zq. |
+p2: p | A2e E3e A3e zq. | A2e E3e A3e C4q A3e | F2e C3e F3e zq. | E2e B2e E3e G#3q E3e | A2e E3e A3e C4q A3e | G2q ( E3e C4q. ) | G2e D3e G3e B3q G3e | G2q ( D3e B3q. ) | F2e C3e F3e A3q F3e | E2q ( C3e A3q. ) | D2e A2e D3e F3q D3e | E2q ( B2e G#3q. ) |
+p2: p | A2q ( E3e A3q. ) | G2q ( E3e A3q. ) | G2q ( D3e G3q. ) | E2q ( B2e G3q. ) | F2q ( C3e A3q. ) | F2e C3e A3e zq. | E2q ( B2e G#3q. ) | A2e E3e A3e C#4q A3e |
+p2: mp | A2e E3e A3e C#4q A3e | G#2e E3e A3e C#4q. | F#2e D3e A3e D4q A3e | F#2e C#3e A3e C#4q. | D2e A2e D3e F#3q A3e | E2e B2e E3e G#3q. | E2q. zq. | Z | p A2e E3e A3e zq. | Z | E2q' ze zq. | Z |
+p: p | Z | zq. [E4 A4]q' ze | Z | zq. [D4 G#4]q' ze | Z7 | zq. zq [G#4 B4]e' | zq. [C5 E5]q' ze | Z | zq. [B4 D5]q' ze | zq. zq [B4 E5]e' | Z3 | zq. ~[E4 A4]q. | Z7 | Z | Z | zq. [E4 A4]q' ze | Z | [C4 E4]q. zq. |

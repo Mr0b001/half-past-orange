@@ -1,0 +1,23 @@
+# idea: up, the lift is a machine with a dry little swing and a bell for every floor; sideways it has no bell and no floors, and discovers that it can sing
+# plan: 0 swing, ding; 11 the next floor is a half step higher; 19 it squeezes, stops; 22 sideways: G minor, wide triplets, the bass slides down in half steps; 42 it remembers the shaft; 47.5 doors, the swing again, ding; 55 bottom
+# tune: two quick steps and a leap of a fourth pushed over the middle of the bar; sideways every phrase starts from the same D
+key G major
+meter 4/4
+tempo 87
+start 0.5
+transpose -1
+swing .62
+hit 22.0 = 9.1
+hit 47.5 = 18.1
+ped half
+chords: | G6 | G6 | Em7 | A7 D7 | Ab6 | Ab6 | A7 | D7 | Gm | D/F# | Gm7/F | Em7b5 | Ebmaj7 | Cm6 | Bbmaj7 | A7 | D7 | G6 | Em7 D7 | G6 | G |
+p: mf | zq G4e' A4e' D5q.> B4e | G4q' zh [B3 E4]q' | zq G4e' B4e' E5q.> D5e | C#5e' A4e' zq ( C5e A4e ) F#4q' | zq Ab4e' Bb4e' Eb5q.> C5e | Ab4q' zh [C4 F4]q' | cresc zq A4e' B4e' E5q.> G5e | f F#5q'> zh. |
+p: mp | ( D5q. C5e Bb4e D5q. ) | ( D5q. C5e A4h ) | ( D5q. Eb5e F5e G5q. ) | ( E5q. D5e Bb4h ) | ( D5q. C5e Bb4e G4q. ) | cresc ( C5q. Bb4e A4e Eb5q. ) | mf ( D5h F5q. D5e ) | ( E5q. D5e C#5e A4q. ) | dim ( C5e A4e F#4q ) zh |
+p: mf | zq G4e' A4e' D5q.> B4e | G4e' E4e' zq ( C5e A4e ) F#4q' | p zq G4e' A4e' D4q' zq | [D4 G4 B4]q' zh. |
+p2: p | zq [D3 B3]q' zh | zq [D3 B3]q' zq [E3 B3]q' | zq [G3 D4]q' zh | zq [G3 C#4]q' zq [F#3 C4]q' | zq [Eb3 C4]q' zh | zq [Eb3 C4]q' zq [F3 C4]q' | zq [G3 C#4]q' zq [G3 C#4]q' | [A3 C4]q'> zh. |
+p2: p | G2e3 D3e3 Bb3e3 D4e3 Bb3e3 D3e3 G3h | F#2e3 D3e3 A3e3 D4e3 A3e3 D3e3 A3h | F2e3 D3e3 Bb3e3 D4e3 Bb3e3 D3e3 G3q Bb3q | E2e3 Bb2e3 G3e3 D4q zh | Eb2e3 Bb2e3 G3e3 D4e3 Bb3e3 G3e3 Bb2h | C2e3 G2e3 Eb3e3 A3e3 Eb3e3 G2e3 C3h | Bb1e3 F2e3 D3e3 A3e3 F3e3 D3e3 F3h | A1e3 E2e3 C#3e3 G3q A3h | [D3 A3]q zh. |
+p2: p | zq [D3 B3]q' zq [E3 B3]q' | zq [G3 D4]q' zq [C3 A3]q' | zq [D3 B3]q' zh | Z |
+b: mp | G2q' zq D2q' zq | G2q' zq B1q' D2q' | E2q' zq B1q' zq | A1q' zq D2q' G2q' | Ab2q' zq Eb2q' zq | Ab2q' zq C2q' Eb2q' | A2q' zq E2q' A2q' | D2q'> zh. |
+b: p | Z4 | Eb2h Bb1h | C2h zq G2q | Bb1h F2q. F2e | A1h E2q. A1e | D2q' zq D2q' D2q' | mp G2q' zq D2q' zq | E2q' zq D2q' F#2q' | G2q' zq D2q' zq | G1q' zh. |
+# ding, on every floor but the one between two walls
+g: p | Z | zq D6e' B5e' zh | Z3 | zq Eb6e' C6e' zh | Z11 | Z | Z | zq D6e' B5e' zh | Z |

@@ -1,0 +1,19 @@
+# idea: this sentence is as wide as a city and nobody can sing it alone: one throws the beginning, the other catches the end; only in the hush does somebody hum all of it, and lands for a moment in the strange bed again
+# plan: 0 E flat, the piano rocks; 1.8 flute throws, bassoon catches, wider every time; 30 the sheet comes down in the wrong key, B major: the piano smooths it alone, slower light, pat pat from both sides; 43 home, now the bassoon throws and the flute catches, corners; 50.5 hush, one voice; 54 B major under the last note, then E flat
+# tune: two quick steps up, a long float, two quick steps down, lie flat
+key Eb major
+meter 3/4
+tempo 92
+start 0.5
+hit 30.0 = 16.1
+hit 54.2 = 29.1
+ped bar
+chords: | Eb | Eb | Ab | Fm7 | Eb/G | Cm7 | Bb7 | Bb7 | Eb | Ab | Eb/G | C7 | Fm | Abm6 | Bb7 | B | B/D# | E | C#m7 | B/F# | F#7/E | Bb7/D | Eb | Ab | Abm6/Cb | Bb7 | N | Cm7 | B Eb |
+f: mp | zh ( Bb4e Eb5e | G5h F5e Eb5e | C5h ) zq | Z | zh ( Bb4e Eb5e | cresc Bb5h Ab5e G5e | dim F5h. ) | Z | mf zh ( Eb5e Ab5e | C6h Bb5e Ab5e | G5h ) zq | Z | zh ( C5e F5e | cresc Cb6h Bb5e Ab5e | dim F5q. Eb5e D5q ) |
+f: pp | ( D#5h. ) | Z | Z | zq G#4e' G#4e' zq | Z | zq C#5e' C#5e' zq | Z | mp zh ( Bb4e Eb5e | Ab5h G5e F5e | Eb5q. Cb5e Ab4q | F4h ) zq | p zh ( Bb4e Eb5e | G5h F5e Eb5e | Eb5h. ) |
+r: mp | Z | Z | zh ( Ab3e C4e | Eb4h D4e C4e | Bb3h ) zq | Z | zh ( D3e F3e | Ab3q. G3e F3q | Eb3h ) zq | Z | mf zh ( G3e C4e | E4h Db4e Bb3e | Ab3h ) zq | zq ( F3q Ab3q | D4q. C4e Ab3q ) |
+r: pp | ( F#3h. ) | Z | zh G#2e' G#2e' | Z | zh F#3e' F#3e' | Z | mp zh ( Bb2e Eb3e | G3h F3e Eb3e | C3h ) ( Eb3e Ab3e | Cb4h Ab3q | D3h. ) | Z | p zh ( G3q | F#3q. G3q. ) |
+p: p | zq [Bb3 Eb4]q' zq | zq [Bb3 Eb4]h | zq [C4 Eb4]q' zq | ze ( Ab4e C5e Eb5e C5q ) | zq [Bb3 Eb4]q' zq | zq [Bb3 Eb4 G4]h | zq [Ab3 D4]q' zq | ze ( F4e Ab4e D5e Ab4q ) | zq [Bb3 Eb4 G4]q' zq | zq [C4 Eb4 Ab4]h | zq [Bb3 Eb4]q' zq | ze ( G4e Bb4e E5e Bb4q ) | zq [C4 F4 Ab4]q' zq | zq [Cb4 F4]h | [Ab3 F4]h zq |
+p: mp | zh ( F#4e B4e | D#5h C#5e B4e | G#4h ) ( G#4e C#5e | E5h D#5e C#5e | B4q. A#4e B4q | C#5h A#4q | dim Ab4q. G4e F4q ) | p zq [G4 Bb4]e' [G4 Bb4]e' zq | zq [Eb4 Ab4]e' [Eb4 Ab4]e' zq | zq [Eb4 F4]q' zq | [Ab3 D4]h zq | Z | pp zq [Bb3 Eb4]h | ~[B3 D#4 F#4]q. ~[Bb3 Eb4 G4]q. |
+p2: p | Eb2q ( Bb2e Eb3e G3q ) | Eb2q ( Bb2e G3e Eb3q ) | Ab2q ( Eb3e Ab3e C4q ) | F2q ( C3e Ab3e Eb3q ) | G2q ( Eb3e Bb3e G3q ) | C2q ( G2e Eb3e Bb3q ) | Bb1q ( F2e D3e Ab3q ) | Bb1h Bb2q | Eb2e ( Bb2e G3q Eb3q ) | Ab2e ( Eb3e C4q Ab3q ) | G2e ( Eb3e Bb3q G3q ) | E2e ( C3e G3q Bb3q ) | F2e ( C3e Ab3q C3q ) | Ab2e ( Eb3e Cb4q Ab3q ) | Bb2q F2q Ab2q |
+p2: pp | B1q ( F#2e D#3e B3q ) | D#2q ( B2e F#3e D#3q ) | E2q ( B2e G#3e E3q ) | C#2q ( G#2e E3e B2q ) | F#2q ( D#3e B3e F#3q ) | E2q ( C#3e A#3e F#3q ) | D2q ( Bb2e Ab3e F3q ) | p Eb2q' Bb2q' G2q' | Ab2q' Eb3q' C3q' | Cb3q Ab2q F2q | Bb1h zq | Z | pp C2q ( G2e Eb3e G2q ) | [B1 F#2]q. [Eb2 Bb2]q. |

@@ -1,0 +1,22 @@
+# idea: he always pours a little more than the phrase can hold: four bars and then it runs over; only the last pot, the dry one under the roof, is exactly as big as his tune
+# plan: 0 slippers, C major, slow swing; 2.8 accordion, the tune, a robin says one word; 11.9 it runs over; 14 again, and it runs over into A flat; 25 his hat in the puddle: piano sings it, upside of the cloud; 36.5 the can gets lighter, the tune loses notes, the bass climbs; 46 the dry pot: no bass, four bars, not a drop too much; 50 something green, flute; 55 done
+# tune: a tilt up a third to a long note, a swing back; a sixth higher, and it rests on its elbow
+key C major
+meter 4/4
+tempo 108
+start 0.5
+swing .64
+hit 46.0 = 21.1
+chords: | C | C | Am7 | Dm7 | G7 | G7 | C | F F#dim7 | C/G A7 | D7 G7 | Eb7 | Abmaj7 | Fm7 | Dbmaj7 | Dbm6 | Ab/Eb G7 | C | C7 | F F#dim7 | G7 | C | Fmaj7 | Fm6 | C | C |
+a: mf | zh. ( D4e D#4e | E4e G4e A4q_ A4e G4e E4q' ) | ( C5q. A4e G4q' ) ( D4e E4e | F4e A4e C5q_ C5e A4e F4q' ) | ( B4q. A4e G4q' ) zq | Z | ( E4e G4e C5q_ C5e B4e G4q' ) | ( D5q. C5e A4q' ) ( A4e C5e | E5q. D5e ) ( C#5e A4e G4e E4e | F#4q. A4e ) ( F4e D4e B3q' ) | Z |
+a: p | Z | zh ze ( Eb5e C5q' ) | Z | zh ze ( Db5e Bb4q' ) | Z | mp ( E4e G4e A4q_ A4e G4e ) zq | ( Bb4q. G4e ) zh | zq ( A4q_ A4e C5e ) zq | zh dim ( F4e D4e ) zq |
+a: mp | ( E4e G4e A4q_ A4e G4e E4q ) | ( C5q. A4e G4h ) | p ( F4e Ab4e C5q_ C5e Ab4e F4q ) | ( G4q. E4e C4h_ | C4q' ) zh. |
+f: p | Z4 | zh. ( D6e B5e | G5q' ) zh. | Z | Z | Z | Z | Z | zh. ( G5e Eb5e | C5q' ) zh. | Z | zh ze ( Ab5e Fb5q' ) | Z | zh. ( G5e E5e | Bb4q' ) zh. | Z | zh. ( D5e B4e |
+f: pp | G4q' ) zh. | zq ( C5e E5e A5h | G5q. F5e Ab5h | p G5q. ) ( E5e C5e D5e E5q | zq mp ( D5e E5e G5q' ) zq |
+p: p | zq [E3 G3 C4]q' zq [E3 G3 C4]q' | zq [E3 G3 C4]q' zq [E3 G3]q' | zq [G3 C4]q' ( E5e3 C5e3 A4e3 G4q' ) | zq [F3 A3 C4]q' zq [F3 A3]q' | zq [F3 B3]q' zq [F3 B3]q' | mp ( D5e3 B4e3 G4e3 F4e3 D4e3 B3e3 A4e3 F4e3 D4e3 B3e3 G3e3 F3e3 ) | p [E3 G3]q' zq zq [E3 G3 C4]q' | zq [F3 A3 C4]q' zq [F#3 A3 C4]q' | zq [E3 G3 C4]q' zq [G3 C#4]q' | zq [F#3 C4]q' zq [F3 B3]q' | mp ( Db5e3 Bb4e3 G4e3 F4e3 Eb4e3 Db4e3 ) ( Bb4e3 G4e3 Eb4e3 ) ( G4e Bb4e |
+p: mf | C5e Eb5e F5q_ F5e Eb5e C5q ) | ( Ab5q. F5e Eb5q ) ( Bb4e C5e | Db5e F5e Ab5q_ Ab5e F5e Db5q ) | ( Gb5q. Fb5e Db5h ) | ( C5q. Eb5e ) ( D5e B4e G4q' ) | p zq [E3 G3 C4]q' zq [E3 G3]q' | zq [E3 Bb3]q' ( E5e3 C5e3 Bb4e3 G4q' ) | zq [F3 A3 C4]q' zq [F#3 A3 C4]q' | zq [F3 B3]q' zh |
+p: pp | ~[E3 G3 C4]h zh | ~[F3 A3 E4]h zh | ~[F3 Ab3 D4]h zh | zq ( G3q E4h ) | zq [E3 G3 C4]q zh |
+p2: p | Z4 | Z4 | Z3 | ( Ab2e Eb3e C4q ) ( Eb3e C4e Ab3q ) | ( F2e C3e Ab3q ) ( C3e Ab3e Eb3q ) | ( Db2e Ab2e F3q ) ( Ab2e F3e C3q ) | ( Db2e Ab2e Fb3q ) ( Ab2e Fb3e Bb3q ) | ( Eb2e C3e Ab3q ) [G2 F3]q zq | Z | Z | Z | Z |
+p2: pp | C2h. zq | C2h. zq | C2h. zq | C2h. zq | C2q zh. |
+b: mp | C2q' zq G1q' B1q' | C2q' zq G2q' E2q' | A1q' zq E2q' C#2q' | D2q' zq A2q' F2q' | G2q' zq D2q' F2q' | G1h zh | C2q' zq G2q' E2q' | F2q' C2q' F#2q' C2q' | G2q' E2q' A2q' E2q' | D2q' F#2q' G2q' G1q' | Eb2h. Bb1q |
+b: p | Ab1h Eb2h | F2h C2h | Db2h Ab1h | Db2h E2h | Eb2h G1q' B1q' | mp C2q' zq G1q' C2q' | E2q' zq Bb1q' C2q' | F2q' zq F#2q' zq | G2q' zq G1q' zq | Z4 | zq p C2q' zh |

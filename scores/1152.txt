@@ -1,0 +1,31 @@
+# idea: the menders sew a barcarolle, the fish is an inspector with a bassoon's opinion of everything; the last hole he inspects personally, head first
+# plan: 0 the piano sews, E minor over water, the violin is the needle in the holes of the tune; 15 the net is hauled, G major; 25 the inspector swims along the net in C, slowly, comments; 33 finds something, A minor; 40.5 the hole: head high, tail low, all needles stop; 46 through! E major, he hums their song in thirds; 53 two stitches and a knot
+# tune: in, up through the mesh, pull the thread long; back, and under
+key E minor
+meter 6/8
+tempo 99
+start 0.6
+hit 40.5 = 23.1
+hit 46.0 = 26.1
+chords: | Em | D | Em | Bm | C | G/B | Am6 | B7 | Em | D/F# | G | C | Am | B7 | C | C | Fmaj7 | C/E | Dm7 | G7 | Am | B7 | N | N | N | E | A | E/G# | C#m F#m7 | B7 | E |
+p: mf | B4e ( E5e F#5e G5q ) E5e' | ( F#5q. D5e ) zq | B4e ( E5e G5e B5q ) G5e' | ( F#5q. ) zq ( F#5e | G5q ) E5e' ( D5e C5e E5e ) | ( D5q. B4e ) zq | ( C5e E5e A5e ) ( G5q F#5e ) | ( D#5q. ) zq. |
+p: mf | B4e ( E5e F#5e G5q ) E5e' | A5e' ( F#5e D5e ) A5q. | ( B5q A5e G5e D5e B4e ) | ( E5q G5e ) C6q> B5e | ( A5q E5e ) ( C5e B4e A4e ) | ( F#5q. D#5e ) zq |
+p: pp | zq. ze ( G5e E5e | G5q ) E5e' zq. | zq. ze ( C6e A5e | G5q ) E5e' zq. | zq. ( F5e A5e C6e ) | ( B5q. ) zq. | ze ( E5e A5e C6q ) A5e' | ( B5q A5e ) F#5e' zq |
+p: ppp | Z | Z | zq. ze ( B4e D#5e ) |
+p: f | B4e ( E5e F#5e G#5q ) E5e' | ( C#6q. A5e ) zq | mf B4e ( E5e G#5e B5q ) G#5e' | ( E5q C#5e ) ( A4q C#5e ) | p ( B4q. A4e ) F#4e' ze | pp [G#4 B4 E5]q. zq. |
+p2: p | ( E2e B2e G3e ) B3q B2e | ( D2e A2e F#3e ) A3q. | ( E2e B2e G3e ) B3q B2e | ( B1e F#2e D3e ) F#3q. | ( C2e G2e E3e ) G3q. | ( B1e G2e D3e ) G3q D3e | ( A1e E2e C3e ) F#3q. | ( B1e F#2e A2e ) D#3q. |
+p2: p | ( E2e B2e G3e ) B3q B2e | ( F#2e D3e A3e ) D3q. | ( G2e D3e B3e ) D3q. | ( C2e G2e E3e ) G3q. | ( A1e E2e C3e ) E3q C3e | ( B1e F#2e D#3e ) A3q. |
+p2: pp | ( C2q. G2q. ) | ( C2q. E2q G2e ) | ( F1q. C2q. ) | ( E2q. C3q. ) | ( D2q. A2q. ) | ( G1q. D2q F2e ) | ( A1q. E2q. ) | B1q. zq. |
+p2: ppp | Z3 |
+p2: p | ( E2e B2e G#3e ) B3q B2e | ( A1e E2e C#3e ) E3q. | ( G#1e E2e B2e ) E3q. | ( C#2q G#2e ) ( F#2q C#3e ) | B1q. zq. | pp [E1 B1]q. zq. |
+v: p | Z | zq. ze E4e' B4e' | Z | zq ze B4e' F#4e' ze | zq. zq B4e' | zq. ze D5e' G4e' | Z | ze A4e' B4e' D#5e' zq |
+v: p | zq. zq B4e' | Z | zq. zq D5e' | Z | mp zq C5e' ze E5e' A4e' | ze B4e' D#5e' F#5e' zq |
+v: p | E5e' G4e' zq zq | Z | F5e' A4e' zq zq | Z | ze D5e' A4e' zq. | zq. ze F5e' D5e' | Z | ze B4e' D#5e' A4e' zq |
+v: pp | Z | Z | Z |
+v: p | zq. zq B4e' | zq. ze E5e' C#5e' | Z | G#4e' zq A4e' zq | ze F#4e' B4e' D#5e' zq | pp E5e' B4e' E4e' zq. |
+r: p | Z4 | Z | zq. zq D3e' | ( C3e B2e A2e' ) zq. | zq. zq B2e' |
+r: mp | Z | ( D3e F#3e ) A3e' zq. | zq. ( G3e B3e ) D4e' | Z | ( C4q A3e ) E3e' zq | zq. zq ( B3e |
+r: mf | G3e ) ( E3e D3e C3q ) E3e' | ( G3q. E3e ) zq | ( A3e F3e E3e C3q ) F3e' | ( G3q. ) zq E3e' | ( F3e A3e C4e ) ( D4q C4e ) | ( B3e G3e ) F3e' D3e' zq | mp ( C4q B3e ) A3e' ze E3e' | ( D#3e F#3e A3e ) B3e' zq |
+r: mf | E4e' ze E2e' F4e' ze D#2e' | ze G4e' ze D2e' D2e' ze | p cresc ( D2e E2e F#2e G2e A2e B2e ) |
+r: mp | ( G#3q. B3q ) G#3e' | ( E4q. C#4e ) zq | p G#3e ( B3e E4e G#4q ) E4e' | ( C#4q G#3e ) ( F#3q E3e ) | p ( D#3q. F#3e ) B2e' ze | pp E2e' zq zq. |
+# heard: patient stitches over harbour water; somebody fat and curious swims along, puts his head through the hole, and is on the other side

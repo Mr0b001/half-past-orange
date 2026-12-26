@@ -1,0 +1,24 @@
+# idea: six bow together on the first beat, the seventh says his word on the second; when the sun arrives, all of them have learned his accent
+# plan: 0 the cadence first; 3 mazurka of the six, the flute alone pecks on two with a foreign D; 16 trio in a circle of fifths; 26.6 the shout: all turn, unison, silence; 30 he goes on alone about his sandwich; 44.6 light: full mazurka, every accent on two, the D is a D sharp now; one goes on for a bar
+# tune: a dotted beak-stroke, a long accented second beat, a run of three down
+key B major
+meter 3/4
+tempo 139
+start 0.5
+swing .55
+hit 26.6 = 21.1
+hit 44.6 = 35.1
+chords: | F#7 | B | N | B | B | F#7 | F#7 | B | B | C#7 | F#7 | G#7 | C#m7 | F#7 | Bmaj7 | Emaj7 | A#m7b5 | D#7 | G#m | G#m | N | N | G | G | D7 | D7 | G | G | C | Am6 | F#7 | F#7 | F#7 | F#7 | B | B/D# | E | E#dim7 | B/F# | C#7 F#7 | B | B | N |
+p: mf | ( A#4e. C#5s E5q ) C#5q' | [D#4 F#4 B4]q'> [D#4 F#4 B4]q' zq | zq zq F#4q' | ( B4e. C#5s D#5h>_ | D#5e C#5e B4e A#4e F#4q' ) | ( A#4e. B4s C#5h>_ | C#5e B4e A#4e G#4e E4q' ) | ( B4e. C#5s D#5h> ) | ( F#5e. E5s D#5q' ) B4q' | ( E#5e. D#5s C#5h> ) | A#4q' C#5q' F#5q' |
+p: mp | ( B#4e. D#5s F#5h> | E5e D#5e C#5e B4e G#4q' ) | ( A#4e. C#5s E5h> | D#5e C#5e B4e A#4e F#4q' ) | ( G#4e. B4s D#5h> | C#5e B4e A#4e G#4e E4q' ) | ( F##4e. A#4s C#5h> | B4e A#4e G#4q' ) D#4q' | cresc G#4q' B4q' D#5q' |
+p: f | [F4 F5]q'> [F4 F5]q'> zq | Z | pp zq [B3 D4]q' zq | zq [B3 D4]q' zq | zq [C4 F#4]q' zq | zq [C4 F#4]q' zq | zq [B3 D4]q' zq | zq [B3 D4 G4]q' zq | zq [E4 G4]q' zq | zq [E4 F#4]q' zq | cresc zq [C#4 E4]q zq | zq [C#4 F#4]q zq | zq [E4 A#4]q ( C#5q | E5q F#5q A#5q ) |
+p: f | ( [D#5 B5]e. C#6s [F#5 D#6]h>_ | [F#5 D#6]e C#6e B5e A#5e F#5q' ) | ( [G#5 E6]e. D#6s [E5 C#6]h> | B5e A#5e G#5e F#5e D5q' ) | ( [D#5 B5]e. C#6s [F#5 D#6]h> ) | ( [E#5 C#6]e. B5s [E5 A#5]h> ) | [D#5 B5]q' [D#4 F#4 B4]q'> zq | Z | Z |
+p2: p | F#3q' zh | B2q' zh | Z | zq [D#3 F#3]q' [D#3 F#3]q' | zq [D#3 F#3]q' zq | zq [E3 A#3]q' [E3 A#3]q' | zq [E3 A#3]q' zq | zq [D#3 F#3]q' [D#3 F#3]q' | zq [D#3 F#3]q' zq | zq [F3 B3]q' [F3 B3]q' | zq [E3 A#3]q' zq | zq [F#3 B#3]q' [F#3 B#3]q' | zq [G#3 B3]q' zq | zq [E3 A#3]q' [E3 A#3]q' | zq [D#3 A#3]q' zq | zq [D#3 G#3]q' [D#3 G#3]q' | zq [E3 G#3]q' zq | zq [F##3 C#4]q' [F##3 C#4]q' | zq [G#3 B3]q' zq | [G#3 B3]q' zh |
+p2: f | [F2 F3]q'> [F2 F3]q'> zq | Z | Z12 |
+p2: mf | zq [D#4 F#4]q'> [D#4 F#4]q' | zq [D#4 F#4 B4]q'> zq | zq [E4 G#4]q'> [E4 G#4]q' | zq [D4 G#4]q'> zq | zq [D#4 F#4]q'> [D#4 F#4]q' | [E#4 B4]q' [E4 A#4]q'> zq | Z | Z | Z |
+f: mp | Z | Z | Z | Z | zq D6q'>* zq | Z | zq D6e' B5e' zq | Z | zq D6q'>* zq | Z | zq E6e' D6e' zq | Z | Z | zq A5q' zq | Z | Z | zq E6e' D6e' zq | Z | zq D6q'>* zq | Z | Z | zq zq p D5q |
+f: mf | ( B5e. C6s D6h>_ | D6e C6e B5e A5e G5q' ) | ( F#5e. G5s A5h>_ | A5q ) D5q' F#5q' | ( B5e. C6s D6h> | B5e G5e D5q' ) zq | ( E5e. G5s C6h> | B5e A5e F#5q' ) E5q' | ( C#5e. E5s A#5h> | G#5e F#5e E5q' ) zq | Z | Z |
+f: mf | zq D#6q'> zq | zq F#6e' D#6e' zq | zq E6q'> zq | zq D6e' B5e' zq | zq D#6q'> zq | zq E6q'> zq | zq D#6q'> zq | mp ( B5e. C#6s D#6q'> ) zq | zq D6e'* D#6e' zq |
+b: mp | F#2q' zh | B1q' zh | Z | B2q' zh | F#2q' zq B2q' | F#2q' zh | C#2q' zq F#2q' | B2q' zh | D#3q' zq B2q' | C#3q' zh | F#2q' zh | G#2q' zh | C#3q' zh | F#2q' zh | B2q' zh | E2q' zh | A#2q' zh | D#2q' zh | G#2q' zq D#2q' | G#1q' zh |
+b: f | F1q'> F1q'> zq | Z | p G2q' zh | G2q' zh | D2q' zh | D2q' zq F#2q' | G2q' zh | B2q' zh | C3q' zh | A2q' zh | cresc F#2q' zh | F#2q' zh | F#2q' F#2q' zq | F#2q' F#2q' F#2q' |
+b: mf | B1q' zq F#2q' | D#2q' zq B2q' | E2q' zq B2q' | E#2q' zq B2q' | F#2q' zq D#3q' | C#3q' F#2q' zq | B2q' B1q'> zq | Z | Z |

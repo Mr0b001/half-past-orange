@@ -1,0 +1,19 @@
+# idea: a bill is folded: the rag of figures is folded with it, four bars, two bars, one bar, half a bar, until it is so small that it can fly
+# plan: 0 rag in G begins in the middle of its phrase; 3 whole tune; 14 folds: two-bar pieces, accordion and piano in turn, rising bass; 20 one bar, 25 half bars; 31.3 the crane: E flat, no weight, the rag stretched to long wings; 42 rag again on tiptoe an octave higher; 55 crisp
+# tune: a limping hop down and up again, a run into the sixth, a long note that looks round
+key G major
+meter 2/4
+tempo 85
+start 0.4
+hit 31.3 = 23.1
+chords: | D7 | G | G | C | D7 | G | G | Em | D7 | G | C | C#dim7 | G/D | E7 | Am | A#dim7 | G/B | C D7 | G/B C | C#dim7 | D7 | D7 | Eb | Ab/Eb | Eb | Cm7 | Ab | Abm | Eb/Bb | D7 | G | C | D7 | G | G | Em | A7 D7 | N | D7 G |
+a: mf | C5s A4e C5s D5e C5e | B4s G4e A4s B4q | D5s B4e D5s E5e D5e | G5e. E5s D5q | C5s A4e C5s D5e C5e | B4s G4e A4s B4q | D5s B4e D5s E5e D5e | G5e. A5s B4q | A4s F#4e D4s E4s F#4e. | G4q' zq |
+a: mf | E5s C5e E5s G5e E5e | E5q' zq | Z | Z | E5s C5e E5s A5e E5e | Z | D5s B4e D5s G5e D5e | Z | D5e' B4e' zq | E5e' C#5e' zq | F#5e' D5e' zq | A5e'> zq. |
+a: mp | ( Bb4e. G4s Bb4q_ | Bb4e C5e Eb5q ) | ( G5e. F5s Eb5q_ | Eb5e D5e C5q ) | ( Eb5e. C5s Ab5q_ | Ab5e Gb5e Eb5q ) | ( G5q. F5e | F#5q ) zq |
+a: p | Z6 | mf C#5s E5e C#5s A4s F#4e. | Z | F#4e' A4e' G4q' |
+p: p | ze [F#3 C4]e' ze [F#3 C4]e' | ze [G3 B3]e' zq | ze [G3 B3]e' ze [G3 B3]e' | ze [G3 C4]e' ze [E3 C4]e' | ze [F#3 C4]e' ze [F#3 C4]e' | ze [G3 B3]e' [D4 G4]e' ze | ze [G3 B3]e' ze [G3 B3]e' | ze [G3 B3]e' ze [E3 B3]e' | ze [F#3 C4]e' ze [F#3 C4]e' | [G3 B3]q' ze G4e |
+p: mp | ze [G3 C4]e' ze [G3 C4]e' | zq ze ( A#4s C#5s ) | mf D5s B4e D5s G5e D5e | D5e. B4s G#4q | p ze [A3 C4]e' ze [A3 E4]e' | mf E5s C#5e E5s G5e E5e | p ze [G3 D4]e' ze [G3 D4]e' | mf E5s C5e E5s F#5e D5e | zq G5e' E5e' | zq G5e' A#4e' | zq C5e' A4e' | zq C6e'> ze |
+p: pp | ze G4s Bb4s Eb5e Bb4e | ze Ab4s C5s Eb5e C5e | ze G4s Bb4s Eb5e G5e | ze G4s Bb4s Eb5e C5e | ze Ab4s C5s Eb5e C5e | ze Ab4s Cb5s Eb5e Cb5e | ze G4s Bb4s Eb5e Bb4e | ze F#4s A4s C5e ze |
+p: mp | D6s B5e D6s E6e D6e | G6e. E6s D6q | C6s A5e C6s D6e C6e | B5s G5e A5s B5q | D6s B5e D6s G6e D6e | B5e. G5s E5q | p ze [G4 C#5]e' ze [F#4 C5]e' | Z | mf [C4 F#4]e' [C4 F#4]e' [B3 D4 G4]q' |
+b: mp | Z4 | D2e' ze A2e' ze | G2e' ze D2e' ze | G2e' ze B2e' ze | E2e' ze B2e' ze | D2e' ze A2e' ze | G2q' zq | C2e' ze G2e' ze | C#2e' ze G2e' ze | D2e' ze B2e' ze | E2e' ze G#2e' ze | A2e' ze E2e' ze | A#1e' ze E2e' ze | B1e' ze D2e' ze | C2e' ze D2e' ze | B1e' ze C2e' ze | C#2e' ze C#2e' ze | D2e' ze D2e' ze | D2e'> zq. |
+b: p | Eb2q. Bb2e | Eb2q. C3e | Eb2q Bb2q | C2q. G2e | Ab1q. Eb2e | Ab1q. Eb2e | Bb1q. G2e | D2q zq | mp G2e' ze ze D2e | C2e' ze ze G2e | D2e' ze A2e' ze | G2e' ze ze D2e | G2e' ze B2e' ze | E2e' ze B2e' ze | A1e' ze D2e' ze | Z | mf D2e' D2e' G1q' |

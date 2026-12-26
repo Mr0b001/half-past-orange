@@ -1,0 +1,24 @@
+# idea: the juggler's round of five has a hole on the last beat; a girl three floors up has the missing note in her hand
+# plan: 0 flute, a round in five, every fifth beat empty; 5 the bass walks through with a tray, even steps, sees nothing; 23.4 the kalimba begins on the empty beat: orange, E flat, slow; 34 the flute stands still, the peel: one single thread goes round and round, B flat, over a bass that sinks; 48.4 it falls, a long spiral of the piano, smaller and smaller, 52.2 lands in the hole; 53 the round with all its five beats; 55.4 G major
+# tune: a hop up, two quick ones over the top, two catches, and an empty hand
+key G minor
+meter 5/4
+tempo 132
+start 0.5
+hit 23.4 = 11.1
+hit 48.4 = 22.1
+hit 52.2 = 23.4
+chords: | Gm | Cm | F7 | D7 | Gm | Eb | Cm6 | D7 | Gm | Cm D7 | Eb | Eb/G | Ab | Bb7 | Bb | Bb/Ab | Gm7 | Gb | F7 | Ebm6 | D7 | N | N | Gm | G |
+f: mf | D5q' G5e' A5e' Bb5q'> G5q' zq | C5q' G5e' F5e' Eb5q'> C5q' zq | ( A4e C5e ) F5q' G5e' A5e' F5q' zq | F#5q' Eb5e' D5e' C5q'> A4q' zq | D5q' G5e' A5e' Bb5e' C6e' D6q'> zq | mp Bb5q' G5e' F5e' Eb5q' zh | C5q' Eb5e' G5e' A5q'> G5q' zq | zq F#5e' G5e' A5q'> D5q' zq | mf D5q' G5e' A5e' Bb5q'> G5q' zq | Eb5q' G5e' Eb5e' D5q' F#4q' zq |
+f: p | Z | zh Bb5e' G5e' Eb5q' zq | Z | zh Ab5e' F5e' D5q' zq | Z | pp zq ( D5e Eb5e F5e Eb5e D5e C5e Bb4e C5e | D5q ) zh. zq | zq ( Bb4e Cb5e Db5e Eb5e Db5e Cb5e Bb4e Ab4e | A4q ) zh. zq | cresc zq ( Gb5e F5e Eb5e F5e Gb5e Ab5e Gb5e F5e | F#5h ) zh. |
+f: mf | Z | Z | D5q' G5e' A5e' Bb5q'> G5q' zq | p B4q zh. zq |
+k: mp | Z9 | zw D4q |
+k: mp | ( G4q. F4e Eb4q ) zq Bb3q | ( Eb4q G4q. F4e Eb4q ) D4q | ( C4q. D4e Eb4q C4q ) Ab3q | ( D4q F4q Bb3q ) zq F4q | mf ( D5q. C5e Bb4q F4q ) zq | Z | p zh. zq D4q | Db4q zh. zq | Z | zw Bb3q | A3q zh. zq |
+k: mf | Z | zw p D4q | mf zw D5q' | p D4q' zh. zq |
+b: p | Z | zw G2q' | F2q' zh C2q' zq | D2q' zq A1q' zh | mp G2q' A2q' Bb2q' A2q' G2q' | Eb2q' F2q' G2q' Bb2q' G2q' | C2q' D2q' Eb2q' G2q' Eb2q' | D2q' E2q' F#2q' A2q' D2q' | p G2q' A2q' Bb2q' G2q' D2q' | C2q' zq D2q' zh |
+b: p | Eb2h. Bb2q zq | G2h. Eb2q zq | Ab1h. Eb2q zq | Bb1h. F2q zq | Bb2q zq F2q zh | Ab2q zq F2q zh | G2q zq D2q zh | Gb2q zq Db2q zh | F2q zq C2q zh | Eb2q zq Bb1q zh | D2q zq D2q' zh | Z | Z | G2q' zq Bb2q' D2q' G1q' | [G1]w zq |
+p: p | [Bb3 D4]e' ze zw | zq [Eb4 G4]e' ze zq [Eb4 G4]e' ze zq | [Eb4 A4]e' ze zh [Eb4 A4]e' ze zq | zq [C4 F#4]e' ze zh. | [Bb3 D4]e' ze zh D4e' ze zq | zq [Bb3 G4]e' ze zq ( G4e Bb4e Eb5e' ) ze | [Eb4 A4]e' ze zh. zq | zq [C4 F#4]e' ze zq [C4 A4]e' ze zq | [Bb3 D4]e' ze zq G4e' ze zh | zq [Eb4 G4]e' ze [C4 F#4]e' ze zh |
+p: pp | ze ( Bb4e Eb5e Bb4e G4e Bb4e Eb5q ) zq | ze ( Bb4e Eb5e G5e Eb5e Bb4e G4q ) zq | ze ( Ab4e C5e Eb5e C5e Ab4e C5q ) zq | ze ( Ab4e D5e F5e D5e Ab4e F4q ) zq | p zq ( F5e G5e A5e Bb5e A5e G5e F5e Eb5e | D5q ) zh. zq | zq ( Bb4e C5e D5e Eb5e D5e C5e Bb4e A4e | Bb4q ) zh. zq | cresc zq ( A4e Bb4e C5e D5e Eb5e D5e C5e A4e | Bb4q ) zh. zq | mp zq ( A4e C5e Eb5e F#5e A5e C6e Eb6q |
+p: mp | D6e C6e Bb5e A5e G5e F#5e G5e Eb5e D5e C5e | dim Bb4e A4e G4e F#4e D4e Bb3e ) zh | p [Bb3 G4]e' ze zq [D4 G4]e' ze zh | ~[B3 D4 G4]w zq |
+p2: p | Z9 | Z | Z9 | Z | Z | Z | zh. p [G1 D2]h | Z | Z |
+# heard: a trick with one missing catch, someone passing by who notices nothing, a long peel that comes round and round and falls straight into the gap

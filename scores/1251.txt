@@ -1,0 +1,22 @@
+# idea: every spoonful is a bigger swallow: the tune leaps a fifth, a sixth, a seventh, and when the bowl is tipped at last it gets the whole octave and turns major; nobody up there knows that it was sung at the bottom
+# plan: 0.5 bassoon low, E minor barcarolle, green; 9 first spoon, a ripple falls through the piano; 17.5 the flute above the surface, G major; 26 E flat, the piano alone, a potato cloud passes; 33.8 bassoon again, both talk; 41.5 the bowl rises, all hold their breath on B; 45.5 E major, the whole tune, both; 49.4 the last drop runs up to the lip and is gone; 51.4 an eye looks in; two low notes answer
+# tune: a leap up from the ground note, a rest on top, and four lazy steps sliding down
+key E minor
+meter 12/8
+tempo 84.7
+start 0.5
+hit 45.5 = 12.1
+ped half
+chords: | Em | Am/C | F#m7b5 B7 | Em Em/D | G | Cm/G | Ebmaj7 | Cm7 F7 | F#m7b5 B7 | Em/B C | B7 | E A | E/B N | E |
+r: mf | ( E3q B3e B3q. ) ( A3q G3e F#3q. ) | ( E3q C4e C4q. ) ( B3q A3e G3q. ) | ( F#3q E4e E4q D4e ) ( C4q A3e F#3q D#3e ) | ( G3q F#3e E3q. ) zq. p ( G2q B2e |
+r: p | D3h. ) zq. ( B2q D3e | Eb3h. ) zh. | Z | zh. zq. ( Eb3q C3e | mf F#3q E4e E4q D4e ) ( C4q A3e D#4q F#3e | G3q B3e E4q. ) zq. ( G3q C4e | B3h.+h. ) |
+r: mf | ( E3q B3e B3q. ) ( C#4q. E3q. ) | ( G#3q B3e E3q' ) ze zq. mp ( B2q. | E3q. G#3q. E2h. ) |
+f: p | Z | zh. zq. zq ( B4e | A4q. ) zq. zh. | zh. zq ( B4e E5q D5e ) |
+f: mp | ( G4q D5e D5q. ) ( C5q B4e A4q. ) | ( G4q Eb5e Eb5q. ) ( D5q C5e Bb4q. | pp G4h. ) zh. | Z | zh. mp zq. zq ( B4e | G5q. F#5q E5e ) ( E5q D5e C5q. | cresc B4q D#5e F#5q A5e B5h. ) |
+f: f | ( E5q B5e E6q. ) ( C#6q B5e A5q. ) | dim ( G#5q F#5e E5q' ) ze zh. | Z |
+p: p | zq ( G4e B4q ) ze zq ( A4e B4q ) ze | zq ( A4e E5q ) ze zq ( A4e C5q ) ze | ( E6s C6s A5s F#5s E5s C5s A4q ) ze zq ( A4e B4q ) ze | zq ( G4e B4q ) ze zh. |
+p: p | ( D6s B5s G5s D5s B4s G4s ) zq. zq [D4 B4]e zq. | zq [Eb4 G4]e zq. zq [Eb4 G4]e zq. | mf ( Bb4q G5e G5q. ) ( F5q Eb5e D5q. ) | ( C5q Bb5e Bb5q G5e ) ( A5q F5e Eb5q C5e ) | ( E5s C5s A4s F#4s ) ze [A3 E4]q ze zq [A3 D#4]e zq. | zq [G4 B4]e zq. zq [E4 G4]e zq. | pp ze [F#4 A4]e' ze ze [F#4 A4]e' ze ze [F#4 A4]e' ze ze [F#4 A4 D#5]e' ze |
+p: mf | ze ( G#4e B4e E5q. ) ze ( A4e C#5e E5q. ) | ze ( B4s E5s G#5s B5s E6s G#6s B6e' ) ze zh. | zq. pp ~[E4 G#4 B4]q. ~[E4 B4 G#5]h. |
+p2: p | E2e B2e G3e E3q. D#2e B2e A3e F#3q. | C2e A2e E3e C3q. A1e E2e C3e A2q. | A1e E2e C3e A2q. B1e F#2e D#3e B2q. | E2e B2e G3e E3q. D2q. B1q. |
+p2: p | G1e D2e B2e G2q. D2e B2e G3e D3q. | G1e Eb2e C3e G2q. C2e G2e Eb3e C3q. | Eb2e Bb2e G3e D3q. Eb2e Bb2e G3e Bb3q. | C2e G2e Eb3e Bb2q. F2e C3e A3e Eb3q. | A1q. E2q. B1q. A2q. | B1e G2e E3e B2q. C2e G2e E3e C3q. | pp B1h. B1q. B1q. |
+p2: mp | E2e B2e G#3e B3q. A1e E2e C#3e A2q. | B1e G#2e E3e zq. zh. | zh. pp [E1 B1]h. |

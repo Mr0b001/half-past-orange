@@ -1,0 +1,30 @@
+# idea: everybody sees where the rainbow ends except the one who stands there: the arch of the tune always stops one step before home, and the last note is known to the child only
+# plan: 0 flute draws the arch, kalimba says oh; 13.7 the child skips in, kalimba leads, colours fall in the high piano; 28 everybody jumps: up, a hole, down with a thump, E flat major, dance; 40 the mirror: the arch upside down, tiny, piano; 49.5 the arch again; 52 seven colours fall one after another; the last note, late, kalimba
+# tune: three quick steps up from off the beat, a long lean at the top, a slide down the other side
+key G major
+meter 4/4
+tempo 100
+start 0.5
+hit 13.7 = 7.1
+hit 28.0 = 13.1
+hit 40.0 = 18.1
+ped half
+chords: | G | Em7 | Am7 | D7 | G/B | A7/C# D7 | C | G/B | Am7 | Em | F | D7 | G | Eb | Ab | Cm7 | D7 | Bb | F/A | Em7 | D7 | G | D7 | G |
+f: mp | ze ( D5e G5e A5e B5q. G5e | E5q. D5e ) B4q' zq | ze ( E5e A5e B5e C6q. A5e | F#5q. E5e ) D5q' zq | mf ze ( D5e G5e A5e B5e D6q B5e | A5q. E5e F#5q' ) zq |
+f: mp | Z | zh ze ( B5s D6s ) B5e' ze | Z | zh ( G5e B5e E5q' ) | zq. ( A5e C6q. A5e | F#5e A5e ) ze ( A5s B5s C6e' ) ze D6e' ze |
+f: f | D6e'> zq. zh | mf ze ( Bb4e Eb5e F5e G5e Bb5q G5e | C6q. Ab5e ) F5q' ze G5e | ( Eb6q. C6e ) Bb5e' G5e' ze F5e | dim ( F#5e A5e C6e A5e F#5q' ) zq |
+f: p | Z3 | zq. ( A5e C6q. A5e | mp ze ) ( D5e G5e A5e B5q. D6e | C6q. A5e F#5q' ) zq | Z |
+k: mp | Z | zh ze B3e' D4q' | Z | zh ze C4e' D4e' F#4e' | Z | zh ze D4e' E4e' F#4e' |
+k: mf | E4e' G4e' ze C5e' B4e' G4e' ze A4e' | G4q' D4e' G4e' ze B3e' D4q' | C4e' E4e' ze A4e' G4e' E4e' ze C5e' | B4q' G4e' E4e' zh | F4e' A4e' ze C5e' A4e' F4e' ze G4e' | cresc A4e' C5e' ze A4e' F#4e' A4e' C5e' zs D5s' |
+k: f | G5e'> zq. [G3 D4]e'> ze zq | mp zh. G4e' Bb4e' | Ab4e' ze C4e' Eb4e' zh | zq G4e' C5e' ze G4e' Eb4q' | D4e' F#4e' ze A4e' zh |
+k: pp | zh. ze F4e' | F4e' ze zh. | zh ze B3e' E4q' | zh ze D4e' F#4e' A4e' | p B4e' ze zh. | Z | p zq. D4e' zq G4q |
+p: p | [B3 D4]e' ze zq ze [B3 D4]e' zq | zq [G4 B4]e' ze ze [E4 G4]e' zq | [C4 E4]e' ze zq ze [C4 E4]e' ze [C4 G4]e' | zq [F#4 C5]q' zh | [D4 G4]e' ze ze [D4 G4]e' zq [B3 G4]e' ze | zq [G4 C#5]e' ze [F#4 C5]e' ze zq |
+p: p | ( G6e3 E6e3 C6e3 ) zq ( E6e3 C6e3 G5e3 ) zq | zq ( D6e3 B5e3 G5e3 ) zh | ( A6e3 E6e3 C6e3 ) A5e' ze zq ( G5e3 E5e3 C5e3 ) | zq ( B6e3 G6e3 E6e3 ) B5e' ze zq | ( F6e3 C6e3 A5e3 ) zq zq ( C6e3 A5e3 F5e3 ) | cresc zq [F#5 C6]e' ze [F#5 C6]e' [F#5 C6]e' [A5 D6]e' ze |
+p: f | [G5 B5 D6 G6]e'> zq. zh | mf [G4 Bb4]e' ze ze [G4 Bb4]e' ze [Eb4 Bb4]e' zq | ze [Ab4 C5]e' ze [Ab4 C5]e' zq [C5 F5]e'* ze | [G4 C5]e' ze zq [G4 C5]e' [G4 C5]e' ze [Eb4 Bb4]e' | zq [F#4 C5]e' ze zh |
+p: pp | ze ( D6e Bb5e A5e* F5q. A5e | C6q. D6e ) F6q' zq | p ze ( E6e B5e A5e* G5q. B5e | D6q. E6e ) F#6q' zq | pp zq [G4 B4]e' ze ze [D4 G4]e' zq | zh [F#4 C5]q' zq | [D4 G4 B4]h zh |
+p2: p | G2q. D3e G3q' zq | E2q. B2e G3q' zq | A2q. E3e A3q' G2q' | D2q. A2e F#3q' zq | B2q. D3e G3q' zq | C#3q' A2q' D3q' D2q' |
+p2: p | C3q' zq G3q' E3e' ze | B2q' G3e' ze zq D3q' | A2q' zq E3q' G3e' ze | E2q' B2e' ze G3q' zq | F2q' C3q' zq A3e' ze | D2e' ze D3e' ze D2e' D2e' D3e' ze |
+p2: f | zh [G1 G2]e'> ze zq | mf Eb2q.' Bb2e' Eb3q' Bb2q' | Ab2q.' Eb3e' C3q' Ab2q' | C3q.' G2e' C2q' Eb2q' | D2q' A2q' D3q' zq |
+p2: pp | Bb2h. zq | A2h. zq | E3h zh | D3q' A2q' D2q' zq | p G2q. D3e B3q' zq | A2q' D3e' ze D2q' zq | [G2 D3]h. zq |
+g: pp | Z22 | zq ( D7s C7s A6s G6s F#6s E6s D6e' ) zq | Z |
+# heard: a whole square points at something above your head, jumps for joy, and only the child tells you that you stand in it

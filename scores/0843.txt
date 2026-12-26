@@ -1,0 +1,27 @@
+# idea: his whistled tune has exactly seven notes, one for each dog, and then a hole; Bruno steps into the hole, and from then on it comes out eight, however often he counts
+# plan: 0 flute whistles, D major, piano paws, plucked steps, seven notes and a hole; 15.6 the bassoon trots in and sits down in the hole; 28.4 the count: the same seven notes, one by one, and a small eighth; 34.4 on they go; 39 the pigeon, everybody stares; 42.9 F major: eight dogs run, the tune at double speed, he flies above; 53 far away, seven, and one
+# tune: two short, one long, three short and home: seven; then nothing where the eighth should be
+key D major
+meter 4/4
+tempo 98
+start 0.4
+hit 28.4 = 12.1
+hit 34.4 = 14.1
+hit 42.9 = 18.1
+hit 55.0 = 24.1
+chords: | D | D/F# | G | A7 | D Bm | Em7 A7 | D | F#7 | G Em7 | A7 | D | N | N | D | Bm | Gm6 | A7 | F | Bb | Gm7 C7 | F/A Dm7 | Em7b5 A7 | D G6 | D |
+f: mf | A4e' D5e' ( F#5q.> E5e ) D5e' B4e' | A4q' zq zh | A4e' D5e' ( G5q.> F#5e ) E5e' D5e' | C#5q' zq zh | A4e' D5e' ( A5q.> G5e ) F#5e' D5e' | E5q' zq zh |
+f: mp | A4e' D5e' ( F#5q.> E5e ) D5e' B4e' | C#5q' zq zh | B4e' D5e' ( G5q. F#5e ) E5e' D5e' | C#5q' zq zh | dim ( D5e E5e ) D5q' zh | Z | Z |
+f: p | Z | zh zq ze F#5e' | zq ( D6e. Bb5s G5q ) E5e' ze | A5e' ze zq zq A5s' A5s' ze |
+f: mf | zq ( C6q. A5e F5q | D5e' ) ze ( Bb5e. C6s D6q Bb5q' ) | C5e' F5e' ( Bb5e. A5s ) G5e' E5e' C5e' ze | ( A5q. C6e A5e F5e ) D5q' | dim ( Bb5q. G5e ) ( E5e C#5e ) zq | p A4e' D5e' ( F#5q. E5e ) D5e' B4e' | A4q' zq zh |
+r: mp | Z | Z | Z | Z | Z | zh zq ze A2e' | mf ( D3e A3e ) G3q' zq F#3e' E3e' | zq F#3q'> zh | zh ( B2e D3e ) G3q' | zq E3q'> zq A2e' C#3e' | D3q' zq zh | Z | zh zq p D3q' |
+r: mf | zq ( D3e F#3e ) A3q' ze F#3e' | zq B2q'> ( D3e C#3e ) B2e' ze | p zh zq ( G2e G#2e | A2q' ) zq zq ( G#2e A2e ) |
+r: f | C3e' F3e' ( A3e.> G3s ) F3e' D3e' C3e' C3e'> | D3e' F3e' ( Bb3e.> A3s ) G3e' F3e' D3e' D3e'> | mf zh zq ze C3e'> | C3e' F3e' ( C4e.> Bb3s ) A3e' F3e' D3e' D3e'> | dim ( G3e Bb3e G3e ) E3e' C#3e' A2e' zq | p ze F#3e' zq ( B3q G3q' ) | zq D3h. |
+p: p | zq [F#3 A3 D4]q' zq [F#3 A3 D4]q' | zq ze A3e' ( D4e F#4e ) A4e' F#4e' | zq [G3 B3 D4]q' ze [G3 B3 D4]e' zq | zq ze E4e' ( G4s A4s C#5e ) A4q' | zq [F#3 A3 D4]q' ze [F#3 B3 D4]e' zq | zq [G3 B3 D4]q' ( C#4e E4e ) G4e' ze |
+p: p | zq [F#3 D4]q' ze [F#3 D4]e' zq | zh ze ( A#4s C#5s ) E5e' C#5e' | zq [B3 D4]q' zq [G3 B3]q' | zh ( G4e E4e ) C#4q' | [F#3 D4]q' zq [F#3 A3]q' zq |
+p: mp | A4q' D5q' F#5q'> E5q' | D5q' B4q' A4q' zq |
+p: mf | A4e' D5e' ( F#5e.> E5s ) D5e' B4e' A4e' ze | B4e' D5e' ( F#5e.> E5s ) D5e' B4e' F#4e' ze | p zq [Bb3 E4]q' zh | [C#4 G4]e' ze zq zh |
+p: p | ze [A3 C4]e' ze [A3 C4]e' ze [A3 C4]s' [A3 C4]s' ze [A3 C4]e' | ze [Bb3 D4]e' ze [Bb3 D4]e' ( F4s G4s Bb4e ) ze [Bb3 D4]e' | ze [Bb3 F4]e' ze [Bb3 F4]e' ze [Bb3 E4]s' [Bb3 E4]s' [Bb3 E4]e' ze | ze [C4 F4]e' ( A4s Bb4s C5e ) ze [A3 F4]e' ze [A3 F4]e' | ze [G3 Bb3]e' ze [G3 Bb3]e' zq [G3 C#4]q' | pp zq [F#3 D4]q' zq [E4 B4]q' | zq [F#4 A4 D5]h. |
+b: p | D2q' zq A2q' zq | F#2q' zq D2q' zq | G2q' zq D2q' B1q' | A1q' zq E2q' A2q' | D2q' zq B1q' zq | E2q' G2q' A2q' zq | D2q' zq A2q' zq | F#2q' zq C#2q' A#1q' | G2q' zq E2q' zq | A2q' zq E2q' A1q' | D2q' zq A1q' zq | Z | Z |
+b: p | D2q' zq A2q' F#2q' | B1q' zq F#2q' zq | p G2q' zq zh | A1e' ze zq zh | mf F2q' C2q' F2q' C2e' E2e' | Bb1q' F2q' Bb2q' F2q' | G2q' D2q' C2q' E2q' | A2q' F2q' D2q' C2q' | mp E2q' Bb1q' A1q' zq | p D2q' zq G2q' zq | D2q' zq zh |
+# heard: a man whistles seven notes for seven dogs, an eighth sits down in the gap, he counts, and then a pigeon makes them fly

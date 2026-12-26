@@ -1,0 +1,22 @@
+# idea: the road is over, but the wheel in the bass does not know it; the light keeps swimming round the room on the same three steps until the eyelids fall down in the middle of a turn
+# plan: 0 the car: one quick sweep, the wheel goes on (three, three, two), flute sings along low; 11 the light crosses the wall, answer in the piano; 25.8 a cold foot: wheel stops, C major, the piano's toes walk alone, 31.4 they curl, tuck; 34 wheel again, F sharp minor, the flute sees half the tune; 45 last window; 51 lids: two steps down, two steps down; 54 the wheel stands on the wrong tone, then home
+# tune: late after the beat a dotted climb to a leaning note, and a slide under the seventh
+key A mixolydian
+transpose -1
+meter 4/4
+tempo 88
+start 0.5
+hit 25.8 = 10.1
+hit 34.2 = 13.1
+rit 2
+chords: | A | G/A | D/A | A | F#m7 | Bm7 | D | E7sus4 | A | C | F | E7 | F#m7 | D | Bm7 | Dm6 | A/C# | G | Dm | A |
+f: mp | zq ( E4e. A4s C#5q. B4e | G4q. A4e E4q' ) zq | zq ( F#4e. A4s D5q. C#5e | B4e A4e C#5q' ) zh | zq ( E4e. A4s E5q. C#5e | D5q. B4e F#4q' ) zq | zq ( A4e. B4s D5e F#5q E5e | D5e B4e A4q' ) zh | Z |
+f: p | Z | Z | Z | zq ( E4e. A4s C#5q. B4e | A4q' ) zh. | zq ( F#4e. B4s D5q' ) zq | ( B4q. A4e F4q' ) zq | mp zq ( E4e. A4s E5q. C#5e | D5q. B4e G4q' ) zq | p ( F4q D4q' ) zh | pp zh ( G4q* E4q ) |
+p: p | ( E4s A4s C#5s E5s A5e' ) ze zh | zh ze ( B4e D5e G5e | F#5e' ) ze zh. | zh zq ( E5e. A5s | C#6q. B5e G#5q' ) zq | zh ( F#4e B4e D5e F#5e | A5q' ) zh. | zh ( E5e D5e B4e A4e ) |
+p: p | zq ( E5e. A5s C#6q. B5e | mp G5q' ) zq ( G4e' A4e' ze G4e' | C5e' ze A4e' ze F4e' A4e' ze C5e' | B4e' A#4e' B4e' G#4e' ) zh |
+p: pp | zh ( C#5e E5e F#5e' ) ze | zh ze ( F#5e E5e D5e | A4q' ) zq ( B4e D5e F#5e A5e | B5q. A5e F5q' ) zq | zh zq ( E5e C#5e | B4q' ) zq ( D5q B4q | A4q F4q' ) zh | ~[C#4 E4 A4]h. zq |
+p2: pp | A2q. E3e zq C#4e' ze | A2q. D3e zq B3e' ze | A2q. F#3e zq D4e' ze | A2q. E3e C#4q' zq | F#2q. C#3e A3e' ze zq | B2q. F#3e zq A3e' ze | D3q. A3e zq F#3e' ze | E3q. B3e A3q' zq | A2q. E3e zq C#4e' ze |
+p2: p | C3e' ze G3e' ze E3e' ze zq | F2e' ze zq C3e' ze zq | E2e' ze E2e' ze zh | pp F#2q. C#3e zq A3e' ze | D3q. A3e zq F#3e' ze | B2q. F#3e zq D4e' ze | D3q. A3e zq B3e' ze | C#3q. A3e zq E3e' ze | G2q. D3e zh | [D3 A3]q zh. | A2h. zq |
+b: p | A1q. E2q. A2q' | A1q. G2q. E2q' | A1q. F#2q. A2q' | A1q. E2q. G2q' | F#1q. C#2q. E2q' | B1q. F#2q. A2q' | D2q. A2q. F#2q' | E2q. B2q. E2q' | A1q. E2q. A2e' ze | Z | Z | zh. E2q' |
+b: p | F#1q. C#2q. F#2q' | D2q. A2q. D2q' | B1q. F#2q. B2q' | D2q. A2q. F2q' | C#2q. E2q. A2q' | G1q. D2q. zq | pp D2q. A2e zh | zq Bb1q'* A1h |
+# heard: somebody in bed follows a light round the ceiling, pulls in a cold foot and falls asleep before the light does

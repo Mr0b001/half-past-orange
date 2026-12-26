@@ -1,0 +1,27 @@
+# idea: she says goodbye with a polite minuet; he answers every phrase with a snore, and only when she is gone does it turn out that he knows her tune by heart
+# plan: 0–9 the tower strikes, her two bell notes, one snore; 9.6 the minuet, flute, always a wrong step on the second beat; 28.4 she walks off: the bass sinks by semitones, bassoon "asleep", tiptoe; 39.6 she turns round: canon, he forgets to snore; 53 gone: he plays it himself, in major
+# tune: Ida's fourth down, two quick steps back up, a tap; the answer comes one beat late, with an accent
+key D minor
+meter 3/4
+tempo 116
+start 0.5
+hit 9.6 = 7.1
+hit 28.4 = 19.1
+hit 39.6 = 26.1
+hit 53.0 = 35.1
+chords: | Dm | Dm | Dm | Dm | A7 | A7 | Dm | Dm | Gm | A7 | F | F | Bb | C7 | F | D7 | Gm | A7 | Bb | F/A | Ab | Eb/G | Gb | F | A7/E | Dm | Dm | Gm | A7 | Bb | F | Gm6 | A7 | D | D | D |
+f: p | A5q' E5q' zq | Z | A5q' E5q' ( F5e G5e ) | A5q' D5q' zq | Z | zh ( C#5e E5e ) |
+f: mf | A5q' E5q' ( F5e G5e ) | A5q' D5q' zq | zq Bb5q'> ( A5e G5e ) | E5q' C#5q' zq | A5q' E5q' ( F5e G5e ) | A5q' C6q' zq | zq D6q'> ( C6e Bb5e ) | ( G5q. A5e E5q ) | F5q' C5q' ( D5e E5e ) | F#5q' A5q' zq | zq Bb5q'> ( A5e G5e ) | ( E5q. F5e C#5q ) |
+f: p | D5q' zh | zq C5q' F5q' | Eb5q' zh | zq Bb4q' Eb5q' | Z | zq C5q' F5q' | cresc ( G5q. E5e C#5q ) |
+f: f | A5q' E5q' ( F5e G5e ) | A5q' D5q' zq | zq D6q'> ( C6e Bb5e ) | ( A5q. G5e E5q ) | ( F5q. A5e D6q ) | ( C6h A5q ) | zq Bb5q'> ( G5e E5e ) | ( F5q E5q C#5q ) | D5q' zh | Z2 |
+r: p | Z | ( D3h A2q ) | Z | zq ( F3h | E3h A2q ) | Z |
+r: mp | D3q' zh | zh ( F3e D3e ) | G2q' zh | zh ( C#3e E3e ) | F3q' zh | zh ( A3e F3e ) | D3q' zh | zh ( Bb2e C3e ) | A2q' zh | zh ( F#3e A3e ) | G3q' zq D3q' | A2h zq |
+r: mf | ( F3h D3q ) | C3h zq | ( Eb3q. F3e Ab3q ) | ( G3h Bb2q ) | ( Db3q. Eb3e Gb3q ) | ( A3h C4q ) | ( Bb3q A3q G3q ) |
+r: mf | F3q' zh | A3q' E3q' ( F3e G3e ) | Bb3q' G3q' zq | zq E3q'> ( C#3e A2e ) | D3q' zq F3q' | ( A3q. G3e F3q ) | ( Bb2q D3q G3q ) | A3q' A2q' zq | D3q' zh | A3q' E3q' ( F#3e G3e ) | A3q' D3q' zq |
+# second beat early, never the same twice
+p: p | Z2 | zq [A3 D4]q' zq | Z | zq [A3 C#4 G4]q' zq | zq [A3 C#4 G4]q' zq |
+p: p | zq [A3 D4 F4]q' [A3 D4 F4]q' | zq [A3 D4 F4]q' zq | zh [Bb3 D4]q' | zq [G3 C#4 E4]q' zq | zq [A3 C4 F4]q' [A3 C4 F4]q' | zq [A3 C4 F4]q' zq | zh [Bb3 D4 F4]q' | zq [Bb3 C4 E4]h | zq [A3 C4 F4]q' [A3 C4]q' | zq [A3 C4 F#4]q' zq | zh [Bb3 D4 G4]q' | zq [G3 C#4 E4]q' zq |
+p: pp | zq ( D5e Bb4e F4q ) | zq ( C5e A4e F4q ) | zq ( C5e Ab4e Eb4q ) | zq ( Bb4e G4e Eb4q ) | zq ( Bb4e Gb4e Db4q ) | zq ( C5e A4e F4q ) | zq ( C#5e G4e E4q ) |
+p: mp | zq [A3 D4 F4]q' [A3 D4 F4]q' | zq [A3 D4 F4]q' zq | zh [Bb3 D4 G4]q' | zq [G3 C#4 E4]q' [G3 C#4 E4]q' | zq [F4 Bb4]q' [F4 Bb4]q' | zq [F4 A4]q' zq | zh [Bb3 D4 E4]q' | [A3 D4]q' [A3 C#4]q' [G3 C#4]q' | p [F#3 A3 D4]q' zh | Z | zq [F#4 A4 D5]q' zq |
+p2: p | Z2 | D3q' zh | Z | A2q' zh | A2q' zh | D3q' zh | D3q' zq A2q' | G2q' zh | A2q' zq E2q' | F2q' zh | F2q' zq A2q' | Bb2q' zh | C3q' zh | F2q' zq C3q' | D3q' zh | G2q' zq D3q' | A2q' zh |
+p2: p | Bb2h. | A2h. | Ab2h. | G2h. | Gb2h. | F2h. | E2h. | D2q' zh | D3q' zq A2q' | G2q' zh | A2q' zq C#3q' | Bb2q' zh | F2q' zq C3q' | G2q' zh | A2q' zh | D2q' zh | Z | D2q' zh |

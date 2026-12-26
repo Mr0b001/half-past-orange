@@ -1,0 +1,18 @@
+# idea: courage limps: every bar is one beat too long for a finger that could simply press
+# plan: 0 one note, and the bell-button breathes it back; 5.5 bassoon tune, five beats, nothing resolves; 22.6 almost; ladybird walks over it all, pizzicato alone, and flies; 30 he tries once more, higher; 38 piano thinks of her; 43 one trembling note; 48.2 the door opens by itself; G major
+# tune: two slurred steps up, one short, and a long low D that pulls the hand back; at the end the D is high
+key G minor
+meter 5/4
+tempo 113
+start 0.5
+hit 22.6 = 9.1
+hit 48.2 = 19.1
+chords: | N | N | Gsus4 | D7sus4 | Csus2 | Dsus4 | Gsus4 | Ebmaj7 | N | N | N | Gsus4 | Bbsus2 | Cm7 | D7sus4 | Ebmaj7 | N | N | D7sus4 | G | G |
+r: mf | D3q'> zq zh. | D3q' D3q' zh. | ( D3q G3q ) A3q' D3h> | ( D3q A3q ) Bb3q' D3h> | ( C3q Bb3q ) ( A3e G3e ) A3h | ( G3q F3q ) D3q' zh | ( D3q G3q ) A3q' C4h> | ( Bb3q. A3e G3q ) ( F3q D3q ) | Z3 |
+r: mf | ( D3q G3q ) A3q' ( C4q D4q ) | ( D4q. C4e Bb3q ) ( F3q Bb3q ) | ( C4q. Bb3e G3q ) Eb3h | D3q' D3q' zh. | Z | mp D3e' D3e' zq D3e' ze zh | p D3e' D3e' D3e' zq. D3q' zq | Z | mf ( G3q B3q D4q_ D4h | dim B3q A3q G3h. ) |
+p: p | zh D5q' zh | zh. D5q' D5q' | zq zh [C4 D4 G4]q' zq | zq zq [C4 G4]q' zh | zh. ( G4e D5e G5q ) | zq zq [G3 A3 D4]q' zq [G3 A3 D4]q' | zq zh [C4 D4 G4]q' zq | zh. [G3 Bb3 D4]h | pp ~[A4 D5 G5]h. zh | Z2 |
+p: p | zq zh [C4 D4 G4]q' zq | zq zq [C4 F4]q' zq [C4 F4]q' | zq zh [Bb3 Eb4 G4]h | mp ( A5q G5e D5e C5q ) ( D5q G5q ) | ( Bb5q. A5e G5q ) ( D5q F5q ) | pp ~[G4 A4 D5]h. zh | Z | mp ~[A3 C4 G4 D5]h. ( A5q D6q ) | p ~[G3 D4 B4]h. ( D5q G5q ) | zh. pp ~[B4 D5 A5]h |
+p2: p | Z2 | G2q zq zh. | D2q zq zh. | C2q zq zh. | D2q zq zh. | G2q zq zh. | Eb2q zq zh. | Z3 | G2q zq zh. | Bb2q zq zh. | C2q zq zh. | D2h. A2h | Eb2h. Bb2h | Z2 | D2h. zh | G1h. D2h | G1h. zh |
+# the hole in the pattern is the place where he should have rung; then the ladybird
+v: mp | Z2 | zq D4e' G4e' zq zh | D4e' G4e' zq A4e' zq. zq | zq G4e' C5e' zq zq D4e' G4e' | zq zq D4e' A4e' zq G4q' | D4e' G4e' zq zq zq A4e' D5e' | zq Bb4e' G4e' zq zh | mf zq zq D5e' Eb5e' D5q' G5q' | zq D5e' Eb5e' G5q' F#5q' zq | A5q' zq zh. |
+v: mp | D4e' G4e' zq zq zh | zq F4e' Bb4e' zq zq C5q' | zq G4e' C5e' zq zh | Z4 | zh. A4e' D5e' zq | zq zq D5e' G5e' zh | Z |

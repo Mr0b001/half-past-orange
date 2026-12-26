@@ -1,0 +1,25 @@
+# idea: three cranes turn into the same wind with the same lazy song: the big one slowly, the middle one in its own time, the small one last of all and three times as quick
+# plan: 0 bassoon croons, piano two-beat; 18 the piano has turned too, the small flute flicks round after it; 32 tea on the drum: E flat, the flute sings; 44 a new wind: all three start in one bar, each at its own speed; 55 the small one goes a semitone too far, then right
+# tune: a lazy pickup, a leap to a blue note that hangs, and down again
+key G major
+meter 4/4
+tempo 106
+swing .62
+start 0.4
+hit 44.0 = 20.1
+ped half
+chords: | G | C9 | G/B | E7 | Am7 | D7 | G Ab7 | G | G | C9 | G/B | E7 | Am7 | D7 | Ebmaj7 | Ebmaj7 | Cm7 | Bm7 E7 | Am7 Ab7 | G | C9 | G/B E7 | Am7 D7 | G Ab7 | G |
+r: mf | zq ( D3e E3e G3q. E3e ) | ( Bb3h. A3e G3e ) | D3h zq ( B2e D3e | G#3q. B3e D4h ) | zq ( C4e B3e A3q. G3e ) | ( F#3h. D3q ) | ( G3q. A3e Ab3h ) | G3h zh |
+r: mp | Z | zh zq E3q' | Z | zh zq E3q' | Z | zq D3q' zq D3q' | Z | zq ( D3e F3e G3q' ) zq | Z | zh zq ( E3e D3e ) | ( C3h Eb3h ) |
+r: f | zq ( D3e E3e G3q. E3e ) | ( Bb3h. A3e G3e ) | ( D3q. B2e E3h ) | ( C4q. A3e F#3h ) | ( G3h Ab3h ) | G3q'> zq zh |
+f: mp | Z8 | Z2 | zh ( D5e3 E5e3 G5e3 ) E5q' | zh ( D5e3 E5e3 G#5e3 ) B5q' | Z | zh ( A5e3 C6e3 B5e3 ) A5q' |
+f: mf | ( Bb5h. G5q ) | ( F5q. G5e D5h ) | zq ( Eb5e G5e Bb5q. G5e ) | ( F#5h G#5q B5q ) | ( C6h. Ab5q ) |
+f: mf | zh zq ( D5e3 E5e3 G5e3 | Bb5q. A5e G5q' ) zq | ( D6q. B5e G#5h ) | ( E5q. A5e C6h ) | ( B5h C6h ) | zq Ab5e'* G5e'> zh |
+p: p | Z | zq. [E4 Bb4]e' zh | zh [D4 G4]q' zq | zq. [D4 G#4]e' zh | zh [E4 G4]q' zq | zq. [C4 F#4]e' zq [C4 F#4]q' | zq [B3 D4]q' zq [C4 Gb4]q' | [B3 D4 G4]q' zq zq ( A4e B4e ) |
+p: mf | zq ( D5e E5e G5q. E5e ) | ( Bb5h. A5e G5e ) | D5h zq ( B4e D5e | G#5q. B5e D6h ) | zq ( C6e B5e A5q. G5e ) | ( F#5h. D5q ) |
+p: p | zh [G4 D5]q' zq | zq. [G4 Bb4]e' zh | zh [Eb4 G4]q' zq | zq [D4 A4]q' zq [D4 G#4]q' | zq [C4 G4]q' zq [C4 Gb4]q' |
+p: mf | zh ( D5e E5e G5q | Bb5h ) zh | p zq [D4 G4]q' zq [D4 G#4]q' | zq [E4 G4]q' zq [C4 F#4]q' | zq [D4 G4]q' zq [C4 Gb4]q' | [B3 D4 G4]q'> zq zh |
+p2: mp | G2q zq D2q zq | C2q zq G2q zq | B1q zq D2q zq | E2q zq B1q zq | A1q zq E2q zq | D2q zq A1q zq | G2q zq Ab2q zq | G2q D2q G1q zq |
+p2: p | G2q [B3 F4]q' D2q [B3 F4]q' | C2q [Bb3 E4]q' G2q [Bb3 E4]q' | B1q [G3 D4]q' D2q zq | E2q [G#3 D4]q' B1q [G#3 D4]q' | A1q [G3 C4]q' E2q [G3 C4]q' | D2q [F#3 C4]q' A1q zq |
+p2: p | Eb2q Bb2q G3q zq | Eb2q Bb2q D3q zq | C2q G2q Eb3q zq | B1q F#2q E2q B2q | A1q E2q Ab1q Eb2q |
+p2: mp | G2q [B3 D4]q' D2q zq | C2q [Bb3 E4]q' G2q [Bb3 E4]q' | B1q zq E2q zq | A1q zq D2q zq | G2q zq Ab2q zq | G2q'> zq G1q' zq |

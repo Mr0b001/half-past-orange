@@ -1,0 +1,18 @@
+# Vika's lullaby, still unfinished; the kettle murmurs in the left hand and stops when it is switched off
+key G major
+meter 3/4
+tempo 73
+start 1.0
+transpose -1
+hit 50.2 = 21.1
+hit 52.8 = 22.1
+rubato 4
+solo
+ped bar
+chords: | G | G | Em | C | Am | D7 | G | E7/G# | Am7 | Fmaj7 | D7 | Bm | Em | C | Cm6 | G/D | Em | Am7 | D7sus4 | D7 | N | C | G |
+# right hand: the tune comes in pieces, she keeps losing it to sleep
+p: p | Z | zh D4q | ( B4h A4q ) | ( G4q. A4e B4q | E4h. ) | Z | zh D4q | ( B4h A4q | G4q. A4e B4q | C5h. ) | Z | zq ( F#4q B4q | D5h B4q ) | mp ( E5h D5q | Eb5h* D5q | B4q. A4e G4q ) | zq p ( G4q B4q | C5q. B4e A4q | G4h.* | F#4h. ) | Z | pp ( E4q G4q B4q | D5h. ) |
+# left hand: the kettle, first half asleep, then thinking faster
+p2: pp | [G2 D3]h. | [G2 D3]q B3q D3q | [E2 B2]q G3q B2q | [C3 G3]h. | A2q E3q C4q | D3q ( A3e B3e C4e B3e ) | G2q ( D3e A3e B3e A3e ) | G#2q ( E3e B3e D4e B3e ) |
+p2: | A2e E3e ( G3e A3e G3e ) E3e | F2e C3e ( E3e F3e E3e ) C3e | D3e A3e ( B3e C4e B3e ) A3e | B2e F#3e ( A3e B3e A3e ) F#3e | p E2e B2e ( F#3e G3e F#3e ) B2e | C3e G3e ( D4e E4e D4e ) G3e | C3e G3e ( D4e Eb4e D4e ) A3e | D3e G3e ( A3e B3e A3e ) G3e |
+p2: | E2e B2e ( G3e A3e G3e ) B2e | A2e E3e ( G3e A3e G3e ) E3e | D3e3 A3e3 B3e3 ( C4e3 B3e3 C4e3 ) B3e3 A3e3 G3e3 | D3e3 A3e3 B3e3 ( C4e3 B3e3 C4e3 B3e3 C4e3 B3e3 ) | [D2 A2]h. | [C3 G3]h. | [G2 D3 B3]h. |

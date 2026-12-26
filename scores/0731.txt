@@ -1,0 +1,22 @@
+# idea: the tune comes in to land three times and never gets its last note, because the baby (pizzicato) says no on one stubborn wrong pitch; then the baby steals the tune and lands it without any trouble
+# plan: 0 engine; 2.2 first approach, bassoon in B; 10.5 no; 13.8 second approach, darker; 22.8 no; 25.5 third, a semitone too high, the longest; 35 splat: C major, then drips; 42 the baby flies the tune itself, the bassoon runs after it; 49 landed; 54 the bass has the last word
+# tune: an upbeat, a wide rocking climb of a fifth, a dip; every phrase circles lower round the runway, and the B is missing
+key B major
+meter 6/8
+tempo 108
+start 0.5
+hit 35.0 = 22.1
+hit 42.2 = 26.1
+chords: | F#7 | B | E | B/D# | C#m7 | F#7 | G | F#7 | B | E | G#7 | C#m7 | F#7 | G | F#7 | F#7 | B | C | C#m7 | Em6 | F#7 | C | N | C7 | F#7 | B | E | B/D# | C#m7 F#7 | B | Em6 | B | B |
+r: mf | zq. zq F#3e | ( B3q D#4e F#4q ) E4e' | ( C#4q B3e G#3q ) E3e' | ( F#3q B3e D#4q ) C#4e' | ( B3q G#3e E3q. ) | ( F#3q G#3e A#3q C#4e ) | D4q' ze zq. | zq. zq F#3e | ( B3q D#4e F#4q ) D#4e' | ( E4q C#4e G#3q ) B3e' | ( C4q D#4e F#4q ) D#4e' | ( E4q. C#4q B3e ) | ( A#3q C#4e E4e C#4e A#3e ) | ( B3q' ) ze zq. | Z |
+r: mf | zq. mp ( F#3e G#3e A#3e | B3e C#4e D#4e F#4q D#4e ) | ( C4e D4e E4e G4q E4e ) | cresc ( C#4q. E4q C#4e ) | ( E4q. G4q E4e ) | F#4h. | f [G2]e'> zq zq. | p Z | zq. ( Bb2e* A2e G2e ) | ( F#2q. ) zq. |
+r: mf | zq D#3e' zq F#3e' | zq E3e' zq B3e' | zq F#3e' zq B3e' | ( C#4q B3e A#3q F#3e ) | ( B3e. C#4s B3e F#3q. ) | ( G3e. F#3s E3e C#3q. ) | ( D#3q. ) zq. | zq. B2e' ze B1e' |
+v: mp | zq. A#4e' ze ze | Z | zq. zq B4e' | Z | zq. ze G#4e' B4e' | Z | f ze F#5e' F#5e' G5q'>* ze | ze F#5e' F#5e' G5q'>* ze | p Z | zq. zq G#4e' | Z | zq. ze C#5e' E5e' | Z | f F#5e' F#5e' F#5e' G5q'>* ze | zq. ze G5q'>* |
+v: p | Z | zq. zq F#5e' | zq. zq G5e' | zq. ze E5e' G#5e' | zq. ze G5e' B5e' | mf ze A#5e' A#5e' B5q'>* ze | Z | p zq E5e' zq C5e' | zq. G4e' zq | zq. zq F#4e' |
+v: f | B4e' ze D#5e' F#5q' E5e' | C#5e' ze B4e' G#4q' E4e' | F#4e' ze B4e' D#5q' F#5e' | E5e' ze C#5e' A#4e' ze F#5e' | B5q'> ze zq. | mp ze G5e' E5e' C#5e' zq | D#5e' ze F#5e' B4q' ze | Z |
+p: p | zq [C#4 E4]e' zq [C#4 E4]e' | zq [D#4 F#4]e' zq [D#4 F#4]e' | zq [G#4 B4]e' zq. | zq [F#4 B4]e' zq [F#4 B4]e' | zq [E4 G#4]e' zq. | zq [E4 A#4]e' zq [E4 A#4]e' | mf [G3 B3 D4]q' ze zq. | p ( C#5e A#4e E4e' ) zq. | ze D#4e' F#4e' zq [D#4 F#4]e' | ze E4e' G#4e' zq. | ze F#4e' B#4e' zq [F#4 B#4]e' | ze E4e' G#4e' zq. | [A#3 E4]q. zq. | mf [G3 B3 D4]q' ze zq. | p ( E5e C#5e A#4e E4q. ) |
+p: p | Z | B4e F#4e D#4e B4e F#4e D#4e | C5e G4e E4e C5e G4e E4e | C#5e G#4e E4e C#5e G#4e E4e | cresc E5e C#5e G4e E5e C#5e G4e | F#5e E5e C#5e A#4e G#4e F#4e | f [E4 G4 C5]q'> ze zq. | pp zq. [Bb5 C6]e'* zq | Z | zq. zq [E4 A#4]e' |
+p: p | zq [D#4 F#4]e' zq [D#4 F#4]e' | zq [E4 G#4]e' zq [E4 G#4]e' | zq [F#4 B4]e' zq [F#4 B4]e' | zq [E4 G#4]e' zq [E4 A#4]e' | mf ( B4e. C#5s B4e F#4q. ) | p [E4 G4 C#5]q. zq. | ( F#4e B4e D#5e F#5q. ) | zq. ze [D#4 F#4 B4]e' ze |
+p2: p | F#2q' ze C#3q' ze | B2q' ze F#2q' ze | E2q' ze B2q' ze | D#2q' ze F#2q' ze | C#2q' ze G#2q' ze | F#2q' ze C#3q' ze | mf [G2 D3]q' ze zq. | p F#2q' ze zq. | B1q. F#2q. | E2q. B2q. | G#2q. D#3q. | C#3q. G#2q. | F#2q. zq. | mf [G2 D3]q' ze zq. | Z |
+p2: p | F#2q. F#2q. | B2q. F#2q. | C3q. G2q. | C#3q. G#2q. | cresc C#3q. A#2q. | F#2q. F#2q. | f [C2 G2]q'> ze zq. | Z | pp ( C3e Bb2e G2e ) zq. | p zq. F#2q. |
+p2: p | B2q' F#3e' F#2q' F#3e' | E2q' B2e' G#2q' B2e' | D#2q' B2e' F#2q' B2e' | C#3q' G#2e' F#2q' A#2e' | mf B1q. F#2q. | p E2q. G2q. | B1q. F#2q. | zq. ze [B1 F#2]e' ze |

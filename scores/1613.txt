@@ -1,0 +1,24 @@
+# idea: the mazurka on the seventh floor is dirty: every chord has a smudge, one wrong neighbour; he wipes it pane by pane, there are people behind the clean one, and one floor up it is dirty again
+# plan: 0 flute whistles, F with a sharp fourth, the piano has a smudge on every second beat; 10 the bass takes the whistle; 18.2 three wipes, long sweeps, after each the chord is clean; 32 hands off, one pure fifth; 36.6 three nods, D flat, the bass sings, the piano drinks coffee; 46 F again, clean, he waves; 50 up by semitones: F sharp, the whistle, and the first smudge
+# tune: a dotted hitch into a heavy second beat, twice, and a cheeky sharp fourth on the way down
+key F lydian
+meter 3/4
+tempo 144
+start 0.5
+hit 18.2 = 15.1
+hit 32.0 = 26.1
+hit 36.6 = 30.1
+chords: | F | G/F | F | C7 | F | G7 | Bb | C7 | F | G/F | Dm | G7 | C7 | C7 | Bbm | Bbm | F | F | Gm7 | Gm7 | C7 | C7 | Am7 | Dm7 | G7 | N | N | N | N | Db | Ab7 | Bbm | Gbmaj7 | Db/Ab | Ab7 | Db | C7 | F | G/F | F | C7 | D7 | C#7 | F# | F# |
+f: mf | ( C5e. D5s ) F5q> E5q' | ( D5e. E5s ) G5h> | ( F5e. E5s ) D5q'> B4q' | C5h zq | ( C5e. D5s ) F5q> A5q' | ( G5e. F5s ) D5h> | ( F5e. E5s ) D5q'> Bb4q' | G4q' zh |
+f: p | Z | zh ( D5q | F5q. E5e D5q | B4h ) zq | zq ( E5q G5q | Bb5h. ) | Z | zh mf ( F5e. E5s | F5h ) zq | Z | zh ( D5e. C#5s | D5h ) zq | Z | zh ( C5e. B4s | C5q ) ( E5q G5q | F5h. | p D5h B4q ) |
+f: pp | ( C6h._ | C6h. ) | Z | Z | Z | zh p ( Eb5e. F5s | Db5h ) zq | Z | zh ( Ab5e. Bb5s | Gb5q. F5e Eb5q | F5h ) zq | cresc ( G5q. A5e Bb5q ) |
+f: f | ( A5e. G5s ) F5q> C5q' | ( D5e. E5s ) G5q> F5q' | ( E5e. F5s ) A5q> C5q' | dim ( D5e. C5s ) Bb4q'> G4q' | p ( F#4e. A4s ) C5q' D5q' | ( G#4e. B4s ) C#5q' E#5q' | mf ( C#5e. D#5s ) F#5q> E#5q' | C#5e' zq. zq |
+b: mp | F2q' zq C3q' | F2q' zq G2q' | F2q' zq B1q' | C2q' G2q' zq | F2q' zq C3q' | G2q' zq D2q' | Bb1q' zq F2q' | C2q' zq G2q' |
+b: mf | ( C3e. D3s ) F3q> E3q' | ( D3e. B2s ) G2h> | ( F2e. A2s ) D3q'> A2q' | G2q' D2q' G1q' | mp C2q' zq G2q' | C2q' zh | p Bb1h. | F2q' zh | F2h. | C2q' zh | G2h. | D2q' zh | C2h. | G2q' zh | A2q' zq E2q' | D2q' zq A2q' | G1h. |
+b: pp | F1h._ | F1h. | Z | Z | mf ( Db2q. F2e Ab2q | C3q. Bb2e Ab2q | Db3q. C3e Bb2q | Gb2h ) ( Bb2q | Ab2q. F2e Db2q ) | Ab1q' Eb2q' Gb2q' | mp Db2q' Ab2q' zq | C2q' E2q' G2q' |
+b: mf | F2q' zq C3q' | F2q' zq B1q' | F2q' C2q' A1q' | C2q' zq E2q' | p D2q' zq F#2q' | C#2q' zq G#2q' | mf F#2q' zq C#2q' | F#1q' zq zq |
+p: mp | zq [E4 F4 A4]q'*> zq | zq [F#4 G4 B4]q'*> [G4 B4]q' | zq [G#4 A4 C5]q'*> zq | zq [E4 F4 Bb4]q'*> ze ( E5s G5s | A5e' ) ze [E4 F4 A4]q'*> zq | zq [F4 F#4 B4]q'*> [F4 B4]q' | zq [C#4 D4 F4]q'*> zq | [E4 F4 Bb4]q'*> ( G5e E5e ) C5q' |
+p: p | zq [E4 F4 A4]e'* [E4 F4 A4]e'* zq | zq [F#4 G4]q'* zq | zq [E4 F4 A4]q'* [E4 F4 A4]q'* | zq [F4 F#4 B4]q'* zq | zq [E4 F4 Bb4]q'* zq | [E4 F4 Bb4]q'* [E4 F4 Bb4]q'* zq |
+p: mf | ( C#5s D5s F5s E5s F5s Bb5s A5s Bb5s Db6q ) | p zq [F4 Bb4 Db5]q zq | mf ( B4s C5s F5s E5s F5s A5s G#5s A5s C6q ) | p zq [F4 A4 C5]q zq | mf ( Bb5s A5s G5s F#5s G5s D5s C#5s D5s Bb4q ) | p zq [F4 G4 Bb4]q zq | mf ( G4s Bb4s E5s D#5s E5s G5s F#5s G5s Bb5q ) | p zq [E4 G4 C5]q zq | ze [E4 G4]e' zq [E4 G4]q' | zq [D4 F4]q' [D4 F4]q' | pp [D4 F4]h. |
+p: pp | Z | Z | [F4 C5]h._ | [F4 C5]h. | mf [F4 Ab4 Db5]q' [F4 Ab4 Db5]q' [Gb4 Bb4 Db5]q' | p zq [Eb4 Gb4]q zq | zq [F4 Bb4]q ( Db5q | Bb4q F4q ) zq | zq [F4 Ab4]q zq | zq [Gb4 C5]q [Gb4 C5]q | ( Ab4e Db5e F5e ) Ab5q' ze | cresc zq [E4 Bb4]q' [E4 Bb4]q' |
+p: mf | zq [F4 A4 C5]q'> [F4 A4]q' | zq [G4 B4]q'> zq | [F4 A4]q' [F4 A4 C5]q'> ze ( E5s G5s | Bb5e' ) ze [E4 Bb4]q'> zq | p zq [D4 F#4]q' [D4 F#4]q' | zq [E#4 G#4 B4]q' [E#4 G#4 B4]q' | mf zq [F#4 A#4 C#5]q'> zq | zq mp [E#4 F#4 A#4]q'*> zq |

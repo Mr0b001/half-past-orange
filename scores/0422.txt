@@ -1,0 +1,21 @@
+# idea: outside her lamp there is nothing, so her running song only ever gets its own echo, one bar later; once the echo starts first and goes the other way: that is somebody else
+# plan: 0 her steps, bass; 2.4 the song, flute, echo one bar behind, bassoon; 21 darker bushes, A flat, the echo grows thin; 33.5 another runner: E major, they meet in contrary motion; 41.5 three dogs; 45 the song alone, no echo; it breaks off, 52 the echo finishes it
+# tune: a long note, two quick ones back up to it, a hole to breathe
+key C mixolydian
+meter 4/4
+tempo 124
+swing .62
+start 0.5
+transpose -1
+hit 33.5 = 18.1
+chords: | C7 | C7 | C7 | C7 | C7 | C7 | F | F | Bb | C | Ab | Ab | Fm | Fm | Db | G7 | G7 | E | E/G# | A | F#m7 | G7 | G7 | C7 | C7 | C7 | C7 | C7 | C |
+f: mf | Z | G5q. E5e F5e' G5e' zq | ( Bb5q. A5e G5q ) zq | C5e' D5e' zq ( G5q. F5e ) | ( E5q D5q ) C5q' zq | G5q. E5e F5e' G5e' zq | ( C6q. Bb5e A5q ) zq | F5e' G5e' zq ( A5q. G5e ) | ( F5q D5q ) C5q' zq | Z |
+f: mp | Eb5q. C5e Db5e' Eb5e' zq | ( Gb5q. F5e Eb5q ) zq | C5e' Db5e' zq ( F5q. Eb5e ) | F5q. C5e Db5e' F5e' zq | ( Ab5q. F5e Db5q ) zq | B4e' D5e' zq ( G5h | G5h. ) zq |
+f: mf | ( E5q. G#5e B5q ) zq | ( G#5q. A5e E5q ) B4q' | ( C#5q. E5e A5q ) zq | ( A5q. G#5e F#5q ) E5q' | Z | zh zq D5q' |
+f: mf | G5q. E5e F5e' G5e' zq | ( Bb5q. A5e G5q ) zq | C5e' D5e' zq ( G5q. F5e ) | ( E5q D5q ) zh | Z | mf zq G5e' E5e' C5q' zq |
+r: p | Z2 | G3q. E3e F3e' G3e' zq | ( Bb3q. A3e G3q ) zq | C3e' D3e' zq ( G3q. F3e ) | ( E3q D3q ) C3q' zq | G3q. E3e F3e' G3e' zq | ( C4q. Bb3e A3q ) zq | F3e' G3e' zq ( A3q. G3e ) | ( F3q D3q ) C3q' zq |
+r: pp | Z | Eb3q. C3e Db3e' Eb3e' zq | ( Ab3q. F3e Eb3q ) zq | Z | F3q. Db3e zh | zh ( B3q. G3e ) | Z |
+r: mf | ( B3q. G#3e E3q ) B3q' | ( E4q. D#4e B3q ) zq | ( C#4q. B3e A3q ) E3q' | ( A3q. C#4e E4q ) C#4q' | f G3e' A3e' B3e' G3e' D3e' ze G2e' ze | F3e' D3e' B2e' D3e' zq G2q' | Z4 | mp ( E3q D3q ) C3q' zq | zh C3q' zq |
+b: mp | C2q' G2q' Bb2q' G2q' | C2q' G2q' A2q' G2e' E2e' | C2q' G2q' Bb2q' G2q' | C2q' E2q' G2q' zq | C2q' G2q' Bb2q' G2e' E2e' | C2q' G2q' C3q' Bb2q' | F2q' A2q' C3q' A2e' F2e' | F2q' C3q' A2q' zq | Bb1q' D2q' F2q' D2q' | C2q' G2q' E2q' C2e' B1e' |
+b: p | Ab1q' Eb2q' Ab2q' Eb2q' | Ab1q' Eb2q' C2q' zq | F2q' C2q' F2q' Ab2q' | F2q' C2q' zh | Db2q' Ab2q' F2q' Db2q' | G2q' D2q' zq G1q' | G1q' zq zh |
+b: mf | E2q' B2q' G#2q' B2q' | G#2q' E2q' B2q' E2q' | A2q' E2q' C#3q' A2q' | F#2q' C#3q' A2q' F#2q' | G2q' zq D2q' zq | G2q' D2q' B1q' G1q' | mp C2q' G2q' Bb2q' G2q' | C2q' G2q' A2q' G2e' E2e' | C2q' G2q' Bb2q' G2q' | C2q' E2q' G2q' zq | C2q' G2q' Bb2q' G2e' E2e' | C2q' zq C2q' zq |

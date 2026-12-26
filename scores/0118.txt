@@ -1,0 +1,29 @@
+# idea: the squeak was the leading note; since the chair has been oiled the tune cannot find the way home and wakes up every time in another key
+# plan: 0 barcarolle of a rocking chair, B minor: bassoon hums, the accordion is the chair and squeaks A sharp into every new phrase; 15.5 a drop of oil, the squeak slides down and is gone; 20.6 smooth: the piano hums in D, F, A flat, he offers upbeats, all wrong; 35 the chair stands, clocks, he looks for the note; 44.5 there it is: B major, and nobody has ever squeaked so tenderly
+# tune: a long note, a rocking turn and a fall; before it a crooked little A sharp far too high
+key B minor
+transpose -1
+meter 6/8
+tempo 114
+start 0.5
+hit 15.5 = 11.1
+hit 20.6 = 14.1
+hit 35.0 = 23.1
+hit 44.5 = 29.1
+chords: | Bm | Bm/A | G | F#7 | Em | F#7/A# | Bm | G | Em6 | F#7 | N | N | N | D | D/F# | G6 | F | Bb/F | Ab | Fm7 | E7 | Am6 | N | N | Bm | F#7/A# | N | N | F#7 | F#7 | B | B/A# | G#m7 | Em6 F#7 | B | B |
+r: mf | ( B3q. D4q C#4e | B3q F#3e ) zq. | ( G3q. B3q A3e | F#3q. ) zq. | ( E3q G3e B3q D4e | C#4q A#3e F#3q. ) | ( B3q. D4q F#4e | E4q D4e B3q. ) | dim ( G3q. F#3q E3e | F#3q. ) zq. | Z2 | p zq. zq D3e' |
+r: p | Z | Z | zq. zq C4e' | Z | zq. zq Eb3e' | Z | zq. ( C4q Ab3e | B3q. ) zq. | zq ( A3e C4q E4e |
+r: mp | D#4q. ) zq. | Z | ( B3q. D4q C#4e | A3q ) zq A3e' G#3e' | A3q' ze zq. | zq. ( G3e G#3e A3e | A#3h._ | A#3q. ) zq. |
+r: mf | ( B3q. D#4q C#4e | B3q F#3e ) zq. | ( G#3q. B3q D#4e | E4q D4e C#4q. ) | p ( B2h._ | B2q. ) zq. |
+a: p | ( F#4q. E4q. | D4q. ) mf zq A#5e'> | p ( D4q. E4q. | C#4q. ) mf zq A#5e'> | p ( B4q. G4q. | E4q. ) mf zq A#5e'> | p ( F#4q. A4q. | G4q. ) mf zq A#5e'> | p ( C#5q. B4q. | A#4q. ) zq. | mp ze A#5q'> ( A5e G#5e G5e | F#5q F5e E5q. ) | Z |
+a: p | Z3 | Z3 | Z3 |
+a: p | Z4 | Z2 | mf zq. zq A#5e'> | zq A#5e' zq A#5e'> |
+a: mp | ( [D#5 F#5]q. [C#5 F#5]q. | D#5q. ) zq A#5e'> | mp ( B4q. D#5q. | G4q. E4q. ) | p ( D#4q. F#4q. ) | zq mf A#5e'> zq. |
+p: p | ze ( F#4e B4e ) D5e' zq | ze ( F#4e B4e ) zq. | ze ( G4e B4e ) D5e' zq | ze ( E4e A#4e ) zq. | ze ( G4e B4e ) E5e' zq | ze ( E4e C#5e ) zq. | ze ( F#4e B4e ) D5e' zq | ze ( G4e D5e ) zq. | ze [G4 C#5]q zq. | [E4 A#4]q. zq. | Z | Z | zq. ( A4q B4e |
+p: mp | D5q. F#5q E5e | D5q A4e ) zq. | ( B4q. D5q E5e | C5q. F5q E5e | D5q Bb4e ) zq. | ( Ab4q. C5q Bb4e | Ab4q F4e Eb4q. ) | ( G#4q. D5q C#5e | C5q. ) zq. |
+p: pp | zq. ze F#5e' D5e' | zq F#5e' D5e' zq | zq. zq F#5e' | ze D5e' C#5e' zq. | zq. zq F#5e' | Z | p ze ( E4e A#4e C#5q ) ze | ze ( E4e A#4e E5q ) ze |
+p: p | ze ( F#4e B4e ) D#5e' zq | ze ( F#4e B4e ) zq. | ze ( F#4e B4e ) D#5e' zq | ze ( G4e C#5e ) ze ( A#4e E5e | D#5q. ) ze F#4e' B4e' | zq. [D#4 F#4 B4]q' ze |
+p2: p | B1q F#2e D3q. | A1q F#2e B2q. | G1q D2e B2q. | F#2q C#3e A#2q. | E2q B2e G3q. | A#1q F#2e C#3q. | B1q F#2e D3q. | G1q D2e B2q. | E2h. | F#2q. zq. | Z3 |
+p2: p | D2e A2e F#3e A3q F#3e | F#2e D3e A3h | G2e D3e B3e E3q. | F2e C3e A3e C4q A3e | F2e D3e Bb3h | Ab2e Eb3e C4e Eb3q. | F2e C3e Ab3h | E2e B2e G#3e D3q. | A2q. zq. |
+p2: pp | Z2 | [B1 F#2]q. zq. | [A#1 F#2]q. zq. | Z2 | F#2q. C#3q. | F#2q. zq. |
+p2: p | B1q F#2e D#3q. | A#1q F#2e B2q. | G#1q D#2e B2q. | E2q. F#2q. | B1q F#2e D#3q. | zq. B1q' ze |

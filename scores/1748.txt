@@ -1,0 +1,18 @@
+# idea: she drives trams all day and in the evening she drives in her sleep: every phrase nods off down two fourths and pulls itself up again with a jerk; only on his shoulder does it fall upwards
+# plan: 0 the bus walks in the bass, slow swing, D minor; 2 cello, one tired blue sentence; 9.5 it drops; the stranger, piano, dares three quiet notes; 17.5 brakes, E flat, and she rings her bell without waking; 20.5 the sentence again, but it slides through D flat into G flat; 25 his song, high and careful, she hums below; 42 home, D minor, her sentence, and the head goes up; 50 the bell inside the dream; 53 D major, the engine is off
+# tune: three steps up to one long blue note, and down over two fourths like a chin on a collar
+key D minor
+meter 4/4
+tempo 80
+swing .64
+start 0.5
+hit 9.5 = 4.1
+hit 17.5 = 7.1
+chords: | Dm7 | Dm7 | Gm7 | Dm7 | Bbmaj7 | Em7b5 A7 | Eb7 | Dm7 | Db7 | Gb | Ebm7 | Abm7 Db7 | Gb | Em7b5 A7 | Dm7 | Gm7 | Dm7 | Bbm6 | D6 |
+s: mf | zh ze ( A3e C4e D4e | F4q.> D4e A3h ) | ze ( Bb3e D4e E4e G4q. F4e | dim D4e A3q F3e_ F3e C3q. ) | zh zq p ( G#3e A3e | mp Bb3q. G3e E3q C#3q ) | mf G4e'> ze zq zh | zh ze p ( A3e C4e D4e | mp F4q. Db4e Ab3h ) |
+s: p | ( Bb3w | Gb3h. Ab3q | Cb4h Ab3h | Bb3h. ) zq | zh ze mf ( A3e C#4e D4e | F4q. D4e A4h ) | ( G4q. F4e E4e D4e Bb3q | dim A3e F3q D3e_ D3e A2q. ) | p zq ( Db4q Bb3h | pp A3w ) |
+b: mp | D2q F2q A2q C3q | D3q C3q A2q F2q | G2q Bb2q D3q C#3q | D3q A2q F2q' zq | Bb1q D2q F2q A2q | E2q Bb2q A2q C#2q | mf Eb2q'> zq zh | p D2q' zq F2q A2q | Db2q F2q Ab2q Cb3q |
+b: p | Gb2h Db2h | Eb2h Bb2h | Ab2h Db2h | Gb2h Db2q' zq | mp E2q G2q A2q C#2q | D2q F2q A2q C3q | Bb2q G2q D2q G1q | p D2h A1h | Bb1h zh | D2w |
+p: p | zq [F4 A4 C5]e' ze zq. [F4 A4 C5]e' | zh ze ( A4e C5e A4e ) | zq [F4 Bb4]e' ze zh | zh zq. [F4 A4]e' | mp ( D5q. C5e A4q F4q' ) | p zq [G4 D5]e' ze zq [G4 C#5]e' ze | mf [Db4 G4 Bb4]q'> mp A5e' E5e' zq A5e' E5e' | pp zq [F4 A4]e' ze zh | zq [F4 Cb5]e' ze mp ze ( Db5e F5e Gb5e |
+p: mp | Bb5q. Gb5e Db5h ) | ze ( Eb5e Gb5e Bb5e Db6q. Bb5e | Cb6q. Ab5e F5q Eb5e Cb5e | dim Db5h. ) zq | p zq [G4 D5]e' ze zq [G4 C#5]e' ze | zh ze ( F5e D5e C5e ) | zq [F4 Bb4]e' ze zq. [F4 Bb4]e' | pp zq. A5e' E5q' zq | zq [Db4 G4]q zh | ~[F#4 B4 D5]w |
+p2: pp | Z | Z | Z | Z | [Bb2 A3]h. zq | Z | mf Eb1q'> zq zh | Z | Z | Gb2e Db3e Bb3q Db3h | Eb2e Bb2e Gb3q Bb2q Db3q | Ab2e Eb3e Cb4q F3e Cb3e Ab2q | Gb2e Db3e Bb3q Gb3h | Z | Z | Z | Z | [Bb1 F2]w | [D2 A2]w |

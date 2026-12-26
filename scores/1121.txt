@@ -1,0 +1,16 @@
+# idea: he begins every sentence with the same two raps and she cuts in earlier each time, until both talk at once; at the end it turns out that it was one tune for two people
+# plan: 0 he (piano), gavotte raps; 4 she (flute) cuts in, earlier and earlier; 13.4 hands in pockets: nothing; 15.5 the bass keeps walking, embarrassed; 20 the raps in G minor, very small; 30 she gives in first, F major; 40 one rap, no answer; 44.4 little fingers hook: the tune in sixths, nobody interrupts; 55 a chord with one strange note
+# tune: two raps and a leap of a fourth, a dotted slide; every sentence leaps one step wider
+key G major
+meter 4/4
+tempo 115
+start 0.4
+hit 13.4 = 7.1
+hit 44.4 = 22.1
+chords: | G | Em | D7 | D7 | G | C D7 | N | N | Gm | Gm/F | Eb | D7 | Gm | Bb | F | F/A | Bb | C/Bb | F/A | Eb/G | D7 | G | Em | Am | D7 | C D7 | Gmaj7 |
+p: mf | zh D4e' D4e' G4q' | ( B4q. A4e ) G4q' E4q' | zh D4e' D4e' A4q' | ( C5q. B4e ) A4q' F#4q' | zq D4e' D4e' B4q' D4e' D4e' | ( E5q. D5e C5q ) D5e' D5e' | Z2 | p zh D4e' D4e' G4q' | ( Bb4q. A4e ) G4q' zq | zh Eb4e' Eb4e' G4q' | ( C5q. Bb4e ) A4q' zq |
+p: p | Z | zh F4e' F4e' Bb4q' | ( A4h C5h ) | zq [C4 F4]q' zq [C4 F4]q' | zq [D4 F4]q' zq [D4 F4]q' | zq [E4 G4]q' zq [E4 G4]q' | zq [C4 F4]q' zh | mp zh D4e' D4e' G4q' | Z | mf ( B4q. A4e G4q ) D4e' E4e' | ( G4q. F#4e E4q G4q ) | ( C5q. B4e A4q ) E4e' F#4e' | ( A4q. G4e F#4q A4q ) | ( C5q B4e G4e F#4q A4q ) | mp ~[B3 F#4 B4 C#5*]h zh |
+f: mf | Z | zh zq G5e' G5e' | ( E5q. F#5e A5q' ) zq | zh G5e' G5e' ( D5q_ | D5q. E5e G5q' ) zq | ze G5e' G5e' ze ( A5q. F#5e | C5q'> ) zq zh | Z2 | zh zq p G5e' G5e' | ( Bb5q. G5e ) Eb5q' zq | zh zq F#5e' F#5e' | ( D5q. Eb5e ) G5q' zq |
+f: mp | zh zq D5e' D5e' | mf ( C6h A5q. F5e | G5q A5q C6h ) | ( D6q. C6e Bb5q F5q | E5q G5q C6h ) | ( A5h F5h ) | Z | p zh D5e' D5e' zq | mf ( D5q. C5e B4q ) G4e' B4e' | ( B4q. A4e G4q B4q ) | ( E5q. D5e C5q ) G5e' G5e' | ( C6q. B5e A5q F#5q ) | ( E5q G5e E5e D5q C5q ) | mp B4h zh |
+b: mp | G2q zq D2q zq | E2q zq B2q zq | D2q zq A2q zq | F#2q zq D2q zq | G2q zq B2q G2q | C3q zq D3q zq | D2q'> zh. | mf D2q zq D2q F#2q | G2q zq D2q zq | F2q zq D2q zq | Eb2q zq Bb2q zq | D2q F#2q A2q C3q | Bb2q zq G2q zq |
+b: mp | Bb2q zq F2q zq | F2h C3h | A2q zq F2q zq | Bb2q zq F2q zq | Bb2q zq C3q zq | A2q zq F2q zq | G2q zh. | D2q zh. | mf G2q zq B2q D3q | E2q zq B2q zq | A2q zq C3q E3q | D3q zq A2q F#2q | C3q zq D3q D2q | G1h zh |

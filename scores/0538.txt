@@ -1,0 +1,25 @@
+# idea: the baker's name has no letters, only four strokes; sung one after the other the four strokes are a tune, and the finger that reads them slowly finds out how tender it was
+# plan: 0.5 the board; 3.1 four strokes, one a bar, each a short slash and a curve, flute over plucked bass, A minor; 13.6 the same loaf turned round, the answer; 23.8 it goes into the oven: D minor, warm, flute low, half the notes; 28.1 second loaf in a hurry, two strokes a bar; 34.6 flour settles, F; 42.2 the finger reads the name: plucked bass alone with it, holes; 52.7 the loaf comes home: A major, the last stroke
+# tune: a slash of two quick notes into a long one that bends down; the four slashes land on E, F, D and C
+key A minor
+transpose -1
+meter 4/4
+tempo 92
+start 0.5
+hit 28.1 = 11.3
+hit 42.2 = 17.1
+chords: | Am | Am | Dm6 | G7 | C E7 | Am | Dm | B7 | E7 | Dm | Dm Am | F G7 | Am E7 | F | Fm6 | C/E E7 | Am | Dm6 | G7 | C E7 | A | A |
+f: mf | Z | ( B4s C5s E5q. ) ( D5e. C5s B4e C5e ) | ( D5s E5s F5q. ) ( E5e. D5s B4q' ) | ( A4s B4s D5q. ) ( C5e. B4s G4q' ) | ( G4s A4s C5q. ) ( B4e. D5s G#4q ) |
+f: mf | ( E5s G5s A5q. ) ( G5e. E5s C5q' ) | ( E5s F5s A5q. ) ( F5e E5e D5q' ) | ( C5e. B4s F#5q ) ( D#5e. F#5s A5q ) | ( G#5q. E5e B4q' ) zq | Z |
+f: mf | zh ( B4s C5s E5q. ) | ( E5s F5s A5q. ) ( D5s E5s F5q D5e' ) | ( B4s C5s E5q. ) ( G#4s B4s D5q B4e' ) | p ( C5q. A4e F4q' ) zq | zq ( D5e. C5s Ab4q' ) zq | ( G4q C5q ) ( B4e. D5s G#4q' ) |
+f: p | Z | zh. ( F5e. D5s | B4q' ) zh. | zh ( D5e. B4s G#4q' ) | mf ( B4s C#5s E5q. ) ( D5e. C#5s B4e C#5e | A4q. ) ze zh |
+b: p | A1q' zq E2q' zq | mp A1q' ze E2e' A2q' zq | F2q' ze D2e' A1q' zq | G1q' ze D2e' G2q' zq | C2q' zq E2q' G#1q' | A1q' ze C2e' E2q' zq | D2q' ze A2e' F2q' zq | B1q' ze F#2e' B2q' A2q' | G#2q' E2q' B1q' G#1q' | p D2q' zq A1q' zq |
+b: mp | D2q' zq A1q' ze E2e' | F2q' ze C2e' G2q' ze D2e' | A2q' ze E2e' E2q' ze B1e' | p F2q' zh. | F1q' zh. | E2q' zq G#1q' zq |
+b: mf | ( B2e C3e E3q. ) ( D3e B2q' ) | ( D3e E3e F3h ) zq | ( A2e B2e D3q. ) ( C3e G2q' ) | ( G2e A2e C3q ) zq E2q' | mp A1q' ze E2e' A2q' zq | zq ze E2e' A1q zq |
+p: p | zq [C4 E4]q' zq [C4 E4]q' | zq [C4 A4]q' zq [C4 E4]e' ze | zq [F4 A4]q' zh | zq [D4 F4]q' zq [D4 F4]e' ze | zq [E4 G4]q' zh | zq [C4 E4]q' zq [E4 A4]e' ze | zq [F4 A4]q' zq ( A4e F4e ) | zq [D#4 A4]q' zq [D#4 B4]e' ze | mp zq [E4 G#4]q' ( B4s D5s G#5e E5e D5e ) |
+p: p | ( D5e A4e F4e A4e D5e A4e F4e A4e | D5e A4e F4e A4e ) zq [C4 E4]q' | [C4 A4]e' ze zq [D4 F4]e' ze zq | [C4 A4]e' ze zq [E4 G#4]e' ze zq | pp ( A5e. F5s C5e A4e_ A4q ) ( G4e A4e | Ab4q ) zh ( F5e. D5s | C5q' ) [E4 G4]q' zh |
+p: pp | zq [E4 A4]h zq | zh ( B4e. A4s F4q ) | zq [D4 F4]h zq | zq [E4 G4]q ( B4e. D5s G#4q' ) | mp zq [E4 A4]q' zq [E4 A4]e' ze | zh p ~[C#4 E4 A4]h |
+p2: pp | Z | A2h zh | D3h zh | G2h zh | C3h E2q' zq | A2h zh | D3h zh | B2h zh | E2h zh | D3q A2q D3q A2q |
+p2: pp | D3q A2q zh | Z | Z | F2q C3q A3h | F2q C3q Ab3h | G2h E2q' zq |
+p2: pp | A2h zh | F2h zh | G2h zh | C3h E2q' zq | A2q E3q A3h | [A1 E2]w |
+# heard: four quick strokes, a curve after each; then the same four again in a hurry; then someone goes over them slowly in the dark, and knows the name

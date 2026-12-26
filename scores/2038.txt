@@ -1,0 +1,27 @@
+# idea: a man falls asleep on the tram but his crown goes on holding court; when he takes it off he sings for the first time like a person, and the polonaise stays with the child
+# plan: 0 bassoon, a polonaise in E flat, very royal; 6 kalimba points at his head; 13.7 he nods off, the tune loses its feet; C minor, the child hums her own question over the rails; 28.5 he feels for it: hm? hm?; 35.2 off: B major, no more drums, bassoon tender; 44 the child is crowned, the polonaise an octave higher, he bows in tenths; 55.6 a short nod
+# tune: a long royal note with a flourish, two dry steps, then the drum answers; it closes with a heel click on two
+key Eb major
+meter 3/4
+tempo 108
+start 0.5
+hit 28.5 = 18.1
+hit 35.2 = 22.1
+hit 44.0 = 27.1
+ped beat
+chords: | Eb | Eb | Ab | Bb7 | Eb | Ab | Bb7 | Eb | Eb | Cm | G7 | G7 | Cm | Ab | Fm7 G7 | Cm | Cm | Eb | F7 | Bb7 | Bb7b9 | B | B/D# | E | B/F# | Bb7 | Eb | Eb/G | Ab | Bb7 | Eb7 | Abm | Bb7 | Eb |
+r: mf | Bb3q.> ( Ab3s G3s ) F3e' G3e' | Eb3q' ze Bb2e' Eb3e' G3e' | C4q.> ( Bb3s Ab3s ) G3e' Ab3e' | F3q' F3e' ( G3s F3s ) D3q' | Bb3q.> ( Ab3s G3s ) F3e' G3e' | Eb4q' ze C4e' Ab3e' F3e' | ( G3e. Ab3s ) F3q' D3q' | Eb3q' Eb2q' zq |
+r: mp | Bb3q. ( Ab3s G3s ) zq | dim G3q. ( F3s Eb3s ) zq | p D3h. | zq ( B2q D3q | C3h. ) | Z | zh mp Ab3e' G3e' | zh G3q' | zh Ab3q' |
+r: mp | ( Bb3e Cb4e ) Bb3q' zq | ( C4e Db4e ) C4q' zq | zq ( D4e Eb4e ) D4q' | cresc ( Cb4q. Ab3e ) F3q' | p ( F#3q. G#3e B3q | D#4h C#4q | B3q. A#3e G#3q | F#3h ) zq | ( F3q. Ab3e D3q ) |
+r: p | Eb3q' zq Bb2q' | ( G2q. Ab2e Bb2q' ) | zq ( Ab3q G3e F3e ) | D3q' D3e' ( Eb3s D3s ) Bb2q' | G3q.> ( Ab3s Bb3s ) Db4e' Bb3e' | ( Cb4q Ab3q ) F3q' | ( Bb3e. Cb4s ) Ab3q' F3q' | Eb3q' Eb2q'> zq |
+k: mp | Z3 | zh Bb4e' Bb4e' | G4q' zh | Z | zh Ab4e' Ab4e' | G4q' Bb4e' Bb4e' C5q'> | Z | zq C4e' Eb4e' G4q | ( F4e. Eb4s D4q ) zq | zq D4e' F4e' Ab4q | ( G4e. F4s Eb4q ) zq | zq Eb4e' G4e' C5q | ( Bb4e Ab4e G4e F4e ) D4q' | C4q' C5q'> zq | ze C5e' C5q'> zq |
+k: mp | zh Eb5q' | zh Eb5e' Eb5e' | Z | zh D5q' | Z2 | p zq D#4e' F#4e' B4q | zq D#4e' F#4e' C#5q | mf zh ( Bb4s C5s D5e ) |
+k: f | Bb4q.> ( Ab4s G4s ) F4e' G4e' | Eb4q' ze Bb3e' Eb4e' G4e' | C5q.> ( Bb4s Ab4s ) G4e' Ab4e' | F4q' F4e' ( G4s F4s ) D4q' | Bb4q.> ( C5s D5s ) Eb5e' Db5e' | Cb5q' Ab4e' F4e' Eb4q' | ( G4e. Ab4s ) F4q' D4q' | Eb4q' G4q'> zq |
+p: p | Eb4e' [G3 Eb4]s' [G3 Eb4]s' Eb4e' Eb4e' zq | ze G3s' G3s' Eb4e' zq. | [C4 Eb4]q' zq [C4 Eb4]q' | [Ab3 D4]q' zh | zq ze G3s' G3s' Eb4e' Eb4e' | zq ( Ab5e Eb5e C5q' ) | zq [Ab3 D4]q' [Ab3 D4]q' | [G3 Eb4]q' zh |
+p: p | [G3 Eb4]q' zh | pp ze G4e' zq zq | ze F4e' zq ze ( G5e | B5q G5e F5e D5q ) | ze Eb4e' zh | ze Eb4e' zq ze ( Eb5e | C5q ) zq [B3 F4]q' | [C4 Eb4]q' zq [C4 Eb4]q' | [C4 Eb4]q' zh |
+p: p | zq [G4 Bb4]q' zq | zq [A4 Eb5]q' zq | zh [Ab4 D5]q' | [D4 Ab4 Cb5]h.* | pp ( D#4e F#4e B4e F#4e D#4q ) | ( F#4e B4e D#5e B4e ) zq | ( E4e G#4e B4e G#4e E4q ) | ( D#5q. C#5e B4q ) | [D4 Ab4]h zq |
+p: pp | Eb4e' G3s' G3s' Eb4e' Eb4e' zq | zq ze ( Eb5s F5s G5q' ) | ze C4s' C4s' Eb4e' zq. | zq [Ab3 D4]q' zq | zq ze G3s' G3s' Db4e' Db4e' | [Ab3 Eb4]h zq | zq [Ab3 D4]q' [Ab3 D4]q' | [G3 Eb4]q' [Bb3 Eb4 G4]q'> zq |
+p2: p | Eb2q' Bb2q' Bb2q' | Eb2q' Bb2q' zq | Ab1q' Eb2q' Eb2q' | Bb1q' F2q' Bb1q' | Eb2q' Bb2q' G2q' | C2q' Ab2q' zq | Bb1q' F2q' Bb1q' | Eb2q' Eb1q' zq |
+p2: p | Eb2q' Bb2q' zq | pp C2q G2q' G2q' | B1q G2q' zq | G1q D2q' G2q' | C2q G2q' zq | Ab1q Eb2q' Ab2q' | F2q' zq G2q' | C2q' zq G2q' | C2q' zh |
+p2: p | Eb2h zq | F2h zq | Bb1h zq | Bb1h. | pp B1h F#2q | D#2h B2q | E2h B2q | F#2h. | Bb1h zq |
+p2: p | Eb2q' Bb2q' zq | G1q' zq Eb2q' | Ab1q' Eb2q' Ab2q' | Bb1q' F2q' Bb1q' | Eb2q' Bb2q' zq | Ab1h zq | Bb1q' zq Bb1q' | Eb2q' Eb1q'> zq |

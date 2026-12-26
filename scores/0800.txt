@@ -1,0 +1,34 @@
+# idea: eight strokes, eight windows, each opens on one piece of the tune; nobody has the ninth piece, the one with the home note, because he is still in bed
+# plan: 0 the tower strikes, after every stroke one player opens his shutters with his crumb of tune, steps below; 17 now the crumbs in a row: a tune, and it stops one step short; 21 it goes round the street from hand to hand; 29 F sharp minor, stuck again; 34 the eye climbs, the first crumb storey by storey, up to one high note and nothing; 42.1 the ninth window, F major: the sleeper has the same tune at half speed; 48.4 two knocks, he has heard; 50.5 all at once in A, stopped short; he says the last note
+# tune: hop of a fourth and up a third, turn and drop; two knocks, turn and hang
+key A major
+meter 4/4
+tempo 114
+start 0.1
+hit 16.9 = 9.1
+hit 42.1 = 21.1
+chords: | A | A | F#m | D | Bm | Bm | E7 | E7 | A F#m | Bm E7 | Bm E7 | A F#7 | Bm | E7 | F#m | Bm C#7 | D | D#dim7 | E7 | E7 | F | Gm7 | C7 | E7 | A F#m | Bm E7 | A |
+f: mp | Z3 | zh F#5q' zq | Z | zh ( D6e C#6e ) zq | Z | Z |
+f: mf | ( E5e A5e ) C#6q' ( B5e A5e ) F#5q' | B5e' B5e' ( D6e C#6e ) B5q' G#5q'> | zh zq G#5q' | zq ( E5e D5e ) zh | ( B4e D5e ) F#5q' ( E5e D5e ) B4q' | Z |
+f: p | Z | zh zq ( C#5e F5e | F#5q' ) zh. | Z | mp zh ( G#5e B5e ) D6q' | Z | Z | pp zh zq ( D5e F5e | E5q' ) zh. | Z |
+f: mf | ( E5e A5e ) C#6q' ( B5e A5e ) F#5q' | B5e' B5e' ( D6e C#6e ) B5q' G#5q'> | Z |
+k: mp | Z | zh C#5q' zq | Z | Z | zh B4e' B4e' zq | Z | Z | Z |
+k: mf | Z | Z | zq D5q' zh | C#5e' C#5e' zh. | Z | G#4e' G#4e' ( B4e A4e ) G#4q' E4q' |
+k: p | Z | Z | zh ( A3e D4e ) F#4q' | zh ( C4e F#4e ) A4q' | Z | Z | Z | Z | Z | mp zq G#4e' G#4e' zh |
+k: mp | zq C#4e' ze zq C#4e' E4e' | zq ( F#4e E4e ) D4q' zq | Z |
+r: mp | Z | Z | zh ( B3e A3e ) zq | Z | Z | Z | zh B3q' zq | Z |
+r: mf | Z | Z | zh ( C#4e B3e ) zq | zh C#4q' A#3q' | Z | zq ( E3e D3e ) B2q' zq |
+r: mp | Z | Z | ( A2e D3e ) F#3q' zh | ( F#3e A3e ) C4q' zh | Z | Z |
+r: mp | ( C3q F3q A3h ) | ( G3q F3q D3q' ) zq | ( G3e G3e ) ( Bb3q. A3e G3q ) | E3q' zh. |
+r: mf | ( E3e A3e ) C#4q' ( B3e A3e ) F#3q' | B3e' B3e' ( D4e C#4e ) B3q' G#3q'> | mp zq A3h. |
+p: mp | zq ze ( E4e A4q' ) zq | Z | zh zq [A4 C#5]q' | Z | Z | zh zq [D4 F#4]q' | Z | zh G#4q' zq |
+p: p | zq [C#4 E4]q' zq [A3 C#4]q' | zq [D4 F#4]q' zq [D4 E4]q' | mf ( F#4e B4e ) zh. | zh. A#4q' | p zq [B3 D4]q' zq [B3 D4]q' | zq [B3 D4]q' zh |
+p: mf | ( C#5e F#5e ) A5q' ( G#5e F#5e ) C#5q' | B4e' D5e' ( F#5e F5e ) C#5q' zq | p zq [F#4 A4]e' ze zh | zq [F#4 A4]e' ze zh | ( B4e E5e ) G#5q' zh | pp zh zq E6q' |
+p: pp | zq [A4 C5]q zq [F4 C5]q | zq [Bb4 D5]q zh | zq [Bb4 E5]q zq [G4 E5]q | Z |
+p: p | zq [C#4 E4]q' zq [A3 C#4]q' | zq [D4 F#4]q' [D4 E4]q' zq | zh ~[A4 C#5 E5]h |
+p2: p | Z8 | Z6 | F#2q' [A3 C#4]q' zq [A3 C#4]q' | B2q' [F#3 B3]q' C#3q' [F3 B3]q' | D2h zh | D#2h zh | E2h zh | Z |
+p2: pp | F2h C3h | G2h D3q zq | C2h G2h | E2q zh. | Z | Z | zh [A2 E3]h |
+b: mp | zq A1q' zq E2q' | zq A1q' zq C#2q' | zq F#2q' zq C#2q' | zq D2q' zq A1q' | zq B1q' zq F#2q' | zq B1q' C#2q' D2q' | zq E2q' zq B1q' | zq E2q' zh |
+b: mf | A1q' E2q' F#2q' C#2q' | B1q' D2q' E2q' B1q' | mp B1q' F#2q' E2q' G#1q' | A1q' C#2q' F#2q' C#2q' | B1q' zq F#2q' D2q' | E2q' B1q' E1q' zq | F#1q' zq C#2q' zq | B1q' zq C#2q' zq | p D2q' zh A1q' | D#2q' zh. | E2q' zh. | Z |
+b: pp | F1q' zq C2q' zq | G1q' zq D2q' zq | C2q' zq G1q' zq | mp E2q' zq zq E2q' | A1q' E2q' F#2q' C#2q' | B1q' D2q' E2q' zq | zh A1q' zq |
+# heard: windows pop open one by one until they make a tune without an end, and a sleepy voice from the attic supplies it

@@ -1,0 +1,23 @@
+# idea: he measures, she sees; his tune goes round in a small circle over four bass notes that never change; the stars fall between his bars and he does not lose a beat, until the whole room turns
+# plan: 0 bassoon measures, F minor, slow three; 9.8 a star, flute and three sparks, he goes on; 19.6 two stars; 24 she lost her breath: a bare third; 31.4 she calls him with his own tune, each time from higher up, G flat; 41 he stops in the middle of a bar; 45.7 the dome turns: D flat, then A flat, the circle opens, both sing; 52.8 the star he sees himself: his tune has no last note
+# tune: a dotted step up, one more, and round again to where it began, like a hand on a small wheel
+key F minor
+meter 3/4
+tempo 75
+start 0.5
+ped bar
+hit 31.4 = 14.1
+hit 45.7 = 20.1
+chords: | Fm | Eb | Db | C7 | Fm | Eb | Db | C7 | Fm | Eb | Db | C7sus4 | C7 | Fm | Eb | Gb | Abm | Db7 | N | Dbmaj7 | Ab/C | Bbm7 Eb7 | Ab |
+# he
+r: mf | ( F3e. G3s Ab3q. F3e | G3e. Ab3s Bb3q G3q' ) | ( Ab3e. Bb3s C4q. Ab3e | G3q E3q' ) zq | ( F3e. G3s Ab3q. F3e | G3e. Ab3s Bb3q G3q' ) | ( Ab3e. Bb3s C4q. F3e | E3q G3q' ) zq | mp ( F3e. G3s Ab3q. F3e | G3e. Ab3s Bb3q G3q' ) | ( F3e. Ab3s Db4q. C4e | Bb3q G3q' ) zq | Z |
+r: mp | F3q' zh | zq ( G3e. Ab3s Bb3q' ) | zh Gb3q' | ze Ab3e' Eb3q' zq | ( F3e. G3s Ab3q' ) zq | Z | mf ( F3q Ab3q. C4e | Eb4q. C4e Ab3q ) | ( Db4e. C4s Bb3q G3q | p Ab3q' ) zh |
+# the stars, and she who sees them
+f: mp | Z4 | zq ( C6t Ab5t F5t C5t ) ze zq | zh ( Bb4e G4e ) | Z | zq ( Bb5t G5t E5t C5t ) ( E6t C6t G5t E5t ) ze ze | p zh ( C5e Ab4e ) | Z | zq ( Ab5t F5t Db5t Ab4t ) ze ze ( Ab4e | Bb4q. ) ze zq | zh mp ( C5e. E5s |
+f: mf | F5e. G5s Ab5q. F5e | G5e. Ab5s Bb5q G5q' ) | ( Gb5e. Ab5s Bb5q. Gb5e | Ab5e. Bb5s Cb6q Ab5q' ) | ( B5e. Bb5s Ab5q F5q ) | p zq ( F5e Ab5e ) zq | f ( C6q. Ab5e F5e. Ab5s | dim C6q. Bb5e Ab5q ) | mp ( F5e. G5s Ab5q Db5q | C5q' ) zq ze pp C6e' |
+g: pp | Z4 | zh F6e' ze | Z2 | zh C6e' ze | Z2 | zh Ab6e' ze | Z10 | zh Eb6e' C6e' | zq C7e' Ab6e' Eb6q' |
+p: p | [Ab4 C5]q zh | zq [Bb4 Eb5]q zq | [Ab4 F5]q zh | zq [G4 Bb4]q zq | [Ab4 C5]q zh | zq [Bb4 Eb5]q zq | ( F5e Db5e ) [F4 Ab4]q zq | zq [G4 Bb4]q zq | [C5 Ab5]q zh | zq ( Bb4e G4e Eb4q ) | [F4 Ab4]q zh | pp zq [F4 Bb4]q [F4 Bb4]q | [E4 Bb4]q zh |
+p: p | zq [C4 Ab4]q zq | zq [Bb3 Eb4]q [Bb3 Eb4]q | zq [Db4 Gb4]q zq | zq [Cb4 Eb4]q [Cb4 Eb4]q | zq [Cb4 F4]q zq | Z | mf ze ( Ab4e C5e F5e Ab5q ) | ze ( Eb4e Ab4e C5e Eb5q ) | mp ze ( F4e Ab4e Db5e ) [Db4 G4]q | p ~[C4 Eb4 Ab4]h. |
+p2: p | F2q C3h | Eb2q Bb2h | Db2q Ab2h | C2q G2q E2q | F2q C3h | Eb2q Bb2q G2q | Db2q Ab2h | C2q G2q Bb2q | F2q C3q Ab2q | Eb2q Bb2h | Db2q Ab2h | C2q G2h | C2q zh |
+p2: p | F2q C3h | Eb2q Bb2h | Gb2q Db3h | Ab2q Eb3h | Db2q Ab2h | pp ( C2e Db2e C2q ) zq | mf Db2e Ab2e F3e Ab3e F3q | C2e Ab2e Eb3e Ab3e Eb3q | mp Bb1e F2e Db3q Eb2q | p [Ab1 Eb2]h. |
+# heard: somebody measures without looking up while stars fall behind him; he is called three times, and then the sky opens for two

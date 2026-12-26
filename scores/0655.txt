@@ -1,0 +1,20 @@
+# idea: the orange always arrives late: the bassoon is the tram, the cello rolls the same tune two beats behind, and at every brake it cannot stop in time
+# plan: 0 tune at once, echo; 9 second verse, piano hums in the straps; 18.9 brake: only the echo rolls on, bumps; 26 off again in C sharp minor, brighter; 34 the inspector: stop time, C major, polite; 44.5 off: together at last, in sixths; the bass bump has the last word
+# tune: five notes up like a small sun, over the top, back a third; round, no corners
+key E major
+meter 4/4
+tempo 104
+start 0.4
+swing .6
+hit 18.9 = 9.1
+hit 44.5 = 20.1
+ped beat
+chords: | E | E/D# | C#m7 | A | E/G# | G#7/B# | F#m7 | B7 | N | N | B7 | C#m | C#m/B | A | F#7/A# | C | C | F | B7 | E | E/D# | C#7 | F#m7 B7 | E |
+r: mf | ( E3e G#3e B3e C#4e E4q. C#4e ) | zq ze ( B3e G#3q ) zq | ( E3e G#3e B3e C#4e E4q. F#4e ) | ( E4q. C#4e A3q ) zq | ( G#3e B3e E4e F#4e G4q.* E4e ) | ( F#4q. D#4e B#3q ) zq | ( F#3e A3e C#4e E4e F#4q. E4e ) | ( D#4q C#4e B3e A3e F#3e ) B2q'> |
+r: mp | Z | zh zq B2q' | zq B2q' ( F#3e A3e B3e D#4e ) | mf ( E4q. C#4e G#3q ) zq | ( E3e G#3e B3e C#4e E4q. C#4e ) | ( C#4q. A3e E3q ) zq | ( F#3e A#3e C#4e E4e F#4q ) C#4q' |
+r: p | C3q' zq G3q' zq | C3q' zq zq E3e' G3e' | A3q' F3q' C3q' zq | B2q' zh. | f ( E3e G#3e B3e C#4e E4q. C#4e ) | ( D#4e E4e F#4e G#4e F#4q. D#4e ) | ( E#4q. C#4e G#3q ) E#3q' | ( A3q. F#3e B3q ) B2q' | E3q' zh E2q'> |
+s: mp | zh ( E3e G#3e B3e C#4e | E4q. C#4e D#4q. B3e | G#3h ) ( E3e G#3e B3e C#4e | E4q. F#4e E4q. C#4e | B3h ) ( G#3e B3e E4e F#4e | D#4q.  F#4e G#4q. F#4e | E4h ) ( F#3e A3e C#4e E4e | F#4q. A4e B4q. A4e | G#4q ) zq ( E3e G#3e B3e C#4e | E4q ) C#4e' B3e' G#3q' E3q'> | zh. zq |
+s: p | zh ( E3e G#3e C#4e D#4e | E4q. C#4e G#3q. E3e | A3h ) ( E3e A3e C#4e E4e | F#4q. E4e C#4q. A#3e | G3h ) ( E4e D4e C4e G3e | E4h. ) ( C4e E4e | F4q. A4e G4q. F4e | D#4h ) ( F#3e A3e B3e D#4e |
+s: f | G#4q. E4e B4q. G#4e | G#4q. B4e B4q. A4e | G#4q. E#4e C#4q. B3e | C#4q. A3e F#4q. A4e | G#4q ) ( B3q E4q ) zq |
+p: p | Z4 | zq [B3 E4]q' zq [B3 E4 G#4]q' | zq [D#4 F#4]q' zq [D#4 F#4 G#4]q' | zq [C#4 E4]q' zq [C#4 E4 A4]q' | zq [D#4 A4]q' zh | Z | Z | zh. [A3 D#4]q' | zq [E4 G#4]q' zq [E4 G#4 C#5]q' | zq [E4 G#4]q' zq [E4 G#4]q' | zq [E4 A4]q' zq [E4 A4 C#5]q' | zq [E4 F#4 A#4]q' zh |
+p: mf | zq G5e' E5e' zq C5q' | zq G5e' E5e' ( G5q. E5e ) | zq A5e' F5e' zq C5q' | zq [A4 D#5]q' zh | p zq [B4 E5 G#5]q' zh | zq [B4 D#5 G#5]q' zq [B4 D#5]q' | zq [B4 E#5 G#5]q' zq [B4 E#5]q' | zq [A4 E5]q' zq [A4 D#5]q' | [G#4 B4 E5]q' zh. |

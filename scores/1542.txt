@@ -1,0 +1,21 @@
+# idea: his suit is C major, white keys and nothing else; the whole wet city is made of black ones, and he walks between them with dignity, until the very last note; then she takes the black note for a flower
+# plan: 0 foxtrot; 2.9 bassoon strolls, only white notes; 18 the bus, G flat, he holds one white note against it; 23 proud, piano sings his tune; 31.1 the wet dog shakes E flat minor out of its coat, twice; 40 he is nearly there, softly, flute beside him; 50 the branch lets go; 52 she: A flat, and it suits him; 55 C with a flower in it
+# tune: two neat steps, a lifted chin, a long bow; the same a step higher
+key C major
+meter 4/4
+tempo 96
+start 0.5
+swing .6
+hit 18.0 = 8.1
+hit 31.1 = 13.1
+hit 50.0 = 21.1
+ped half
+chords: | C | C | Am7 | Dm7 | G7 | Em7 Am7 | Dm7 G7 | Gb | Gb7 | F | C/E | Dm7 G7 | Ebm | Am7 | Ebm6 | G7 | C | Am7 | Dm7 | G7 | N | Abmaj7 Fm6 | C |
+r: mf | zh zq ( G3e A3e ) | C3q' E3q' ( A3q. G3e | E3h ) zq ( D3e E3e ) | F3q' A3q' ( D4q. C4e | B3h ) zq ( G3e B3e ) | ( D4q. B3e ) ( C4q A3e G3e ) | ( F3q. A3e ) ( G3q F3e D3e ) | f C4h.>*_ C4q_* | dim C4h* zh | mf C4q' A3q' ( G3e A3e C4q' ) | zh zq ( G3e E3e ) | ( F3q A3q ) ( B3q. G3e ) |
+r: mp | Z | ze A3e' ze C4e' ( E3q. G3e ) | Z | ze D3e' ze F3e' ( G3h | p C3q' ) E3q' ( A3q. G3e | E3h ) zq ( D3e E3e ) | F3q' A3q' ( D4q. F4e | E4e D4e B3q_ B3h ) | mf Ab2q'> zq zh | zh zq ( Ab3e C4e ) | ( G3q. D#3e E3h ) |
+f: p | Z | Z | zh ( E5e C5e A4q' ) | Z | zh ( D5e B4e G4q' ) | Z | Z | f ( Db6e Bb5e Gb5e Db5e Bb4q' ) zq | p zq Gb5q' zq Db5q' | Z | ze ( G5e E5e C5e G4q' ) zq | Z |
+f: mf | ( Eb5s Gb5s Eb5s Gb5s Eb5s Gb5s Bb5e' ) ze Gb5e' Eb5e' ze | zh. ze Bb5e' | ( Eb5s Gb5s Eb5s Gb5s C6e' ) ze Bb5e' Gb5e' zq | p zq Eb5q' zh | zh ( E5q. D5e | C5h ) zq ( B4e C5e | D5h F5q. A5e | G5h. ) zq | mf ze ( Ab5s F5s Db5s Ab4s Eb4e' ) zh | mp ( Eb5q Ab5q. G5e F5e D5e | E5q. D#5e E5h ) |
+p: p | zq [E4 G4]q' zq [E4 A4]q' | zq [E4 G4]q' zq [E4 G4]q' | zq [E4 G4]q' zh | zq [F4 A4]q' zq [F4 A4]q' | zq [F4 B4]q' zh | zq [G4 B4]q' zq [G4 C5]q' | zq [F4 A4]q' zq [F4 B4]q' | f [Bb4 Db5 Gb5]q'> ( Gb4s Bb4s Db5s Gb5s ) [Bb4 Db5]e' ( Gb4s Ab4s Bb4e' ) ze | dim zq [Bb4 E5]q' zq [Bb4 E5]q' |
+p: mf | A4q' C5q' ( F5q. E5e | C5h ) zq ( G4e C5e ) | ( D5q. F5e ) ( E5q D5q ) | p [Bb4 Eb5]e' ze zq [Gb4 Bb4]e' zq. | zq [G4 C5]e' ze zq [G4 C5]e' ze | [Gb4 C5]e' ze zq [Eb4 Bb4]e' zq. | Z | pp zq [E4 G4]q' zq [E4 G4]q' | zq [E4 G4]q' ( E5e C5e A4q' ) | zq [F4 A4]q' zq [F4 A4]q' | zq [F4 B4]q' zq [F4 B4]q | mf ( Ab5s Eb5s Db5s Ab4s Gb4s Eb4s Db4e' ) zh | p ( C4e Eb4e Ab4e C5e ) ( Ab3e D4e F4q ) | [G3 E4 A4]h zh |
+p2: p | C2q' zq G2q' zq | C2q' zq G2q' E2q' | A1q' zq E2q' G2q' | D2q' zq A2q' F2q' | G2q' zq D2q' G2q' | E2q' zq A2q' zq | D2q' zq G2q' G1q' | f [Gb1 Gb2]q'> Db3q' Gb2q' Db2q' | dim Gb2q' zq Db2q' zq |
+p2: mp | F2e C3e A3q F2q' A2q' | E2e C3e G3q E2q' G2q' | D2e A2e F3q G2e D3e F3q | p Eb2q' zq zh | A1q' zq E2q' zq | Eb2q' zq zh | G1q' zq zh | pp C2q' zq G2q' zq | A1q' zq E2q' zq | D2q' zq A2q' zq | G2q' zq G1q zq | mf Ab1q'> zq zh | p Ab1h F2h | [C2 G2]h zh |

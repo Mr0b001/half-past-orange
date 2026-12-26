@@ -1,0 +1,29 @@
+# idea: down there the shadows have the ball: the bassoon owns the rag, the flute is only the man who runs after it; when he does lead, his shadow plays the same tune twice as long
+# plan: 0 the ball bounces, quicker; 3.2 rag of the shadow, C major, the man gets the last two notes, late; 14 the man leads, A minor, his shadow stretches under him; 25 evening: A flat, the shadow alone has time; 36 crouch, climb; 41.6 the ball hangs in the air; 43 the net, a sigh; one bounce; 45.7 both together for once; 54 the man goes home in the middle of a bar, the shadow is longer and takes longer
+# tune: two quick bounces and a long one that sits beside the beat, a tap, a tap; the answer trips over a half step
+key C major
+meter 2/4
+tempo 88
+start 0.5
+hit 43.0 = 32.1
+chords: | C | G7 | C | C/E | F | F#dim7 | C/G | A7 | D7 | G7 | Am | E7/G# | Am/G | D7/F# | F | C/E | D7 | Eb7 | Ab | Ab7/Gb | Db/F | Dbm/Fb | Ab/Eb | Fm7 | Bb7 | G7/B | G7 | C/G | Ab7 | G7 | G13 | N | N | C | A7/C# | Dm7 | F#dim7 | C/G A7 | D7 G7 | C | C |
+r: mf | Z | zq ze G2s' B2s' | C3s' E3s' G3e.> A3s' G3e' | ze E3s' D#3s' ( E3e C3e' ) | C3s' F3s' A3e.> C4s' A3e' | ze A3s' C4s' ( Eb4e C4e' ) | G3s' C4s' E4e.> D4s' C4e' | ( C#4e. A3s ) G3e' E3e' | ( F#3s A3s C4e. ) B3s' A3e' | G3e' F3e' D3e' B2e' |
+r: mp | ( A2e C3e E3q_ | E3e F3e E3q ) | ( C3e E3e A3q_ | A3e G3e F#3q ) | ( F3e. C3s A2e' ) ze | mf G3s' C4s' E4e.> D4s' C4e' | zq ( D3e F#3e' ) | Eb3e' Db3e' Bb2q' |
+r: p | ( Ab2e C3e Eb3q_ | Eb3e F3e Eb3q ) | ( F3e Ab3e Db4q_ | Db4e C4e Ab3q ) | ( C4q. Bb3e | Ab3q Eb3q ) | dim ( D3q F3q | G3q. ) ze |
+r: p | zq G2s' B2s' D3e' | ze C3s' E3s' G3q' | cresc ze Eb3s' Gb3s' C4q' | D3s' F3s' G3s' B3s' D4q'> | dim ( F4h ) | Z | zq ze mf G2s' B2s' |
+r: f | C3s' E3s' G3e.> A3s' G3e' | ( E4e. C#4s A3e' G3e' ) | F3s' A3s' C4e.> E4s' C4e' | ze Eb4s' C4s' ( A3e F#3e' ) | ( E3s G3s C4e' ) ( C#4s A3s E3e' ) | ( D3e. F#3s ) ( B2e G2e' ) | mp C3s' E3s' G3e. A3s' G3e' | p E3s' D#3s' E3e' C2e' ze |
+f: mp | Z3 | zq ze E5s' C5s' | Z | zq ze Eb5s' C5s' | Z | ze ( C#5s E5s G5e E5e' ) | Z | ze G5s' F5s' D5e' B4e' |
+f: f | A4s' C5s' E5e.> F5s' E5e' | ze E5s' D5s' ( B4e G#4e' ) | C5s' E5s' A5e.> G5s' E5e' | ze A5s' F#5s' ( D5e C5e' ) | ( A4s C5s F5e. ) G5s' A5e' | ( G5e. E5s ) C5e' ze | ( F#5s A5s C6e. ) B5s' A5e' | dim ( G5e. Eb5s Db5q ) |
+f: mf | ( C5h_ | C5q. ) Eb5e' | ( F5q. Ab5e | Fb5h ) | zq ( Eb5e Ab5e | C6q. Ab5e ) | ( F5q D5q | F5h ) |
+f: p | Z | zq ( E5s G5s E5e' ) | cresc zq ( Eb5s Gb5s Eb5e' ) | ( F5s G5s A5s B5s D6q | mf E6h ) | Z | Z |
+f: f | C5s' E5s' G5e.> A5s' G5e' | ( G5e. E5s C#5e' E5e' ) | D5s' F5s' A5e.> C6s' A5e' | ze C6s' A5s' ( F#5e A5e' ) | ( G5s E5s C5e' ) ( E5s C#5s A4e' ) | ( F#5e. A5s ) ( G5e F5e' ) | mp E5s' C5s' G4e' zq | Z |
+p: mp | G4e' zq G4e' | G4e' G4e' G4s' G4s' G4e' | p ze [E4 G4]e' zq | ze G4e' ze C5e' | ze [F4 A4]e' zq | ze A4e' zq | ze [G4 C5]e' ze C5e' | ze G4e' zq | ze [F#4 C5]e' zq | [F4 B4]e' ze zq |
+p: pp | ze [C4 E4]e' zq | zq ze D4e' | ze [C4 E4]e' zq | ze F#4e' ze C4e' | ze [C4 F4]e' zq | ze G4e' zq | ze [F#4 C5]e' zq | [G4 Db5]q zq |
+p: pp | ze ( C4s Eb4s Ab4q ) | zq Gb4q | ze ( Db4s F4s Ab4q ) | zq Fb4q | ( Eb4e Ab4e C5q ) | zq ( Eb4e C4e ) | ze ( D4s F4s Bb4q ) | zq D4q |
+p: p | ze B4e' zq | ze C5e' zq | cresc ze [Gb4 C5]e' zq | [F4 B4]e' ze zq | mf [F4 A4 B4]h | p ( G5s E5s C5s A4s G4e' ) ze | Z |
+p: mp | ze [E4 C5]e' ze G4e' | ze [G4 C#5]e' zq | ze [F4 A4]e' ze D5e' | ze C5e' zq | ze [G4 C5]e' ze C#5e' | ze [F#4 C5]e' ze B4e' | p ze [E4 G4]e' zq | zq ze pp [E4 G4]e' |
+p2: mp | C2e' zq. | G2e' ze zq | C2e' ze G2e' ze | E2e' ze zq | F2e' ze C3e' ze | F#2e' ze zq | G2e' ze E2e' ze | A2e' ze C#3e' ze | D2e' ze A2e' ze | G2e' F2e' D2e' B1e' |
+p2: p | A1e' ze zq | G#1e' ze B1e' ze | G1e' ze zq | F#1e' ze D2e' ze | F1e' ze zq | E2e' ze C2e' ze | D2e' ze F#2e' A2e' | Eb2q Bb1q |
+p2: pp | Ab1e Eb2e Ab2q | Gb1q Eb2q | F1e Db2e Ab2q | Fb2q Db2q | Eb2e Ab2e C3q | F2q C3q | Bb1e F2e D3q | B1q G2q |
+p2: p | G1e' zq. | G1e' zq. | cresc Ab1e' zq. | G1e' ze G1e' G1e' | mf [G1 G2]h | Z | p C2e' zq. |
+p2: mf | C2e' ze G2e' ze | C#2e' ze A2e' ze | D2e' ze A2e' ze | F#2e' ze zq | G2e' ze A2e' ze | D2e' ze G1e' G2e' | p C2e' ze zq | zq ze pp [C2 G2]e' |

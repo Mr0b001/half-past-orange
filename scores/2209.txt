@@ -1,0 +1,18 @@
+# idea: every time he tells it the child has grown: the leap in his sentence is a fifth for the woman at the window, a sixth for the sweeper, a seventh for the dog, and a whole octave for the lamppost
+# plan: 0 a trot in the piano; 2.5 bassoon tells it, a fifth; flute: oh!; 14 on his way; 18 told again, a sixth, minor; 32 the dog gets it in F, a seventh, and yaps; 42 deep breath; 46.3 the octave, everybody at once; 53 the lamp blinks twice
+# tune: two quick knocks, a leap that grows each time, and a proud swaying walk back down
+key D major
+meter 6/8
+tempo 133.3
+start 0.4
+transpose 1
+hit 46.3 = 35.1
+chords: | D | D | D | G/B | A7 | D | D/F# | G | A7 | D | Bm | F#m/A | G | E7/G# | G | D/F# | E7 | A7 | Em | A7 | D | F#7 | Bm | C7 | F | Bb/F | C7 | F | Dm | Gm6/Bb | A7 | A7/G | A7 | N | D | G/B | Gm6/Bb | A7 | D | N | D |
+r: mf | Z | zq. ze D3e' D3e' | ( A3q. F#3q G3e | B3q A3e G3q. ) | ( E3q F#3e G3q E3e | D3q. ) zq. | Z | Z | Z | zq. zq A2e' | p ( D3q. F#3q. | E3q C#3e A2q. ) | ( G3q. B3q. ) | ( D3q G#3e ) mf ze D3e' D3e' | ( B3q. G3q A3e | B3q A3e F#3q. ) | ( G#3q A3e B3q G#3e | A3q. ) zq. | Z | Z | p ( F#3q. A3q. | A#3q. C#4q. ) | ( D4q. B3q. ) | mp ( Bb3q G3e ) mf ze C3e' C3e' | ( Bb3q. A3q G3e | F3q G3e D3q. ) | ( E3q F3e G3q Bb3e | A3q. ) zq. | Z | Z | p cresc ( C#3q. E3q. | G3q. A3q. ) | f ( C#4h. | E4q. ) ze D3e' D3e' | ( D4q. A3q B3e | D4q B3e G3q. ) | ( Bb3q A3e G3q E3e | C#3q E3e A3q. ) | D3q. zq. | Z | D3e' zq D2e'> zq |
+# whoever listens
+f: mf | Z | Z | Z | Z | Z | zq. ze D5e' D5e' | ( A5q. F#5q A5e | B5q G5e D5q. ) | ( C#5q E5e G5q C#5e | D5q. ) zq. | mp ( F#5q. D5q B4e | C#5q E5e A5q. ) | ( B5q. G5q D5e | E5q. ) zq. | Z | p zq. zq A5e' | Z | mf zq. ze E5e' E5e' | ( C6q. B5q A5e | G5q F#5e E5q. ) | ( D5q E5e F#5q A5e | F#5q. ) zq. | mp ( B4q D5e F#5q B5e | Bb5q. ) zq. | Z | p zq. ze F5e' D5e' | Z | mf zq. ze A5e' A5e' | ze A5e' A5e' ( D6q. | Bb5q ) ze ze G5e' E5e' | p ( C#5q. E5q. | C#5q. E5q. ) | cresc ( G5h. | A5q. ) zq. | f ( D5q E5e F#5q G5e | B5q G5e D5q. ) | ( E5q F#5e G5q Bb5e | A5q G5e E5q C#5e ) | D5q. zq. | Z | F#5e' zq D5e'> zq |
+p: p | zq [F#4 A4]e' zq [F#4 A4]e' | zq [F#4 A4]e' zq. | zq [F#4 A4]e' zq [F#4 A4]e' | zq [G4 B4]e' zq. | zq [G4 C#5]e' zq. | zq [F#4 A4]e' zq. | zq [D4 A4]e' zq. | zq [D4 G4]e' zq. | zq [E4 G4]e' zq. | zq [F#4 A4]e' ( B4q A4e | F#4q ) [D4 F#4]e' zq. | zq [C#4 F#4]e' zq. | zq [D4 G4]e' zq. | [E4 B4 D5]q. zq. |
+p: p | zq [D4 G4]e' zq. | zq [D4 A4]e' zq. | zq [D4 G#4]e' zq. | zq [E4 G4]e' zq. | zq [E4 G4]e' zq. | zq [C#4 G4]e' zq. | ( F#4q G4e A4q D5e | C#5q. ) [E4 A#4]q. | zq [D4 F#4]e' zq [D4 F#4]e' | [E4 G4]q. zq. | zq [F4 A4]e' [F4 A4]e' zq | zq [F4 Bb4]e' [F4 Bb4]e' zq | zq [E4 Bb4]e' [E4 Bb4]e' zq | zq [F4 A4]e' zq. | zq [D4 F4]e' zq. | zq [D4 E4 Bb4]e' zq. | [E4 G4 A4]q. zq. | [E4 G4 A4]e' ze [E4 G4]e' ze [E4 A4]e' ze | mp [E4 G4 C#5]e' [E4 G4]e' [E4 G4]e' [E4 A4 C#5]e' [E4 G4]e' [E4 G4]e' | [G4 C#5 E5]q. zq. |
+p: mf | zq [F#4 A4 D5]e' zq [F#4 A4]e' | zq [G4 B4 D5]e' zq [G4 B4]e' | zq [G4 Bb4]e' zq [G4 Bb4]e' | zq [G4 C#5]e' zq [G4 C#5]e' | [F#4 A4]q. zq. | mp ze [F#5 A5]e' ze ze [F#5 A5]e' ze | [F#4 A4 D5]e' zq [F#4 A4]e'> zq |
+p2: mp | D2q. A2q. | D2q. A2q. | D2q. A2q. | B1q. G2q. | A1q. E2q. | D2q A2e F#2q A2e | F#2q. A2q. | G2q. D2q. | A2q. E2q. | D2q. C#2q. | B1q. F#2q. | A1q. C#2q. | G2q. D3q. | G#2q. zq. | G2q. D2q. | F#2q. A2q. | E2q. B2q. | A2q. A1q. | E2q. B2q. | A1q. E2q. | D2q. A2q. | F#2q. C#3q. | B2q. F#2q. | C3q. zq. |
+p2: p | F2q. C3q. | F2q. D3q. | C2q. G2q. | F2q. C2q. | D2q. A2q. | Bb1q. G2q. | A1q. E2q. | G1q. E2q. | A1q. A2q. | A1q. zq. | mf D2q. A2q F#2e | B1q. G2q. | Bb1q. G2q. | A1q. E2q. | D2q A2e F#3q. | Z | D2e' zq [D1 D2]e'> zq |

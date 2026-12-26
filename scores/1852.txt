@@ -1,0 +1,26 @@
+# idea: she has the first half of a sentence, he has the second, they stand back to back; everybody on both platforms has heard the whole of it by now, except the two of them
+# plan: 0 a slow sarabande, D minor, her triplet comes early (flute), he walks down four steps (cello), each fits exactly on the end of the other; 26.3 she turns: D flat, her half, and only the double bass answers; 34 he alone, his half has no beginning; 41.8 he turns: both halves at the same moment; 51 both stop on the note before the last; 54.3 the rails say it for them, in major
+# tune: a triplet that arrives too soon, a leap that leans on the second beat; and four slow steps down with a dot
+key D minor
+meter 3/4
+tempo 70
+start 0.5
+hit 26.3 = 11.1
+hit 41.8 = 17.1
+hit 54.3 = 22.1
+ped bar
+chords: | Dm | Dm | Gm6/Bb | Bbmaj7 | A7 | Dm/F | F | Gm | C7/E | A7 | Db | Gbmaj7 | Db/F | Ebm7 | Gm7b5 | A7 | Dm | F/A | Bbmaj7 | Gm6 | A7 | D |
+f: mf | zh ( A4e3 B4e3 C#5e3 | D5q A5h | G5q. F5e E5q | D5h ) zq | zh ( C#5e3 D5e3 E5e3 | F5q C6h | Bb5q. A5e G5q | F5h ) zq | zh ( E5e3 F5e3 G5e3 | dim A5q C#5h ) |
+f: p | zh ( Ab4e3 Bb4e3 C5e3 | Db5q Ab5h | F5h. ) | Z | Z | zh mp ( A4e3 B4e3 C#5e3 |
+f: mf | D5q A5q. G5e | F5q C6h ) | cresc zq ze3 ( D5e3 E5e3 F5q | Bb5q. A5e G5q | dim F5q E5q C#5q_ | C#5e ) zq. zq |
+s: mp | Z | Z | zh ( Bb3e C4e | D4q. C4e Bb3q | A3q G3q ) zq | Z | zh ( D4e E4e | F4q. D4e Bb3q | G3q C4q ) zq | Z |
+s: p | Z4 | mp ( Db4q. Bb3e G3q | cresc E4q. C#4e A3q ) |
+s: mf | ( F4q. E4e D4q | C4q A3h ) | ( D4q. C4e Bb3q | G3q. A3e Bb3q | dim D4q C#4h_ | C#4e ) zq. zq |
+p: p | zq [F3 A3]q. ze | zq ( F4e A4e D5q ) | zq [D4 G4]q. ze | zq ( F4e A4e F4q ) | zq [C#4 G4]q. ze | zq ( A4e C5e F5q ) | zq [C4 F4]q. ze | zq ( G4e Bb4e D5q ) | zq [Bb3 E4]q. ze | zq [C#4 G4]q. ze |
+p: pp | zq [F4 Ab4]h | zq ( F4e Bb4e Db5q ) | zq [F4 Ab4]h | zq ( Gb4e Bb4e Eb5q ) | zq [F4 Bb4]q. ze | zq [C#4 G4]q. ze |
+p: p | ze ( A3e D4e A4e D5q ) | ze ( A3e F4e A4e C5q ) | ze ( Bb3e D4e F4e A4q ) | ze ( Bb3e D4e E4e G4q ) | zq pp ~[C#4 E4 G4]h | mp ( F#4e3 A4e3 D5e3 A5h ) |
+p2: p | D2q [D2 A2]h | F2q D3h | Bb1q [G2 D3]h | Bb1q F2h | A1q ( E2q C#3q ) | F2h. | F2q ( A2q C3q ) | G2q D3q. Bb2e | E2h C3q | A1q [E2 G2]h |
+p2: pp | Db2h. | Gb1q Db2h | F2h. | Eb2q Bb2h | G2q Db3h | A1q E2h |
+p2: p | D2q A2q D3q | A1q F2q C3q | Bb1q F2q D3q | G1q D2q Bb2q | A1h._ | [D2 A2]h. |
+b: p | D2h. | D2h A1q | Bb1h. | Bb1h F1q | A1h. | F2h C2q | F1h. | G1h D2q | E2h. | A1h. | pp Z | Z | p zq ( Ab2e F2e Db2q | Eb2h ) zq | G1h. | A1h A1q |
+b: p | D2h. | A1h. | Bb1h. | G1h. | A1h. | D2q' zq p D2q' |

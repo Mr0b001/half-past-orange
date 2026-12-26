@@ -1,0 +1,23 @@
+# idea: a very polite guest with a hat asks at every chair in a habanera; the house says "ta-ken" each time and the next chair is a half step higher; he asks more and more shortly, and the last chair had been waiting for him
+# plan: 0 flute asks in F, bassoon refuses; 7 G flat; 14 G; 20 A flat, only half a question; 24 A, B flat, B, one breath each; 31 on C, out of breath; 35.4 the owl gives up her dome: F minor, the bassoon is sorry; 46 a pause on tiptoe; 47.8 the rod: F at last, they dance; 55 "taken"
+# tune: a courteous dotted turn, a bow up a sixth and a slow step back; the refusal is two dry notes, a fourth down
+key F major
+meter 2/4
+tempo 66
+start 0.5
+hit 35.4 = 20.1
+hit 47.8 = 27.1
+ped half
+chords: | F | F | C7 | F | Gb | Gb | Db7 | Gb | G | D7 | G | Ab | Eb7 | A | Bb | B | C7 | C7 | C7 | Fm | Bbm | C7 | Fm | Db | Bbm6 | C7 | F | Bb | C7 | F | F |
+f: mf | ( C5e. D5s C5e A5e ) | ( G5q. F5e ) | ( E5e. F5s G5e Bb4e ) | A4q' zq | ( Db5e. Eb5s Db5e Bb5e ) | ( Ab5q. Gb5e ) | ( F5e. Gb5s Ab5e Cb5e ) | Bb4q' zq | ( D5e. E5s D5e B5e ) | ( A5q. F#5e ) | G5q' zq | ( Eb5e. F5s Eb5e C6e ) | ( Bb5q G5e' ) ze | ( E5e. F#5s E5e C#6e' ) | ( F5e. G5s F5e D6e' ) | ( F#5e. G#5s F#5e D#6e' ) | cresc ( G5e. A5s G5e E6e ) | ( D6e. C6s Bb5e G5e ) | E5q' zq |
+f: p | zq ( C6e Ab5e | F5q. ) ze | zq ( Bb5e G5e | E5e F5e C5q ) | zq ( Ab5e F5e | G5q. ) ze | ze C5e' zq |
+f: f | ( C5e. D5s C5e A5e ) | ( Bb5e. A5s G5e F5e ) | ( E5e. F5s G5e Bb5e ) | ( A5e. G5s ) F5q' | Z |
+r: mf | Z | zq ze C3e' | G2e' ze zq | zq F3e' C3e' | Z | zq ze Db3e' | Ab2e' ze zq | zq Gb3e' Db3e' | Z | zq ze D3e' | zq G3e' D3e' | Z | zq Ab3e' Eb3e' | zq. A3s' E3s' | zq. Bb3s' F3s' | zq. B3s' F#3s' | Z | mp ( G3e. A3s Bb3e C4e ) | Bb3q' G3e' E3e' |
+r: mf | ( C3e. Db3s C3e Ab3e ) | ( F3q. Db3e ) | ( E3e. F3s G3e Bb3e ) | ( Ab3q. F3e ) | ( Db4e. C4s Ab3e F3e ) | ( Bb3e. Ab3s G3e Db3e ) | C3q' zq |
+r: mf | ( A3e. Bb3s A3e F4e ) | ( D4e. C4s Bb3e D4e ) | ( C4e. D4s E4e G3e ) | ( C4e. Bb3s ) A3q' | mp F3e' C3e' zq |
+p: p | ze [A3 C4]e' ze C4e' | zq [A3 C4]e' ze | ze [Bb3 E4]e' ze E4e' | ze [A3 F4]e' zq | ze [Bb3 Db4]e' ze Db4e' | zq [Bb3 Db4]e' ze | ze [B3 F4]e' ze F4e' | ze [Bb3 Gb4]e' zq | ze [B3 D4]e' ze D4e' | zq [C4 F#4]e' ze | ze [B3 G4]e' zq | ze [C4 Eb4]e' ze Eb4e' | ze [Db4 G4]e' zq | zq [C#4 E4]e' ze | zq [D4 F4]e' ze | zq [D#4 F#4]e' ze | [E4 Bb4]e' ze [E4 Bb4]e' ze | [E4 Bb4]e' ze [E4 Bb4]e' ze | [E4 Bb4]e' ze zq |
+p: pp | ze [Ab3 C4]e' ze C4e' | zq [Bb3 Db4]e' ze | ze [Bb3 E4]e' ze E4e' | zq [Ab3 C4]e' ze | ze [Ab3 F4]e' ze F4e' | zq [Bb3 G4]e' ze | [Bb3 E4]e' ze zq |
+p: p | ze [A3 C4]e' ze C4e' | ze [Bb3 D4]e' ze [Bb3 D4]e' | ze [Bb3 E4]e' ze E4e' | [A3 C4]e' ze [A3 C4]e' ze | zq [A3 C4 F4]e' ze |
+p2: mp | F2e. C3s F3e C3e | F2e. C3s F3e C3e | C2e. G2s E3e G2e | F2e. C3s F2e' ze | Gb2e. Db3s Gb3e Db3e | Gb2e. Db3s Gb3e Db3e | Db2e. Ab2s F3e Ab2e | Gb2e. Db3s Gb2e' ze | G2e. D3s G3e D3e | D2e. A2s F#3e A2e | G2e. D3s G2e' ze | Ab2e. Eb3s Ab3e Eb3e | Eb2e. Bb2s Eb2e' ze | A2e. E3s A3e E3e | Bb2e. F3s Bb3e F3e | B2e. F#3s B3e F#3e | C3e' ze C3e' ze | C3e' ze C2e' ze | C2e' ze zq |
+p2: p | F2e. C3s Ab3e C3e | Bb2e. F3s Db3e F2e | C2e. G2s E3e G2e | F2e. C3s Ab3e C3e | Db2e. Ab2s F3e Ab2e | Bb1e. F2s Db3e F2e | C2e' ze zq |
+p2: mf | F2e. C3s F3e C3e | Bb1e. F2s D3e F2e | C2e. G2s E3e G2e | F2e. C3s F2e' ze | zq F1e' ze |

@@ -1,0 +1,29 @@
+# idea: every breath gives the tune one more note; when it is long enough, it is a song, and it can hold a child
+# plan: 0 habanera in the left hand, a rubber squeak; 10.4 first breath: two notes; 13.4 three; 16.4 five; 19.4 eight; 22 laughter a third away, A major, the piano dances; 34.4 more breaths, cello goes along; 43.4 the whole tune in F major, with a minor four; 53 one note is still missing: the fifth asks
+# tune: Vika's leap of a sixth that lands early, then a dotted way down that turns up again
+key F dorian
+meter 2/4
+tempo 78
+start 0.5
+hit 10.4 = 7.1
+hit 34.4 = 23.1
+hit 43.4 = 29.1
+ped beat
+chords: | Fm | Fm | Bb/F | Fm | Fm | Bb/F | Fm | C7/E | Fm/Eb | Bb/D | Fm/Ab | Bbm7 | Fm/C | C7 | A | A | D | E7 | A | F#m | Bm7 | C7 |
+chords: | Fm | Bb/D | Fm/C | Eb/Bb | Db | C7 | F | F7/A | Bb | Bbm6 | F/C | Gm7 | C7 | C7 |
+f: mp | Z | zq ze C#6g D6e' | Z | ze C#6g D6e' ze D6e' | Z2 | ( C5e Ab5q. ) | Z | ( C5e Ab5q. ) | G5q' zq | mf ( C5e Ab5q. ) | ( G5e. F5s Eb5q ) | cresc ( C5e Ab5q. ) | ( G5e. F5s E5e G5e ) |
+f: mf | A5q' zq | zq ( C#6s B5s A5e' ) | Z | zq ( B5s A5s G#5e' ) | Z | ze A5e' ( C#6e A5e ) | B5q' zq | Z |
+f: mf | ( C5e Ab5q. ) | ( G5e. F5s Eb5e F5e ) | cresc ( C5e C6q. ) | ( Bb5e. Ab5s G5e Bb5e ) | ( Ab5e Db6q. ) | ( C6e. Bb5s G5e E5e ) |
+f: f | ( C5e A5q. ) | ( G5e. F5s Eb5e F5e ) | ( D5e D6q. ) | dim ( C#6e. Bb5s G5e Bb5e ) | mf ( A5e. G5s F5e A5e ) | ( G5q. F5e ) | p ( D5e. E5s F5e E5e ) | G5q' zq |
+s: p | Z4 | zq ( F3e. Eb3s | D3h ) | C3q' zq | ze ( C3e E3e G3e ) | ( Ab3q. G3e | F3q ) zq | ze ( C4e Ab3q | Db4q. C4e ) | ( Ab3q. C4e | Bb3h ) |
+s: mp | A3q' zq | E4e' ( C#4s E4s ) A3e' ze | zq ( F#4e. E4s | D4q ) zq | C#4e' ( B3s C#4s ) A3q' | Z | ze ( D4e F#4e D4e | E4q. ) ze |
+s: mp | ( Ab3q. F3e | Bb3h ) | ( C4q. Ab3e | Bb3q Eb4q ) | cresc ( F4q. Db4e | E4q Bb3q ) |
+s: mf | ( A3e F4q. ) | ( Eb4e. D4s C4e A3e ) | ( Bb3e Bb4q. ) | ( G4e. F4s Db4e G4e ) | ( F4e. E4s C4e F4e ) | ( D4q. Bb3e ) | p Bb3h | E4q' zq |
+p: p | zq [Ab3 C4]q' | ze [Ab3 C4]e' zq | zq [Bb3 D4]q' | ze [Ab3 C4]e' zq | zq ( C4e. Eb4s | D4q ) [Bb3 D4]q' | ze [Ab3 C4]e' zq | zq [Bb3 E4]q' | ze [Ab3 C4]e' zq | [Bb3 D4 F4]q' ze [Bb3 D4]e' | ze [C4 F4]e' zq | [Bb3 Db4 F4]q' zq | ze [C4 F4]e' ze [C4 F4]e' | [Bb3 E4]q' ze [Bb3 E4]e' |
+p: mf | ( E4e C#5q ) A4e' | ( B4e. A4s G#4e A4e ) | ( F#4e D5q ) A4e' | ( B4e. A4s G#4e B4e ) | ( E4e C#5q ) E5e' | ( C#5e. B4s A4e F#4e ) | D5e' ze ( D5s C#5s B4e' ) | [Bb4 E5]q' zq |
+p: p | ze C5e F4q | ze D4e F4e Bb4e | ze C5e Ab4q | ze G4e Eb4e Bb4e | ze Ab4e F4e Db5e | ze G4e E4e Bb4e |
+p: mp | ze [A4 C5]e' zq | ze [A4 Eb5]e' zq | Z | ze [Bb4 Db5]e' zq | ze [A4 C5]e' zq | ze [Bb4 D5]e' zq | p [C4 Bb4]h | ~[C4 G4 Bb4]q zq |
+p2: p | F2e. C3s F3e C3e | F2e. C3s F3q' | F2e. D3s F3e D3e | F2e. C3s F3q' | F2e. C3s F3e C3e | F2e. D3s F3q' | F2e. C3s Ab3e F3e | E2e. C3s G3q' | Eb2e. C3s Ab3e F3e | D2e. Bb2s F3q' | Ab2e. C3s F3e C3e | Bb2e. F3s Db3q' | C2e. F2s C3e F3e | C2q' C3q' |
+p2: p | A2q' E2q' | A2q' E3q' | D3q' A2q' | E2q' B2q' | A2q' E2q' | F#2q' C#3q' | B2q' F#2q' | C3q' C2q' |
+p2: p | F2e. C3s Ab3e C3e | D2e. Bb2s F3e Bb2e | C2e. C3s Ab3e C3e | Bb1e. G2s Eb3q | Db2e. Ab2s F3e Ab2e | C2e. G2s E3q |
+p2: mp | F2e. C3s A3e C3e | A1e. F2s Eb3e C3e | Bb1e. F2s D3e F3e | Bb1e. G2s Db3q | C2e. A2s F3e C3e | G2e. D3s Bb3q | p C2h | [C2 G2]q zq |

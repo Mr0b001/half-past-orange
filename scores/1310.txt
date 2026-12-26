@@ -1,0 +1,24 @@
+# idea: she steals a ride in the shade of a lorry; he hums his own slow song and never learns that for eighteen seconds he was half of a duet
+# plan: 0.5 plucked bass on tiptoe, A minor swing; 2 flute; 10.7 a leap, 18.7 another; 24.8 the lorry: bassoon, C major, her tune fits on top; 40.8 he turns off, A flat; 43 no shade, she stands; 45.6 run; 53.6 the door; somebody inside plays the last two notes, in major
+# tune: two steps up, a lean on the third, back, and one toe tested on the hot stone
+key A minor
+meter 4/4
+tempo 118
+swing .62
+start 0.5
+hit 10.7 = 6.1
+hit 18.7 = 10.1
+hit 24.8 = 13.1
+hit 45.6 = 23.1
+hit 53.6 = 27.1
+chords: | Am | Am Am/G | F7 E7 | Am Am/G | Dm6 E7 | E7 | C C/E | A7/C# | Dm7 G7 | C | F7 | E7 | C | C/E | F | G7 | C | A7/C# | Dm Fm6/D | G7 | Abmaj7 | E7b9 | Am Am/G | F#m7b5 F7 | Bbmaj7 E7 | Am F7 | E7 | A |
+f: mp | zh. ( E4e A4e | C5q. B4e A4e' ) ze E5q'> | ze ( D#5e E5e C5e B4q' ) ( E4e A4e | C5q. B4e A4e' ) ze F5q'> | ze ( E5e D5e B4e G#4q' ) zq | mf ( E5e3 G#5e3 B5e3 E6q.> ) zq. | zh p ze ( G4e C5e D5e | mp E5q. D5e C#5e' ) ze G5q'> | ze ( F5e D5e C5e B4q' ) ( G5e3 A5e3 B5e3 | mf C6q'> ) zq zh | p ze ( A4e C5e Eb5e D5q' ) C5q' | B4q' zq zh |
+f: mp | Z | zh. ( G4e C5e | E5q. D5e C5e' ) ze A5q'> | ze ( G5e F5e D5e B4q' ) ( G4e C5e | E5q. D5e C5e' ) ze G5q'> | ze ( E5e G5e E5e C#5q' ) ( D5e E5e | F5q. A5e Ab5q. F5e | D5h ) zq ( B4e D5e | dim C5h_ C5q G4q | p G#4w ) |
+f: mf | ( A4e C5e E5e' ) A5e' ( G5e E5e ) C5q' | ( C5e E5e A5e' ) C6e' ( A5e F5e ) Eb5q' | cresc ( D5e F5e A5e' ) F5e' ( E5e G#5e ) B5q' | f ( C6q. B5e A5e' ) ze F5q'> | dim ( E5q. D5e B4q ) zq | Z |
+r: mp | Z12 | ( G2q C3q E3q. D3e | C3h ) ( A2q G2q ) | ( A2q C3q F3q. E3e | D3h. ) zq | ( G3q. E3e C3q D3q | E3h ) ( C#3q A2q ) | ( D3q. E3e F3q Ab3q | G3h. F3q | dim Eb3h C3h | pp Ab2h ) zh | Z6 |
+p: p | Z | zq [C4 E4]e' ze zh | zh. [G#3 D4]q' | zq [C4 E4]e' ze zh | zh. [G#3 D4]q' | mf [G#3 D4]q' zq zq D4e' B3e' | p zq [E4 G4]e' ze zq [E4 G4]q' | zh zq [C#4 G4]q' | zq [C4 F4]q' zh | mf [E4 G4]q'> zq zq E4e' G4e' | p zq [A3 Eb4]q' zh | zq [G#3 D4]q' [G#3 D4]q' zq |
+p: p | ( E4e G4e C5e G4e E4q ) zq | zq ( G4e C5e E5q ) zq | ( F4e A4e C5e A4e F4q ) zq | zq [B3 F4]q' zq [B3 F4]q' | ( E4e G4e C5e G4e E4q ) zq | zq [C#4 G4]q' zq [C#4 G4]q' | [D4 A4]h [D4 Ab4]h | zq [B3 F4]q' ( F4e D4e B3q ) | pp ~[C4 Eb4 G4]w | ~[D4 F4]h zh |
+p: mp | zq [A3 C4 E4]e' ze zq [G3 C4 E4]e' ze | zq [A3 C4 E4]e' ze zq [A3 Eb4]e' ze | cresc zq [D4 F4]e' ze zq [D4 G#4]e' ze | f [A3 C4 E4]q' zq [A3 Eb4]q' zq | mp [G#3 D4]q' zh. | p E4q' ( C#4e D4e ) ~[C#4 E4 A4]h |
+b: mf | A1q' E2q' A2e' ze E2q' | A1q' C2q' G2q' E2q' | F2q' C2q' E2q' B1q' | A1q' C2q' G2q' E2q' | D2q' F2q' E2q' D2q' | E2q'> zq zq E1q' | C2q' G2q' E2q' G2q' | C#2q' E2q' A2q' C#2q' | D2q' A2q' G2q' G1q' | C2q'> zq G2q' E2q' | F2q' C2q' A1q' C2q' | E2q' B1q' E1q' zq |
+b: mp | C2h G2h | E2h G2h | F2h C2h | G1h D2h | C2h G2h | C#2h A1h | D2h D2h | G1h D2h | Ab1w | pp E2h zh |
+b: mf | A1q' C2q' G2q' E2q' | F#2q' A2q' F2q' C2q' | cresc Bb1q' D2q' E2q' G#2q' | f A2q' E2q' F2q' A1q' | mp E2q' zh. | p A1q' zq A1h |

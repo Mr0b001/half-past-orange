@@ -1,0 +1,24 @@
+# idea: a suitcase in a suitcase in a suitcase: the scherzo tune of eight bars contains itself in four, those in two, those in one, and in the smallest there is a duck
+# plan: 0 in the middle of a phrase; 2 the big suitcase, kalimba, eight bars; 14 cake: C sharp minor where E was promised; 24 a waltz on a mat; 30.4 G major: the tune in half its size, then in a quarter, piano high; 40 the last lid; 43 the big one again, everybody; 54 a wrong note, F natural, quack, and E
+# tune: long, short, a jump of a sixth over the bar line, and two notes falling down the stairs
+key E major
+meter 3/4
+tempo 186
+start 0.4
+hit 30.4 = 32.1
+ped beat
+chords: | B7 | B7 | E | E | A | A | F#m7 | B7 | E | C#m | C#m | C#m | F#7 | F#7 | B7 | G#7 | C#m | A | A | F#m7 | F#m7 | B7 | B7 | C#m | E | G#m | A | E/G# | F#m7 | A#dim7 | B7 | G | C | D7 | G | G | C | D7 | G | Eb | Ab | Bb7 | B7 | E | E | A | A | F#m7 | B7 | G#7 | C#m | A | F#m7 | B7 | E | F | E | E |
+k: mf | zq D#5q' B4q' | A4q' zh | E4h G#4q' | C#5h_ C#5q' | A4q' zq E5q' | C#5q' zh | A4q' zq F#4q' | B4h D#4q' | E4q' zh | Z | E4h G#4q' | C#5q' zq E4q' | F#4h A#4q' | E5q' zq C#5q' | B4q' zq D#5q' | C5q' zq G#4q' | C#5q' zh | Z | zh C#4q' | A4q' zq F#4q' | C#5q' zq A4q' | F#4q' zh | zq B4q' D#5q' | E5q' zh |
+k: p | zq zq B4q' | zq B4q' zq | zq zq C#5q' | zq B4q' zq | zq zq A4q' | zq G4q' C#5q' | zq A4q' zq |
+k: mp | Z | zq C5q' zq | Z | zq B4q' G4q' | Z | zq C5q' zq | Z | zq B4q' zq | Z | zq C5q' Ab4q' | zq D5q' zq | cresc zq D#5q' A4q' |
+k: f | E4h G#4q' | C#5h_ C#5q' | A4q' zq E5q' | C#5q' zq A4q' | A4q' zq F#4q' | B4h D#5q' | C5h G#4q' | E5q' zq C#5q' | A4q' E5h | C#5q' A4q' zq | F#4q' zq D#5q' | E5q'> zh | F4q'>* zh | E4q' zq E4q'> | Z |
+p: p | zq [D#4 A4]q' [D#4 A4]q' | zq [D#4 A4]q' zq | [E4 G#4]q' [E4 G#4]q' zq | zq [E4 G#4]q' zq | [C#4 E4]q' [C#4 E4]q' zq | zq [C#4 E4]q' zq | [C#4 E4]q' [C#4 E4]q' zq | zq [D#4 A4]q' zq | [E4 G#4]q' zq mf ( G#5e E5e ) | C#6h E6q' | ( D#6q. C#6e ) G#5q' | p zq [E4 G#4]q' zq | [A#3 E4]q' [A#3 E4]q' zq | zq [A#3 E4]q' zq | [A3 D#4]q' [A3 D#4]q' zq | [F#3 B#3]q' zq zq |
+p: mf | zh ( G#5e E5e | C#6h E6q' ) | ( D6q. C#6e ) A5q' | p zq [C#4 E4]q' zq | [A3 E4]q' [A3 E4]q' zq | zq [A3 D#4]q' zq | [A3 D#4]q' zh | mf ( E5q. D#5e C#5q ) |
+p: mf | B4h ( E5e G#5e | B5q. A#5e B5q' ) | C#6h ( A5e E5e | G#5h ) B4q' | ( A4q. B4e C#5e E5e | G5q. F#5e E5q' ) | D#5q' zh |
+p: mf | G5q B5e E6q. | C6e' G6e' E6q' zq | A5e' C6e' D6e' F#5e' zq | G5q' zh | zq G5e' B5e' E6q' | C6e' G6e' E6q' zq | A5e' C6e' F#5e' zq. | G5s' B5s' E6e' D6s' B5s' G5e' zq | G5s' Bb5s' Eb6e' Bb5s' G5s' Eb5e' zq | Ab5s' C6s' Eb6e' C6s' Ab5s' Eb5e' zq | F5s' Ab5s' D6e' Bb5s' F5s' D5e' Bb4q' | D#5e' F#5e' A5e' B5e' D#6q' |
+p: p | [E4 G#4]q' [E4 G#4]q' zq | zq [E4 G#4]q' zq | [C#4 E4]q' [C#4 E4]q' ( A5e C#6e ) | E6q' zh | [C#4 E4]q' [C#4 E4]q' zq | zq [D#4 A4]q' zq | [F#4 B#4]q' zq [F#4 B#4]q' | zq [E4 G#4]q' zq | [C#4 E4]q' [C#4 E4]q' ( E5e A5e ) | C#6q' zq zq | [A3 D#4]q' zq [A3 D#4]q' | [G#3 E4]q' zh | mf [F4 F5]q'>* zh | [G#4 B4 E5]q' zq [G#4 B4 E5]q'> | Z |
+p2: p | Z31 | [G3 B3]q' zq zq | [G3 C4]q' zq zq | [F#3 C4]q' zq zq | [G3 B3]q' zq zq | [G3 B3]q' zq zq | [G3 C4]q' zq zq | [F#3 C4]q' zq zq | [G3 B3]q' zq zq | [G3 Bb3]q' zq zq | [Ab3 C4]q' zq zq | [Ab3 D4]q' zq zq | [A3 D#4]q' zq [A3 D#4]q' | Z15 |
+b: mp | B1q' zh | B1q' zq F#2q' | E2q' zh | B2q' zh | A2q' zh | E2q' zh | F#2q' zh | B1q' zq B2q' | C#3q' zh | G#2q' zh | C#3q' zh | G#2q' zq C#3q' | F#2q' zh | C#3q' zh | B2q' zh | G#2q' zq G#2q' | A2q' zh | E2q' zh | A2q' zh | F#2q' zh | C#3q' zh | B2q' zh | B1q' zq B2q' | C#3q' zh |
+b: mp | E2h B2q | G#2h D#3q | A2h E3q | G#2h E2q | F#2h C#3q | A#2q' C#3q' E2q' | B2q' A2q' F#2q' |
+b: mp | G2q' zh | C3q' zh | D3q' zh | G2q' zq D2q' | G2q' zh | C3q' zh | D3q' zh | G2q' zq G2q' | Eb2q' zh | Ab2q' zh | Bb2q' zh | B2q' zq B1q' |
+b: mf | E2q' zh | B2q' zq G#2q' | A2q' zh | E2q' zq A2q' | F#2q' zh | B1q' zq B2q' | G#2q' zq D#3q' | C#3q' zq G#2q' | A2q' zh | F#2q' zq C#3q' | B2q' zq B1q' | E2q'> zh | F2q'>* zh | E2q' zq E2q'> | Z |

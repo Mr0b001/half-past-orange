@@ -1,0 +1,19 @@
+# idea: dinner music by the guest himself: a flute serenade whose every phrase begins with a small buzz; the slap interrupts it for one bar, and not for good
+# plan: 0 in the middle of a phrase; 2.7 serenade over a rocking piano; 20 he drinks: he sips, buzz by buzz, every sip a half step higher while the left hand, the hand, comes nearer; 39.9 slap; 42 the piano plays the tune for the dead, in minor; 46.5 the flute, an octave higher, finishes dessert; 55 three short notes
+# tune: a quick chromatic buzz round one note, a leap of a sixth, and a satisfied broken chord down
+key Bb major
+meter 6/8
+tempo 82
+start 0.5
+hit 39.9 = 19.1
+ped half
+chords: | F7 | Bb | Cm7 | F7 | Bb | Gm | Cm7 | F7sus4 | Bb | Bb | Bbaug | Gm/Bb | Bb7 | Ebmaj7 | Edim7 | F7sus4 | F#dim7 | F7 | F#dim7 | N | Bbm | Ebm | Gb | F7 | Bb | Bb |
+f: mf | ( Eb5q C5e A4q ) zs C#5s | ( D5s Eb5s D5s C#5s D5e ) ( Bb5q A5e | G5q Eb5e C5q. ) | ( C5s D5s C5s B4s C5e ) ( A5q G5e | F5q D5e Bb4q ) zs F#5s | ( G5s A5s G5s F#5s G5e ) ( D6q C6e | Bb5q G5e Eb5q. ) | ( F5q G5e Eb5q C5e | D5q. Bb4q ) ze |
+f: p | ( D5s Eb5s D5s C#5s D5e ) F5q. | zq. ( F#5q D5e ) | ( G5s A5s G5s F#5s G5e ) Bb5q. | zq. ( Ab5q F5e ) | mp ( G5e. A5s Bb5e D6q Bb5e ) | ( C#6q. Bb5q G5e ) | cresc ( Bb5s C6s Bb5s A5s Bb5e ) C6q. | ( C6q A5e F#5q. ) | mf ( C6s D6s C6s B5s C6e ) ( A5s Bb5s A5s G#5s A5e ) | f Bb5e'> ze ze zq. | Z4 |
+f: p | zq. zq F#5e | ( G5s A5s G5s F#5s G5e ) ( Eb6q D6e ) | mf Bb5e' F5e' D5e' zq. |
+p: p | zq. [A3 Eb4]q' ze | zq [F4 Bb4]e' zq [F4 Bb4]e' | zq [Eb4 Bb4]e' zq. | zq [Eb4 A4]e' zq [Eb4 A4]e' | zq [D4 Bb4]e' ( D4e F4e Bb4e ) | zq [D4 Bb4]e' zq [D4 Bb4]e' | zq [Eb4 Bb4]e' zq. | zq [Eb4 Bb4]e' zq [Eb4 A4]e' | [D4 F4]q. ( F4e D4e Bb3e ) |
+p: p | ( Bb3e D4e F4e D4e F4e D4e ) | ( Bb3e D4e F#4e D4e F#4e D4e ) | ( Bb3e D4e G4e D4q. ) | ( Bb3e D4e Ab4e D4e Ab4e D4e ) | ( G3e Bb3e D4e G4q. ) | ( Bb3e C#4e G4e C#4e G4e C#4e ) | ( Bb3e Eb4e F4e Eb4q. ) | cresc ( A3e C4e Eb4e F#4e Eb4e C4e ) | mf ( A3e C4e Eb4e F4q ) ze | f [A3 C4 Eb4 F#4]e'> ze ze zq. | Z |
+p: mp | ( Db4s Eb4s Db4s C4s Db4e ) ( Bb4q Ab4e | Gb4q Eb4e Bb3q. ) | ( Db4s Eb4s Db4s C4s Db4e ) ( Bb4q Ab4e ) | p ( A4q. Eb4q C4e ) | zq [F4 Bb4 D5]e' zq [F4 Bb4]e' | [D4 F4 Bb4]e' zq zq. |
+p2: mp | F2q C3e F2q. | Bb2q F3e D3q F2e | C3q G3e Eb3q. | F2q C3e A3q C3e | Bb2q F3e Bb2q. | G2q D3e Bb3q D3e | C3q G3e Eb3q C3e | F2q C3e F2q C3e | Bb2q F3e Bb2q. |
+p2: mp | F2q. ( Bb1q C2e | D2q. F#2q. ) | G2q. ( Bb1q D2e | F2q. Ab2q. ) | G2q. ( Eb2q G2e | Bb2q. E2q. ) | cresc ( F2q C2e F2q G2e ) | ( A2q F#2e A2q C3e ) | mf ( Eb3q C3e A2q F2e ) | f [F#1 F#2]e'> ze ze zq. | zq. pp [Bb1 F2]q. |
+p2: p | [Bb1 F2]q. F2q. | [Eb2 Bb2]q. Gb2q. | [Gb1 Db2]q. Db2q. | F2q C3e A3q. | Bb2q F3e D3q F2e | Bb1e' zq zq. |

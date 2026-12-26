@@ -1,0 +1,19 @@
+# idea: everything on the bedside table shivers in sixteenths; the orange walks through it at the same pace whatever happens, even in the air
+# plan: 0 the water shivers, no tune; 2.8 flute promenade over a bass that goes down in semitones; 19.9 the hand: five notes up like a small sun; up in G flat the piano has the walk, the flute floats above, the water nearly stops; 44.3 back on the table, tune, one last shiver; 55 it asks: well?
+# tune: step, a skipping dotted turn, two steps down; then the turn comes first and leans
+key Bb major
+meter 4/4
+tempo 98.5
+start 0.4
+hit 19.9 = 9.1
+hit 44.3 = 19.1
+chords: | N | Bb | Bb/A | Gm | Gm/F | Eb | Edim7 | F7sus4 | Gb | Gb | Ebm7 | Ebm7 | Cbmaj7 | Db7 | Gbmaj7 | Gbmaj7/F | Ebm7 | F7 | Bb | Bb/A | Gm C7 | Ebm6 | Bb |
+f: mf | Z | D5q' F5e. Eb5s D5q' Bb4q' | ( C5e. D5s ) F5q. ( D5e C5q ) | Bb4q' D5e. C5s Bb4q' G4q' | ( A4e. Bb4s ) D5h zq | G5q' Bb5e. A5s G5q' Eb5q' | ( Db5e. E5s ) G5q. ( Bb5e G5q ) | F5e' zs Eb5s' ( C5h Bb4q ) | mf ( Gb4e Bb4e Db5e Eb5e ) Gb5h |
+f: p | ( Gb5h F5q Db5q ) | ( Eb5h. Gb5q | F5q. Eb5e Db5h ) | zq ( Bb4e Eb5e Gb5h ) | ( F5h Ab5q. F5e ) | mp ( Bb5h. Ab5q | F5h ) zh | zq ( Gb5e. F5s Eb5q Db5q ) | ( C5h Eb5q ) zq |
+f: mf | D5q' F5e. Eb5s D5q' Bb4q' | ( C5e. D5s ) F5q. ( G5e A5q ) | Bb5q' D5e. C5s E5q' G5q' | ( Gb5e. F5s ) Eb5q. ( C5e Bb4q ) | F4q' zq F5q'> zq |
+p: p | [F4 Bb4]s' [F4 Bb4]s' zs [F4 Bb4]s' zs [F4 Bb4]s' [F4 Bb4]e' zq [F4 Bb4]s' zs [F4 Bb4]s' zs | ze [F4 Bb4]s' [F4 Bb4]s' zq ze [F4 Bb4]e' zq | ze [F4 Bb4]e' zq [F4 Bb4]s' [F4 Bb4]s' ze zq | ze [D4 G4]e' zq ze [D4 G4]s' [D4 G4]s' zq | zq [D4 G4]e' ze ( D5e. C5s Bb4e' ) ze | ze [G4 Bb4]s' [G4 Bb4]s' zq ze [G4 Bb4]e' zq | ze [G4 Db5]e' zq [G4 Db5]s' [G4 Db5]s' ze zq | [Bb4 Eb5]s' [Bb4 Eb5]s' zs [Bb4 Eb5]s' zq [A4 Eb5]s' zs [A4 Eb5]s' zs zq |
+p: mp | zh. zq | Bb4q' Db5e. Cb5s Bb4q' Gb4q' | ( Ab4e. Bb4s ) Db5q. ( Bb4e Gb4q ) | Z | Eb5q' Gb5e. F5s Eb5q' Cb5q' | ( Ab4e. Bb4s ) Cb5q. ( Ab4e F4q ) | ( Db5q' F5e. Eb5s Db5q' Bb4q' ) | ( Ab4e. Bb4s ) Db5h zq | pp [Gb4 Bb4]e' zq [Gb4 Bb4]e' zh | [F4 A4]s' [F4 A4]s' zs [F4 A4]s' zq [F4 A4]e' ze zq |
+p: p | ze [F4 Bb4]s' [F4 Bb4]s' zq ze [F4 Bb4]e' zq | ze [F4 Bb4]e' zq ze [D5 F5]e' zq | ze [D4 G4]e' zq ze [E4 Bb4]e' zq | [Eb4 Gb4 C5]q' zh. | zq [F4 Bb4 D5]e' [F4 Bb4 D5]e' zh |
+p2: p | Z | Bb2q' zq F3q' zq | A2q' zq F3q' zq | G2q' zq D3q' zq | F2q' zq D3q' F2q' | Eb2q' zq Bb2q' zq | E2q' zq Bb2q' zq | F2q' zq C3q' F2q' | ~[Gb2 Db3 Bb3]w |
+p2: p | Gb2e Db3e Bb3e Db3e Gb3q Db3q | Eb2e Bb2e Gb3e Bb2e Db3q Bb2q | Eb2e Bb2e Gb3e Bb3e Db4h | Cb3e Gb3e Eb4e Gb3e Bb3q Gb3q | Db3e Ab3e F4e Ab3e Cb4q Ab3q | Gb2e Db3e Bb3e Db3e F3q Db3q | F2e Db3e Bb3e Db3e F3q Db3q | Eb2e Bb2e Gb3e Bb2e Db3q Bb2q | F2q' zq C3q' F2q' |
+p2: p | Bb2q' zq F3q' zq | A2q' zq F3q' zq | G2q' zq C3q' zq | [Eb2 C3]q' zh. | Bb2q' zq F2q'> zq |

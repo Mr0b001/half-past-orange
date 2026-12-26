@@ -1,0 +1,28 @@
+# idea: everything here comes home in twos: each phrase sets down two notes side by side, a third apart; only the last one sets down a single shoe
+# plan: 0 flute waltz in D minor, each phrase lands on a pair; the fourth pair is one short; 14 F major, the piano has the tune, the flute parks the pairs; 28 looking down the hall; 35 the cat lies on the gap: B flat, plucked, purring tenths; 48.9 it goes; the tune once more, and one note stays standing in a chord with a raised sixth
+# tune: it starts after the beat, one step up, a long dotted lean, then the pair: long and short, a third down
+key D minor
+meter 3/4
+tempo 104
+start 0.5
+hit 35.0 = 21.1
+hit 48.9 = 29.1
+chords: | Dm | Bb | C/E | C7 | Gm | A7 | Dm/A A7 | Dm | F | Bb | Eb | F7/C | Dm/A | A7b9 | A7 | D7/F# | Gm | Gm/F | Em7b5 | F7/Eb | Bb/D | Bb/Ab | Eb/G | F7 | D7/F# | Gm | A7/E | A7 | Dm | Bb | C/E | A7 | Dm6 |
+f: mf | ze A4e ( D5q. E5e | F5h D5q ) | ze A4e ( E5q. F5e | G5h E5q ) | ( Bb5q. A5e G5q | E5h C#5q ) | ze A4e ( D5q. C#5e | D5h ) zq |
+f: p | Z | zq A5q' F5q' | Z | zq A5q' F5q' | Z | zq Bb5q' G5q' | ze C#5e ( E5q. G5e | F#5h. ) |
+f: mp | ze D5e ( Bb5q. A5e | G5h D5q ) | ze D5e ( G5q. F5e | Eb5h C5q ) | Bb4q' zh |
+f: pp | zh ( D5q | G5h F5q | Eb5h. ) | Z | zh ( D5q | G5h E5q | A5h. ) |
+f: mf | ze A4e ( D5q. E5e | F5h D5q ) | ze A4e ( E5q. F5e | G5h C#5q ) | dim D5h. |
+v: p | Z3 | zq E5q' C5q' | Z3 | zq A4e' Bb4e' zq | Z | zh D5q' | Z | zh C5q' | Z3 | zq A4e' Bb4e' zq | Z3 | zq. A4e' C5q' |
+v: mf | F5e' Gb5e' F5e' ze A4q' | ze D5e' Bb4q' zq | Eb5e' F5e' Eb5e' ze G4q' | ze C5e' A4q' zq | D5e' Eb5e' D5e' ze F#4q' | ze D5e' Bb4q' zq | C#5e' D5e' C#5e' ze E5q' | A4q' zh |
+v: p | Z | zq F4q' D4q' | Z | zh A4e' Bb4e' | Z |
+p: p | zq [F4 A4]q' zq | zq F4q' D4q' | zq [G4 C5]q' zq | zq [E4 Bb4]q' G4q' | zq [Bb3 D4 G4]h | zq ( G4q E4q ) | [F4 A4]q zq [E4 G4]q | zq [F3 A3]q' [F3 A3]q' |
+p: mf | ( A4q. C5e F5q | E5q* D5h ) | ( G4q. Bb4e Eb5q | D5q* C5h ) | ( F4q. A4e D5q | C#5q Bb4q G4q ) | ( E4h C#4q ) | zq ( A4e C5e Eb5q ) |
+p: p | zq [Bb3 D4 G4]h | zq [Bb3 D4]q' Bb3q' | zq [Bb3 G4]h | ( A4q. G4e F4e Eb4e ) |
+p: p | ze Bb3e ( D4q F4q ) | ze Bb3e ( D4q Ab4q ) | ( Bb3q G4h ) | ze A3e ( Eb4q F4q ) | ze C4e ( F#4q A4q ) | ( Bb3q D4q G4q ) | ze C#4e ( G4q A4q ) | ( G4e E4e C#4e Bb3e A3q ) |
+p: p | zq [F4 A4]q' zq | zq F4q' D4q' | zq [G4 C5]q' [E4 G4]q' | zq [E4 G4]h | ~[F4 B4]h.* |
+p2: p | D2h A2q' | Bb1h F2q' | E2h C3q' | C2h Bb2q' | G2h D3q' | A2h E3q' | A2h A1q | D2h zq |
+p2: mp | F2q ( C3q A3q ) | Bb2q ( F3q D4q ) | Eb2q ( Bb2q G3q ) | C3q ( F3q A3q ) | A2q ( D3q F3q ) | A1q ( E2q C#3q ) | A2q G3h | F#2q ( D3h ) |
+p2: p | G2h D3q' | F2h D3q' | E2h Bb2q' | Eb2q C3h |
+p2: p | D2q. F2e Bb2q | Ab1q. F2e Bb2q | G2q. Bb2e Eb3q | F2q. C3e Eb3q | F#2q. A2e D3q | G2q. D3e Bb2q | E2q. A2e C#3q | A1h. |
+p2: p | D2h A2q' | Bb1h F2q' | E2h C3q' | A1h E2q' | [D2 A2]h. |

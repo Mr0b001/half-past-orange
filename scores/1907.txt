@@ -1,0 +1,23 @@
+# idea: down there the bass walks and knows nothing; up here one kalimba says hello to the other across everybody's hats
+# plan: 0 father's steps alone; 4.7 child's march riding on them, a second child calls back; 13.4 balloons at eye level: the piano floats over the same steps; 26 a crowd of hats, low E major chords against E flat, the children only call; 39.4 both hands in his hair: trot, both together in A flat; 48 home; 54.4 question on B flat
+# tune: two quick notes up, a hole, a hop and two flat feet; the hello is a falling fourth
+key Eb major
+meter 4/4
+tempo 111
+start 0.4
+hit 39.4 = 19.1
+ped beat
+chords: | Eb | Eb | Eb | Fm7 | Eb/G | Bb7 | Eb | Gm/D | Cm7 | F9 | Ab | Abm6 | Eb | E | Eb | E/G# | Dbm | Bb7 | Ab | Bb7/Ab | Eb/G | Cm | Fm7 | Bb7 | Eb | Bb7 |
+k: mf | Z2 | Bb3e' Eb4e' ze G4e' F4q' Eb4q' | C4e' F4e' ze Ab4e' G4q' zq | Bb3e' Eb4e' ze Bb4e' Ab4e' G4e' F4q' | Eb4e' D4e' ze F4e' Bb3q' zq | Bb3e' Eb4e' ze G4e' Bb4q' zq | Z | zh zq G4e' Eb4e' | Z | zh zq Ab4e' Eb4e' | Z |
+k: mf | Bb4e' Gb4e' zq zh | Z | Bb4e' Gb4e' zq zh | zh zq B4e' G#4e' | Z | zh D4e' F4e' Bb4q' |
+k: f | C4e' Eb4e' ze Ab4e' G4e' Ab4e' Bb4q' | D4e' F4e' ze Ab4e' G4q' F4q' | Bb3e' Eb4e' ze Bb4e' Ab4e' G4e' F4q' | G4e' Eb4e' ze C4e' Eb4q' zq | C4e' F4e' ze Ab4e' G4q' Eb4q' | mf D4e' F4e' ze Ab4e' G4e' F4e' D4q' | Bb3e' Eb4e' ze G4e' F4q' Eb4q' | zh Eb4e' D4e' Bb3q' |
+# the citizen across the street
+k2: mp | Z3 | zh zq Eb5e' C5e' | Z | zh zq D5e' Bb4e' | zh zq Eb5e' Bb4e' | Z | Z | zh zq C5e' G4e' | Z2 | zh Eb5e' Bb4e' zq | Z | zh Eb5e' Bb4e' zq | Z | zh E5e' B4e' zq | Z | Z | zh zq D5e' Bb4e' | Z | zh zq Eb5e' C5e' | Z | Z | zh zq Eb5e' Bb4e' | Z |
+p: p | Z2 | zq [G4 Bb4]q' zq [G4 Bb4]q' | zq [F4 Ab4 C5]q' zh | zq [G4 Bb4]q' zq [G4 Bb4]q' | zq [F4 Ab4]q' zq [F4 Ab4]q' |
+p: mp | ( G5q. Bb5e Eb6q. D6e | Bb5h. ) ( A5e Bb5e | C6q. Bb5e G5q. Eb5e | A5h. ) zq | ( C6q. Bb5e Ab5q. F5e | Eb5h Cb5h ) |
+p: mp | [Bb2 Eb3 Gb3]q' [Bb2 Eb3 Gb3]q' zq [Bb2 Eb3]q' | [B2 E3 G#3]q' [B2 E3 G#3]q' [B2 E3 G#3]q' zq | [Bb2 Eb3 Gb3]q' [Bb2 Eb3 Gb3]q' zq [Bb2 Eb3]q' | [B2 E3 G#3]q' zq [B2 E3 G#3]q' [B2 E3]q' | [Ab2 E3 G#3]q' [Ab2 E3 G#3]q' [Ab2 E3 G#3]q' [Ab2 E3 G#3]q' | cresc [Ab2 D3 F3]q' [Ab2 D3 F3]q' ( Bb3e D4e F4e Ab4e ) |
+p: mp | ze [Eb5 Ab5]e' zq ze [Eb5 Ab5]e' ze [Eb5 Ab5]e' | ze [D5 F5]e' zq ze [D5 F5]e' zq | ze [Eb5 G5]e' ze [Eb5 G5]e' zh | [Eb5 G5]q' ( C5e Eb5e G5e C6e ) Bb5q' | ze [C5 F5]e' zq ze [C5 F5]e' ze [C5 F5]e' | zq [D5 Ab5]q' zh | zq [G4 Bb4]q' zq [G4 Bb4]q' | zq [F4 Ab4]q' zh |
+b: mf | Eb2q' Bb2q' Eb2q' G2q' | Ab2q' Bb2q' ( C3e B2e ) Bb2q' | Eb2q' Bb2q' Eb2q' G2q' | F2q' C3q' Ab2q' F2q' | G2q' Bb2q' Eb2q' G2q' | Bb2q' F2q' Bb1q' D2q' |
+b: mp | Eb2q Bb2q G2q Eb2q | D2q Bb2q G2q D2q | C2q G2q Eb2q G2q | F2q A2q C3q A2q | Ab2q Eb2q C2q Eb2q | Cb3q Ab2q F2q Ab1q |
+b: mf | Eb2h zq Bb1q | E2h B1q E2q | Eb2h zq Bb1q | G#2q E2q B1q G#1q | C#2q E2q G#2q C#2q | Bb1q' D2q' F2q' G2q' |
+b: f | Ab2q' Eb2q' Ab2q' C3q' | Ab2q' F2q' D2q' Bb1q' | G2q' Bb2q' Eb2q' G2q' | C3q' G2q' Eb2q' C2q' | F2q' C2q' F2q' Ab2q' | Bb2q' F2q' D2q' Bb1q' | mf Eb2q' Bb2q' G2q' Eb2q' | Bb1q' F2q' Bb2q' zq |

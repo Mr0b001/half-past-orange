@@ -1,0 +1,27 @@
+# idea: his breath lifts a feather, his breath sucks it back; the tune is the feather, it can only fly as long as he snores
+# plan: 0 snore of two bars, bassoon, flute flies off every time he blows, A flat; 21.1 he dreams of dough: E major, the piano kneads the tune, the flute rises higher; 41.9 the snore stops: the feather sinks, alone; 44.5 a tickle, 45.8 the sneeze; 47.1 all in a hurry again, two hours are short; 55 the feather is in the air when the light goes out
+# tune: a dotted puff upwards, a long floating note, a dotted tumble down
+key A major
+transpose -1
+meter 4/4
+tempo 92.3
+start 0.3
+hit 41.9 = 17.1
+hit 47.1 = 19.1
+chords: | A | A | F#m7 | F#m7 | Bm7 | E7 | A | E7 | F | F | Dm7 | G7 | C | C/E | Bm7b5 | E7 | N | N | A | F#m7 | Bm7 E7 | A |
+# the feather
+f: mf | zh zq ( E5e. F#5s | A5q. F#5e ) ( E5e. C#5s B4e C#5e | E5q' ) zq zq ( C#5e. E5s | F#5q. E5e ) ( C#5e. A4s F#4e A4e | B4q' ) zq zq ( F#5e. G#5s | B5q. A5e ) ( G#5e. E5s D5e B4e | C#5q. E5e A4q' ) ( A4e. C#5s | D5q. B4e ) G#4q' zq |
+f: p | Z | zh zq mp ( A4e. B4s | C5q' ) zq zq ( F5e. G5s | B5q. G5e ) ( F5e. D5s B4e D5e | E5q' ) zq zq mf ( G5e. A5s | C6q. A5e ) ( G5e. E5s D5e E5e | F5q. D5e B4q' ) zq | dim ( D5q. B4e G#4q' ) ( B4e. D5s ) |
+f: p | ( E5q. D5e ) ( C5q B4e A4e | G#4q' ) zq zq mf ( E5s G#5s B5e' ) |
+f: mf | zh zq ( E5e. F#5s | A5q. F#5e ) ( E5e. C#5s B4e C#5e | D5q. F#5e ) ( B5e. G#5s E5e D5e | p E5e. F#5s A5h ) zq |
+# the sleeper: in, and puh, puh
+r: mf | ( A2q. E3q. ) zq | A2e' ze A2e' ze zh | ( F#2q. C#3q. ) zq | F#2e' ze F#2e' ze zh | ( B2q. F#3q. ) zq | E2e' ze E2e' ze zh | ( A2q. E3q. ) zq | E2e' ze E2e' ze zh |
+r: p | ( F2q. C3q. ) zq | F2e' ze F2e' ze zh | ( D3q. A3q. ) zq | G2e' ze G2e' ze zh | ( C3q. G3q. ) zq | C3e' ze C3e' ze zh | ( B2q. F3q. ) zq | E2e' ze ze E2e' zh |
+r: mp | Z | zq ( D#3s* E3s D#3s* E3s ) f E2e'> ze zq | mf ( A2q. E3q. ) zq | F#2e' ze F#2e' ze zh | ( B2q. F#3q. ) E2q' | p A2e' ze zh. |
+p: p | ze [C#4 E4]e' zq ze [C#4 E4]e' zq | zq [C#4 E4]e' ze zq [C#4 E4]e' ze | ze [A3 E4]e' zq ze [A3 E4]e' zq | zq [A3 E4]e' ze zq [A3 C#4]e' ze | ze [A3 D4]e' zq ze [A3 D4]e' zq | zq [B3 D4]e' ze zq [B3 D4]e' ze | ze [C#4 E4]e' zq ze [C#4 E4]e' zq | zq [B3 D4]e' ze ( G#4e B4e D5q' ) |
+p: mp | zq ( A4e F4e ) zq ( C5e. D5s | F5q. D5e ) ( C5e. A4s G4e A4e | F4q' ) [F4 A4]e' ze zq [F4 A4]e' ze | zq [F4 G4]e' ze zq [F4 G4]e' ze | p zq [E4 G4]e' ze zq ( C5e. B4s | G4q' ) zq zq [E4 G4]e' ze | zq [D4 A4]e' ze zq [D4 F4]e' ze | zq [D4 G#4]q' zh |
+p: pp | Z | zh f [D4 G#4 B4]e'> ze zq | p ze [C#4 E4]e' zq ze [C#4 E4]e' zq | zq [C#4 E4]e' ze zq [A3 E4]e' ze | ze [A3 D4]e' zq zq [B3 D4]e' ze | pp zq ~[C#4 E4]h zq |
+b: mp | A1q' zq E2q' zq | A1q' zq C#2q' E2q' | F#2q' zq C#2q' zq | F#1q' zq A1q' C#2q' | B1q' zq F#2q' zq | E2q' zq B1q' G#1q' | A1q' zq E2q' zq | E2q' zq B1q' zq |
+b: p | F1q' zq C2q' zq | F1q' zq A1q' C2q' | D2q' zq A1q' zq | G1q' zq B1q' D2q' | C2q' zq G1q' zq | E2q' zq C2q' G1q' | B1q' zq F2q' zq | E2q' zq zh |
+b: mp | Z | zh f B1e'> ze zq | mf A1q' E2q' A1q' C#2q' | F#1q' C#2q' F#2q' C#2q' | B1q' F#2q' E2q' G#1q' | p A1q' zq zh |
+# heard: a sleeper puffs a feather into the air again and again; he holds his breath, it sinks, he sneezes, and everything flies once more

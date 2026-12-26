@@ -1,0 +1,23 @@
+# idea: with every bulb the caretaker also unscrews the last note of the phrase and drops it into his bucket; the very last one he leaves in, and only there the tango can end
+# plan: 0 cello, C minor tango, stops one note early, the bassoon has it, low; 18 the bassoon hums a strain of its own, E flat; 28.8 the dip, everything stops in A flat minor; 31 the moth has the tune, high up in the piano; 39.4 the hand at the last bulb: one note, two turns, one turn back; 44.2 C major, both in tenths; 53 this time the last note stays
+# tune: three quick steps up to a long lean, one step back; then long-short, and the hole where the last note was
+key C minor
+meter 4/4
+tempo 110
+start 0.6
+hit 28.8 = 14.1
+hit 39.4 = 19.1
+hit 44.2 = 21.1
+chords: | Cm | Cm/Bb | Ab6 | G7 | Fm | Cm/Eb | D7/F# | G7 | Eb | D7 | Gm | Bb7/F | Cm G7 | Abm6 | Abm | Eb7/G | Fm7b5 | G7 | N | N | C | Fm/Ab | C/G | G7 | C |
+s: mf | ze ( G3e C4e D4e ) ( Eb4q.> D4e ) | ( C4q. B3e ) zh | ze ( Ab3e C4e Eb4e ) ( F4q.> Eb4e ) | ( D4h_ D4e ) zq. | cresc ze ( D4e Eb4e F4e ) ( Ab4q.> G4e ) | ( F4q Eb4e D4e ) zh | dim ze ( A3e C4e Eb4e ) ( D4q. C4e ) | B3q' zh. |
+s: p | Z | zh ze ( D4e Eb4e D4e ) | Bb3q' zh. | zh ze ( F3e Ab3e D4e ) | cresc ( G3q. C4e B3q D4q ) | f ( Eb4h.> Cb4q | dim Ab3h ) zh | Z3 |
+s: pp | G3w_ | G3h. zq | p ze ( G3e C4e D4e ) ( E4q.> D4e ) | ( C4q. B3e C4q' ) Ab3q' | mp ze ( G3e C4e E4e ) ( G4q.> F4e ) | dim ( D4q. C4e B3h ) | pp zq ( G3e E4e_ E4h ) |
+r: mp | Z | zh C3q'> G2q' | Z | zh zq ( D3e G2e' ) | Z | zh C3q'> Eb3q' | Z | ze ( G2e B2e D3e ) G3q' F3q |
+r: mf | ( G3q. Ab3e Bb3q Eb4q ) | ( D4q. C4e ) A3q' F#3q' | ( Bb3q. C4e D4q G3q ) | ( F3q. G3e Ab3q D4q ) | cresc ( C4q. Eb4e D4q F4q | f F4h.> ) zq | Z | pp zh G2q' zq | Z | zh. ( G2e Ab2e ) |
+r: p | ze ( G2e Ab2e G2e ) ze ( G2e Ab2e G2e ) | ze ( G2e F#2e G2e' ) zh | Z | zh C3q' Ab2q' | mp ze ( G2e C3e G3e ) ( E3q. D3e ) | dim ( D3q. A2e G2h ) | p C3h. zq |
+p: p | zq [G4 C5]q' zq [G4 C5]e' ze | zq [G4 C5]q' zh | zq [Ab4 C5]q' zq [Ab4 C5]e' ze | zq [F4 B4]q' zq ( F5s Eb5s D5e' ) | zq [Ab4 C5]q' zq [F4 C5]e' ze | zq [G4 C5]q' ze ( Eb5s D5s C5e' ) ze | zq [F#4 C5]q' zq [F#4 C5]e' ze | zq [F4 B4]q' zh |
+p: pp | ze ( Bb4e Eb5e G5e ) Eb5q' zq | ze ( A4e C5e F#5e ) D5q' zq | ze ( Bb4e D5e G5e ) D5q' [G4 Bb4]e' ze | ze ( Ab4e D5e F5e ) Bb4q' zq | cresc ze [G4 C5]e' ze [G4 C5]e' ze [F4 B4]e' ze [F4 B4]e' | f [Cb5 Eb5 Ab5]q'> zh. | pp ze ( Eb5e Ab5e Bb5e ) ( Cb6q. Bb5e ) | ( Ab5q. G5e ) ze ( Bb5s Ab5s G5e' ) ze | ze ( Cb5e Eb5e F5e ) ( Ab5q. F5e ) | ( F5q. D5e ) B4q' zq |
+p: pp | Z | zh ze ( G4e B4e D5e ) | zq [G4 C5]q' zq [G4 C5]e' ze | zq [Ab4 C5]q' zq ( F5s Eb5s C5e' ) | zq [G4 C5]q' zq [G4 C5]e' ze | ze [F4 B4]q' ze ~[F4 Ab4 B4]h | zh. ( G5e E5e ) |
+p2: p | C2q.> C3e' G2q' ( F#2s G2s ) ze | Bb1q. Bb2e' G2q' zq | Ab1q.> Ab2e' Eb2q' zq | G1q. G2e' D2q' zq | F2q.> C3e' Ab2q' ( E2s F2s ) ze | Eb2q. C3e' G2q' zq | F#2q. C3e' A2q' D2q' | G2q' D2q' G1q' zq |
+p2: pp | Eb2q. Bb2e Eb3q Bb2q | D2q. A2e F#3q D3q | G2q. D3e G3q D3q | F2q. Bb2e D3q Bb2q | cresc C2q' G2q' G1q' G2q' | f [Ab1 Ab2]h.> zq | pp Ab1h Eb2h | G2h. Eb2q | F2h. Cb3q | [G1 G2]h zh |
+p2: pp | [G1 G2]w_ | [G1 G2]h. zq | C2q. G2e' E3q' zq | Ab1q. Ab2e' C3q' zq | G1q. G2e' E3q' C3q' | G1q. F2e' B2q' G2q' | C2q' G2q' C2h |

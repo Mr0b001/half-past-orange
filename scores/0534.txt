@@ -1,0 +1,30 @@
+# idea: the frontier runs through the middle of one tune: two bars are his, two are hers, and each shove moves it; then a stranger buys the tune, and the two are left with an accompaniment that nobody wants
+# plan: 0 tango, bassoon has the first half of the tune, 6.5 plucked violin the second; 11.3 she takes his half too, a fourth higher; 18.5 he cuts her off; 23.5 she him; 28 half a bar each; 31.7 tug of war, note against note, a semitone at a time; 36.8 snap; 39 a flute walks in, major, buys the whole tune, two coins at 42.2; 51 the tango goes on with a hole in it; he starts, the long note is gone, she has it as small change
+# tune: three quick steps up and a long lean on the wrong note, then down the stairs: ta-ta-ta TAAA-da dum dum
+# heard: two people push one tune to and fro until it breaks, somebody pays for it and leaves with it whistling
+key A minor
+meter 4/4
+tempo 100
+start 0.5
+transpose -1
+hit 36.8 = 16.1
+ped beat
+chords: | Am | Am | Am E7 | Dm | E7 Am | Dm | Dm A7 | Gm E7 | Am | Am E7 | Cm | Cm E7 | Am Cm | N | N | G#dim7 | E7 | A | A E7 | D | E7 A | A | A |
+r: mf | zh ze A3e' B3e' C4e' | ( D#4q.>* E4e ) C4e' A3e' ze B3e' | ( C4q. B3e ) G#3q' zq | p zq ze D3e' zh | Z |
+r: p | zq. D3e' zh | zh zq. A2e' | zh ze mf A3e' B3e' C4e' | f ( D#4q.>* E4e ) C4e' A3e' E3e' B3e' | ( C4e D4s C4s B3e A3e ) G#3q' zq | Z |
+r: f | zh ze A3e' B3e' C4e' | ( D#4e.> E4s ) C4e' A3e' zh | mf cresc E4q'> zq D#4q'> zq | D4e' ze C#4e' ze C4e' ze B3e' ze | f G#2e'> ze zq zh | Z |
+r: p | A2e' zq. E3e' zq. | A2e' zq. zq E3e' ze | D3e' zq. A2e' ze zq | E3e' zq. A2e' zq. | mp zh ze A3e' B3e' C#4e' | zh p A2q' zq |
+v: mf | Z2 | zh ze C5e' D5e' E5e' | ( F5q.> E5e ) D5e' B4e' ze C5e' | ( D5e C5e B4e G#4e ) A4e' D5e' E5e' F5e' |
+v: f | ( G#5q.>* A5e ) F5e' D5e' ze E5e' | ( F5q. E5e ) C#5e' D5e' E5e' G5e' | ( Bb5q.> A5e ) G5e' ze zq | Z | mf zh ze C5e' D5e' Eb5e' |
+v: f | ( F#5q.>* G5e ) Eb5e' C5e' ze D5e' | ( Eb5q. D5e ) zh | zh ( F#5e.> G5s ) Eb5e' C5e' | mf cresc zq F5q'> zq F#5q'> | ze G5e' ze G#5e' ze A5e' ze Bb5e' | f B5e'> ze zq zh | Z |
+v: pp | Z | Z | zq A4e' zq A4e' zq | Z | Z | mp ze ( D#5e E5e' ) ze zh |
+f: mf | Z16 | zh ze A4e' B4e' C#5e' | ( D#5q.>* E5e ) C#5e' A4e' ze B4e' | ( C#5q. B4e ) ze C#5e' D5e' E5e' | ( F#5q. E5e ) D5e' B4e' ze C#5e' | dim ( D5e C#5e D5e F#5e ) A5q. ze | Z2 |
+g: p | Z17 | zq ( E6s A6s ) ze zh | Z5 |
+p: mp | [E4 A4 C5]e'> ze zq zq p [E4 A4]e' ze | zq [E4 A4]e' ze zq [E4 A4]e' ze | zq [E4 A4]e' ze ze [D4 G#4]e' zq | zq [F4 A4]e' ze ze [F4 A4]e' zq | zq [D4 G#4]e' ze [C4 E4]e' ze zq |
+p: p | zq [F4 A4]e' ze [F4 A4]e' [F4 A4]e' zq | zq [F4 A4]e' ze zq [E4 G4]e' ze | zq [D4 G4]e' ze mf [G#4 D5]q'> zq | p zq [A4 C5 E5]e' ze zq [A4 C5]e' ze | mp zq. ( E5s D5s C5e' ) ze zq | p zq [Eb4 G4]e' ze ze [Eb4 G4]e' zq |
+p: p | zq [Eb4 G4]e' ze [G#4 D5]q'> zq | zq [A4 C5]e' ze zq [Eb4 G4]e' ze | Z | Z | f [G#3 D4 F4 B4]e'> ze zq pp ze ( F5s D5s ) B4e' G#4e' | Z |
+p: p | zq [A3 E4]e' ze zq [A3 E4]e' ze | zq [A3 E4]e' ze ze [G#3 D4]e' zq | zq [A3 D4]e' ze ze [A3 D4]e' zq | zq [G#3 D4]e' ze zq [A3 C#4]e' ze | zq [E4 A4]e' ze zq [E4 A4]e' ze | zh ~[E4 A4 C#5]h |
+p2: mp | A1q. E2e A2q' E2q' | A1q. E2e A2q' C3e' E2e' | A1q. A2e' E2q' G#2q' | D2q. A2e F2q' D2q' | E2q. B2e A1q' ze A2e' |
+p2: mp | D2q. A2e D3q' A2q' | D2q. D3e' A1q' C#2q' | G1q. D2e E2q' zq | A1q. E2e A2q' E2q' | A1q. A2e' E2q' D2q' | C2q. G2e C3q' G2q' |
+p2: mp | C2q. G2e E2q' zq | A1q' E2q' C2q' G2q' | p cresc E2e' ze E2e' ze E2e' ze E2e' E2e' | E2e' E2e' ze E2e' E2e' ze E2e' E2e' | f [E1 E2]e'> ze zq zh | p zh E2q. B2e |
+p2: p | A1q. E2e A2q' E2q' | A1q. A2e' E2q' G#2q' | D2q. A2e F#2q' D2q' | E2q. B2e A1q' E2q' | A1q. E2e A2q' E2q' | A1q' zq pp [A1 E2]h |

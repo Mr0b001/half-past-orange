@@ -1,0 +1,20 @@
+# idea: houses go home on tiptoe; the tune is their way, and every time they find one step more of it
+# plan: 0 bass, heavy feet trying to be light; 3 kalimba finds two notes, then three, then the whole way; 18.1 freeze, the dog has sat down; 20.6 the front street comes strolling in, piano, A flat, big and proud; 35.6 quick now, the whole tune; 43 a wrong corner; 50.6 the last house sits; 54.3 nobody moved: three short notes
+# tune: off the beat, C E flat and a stop on G that leans over to A flat; the answer the same, from F
+key C minor
+meter 4/4
+tempo 96
+start 0.6
+hit 50.6 = 21.1
+chords: | Cm | Cm | Cm | G7 | Cm | Fm | G7 | Cm | Ab | Db | Eb7 | Ab | D7 | G7 | Cm | Fm | G7 | Ab | Fm | G7 | Cm | N |
+k: mf | Z | ze C4e' Eb4e' ze zh | ze C4e' Eb4e' G4q> ze zq | ze D4e' F4e' G4q> ze zq | ze C4e' Eb4e' G4q> Ab4e G4q' | ze F4e' Ab4e' C5q> Ab4e F4q' | ( G4q. F4e ) D4e' F4e' zq | Eb4q' zq zh |
+k: mp | Z | zh ze F4e' Ab4e' ze | Z | zh ze Eb4e' C4e' ze | zh zq F#4q' | zh ( B3e D4e G4q ) |
+k: mf | ze C4e' Eb4e' G4q> Ab4e G4q' | ze F4e' Ab4e' C5q> Ab4e F4q' | ( G4q. F4e ) D4e' B3e' zq | ( C4e Eb4e ) Ab4q. G4e Eb4q' | ( F4e Ab4e ) C5q. Ab4e F4q' | ( G4q. F4e ) D4q zq | C4q' zq zh | zh p C5e' G4e' C4e' ze |
+# the front street
+p: p | Z | zq. [Eb4 G4]e' zh | zh zq. [Eb4 G4]e' | zh zq. [F4 B4]e' | zq [Eb3 G3]e' ze zh | zq [F3 Ab3]e' ze zh | zh zq [F3 B3]e' ze | Z |
+p: mf | ze Ab4e' C5e' Eb5q> F5e Eb5q' | ze Db5e' F5e' Ab5q> F5e Db5q' | ( Eb5q. Db5e ) Bb4e' G4e' zq | ( Ab4e C5e ) Eb5q> zh | ze D5e' F#5e' A5q> C6e A5q' | ( G5q. F5e ) D5e' B4e' zq |
+p: p | zq [Eb3 G3]e' ze zq [Eb3 G3]e' ze | zq [F3 Ab3]e' ze zh | zh zq [F3 B3]e' ze | zq [C4 Eb4]q' zh | zq [Ab3 C4]q' zh | zq [B3 F4]q' zq [B3 F4]q' | f [C3 Eb3 G3]q'> zq zh | Z |
+p2: p | Z8 | [Ab2 Eb3]q' zq [Ab3 C4]q' zq | [Db3 Ab3]q' zq [Ab3 F4]q' zq | [Eb3 Bb3]q' zq [Db4 G4]q' zq | [Ab2 Eb3]q' zq [Ab3 C4]q' zq | [D3 A3]q' zq [C4 F#4]q' zq | [G2 D3]q' zq [B3 F4]q' zq | Z8 |
+b: mf | C2e' ze zq G2e' Ab2e' zq | C2e' ze zq G1e' ze zq | C2e' ze zq G2e' Ab2e' zq | G1e' ze zq D2e' ze zq | C2q' zq G2q' zq | F2q' zq C2q' zq | G1q' zq B1q' zq | C2q'> zq zh |
+b: mp | Ab1q' Eb2q' C2q' Eb2q' | Db2q' Ab2q' F2q' zq | Eb2q' Bb1q' Eb2q' G2q' | Ab2q' Eb2q' C2q' zq | D2q' A2q' F#2q' D2q' | G2q' D2q' B1q' G1q' |
+b: mf | C2q' zq G2e' Ab2e' zq | F2q' zq C2e' Db2e' zq | G1q' zq B1q' zq | Ab1q' zq Eb2q' zq | F2q' zq Ab2q' zq | G2q' zq G1q' zq | f C2q'> zq zh | Z |

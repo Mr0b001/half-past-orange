@@ -1,0 +1,35 @@
+# idea: Pylyp has given this tour a hundred times and knows where they nod; the painted sea has not been told, takes his four words away from him and rains them on everybody
+# plan: 0 Pylyp explains, bassoon, B flat, after every sentence two nods, plucked; 19 the second picture: G minor, darker, one umbrella (flute) really listens and asks; 34.5 the sea: E flat minor, first single drops, then his own words in the flute over rising waves, he is cut off; 46.5 only dripping; he finishes the sentence he had begun, a tone too low; they nod; one more drop
+# tune: three words on one note, a leap, a long dotted bow; then the same a step higher
+key Bb major
+meter 3/4
+tempo 97
+start 0.5
+hit 19.0 = 11.1
+hit 34.5 = 19.1
+hit 46.4 = 26.1
+ped beat
+chords: | Bb | Bb/D | Cm/Eb | Cm | Bb/F | Bb7/Ab | C7/G | F7 | Bb | D7/F# | Gm | D7/F# | Gm/F | C7/E | Ebmaj7 | Bb/D | Cm7 | D7 | Ebm | Ebm/Gb | Abm | Adim7 | Ebm/Bb | Cbmaj7 | F7/C | N | Bb | Cm7 | F7 | Bb | Bb |
+# Pylyp
+r: mf | ze F3e' F3e' F3e' ( Bb3q | D4q. C4e Bb3q' ) | ze G3e' G3e' G3e' ( C4q | Eb4q. D4e C4q' ) | ze Bb3e' Bb3e' Bb3e' ( D4q | F4q. Eb4e D4q' ) | ( E4e. D4s C4e Bb3e G3q ) | A3q'> zh | ( D4q. C4e Bb3q' ) | ( A3q F#3q' ) zq |
+r: mp | ze D3e' D3e' D3e' ( G3q | Bb3q. A3e F#3q' ) | zh ( D3e G3e | Bb3q. G3e E3q' ) | Z | ze D3e' D3e' D3e' ( F3q | A3q. G3e Eb3q ) | D3q' zh | Z | mf ze Eb3e' Eb3e' Eb3e' zq | ze Ab3e' Ab3e' zq. | ze A3e'> zh | Z | f zh ( Eb4e Cb4e | A3e F3e Eb3e C3e A2q' ) |
+r: p | Z | ze Eb3e' Eb3e' Eb3e' ( G3q | Bb3q. A3e G3q ) | ( F3q. G3e A3q' ) | Bb3q' zh | Z |
+# eleven umbrellas, tips up
+v: mp | Z | zh ze F4e' | D4e' ze zh | zh ze G4e' | Eb4e' ze zh | zh ze Bb4e' | Z | zq C5e' A4e' zq | zh ze F4e' | zq D4e' F#4e' zq |
+v: p | Z | zq ze A4e' F#4e' ze | Z | Z | zh ze G4e' | F4e' ze zh | zh ze Eb4e' | zh C5e' ze | mp ze Bb4e' zh | zh Gb4e' ze | zq Cb5e' ze zq | ze C5e' zq Gb4e' C5e' | Bb4e' ze zh | zq ze Eb5e' Cb5e' ze | Z |
+v: p | zq F5e' ze zq | zh. | zh ze G4e' | Eb4e' ze zh | zq F4e' D4e' zq | pp ze F5e' zh |
+# one of them, and then the sea
+f: p | Z | zh ze D5e' | Bb4e' ze zh | zh ze Eb5e' | C5e' ze zh | zh ze F5e' | Z | zq A5e' F5e' zq | zh ze D5e' | zq F#4e' A4e' zq |
+f: mf | Z | Z | ( D5q. Eb5e F5e D5e | G5h ) E5q' | ( G5q. F5e D5e Bb4e | D5h ) Bb4q' | zq ( Eb5q C5e G4e | A4h ) F#4q' |
+f: f | Z | zh ( Eb5e Gb5e | cresc Ab5q'> ) ze Ab5e' Ab5e' Ab5e' | ( C6q. Bb5e A5q' ) | f ze Bb5e' Bb5e' Bb5e' ( Eb6q | Db6q. Bb5e Gb5q ) | ( F5q. Eb5e C5q' ) |
+f: p | Z | Z | zh ze Eb5e' | C5e' ze zh | Z | Z |
+# lamps, waves
+p: p | zq [D4 F4]q' zq | zq [F4 Bb4]q' zq | zq [Eb4 G4]q' [Eb4 G4]q' | zq [G4 C5]q' zq | zq [F4 Bb4]q' [F4 Bb4]q' | zq [Ab4 D5]q' zq | zq [E4 Bb4]q' [E4 Bb4]q' | [Eb4 A4]q' zh | zq [F4 Bb4]q' ze [F4 Bb4]e' | [D4 C5]q' zh |
+p: pp | zq ( Bb4e D5e G5q' ) | zq [C5 D5]q' zq | zq [Bb4 D5]q' [Bb4 D5]q' | zq ( Bb4e C5e E5q' ) | zq [G4 D5]q' zq | zq ( F4e Bb4e D5q' ) | zq [G4 Bb4]q' zq | [F#4 C5]q' zh |
+p: pp | ( Bb4e3 Gb4e3 Eb4e3 ) zq ( Eb4e3 Gb4e3 Bb4e3 | Eb5e3 Bb4e3 Gb4e3 ) zq ( Gb4e3 Bb4e3 Eb5e3 | cresc Ab5e3 Eb5e3 Cb5e3 Ab4q' ) ze [Cb5 Eb5]e' | ( A4e C5e Eb5q' ) [C5 Eb5]q' | mp [Eb5 Gb5]q'> ( Bb4e Eb5e Gb5e Eb5e | Cb5e3 Gb4e3 Eb4e3 ) zq [Eb5 Gb5]q'> | dim ( A5e3 F5e3 Eb5e3 C5e3 A4e3 F4e3 Eb4q' ) |
+p: pp | Z | zq [F4 Bb4]q' [F4 Bb4]q' | zq [Bb4 Eb5]q' zq | zq [Eb4 A4]q' [Eb4 A4]q' | zq. ze ~[D4 F4 Bb4]q | Z |
+p2: p | Bb1q' F2q' zq | D2q' F2q' Bb2q' | Eb2q' G2q' zq | C2q' G2q' Eb2q' | F2q' Bb2q' zq | Ab2q' F2q' D2q' | G2q' C3q' zq | F2q' C2q' F1q' | Bb1q' F2q' D2q' | F#2q' D2q' zq |
+p2: p | G2q D3h | F#2q D3h | F2q D3q' zq | E2q C3h | Eb2q Bb2h | D2q Bb2q' zq | C2q G2h | D2q' A1q' D2q' |
+p2: mp | Eb2h Bb2q' | Gb2h Bb2q' | cresc Ab2q Eb3q Ab2q | A2q Eb3q C3q | mf [Bb1 Bb2]q Eb3q Bb2q | [Cb2 Cb3]q'> Gb2q Eb3q | [C2 C3]q'> zq F2q' |
+p2: p | Z | Bb1q' F2q' zq | C2q' G2q' zq | F2q' zq F1q' | Bb1q' zh | Z |
+# heard: somebody lectures, a small public nods twice after every sentence, a storm shouts his own words louder than he, and among the drops he finishes politely

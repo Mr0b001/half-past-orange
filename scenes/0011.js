@@ -1,0 +1,37 @@
+export default {
+  uk: 'Ліфт бере або його, або контрабас',
+  en: 'The lift will take him or the double bass, not both',
+  draw(g, t, k) { // cutaway: shaft on the left, stairs on the right, a race
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, FH = 330, SX = -250, SW = 250;
+    // side view and three-quarter view melt into each other while somebody turns
+    const lift = k.spline(t, [[0, 0], [23, 0], [26, .25], [32, 1.1], [35, 1.45], [40, 1.45], [43, 1.7], [48, 2.7], [50, 3], [60, 3]]), run = k.spline(t, [[0, 0], [23.5, 0], [30, 1.05], [38, 2.35], [43, 3], [60, 3]]), camU = k.spline(t, [[0, 0], [24, .06], [34, 1.35], [42, 2.4], [48, 2.86], [60, 2.9]]), Y = u => 320 - u * FH;
+    const wallC = k.mix(bg, bg2, .8); k.bg(k.mix(deep, bg, .5));
+    const Z = k.tall ? 1 : 1.3; k.at(k.tall ? 0 : -40, k.tall ? camU * FH : camU * FH * Z - 110, 0, Z, () => {
+      k.box(-1300, Y(4), 2600, 6 * FH, wallC); k.box(-1300, Y(4), 2600, 6 * FH, k.speck(k.a(deep, .35), .15));
+      for (let f = -2; f < 5; f++) { const y = Y(f); // floors
+        k.box(-1300, y, 2600, 24, k.mix(mid, bg2, .3)); k.box(-1300, y, 2600, 6, k.mix(mid, soft, .4)); k.box(-660, y - 230, 130, 230, k.mix(pop, deep, .5 + .1 * (f & 1)), 4); k.circle(-552, y - 116, 7, glow); k.text(f * 2 + 14, -595, y - 176, 34, glow, { weight: 800 }); k.box(-660, y - 4, 130, 6, k.mix(deep, glow, k.rand(f + 9) > .4 ? .8 : .1));
+        k.circle(40, y - 262, 22, k.mix(glow, pale, .4)); k.glow(40, y - 262, 280, glow, .42); k.box(-1300, y - FH + 24, 2600, 60, k.grain(k.a(deep, .5), 0, y - FH + 84, 0, y - FH + 10)); }
+      // shaft
+      k.box(SX - SW / 2 - 16, Y(5), SW + 32, 7 * FH, k.mix(deep, mid, .35)); k.box(SX - SW / 2, Y(5), SW, 7 * FH, k.dark(bg, .5)); k.range(30, i => k.box(SX - SW / 2, Y(5) + i * 78, SW, 5, k.a(mid, .22)));
+      const ly = Y(lift) + 2.5 * k.sin(t * 38) * (k.pulse(t, 25, 35, 1) + k.pulse(t, 40.5, 49, 1)) * .5; for (const s of [-22, 22]) k.line([[SX + s, Y(5)], [SX + s, ly - 268]], soft, 3);
+      { const cw = Y(3.4 - lift); k.box(SX - SW / 2 + 6, cw - 120, 26, 170, mid, 4); }
+      k.box(SX - 112, ly - 268, 224, 270, k.mix(mid, soft, .3), 10); const dead = k.pulse(t, 35.2, 40, .2); k.box(SX - 98, ly - 254, 196, 246, k.mix(k.mix(glow, pale, .3), deep, .12 + .5 * dead)); k.glow(SX, ly - 210, 240, glow, .5 * (1 - dead)); k.box(SX - 50, ly - 252, 100, 10, k.mix(pale, deep, dead)); k.box(SX + 60, ly - 160, 24, 60, k.mix(mid, deep, .2), 4); k.range(4, i => k.circle(SX + 72, ly - 150 + i * 14, 4, i === 1 && t > 23 && t < 50 ? pop : pale));
+      // stairs, two flights a floor
+      const flight = (x0, y0, x1, y1, c) => { const n = 9, p = [[x0, y0]]; for (let i = 0; i < n; i++) { const u = (i + 1) / n; p.push([k.lerp(x0, x1, i / n), k.lerp(y0, y1, u)], [k.lerp(x0, x1, u), k.lerp(y0, y1, u)]); } p.push([x1, y1 + 36], [x0, y0 + 36]); k.poly(p, c); k.line([[x0, y0 - 92], [x1, y1 - 92]], k.mix(soft, c, .3), 8); k.range(9, i => { const u = (i + .5) / 9; k.line([[k.lerp(x0, x1, u), k.lerp(y0, y1, u) - 92], [k.lerp(x0, x1, u), k.lerp(y0, y1, u)]], k.a(soft, .35), 3); }); };
+      for (let f = -1; f < 4; f++) { flight(440, Y(f + .5), 160, Y(f + 1), k.mix(mid, deep, .5)); flight(160, Y(f), 440, Y(f + .5), k.mix(mid, deep, .2)); k.box(438, Y(f + .5), 130, 26, k.mix(mid, deep, .2)); }
+      // the bass in its case
+      const cs = (x, y, r, s = 1) => k.at(x, y, r, s, () => { const c = [[-62, 0], [-84, -56], [-52, -104], [-64, -146], [-22, -182], [-15, -236], [15, -236], [22, -182], [64, -146], [52, -104], [84, -56], [62, 0]], col = k.mix('#7D2A3C', deep, .42); k.blob(c, col); k.blob(c, k.grain(k.a(deep, .85), -10, -130, 70, 20)); k.box(-12, -150, 24, 9, glow, 3); k.box(-10, -40, 20, 8, glow, 3); k.line([[-40, -120], [-66, -90], [-46, -54]], k.mix(col, soft, .25), 7); });
+      const L = (a, b, u) => [k.lerp(a[0], b[0], u), k.lerp(a[1], b[1], u)], gait = ph => [0, .5].map(o => { const q = k.frac(ph + o); return q < .6 ? [k.lerp(.285, -.285, q / .6), 0] : [k.lerp(-.285, .285, k.E.soft((q - .6) / .4)), -.085 * k.sin(k.PI * (q - .6) / .4)]; });
+      // act one: together it does not fit, three ways
+      const enter = k.keys(t, [[0, 0], [2, 0], [4.5, 1], [6, 1], [7.4, .25], [10, .25], [12, 1], [14.2, 1], [15.4, .25], [18, .25], [21, .95], [22, .95]]), cx = k.lerp(20, SX, enter), jam = k.pulse(t, 12, 14.4, .4), lay = k.pulse(t, 9, 15.4, 1), inside = t > 21;
+      const teoX = cx + 104 + 40 * k.seg(t, 21.4, 22.1);
+      if (inside) { k.clip([[SX - 98, ly - 254], [SX + 98, ly - 254], [SX + 98, ly], [SX - 98, ly]], () => { const w = k.seg(t, 21, 22), q = -.35 * lay * 0 + .05 * k.wob(t, 1, 1); cs(k.lerp(cx, SX, w) + 6 * k.sin(t * 7) * dead * .3, k.lerp(Y(0) - 2, ly - 4, w), k.lerp(q, .04 * k.wob(t, 4, 1.2), w)); }); const dr = k.seg(t, 22.2, 23.4) * (1 - k.seg(t, 51, 52.4)); for (const s of [-1, 1]) k.box(s < 0 ? SX - 98 : SX + 98 - 98 * dr, ly - 254, 98 * dr, 246, k.a(k.mix(mid, soft, .5), .5)); }
+      else cs(cx + 6 * k.sin(t * 30) * jam, Y(0) - 2, -.5 * lay * (1 - enter * .3) + .05 * k.wob(t, 1, 1));
+      // Teo
+      const lk = k.cast.teo; if (t < 23.5) { const push = k.max(k.pulse(t, 3, 7, .6), k.pulse(t, 11, 15, .6), k.pulse(t, 19, 22, .6)), puz = k.pulse(t, 7, 11, .7) + k.pulse(t, 15.4, 19, .7); const mv = [[2, 4.5], [6, 7.4], [10, 12], [14.2, 15.4], [18, 21]].reduce((q, w) => k.max(q, k.pulse(t, w[0] - .1, w[1] + .2, .3)), 0), G = gait(-(teoX) / 238), slam = k.settle(t, 12, .03, 7, 2.4); k.person(teoX + 20 + 120 * slam, Y(0), 250, { look: lk, face: k.turn(t, [[23.05, 1]], -1), amb: .12, feet: [L([.05 + .12 * push, 0], G[0], mv), L([-.05 - .2 * push, 0], G[1], mv)], lean: .2 * push + .05 * mv, hands: [L([.12, -.5], [.3, -.66], push), L(L([.02, -.45], [.28, -.5], push), [.075, -.93 + .012 * k.sin(t * 9)], puz)], reach: 1 - k.seg(t, 22.9, 23.4), mouth: push > .5 ? 'o' : -.4, brow: puz - .6 * push, tilt: .16 * puz, eyes: k.blink(t) }); }
+      else { const u = run, f = k.min(2, k.floor(u)), v = u - f, up2 = v > .5, w = up2 ? (v - .5) * 2 : v * 2, topd = t > 43; let x, y, fc; if (topd) { const wk = k.seg(t, 43, 46.5); x = k.lerp(150, -70, wk); y = Y(3); fc = -1; } else { const h = k.clamp((w * 330 - 25) / 280); x = up2 ? k.lerp(480, 150, w) : k.lerp(150, 480, w); y = Y(f + (up2 ? .5 : 0) + h * .5); fc = k.turn(t, [[26.94, -1], [29.49, 1], [32.51, -1], [35.55, 1], [38.74, -1]]); } const x0 = teoX + 20, intro = k.seg(t, 23.5, 25.4); if (t < 25.4) x = k.lerp(x0, 150 + u * 660, intro); const ds = t < 25.4 ? x - x0 : 150 - x0 + u * 660;
+        const puff = k.pulse(t, 46.5, 53, .6), hug = k.seg(t, 53.5, 56); if (t > 46.5) x = k.lerp(-70, SX + 150, k.seg(t, 53, 55)); k.person(x, y, 250, { look: lk, face: fc, amb: .12, pose: t < 24 ? 'stand' : t < 50 ? 'run' : 'stand', to: t < 24 ? 'run' : t < 50 ? 'stand' : 'walk', u: t < 24 ? k.seg(t, 23.5, 23.95) : t < 50 ? k.seg(t, 45.9, 46.5) : k.pulse(t, 53, 55, .4), dist: t < 46.5 ? ds + (topd ? 220 * k.seg(t, 43, 46.5) : 0) : 40 * k.seg(t, 53, 55), lean: t < 46.5 ? undefined : .42 * puff, reach: k.seg(t, 46.5, 47), hands: t < 46.5 ? undefined : [[k.lerp(k.lerp(.06, .13, puff), .3, hug), k.lerp(k.lerp(-.5, -.33, puff), -.7, hug)], [k.lerp(k.lerp(0, .1, puff), .28, hug), k.lerp(k.lerp(-.46, -.3, puff), -.55, hug)]], mouth: ['open', .9, k.clamp(hug * 2 - .8)], brow: .4, tilt: .1 * puff * k.sin(t * 7) }); if (puff > .3) k.steam(x - 34, y - 190, { h: 60, w: 14, n: 2, speed: 2.4, alpha: .4 * puff }); }
+    });
+    k.vignette(deep, .55);
+  },
+};

@@ -1,0 +1,27 @@
+# idea: the ficus is a gentleman out for a drive; in every bend the whole orchestra slides half a step out of its key, and he has to swallow
+# plan: 0 the bassoon strolls, E flat, bass and piano are the car; 10 bend to the right: everything in E, hic; 18 bend to the left: D; 22 houses go by, the piano has the stroll in G minor; 34 the worst bend: E, then F, hic hic; 42.4 brakes; a much bigger plant crosses in B major, very grand; 49 the engine again; 51 the stroll; one last small bend and home
+# tune: two quick steps up, two firm ones, a lifted hat, and a full stop
+# heard: a fat elegant gentleman is driven round corners and gets hiccups; something grander crosses the road
+key Eb major
+meter 4/4
+tempo 104
+start 0.5
+hit 10.0 = 5.1
+hit 18.0 = 8.3
+hit 34.0 = 15.3
+hit 42.4 = 19.1
+ped half
+chords: | Eb | Cm7 F7 | Fm7 Bb7 | Bb7 Eb | E | Eb Bb7 | Ab Abm6 | Eb D | D Bb7 | Gm | Cm F7 | F7 | Bb Bbdim7 | Ab6 | Ab E | F | Bb7 | Bb7 | N | B | C#m7 F#7 | Bb7 | Eb | Eb Bb7 E Eb |
+r: mf | zq ( Eb3e F3e ) G3q' Bb3q' | ( C4e. Bb3s G3e' ) ze F3q' zq | zq ( F3e G3e ) Ab3q' C4q' | ( D4e. C4s Ab3e' ) ze G3q' zq |
+r: mf | ( G#3q A3e G#3e F#3e E3e ) zq | mp zq F#3g G3e' ze zq F#3g G3e' ze | mf zq ( Ab3e Bb3e ) Cb4q' Eb4q' | ( Bb3e. C4s Bb3e' ) ze ( A3e Bb3e A3e F#3e ) | ( F#3q. E3e D3e' ) ze C#3g D3e' ze |
+r: mp | Z | zh zq ( C3e Eb3e ) | F3q' C3q' zh | zh zq C#3g D3e' ze | zq ( Eb3e F3e ) Ab3q' ze Eb3e' | mf zq ( Ab3e Bb3e ) ( B3e C4e B3e G#3e | A3e Bb3e A3e F3e ) G#3g A3e' ze G#3g A3e' ze | p zh ( F3e Gb3e F3e D3e | Ab3e F3e ) D3q' Bb2q' zq |
+r: p | Z | Z | zh ze D#3e' C#3q' | zq A3g Bb3e' ze zq D3e' F3e' | mf zq ( Eb3e F3e ) G3q' Bb3q' | mp ( C4e. Bb3s G3e' ) ze zq Eb3q' |
+p: p | zq [G4 Bb4]e' ze zq [G4 Bb4]e' ze | zq [Eb4 Bb4]e' ze ze [Eb4 A4]e' zq | zq [Eb4 Ab4]e' ze zq [D4 Ab4]e' ze | zq [D4 Ab4]e' ze ze [G4 Bb4]e' ze Bb4e' |
+p: mp | ( B4e E5e G#5e B5e ) ( G#5e E5e ) [G#4 B4]e' ze | p zq [G4 C5]e' ze zq [Ab4 D5]e' ze | zq [Ab4 C5]e' ze zq [Ab4 Cb5]e' ze | zq [G4 Bb4]e' ze mp ( D5e F#5e A5e F#5e | D5e A4e F#4q' ) p zq [Ab4 D5]e' ze |
+p: mf | zq ( G4e A4e ) Bb4q' D5q' | ( Eb5e. D5s Bb4e' ) ze C5q' zq | zq ( A4e Bb4e ) C5q' Eb5q' | ( F5e. Eb5s C5e' ) ze ( Db5e Bb4e ) G4q' | ( C5e Eb5e Ab5e. G5s F5e' ) ze Eb5q' |
+p: p | zq [Ab4 C5]e' ze mp ( G#5e B5e E6e B5e | A5e C6e F6e C6e ) ( A5e F5e ) C5e' ze | p zq [Ab4 D5]e' ze zh | zh zq pp [Ab4 D5]e' ze |
+p: mf | [E4 Bb4 D5]q'> zq zh | ( [D#5 B5]e [E5 C#6]e ) [F#5 D#6]q'> [A#5 F#6]q'> [F#5 D#6]e' ze | ( [B5 G#6]e. [A#5 F#6]s [G#5 E6]e' ) ze [E5 C#6]q' [E5 A#5]q' | p zh zq [Ab4 D5]e' ze | zq [G4 Bb4]e' ze ze [G4 Bb4]e' zq | zq [Ab4 D5]e' ze pp [G#4 B4]q ~[G4 Bb4]q |
+p2: mp | Z18 | Z | [B2 F#3]q' [D#4 F#4]q' [F#2 B2]q' [D#4 F#4]q' | [C#3 G#3]q' [B3 E4]q' [F#2 C#3]q' zq | Z | Z | Z |
+b: mp | Eb2q' zq Bb1q' ze D2e' | C2q' zq F2q' ze E2e' | F2q' zq Bb1q' ze C2e' | Bb1q' D2q' Eb2q' zq | E2q. B1e' E2q' G#2q' | Eb2q' zq Bb1q' ze G1e' | Ab1q' zq Ab1q' ze B1e' | Bb1q' Eb2q' D2q. A2e' | D2q' A1q' Bb1q' ze F#1e' |
+b: mp | G1q' D2q' Bb2q' G2q' | C2q' G2q' F2q' ze A1e' | F2q' C2q' A1q' F1q' | Bb1q' F2q' E2q' ze G2e' | Ab2q' Eb2q' C2q' Bb1q' | Ab1q' Eb2q' E2q. B2e' | F2q. C3e' F2q' C2q' | Bb1q' zq Bb1q' ze Ab1e' | p Bb1q' zq Bb1q' zq |
+b: p | [E1 B1]q'> zq zh | Z | Z | mp Bb1q' ze Bb1e' Bb1q' C2e' D2e' | Eb2q' zq Bb1q' ze D2e' | Eb2q' Bb1q' p zq Eb2q' |

@@ -1,0 +1,30 @@
+# idea: the low A is the pavement; two movers waltz on it until the mattress takes them where there is no low A at all
+# plan: 0 upbeat, flute sings over a pedal A; 11 the wind asks for the next dance; 20 the floor is gone, F and C major, piano high; 36.5 the floor comes back under a tired tune; 50.5 the cat: first bars again, slow, one voice
+# tune: a leap of a sixth to a long note, then two steps down; in the air the leap grows to an octave, on the ground it shrinks to a third
+key A major
+meter 3/4
+tempo 180
+start 0.5
+hit 11.2 = 12.1
+hit 20.5 = 21.1
+hit 36.5 = 37.1
+hit 50.5 = 51.1
+chords: | N | A | A | D/A | A | Bm7/A | E7/A | A | A | D/A | Dm6/A | A7 |
+chords: | D | D | G#dim7 | A | Bm7 | Bm7 | E7 | E7 |
+chords: | Fmaj7 | Fmaj7 | C/E | C/E | Dm7 | G7 | Cmaj7 | Cmaj7 | F | Dm6 | A/E | F#7 | Bm7 | Bm7 | E7 | E7 |
+chords: | A | A | D/A | A | Dm6/A | A | F#m | F#m | Bm7 | E7 | A | A | N | N | A | N | D/A | E7/A | A | A |
+f: mf | zh E5q | ( C#6h B5q | A5h ) F#5q' | ( A5h F#5q | E5h. ) | zq ( F#5q G#5q | B5h A5e G#5e ) | ( A5q E5q ) C#5q' | zh E5q | ( D6h C#6q | B5h ) F5q | ( G5h. |
+f: | F#5q ) zq A5q | ( D6h E6q | D6q B5q ) G#5q' | ( A5q C#6q ) E5q' | cresc ( F#5h. | B5h C#6q | D6h. | E6h. ) |
+f: f | zq C5q ( C6q_ | C6h A5q | G5h. ) | zq E5q ( E6q_ | mf E6q D6q A5q | B5h. ) | zq ( G5q A5q | B5h D6q | f C6h. ) | ( B5h A5q | C#6h. ) | ( E6q C#6q ) A#5q' | ( B5h D6q | dim C#6q B5q F#5q | G#5h. ) | Z |
+f: mp | Z | zh E5q | ( F#5h E5q | C#5h ) zq | ( F5h E5q | C#5h. ) | Z | zh C#5q | ( D5q F#5q B5q | A5q G#5q ) E5q' | ( A5h. | A5h ) zq | Z2 |
+f: p | Z6 |
+p: p | Z | zq [C#4 E4 A4]q' zq | zh [C#4 E4]q' | zq [D4 F#4]q' zq | zq [C#4 E4]q' [C#4 E4 A4]q' | Z | zq [D4 G#4]q' zq | zh [E4 A4]q' | [C#4 E4]q' zh | zq [D4 F#4 A4]q' zq | zh [D4 F4 B4]q' | zq mf [C#4 G4]q'> [C#4 G4 A4]q'> |
+p: mp | zq [D4 F#4 A4]q' zq | Z | zq [D4 F4 B4]q' [D4 F4]q' | zh [C#4 E4]q' | zq [D4 F#4 A4]q' zq | zq [D4 F#4]q' [D4 A4]q' | cresc ( E4e G#4e B4e D5e E5e G#5e | B5q ) zh |
+p: p | A5e C6e E5e A5e C5e E5e | F4q zh | G5e C6e E5e G5e C5e E5e | G4q zh | zq [F5 A5]q' zq | zh [F5 G5]q' | E5e G5e B4e E5e G4e B4e | E4q zh | zq [A4 C5 F5]q' [A4 C5]q' | zh [F4 B4]q' | A5e E5e C#5e A5e E5e C#5e | zh [E4 A#4]q' | [D4 F#4]q' zh | zh D5q | ( D5q B4q G#4q | E4q D4q B3q ) |
+p: mp | ( E3q C#4q ) A3q' | zq [C#4 E4]q' zq | zh [D4 F#4]q' | zq [C#4 E4]q' zq | [B3 F4]q' zh | zq [C#4 E4]q' zq | ( C#5h B4q | A4h ) F#4q' | zq [D4 F#4]q' zq | zh [D4 G#4]q' | zq [C#4 E4]q' zq | p [C#4 E4]q' zh | Z |
+p: p | zh E4q | ( C#5h B4q | A4h ) F#4q' | ( A4h F#4q | E4h G#4q | A4h ) zq | [C#4 E4]q' zh |
+p2: p | Z | A2q zh | Z | A2q zh | Z | A2q zh | zh A2q | A2q zh | Z | A2q zh | Z | mf A2q' A2q' zq | D3q zh | A2q zh | B2q zh | A2q zh | D3q zh | zh A2q | E2q zh | Z |
+p2: p | Z16 |
+p2: mf | A1q> zh | A2q zh | A2q zh | Z | A2q zh | Z | F#2q zh | Z | B2q zh | E2q zh | A2q zh | Z4 | A2q zh | Z3 | A1q' zh |
+# the cat asks three times whether the place is free; the third answer is yes
+v: mp | Z8 | zq E4e' F4e' E4q' | G#4q' zh | Z38 | zq E4e' F4e' E4q' | G#4q' zh | Z4 | mf E4e' F4e' E4q' zq | A4q'> zh |

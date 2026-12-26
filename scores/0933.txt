@@ -1,0 +1,30 @@
+# idea: an orange is not quite round, it has one bump, so it rolls in bars of seven; everybody else merely runs
+# plan: 0–18 it rolls along the corridor: kalimba over plucked bass; 18 the bell: F major, the crowd has the same tune in heavy shoes; 34 the kick, it flies up and rolls down; 38 under the radiator: D minor, somebody low answers in the dark, one note always missing; 47 light again; 53 it finds its last note
+# tune: five notes up like a small sun and a stop on the bump; then two hops back
+key D major
+meter 7/8
+tempo 188
+start 0.5
+hit 18.7 = 17.1
+hit 33.7 = 30.1
+hit 38.0 = 34.1
+ped beat
+chords: | D | D | G | A7 | D | Bm7 | Em7 | A7 | D | D/F# | G | Gm6 | D/A | E7/G# | A7 | A7 C7 | F | F | Bb | C7 | F | Dm7 | Gm7 | C7 | Db | Db | Em7b5 | A7 | A7 |
+chords: | D | D | D | N | Dm | Dm | Bb | Bb | Gm6 | A7 | D | D | G | A7 | D | Bb | A7 | A7 | D | D |
+k: mf | D4e' F#4e' A4e' B4e' D5q. | A4q' F#4q' zq. | G4e' B4e' D5e' B4e' E5q. | C#5q' A4q' ze G4e' E4e' | F#4q' A4q' D5e' ze A4e' | B4q' D5q' F#4q. | G4e' F#4e' E4q' B4q. | C#4q' E4q' A3q. |
+k: mf | D4e' F#4e' A4e' B4e' D5q. | A4q' D5q' zq. | B4e' D5e' E5e' D5e' G5q. | E5q' Bb4q' zq. | A4q' F#4q' D4e' ze F#4e' | G#4q' B4q' E4q. | G4q' E4q' C#4e' ze E4e' | A4q' zq zq. |
+k: mp | Z9 | zq zq Ab4e' F4e' Db4e' | Z2 | zq E4q' zq. | Z3 | F#4e' D4e' B3e' A3e' zq. |
+k: mp | D4e' F4e' A4e' ze zq. | Z | Bb3e' D4e' F4e' G4e' Bb4q. | A4q' F4q' zq. | G4q' E4q' Bb3e' ze D4e' | C#4q' E4q' zq. | D4e' F#4e' A4e' ze zq. | D4e' F#4e' A4e' B4e' zq. |
+k: mf | Z2 | F#4q' A4q' D5e' ze A4e' | Bb4q' D5q' F4q. | G4e' E4e' C#4q' G4q. | C#4q' E4q' zq. | D4e' F#4e' A4e' B4e' D5q. | D4q'> zq zq. |
+p: p | Z | zq [F#3 A3]q' zq. | Z | zq [G3 C#4]q' zq. | zq [F#3 A3]q' ze ( F#5e A5e ) | zq [F#3 A3 D4]q' zq. | zq [G3 B3]q' zq [G3 D4]e' | [G3 C#4]q' zq zq. |
+p: p | zq [F#3 A3]q' zq. | zq zq ( D5e F#5e A5e ) | zq [G3 B3]q' ze [G3 D4]e' ze | zq [G3 E4]q' ( D5e Bb4e G4e ) | zq [F#3 D4]q' zq. | zq [G#3 D4]q' zq. | zq [G3 C#4]q' zq. | ze [G3 C#4]e' ze [G3 C#4]e' [Bb3 E4]q. |
+# the crowd
+p: f | F4e' A4e' C5e' D5e' F5q.> | C5q' A4q' zq. | Bb4e' D5e' F5e' D5e' G5q.> | E5q' C5q' ze Bb4e' G4e' | A4q' C5q' F5e' ze C5e' | D5q' F5q' A4q. | Bb4e' A4e' G4q' D5q. | E4q' G4q' C5q. | Db5e' F5e' Ab5e' F5e' Bb5q.> | Ab5q' F5q' zq. | D5e' Bb4e' G4e' Bb4e' E5q. | C#5e' A4e' E4e' A4e' G5q. | E5e' zq. ( A4e C#5e E5e ) |
+p: f | [D4 F#4 A4 D5]q'> zq zq. | mf ( D5e F#5e A5e B5e D6q. ) | dim ( A5e F#5e D5e B4e A4q. ) | Z |
+p: pp | zq zq [F3 A3]q. | zq zq ze [F3 A3]e' ze | zq [F3 D4]q' zq. | zq zq [F3 Bb3]q. | zq [G3 E4]q' zq. | [G3 C#4]q' zq ( E5e A5e E5e ) | zq zq ( D5e F#5e A5e ) | Z |
+p: mf | G4e' B4e' D5e' B4e' E5q. | C#5q' A4q' ze G4e' E4e' | p zq [F#3 A3]q' zq. | zq [F3 Bb3 D4]q' ze [F3 D4]e' ze | zq [G3 C#4]q' zq. | [G3 C#4]q' zq zq. | zq [F#3 A3]q' zq. | mf [F#3 A3 D4]q'> zq zq. |
+b: mp | D2q zq A2q. | D2q zq F#2q. | G2q zq D2q. | A2q zq E2q. | D2q zq F#2q. | B1q zq F#2q. | E2q zq B1q. | A1q B1q C#2q. | D2q A2q D3q. | F#2q zq A2q. | G2q D2q G2q. | Bb2q zq G2q. | A2q zq D2q. | G#2q zq E2q. | A2q zq E2q. | A2q Bb2q C3q. |
+b: mp | F2q' C3q' F2q. | F2q' zq A2q. | Bb2q' F2q' Bb2q. | C3q' G2q' E2q. | F2q' C3q' A2q. | D2q' A2q' D3q. | G2q' D2q' G2q. | C3q' zq C2q. | Db2q' Ab2q' Db3q. | Db2q' F2q' Ab2q. | G2q' Bb2q' E2q. | A2q' E2q' C#2q. | A1q' zq zq. | mf D2q'> zq zq. | Z4 |
+# somebody small lives there too
+b: mp | D3e' F3e' A3e' ze zq. | Bb2q zq F2q. | zq zq F2e' D2e' ze | G2q zq D2q. | A2q zq zq. | D2q zq zq. | zq zq D3q. |
+b: mp | G2q zq D2q. | A2q zq E2q. | D2q zq F#2q. | Bb2q zq F2q. | A2q zq E2q. | A1q B1q C#2q. | D2q zq A2q. | D2q'> zq zq. |

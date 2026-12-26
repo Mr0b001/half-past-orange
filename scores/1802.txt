@@ -1,0 +1,19 @@
+# idea: he is still on the train and his shadow already dances with her; the low piano has the tune before the flute knows it
+# plan: 0 bass alone; 4 the shadow: tune deep in the piano; 12 flute sings it after him; 30.2 she turns: B major, a third away, the flute floats; 38 the shadow waves, short answers; 48.4 hug: both have the tune at the same time, in octaves; 54 a chord nobody expected
+# tune: short, a fourth up and held across the beat, falling back; the same step lower, and lower again
+key Eb mixolydian
+meter 2/4
+tempo 60
+start 0.4
+hit 30.2 = 16.1
+hit 48.4 = 25.1
+chords: | Eb | Eb | Eb | Eb | Db/Eb | Db/Eb | Eb | Eb | Db | Db | Ab/C | Cm7 | Fm7 | Bbm7 | Eb7 | B | B | G#m7 | G#m7 | E | E | C#m7 | F#7 | Bb7 | Eb | Db | Abm/Cb | Cbmaj7/Eb |
+f: mp | Z6 | ( Bb4e Eb5q Db5e | Bb4q. G4e | Ab4e Db5q C5e | Ab4h ) | ( Ab4e C5q Bb4e | G4q. Eb4e | F4h_ | F4q. ) ze | Z |
+f: mf | zq ( F#5q | D#5q. B4e ) | ( C#5e F#5q E5e | D#5h ) | ( G#5q. F#5e | E5q B4q ) | ze ( G#4e B4e E5e | C#5h ) | ( D5q. C5e ) |
+f: mf | ( Bb4e Eb5q Db5e | Bb4q. F5e ) | dim ( Eb5h_ | Eb5h ) |
+p: p | Z2 | mp ( Bb3e Eb4q Db4e | Bb3q. G3e | Ab3e Db4q C4e | Ab3h ) | pp zq [G3 Bb3]e' ze | zq zq | ze [F3 Ab3]q. | zq [F3 Ab3]e' ze | ze [Eb3 Ab3]q. | zq [Eb4 G4]e' ze | zq [C4 Eb4]q | p zq ( Db4e Bb3e | ( G3e Bb3e Eb4e G4e ) |
+p: p | [F#4 B4]q zq | ze F#4e B4e ze | zq [B3 D#4 F#4]q | ze D#4e F#4e B4e | [G#4 B4]q zq | ze G#4e B4e ze | pp zq [E4 G#4]q | mp ( A#4e C#5q E5e ) | [Ab4 D5]q zq |
+p: mp | ( Bb3e Eb4q Db4e | Bb3q. F4e ) | p [Eb4 Ab4]h | pp ~[Gb4 Bb4 Eb5]h |
+p2: p | Eb2e. Bb2s Eb3e Bb2e | Eb2e. Bb2s Eb3e ze | Eb2q. Bb2e | Eb2e. Bb2s zq | Eb2q. Bb2e | Eb2e. Bb2s zq | Eb2e. Bb2s Eb3e Bb2e | Eb2q. Bb2e | Db2e. Ab2s Db3e Ab2e | Db2q. Ab2e | C2e. Ab2s C3e Ab2e | C2q. G2e | F2e. C3s Eb3e C3e | Bb1q. F2e | Eb2q zq |
+p2: pp | B1e F#2e D#3q | B1h | G#1e D#2e B2q | G#1h | E2e B2e G#3q | E2h | C#2e G#2e E3q | F#2e C#3e E3q | p Bb1e. F2s Bb2e D3e |
+p2: p | Eb2e. Bb2s Eb3e Bb2e | Db2e. Ab2s Db3e Ab2e | Cb2q Ab2q | pp [Eb2 B2]h |

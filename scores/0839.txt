@@ -1,0 +1,33 @@
+# idea: every visitor begins a gallant habanera and ends on two silly notes; for the baby those two notes are the whole language, and it makes a real song out of them
+# plan: 0 the pram rocks, habanera, kalimba asks; 2 bassoon's speech, goo-goo; 14 flute's speech in F sharp minor, goo-goo comes sooner; 26 both begin in G, broad, and break down; 36 the baby sings: kalimba over the piano, B flat, made of goo-goo; 46 bassoon and flute join in the baby's language, D major; 54 goo, goo, goo
+# tune: a bow from below, a dotted sixth, a curl; then two short notes on the same low step
+key B minor
+meter 2/4
+tempo 66
+start 0.5
+hit 26.2 = 15.1
+hit 45.9 = 26.1
+chords: | Bm | Bm | Em/B | F#7 | F#7 | Bm | Bm | F#m | F#m | Bm/F# | C#7 | C#7 | F#m | D7 | G | Em7 | A7 | D | A#dim7 | F7 | Bb | Eb/Bb | F7 | Bb/D | A7 | D | G/B | A7 | D | D |
+r: mf | zq ze ( F#2s A#2s | D3e. C#3s B2e B3e | G3e. F#3s E3q | F#3e. E3s C#3e A#2e ) | ze F#2s' F#2s' zq | Z | ze B1s' B1s' zq |
+r: p | Z2 | zq ( B2e C#3e | E#3q G#3q | B3q. ) ze | ze F#2s' F#2s' zq | zq ze ( F#3s A3s |
+r: mf | B3e. A3s G3e D4e | E4e. D4s B3e G3e | C#4e. B3s A3e G3e | F#3q ) zq | ze C#3s' C#3s' zq | Z |
+r: p | Z4 | zq ze ( A2s C#3s |
+r: mf | D3e. C#3s D3e F#3e | G3q ) D3s' D3s' ze | ( E3e. F#3s G3e C#3e | D3q ) ze D3s' D3s' | A2s' ze. D2e'> ze |
+f: mp | Z6 | zq ze ( C#5s E5s |
+f: mf | A5e. G#5s F#5e C#6e | A5e. G#5s F#5q | D5e. F#5s B5e D6e ) | ze G#5s' G#5s' zq | zq ze G#5s' G#5s' | zq ( A4e C#5e | C5e. D5s F#5q ) |
+f: mf | ( D5e. E5s D5e B5e | G5e. F#5s E5e B4e | E5e. F#5s G5e C#6e | A5q ) ze ( F#5s A5s | G5e' ) ze ze E5s' E5s' | ze Eb5s' Eb5s' zq |
+f: p | Z | zq ze Bb5s' Bb5s' | Z | zq ze F5s' F5s' | Z |
+f: mf | ( F#5e. E5s F#5e A5e | B5q ) G5s' G5s' ze | ( G5e. A5s B5e E5e | F#5q ) ze F#5s' F#5s' | D5s' ze. zq |
+k: mp | ze F#4s' F#4s' zq | Z4 | zq ze F#4s' F#4s' | D4e' ze zq | Z4 | ze B3s' B3s' ( E#4e C#4e ) | A3e' ze zq | Z5 | Z | zq ( C4e Eb4e ) |
+k: mf | F4s' F4s' ( D4q Bb3e ) | G4s' G4s' ( Eb4q Bb3e ) | F4s' A4s' ( C5q A4e | Bb4e. A4s F4q ) | E4s' E4s' ( G4q E4e ) |
+k: mp | F#4s' F#4s' ( D4q A3e ) | zq ze B3s' B3s' | C#4s' E4s' ( G4q E4e ) | F#4q zq | F#4s' ze. zq |
+p: p | ze. [B3 D4]s' [B3 D4]e' ze | zq [D4 F#4]e' [D4 F#4]e' | ze. [B3 E4]s' [B3 E4]e' ze | zq [A#3 E4]e' [A#3 E4]e' | zq ( A#4e C#5e | B4e. A#4s B4e F#4e ) | zq [F#4 B4]e' ze |
+p: p | zq [A4 C#5]e' [A4 C#5]e' | ze. [F#4 A4]s' [F#4 A4]e' ze | zq [F#4 B4]e' [F#4 B4]e' | zq [E#4 B4]e' ze | ( G#4e. F#4s E#4e B4e | A4q ) zq | zq [F#4 C5]q |
+p: p | ze [B3 D4 G4]q ze | ze [B3 E4 G4]q ze | ze [C#4 E4 G4]q ze | ze [D4 F#4]q ze | pp ze [C#4 G4]e' zq | ( A4e. G4s Eb4e C4e ) |
+p: p | ( D5q. C5e | Bb4e. C5s Eb5q ) | ( C5e. D5s Eb5e A4e | Bb4q. ) ze | zq [C#4 G4]q |
+p: mp | ze [F#4 A4]e' zq | ze [G4 B4]e' zq | ze [G4 C#5]e' zq | ze [F#4 A4]e' zq | zq [F#3 A3 D4]e'> ze |
+p2: p | B1e. F#2s B2e F#2e | B1e. F#2s B2e F#2e | B1e. G2s B2e G2e | F#2e. C#3s E3e C#3e | F#2q E2q | D2q C#2q | B1e' ze zq |
+p2: p | F#2e. C#3s A3e C#3e | F#2e. C#3s A3e C#3e | F#2e. D3s B3e F#3e | C#2q. G#2e | C#2q B2q | A2q G#2q | D2q. A2e |
+p2: mp | G2e D3e B3q | E2e B2e G3q | A2e E3e C#4q | D2e A2e F#3q | pp A#1h | F2q C3q |
+p2: p | Bb2q F3q | Bb2e Eb3e G3q | F2q C3e A3e | D2e Bb2e F3q | A2q zq |
+p2: mp | D2e. A2s F#3e A2e | B1e. G2s D3e G2e | A1e. E2s C#3e E2e | D2q A2q | zq D2e'> ze |

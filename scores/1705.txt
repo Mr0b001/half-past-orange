@@ -1,0 +1,18 @@
+# idea: two people on one bench; the two voices sit a sixth apart, slide to a third, and at last they are one note; only the left hand stays stiff
+# plan: 0 two chords, a door; 4 habanera, one voice alone, then the other sits down a sixth below; 27.2 the kiss on the wall: B flat, thirds, the left hand melts; 41.2 the bag is moved: D major, almost one voice; 53 one note too high, a cough, the right one
+# tune: a breath, then short–long up a sixth, and a triplet that turns on its heel
+key D minor
+meter 2/4
+tempo 63
+start 0.5
+solo
+hit 27.2 = 15.1
+hit 41.2 = 22.1
+ped beat
+chords: | Dm6 | A7 | Dm | Dm | Gm | C7 | F | Bbmaj7 | Em7b5 | A7 | Dm | D7 | Gm | F7 | Bb | Bb/D | Eb | D7 | Gm | Em7b5 | A7 | D | D | B7 | Em | Gm6 | D/A A7 | D | D |
+p: mp | ~[F4 B4 D5]q. zs A4s | [G4 C#5]q zq | ze A4e F5e. E5s | D5e3 E5e3 D5e3 A4q | ze [G4 Bb4]e [Bb4 G5]e. [A4 F5]s | [G4 E5]e3 [A4 F5]e3 [G4 E5]e3 [E4 Bb4]q | [E4 C5]q. [F4 A4]e | [F4 D5]e. [E4 C5]s [D4 Bb4]e [C4 A4]e | G4e Bb4q D5e | [G4 C#5]q ze A4e | ze A4e [A4 F5]e. [G4 E5]s | [F#4 D5]e3 [G4 E5]e3 [F#4 D5]e3 [A4 F#5]q | [Bb4 G5]e. [A4 F5]s [Bb4 D5]e [G4 Bb4]e | [A4 C5]q ( Eb5e C5e ) |
+p: mf | [Bb4 D5]q. [C5 Eb5]s [D5 F5]s | [D5 F5]q. Bb4e | [Bb4 G5]e. [Ab4 F5]s [G4 Eb5]e [Bb4 D5]e | [A4 C5]q. [C5 Eb5]e | dim [Bb4 D5]e. [A4 C5]s [G4 Bb4]q | ze [G4 Bb4]e [Bb4 D5]e. [A4 C5]s | p [G4 C#5]q zq |
+p: mp | ze A4e [D5 F#5]e. [C#5 E5]s | [B4 D5]e3 [C#5 E5]e3 [B4 D5]e3 A4q | ze [A4 B4]e [D#5 F#5]e. [C#5 E5]s | [B4 D#5]e3 [C#5 E5]e3 [D5 F#5]e3 [B4 G5]q | [D5 E5]e. D5s Bb4e G4e | ( A4q G4e. E4s ) | zq p Eb5q* | D5q' zq |
+p2: p | ~[D3 A3]h | [A2 G3]q ze A2e | D2e. A2s D3e A2e | D2e. A2s F3e A2e | G2e. D3s G3e D3e | C3e. G2s Bb2e C3e | F2e. C3s A3e C3e | Bb2e. F2s D3e F3e | E3q. Bb2e | A2e. E3s G3e E3e | D2e. A2s F3e A2e | D3e. A2s F#3e A2e | G2e. D3s Bb3e D3e | F2q ( A2e C3e ) |
+p2: p | Bb2e3 F3e3 D4e3 Bb3e3 F3e3 D3e3 | D3e3 F3e3 Bb3e3 D4q | Eb3e3 Bb3e3 G3e3 Bb2e3 Eb3e3 G3e3 | D3e3 A3e3 F#3e3 C4q | G2e3 D3e3 Bb3e3 G3e3 D3e3 Bb2e3 | E3e3 G3e3 Bb3e3 D4q | A2e. E3s G3e E3e |
+p2: p | D2e. A2s F#3e A2e | D2e. A2s D3e F#3e | B2e. F#2s D#3e A3e | E2e. B2s G3e B2e | G2e. D3s E3e Bb2e | A2q A2q | D2e. A2s D3e A2e | D2q' zq |

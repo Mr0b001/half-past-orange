@@ -1,0 +1,23 @@
+# idea: the count is a round, three voices that hold one another by the hand; a kind good morning from the wrong key and everybody lets go
+# plan: 0.3 an upbeat; 1.3 violin counts, the piano two bars later, the bassoon after that; 13.5 the greeting, a yawning bassoon in G; 19.6 where was I: the count slides down by half steps; 27 fingers licked; 31.8 from the beginning, now the piano leads over a walking bass and the violin is late with quick feet; 40 the bassoon has the count, the violin runs round it; 49.3 good morning in G flat; 51.5 one, two … and a strange chord
+# tune: short, long, short; two dry ones, a hole for the thumb, and the next upbeat
+key E minor
+meter 2/4
+tempo 118
+start 0.3
+transpose -1
+hit 31.8 = 32.1
+hit 49.3 = 49.1
+chords: | N | Em | Em | Am7 | Em | Em | Em | Am6 | Em | Am | Am | F | Am | G | G | C | C | D7 | G | Em | Em | Ebm | Ebm | Db | Db | Dm | Dm | N | N | N | N | Em | Em/D | C | Em/B | C | Bm | Am6 | B7 | Em | Em/D | C | G/B | Em | Bm | Am6 | B7 | B7 | Gb | Gb | N | N | N | A7/C# | A7/C# |
+v: mf | zq ze B4e' | E5e' G5q'> F#5e' | E5e' B4e' ze B4e' | C5e' E5q'> D5e' | B4q' ze B4e' | E5e' G5q'> A5e' | B5e' F#5e' ze G5e' | A5e' G5e' F#5e' D#5e' | E5q' ze E5e' | A5e' C6q'> B5e' | A5e' E5e' ze E5e' | F5e' A5q'> G5e' | E5q' zq |
+v: p | ze B4e' zq | ze B4e' D5e' ze | ze E5e' zq | ze G4e' C5e' ze | zq F#5e' ze | zq ze B4e' | mf E5e' G5q'> F#5e' | E5e' B4e' ze Bb4e' | mp Eb5e' Gb5q'> F5e' | Eb5e' Bb4e' zq | p zq Ab4e' ze | zq F4e' ze | D5e' F5q'> E5e' | D5e' zq. | pp zq A4e' ze | B4e' zq. | p B4e' B4e' zq | cresc ze B4e' B4e' B4e' |
+v: mf | E5e' zq. | zq ze B4e' | E5e' G5q'> ( F#5s G5s ) | E5e' B4e' zs B4s B4e' | C5e' E5q'> ( D5s E5s ) | B4q' zs B4s B4e' | E5e' G5q'> ( A5s G5s ) | B5e' F#5e' ze D#5e' | mp ze B5e' G5e' ze | ze G5e' B5q'> | ze G5e' E5e' ze | ze D5e' G5q'> | ze B5e' G5e' ze | ze D5e' F#5q'> | ze C5e' E5e' A5e' | f B5e' A5e' F#5e' D#5e' | B4e' zq. | Z | Z | mf E5e' G5q'> F#5e' | E5e' B4e' zq | Z | f [G4 E5]q'> zq | Z |
+p: mp | Z3 | E4e' G4q'> F#4e' | E4e' B3e' ze B3e' | C4e' E4q'> D4e' | B3q' ze B3e' | E4e' G4q'> A4e' | B4e' F#4e' ze G4e' | [A3 C4]e' zq. | Z | A4e' C5q'> B4e' | A4e' E4e' zq |
+p: p | ( D4e G4e B4e D5e ) | B4q zq | ( E4e G4e C5e E5e ) | C5q zq | ( F#4e A4e C5q ) | B4q' zq | Z | zq G4e' F#4e' | zq zq | zq Gb4e' F4e' | pp [F4 Ab4]h | Z | Z | zq F4e' E4e' | Z4 |
+p: mf | E4e' G4q'> F#4e' | E4e' B3e' ze B3e' | C4e' E4q'> D4e' | B3q' ze B3e' | E4e' G4q'> A4e' | B4e' F#4e' ze G4e' | A4e' G4e' F#4e' D#4e' | E4q' zq |
+p: p | [G3 B3]e' zq. | zq [G3 B3]e' ze | [G3 C4]e' zq. | Z | [G3 E4]e' zq. | Z | [A3 C4]e' zq. | [A3 D#4]e' zq. | [D#4 F#4]e' zq. | mp ( Db4e Gb4e Bb4e Db5e | [Gb4 Bb4]q ) zq | Z | Z | Z | mf [A3 C#4 G4 B4]h_ | [A3 C#4 G4 B4]q zq |
+p2: p | Z | E2q' zq | E2q' B2q' | E2q' zq | E2q' B2q' | E2q' zq | E2q' B2q' | A2q' B2q' | E2q' zq | A2q' zq | Z | F2q' zq | A2q' zq | G2h | B2h | C3h | E3h | [D2 A2]h | G2q' zq | E2q' zq | E2q' zq | Eb2q' zq | Eb2q' zq | pp [Db2 Ab2]h | Z | D2q' zq | D2q' zq | Z4 |
+p2: p | E3q E2q | D3q D2q | C3q G2q | B2h | C2q G2q | B2h | C3q A2q | B2q B1q | E2h | D3q B2q | C3h | B2q G2q | E3h | D3q B2q | C3h | B2q F#2q | B1e' zq. | [Gb2 Db3]h | Gb2q zq | Z | Z | Z | mf [C#2 C#3]h_ | [C#2 C#3]q zq |
+r: mp | Z5 | E3e' G3q'> F#3e' | E3e' B2e' ze B2e' | C3e' E3q'> D3e' | B2q' zq | Z3 | zq mf D4q |
+r: mf | ( B3q. G3e | D3q ) G3q' | ( C4q. G3e | E3q ) zq | ( A3q. F#3e | G3h ) | Z4 | mp ( F3q. Db3e | Ab2q ) Db3q' | Z6 |
+r: p | Z4 | E3e' G3q'> F#3e' | D3e' B2e' ze B2e' | C3e' E3q'> D3e' | B2q' ze mf B2e' | f E3e' G3q'> F#3e' | E3e' B2e' ze B2e' | C3e' E3q'> D3e' | B2q' ze B2e' | E3e' G3q'> A3e' | B3e' F#3e' ze G3e' | A3e' G3e' F#3e' D#3e' | B2e' ze B2e' ze | zq mf Db4q | ( Bb3q. Gb3e | Db3q ) Gb3q' | Z | zq p B2e' ze | Z | mf ( E3q. C#3e | G2q ) zq |

@@ -1,0 +1,22 @@
+# idea: she has no breath left for her tune, only for its first words; while the coins are counted the breath comes back, and then she can sing it through
+# plan: 0 the last flight of stairs under the bell; 5 the tune in gasps, B flat; 16.6 the child pays, coin after coin, kalimba, E flat, G minor, G; her breath gets longer above it; 32.6 one coin from a far country, E major; 42 the last one; 44.2 the whole tune in one breath, at last with its long notes; 54 two coins too many
+# tune: three quick stairs and a long note at the top, again one stair higher, and higher; then down home
+key Bb major
+meter 3/4
+tempo 112
+start 0.5
+hit 44.2 = 28.1
+chords: | F7 | F7 | F7 | Bb | Gm | Eb | F7 | Bb | Cm7 F7 F7 | Bb | Eb | Eb | Cm7 | F7 | Gm | Gm | C7 | F7 | G | G | E7 | E7 | Ebmaj7 | Ebm6 | Bb/F | F7 | F7 | Bb | Gm | Eb | F7 | Cm7 | F7 | Bb | Bb |
+f: mf | F5h. | Z | zh ( F4e3 Bb4e3 C5e3 | D5q' ) zq C5e' ze | Bb4e' ze A4e' ze ( G4e3 Bb4e3 D5e3 | Eb5q' ) zq D5e' ze | C5q' zq ( F4e3 Bb4e3 C5e3 | F5q' ) ze F5e' Eb5q' | D5e' ze C5e' ze A4e' ze | dim Bb4h zq |
+f: p | Z | zq ( G5q. F5e | Eb5h ) zq | zq ( C5e D5e Eb5q' ) | Z | zq ( Bb5q. A5e | G5h ) zq | zq ( C5e Eb5e F5q' ) | Z | mp zh ( D5q | dim E5h._ | E5h ) zq | mp ( G5h F5q | Gb5h Eb5q | D5h ) zq | Z | zh ( F4e3 Bb4e3 C5e3 |
+f: f | D5h C5q | Bb4q. A4e ) ( G4e3 Bb4e3 D5e3 | Eb5h D5q | C5h ) ( F4e3 Bb4e3 D5e3 | G5h F5q | dim Eb5q C5q A4q | p Bb4h. ) | Z |
+k: mp | Z10 | Bb3e' Eb4e' zq G4q' | F4q' Eb4e' Bb3e' zq | C4e' Eb4e' zq G4q' | F4q' zh | Bb3e' D4e' zq G4q' | zq F4e' D4e' Bb3q' | C4e' E4e' zq Bb4q'> | A4q' zq F4e' ze | B3e' D4e' zq G4q' | A4e' G4e' ze D4e' zq | p G#4q' zh | zq B4e' G#4e' zq |
+k: mp | zq Eb4e' D4e' G4q' | C4e' Eb4e' zq Gb4q' | F4q' D4e' Bb3e' zq | C4e' Eb4e' ze A4e' zq | F4q' zh | Z | p zh zq | Z | zq A4e' C5e' zq | Z | Z | zh F4e' Bb4e' | Z |
+p: p | Z | zq pp F6h | Z | p ze [D4 F4]e' zq [D4 F4]q' | ze [Bb3 D4]e' zq zq | ze [Bb3 Eb4]e' zq [Bb3 G4]q' | ze [A3 Eb4]e' zh | ze [Bb3 D4]e' zq [Bb3 D4]q' | ze [G3 Eb4]e' ze [A3 Eb4]e' zq | [Bb3 D4]q' zh |
+p: pp | Z10 | ~[G#3 D4 E4]h._ | [G#3 D4 E4]h. | Z4 | Z |
+p: p | ze Bb3e D4e F4e D4e Bb3e | ze Bb3e D4e Bb3e zq | ze Bb3e Eb4e G4e Eb4e Bb3e | ze A3e C4e Eb4e zq | ze C4e Eb4e G4e Eb4e C4e | zq [A3 Eb4]q' [A3 Eb4]q' | ~[F3 Bb3 D4]h._ | [F3 Bb3 D4]h. |
+p2: pp | Z10 | Bb2e Eb3e G3q Eb3q | Bb2e Eb3e G3e Eb3e zq | C3e Eb3e G3q Eb3q | C3e F3e A3q F3q | Bb2e D3e G3q D3q | Bb2e D3e G3e D3e zq | C3e E3e G3q E3q | C3e Eb3e A3e Eb3e zq | B2e D3e G3q D3q | B2e D3e G3h | Z | Z | Bb2e D3e G3q D3q | Bb2e Eb3e Gb3q C3q | Bb2e D3e F3q D3q | C3e Eb3e A3e Eb3e zq | Z | Z8 |
+b: mp | F1q' zq A1q' | C2q' zq Eb2q' | F2q' zh | Bb1q' zq F2q' | G2q' zh | Eb2q' zq Bb1q' | F2q' zh | D2q' zq Bb1q' | C2q' zq F2q' | Bb1q' F1q' Bb1q' |
+b: p | Eb2h. | zh Bb1q' | C2h. | F2h C2q' | G1h. | zh D2q' | C2h. | F2h Eb2q' | D2h. | zh D2q' | E2h. | Z | Eb2h. | Gb1h. | F1h. | F2h zq | F1q' zh |
+b: mp | Bb1h F2q | G2h zq | Eb2h Bb1q | F2h zq | C2h G2q | F2q F1h | p Bb1h. | Z |
+# heard: somebody arrives out of breath, a child counts out small coins, one of them foreign, and then the tune is sung in one long breath

@@ -1,0 +1,22 @@
+# idea: a string that is a shade too low is out of tune only until somebody plays the blues with it; when the peg slips, the whole band, out of courtesy, goes down half a tone too
+# plan: 0 twelve bars of blues in D, violin plucked: F, F, F sharp?; the piano answers in the gaps, the bass is Teo, four steps down; 35.6 where the thirteenth bar should land, the peg slips: D flat, everybody sour and polite; 41.5 bass and piano stop, the string is cranked up alone; 47.3 D, and she has a clean F sharp, the tune flies an octave up; 53 one flat third more, out of pride
+# tune: two tugs at the same flat note, a third that comes right, a leap, and a long look round
+key D major
+meter 12/8
+tempo 123
+start 0.5
+ped beat
+hit 35.6 = 13.1
+hit 47.3 = 17.1
+chords: | D7 | G7 | D7 | D7 | G7 | G#dim7 | D7/A | B7 | Em7 | A7 | F#m7b5 B7 | E7 A7 | Db7 | Gb7 | N | A7 | D7 | G7 A7 | D | D6 |
+v: mf | F4q' F4e' F#4q' A4e' D5q.'> zq. | zq. zq D5e' B4q' G4e' F4q' ze | F4q' F4e' F#4q' A4e' F5q.'> zq D5e' | C5q' A4e' F#4q' ze zq. zq G4e' | G4q' G4e' B4q' D5e' F5q.'> zq. | zq F5e' D5q' B4e' G#4q' ze zq. | F4q' F4e' F#4q' A4e' D5q.' zq C5e' | B4q' A4e' F#4q' D#4e' zq. zq B4e' |
+v: mf | G5q'> E5e' B4q' G4e' zq. zq G4e' | cresc A4q' C#5e' E5q' G5e' zq. zq. | F#5q'> C5e' A4q' ze D#5q'> B4e' A4q' ze | G#4q' B4e' D5q' ze C#5q' E5e' G5q' ze |
+v: f | F5q'> ze p E4q' E4e' F4q' Ab4e' Db5q.' | zq. zq Db5e' Bb4q' Gb4e' E4q' ze | mp Db5q' ze zq. Db5q' ze D5q' ze | Db5q' D5e' D5q' ze cresc E5q' ze G5q' ze |
+v: f | F#5q'> F#5e' F#5q' A5e' D6q.'> zq D5e' | B4q' D5e' G5q' E5e' C#5q' E5e' G4q' ze | F#5q'> D5e' A4q' ze mf F5q'* F5e' F#5q' ze | Z |
+p: p | zq. zq [F#4 C5]e' zq. zq [F#4 C5]e' | zq [F4 B4]e' zq. zq. zq [F4 B4]e' | zq. zq [F#4 C5]e' zq. ze ( G#4e A4e | C5q A4e F#4q ) ze zq [F#4 C5]e' zq. | zq. zq [F4 B4]e' zq. ze ( G4e B4e | D5q B4e G#4q ) ze zq. zq [F4 B4]e' | zq. zq [F#4 C5]e' zq. zq [F#4 C5]e' | zq [D#4 A4]e' zq. ze ( F#4e A4e B4q D#5e |
+p: p | E5q ) ze zq [G4 D5]e' zq. ze ( D5e B4e | G4q ) ze zq [G4 C#5]e' cresc zq [G4 C#5]e' zq [G4 C#5]e' | [A4 C5 E5]q' ze zq [A4 C5]e' [A4 D#5]q' ze zq [A4 D#5]e' | [G#4 D5]q' ze zq [G#4 D5]e' [G4 C#5]q' [G4 C#5]e' [G4 C#5]q' ze |
+p: mf | [F4 Cb5]q'> ze zq. p zq [F4 Cb5]e' zq [F4 Cb5]e' | zq [Fb4 Bb4]e' zq. ze ( Gb4e Ab4e Bb4q Gb4e ) | Z | zq. zq. cresc zq [G4 C#5]e' [G4 C#5]q' ze |
+p: mp | zq. zq [F#4 C5]e' zq. ze ( G#4e A4e | [F4 B4]q' ) ze zq [F4 B4]e' [G4 C#5]q' ze zq [G4 C#5]e' | zq [F#4 A4 D5]e' zq. zq. zq [F#4 A4]e' | mf [F#4 A4 B4]q'> ze zq. zh. |
+b: mp | D2q. C3q. B2q. A2q. | G2q. F2q D2e G1q. B1q. | D2q. F#2q. A2q. C3q. | D3q. C3q. B2q. A2q. | G2q. B2q D3e F3q. D3q. | G#2q. zq B2e' D3q. B2q. | A2q. G2q. F#2q. A2q. | B2q. A2q. F#2q. D#2q. |
+b: mp | E2q'> ze zq. B2q'> ze zq E2e' | A2q'> ze zq. cresc C#3q. A2q G2e' | F#2q. A2q. B1q. D#2q. | E2q. G#2q. A2q A1e A1q. | mf Db2q.> zq. p Db2q. Cb3q. | Bb2q. Ab2q. Gb2q. E2q. | Db2q.' zh.+q. | zh. cresc A1q. C#2q. |
+b: mf | D2q. C3q. B2q. A2q. | G2q. B2q. A2q. C#2q. | D2q. A2q. F#2q. A1q. | D2q'> ze zq. zh. |

@@ -1,0 +1,15 @@
+# idea: whoever falls long enough thinks he is flying: every phrase tumbles down a seventh and starts again even higher, over a piano that runs up to meet it; the nose is the first thing in two kilometres that does not give way
+# plan: 0 the end first: the tumble, deep in the piano; 5 flute, the fall, piano waves; 21 the city, piano takes the fall in the middle, the flute whistles round it; 34 C minor, the highest flight, the bass rushes up in half steps; 47 a held breath; 49.9 plop: silence; 52 three small notes, major
+# tune: a dotted lean from the top, then down a whole seventh in three steps, and a jump back up before anybody has noticed
+key E dorian
+meter 4/4
+tempo 92
+start 0.5
+hit 49.9 = 20.1
+chords: | Em | Em A | Em7 | A7/C# | Am7/C | B7 | Em | A7/G | D/F# | F#m7b5 B7 | Em | A | C | Am7 B7 | Cm | Ab | Fm6/Ab | G/B | B7 | N | E |
+f: mf | Z | zh. ( E5q | B5q. A5e F#5q E5q | C#5h ) zq ( E5q | A5q. G5e E5q D5q | B4h ) zq ( B4q | G5q. F#5e E5q C#6q_ | C#6q B5e A5e E5h ) | ( F#5q. A5e D6q A5q | C6q. B5e D#5q ) zq |
+f: p | zq ( E6q. D6e B5q | C#6h A5h ) | zh ( G5q C6q | B5q A5q F#5q ) ( G5q | f Eb6q. D6e C6q G5q | C6q. Bb5e Ab5q Eb5q | F5h ) zq ( D5q | B5q. A5e G5q D5q | dim F#5h. ) zq | Z | p ze B5e' G#5e' E5e' zh |
+p: mp | ( B3q. A3e F#3q E3q | C#3h ) zh | p ze E4e G4e B4e D5q B4q | ze E4e G4e A4e C#5q zq | ze E4e G4e C5e E5q C5q | ze D#4e F#4e A4e B4q zq | ze E4e G4e B4e zh | ze E4e A4e C#5e zh | ze D4e F#4e A4e zq F#4q | ze E4e A4e C5e [D#4 A4]q zq |
+p: mf | ( B4q. A4e F#4q E4q | C#4h ) zq ( E4q | C5q. B4e G4q E4q | A4h D#4h ) | p ze Eb4e G4e C5e Eb5q C5q | ze Eb4e Ab4e C5e zh | cresc ze F4e Ab4e D5e F5q D5q | ze D4e G4e B4e zh | dim ze D#4e F#4e A4e B4h | Z | p zh zq [G#3 B3 E4]q' |
+p2: p | E2w | E2h A2h | E2q ( B2q G3h ) | C#3h ( A2q G3q ) | C3q ( G3q A3h ) | B2h ( F#3q D#3q ) | E2q ( B2q G3q B3q ) | G2q ( E3q C#4h ) | F#2q ( D3q A3h ) | F#2h B2h |
+p2: p | E2e B2e E3e G3e B3h | A2e E3e A3e C#4e zh | C2e G2e C3e E3e G3h | A2e E3e A3q B2e F#3e A3q | C2e G2e C3e Eb3e G3h | Ab2e Eb3e Ab3e C4e Eb4h | Ab2q ( D3q F3h ) | B2q ( G3q D4h ) | B1h. zq | mf [E1 E2]q' zq zh | p zh zq [E2 B2]q' |

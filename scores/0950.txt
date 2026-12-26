@@ -1,0 +1,22 @@
+# idea: it is the double bass that sings on the way up; it has never seen the stairs from outside its case, and rather likes them
+# plan: 0–7 bass tune over soft bossa; 7 first landing; 9 second flight, Marko slides past, an octave jump; 17 third: tune higher and shorter of breath; 30 water from a neighbour: piano sings, Teo's four steps down; 37 last flight in half phrases; 47 the lift, one bright chord too many; 50 long unison
+# tune: a lazy third up and back, dropping to the lower string each second bar; later every phrase starts a beat late, out of breath
+key B minor
+meter 4/4
+tempo 130
+start 0.5
+hit 17.1 = 10.1
+hit 30.0 = 17.1
+hit 47.0 = 26.1
+chords: | Bm7 | E7 | A | F#m7 | Gmaj7 | D/F# | Em7 | A7 | D | Bm7 | A/B | Gmaj7 | F#m7 | Em7 | A7 | D | Gmaj7 | Gmaj7 | D C#m7b5 | Bm7 A | Em7 | Em7 | F#7 | F#7 | N | D6/9 | Bm | E E E A | N | N |
+b: f | B2q. D3e C#3q. B2e | G#2q. B2e E2h | A2q. C#3e B2q. A2e | F#2h. zq |
+b: f | G2q. B2e D3q. B2e | A2q. F#2e D2h | E2q. G2e B2q. D3e | C#3q. A2e G2q E2q | D2h zh |
+b: f | zq B2e D3e F#3q. E3e | E3q. C#3e A2h | zq G2e B2e D3q. F#3e | E3q. C#3e A2h | zq E2e G2e B2q D3q | C#3q. B2e A2h | D2q A2q D3h |
+b: mp | G2h. zq | Z | D3h C#3h | B2h A2h | mf zh E2q. G2e | B2h zh | zh F#2q. A#2e | C#3h zh | Z | Z | p B2q. D3e B2q. A2e | G#2q. B2e E2q A2q | mp B1w_ | B1w |
+p: p | [A3 D4 F#4]e' zq [A3 D4 F#4]e' zh | zq [G#3 D4 E4]e' zq. [G#3 D4]e' ze | [A3 C#4 E4]e' zq [A3 C#4 E4]e' zh | zq [A3 C#4 E4]h zq |
+p: p | [B3 D4 F#4]e' zq [B3 D4 F#4]e' zq. [B3 D4]e' | zq [A3 D4]q' zh | [B3 D4 G4]e' zq [B3 D4 G4]e' zh | zq [G3 C#4 E4]e' zq. [G3 C#4]e' ze | zq [A3 D4 F#4]h zq |
+p: p | [A3 D4 F#4]e' zh zq. | zq. [A3 C#4 E4]e' zq [A3 C#4 E4]e' ze | [B3 D4 F#4]e' zh zq. | zq. [A3 C#4 E4]e' zh | [B3 D4 G4]e' zh zq. | zq. [G3 C#4 E4]e' zq [G3 C#4]q' | zq [A3 D4 F#4]q' zh |
+p: mp | zq ( D5q F#5q. A5e | G5q. F#5e D5h ) | ( F#5q. E5e E5q. D5e ) | ( D5q C#5e B4e C#5h ) | p zq [G4 B4]q' zh | zq [G4 B4 D5]q' zh | zq [F#4 A#4]q' zh | zq [F#4 A#4 E5]q' zh | Z |
+p: mf | ~[F#4 A4 B4 E5 A5]w | pp zh [B3 D4 F#4]h | [B3 G#4]h zq [A3 C#4 E4]q | mp B3w_ | B3w |
+# the mouse on the cable; Marko is the octave at bar 6
+v: p | Z4 | zh zq B4e' B5e' | zh zq B4e' B5e' | Z2 | zh ze F#5e' G5e' F#5e' | Z2 | zq. B5e' A5e' F#5q' ze | Z | zh zq. G5e' | E5e' C#5e' zh. | Z | Z4 | zq ze E5e' F#5e' G5e' zq | Z | zh ze F#5e' G5e' A#5e' | B5q'* zq zh | Z | mf zq A5e' F#5e' E5e' F#5e' A5q' | Z2 | mp B4q' zq zh | Z |

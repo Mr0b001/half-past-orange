@@ -1,0 +1,20 @@
+# idea: the children have one shouted polka and one wish, once more; the big rollers squeeze it flat and dark, the dryer stands its hair on end, it comes out shining, and a pigeon grants the wish
+# plan: 0 engine, plucked bass and piano; 4 kalimba shouts, B flat; 18.7 the rollers, G minor, piano has it, the children only the last words; 26 foam: G flat, father in the bass sings it at half the speed, bubbles; 40.5 daylight, B flat, all; 50 the dryer, half a step too high; 51.8 the proud last chord; 53 plop; silence; 55.5 once more?
+# tune: two shouts on one note, a hole, a dip and two hops up; then a curl round the top and sit
+key Bb major
+meter 4/4
+tempo 132
+start 0.5
+hit 26.0 = 15.1
+hit 50.0 = 28.1
+chords: | Bb | Bb | Bb | Eb | F7 | Bb | Bb7 | Eb | C7 | F7 | Gm | D7 | Gm Cm | D7 | Gb | Gb | Abm7 | Db7 | Gb | Cbmaj7 | Abm6 | F7 | Bb | Eb Ebm6 | Bb/F | G7 | C7 F7 | B | Bb | N | F7 Bb |
+k: mf | Z2 | F4e' F4e' ze D4e' F4q' Bb4q'> | ( G4e F4e Eb4e G4e ) F4q' zq | C4e' C4e' ze A3e' C4q' Eb4q'> | ( D4e Eb4e D4e C4e ) Bb3q' zq | F4e' F4e' ze D4e' F4q' Ab4q'> | ( G4e Ab4e G4e F4e ) Eb4q' Bb4q'> | ( G4e Bb4e ) ze E4e' ( G4q E4q ) | F4q' A4e' C5e' F4q' zq |
+k: mf | zh zq Bb4q'> | zh zq A4q'> | zh zq G4e' G4e' | F#4e' A4e' ze D4e' zh | Z | p zh zq Bb4e' Gb4e' | Z | zh zq Ab4e' F4e' | Z | p ( Gb4e Ab4e Gb4e Eb4e Cb4h ) | zh zq Ab4e' B4e' | mp ze A4e' ze C5e' ze Eb5e' ze F4e' |
+k: f | F4e' F4e' ze D4e' F4q' Bb4q'> | ( G4e Ab4e G4e F4e ) Gb4q' Eb4q' | F4e' F4e' ze D4e' F4q' D5q'> | ( B4e C5e B4e G4e ) F4q' D4q' | E4e' G4e' ze Bb4e' A4e' C5e' Eb5q'> | F#4e' F#4e' ze D#4e' F#4q' B4q'> | D5q'> zh. | Z | pp F4e' F4e' ze D4e' F4q' Bb4q' |
+p: p | ze D4e' ze D4e' ze D4e' ze F4e' | ze [D4 F4]e' ze [D4 F4]e' ze [D4 F4]e' ze [D4 F4]e' | ze [D4 F4]e' zq ze [D4 F4]e' zq | ze [Eb4 Bb4]e' zq ze ( Bb4s C5s Bb4e' ) G4e' | ze [Eb4 A4]e' zq ze [Eb4 A4]e' zq | ze [D4 F4]e' zq ze ( F4s G4s F4e' ) D4e' | ze [D4 Ab4]e' zq ze [D4 Ab4]e' zq | ze [G4 Bb4]e' zq ze [G4 Bb4]e' zq | ze [E4 Bb4]e' zq [E4 Bb4]e' ze zq | ze [Eb4 A4]e' zq [Eb4 A4]e' ( F5e Eb5e C5e ) |
+p: mf | D5e' D5e' ze Bb4e' D5q' G5q'> | ( F#5e G5e F#5e Eb5e ) D5q' zq | ( D5e Bb4e ) ze G4e' ( Eb5e C5e ) ze G4e' | ( F#4e A4e C5e Eb5e ) D5q' zq | pp zh ( Db5e3 Gb5e3 Bb5e3 Db6q' ) | ze Bb5e' zh. | zh ( Eb5e3 Gb5e3 Ab5e3 B5q' ) | ze Ab5e' zh. | zh ( Db5e3 Gb5e3 Bb5e3 Db6q' ) | ze Bb5e' zq zh | zh ( Eb5e3 F5e3 Ab5e3 B5q' ) | mp cresc [Eb4 A4]e' ze [Eb4 A4]e' ze [Eb4 A4]e' ze [Eb4 A4]q' |
+p: mp | ze [D4 F4]e' ze [D4 F4]e' ze [D4 F4]e' zq | ze [Eb4 Bb4]e' ze Bb4e' ze [Eb4 C5]e' zq | mf ( D5e Eb5e D5e Bb4e ) F5q' zq | ze [F4 B4]e' ze [F4 B4]e' ze [F4 B4]e' zq | [E4 Bb4]e' ze [E4 Bb4]e' ze [Eb4 A4]e' ze [Eb4 A4]q' | f ( B4s D#5s F#5s B5s D#6s F#6s B6e' ) ( F#6s D#6s F#6s D#6s ) B6q' | [D5 F5 Bb5]q'> zq ze mp B2e' zq | Z | pp ze [Eb4 A4]e' zq [D4 F4]q' [D4 F4]q' |
+p2: p | Z2 | Z2 | Z2 | Z2 | Z2 | G3q' D3q' G3q' D3q' | F#3q' D3q' F#3q' D3q' | G3q' D3q' Eb3q' C3q' | D3q' zq D3q' zq | pp [Db3 Gb3]h. zq | [Db3 Gb3]h. zq | [Eb3 Gb3]h. zq | [F3 Ab3]h. zq | [Db3 Gb3]h. zq | [Eb3 Gb3]h. zq | [Eb3 F3]h. zq | Z | Z4 | Z | mf [B2 F#3]q' zq [B2 F#3]q' zq | f [Bb2 F3]q'> zh. | Z | Z |
+b: mf | Bb1q' F2q' Bb1q' F2q' | Bb1q' F2q' Bb1q' D2q' | Bb1q' F2q' D2q' F2q' | Eb2q' Bb1q' D2q' Bb1q' | F2q' C2q' A1q' C2q' | Bb1q' D2q' F2q' Bb2q' | Bb2q' F2q' D2q' Bb1q' | Eb2q' G2q' Bb2q' G2q' | C2q' G2q' C2q' E2q' | F2q' C2q' F1q' zq | mp G1q' D2q' G2q' D2q' | A2q' F#2q' D2q' A1q' | Bb1q' G2q' C2q' Eb2q' | D2q' A1q' D2q' zq |
+b: mf | Db3q Db3q zq Bb2q | Db3h Gb3h | ( Eb3q Db3q Cb3q Eb3q | Db3h. ) zq | Db3q Db3q zq Bb2q | ( Eb3h Gb3h ) | ( F3q Eb3q Cb3q Ab2q | A2h F2q' ) zq |
+b: mf | Bb1q' F2q' D2q' F2q' | Eb2q' Bb1q' Eb2q' Gb2q' | F2q' D2q' F2q' Bb1q' | G2q' D2q' B1q' G1q' | C2q' G2q' F2q' F1q' | B1q' F#2q' B1q' F#2q' | f Bb1q'> zh. | p zh F1e' ze zq | pp F2q' F1q' Bb1q' zq |

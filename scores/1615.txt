@@ -1,0 +1,37 @@
+# idea: reflection number one is always in time, reflection number two is always late; when the man lays a trap for it, it blinks before him
+# plan: 0 flute the man, high piano reflection one at once, bassoon reflection two a beat behind; scissors: plucked violin; 23.4 they smile, D flat, softer, reflection two smiles half a bar later; 32.5 F minor, the gap grows smaller and smaller; 43 stop: he blinks, one blinks, nothing, two blinks, a semitone off; 45.3 the trap; 54.5 all three close; and one more blink
+# tune: a hop up and two dry blinks on the same note; a dotted turn down and two blinks more
+key F major
+meter 4/4
+tempo 104
+start 0.5
+hit 23.4 = 11.1
+hit 43.0 = 19.1
+ped half
+chords: | F | Gm C7 | Bb | C7 F | F7 | Bb G7 | Gm7 C7 | F | Dm A7 | Gb7 | Db | Gb Db | Ebm7 Ab7 | Db | Fm | Bbm | G7b5 | C7 | N | C7 | F | Bb C7 | F Gb7 | F |
+f: mf | ze C5e' F5e' ze A5e' A5e' zq | ( G5e. F5s D5e' ) ze E5e' E5e' zq | ze Bb4e' D5e' ze F5e' F5e' ze G5e' | ( E5e. D5s Bb4e C5e ) A4q' zq | ze C5e' F5e' A5e' C6e' C6e' zq | ( Bb5e. A5s F5e' ) ze D5e' D5e' zq | ( D5e G5e ) Bb5q' ( A5e. G5s E5e' ) ze | F5q' zq zh |
+f: mf | zq F5e' F5e' ( E5e. F5s G5e' ) ze | ( Bb5q. Ab5s Gb5s ) E5e' ze zq |
+f: mp | ( F5q. Ab5e Db6q. Bb5e | Ab5e. Gb5s Bb4e Db5e F5q' ) zq | ( Gb5q. Bb5e C6q. Ab5e | F5e' ) ze Db5e' Db5e' zh |
+f: mf | ze C5e' F5e' ze Ab5e' Ab5e' zq | ( Bb5e. Ab5s F5e' ) ze Db5e' Db5e' zq | ze B4e' Db5e' F5e' G5e' G5e' ze F5e' | cresc E5e' E5e' G5e' G5e' Bb5e' Bb5e' C6e' ze |
+f: mf | E6e' E6e' zq zh | Z | ze C5e' F5e' ze A5e' A5e' zq | ( Bb5e. A5s F5e' ) ze E5e' E5e' ze G5e' | ( A5e. G5s F5e' ) C5e' zh | F5q' zq zh |
+p: mp | zh. A5e' A5e' | zh. E5e' E5e' | zh. F5e' F5e' | zh zq A5e' A5e' | zh. C6e' C6e' | zh. D6e' D6e' | zq ze Bb5e' zh | zq F5e' F5e' zh |
+p: mp | zh. ze G5e' | zh. ( Gb5s E5s Db5e' ) |
+p: p | ze ( Ab4e Db5e F5e Ab4e Db5e F5e Db5e ) | ze ( Bb4e Db5e Gb5e ) ze ( Ab4e Db5e F5e ) | ze ( Gb4e Bb4e Eb5e ) ze ( Gb4e C5e Eb5e ) | ze ( F4e Ab4e Db5e ) zq Db5e' Db5e' |
+p: mp | zh. Ab5e' Ab5e' | zh. Db5e' Db5e' | zh. B5e' B5e' | cresc zq Bb4e' Bb4e' zq Bb5e' Bb5e' |
+p: mf | zq E6e' E6e' zh | Z | p zh. A5e' A5e' | zh. E5e' E5e' | zh ze ( Gb5s E5s Db5e' ) ze | zq F5e' F5e' zh |
+r: mp | Z | ze A3e' A3e' ze zh | ze E3e' E3e' ze zh | ze F3e' F3e' ze zh | ze A3e' A3e' ze zh | ze C4e' C4e' ze zh | ze D4e' D4e' ze zh | zh ze Bb3e' ze A3e' |
+r: mf | A3e' ze zq C#3e' E3e' A3e' ze | Db4e' ze Bb3e' ze Gb3e' ze Db3e' Db3e' |
+r: mp | zh ( F3q. Ab3e | Db4q. Bb3e Ab3e. Gb3s ) F3e' ze | zh ( Gb3q. Bb3e | C4e. Ab3s ) F3e' ze zh |
+r: mf | Db3e' Db3e' zq zh | Ab3e' Ab3e' zq zh | Db3e' Db3e' zq. G3e' G3e' ze | cresc ze E3e' E3e' G3e' G3e' Bb3e' Bb3e' ze |
+r: mp | zh. ze p F4e'* | F4e'* ze zq zh | mf zh A3e' A3e' zq | zh E3e' E3e' zq | C4e' C4e' zq zh | zq p zq zq ze F3e' |
+v: p | A4s' A4s' ze zq. C5e' zq | zq. B4e'* zq C5s' C5s' ze | Bb4s' Bb4s' ze zq zq. D5e' | zq. C5e' zq C5s' C5s' ze | A4s' A4s' ze zq. Eb5e' zq | zq. D5e' zq B4s' B4s' ze | zq. D5e' zq C5s' C5s' ze | A4s' A4s' ze zq zh |
+v: p | A4s' A4s' ze zq. C#5e' zq | zq. Bb4e' zh |
+v: pp | Z3 | zh Ab4s' Ab4s' ze zq |
+v: p | C5s' C5s' ze zq. Ab4e' zq | zq. F4e' zq Bb4s' Bb4s' ze | G4s' G4s' ze zq zh | cresc C5s' C5s' ze C5s' C5s' ze C5s' C5s' ze C5e' ze |
+v: p | Z | zh zq C5s' C5s' ze | A4s' A4s' ze zq. C5e' zq | zq. D5e' zq C5s' C5s' ze | A4s' A4s' ze zq Bb4s' Bb4s' ze zq | A4e' ze zq zh |
+p2: p | F2e' ze C3e' ze F2e' ze zq | G2e' ze D3e' ze C3e' ze G2e' ze | Bb2e' ze F3e' ze Bb2e' ze zq | C3e' ze G2e' ze F2e' ze C3e' ze | F2e' ze C3e' ze Eb3e' ze A2e' ze | Bb2e' ze F2e' ze G2e' ze B2e' ze | G2e' ze D3e' ze C3e' ze C2e' ze | F2e' ze C3e' ze A2e' ze F2e' ze |
+p2: p | D3e' ze A2e' ze C#3e' ze A2e' ze | Gb2e' ze Db3e' ze Bb2e' ze Ab2e'* ze |
+p2: p | Db2q.' Ab2e' Db3q' zq | Gb2q.' Db3e' F2q' Ab2q' | Eb2q.' Bb2e' Ab2q' Eb2q' | Db2q' Ab2q' zq Db3q' |
+p2: p | F2e' ze C3e' ze Ab2e' ze zq | Bb2e' ze F2e' ze Db3e' ze Bb2e' ze | G2e' ze Db3e' ze F3e' ze G2e' ze | cresc C2e' ze C3e' ze C2e' ze C3e' ze |
+p2: p | Z | zh C2q' E2q' | F2e' ze C3e' ze F2e' ze zq | Bb2e' ze F2e' ze C3e' ze G2e' ze | F2e' ze C3e' ze Gb2e' ze zq | [F2 C3]q' zq zh |
+# heard: a man blinks at the mirrors, somebody in there is always late, and once is too early

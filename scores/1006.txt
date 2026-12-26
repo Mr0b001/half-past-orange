@@ -1,0 +1,27 @@
+# idea: the draught is a perfect gentleman, it bows before every door; only the doors have no manners and always slam on two
+# plan: 0 three slams, nobody explains; 5 flute, the bow and the leap: mazurka; 16 one floor up, cello, the bass climbs the stairs by semitones; 27 the candles: B flat, a held breath; 37 granny's steps, piano alone; 45 the skylight: one long A over everything; 52 out; the cellar has the last word
+# tune: a small bow of two notes and a leap that lands on the second beat, three times, each time to another guest
+key D major
+meter 3/4
+tempo 138
+start 0.5
+hit 27.0 = 21.1
+hit 37.0 = 29.1
+hit 45.0 = 35.1
+hit 52.0 = 40.1
+ped half
+chords: | N | D | N | A7 | D | Bm | Em7 | A7 | D/F# | G | A7 | D | G | G#dim7 | D/A | A#dim7 | Bm | E7 | A7 | A7 | Bbmaj7 | Bbmaj7 | Gm6/Bb | A7 | Bbmaj7 | C | A7 | A7 | D | Bm | Em7 | A7 | D/F# | G | D/A | Gm6/A | D/A | A7 | A7 | D | N | N | N |
+f: mf | Z4 | ( F#5e E5e A5h ) | ( F#5e D5e B4h ) | ( E5e D5e G5h ) | ( E5q C#5q ) zq | ( F#5e E5e A5h ) | ( F#5e D5e B5h ) | ( A5e G5e E5q C#5q ) | D5h zq |
+f: p | Z | zq ( B4e D5e G#5q ) | Z | zq ( C#5e E5e G5q ) | F#5h zq | Z3 |
+f: mp | D5h. | ( C5e Bb4e F5h ) | ( E5h. | C#5h ) zq | ( D5e C5e F5h ) | ( E5e D5e G5h ) | dim ( E5h. | C#5h. ) | Z6 |
+f: p | A5h._ | A5h. | mf ( F#5e E5e A5h ) | ( G5q E5q C#5q ) | Z | p D5h. | Z3 |
+s: mf | Z12 | ( B3e A3e D4h ) | ( D4e B3e F4h ) | ( F#4h D4q ) | ( E4e C#4e G4h ) | ( F#4h D4q ) | ( B3e D4e G#4h ) | ( G4q E4q C#4q ) | A3h zq |
+s: p | F3h. | D3h. | G3h._ | G3h zq | F3h. | G3h. | ( A3h. | G3h. ) | Z6 |
+s: p | [D3 F#3]h. | [D3 G3]h. | [D3 F#3]h. | ( E3h C#3q ) | Z4 | Z |
+p: mf | zq [D4 F#4 B4 C#5]q'> zq | Z | zq [D4 F#4 B4 C#5]q'> zq | zq [C#4 G4 A4]q'> zq | p zq [F#3 A3 D4]q'> zq | zq [F#3 B3 D4]h | zq [G3 B3 D4]q'> zq | zq [G3 A3]q' [G3 A3 C#4]q' | zq [A3 D4]h | zq [B3 D4]q'> zq | zq [G3 C#4]h | zq [F#3 A3 D4]q'> ( D4e C4e ) |
+p: p | B4h. | B4h zq | A4h. | C#5h zq | zq [B4 D5]h | zq [G#4 D5]q'> zq | zq [G4 C#5]h | zq [C#4 G4 A4]q'> zq |
+p: pp | ~[F4 A4]h. | Z | ~[E4 Bb4]h. | Z | ~[F4 A4]h. | ~[E4 G4]h. | ( G4q A4q Bb4q | A4h. ) |
+p: mp | ( F#4e E4e A4h ) | ( F#4e D4e B3h ) | ( E4e D4e G4h ) | ( E4q C#4q ) zq | cresc ( F#4e E4e A4h ) | ( F#4e D4e B4h ) | pp ~[F#4 A4 D5]h. | ~[E4 Bb4 D5]h. | Z | zq [G4 C#5]h | Z | [F#4 A4]h. | Z3 |
+p2: mp | Z4 | D3q zh | B2q zh | E3h zq | A2q zh | F#2q zh | G2h zq | A2q ( E3h ) | D3q zh |
+p2: p | G2q ( D3h ) | G#2q ( D3h ) | A2q ( D3h ) | A#2q ( E3h ) | B2q ( F#3h ) | E2q ( B2h ) | A2q ( E3h ) | A2q zh | Z4 | Z3 | A2h. |
+p2: p | D3q A3q zq | B2h zq | E3q B3q zq | A2h zq | F#2q D3q zq | G2h zq | A2h. | A2h. | A2h. | A2h. | Z | D2h. | mf zq D2q' A1q' | D1q'> zh | Z |

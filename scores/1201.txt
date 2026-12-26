@@ -1,0 +1,28 @@
+# idea: she knows only one thread; what looks like a web is the same tune spun at three speeds at once, and when it is whole the clock clears its throat
+# plan: 0 the twelfth stroke still hums; two quick starts, both torn; 8.1 plucked violin, E dorian, the whole reel; 15.6 cello, the long frame threads; 23 the piano has the reel, the violin runs spokes; 30.7 the spiral: threes against four, G major, the bass sinks step by step; 41.9 all three threads, E minor, then a light fourth: A major; 51 whole; nobody breathes; 52.9 the bell; first notes again
+# tune: a leap of a fifth, a curl, and a climb to a note that hangs by a thread; then it lets itself down
+key E dorian
+meter 4/4
+tempo 128
+start 0.6
+hit 30.7 = 17.1
+hit 51.0 = 28.1
+ped beat
+chords: | Em | Em | Em | Em | Em | A | G D | Em | G | A | C D | Em | Em | A | G D | Em | G | D/F# | Em | D | C | G/B | Am7 | B7 | Em | A | C D | N | Em | Em6 |
+v: mf | zq E4q' B4e' A4e' ( B4e C#5e | D5q'> ) zh. | E4q' B4e' A4e' ( B4e C#5e ) D5q' | C#5e' A4e' E5q'> zh |
+v: mf | E4q' B4e' A4e' ( B4e C#5e ) D5q' | C#5e' A4e' E5q.> D5e' C#5q' | B4q' D5e' B4e' ( A4e G4e ) F#4q' | G4e' F#4e' E4q'> zq ( E4e F#4e ) |
+v: mf | G4q' D5e' B4e' ( D5e E5e ) G5q' | E5e' C#5e' A5q.> G5e' E5q' | G5q' E5e' C5e' ( A4e B4e ) F#4q' | G4e' F#4e' E4q'> zh |
+v: p | ze E5e' zq B4e' E5e' zq | ze E5e' C#5e' ze zh | ze D5e' zq F#5e' D5e' zq | zq B4e' E5e' zh |
+v: mp | B4e' D5e' G5e' B4e' D5e' G5e' ze D5e' | A4e' D5e' F#5e' A4e' D5e' F#5e' ze D5e' | G4e' B4e' E5e' G4e' B4e' E5e' ze B4e' | F#4e' A4e' D5e' ze zh | cresc E4e' G4e' C5e' E5e' G4e' C5e' ze E5e' | D4e' G4e' B4e' D5e' G4e' B4e' ze G5e' | C5e' E5e' A5e' C5e' E5e' A5e' ze G5e' | F#5e' D#5e' B4e' ze F#5e' D#5e' B4q' |
+v: f | E4q' B4e' A4e' ( B4e C#5e ) D5q' | C#5e' A4e' E5q.> D5e' C#5q' | G5q' E5e' C5e' ( A4e B4e ) F#4q' | Z | p zh E4q' B4e' A4e' | B4q' zh. |
+s: p | Z8 | mp ( B3h. D4q | C#4h E4h | E4q C4q D4h | B3h. ) zq | ( G3h B3h | A3h. C#4q | D4h A3h | B3h ) zh |
+s: p | ( D4h. B3q | A3h. F#3q | G3h. E3q | F#3h ) zh | cresc ( G3h E4h | D4h. B3q | C4h E4h | D#4h B3h ) | mf ( E4h. D4q | C#4h E4h | G4h F#4h | dim E4w_ | pp E4h. ) zq | Z |
+p: p | Z | zh [E3 G3 B3]q zq | Z | zh. [E3 G3 B3]q | zh [G3 B3]q' zq | zq [A3 C#4]q' zh | zq [B3 D4]q' zq [A3 D4]q' | zh [G3 B3]q' zq |
+p: p | ze [B3 D4]e' zq zh | ze [C#4 E4]e' zq [C#4 E4]q' zq | ze [C4 E4]e' zq [A3 D4]q' zq | zh ze [G3 B3]e' [G3 B3]q' |
+p: mf | E4q' B4e' A4e' ( B4e C#5e ) D5q' | C#5e' A4e' E5q.> D5e' C#5q' | B4q' D5e' B4e' ( A4e G4e ) F#4q' | G4e' F#4e' E4q'> zq mp ( D5e E5e ) |
+p: mp | ( G5q. E5e D5q B4q ) | ( A4q. B4e D5h ) | ( E5q. D5e B4q G4q ) | ( A4h. ) ( B4e D5e ) | cresc ( E5q. G5e C5q E5q ) | ( D5q. B4e G5h ) | ( E5q. G5e A5q C6q ) | B5e' A5e' F#5e' D#5e' B4q' zq |
+p: mf | zq [G4 B4]e' ze zq [G4 B4]e' ze | zq [A4 C#5]e' ze zq [A4 C#5]e' ze | zq [G4 C5]e' ze [F#4 D5]q' zq | Z | pp [E3 G3 B3]h_ [E3 G3 B3]q zq | ~[G3 C#4 E4]h. zq |
+p2: p | [E1 E2]q zh. | Z | pp [E1 E2]q zh. | Z | p E2q' zq B2q' zq | A1q' zq E2q' zq | G2q' zq D2q' zq | E2q' zq zh |
+p2: p | G2q' zq B2q' zq | A2q' zq E2q' zq | C2q' zq D2q' zq | E2q' B1q' E2q' zq | E2q' G2e' B2e' E2q' zq | A2q' E2q' C#2q' zq | G2q' zq D2q' F#2q' | E2q' zq B1q' zq |
+p2: p | G2q' zq D3q' zq | F#2q' zq D3q' zq | E2q' zq B2q' zq | D2q' zq A2q' zq | cresc C2q' G2q' C3q' zq | B1q' G2q' D3q' zq | A1q' E2q' C3q' G2q' | B1q' F#2q' B1e' B1e' zq |
+p2: mf | E2q' B2q' G2q' E2q' | A2q' E2q' C#3q' A2q' | C3q' G2q' D2q' F#2q' | Z | p [E1 E2]h._ [E1 E2]q | pp [E1 B1]h. zq |

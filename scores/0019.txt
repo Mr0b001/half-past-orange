@@ -1,0 +1,32 @@
+# idea: the tune goes round with one note that sticks out at the end of every bar; at the spin that note is suddenly missing, and when the drum stops it falls out of the door alone
+# plan: 0 flute, sly, the odd note on beat four; 8 the bassoon twin sings, the flute has only the odd note; 16 the meeting, low, whispering; 24 suds, the tune afloat in A flat major; 32 the spin: the twins chase each other half a bar apart and nobody sings the odd note; 51.6 stop, it drops out; the twin sings the bar and waits for it
+# tune: two steps up, a hop back, a breath, and one note that does not belong to the pair
+key E minor
+transpose 1
+meter 4/4
+tempo 122
+start 0.5
+hit 32.0 = 17.1
+hit 51.6 = 28.1
+chords: | Em | B7 | C | F#m7b5 B7 | Em | B7 | C | Am6 B7 | Cm | G7/B | Ab | D7 | G | Em7 | Am7 | D7 B7 | Em | B7 | C | Am B7 | Gm | D7 | Eb | Cm D7 | F#m7b5 | B7 | B7 | N | N | Em |
+f: mf | ( E5e F#5e ) G5e' E5e' zq B5q'> | ( A5e G5e ) F#5e' D#5e' zq B4q'> | ( C5e E5e ) G5e' E5e' zq C6q'> | ( A5e F#5e C5e A4e ) B4q' D#5q' | mp zh zq B5q'> | zh zq B4q'> | zh zq C6q'> | ( A5e F#5e E5e C5e ) B4q' E5q' |
+f: p | Z | zh zq F5q'> | Z | zh zq ( D5e F#5e |
+f: mp | A5h ) ( G5q. D5e | E5q. G5e B4q' ) zq | ( C5q. D5e E5q G5q | F#5q. A5e D#5q' ) zq |
+f: f | ( E5e F#5e ) G5e' E5e' zh | ( A5e G5e ) F#5e' D#5e' zh | ( C5e E5e ) G5e' E5e' zh | ( A5e E5e C5e E5e ) ( F#5e D#5e ) B4q' | ( G5e A5e ) Bb5e' G5e' zh | ( C6e Bb5e ) A5e' F#5e' zh | ( G5e Bb5e ) Eb5e' G5e' zh | ( Eb5e D5e C5e Eb5e ) ( F#5e A5e ) D5q' | cresc ( E5e F#5e ) A5e' E5e' zq ( C5e E5e ) | ( D#5e F#5e ) A5e' F#5e' zq ( D#5e F#5e ) | f ( B5e A5e ) F#5e' D#5e' ( A5e F#5e ) D#5e' B4e' |
+f: p | zh ( B5e E5e ) B4q' | Z | Z |
+r: mf | Z3 | zh zq ( B2e D#3e ) | f ( E3e F#3e ) G3e' E3e' zh | ( A3e G3e ) F#3e' D#3e' zh | ( C3e E3e ) G3e' E3e' zh | ( C4e A3e F#3e E3e ) D#3q' E3q' |
+r: p | ( C3q. D3e ) Eb3q' G3q'> | ( F3e Eb3e ) D3e' B2e' zh | ( Ab2q. C3e ) Eb3q' Ab3q'> | ( F#3e E3e D3e C3e ) A2q' zq |
+r: p | Z | zh zq ( G3e B3e | C4q' ) zq zh | zh zq ( B2e D#3e' ) |
+r: mp | zh ( E3e F#3e ) G3e' E3e' | zh ( A3e G3e ) F#3e' D#3e' | zh ( C3e E3e ) G3e' E3e' | zh ( D#3e F#3e ) B2q' | zh ( G3e A3e ) Bb3e' G3e' | zh ( C4e Bb3e ) A3e' F#3e' | zh ( G3e Bb3e ) Eb3e' G3e' | zh ( F#3e A3e ) D3q' | cresc zh ( E3e F#3e ) A3e' E3e' | zh ( D#3e F#3e ) A3e' F#3e' | f ( D#3e F#3e ) A3e' F#3e' B2q' zq |
+r: p | Z | zq ( E3e F#3e ) G3e' E3e' zq | Z |
+# the drum
+p: p | ze [G4 B4]e' ze [G4 B4]e' zh | zq [A4 B4]q' zh | ze [E4 G4]e' ze [E4 G4]e' zh | [E4 A4]q' zq [D#4 A4]q' zq | zq [G4 B4]q' ( B4e E5e' ) zq | zq [F#4 A4]q' ( A4e D#5e' ) zq | zq [E4 G4]q' ( G4e C5e' ) zq | [E4 A4]q' zq [D#4 A4]q' zq |
+p: pp | zq [Eb4 G4]q' zh | zq [D4 F4]q' ( B4e D5e' ) zq | zq [C4 Eb4]q' zh | zq [C4 F#4]q' zh |
+p: p | ze ( B4e D5e G5e' ) zh | ze ( G4e B4e D5e ) G5q' zq | ze ( E4e G4e C5e' ) zh | ze ( F#4e A4e C5e' ) ( B4e A4e F#4q' ) |
+p: p | zq [G4 B4]q' zh | zq [D#4 A4]q' zh | zq [E4 G4]q' zh | [E4 A4]q' zq [D#4 A4]q' zq | zq [G4 Bb4]q' zh | zq [F#4 C5]q' zh | zq [G4 Bb4]q' zh | [Eb4 G4]q' zq [F#4 C5]q' zq | cresc zq [E4 A4]q' zq [E4 A4]q' | zq [D#4 A4]q' zq [D#4 A4]q' | [D#4 A4]q' [D#4 A4]q' [F#4 A4]q' zq |
+p: pp | Z2 | zq ~[E4 G4]h zq |
+b: mp | E2q' zq B1q' zq | F#2q' zq B1q' zq | C2q' zq G2q' zq | F#2q' zq B1q' zq | E2q' zq B1q' zq | F#2q' zq B1q' zq | C2q' zq G2q' zq | A1q' zq B1q' E2q' |
+b: p | C2q' zq zq C2q' | B1q' zq zq G1q' | Ab1q' zq zq Eb2q' | D2q' zq A1q' zq | G1q. D2e G2q zq | E2q. B1e E2q zq | A1q. E2e G2q zq | D2q zq B1q' zq |
+b: mp | E2q' zq B1q' zq | F#2q' zq B1q' D#2q' | C2q' zq G1q' zq | A1q' C2q' B1q' D#2q' | G2q' zq D2q' zq | A1q' zq D2q' F#2q' | Eb2q' zq Bb1q' zq | C2q' G1q' D2q' A1q' | cresc F#2q' C2q' A1q' C2q' | B1q' D#2q' F#2q' D#2q' | B1q' zq B1q' zq |
+b: p | mp E1q' zq zh | Z | E2q' zq zh |
+# heard: a pair goes round and round with a third one in tow, there is a whispered vote, a wild spin, and then one single sock drops out

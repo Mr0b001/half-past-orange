@@ -1,0 +1,37 @@
+# idea: he gives a whole opera evening between two soap bubbles; the neighbours' tap is the only critic, and he sings the encore before anybody asks
+# plan: 0 strumming piano, a tarantella song in E, bassoon as tenor, the flute is the water that applauds; 20.5 the high note, C major, he pushes it up in three goes while the drops race down; 26.5 the flute steals the song, he hums along under it; 34.5 the drain gurgles; 41 cold! F minor, his teeth sing the tune on one note; 46 the tap creeps back in semitones; 48.9 warm, the song with everything; 53 the water stops, two drops; 55.5 the encore starts all the same
+# tune: rocking on the fifth, down and up a third, a clap; the same a step lower; then it runs up to the octave and tumbles home
+key E major
+meter 12/8
+tempo 184
+start 0.4
+hit 20.5 = 11.1
+hit 41.0 = 21.1
+hit 48.9 = 25.1
+hit 55.5 = 28.4
+chords: | E | E | B7 | E | E | A | E/B | F#m7 B7 | E | G7 | C | Am | F#m7b5 B7 | E | B7 | E C#7 | F#m7 B7 | E | Am6 | B7 | Fm | Db | C7 | G7 B7 | E | F#m7 B7 | N | E |
+# the tenor
+r: mf | zh. zq. zq B3e' | B3q G#3e B3q C#4e B3q.'> zq A3e' | A3q F#3e A3q B3e A3q.'> zq G#3e' | G#3q E3e G#3q B3e ( E4q. D#4q C#4e ) | B3q.'> zq. zq. zq B3e' | C#4q A3e C#4q E4e C#4q.'> zq C#4e' | B3q G#3e B3q E4e B3q.'> zq G#3e' | ( F#3q G#3e ) A3q' C#4e' ( B3q A3e ) F#3q' D#3e' | E3q.'> zq. zh. |
+r: mf | cresc zq. zq D3e' ( G3q B3e ) D4q' F4e' |
+r: f | ( E4q. F4q F#4e G4q.'> ) zq E4e' | ( E4q. F4q F#4e G4q.'> ) zq G4e' | ( F#4q E4e ) C4q' A3e' ( B3q A3e ) F#3q' D#3e' |
+r: mp | E3q.' zq. zq G#3e' G#3q.' | zq A3e' A3q.' zq F#3e' F#3q.' | E3q' G#3e' B3q.' ( E#3q G#3e ) C#4q.' | ( A3q F#3e ) C#3q' E3e' D#3q.' zq. | E3q.' zq. zh. | pp zq. ( C3e B2e A2e ) zq. ( F#3e E3e C3e ) | zq. ( B2e A2e F#2e ) zh. |
+r: mf | ze C4e' C4e' ze C4e' C4e' ze C4e' C4e' Db4q' C4e' | ze Db4e' Db4e' ze Db4e' Db4e' ze Db4e' Bb3e' Ab3q.' | p ze G3e' G3e' ze Ab3e' Ab3e' ze Bb3e' Bb3e' C4q.' | cresc zq B2e' zq C3e' zq C#3e' ( D#3e F#3e B3e ) |
+r: f | B3q G#3e B3q C#4e B3q.'> zq C#4e' | ( C#4q A3e ) C#4q' E4e' ( D#4q C#4e ) B3q' A3e' | G#3q.'> zq. zh. | p Z |
+# the water
+f: p | Z | zh. zq. ( B5e G#5e E5e ) | zh. zq. ( A5e F#5e D#5e ) | Z | ze ( E5e G#5e B5q ) G#5e' ( C#6e B5e G#5e ) E5q.' | Z | zh. zq. ( E5e G#5e B5e ) | Z | zq. ( E6e B5e G#5e ) ( C#6e A5e F#5e ) zq. | ( G5e F5e D5e ) B4q.' zh. |
+f: mp | zh. ( G6e E6e C6e G5e E5e C5e ) | zh. ( E6e C6e A5e E5e C5e A4e ) | Z |
+f: mf | B5q G#5e B5q C#6e B5q.'> zq A5e' | A5q F#5e A5q B5e A5q.'> zq G#5e' | G#5q E5e G#5q B5e ( E6q. C#6q G#5e ) | ( A5q G#5e ) F#5q' E5e' ( D#5q F#5e ) A5q' F#5e' | E5q.' zq. mf ( B5e G#5e E5e ) zq. | zq. ( A5e F#5e E5e ) zh. | ( D#5e C#5e B4e ) zq. zh. |
+f: f | C6q'> Ab5e' zq. zh. | mp zh. zq. F5e' ze Ab5e' | Z | Z |
+f: mf | zq. zq E5e' ( G#5e B5e E6e ) B5q.' | zq. ( A5e C#6e E6e ) zq. ( F#5e A5e D#6e ) | B5e' G#5e' E5e' zq. p zh. | Z |
+# the strumming
+p: p | ze [G#4 B4]e' [G#4 B4]e' ze [G#4 B4]e' [G#4 B4]e' zh. | ze [G#4 B4]e' [G#4 B4]e' zq. ze [G#4 B4]e' ze zq. | ze [F#4 A4]e' ze zq. ze [F#4 A4]e' [F#4 A4]e' zq. | ze [G#4 B4]e' [G#4 B4]e' ze [G#4 B4]e' ze [G#4 B4]q.' zq. | zq [G#4 B4]e' zq [G#4 B4]e' zh. | ze [A4 C#5]e' [A4 C#5]e' zq. zq [A4 C#5]e' zq. | ze [G#4 B4]e' ze zq. ze [G#4 B4]e' [G#4 B4]e' zq. | [E4 A4]q.' zq. [D#4 A4]q.' zq. | [G#4 B4 E5]q.' zq. zh. | cresc zh. ze [F4 B4]e' [F4 B4]e' ze [F4 B4]e' ze |
+p: mp | ze [G4 C5]e' [G4 C5]e' ze [G4 C5]e' [G4 C5]e' zh. | ze [A4 C5]e' [A4 C5]e' ze [A4 C5]e' [A4 C5]e' zh. | [E4 A4]q.' zq. [D#4 A4]q.' zq. |
+p: p | ze [G#4 B4]e' [G#4 B4]e' zq. ze [G#4 B4]e' ze zq. | ze [F#4 A4]e' [F#4 A4]e' zq. zh. | zh. ze [E#4 B4]e' [E#4 B4]e' zq. | [E4 A4]q.' zq. [D#4 A4]q.' zq. | pp ( B4e G#4e B4e E4q. ) zh. | ( A4e F#4e C4e ) zq. zh. | ( A4e F#4e D#4e ) zq. ( D#4e A3e F#3e ) zq. |
+p: mf | [Ab4 C5 F5]q'> ze zq. p ( C6e Db6e C6e Db6e C6e Db6e ) | ( Ab5e Bb5e Ab5e ) zq. zh. | ze [E4 Bb4]e' [E4 Bb4]e' zq. zq. ( G5e Ab5e G5e ) | zq [F4 B4]e' zq [F4 B4]e' cresc zq [F#4 A4]e' zq. |
+p: mp | ze [G#4 B4]e' [G#4 B4]e' ze [G#4 B4]e' [G#4 B4]e' ze [G#4 B4]e' [G#4 B4]e' zq. | ze [A4 C#5]e' [A4 C#5]e' zq. ze [A4 D#5]e' [A4 D#5]e' zq. | [G#4 B4 E5]q.'> zq. pp zq. G#5q.' | zq. p B4q G#4e B4q C#5e B4q.' |
+p2: p | E2q. B2q. E2q. B2q. | E2q. B2q. G#2q. zq. | F#2q. B2q. D#2q. B1q. | E2q. B2q. G#2q. E2q. | E2q. B1q. zq. G#2q. | A2q. E2q. zq. E2q. | B1q. E2q. G#2q. E2q. | F#2q. C#2q. B1q. B1q. | E2q. zq. E2q. F#2q. | G2q. D2q. B1q. G1q. |
+p2: mp | C2q. G2q. C3q. G2q. | A1q. E2q. C3q. A2q. | F#2q. C2q. B1q. D#2q. |
+p2: p | E2q. B2q. G#2q. B2q. | F#2q. B2q. D#2q. B1q. | E2q. B2q. C#2q. G#2q. | F#2q. C#2q. B1q. F#2q. | E2q. zq. B1q. zq. | A1q. zq. F#2q. zq. | B1q. zq. zh. |
+p2: mf | F1q.'> zq. zh. | p Db2q.' zq. Db2q.' zq. | C2q.' zq. C2q.' zq. | G1q.' zq. B1q.' zq. |
+p2: mp | E2q. B2q. G#2q. E2q. | F#2q. C#2q. B1q. B1q. | E2q.'> zq. zh. | Z |
+# heard: a man sings a tarantella under the water, reaches for the high note, gets cold water, and gives an encore

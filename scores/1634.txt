@@ -1,0 +1,25 @@
+# idea: five hop in time, the sixth is always late: for half a minute the flute has nothing but one small late note, and when it is left alone it turns out to have the longest tune of all, for its own reflection
+# plan: 0 the row, piano, F major, bassoon waddles in front; each time the flute comes one beat too late, then two notes, then a stumble; 17 D minor, the row gets thinner, it walks away; 28 D flat, the flute alone sings, the piano sings the same tune upside down below; 38 it bows, the water bows; 41 mother: one note, twice; 43 F, a gallop, everybody; 51 six in time, and this time the mother is late
+# tune: five short hops, a hole, and one hop too late
+key F major
+meter 6/8
+tempo 106
+start 0.5
+hit 28.0 = 17.1
+hit 43.0 = 26.1
+chords: | F | F | Gm7 | C7 | Am | Dm | G7 | C7 | F | F7/Eb | Bb/D | Bbm/Db | Dm | A7 | Dm | A7 | Db | Gb/Db | Ab7/C | Db | Bbm | Ebm7 | Gbm6 | Ab7sus4 | N | F | Bb | C7 | A7/C# | Dm | Gm7 C7 | F | F |
+f: mf | Z | ze C6e'> zq. ze | Z | ze Bb5e'> zq. ze | zq. ze D6e'>* ze | zq. ze A5e' F5e' | Z | ze Bb5e' G5e' E5e' zq | Z | zq A5e' F5e' zq | Z | ze F5e' Db5e' Bb4e' zq | Z | p ze G5e' zq. ze | Z | pp ze E5e' zq. ze |
+f: p | zq. ( Ab4q Db5e | F5q.* Eb5q* Db5e | Gb5q. Eb5q C5e | mp Db5q F5e Ab5q. | Bb5q. Ab5q* F5e | Gb5q Eb5e Bb4q. | Bbb5q. Gb5q Eb5e | p Db5q. C5q.* ) | zq. ze C5e' ze |
+f: f | C5e' F5e' A5e' C6e' A5e' ze | D6e' Bb5e' F5e' D5e' F5e' ze | E5e' G5e' Bb5e' C6e' Bb5e' ze | ze A5e' G5e' E5e' C#5e' E5e' | ( F5q. A5q D6e | mf Bb5q. G5q E5e ) | C5e' A4e' C5e' F5e' A5e' C6e' | Z |
+r: mp | F2q' C3e' F3q' C3e' | zq. F2q' ze | G2q' D3e' G3q' D3e' | zq. C3q' ze | A2q' E3e' A3q' E3e' | D3q' ze zq. | G2q' D3e' ( F3q D3e ) | zq. C3q' ze |
+r: mf | ( F3q. A3q C4e | Eb4q. ) C4q' A3e' | ( D4q. Bb3q F3e | Db4q. ) Bb3q' ze | p ( A3q. F3q D3e | C#3q. ) E3q' ze | ( D3q. A2q. ) | Z |
+r: pp | Z4 | Z3 | zq. zq. | mf ( C3q E3e ) G3q' ze |
+r: f | F3q' C3e' A3q' F3e' | Bb3q' F3e' D3q' F3e' | C3q' G3e' E3q' G3e' | C#3q' G3e' A3q' E3e' | ( D3q. F3q A3e | mf G3q. E3q C3e ) | Z | ze F2e' zq. ze |
+p: mf | C5e' A4e' C5e' D5e' F5e' ze | A4e' zq zq. | Bb4e' G4e' Bb4e' D5e' F5e' ze | E5e' zq zq. | C5e' A4e' C5e' E5e' ze G5e' | F5e' zq zq. | B4e' D5e' F5e' ze G5e' F5e' | E5e' zq zq. |
+p: p | ze [F4 A4]e' ze zq [F4 A4]e' | ze [F4 A4]e' ze zq. | ze [F4 Bb4]e' ze zq [F4 Bb4]e' | ze [F4 Bb4]e' ze zq. | mf A4e' F4e' A4e' D5e' ze ze | mp C#5e' zq zq. | A4e' F4e' A4e' ze zq | p G4e' E4e' ze zq. |
+p: pp | zq. ( F4q Db4e | Bb3q. Db4q Eb4e | C4q. Eb4q Gb4e | F4q Db4e Ab3q. | Db4q. F4q Ab4e | Gb4q Bb4e Eb4q. | Eb4q. Gb4q Bbb4e | Ab4q. Gb4q. ) | mf zq. ze [E4 Bb4]e' [E4 Bb4]e' |
+p: mf | ze [F4 A4]e' [F4 A4]e' ze zq | ze [F4 Bb4]e' [F4 Bb4]e' ze zq | ze [E4 Bb4]e' [E4 Bb4]e' ze zq | A4e' C#5e' E5e' zq. | ze ( A4e D5e F5q. ) | ze [F4 Bb4]e' zq [E4 Bb4]e' ze | C5e' A4e' C5e' D5e' F5e' A5e' | [F4 A4 C5]e' zq zq. |
+p2: p | F2e' ze [A3 C4]e' zq. | F2e' ze [A3 C4]e' ze [A3 C4]e' ze | G2e' ze [Bb3 D4]e' zq. | C2e' ze [Bb3 E4]e' ze [Bb3 E4]e' ze | A2e' ze [C4 E4]e' zq. | D2e' ze [A3 D4]e' ze [A3 D4]e' ze | G2e' ze [B3 D4]e' zq. | C2e' ze [Bb3 E4]e' ze [Bb3 E4]e' ze |
+p2: p | F2q. C3q. | Eb2q. C3q. | D2q. F2q. | Db2q. F2q. | D2e' ze A3e' zq. | A2e' ze [G3 C#4]e' zq. | D2e' ze A3e' zq. | A1e' zq zq. |
+p2: pp | Db2e Ab2e F3e Ab3q. | Db2e Bb2e Gb3e Bb2q. | C2e Ab2e Gb3e Ab2q. | Db2e Ab2e F3e Db3q. | Bb1e F2e Db3e F3q. | Eb2e Bb2e Gb3e Bb2q. | Gb1e Eb2e Bb2e Eb3q. | Ab1q. Eb2q. | Z |
+p2: mf | F2e' ze C3e' A2q' ze | Bb1e' ze F2e' D3q' ze | C2e' ze G2e' E3q' ze | C#2e' ze A2e' G3q' ze | D2q' A2e' F3q' A2e' | G2q' D3e' C2q' G2e' | F2q' C3e' A2q' C3e' | F2e' zq zq. |

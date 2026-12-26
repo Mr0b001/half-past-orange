@@ -1,0 +1,25 @@
+# idea: arm, arm, breath: the tune never lands, every phrase hands its last note to the next stroke; when she does stop, everybody waits for the sinking, and the water carries her
+# plan: 0 flute swims in A minor over running water, slivers of moon in the piano; 22.3 a gull asleep in the way: the piano steers round it half a step higher, the gull mumbles two notes; 33.2 she stops: the water stands, F major, the same tune at half speed on her back, light falls on her; 46.6 strokes again, the piano one breath behind; 54.8 two strokes and gone, not landed
+# tune: long-short, long-short, up and breathe: two arms and the head out of the water
+key A minor
+transpose 1
+meter 9/8
+tempo 99
+start 0.5
+hit 33.2 = 13.1
+hit 46.6 = 18.1
+chords: | Am | E7/G# Am | Am/C Dm | E7 | C | F Am/E | Dm | E7 | Bbm | F7 Bbm | F7 | E7 | F | Dm7 | Bbmaj7 | Bbm6 | E7 | Am | F | E7 | Am |
+f: mf | ( A4q E4e C5q A4e E5q. ) | ( D5q C5e B4q C5e A4q' ) E4e | ( A4q E4e C5q A4e F5q. ) | ( E5q D5e C5q D5e B4q' ) ze | ( C5q G4e E5q C5e G5q.> ) | ( F5q E5e C5q D5e E5q' ) C5e | ( A4q B4e C5q D5e F5q. ) | ( E5q D5e B4q. G#4q' ) ze |
+f: pp | zq. zq. zq ( F5e | Gb5q.* F5q' ) ze zq. | mp ( A4q F4e C5q A4e Eb5q. ) | dim ( D5q B4e G#4q B4e E4q' ) ze |
+f: p | Z | zq. ( C5q. A4q. | F5q. ) zq. zq E5e | ( Db5q. G5q. F5q. | E5q. D5q ) ze zq E4e |
+f: mf | ( A4q E4e C5q A4e E5q. ) | ( F5q E5e C5q D5e A5q.> ) | dim ( G#5q E5e D5q B4e C5q' ) ze | p ( A4q E4e C5q' ) ze zq. |
+p: pp | zq. zq. zq ( A5e | C6e B5e E5e ) zq. zq. | zq. zq. ze ( D6e A5e ) | zq. zq. ( E5e G#5e B5e ) | zq. zq. ze ( E6e C6e | A5q' ) ze zq. zq. | zq. zq. ( D5e F5e A5e | B5q' ) ze zq. ze ( D5e E5e ) |
+p: mp | ( Bb4q F4e Db5q Bb4e F5q. ) | ( Eb5q Db5e C5q Db5e Bb4q' ) ze | pp zq. zq. ze ( A5e C6e | B5q' ) ze zq. zq. |
+p: pp | ~[F4 A4 C5 E5]h. zq. | zq. ze ( D6e C6e A5e F5q ) | zq. zq. ( D5e F5e A5e | Bb5q ) ze ( Bb5e G5e Db5e ) zq. | ~[G#4 B4]q. zq. zq. |
+p: p | zq. ( A5q E5e C6q A5e | C6q. ) zq. ze ( F5e A5e | B5q' ) ze zq. zq. | zq. zq. pp [C5 E5]q. |
+p2: p | A2e E3e C4e E3e A3e C4e zq ( E3e | G#2e E3e B3e A2e E3e C4e ) zq. | C3e E3e A3e D3e A3e D4e zq ( A3e | E2e B2e G#3e B3e G#3e D4e ) zq. | C3e G3e C4e G3e C4e E4e zq ( G3e | F2e C3e A3e E2e C3e A3e ) zq. | D2e A2e F3e A3e F3e D4e zq A2e | E2e B2e G#3e D4e B3e G#3e E3q. |
+p2: p | Bb2e F3e Db4e F3e Bb3e Db4e zq F3e | F2e C3e A3e Bb2e F3e Db4e zq. | F2e C3e A3e Eb4e C4e A3e zq C3e | E2e B2e G#3e D4e B3e G#3e zq. |
+p2: pp | F2h. zq. | ( D2e A2e F3e C4q. ) zq. | ( Bb1e F2e D3e A3q. ) zq. | ( Bb1e F2e Db3e G3q. ) zq. | ( E2e B2e G#3e D4e B3e G#3e ) zq. |
+p2: mp | A2e E3e C4e E3e A3e C4e zq E3e | F2e C3e A3e C4e A3e F3e zq C3e | E2e B2e G#3e D4e B3e G#3e zq. | p A2e E3e C4e zq. zq. |
+b: p | A1q. zq. zq. | Z | zq. D2q. zq. | E2q. zq. zq. | C2q. zq. zq. | F1q. zq. zq. | D2q. zq. A1q. | E1q. zq. zq. | Bb1q. zq. F2q. | F1q. Bb1q. zq. | F2q. zq. zq. | E2q. zq. B1q. | F1q. zq. zq. | Z4 | mp A1q. zq. E2q. | F1q. zq. C2q. | E1q. zq. zq. | p A1q. zq. zq. |
+# heard: long strokes through dark water, a detour round something asleep, she stops and is carried, then swims on out of hearing

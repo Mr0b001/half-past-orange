@@ -1,0 +1,24 @@
+# idea: she trots off with the left half of every phrase; the right half, two falling notes in the flute, calls after her from the doorstep and is never fetched
+# plan: 0 bassoon on tiptoe through the gardens, D minor, steps in the bass; 14.6 a window: nobody breathes, only a heart; 18.2 past the sleepers, piano very high on its toes, F; 27.1 off she runs: tune at full trot; 34 over the lawns, flute sings along, B flat; 43 the wall: a leap to E flat, landing; 49 the den, D major; 50.9 the slipper drops on the others; 55.4 the right one calls once more
+# tune: three quick paws and a stand, two notes of sniffing; then it tumbles down and lacks its last beat
+key D minor
+transpose 1
+meter 4/4
+tempo 132
+start 0.5
+hit 14.6 = 9.1
+hit 27.1 = 16.1
+hit 49.0 = 28.1
+chords: | Dm | A7 | Dm | F A7 | Gm | Dm | Bb | A7 | N | N | F | C7 | F D7 | Gm | A7 | Dm | A7/E | Dm/F | Bb A7 | Bb | F/A | Gm C7 | F | Dm | Eb | A7 | A7 | D | D | G/D D | D |
+r: mf | D3e' F3e' A3q'> zq ( G#3e A3e ) | Bb3e' A3e' G3e' E3e' C#3q' zq | D3e' F3e' A3q'> zq ( C#4e D4e ) | ( E4e. D4s ) C4e' A3e' E3q' zq | G3e' Bb3e' D4q'> zq ( C#4e D4e ) | F4e' D4e' A3e' F3e' D3q' zq | D3e' F3e' Bb3q'> zq ( A3e Bb3e ) | dim C#4e' A3e' G3e' E3e' A2q' zq | Z5 | Z | mp cresc zh ( A2e B2e ) C#3e' E3e' |
+r: f | D3e' F3e' A3q'> D4e' A3e' ( G#3e A3e ) | Bb3e' A3e' G3e' E3e' C#3q' ( E3e A3e ) | D4e' A3e' F3e' A3e' D4q'> ( C#4e D4e ) | ( F4e. E4s ) D4e' Bb3e' A3q' zq | mp Bb2q' zq D3e' F3e' Bb3q' | A3q' F3e' C3e' zh | zq G3e' Bb3e' zq E3e' G3e' | A3e' F3e' C3e' A2e' zh | mf D3e' F3e' A3q'> zq ( G#3e A3e ) | ( Bb3e G3e ) Eb3q' zh | zq ( E4s C#4s A3s G3s E3q'> ) zq | dim C#3e' E3e' A2q' zh |
+r: p | ( F#3q. E3e D3q ) zq | Z | D3e' G3e' B3q'> zq ( G#3e A3e ) | F#3q' zq zh |
+f: p | Z | zh zq ( E5e A4e' ) | Z | zh zq ( E5e A4e' ) | Z | zh zq ( F5e A4e' ) | Z | zh zq ( E5e A4e' ) | Z | mp zh ( E5q A4q ) | Z5 |
+f: mp | Z | zh zq ( E5e A4e' ) | Z | zq zq ( A4e B4e C#5e E5e ) | mf ( D5q. Eb5e F5q Bb5q | A5q. G5e F5q C5q ) | ( D5q Bb4e D5e ) ( C5q E5e G5e | F5q' ) zq ( C5e D5e E5e G5e ) | zq A5e' F5e' D5q' ( F5e A5e | cresc G5e Bb5e D#6q'> ) zh | Z | mp zh zq ( E5e A4e' ) | Z | Z | Z | pp zh ( E5q A4q ) |
+p: p | zh zq A4q' | zq [G4 C#5]e' ze zh | zh zq A4q' | zq [F4 C5]e' ze [G4 C#5]q' zq | zh zq [G4 D5]q' | zq [F4 A4]e' ze zh | zh zq [F4 D5]q' | zq [E4 G4]e' ze C#5q' zq | Z2 |
+p: p | F5e' A5e' C6q'> zq ( B5e C6e ) | Bb5e' G5e' E5e' C5e' E5q' zq | F5e' A5e' C6q'> zq ( F#5e A5e ) | Bb5e' G5e' D5e' Bb4e' G4q' zq | zq [E4 G4]e' ze zq [G4 C#5]q' |
+p: mp | ze [F4 A4]e' zq zh | ze [G4 C#5]e' zq ze G4e' zq | ze [F4 A4]e' zq ze D5e' zq | ze [F4 D5]e' zq ze [E4 G4]e' zq | p ze ( D4e F4e Bb4e ) zh | ze ( C4e F4e A4e ) zh | ze ( D4e G4e Bb4e ) ze ( E4e G4e Bb4e ) | ze ( F4e A4e C5e ) A4q' zq | ze [F4 A4]e' zq ze [F4 D5]e' zq | [G4 Bb4 Eb5]e' ze zq zh | zh [E4 G4 C#5]q' zq | p ze [E4 G4]e' ze [E4 G4]e' zh | pp ~[A3 D4 F#4]h. zq | Z | ze [B3 D4]e' ze [B3 D4]e' ze [A3 D4]e' zq | ~[A3 D4 F#4]h. zq |
+p2: p | Z8 | Z2 | zq F3q' zq C4q' | zq C3q' zq G3q' | zq F3q' zq D3q' | zq G3q' zq Bb2q' | Z | Z4 | Bb2h. zq | A2h. zq | G2h C3h | F2h. zq | Z4 | [D2 A2]h. zq | mf [D2 A2]q'> zq zh | p [D2 G2]q zq [D2 A2]q zq | [D2 A2]h. zq |
+b: mp | D2q' zq A1q' zq | C#2q' zq A1q' E2q' | D2q' zq F2q' zq | F2q' C2q' A1q' C#2q' | G1q' zq D2q' zq | F2q' zq D2q' A1q' | Bb1q' zq F2q' zq | A1q' zq A1q' zq | pp zq D2e' D2e' zh | zq D2e' D2e' zq D2e' D2e' | p F2q' zh. | E2q' zh. | F2q' zq D2q' zq | G2q' zh. | A1q' A1q' B1q' C#2q' |
+b: mf | D2q' zq A1q' F2q' | E2q' zq A1q' zq | F2q' zq A2q' F2q' | Bb2q' Bb1q' A1q' E2q' | Bb1q' zq D2q' zq | A1q' zq F2q' zq | G2q' zq C2q' E2q' | F2q' zq A1q' zq | D2q' zq F2q' D2q' | Eb2q' zq zh | zh A1q'> zq | p A1q' zq E2q' zq | Z | mf D2q'> zh. | Z2 |
+# heard: a fox trots through the gardens with one slipper, freezes, runs, leaps the wall, drops it on the heap; the other slipper calls after her

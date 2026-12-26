@@ -1,0 +1,25 @@
+# idea: the washing-up is a round without an end; the ring has the last word of every line, says it a little further away each time, and one day does not come back; then the line has a hole, and the answer comes up from the pipe
+# plan: 0 the wrist, F major; 2.2 cello sings the round, pizzicato rings at the end of each line; 15.5 piano has the round, the ring grows bold; 25.5 it slides by half steps; 28 off the finger: D flat, it circles alone in slow water, long cello note; 37.8 the plug, 41 two hands grab and miss; 46.4 down the hole; 48 the round once more with holes in it; 53 from below: yes
+# tune: three quick steps up, a rock on the top note, three quick steps back, a rock on the bottom one
+key F major
+meter 6/8
+tempo 108
+start 0.5
+hit 28.0 = 17.1
+hit 37.8 = 23.1
+hit 46.4 = 28.1
+chords: | F | F | Bb | Gm7 | C7 F | F7 | Bb | G7 | C7 | F | Bb | Gm7 | C7 F | A7 | Dm Db7 | C7 | Db | Gb/Db | Db | Bbm7 | Ebm7 | Ab7 | C7 | C7 | Dbdim7 | C7 | C7 | N | F | Bb | Gm7 C7 | N | F |
+s: mf | Z | ( F3e G3e A3e ) C4q' A3e' | ( Bb3e A3e G3e ) Bb3q' F3e' | ( D3e F3e G3e ) Bb3q' G3e' | ( G3e E3e C3e ) F3q' ze | ( F3e A3e C4e ) Eb4q' C4e' | ( D4e C4e Bb3e ) D4q' Bb3e' | ( B3e D4e F4e ) D4q' B3e' | ( C4e Bb3e G3e E3q' ) ze |
+s: p | ( A3q. C4q. | D4q. Bb3q. | G3q. Bb3q. | Bb3q. A3q. ) | mp ( C#4e B3e A3e ) G3q' E3e' | ( F3e G3e A3e ) Ab3q' F3e' | G3q' ze zq. |
+s: p | ( F3h. | Gb3h. | Ab3q. F3q. | Db4h Ab3q | Gb3q. Bb3q. | C4q. Gb3q. ) | Z | mf ( C3s E3s G3s Bb3s C4e' ) zq. | f ( E3s G3s Bb3s Db4s E4e'> ) zq. | mp ( G3e Bb3e C4e Bb3e G3e E3e ) | f ( C4s D4s E4s F4s G4e'> ) zq. | Z |
+s: mp | ( F3e G3e A3e ) C4q' ze | ( Bb3e A3e G3e ) Bb3q' ze | ( D3e F3e G3e ) ( E3q C3e' ) | Z | pp F3h. |
+v: mp | Z | Z | zq. zq F5e' | Z | zq. zq A4e' | Z | zq. ze F5e' D5e' | Z | zq. ze Bb4e' C5e' | F5q' A5e' zq. | ze D5e' F5e' zq. | zq. ze D5e' G5e' | E5q' G5e' F5e' ze C5e' | ze E5e' A5e' ze C#5e' E5e' | mf D5q' F5e' Ab5q' F5e' | E5e' Eb5e' D5e' Db5e' C5e' B4e' |
+v: mp | Ab4e' ze Db5e' F5e' ze Eb5e' | Db5e' ze Bb4e' Gb4q' ze | Ab4e' ze Db5e' F5e' ze Ab5e' | F5e' ze Db5e' Bb4q' ze | p Gb4e' ze Bb4e' Eb5e' ze Db5e' | C5e' ze Ab4e' Gb4q' ze | Z | mp zq. ze G5e' E5e' | zq. ze Bb5e' G5e' | zq zq zq | mf zq. ze C6e' Bb5e' | ( G5s E5s C5s Bb4s G4s E4s ) C4e' G3e' ze | Z4 | Z |
+p: p | ze [A3 C4]e' ze ze [A3 C4]e' ze | ze [A3 C4]e' ze zq. | ze [D4 F4]e' ze ze [D4 F4]e' ze | ze [Bb3 F4]e' ze zq. | ze [Bb3 E4]e' ze [A3 C4]q' ze | ze [A3 Eb4]e' ze ze [A3 Eb4]e' ze | ze [D4 F4]e' ze zq. | ze [F4 G4]e' ze ze [F4 G4]e' ze | [E4 Bb4]q' ze zq. |
+p: mf | ( F4e G4e A4e ) C5q' A4e' | ( Bb4e A4e G4e ) D5q' Bb4e' | ( D5e C5e Bb4e ) G5q' D5e' | ( E5e D5e C5e ) A4q' ze | p ze [E4 G4]e' ze ze [E4 G4]e' ze | ze [D4 F4]e' ze ze [Db4 F4]e' ze | [Bb3 E4]q' ze zq. |
+p: pp | ~[Db4 F4]h. | ~[Db4 Gb4]h. | ~[F4 Ab4]h. | ~[Db4 F4]h. | ~[Db4 Gb4]h. | ~[C4 Gb4]q. zq. | Z | mf zq. [E4 Bb4]e' zq | zq. [G4 Db5]e' zq | p zq [E4 G4]e' zq [E4 G4]e' | zq. [Bb4 E5]e' zq | Z |
+p: p | ze [A3 C4]e' ze zq. | ze [D4 F4]e' ze zq. | ze [Bb3 F4]e' ze [Bb3 E4]q' ze | Z | zq. pp [A3 C4]q. |
+p2: p | F2q C3e F2q C3e | F2q C3e F2q C3e | Bb1q F2e D3q F2e | G2q D3e G2q D3e | C2q G2e F2q C3e | A1q F2e C3q F2e | Bb1q F2e D3q Bb2e | G1q D2e B2q G2e | C2q G2e C2q' ze |
+p2: p | F2e C3e A3e F3q C3e | Bb1e F2e D3e Bb2q F2e | G2e D3e Bb3e G3q D3e | C3e G3e Bb3e F2q C3e | A2q E3e C#3q E3e | D2q A2e Db2q Ab2e | C2q' ze zq. |
+p2: pp | [Db2 Ab2]h._ | [Db2 Ab2]h._ | [Db2 Ab2]h. | [Bb1 F2]h. | [Eb2 Bb2]h. | [Ab1 Eb2]h. | mp ( C2s Db2s C2s B1s C2s Db2s ) ( C2s B1s C2s Db2s C2e ) | C2q' ze zq. | Db2q' ze zq. | ( C2s Db2s C2s B1s C2e ) ( C2s Db2s C2s B1s C2e ) | C2q' ze zq. | zq. ze mf F1e' ze |
+p2: p | F2q C3e F2q' ze | Bb1q F2e D3q' ze | G1q D2e C2q' ze | zq. mp ze C2e' C2e' | F1h. |

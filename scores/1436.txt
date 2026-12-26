@@ -1,0 +1,27 @@
+# idea: the smallest spider does everything one bar later than father, a canon nobody ordered; alone in the empty pipe he has all the bars but in the wrong order; found again, he is for once exactly together, except on the last note
+# plan: 0 the drone; 3 cello mazurka, flute a bar behind; 14.4 out through the elbow, B flat, the flute runs ahead; 24.5 father looks at the sky: D flat, broad; 31 the small one alone; 42.5 found: both together in thirds; 53 a grey cloud (D flat) and home
+# tune: a dotted hop up to a stamp on two, a leap; the next bar the same way down; then up and higher
+key F major
+meter 3/4
+tempo 138
+start 0.4
+hit 14.4 = 12.1
+hit 31.0 = 25.1
+chords: | F5 | F5 | F | F | F | F | Gm7 | Dm | C7 | C7/F | F | Bb | F/A | Gm | C7 | F7 | Bb | Bdim7 | C7 | Db | Ab/C | Bbm | Gb | C7 | F | Gm | F | A7 | Dm | Bb | G7/B | C7 | C7 | F | F | F | F7/Eb | Bb/D | Dm | Gm7 C7 | F | Db | C7 | F |
+s: mf | Z2 | F3e. G3s A3q> C4q' | A3e. G3s F3q> C3q' | F3e. A3s C4q> D4q' | ( C4h A3q ) | Bb3e. A3s G3q> D4q' | ( C4e. Bb3s A3q ) F3q' | G3e. A3s Bb3q> G3q' | ( F3h. | A3q' ) zh |
+s: mp | ( F3h D3q ) | ( C4h A3q ) | ( Bb3h G3q ) | ( E3q G3q Bb3q ) | ( A3h F3q ) | ( D4h Bb3q ) | ( B3h D4q ) | ( C4h Bb3q ) | mf ( Ab3q. Db4e F4q ) | ( Eb4h C4q ) | ( Db4q. C4e Bb3q ) | ( Bb3h Gb3q ) | dim ( G3h. ) |
+s: mp | Z6 | zh ( G3q | C4q. Bb3e G3q ) | E3e. F3s G3q> C4q' |
+s: mf | F3e. G3s A3q> C4q' | A3e. G3s F3q> C3q' | F3e. A3s C4q> D4q' | ( C4h A3q ) | Bb3e. A3s G3q> D4q' | ( A3e. G3s F3q ) D3q' | ( G3q Bb3q C4q ) | ( A3h ) zq | zq ( Ab3q F3q ) | ( E3q G3q ) C3q' | F3q' zh |
+f: mf | Z3 | F4e. G4s A4q> C5q' | A4e. G4s F4q> zq | F4e. A4s C5q> D5q' | ( C5h A4q ) | Bb4e. A4s G4q> D5q' | ( C5e. Bb4s A4q ) F4q' | G4e. A4s Bb4q> G4q' | F4q' zq C5q' |
+f: mf | ( D5q F5q ) Bb5q'> | ( A5e. G5s F5q ) C5q' | ( Bb4q D5q ) G5q'> | ( F5e. E5s D5q ) C5q' | ( C5q Eb5q ) A5q'> | ( G5e. F5s D5q ) Bb4q' | ( D5q F5q ) Ab5q'> | ( G5h E5q ) | F5q' zh | p zq Eb5q' C5q' | zh ( F5q | Db5h ) zq | zh ( E5q |
+f: mf | C5h A4q ) | G4e. A4s Bb4q> G4q' | F4e. G4s A4q> C5q' | A4e. G4s E4q> zq | F4e. A4s D5q> zq | zq ( D5q Bb4q ) | B4e. A4s G4q> F5q' | ( E5h. | G5q' ) zh |
+f: f | A4e. Bb4s C5q> F5q' | C5e. Bb4s A4q> A4q' | A4e. C5s F5q> Bb5q' | ( A5h F5q ) | D5e. C5s Bb4q> F5q' | ( F5e. E5s D5q ) A4q' | ( Bb4q D5q E5q ) | ( F5h ) zq | mf F4e. G4s Ab4q> Db5q' | ( C5q Bb4q ) G4q' | zq F5q' zq |
+p: p | zq C4q'> zq | zq C4q'> F4q' | zq [C4 F4]q'> zq | Z | zq C4q'> zq | zh C4q' | zq [D4 F4]q'> zq | Z | zq E4q'> zq | zh E4q' | [C4 F4]q' zh |
+p: p | zq [F4 Bb4]q' zq | zq F4q' zq | zq G4q' zq | zh [E4 G4]q' | zq A4q' zq | zq F4q' zq | zq [D4 Ab4]q' zq | [E4 G4]q' Bb4q' zq |
+p: p | zq Ab4h | zq Ab4h | zq F4h | zq Gb4h | zq [E4 Bb4]h |
+p: pp | zq [C4 F4]q' zq | Z | zq C4q' zq | zq ( C#4e E4e G4q ) | Z | D4q' zh | Z | zq [E4 Bb4]q' zq | E4q' zh |
+p: mp | zq [C4 F4]q'> zq | Z | zq A4q'> zq | zq Eb4q'> zq | zq F4q'> zq | Z | F4q' zq [E4 Bb4]q' | ( A4e C5e F5q' ) zq | zq [Db4 F4]q'> zq | E4q' zh | [A3 C4]q' zh |
+p2: mp | [F2 C3]h. | [F2 C3]h. | F2q' zh | F2q' zh | F2q' zh | F2q' zq A2q' | G2q' zh | D2q' zq A2q' | C2q' zh | F2q' zh | F2q' zq F1q' |
+p2: mp | Bb1h F2q | A1q C3h | G1h D2q | C2q' zq G2q' | F2q C3h | Bb2q F2h | B1h F2q | C2q' G2q' C3q' | p Db2h Ab2q | C2h. | Bb1h F2q | Gb1h. | C2h. |
+p2: pp | F2q' zh | G2q' zh | F2q' zh | A1q' zh | D2q' zh | Bb1q' zh | B1q' zq G2q' | C2q' zh | C2q' D2q' E2q' |
+p2: mp | F2q' zq C3q' | F2q' zh | F2q' zq A2q' | Eb2q' zh | D2q' zq Bb2q' | D2q' zh | G2q' zq C2q' | F2q' C3q' zq | Db2q' zq Ab2q' | C2q' zh | F1q' zh |

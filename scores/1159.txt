@@ -1,0 +1,25 @@
+# idea: the tune is ready for its last note, B, and the hand is lifted every time: not yet; when he allows it, it falls on G, where nobody waited for it
+# plan: 0 milonga, accordion in short bites, and at the end of each sentence a tick instead of the last note; 18 he listens to the iron: G minor, ticking D in the piano with one tick missing, the tune low and slow in the left hand; 30 the accordion sighs, 37 it asks again, softly; 46 the rope: plucked bass, a semitone tighter each time, everything shorter; 53 the hand: C sharp, and B, soft, over G
+# tune: long short, a hole, a leap, two steps down, a fall; and at the door a C sharp that must not go home
+key B minor
+meter 4/4
+tempo 100
+start 0.5
+hit 18.0 = 8.1
+hit 46.0 = 20.1
+ped half
+chords: | Bm | Em6 | F#7 | N | Bm | Em6 | F#7 | Gm | Gm | Eb7 | D7 | Gm | Cm6 | Db7 | F#7 | Bm | Em6 | C#m7b5 | F#7 | N | N | F#7 | F#7 | G |
+a: mf | ( F#4e. B4s ) ze D5e' ( C#5e B4e ) F#4q' | ( G4e. B4s ) ze E5e' ( D5e C#5e ) G4q' | ( F#4e. G4s A#4e ) C#5e' ( E5e D5e ) C#5q'> | Z | ( F#4e. B4s ) ze D5e' ( C#5e D5e ) F#5q' | ( G5e. F#5s ) ze E5e' ( D5e C#5e ) G4q' | ( F#4e. G4s A#4e ) E5e' ( D5e C#5e' ) zq |
+a: p | Z4 | zh zq ( G4e Eb4e ) | F4q' zh. | Z | Z | mp ( F#4e. B4s ) ze D5e' ( C#5e B4e ) F#4q' | ( G4e. B4s ) ze E5e' ( D5e C#5e ) G4q' | ( G4e. B4s ) ze E5e' zh | ( F#4e. A#4s ) ze C#5e' zh |
+a: mp | zq ze D5e' C#5q' zq | zq ze E5e' D#5q' zq | cresc ( F#4e. G4s A#4e ) C#5e' ( E5e D5e ) C#5q' | ( E5e D5e ) C#5q' zh | p ( C#5q B4h ) zq |
+g: p | Z3 | F#6q zh. | Z | Z | Z | Z12 | Z | Z | Z | zh F#6q zq | Z |
+p: p | zq ze [D4 F#4]e' zq [D4 F#4]q' | ze [C#4 E4]e' zq zq [C#4 E4]e' ze | zq ze [A#3 E4]e' zh | zh F#4e' F#4e' zq | ze [D4 F#4]e' ze [D4 F#4]e' zq [D4 F#4]q' | zq ze [C#4 E4]e' ze [C#4 E4]e' zq | ze [A#3 E4]e' zq [A#3 E4]q' zq |
+p: pp | D5e' D5e' D5e' D5e' ze D5e' D5e' D5e' | D5e' ze D5e' D5e' D5e' D5e' zq | Db5e' Db5e' Db5e' ze Db5e' Db5e' Db5e' Db5e' | C5e' C5e' ze C5e' C5e' zq. | Bb4e' Bb4e' Bb4e' Bb4e' ze Bb4e' Bb4e' Bb4e' | A4e' ze A4e' A4e' zh | Ab4e' Ab4e' Ab4e' ze Ab4e' Ab4e' zq | F#4e' F#4e' ze F#4e' zh |
+p: p | zq ze [D4 F#4]e' zq [D4 F#4]q' | ze [C#4 E4]e' zq zq [C#4 E4]e' ze | ze [B3 E4]e' zq ( G5e E5e ) C#5q' | ze [A#3 E4]e' zq ( E5e C#5e ) A#4q' |
+p: mp | ze [B3 D4 F#4]e' zq zq [B3 D4 F#4]e' ze | ze [C4 D#4 F#4]e' zq zq [C4 D#4 F#4]e' ze | cresc ze [A#3 E4]e' ze [A#3 E4]e' zq [A#3 E4]q' | [A#3 E4 F#4]q' zh. | p zq ~[B3 D4 G4]h. |
+p2: mp | Z | Z | Z | Z | Z | Z | Z | ( D3q G3q. ) Bb3e ( A3e G3e ) | D3q' zh. | ( Eb3q G3q. ) Db4e ( C4e Bb3e ) | F#3q' zh. | ( D3q G3q. ) Bb3e ( A3e G3e ) | ( Eb3q C3q. ) D3e Eb3q' | ( F3q Ab3q. ) Cb4e ( Bb3e Ab3e ) | A#3q' zh. |
+p2: p | Z4 | Z4 | [G2 D3]w |
+b: mf | B1q. F#2e' zq B2q' | E2q. B2e' zq C#3q' | F#2q. C#3e' zq F#2q' | Z | B1q. F#2e' zq A2q' | G2q. E2e' zq C#2q' | F#2q. C#2e' F#1q' zq |
+b: p | G1q' zq zq D2q' | G2q' zh. | Eb2q' zq zq Bb1q' | D2q' zh. | G1q' zq zq D2q' | C2q' zh. | Db2q' zq zq Ab1q' | F#1q' zh. | mp B1q. F#2e' zq B2q' | E2q. B2e' zq G2q' | C#2q. G2e' zq C#2q' | F#1q. C#2e' F#2q' zq |
+b: mf | B1e' B1e' zq B1e' B1e' zq | C2e' C2e' zq C2e' C2e' C2q' | cresc C#2e' C#2e' zq D2e' D2e' E2q' | F#2q' zh. | p G1h. zq |
+# heard: a tune that is not allowed to end, somebody listening to a clock, a rope that gets tighter, and then the last note, on another floor

@@ -1,0 +1,26 @@
+export default {
+  uk: 'Друкувала звіт, а вийшов кіт',
+  en: 'She was typing a report, it turned out to be a cat',
+  draw(g, t, k) {
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P; const M = ['....X......X............', '....XX....XX............', '....XXXXXXXX............', '...XXXXXXXXXX...........', '...XX.XXXX.XX...........', '...XXXX..XXXX........XX.', '....XXXXXXXX..........XX', '.....XXXXXXXXX........XX', '....XXXXXXXXXXXXXX...XX.', '....XXXXXXXXXXXXXXXX.XX.', '....XXXXXXXXXXXXXXXXXX..', '....XXXXXXXXXXXXXXXXXX..', '....XX.XX...XXXXXXXXX...', '....XX.XX.....XXX.XXX...', '....XX.XX....XXXX.XXXX..'];
+    const RT = 2.45, q = k.clamp((t - 1) / RT, 0, 14.99999), row = k.floor(q), f = k.frac(q), typing = t > 1 && t < 37.74, col = k.min(23, f / .82 * 24), ret = k.E.soft(k.clamp((f - .82) / .18)), car = typing ? k.lerp(12 - col, 12, f > .82 ? ret : 0) - (f > .82 ? 12 * (1 - ret) * 0 : 0) : t < 1.1 ? 12 : k.lerp(12, 0, k.anti(t, 37.74, 38.9, .03, .04)), cx = car * 9, adv = (t <= 1 ? 0 : typing ? row + (f > .82 ? ret : 0) : 15) * 26;
+    k.bg(k.mix(soft, bg, .5), k.mix(bg, mid, .12)); k.range(9, i => k.line([[k.L, -900 + i * 230], [k.R, -870 + i * 230]], k.a(mid, .16), 5)); // desk
+    k.oval(690, -270, 120, 112, 0, k.a(deep, .12)); k.circle(680, -285, 105, pale); k.circle(680, -285, 86, '#7A4A34'); k.line([[775, -285], [815, -270], [780, -230]], pale, 20); k.steam(680, -300, { h: 140, w: 24, alpha: .4 });
+    k.at(-700, -250, -.14, 1, () => { k.box(-120, -170, 250, 330, pale, 4); k.range(9, i => k.box(-90, -130 + i * 30, 110 + 90 * k.rand(i), 9, k.a(mid, .4), 4)); });
+    // paper climbs out of the machine
+    const live = k.seg(t, 40, 43), base = -34, walk = k.seg(t, 49, 57, 'in2') * 520, lift = 34 * k.pulse(t, 41, 46, 1.2);
+    k.at(cx, 0, 0, 1, () => {
+      k.box(-330, base - adv - 170, 660, adv + 200, pale, 4); k.box(-330, base - adv - 170, 660, adv + 200, k.grain(k.a(mid, .35), 200, -300, 420, -200), 4);
+      k.clip([[-330, base - adv - 170], [330, base - adv - 170], [330, base + 10], [-330, base + 10]], () => M.forEach((r, j) => { if (j > row || t < 1) return; for (let i = 0; i < 24; i++) { if (r[i] !== 'X' || (j === row && typing && i > col)) continue; const tail = i > 19 && j < 9 ? 1 : 0, up = lift * (1 - j / 14) ** 1.3, blink = 0; let x = -288 + i * 25 + 12 * tail * live * k.sin(t * 3 + j * .5) - walk, y = base - 14 - adv + j * 26 - up + (j > 11 && walk > 0 ? -9 * k.clamp(walk / 30) * k.abs(k.sin(t * 7 + (i < 7 ? 0 : i < 12 ? 1.5 : 3))) : 0) + (j < 7 ? 5 * live * k.sin(t * 1.6) : 0); k.box(x - 10, y - 11, 20, 21, k.mix(deep, mid, .3 * k.rand(i + j * 26)), 5); } if (j === 4 && live > 0 && row === 14) { const o = k.blink(t, 4); for (const i of [5, 10]) k.oval(-288 + i * 25 - walk, base - 14 - adv + j * 26 - lift * .55 + 5 * live * k.sin(t * 1.6), 11 * live, 12 * live * o, 0, '#5E9A5A'); } }));
+      k.box(-480, base - 4, 960, 54, k.mix(deep, mid, .25), 24); k.box(-480, base - 4, 960, 20, k.a(pale, .14), 10); for (const s of [-1, 1]) { k.box(s * 500 - 24, base - 14, 48, 74, deep, 10); } k.line([[-500, base + 4], [-590, base - 60]], k.mix(mid, pale, .5), 15); k.circle(-590, base - 60, 15, pop);
+    });
+    // body and type bars
+    const B = [[-470, 60, 1], [470, 60, 1], [590, 520, 1], [-590, 520, 1]]; k.poly(B, '#4F9A92'); k.poly(B, k.grain('#2C625F', 0, 200, 0, 560)); k.box(-590, 515, 1180, 700, '#3C7F79', 20); k.poly([[-210, 74], [210, 74], [150, 150], [-150, 150]], deep); k.range(11, i => k.line([[-130 + i * 26, 146], [-60 + i * 12, 84]], k.a(pale, .35), 4)); const hit = typing && f < .82 ? k.abs(k.sin(col * k.PI)) : 0; k.line([[k.lerp(-90, 90, k.rand(k.floor(col))), 146], [0, k.lerp(130, 40, hit)]], pale, 7); k.circle(-430, 100, 20, pop); k.circle(430, 100, 20, k.mix(mid, deep, .3));
+    // keys, true hands
+    const press = i => typing && f < .82 && k.floor(k.rand(k.floor(col) + row * 31) * 8) === i ? hit : 0; let n = 0;
+    k.range(3, r => k.range(10, c => { const x = -405 + c * 88 + r * 16, y = 214 + r * 78, id = [1, 11, 12, 3, 6, 16, 17, 8].indexOf(r * 10 + c), dn = id >= 0 ? press(id) * 12 : 0; k.circle(x, y + 13, 33, k.a(deep, .4)); k.circle(x, y + dn, 33, deep); k.circle(x, y + dn, 26, r * 10 + c === 29 ? pop : pale); k.circle(x, y + dn, 8, k.a(mid, .5)); n++; })); k.box(-250, 446, 500, 40, deep, 20); k.box(-250, 440, 500, 36, pale, 18);
+    const away = k.seg(t, 39, 42, 'soft'), stroke = k.pulse(t, 44, 49, 1);
+    for (const s of [-1, 1]) { const hv = typing ? press(s < 0 ? 1 : 6) + press(s < 0 ? 2 : 5) : 0, back = typing && f > .82 ? k.sin((f - .82) / .18 * k.PI) : 0; const x = s * (232 - 26 * k.sin(t * 1.7 + s)) + s * 60 * away, y = 452 + 16 * k.sin(t * 2.3 + s * 2) + 330 * away - hv * 7 - 16 * back; hands(x, y, s, hv); }
+    function hands(x, y, s, hv) { k.at(x, y, 0, 1, () => { const sk = '#C98B6B', L = 1000; k.tube([[s * 210, L], [s * 70, 330], [0, 90]], [170, 150, 104], '#D9A227'); k.tube([[s * 24, 150], [0, 60]], 88, sk); }); k.hand(x, y + 60, 280, { skin: '#C98B6B', rot: -k.PI / 2 - s * (.1 + .3 * away), flip: s < 0, curl: [.3, .16 + press(s < 0 ? 0 : 4) * .34, .12 + press(s < 0 ? 1 : 5) * .34, .14 + press(s < 0 ? 2 : 6) * .34, .2 + press(s < 0 ? 3 : 7) * .34] }); }
+  },
+};

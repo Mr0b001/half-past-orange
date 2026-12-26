@@ -1,0 +1,32 @@
+# idea: on a motorbike nobody hears you sing; then the light is red, the engine drops, and the whole street hears two bars of it; his back, who knew the song all the time, finishes the line
+# plan: 0 the engine, bass and left hand, one pulse; 4.4 she sings, flute, his back murmurs the ends of her lines, bassoon; 19.8 the mirror: G major, he leads, she answers; 28 slower; 31.4 red: engine off, she goes on alone and stops in mid-word; he ends it for her; 38.5 green: E major, both at once; 52 gloves drum the tune on his shoulders; last word: his back
+# tune: a hole, two pick-up notes, a leap that hangs over the engine, and a slide home
+key E minor
+transpose 1
+meter 4/4
+tempo 124
+start 0.5
+hit 31.4 = 17.1
+hit 38.5 = 20.1
+chords: | Em | Em | Em | G/D | Am | D | G | C | B7 | Em | G | D/F# | Em | C | Am7 | B7 | N | N | Am6 B7 | E | G#m/D# | A | Am6 | E/B | C#m F#7 | B7 | E | E |
+f: mf | Z2 | zq ( B4e E5e G5q. F#5e | E5e D5q. B4q' ) zq | zq ( B4e E5e A5q. G5e | F#5q. G5e D5q' ) zq | zq ( G5e A5e B5e G5q D5e | E5q. D5e C5q' ) zq | zq ( C5e D#5e F#5e A5q F#5e | G5q. F#5e E5q' ) zq |
+f: mp | Z | zq. A5e' ( F#5e D5e ) zq | zq. B5e' ( G5e E5e ) zq | zq. G5e' ( E5e C5e ) zq | ( A4e C5e E5q. ) D5e' C5q' | dim ( B4q. C5e D#5q' ) zq |
+f: mp | zq ( B4e E5e G5q. F#5e | E5e D5q'> ) ze zh | Z |
+f: mf | zq ( B4e E5e G#5q. F#5e | E5e D#5q. B4q' ) zq | zq ( C#5e E5e A5q. G#5e | F#5e E5q. C5q' ) zq | f zq ( G#5e A5e B5e G#5q E5e | C#6q. B5e A#5q' ) zq | mf ( A5q. F#5e D#5q C#5e B4e | E5q' ) zq zh | Z |
+r: mp | Z4 | zh zq ( D3e B2e | A2q' ) zq zh | zh zq ( D3e E3e | D3q' ) zq zh | Z | zq ( B2e E3e G3q' ) zq |
+r: mf | zq ( D3e G3e B3q. A3e | G3e F#3q. D3q' ) zq | zq ( E3e G3e B3q. A3e | G3q. F#3e E3q' ) zq | p zh zq ( C4e B3e | A3q' ) zq zh |
+r: mp | Z | zh ze ( D4e B3e A3e | F#3q. G3e D#3q' ) zq |
+r: mp | zq ( G#3e C#4e E4q. D#4e | C#4e B3q. G#3q' ) zq | zq ( A3e C#4e F#4q. E4e | D#4e* C4q. A3q' ) zq | mf zq ( E3e F#3e G#3e B3q G#3e | E3q. G#3e F#3q' ) zq | mf ( F#3q. D#3e B2q ) zq | zh p ( E3e G#3e B3q_ | B3e A3e G#3q ) zh |
+p: p | zq. [B3 E4]e' zh | zq. [B3 E4]e' ze B3e' G4e' ze | zq. [B3 E4]e' zh | zq. [B3 D4]e' zq [B3 G4]e' ze | zq. [C4 E4]e' zq [C4 E4]q' | zq. [A3 D4]e' ze A3e' F#4e' ze | zq. [B3 D4]e' zh | zq. [C4 E4]e' zq [C4 G4]e' ze | zq. [A3 D#4]e' zh | zq. [B3 E4]e' ze E4e' G4e' B4e' |
+p: p | ( D5e B4e G4q' ) zq ( B4e D5e | A4e' ) zq. zq ( D5e A4e ) | ( E5e B4e G4q' ) zq ( B4e E5e | G4e' ) zq. zq ( E5e G4e ) | zq. [C4 G4]e' zq [C4 E4]q' | dim zq. [A3 D#4]e' zh |
+p: pp | E4q' zq zh | Z | ~[C4 E4 F#4]h ~[A3 D#4]h |
+p: p | [G#3 B3 E4]e' ze ze [B3 E4]e' zq [B3 E4]e' ze | zq. [B3 D#4]e' zq [B3 G#4]q' | zq. [C#4 E4]e' ze [C#4 E4]e' A4e' ze | zq. [C4 E4]e' zq [C4 F#4]q' | zq. [B3 E4]e' ( G#5e E5e ) B4e' ze | zq. [C#4 G#4]e' zq [A#3 E4]q' | zq. [A3 D#4]e' zq [A3 D#4]q' | mf zq G#4e' B4e' ze [B4 E5]e' ze [B4 E5]e' | p ze [G#4 B4]e' zq zq [G#3 B3 E4]q |
+p2: p | E2e' E2e' ze E2e' zq E2q' | E2q' ze E2e' B2q' zq | E2e' E2e' ze E2e' zq E2q' | D2q' ze D2e' G2q' zq | A2e' A2e' ze A2e' zq A2q' | D2q' ze D2e' A2q' zq | G2e' G2e' ze G2e' zq G2q' | C2q' ze C2e' G2q' zq | B1e' B1e' ze B1e' zq B1q' | E2q' ze E2e' B2q' zq |
+p2: p | G2e' ze D3e' ze G2e' ze D3q' | F#2e' ze D3e' ze F#2q' A2q' | E2e' ze B2e' ze E2e' ze B2q' | C2e' ze G2e' ze C2q' E2q' | A2e' zq A2e' zq E2q' | B2e' zq F#2e' zq B1q' |
+p2: pp | E2e' zq. zh | Z | A2h B2h |
+p2: p | E2e' E2e' ze E2e' zq E2q' | D#2q' ze D#2e' G#2q' zq | A2e' A2e' ze A2e' zq A2q' | A2q' ze A2e' C3q' zq | B2e' B2e' ze B2e' zq B1q' | C#2q' ze C#2e' F#2q' zq | B1e' B1e' ze B1e' F#2q' B1q' | E2q' zq zh | zh zq [E2 B2]q |
+b: mp | E2q. zq. zq | E2q. zq. E2e' F#2e' | E2q. B1q. zq | D2q. G1q. zq | A1q. E2q. zq | D2q. A1q. zq | G1q. D2q. zq | C2q. G1q. zq | B1q. F#2q. zq | E2q. B1q. zq |
+b: mp | G1q. D2q. zq | F#1q. D2q. zq | E1q. B1q. zq | C2q. G1q. zq | A1q. zq. E1q' | B1q. zq. B1q' |
+b: p | E1q' zq zh | Z | A1h B1h |
+b: mp | E2q. B1q. zq | D#2q. G#1q. zq | A1q. E2q. zq | A1q. C2q. zq | B1q. E2q. zq | C#2q. F#1q. zq | B1q. F#2q. zq | mp zq E2e' E2e' ze E2e' ze E2e' | p ze E2e' zq zh |
+# heard: a song over a purring engine, the engine stops, the singer is caught, somebody close by kindly finishes the line, off they go together

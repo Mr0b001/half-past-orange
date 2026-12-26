@@ -1,0 +1,25 @@
+# idea: down here a drop is a knock on the door; the bean knocks back from inside, two knocks and a stretch; each time the stretch gets a little longer, until it can lift a paving stone
+# plan: 0 drops find their way down through the piano, the bean (kalimba) knocks in D minor; 15 knocks, hole; 18.6 the coat bursts: F major, the root goes down in the left hand, the tune opens in the right; 23 somebody walks overhead, bass; 29 he stands still right on the lid: D flat, very low, the bean pushes from below; 43.4 the slab moves, light; he steps aside; 46 the whole tune; 54 next door another bean is knocking
+# tune: knock knock, wait, and a stretch that arrives one step higher every time
+key D minor
+meter 4/4
+tempo 84
+start 0.5
+hit 18.6 = 7.1
+hit 29.0 = 11.1
+hit 43.4 = 16.1
+chords: | Dm | Dm | Gm6 | Dm | A7 | A7 | F | Bb F | Gm7 C7 | F | Db | Db/Ab | Gbmaj7 | Bbm6 | C7 | F | F/A Bb | Gm7 C7 | F Bbm6 | F |
+k: mp | zh A3e' A3e' zq | ( D4e E4e F4q ) zq A3e' A3e' | ( E4q. D4e ) Bb3q' zq | A3e' A3e' ( D4e F4e A4q. G4e ) | ( E4q. F4e ) C#4q' zq | A3e' A3e' zq A3s' A3s' ze zq |
+k: mp | Z | zh ze C4e' F4q' | zq D4e' F4e' ze E4e' zq | zh A3e' C4e' zq |
+k: mp | Ab3e' Ab3e' zq ( Db4e Eb4e F4q ) | Ab3e' Ab3e' ze ( Db4e F4e Ab4q. ) | cresc ( Bb4q. Ab4e ) F4q' Bb3e' Bb3e' | ( Db4e F4e G4q. F4e ) Db4q' | C4e' C4e' ( E4e G4e ) Bb4e' Bb4e' zq |
+k: f | Z | C4e' C4e' ( F4e G4e A4q. C5e ) | ( Bb4q. A4e ) G4q' C4e' C4e' | dim ( A4q. G4e F4q' ) zq | Z |
+p: p | A5e' ze zq F5e' ze D5q' | zq ze A5e' zq D5e' ze | Bb5e' ze zq G5e' ze E5e' D5e' | zq F5q' zh | ze G5e' zq zq E5e' C#5e' | pp zq G5e' ze zh |
+p: mf | ~[F4 A4 C5]q'> C5e' C5e' ( F5e G5e A5q_ | A5e ) ze ( G5q F5e ) C5e' C5e' ze | ( F5e G5e Bb5q. A5e G5q' ) | dim ( A5q. G5e F5q' ) zq |
+p: pp | zh zq [F4 Ab4]e' ze | zq [Db4 F4]q' zh | zq [F4 Bb4]e' ze zq [Db5 F5]q' | cresc zq [G4 Db5]q' zq [G4 Db5]q' | [G4 Bb4]q' zq [Bb4 E5]q' zq |
+p: mf | ( F4s A4s C5s F5s A5q. G5e F5q' ) | pp zq F5e' ze ze ( D5e F5q' ) | zq ( D5e F5e ) ze ( G5e E5q' ) | zh ( Db5e Bb4e G4q ) | pp ~[A3 C4 F4]q zh. |
+p2: p | D3q' zh A2q' | zq F3e' ze D3q' zq | Bb2q' zq G2q' zq | zq A3e' ze F3e' D3e' zq | C#3q' zq A2q' zq | [A2 E3]q' zh. |
+p2: mp | ( F3e C3e A2e F2e ) zq A2q | ( Bb2e F3e D3e Bb2e F2q ) A2q | ( G2e D3e Bb3q ) ( C3e E3e Bb3q ) | ( F2e C3e A3e C3e F2q' ) zq |
+p2: pp | [Db2 Ab2]h zh | ( Ab2e F3e Ab3q ) zh | ( Gb2e Db3e Bb3q ) zh | ( Bb1e F2e Db3q ) zq G3q' | ( C2e G2e E3q ) ( G2e E3e Bb3q' ) |
+p2: mp | [F2 C3]q' zh. | pp ( A2e F3e C3q ) ( Bb2e F3e D3q ) | ( G2e D3e Bb3q ) ( C3e G3e ) zq | ( F2e C3e A3q ) [Bb2 G3]q zq | F2q zh. |
+b: p | Z4 | Z | Z | Z | zh zq F2q' | mp G2q' D2q' C2q' G2q' | F2q' C2q' F1q' zq | mf Db2h.> zq | Z | Z | Z | p C2q' zh. | mf zh zq F2q' | A2q' F2q' Bb1q' zq | p G2q' zh. | Z | zq C3e' C3e' zh |
+# heard: something small under the ground knocks, bursts its coat, is stood upon, and lifts the stone anyway

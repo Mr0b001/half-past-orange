@@ -1,0 +1,27 @@
+# idea: the customers ask the wooden head long, elegant questions, and it answers every one with the same single note; the harmony has to run round the shop until that note is right
+# plan: 0 mazurka, flute asks, A major; 5 the bassoon says A; second question in F, answer A; third, indignant, answer A; 18 the feather tickles, the A trembles; 25.4 the sneeze, on A; nothing; 30.2 a stranger with the same nose: F major, and the bassoon can sing; 42 the hat fits, both in tenths; 49 the flute asks once more; A over the wrong wall, A
+# tune: a dotted bow, a proud second beat, a step up to a question mark; and in the empty bar: hm.
+key A major
+meter 3/4
+tempo 123
+start 0.5
+hit 25.4 = 18.1
+hit 30.2 = 21.1
+hit 42.0 = 29.1
+chords: | A | C#m/G# | Bm7 | D/F# | A | Am | F | F | B7/D# | B7 | E7 | A | A | A7/C# | D | D#dim7 | E7sus4 | F7 | N | N | F | C7/E | Dm | Dm/C | Bbmaj7 | F/A | Gm7 | E7 | A | A/C# | D | Dm6 | A/E | Bm7 | F | N | A |
+f: mf | ( C#5e. D5s E5q> ) A5q' | ( G#5e. F#5s E5q> ) C#5q' | ( D5e. E5s F#5q ) B5q' | Z | ( C#5e. D5s E5q> ) A5q' | ( C6e. B5s A5q> ) E5q' | ( F5e. G5s A5q ) C6q' | Z |
+f: mf | ( D#5e. E5s F#5q> ) B5q' | ( A5e. G#5s F#5q> ) D#5q' | cresc ( G#5e. A5s B5q ) ( D6e B5e | mf A5q' ) zh | p zq ( E5s D#5s E5s F#5s E5e' ) ze | ze ( G5s F#5s G5s A5s G5e' ) zq | zq ( A5s G#5s A5s B5s A5e' ) ze | cresc ze ( C6s B5s C6s B5s A5e' ) ( B5s C6s B5s A5s ) | ( B5q D6h ) | zh pp A4q' |
+f: p | Z | zh ( D5e. E5s | Z | zq ( E5q. F5e | F5h. ) | zq ( A4e. Bb4s C5q ) | Z | ( C6h A5q | mp Bb5h G5q | G#5h. ) |
+f: f | ( C#5e. D5s E5q> ) A5q' | ( C#6e. B5s A5q> ) E5q' | ( D5e. E5s F#5q ) D6q' | dim ( B5q. A5e F5q | p E5h ) zq | p ( D5e. E5s F#5q ) B5q' | Z | pp ( C#5e. D5s E5q' ) zq | Z |
+r: mf | Z | Z | Z | zq A3q.> ze | Z | Z | Z | zq A3q.> ze |
+r: mf | Z | zq A3q' zq | Z | zq A3q.> ze | p zq A3h | A3q' zq ( G#3s A3s Bb3s A3s ) | A3h. | cresc ( C4e A3e ) zq A3q | ( B3e D4e E4h ) | f A2q'> zh |
+r: p | Z | zq A3q. ze | mp ( A3h C4e. Bb3s | Bb3h G3q ) | ( A3h D4e. C4s | C4q A3h ) | mf ( D4h F4e. E4s | C4h A3q ) | ( Bb3q. C4e D4q | B3q G#3q E3q ) |
+r: mf | ( A3e. B3s C#4q> ) C#4q' | ( E4e. D4s C#4q> ) A3q' | ( F#3e. G3s A3q ) F#4q' | dim ( D4q. C4e A3q | p C#4h ) zq | Z | mp zq A3q. ze | Z | p zq A3h |
+p: p | zq [C#4 E4]q' [C#4 E4]q' | zq [C#4 E4]q' zq | zq [D4 F#4]q' [D4 A4]q' | zh [D4 F#4]q' | zq [C#4 E4]q' [C#4 E4]q' | zq [C4 E4]q' zq | zq [C4 F4]q' [C4 F4]q' | zh ( F4e C5e ) |
+p: p | zq [D#4 A4]q' [D#4 A4]q' | ze [D#4 F#4]e' zq [D#4 A4]q' | zq [D4 G#4]q' [B3 D4]q' | zq zq [C#4 E4]q' | pp Z | zh [C#4 G4]q' | [D4 F#4]q' zh | zh [D#4 F#4]q' | cresc [D4 G#4]q' [D4 G#4]q' [D4 G#4]q' | f [Eb4 F4 A4 C5]q'> zh |
+p: pp | Z | zh [F#4 A4]q' | ze ( F4e A4e C5e ) A4q | ze ( E4e G4e Bb4e ) G4q | ze ( F4e A4e D5e ) A4q | ze ( E4e A4e C5e ) zq | ze ( F4e A4e D5e ) F5q | ze ( F4e A4e C5e ) zq | ze ( D4e G4e Bb4e ) D5q | [D4 G#4 B4]q [D4 G#4]q' zq |
+p: mp | zq [C#4 E4 A4]q' [C#4 E4]q' | zq [C#4 E4 A4]q' zq | zq [D4 F#4 A4]q' [D4 F#4]q' | p zq [D4 F4]q' [B3 F4]q' | zq ( C#5e B4e A4e E4e ) | pp zq [D4 A4]q' zq | p [C4 F4]q' zh | Z | ~[C#4 E4 A4]h. |
+p2: p | A2q' zq E2q' | G#2q' zh | B2q' zq F#2q' | F#2q' zh | A2q' zq E2q' | A2q' zq C3q' | F2q' zq C3q' | F2q' zh |
+p2: p | D#2q' zq B2q' | B1q' zq F#2q' | E2q' G#2q' B2q' | A2q' E2q' zq | pp A2q' zh | C#3q' zh | D3q' zh | D#3q' zh | cresc E3q' E3q' E2q' | f [F1 F2]q'> zh |
+p2: pp | Z | D3q' zh | ( F2q C3h ) | ( E2q C3h ) | ( D2q A2h ) | ( C2q A2h ) | ( Bb1q F2q Bb2q ) | ( A1q F2h ) | ( G1q D2q Bb2q ) | ( E2q B2q ) zq |
+p2: mp | A2q' zq E2q' | C#2q' zq A2q' | D2q' A2q' F#2q' | p D2q' zq F2q' | E2q' zh | B1q' zh | F2q' zh | Z | [A1 E2]h. |

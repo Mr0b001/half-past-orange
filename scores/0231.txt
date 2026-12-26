@@ -1,0 +1,20 @@
+# idea: she sings herself to sleep and counts at the same time: in every gap of the lullaby one footstep more
+# plan: 0 bassoon tune, the piano rocks and counts one, two, three, four; 15 the shadow is on the second floor, B7; 21 the strip of light: F minor, the piano sings and now the bassoon counts; 33.6 the fingers count alone, five; 39 the tune back, all steps home; 53 suddenly major
+# tune: a rocking step up a third, then a high note that waits; the last chord before home is the wrong one, B flat
+key A minor
+meter 6/8
+tempo 103
+start 0.4
+transpose -1
+hit 33.6 = 20.1
+ped half
+chords: | Am | Am/G | Fmaj7 | Fmaj7 | Dm | Am | Bb7 | Am | Fmaj7 | Dm | B7 | E7 | Fm | Fm | Db | Db | Gm7b5 | C7 | E7 | E5 | E5 | E5 | Am | Am/G | Fmaj7 | Fmaj7 | Dm | Am | Bb7 | Bb7 | A | A |
+r: mf | ( A3q B3e C4q A3e | E4q. ) zq E3e' | ( A3q B3e C4q A3e | F4q. E4q' ) C4e | ( D4q E4e F4q D4e | C4q. ) A3q' E3e' | ( F3q Ab3e D4q Bb3e | A3q. ) zq. | ( C4q A3e F3q A3e | D4q. ) zq. | ( B3q D#4e F#4q D#4e | E4q. ) zq. |
+r: mp | Z | zq. F2e' zq | Z | zq. F2e' ze F2e' | Z | C3e' ze C3e' ze C3e' ze | Z4 |
+r: mf | ( A3q B3e C4q A3e | E4q. ) zq E3e' | ( A3q B3e C4q A3e | F4q. E4q' ) C4e | ( D4q E4e F4q D4e | C4q. ) A3q' E3e' | dim ( F3q Ab3e D4q Bb3e | F4q. ) zq E3e' | p ( A3q B3e C#4q E4e | A3q. ) zq. |
+p: p | Z | zq. A4e' zq | zq. ( E5q C5e ) | zq. A4e' ze A4e' | zq. ( A4q D5e ) | zq. A4e' A4e' A4e' | ( Bb4q. F4q. ) | A4e' ze A4e' A4e' ze A4e' | ( A4q C5e E5q. ) | ( F5q. D5q A4e ) | ( A4q. B4q D#5e ) | G#4e' ze G#4e' B4e' ze D5e' |
+p: mp | ( C5q Db5e Eb5q C5e | Ab5q. F5q. ) | ( F5q Eb5e Db5q F5e | Ab4h. ) | ( Bb4q Db5e F5q Db5e | E5q. C5q. ) | ( B4q D5e G#4q. ) | p E5e' zq E5e' zq | E5e' ze E5e' E5e' zq | E5e' E5e' E5e' E5e' E5e'> ze |
+p: p | zq. ( E5q C5e | A4q. ) zq. | ( F5q E5e C5q. ) | zq. ( A4q C5e ) | ( F5q. D5q. ) | E5e' ze E5e' ze E5e' ze | pp ( D5q. F5q D5e | Ab4h. ) | zq. zq E4e' | ~[C#4 E4 A4]h. |
+p2: p | A2e E3e A3e E3q. | G2e E3e A3e E3q G2e | F2e C3e A3e E3q. | F2q. C3q. | D2e A2e F3e A2q. | A2e E3e A3e E3q. | Bb2e F3e Ab3e F3q. | A2q. E2q. | F2e C3e A3e C3q. | D2e A2e F3e A2q D2e | B1e F#2e A2e D#3q. | E2e B2e E3e G#3q. |
+p2: p | F2e C3e Ab3e C3q. | F2q. C3q. | Db2e Ab2e F3e Ab2q. | Db3q. Ab2q. | G2e Db3e F3e Db3q. | C3q. G2q. | [E2 B2]h. | Z3 |
+p2: p | A2q. ( E3q C4e ) | G2q. E3q. | F2e C3e A3e E3q C3e | F2q. C3q. | D2e A2e F3e A2q. | A2q. E3q. | Bb2e F3e Ab3e F3q Bb2e | [Bb1 F2]h. | A2e E3e A3e C#4q. | pp [A1 E2]h. |

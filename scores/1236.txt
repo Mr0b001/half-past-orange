@@ -1,0 +1,29 @@
+# idea: her patrol tune has two holes in it, always in the same place; when the glasses come off, the two missing notes are heard alone, round and white; at the end the colleague fills them in, loudly
+# plan: 0 flute, strict habanera with two holes, G lydian; 7 glasses off: two white notes; 14.7 the mirror: E flat, the tune looks at itself upside down, softly, piano and flute; 27 off again: two white notes, a semitone too bright; 31 glasses on, she patrols as if nothing had happened; 42.4 bassoon leans in from behind and puts his two notes into her holes; 51.8 they laugh; 55 two white notes, very small
+# tune: a strict little climb with a dotted edge, then: hole, hole, and a sniff
+key G lydian
+meter 2/4
+tempo 70
+start 0.4
+hit 14.7 = 9.1
+hit 27.0 = 16.1
+hit 42.4 = 25.1
+hit 51.8 = 31.1
+ped beat
+chords: | G | A/G | G | D/F# | N | G | A/G | D | Eb | Bb/D | Cm | G/B | Ab | Eb/G | D7 | N | N | G | A/G | Em | C#m7b5 | G/D | A7 | D7 | G | Em7/G | G | Em7 | Em A7 | D7 | G | A7 D7 | G |
+f: mf | D5e' ( G5e. A5s B5e' ) | zq zs ( A5s G5s E5s | F#5e' ) ( D5e. C#5s D5e' ) | Z | zq. ( D5s E5s | G5e' ) ( B5e. A5s G5e' ) | zq zs ( C#6s A5s G5s | F#5e E5s D5s ) A4e' ze |
+f: mp | zq ( Bb5e. G5s | F5e' ) zq ( D5s Eb5s | G5e' ) ( Eb5e. D5s C5e' ) | zq zs ( B4s D5s F5s | Eb5e. C5s Ab4e' ) ze | ( Bb4e Eb5e G5e' ) ze | ( F#5e. Eb5s C5e A4e ) | Z | zq. ( D5s E5s |
+f: mf | G5e' ) ( G5e. A5s B5e' ) | zq zs ( A5s G5s E5s | G5e' ) ( B5e. D6s B5e' ) | zq zs ( B5s G5s E5s | D5e' ) ( B5e. A5s G5e' ) | zq zs ( G5s E5s C#5s | D5q' ) ze D5e' |
+f: mf | D5e' ( G5e. A5s B5e' ) | zq zs ( A5s G5s E5s | F#5e' ) ( D5e. C#5s D5e' ) | zq zs ( B5s G5s E5s | G5s' F#5s' E5e' ) zq | ( D5e F#5e A5e' ) ze | B5e3' B5e3' G5e3' zq | zq A5e3' F#5e3' D5e3' | Z |
+r: mp | Z4 | zq ( D3e E3e | G3e' ) zq. | Z | zq. ( D3e | Eb3e' ) zq. | zq ( Bb3e. F3s | C3e' ) zq. | Z | zq ( C4e. Ab3s | G3e' ) zq. | Z3 |
+r: p | Z | zq. A2e' | B2e' zq. | Z | zq ( D3e. G3s | A3e' ) zq. | zq ( C4e. A3s |
+r: mf | G3e' ) zq. | B3e'> D4e'> zq | zq. ( G3s A3s | B3e'> ) D4e'> zq | zq ( G3e. E3s | C4q' ) ze A3e' | zq B3e3' B3e3' G3e3' | E3e3' G3e3' C#4e3' A3e' F#3e' | p G3e' ze D3e' ze |
+p: p | zq [B3 D4]e' ze | zq. [C#4 E4]e' | zq [B3 D4]e' ze | mf B5q D6q | p zq. [A3 D4]e' | zq [B3 D4]e' ze | ze [C#4 E4]e' zq | zq [A3 D4]e' [A3 D4]e' |
+p: p | ze ( Eb4s G4s Bb4e' ) ze | zq. ( Bb4s D5s | Eb5e' ) zq. | ze ( G4s B4s D5e' ) ze | ze [Eb4 Ab4]e' zq | ze ( G4s Bb4s Eb5e' ) ze | ze [F#4 C5]e' zq | mf C6q Eb6q | Z |
+p: p | zq [B3 D4]e' ze | zq. [C#4 E4]e' | ze [G4 B4]e' zq | zq [E4 G4]e' [E4 G4]e' | zq [B3 D4]e' ze | ze [C#4 G4]e' ze [C#4 G4]e' | [C4 F#4]e' ze zq |
+p: p | zq [B3 D4]e' ze | zq. [B3 E4]e' | ze [B3 D4]e' zq | zq. [E4 G4]e' | zq [C#4 G4]e' ze | ze [C4 F#4]e' ze [C4 F#4]e' | zq [D4 G4]e' ze | zq zq | pp ze B5e' D6q |
+p2: p | G2e. D3s B2e' D3e' | G2e. E3s A2e' ze | G2e. D3s B2e' D3e' | F#2e' zq. | Z | G2e. D3s B2e' D3e' | G2e' ze A2e' E3e' | D2e. A2s F#2e' ze |
+p2: p | Eb2e. Bb2s G2e' Bb2e' | D2e. Bb2s F2e' ze | C2e. G2s Eb3e' G2e' | B1e. G2s D3e' ze | Ab1e. Eb2s C3e' Eb2e' | G1e. Eb2s Bb2e' ze | D2e' ze A2e' ze | Z | Z |
+p2: p | G2e. D3s B2e' D3e' | G2e' ze A2e' E3e' | E2e. B2s G2e' B2e' | C#2e. G2s E3e' ze | D2e. B2s G2e' D3e' | A1e. E2s C#3e' ze | D2e' ze zq |
+p2: p | G2e. D3s B2e' D3e' | G2e. E3s B2e' ze | G2e. D3s B2e' D3e' | E2e. B2s E3e' ze | E2e' B2e' A1e' E2e' | D2e. A2s D2e' ze | G2e' ze zq | A1e' ze D2e' ze | G1q zq |
+# heard: a strict little person on patrol, something is missing in her tune, she looks and it shows, and in the end somebody says it aloud and they laugh

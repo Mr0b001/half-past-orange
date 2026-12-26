@@ -1,0 +1,32 @@
+# idea: the gulls have the song of the catch a whole page before the fishermen, who find it at the rope, slowly and an octave and a half lower, and think it is theirs
+# plan: 0 wind and wheel, D minor in nine, flute with the gull's jig; 8 plucked violin takes a second gull, they quarrel; 14 bassoon on the pier has not noticed: two flat notes; 20 the heads turn; 28.7 the rope, hush; the posts are left one after another, up, up; 33 F major, heave: bassoon hauls the gulls' tune in long pulls, flute above mocks it; 42 both; 48.2 they land, one by one; last word: the bassoon, satisfied
+# tune: a cry of a fourth on the off-beat, a wheel of three, and a dive
+key D minor
+transpose -1
+meter 9/8
+tempo 132
+start 0.5
+ped beat
+hit 28.7 = 15.1
+hit 33.0 = 17.1
+hit 48.2 = 24.1
+chords: | Dm | C/D | Dm | Bb A7 | Dm | Gm7 | C7 | A7 | Bb | C | F | Gm A7 | Dm | Bbm6 | A7 | A7 | F | C/E | Dm7 | Bbmaj7 | Gm7 | F/A Db7 | C7 | F | Dm | Gm7 C7 | F |
+f: mf | ze A5e' D6e'> zq A5e ( F5e G5e A5e | G5q E5e C5q' ) ze zq. | ze A5e' D6e'> zq E6e ( D6e C6e A5e | Bb5q F5e' ) ( C#5e E5e G5e A5q' ) ze | F5q' ze zq. zq. | zq. ( D5e G5e Bb5e D6q' ) ze | ( C6q G5e' ) zq. ze E5e' G5e' | ( Bb5q A5e G5q E5e C#5q' ) ze | ze F5e' Bb5e'> zq F5e ( D5e Eb5e F5e | E5q G5e C6q' ) ze zq. | zq. ze C6e' F6e'> ( E6e D6e C6e | Bb5q G5e' ) ( E5e G5e Bb5e A5q' ) ze | zq. zq A5e ( F5e G5e A5e | G5q Db5e' ) zq. zq. |
+f: p | Z | zq. zq. mp ( C#5e E5e A5e |
+f: mp | C6q' ) ze zq. ze A5e' C6e' | ( D6q C6e G5q' ) ze zq. | zq. zq. ze F5e' A5e' | D6q' ze ( C6e Bb5e A5e F5q' ) ze | mf ze D5e' G5e'> zq D5e ( Bb4e C5e D5e | C5q F5e A5q' ) ze ( Ab5e F5e Db5e | f C6e Bb5e G5e E5q' ) ze ze C5e' E5e' |
+f: mf | ze C5e' F5e'> zq C5e ( A4e Bb4e C5e | D5q' ) ze zq. zq. | zq. p ( E5e D5e C5e Bb4q' ) ze | A4q' ze zq. zq. |
+v: mp | Z | zq. zq. G4e' ze G4e' | Z | Z | A4e' ze D5e' F5e' ze D5e' ze A4e' D5e' | Bb4q' ze zq. ze G4e' Bb4e' | E5e' ze C5e' zq. Bb4e' G4e' ze | zq. zq. A4e' ze G4e' | Bb4q' ze zq. zq. | zq. ze C5e' E5e' G5e' ze E5e' | F5q' ze A4e' ze C5e' zq. | Z | ze A4e' D5e' ze F5e' D5e' A4q' ze | zq. ze Bb4e' Db5e' F5q' ze |
+v: p | zq. ( A4e C#5e E5e G5q' ) ze | Z | zq. A4e' ze C5e' zq. | Z | zq. ze A4e' D5e' F5q' ze | Z | zq. zq. F4e' ze Bb4e' | zq. A4e' ze F4e' zq. | mp ze C5e' E5e' G5q' ze zq. | Z | zq. ze A4e' D5e' A4q' ze | p zq. zq. zq G4e' | F4q' ze zq. zq. |
+r: mp | Z4 | Z | Z | zq. zq. ( C3q E3e | A2q' ) ze zq. zq. | Z | Z | zq. zq. ( F3q A3e | Bb3q' ) ze zq. zq. | Z | mf ( Db3q F3e ) Bb3q' ze zq. |
+r: mp | A3q' ze zq. zq. | ( A2e C#3e E3e G3q' ) ze zq. |
+r: mf | ze C3e' F3e'> F3q C3e ( A2e Bb2e C3e | E3q G3e C4q' ) ze zq. | ze A3e' D4e'> D4q E4e ( D4e C4e A3e | Bb3q F3e D3q' ) ze zq. | zq. ( G3q Bb3e D4q' ) ze | ( C4q A3e F3q' ) ze ( Db4e Ab3e F3e | E3q G3e Bb3q G3e C3q' ) ze |
+r: p | F3q' ze zq. zq. | ze A3e' D4e'> D4q A3e ( F3e G3e A3e | Bb3q G3e E3q' ) ze zq. | zq. p ze C3e' F3e' F3q' ze |
+p: p | ( D5e A4e F4e ) zq [F4 A4]e' zq. | ( E5e C5e G4e ) zq. [E4 G4]e' ze [E4 G4]e' | ( D5e A4e F4e ) zq [F4 A4]e' zq. | ze [D4 F4]e' ze zq [C#4 G4]e' [C#4 G4]e' zq | ze [F4 A4]e' ze ( A4e D5e F5e ) zq. | [D4 G4]e' ze [D4 G4]e' zq. ( G4e D4e Bb3e ) | ze [E4 G4]e' ze ( G4e C5e E5e ) zq. | [C#4 G4]e' ze [C#4 G4]e' zq [E4 G4]e' zq. | ( F5e D5e Bb4e ) zq [D4 F4]e' zq. | [E4 G4]e' ze [E4 G4]e' zq. ( G4e E4e C4e ) | ze [F4 A4]e' ze zq [F4 A4]e' zq. | [D4 G4]e' zq [C#4 G4]e' zq ( E4e G4e C#5e ) | ze [F4 A4]e' ze zq [D4 F4]e' zq. | ( Db5e Bb4e G4e ) zq. zq. |
+p: pp | [C#4 G4]q' ze zq. zq. | zq. cresc ( C#4e E4e G4e ) ( A4e C#5e E5e ) |
+p: p | [A4 C5 F5]q' ze zq [A4 C5]e' zq. | [G4 C5]e' ze [G4 C5]e' zq. ( G5e E5e C5e ) | ze [A4 C5]e' ze zq [F4 A4]e' zq. | [F4 A4]e' ze [F4 A4]e' zq. ( D5e A4e F4e ) | ze [F4 Bb4]e' ze zq [G4 Bb4]e' zq. | [F4 C5]e' ze [F4 C5]e' zq. [F4 Ab4]e' ze [F4 Ab4]e' | ze [E4 Bb4]e' ze zq [G4 Bb4]e' [E4 Bb4]e' zq |
+p: pp | [A4 C5]e' ze [F4 A4]e' zq. zq. | zq. ( A4e F4e D4e ) zq. | [F4 Bb4]e' zq [E4 Bb4]e' zq zq. | [F4 A4]q' ze zq. [A3 C4 F4]q ze |
+p2: mp | D2q. A1q. D2q' ze | D2q. zq. C2q' E2e' | D2q. A1q. F2q' ze | Bb1q. A1q. zq. | D2q. A1q. D2q' F2e' | G2q. D2q. G1q' ze | C2q. G1q. E2q' ze | A1q. E2q. A1q' ze | Bb1q. F2q. Bb1q' ze | C2q. G2q. C2q' E2e' | F2q. C2q. A1q' ze | G1q. A1q. zq. | D2q. A1q. D2q' ze | Bb1q. F1q. zq. |
+p2: p | A1q' ze zq. zq. | A1q. zq. cresc C#2q' E2e' |
+p2: mf | F2q. C2q. F2q' ze | E2q. C2q. E2q' ze | D2q. A2q. D2q' C2e' | Bb1q. F2q. Bb1q' ze | G1q. D2q. G2q' ze | A1q. F2q. Db2q' ze | C2q. G1q. C2q' G1e' |
+p2: p | F1q. C2q. zq. | D2q. A1q. zq. | G1q. C2q. zq. | F1q' ze zq. zq. |
+# heard: gulls wheel and shriek over nothing, a rope flies, all take off, and only then the men haul, to the tune the birds have had all along

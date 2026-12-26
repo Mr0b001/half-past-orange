@@ -1,0 +1,30 @@
+# idea: his song ends every line with an impatient tap-tap of the shoe; when the drum stops he forgets it, and the old lady with the sheets taps it for him: go
+# plan: 0 the drum limps in three, three, two, D minor; 2.2 flute: hurry, tap tap; 15.7 the spin, F major, bassoon in the drum, the grandmother puts in her word; 29 the clock on the wall: higher, the taps come too early; 41 stop: one note hangs, and nobody taps; she does; 44.6 D major, dry trousers, the song without a drum; 53.5 he runs; tap tap, behind him
+# tune: a long note and a turn that will not wait, down, and tap tap
+key D minor
+meter 4/4
+tempo 140
+start 0.5
+hit 41.0 = 25.1
+hit 53.5 = 32.1
+ped half
+chords: | Dm | Dm | Dm | Gm6 | A7 | F | Bb Gm | A7 | Dm | F | Bb | C7 | F | F | Gm7 | C7 | F | Dm | Dm/C | Gm/Bb | Gm | E7/G# | A7 | A7 | N | N | D | D | G | Em7 | A7 | D | D |
+f: mf | zh zq ( C#5e E5e | F5q.> ) ( E5e D5e E5e ) D5q' | A4q' zq A4e' A4e' zq | G5q.> ( F5e E5e F5e ) E5q' | A4q' zq A4e' A4e' zq | A5q.> ( G5e F5e G5e ) F5q' | D5e' E5e' F5e' D5e' Bb4q' G4q' | ( C#5q. E5e ) A5q' ( G5e E5e ) | D5q' zq D5e' D5e' zq |
+f: p | Z | zq. ( F5e Bb5e D6e' ) zq | Z | zq. ( C5e F5e A5e' ) zq | Z | Z | ze ( E5e G5e Bb5e ) zh | mp ze A5e' F5e' C5e' zq ( C#5e E5e |
+f: mf | F5q.> ) ( E5e D5e E5e ) D5q' | A5e' A5e' zq zq ( D5e F5e | G5q.> ) ( F5e E5e F5e ) G5q' | Bb5e' Bb5e' zq zq ( D5e F5e | cresc G#5q.> ) ( F5e E5e F5e ) G#5q' | A5e' A5e' ze ( G5e E5e C#5e ) E5e' G5e' | f ( C#6q.> Bb5e A5e G5e ) E5e' C#5e' |
+f: p | ( E5h. ) zq | Z | mf ( F#5q. ) ( E5e D5e E5e ) D5q' | A4q' zh. | ( B5q. ) ( A5e G5e A5e ) G5q' | E5q' zq zq ( D5e B4e ) | ( C#5q. E5e ) A5q' G5e' E5e' | D5e' F#5e' A5e' F#5e' A5q' D6q' | Z |
+p: p | ( D4e F4e A4e ) ( D4e F4e A4e ) D4e' F4e' | ze ( F4e A4e' ) zq. zq | ze F4e' A4e' ze zh | ze ( G4e Bb4e' ) zq. zq | Z | ( C4e F4e A4e ) zq C4e' zq | [D4 F4]e' zq. [D4 G4]q' zq | ( C#4e E4e G4e ) zq. zq | Z |
+p: p | ( F4s A4s C5s A4s F4e' ) ze ( C5e A4e' ) zq | zh. ze F4e' | ( E4s G4s Bb4s G4s E4e' ) ze ( E5e Bb4e' ) zq | Z | ( C4e F4e A4e' ) ze zq ( F5e C5e ) | ( D4e G4e Bb4e' ) ze zq ( D5e Bb4e ) | zh. [E4 Bb4]q' | [F4 A4]e' zq. zh |
+p: mp | ze ( F4e A4e' ) zq. zq | zh ( A4e F4e D4e' ) ze | ze ( G4e Bb4e' ) zq. zq | zh ( Bb4e G4e D4e' ) ze | cresc ( D4s E4s G#4s E4s D4e' ) ( E4s G#4s B4s G#4s E4e' ) zq | [E4 G4]e' zq. zq [E4 A4]q' | f [E4 G4 A4]q.'> [E4 G4 A4]e' zq [E4 G4]q' |
+p: p | Z | Z | zq ~[F#4 A4]q zq [F#4 A4]q' | ze ( D4e F#4e A4e ) zh | zq ~[G4 B4 D5]q zq [G4 B4]q' | ze ( E4e G4e B4e ) D5q' zq | [C#4 G4]q' zq [E4 G4]q' zq | mf ( D4e F#4e A4e ) ( F#4e A4e D5e ) [A4 D5 F#5]q' | Z |
+p2: p | D2q. A2q. D3q' | D2q. A2q. zq | D2q. A2q' ze zq | Bb1q. G2q. zq | A1q. E2q' ze zq | F2q. C3q. zq | Bb1q. zq. G1q' | A1q. E2q. zq | D2q. A2q' ze zq |
+p2: p | F2q. C3q. F2q' | Bb1q. F2q' ze zq | C2q. G2q. C3q' | F2q. C3q' ze zq | F2q. C2q. zq | G1q. D2q. zq | C2q. G2q. zq | F2q. C2q' ze zq |
+p2: mp | D2q. A2q. D2q' | C2q. A2q. zq | Bb1q. G2q. Bb1q' | G1q. D2q. zq | cresc G#1q. E2q. B1q' | A1q. E2q. G2q' | f A1q.> A1e' zq A1q' |
+p2: p | Z | Z | D2h A2h | F#2h zh | G2h D2h | E2h B2h | A1q' zq A2q' zq | mf D2q. A2q. D3q' | Z |
+r: mp | Z | Z | zh D3e' D3e' zq | Z | zh C#3e' C#3e' zq | zh. ( A3e C4e ) | Bb3q' zq zq ( Bb2e D3e ) | C#3q' zh. | zh D3e' D3e' zq |
+r: mf | C4q.> ( A3e F3e A3e ) C4q' | D4q' zq D4e' D4e' zq | Bb3q.> ( G3e E3e G3e ) Bb3q' | C4q' zq C4e' C4e' zq | Z | zh zq ( D3e F3e ) | ( G3e A3e Bb3e G3e ) C4q' E3q' | F3q' zq F3e' F3e' zq |
+r: mp | Z | zh D3e' D3e' zq | Z | zh D3e' D3e' zq | zh. ( E3e G#3e ) | A3e' A3e' zq zq ( C#3e E3e ) | f A3q.> A3e' zq A2q' | Z | Z |
+r: p | Z | zh ( A3e F#3e D3q' ) | Z | mp zh E3e' E3e' zq | zh zq ( C#3e E3e ) | F#3q' zq A3q' zq | Z |
+a: mp | Z4 | Z4 | Z4 | Z | ( C5q. A4e F4q' ) zq | ( D5q. Bb4e G4q' ) zq | Z | zh A4e' A4e' zq |
+a: mp | Z4 | Z3 | Z | zh A4e' A4e' zq | Z | zh D4e' D4e' zq | Z | zh G4e' G4e' zq | Z | Z | p zq A4e' A4e' zh |
+# heard: a drum turns, a shoe taps, everything stops on one hanging note, an old lady taps the shoe's answer, and he runs

@@ -1,0 +1,19 @@
+# idea: the pipe has a cold: every time the habanera wants to sing it has to cough; when the water comes, the same tune runs
+# plan: 0 one note, its echo; 4 habanera, violin, dry; 14.5 first cough; 18 a leaf, C major, fluttering; 23 a coin; 28 silence, only the bass still listens and climbs; 38.1 the jet: the tune in the violin over running piano; 52 the cap turns; the bass has the last word
+# tune: a dotted sway round the fifth, a drop of a fifth to the ground; the second half hangs in the air
+key E major
+meter 2/4
+tempo 65
+start 0.5
+hit 38.1 = 21.1
+ped half
+chords: | N | N | E | E | F#m7 | B7 | E/G# | A#dim7 | B7 | B7 | C | C | B7 | B7 | E | E | N | N | N | B7 | E | E/G# | A | A#dim7 | E/B | C7 | B7 | C#m | F B7 | E |
+v: mf | B4q' zq | zq B5q' | B4e.' C#5s' B4e' G#4e' | E4q' ze B4e' | C#5e.' D#5s' C#5e' A4e' | F#4q' ze F#4e' | G#4e.' A4s' B4e' E5e' | G5q'> E5s' C#5s' A#4e' | Z | ze B4s' B4s' zq | E5e.' F5s' E5e' C5e' | G4s' C5s' E5s' G5s' ze E5e' | Z | zq ze B4e' | B4e.' C#5s' B4e' G#4e' | E4q' zq | Z2 |
+v: p | ze B4s' B4s' zq | ze C#5s' C#5s' ze D#5s' D#5s' |
+v: f | B4e.' C#5s' B4e' G#4e' | E5q' ze B4e' | C#5e.' D#5s' E5e' A5e' | G5q'> E5e' C#5e' | B4e.' C#5s' E5e' G#5e' | Bb5q'> G5e' E5e' | F#5e.' E5s' D#5e' B4e' | G#4e' C#5e' E5q' | mf A4e.' C5s' B4e' A4e' | G#4q' zq |
+b: mp | Z | Z | E2e. B2s E3e B2e | E2e. B2s E3e' ze | F#2e. C#3s E3e C#3e | B1e. F#2s B2e' ze | G#2e. B2s E3e B2e | A#2e. C#3s E3e' ze | B1q'> zq | B1e. F#2s B2e F#2e | C2e. G2s C3e G2e | C2e. G2s C3e' ze | B1q'> zq | B1e. F#2s A2e B2e | E2e. B2s E3e B2e | E2e' ze zq |
+b: p | Z | zq E2q | zq F#2q | cresc G#2e' A2e' A#2e' B2e' |
+b: mp | E2e. B2s E3e B2e | G#2e. B2s E3e B2e | A2e. E3s C#3e E3e | A#2e. C#3s E3e C#3e | B2e. G#2s E2e G#2e | C2e. G2s Bb2e G2e | B1e. F#2s B2e A2e | C#2e. G#2s C#3e G#2e | F2e' C2e' B1e' B1e' | mf E2e' B1e' E2e'> ze |
+p: p | Z | Z | zq [G#3 E4]q' | ze [G#3 B3]e' zq | zq [A3 E4]q' | ze [A3 D#4]e' ze [A3 D#4]e' | zq [B3 E4]q' | ze [C#4 E4 G4]e' zq | f [B2 C3 F#3]e'>* ze [B2 C3 F#3]e'>* ze | p zq [A3 D#4]q' | ( G4s E4s G4s C5s G4s E4s C4e ) | ze ( E4s G4s C5s G4s E4e ) | f [B2 C3 F#3]e'>* ze mp F#5s' B5s' F#5e' | p zq [A3 D#4]q' | zq [G#3 E4]q' | zq [G#3 B3]q' | Z |
+p: pp | zq [B3 E4]q' | zq [C#4 E4]q' | zq [D#4 A4]e' [D#4 A4]e' |
+p: mp | ( G#4s B4s E5s B4s G#5e E5e ) | ( E5s B4s G#4s E4s ) [G#4 B4]e' ze | ( A4s C#5s E5s C#5s A5e E5e ) | ( E5s C#5s A#4s G4s ) [E4 G4]e' ze | ( G#4s B4s E5s G#5s B5e G#5e ) | ( E5s C5s Bb4s G4s ) [E4 Bb4]e' ze | ( D#4s F#4s A4s B4s D#5e A4e ) | zq ( E5s C#5s G#4e ) | p [A3 C4 F4]e' ze [A3 D#4]e' ze | [G#3 B3 E4]q' zq |

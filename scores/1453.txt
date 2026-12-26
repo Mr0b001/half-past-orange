@@ -1,0 +1,20 @@
+# idea: a gavotte built like a hairdo, curl upon curl; in the rain every storey slides into the hands of the player below, until the whole tower stands in the double bass, and there it is much more fun
+# plan: 0.5 flute, G, a curl and two hops up, pizzicato hairpins; 8.5 the first damp, G minor; 12.5 two hands push it up again; 16.5 it hangs, an octave lower, in the pizzicato; 26.5 the slide: flute, plucked violin, piano, bass, one line from top to bottom; 34.5 flop; drips; 39.5 she laughs: the bass dances the gavotte, the flute laughs on the off-beats; 48.5 wrung out, twist by twist; 52.5 one curl left; a drop, the bass
+# tune: a dotted curl on the spot, then two hops up to the top and a hole to admire it
+key G major
+meter 4/4
+tempo 120
+start 0.5
+chords: | G | D7 | D7 | G | Gm | Fm6 | D7 | G | G | Am7 D7 | Em | B7 | C Cm6 | N | N | N | N | G5 | G5 | D7 | G | D7 | D7 | G | N | N | G | G |
+f: mf | ( D5e. E5s D5e ) G5e' B5q' zq | ( C6e. D6s C6e ) A5e' F#5q' zq | ( D5e. E5s D5e ) F#5e' A5q' ( C6e A5e ) | ( B5e A5e ) ( G5e. A5s ) G5q' zq | ( D5e. Eb5s D5e ) G5e' Bb5q' zq | dim ( C6e. Db6s C6e ) Ab5e' F5q' zq | mf zq ( D5e F#5e ) A5q' ( C6e A5e ) | ( B5e A5e ) ( G5e. A5s ) G5q' zq |
+f: mp | zh zq ( B5e A5e | G5q' ) zh ( A5e F#5e | G5q. E5e ) B4q' zq | Z | zh ( G5e. A5s G5e ) Eb5e' | f ( D6e. E6s D6e ) C#6e' ( C6e. D6s C6e ) B5e' | dim Bb5q' zh. | Z | Z | Z | Z |
+f: mf | zh B5e' B5e' A5e' F#5e' | mp zq ze D6e' B5e' D6e' zq | zq ze C6e' A5e' C6e' zq | zq A5e' A5e' zq ( C6e A5e ) | ( B5e A5e ) ( G5e. A5s ) G5q' zq | mp ( G5s F#5s G5s A5s ) G#5e' ze ( G5s F#5s G5s Ab5s ) G5e' ze | p zh ( F#5s F5s F#5s G5s ) F#5e' ze | zh. ( D5e. E5s | D5q' ) zh. |
+v: p | zh. D5s' B4s' ze | zh. C5s' A4s' ze | zh. ze D5e' | zh. G4s' D4s' ze | zh. D5s' Bb4s' ze | zh ze Ab4e' ze F4e' | zq C5e' ze zh | zh. D4s' G4s' ze |
+v: mf | ( D4e. E4s D4e ) G4e' B4q' zq | ( C5e. D5s C5e ) A4e' F#4q' zq | mp ( E4e. F#4s E4e ) G4e' B4q' zq | ( A4e F#4e ) D#4q' zh | ( G4e. A4s G4e ) E4e' Eb4q' zq | Z | mf ( Bb4e. C5s Bb4e ) A4e' ( Ab4e. Bb4s Ab4e ) G4e' | Z | Z |
+v: pp | zq ze D5e' zh | D5e' ze zq ze B4e' zq | zq A4e' ze zh | mp zh. D5s' G4s' ze | zh. D5s' A4s' ze | ( D4e. E4s D4e ) F#4e' A4q' zq | zh. B4e' G4e' | p zq ze C5e' zh | zq ze A4e' zq. D4e' | Z | pp zq D5e' ze zh |
+p: p | zq [B3 G4]q' zq [B3 G4]q' | zq [C4 F#4]q' zq [C4 F#4]q' | zq [C4 F#4]q' zq [C4 F#4]e' ze | [B3 D4]q' zq [B3 D4]q' zq | zq [Bb3 G4]q' zq [Bb3 D4]q' | zq [Ab3 D4]q' zq [Ab3 D4]q' | mp [C4 F#4]e' [C4 F#4]e' ze [C4 F#4]e' [C4 F#4]q' zq | p [B3 G4]q' zq [B3 G4]q' zq |
+p: pp | zq [G3 B3]q' zq [G3 B3]q' | zq [G3 C4]q' zq [F#3 C4]q' | zq [G3 B3]q' zh | zq [F#3 A3]q' ( D#5e B4e ) F#4q' | zq [E3 C4]q' zq [Eb3 A3]q' | Z | Z | mf ( F#4e. G#4s F#4e ) F4e' ( E4e. F#4s E4e ) Eb4e' | dim D4q' zh. | Z |
+p: p | zh. ( D6s B5s G5e ) | zq [F#4 C5]q' zh | mp zq [B3 G4]q' zq [B3 G4]q' | zq [C4 F#4]q' ze [C4 F#4]e' zq | zq [C4 F#4]q' zq [C4 F#4]q' | zq [B3 G4]q' zq [B3 D4]q' | p zq ze [C#4 E4]e' zh | zq ze [C4 Eb4]e' zh | ~[B3 D4 G4]q zh. | Z |
+b: mp | G2q' zq D2q' zq | F#2q' zq D2q' zq | A2q' zq F#2q' D2q' | G2q' D2q' G1q' zq | G2q' zq D2q' zq | F2q' zq D2q' zq | D2q' zq F#2q' A2q' | G2q' D2q' G1q' zq | G2q' zq D2q' zq | A1q' zq D2q' zq | E2q' zq G2q' zq | D#2q' zq B1q' zq | C2q' zq zh | Z | Z | Z |
+b: f | ( D3e. E3s D3e ) C#3e' C3e' B2e' A2e' F#2e' | G1q'> zh. | Z | Z | mf ( D2e. E2s D2e ) G2e' B2q' zq | ( C3e. D3s C3e ) A2e' F#2q' zq | ( D2e. E2s D2e ) F#2e' A2q' ( C3e A2e ) | ( B2e A2e ) ( G2e. A2s ) G2q' zq | mp ( G2q F#2q ) ( F2q E2q ) | p ( Eb2q D2q ) zh | G2q' zh. | zh G1q zq |
+# heard: a proud little tower of curls, rain, one long slide from the flute down into the double bass, and a laugh

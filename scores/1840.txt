@@ -1,0 +1,18 @@
+# idea: a blues of a baker without bread: his hands go on kneading, and the sparrow learns the figure faster than he does
+# plan: 0 bassoon kneads the tune over a walking bass, the sparrow (piano) finishes every line; 19.8 it steals the whole figure; 33.6 the crumb is shared: E flat, the walk becomes a slow dance, piano sings; 50.1 he starts again and stops with his mouth full; the sparrow and the bass end it
+# tune: G B flat A G like dough under a palm, a push up to D, two short steps back
+key G minor
+meter 4/4
+tempo 87
+swing .64
+start 0.5
+hit 50.1 = 19.1
+chords: | Gm7 | Gm7 | Gm7 | G7 | Cm7 | Cm7 | Gm7 | Gm7 | Eb7 | D7 | Gm7 | D7 | Ebmaj7 | Cm7 | F7 | Bbmaj7 | Am7b5 | D7 | Gm7 | Gm |
+r: f | ( G3e Bb3e A3e G3e ) D4q.> C4e | Bb3e' G3e' zq zh | ( G3e Bb3e A3e G3e ) F4q.> D4e | C4e' Bb3e' zq zh | ( C4e Eb4e D4e C4e ) G4q.> F4e | Eb4e' C4e' zq zh | ( Bb3q. A3e G3q ) D3q' | zh zq ( D3e F3e ) | ( G3e Bb3e A3e G3e ) Db4q.> Bb3e | A3e' F#3e' zq ( D3e F#3e A3e C4e ) | Bb3q'> zq zh | Z |
+r: p | Z | zh ( G3e Bb3e A3e G3e ) | ( C4h. A3q ) | zh ( F3e A3e G3e F3e ) | ( Eb4h. C4q ) | ( A3q. C4e D4q ) zq | f ( G3e Bb3e A3e G3e ) D4q.> ze | Z |
+# the sparrow
+p: mp | zq [Bb3 D4]e' ze zq [Bb3 D4]e' ze | zq ( D5e F5e ) D5e' Bb4e' zq | zq [Bb3 D4]e' ze zh | zq ( D5e F5e ) G5q'> ( F5e D5e ) | zq [Bb3 Eb4]e' ze zq [Bb3 Eb4]e' ze | zq ( G5e Bb5e ) G5e' Eb5e' zq | zq [Bb3 D4]e' ze zh | mf ( D5e F5e E5e D5e ) G5q'> zq | mp zq [G3 Db4]e' ze zq [G3 Db4]e' ze | [F#3 C4]q' zq zh | zq ( D5e F5e ) D5e' Bb4e' ( A4e G4e ) | zq [F#3 C4]q' zq [F#3 C4]q' |
+p: mf | ( Bb4e D5e C5e Bb4e ) G5q.> F5e | ( Eb5q. D5e C5q ) zq | ( A4e C5e Bb4e A4e ) Eb5q.> D5e | ( D5q. C5e Bb4q ) zq | ( C5e Eb5e D5e C5e ) G5q.> F5e | ( F#5q. Eb5e C5q A4q ) | p zq [Bb3 D4]e' ze zh | mf zq ( D5e C5e ) Bb4q' G4q'> |
+p2: p | Z12 | zq [G3 D4]q zq [G3 D4]q | zq [G3 Bb3]q zh | zq [Eb3 A3]q zq [Eb3 A3]q | zq [F3 A3]q zh | zq [G3 C4]q zq [G3 C4]q | zq [F#3 C4]q zh | Z2 |
+b: mp | G2q D2q G2q Bb2q | G2q F2q D2q F2q | G2q D2q G2q Bb2q | G2q A2q Bb2q B2q | C3q G2q Eb2q G2q | C3q Bb2q G2q F#2q | G2q Bb2q D3q Bb2q | G2q F2q D2q E2q | Eb2q G2q Bb2q Db3q | D3q A2q F#2q D2q | G2q Bb2q D3q Bb2q | D2q' zq D2q' zq |
+b: p | Eb2h Bb2h | C2h G2h | F2h C3h | Bb2h F2h | A2h Eb2h | D2h zq F#2q | mp G2q' zq zh | zh zq G1q'> |

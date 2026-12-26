@@ -1,0 +1,21 @@
+# idea: with every turn of the peg the bolero sits a semitone higher and prouder; then snip, and what is left over, three notes that turn round into themselves, is the real present
+# plan: 0 bassoon in the middle of its phrase, drum rhythm in the piano; 13 F sharp minor; 23 G minor, piano doubles above; 33 the peg goes on, A flat; 37.8 snip: nothing, the tail falls; 42 the three-note ring in F major, small piano, bassoon very tender; 54 three short
+# tune: long proud note, a turn round its neighbours, a drop of a third; the turn alone is the ring
+key F minor
+meter 3/4
+tempo 72.4
+start 0.5
+hit 37.8 = 16.1
+chords: | C7 | Fm | Bbm | C7 | Fm | F#m | D | C#7 | F#m | Gm | Eb | D7 | Gm | Abm | Eb7 | N | N | F | Bb/F | Gm7 C7 | F | F |
+r: mp | ( G3e C4e Db4e C4e Bb3q ) | ( C4q Db4e3 C4e3 Bb3e3 C4q ) | ( Ab3q. Bb3e Db4q ) | ( C4e3 Db4e3 C4e3 Bb3e G3e E3q ) | F3h' ze G#3e |
+r: mf | ( C#4q D4e3 C#4e3 B3e3 C#4q ) | ( A3q. B3e D4q ) | ( C#4e3 D4e3 C#4e3 B3e G#3e E#3q ) | F#3h' ze A3e |
+r: f | ( D4q Eb4e3 D4e3 C4e3 D4q ) | ( Bb3q. C4e Eb4q ) | ( D4e3 Eb4e3 D4e3 C4e A3e F#3q ) | G3q' ( Bb3e C4e D4e Bb3e ) | cresc ( Eb4q Fb4e3 Eb4e3 Db4e3 Eb4q ) | ( F4e3 G4e3 F4e3 Eb4e Db4e Bb3q ) |
+r: p | Z | Z | zq zq ( A3e3 Bb3e3 A3e3 | D4q. C4e Bb3q ) | ( A3e3 Bb3e3 A3e3 G3q E3q ) | F3h zq | zq F3e' F3e' F3q' |
+b: mp | C2q' zq C3q' | F2h C3q | Bb2h F2q | C3h C2q | F2h E#2q | F#2h C#3q | D3h A2q | C#3h G#2q | F#2q C#2q F#2q | mf G2h D3q | Eb3h Bb2q | D3h A2q | G2q Bb2q D3q | cresc Ab2h Eb3q | Eb3q' Bb2q' G2q' |
+b: p | Z | Z | F2h C3q | Bb2h F2q | G2q' zq C3q' | F2h C2q | F2q' F2q' F2q'> |
+p: p | [E4 Bb4]e' [E4 Bb4]e3' [E4 Bb4]e3' [E4 Bb4]e3' [E4 Bb4]e' zq | Ab4e' C5e3' C5e3' C5e3' Ab4e' C5q' | F4e' Bb4e3' Bb4e3' Bb4e3' F4e' Db5q' | E4e' Bb4e3' Bb4e3' Bb4e3' E4e' Bb4q' | Ab4e' C5e3' C5e3' C5e3' Ab4e' zq |
+p: mp | A4e' [A4 C#5]e3' C#5e3' C#5e3' A4e' [A4 C#5]q' | A4e' [A4 D5]e3' D5e3' D5e3' A4e' [F#4 D5]q' | G#4e' [G#4 B4]e3' B4e3' B4e3' G#4e' [E#4 B4]q' | A4e' C#5e3' C#5e3' C#5e3' F#5e' ze A4e |
+p: mf | ( D5q Eb5e3 D5e3 C5e3 D5q ) | ( Bb4q. C5e Eb5q ) | ( D5e3 Eb5e3 D5e3 C5e A4e F#4q ) | [G4 Bb4]e' D5e3' D5e3' D5e3' [Bb4 D5]e' [Bb4 G5]q' | cresc ( Eb5q Fb5e3 Eb5e3 Db5e3 Eb5q ) | ( F5e3 G5e3 F5e3 Eb5e Db5e ) [G4 Bb4 G5]q'> |
+p: p | Ab5s' zs Fb5s' zs Db5e' ze zq | zq zq ( A4e3 Bb4e3 A4e3 ) | ( C5h ) ( A4e3 Bb4e3 A4e3 | F5q. D5e Bb4q ) | ( A4e3 Bb4e3 A4e3 ) [Bb4 D5]q [Bb4 E5]q | ( A5e3 Bb5e3 A5e3 F5q ) C5q | zq [A4 C5]e' [A4 C5]e' [A4 F5]q' |
+p2: p | [C3 G3]h zq | [F3 C4]h zq | [Bb2 F3]h Db4q | [C3 G3]h zq | [F3 Ab3]h zq | [F#2 C#3 A3]h zq | [D3 A3]h zq | [C#3 G#3]h zq | [F#2 C#3]h zq | mp [G2 D3 Bb3]h [D3 Bb3]q | [Eb3 Bb3]h [Bb2 G3]q | [D3 C4]h [A2 F#3]q | [G2 D3]h [Bb2 G3]q | cresc [Ab2 Eb3 Cb4]h [Eb3 Cb4]q | [Eb2 Bb2 G3]h [Eb3 Db4]q |
+p2: p | Z2 | F2e C3e A3e C3e F3q | F2e D3e Bb3e D3e F3q | G2e D3e Bb3q C3q | F2e C3e A3e C3e F3q | [F2 C3]q' [F2 C3]q' [F2 C3]q' |

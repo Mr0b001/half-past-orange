@@ -1,0 +1,21 @@
+# idea: inside a bubble nobody's foot touches the ground, so the waltz of this street has no first beat; it gets one at last, and that is the end of it
+# plan: 0 it is blown up: the piano's interval grows from bar to bar, with ground under it; 8.8 off the wand: slow waltz, B major, the bass never on one; the second line the same, in the shade; 24.8 brambles, E minor, the plucks scratch, the flute draws itself in; 32.8 free, G major, wide; 40.8 the cat below, one long note floats over four different chords; 48.8 the tune once more, very thin; 54.8 one
+# tune: nothing, a falling third; a long note, two steps up, a sigh over the top
+key B major
+meter 3/4
+tempo 90
+start 0.8
+hit 8.8 = 5.1
+hit 54.8 = 28.1
+chords: | B | B | B | F#7 | Bmaj7 | B6 | C#m7 | E | Bm7 | Bm6 | Em7 | F#7 | Em | Em | D7 | B7b9 | G | Am7 | Am7 D7 D7 | D7 | D | D#m | Gmaj7 | F#9 | Bmaj7 | B6 | C#m7 | B |
+f: mf | Z4 | zq ( F#5q D#5q | B4h C#5e D#5e | E5q. D#5e C#5q | G#4h ) zq | mp zq ( F#5q D5q | B4h C#5e D5e | E5q. D5e C#5q | A#4h ) zq |
+f: mp | Z | zq B4e' D5e' G5q' | Z | zq A4e' C5e' F#5q' | mf ( G5h B5q | A5q. G5e E5q | C5q E5q A5q | G5h* F#5q ) | p ( F#5h._ | F#5h._ | F#5h. | G#5h F#5q ) |
+f: mp | zq ( F#5q D#5q | B4h C#5e D#5e | dim E5q. D#5e C#5q' ) | Z |
+v: p | Z | zh F#4q' | zh B4q' | zq F#4q' B4q' | Z3 | zq ze B4e' E5e' G#5e' | Z3 | zq ze C#5e' E5e' F#5e' |
+v: mf | E5e' G4e' ze B4e' E5q'> | Z | D5e' F#4e' ze A4e' D5q'> | zh ze B4e' | p zq B4q' D5q' | zq C5q' E5q' | Z | zq A4q' D5q' |
+v: p | ze A4e' Bb4e' A4e' zq | C#5q' zh | ze B4e' C5e' B4e' zq | D#5e'* E5e' zh | Z | Z | Z | mp F#5e'> ze zh |
+p: p | ( F#4q G#4q F#4q | F#4q A#4q G#4q | cresc F#4q D#5h | F#4q A#4q F#5q ) | p zq [D#4 A#4]q [D#4 A#4]q | zq [D#4 G#4]h | zq [E4 B4]q [E4 G#4]q | zq [B3 E4]h | zq [D4 A4]q [D4 A4]q | zq [D4 G#4]h | zq [D4 G4]q [B3 G4]q | zq [E4 F#4]h |
+p: p | zq [G3 B3]q' [G3 B3]q' | [B3 E4]q' zh | zq [F#3 A3]q' [F#3 C4]q' | [A3 D#4]q' zh | mp ( G3e B3e D4e G4e D4e B3e ) | ( A3e C4e E4e A4q E4e ) | ( A3e C4e E4e ) ( A4e F#4e C4e ) | ( A3e D4e F#4e A4q. ) | pp ~[A3 D4]h. | ~[A#3 D#4]h. | ~[B3 D4 G4]h. | ~[A#3 E4]h. |
+p: pp | zq [A#4 D#5]q [A#4 D#5]q | zq [G#4 D#5]h | zq [G#4 B4]h | zq ~[F#3 B3 D#4]h |
+p2: p | B1q F#2h | B1q F#2h | cresc B1q F#2q D#3q | F#1q C#2q A#2q | p zq ( B2q F#3q ) | zq ( G#2q D#3q ) | zq ( C#3q G#3q ) | zq ( E2q B2q ) | zq ( B2q F#3q ) | zq ( G#2q D3q ) | zq ( E2q B2q ) | zq ( F#2q C#3q ) |
+p2: p | zq E2q' zq | zq E3q' zq | zq D2q' zq | zq D#2q' B1q' | mp zq G2h | zq ( A2q E2q ) | zq D2h | zq ( D2q A2q ) | pp Z | Z | zq G2h | zq F#2h | zq ( B2q F#3q ) | zq ( G#2q D#3q ) | zq C#3h | mp B1h. |

@@ -1,0 +1,31 @@
+# idea: the boy's spying waltz has no third beat, and he does not know who has it; the crocodile has it, and gives it back
+# plan: 0 kalimba on tiptoe, C minor: one, two, hole; from far away something snaps in the hole; 6 the cat looks too; 19.7 a face in the mirror: E flat, the tune upside down in the piano; 26 the floor climbs by semitones; 31 crocodile, bassoon, A flat, all three beats; 35.3 tumble, thud, nothing; 38 over the fence, very politely, the bassoon sings the boy's tune; 45 C major, the waltz is whole, they share it; 55 one, two — snap
+# tune: trip-trip-step, and a hole where the third beat should be
+key C minor
+meter 3/4
+tempo 140
+start 0.5
+hit 19.7 = 16.1
+hit 31.0 = 25.1
+hit 36.2 = 29.1
+hit 45.0 = 36.1
+chords: | Cm | G7 | Cm | G7 | Fm | Cm | D7 | G7 | Cm | G7 | Ab | Db | Cm/G | G7 | G7 | Eb | Bb7 | Eb | Abm6 | Eb/Bb | G7/B | C7 | Db7 | Eb7 | Ab | Eb7 | Ab | N | N | Ab | Fm7 | Db | Dbm6 | Ab/Eb | G7 | C | G7/B | Am | D7/F# | F | Fm6 | C/G | G7 | C |
+k: mf | C4e' Eb4e' G4q' zq | F4e' D4e' B3q' zq | C4e' Eb4e' G4e' C5e' zq | ( Ab4e G4e ) D4q' zq | Ab4e' F4e' C4q' zq | G4e' Eb4e' C4q' zq | ( Eb4e D4e ) C4e' F#4e' zq | G4q' zh |
+k: p | Z | zq. D4e' zq | Z | zq. F4e' zq | mf G4e' Eb4e' C4q' zq | B3e' D4e' F4q' zq | Z | Z | zq p Bb3e' D4e' zq | Z | zq Ab3e' Cb4e' zq | Z |
+k: p | G4e' zq. zq | Z | Ab4e' zq. zq | mf Eb4e' G4e' Db5q'> zq | Z4 | Z4 | p zq. Cb4e' Ab4e' ze | C4e' Eb4e' Ab4q' zq | cresc ( G4e F4e ) D4e' B3e' zq |
+k: f | C4e' E4e' G4q' zq | F4e' D4e' B3q' zq | C4e' E4e' A4e' C5e' zq | ( C5e A4e ) F#4q' zq | A4e' C5e' F4q' zq | mp Ab4e' F4e' D4q' zq | G4e' E4e' C4q' zq | pp B3e' D4e' zh | C4q' zh |
+r: p | Z | zh ( F#2s G2s ) ze | Z | zh ( F#2s G2s ) ze | Z2 | zh ( C#3s D3s ) ze | zh ( F#2s G2s ) ze | Z | mp zh ( F#2s G2s ) ze | Z | zh ( G2s Ab2s ) ze | Z | zh ( F#2s G2s ) ze | cresc zh ( F#3s G3s ) ze | Z4 | Z |
+r: mp | zh ( A#2s B2s ) ze | zh ( B2s C3s ) ze | cresc zh ( C3s Db3s ) ze | zh ( D3s Eb3s ) ze | f ( Ab2q C3q ) Eb3q'> | ( Db3q Bb2q ) G2q'> | ( C3q Eb3q ) Ab3q'> | Z | Z |
+r: p | zh ( Eb3e Ab3e | C4q. Bb3e Ab3q | Db4q. C4e Ab3q | Cb4q. Ab3e Fb3q | Eb3h ) zq | zq D3q' G2q' |
+r: f | zh ( F#3s G3s ) E3e' | zh ( F#3s G3s ) D3e' | ( E3q A3q ) E3q' | zh ( G#3s A3s ) F#3e' | ( C4q. A3e ) F3q' | mp ( Ab3q. F3e ) D3q' | ( E3q G3q ) C3q' | Z | mf zh ( B2s C3s ) ze |
+v: p | Z4 | zq. C5e' zq | Z | zq. A4e' zq | Z | mf C5e' Eb5e' G5q' zq | F5e' D5e' B4q' zq | C5e' Eb5e' Ab5e' Eb5e' zq | ( F5e Db5e ) Ab4q' zq | Z | Z | pp zq D5q' zq | Z |
+v: p | zh Ab4e' F4e' | Z | zh F4e' Ab4e' | zq G4q' zq | Z4 | f ze C5e' zq C5q' | ze Db5e' zq Bb4q' | ze C5e' Eb5e' C5e' zq | Z | Z4 | Z | Z2 |
+v: mf | zq. E5e' C5q' | Z | ze E5e' zq C5q' | zq. D5e' A4q' | Z | mp zq. D5e' B4q' | zq. E5e' C5q' | Z | Z |
+p: pp | zq G4e' ze zq | Z | zq [Eb4 G4]e' ze zq | Z | zq [F4 Ab4]e' ze zq | Z | zq [F#4 C5]e' ze zq | Z | zq G4e' ze zq | zq [D4 F4]e' ze zq | zq Ab4e' ze zq | zq [F4 Ab4]e' ze zq | Z | zq [D4 F4]e' ze zq | Z |
+p: mf | f [G4 Bb4 Eb5]e'> ze mf ( Bb5e G5e Eb5q ) | ( D5e F5e Ab5h ) | ( G5e Eb5e Bb4h ) | ( Cb5e Ab4e F4h ) | p ( G4e Bb4e Eb5h ) | pp zq [D4 F4]q' zq | zq [E4 Bb4]q' zq | cresc zq [F4 Cb5]q' zq | zq [G4 Db5]q' zq |
+p: f | zh [Eb4 Ab4]q'> | zq [Db4 G4]q' [Db4 G4]q'> | zq [Eb4 Ab4]q' [Eb4 Ab4 C5]q'> | ( Ab5s G5s Eb5s C5s Ab4s G4s Eb4s C4s Ab3s G3s Eb3s C3s ) | Z | pp ~[Ab3 Eb4 Ab4]h. | ~[Ab3 C4 Eb4]h. | ~[Ab3 Db4 F4]h. | ~[Ab3 Db4 Fb4]h. | Z | cresc zq [F4 B4]q' zq |
+p: mf | zq [E4 G4]q' zq | zq [D4 G4]q' ze ( G5s B5s | C6e' ) ze [E4 A4]q' zq | zq [C4 F#4]q' zq | zq [C4 A4]q' ze ( A5s C6s | mp Ab5e' ) ze [D4 Ab4]q' zq | zq [E4 G4]q' zq | Z | p [E4 G4 C5]q' zh |
+p2: p | C2q' G2q' zq | B1q' G2q' zq | C2q' G2q' zq | B1q' zh | F2q' C3q' zq | C2q' G2q' zq | D2q' A2q' zq | G2q' zh | C2q' G2q' zq | B1q' G2q' zq | Ab1q' Eb2q' zq | Db2q' Ab2q' zq | G1q' zh | G1q' D2q' zq | G1q' zh |
+p2: mp | Eb2q' Bb2q' G2q' | D2q' Bb2q' zq | Eb2q' Bb2q' G2q' | Cb2q' Ab2q' Eb2q' | Bb1q' G2q' zq | p B1q' G2q' zq | C2q' G2q' zq | cresc Db2q' Ab2q' zq | Eb2q' Bb2q' zq |
+p2: f | Ab1q'> Eb2q' Ab2q' | Bb1q'> Eb2q' G2q' | C2q'> Ab2q' Eb2q' | Z | ff [Ab1 Eb2]q'> zh | Z | pp F2h. | Db2h. | Db2h. | Eb2q' zh | G1q' D2q' zq |
+p2: mf | C2q' G2q' E2q' | B1q' G2q' D2q' | A1q' E2q' C2q' | F#1q' D2q' A2q' | F2q' C3q' A2q' | mp F1q' D2q' Ab2q' | G1q' E2q' C3q' | Z | p C2q' zh |

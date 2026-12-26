@@ -1,0 +1,30 @@
+# idea: the headline is always the same, extra, extra; after every drum it stands half a tone higher, and then a man folds it in half, in half again, and once more, until it is a hat and fits
+# plan: 0 rollers; 4.4 flute shouts the headline, F minor; 12 bassoon reads it in A flat, piano prints; 20 the long sheet hangs: broad line, D flat; 30.4 the printer: F sharp minor, both in tenths; 38 the machine slows, he holds it up; 45.6 folded: whole, half, quarter, a dot; 51 G major: he puts it on
+# tune: snap, snap, short-LONG, short-LONG, and four quick steps down; then a leaning long-short
+key F minor
+meter 4/4
+tempo 120
+start 0.4
+hit 30.4 = 16.1
+hit 45.6 = 24.1
+hit 51.0 = 27.1
+chords: | Fm | C7 | Fm | Bbm | C7 | Fm | Ab | Db | Eb7 | Ab C7 | Db | Db/F | Gb | F#m | C#7 | F#m | Bm | C#7 | F#m | D | D/F# | Bm6 | C#7 | F#m | N | N | G | G/D D7 | G |
+f: f | Z2 | C5s F5e.> C5s F5e.> Ab5e' G5e' F5e' Eb5e' | ( Db5q. Eb5e ) F5q' zq | C5s E5e.> C5s E5e.> G5e' F5e' E5e' Db5e' | ( C5q. Db5e ) C5q' zq | Z | mp zh. F5s Db5e.' | Z | zh. C5s G5e.' |
+f: mf | ( Ab4q F5h. | Eb5q. Db5e Ab4h ) | ( Bb4q Gb5h. | E5q. C#5e A4h ) | cresc ( G#4q. B4e C#5q F5q ) |
+f: f | C#5s F#5e.> C#5s F#5e.> A5e' G#5e' F#5e' E5e' | ( D5q. E5e ) F#5q' zq | C#5s F5e.> C#5s F5e.> G#5e' F#5e' F5e' D5e' | ( C#5q. D5e ) C#5q' zq |
+f: p | Z | zh ( A4q C#5q | D5q. E5e F#5h | G#5h F5h ) | mf C#5s F#5e.> C#5s F#5e.> A5e' G#5e' F#5e' E5e' | zh. pp F#5s' ze. | zh. p D5s G5e._ | ( G5h. F#5q | B4q. D5e C5q A4q | B4h. ) zq |
+r: mp | F2q' C2q' F2q' C2q' | E2q' C2q' G2q' C2q' | F2q' zq C3q' zq | F2q' zq zq F2s Bb2e.' | G2q' zq E2q' zq | F2q' zq zq C3s F3e.' |
+r: f | Eb3s Ab3e.> Eb3s Ab3e.> C4e' Bb3e' Ab3e' G3e' | ( F3q. G3e ) Ab3q' zq | Eb3s G3e.> Eb3s G3e.> Bb3e' Ab3e' G3e' F3e' | ( Eb3q. F3e ) E3q' zq |
+r: p | Z | zh ( F3q Ab3q | Bb3h. ) zq | zh ( F#3q A3q | G#3h ) C#3q' C#3q' |
+r: mf | A3s C#4e.> A3s C#4e.> F#4e' E4e' D4e' C#4e' | ( B3q. C#4e ) D4q' zq | G#3s C#4e.> G#3s C#4e.> F4e' D4e' C#4e' B3e' | ( A3q. B3e ) A3q' zq |
+r: mp | A2e D3q. A2e D3q. | ( F#3q E3q D3q C#3q | B2h. ) zq | zh ( C#3q G#2q ) | F#2q' zq C#3q' zq | mf C#3t F#3s. C#3t F#3s. A3s' G#3s' F#3s' E3s' zh | Z | p ( B3h. A3q | G3q. B3e A3q F#3q | G3q' ) zq pp D3s G2e. zq |
+p: mp | ( F4s G4s Ab4s G4s ) F4e' ze ( F4s G4s Ab4s G4s ) F4e' ze | ( E4s F4s G4s F4s ) E4e' ze ( G4s Ab4s Bb4s Ab4s ) G4e' ze | p ze [Ab3 C4]e' ze [Ab3 C4]e' ze [Ab3 C4]e' zq | ze [Bb3 Db4]e' ze [Bb3 Db4]e' zh | ze [Bb3 E4]e' ze [Bb3 E4]e' ze [Bb3 E4]e' zq | ze [Ab3 C4]e' zq ( F4s G4s Ab4s G4s F4e' ) ze |
+p: p | ze [C5 Eb5]e' ze [C5 Eb5]e' ze [C5 Eb5]e' zq | ze [Ab4 Db5]e' zq ( Ab4s Bb4s C5s Bb4s Ab4e' ) ze | ze [Bb4 Db5]e' ze [Bb4 Db5]e' ze [Bb4 Db5]e' zq | ze [C5 Eb5]e' zq ( G4s Ab4s Bb4s Ab4s G4e' ) ze |
+p: p | ( Db4e Ab4e F4e Ab4e Db5e Ab4e F4e Ab4e ) | ( F4e Ab4e Db5e Ab4e ) zh | ( Gb4e Bb4e Db5e Bb4e Gb4e Db5e Bb4e Gb4e ) | ( F#4e A4e C#5e A4e ) zh | cresc ze [G#3 B3 F4]e' ze [G#3 B3 F4]e' [G#3 B3 F4]e' ze [G#3 B3 F4]e' ze |
+p: mp | ze [F#4 A4]e' ze [F#4 A4]e' zh | ze [F#4 B4]e' zq ( F#5s G#5s A5s G#5s F#5e' ) ze | ze [F4 B4]e' ze [F4 B4]e' zh | ze [F#4 A4]e' zq ( F#5s G#5s A5s G#5s F#5e' ) ze |
+p: pp | ze [F#4 A4]e' ze [F#4 A4]e' ze [F#4 A4]e' ze [F#4 A4]e' | ze [F#4 A4]e' zq ze [F#4 A4]e' zq | ze [G#4 B4]e' zq zh | [F4 B4]q' zh. | p ze [F#4 A4]e' ze [F#4 A4]e' zh | zh mp ( C#5t F#5s. A5t G#5t F#5t E5t' ) zq | Z | p ~[G4 B4 D5]h zh | ze ( D4e G4e B4e ) [C4 F#4]q zq | ~[B3 D4 G4]w |
+p2: p | Z2 | F2q' C3q' Ab2q' C3q' | Bb1q' F2q' Db3q' F2q' | C2q' G2q' E2q' G2q' | F2q' C3q' F2q' zq |
+p2: mf | Ab2q' Eb3q' C3q' Eb3q' | Db2q' Ab2q' F2q' Ab2q' | Eb2q' Bb2q' G2q' Bb2q' | Ab2q' Eb2q' C2q' C3q' |
+p2: p | Db2h Ab2h | F2h Db3h | Gb2h Db3h | A2h F#2h | C#2q' zq C#2q' G#2q' |
+p2: mf | F#2q' C#3q' A2q' C#3q' | B1q' F#2q' D3q' F#2q' | C#2q' G#2q' B2q' G#2q' | F#2q' C#3q' F#2q' zq |
+p2: p | D2q' zq A2q' zq | F#2q' zq A2q' zq | B1q' zq G#2q' zq | C#2q' zh. | F#2q' zq C#3q' zq | Z | zh C#2q' D2q' | [G1 D2]h [G2 D3]h | D2h D2h | [G1 D2]w |

@@ -1,0 +1,22 @@
+# idea: the song from the set stops two notes before the end when the cable breaks; the man who runs down through all floors to mend it is the bass, and when the light is back his run has become part of the song
+# plan: 0 vamp; 2.6 accordion, a charleston in C minor, good evening ladies and gentlemen; 19 it climbs; 26 snap, cut in mid-word; 27.5 dark: only the bass runs, climbs down rung by rung, runs, climbs lower, while the piano far away remembers the song in A flat, half as fast; 44 sparks; 46.5 the missing notes, C major, the bass keeps running under them; 54.8 and good night
+# tune: a long note, a leap that comes too early, three quick steps back down to a short stamp
+key C minor
+meter 4/4
+tempo 113
+start 0.5
+hit 26.0 = 13.1
+hit 46.5 = 23.1
+chords: | Cm | Cm | Cm/Eb | Fm | G7 | Cm | Cm/Bb | Ab7 | G7 | Eb | Fm7 F#dim7 | Cm/G G7 | N | N | Ab | Ab/C Eb7/Bb | Db | Eb7 | Ab | Fm7 | Dm7b5 | G7 | C | C/E | F Fm | C/G G7 | C |
+a: mf | Z | C5q.> Eb5e_ Eb5q D5e' C5e' | ( G4q. F4e G4q' ) zq | Ab4q.> C5e_ C5q Bb4e' Ab4e' | ( D4e F4e Ab4e B4e D5q' ) zq | C5q.> Eb5e_ Eb5q F5e' Eb5e' | ( D5q.* C5e G4q' ) zq | C5q.> Eb5e_ Eb5q Gb5e' Eb5e' | ( D5q B4q G4q' ) zq |
+a: mf | ( Bb4q. Eb5e G5q. F5e | cresc Eb5q. C5e Eb5q A5q | f G5q.> ) F5e_ F5q D5e' B4e' | Z | Z8 | Z |
+a: mf | C5q.> E5e_ E5q D5e' C5e' | ( G4q. A4e G4q' ) zq | A4q.> C5e_ ( C5e Ab4e C5e D5e | E5q. C5e ) D5q' B4q' | C5q' zq zh |
+b: mf | C2q. C2e' G2q' zq | C2q. C2e' G2q' zq | Eb2q. Eb2e' G2q' zq | F2q. F2e' C3q' zq | G2q. G2e' D2q' G1q' | C2q. C2e' G2q' zq | Bb1q. Bb1e' G2q' zq | Ab1q. Ab1e' Eb2q' zq | G1q. G1e' D2q' F2q' | Eb2q. Eb2e' Bb2q' zq | F2q. F2e' F#2q' A2q' | G2q. G2e' G1q' zq |
+b: mf | zh zq C3e' B2e' | C3e' G2e' ze Eb2e' F2e' G2e' ze B2e' | C3e' Ab2e' ze Eb2e' C3q' zq | C3q' zq Bb2q' zq | Ab2q' zq F2q' zq | Eb2e' F2e' G2e' Bb2e' ze G2e' Eb2e' Bb1e' | Ab2q' zq Eb2q' zq | C2q' zq Ab1q' zq | ze D2e' F2e' Ab2e' ze F2e' D2e' Ab1e' | G1q' zq D2q' G1q' |
+b: mf | C2e' B1e' C2e' G2e' E2q' G2q' | E2e' D2e' E2e' G2e' C3q' zq | F2e' E2e' F2e' C3e' Ab2q' F2q' | G2q' E2q' G2q' G1q' | C2q'> zq zh |
+p: p | [Eb4 G4]q. [Eb4 G4]e' zh | zq ze [Eb4 G4]e' zh | zh ze G5e' Eb5e' C5e' | zq ze [F4 Ab4]e' zh | zh zq [B3 F4]q' | zq ze [Eb4 G4]e' zh | zh ze ( Bb4e C5e Eb5e ) | zq ze [Eb4 Gb4]e' zh | zh ze F5e' D5e' B4e' | ze [G4 Bb4]e' ze [G4 Bb4]e' ze [G4 Bb4]e' zq | ze [Ab4 C5]e' ze [Ab4 C5]e' ze [A4 C5]e' [A4 C5]q' | zq ze [Eb4 G4]e' zq [F4 G4]q' |
+p: pp | Z | Z | ( Ab4h. C5q_ | C5h Bb4q G4q | F4h. ) zq | ( G4q Bb4q Db5q G4q | Ab4h. C5q_ | C5q. Eb5e C5h | F4h ) zq Ab5e' D5e' | zq B5e' F5e' ze Ab5e' D5e' G5e' |
+p: mp | zq ze [E4 G4]e' zh | zh ze G5e' E5e' C5e' | zq ze [F4 A4]e' zq [F4 Ab4]q' | zq [E4 G4]q' zq [F4 G4]q' | mf [E4 G4 C5]q' zq pp ( A4e B4e C5q ) |
+p2: p | [C3 G3]q. [C3 G3]e' zh | [C3 G3]q. zq. zq | [Eb3 G3]q. zq. zq | [F3 C4]q. zq. zq | [G3 B3]q. zq. zq | [C3 G3]q. zq. zq | [Bb2 G3]q. zq. zq | [Ab2 Gb3]q. zq. zq | [G2 F3]q. zq. zq | [Eb3 Bb3]q. zq. zq | [F3 C4]q. zq. [F#3 C4]q' | [G3 C4]q. zq. [G3 B3]q' |
+p2: pp | Z | Z | [Ab2 Eb3]w | [C3 Ab3]h [Bb2 G3]h | [Db3 Ab3]w | [Eb3 Db4]w | [Ab2 Eb3]w | [F3 C4]w | [D3 C4]h. zq | Z |
+p2: p | [C3 G3]q. zq. zq | [E3 C4]q. zq. zq | [F3 C4]q. zq. [F3 C4]q' | [G3 C4]q. zq. [G3 B3]q' | [C3 G3]q' zq zh |

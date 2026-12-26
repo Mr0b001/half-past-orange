@@ -1,0 +1,23 @@
+# idea: the builders have a song that climbs like the house, and never gets its roof on; the bird that moves in has known the end of it all along
+# plan: 0 the plucked bass sings the work song in E major, hammers answer; 9 the piano lays a floor on it; 13.4 a flutter; 17.9 the bird sits and sings the whole song, to the end; 26.5 nest: C major, slow, nobody hammers near it; 38 F sharp seventh, up to the last floor; 40 the family has the song in the piano, the bird above; 50 one floor too many, F major; 55 the first line, slower, alone
+# tune: a step, a skip, two hammer blows on top; a dotted swing and one more floor; two blows
+key E major
+meter 4/4
+tempo 110
+start 0.5
+hit 17.9 = 9.1
+hit 40.0 = 19.1
+chords: | E | C#m | F#m7 | B7 | E | C#m7 | A F#m7 | B7 | E | C#m | F#m7 | B7 | C | Am | F | Fm6 | C/G | F#7 B7 | E | C#m | F#m7 | B7 | E/G# | A F | B7 | E |
+b: mf | E2q. G#2e B2q' B2q' | ( C#3q. B2e G#2q' ) zq | F#2q. A2e C#3q' C#3q' | ( D#3q. C#3e B2q' ) zq | mp E2q. G#2e B2q' B2q' | ( C#3q. B2e G#2q' ) E2q' | A2q. C#3e F#2q' A2q' | B2q' zq B1q' zq |
+b: mp | E2q. B2e E3q' B2q' | C#2q. G#2e C#3q' zq | F#2q. C#3e E3q' C#3q' | B1q. F#2e A2q' B2q' | p C2h. zq | A1h. zq | F2h. C2q | F2h. zq | G2h. E2q | cresc F#2q' C#3q' B1q' D#2q' |
+b: mf | E2q. G#2e B2q' B2q' | C#3q. G#2e C#2q' E2q' | F#2q. A2e C#3q' C#3q' | B1q. F#2e B2q' A2q' | G#2q. B2e E3q' B2q' | A2q. C#3e F2q' A2q' | dim B2q' F#2q' B1q' zq | p zh E2q' B2q' |
+f: p | Z4 | Z | Z | mf zh zq ( G#5s A5s G#5s E5s | F#5e' ) ze ( B5s C#6s B5s A5s F#5q' ) ( B4e C#5e |
+f: mf | E5q. G#5e B5q' ) B5q' | ( C#6q. B5e G#5q' ) ( E5e F#5e | A5q. G#5e F#5q' ) A5q' | ( G#5q. F#5e D#5q ) ( F#5e E5e | mp E5q' ) zq ( G4q C5q | E5h ) ( D5q. C5e | A4q F5h E5e D5e | C5h. Ab4q | G4q C5q E5q. D5e | C#5q E5q cresc D#5q A5q ) |
+f: mp | ( G#5q' ) zq zq ( B5s C#6s B5e' ) | zq ( E5e F#5e G#5q' ) zq | ( A5q. G#5e F#5q' ) zq | zh ( B5s C#6s B5s A5s F#5e' ) ( C#5e | E5q. G#5e B5q' ) B5q' | ( C#6q. B5e A5q. C6e | dim B5q. A5e F#5q D#5q | p E5q. G#5e B5h ) |
+p: p | Z | zh zq ( G#4e' G#4e' ) | Z | zh zq ( F#4e' F#4e' ) | ze [G#3 B3]e' zq ze [G#3 B3]e' zq | ze [G#3 E4]e' zq zq G#4e' G#4e' | ze [A3 E4]e' zq ze [A3 E4]e' zq | [A3 D#4]q' zq [A3 D#4]q' zq |
+p: p | ze [G#3 E4]e' zq [B3 E4]q' zq | ze [G#3 E4]e' zq zq G#4e' G#4e' | ze [A3 E4]e' zq [C#4 E4]q' zq | ze [A3 D#4]e' zq zq [A3 D#4]q' |
+p: pp | ze ( E4e G4e C5e ) zh | ze ( C4e E4e A4e ) zh | ze ( A3e C4e F4e A4q ) zq | ze ( Ab3e D4e F4e ) zh | ze ( C4e E4e G4e ) zh | cresc [A#3 E4]q' [A#3 E4]q' [A3 D#4]q' [A3 D#4 F#4]q' |
+p: f | ( E4q. G#4e B4q' ) B4q' | ( C#5q. B4e G#4q' ) zq | ( F#4q. A4e C#5q' ) C#5q' | ( D#5q. C#5e B4q' ) zq | mp ze [G#4 B4]e' zq [G#4 B4]q' zq | ze [A4 C#5]e' zq [A4 C5]q' zq | dim [F#4 A4 D#5]q' zq [F#4 A4]q' zq | pp zh. ~[G#4 B4]q |
+p2: p | Z4 | Z | Z | Z | Z |
+p2: p | Z4 | Z | Z | Z | Z | Z | Z |
+p2: p | ze [E3 G#3]e' zq ze [E3 G#3]e' zq | ze [E3 G#3]e' zq zq [G#3 C#4]q' | ze [E3 A3]e' zq ze [E3 A3]e' zq | ze [D#3 A3]e' zq zq ( B3e' A3e' ) | ze [E3 B3]e' zq zq [E3 B3]q' | ze [E3 A3]e' zq [F3 A3]q' zq | [D#3 A3]q' zq zh | Z |

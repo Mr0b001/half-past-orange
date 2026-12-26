@@ -1,0 +1,25 @@
+# idea: the last waltz of the evening is over but for one note, the last; each time it is due the string begins again, a moth learns the tune from it, and the palm comes just before the note
+# plan: 0 the bass sings a slow goodnight in D flat, the piano nods; 13.8 once more, the piano remembers it, a flutter in the air; 24.6 the moth sits down on the string: A major, the flute has the tune, very near; 40.5 string and moth in sixths; 49.6 the palm, one step before home; 52 the string slides down in its sleep: E flat, D, D flat
+# tune: a long note that sinks in two unequal steps and lies down a fifth lower; then a hole in which one thinks it is over
+key Db major
+meter 12/8
+tempo 108
+start 0.5
+hit 24.6 = 8.4
+hit 49.6 = 15.10
+ped half
+chords: | Db Bbm7 | Ebm7 Ab7 | Fm7 Bb7 | Ebm7 Ab7 | Db Bbm7 | Ebm7 Ab7 | Fm7 Bb7 | Ebm7 A A A | A | D Dm6 | C#m7 F#7 | Bm7 E7 Ebm7 Ab7 | Db Bbm7 | Gb Gbm6 | Db/Ab Ab7 | N | Db |
+b: mf | ( F3q. Eb3q Db3e Ab2q. ) zq. | ( Gb3q. F3q Eb3e C3q. ) zq Ab2e | ( Ab3q. F3q D3e Bb2q. ) zq. | ( Gb2q Bb2e Db3q Eb3e C3q. ) zq. |
+b: p | Db2q. Ab2q Db3e Bb1q. F2q Bb2e | Eb2q. Bb2q Eb3e Ab1q. Eb2q Ab2e | F2q. C3q Eb3e Bb1q. F2q D3e | Eb2q. A2h. zq. |
+b: p | A2q. zq A2e E2q. A2q. | D2q. A2q. D2q. F2q. | C#2q. G#2q. F#2q. C#3q. | mp ( B2q D3e F#3q E3e ) ( Eb3q Db3e C3q Ab2e ) |
+b: mf | ( F3q. Eb3q Db3e Ab2q. ) zq Ab2e | ( Gb3q. F3q Eb3e Db3q. ) ze ( Db3e Eb3e | F3q Db3e Ab2q Db3e Eb3q. ) zq. | pp zh. ( Eb3q. D3q. | Db3h. ) zh. |
+p: p | zq. zq [F4 Ab4]e zq. ( Db5q Ab4e ) | zq. zq [Gb4 Bb4]e zq. ( Gb4q C5e ) | zq. zq [Ab4 C5]e zq. ( D5q Ab4e ) | zq. zq [Gb4 Bb4]e zq. ( Gb4q C5e |
+p: mp | F5q. Eb5q Db5e Ab4q. ) zq ( Ab4e | Gb5q. F5q Eb5e C5q. ) zq ( C5e | Ab5q. F5q D5e Bb4q. ) zq ( F4e | dim Gb4q. ) zq. zh. |
+p: pp | zq. [C#4 E4]q. zq. [C#4 E4]q. | zq. [D4 F#4]q. zq. [D4 F4]q. | zq. [E4 G#4]q. zq. [E4 A#4]q. | [D4 A4]q. [D4 G#4]q. [Db4 Gb4]q. [C4 Gb4]q. |
+p: p | zq [F4 Ab4]e zq. zq [F4 Ab4]e zq. | zq [Gb4 Bb4]e zq. zq [Gb4 A4]e zq. | [F4 Ab4]q. zq. [Gb4 C5]q. zq. | Z | pp ~[F4 Ab4 Db5]h. zh. |
+p2: p | Db2h. Bb1h. | Eb2h. Ab1h. | F2h. Bb1h. | Eb2h. Ab1h. |
+p2: pp | zq [F3 Ab3]e zq. zq [F3 Ab3]e zq. | zq [Gb3 Bb3]e zq. zq [Gb3 C4]e zq. | zq [Ab3 C4]e zq. zq [Ab3 D4]e zq. | Z | Z4 |
+p2: p | Db2h. Bb1h. | Gb1h. A1h. | Ab1q. zq. Ab1q. zq. | Z | pp [Db2 Ab2]h. zh. |
+f: pp | Z4 | zh. zq. ( Db5s Eb5s Db5s Eb5s Db5e ) | zh. zq. ( Eb5s F5s Eb5s F5s Gb5e ) | zh. zq. ( D5s Eb5s D5s Eb5s F5e ) | zq. ( C#5s D5s C#5s D5s C#5e_ C#5q. ) zq A4e |
+f: mp | ( E5q. C#5q B4e A4q. ) zq A4e | ( F#5q. E5q D5e B4q. ) zq B4e | ( G#5q. E5q C#5e A#4q. ) zq. | zh. pp ( Gb4s Ab4s Gb4s Ab4s Gb4e C5q. ) |
+f: p | ( Ab5q. Gb5q F5e Db5q. ) zq ( F5e | Bb5q. Ab5q Gb5e A5q. ) ( Gb5q Eb5e | F5q. ) zq. zh. | Z | Z |

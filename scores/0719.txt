@@ -1,0 +1,23 @@
+# idea: eight wet coats swing on their hangers and close with two dry clicks; the bassoon is still dripping and always closes one bar too late, until at last the whole harbour holds its breath on the open chord and waits for him
+# plan: 0 water; 2.4 flute, siciliana in C sharp minor, click click; bassoon late; 17.6 E major, the bassoon has the tune and forgets the clicks; 29 all heads turn: C major, the wake arrives; 36.7 he looks round, alone, high and tender, drops in the piano; 46 the tune for the last time, it stops before its end; 52 nothing; 53.8 he folds: C sharp major
+# tune: a turn on one note and two steps down, a long lean; and in the end two short equal notes like a purse
+key C# minor
+meter 6/8
+tempo 94.5
+start 0.5
+hit 29.0 = 16.1
+hit 36.7 = 20.1
+chords: | C#m | C#m | G#7 | F#m | G#7 | C#m | F#m | C#m/G# G#7 | C#m | E | B7/D# | A/C# | B7 | E/G# | D#7 | C | G7/B | Am | G7sus4 | G#7 | C#m | A | F#m | D#m7b5 G#7 | C#m | F#m | C#m/G# G#7 | N | N | C# |
+f: mf | Z | ( G#5e. A5s G#5e E5q C#5e | D#5q. G#4q ) ze | ( A4e. B4s C#5e F#5q E5e ) | D#5e' D#5e' ze zq. | ( G#5e. A5s G#5e E5q G#5e | C#6q. A5q F#5e ) | ( E5q C#5e D#5q B#4e ) | C#5e' C#5e' ze zq. |
+f: p | zq. ( E5q G#5e | F#5q. D#5q. ) | ( E5q. C#5q. ) | D#5e' D#5e' ze zq. | zq. ( G#5q B5e | A5q. G5q. ) | mp ( G5e. A5s G5e E5q C5e | D5q. G4q ) ze | ( C5e. D5s E5e A5q G5e | F5q. D5q. | dim D#5h. ) | Z4 |
+f: mf | ( G#5e. A5s G#5e E5q G#5e | C#6q. A5q F#5e ) | ( E5q C#5e D#5q B#4e | dim D#5h._ | D#5q. ) zq. | pp G#5h. |
+r: p | Z4 | zq. ( G#3q. | mp E3e' ) E3e' ze zq. | zq. ( C#4q A3e | G#3q. F#3q. ) | mf zq. ( E3q G#3e | B3e. C#4s B3e G#3q E3e | F#3q. B2q ) ze | ( C#3e. D#3s E3e A3q G#3e | F#3h. ) | ( B3e. C#4s B3e G#3q E3e | G3q. A#3q. ) |
+r: p | ( G3h. | F3q. D3q. ) | Z | zq. ( D3q F3e | mp G#3q. B#3q D#4e | E4e. F#4s E4e C#4q G#3e | A3q. E3q ) ze | ( F#3e. G#3s A3e C#4q B3e | A3q. G#3q B#2e | C#3h. ) | zq. ( A3q C#4e | G#3q. F#3q. | Z | p C#3e. D#3s C#3e G#2q. | C#3e' C#3e' ze zq. |
+p: p | zq. ( E4q G#4e | E4q. ) ( G#3q C#4e | F#4q. ) ( B#3q D#4e | C#4q. ) ( A3q C#4e ) | [F#3 B#3]e' [F#3 B#3]e' ze zq. | zq. ( G#3q C#4e | F#4q. ) ( C#4q F#4e | E4q. D#4q. ) | [E4 G#4]e' [E4 G#4]e' ze ( E4q G#4e |
+p: p | B4q. ) ( G#4q E4e | D#4q. ) ( A4q F#4e | E4q. ) ( A4q C#5e ) | [D#4 A4]e' [D#4 A4]e' ze zq. | zq. ( B4q G#4e ) | zq. ( A#4q C#5e ) |
+p: pp | ( E4e G4e C5e E5e C5e G4e ) | ( D4e F4e B4e D5q. ) | ( C4e E4e A4e C5e A4e E4e ) | ( C4e F4e G4e D5q. ) | zq. ( C4q F#4e ) | ze G#4e' zq. C#5e' | zq E4e' ze C#5e' ze | ze A4e' zq. F#4e' | zq C#4e' ze F#4e' ze |
+p: p | zq. ( G#3q C#4e | F#4q. ) ( C#4q F#4e | E4q. D#4q. ) | pp zq. zq F#4e' | zq. zq [F#4 B#4]e | p ~[E#4 G#4 C#5]h. |
+p2: p | C#2e G#2e E3e G#3q. | C#2e G#2e E3e C#3q. | B#1e G#2e F#3e D#3q. | F#2e C#3e A3e F#3q. | G#2e D#3e B#3e zq. | C#3e G#2e E3e C#3q. | A2e F#3e C#3e A2q. | G#2q. G#1q. | C#2e G#2e E3e G#3q. |
+p2: p | E2e B2e G#3e B3q. | D#2e B2e A3e F#3q. | C#2e A2e E3e A3q. | B1e F#2e D#3e B2q. | G#2e E3e B3e G#3q. | D#2e A#2e G3e C#3q. |
+p2: pp | C2q. G2q. | B1q. G2q. | A1q. E2q. | G1q. D2q. | G#1q. D#2q. | C#2q. G#2q. | A1q. E2q. | F#1q. C#2q. | D#2q. G#1q. |
+p2: p | C#2e G#2e E3e C#3q. | A2e F#3e C#3e A2q. | G#2q. G#1q. | pp [G#1 D#2]h._ | [G#1 D#2]h. | p [C#2 G#2]h. |

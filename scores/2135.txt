@@ -1,0 +1,28 @@
+# idea: the room has kept a sarabande for two hundred years but has lost its first note; his finger gives it, and every time the walls play the rest; at the end he hums it himself on the way out
+# plan: 0 the sarabande very far away, in the walls, his steps in the bass; 9 one key: everything stops, frightened; 17.5 the key again, and the piano goes on from it, bar by bar; 30.6 it dances, both hands, up through D flat and G flat; 45 the key once more, no answer; 49 the bass, he, has the tune alone; 53.6 F major, very soft
+# tune: a short first beat and a long proud second one; then a dotted step that bows back down
+key F minor
+meter 3/4
+tempo 84
+start 0.5
+ped half
+hit 9.0 = 5.1
+hit 17.5 = 9.1
+hit 45.0 = 22.1
+chords: | Fm | C7/E | Fm/Ab | C7/G | N | N | N | N | Fm | C7/E | Fm/Eb | Bbm/Db C7 C7 | Db | Fm/C Fm/C Dm7b5 | Fm | C7/E | Ab/Eb | Bb/D | Db | Gb | C7 | N | N | N | N | F |
+p: pp | ( F4q Ab4h ) | ( G4q. F4e E4q ) | ( F4q C5h ) | ( Bb4q. Ab4e G4q ) | Z | zq [E4 F4]q'* zq | Z | Z |
+p: p | zq Ab4h | ( G4q. F4e E4q ) | zq C5h | ( Bb4q. Ab4e G4q ) | mp zq ( F5q. Eb5e ) | ( Eb5e Db5e C5q Ab4q' ) |
+p: mf | ( F5q Ab5q. G5e ) | ( G5q. F5e E5q' ) | ( Ab5q C6q. Bb5e ) | ( Bb5e Ab5e F5q D5q' ) | cresc ( Ab5q Db6q. C6e ) | ( Bb5q. Ab5e Gb5q' ) | dim ( E5q. F5e G5e Bb5e ) |
+p: pp | Z | Z | Z | Z | ~[A3 C4 F4]h. |
+p2: pp | zq [Ab3 C4]h | zq [G3 Bb3]h | zq [Ab3 C4]h | zq [E3 C4]h | Z | Z | Z | Z |
+p2: p | zq ( C3q F3q ) | E2q ( C3q Bb3q ) | zq ( C3q Ab3q ) | Db2q C2q ( E3q ) | mp zq ( Ab2q F3q ) | ( C3q Ab3q ) F3q' |
+p2: mp | ( F2e C3e Ab3e C4e Ab3e C3e ) | ( E2e C3e G3e Bb3e G3q' ) | ( Eb2e C3e Ab3e C4e Ab3e C3e ) | ( D2e Bb2e F3e Bb3e ) D3q' | cresc ( Db2e Ab2e F3e Ab3e F3e Ab2e ) | ( Gb2e Db3e Bb3e Db3e ) Gb2q' | dim ( C2e G2e E3e Bb3e G3q ) |
+p2: pp | Z | Z | Z | Z | [F2 C3]h. |
+v: mf | Z4 | F5q'> zh | Z | Z | Z |
+v: mf | F4q'> zh | Z | F4q'> zh | Z | Ab4q'> zh | Z |
+v: mp | ze C5e' ze Ab4e' C5q' | ze Bb4e' ze G4e' zq | ze Eb5e' ze C5e' Eb5q' | zq D5e' F5e' Bb4q' | ze F5e' ze Db5e' Ab4q' | zq Db5e' Bb4e' zq | zq G4e' E4e' zq |
+v: mp | F4q'> zh | Z | Z | Z | pp zh F4q' |
+b: p | F2q' zq C2q' | zq E2q' zq | F2q' zq Ab2q' | zq G2q' zq | Z | zh F2q' | zq E2q' zq | zq G2e' E2e' zq |
+b: p | F2q' zh | Z | Eb2q' zh | Z | Db2q' zh | Z |
+b: p | F2q' zh | Z | Eb2q' zh | Z | Db2q' zq Ab1q' | Gb1q' zh | C2q' zh |
+b: p | zh F2q' | zq E2q' C2q' | mp ( F2q Ab2h ) | ( G2q. F2e E2q ) | p F2h. |

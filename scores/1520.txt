@@ -1,0 +1,27 @@
+# idea: the clock has eight teeth and one is missing, so it walks in seven; seen from behind it even counts the other way: the wheel says two-two-three, the pigeon sings three-two-two; not before the last bars do both agree
+# plan: 0 the tick with its hole; 2.5 flute, backwards; 13 second verse, higher, a minor four; 23 Lev shares his bread: E flat, the piano sings low; 36.8 all fly up: B major; 44 they sit down again, the bass sinks under the same tune; 53 a pigeon fills the hole
+# tune: a long, a short, a short, up a fourth and half a step back, then it sits on the sixth
+key G major
+meter 7/8
+tempo 168
+start 0.5
+hit 36.8 = 30.1
+chords: | G | G | G | C | Am7 | G/B | Em | D/F# | D7 | D7 | G | C | Cm | G/B | Em | A7 | D7 | G |
+chords: | Eb | Eb | Ab | Bb7 | Gm | Cm | F7 | Bb | Bbm | D7/F# | D7 | B | E/B | B | G | A7 | D7 | G7/F | C/E | Cm/Eb | G/D | Em | Am7 | D7 | G | G | G |
+f: mf | Z2 | ( D5q. G5q F#5q | E5h. ) D5e' | ( C5q. E5q D5q | B4h. ) A4e' | ( B4q. D5q G5q | A5q. ) ( F#5q E5q | D5h. ) ze | Z | ( D5q. B5q A5q | G5h. ) E5e' | ( G5q. Eb5q D5q | D5h. ) B4e' | ( B4q. E5q G5q | E5q. C#5q A4q ) | ( C5q. F#5q A5q | G5h. ) ze |
+f: p | Z3 | zq zq ( Ab5e F5e D5e | Bb4q ) zh ze | Z | zq zq ( Eb5e F5e A5e | F5h. ) ze | Z2 | zq zq cresc ( A4e C#5e E5e ) |
+f: f | ( F#5e B5e D#6e F#6q D#6q ) | ( G#5e B5e E6q B5q. ) | ( D#6q. B5q F#5q ) | ( D6q. B5q G5q ) | dim ( C#6q. A5q E5q ) | ( C6q. A5q F#5q ) |
+f: mf | ( D5q. G5q F5q | E5h. ) D5e' | ( C5q. Eb5q D5q | B4h. ) A4e' | ( B4q. E5q G5q ) | ( A5q. G5q E5q ) | ( F#5q D5q C5q. | B4q D5q G5q. ) | mp ze ze ze G5e' zq. | D5e' G5e'> ze zh |
+g: mp | D6e' D6e' D6e' ze D6e' zq | D6e' D6e' D6e' ze zq. | Z | zq zq E6e' D6e' C6e' | Z | zq zq G6e' D6e' B5e' | Z2 | D6e' D6e' D6e' ze D6e' zq | C6e' C6e' zq zq. | Z | zq zq E6e' C6e' G5e' | Z | zq zq D6e' B5e' G5e' | Z2 | Z | D6e' D6e' D6e' ze D6e' zq |
+g: p | Z | Bb5e' Bb5e' zq zq. | Z3 | Eb6e' Eb6e' Eb6e' ze Eb6e' zq | Z2 | F6e' Db6e' Bb5e' ze zq. | Z2 | Z6 |
+g: mp | Z | zq zq E6e' D6e' C6e' | Z | zq zq D6e' B5e' G5e' | Z3 | zq zq ze C6e' A5e' | D6e' D6e' D6e' ze D6e' D6e' D6e' | B5e' G5e'> ze zh |
+p: p | [B3 D4]q' zq D4e' zq | [B3 D4]q' zq zq. | zq B3e' ze G3e' zq | zq C4e' ze zq. | zq C4e' ze G3e' zq | zq D4e' ze zq. | zq B3e' ze G3e' zq | zq D4e' ze A3e' zq | zq ( C4q F#4q. | A4q C5q F#4q. ) |
+p: p | zq G4e' ze B3e' zq | zq E4e' ze zq. | zq Eb4e' ze C4e' zq | zq G4e' ze zq. | zq B3e' ze G3e' zq | zq C#4e' ze zq. | zq C4e' ze F#3e' zq | [B3 D4]q' zh ze |
+p: mf | ( G3q Bb3q Eb4q. | D4q C4q Bb3q. | C4q Bb3q Ab3q. | F3q Ab3q D4q. ) | ( D4q. Bb3q G3q | Eb3q. G3q C4q ) | ( A3q. C4q Eb4q | D4h. ) ze | ( Db4q. Bb3q F3q ) | ( F#3q. A3q C4q ) | cresc ( D4q. C4q A3q ) |
+p: f | [D#4 F#4 B4]q'> zh ze | zq ze [E4 G#4]h | [D#4 F#4]q' zh ze | zq ze [D4 G4]h | dim [C#4 G4]q' zh ze | [C4 F#4]q' zh ze |
+p: p | zq D4e' ze B3e' zq | zq C4e' ze zq. | zq C4e' ze G3e' zq | zq D4e' ze zq. | zq B3e' ze G3e' zq | zq C4e' ze G3e' zq | [A3 C4]q zq F#3q. | [G3 B3]q zq D4q. | Z | [B3 D4]e' [B3 G4]e'> ze zh |
+p2: p | G2q D3q zq. | G2q D3q zq. | G2q D3q zq. | C3q zq E3q. | A2q E3q zq. | B2q zq D3q. | E2q B2q G3q. | F#2q D3q A2q. | D3q A2q D2q. | D2q zq zq. |
+p2: p | G2q zq B2q. | C3q G2q zq. | Eb3q zq G2q. | B2q D3q zq. | E2q B2q G2q. | A2q zq C#3q. | D3q A2q D2q. | G2q D2q zq. |
+p2: pp | Eb2h Bb2q. | G2h zq. | Ab2h Eb2q. | Bb2h. ze | G2q. D3h | C3h zq. | F2q. C3h | Bb2h Bb2q. | Bb2q. Db3h | A2h zq. | D2q' A2q' D2q.' |
+p2: mf | B1q F#2q B2q. | B1q zq B2q. | B1q F#2q zq. | G2q zq B2q. | A2q E3q zq. | D3q A2q D2q. |
+p2: p | F2q zq B2q. | E2q C3q zq. | Eb2q zq G2q. | D2q B2q zq. | E2q B2q E3q. | A2q zq A1q. | D2q A2q D3q. | G2q D3q G2q. | Z | [G2 D3]e' G1e'> ze zh |

@@ -1,0 +1,19 @@
+# idea: he (bass) lies slow and low, she (flute) cannot find a place; the hammock turns over, and now each lies in the other's tune, in a key a tritone away
+# plan: 0.5 he alone, comfortable; 5 she tosses about; 14 he repeats himself; 19 G sharp under D, it begins to tip; 28.2 over: A flat major, the flute sings his tune, the bass tosses in hers; 46 back in D, both tunes at once, and they always did fit; question on the fifth
+# tune: his: a long note, a step aside, home; hers: two hops, a triplet that sits up, a stop
+key D major
+meter 4/4
+tempo 105
+start 0.5
+hit 28.2 = 13.1
+hit 46.0 = 21.1
+chords: | N | D | D | D | Bm7 G | Em7 A7 | D | G | G#dim7 | D/A | Em7 | A7 | Ab | Ab | Eb7 | Ab | Fm7 | Bb7 | Eb7 | A7 | D | Em7 Eb7 | D | A |
+b: mf | D3q. A2e B2q A2q | F#2q. E2e D2h | mp D2q' zh. | D3q' zq A2q' zq | mf B2q. F#2e G2q F#2q | E2q. B2e A2h | mp D3q' zq A2q' zq | mf G2q. D3e E3q D3q | B2q. A2e G#2h | A2q. F#2e D2h | mp E2q. B2e E2q D2q | C#2q. E2e A2q' zq |
+b: mf | zq Eb3e' C3e' ( Db3e3 Eb3e3 F3e3 ) Eb3q' | ze C3e' Ab2e' Bb2e' ( C3e3 Db3e3 Eb3e3 ) Bb2q' | zq Bb2e' G2e' ( Ab2e3 Bb2e3 C3e3 ) Bb2q' | Ab2q' zh Ab2e' G2e' | F2q' C3e' Ab2e' zq ( F2e3 G2e3 Ab2e3 ) | Bb2q' D3e' Bb2e' zq F2q' | Eb2q' ( Eb3e3 Db3e3 Bb2e3 ) G2q' zq | A2q. E2e A2h |
+b: mf | D3q. A2e B2q A2q | G2q. E2e Eb2h | F#2q. E2e D2h | A2q'> zh. |
+f: mf | Z2 | zq A5e' F#5e' ( G5e3 A5e3 B5e3 ) A5q' | ze F#5e' D5e' E5e' ( F#5e3 G5e3 A5e3 ) E5q' | zh. D5e' E5e' | ( G5e3 A5e3 B5e3 ) G5e' E5e' zq C#5e' E5e' | A5e' F#5e' zq ( G5e3 A5e3 B5e3 ) D6q'> | zh zq B5e' G5e' | ( F5e3 G#5e3 B5e3 ) D6q' zq B5e' G#5e' | A5e' F#5e' zq ze F#5e' D5e' A4e' | ( G5e3 F#5e3 E5e3 ) B4e' E5e' zq G5e' E5e' | cresc ( C#5e3 E5e3 G5e3 ) ( C#5e3 E5e3 G5e3 ) A5q'> zq |
+f: mf | ( Ab5q. Eb5e F5q Eb5q ) | ( C5q. Bb4e Ab4h ) | ( Eb5q. Bb4e C5q Bb4q ) | ( Ab4h. ) zq | ( F5q. C5e Eb5q C5q ) | ( D5q. C5e Bb4h ) | ( Db5q. Bb4e G4h ) | ( C#5h E5q ) zq |
+f: mf | zq A5e' F#5e' ( G5e3 A5e3 B5e3 ) A5q' | ze G5e' E5e' F#5e' ( G5e3 F5e3 Eb5e3 ) Db5q' | ze F#5e' D5e' E5e' ( F#5e3 G5e3 A5e3 ) D5q' | ( C#5e E5e ) A5q'> zh |
+p: p | Z4 | zq [F#3 A3 D4]q' zh | zq [G3 B3 D4]q' zq [G3 C#4 E4]q' | zq [F#3 A3 D4]q' zh | zq [G3 B3 D4]q' zq [G3 B3]q' | zq [G#3 B3 F4]q' zq [G#3 D4]q' | zq [F#3 A3 D4]q' zh | zq [G3 B3 D4]q' zq [G3 B3]q' | zq [G3 C#4]q' [E4 G4]q'> zq |
+p: p | ( Ab3e C4e Eb4e C4e ) Ab3q zq | ( Ab3e C4e Eb4e C4e ) Ab3q zq | ( G3e Bb3e Db4e Bb3e ) G3q zq | ( Ab3e C4e Eb4e Ab4e ) C5q' zq | zq [Ab3 C4 Eb4]q' zq [Ab3 C4]q' | zq [Ab3 Bb3 D4]q' ze [Ab3 D4]e' zq | ( G3e Bb3e Db4e Eb4e ) G4q' zq | ( G3e C#4e E4e C#4e G4h ) |
+p: p | zq [F#3 A3 D4]q' zq [F#3 A3]q' | zq [G3 B3 D4]q' zq [G3 Bb3 Db4]q' | zq [F#3 A3 D4]q' zq [F#3 A3]q' | [E3 A3 C#4]q'> zh. |

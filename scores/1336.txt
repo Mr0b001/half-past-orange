@@ -1,0 +1,21 @@
+# idea: his sleep has phrases of three bars, two to walk to the pedestal and one to stand still on it; at the end he stands so well that he forgets to come down, and the pigeon has to say the last step
+# plan: every five seconds a pose; 0 knight, G minor, cello; 10 the thinker, the torch; 20 the pigeon tries it in B flat and wobbles; 30 the great pose, highest note, G flat under it; 37 the blanket slides; 40 G major, the piano, very soft, the pigeon lands; 45 cello and flute walk together; 50 he stops one step above home; 53 she takes it
+# tune: up a fourth and on by step, a slow turn, up to a long note like marble; the answer comes down the same stairs
+key G minor
+meter 3/4
+tempo 108
+start 0.4
+chords: | Gm | Gm/F | Gm/D | Eb | Cm6 | D7 | Cm/Eb | Cm/Bb | Eb/G | F7/A | D7 | Gm | Bb | Bb/F | Bb/D | Eb | F7 | Bb | Eb | Eb/G | Gb | Gb | N | D7 | G | G/B | G/D | C | Am7 | D7/F# | G | D7 | Gadd9 |
+s: mp | ( D3q G3q. A3e | Bb3h A3e G3e | D4h. ) | ( Eb4q D4q. C4e | C4h Bb3e A3e | F#3h. ) | cresc ( G3q C4q. D4e | Eb4h D4e C4e | mf G4h. ) | dim ( F4q Eb4q. D4e | C4h Bb3e A3e | p G3h. ) |
+s: pp | ( D3h. | F3h. ) | zh ( F3e G3e | G3h. | A3h. ) | mp zq ( D3q F3q ) |
+s: mf | ( Bb3q Eb4q. F4e | G4h F4e Eb4e | Bb4h.>_ | dim Bb4h. ) | p ( Bb4e A4e Ab4e G4e F#4e F4e | D4h ) zq |
+s: pp | ( G3h. | D3h. ) | zh. | mp ( E4q D4q. C4e | C4h B3e A3e | F#3h. ) | p ( D3q G3q. B3e | A3h._ | A3h. ) |
+f: p | Z | Z | zh ze D5e' | Z | Z | zq ze A5e' F#5e' ze | Z | Z | zq G5e' ze Bb5e' ze | Z | Z | zh. |
+f: mp | ( F4q Bb4q. C5e | D5h C5e Bb4e | F5h E5s F5s E5s F5s ) | ( G5q F5q. Eb5e | Eb5h D5e C5e ) | D5e' ze Bb4e' ze zq | Z | Z | pp zq Gb5e' ze Bb5e' ze | Z | Z | Z |
+f: p | Z | zh ze D5e' | B4e' ze G4e' ze zq | ( G5q F#5q. E5e | E5h D5e C5e | A4h. ) | Z | zq ( C5e A4e B4e A4e | G4h. ) |
+p: p | zq [Bb3 D4]q [Bb3 D4]q' | zq [Bb3 D4]q [Bb3 D4]q' | ze ( G4e Bb4e A4e G4e D4e ) | zq [G3 Bb3]q [G3 Bb3]q' | zq [Eb4 G4]q zq | ze ( A4e C5e Bb4e A4e F#4e ) | zq [Eb4 G4]q [Eb4 G4]q' | zq [G4 C5]q zq | ze ( Bb4e Eb5e D5e Bb4e G4e ) | zq [A4 C5]q [A4 C5]q' | zq [F#4 A4]q zq | ze ( D4e G4e Bb4q ) ze |
+p: pp | zq [Bb3 D4]q [Bb3 D4]q' | zq [Bb3 D4]q zq | ze ( Bb3e D4e Bb3e ) zq | zq [Bb3 Eb4]q [Bb3 Eb4]q' | zq [Eb4 A4]q zq | ( D4e F4e Bb4q ) zq | zq [G4 Bb4]q [G4 Bb4]q' | zq [Bb4 Eb5]q zq | p ze ( Gb4e Bb4e Db5e Gb5e Db5e | Bb4q ) zh | Z | zq [C4 F#4]q zq |
+p: p | ( D4q G4q. A4e | B4h A4e G4e | D5h. ) | pp zq [E4 G4]q [E4 G4]q' | zq [E4 G4]q zq | ze ( C4e D4e C4e A3e C4e ) | zq [B3 D4]q [B3 D4]q' | zq [C4 F#4]q zq | ~[B3 D4]h. |
+p2: p | G2h. | F2h. | D2h. | Eb2h. | C2h. | D2h. | Eb2h. | Bb1h. | G2h. | A2h. | D2h. | [G1 D2]h. |
+p2: pp | Bb1h. | F2h. | D2h. | Eb2h. | F2h. | Bb1q F2q zq | Eb2h. | G2h. | [Gb2 Db3]h. | [Gb1 Db2]h. | Z | D2h. |
+p2: pp | ( G2q D3q B2q ) | ( B1q G2q D3q ) | ( D2q B2q G2q ) | C2h. | A1h. | F#2h. | G2h. | D2h. | [G1 D2]h. |

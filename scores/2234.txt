@@ -1,0 +1,28 @@
+# idea: his whole working day is one single note, and whatever the child plays round it, he does not move a muscle; the coin goes back, the note grows legs, and at the very end it is the statue who finishes the child's joke
+# plan: 0 tram waltz; the flute stands on C, the kalimba teases, higher every time; an eyelid twitches at 9; 19 the coin falls, everybody waits, the note sinks by a semitone: he lives; 24.7 the coin comes back upwards; 26.6 F major, he dances with a bow; 34 a tin flower, D flat, both tender; 41.6 home, together; 49 he is a statue again, the joke lacks its end, he gives it
+# tune: two knocks, a hop on to a tall one, a stumble of two and a stop; against it one note that does nothing
+key Ab major
+meter 3/4
+tempo 96
+start 0.5
+hit 26.6 = 15.1
+chords: | Ab | Ab | F7 | Bbm9 | Dbmaj7 | C7 | Fm | Ab7/Gb | D7 | Dbmaj7 | C | Fm/C | Abm/Cb | C7/Bb |
+chords: | F/A | F | Bb | C7 | Dbmaj7 | Gbmaj7 | Bbm7 | Eb7 | Ab | Ab/C | Db | Dbm/E | Ab/Eb | Eb7 | Eb7 | Ab |
+f: p | zq C5h_ | C5h. | zq C5h_ | C5h. | C5q ( Db5s C5s ) ze zq | zq C5h_ | C5h. | zq C5h_ | cresc C5h._ | C5h ze C5e'> |
+f: pp | C5h._ | C5h. | ( B4h.> | mp Bb4e ) ze ( C5e E5e G5q ) |
+f: mf | C5e' C5e' F5q'> ( E5e D5e ) | ( C5q A5q. ) G5e' | ( F5e D5e ) Bb5q'> ( A5e G5e ) | dim ( E5h_ E5e ) ze |
+f: p | Z | zq ( F5e Db5e Bb4q ) | mp ( Ab5h F5q | Eb5q. Db5e Bb4q ) |
+f: mf | Eb5e' Eb5e' Ab5q'> ( G5e F5e ) | ( Eb5q C6q. ) Bb5e' | ( Ab5e F5e ) Bb5q' ( Ab5e F5e ) | dim ( E5q. Db5e Ab4q ) |
+f: p | zq C5h_ | C5h._ | C5h zq | mp Ab5q'> ( G5e F5e ) Eb5q' |
+k: mf | Eb4e' Eb4e' Ab4q'> ( G4e F4e ) | Eb4q' zq C4e' Eb4e' | F4e' F4e' A4q'> ( G4e F4e ) | Db4q' zh | F4e' F4e' Ab4q'> ( F4e Db4e ) | E4q' zq G4e' Bb4e' | ze Ab4e' ze F4e' C4q' |
+k: mf | Gb4e' Gb4e' C5q'> ( Bb4e Gb4e ) | F#4q' zq D4e' F#4e' | F4e' Ab4e' C5e' ze Db5q'> | mp zq ( G4e E4e C4q ) | Z2 | Z |
+k: mp | zh A3e' C4e' | F4q' zq ( C4e E4e | D4q' ) zq F4q' | ze G4e' Bb4e' G4e' E4q' | ( Ab4q. F4e C5q ) | ( Bb4q. Gb4e Db4q ) | ( Ab4e F4e Db4e F4e Ab4q ) | G4q' zq Bb3q' |
+k: mf | C4e' C4e' C5q'> ( Bb4e Ab4e ) | G4q' ze ( C4e Eb4e G4e | F4q' ) F4e' Ab4e' zq | ( E4e Db4e ) Ab3q' zq | mp Eb4e' Eb4e' Ab4q'> ( G4e F4e ) | Eb4q' zh | p zq Eb4e' Eb4e' zq | zh C4q' |
+p: p | zq [Ab3 C4]e' [Ab3 C4]e' zq | zq [Ab3 C4]q' zq | zq [A3 Eb4]e' [A3 Eb4]e' zq | zq [Ab3 Db4]q' ( F3e Ab3e | C4q' ) [Ab3 F4]e' [Ab3 F4]e' zq | zq [G3 Bb3]q' zq | ( C4q Ab3q ) zq | zq [Gb3 C4]e' [Gb3 C4]e' zq | zq [F#3 C4]q' [F#3 C4]q' | [F3 Ab3 C4]q' zh |
+p: pp | Z | ze [Ab3 F4]e' zh | [Ab3 Eb4]h. | [G3 E4]q zh |
+p: p | zq [A3 C4]q' [A3 C4]q' | zq [A3 C4 F4]q' zq | zq [Bb3 D4]q' [Bb3 D4]q' | zq ( G3e Bb3e ) E4q' | pp ze ( F5e Ab5e C6e Ab5e F5e ) | Db5q zh | ze ( Db5e F5e ) Bb4q ze | zq [G3 Db4]q' [G3 Db4]q' |
+p: p | zq [Ab3 C4]e' [Ab3 C4]e' [Ab3 C4]q' | zq [Ab3 Eb4]q' zq | zq [Ab3 F4]q' [Ab3 F4]q' | [Ab3 E4]h zq | zq [Ab3 C4]e' [Ab3 C4]e' zq | zq [G3 Db4]q' zq | Z | zh [C4 Eb4 Ab4]q' |
+p2: p | Ab2q' zq Eb2q' | Ab2q' zh | F2q' zq C3q' | Bb2q' zq F2q' | Db3q' zq Ab2q' | C3q' zq G2q' | F2q' zq ( Ab2e F2e ) | Gb2q' zq Eb2q' | D2q' zq A2q' | Db2q' zh |
+p2: pp | C3h. | C3h. | B2h. | Bb2h zq |
+p2: p | A2q zq C3q' | F2q ( C3q A2q ) | Bb2q zq F2q' | C2q' zq C3q' | pp Db2e Ab2e F3e Ab3e F3e Ab2e | Gb2e Db3e Bb3e Db3q. | Bb1e F2e Db3e Ab3e Db3e F2e | Eb2e Bb2e G3e Bb2q. |
+p2: p | Ab2q' zq Eb3q' | C3q' zq Ab2q' | Db3q' zq Ab2q' | E2h. | Eb2q zq Ab2q' | Eb2q' zh | zh Eb2q' | zh [Ab1 Eb2]q' |

@@ -1,0 +1,26 @@
+# idea: forty legs minus four: even the metre is one leg short, and the horse trots on it perfectly happily
+# plan: 0 upbeat, bassoon trots in seven over an organ drone; 10 accordion answers through the fifths; 20 legs are counted, one is missing; 24 the lift: long heavy notes; 38 Ab major, tender: the horse looks out of the van; 46 trot into the distance, both; 55 the bass has the last word
+# tune: fifth up and a turn in the long group of the bar; every fourth bar stumbles and stands
+key F dorian
+meter 7/8
+tempo 186
+start 0.5
+hit 24.0 = 22.1
+hit 37.8 = 34.1
+chords: | N | Fm | Fm | Bb/F | Eb/F | Fm | Ab | Eb | Fm | Bb7 | Bb7 | Eb7 | Eb7 | Ab | Dbmaj7 | Gm7b5 | C7 | Fm | Fm | C7 | C7 |
+chords: | Fm | Fm | Bb/D | Bb/D | Db | Db | C7 | C7 | Fm | Bb | Eb7 | Eb7 | Ab | Ab/C | Db | Db | Bbm7 | Eb7 | Ab | C7 | Fm | Fm | Bb/F | Eb | Db | C7 | Fm | Fm |
+r: mf | zh zq C3e | F3q' C4q' ( Bb3e Ab3e Bb3e ) | ( C4q Ab3q ) F3q. | Bb3q' D4q' ( C4e Bb3e Ab3e ) | ( Bb3q G3q ) Eb3q. | F3q' C4q' ( D4e C4e D4e ) | ( Eb4q C4q ) Ab3q. | ( Bb3e Ab3e G3q ) Bb3q. | F3q> zh ze | Z8 |
+# counting
+r: mp | F3q' F3q' F3q' ze | Ab3q' Ab3q' zq. | G3q' G3q' G3q' ze | zq Bb3q' E3q.> |
+# lifting
+r: mf cresc | ( F3h Ab3q. | C4h. ) ze | ( D4h Bb3q. | F3h. ) ze | ( Db4h F4q. ) | ( F4h Eb4q. | E4h Db4q. | C4h. ) ze | Z4 |
+r: p | Z4 | mp ( F3h Bb3q. | G3h Db4q. ) | C4h. ze | ( Bb3q G3q E3q. ) |
+r: mf | F3q' C4q' ( Bb3e Ab3e Bb3e ) | ( C4q Ab3q ) F3q. | mp Bb3q' D4q' ( C4e Bb3e D4e ) | ( Eb4q Bb3q ) G3q. | p ( Ab3e F3e Db3q ) F3q. | ( G3q E3q ) C3q. | F3q' zq zq. | F2q> C2q' F2q.> |
+a: p | Z | [F3 C4]h. ze | zh [F3 Ab3]e' [F3 Ab3]e' ze | [F3 Bb3]h. ze | zh [G3 Bb3]e' [G3 Bb3]e' ze | [F3 Ab3]h. ze | zq [Ab3 C4]q' zq. | zq [G3 Bb3]q' zq. | zq zq zq mf F4e |
+a: mf | Bb4q' F5q' ( Eb5e D5e Eb5e ) | ( D5q Bb4q ) Ab4q. | G4q' Eb5q' ( Db5e C5e Db5e ) | ( Bb4q Eb5q ) G4q. | ( Ab4e C5e Eb5q ) C5q. | ( F5q Db5q ) Ab4q. | ( G4e Bb4e Db5q ) F5q. | ( E5q C5q ) Bb4q. |
+a: p | [Ab4 C5]h. ze | Z | [G4 Bb4]h. ze | Z | pp [F3 C4]h. ze | Z | [F3 Bb3]h. ze | Z | [F3 Ab3]h. ze | Z | [E3 Bb3]h. ze | zq zq zq p C5e |
+a: mp | ( C5h Ab4q. ) | ( Bb4h D5q. ) | ( Db5h Bb4q. | G4h ) Bb4q. |
+# the van window
+a: mf | ( C5h Eb5q. | Ab5h. ) Eb5e | ( F5h Db5q. | Ab4h. ) Bb4e | ( Db5h F5q. ) | ( Eb5q Db5q Bb4q. ) | C5h. ze | Z | p zh [F4 Ab4]e' [F4 Ab4]e' ze | zq [Ab4 C5]q' zq. | zh [F4 Bb4]e' [F4 Bb4]e' ze | zq [G4 Bb4]q' zq. | pp [F4 Ab4]h. ze | [E4 Bb4]h. ze | [F4 Ab4]q' zq zq. | Z |
+b: mp | Z9 | Bb1q zq D2q. | Z | Eb2q zq G2q. | Eb2q zh ze | Ab2q zq Eb2q. | Db2q zh ze | G2q zq Db2q. | C2q zq E2q. | Z4 | mp F1q zh ze | Z | D2q zh ze | Z | Db2q zh ze | Z | C2q zh ze | C2q zq G1q. |
+b: p | F2q zh ze | D2q zh ze | Eb2q zh ze | G2q zh ze | Ab2q zh ze | C3q zh ze | Db2q zh ze | F2q zh ze | Bb1q zh ze | Eb2q zq Bb2q. | Ab2q zh ze | C2q zq E2q. | mp F2q zq C2q. | F2q zh ze | D2q zq F2q. | Eb2q zh ze | Db2q zh ze | C2q zh ze | F1q zh ze | Z |

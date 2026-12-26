@@ -1,0 +1,25 @@
+# idea: grandfather sorts in krakowiak: every throw leaps one note wider, and there is a hole where the potato lands; the boy falls into the hole and from then on he finishes grandfather's sentences
+# plan: 0 accordion sorts, F major, kalimba flies over the shoulder; 10.9 the big ones: the bass has the tune, D minor; 21 not a potato: a boot, bump by bump; 24 he asks with a wrong note, somebody answers behind the cart; 29.4 the boy sings the whole song in A major, grandfather only hums; 40 on the scales, two far chords tilt; 45.6 hop: both in thirds; the last word is the boy's
+# tune: short, LONG, short, then three steps home and a thud; the long note is thrown higher each time: a fourth, a fifth, a sixth
+key F major
+transpose -1
+meter 2/4
+tempo 92
+start 0.5
+hit 29.4 = 23.1
+hit 45.6 = 35.1
+chords: | F | F/A | C7/G | C7 | Gm/Bb | Gm | F/C C7 | F | Dm | Dm | A7/E | Dm | Gm | D7/F# Gm | Bb | C7 | N | N | F# | F# | A | A | A | A/C# | E7/B | E7 | D | Bm7 | A/E E7 | A | F | Dbmaj7 | Bbm7 | C7 | F | F/A | C7/G | C7 | Gm/Bb | Gm7 | C7 | F |
+a: mf | C4e' ( F4q> G4e | A4e F4e ) C4q' | C4e' ( G4q> A4e | Bb4e G4e ) C4q' | D4e' ( Bb4q> A4e | G4e A4e Bb4e G4e ) | ( A4e F4e ) ( G4e E4e ) | F4q' zq |
+a: p | ze F4e' ze A4e' | zq F4e' ze | ze G4e' ze E4e' | mf zq ( D4e F4e | D4e' ) ( Bb4q> A4e | F#4e A4e ) G4q' | cresc F4e' ( D5q> C5e | Bb4e G4e ) ( E4e C4e' ) | Z | Z |
+a: p | C4e' ( F#4q._* | F#4q ) zq | zq ze E4e' | A4q zq | Z | p zq ( E4e C#4e | D4q. E4e | G#4q ) ( B4e G#4e | F#4q. A4e | B4q F#4q | E4q D4q | C#4q ) zq |
+a: mp | ( A4q. C5e | Ab4q. F4e | Db5q. Bb4e | cresc G4q ) ( C5e E4e ) | f C4e' ( F4q> G4e | A4e F4e ) C4q' | C4e' ( G4q> A4e | Bb4e G4e ) C4q' | D4e' ( Bb4q> A4e | dim G4e Bb4e D5e Bb4e ) | mp C5q zq | Z |
+k: mp | Z | zq ze ( C4s F4s | A4e' ) ze zq | zq ze ( E4s G4s | C5e' ) ze zq | Z | Z | zq C4s' F4s' A4e' | ze ( A4s F4s ) D4e' ze | Z | ze ( C#5s A4s ) E4e' ze | Z | zq ze ( G4s Bb4s | D5e' ) ze zq | zq ze ( F4s Bb4s | E4e' ) ze zq | Z | zq zs A3s' F#3e' |
+k: p | Z | zq ze E4e' | A4q. ze | Z | f E4e' A4q> B4e | C#5e' A4e E4q' | E4e' B4q> C#5e | D5e' B4e E4q' | F#4e' D5q> C#5e | B4e C#5e D5e' F#5e' | E5e C#5e B4e G#4e | A4q' zq |
+k: mp | ze C5e' A4e' F4e' | ze F4e' Ab4e' C5e' | zq ze F4e' | E4e' G4e' zq | f F4e' A4q> Bb4e | C5e' A4e F4q' | E4e' Bb4q> C5e | D5e' Bb4e G4q' | F4e' D5q> C5e | Bb4e' D5e' F5q' | zq mp C4e' E4e' | F4h |
+p: p | ze [A3 C4]e' ze [A3 C4]e' | zq A3e' ze | ze [Bb3 E4]e' ze [Bb3 E4]e' | zq Bb3e' ze | zq [G3 D4]e' ze | ze [Bb3 D4]e' ze D4e' | [A3 C4]e' ze [Bb3 C4]e' ze | [A3 C4]q' zq |
+p: p | ze [F3 A3]e' zq | ze F3e' ze [A3 D4]e' | ze [G3 C#4]e' zq | ze [F3 A3]e' zq | ze Bb3e' ze Bb3e' | C4e' ze Bb3e' ze | cresc ze D4e' ze D4e' | ze [Bb3 E4]e' ze ( C6s Bb5s | mf A5s F#5s Eb5s C5s ) ze ( A4s F#4s | Eb4s C4s ) ze [F#2 C#3]q'> |
+p: pp | Z | zq C#4e' ze | zq C#4e' ze | zq C#4e' ze | p Z | ze ( A4e E5q ) | ze ( G#4e E5q ) | ze ( G#4e E4q ) | ze ( A4e F#5q ) | ze ( F#4e D5q ) | [C#4 A4]e' ze [D4 G#4]e' ze | ze ( C#5e E5e A5e' ) |
+p: p | [A4 C5]q [C5 F5]q | F5q Ab4q | [Bb4 Db5]q [Db5 F5]q | E5q Bb4q | p ze A3e' zq | zq ze ( F5s C5s | Bb4e' ) ze ze Bb3e' | zq ze ( G5s E5s | D5e' ) ze ze D4e' | Z | p [Bb3 E4]q zq | [A3 C4]h |
+b: mp | F2q' C2e' F2e' | A1q' C2q' | G1q' E2e' G2e' | C2q' zq | Bb1q' D2e' G2e' | G2q' D2q' | C2q' C2q' | F2q' ( E2e C2e ) | mf D2e' A2q> G2e | F2e' D2e A1q' | E2e' C#3q> A2e | F2e' E2e D2q' | mp G2q' D2q' | F#2q' G2q' | Bb2q' F2q' | C2q' zq | Z | Z |
+b: p | Z4 | A1q' zq | C#2q' E2q' | B1q' E2e' G#2e' | E2q' ( D2e C#2e ) | D2q' A2e' D2e' | B1q' F#2q' | E2q' zq | A1q' ( G2e E2e ) |
+b: p | F2q' C2q' | Db2q' Ab2q' | Bb1q' F2q' | C2q' ( D2e E2e ) | mf F2q' C2e' F2e' | A1q' C2q' | G1q' E2e' G2e' | C2q' ( E2e G2e ) | Bb1q' D2e' G2e' | G1q' D2q' | p C2q' zq | F1h |

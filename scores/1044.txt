@@ -1,0 +1,22 @@
+# idea: a street sale by ear: the seller names the price in a leap of a sixth, the balcony answers from above, always a little lower; when the child smiles they stop haggling and sing it together
+# plan: 0 accordion cries, flute says no; 14 he tries E flat, the dog hops, the flute is shocked; 19 quick words; 24.3 agreed: G major, both in thirds over a rising piano; 34 E7, the tune passes from hand to hand; 43 the balloon goes, E flat, far away; 53 one crisp chord, the piano walks off
+# tune: two knocks, a sixth up, a dotted fall to where it began
+key G major
+meter 4/4
+tempo 100
+start 0.4
+hit 24.3 = 11.1
+ped half
+chords: | D | D | A7 | G | Em | A7 | Eb7 | Eb7 A7 | Bm G | Em7 A7 | G | G | C | Cm6 | G/D | E7 | Am7 | D7 | Ebmaj7 | Cm6 | G/D | D7 | G |
+a: mf | zq A4e' A4e' ( F#5q. E5e ) | ( D5e B4e ) A4q' zh | Z | zq B4e' B4e' ( G5q. F#5e ) | ( E5e C#5e ) B4q' zh | Z | f zq Bb4e' Bb4e' ( G5q. F5e ) | ( Eb5e Db5e ) Bb4q' zh | mf B4e' B4e' F#5q'> zh | zh zq ( C#5e E5e ) |
+a: mp | zq B4e' B4e' ( D5q. C5e ) | ( B4e C5e ) B4q' zh | ( G4h E4q A4q ) | zq ( Eb4e G4e C5q. A4e ) | [B3 G4]h zh | zh zq mf ( E4e G#4e | C5q. B4e A4q E4q ) | mp ( F#4h ) zh |
+a: p | zq D4e' D4e' ( Bb4q. G4e ) | ( F4e Eb4e ) C4q' zh | zq D4e' D4e' ( B4q. A4e ) | ( G4e E4e ) D4q' zh | mf [D4 B4]q'> zq zh |
+f: mf | Z | zh zq A5e' A5e' | ( G5q. F#5e ) ( E5e C#5e ) E5q' | Z | zh zq B5e' B5e' | ( A5q. G5e ) ( F#5e E5e ) C#5q' | Z | zh D6e' C#6e' A5q'> | zh B5e' B5e' G5q'> | ( E5q. G5e ) C#5q' zq |
+f: f | zq D5e' D5e' ( B5q. A5e ) | ( G5e E5e ) D5q' zq ( G5e B5e | E6q. D6e C6q A5q ) | ( G5h. ) zq | zq D5e' D5e' ( D6q. B5e ) | ( G#5e A5e ) B5q' zh | zh zq ( A5e C6e | F#5q. E5e D5q C5q ) |
+f: p | Z | zh ( C6q A5q ) | ( G5h. ) zq | zh mp ( F#5e A5e C6q' ) | mf G5q'> zq zh |
+p2: mp | D2q zq A2q zq | D2q zq F#2q zq | A2q zq E2q G2q' | G2q zq D2h | E2q zq B1q zq | A1q E2q C#2q zq | Eb2q zq Bb2q zq | Eb2q zq A1q zq | B1q zq G2q zq | E2q zq A2q zq |
+p2: mp | G2e D3e B3e D3e G3q zq | G2e D3e B3e G3e D3q zq | C3e G3e E4e G3e C4q zq | Eb3e A3e C4e G3e Eb3q zq | D3e G3e B3e D4e G3q zq | E2e B2e G#3e B3e D4q zq | A2e E3e C4e G3e E3q zq | D3e A3e C4e F#3e D3q zq |
+p2: p | [Eb2 Bb2]h zh | [C2 G2]h zh | [D2 B2]h zh | D2q zq A1q zq | G2q' D2q' B1q' G1q' |
+p: p | zq [F#4 A4]q' zq [F#4 A4]q' | zq [F#4 A4]q' zq [F#4 A4]e' [F#4 A4]e' | zq [G4 C#5]q' zq [G4 C#5]q' | zq [D4 G4]q' zq [D4 G4]q' | zq [E4 G4]q' zq [E4 G4]e' [E4 G4]e' | zq [E4 G4]q' zq [E4 G4]q' | zq [Db4 G4]q' [Db4 G4]q' zq | zq [Db4 G4]q' zq [C#4 G4]q' | zq [D4 F#4]q' zq [D4 G4]q' | zq [D4 G4]q' zq [C#4 G4]q' |
+p: p | zq [D4 G4]q' zq [D4 G4]q' | Z | zq [E4 G4]q' zh | Z | zq [D4 G4]q' zq [D4 G4]q' | zq [E4 B4]q' zq [D4 G#4]q' | zq [G4 C5]q' zh | zq [F#4 C5]q' zq [F#4 C5]q' |
+p: pp | zq ( D5q G5h ) | zq ( Eb5q A5h ) | zq ( D5q B5h ) | zq [C5 F#5]q' zq [C5 F#5]q' | mf [B3 D4 G4]q'> zq zh |

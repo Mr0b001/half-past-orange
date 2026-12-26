@@ -1,0 +1,21 @@
+# idea: the flock flies a circle in five, one beat longer than a man can count; he hums the tune to an empty sky, much too low, and it is the grain that brings the high note home
+# plan: 0 upbeat of wings; 2.9 flute, E major, circles over a walking bass; 20 the far circle, C major, smaller and softer; 30 nobody: the plucked bass hums the tune alone, looks up, waits; 42.3 grain: the plucked violin spills it, the flock is there, the tune comes down lower every bar; 54 one late bird
+# tune: a lazy turn downwards and then the sixth or the fourth up that stays in the air for two beats
+key E major
+meter 5/4
+tempo 122
+start 0.5
+hit 42.3 = 18.1
+ped half
+chords: | E | E | C#m7 | A | B7 | E | G#m | F#7 | B7 | C | G/B | Am7 | D7 | C#m | F#m7 | B7sus4 | B7 | E | C#m7 | A Am | B7 | E | E |
+f: mp | zh. ( B4e D#5e E5e F#5e ) | mf ( G#5q. F#5e E5q B5h ) | ( G#5q. F#5e E5q C#5h ) | ( C#5q. E5e A5q C#6h ) | ( B5q. A5e F#5q ) ( B4e D#5e E5e F#5e ) | ( G#5q. F#5e E5q B5h ) | ( D#6q. B5e G#5q B5h ) | ( C#6q. A#5e E5q F#5h ) | ( A5q. G#5e F#5q ) zh |
+f: p | ( E5q. G5e C6q E6h ) | ( D6q. B5e G5q D5h ) | ( C5q. E5e A5q C6h ) | dim ( B5q. A5e F#5q ) zh | Z3 | pp zh. ( B4e D#5e E5e F#5e ) |
+f: mf | ( G#5q. F#5e E5q B5h ) | ( G#5q. F#5e E5q C#5h ) | ( C#5q. E5e A5q ) ( C6q A5q ) | p ( F#5q. E5e D#5q B4h ) | E5h. zh | Z |
+b: mp | E2q' zq B2q' zh | E2q' zq B2q' G#2q' zq | C#2q' zq G#2q' E2q' zq | A1q' zq E2q' A2q' zq | B1q' zq F#2q' A2q' B2q' | E2q' zq B2q' G#2q' zq | G#1q' zq D#2q' G#2q' zq | F#1q' zq C#2q' F#2q' zq | B1q' zq F#2q' B2q' zq |
+b: p | C2q' zq G2q' zh | B1q' zq G2q' zh | A1q' zq E2q' zh | D2q' zq A2q' zh | mf ( G#2q. F#2e E2q ) C#3h | ( A2q. G#2e F#2q ) C#2h | zh. ( B1e D#2e E2e F#2e ) | B2h. zh |
+b: mp | E2q' zq B2q' G#2q' zq | C#2q' zq G#2q' E2q' zq | A1q' zq E2q' A1q' zq | p B1q' zq F#2q' B1q' zq | E2q' zq B1q' zh | E2q' zq zh. |
+v: mp | Z17 | zq E5e' B4e' zq ze G#4s' B4s' E5e' ze | zq C#5e' G#4e' zq ze E5s' C#5s' G#4e' ze | p zq A4e' E5e' zq zh | ze B4s' A4s' F#4e' ze zq zh | zh. zq G#4e' B4e' | Z |
+p: pp | Z | ze ( G#3e B3e E4e ) zq [G#3 B3 E4]q' zq | ze ( G#3e C#4e E4e ) zq [G#3 B3 E4]q' zq | ze ( A3e C#4e E4e ) zq [A3 C#4 E4]q' zq | ze ( A3e B3e D#4e ) zq [A3 D#4]q' zq | ze ( G#3e B3e E4e ) zq ( G#4e E4e B3q ) | ze ( G#3e B3e D#4e ) zq ( G#4e D#4e B3q ) | ze ( A#3e C#4e E4e ) zq [A#3 E4]q' zq | ze ( A3e B3e D#4e ) zq ( F#4e A4e B4q ) |
+p: pp | ( G4e C5e E5e C5e ) zq ( G4e C5e ) E5q' | ( G4e B4e D5e B4e ) zq ( G4e B4e ) D5q' | ( E4e A4e C5e A4e ) zq ( G4e A4e ) C5q' | ( F#4e A4e C5e A4e ) zq zh | p zh. [E4 G#4]h | zh. [E4 A4]h | [E4 A4 B4]h. zh | zh. [D#4 A4]h |
+p: p | ( G#4e B4e E5e B4e ) zq [G#4 B4]q' zq | ( E4e G#4e C#5e G#4e ) zq [E4 G#4]q' zq | ze ( E4e A4e C#5e ) zq [E4 C5]q' zq | ze ( A3e D#4e F#4e ) zq [A3 D#4]q' zq | ze ( G#3e B3e E4e G#4q ) zh | pp ~[G#4 B4]h. ( E5e B5e' ) zq |
+# heard: birds circle over a man, fly out of sight, he hums their tune alone and far too low, throws grain, and they come down to him

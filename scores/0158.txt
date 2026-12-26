@@ -1,0 +1,34 @@
+# idea: the bowed note is always the same A; each time the tune that grows out of it goes one step farther, and the sand, hopping at random, learns its rhythm
+# plan: 0 sand, single dry grains (plucked violin, piano) in F sharp minor; 3.1 first A (flute): four bars of tune; 12.5 second A, over D, one leap higher; 21.6 third, the cello of the plate below it, B seven; 30.4 fourth, F major, the longest and widest, the grains run with it; 38.4 fifth, softest, A minor, the grains already play it and the flute only holds; 47.5 the fork agrees: A major, everything lies in a circle; 54 two last grains
+# tune: a long A that opens into two quick steps and a leap, and swings home in three
+key F# minor
+meter 3/4
+tempo 80
+start 0.8
+hit 12.5 = 6.1
+hit 21.6 = 10.1
+hit 30.4 = 14.1
+hit 38.4 = 18.1
+hit 47.5 = 22.1
+chords: | F#m | F#m | F#m/E | D | C#7 | D | D/C# | Bm | E7 | B7/D# | B7 | E | C#7 | F | F/E | Dm | Bb E7 | Am | Am/G | Fmaj7 | E7 | A | D/A | A | A |
+# the bow
+f: mf | Z | A4h ( B4e C#5e | F#5q. E5e C#5q | B4q. C#5e A4q' ) | Z | A4h ( B4e D5e | A5q. G5e F#5q | E5q. F#5e D5q' ) | zh. | A4h ( B4e D#5e | F#5q. A5e G#5q | F#5q. G#5e E5q' ) | Z |
+f: mf | A4h ( C5e F5e | C6q.> A5e G5q | A5q. F5e D5q | F5q. E5e D5q' ) |
+f: p | A4h. | zh ( B4e C5e | E5q. D5e C5q | B4q' ) zh |
+f: mp | A4h ( B4e C#5e | F#5q. E5e D5q | C#5q. B4e A4q ) | Z |
+# the grains
+v: p | ze C#5e' zq A4s' ze. | Z | Z | zh ze C#5e' | G#4s' ze. F4e' C#5s' B4s' ze G#4e' | zq F#4e' ze zq | Z | zq ze D5e' ze F#4e' | G#4e' B4s' D5s' ze B4e' G#4s' ze. | zq A4e' ze D#5e' ze | Z | zq G#4e' B4s' E5s' ze B4e' | F4s' G#4s' B4e' ze C#5e' B4e' G#4e' |
+v: mp | A4e' ze C5e' ze F5e' C5e' | A4s' C5s' ze C5e' A4e' zq | ze D5e' A4e' F4e' ze D5e' | Bb4e' D5e' ze B4e' G#4e' ze |
+v: p | zh B4e' C5e' | E5q' ze D5e' C5q' | zh zq | zq G#4e' B4e' zq | zh B4e' C#5e' | F#5q' ze E5e' D5q' | zh. | zq pp A4e' zq A4e' |
+# the brass plate
+p: p | zq ( F#5s' C#5s' ) ze zq | zq [F#3 C#4]q' [F#3 C#4]q' | zq [A3 C#4]q' zq | zq ( F#4e A4e D5q' ) | zq ze ( F5s C#5s G#4e' ) ze | zq [A3 F#4]q' [A3 F#4]q' | zq ( A4e D5e F#4q' ) | zq [B3 F#4]q' zq | zq ze ( E5s D5s B4e' ) ze |
+p: p | zq [A3 F#4]q' zq | zq ( A4e B4e D#5q' ) | zq [G#3 E4]q' [B3 E4]q' | zh ( C#5s B4s G#4s F4s ) |
+p: mp | ze ( C4e F4e A4e C5e A4e ) | ze ( C4e F4e A4e F4q' ) | ze ( A3e D4e F4e A4e F4e ) | [Bb3 D4 F4]q' zq [G#3 D4]q' |
+p: pp | zq ( E5e C5e ) zq | zq [C4 E4]q' zq | zq ( A4e C5e E5q' ) | zh. |
+p: p | ~[C#4 E4 A4]h. | ~[D4 F#4 A4]h zq | ~[C#4 E4]h zq | pp zh A5q' |
+p2: p | F#2q' zh | F#2q zh | E2q zh | D2q A2q' zq | C#2q' zq G#2e' ze | D2q zh | C#2q zh | B1q F#2q' zq | E2q' zq B2e' ze | D#2q zh | B1q F#2q B2q' | E2q zh | C#2q' G#2e' ze zq |
+p2: mp | F2q C3q A3q' | E2q C3q A3q' | D2q A2q F3q' | Bb1q F2q' E2q' |
+p2: pp | A1q E2h | G1q E2h | F1q C2h | E2q' zh | A1q E2q C#3q | A1q D2q A2q | A1h zq | ~[A1 E2]h. |
+# the plate's own voice
+b: p | Z | Z | Z | Z | Z | Z | Z | Z | Z | D#2q. F#2e B1q | A2q. F#2e D#2q | E2q' zh | C#2q' zq G#1q' | F1q' zq C2q' | E2q' zq C2q' | D2q' A1q' D2q' | Bb1q' zq E2q' | Z | Z | Z | Z | Z | Z | Z | zh. |
+# heard: one long note is bowed again and again, a longer tune grows from it every time, and the hopping grains end up lying still in its shape

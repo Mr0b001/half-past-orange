@@ -1,0 +1,28 @@
+# idea: first the machine pours a tune and there is nothing to hold it; then it serves an accompaniment, very correct, with nothing in it; coffee is what happens when both arrive at the same time
+# plan: 0 the flute yawns a third down; 5.8 bassoon: the whole tune, alone, all over the floor; 13.8 the cup: stride piano, spotless, empty; she asks again; 24.5 another empty cup, A flat; 29.9 both hands in the slot: tune and stride together, awake; 40 E flat, the yawn sings over it; 50 one warm yawn; 54.8 a cup, two drops
+# tune: glug, glug, a smear up into the long third, and down it runs
+key G major
+transpose -1
+meter 4/4
+tempo 94
+start 0.5
+swing .6
+ped beat
+hit 29.9 = 12.1
+hit 49.9 = 20.1
+hit 54.8 = 22.1
+chords: | G6 | Eb7 D7 | N | N | N | G | C7 | G | Eb7 D7 | Ab | Ab7 D7 | G | C7 | G E7 | A7 D7 | Eb | Ab7 | Am7 D7 | G/D D7 | G | C7 Cm6 | G |
+f: p | zq ( B5q. G5e_ G5q ) | zq ( Bb5q. G5e F#5q ) | Z | Z | Z | Z | zh ze ( A5e Bb5e' ) ze | Z | mp zq ( Bb5q. G5e F#5q ) | Z | zh cresc ( F#5e A5e C6e A5e ) |
+f: f | D5e' D5e' ( Bb5e B5e_ B5q ) G5q' | E5e' E5e' ( G5e Bb5e_ Bb5q ) A5e' G5e' | ( B5e G5e E5e D5e ) G#4e' B4e' D5q' | C#5e' C#5e' ( E5e G5e_ G5e F#5e ) D5q' | mf ( Bb5h_ Bb5e G5e_ G5q ) | ( C6h_ C6e Ab5e_ Ab5q ) | cresc zq ( E5e G5e ) F#5e' A5e' C6e' A5e' | f D6e' D6e' ( Bb5e B5e_ B5e G5e ) F#5q' |
+f: p | zq ( B5q. G5e_ G5q | Bb5h A5q. G5e_ | G5q' ) zh. |
+r: mp | G2h. zq | zq Eb2q'> zq D2q' | mf D4e' D4e' ( Bb3e B3e_ B3q ) G3q' | E3e' E3e' ( G3e E4e_ E4q ) D4q' | dim ( B3e G3e E3e D3e Bb2e B2e ) G2q' | Z | Z | p zh zq D3e' D3e' | Z | zh zq Eb3e' Eb3e' | zh f D2q'> zq |
+r: mf | ( G3h_ G3e D3e ) B2q' | ( C3h_ C3e E3e ) G3e' Bb3e' | ( D4e B3e G3e B2e ) E3e' G#3e' B3q' | A3e' A3e' ( C#4e E4e_ E4e D4e ) C4q' | mp Bb2e' Bb2e' ( F#3e G3e_ G3q ) Eb3q' | C3e' C3e' ( Eb3e C4e_ C4q ) Ab3q' | cresc ( G3e E3e C3e A2e ) D3e' F#3e' A3q' | f B3e' B3e' ( C#4e D4e_ D4e B3e ) A3q' |
+r: p | zq ( G3q. B3e_ B3q | E3h Eb3h ) | mp zq D3e' G2e' zh |
+p: pp | [B3 D4 E4]h. zq | [Bb3 Db4 G4]h [A3 C4 F#4]h | Z | Z | Z |
+p: mp | zq [B3 D4 G4]q' zq [B3 D4 G4]q' | zq [Bb3 E4 G4]q' zq [Bb3 E4 G4]q' | zq [B3 D4 G4]q' [B3 D4 G4]q' zq | pp [Bb3 Db4 G4]h [A3 C4 F#4]h | mp zq [C4 Eb4 Ab4]q' zq [C4 Eb4 Ab4]q' | zq [C4 Gb4 Ab4]q' f [C4 F#4 A4]q'> zq |
+p: mf | zq [B3 D4 G4]q' ze [B3 D4 G4]e' zq | zq [Bb3 E4]q' zq [Bb3 E4]q' | ze [B3 D4]e' zq zq [G#3 D4]q' | zq [G3 C#4]q' ze [C4 F#4]e' zq | p ( G4e3 Bb4e3 Eb5e3 ) G5q' zq ( Eb5e3 Bb4e3 G4e3 ) | ( Gb4e3 Ab4e3 C5e3 ) Eb5q' zq ( C5e3 Ab4e3 Gb4e3 ) | cresc zq [G4 C5]q' zq [F#4 C5]q' | f zq [B3 D4 G4]q' zq [C4 F#4]q' |
+p: p | ~[B3 D4 G4]h. zq | ~[Bb3 E4 G4]h ~[A3 Eb4 G4]h | zq [B3 D4 G4]q' zh |
+p2: pp | G2w | Eb2h D2h | Z | Z | Z |
+p2: mp | G2q' zq D2q' zq | C2q' zq G2q' zq | G2q' zq zh | pp Eb2h D2h | mp Ab2q' zq Eb2q' zq | Ab2q' zq f D2q'> zq |
+p2: mf | G2q' D3q' B2q' D3q' | C2q' G2q' E2q' C3q' | B1q' G2q' E2q' B2q' | A2q' E2q' D2q' F#2q' | p Eb2h Bb2h | Ab1h Eb2h | cresc A2q C3q D2q F#2q | f D2q' G2q' D2q' D3q' |
+p2: p | G2h D3h | C3h C2h | G2q' zh. |

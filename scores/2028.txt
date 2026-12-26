@@ -1,0 +1,27 @@
+# idea: in this waltz one note is painted blue, the A natural; his mother rubs it down to A flat, it comes back; then his father's bass turns out to have it too
+# plan: 0 two bars of bass; 3 flute, a cheeky jazz waltz, twice onto the blue note; 13.2 found out: the blue note alone in the air; 16 rubbing: the piano scrubs A, A flat, A, the flute squeals; 33.4 clean: straight, good as gold, every A is flat; 40 the salt: the bass takes the tune and lands on the thumb; 49 nobody says anything, all three play blue
+# tune: a small note that jumps an octave off the beat, slides down, then three steps up and one too far
+key Eb major
+meter 3/4
+tempo 138
+start 0.5
+swing .62
+hit 13.2 = 11.1
+hit 33.4 = 26.1
+hit 40.0 = 31.1
+hit 49.0 = 38.1
+ped beat
+chords: | Eb | Eb | Eb | Cm7 | F7 | Bb7 | Ab | Fm7 | F7 | Eb | F7 | F7 | Fm7 | Fm7 | F7 | Dm7b5 | G7 | Cm | Cm/Bb | Am7b5 | Abm6 | Gm7 | C7 | Fm7 | Bb7 | Eb | Cm7 | Fm7 | Bb7 | Eb | Eb | Cm7 | F7 | Bb7 | Ab | Fm7 | F7 | F/Eb | F/Eb | Cm7 | F7 | B7 | Eb |
+f: mf | Z2 | Bb4e' Bb5q. G5q | ( F5e Eb5q. ) C5q' | ( Eb5e F5e A5h> ) | zh Bb4q' | C5e' C6q. Ab5q | ( G5e F5q. ) C5q' | ( F5e G5e A5h> ) | Bb5q' zh | p A5h. | Z |
+f: mf | zq ( C5e Eb5e ) Ab5q' | zq zq C5q' | ( Eb5e F5e A5q'> ) zq | zq ( F5e D5e ) Ab4q' | ( B4e D5e Ab5q'> ) zq | ( G5q. Eb5e ) C5q' | zq ( Eb5e G5e Bb5q | A5q'> ) zh | ( Ab5q. F5e ) B4q' | zq ( D5e F5e Bb5q | A5q'> ) zq G5q' | ( Ab5q G5q F5q ) | p ( D5h Bb4q ) |
+f: p | Bb4q Bb5q G5q | F5q Eb5q C5q | Eb5q F5q Ab5q | G5q F5h | Eb5q' zh | Z3 | zh mf A4q'> | zq zq ( Eb5e C5e | Ab4q' ) zh | zh A4q'> |
+f: mf | Bb4e' Bb5q. A5q'> | ( G5e F5q. ) A4q'> | C5e' C6q. A5q'> | ( G5e F5q. ) Eb5q' | ( D#5e F#5e A5h> ) | G5q' zh |
+p: p | Z2 | zq [G3 D4]e' ze zq | zq zq [Bb3 Eb4]q' | zq [A3 Eb4]q' zq | [Ab3 D4]e' ze ( F4e Ab4e ) zq | zq [C4 G4]e' ze zq | zq zq [Ab3 Eb4]q' | zq [A3 Eb4]q' zq | zq [G3 D4]e' ze [G3 D4]q' | Z | Z |
+# the napkin
+p: p | ( Ab4e A4e Ab4e A4e ) Ab4q' | zq [C4 Eb4]q' zq | ( A4e Ab4e A4e Ab4e ) A4q' | zq zq [C4 F4]q' | ( Ab4e A4e Ab4e G4e ) F4q' | zq [Eb4 G4]q' [Eb4 G4]q' | ( G4e Ab4e A4e Bb4e ) zq | zq [G4 C5]q' [Eb4 G4]q' | ( Ab4e A4e Ab4e F4e ) zq | zq [F4 Bb4]q' zq | ( G4e Ab4e G4e E4e ) zq | p [Ab4 C5]h zq | [D4 Ab4]h zq |
+p: p | [G3 Eb4]h [Bb3 Eb4]q | [G3 Eb4]h. | [Ab3 C4]h [Ab3 C4]q | [Ab3 D4]h. | [G3 Eb4]q' zh | zq [G4 D5]e' ze zq | zq zq [G4 Bb4]q' | zq [Eb4 G4]q' zq | [D4 Ab4]e' ze zh | zq [C4 G4]e' ze [C4 G4]q' | zq zq [C4 Ab4]q' | zq [Eb4 G4]q' zq |
+p: mf | zq [A3 F4]e' ze [A3 F4]q' | zq zq [A3 F4]q' | zq [G4 Eb5]e' ze [G4 Eb5]q' | zq [A3 Eb4]q' zq | [A3 D#4]q zq [A3 D#4]q | ~[G3 D4 F4 A4]q' zh |
+b: mf | Eb2q Bb2q G2e Bb2e | Eb2q' zq Bb1q | Eb2q G2q Bb2q | C2q G2e Eb2e C2q | F2q A2q C3q | Bb2q Ab2q F2q | Ab2q C3q Eb3q | F2q C3e Ab2e F2q | F2q G2q A2q | Bb2q G2q Eb2q' | Z | zq zq E2q' |
+b: mp | F2q' zq C3q' | F2q Ab2q C3q | F2q' zq C2q' | D2q F2q Ab2q | G2q' zq D2q' | C2q Eb2q G2q | Bb2q' zq G2q' | A2q G2q Eb2q | Ab2q' zq F2q' | G2q D2q F2q | C2q' zq E2q' | F2q Eb2q D2q | Bb1h zq |
+b: p | Eb2h. | C2h. | F2h. | Bb1h. | Eb2q' zq mf G2q | Bb2e Bb3q. G3q | ( F3e Eb3q. ) C3q' | ( Eb2e F2e A2h> ) | Bb2q' zq Bb2q | C3e' C4q. Ab3q | ( G3e F3q. ) C3q' | ( F2e G2e A2h> ) |
+b: mf | Eb2q' A2q' Eb2q' | F2q A2q Eb2q' | C2q' A2q' C3q' | F2q A2q Eb2q | B1q' A2q' B2q' | Eb2q' zh |

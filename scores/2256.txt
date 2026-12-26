@@ -1,0 +1,25 @@
+# idea: a finger draws a fish on the breath on a window, and the breath is already going; then one yawn travels through the glass, from the smallest to the tired one to the piano, and what is left of the tune is what is left of the fish
+# plan: 0 a tired waltz of falling thirds, flute; 9.8 she breathes on the glass: a bloom; 14.6 the finger draws, D flat, piano curls, the flute hums the tune over them, the baby (kalimba) looks: two notes; 31.2 the baby yawns, A major; 35.6 Nina yawns, wider; 40.4 the piano yawns lowest of all; 44 the tune with holes in it, fading; 54.6 the trolley waits
+# tune: a third that falls, a small climb, and a fourth that falls further; the yawn: a leap of an octave that slides slowly home
+key Ab major
+meter 3/4
+tempo 76
+start 0.4
+hit 14.6 = 7.1
+hit 31.2 = 14.1
+hit 35.6 = 16.1
+hit 40.4 = 18.1
+hit 54.8 = 24.1
+chords: | Ab | Eb7 | Fm | Dbmaj7 | N Gb9 | Eb7 | Db | Ab7/C | Bbm | Db/Ab Gb | Gbm6 | Db/F Bbm7 | E7 | A | A E7 | F#m7 | B7 E7 | Db | Eb7 | Ab | Eb7/G | Fm Db | Eb7sus4 | Ab |
+f: mp | zq ze ( C5s Db5s C5e Ab4e' ) | ze ( Bb4e Db5q. G4e' ) | zq ze ( C5s Db5s Eb5e C5e' ) | ( F5q. Eb5e C5q ) | p ( Ab5q. Gb5e' ) zq | Z |
+f: p | zq ze ( F5s Gb5s F5e Db5e' ) | ze ( Eb5e Gb5q. C5e' ) | zq ze ( F5s Gb5s Ab5e F5e' ) | ( Bb5q. Ab5e F5q ) | ( Eb5q. A5e Gb5q | F5e' ) ze ( Db5e F5e Ab4q ) | Z | Z |
+f: mp | zq zq ( D5e E5e | A5q.> G#5e G5e F#5e | dim F5e E5e D#5q B4e' ) ze | Z | Z | p zq ze ( C5s Db5s C5e Ab4e' ) | zq zq ze G4e' | pp zq ze ( C5s Db5s Eb5e' ) ze | ze ( Db5e Bb4q. ) ze | C5h. |
+k: p | Z | Z | zq zq Ab3e' C4e' | Z | Z | zq G3e' Bb3e' zq | Z | zq zq ze Eb4e' | C4e' ze zq zq | Z | zq zq A3e' Eb4e' | Z | p zq zq ( G#3e B3e ) |
+k: mp | ( E4q.> D#4e D4e C#4e | B3e A3e E3q' ) zq | Z | ze B3e' zq zq | Z | Z | Z | p zq Db4e' Bb3e' zq | Z | Z | Z |
+p: p | zq [Eb4 Ab4]q' [Eb4 Ab4]e' ze | zq [Db4 G4]q' zq | zq [C4 Ab4]q' ze ( Ab4e | C5q ) [Ab3 F4]q' zq | pp ( Ab4e3 Db5e3 Gb5e3 Bb5e3 Db6e3 F6e3 Ab6q ) | zq ( G5q. F5e ) |
+p: mp | ( F5e. Gb5s F5s Db5s Ab4e' ) ze ze | ( Eb5e. F5s Eb5s C5s Gb4e' ) ze Ab4e | ( F5s Gb5s Ab5e' ) ( Db5s Eb5s F5e' ) zq | ze ( Db5s F5s Ab5e F5e Bb4q' ) | ( Eb5e3 A4e3 Gb4e3 Eb4q' ) ze ( A4s Eb5s | Db5q' ) ze ( Db5s C5s Bb4e' ) ze | ( B4q G#4e E4e' ) zq | p ~[C#4 E4 A4]q zq zq |
+p: p | ze E4e' A4e' ze G#4e' ze | zq [A3 E4]q' ze [A3 E4]e' | zq [A3 D#4]q' [G#3 D4]q' | mp ( Ab4q F5q.> E5e | Eb5e D5e Db5e C5e Bb4e G4e' ) | p zq [C4 Eb4]q' zq | ze ( Bb4e Eb4q' ) zq | zq [Ab3 C4]q' ze F4e' | zq [Ab3 Db4]q' zq | pp ~[Eb4 Ab4]h. |
+p2: p | Ab2h Eb3e' ze | G2h Bb2e' ze | F2h C3e' ze | Db2q Ab2q' zq | zq Gb2h | Eb2q Bb2q Db3e' ze |
+p2: p | Db2q Ab2e F3e' zq | C3q Ab2q' zq | Bb2q F3e Db3e' zq | Ab2q F3e' ze Gb2q | Gb2q Db3q' zq | F2q Db3e' ze Bb2q | E2q B2e D3e' zq | A2q E3q' zq |
+p2: p | A2q C#3e' ze E2q | F#2h C#3e' ze | B2q F#2q' E2q' | mp Db2q Ab2q F3q | Eb2q Bb2q' zq | p Ab2q Eb3q' zq | G2q Db3q' zq | F2q' zq Db2q' | Eb2h zq | pp [Ab2 Eb3]h. |
+# heard: somebody draws on a misty window, a baby yawns, she yawns, the piano yawns, and the picture is gone

@@ -1,0 +1,24 @@
+# idea: the bass is a row of four chairs, C, A flat, F, G; the tune sits down on another beat every time, and when the hand takes the orange away the whole row of chairs is a third too high
+# plan: 0 the bass and the tune at once; 9.6 cello has it, the ladybird trots above; 18.7 the tune sits down one beat late; 27.8 together, up to the B flat; 37 the hand: E minor, C major, a light; 46 the bass is back, the seat is empty: off-beats only; 55 the first bar once more, one voice
+# tune: two quick notes up, the sun hangs on a dotted fifth, and lowers itself; next time from one step higher
+key C minor
+meter 3/4
+tempo 79
+start 0.5
+hit 37.0 = 17.1
+ped bar
+chords: | Cm | Abmaj7 | Fm7 | G7 | Cm | Abmaj7 | Fm7 | G7 | Cm | Abmaj7 | Fm7 | G7 | Cm7 | Ab | Fm7 | G7 | Em | Cmaj7 | Am7 | B7 | Cm | Abmaj7 | Fm7 | G7 | Cm |
+p: mf | ( G4e C5e G5q. F5e ) | ( Eb5h C5q ) | ( Ab4e C5e Ab5q. G5e ) | ( F5q D5h ) |
+p: p | zq ze Eb5e' D5e' C5e' | G5e' Eb5e' zq C5e' D5e' | zq Eb5e' C5e' zq | F5e' D5e' B4e' zq G4e' |
+p: mf | zq ( G4e C5e G5q_ | G5e F5e Eb5q C5q ) | zq ( Ab4e C5e Ab5q_ | Ab5e G5e F5q D5q ) | cresc ( Eb5e G5e Bb5q. Ab5e ) | ( G5e Eb5e C5q Eb5q ) | f ( Ab5e C6e Eb6q. D6e ) | dim ( C6q B5e G5e F5e D5e ) |
+p: p | B4e E5e G5e E5e B4e G4e | B4e E5e G5e E5e C5q | C5e E5e A5e E5e C5e A4e | B4e D#5e A5e F#5e D#5q |
+p: p | zq [Eb4 G4]q' [Eb4 G4]e' ze | zq. [Eb4 G4]e' zq | zq [Eb4 Ab4]q' [Eb4 Ab4]e' ze | zq. [F4 B4]e' zq | mp ( G4e C5e G5h ) |
+s: mp | Z | zh ( Eb4e D4e | C4h ) zq | zq ( B3e D4e G3q ) |
+s: mf | ( G3e C4e G4q. F4e ) | ( Eb4h C4q ) | ( Ab3e C4e Ab4q. G4e ) | ( F4q D4h ) | p ( C4h. ) | zq ( Bb3q G3q ) | ( Ab3h C4q ) | ( B3q D4h ) |
+s: mf | ( Eb4h G4q ) | ( C4q. Eb4e Ab4q ) | f ( C4e Eb4e Ab4q. F4e ) | dim ( D4h G3q ) |
+s: mf | ( B3e E4e B4q. A4e ) | ( G4h E4q ) | ( C4e E4e C5q. B4e ) | dim ( A4q F#4h ) | p ( G4h Eb4q ) | ( C4q. D4e Eb4q ) | ( F4q. Eb4e C4q ) | ( D4q B3q G3q ) | Z |
+p2: p | C2e G2e Eb3e G3e Eb3e G2e | Ab2e Eb3e G3e Eb3e C3q | F2e C3e Ab3e C3e Eb3e C3e | G2e D3e F3e B3e G3q |
+p2: p | C2q G2q Eb3q | Ab2q Eb3q zq | F2q C3q Ab3q | G2q D3q F3q | C2e G2e Eb3e G3e Eb3e G2e | Ab2q Eb3e G3e Eb3q | F2e C3e Ab3e C3e Eb3q | G2q D3e F3e B2q |
+p2: mp | [C2 C3]q G2e Eb3e G2q | [Ab1 Ab2]q Eb2e C3e Ab2q | [F2 F3]q C3e Ab3e C3q | [G1 G2]q D3e F3e B3q |
+p2: p | E2e B2e G3e B2e E3q | C3e G3e B3e G3e E3q | A2e E3e G3e C4e G3q | B2e F#3e A3e D#4e B3q |
+p2: p | C2e G2e Eb3q zq | Ab2e Eb3e G3q zq | F2e C3e Ab3q zq | G2e D3e F3q zq | Z |

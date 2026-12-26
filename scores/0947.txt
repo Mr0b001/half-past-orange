@@ -1,0 +1,22 @@
+# idea: a hymn that takes three steps in every line and stops with one foot in the air; the missing note turns out to be the home note
+# plan: 0 piano, a gospel in twelve; 3.7 bassoon, four lines of three steps; nobody fills the hole; 16.4 the flute walks backwards in front of him, B minor, straight through the hole; 26 for real: one step a bar, trembling legs, the bass climbs B D E G A; 45.9 three steps, and on 48.4 the fourth; now the hymn dances; 55.6 a fifth, very softly, just to see
+# tune: a swinging pick-up, a step, a step, nothing
+key D major
+meter 12/8
+tempo 113
+start 0.5
+hit 26.0 = 9.1
+hit 48.4 = 15.10
+ped beat
+chords: | D D G D | D D/F# G G | G D/F# A7 A7 | D D7/F# G G | A/C# D A7 A7 | Bm Bm/A G G | Em7 Em7 A7 A7 | F#7/A# F#7/A# F#7 F#7 | Bm | Bm/D | Em7 | Gm6 | D/A | A7b9 | G D/F# A7 D | D D/F# G G#dim7 | G D/A A7 D | D |
+r: mf | Z | ( D3q F#3e ) A3q. B3q. zq. | ( B3q A3e ) F#3q. E3q. zq. | ( D3q F#3e ) A3q. D4q.> zq. | dim ( C#4q B3e ) A3q. E3q. zq. | Z | p zh. ( C#3q. E3q. | F#3h. ) zh. |
+r: p | ( D3q. F#3q ) ze zh. | zh. ( F#3q. B3q ) ze | mp zh. ( G3q B3e E4q. | dim E4q. D4q. Bb3q. G3q. ) | p ( A3h. F#3q. ) zq. | cresc zq. ( C#3q. E3q. G3q. ) | f ( B3q A3e ) F#3q. E3q. D3q.> |
+r: mf | ( D4q A3e ) F#3q. G3q. G#3q. | ( D4q B3e ) A3q. G3q. F#3q. | p A3h. zh. |
+f: p | Z4 | zh. zq. ( E5e F#5e G5e | mp F#5q. D5q E5e F#5q A5e B5q. ) | ( G5q. E5q F#5e G5q E5e C#5q. ) | dim ( E5q. C#5q D5e A#4q. ) zq. |
+f: pp | Z | ( D5h. ) zh. | zh. zq. ( B4q D5e | G5h. E5h. ) | ( F#5h. D5h. ) | cresc ( E5h. G5q. Bb5q. ) | zh. zq. mf ( A4e D5e F#5e | ff A5q F#5e ) A5q. B5q. D6q. | dim ( B5q A5e ) F#5q. E5q. D5q. | Z |
+p: mp | [A3 D4 F#4]q. zq [A3 D4]e [B3 D4 G4]q. [A3 D4 F#4]q' ze | p zq [A3 D4]e' zq [A3 F#4]e' zq [B3 G4]e' zq. | zq [B3 D4]e' zq [A3 D4]e' zq [C#4 G4]e' zq. | zq [A3 F#4]e' zq [C4 F#4]e' zq [B3 D4]e' zq. | zq [C#4 E4]e' zq [A3 F#4]e' zq [C#4 G4]e' zq. | ( B3e D4e F#4e B4e F#4e D4e ) ( B3e D4e G4e B4q. ) | ( B3e E4e G4e B4e G4e E4e ) ( A3e C#4e G4e A4q. ) | ( A#3e C#4e E4e F#4e E4e C#4e ) ~[A#3 E4 F#4]q. zq. |
+p: pp | zq. ( F#4s D4s F#4s D4s F#4s D4s F#4q. ) zq. | zh. zq. ( D5s B4s D5s B4s D5s B4s | D5q. ) zq. zq. ( B4s G4s B4s G4s B4s G4s | [G4 Bb4]q. ) zq. ( D5s Bb4s D5s Bb4s G4s Bb4s ) zq. | zq [F#4 A4]e' zq [F#4 A4]e' zq [F#4 D5]e' zq. | cresc zq [G4 Bb4]e' zq [G4 Bb4]e' [G4 C#5]q [G4 C#5]e [G4 C#5 E5]q. | mf [B3 D4 G4]q' ze [A3 D4 F#4]q' ze [G3 C#4 G4]q' ze f [F#4 A4 D5]q.> |
+p: mf | zq [A4 D5]e' zq [A4 D5]e' zq [B4 D5]e' zq [B4 F5]e' | dim [B3 D4 G4]q' ze [A3 D4 F#4]q' ze [G3 C#4]q' ze p [F#3 A3 D4]q._ | [F#3 A3 D4]h. zh. |
+b: mp | D2q. A2q. D2q. zq. | D2q. F#2q. G2q. zq. | G2q. F#2q. A2q. zq. | D2q. F#2q. G2q. zq. | C#2q. D2q. A1q. zq. | B1q. A1q. G1q. zq D2e | E2q. B1q. A1q. zq E2e | A#1q. F#1q. F#2q. zq. |
+b: mp | B1q. zq. zh. | zh. D2q. zq. | zh. E2q. zq. | G1q. zq. zh. | A1q. zq. zh. | cresc zh. A1q. A1q. | mf G1q. F#1q. A1q. f D2q.> |
+b: mf | D2q A2e F#2q A2e G2q D2e G#2q B2e | dim G2q D2e A2q. A1q. p D2q. | Z |

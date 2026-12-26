@@ -1,0 +1,26 @@
+# idea: a leak is a tune that falls through three floors; everyone adds a pot, nobody can stop it, and at the bottom sits somebody who turns it round and grows on it
+# plan: 0 drops in pots; 4 upstairs the pianist makes a siciliana of them, A minor, with one crooked B flat; 18.7 the ceiling of the old couple: accordion, F major, broader; 26 they push the table: everything slides a half step up, a creak, and back; 33 it runs down to the ground floor; 35 the ficus: plucked bass alone, A major, the same tune upwards, then accordion, then piano, leaf over leaf; 50 the tune once more from the top; 55 it still drips
+# tune: a dotted sway on one note, two steps down through the floor, a stumble on a note that is a half step too low
+key A minor
+meter 6/8
+tempo 99
+start 0.5
+hit 35.0 = 20.1
+chords: | N | N | Am | Bb Am | E7 | Am | F Dm | Am | Bb E7 | Am | F | Gb F | C7 | F | Gb | Gb | F Dm | Bb E7 | N | A | B7/A E/G# | E7 | A | A | B7/A E | D | Dm6 | Am/C F | Bb E7 | A | A |
+v: mp | ze E5e' zq. A4e' | zq E5e' zq Bb4e' | zq. zq A4e' | Z | zq. ze E4e' ze | zq A4e' zq E4e' | Z | zq. ze A4e' ze | Z | zq A4e' ze E5e' ze |
+v: p | zq C5e' zq. | Z | zq. ze E4e' ze | zq A4e' zq. | Z | zq. zq Db5e' | zq C5e' zq. | Z | E5e' C5e' A4e' ze zq | Z |
+v: p | zq. zq E5e' | Z | zq A4e' zq. | Z | zq. zq B4e' | zq A4e' zq. | Z | Z | Z | zq. zq E5e' | zq. ze A4e' ze |
+p: mf | Z | zq. zq mp ( D5e | mf E5e. F5s E5e C5q A4e ) | ( Bb4q D5e A4q. ) | ( D5e. E5s D5e B4q G#4e ) | A4q. zq ( E5e | A5q G5e F5q D5e ) | ( E5e. F5s E5e C5q A4e ) | ( Bb4q D5e C5q B4e | A4q. ) zq. |
+p: p | ze ( A3e C4e F4q C4e ) | ze ( Bb3e Db4e ) ze ( A3e C4e ) | ze ( Bb3e E4e G4q E4e ) | ze ( A3e C4e F4q. ) | mp [Bb3 Db4 Gb4]q. ze ( Bb3e Db4e ) | ze ( Bb3e Db4e Gb4q. ) | p ze ( A3e C4e ) ze ( A3e D4e ) | ze [Bb3 D4]e' ze [G#3 D4]e' zq | zq. ( E4s C4s A3s G3s ) ze |
+p: pp | Z | zq E5e' zq. | Z | zq. zq A5e' | zq C#5e' zq E5e' | zq. ze B4e' G#4e' |
+p: mp | ( A4e. G#4s A4e C#5q F#5e ) | ( B4e. A4s B4e D5q F5e | mf A5q G5e F5q D5e ) | ( Bb4q D5e C5q B4e | p C#5e. D5s C#5e A4q E4e ) | ~[A3 E4 C#5]q. zq. |
+p2: p | Z | Z | A2q E3e C3q E3e | Bb2q F3e A2q E3e | E2q B2e G#3q. | A2q E3e C4q ze | F2q C3e D3q A2e | A2q E3e C3q E3e | Bb2q F3e E2q B2e | A2q E3e A3q. |
+p2: p | F2q. C3q. | Gb2q. F2q. | C2q. G2q. | F2q. C3q. | mp Gb2q. Db3q. | Gb2q. Db3q. | p F2q. D2q. | Bb1q' ze E2q' ze | zq. zq ( E3e |
+p2: pp | A2q' ) ze zq. | Z | Z | Z | ze ( E3e C#4e ) ze ( E3e C#4e ) | ze ( D#3e B3e ) ze ( E3e B3e ) |
+p2: p | D2q A2e F#3q A2e | D2q A2e F3q B2e | mp C3q E2e F2q C3e | Bb1q F2e E2q B2e | p A1q E2e C#3q. | [A1 E2]q. zq. |
+a: mp | Z4 | Z | Z | Z | Z | Z | zq. zq ( C5e |
+a: mf | A4q. C5q A4e | Db5q Bb4e C5q. ) | ( Bb4q. C5q G4e | A4q. ) zq ( C5e | Bb4q.> Db5q Bb4e | Gb4q Bb4e Db5q. ) | ( C5q A4e F4q A4e | dim Bb4q D5e G#4q. ) | Z |
+a: mp | Z | Z | Z | zq. zq ( E3e | A3e. G#3s A3e C#4q E4e ) | ( D#4q B3e E4q. ) | p ( D4q. F#4q. | F4q. B3q. | C4q. A3q C4e ) | ( D4q. D4q E4e | E4q. C#4q. | C#4q. ) zq. |
+b: mp | Z | Z | A1q' ze A1q' ze | Bb1q' ze A1q' ze | E2q' ze B1q' ze | A1q' ze zq. | F2q' ze D2q' ze | A1q' ze C2q' ze | Bb1q' ze E2q' ze | A1q' ze zq. |
+b: p | F1q' ze C2q' ze | Gb1q' ze F1q' ze | C2q' ze G1q' ze | F1q' ze zq. | Gb1q' ze Db2q' ze | Gb1q' ze zq. | F1q' ze D2q' ze | Bb1q' ze E2q' ze | Z |
+b: mf | ( A1e. G#1s A1e C#2q E2e ) | ( D#2q B1e E2q. ) | ( B1e. A1s B1e D2q G#2e | A2q. ) ze A1e' E2e' | mp A1q. E2q ze | A1q. G#1q. | F#1q. A1q. | F1q. G#1q. | A1q. F1q. | Bb1q. E2q. | A1q. E1q. | A1q' ze zq. |

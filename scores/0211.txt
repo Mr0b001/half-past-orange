@@ -1,0 +1,36 @@
+# idea: down, down, down, and the last little run leads up to the very note it began with; the other one walks the same stairs upwards and arrives at the same place
+# plan: 0 the flute goes down, E minor, over plucked steps; 8.4 the bassoon goes up, the mirror of it; 16.4 they meet, G major: two small bows on the walking bass, a light changes hands; 22.5 both, G minor, one floor higher; 30.7 B flat minor, the piano has the stairs, the voices call "third floor" to each other; 39 they meet again, D flat: the bows come the other way round; 46 E minor, both on the same stairs; 54.3 the flute lands where the bassoon lands
+# tune: a dotted step down and stop, again, again, and three quick ones back up: the third floor, again
+key E minor
+transpose -1
+meter 4/4
+tempo 118
+start 0.4
+hit 16.4 = 9.1
+hit 22.5 = 12.1
+hit 39.0 = 20.1
+hit 46.0 = 23.1
+chords: | Em D | G D | G C | Em | Em D | G D7 | G C | Em | G | C/E | D7 | Gm F | Bb F | Gm Eb | Gm F7 | Bbm Ab | Db Ab | Bbm Gb | Bbm Ab7 | Db | Gb/Bb | B7 | Em D | G D7 | G C | Em B7 | Em |
+# the one who goes down
+f: mf | ( E5e. D5s B4q' ) ( D5e. B4s A4q' ) | ( B4e. A4s G4q' ) ze F#4e' G4e' A4e' | ( B4q. G4e ) C5q' B4e' D5e' | E5q'> zh. | p zh zq F#5q' | zq D5q' zh | zh zq B4e' D5e' | E5q' zq zh | mp ( D5q. B4e G4q' ) zq | zh ( E5q. C5e | A4q' ) zq ze Bb4e' C5e' D5e' |
+f: mf | ( G5e. F5s D5q' ) ( F5e. D5s C5q' ) | ( D5e. C5s Bb4q' ) ze A4e' Bb4e' C5e' | ( D5q. Bb4e ) Eb5q' D5e' F5e' | G5q'> zq zq ( F5e Eb5e | mp Db5q' ) zh. | zh ze C5e' Db5e' Eb5e' | F5q' zh. | ze Db5e' Eb5e' F5e' Gb5q' zq |
+f: mp | zh ( Ab5q. F5e | Db5q' ) zh. | zq ze B4e' ( D#5e C#5e F#5e D#5e ) |
+f: f | ( E5e. D5s B4q' ) ( D5e. B4s A4q' ) | ( B4e. A4s G4q' ) ze F#4e' G4e' A4e' | ( B4q. G4e ) C5q' B4e' D5e' | mp E5q' zq ze D#5e' ( C5e B4e ) | p E4q' zh. |
+# the one who goes up
+r: mf | Z | Z | Z | zh ze D3e' C3e' B2e' | ( E3e. F#3s G3q' ) ( F#3e. G3s A3q' ) | ( G3e. A3s B3q' ) ze C4e' B3e' A3e' | ( G3q. B3e ) E3q' D3e' F#3e' | E3q'> zh. | mp zh ( G3q. B3e | D4q' ) zq zh | zq ( A3q. F#3e D3q' ) |
+r: mf | ( G3e. A3s Bb3q' ) ( A3e. Bb3s C4q' ) | ( Bb3e. C4s D4q' ) ze Eb4e' D4e' C4e' | ( Bb3q. D4e ) G3q' F3e' A3e' | G3q'> zh. | mp zh ze C4e' Db4e' Eb4e' | F4q' zh. | zh ze Bb3e' Db4e' Eb4e' | F4q' zq zh |
+r: mp | ( Db4q. Ab3e F3q' ) zq | zh ( Bb3q. Db4e | D#4q' ) zq zh |
+r: mf | ( E3e. F#3s G3q' ) ( F#3e. G3s A3q' ) | ( G3e. A3s B3q' ) ze C4e' B3e' A3e' | ( G3q. B3e ) E3q' D3e' F#3e' | mp E3q' zq ze F#3e' ( A3e B3e ) | p E4q' zh. |
+# the stairs
+p: p | zq [G4 B4]e' ze zq [F#4 A4]e' ze | zq [D4 G4]e' ze zh | zq [D4 G4]e' ze zh | ze ( B5e G5e E5e B4q' ) zq | zq [G4 B4]e' ze zq [F#4 A4]e' ze | zq [G4 B4]q' [F#4 C5]q' zq | zq [G4 B4]e' ze zh | ze ( B5e G5e E5e B4q' ) zq |
+p: pp | Z | zq [G4 C5]q' zh | [F#4 C5]q' zh. |
+p: p | zq [D4 Bb4]e' ze zq [C4 A4]e' ze | zq [F4 Bb4]e' ze zh | zq [D4 G4]e' ze zh | ze ( D6e Bb5e G5e ) [Eb4 A4]q' zq |
+p: mf | ( Bb4e. Ab4s F4q' ) ( Ab4e. F4s Eb4q' ) | ( F4e. Eb4s Db4q' ) ze C4e' Db4e' Eb4e' | ( F4q. Db4e ) Gb4q' F4e' Ab4e' | Bb4q'> zq p [Eb4 Gb4]q' zq |
+p: pp | zq [F4 Ab4]q' zq ( F5e Ab5e | Db6q' ) zq zq ( Bb5e Gb5e | [D#4 A4]q' ) zh. |
+p: p | zq [G4 B4]e' ze zq [F#4 A4]e' ze | zq [G4 B4]e' ze [F#4 C5]q' zq | zq [G4 B4]e' ze zq [G4 C5]e' ze | zq [G4 B4]q' [D#4 A4]q' zq | pp zh ze [G4 B4]e' zq |
+b: p | E2q' zq D2q' A2q' | G2q' B2q' D2q' zq | G2q' D2q' C2q' zq | E2q' G2q' B2q' zq | E2q' B1q' D2q' F#2q' | G2q' zq D3q' A2q' | G2q' D2q' C2q' G2q' | E2q' B1q' E2q' zq |
+b: mp | G2q' zq B1q' D2q' | E2q' zq C2q' zq | D2q' F#2q' A2q' zq |
+b: p | G2q' D2q' F2q' C2q' | Bb1q' zq F2q' A2q' | G2q' D2q' Eb2q' Bb1q' | G1q' Bb1q' F2q' zq | Bb1q' F2q' Ab2q' Eb2q' | Db2q' zq Ab2q' C3q' | Bb2q' zq Gb2q' Db2q' | Bb1q' Db2q' Ab1q' C2q' |
+b: mp | Db2q' zq F2q' Ab2q' | Bb2q' zq Db2q' zq | B1q' D#2q' F#2q' zq |
+b: p | E2q' zq D2q' A2q' | G2q' zq D3q' F#2q' | G2q' zq C2q' G2q' | E2q' zq B1q' zq | zq E2q' zh |
+# heard: somebody walks downstairs, down, down, down, and is back where he was; another walks up past him with a bow, and at the end both stand on the same step

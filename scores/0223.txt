@@ -1,0 +1,29 @@
+# idea: the flute sings the address and each time her steps are smaller, a sixth, a third, a tone, a half tone; the bassoon is the parcel and each time his leap is wider, a third, a fourth, up to two octaves; at the last door they exchange loads
+# plan: 0 bicycle, E minor; 1 address in wide leaps, parcel of a third; 11 G major, small leaps, parcel of a fifth; 22 E flat, only steps; 30 half tones, the parcel is monstrous and the street climbs; 45 the door, silence, one half tone knocks; 47 E major: the bassoon tenderly sings the whole address, the flute is light again; 55 a third, as at the beginning
+# tune: a triplet that arrives early, a long note, a drop; long, short, stop; two steps and a stand
+key E minor
+transpose -1
+meter 2/4
+tempo 88
+start 0.5
+ped half
+hit 45.3 = 34.1
+chords: | Em | Em | Am/C | D7 | G | C | F#m7b5 | B7 | Em | G | D/F# | Em | Bm | Am | D7 | Bm | G | Eb | Eb/G | Fm7 | Bb7 | Cm | Ab7 | C | Cm | B7 | B7 | C7 | F | F#dim7 | G | F#7 | B7 | N | N | E | A | B7 | E | C#m7 B7 | E |
+f: mf | zq ( B4e3 E5e3 G5e3 | B5q. ) E5e' | ( A5e. E5s C5e' ) ze | F#5e' A5e' D5q' | G5q' ( G4e3 B4e3 E5e3 | G5q. ) C5e' | ( E5e. C5s A4e' ) ze | D#5e' F#5e' B4q' | E5q' mp ( D5e3 E5e3 F#5e3 |
+f: mp | G5q. ) E5e' | ( F#5e. E5s D5e' ) ze | E5e' G5e' B4q' | D5q' ( B4e3 C5e3 D5e3 | E5q. ) C5e' | ( D5e. C5s A4e' ) ze | B4e' D5e' F#4q' | G4q' p ( G5e3 Ab5e3 G5e3 |
+f: p | Bb5q. ) Ab5e' | ( G5e. Ab5s G5e' ) ze | Ab5e' G5e' F5q' | F5q' ( F5e3 G5e3 F5e3 | G5q. ) F5e' | Eb5q' pp ( F#5e3 G5e3 F#5e3 |
+f: p | G5q. ) F#5e' | ( G5e. F#5s G5e' ) ze | F#5e' F5e' F#5q' | ze F5e' F#5e' ze | Z | ze E5e' F5e' ze | Z | ze F#5e' G5e' ze | Z | Z |
+f: p | zq D#5e' E5e' | Z | Z | zq ( C#5e E5e | D#5q. ) ze | zq mp ( B4e3 E5e3 G#5e3 | B5q ) ( A5s F#5s D#5e | E5h ) |
+r: mp | Z4 | ( G2e B2q. ) | Z3 | ( B2e E3q. ) | Z3 | ( B2e F#3q. ) | Z3 | ( D3e B3q. ) | Z3 | ( Bb2e Bb3q. ) | Z | ( Ab2e C4q. ) | Z3 |
+r: mf | ( B1e F#3q. ) | cresc ( C2e E4q Bb3e ) | ( F2e C4e A3q ) | ( F#2e Eb4q C4e ) | ( G2e D4e B3q ) | ( F#2e E4q C#4e ) | f B1q'> zq | Z |
+r: mp | zq ( B2e3 E3e3 G#3e3 | B3q. ) E3e' | ( A3e. E3s C#3e' ) ze | F#3e' A3e' D#3q' | G#3q. ze | Z | p ( G#2e B2q. ) |
+p: p | ze [G3 B3]e' ze [G3 B3]e' | ze [G3 B3]e' ze [G3 B3]e' | ze [A3 C4]e' ze [A3 E4]e' | ze [F#3 C4]e' ze [A3 C4]e' | zq. [B3 D4]e' | ze [G3 C4]e' ze [G3 E4]e' | ze [A3 C4]e' ze [A3 E4]e' | ze [A3 D#4]e' ze [A3 D#4]e' | zq. [G3 B3]e' |
+p: p | zq [B3 D4]q' | zq ze [A3 D4]e' | zq [G3 B3]e' ze | zq [B3 F#4]q' | zq [C4 E4]q' | zq ze [C4 F#4]e' | zq [B3 D4]e' ze | zq [B3 D4]q' |
+p: pp | ze [Eb4 G4]q ze | ze [Eb4 Bb4]q ze | ze [Eb4 Ab4]e' ze [C4 Ab4]e' | zq [D4 Ab4]e' ze | ze [C4 Eb4]q ze | zq [Gb4 C5]e' ze | ze [E4 C5]e' zq | ze [Eb4 C5]e' zq | ze [D#4 A4]e' ze [D#4 A4]e' | zq. [D#4 A4]e' |
+p: p | cresc ze [G4 Bb4]e' [G4 Bb4]e' ze | ze [A4 C5]e' ze [A4 C5]e' | ze [A4 C5]e' [A4 C5]e' ze | ze [B4 D5]e' ze [B4 D5]e' | mf [A#4 E5]e' ze [A#4 E5]e' ze | f [D#4 A4 B4]q'> zq | Z | Z |
+p: pp | ~[G#4 B4 E5]h | ze [C#4 E4 A4]q ze | zq [F#4 A4]q | ~[E4 G#4]q zq | p [E4 G#4]q [D#4 A4]q | pp ~[E4 G#4 B4]h |
+p2: p | E2q' B2q' | E2q' B1q' | C2q' E2q' | D2q' A2q' | G2q' zq | C2q' G2q' | F#2q' C3q' | B1q' D#2q' | E2q' zq |
+p2: p | ( G2e D3e B3e D3e ) | ( F#2e D3e A3e ) ze | ( E2e B2e G3e B2e ) | B1q' zq | ( A2e E3e C4e E3e ) | ( D2e A2e F#3e ) ze | ( B1e F#2e D3e F#2e ) | G1q' zq |
+p2: pp | [Eb2 Bb2]h | G2h | F2q C3q | Bb1h | C2q G2q | Ab1h | C2e' ze G2e' ze | C2e' ze G1e' ze | B1q' F#2q' | Z |
+p2: p | cresc [C1 C2]e' ze G2e' ze | [F1 F2]e' ze C3e' ze | [F#1 F#2]e' ze C3e' ze | [G1 G2]e' ze D3e' ze | mf [F#1 F#2]e' ze [F#1 F#2]e' ze | f [B1 F#2]q'> zq | Z | Z |
+p2: pp | E2q B2q | A1q E2q | B1q F#2q | E2q B2q | p C#2q B1q | pp E1h |

@@ -1,0 +1,22 @@
+# idea: in the puddle her skipping tune stands on its head: the fourth falls, and it is in minor; when she finds her own face the fourth jumps up again and everything is major
+# plan: 0 kalimba skips down, bass and piano limp along; 12 the piano has it, the kalimba teases; 23 birds fall upwards out of the puddle, the tune lies on the bottom, in the bass; 38 one bar of nothing; 40 a face: G major, right way up; 48.5 she calls
+# tune: a dotted skip of a fourth and back, a hop, a tap; first downwards, at the end upwards
+key G minor
+meter 6/8
+tempo 126
+start 0.4
+hit 23.1 = 17.1
+hit 40.0 = 29.1
+hit 48.5 = 35.1
+chords: | Gm | Eb | Gm | Eb | Cm | D7 | Eb | D7 | Gm | Eb | Gm | Eb | Cm | Ab | D7 | Gm | Eb | Eb | Bb/D | Bb/D | Cm | Cm | Ab | Ab | Abm6 | D7sus4 | D7 | N | G | C | G | C | Am7 | D7 | G | C | Cm6 | D7 | G |
+k: mf | ( G4e. D4s G4e ) Bb4q' A4e' | G4q' Eb4e' zq. | ( G4e. D4s G4e ) D5q' C5e' | Bb4q' G4e' zq D4e' | ( Eb4e. D4s Eb4e ) G4q' C4e' | F#4q' A4e' zq D4e' | ( G4e. F4s Eb4e ) Bb4q' G4e' | A4q. zq. |
+k: p | Z | zq. ( Eb4e G4e ) ze | Z | zq G4e' Eb4q' ze | Z | ( Ab4e Eb4e C4e ) zq. | Z2 |
+k: mp | Z | zq. G4e' Bb4e' ze | Z | zq. F4e' Bb4e' ze | zq. zq G4e' | Eb4q' G4e' zq. | Z | zq. C4e' Eb4e' ze | ( Cb4e Eb4e Ab4e ) zq. | ( G4q. D4q. ) | F#4q' ze zq. | zq. zq D4e' |
+k: f | ( D4e. G4s D4e ) B4q' A4e' | G4q' E4e' zq. | ( D4e. G4s D4e ) D5q' B4e' | C5q' G4e' zq E4e' | ( G4e. A4s C5e ) E5q' D5e' | ( C5q A4e F#4q D4e ) | D5e' G5q' zq. | ( E5e. D5s C5e ) G4q' E4e' | mp ( Eb4e. D4s Eb4e ) A4q' G4e' | F#4q' D4e' F#4q' A4e' | mf G4q' D4e' G4q' ze |
+p: p | zq [Bb3 D4]e' zq [Bb3 D4]e' | zq [G3 Bb3]e' ( Bb4e G4e ) ze | zq [Bb3 D4]e' zq. | zq [G3 Bb3 Eb4]e' zq. | zq [G3 C4]e' zq [G3 C4]e' | zq [A3 C4]e' ( D5e C5e ) ze | zq [G3 Bb3]e' zq [Bb3 Eb4]e' | zq [C4 F#4]e' ( F#5e A5e C6e ) |
+p: mf | ( G5e. D5s G5e ) Bb5q' A5e' | G5q' Eb5e' zq. | ( G5e. D5s G5e ) D6q' C6e' | Bb5q' G5e' zq Bb5e' | ( C6e. Bb5s G5e ) Eb5q' G5e' | Ab5q' C5e' zq. | ( F#5e. G5s A5e ) C6q' F#5e' | G5q' ze zq. |
+p: p | ( G3e Bb3e Eb4e G4e Bb4e Eb5e | G5q' ) ze zq. | ( F3e Bb3e D4e F4e Bb4e D5e | F5q' ) ze zq. | ( G4e C5e Eb5e G5q. ) | zq. ( Eb5e C5e G4e ) | ( Eb4e Ab4e C5e Eb5e Ab5e C6e | Eb6q' ) ze zq. | zq. ( Ab4e Cb5e Eb5e ) | ( G4e C5e D5e G5q. ) | ( F#5q. C5q. ) | Z |
+p: mp | zq [G3 B3 D4]e' zq [G3 B3 D4]e' | zq [G3 C4 E4]e' ( G5e E5e ) ze | zq [G3 B3 D4]e' zq [G3 B3 D4]e' | zq [G3 C4 E4]e' ( C5e E5e G5e ) | zq [G3 C4]e' zq [G3 C4]e' | zq [A3 C4]e' zq. | mf ( D5e. G5s D5e ) B5q' A5e' | G5q' E5e' zq. | p ( Eb5q. C5q. ) | zq [A3 C4 D4]e' zq [A3 C4]e' | [G3 B3]q' ze [B3 D4 G4]q' ze |
+b: mp | G2q. D2q. | Eb2q. Bb2q. | G2q. D2q. | Eb2q. zq G2e | C3q. G2q. | D3q. A2q. | Eb2q. G2q. | D2q. zq F#2e | G2q. D3q. | Eb2q. Bb2q. | G2q. Bb2q. | Eb2q. zq D2e | C2q. Eb2q. | Ab2q. Eb2q. | D2q. A2q. | G2q' ze zq Bb2e |
+b: mf | ( Eb3e. Bb2s Eb3e ) G3q' F3e' | Eb3q' Bb2e' zq. | ( D3e. Bb2s D3e ) F3q' Eb3e' | D3q' Bb2e' zq. | C3q. Eb3q. | G2q. C3q. | Ab2q. C3q. | Eb3q. C3q. | Ab2q. Cb3q. | A2q. D3q. | D3q. C3q. | Z |
+b: mf | G2q. D3q. | C3q. G2q. | G2q. B2q. | C3q. E2q. | A2q. E2q. | D3q. F#2q. | G2q. D3q. | C3q. G2q. | Eb2q. A2q. | D2q. A2q. | G2q' ze G2q' ze |

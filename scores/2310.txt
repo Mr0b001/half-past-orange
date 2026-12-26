@@ -1,0 +1,25 @@
+# idea: she has the question of every phrase and he has the answer, on two streets that cannot hear each other; only the lamp at the corner (piano) hears that it is one song, and when they are one step apart it holds its breath
+# plan: 0 milonga of the corner, piano; 3.7 her half, flute, quick heels; 7 his half, bass, big case; 13.7 he puts the case down: the gait loses its floor, she asks twice, no answer; 20.3 he walks on, she counts tips, A flat; 38.5 both hum the same tune, A major, his a bar behind hers; 52 one step more: both stop on the same note; 55 the lamp leans in
+# tune: a quick upbeat of a fourth, a dotted sigh at the top, three steps down; his answer walks down and lands with a syncopation
+key F minor
+meter 2/4
+tempo 72
+start 0.4
+hit 13.7 = 9.1
+hit 20.3 = 13.1
+hit 38.5 = 24.1
+hit 54.6 = 34.1
+ped beat
+chords: | Fm | Fm | Fm | C7 | Bbm6 | C7 | Fm | Db7 C7 | Fm/Ab | Gdim7 | Gb | C7 | Ab | Eb7/G | Fm7 | Db | Ab/Eb | Bb7/D | Eb7 | C7/E | Fm | Db7 | C7 | A | A | E7 | E7 | F#m | D | Bbm6 | C7 | Fm Db | C7sus4 | Db |
+f: mp | Z | zq ze ( C5s F5s | Ab5e. G5s F5e' E5s' C5s' ) | G5e' ze zq | Z | zq ze ( C5s E5s | G5e. F5s E5e' C5s' Db5s' ) | C5e' ze ze ( C5s F5s | Ab5e. G5s F5e' ) ze | ze ( Db5s G5s Bb5e. Ab5s | Gb5e' ) ze ze ( Db5s Gb5s | Bb5q G5e' ) ze |
+f: mf | Eb5s' Eb5s' C5e' ze Eb5s' Eb5s' | Db5e' ze zs G5s' Bb5e' | Ab5s' Ab5s' Eb5e' ze C5s' Eb5s' | F5e' ze ze ( Ab4s Db5s | C5e. Bb4s Ab4e' ) ze | zs D5s' F5s' Ab5s' ( G5e. F5s | Eb5e' ) ze ze ( G4s Bb4s | E5e. D5s C5e' ) ze | zq ze ( C5s F5s | Ab5e. G5s F5e' Eb5s' Db5s' ) | dim C5e' ze ze ( E5s A5s |
+f: mp | C#6e. B5s A5e' G#5s' E5s' | F#5e E5e' ze ( E5s G#5s | B5e. A5s G#5e' E5s' F#5s' | E5e' ) ze ze ( C#5s F#5s | A5e. G#5s F#5e E5e | D5e' ) ze ze ( A4s D5s | cresc Db5e. F5s G5e. Bb5s | E5e' ) ze ze C5s' E5s' | mf ( Ab5e. G5s F5e' ) Db5s' F5s' | C6q' zq | Z |
+b: mp | F2e' ze C3e' ze | F2e' ze zq | F2e' ze zq | mf ( Bb2e. Ab2s G2e' ) E2e' | ( Db2e. C2s Bb1e' ) G2e' | C2e' ze zq | F2e' ze C2e' ze | mf ( Db3e. Cb3s Bb2e' ) G2e' | Z4 |
+b: mp | Ab1e' ze ze Eb2e' | ( Bb2e. Ab2s G2e' ) Eb2e' | F2e' ze zq | ( Ab2e. Gb2s F2e' ) Db2e' | Eb2e' ze ze C3e' | D2e' ze zq | ( Bb2e. Ab2s G2e' ) Eb2e' | E2e' ze G2e' ze | mf ( C3e. Bb2s Ab2e' ) F2e' | Db2e' ze F2e' ze | C2e' ze zq |
+b: mf | zq ze ( E2s A2s | C#3e. B2s A2e' G#2s' E2s' | E2e ) ze ze ( B1s E2s | G#2e. F#2s E2e' ) ze | F#2e' ze ( C#3e. B2s | A2e F#2e D2e' ) ze | cresc ( Bb2e. Db3s G2e. Bb2s | C3e' ) ze ze C2s' E2s' | ( F2e. G2s Ab2e' ) Db2s' Ab2s' | C3q' zq | Z |
+p: p | [Ab3 C4]e' zs [Ab3 C4]s' ze [Ab3 C4]e' | [Ab3 C4]e' zs [Ab3 C4]s' ze ze | ze zs [Ab3 C4]s' ze [Ab3 C4]e' | [Bb3 E4]e' zs [Bb3 E4]s' ze ( G4s Bb4s | Db5e' ) zs [Bb3 G4]s' ze [Bb3 G4]e' | [Bb3 E4]e' ze ze [Bb3 E4]e' | ze zs [Ab3 C4]s' [Ab3 C4]e' ze | ze zs [Cb4 F4]s' ze [Bb3 E4]e' |
+p: pp | Z | zq ze [Bb3 E4]e' | zs [Bb3 Db4]s' ze zq | mp ze ( G4s Bb4s C5e' ) Eb5e' | p ze zs [C4 Eb4]s' ze [C4 Eb4]e' | [Db4 G4]e' zs [Db4 G4]s' zq | ze zs [Ab3 Eb4]s' ze ( C5s Eb5s | Ab5e' ) zs [Ab3 F4]s' ze [Ab3 F4]e' | ze [C4 Eb4]e' ze [C4 Eb4]e' | ze zs [Ab3 F4]s' zq | [Db4 G4]e' zs [Db4 G4]s' ze ze | ze [Bb3 G4]e' zq | ze zs [Ab3 C4]s' ze [Ab3 C4]e' | [Cb4 F4]e' ze ze [Cb4 F4]e' | ze [Bb3 E4]e' ze ze |
+p: p | ze ( C#4s E4s A4e' ) ze | ze ( E4s A4s C#5e' ) ze | zs [D4 G#4]s' ze ze [D4 G#4]e' | ze zs [D4 G#4]s' ze ( D5s B4s | A4e' ) ze ze [C#4 F#4]e' | ze [D4 F#4]e' ( F#5s D5s A4e' ) | ze zs [Db4 G4]s' ze [Db4 G4]e' | [Bb3 E4]e' zs [Bb3 E4]s' zq | ze [Ab3 C4]e' ze [Ab3 F4]e' | Z | pp ~[F4 Ab4 C5 G5]h |
+p2: p | Z | Z | Z | ( C3e. G3s ) zq | Z | ze ( G2s C3s E3e' ) ze | Z | Z | pp Ab2q zq | G2q zq | Gb2q ze Db3e' | C3q zq | Z4 | Z4 | Z3 |
+p2: p | A2q zq | A2q zq | E2q zq | E2q ze B2e' | F#2q zq | D2q zq | Bb1q zq | C2q zq | F2q Db2q | Z | pp [Db2 Ab2]h |
+# heard: quick heels and a slow walker finish each other's sentences without knowing it, and stop one step before they meet

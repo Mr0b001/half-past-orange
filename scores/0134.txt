@@ -1,0 +1,24 @@
+# idea: the watchman's steps are exactly the bass she needs to dance; he supplies the music every night and wonders why he walks so well; and when he comes past the last time, his boots have learned the tune
+# plan: 0 two steps; 2.7 pizzicato, a slow swing, C; 11.4 he is in her picture: a pose, only his boots; 18 he is gone, the piano sings on from the same note, the pizzicato answers; 33.6 she changes legs: A flat, long notes; 45 back to the pedestal, freeze; 47 the boots hum the tune; 49.3 he looks; 53 she winks
+# tune: a long one that leans back, two lazy steps down, a hole; three pick-ups and a slide of a half step into the arms of the major third
+key C major
+transpose 1
+meter 4/4
+tempo 109
+swing .62
+start 0.5
+hit 18.0 = 9.1
+hit 45.0 = 21.1
+ped beat
+chords: | C | C6 | A7 | Dm7 | G7 | Adim7 | Adim7 | G7b9 | C6 | E7 | Am7 | D7 | F6 Fm6 | C/E Ebdim7 | Dm7 G7 | Abmaj7 | Dbmaj7 | Bbm7 | Eb7 | Dm7b5 G7 | N | C6 | A7 | Dm7 G7 | C6 |
+v: mp | Z | ( E5q. C5e ) A4q' zq | ze G4e' A4e' C5e' D#5e E5q> ze | ( F5q. D5e ) A4q' zq | ze G4e' B4e' D5e' F5e' E5e' D5q' | mf C5q'> zh. | Z | Z |
+v: p | zh ze G4e' A4e' C5e' | zh. ze B4e' | C5q' zq ze G4e' E5e' ze | zh ze D5e' F#5e' A5e' | zq A4e' C5e' zq Ab4e' C5e' | zh ze A4e' C5e' Eb5e' | zq F5e' D5e' zq B4e' G4e' |
+v: p | zq ze Eb5e' zq G5q' | zq ze F5e' Ab5q' zq | zq ze Db5e' F5e' Ab5e' zq | mp ze G4e' Bb4e' Db5e' G5q' zq | Ab5e' F5e' D5q' ze F5e' D5e' B4e' | f C5q'> zh. | Z | Z | Z | p ze G4e' ze D#5e E5q' zq |
+p: p | zq [E4 A4]e' ze zq [E4 A4]e' ze | zq [E4 A4]e' ze zh | zq [E4 G4]e' ze [C#4 G4]e' ze zq | zq [C4 F4]e' ze zh | [B3 F4]e' ze zq zq [B3 F4]e' ze | pp [D#4 F#4 C5]w_ | [D#4 F#4 C5]w | ( [F4 Ab4 B4]w |
+p: mf | [E4 C5]q. ) G4e ( A4e C5e E5q | D5q. B4e G#4q ) zq | ze ( A4e C5e E5e G5q. E5e | F#5h ) zh | ( A5q. F5e D5e C5e Ab4q | G4e C5e E5q_ E5e Eb5e C5q | D5q. A4e B4q ) G4q' |
+p: p | ( Eb5h. C5q | F5h_ F5e Eb5e Db5q | C5q. Db5e F5h | Eb5h. ) zq | cresc ( F5q. D5e ) ( B4q. G4e ) | pp [E4 A4]w | zq ze [E4 A4]e' zh | zh. [C#4 G4]q' | Z | zh [E4 A4 D5]h |
+p2: p | Z | Z4 | Z | Z | Z | zh [E3 A3]e' ze zq | zq [D3 G#3]e' ze zh | zh [E3 G3]e' ze zq | ze ( F#3e A3e C4e D4q' ) zq | [A3 C4]h [Ab3 C4]h | G3q zq [F#3 A3]q zq | [F3 C4]h zh |
+p2: pp | ( Ab2e Eb3e C4e Eb3e G3h ) | ( Db3e Ab3e F4e Ab3e F3h ) | ( Bb2e F3e Db4e F3e Ab3h ) | ( Eb3e Bb3e G4e Bb3e Db4h ) | [F3 Ab3]h [F3 Ab3]q' zq | Z | Z | Z | Z | Z |
+b: mp | C2q' E2q' G2q' E2q' | A2q' G2q' E2q' C2q' | A1q' C#2q' E2q' G2q' | F2q' A2q' D2q' Eb2q' | D2q' F2q' G2q' G1q' | mf A1q' zq C2q' zq | D#2q' zq F#2q' ze F#2e' | G2q' zq G1q' zq |
+b: mp | C2q' E2q' A2q' C3q' | B2q' G#2q' E2q' G#2q' | A2q' G2q' E2q' C#2q' | D2q' F#2q' A2q' D2q' | F2q' A2q' D2q' Ab2q' | E2q' G2q' Eb2q' A2q' | D2q' A2q' G2q' G1q' |
+b: p | Ab1h Eb2h | Db2h Ab2h | Bb1h F2h | Eb2q' G2q' Bb2q' Eb2q' | D2q' Ab2q' G2q' G1q' | Z | mf ( E3q. C3e ) A2q' zq | p ze G2e' A2e' C#3e' zh | zq ( D3q. A2e ) G2q' | C2q' zh. |

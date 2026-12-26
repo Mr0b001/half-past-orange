@@ -1,0 +1,26 @@
+# idea: at the bottom of the sofa they have very good manners; a heavy guest from upstairs steals one note out of their gavotte, and pays for it with popcorn
+# plan: 0 bass on tiptoe, F minor; 2.5 the plucked violin's gavotte with a curtsy, piano as the partner; 12.6 thump, everybody jumps a half step up and dances on; 22.7 the hand: bassoon gropes about in half steps, the dancers hide, one tick at a time; 34.3 grab; 38 the gavotte again, very polite, with a hole where the stolen note was; 46.1 it is gone, popcorn: A flat major, a feast; 54 the curtsy, and somebody snores
+# tune: two pecks and a step up, a stretched neck, a run down, and a curtsy: a grace note and a low bow
+key F minor
+meter 4/4
+tempo 119
+start 0.5
+hit 12.6 = 7.1
+hit 34.3 = 18.1
+hit 46.1 = 24.1
+chords: | Fm | Fm | Bbm6 C7 | Fm | Db7 | Gm7b5 C7 | F#m | F#m | Bm6 C#7 | F#m | D7 G7 | N | N | N | N | N | N | Db7 | N | C7 | Fm | Bbm6 C7 | Db7 C7 | Ab | Ab | Db Eb7 | Ab | Ab |
+v: mp | zh C5e' C5e' F5q' | Ab5q'> G5e' F5e' C5q' Ab4q' | Bb4e' Db5e' G5e' F5e' E5g C5q' G4q' | zh C5e' C5e' F5q' | Ab5q'> G5e' F5e' Cb5q' Ab4q' | G4e' Bb4e' Db5e' C5e' E5q' zq |
+v: mf | F#4q'> zq C#5e' C#5e' F#5q' | A5q'> G#5e' F#5e' C#5q' A4q' | B4e' D5e' G#5e' F#5e' E#5g C#5q' G#4q' | zh p C#5e' C#5e' F#5q' | dim A5q' F#5e' D5e' B4q' G4q' |
+v: pp | zh. C5e' ze | Z | ze C5e' zh. | Z | zq C5e' C5e' zh | Z | mf F5e'> ze zq zh | Z | Z |
+v: p | zh C5e' C5e' F5q' | zq G5e' F5e' E5g C5q' G4q' | Ab5q'> F5e' Cb5e' Bb4q' G4q' | mf Ab4q' zq Eb5e' Eb5e' Ab5q' | G5e' Ab5e' F5e' Eb5e' C5q' Ab4q' | Db5e' F5e' Ab5e' F5e' G5q' Eb5q' | Ab5q' zq p Eb5g C5q' Ab4q' | Z |
+r: p | Z4 | zh Ab2q' Cb3q' | Bb2q' zq C3q' zq | mf F#2q'> zh. | mp zh ( C#3e A2e F#2q' ) | zh zq C#3q' | F#2q' zh. | zh ( D3e B2e G2q' ) |
+r: mp | ( B2q C3q ) zq ( C#3q | D3h ) zh | ( C#3e D3e Eb3q ) zq ( D3q | Db3q ) zh. | ( E3e F3e F#3q G3q ) zq | cresc ( G3e F#3e F3e E3e Eb3q D3q ) | mf ( Db3e' Cb3q.> ) zh | p ( Ab2e G2e Gb2e F2e E2q' ) zq | Z |
+r: p | Z | Z | zh. C3q' | mf Ab2q' Eb3q' zh | Ab2q' Eb3q' C3e' Eb3e' Ab3q' | Db3q' Ab2q' Eb3q' G2q' | Ab2q' zh. | pp zh ( Eb3e. D3s Ab2q ) |
+b: mp | F1q' C2q' F2q' C2q' | F1q' C2q' Ab1q' C2q' | Bb1q' G2q' C2q' E2q' | F2q' C2q' Ab1q' F1q' | Db2q' Ab1q' Cb2q' Ab1q' | G1q' Bb1q' C2q' zq | f F#1q'> C#2q' mp F#2q' C#2q' | F#1q' C#2q' A1q' C#2q' | B1q' G#2q' C#2q' E#2q' | F#2q' C#2q' A1q' F#1q' | D2q' A1q' G1q' zq |
+b: pp | Z | zh G1q' zq | Z | zh zq F#1q' | Z | Z | mf Db2q'> zh. | Z | p C2q' G1q' C2q' zq | F1q' C2q' F2q' C2q' | Bb1q' G2q' C2q' zq | Db2q' Ab1q' C2q' zq |
+b: mp | Ab1q' zq Eb2q' Eb2e' G2e' | Ab2q' Eb2q' C2q' Ab1q' | Db2q' F2q' Eb2q' Bb1q' | Ab1q' zq p Eb2q' zq | Ab1q' zh. |
+p: p | Z | zq [Ab3 C4]e' ze zq [Ab3 C4]e' ze | zq [Bb3 Db4]e' ze ze Bb4s' C5s' E4q' | ( Ab4e C5e F5e' ) ze zh | zq [F4 Ab4]e' ze zq [F4 Ab4]e' ze | zq [Bb3 F4]e' ze [Bb3 E4]q' ze C5s' D5s' |
+p: mp | mf [C#4 F#4]q'> zq zh | p zq [A3 C#4]e' ze zq [A3 C#4]e' ze | zq [B3 D4]e' ze ze B4s' C#5s' E#4q' | ( A4e C#5e F#5e' ) ze zh | zq [F#4 C5]e' ze zq [F4 B4]e' ze |
+p: pp | Z | zh ( Db4s D4s ) ze zq | Z | zq ze ( F4s E4s Eb4q' ) zq | Z | zh ( Bb4s A4s Ab4e' ) zq | mf [F4 Cb5]q'> zh. | Z | pp zq [Bb3 E4]e' ze zh | zq [Ab3 C4]e' ze zq C4e' ze | zq [Bb3 Db4]e' ze ze Bb4s' C5s' E4q' | zq [F4 Ab4]e' ze [E4 Bb4]q' zq |
+p: mp | ze [Eb5 Ab5]e'> zq ze C6e' zq | zq ze [Eb5 C6]e' zq [C5 Ab5]e' ze | ze Ab5e' zq ze [Db5 Bb5]e' G5e' ze | p [C5 Eb5]e' ze zq zh | pp ~[C4 Eb4 Ab4]h zh |
+# heard: tiny people dance a very polite gavotte, freeze while something huge gropes about and takes one note, and get a feast for it

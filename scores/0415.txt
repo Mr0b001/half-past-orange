@@ -1,0 +1,24 @@
+# idea: the moth has a tune of one bar; its shadow on the fog has the same tune four times as slow, and that is the one the moth has always meant
+# plan: 0 scherzo, flute; the cello already draws the shadow under it; 8.9 the piano tries it, darker; 19.8 the shadow alone fills the street: E flat, cello, only sparks above; 37.4 both sizes at the same time; 48 the lamp by itself; 54.5 wink
+# tune: a flutter that lets go into a fourth down, a hole, and three steps up to where it began
+key G major
+meter 4/4
+tempo 112
+start 0.5
+transpose -1
+hit 19.8 = 10.1
+hit 37.4 = 18.1
+hit 48.0 = 23.1
+chords: | G | D7/F# | Em7 | D7 G | C | Cm6 | G/D | D7 | Bb7 | Eb | Bb7/F | Bb7/D | Gm7 | Abmaj7 | Eb/G | Fm7 | D7 | G/B | D7/C | C#m7b5 | Cm6 | G/D | G | Eb7 | D7 | G |
+f: mf | ( G5s A5s G5e ) D5e' ze ( B4e D5e ) G5q' | ( F#5s G5s F#5e ) C5e' ze ( A4e C5e ) F#5q' | ( E5s F#5s E5e ) B4e' ze ( G4e B4e ) E5q' | D5e' C5e' A4e' F#4e' G4q' zq | zh ze G5e' E5q' | zh ze Eb5e' C5q' | ( D5s E5s D5e ) B4e' ze ( G4e B4e ) D5q' | ( C6s D6s C6e ) A5e' ze ( F#5e D5e ) C5q' | p ( D5h. Bb4q ) |
+f: pp | Z | zh zq ( Eb5s F5s Eb5e' ) | Z | zq ( D5s Eb5s D5e' ) zh | Z | zh ( Bb5s C6s Bb5e' ) zq | zq Ab5e' F5e' zh | mp cresc zh ( A4e C5e F#5q ) |
+f: mf | ( G5s A5s G5e ) D5e' ze ( B4e D5e ) G5q' | ( F#5s G5s F#5e ) C5e' ze ( A4e C5e ) F#5q' | ( E5s F#5s E5e ) B4e' ze ( G5e B5e ) E5q' | ( Eb5s F5s Eb5e ) C5e' ze ( A5e C6e ) Eb5q' | ( D6h B5q G5q ) | Z | p zh ( Db5s Eb5s Db5e' ) zq | zh ( F#5e A5e ) C6q' | zq D5e' zq B5e' G5e' ze |
+s: p | ( G3q A3q G3h | D3h ) zh | ( B2h D3h ) | ( F#3h G3h ) | ( E3h G3h | Eb3h. C3q ) | ( D3h G3h | F#3h A3h ) | ( Ab3h. F3q ) |
+s: mf | ( Bb3q C4q Bb3h | F3h ) zh | ( D3h F3h | Bb3h. ) zq | ( C4q Eb4q C4h | G3h ) zh | ( F3h Ab3h | A3h C4h ) |
+s: mf | ( B3q D4q B3h | A3h ) zh | ( G3h B3h | C4q Eb4q C4h ) | ( B3h. D4q ) | Z | p ( Bb3h G3h ) | ( A3h F#3h ) | G3q' zq G3q' zq |
+p: p | zq [B3 D4 G4]e' zq [B3 D4]e' zq | zq [A3 C4 F#4]e' zq [A3 C4]e' zq | zq [B3 D4 G4]e' zq [B3 D4]e' zq | [A3 C4 F#4]q' zq [B3 D4]q' zq | mf ( C5s D5s C5e ) G4e' ze ( E4e G4e ) C5q' | ( C5s D5s C5e ) A4e' ze ( Eb4e G4e ) C5q' | p zq [B3 D4]e' zq [B3 D4]e' zq | zq [C4 F#4]e' zq [C4 F#4]e' zq | zq ( Ab4e F4e D4e Bb3e ) zq |
+p: pp | ze Eb4e G4e Bb4e Eb5q zq | ze D4e F4e Ab4e D5e Ab4e F4q | ze F4e Ab4e Bb4e D5q zq | ze D4e G4e Bb4e F5e Bb4e G4q | ze Eb4e Ab4e C5e G5q zq | ze Eb4e G4e Bb4e Eb5q zq | ze C4e F4e Ab4e Eb5e Ab4e zq | ze C4e F#4e A4e D5q zq |
+p: p | zq [D4 G4]e' zq [D4 G4]e' zq | zq [D4 F#4]e' zq [D4 F#4]e' zq | ze [E4 G4]e' zq ze [E4 G4]e' zq | zq [Eb4 G4]q zq [Eb4 A4]q | [D4 G4 B4]h zh | mp ( G5s A5s G5e ) D5e' ze ( B4e D5e ) G5q' | [Bb3 Db4 G4]h zh | pp [A3 C4 F#4]h zh | [B3 D4]q' zq [B3 D4 G4]q' zq |
+p2: p | G2q' zq D3q' zq | F#2q' zq D3q' zq | E2q' zq B2q' zq | D2q' zq G2q' zq | C3e' G2e' zq E3q' zq | C3e' G2e' zq Eb3q' zq | D3q' zq G2q' B2q' | D2q' zq A2q' zq | Bb1h zh |
+p2: pp | Eb2q Bb2q G3h | F2q Bb2q Ab3h | D2q Bb2q F3h | G2q D3q Bb3h | Ab2q Eb3q C4h | G2q Bb2q Eb3h | F2q C3q Ab3h | D2q A2q F#3h |
+p2: p | B2q' zq G2q' zq | C3q' zq A2q' zq | C#3q' zq G2q' zq | C3q' zq A2q' zq | D2q G2q D3q zq | [G3 B3]e' zq. [G3 B3]e' zq. | Eb2h zh | D2h zh | G2q' zq G1q'> zq |

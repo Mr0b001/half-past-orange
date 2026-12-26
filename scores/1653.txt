@@ -1,0 +1,30 @@
+# idea: half the city is a liar: whatever the right hand does, the left hand does upside down at the same moment, every step up is a step down; each click of the tube throws both into another key, and only the pigeon will not be mirrored
+# plan: 0 the pattern in D, quick and dry, two hands opening like a fan; 3 click, first tumble; 5 the same, kalimba takes a corner; 11 click, tumble into A flat, black and strange; 21 click, 23 click, two quick turns through E and G; 31 the great tumble; 35 only the outermost and the innermost note, B flat, the flute alone walks across the middle; 41 click back; 45 D, flute and mirror together; 50 an eye: all stands still; 52 the fan shuts, note by note, on one single D
+# tune: two hands on one note; short-short-long outwards, a hop, and folded in again; the last beat of the second bar is missing
+key D dorian
+meter 4/4
+tempo 120
+start 1
+strict
+ped none
+chords: | Dm | Dm7 | G | Am7 | Dm7 | N | Ab7 | Abm7 | Ab7 | Abm7 | N | N | Em7 | G6 | Em7 | N | N | Bb | Bbmaj7 | Eb/G | N | A7sus4 | Dm7 | G | Dm7 | N | Dm7 | N |
+p: mf | D4s' E4s' F4e'> D4e' A4e' G4e' E4e' F4q' | ( G4e A4s B4s ) D5e' A4e' F4e' E4e' zq | p Z | mf D4s' E4s' F4e'> D4e' C5e' B4e' G4e' A4q' | ( D5e C5s A4s ) F4q' zh |
+p: p | ze D6s' A5s' zs F5s' C6s' G5s' E5s' zs D5s' Bb4s' ze Gb4e' |
+p: mp | Ab4s' Bb4s' B4e'> Ab4e' Eb5e' Db5e' Bb4e' B4q' | ( Db5e Eb5s F5s ) Ab5q' zh | Z | ze ( Eb5s Db5s ) B4e' Db5e' Bb4e' Ab4e' zq |
+p: mp | ze C6s' G5s' zs D#5s' A#5s' F#5s' zq zs C5s' G#4s' E4s' | mf E5e.'> G5s' F#5e' D5e' ze B5s' G5s' E5e' ze | E4s' F#4s' G4e'> E4e' B4e' A4e' F#4e' G4q' | ( A4e B4s C#5s ) E5q' zh | cresc G4s' A4s' B4e'> G4e' E5e' D5e' B4e' C#5e' E5e' |
+p: f | F#5e'> C6s' A5s' zs Eb6s' C6s' F#5s' ze D6s' B5s' zs G5s' D5s' E5s' | dim C5e' Ab5s' F5s' ze D5s' B4s' F5e' zq. | pp D5q' zq A4q' zq | zq F5q' zq D5q' | G5q' zq zh | cresc zq ze A5s' F5s' D5e' B5s' G5s' E5e' ze | mf ze A4e' [D5 G5]e.'> E5s' D5e' ze zq |
+p: mf | D4s' E4s' F4e'> D4e' A4e' G4e' E4e' F4q' | ( G4e A4s B4s ) D5q' zh | D4s' E4s' F4e'> D4e' C5e' B4e' ze [F4 C5]q'> | p ~[F4 A4 E5]w | F5e' ze D5q' A4e' ze F4q' | pp E4q' zh. |
+p2: mf | Z | D3s' C3s' B2e'> D3e' G2e' A2e' C3e' B2q' | p Z | mf D3s' C3s' B2e'> D3e' E2e' F2e' A2e' G2q' | ( D2e E2s G2s ) B2q' zh |
+p2: p | ze D2s' G2s' zs B2s' E2s' A2s' C3s' zs D3s' F#3s' ze Bb3e' |
+p2: mp | Ab3s' Gb3s' F3e'> Ab3e' Db3e' Eb3e' Gb3e' F3q' | ( Eb3e Db3s B2s ) Ab2q' zh | Z | ze ( Db3s Eb3s ) F3e' Eb3e' Gb3e' Ab3e' zq |
+p2: mp | ze E2s' A2s' zh zq | mf E2e.'> C#2s' D2e' F#2e' ze A1s' C#2s' E2e' ze | E3s' D3s' C#3e'> E3e' A2e' B2e' D3e' C#3q' | ( B2e A2s G2s ) E2q' zh | cresc G3s' F3s' Eb3e'> G3e' Bb2e' C3e' Eb3e' Db3e' Bb2e' |
+p2: f | A2e'> Eb2s' F#2s' zs C2s' Eb2s' A2s' ze C#2s' E2s' zs G#2s' C#3s' B2s' | dim E3e' Ab2s' B2s' ze D3s' F3s' B2e' zq. | pp Bb2q' zq F3q' zq | zq A2q' zq D3q' | G2q' zq zh | cresc zq ze G2s' B2s' D3e' F2s' A2s' C3e' ze | mf ze G3e' [A2 D3]e.'> C3s' D3e' ze zq |
+p2: mf | D3s' C3s' B2e'> D3e' G2e' A2e' C3e' B2q' | ( A2e G2s F2s ) D2q' zh | D3s' C3s' B2e'> D3e' E2e' F2e' ze [E2 B2]q'> | p ~[C3 G3 B3]w | B2e' ze D3q' G3e' ze B3q' | pp C4q' D4h. |
+k: mf | Z | Z | A3e' ze C4s' B3s' A3e' zq E4e' D4e' | Z | ze A3e' zq D4s' C4s' A3e' zq | p C4e' zq. zq C4e' C4e' |
+k: mp | zq zq. Ab3e' zq | zh zq Eb4e' Db4e' | Eb4e' ze Db4s' B3s' Ab3e' zq Bb3e' Ab3e' | Z | C4e' C4e' zq zh | C4e' zq. C4e' zq. | Z | ze B3e' zq zq. D4e' | Z | mf C4e' C4e' zq C4e' zq. |
+k: p | Z | zq D4e' ze zh | zh zq F4e' ze | zh Eb4e' ze zq | C4e' C4e' zq zh | zh zq D4e' C4e' |
+k: mp | Z | ze B3e' zq D4s' C4s' B3e' zq | Z | p Z | Z | Z |
+f: mp | Z2 | zh zq ( A5e. G5s | E5q' ) zq zh | Z2 | Z | zh zq ( Eb5e. Db5s | Ab5q. F5e Eb5q' ) zq | Z4 | zh zq ( F#5e. A5s | B5q' ) zq zh | Z |
+f: mf | zh ( F5q A5e. G5s | F5q. D5e Bb5q A5e. F5s | D5q. F5e A5q G5e. F5s | Eb5q. G5e C6q Bb5e. G5s | A5q' ) zq zh | Z | ( E5q. D5e C5q' ) ( A5e. G5s |
+f: mf | F5q. D5e B5q A5e. F5s | E5q' ) zq ( D5e F5e A5e C6e | p E6h* D6e' ) ze zq | Z | Z |
+# heard: something turns with a click, everything tumbles and at once lies in perfect order again, mirrored; once a bird walks through it, and once somebody looks in

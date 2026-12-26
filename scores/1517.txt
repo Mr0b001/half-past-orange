@@ -1,0 +1,26 @@
+# idea: a gavotte whose hair is piled up curl by curl; the plastic bag squashes every leap to a semitone but cannot touch the rhythm, and she goes out into the rain as if squashed were the fashion
+# plan: 0 accordion, two steps, a curl, a bow, each phrase one storey higher, bassoon agrees with everything; 15 it rains out there: E minor, bassoon alone with the tune, piano drops, the accordion worries; 28 a held note; 30.1 the bag: the same rhythm in semitones, pp, the floor sinks; 37.9 G major again, higher than before, rain on plastic in the piano; 45 the door, E flat; 52 one squashed curl, one bow
+# tune: two short steps, a curl of four quick notes, a step, and a proud long note one storey up
+key G major
+meter 4/4
+tempo 130
+start 0.5
+hit 30.1 = 17.1
+hit 37.9 = 21.1
+chords: | G | G | Am7 | D7 | Em | Am7 | A7/C# | D7 | G N | Em | Am6/C | B7 | E7 | Am | F7 | E7 | F Gb/F | C7/E | Eb7 | D7 | G | D7/F# | Eb | D7 | G/B | Eb | Ab | D7 | N | G |
+a: mf | zh D4q' G4q' | ( B4s C5s B4s A4s ) B4q' D5h> | ( C5q. B4e ) A4q' D4q' | ( F#4s G4s F#4s E4s ) F#4q' A4h> | ( G4q. F#4e ) E4q' G4q' | ( C5s D5s C5s B4s ) C5q' E5h> | ( C#5q. B4e ) A4q' E5q' | ( F#5s G5s F#5s E5s ) D5q' ( C5q A4q | G4q' ) zq zh |
+a: p | Z | zh ( E5h | D#5h. ) zq | mp zh E4q' G#4q' | ( C5s D5s C5s B4s ) C5q' F5h> | cresc ( Eb5q. D5e ) C5q' A4q' | f ( G#4w ) |
+a: pp | ( F4s Gb4s F4s E4s ) F4q' Gb4h> | ( E4q. F4e ) E4q' Eb4q' | ( Eb4s E4s Eb4s D4s ) Eb4q' Fb4h*> | ( Eb4q. D4e ) D4q' cresc G4q' |
+a: f | ( B4s C5s B4s A4s ) B4q' D5h> | ( C5q. B4e ) A4q' D5q' | ( Eb5s F5s Eb5s D5s ) Eb5q' G5h> | dim ( F#5q. Eb5e ) D5q' C5q' | mp ( B4h. ) zq | zh Bb4q' Eb5q' | ( C5s Db5s C5s Bb4s ) C5q' Eb5h> | ( D5q. C5e ) A4q' F#4q' | p zq ( G4s Ab4s G4s F#4s ) G4q' zq | mf zq B4q' G4q' zq |
+r: mp | Z | zh zq D3q' | ( E3q. D3e ) C3q' zq | zh zq D3q' | B2q' E3q' zh | zh zq A3q' | ( G3q. E3e ) C#3q' A2q' | D3q' zq zh | zh mf B2q' E3q' |
+r: mf | ( G3s A3s G3s F#3s ) G3q' B3h> | ( A3q. G3e ) F#3q' B2q' | ( D#3s E3s D#3s C#3s ) D#3q' F#3h> | ( E3q. D3e ) B2q' zq | zh zq A2q' | ( C3q. Eb3e ) A2q' F2q' | E2q' zq zh |
+r: pp | zh ( Bb3q A3q | G3h ) zh | zh ( Db3h | C3h ) D3q' zq |
+r: mf | G2q' zq B2q' D3q' | ( F#3q. G3e ) A3q' zq | zh ( Bb3s C4s Bb3s Ab3s ) Bb3q' | zq A2q' D3q' zq | mp ( G3s A3s G3s F#3s ) G3q' B3h> | ( Bb3q. Ab3e ) G3q' Eb3q' | Ab2q' zq Eb3q' Ab3q' | zq ( F#3q. E3e ) D3q' | Z | mf zq D3q' G2q' zq |
+p: p | Z | zq [B3 D4]q' zq [B3 G4]q' | zq [C4 E4]q' zh | zq [C4 D4]q' zq [C4 D4]q' | zq [B3 E4]q' zq B3q' | zq [E4 G4]q' zq [E4 G4]q' | zq [C#4 G4]q' zh | zq [C4 F#4]q' zq ( D6s C6s A5e' ) | mp B5e' ze G5e' ze zh |
+p: pp | zq. B5e' zq G5e' ze | ze E5e' zq zh | zq. A5e' zq F#5e' B4e' | zq D5e' ze zq B4e' ze | zq [C4 E4]q' zq [C4 E4]q' | zq [C4 Eb4]q' zq [C4 Eb4]q' | zq [B3 D4]q' zh |
+p: pp | Z | zq. Bb5e' zh | Z | zq [F#4 C5]q' zh |
+p: mp | ( D6s B5s G5s ) zs zq ze B5s' B5s' G5e' ze | zq [D4 A4]q' ze A5s' A5s' F#5e' ze | ze ( Bb5s G5s Eb5e' ) ze zh | zq [F#4 C5]q' zq ( A5s F#5s D5e' ) | p ze D5s' D5s' G5e' ze zq B5e' D5e' | ze G5s' G5s' Bb5e' ze zh | ze Ab5s' Ab5s' Eb5e' ze zq C5e' Ab5e' | zq [F#4 C5]q' [F#4 C5]q' zq | Z | mp zq [F4 G4 B4]q' [D4 G4 B4]q' zq |
+p2: p | G2q' zq D3q' zq | G2q' zq D3q' zq | A2q' zq E3q' zq | D2q' zq A2q' zq | E2q' zq B2q' zq | A2q' zq E3q' C3q' | C#3q' zq A2q' zq | D3q' C3q' B2q' A2q' | G2q' zq zh |
+p2: p | E2q' zq B2q' zq | C3q' zq A2q' zq | B2q' zq F#2q' zq | E2q' zq G#2q' zq | A2q' zq E2q' zq | F2q' zq C3q' zq | E2q' zq zh |
+p2: pp | [F2 C3]h. zq | E2h. zq | Eb2h. zq | D2h. zq |
+p2: mf | G2q' D3q' B2q' D3q' | F#2q' D3q' A2q' D3q' | Eb2q' Bb2q' G2q' Bb2q' | D2q' zq D3q' zq | p B1q' zq D2q' zq | Eb2q' zq Bb2q' zq | Ab1q' zq Eb2q' zq | D2q' zq zh | Z | mf zq D2q' G1q' zq |

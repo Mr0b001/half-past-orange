@@ -1,0 +1,22 @@
+# idea: in, two, three; out, two, three: the left hand breathes for everybody, up in one bar and down in the next; one passenger after the other falls into step, until the whole tram is one big lung in E major, and only the man with the watch forgets to breathe
+# plan: 0 cello breathes in and out over rolling triplets; 5 flute breathes a bar behind her; 20 brighter, flute leads in G; 28 the bass turns, C minor; 33 the great wave, E major, both; 43 he faints: C, hardly anything, the piano goes on alone; 48 back together, E minor; 53 breath in, and held
+# tune: a rest, two quick steps up, a long note; out: a longer one that sinks through a fourth
+key E minor
+meter 3/4
+tempo 72
+start 0.5
+hit 33.0 = 14.1
+hit 53.0 = 22.1
+chords: | Em | Bm/D | Am/C | B7 | G/B | Am | F#m7b5 | B7 | G | D/F# | C/E | Cm/Eb | B7/D# | E | E/G# | A | B7 | Cmaj7 | G/B | Am6 | B7 | E |
+s: mf | zq ( B3e E4e G4q | F#4q. E4e B3q ) | zq ( A3e C4e E4q | D#4q. C4e A3q ) | zq ( G3e B3e D4q | C4q. B3e E3q ) | ( F#3e A3e C4q. E4e | D#4h. ) |
+s: p | ( B3h G3q | A3q. F#3e D3q ) | ( G3h C4q | Eb4h C4q ) | cresc zq ( F#3e A3e D#4q ) | f ( G#4q. F#4e E4q | B3h E4q | C#4q. B3e A3q | F#4h D#4q ) | Z | zh p ( G3q | C4h A3q ) | zq ( F#3e A3e D#4q | B3h. ) |
+f: p | Z | zq ( D5e F#5e B5q | A5q. G5e E5q ) | zq ( F#5q B5q | D5h ) zq | zq ( C5e E5e A5q | C6q. A5e F#5q | A5q. F#5e B4q ) |
+f: mf | zq ( D5e G5e B5q | A5q. G5e D5q ) | zq ( C5e E5e G5q | G5q. Eb5e C5q ) | cresc ( D#5e F#5e B5q. A5e ) | f ( G#5q. B5e E6q | E6q. B5e G#5q ) | ( A5q. C#6e E5q | D#5q. F#5e A5q ) | dim ( G5q' ) zh | Z | p zq ( A4e C5e E5q | D#5q. C5e A4q | G#4h. ) |
+p: pp | zh [G4 B4]q | B4e3 F#4e3 D4e3 B3e3 F#3e3 D3e3 zq | zh [E4 A4]q | A4e3 F#4e3 D#4e3 B3e3 A3e3 F#3e3 zq | zh [G4 B4]q | A4e3 E4e3 C4e3 A3e3 E3e3 C3e3 zq | zh [F#4 A4]q | [D#4 A4]q ( B3e C4e D#4e F#4e ) |
+p: p | G3e3 B3e3 D4e3 G4e3 D4e3 B3e3 zq | A4e3 F#4e3 D4e3 A3e3 F#3e3 D3e3 zq | G3e3 C4e3 E4e3 G4e3 E4e3 C4e3 zq | G4e3 Eb4e3 C4e3 G3e3 C4e3 Eb4e3 zq | F#3e3 A3e3 B3e3 D#4e3 F#4e3 A4e3 B4q |
+p: mf | [G#4 B4]q B4e3 G#4e3 E4e3 B3q | G#3e3 B3e3 E4e3 G#4e3 B4e3 E5e3 zq | [A4 C#5]q C#5e3 A4e3 E4e3 C#4q | dim A3e3 B3e3 D#4e3 F#4e3 A4e3 B4e3 zq |
+p: mp | zq ( B4e E5e G5q | D5q. B4e G4q ) | pp zq [E4 F#4]h | [D#4 A4]h zq | p zq ( B4e E5e G#5q ) |
+p2: p | E2e3 B2e3 E3e3 G3e3 B3e3 E4e3 zq | D2h. | C2e3 A2e3 C3e3 E3e3 A3e3 C4e3 zq | B1h F#2q | B1e3 G2e3 B2e3 D3e3 G3e3 B3e3 zq | A1h E2q | F#2e3 A2e3 C3e3 E3e3 C3e3 A2e3 zq | B1h B2q |
+p2: p | [G2 D3]h B2q | F#2h. | E2h G2q | Eb2h G2q | D#2h B1q |
+p2: mf | E2e3 B2e3 E3e3 G#3e3 E3e3 B2e3 E2q | G#2h E2q | A2e3 E3e3 A3e3 C#4e3 A3e3 E3e3 A2q | B1h B2q |
+p2: pp | [C2 G2 E3]h. | B1q ( G2q D3q ) | A1e3 E2e3 A2e3 C3e3 F#3e3 A3e3 zq | B1h F#2q | ~[E2 B2 G#3]h. |

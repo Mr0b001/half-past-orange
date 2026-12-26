@@ -1,0 +1,14 @@
+# idea: every line of this blues climbs exactly one step higher than the last, B flat, C, D, and the next step would be home; for half a minute nobody can reach it
+# plan: 0 flute hums herself up, shuffle; 12.4 stuck on D, the chords below look for another way; 16 the other arm: the plucked bass tries, in two wrong keys; 24.4 all of it slides back down by half steps; 28 G flat, the ribbon: the piano sings the same line patiently; 36 pull, 40 pull; 44.3 E flat; 52 D? D? E flat
+# tune: a rest, then a lazy climb of long-short, long-short, one step back and hold; each line holds one step higher
+key Eb major
+meter 12/8
+tempo 91
+start 0.5
+hit 44.3 = 12.1
+ped beat
+chords: | Eb7 | Eb7 Ab7 | Fm7 Bb7 | Bb7 E7 | Ab7 | E7 | Bb7 A7 Ab7 G7 | Gb Ebm7 | Cbmaj7 Abm6 | Eb7/Bb Ab7 | Fm7 Bb7 | Eb | Ab Abm6 | Bb7 Eb |
+f: mf | zq. ( G4q Bb4e Eb5q C5e Bb4q. ) | zq. ( G4q Bb4e Eb5q Db5e C5q. ) | cresc zq. ( Ab4q C5e F5q Eb5e D5q. ) | f D5q'> D5e' D5q' D5e' dim ( D5h. ) | Z | zh. p zq D5e' D5q' ze | mf ( D5q. C#5q. dim C5q. B4q. | p Bb4h. ) zh. | zh. zq. pp ( Ab4q Bb4e ) | mp ( G4q. ) ( G4q Bb4e Eb5q Db5e C5q. ) | cresc zq. ( Ab4q C5e F5q Eb5e D5q. ) | f ( Eb5q. G5q F5e Eb5q C5e Bb4q. ) | ( C5q Eb5e Ab5q. ) dim ( Ab5q F5e Cb5q. ) | p D5q' D5e' zq. ( Eb5h. ) |
+b: mp | Eb2q. G2q. Bb2q. Db3q. | G2q. Eb2q. Ab2q. C3q. | F2q. C3q. Bb2q. Ab2q. | Bb1q. zq Bb1e' E2q. zq. | mf zq. ( C3q Eb3e Ab3q F3e Eb3q. ) | zq. ( B2q D3e G#3q E3e D3q. ) | mp Bb2q. A2q. Ab2q. G2q. | p Gb2h. Eb2h. | Cb2h. Ab1h. | Bb1q. zq Bb1e' Ab1q. zq. | F2q. zq F2e' Bb1q. zq. | mf Eb2q. Bb2q. G2q. Eb2q. | Ab2q. Eb2q. Ab1q. Cb2q. | p Bb1q. zq. Eb2h. |
+p: p | zq [Db4 G4]e' zq. zq [Db4 G4]e' zq. | ze ( G5e Eb5e ) zq. zq [C4 Gb4]e' zq. | ze ( Ab5e F5e ) zq. zq [Ab3 D4]e' zq [Ab3 D4]e' | zq [Ab4 Bb4]e' zq. zq [G#4 B4]e' zq [G#4 B4]e' | [Gb4 C5]q' ze zq. zq [Gb4 C5]e' zq. | [G#4 D5]q' ze zq. zq [G#4 B4]e' zq. | ( [Ab4 F4]q. [G4 E4]q. [Gb4 Eb4]q. [F4 D4]q. ) | mp zq. ( Bb4q Db5e Gb5q Eb5e Db5q. ) | zq. ( Cb5q Eb5e Gb5q F5e Eb5q. ) | pp zq. zq [Bb3 Db4]e' zq. zq [Gb3 C4]e' | zq. zq [Ab3 Eb4]e' zq. ( Bb3s D4s F4s Ab4s Bb4s D5s ) | mf [G4 Bb4]e' zq zq [G4 Bb4]e' zq. zq [G4 Bb4]e' | zq [Eb4 Ab4]e' zq. p zq [Cb4 F4]e' zq [Cb4 F4]e' | zq [Ab3 D4]e' zq. ~[G3 Bb3 G4]h. |
+p2: pp | [Eb3 Bb3]q [Eb3 Bb3]e [Eb3 C4]q [Eb3 C4]e [Eb3 Bb3]q [Eb3 Bb3]e [Eb3 C4]q ze | [Eb3 Bb3]q [Eb3 Bb3]e [Eb3 C4]q ze [Eb3 Ab3]q [Eb3 Ab3]e [Eb3 Gb3]q ze | [F3 C4]q [F3 C4]e [Eb3 C4]q ze zh. | Z | Z | Z | Z | p ( Gb2e Db3e Bb3e Db3e Gb3e Bb3e ) ( Eb3e Gb3e Bb3e Db4q. ) | ( Eb3e Gb3e Bb3e Eb3e Gb3e Cb4e ) ( F3e Ab3e Cb4e Eb4q. ) | Z | Z | p [Eb3 Bb3]q [Eb3 Bb3]e [Eb3 C4]q [Eb3 C4]e [Eb3 Db4]q [Eb3 Db4]e [Eb3 C4]q ze | [Eb3 Ab3]q [Eb3 Ab3]e [Eb3 C4]q ze zh. | Z |

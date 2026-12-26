@@ -1,0 +1,15 @@
+# idea: everybody begins the tune and nobody can be bothered to lift the last note; the verdict of the umpire is that note
+# plan: 0 a shuffle that barely gets up; 5 the bassoon drawls the tune and leaves it hanging, a toe (pizzicato) comments; 13 the toe drawls it too; 26 the piano; 30 up a semitone, a last effort; 39 the ball rolls away; 44.2 nothing; 47.4 the votes, four feet, one note each: together they are the tune; 55 the missing G, all at once
+# tune: a long yawn, up a blue third and slowly down again, stopping one step before the bed
+key G mixolydian
+meter 12/8
+tempo 84
+start 0.6
+hit 44.2 = 11.1
+chords: | G7 | G7 | C9 | G7 | C7 C#dim7 | G/D E7 | A7 D7 | Ab7 | Db9 | D7 | N | N | D7 G |
+r: mf | zh. zq. zq B2e | ( D3q. F3q E3e D3q B2e ) zq. | ( E3q. G3q F3e E3q C3e ) zq. | D3e' zq zq. zq. ( B2q D3e ) | ( G3q. Bb3q A3e G3q E3e ) C#3e' zq | ( D3q G3e B3q. ) ( G#3q B3e D4q. ) | C#4e' zq zq. zq. zq D3e | ( Eb3q. Gb3q F3e Eb3q C3e ) zq. | ( F3q. Ab3q Gb3e F3q Db3e ) zq Ab2e | dim ( D3q. C3q. A2q. ) zq. | Z | mp zh. D3q' ze zq. | mf ( F#3q A3e C4q. ) G2q'> ze zq. |
+v: mp | Z | zh. zq. ze D5e' F5e' | zh. zq. ze E5e' Bb4e' | mf zq. D5e' zq F5q' E5e' D5q' B4e' | zh. zq. zq G4e' | zq. zq D5e' zq. zq B4e' | zh. zq. ze A4e' C5e' | zh. zq. ze Eb5e' Gb5e' | mf zq. F5e' zq Ab5q' Gb5e' F5q' Db5e' | Z | zh. zq. mf D5q' ze | F5q' ze zh. B4q' ze | zh. [B3 G4]q'> ze zq. |
+p: p | zq. zq [F4 B4]e' zq. zq [F4 B4]e' | zq. zq [F4 B4]e' zq. zq. | zq. zq [D4 Bb4]e' zq. zq. | zq. zq [F4 B4]e' zq. zq [B3 F4]e' | zq. zq [E4 Bb4]e' zq. zq [E4 Bb4]e' | zq. [D4 G4]e' zq zq. [D4 G#4]e' zq | mf ( E5q. G5q E5e F#5q A5e ) C5q' A4e' |
+p: p | zq. zq [Gb4 C5]e' zq. zq. | zq. zq [F4 Cb5]e' zq. zq. | ( F#5q D5e C5q A4e F#4q D4e ) C4q. | zh. zq. zq [C4 F#4]e' | mp zq. E5q' ze zq. zq. | p ( F#4q A4e C5q. ) mf [B3 D4 F4]q'> ze zq. |
+p2: p | G2q. zq G2e D2q. zq F2e | G2q G2e B2q D3e E3q D3e B2q. | C3q. zq C3e G2q. zq Bb2e | G2q G2e B2q D3e F3q D3e B2q. | C3q. G2q. C#3q. zq G2e | D3q B2e G2q. E2q G#2e B2q. | A2q. zq E2e D2q. zq A2e |
+p2: p | Ab2q Ab2e C3q Eb3e Gb3q Eb3e C3q. | Db3q. zq Ab2e F2q. zq Ab2e | D2q. zq. D2q. zq A2e | D2h. zh. | Z | p D2q. zq D2e mf [G1 D2]q'> ze zq. |

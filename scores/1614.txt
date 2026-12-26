@@ -1,0 +1,27 @@
+# idea: they always speak at the same moment, one the mirror of the other, so neither has ever heard the other; a coin falls, one of them has to wait, and that is a conversation
+# plan: 0 flute above, bassoon below, the same steps upside down, both at once; 9 they stand sole to sole; 15.5 the coin drops through both worlds and the lower one searches alone, A minor sinking; 25.6 it flies back up: now they take turns, C major; 34 A flat, a real duet; 44.5 one held breath; 46.4 they walk on and have swapped words
+# tune: a dotted nod on one note and a drop of a fifth, then one single step; in the mirror the drop is a jump
+key A minor
+meter 4/4
+tempo 116
+start 0.5
+hit 9.0 = 5.1
+hit 25.6 = 13.1
+hit 46.4 = 23.1
+chords: | Am | G7 | Am | E7 | F | G7 | C | E7 | Am | G | F | E7 | C | G/B | Am | Eb7 | Ab | Db | Bbm7 Eb7 | C7 | F Dm | E7 | Am | G7 | F E7 | Am | A |
+f: mf | ( E5e. D5s ) E5e' A4e' zq C5q' | ( D5e. C5s ) D5e' G4e' zq B4q' | ( C5e B4e A4e C5e ) E5q' A5q' | ( G#5q. A5e ) B5q' zq | ( A5e. G5s ) A5e' C5e' zq F5q' | ( G5e. F5s ) G5e' B4e' zq D5q' | ( E5e D5e C5e E5e ) G5q' zq | E5q'> zh. |
+f: p | Z | zh ( B4e C5e D5q | C5h. A4q | G#4h. ) zq | mf zh ( E5e. D5s ) E5e' A5e' | zh ( D5e. C5s ) D5e' G5e' | zh ( C5e. B4s ) C5e' E5e' | ( G4q Bb4q Db5h ) |
+f: mf | ( C5q. Db5e Eb5q Ab5q | F5h. Db5q ) | ( Db5q. C5e Bb4q G4q | Bb4q C5h. ) | cresc ( C5e. B4s ) C5e' F5e' ( D5e. C5s ) D5e' A5e' | f G#5q'> zh. |
+f: mp | ( A4e. B4s ) A4e' E5e' zq C5q' | ( B4e. C5s ) B4e' F5e' zq D5q' | ( A4e C5e ) F5q' ( D5e E5e ) G#5q' | A5q' zh. | mf ( E5e. D5s ) E5e' A5e' zh |
+r: mf | ( A2e. B2s ) A2e' E3e' zq C3q' | ( B2e. C3s ) B2e' F3e' zq D3q' | ( C3e D3e E3e C3e ) A2q' E2q' | ( E3q. D3e ) G#2q' zq | ( C3e. D3s ) C3e' A3e' zq F3q' | ( D3e. E3s ) D3e' B3e' zq G3q' | ( G3e A3e C4e G3e ) E3q' zq | G#2q'> zh. |
+r: mf | zq ( A3e. B3s ) A3e' E3e' C4q' | zq ( G3e. A3s ) G3e' D3e' B3q' | zq ( F3e. G3s ) F3e' C3e' A3q' | ( E3q. D3e B2q ) zq | Z | ( B3e. C4s ) B3e' D3e' zh | ( C4e. B3s ) C4e' E4e' zh | ( Db4q. Bb3e G3h ) |
+r: mp | ( Ab3q. F3e C3q C4q | Ab3h F3q Ab3q ) | ( F3q. Ab3e G3q Bb3q | E3q G3h. ) | cresc ( A3e. G3s ) A3e' F3e' ( F3e. E3s ) F3e' D3e' | f E3q'> zh. |
+r: mf | ( E4e. D4s ) E4e' A3e' zq C4q' | ( D4e. C4s ) D4e' G3e' zq B3q' | ( C4e A3e ) F3q' ( B3e G#3e ) E3q' | A2q' zq ( E3e. D3s ) E3q' | zh A2q' zq |
+p: p | ze [C4 E4]e' zh. | zh ze [B3 F4]e' zq | ze C4e' zh. | zq [B3 E4]e' D4e' zq D4e' ze | ze [C4 F4]e' zh. | zh ze B3e' zq | zh ze G4e' zq | mp zq E6e' B5e' G#5e' E5e' zq |
+p: mp | A5e' zq E5e' zq. C5e' | zq D5e' zq B4e' zq | A4e' zh. ze | pp zq G#4e' zq E4e' zq | mf ( G3s C4s E4s G4s C5s E5s G5s C6s ) E6q'> zq | p zq [D4 G4]e' zh ze | zq [C4 E4]e' zh ze | ~[Db4 G4]h zh |
+p: p | zq ( Eb4e Ab4e ) zh | zh zq ( F4e Db4e ) | zq ( F4e Db4e ) zh | zq ( E4e G4e Bb4e G4e E4q ) | F4q' zh. | mf [D4 G#4 B4]q'> zh. |
+p: p | zq [C4 E4]q' zh | zq. F4e' zh | zq C4q' zq B3q' | ze ( E4e A4e C5e ) zh | zq C#4e' ze pp ~[A3 C#4 E4]h |
+p2: p | A2q' zq A2q' E2q' | G2q' zq G2q' B2q' | A2q' G2q' F2q' E2q' | E2q' zq G#2q' zq | F2q' zq F2q' A2q' | G2q' zq G2q' B2q' | C3q' B2q' G2q' E2q' | E2q' zh. |
+p2: p | A2h C3h | G2h B2h | F2h A2h | E2h zq E1q' | C2q'> zq G2q' zq | B1q' zq G2q' zq | A1q' zq E2q' zq | [Eb2 Bb2]h zh |
+p2: p | Ab2q. Eb3e C3h | Db3q. Ab2e F2h | Bb2h Eb2h | C2q. G2e Bb2q C3q | F2q' A2q' D3q' F2q' | E2q'> zh. |
+p2: p | A2q' zq E2q' zq | G2q' zq D2q' B1q' | F2q' zq E2q' zq | A2q' C3q' E3q' zq | A2q' zq pp A1h |

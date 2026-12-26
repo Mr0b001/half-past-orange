@@ -1,0 +1,26 @@
+# idea: the tune is the throw of a line, up and over; the water plays the same throw upside down, because the cloud he wants is only lying there; and what he pulls out weighs nothing
+# plan: 0 flute, two throws over a swaying boat, C; 8.6 it lands, and the piano has the tune mirrored, going down into the water; the fisherman (bassoon) mutters; 18.6 a nibble, two plucks, again, a real one; 24 he pulls, the bass climbs by half steps; 27.2 out of the water: A flat, pianissimo, the throw high in the piano, no bass at all; 36 flute and bassoon admire it; 45 C, it carries line and boat along; 53 the gull has gone, one more throw, and only a small plop
+# tune: four quick notes flung up a chord, a long one hanging at the top on the seventh, and a slow sinking with a dot
+key C major
+meter 3/4
+tempo 90
+start 0.6
+hit 27.2 = 14.1
+hit 45.0 = 23.1
+chords: | C | Cmaj7 | D/C | G/B | Am | D7/F# | Fmaj7 | G7 | C | N | N | N | Bb7 | Ab | Abmaj7 | Bb/Ab | Eb/G | Fm7 | Bb7 | Db | Db/Ab | G7 | C | D/C | Fm6/C | C/G G7 | C | C |
+f: mp | zh ( G4s C5s E5s G5s | B5h A5e G5e | F#5q. E5e D5q' ) | zh ( A4s D5s F#5s A5s | C6h B5e A5e | F#5q. E5e D5q' ) | Z | Z | Z |
+f: p | Z | zq ( G5s A5s G5e' ) zq | Z | Z | Z3 | mp zh ( Bb4s Eb5s G5s Bb5s | D6h* C6e Bb5e | Ab5q. F5e D5q' ) | zq ( Ab5q. F5e | Db5q. C5e Db5q | D5q' ) zq ( G4s C5s E5s G5s |
+f: mf | B5h* A5e G5e | F#5q. E5e D5q ) | ( D5s F5s Ab5s C6s D6q. C6e | mp G5q. E5e D5q' ) | Z | Z |
+r: mp | Z | zq ( G3e A3e B3q' ) | Z | zq ( B3e. A3s G3q' ) | Z3 | zh ( D3e F3e | E3q' ) zq zq |
+r: p | zh E3e' ze | zq zh | C#3e'> ze zh | mf cresc ( D3q F3e. D3s Ab3q'> ) | Z3 | p zq ( G3e Ab3e Bb3q' ) | zq ( C4q. Ab3e | F3q' ) zh | ( F3s Ab3s Db4s F4s F4q. Eb4e | Db4q. Bb3e Ab3q | G3q' ) zh |
+r: mp | zq ( E3e G3e B3q' ) | zq ( D4e. C4s A3q' ) | Z | zh ( D3e F3e | E3q' ) zh | Z |
+p: p | ze ( E4e G4e B4e ) zq | ze ( E4e G4e B4e D5e B4e ) | ze ( F#4e A4e D5e ) zq | ze ( G4e B4e ) ze zq | mf zh ( E5s C5s A4s E4s | D4h E4e F#4e | A4q. B4e C5q' ) | mp zh ( D5s B4s G4s F4s | E4h ) zq |
+p: pp | Z | [G4 C5]h. | Z | cresc ze ( D4e F4e Ab4e Bb4e D5e ) | p ( Eb5s Ab5s C6s Eb6s ) G6q. F6e | ( Eb6q. C6e Bb5q ) | ( F5s Bb5s D6s F6s ) Ab6q. F6e | ( Eb6q. Bb5e G5q' ) | ze ( C5e Eb5e Ab5e ) zq | ze ( D5e F5e Ab5e D5e ) ze | zq ( F4e Ab4e Db5q ) | ze ( Ab4e Db5e F5e ) zq | cresc ze ( B4e D5e F5e ) zq |
+p: mp | ze ( E4e G4e C5e E5e C5e ) | ze ( F#4e A4e D5e ) zq | ze ( F4e Ab4e D5e Ab4e F4e ) | ze ( G4e C5e ) ze [F4 B4]q' | zh ( G4s C5s E5s G5s | pp B5h.* ) |
+p2: p | C3q G3q. ze | C3q G3q ze G3e | C3q A3q. ze | B2q G3q D3q | A2q E3q C4q | F#2q C3q A3q | F2q C3q E3q | G2q D3q ze D3e | C3q G3q zq |
+p2: p | Z | C3h. | Z | cresc Bb2q. D3e F3q | pp [Ab3 Eb4]h. | ( Ab3e Eb4e G4q ) zq | ( Ab3e F4e Bb4q ) zq | ( G3e Eb4e Bb4q ) zq | F3q C4q zq | Bb2q F3q Ab3q | Db3q Ab3q. ze | Ab2q F3q Ab3q | G2q D3q F3q |
+p2: p | C3q G3q ze G3e | C3q A3q. ze | C3q Ab3q ze Ab3e | G2q E3q G2q | [C3 G3]h. | Z |
+b: mp | Z4 | A1e' zq. zq | F#2q' zh | F2q' zh | G2q' zq G1q' | C2q' zh |
+b: mf | E2e' E2e' zh | zq. E2e' E2e' ze | p zq C#2e' mf C#2e'> A1q'> | cresc Bb1q Bb1e B1e C2e C#2e | Z6 | p Db2q' zh | Ab2q' zh | G1q' zq G1e' B1e' |
+b: mp | C2q' zq G1q' | C2q' zh | C2q' zq C2e' G1e' | G1q' zq G1q' | C2q' zh | p zq. C2e' zq |
+# heard: a line flies out and drops, something nibbles twice, he heaves with all his weight, and out comes a thing of pure light

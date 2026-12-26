@@ -1,0 +1,25 @@
+# idea: a tune too heavy for one: he has the first half of every bar and she the second; only when they put it down does somebody hear that it is one long song, and it is a song for a living room
+# plan: 0 heave: bassoon and cello each carry one end, A minor, piano grunts; 17.8 down, slowly; 20.4 a breath; 23.3 A major, the cello has the whole song, bassoon a third below; 25.5–32 a bicycle goes through the wall (piano, with bell); 34.7 F, a nap: one snore, half the tune; 43 up again; 47.6 minor, but now they carry it in thirds; 53.6 the sofa is warm
+# tune: an upbeat, a long step, short step, and two big ones up a chord; then down over a dot, and stand
+key A minor
+transpose -1
+meter 4/4
+tempo 84
+start 0.4
+hit 23.3 = 9.1
+hit 47.6 = 18.1
+ped half
+chords: | Am | Dm6 | E7 | Am | F | Dm6 E7 | F Bdim7 | E7sus4 E7 | A | D6 A | Bm7 E7 | C#m7 F#7 | Fmaj7 | Bbmaj7 | Fmaj7 | Bdim7 | E7 | Am | Dm6 E7 | F Dm6 | A |
+r: mf | ( A2q.> B2e' ) zh | ( D3q.> C3e A2q' ) zq | ( B2q.> C3e' ) zh | ( A2q.> E2e A2q' ) zq | ( C3q.> D3e' ) zh | ( F3q. D3e ) ( G#2q B2q ) | dim ( A2q. C3e D3q F3q | p E3h E2q' ) zq |
+r: p | zh ( A2q C#3q | F#3q. E3e C#3h ) | ( D3q. C#3e B2q D3q | E3h ) ( E3q C#3q ) | pp ( F2q C3h ) zq | zh ( D3q. C3e ) | ( F2q C3h ) zq | mp ( D3h F3q B2q | E3q' ) E2q' cresc E2q' G#2q' |
+r: mf | ( A2q. B2e C3q E3q | F3q. D3e ) ( B2q G#2q ) | dim ( A2q. G2e F2q D3q | pp A2h. ) zq |
+s: mf | zh ( C4q E4q'> ) | zq. ( F3e B3q D4q'> ) | zh ( D4q F4q'> ) | zq. ( C4e E4q C4q'> ) | zh ( E4q A4q'> ) | zq. ( B3e D4q E4q'> ) | dim ( C4q. A3e F3q D3q | p B2h G#3q' ) mp E3q |
+s: mf | ( A3q. B3e C#4q E4q | D4q. C#4e A3h ) | ( B3q. C#4e D4q F#4q | E4q. C#4e A#3q F#3q ) | p ( A3q. G3e A3q C4q | D4q. C4e A3h ) | pp ( A3q. G3e F3h | F3h. ) zq | mp zh cresc zq ( E3q |
+s: mf | A3q. B3e C4q E4q | D4q. B3e ) ( D4q B3q ) | dim ( C4q. B3e A3q F3q | pp ( E3q C#4h ) ) zq |
+p: mp | zq [C4 E4]q' zq [C4 E4]q' | zq [B3 F4]q' zq [B3 F4]q' | zq [B3 D4]q' zq [B3 D4]q' | zq [C4 E4]q' zq ( E5s D5s C5s A4s ) | zq [C4 A4]q' zq [C4 A4]q' | zq [B3 F4]q' zq [D4 G#4]q' | zq [C4 F4]q zq [D4 F4]q | p [A3 E4]h [G#3 D4]q' zq |
+p: p | ze [C#4 E4]e' zq ze [C#4 E4]e' A5e' E5e' | ( D5s E5s F#5s A5s B5q ) ze ( E5s A5s C#6e E6e ) | zq ( A5s F#5s D5s B4s ) [D4 G#4]e' ze zq | ze [B3 E4]e' zq A4e' E4e' [C#4 E4]q' |
+p: pp | ( E5q. C5e A4h ) | ze ( D5e F5e A5e F5q D5q ) | ( E5q. C5e G4h ) | p [D4 A4]h [D4 F4]q zq | [D4 G#4]q' zq [D4 G#4]q' [D4 G#4]q' |
+p: mp | zq [C4 E4]q' zq [C4 E4]q' | zq [B3 F4]q' zq [D4 G#4]q' | p zq [A3 C4]q' zq [B3 F4]q' | pp ~[C#4 E4 A4]h. zq |
+p2: mp | A1q' zq E2q' zq | D2q' zq A2q' zq | E2q' zq B1q' zq | A1q' zq E2q' zq | F2q' zq C2q' zq | D2q' zq E2q' zq | F1q' zq B1q' zq | p E2h E1q' zq |
+p2: p | A1q. E2e A2q. E2e | D2q. A2e C#3q. A2e | B1q. F#2e E2q. B2e | C#2q. G#2e F#2q. A#2e | pp ( F1q C2q A2h ) | ( Bb1q F2q D3h ) | ( F1q C2q A2h ) | p B1h F2q zq | E2q' zq E1q' zq |
+p2: mp | A1q' E2q' C3q' E2q' | D2q' A2q' E2q' B2q' | dim F2q' C3q' D2q' zq | pp [A1 E2]h. zq |

@@ -1,0 +1,23 @@
+# idea: the same curve: turned down it is a mouth that cannot afford the bun, turned up it is a smile; she turns it over on the glass, and he, who came with the sad one, takes the other away with him
+# plan: 0 the piano looks at the bun, B minor, small syncopated steps, a curve that arches and sinks; 11.2 she says it with the flute; 19 a sigh, fog; 22 two dots, 23.8 the curve the other way up: D major; 27 she goes before the end; 33 he comes with the sad curve, cello; 38 two dots; 40 he answers them; 44 both at once, she from far; 47.3 the bun leaves by B flat; 54.4 two dots
+# tune: two dots, and a curve
+key B minor
+meter 2/4
+tempo 66.7
+start 0.4
+ped beat
+hit 22.0 = 13.1
+chords: | Bm | F#m7 | G | Em6 | Em7 | F#7 | Bm/D | F#m7/C# | G/B | C#m7b5 | F#7 | F#7 | N | D | D | Gmaj7 | A7 | Em7/A | Bm | F#m7 | Em7 | C#m7b5 | N | D | D/F# | Gmaj7 | Bb | Gm6 | D/A A7 | G/D | D |
+p: mp | B4e' B4e' ( C#5e D5s E5s | F#5e. E5s D5s C#5s A4e' ) | B4e' B4e' ( D5e E5s F#5s | G5e. F#5s E5s C#5s B4e' ) | ( E5e. D5s C#5s B4s A4s G4s | F#4q ) zq |
+p: pp | zs [B3 F#4]e' zs ze [B3 F#4]e' | zs [A3 E4]e' zs zq | zs [B3 D4]e' zs ze [B3 D4]e' | zs [B3 E4 G4]e' zs zq | ze [A#3 E4]q. | ~[E4 A#4 C#5]h |
+p: p | F#5e' ze F#5e' ze | ( D4s F#4s A4s F#4s D4s F#4s A4e ) | ze ( A4s D5s F#5q ) | zs [B3 D4]e' [B3 D4]s' ze [B3 D4]e' | zs [C#4 G4]e' [C#4 G4]s' zq | pp ze [D4 G4]e zq |
+p: pp | zs [D4 F#4]e' zs ze [D4 F#4]e' | zs [C#4 E4]e' zs zq | zs [B3 G4]e' zs zq | [B3 E4 G4]q zq | p F#5e' ze F#5e' ze | ( D4s F#4s A4s F#4s D4s F#4s A4e ) | zs [D4 A4]e' [D4 A4]s' ze [D4 A4]e' | zs [D4 F#4]e' [D4 B4]s' zq |
+p: p | ( D5s F5s Bb5e ) ze ( F5s D5s ) | ( Bb4s D5s G5e ) ze [Bb4 E5]e' | ze [D4 F#4]e' ze [C#4 G4]e' | pp zq [D4 B4]q | F#5e' ze F#5e' ze |
+p2: p | B2e. F#2s B2q' | A2e. E2s A2q' | G2q' ze D3e' | E2e. B2s E2q' | G2q' B2e' G2e' | F#2e' ze C#3e' ze |
+p2: p | D2e. F#2s B2q' | C#2e. A2s C#3q' | B1q' G2e' D3e' | C#2e. G2s B2q' | F#2h | pp [F#1 C#2]h | Z | p D2h | [D2 A2]h | G2e. D3s G2q' | A2e. E3s A2e' ze | A1h |
+p2: p | B1e. F#2s B2q' | A1e. E2s A2q' | G1e. D2s G2q' | C#2h | Z | D2h | F#2e. D3s A2q' | G2e. D3s B2q' | Bb1e. F2s D3q | G1e. D2s Bb2q | A1e' ze A2e' ze | [D2 G2]h | D2h |
+f: p | Z4 | Z | zq. ze | mf B4e' B4e' ( C#5e D5s E5s | F#5q. ) ( A5s F#5s | G5e. F#5s E5e D5e | E5h ) | dim ( E5e. C#5s A#4q | p F#4h ) |
+f: p | Z | mf ( A5e F#5e E5s D5s E5s F#5s | A5q. ) ze | F#5e' F#5e' ( B5e A5s F#5s | E5s F#5s A5e C#6e B5e | dim G5e. F#5s E5q ) |
+f: pp | Z | Z | Z | Z | Z | zq. ze | F#5e' F#5e' ( B5e A5s F#5s | E5s F#5s A5e B5q ) | p ( Bb5e F5e E5s D5s E5s F5s | G5h ) | ( F#5e. E5s E5q ) | D5h | Z |
+s: p | Z | zq ze ( F#3e | D3h_ | D3q ) zq | zq ze ( B2e | C#3q ) zq | Z2 | Z | Z | ( F#2h_ | F#2h ) | Z | Z4 | Z |
+s: mf | B3e' B3e' ( C#4e D4s E4s | F#4e. E4s D4s C#4s A3e' ) | ( B3e E4q D4e | C#4h ) | p F#3e' ze F#3e' ze | mf ( A4e F#4e E4s D4s E4s F#4s | A4q. ) ( F#4s A4s | B4e. A4s F#4e D4e | F4q. ) ( D4s F4s | mp E4e. D4s Bb3q ) | ( A3e D4e C#4e B3e | dim B3q A3q_ | pp A3h ) |

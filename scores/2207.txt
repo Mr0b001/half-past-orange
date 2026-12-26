@@ -1,0 +1,19 @@
+# idea: a stitch has been dropped: his habanera always stops one note before home and the needles only click in the hole; the old lady shows him the same row a semitone higher, with the last note on it
+# plan: 0 needles and a tiptoe habanera; 2 cello, big and careful, no last note; 16 minor, he works alone, the piano has the row; 33.5 Hanna bends down: E major, piano sings the row complete, cello learns it; 46 home key, and this time the note is there: 51, held
+# tune: a dotted turn round the third and a long sigh below; the third time a triplet that runs down and stops on the edge
+key D major
+meter 2/4
+tempo 69
+start 0.4
+transpose 1
+hit 33.5 = 20.1
+chords: | D | D | Bm | Em | A7 | D | Bm | E7 | A7 | Dm | Bb | Gm | A7 | Bb | C7 | E7 | A7 | A7 | Bb7 | Eb | Cm | Fm7 | Bb7 | Bb7 | Eb | A7 | D | Bm | Em7 A7 | Gm6 | D |
+s: mf | Z | ( F#4e. G4s F#4e D4e | B3q. ) A3e | ( G4e. A4s G4e E4e | C#4q ) zq | ( A4e. B4s A4e F#4e | D4q. ) B3e | ( G#4e3 F#4e3 E4e3 D4e B3e | C#4q ) zq | p ( D4q. A3e | Bb3q ) zq | ( G3e Bb3e D4q | C#4q ) zq | ( D4q Bb3q | C4e. D4s E4q ) | ( D4e B3e G#3q | A3q ) zq | mp ( A3e C#4e E4q | D4e Bb3e Ab3q ) |
+s: p | ( G3h | Eb4q. ) zs Bb3s | ( C4h | D4q. ) ze | mp ( F4e3 Eb4e3 D4e3 C4e D4e | Eb4q. ) ze | ze ( C#4e E4e A3e ) | mf ( F#4e. G4s F#4e D4e | B3q. ) A3e | ( G4e3 F#4e3 E4e3 D4e C#4e | D4h_ | D4h ) |
+# needles
+v: p | zq A4e' D5e' | Z | zq zs A4s' D5e' | Z | zq A4e' E5e' | Z | zq zs F#4s' B4e' | Z | zq mp E5e' D5e' | p zq zs A4s' F5e' | zq F5e' D5e' | Z | zq A4e' E5e' | zq zs F4s' Bb4e' | Z | zq B4e' E5e' | zq zs A4s' E5e' | zq C#5e' E5e' | zq Ab4e' D5e' |
+v: p | zq zs Bb4s' G5e' | zq G4e' C5e' | Z | zq F4e' Bb4e' | Z | zq mp Bb4e' Eb5e' | p zq zs A4s' E5e' | Z | zq F#4e' B4e' | Z | zq zs Bb4s' E5e' | zq A4e' D5e' |
+p: p | ze [F#4 A4]e' zq | ze [F#4 A4]e' ze [F#4 A4]e' | ze [D4 F#4]e' zq | ze [G4 B4]e' ze [G4 B4]e' | ze [E4 G4]e' zq | ze [F#4 A4]e' ze [F#4 A4]e' | ze [D4 F#4]e' zq | ze [G#4 B4]e' ze [G#4 B4]e' | ze [E4 G4]e' zq | mf ( F5e. G5s F5e D5e | Bb4q. ) A4e | ( G5e. A5s G5e D5e | C#5q ) zq | ( F5e. G5s F5e D5e | E5q. ) C5e | ( E5e3 D5e3 C5e3 B4e G#4e | A4q ) zq | p ze [C#4 G4]e' ze [C#4 G4]e' | ze [D4 Ab4]e' zq |
+p: mf | ( G4e. Ab4s G4e Eb4e | C4q. ) Bb3e | ( Ab4e. Bb4s Ab4e F4e | D4q ) Bb4e F4e | ( Ab4e3 G4e3 F4e3 Eb4e D4e | Eb4q ) G4e Bb4e | p ze [C#4 G4]e' ze [C#4 G4]e' | ze [F#4 A4]e' ( D5e A4e ) | ze [D4 F#4]e' ( B4e F#4e ) | ze [E4 G4]e' ze [E4 G4]e' | ( A4e3 Bb4e3 A4e3 G4e E4e | [F#4 B4]h ) |
+p2: p | D2e. A2s D3e A2e | D2e. A2s D3e A2e | B1e. F#2s D3e F#2e | E2e. B2s E3e B2e | A1e. E2s C#3e E2e | D2e. A2s F#3e A2e | B1q F#2e D3e | E2e. B2s G#3e B2e | A1q E2e G2e | D2h | Bb1q F2q | G2h | A2q E2q | Bb1h | C2q G2q | E2h | A1e. E2s C3e E2e | A1e. E2s C#3e E2e | Bb1e. F2s D3e F2e |
+p2: p | Eb2e Bb2e G3e Bb2e | C2e G2e Eb3e G2e | F2e C3e Ab3e C3e | Bb1e F2e D3e F2e | Bb2e F3e Ab3e F3e | Eb2e Bb2e G3e Bb2e | A1e. E2s C#3e E2e | D2e. A2s D3e A2e | B1e. F#2s D3e F#2e | E2q A1q | [D2 Bb2]h | [D2 A2]h |

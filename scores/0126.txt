@@ -1,0 +1,19 @@
+# idea: gossip is a fugue: everybody repeats the subject honestly and changes only the end; what comes back has Bruno's own notes, at half speed and with teeth
+# plan: 0 Bruno says it: a small cat; 4 first yard, a fifth higher, one note wrong at the end; 7 the next adds a bark; 11 a deep one; they interrupt each other, keys climb by thirds; 34 all bark one rhythm; 38.5 it comes home: C minor, half speed, low octaves and bassoon; 47.5 nobody breathes; 49 Bruno, very small, with their wrong note, then the right one
+# tune: a fifth up, a quick turn down, two barks – and a cadence of two notes that everybody hears differently
+key E minor
+meter 4/4
+tempo 132
+start 0.4
+transpose 1
+hit 38.5 = 22.1
+hit 47.5 = 27.1
+chords: | Em | Em B7 | Bm | Bm C | Em | Em F | Gm | Gm A7 | Dm Bb | Gm6 A7 | Dm | D7 | Gm Eb | Cm D7 | Gm | Gm Ab | Bbm | Bbm B7 | Em | F | B7 | Cm | Fm6 Cm | Cm Ab | Fm G7 | Cm | N | N | Em | Em N | Em |
+r: mf | E3q' B3q' ( A3e G3e F#3e G3e ) | E3e' E3e' zq ( B2q E3q' ) | pp ( D3q. C#3e B2h | F#3h E3h ) | ( G3q. F#3e E3h | G3h A3h ) | mp ( Bb3q. A3e G3h | D3h C#3h ) | mf D3q' A3q' ( G3e F3e E3e F3e ) | D3e' D3e' D3e' ze ( A2q C#3q' ) | pp ( D3h F3h | F#3h A3h ) |
+r: mf | G3q' D4q' ( C4e Bb3e A3e Bb3e ) | G3e' G3e' G3e' ze ( D3q F#3q' ) | pp ( D4q. C4e Bb3h | Bb3h C4h ) | ( Db4q. C4e Bb3h | F3h D#3h ) | mf cresc E3q' B3q' E3e' E3e' zq | F3q' C4q' F3e' F3e' zq | B3e' B3e' zq B3e' B3e' B3q' |
+r: f | C3h G3h | ( F3q Eb3q D3q Eb3q ) | C3q'> C3q'> zq Ab3q'> | ( F3q. Ab3e G3q B2q ) | C3q'> zq zh | Z | zq pp G2e' F#2e' zq B2q' | p E3q' B3q' ( A3e G3e F#3e G3e ) | E3e' E3e' zq ( B2q F3q'* ) | zq E3q' zh |
+p: mp | zh ze [G3 B3]e' zq | zh ze [G3 B3]e' [A3 D#4]q' | f B4q' F#5q' ( E5e D5e C#5e D5e ) | B4e' B4e' zq ( F#4q C5q' ) | E5q' B5q' ( A5e G5e F#5e G5e ) | E5e' E5e' E5e' ze ( B4q F5q' ) | p zq [G4 Bb4]q' zh | zq [G4 Bb4]q' ze [G4 C#5]e' zq | zq [F4 A4]q' zh | zq [E4 Bb4]q' ze [E4 A4]e' zq | f D5q' A5q' ( G5e F5e E5e F5e ) | D5e' D5e' D5e' D5e' ( A4q Eb5q' ) |
+p: p | zq [Bb4 D5]q' zh | zq [G4 C5]q' ze [F#4 C5]e' zq | f G5q' D6q' ( C6e Bb5e A5e Bb5e ) | G5e' G5e' G5e' G5e' ( D5q Ab5q' ) | cresc Bb5q' F6q' ( Eb6e Db6e C6e Db6e ) | Bb5e' Bb5e' Bb5e' Bb5e' [D#5 A5]q' [D#5 A5]q' | [G4 E5]q' zq ze [G4 E5]e' [B4 E5]q' | [A4 F5]q' zq ze [A4 F5]e' [C5 F5]q' | [A4 D#5]e' [A4 D#5]e' zq [A4 F#5]e' [A4 F#5]e' [A4 B5]q' |
+p: f | [Eb4 G4 C5]q'> zq zq [Eb4 G4 C5]q'> | zq [F4 Ab4 D5]q' zq [Eb4 G4 C5]q' | zq [Eb4 G4 C5]q' zq [Eb4 Ab4 C5]q'> | [F4 Ab4 C5]q' [F4 Ab4 C5]q' [F4 B4]q' [F4 D5]q' | [Eb4 G4 C5]q'> zq zh | Z | Z | p zh ze [G3 B3]e' zq | zh. [A3 D#4]q'* | zq [G3 B3]q' zh |
+p2: mf | Z6 | G2q' D3q' ( C3e Bb2e A2e Bb2e ) | G2e' G2e' G2e' G2e' ( D2q A2q' ) | Z4 | Z8 | Z | f [C2 C3]h [G1 G2]h | ( [F1 F2]q Eb2q D2q Eb2q ) | [C2 C3]q'> [C2 C3]q'> zq [Ab1 Ab2]q'> | ( [F1 F2]q. Ab1e G1q B1q ) | [C2 C3]q'> zq zh | Z5 |
+b: p | Z2 | B1q' D2q' F#2q' D2q' | B1q' D2q' C2q' G1q' | E2q' G2q' B2q' G2q' | E2q' D2q' F1q' C2q' | Z2 | D2q' A1q' Bb1q' F2q' | G1q' Bb1q' A1q' C#2q' | D2q' F2q' A2q' F2q' | D2q' C2q' F#1q' A1q' | G1q' D2q' Eb2q' Bb1q' | C2q' Eb2q' D2q' F#2q' | G2q' Bb2q' D3q' Bb2q' | G2q' F2q' Ab1q' Eb2q' | Bb1q' Db2q' F2q' Db2q' | Bb1q' F1q' B1q' F#2q' | cresc E2q' zq E2q' E1q' | F2q' zq F2q' F1q' | B1e' B1e' zq B1e' B1e' B1q' | Z5 | p zh G1e' G1e' zq | pp G1q' zq zh | Z | p E2q' zq B1q' zq | zq E1q' zh |

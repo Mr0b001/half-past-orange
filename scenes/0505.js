@@ -1,0 +1,35 @@
+export default {
+  uk: 'Кран тримає чуже життя за чотири кути',
+  en: 'The crane holds a stranger’s life by its four corners',
+  draw(g, t, k) { // harbour, fog, a flat in the air
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, F = 372;
+    k.bg(k.dark(bg, .06), bg, k.mix(bg2, soft, .4)); k.glow(-250, -140, 560, glow, .22);
+    k.range(3, l => { const c = k.mix(bg2, mid, .12 + l * .16), o = 200 + l * 40; k.range(8, i => { const x = -1150 + i * 320 + l * 110; k.line([[x, o], [x, o - 260 - 90 * k.rand(i + l * 9)]], c, 16); k.line([[x - 60, o - 230 - 90 * k.rand(i + l * 9)], [x + 190, o - 290 - 90 * k.rand(i + l * 9)]], c, 12); k.box(x - 34, o - 150, 84, 160, c); }); k.oval(60 * k.osc(t, 37, l * .3), o + 10, 1400, 70, 0, k.a(soft, .26)); });
+    if (k.tall) { k.moon(250, -830, 52); k.glow(250, -830, 260, pale, .3); k.cloud(120, -740, 420, k.a(soft, .35)); k.cloud(-260, -900, 360, k.a(soft, .25)); k.range(3, i => k.bird(-420 + ((t * 26 + i * 130) % 1100), -640 + i * 46 + 14 * k.osc(t, 5, i * .3), 50 - i * 8, { pose: 'glide', color: pale })); }
+    k.at(k.tall ? -60 : 0, k.tall ? -40 : 0, 0, k.tall ? .78 : 1, () => {
+    // the ship
+    const sy = 4 * k.osc(t, 7); k.at(0, sy, 0, 1, () => { k.poly([[-1300, 170], [-190, 170], [-240, F + 40], [-1300, F + 40]], k.mix(deep, pop, .22)); k.poly([[-1300, 170], [-190, 170], [-240, F + 40], [-1300, F + 40]], k.grain(k.a(deep, .8), 0, 190, 0, 420)); k.box(-1300, 160, 1112, 16, pale); const cs = [pop, '#5B86A9', mid, '#D9A24E', '#7FA78F', deep]; for (let r = 0; r < 3; r++) for (let i = 0; i < 6; i++) if (r < 2 || i < 4) { const x = -1180 + i * 164, y = 160 - 84 * (r + 1), c = k.mix(cs[(i * 3 + r * 5) % 6], bg2, .22); k.box(x, y, 158, 82, c, 3); k.range(7, q => k.box(x + 10 + q * 21, y + 8, 7, 66, k.a(deep, .2))); } });
+    k.box(k.L * 2, F, k.W * 2, k.B * 2, k.mix(bg, deep, .5)); k.box(-210, F, 1500, 12, k.mix(soft, mid, .4)); k.range(6, i => k.line([[k.L, F + 60 + i * 50], [-240, F + 50 + i * 52]], k.a(soft, .2), 3));
+    // gantry crane
+    const cr = k.mix(pop, deep, .28); for (const x of [120, 470]) { k.line([[x, F], [x + (x < 300 ? 26 : -26), -300]], cr, 26, { smooth: false }); } k.line([[132, 60], [458, 60]], cr, 16); k.line([[132, 60], [452, -290]], cr, 9); k.line([[-760, -300], [900, -300]], cr, 30, { smooth: false }); k.range(17, i => k.line([[-750 + i * 100, -300], [-700 + i * 100, -345], [-650 + i * 100, -300]], cr, 7, { smooth: false })); k.line([[-760, -345], [900, -345]], cr, 9, { smooth: false }); k.line([[300, -345], [300, -470], [-600, -345]], cr, 8, { smooth: false }); k.circle(300, -470, 13, t % 2 < 1 ? '#FF6B6B' : deep); k.glow(300, -470, 90, '#FF6B6B', .5 * k.max(0, k.osc(t, 2)));
+    // trolley and box: pendulum obeys the trolley
+    const tx = k.keys(t, [[0, -430], [4, -430], [24, 296]]), ph = t < 24 ? .055 * k.sin((t - 4) * 1.05) * k.seg(t, 4, 8) - .05 * k.seg(t, 5, 9) * (1 - k.seg(t, 18, 23)) : (.055 * k.sin((t - 4) * 1.05) + .06 * k.sin((t - 24) * 1.05)) * Math.exp(-(t - 24) * .1), cy = k.keys(t, [[0, 60], [4, -60], [32, -60], [47, 236], [49, 236]]), len = cy + 270;
+    // lorry waits
+    const lx = 300; k.box(lx - 250, 322, 640, 26, deep, 6); k.box(lx + 206, 176, 150, 158, '#5B86A9', [10, 34, 6, 6]); k.box(lx + 206, 176, 150, 158, k.grain(k.a(deep, .7), lx + 250, 200, lx + 200, 380), [10, 34, 6, 6]); k.box(lx + 262, 196, 80, 60, k.mix(glow, pale, .3), [6, 24, 4, 4]); k.circle(lx + 306, 230, 17, deep); for (const x of [-190, -110, 130, 280]) { k.circle(lx + x, 350, 32, deep); k.circle(lx + x, 350, 13, mid); }
+    k.box(tx - 60, -322, 120, 44, deep, 6); k.box(tx + 50, -290, 62, 60, k.mix(glow, pale, .2), 8); k.circle(tx + 80, -252, 13, deep);
+    const see = k.seg(t, 9, 14) * (1 - k.seg(t, 50, 55)), land = k.seg(t, 47, 47.6) * (1 - k.seg(t, 47.6, 49));
+    k.at(tx, -286, -ph, 1, () => { for (const s of [-1, 1]) { k.line([[s * 34, 0], [s * 176, len - 96]], deep, 3.5); k.line([[s * 34, 0], [s * 120, len - 96]], deep, 3); } k.at(0, len, 0, [1, 1 - .02 * land], () => {
+      k.box(-184, -100, 368, 14, deep, 3); k.box(-196, -88, 392, 172, '#4F8F92', 5); k.range(16, i => k.box(-184 + i * 23.4, -78, 10, 152, k.a(deep, .22))); k.box(-196, -88, 392, 172, k.grain(k.a(deep, .7), 40, -60, 90, 150), 5);
+      k.clip([[-184, -78], [-184 + 368 * see, -78], [-184 + 368 * see, 74], [-184, 74]], () => { k.box(-184, -78, 368, 152, k.mix(glow, bg2, .25)); k.range(11, i => k.box(-184 + i * 34, -78, 14, 120, k.a(pale, .35))); k.box(-184, 42, 368, 32, '#8A5A4A');
+        const s2 = ph * 6; k.at(-20, -78, s2, 1, () => { k.line([[0, 0], [0, 26]], deep, 3); k.poly([[-22, 44], [-10, 24], [10, 24], [22, 44]], pop); k.glow(0, 48, 130, glow, .7); });
+        k.box(-172, 0, 120, 44, '#6C5A9A', 14); k.box(-176, -26, 128, 40, '#7D6BB0', 14); k.circle(-120, -6, 17, pop); k.box(30, -34, 74, 78, '#7A4B3C', 4); k.range(3, j => k.range(6, i => k.box(35 + i * 11, -28 + j * 25, 8, 19 - 5 * k.rand(i + j * 7), [pop, pale, '#5B86A9', '#D9A24E'][(i + j) % 4]))); k.at(144, 18, 0, .62, () => { for (const s of [-1, 1]) k.circle(s * 34, 14, 25, null, deep, 5); k.line([[-34, 14], [-8, -20], [22, -20], [0, 14], [-34, 14]], pop, 5, { smooth: false }); k.line([[22, -20], [34, 14]], pop, 5); }); k.beast(-60, 44, 34, { look: { kind: 'cat', color: deep }, pose: 'sit', amb: 0 }); k.box(-10, 6, 40, 38, '#C79A6E'); k.line([[10, 6], [10, 44]], pale, 3); });
+      if (see > .01 && see < .99) k.box(-190 + 368 * see, -84, 12, 164, k.light('#4F8F92', .25), 3);
+    }); });
+    if (land > 0 || (t > 47 && t < 50)) k.range(6, i => { const u = (t - 47.2) / 2.6; if (u > 0 && u < 1) k.circle(lx + (i < 3 ? -1 : 1) * (200 + 160 * u + i * 12), 340 - 20 * u, 16 + 26 * u, k.a(soft, .4 * (1 - u))); });
+    // docker conducting, docker at the lorry
+    const arm = k.osc(t, 2.4) * .06 * (1 - k.seg(t, 47, 48)), up = k.seg(t, 48, 49.5); k.shadow(-60, F + 26, 80, 10); k.person(-60, F + 22, 262, { look: { skin: '#8A5A3E', top: 'jacket', topC: '#E6D04C', botC: deep, hat: 'helmet', hatC: pale, shoe: '#5A3A30' }, view: 'side', face: 1, tilt: -.2 + .15 * k.seg(t, 34, 47), hands: [[.22, k.lerp(-.95 + arm, -1.0, up)], [.16, k.lerp(-.95 - arm, -.5, up)]], amb: .2, mouth: .5 });
+    });
+    if (k.tall) { k.box(k.L, 520, k.W, 700, k.mix(bg, deep, .72)); k.box(k.L, 470, k.W, 54, k.mix(mid, deep, .35)); k.box(k.L, 470, k.W, 9, k.mix(soft, mid, .3)); k.range(7, i => k.box(-480 + i * 165, 500, 70, 90, deep, 12)); k.range(16, i => { const y = 610 + i * 30, x = -460 + 860 * k.rand(i) + 24 * k.osc(t, 5 + i % 4, i * .17); k.line([[x, y], [x + 50, y - 5], [x + 90 + i * 9, y]], k.a(i % 3 ? soft : glow, .3), 6); }); k.blob([[270, 474, 1], [282, 420], [256, 392], [320, 372], [384, 392], [358, 420], [370, 474, 1]], k.mix(deep, pop, .2)); k.line([[290, 432], [350, 440], [420, 540], [540, 580]], k.mix(soft, mid, .3), 15); }
+    k.range(4, i => { const x = k.frac(i * .27 + t * .0045 * (1 + i * .3)) * (k.W + 1400) - k.W / 2 - 700; k.oval(x, 120 + i * 95, 520, 52, 0, k.a(soft, .2)); }); k.vignette(deep, .42);
+  },
+};

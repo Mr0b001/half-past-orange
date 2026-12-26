@@ -1,0 +1,27 @@
+export default {
+  uk: 'Портретові триста років, а дивляться на пса',
+  en: 'Three hundred years old, and they came for the dog',
+  draw(g, t, k) { // point of view of the portrait: a minute later, from inside the frame
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P; const lean = k.seg(t, 30, 36), back = k.seg(t, 51, 55), L = lean * (1 - back), s0 = k.lerp(1, 1.3, L), ox = 22 * k.wob(t, 1, .25);
+    k.bg(k.mix(pale, mid, .2)); k.at(ox * .5, -90 * L, .012 * k.wob(t, 2, .3), s0, () => {
+      // room from above, tiled floor
+      k.box(-1400, -900, 2800, 720, k.mix(pale, mid, .26)); k.box(-1400, -206, 2800, 30, pale); k.box(-90, -640, 260, 440, k.mix(glow, pale, .4), [130, 130, 0, 0]); k.box(-66, -616, 212, 416, k.mix(mid, pale, .72), [106, 106, 0, 0]); k.box(-1400, -180, 2800, 1700, pale);
+      const pr = (x, z) => { const q = 1 / (1.9 - z * .16); return [x * 150 * q, -180 + (q - .526) * 760]; }; for (let i = -14; i < 14; i++) for (let j = 0; j < 9; j++) if ((i + j) % 2) k.poly([pr(i, j), pr(i + 1, j), pr(i + 1, j + 1), pr(i, j + 1)], k.mix(mid, pale, .55));
+      for (const [x, c] of [[-640, pop], [470, '#4FA07F']]) { k.box(x - 90, -520, 230, 270, '#D9A22F', 5); k.box(x - 70, -500, 190, 230, k.mix(c, pale, .55)); k.circle(x + 30, -390, 50, c); }
+      k.beam([[-90, -760], [200, -760], [420, 520], [-330, 520]], glow, .4);
+      // Bruno from above, lying on his side
+      const tw = k.pulse(t, 14, 18, .4) + k.pulse(t, 40, 44, .4), run = 9 * tw * k.sin(t * 16), br = 4 * k.sin(t * 1.9), c = '#8A6248', c2 = k.dark(c, .24); k.shadow(20, 232, 230, 80, deep, .22); k.tube([[-160, 180], [-230, 150], [-270, 190 + 20 * k.sin(t * 5) * tw]], [34, 24, 12], c2); for (const [x, y, d] of [[-110, 236, 1], [-70, 250, -1], [70, 250, 1], [110, 240, -1]]) k.tube([[x, y - 40], [x + 14, y + 30], [x + 44 + run * d, y + 66]], [42, 30, 24], c2); k.oval(0, 190, 175, 76 + br, -.03, c); k.oval(0, 190, 175, 76 + br, -.03, k.grain(k.a(c2, .9), 0, 170, 20, 290)); k.blob([[120, 150], [190, 116], [256, 140], [320, 176], [312, 214], [240, 226], [150, 216]], c); k.blob([[238, 150], [330, 178], [318, 214], [240, 224]], '#EFE3D0'); k.oval(326, 188, 13, 10, 0, deep); k.blob([[186, 120], [150, 140], [146, 210], [186, 222], [206, 170]], c2); k.line([[238, 164], [252, 172], [266, 168]], deep, 5); k.tube([[128, 146], [150, 190], [140, 232]], 20, '#2F77C4');
+      k.range(3, i => { const u = k.loop(t, 4.5, i / 3); k.circle(344 + 26 * u, 170 - 90 * u, 5 + 10 * u, null, k.a(mid, .7 * (1 - u)), 4); });
+      // rope and posts
+      for (const x of [-330, 390]) { k.oval(x, 350, 34, 12, 0, '#B9831F'); k.box(x - 7, 230, 14, 118, '#E9B62F'); k.circle(x, 224, 17, '#E9B62F'); } k.line([[-330, 236], [30, 300 + 8 * k.sin(t * 1.4)], [390, 236]], pop, 16);
+    });
+    // visitors, backs of heads and phones, nobody looks up
+    const up = k.seg(t, 36.5, 38.5) * (1 - k.seg(t, 48, 50)), P = [[-430, 470, pop, 'bun', '#7A3E22', 0], [-190, 540, mid, 'short', '#17121A', 4], [90, 520, '#E9B62F', 'curly', '#3A2622', 9], [350, 480, '#4FA07F', 'bob', '#B5482A', 14], [620, 540, '#8C5AA8', 'bald', '#2A1D1A', 22], [-690, 540, deep, 'bob', '#C9CED6', 27]];
+    k.at(0, 60 * L, 0, 1, () => P.forEach(([x, y, c, st, h, T], i) => { const a = i ? k.seg(t, T, T + 2) : 1, X = x, Y = y - (k.tall ? 0 : 130) + 420 * (1 - a) + 4 * k.sin(t * 1.3 + i), kid = i === 2; const ph = k.seg(t, T + 2, T + 3); if (a <= 0) return;
+      if (kid) { const dk = k.pulse(t, 36.1, 37.4, .55) + k.pulse(t, 48.3, 49.6, .55); k.face(X, Y - 10 - 96 * up * (k.tall ? .3 : 1) + (k.tall ? 760 : 420) * dk, 92, { view: t > 36.75 && t < 48.95 ? 'front' : 'back', look: { skin: '#F0C3A3', hair: h, style: st, topC: c }, gaze: [0, -1], brow: 1, mouth: 'open', eyes: 1.1 }); } else k.face(X, Y, 104, { view: 'back', look: { skin: ['#E0A57F', '#8A5A3E'][i % 2], hair: h, style: st, topC: c } });
+      if (!kid && ph > 0) { const hx = X + 118, hy = k.lerp(Y + 260, Y - 120, ph) + 3 * k.wob(t, i + 5, 1); k.tube([[X + 140, Y + 260], [hx + 26, hy + 120], [hx + 6, hy + 30]], [76, 56, 40], c); k.circle(hx + 4, hy + 22, 26, ['#E0A57F', '#8A5A3E'][i % 2]); k.box(hx - 44, hy - 128, 88, 150, deep, 14); k.box(hx - 37, hy - 119, 74, 132, k.mix(pale, mid, .18), 8); k.oval(hx - 6, hy - 42, 24, 11, 0, '#8A6248'); k.oval(hx + 20, hy - 46, 11, 8, 0, '#EFE3D0'); k.line([[hx - 34, hy - 22], [hx, hy - 16], [hx + 34, hy - 22]], pop, 3); const f = k.pulse(t, T + 6 + i * 2.3, T + 6.5 + i * 2.3, .2); if (f > 0) k.glow(hx + 26, hy - 112, 90, '#FFFFFF', f * .8); } }));
+    // the edge of her own frame, and her hands when she leans out
+    const e = 70 - 34 * L, fr = (x, y, w, h) => { k.box(x, y, w, h, '#D9A22F'); k.box(x, y, w, h, k.grain('#9A6A16', x, y, x + w * .3 + 30, y + h * .3 + 30)); }; fr(k.L, k.T, k.W, e); fr(k.L, k.B - e - 26, k.W, e + 30); fr(k.L, k.T, e, k.H); fr(k.R - e, k.T, e, k.H); k.box(k.L + e, k.T + e, k.W - 2 * e, k.H - 2 * e - 26, null, 0, '#F2CE6B', 9);
+    for (const s of [-1, 1]) if (L > .02) k.at(s * 300, k.lerp(k.B + 330, k.B - 66, L) + 3 * k.sin(t * 1.2), 0, [s, 1], () => { const tap = k.pulse(t, 40, 48), c = i => .2 + .16 * k.max(0, k.sin(t * 5 - i * .9)) * tap; k.hand(0, 0, 165, { curl: [.12, c(0), c(1), c(2), c(3)], rot: -k.PI / 2 - .08, skin: '#F0CDB4', sleeve: pop, side: 0 }); k.blob([[-46, 20], [-40, -2], [-16, 6], [0, -6], [16, 6], [40, -2], [46, 20], [40, 44], [0, 52], [-40, 44]], '#FFFFFF'); k.range(5, i => k.line([[-30 + i * 15, 8], [-30 + i * 15, 40]], k.a(mid, .4), 3)); });
+  },
+};

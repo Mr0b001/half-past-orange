@@ -1,0 +1,28 @@
+# idea: this waltz has no third beat, because the third stair creaks; the girl steps over it, the cat treads on it, and Grandma has had it in her hands all the time and gives it back
+# plan: 0 two steps and a hole, piano and plucked bass, A minor; 13.5 creak, accordion, all freeze; 17 on, lower, D minor, the cat puts his paw on the forbidden beat; 28.8 the lamp: C major, Grandma plays the same tune with every third beat in it; 42 cocoa: the girl plays one and two, Grandma three; 52 the stair creaks, and nobody is on it
+# tune: two dry steps down, and nothing; two dry steps down, and nothing; in the light: a round waltz that falls three steps
+key A minor
+transpose -1
+meter 3/4
+tempo 108
+start 0.5
+hit 13.5 = 8.3
+hit 28.8 = 18.1
+hit 54.9 = 34.1
+chords: | Am | Dm | E7 | Am | F | Dm/F | Am/E | B7 | N | N | Dm | Gm | A7 | Dm | Bb | Bbm6 | G7 | C | Dm | G7 | C | F | C/E | D7/F# | G7 | F | Fm | C/G | A7 | Dm7 | G7 | C | N | C |
+p: mp | E5q' C5q' zq | F5q' D5q' zq | ( E5e D5e ) B4q' zq | C5q' zq A4e' B4e' | C5q' A4q' zq | D5q' F5q' zq | ( E5e D5e ) C5q' zq | F#5q' D#5q' zq | Z | Z |
+p: p | A4q' F4q' zq | Bb4q' G4q' zq | ( A4e G4e ) E4q' zq | F4q' zq D4e' E4e' | F4q' D4q' zq | G4q' Db4q' zq | pp F4q' zh |
+p: p | zq [E4 G4]q' [E4 G4]q' | zq [F4 A4]q' zq | zq [D4 F4]q' [D4 F4]q' | zq [E4 G4]q' ( E4e G4e ) | zq [A4 C5]q' [A4 C5]q' | zq [G4 C5]q' zq | zq [A4 C5]q' [A4 C5]q' | zq [F4 B4]q' zq |
+p: mp | A5q' F5q' zq | Ab5q' F5q' zq | ( G5e F5e ) E5q' zq | E5q' C#5q' zq | ( F5q D5q A4q ) | ( B4q D5q F5q ) | E5q' C5q' zq | Z | zq p ~[E4 G4 C5]h |
+p2: pp | A3q' zh | A3q' zh | G#3q' zh | A3q' zh | F3q' zh | A3q' zh | A3q' zh | A3q' zh | Z | Z |
+p2: pp | D3q' zh | D3q' zh | C#3q' zh | D3q' zh | Bb2q' zh | Bb2q' zh | B2q' zh |
+p2: p | ( C3q G3q ) zq | ( D3q A3q ) zq | ( G2q F3q ) zq | ( C3q G3q ) zq | ( F2q C3q A3q ) | ( E2q C3q ) zq | ( F#2q C3q A3q ) | ( G2q D3q ) zq |
+p2: p | [F3 C4]h. | [F3 C4]h. | [G3 C4]h. | [G3 C#4]h. | [F3 A3]h. | [F3 G3]h. | [G3 C4]q' zh | Z | zq [C3 G3]h |
+b: p | A2q' E2q' zq | D2q' A2q' zq | E2q' G#2q' zq | A2q' zh | F2q' C2q' zq | F2q' D2q' zq | E2q' A2q' zq | B2q' F#2q' zq | Z | Z |
+b: pp | D2q' A2q' zq | G2q' D2q' zq | A1q' C#2q' zq | D2q' zh | Bb1q' F2q' zq | Bb1q' zh | G1q' zh |
+b: mp | C2q' zq G2q' | D2q' zh | G2q' zq F2q' | C2q' zq E2q' | F2q' zh | E2q' zq G2q' | F#2q' zh | G2q' zq G1q' |
+b: p | F2q' zh | F2q' zh | G2q' zh | A2q' zq G2q' | F2q' zq D2q' | G2q' zq B1q' | C2q' G1q' zq | Z | zq C2h |
+a: p | Z7 | zq zq F#4q*_ | F#4h.*_ | F#4q* zh | Z | Z | Z | Z | Z | Z | zq zq ( G4e B4e |
+a: mf | E5q C5q G4q ) | ( F5q D5q A4q ) | ( G5e F5e D5q B4q ) | ( E5h C5q ) | ( A5q F5q C5q ) | ( G5q. F5e E5q ) | cresc ( F#5h.> | dim F5q. E5e D5q ) |
+a: mp | zq zq C5q | zq zq C5q | zq zq C5q | zq zq G4q | ( F4q A4q D5q ) | ( F5q D5q B4q ) | zq zq p F#4q*_ | F#4h.*_ | F#4q* G4h |
+v: p | Z9 | mp E5q' C5q' A4q' | p Z | zq zq D5q' | zq zq G4e' A4e' | Z | zq zq Bb4q' | zq zq G4e' E4e' | Z | Z4 | Z4 | Z | zq C5e' Ab4e' zq | Z | zq zq A4e' C#5e' | Z | Z | Z | mp E5q' zq C5q' | Z |

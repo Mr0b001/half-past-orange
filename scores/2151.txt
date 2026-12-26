@@ -1,0 +1,29 @@
+# idea: the heavy step of the two movers is the left hand of a serenade; the moment they put the piano down it plays itself, in G, a country nobody has to climb to
+# plan: 0 bassoon march, flute whistles the ends, plucked bass takes the stairs; 14.7 it slips: one slide, a thud; 20.4 he can play: habanera serenade, G major, piano alone; 33 the window answers: flute; 42.6 lid down: march and serenade at the same time; 52 minor four, top step
+# tune: march: step, a late short note, two steps and a heavy long one; serenade: a dotted curl on one note, a leap that waits
+key Eb major
+meter 2/4
+tempo 85
+start 0.5
+hit 14.7 = 11.1
+hit 20.4 = 15.1
+hit 42.6 = 31.1
+ped beat
+chords: | Eb | Eb | Fm7 | Bb7 | Eb/G | Ab | Adim7 | Bb7 | C7 | Db7 | N | N | Gm | D7 | G | G | Am7 | D7 | Bm7 | E7 | Am7 | D7 | G | G7/B | C | Cm6 | G/D | Eb | Am7b5 | Bb7 |
+chords: | Eb | Fm7 | Bb7 | Eb/G | Ab | Abm6 | Eb/Bb | Bb7 | Eb | Eb |
+r: mf | Eb3e' zs F3s G3e' Bb3e' | ( C4q Bb3e ) G3e' | F3e' zs G3s Ab3e' C4e' | ( D4q C4e ) Ab3e' | G3e' zs Ab3s Bb3e' Eb4e' | ( F4q Eb4e ) C4e' | ( Eb4e. C4s ) A3e' Gb3e' | F3q' D3q' | E3e' zs G3s Bb3e' C4e' | ( F4q Cb4e ) Ab3e' |
+r: mp | Z | zq G2e'> ze | zq ( Bb3e. G3s | F#3q ) zq | Z8 | Z | zq ( G3q | E3q G3q | Eb3q C3q | D3q ) zq | ( G3q Bb3q | C4q A3q | Bb3q ) zs Bb2s D3e' |
+r: mf | Eb3e' zs F3s G3e' Bb3e' | ( C4q Bb3e ) Ab3e' | F3e' zs G3s Ab3e' D4e' | ( Eb4q D4e ) Bb3e' | C4e' zs Bb3s Ab3e' C4e' | ( Cb4q Bb3e ) Ab3e' | G3e' zs Ab3s Bb3e' Eb4e' | ( D4e. C4s ) Bb3e' Ab3e' | G3e' zs Bb2s Eb3q' | zq Bb2e'> ze |
+f: mp | Z | zq zs G5s Bb5e' | Z | zq zs F5s Ab5e' | Z | zq zs Ab5s C6e' | Z | ( D5e. F5s ) Bb5q' | Z | zq zs F5s Ab5e' | Z4 |
+f: mf | Z8 | Z | zq ( F5e D5e | G5q. E5e ) | ( Eb5e. D5s C5e A4e ) | ( D5e. E5s D5e B4e ) | ( Bb5q. G5e ) | ( Eb5e. D5s C5e A4e ) | D5q F5q |
+f: mf | ( G5e. Ab5s G5e Eb5e ) | ( C6q. Ab5e ) | ( F5e. G5s F5e D5e ) | ( Bb5q. G5e ) | ( Eb5e. F5s Eb5e C5e ) | ( Cb6q. Ab5e ) | ( G5e. Ab5s G5e Eb5e ) | ( F5q Ab5e D5e ) | Eb5q' zq | zq [Bb5]e'> ze |
+p: p | ze [Bb3 Eb4]e' ze G4e' | ze [Bb3 Eb4]e' zq | ze [Ab3 C4]e' zq | ze [Ab3 D4]e' zq | ze [Bb3 Eb4]e' zq | ze [C4 Eb4]e' zq | ze [C4 Eb4]e' zq | [D4 Ab4]e' ze zq | ze E4e' zq | ze [Cb4 F4]e' cresc F4e' [Cb4 Ab4]e' |
+p: f | ( B5s Ab5s F5s D5s B4s Ab4s F4s D4s ) | Z | p zq D4e' ze | zq mp ( A4e C5e ) |
+p: mf | ( D5e. E5s D5e B4e ) | ( G5q. F#5e ) | ( E5e. F#5s E5e C5e ) | ( A5q. G5e ) | ( F#5e. G5s F#5e D5e ) | ( G#5q B5q ) | ( A5e. B5s A5e E5e ) | ( F#5q. C5e ) | ( D5e. E5s D5e B4e ) | F5q' zq |
+p: p | ze ( E4e G4e C5e ) | ze ( Eb4e A4e C5e ) | ze ( D4e G4e B4e ) | ze ( Eb4e G4q ) | ze ( Eb4e A4q ) | [D4 Ab4]q' zq |
+p: p | ze G4e' zq | ze [Ab3 Eb4]e' zq | ze [Ab3 D4]e' zq | ze [Bb3 Eb4]e' zq | ze [C4 Eb4]e' zq | ze [Cb4 F4]e' zq | ze [Bb3 Eb4]e' zq | [Ab3 D4]e' ze zq | [G3 Eb4]q' zq | zq [G4 Bb4 Eb5]e'> ze |
+p2: p | Z10 | Z | f [G1 G2]q'> zq | Z | p D3q' zq | G2e. D3s B3e D3e | G2e. D3s B3q | A2e. E3s C4e E3e | D3q ( A3e F#3e ) | B2e. F#3s D4e F#3e | E3q ( G#3e D3e ) | C3e. G3s E4e G3e | D3q ( C4e A3e ) |
+p2: p | G2e. D3s B3e D3e | B2q ( G3e F3e ) | C3q E3q | C3q A2q | D3q B2q | Eb3h | A2h | Bb2q' zq | Z10 |
+b: mf | Eb2q' Bb1q' | Eb2q' G2q' | F2q' C2q' | Bb1q' D2q' | G2q' Eb2q' | Ab2q' C3q' | A2q' Eb2q' | Bb2q' Bb1q' | C2q' E2q' | Db2q' Ab2q' | Z | Z | G2q' zq | D2q' zq |
+b: p | Z8 | Z | Z | C2e. G2s C3q | C3e. G2s Eb2q | D2e. G2s D3q | Eb2q Bb2q | A2q A1q | Bb1q' D2q' |
+b: mf | Eb2q' Bb1q' | F2q' C2q' | Bb1q' F2q' | G2q' zq | Ab2q' Eb2q' | Ab2q' zq | Bb2q' G2q' | Bb1q' D2q' | Eb2q' zq | zq Eb2e'> ze |

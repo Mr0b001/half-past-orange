@@ -1,0 +1,36 @@
+# idea: a very small gentleman dries his velvet and refuses to have fallen: after each flop he goes on with the same tune in the key where he landed, as if he had meant to go there
+# plan: 0 bassoon, F major, a buzz and two proud steps, dry piano; 12.5 flute combs the fur, long strokes; 24.5 the wings try, little trills; 28 up, 29.8 flop, D flat: he strolls on; 39 up, 41.3 flop, A major: he strolls on, the wings already hum; 50 the third time it holds, F major, flute on top, bassoon light behind it; 55.5 two last steps from far away
+# tune: bzzz and two steps, three short steps down and a bow
+key F major
+meter 6/8
+tempo 120
+start 0.5
+hit 28.0 = 19.1
+hit 39.0 = 26.1
+hit 50.0 = 33.1
+ped half
+chords: | F | F C7 | Gm | C7 F | F | G7 C | Gm7 C7 | F | Dm | Gm | C7 | F | Bb | Bdim7 F/C | D7 G7 | C7 | C7 | C7 | C7 | C7 Db | Db | Db Ab7 | Ebm | Ab7 Db | C7 | C7 | C7 A | A | A E7 | Bm | E7 A | C7 | F | F C7 | Gm7 C7 | F |
+r: mf | ( F3s G3s F3s G3s A3e' ) C4q' A3e' | D4e' C4e' A3e' G3q' ze | ( G3s A3s G3s A3s Bb3e' ) D4q' Bb3e' | C4e' Bb3e' G3e' A3q' ze | ( F3s G3s F3s G3s A3e' ) C4q' F4e' | E4e' D4e' B3e' C4q' ze | mp ( Bb3q A3e ) G3e' ze E3e' | F3q' ze zq. |
+r: p | zq. ze D3e' F3e' | G3q' ze zq. | zq. ze E3e' G3e' | ( F3s G3s F3s G3s A3e' ) zq. | Z | zq. ze F3e' C3e' | zq. B2q' G2e' | C3e' ze ze zq. |
+r: p | zq. ( E3s F3s E3s F3s G3e' ) | zq. cresc ( G3s A3s G3s A3s Bb3e' ) | mf ze ze C3e' E3e' G3e' Bb3e' | C4e' f Ab3e'> Db3e'> zq. |
+r: mf | p ( Db3s Eb3s Db3s Eb3s F3e' ) Ab3q' F3e' | mf Bb3e' Ab3e' F3e' Eb3q' ze | ( Eb3s F3s Eb3s F3s Gb3e' ) Bb3q' Gb3e' | Ab3e' ze Gb3e' F3q' ze | zq. p ( E3s F3s E3s F3s G3e' ) |
+r: mf | ze G3e' Bb3e' C4e' ze E4e' | G4e' ze ze f E3e'> A2e'> ze | mp ( A3s B3s A3s B3s C#4e' ) E4q' C#4e' | F#4e' E4e' C#4e' B3q' ze | ( B3s C#4s B3s C#4s D4e' ) F#4e' ze D4e' | E4e' ze D4e' C#4q' ze | cresc ( C3s D3s C3s D3s E3e' ) G3e' Bb3e' C4e' |
+r: mp | F4e' ze C4e' A3q' ze | zq. ze G3e' C4e' | p Bb3q' ze zq. | pp zq. C3e' ze F3e' |
+f: mp | Z6 | zq. zq ( G5e | A5e' ) ze ze zq ( F5e | mf A5q D5e F5q A5e | Bb5q. A5e ) G5e' D5e' | ( G5q C5e E5q G5e | A5q. ) C5e' D5e' F5e' | ( D5e F5e Bb5e D6q Bb5e | B5e Ab5e F5e A5q ) ze | ( F#5e A5e C6e B5q G5e | E5q. ) zq. |
+f: p | ( C5s D5s C5s D5s ) ze zq. | ( E5s F5s E5s F5s G5e' ) zq. | mf cresc ( C5s D5s E5s D5s E5s F5s ) ( E5s G5s F5s A5s G5s Bb5s | C6e' ) ze ze zq. |
+f: pp | Z | zq. zq Eb5e' | Z | zq. ze Ab5e' F5e' | p ( E5s F5s E5s F5s ) ze zq. |
+f: mf | cresc ( E5s F5s G5s F5s G5s A5s ) ( G5s Bb5s A5s C6s Bb5s D6s | C6e' ) ze ze zq. | Z | pp ( B4s C#5s B4s C#5s ) ze zq ( G#5e | F#5e' ) ze ze zq. | p ( D5s E5s D5s E5s ) ze ( C#5s D5s C#5s D5s E5e' ) | mp cresc ( E5s F5s E5s F5s G5e' ) ( G5s A5s G5s A5s Bb5e' ) |
+f: f | ( A5s Bb5s A5s Bb5s C6e' ) F6q' C6e' | mf D6e' C6e' A5e' G5q' ( A5e | mp Bb5s C6s Bb5s C6s D6e' ) C6e' ze E5e' | p F5e' A5e' C6e' F6q' ze |
+p: p | ze [A3 C4]e' ze ze [A3 C4]e' ze | ze [A3 C4]e' ze ze [Bb3 E4]e' ze | zq [Bb3 D4]e' zq. | ze [Bb3 E4]e' ze zq [C4 F4]e' | zq [C4 F4]e' ze [A3 C4]e' ze | zq [F4 B4]e' ze [E4 G4]e' ze | ze [D4 F4]e' ze zq [E4 Bb4]e' | ze ( C5s Bb4s A4e' ) F4e' ze ze |
+p: p | ( D4e A4e F4e ) D4e' ze ze | ( D4e G4e Bb4e ) D5e' ze ze | ( E4e Bb4e G4e ) E4e' ze ze | ( F4e C5e A4e ) F4e' ze ze | ze ( F4e Bb4e ) D5e' ze ze | ( F4e Ab4e D5e ) C5e' ze A4e' | ( F#4e C5e A4e ) G4e' ze F4e' | ( Bb4s A4s G4e E4e ) C4e' ze ze |
+p: p | ze [E4 Bb4]e' ze zq. | ze [E4 Bb4]e' ze ze [E4 Bb4]e' [E4 Bb4]e' | cresc ze [E4 Bb4]e' ze ze [E4 C5]e' ze | ze mf [F3 Ab3 Db4]e' ze zq. |
+p: p | zq [F4 Ab4]e' ze [F4 Ab4]e' ze | ze [F4 Ab4]e' ze ze [Gb4 C5]e' ze | ze [Gb4 Bb4]e' ze ze [Gb4 Bb4]e' ze | zq [Gb4 C5]e' ze ( Db5s C5s Ab4e' ) | ze [E4 Bb4]e' ze zq. |
+p: p | cresc ze [E4 Bb4]e' [E4 Bb4]e' ze [G4 C5]e' [G4 C5]e' | [G4 Bb4]e' ze ze ze mf [A3 C#4 E4]e' ze | p ze [C#5 E5]e' ze zq [C#5 E5]e' | ze [C#5 E5]e' ze ze [D5 G#5]e' ze | ze [D5 F#5]e' ze ze [B4 D5]e' ze | zq [D5 G#5]e' ze ( C#5s B4s A4e' ) | cresc ze [E4 Bb4]e' ze [E4 Bb4]e' [E4 Bb4]e' [G4 C5]e' |
+p: mf | ( C5e F5e A5e ) F5e' ze ze | ( C5e F5e A5e ) E5e' ze Bb4e' | mp ( D5e F5e Bb5e ) ( G5e E5e Bb4e ) | p ( A4e C5e F5e A5q. ) |
+p2: p | F2e' ze ze C3e' ze ze | F2e' ze ze C2e' ze ze | G2e' ze ze D3e' ze ze | C3e' ze ze F2e' ze ze | F2e' ze ze A2e' ze ze | G2e' ze ze C3e' ze ze | G2e' ze ze C2e' ze ze | F2e' ze ze zq. |
+p2: p | D2q.' A2q.' | G2q.' D3e' ze ze | C3q.' G2q.' | F2q.' A2e' ze ze | Bb2q.' F2q.' | B2q.' C3e' ze ze | D3q.' G2e' ze ze | C2q.' zq. |
+p2: p | C3e' ze ze zq. | C3e' ze ze C3e' ze ze | C2e' ze ze zq. | ze ze f [Db2 Ab2]e'> zq. |
+p2: p | Db3e' ze ze zq. | Db3e' ze ze Ab2e' ze ze | Eb3e' ze ze zq. | Ab2e' ze ze Db3e' ze ze | C3e' ze ze zq. |
+p2: p | C2e' ze ze G2e' ze ze | C3e' ze ze ze f [A1 E2]e'> ze | p A2e' ze ze zq. | A2e' ze ze E2e' ze ze | B2e' ze ze zq. | E2e' ze ze A2e' ze ze | C3e' ze ze C2e' ze ze |
+p2: mf | F2q. C3q. | F2q. C3q. | mp G2q. C3q. | p [F2 C3]h. |
+# heard: a bumblebee combs itself, buzzes, plops on its belly twice, pretends that nothing happened, and flies

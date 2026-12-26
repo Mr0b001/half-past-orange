@@ -1,0 +1,21 @@
+# idea: the lamp is a flute that rows and then leaps, and twice the light goes out just before the leap; the reader (cello) knows the letter by heart and leaps alone, in another key
+# plan: 0.4 in the middle of a phrase: flute, barcarolle; 15.7 the cello rows beside it; 21.5 out: cello alone goes on in D flat; 29 light; 33 out again, a breath; 36.8 tears: D flat, the piano knows the tune, triplets, cello under it; 46.4 F major, both together, a minor four; 53.9 out, bright
+# tune: two long strokes and two short ones down a sixth, then a leap that stays hanging in the air
+key F major
+meter 6/8
+tempo 94
+start 0.4
+transpose -1
+chords: | F | Gm7 | Gm7 | C7 | F/A | Bb | C7 | F | F | Gm7 | Gm7 | C7 | Db/Ab | Gbmaj7 | C7b9 | F | Gm7 | N | Db | Db | Ebm7 | Ab7 | Db/F | Gb | C7 | F | Bbm6 | F/C C7 | F |
+f: mf | ( F5q E5e C5q A4e | Bb4q D5e A5q. ) | ( G5q F5e D5q Bb4e | C5q E5e Bb5q. ) | ( A5q G5e F5q C5e | D5q. ) zq Bb4e | ( G4q Bb4e E5q D5e | C5q. ) zq. |
+f: p | zq. ( A5q G5e | F5q. D5q. ) | mf ( G5q F5e D5q Bb4e | C5q E5e ) zq. | Z3 | mf ( F5q E5e C5q A4e | Bb4q D5e ) zq. | Z6 | pp zq. ( Bb5q F5e ) |
+f: mp | zq. ( Bb4q E5e ) | mf ( F5q E5e C5q A4e | Bb4q Db5e G5q. ) | ( A5q G5e E5q C5e | F4q A4e C5q. ) |
+s: p | zq. ( A3q C4e | D4q. ) zq. | zq. ( Bb3q D4e | E4q. ) zq. | zq. ( C4q A3e | Bb3q. D4q. ) | ( E4q D4e Bb3q G3e | A3q. ) zq. |
+s: mf | ( F4q E4e C4q A3e | Bb3q D4e A4q. ) | p ( Bb3q. D4q. | Bb3q. ) mf zq Eb4e | ( F4q Eb4e Db4q Ab3e | Bb3q Db4e F4q. ) | ( E4q Db4e Bb3q G3e | A3q. ) zq. | p ( D4q. Bb3q. ) | zq. zq Ab3e |
+s: p | ( Ab3q. Db4q F4e | Ab4q. F4q. ) | ( Gb4q F4e Eb4q Bb3e | C4q. Eb4q. ) | ( F4q. Db4q. | Bb3q Db4e Gb4q. ) | ( E4q. Bb3q. ) | mf ( A3q C4e F4q. ) | ( Db4q. Bb3q. ) | ( C4q. Bb3q. | A3q ) ze zq. |
+p: p | zq. [A4 C5]q' ze | zq. [Bb4 D5]q' ze | Z | zq. [G4 Bb4]q' ze | zq ( C5e F5q. ) | zq. ( F4q G4e ) | zq. [E4 Bb4]q' ze | zq ( A4e C5q F5e ) |
+p: p | zq. [A4 C5]q' ze | zq ( F4e D5q. ) | zq. [Bb4 D5]q' ze | zq ( G4e Bb4q. ) | zq. ( Ab4q Db5e ) | zq. ( Bb4q F5e ) | zq. [E4 Bb4 Db5]q' ze | zq ( A4e C5q. ) | zq. [F4 Bb4]q' ze | Z |
+p: mf | ( Db5q C5e Ab4q F4e | Gb4q Bb4e F5q. ) | ( Eb5q Db5e Bb4q Gb4e | Ab4q C5e Gb5q. ) | ( F5q Eb5e Db5q Ab4e | Bb4q. Gb4q. ) | ( E4q G4e Db5q Bb4e | p A4q. ) zq. | zq. ( G4q Db5e ) | zq. [Bb4 E5]q' ze | mp zq ( C5e F5q A5e ) |
+p2: pp | F2e C3e A3e F3q. | G2e D3e Bb3e F3q. | G2e D3e Bb3e D3q. | C3e G3e E3e C3q. | A2e F3e C4e A3q. | Bb2q. F3q D4e | C3e G3e Bb3e E3q. | F2e C3e A3e C4q. |
+p2: pp | F2q. C3q A3e | G2q. F3q D3e | G2q. D3q Bb3e | C3e G3e E3e C3q. | Ab2e F3e Db4e Ab3q. | Gb2e Db3e Bb3e F3q. | C3e G3e Bb3e E3q. | F2e C3e A3e F3q. | G2e D3e Bb3q. ze | Z |
+p2: p | Db3q Ab3e F3q. | Db2e Ab2e F3e Ab3e F3e Ab2e | Eb2e Bb2e Gb3e Db3q. | Ab2e Eb3e Gb3e C4e Gb3e Eb3e | F2e Db3e Ab3e F3q. | Gb2e Db3e Bb3e Db4e Bb3e Db3e | C3e G3e Bb3e E3q. | F2e C3e A3e F3q. | Bb2e F3e Db4e G3q. | C3q A3e Bb3q. | [F2 C3]q. zq. |

@@ -1,0 +1,26 @@
+# idea: the lizard is always ahead: every new chord is in the flute an eighth before the piano has it; only the shade (accordion) is always exactly on the beat, and slow
+# plan: 0 flute rag, already in the middle; 11 accordion answers below; 21 the dash; the shade's slow song in E flat, the flute darts into its rests; 45 tail first: the rag again, higher; 55 the question on the fifth, too early of course
+# tune: short LONG short, and the last note of each bar belongs to the next one
+key Bb major
+meter 2/4
+tempo 94
+start 0.5
+hit 21.0 = 17.1
+hit 45.0 = 35.1
+ped none
+chords: | Bb | Eb | Bb | C7 | F7 | Bb | Gb7 | F7 | Bb | Eb | Bb | C7 | Ebm6 | Bb/F | Gb7 F7 | Bb | Eb | Eb | Bb/D | Bb/D | Cm7 | F7 | Bb | Bb7 | Eb | Ebm6 | Bb/D | G7 | Cm7 | Cm7b5 | Gb7 | Gb7 | F7 | F7 | Bb | Eb | Bb | C7 | Ebm6 | Bb/F | Gb7 | F7 | F7 |
+f: mf | D5s F5e D5s Bb5e G5e_ | G5e Eb5s G5s F5e' D5e_ | D5e Bb4s D5s C5e' E5e_ | E5e G5e' ze Eb5e_ | Eb5s A5e Eb5s C5e D5e_ | D5e F5e' D5e' Db5e_ | Db5e Bb4s Db5s E5e' Eb5e_ | Eb5e C5e' A4e' ze |
+f: mf | D5s F5e D5s Bb5e G5e_ | G5e Eb5s G5s F5e' D5e_ | D5e Bb4s D5s C5e' E5e_ | E5e G5e' ze Gb5e_ | Gb5s C6e Gb5s Eb5e F5e_ | F5e D5e' Bb4e' Bb4e_ | Bb4e Db5s E5s Eb5e' D5e_ | D5e Bb4e' zq |
+f: mp | ( G5s F5s Eb5s D5s ) Eb5e' ze | Z | zq ze Bb5e' | ( F5s D5s ) Bb4e' zq | Z | zq ( C5s F5s A5s C6s | D6e' ) ze zq | Z | ze G5e' ze Bb5e' | Gb5e' ze zq | ze ( D5s F5s ) Bb5e' ze | B4e' D5e' G5e' ze | Z | ze ( Eb5s Gb5s ) C6e' ze | Bb5s Gb5e E5s Bb4e' ze | Z | mp C5s Eb5e C5s F5e Eb5e_ | cresc Eb5s F5s G5s A5s C6e' Bb5e_ |
+f: f | Bb5s F5e D5s Bb5e G5e_ | G5e Eb5s G5s Bb5e' D6e_ | D6e Bb5s F5s D5e' E5e_ | E5e G5e' ze Gb5e_ | Gb5s C6e Gb5s Eb5e F5e_ | F5e D5e' Bb4e' Db5e_ | Db5e Bb4s Db5s E5e' Eb5e_ | mf Eb5e C5e' A4e' F5e_ | F5e' ze zq |
+a: p | Z8 | Bb4q' zq | ze [G4 Bb4]e' ze [F4 Bb4]e' | [D4 F4]q' zq | ze [E4 Bb4]e' ze [G4 Bb4]e' | ( Gb4q Eb4q ) | ( F4q. G4s F4s ) | ( E4q F4q ) | ( D4e F4e Bb4q ) |
+a: mf | ( G4q. Bb4e | Eb5h ) | ( D5e. C5s Bb4q | F4h ) | ( G4q. Bb4e | A4q C5q ) | ( Bb4e. A4s Bb4q | D5h ) | ( C5q. Bb4e | C5e. Bb4s Gb4q ) | ( F4q. Bb4e | B4q D5q ) | ( Eb5q. D5e | C5q Gb4q ) | ( Bb4h | Db5q. Bb4e ) | mp ( A4h | C5q ) zq |
+a: p | [D4 F4]q' ze [D4 F4]e' | [Eb4 G4]q' ze [Eb4 G4]e' | [D4 F4]q' ze [D4 F4]e' | [E4 Bb4]q' ze [E4 Bb4]e' | ( Gb4q Eb4q ) | ( F4q. G4s F4s ) | ( E4q Db4q ) | ( C4q Eb4q ) | [A3 C4]e' ze zq |
+p: p | ze [D4 F4]e' ze [Bb3 F4]e' | ze [Bb3 G4]e' ze [Bb3 Eb4]e' | ze [D4 F4]e' ze [Bb3 D4]e' | ze [C4 E4]e' [Bb3 E4]q' | ze [A3 Eb4]e' ze [C4 Eb4]e' | ze [Bb3 D4]e' zq | ze [Bb3 E4]e' ze [Db4 E4]e' | ze [A3 Eb4]e' [A3 Eb4]e' ze |
+p: p | Z4 | ze [C4 Gb4]e' ze [C4 Eb4]e' | ze [Bb3 D4]e' zq | ze [Bb3 E4]e' ze [A3 Eb4]e' | [Bb3 D4]e' ze [Bb3 D4]e' ze |
+p: pp | ze ( Eb4e G3e Bb3e ) | Eb4e zq. | ze ( D4e F3e Bb3e ) | D4e zq. | ze ( Eb4e G3e C4e ) | ze ( Eb4e C4e A3e ) | ze ( D4e F3e Bb3e ) | [D4 Ab4]q zq | ze ( Eb4e G3e Bb3e ) | [C4 Gb4]q zq | ze ( D4e F3e Bb3e ) | [D4 F4]q zq | ze ( Eb4e G3e C4e ) | ze ( Eb4e Gb3e C4e ) | ze [Bb3 E4]e' ze [Bb3 E4]e' | ze [Bb3 E4]e' zq | ze [A3 Eb4]e' ze [A3 Eb4]e' | ze [A3 Eb4]e' zq |
+p: p | Z4 | ze [C4 Eb4]e' ze [C4 Eb4]e' | ze [Bb3 D4]e' zq | ze [Bb3 E4]e' ze [Bb3 E4]e' | [A3 Eb4]e' ze [A3 Eb4]e' ze | Z |
+p2: p | Bb2e' ze F2e' ze | Eb2e' ze G2e' ze | F2e' ze Bb2e' ze | C3e' ze G2e' ze | F2e' ze C3e' ze | Bb2e' ze Ab2e' G2e' | Gb2e' ze Db3e' ze | F2e' ze F2e' A2e' |
+p2: p | Bb2e' ze F2e' ze | Eb2e' ze Bb2e' ze | D3e' ze Bb2e' ze | C3e' ze E2e' ze | Eb2e' ze Gb2e' ze | F2e' ze D3e' ze | Gb2e' ze F2e' ze | Bb2e' F2e' Bb1e' ze |
+p2: p | Eb2h | Bb2h | D3h | Bb2h | C3h | F2h | Bb2h | Ab2h | G2h | Gb2h | F2h | G2h | C3h | Gb2h | Gb2e' ze Db3e' ze | Gb2e' ze Db2e' ze | F2e' ze C3e' ze | F2e' G2e' A2e' ze |
+p2: mp | Bb2e' ze F2e' ze | Eb2e' ze G2e' ze | F2e' ze Bb2e' ze | C3e' ze G2e' ze | Eb2e' ze Gb2e' ze | F2e' ze D3e' ze | Gb2e' ze Db3e' ze | F2e' ze F1e' ze | F2e' ze zq |

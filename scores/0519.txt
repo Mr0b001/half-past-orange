@@ -1,0 +1,23 @@
+# idea: two tonnes dance a pas de deux with one plum: the heavy one leads, turns the light one through three keys, and the whole art is to stand still when she trembles
+# plan: 0 the engine hums; 2.3 bassoon waltz, F major, the plum twirls in every held note; 18.2 the great turn: the flute has the tune, D flat, A, F, a third each time, the bassoon spins below; 28.6 backwards, C7; 32 she trembles alone on one high note, sinks; 37 down from the seat on tiptoe; 42 set down, without a sound; 44 the waltz for two, thinner; 54.4 the engine, very low
+# tune: a broad step up the chord, a turn round the top note, a high sigh and a fall to the ground
+key F major
+transpose -1
+meter 3/4
+tempo 102
+start 0.5
+hit 18.2 = 11.1
+hit 32.0 = 19.1
+hit 42.0 = 24.1
+chords: | F | F | F/A | Bb | Gm | C7 | C7/E | F | D7 | Gm C7 | Db | Ab7/C | A | E7/G# | F | F/A | Bbm6 | C7 | C7 | Bbm/Db | F/C | Dm | Gm7 C7 | F | F | F/A | Bbm6 | F/C | C7 | F | F |
+r: mf | zh C3q' | ( F3h A3q | C4q. B3e C4q ) | ( D4h Bb3q | G3h ) C3q' | ( E3h G3q | Bb3q. A3e Bb3q ) | ( C4h A3q | F#3h ) D3q' | ( G3q Bb3q ) C3q' |
+r: mp | Db3q' ( F3e Ab3e Db4e Ab3e ) | C3q' ( Gb3e Ab3e C4q' ) | E3q' ( A3e C#4e E4e C#4e ) | D3q' ( G#3e B3e D4q' ) | cresc C3q' ( F3e A3e C4e A3e ) | ( C4h. | Db4h. | dim C4q Bb3q G3q' ) | p E3q' zh |
+r: p | Z | zh F3q' | A3q' zq ( G#3e A3e ) | Bb3q' zq ( G3e Bb3e | A3h' ) C3q' | mp ( F3h A3q | C4q. B3e C4q ) | ( Db4h Bb3q | A3h C4q ) | ( Bb3q. A3e G3q ) | F3h. | pp F2h. |
+f: mp | Z2 | zq ( C5s B4s C5e ) F5q' | Z | zq ( D5s C#5s D5e ) G5q' | Z | zq ( E5s D#5s E5e ) Bb5q' | ( A5h F5q | C5h. ) | zq ( Bb4e D5e ) E5q' |
+f: mf | ( Db5h F5q | Ab5q. G5e Ab5q ) | ( A4h C#5q | E5q. D#5e E5q ) | cresc ( F5h A5q | C6q. B5e C6q | Bb5h. | dim Bb5q G5q E5q ) | mp ( C6q.> B5e C6q | dim Bb5q. F5e Db5q | C5h. ) | Z | p zh ( Bb4q | A4h. ) |
+f: p | Z | zq ( C5s B4s C5e ) F5q' | ( F5h Db5q | C5h F5q | E5q. D5e C5q | A4h. ) | Z |
+p: p | Z | zq [C4 F4]q' [C4 F4]q' | zq [C4 F4]q' zq | zq [D4 F4]q' [D4 F4]q' | zq [D4 G4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq [E4 G4]q' zq | zq [C4 F4]q' [C4 F4]q' | zq [C4 F#4]q' zq | [D4 G4]q' zq [E4 Bb4]q' |
+p: p | zq [F4 Ab4]q' [F4 Ab4]q' | zq [Eb4 Ab4]q' zq | zq [E4 A4]q' [E4 A4]q' | zq [E4 G#4]q' zq | cresc zq [F4 A4]q' [F4 A4]q' | zq [F4 A4 C5]q' [F4 A4 C5]q' | mp ( G5e F5e Db5e Bb4e G4e F4e ) | ( E4e G4e Bb4e C5e E5q' ) | [E4 G4 C5]q'> zh |
+p: pp | Z | zq [A4 C5]q' zq | zq [F4 A4]q' zq | zq [F4 Bb4]q' [E4 Bb4]q' | ~[C4 F4]h. | ze ( C4e F4e A4e F4q ) | ze ( C4e F4e A4e C5q ) | ze ( Db4e G4e Bb4e G4q ) | ze ( C4e F4e A4e F4q ) | ze ( C4e E4e Bb4e E4q ) | ~[C4 F4 A4]h. | Z |
+p2: p | [F2 C3]h. | F2h C3q' | A2q' zq F2q' | Bb2h F2q' | G2q' zh | C2h G2q' | E2q' zq C2q' | F2h C3q' | D2q' zh | G2h C2q' | Db2h Ab2q' | C2q' zq Ab2q' | A1h E2q' | G#1q' zq E2q' | cresc F1h C2q' | A1h F2q' | mp Bb1h F2q | C2h. | C2q'> zh |
+p2: pp | Z | C2q' zh | D2q' zh | G2q' zq C2q' | F2h. | p F2h C3q | A2h F2q | Bb2h F2q | C3h A2q | C2h G2q | F2h C2q | pp [F1 C2]h. |

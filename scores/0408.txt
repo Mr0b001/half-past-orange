@@ -1,0 +1,25 @@
+# idea: a hornpipe is a knot: over, under, round, and three tugs; the child ties the same tune with one loop too many, so its tugs come a beat late, and they hold just as well
+# plan: 0 accordion ties, C major, bass and piano; 8.8 tug, tug, tug; 10.8 once more, showing; 17 undone backwards; 21.2 kalimba begins, over grandad's slow version; 29.5 lost: A flat, bits of rope; 37.7 grandad has taken his hands away; 39.8 the child alone with the bass, the long way round; 46 its own tugs, late; 50.2 grandad tests them; 54.3 it holds
+# tune: dotted, over and under, two arches; a run round the back; and three square tugs
+key C major
+transpose -1
+meter 4/4
+tempo 116
+start 0.5
+hit 50.2 = 25.1
+ped beat
+chords: | C Am | F G7 | F Dm7 | C G7 | C | E7/G# Am | F D7/F# | C/G G7 | C | G7 | C | F | F G7 | C | Ab | Ab | Db | Db6 | G7sus4 | C | F G7 | Am D7 | F G7 | Am | F Fm | C/G G7 | C |
+a: mf | ( C4e. E4s ) G4q' ( A4e. G4s ) E4q' | ( F4e. A4s ) C5q' ( B4e. A4s ) G4q' | ( C5e. B4s A4e. G4s ) ( F4e. A4s G4e. F4s ) | E4q' D4q' C4q'> zq | Z |
+a: mf | ( E4e. G#4s ) B4q' ( C5e. B4s ) A4q' | ( A4e. C5s ) F5q' ( E5e. D5s ) C5q' | ( E5e. D5s C5e. B4s ) ( A4e. C5s B4e. A4s ) | G4q'> zq zh | p ( F4e G4e A4e B4e ) D4q' zq |
+a: p | ( C4q. E4e G4h | A4q. G4e E4h ) | ( F4q. A4e B4q. A4e | G4h. ) zq | Z | Z | Z | Z | Z |
+a: p | Z | Z | Z | Z | Z | mf ( F4e. A4s ) C5q' ( Ab4e. C5s ) F4q' | E4q' D4q' zq ( D4e. B3s | [E3 C4]h. ) zq |
+k: mp | Z | Z | Z | Z | zh ze E4e' G4q' | Z | Z | Z | zh zq E4e' C4e' | Z |
+k: mp | zh zq ( C4e. E4s ) | G4q' ( A4e. G4s ) E4q' zq | ( F4e. A4s ) C5q' ( B4e. A4s ) G4q' | ( C5e. B4s A4e. G4s ) E4q' zq |
+k: p | ( C4e. Eb4s ) Ab4q' zh | zq ( Ab4e. G4s ) Eb4q' zq | ( Db4e. F4s ) Ab4q' zq ze Bb4e' | Ab4e' ze F4e' ze Db4q' zq | ze D4e' ze F4e' zq G4q' |
+k: mf | ( C4e. E4s ) G4q' ( A4e. G4s ) E4q' | ( F4e. A4s ) C5q' ( B4e. A4s ) G4q' | cresc ( C5e. B4s A4e. C5s ) ( D5e. C5s A4e. F#4s ) | ( A4e. C5s A4e. F4s ) ( G4e. B4s G4e. F4s ) | zq E4q'> D4q'> C4q'> | Z | p zq E4q' D4q' C4q' | zq mp C4q' zh |
+p: p | zq [E4 G4]e' ze zq [C4 E4]e' ze | zq [C4 F4]e' ze zq [B3 F4]e' ze | zq [C4 F4]e' ze zq [C4 F4]e' ze | [C4 G4]q' [B3 F4]q' [C4 E4]q'> zq | zq ( G5e. E5s ) C5q' zq | zq [D4 G#4]e' ze zq [C4 A4]e' ze | zq [C4 F4]e' ze zq [C4 F#4]e' ze | zq [C4 G4]e' ze zq [B3 F4]e' ze | [C4 E4]q'> zh. | Z |
+p: pp | ze ( G3e C4e E4e ) zh | ze ( C4e F4e A4e ) zh | ze ( C4e F4e A4e ) zh | zh ze ( E5e C5e G4e ) | ( Eb5h C5h | Bb4q. Ab4e C5h ) | ( Ab4h F4q Ab4q | Bb4q. Ab4e F4h ) | [C4 F4]h. zq |
+p: p | Z | Z | zq [C4 E4]q' zq [C4 F#4]q' | zq [C4 F4]q' zq [B3 F4]q' | [C4 E4]e' ze zh. | zq [C4 F4]q' zq [C4 Ab4]q' | zq [B3 G4]q' [B3 F4]q' zq | zh pp [G4 C5 E5]h |
+p2: p | C2q' zq A2q' zq | F2q' zq G2q' zq | A2q' zq D2q' zq | G2q' G1q' C2q'> zq | C2q' G2q' E2q' G2q' | G#2q' zq A2q' zq | F2q' zq F#2q' zq | G2q' E2q' G2q' G1q' | C2q'> zh. | ( G2e F2e E2e D2e ) B1q' zq |
+p2: pp | C2h. zq | F2h. C3q | F2h G2h | C2h G2h | [Ab1 Eb2]w | Ab2h Eb2h | [Db2 Ab2]w | Bb1h F2h | G1h. zq |
+p2: p | C2q' zq A1q' zq | F2q' zq G2q' zq | A2q' zq D2q' zq | F2q' C2q' G2q' G1q' | A1e' ze zh. | F2q' zq F2q' zq | G2q' zq G1q' zq | C2q' zq [C2 G2]h |

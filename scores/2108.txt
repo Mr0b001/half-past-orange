@@ -1,0 +1,20 @@
+# idea: the wolf in the book walks on tiptoe in the left hand; the child answers with the same steps upside down; when she falls asleep he takes his boots off and the two halves turn out to be one lullaby
+# plan: 0 wolf alone, low; 5 child; 9.2, 16.4, 23.6 pages turn: every page he is bigger; 24 E minor, he growls, she only peeps; 33 he looks at her: one bar nothing; 35.6 E flat, legato triplets, wolf tune above, child below it; 55 two last tiptoes, crisp
+# tune: a step, a wait, up a third, then two sly syncopated steps to the flat sixth and home; the answer goes down where he goes up
+key C minor
+meter 4/4
+tempo 100
+start 0.4
+hit 9.2 = 5.1
+hit 23.6 = 11.1
+hit 35.6 = 16.1
+chords: | Cm | G7 | Cm | G7 | Fm | Bb7 | Eb | Ab | F#dim7 | B7 | Em | C | F#dim7 | B7 | N | Eb | Bb7/D | Cm7 | Ab | Eb/Bb | Fm7 Bb7 | Ab | Fm G7 | Cm |
+k: mf | zh. zq | zh. zq | G4e' ze ( Eb4q F4e ) B4q' C5e' | D5e' ze ( B4q D4e ) F4q' G4e' | zh. ( G4e Ab4e ) | Bb4q' zh. | G4e' ze ( Eb4q F4e ) D5q' Eb5e' | C5e' ze ( Ab4q Bb4e ) Eb4q' ze |
+k: mp | zh. ( A4e C5e ) | B4q' zh D#4e' F#4e' | p zq. E4e' zq G4q' | zq. E4e' zq C5q' | zh ze A4e' zq | zh ze B4e' zq | pp zq Bb4q' zh |
+k: mf | ( G4q. Eb4e F4q G4q ) | ( Ab4q. F4e D4q Bb3q ) | ( G4q. Eb4e D4q Eb4q ) | ( C4q. Eb4e Ab4h ) | ( G4q. Eb4e F4q Bb4q ) | dim ( Ab4q. G4e F4q D4q ) | p ( Eb4q. C4e ) zh | ( Ab3q. C4e B3q D4q ) | C4q' zq C4q' zq |
+p: p | Z | zh zq [F4 B4]q' | zq [Eb4 G4]q' zh | zq [F4 B4]q' zq [F4 B4]q' | zq [Ab4 C5]q' zq [Ab4 C5]q' | zh. ( D5e F5e ) | zq [G4 Bb4]q' zq [G4 Bb4]q' | zq [Eb5 Ab5]q' zq [Eb5 Ab5]q' | mp zq [Eb4 A4 C5]q' zq [Eb4 A4 C5]q' | zq [D#4 A4]q' [D#4 A4]q' zq |
+p: mp | ze [G4 B4]e' ze [G4 B4]e' zq [G4 B4]q' | ze [G4 C5]e' ze [G4 C5]e' zq [G4 C5]q' | cresc ze [Eb4 A4]e' ze [Eb4 A4]e' ze [Eb4 C5]e' ze [Eb4 C5]e' | f [F#4 A4 D#5]q'> [F#4 A4 D#5]q'> zh | Z |
+p: mp | ( Eb5q. G5e F5q Eb5q ) | ( D5q. F5e Bb5h ) | ( G5q. C6e Bb5q G5q ) | ( Ab5h. F5q ) | ( Eb5q. G5e Bb5q G5q ) | dim ( F5q. C5e Bb4q Ab4q ) | p ( C5q. Eb5e G5q F5e Eb5e ) | ( D5q C5q B4h ) | zq [Eb4 G4]q' [Eb4 G4]q' zq |
+p2: mf | C3e' ze Eb3q' D3e' Ab2q' G2e' | B2e' ze D3q' C3e' Ab2q' G2e' | p C3q' zq G2q' zq | mf B2e' ze D3q' C3e' Ab2q' G2e' | F2e' ze Ab2q' G2e' Db3q' C3e' | Bb2e' ze D3q' C3e' Ab2q' F2e' | p Eb2q' zq Bb2q' zq | Ab2q' zq Eb2q' zq | f [F#2 F#3]e' ze [A2 A3]q' [G2 G3]e' [Eb2 Eb3]q' [D2 D3]e' | [D#2 D#3]e' ze [F#2 F#3]q' [E2 E3]e' [C2 C3]q' [B1 B2]e' |
+p2: f | [E2 E3]e' ze [G2 G3]q' [F#2 F#3]e' [C2 C3]q' [B1 B2]e' | [C2 C3]e' ze [E2 E3]q' [D2 D3]e' [Ab1 Ab2]q' [G1 G2]e' | [F#2 F#3]e' [F#2 F#3]e' [A2 A3]q' [C3 C4]e' [A2 A3]q' [F#2 F#3]e' | [B1 B2]q'> [B1 B2]q'> zh | p zh. Bb2q' |
+p2: p | Eb2e3 Bb2e3 G3e3 Eb3e3 Bb3e3 G3e3 Eb3q Bb2q | D2e3 Bb2e3 F3e3 D3e3 Bb3e3 F3e3 D3q Bb2q | C2e3 G2e3 Eb3e3 C3e3 Bb3e3 G3e3 Eb3q G2q | Ab2e3 Eb3e3 C4e3 Ab3e3 C4e3 Eb3e3 Ab2h | Bb2e3 G3e3 Eb4e3 Bb3e3 Eb4e3 G3e3 Bb2h | F2e3 C3e3 Ab3e3 C3q Bb1e3 F2e3 D3e3 F2q | pp Ab2e3 Eb3e3 C4e3 Eb3e3 C4e3 Eb3e3 Ab2h | F2e3 C3e3 Ab3e3 C3q G2e3 D3e3 B3e3 G2q | p C3e' ze Eb3q' C3q' zq |

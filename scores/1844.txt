@@ -1,0 +1,18 @@
+# idea: he rolls downhill through all the colours that exist, looking for the one between G and G sharp
+# plan: 0 a kick-off alone; 1.5 pizzicato barcarolle, piano rolls under it, one high flute light; 21 he jumps: octaves; 29 cellos bring the long hill; 38 back door: G major where nobody expects it, that is the colour; 48 the first tune, nearly standing; ends on the fifth, the can still in his hand
+# tune: an octave kick from D to D, then swinging down in long-short; later the kick comes off the beat
+key G minor
+meter 6/8
+tempo 90
+start 0.2
+hit 38.6 = 20.1
+chords: | N | Gm | Gm/F | Cm/Eb | D7 | Bb/D | Cm7 | Am7b5 | D7 | Gm | Eb | Cm7 | F7 | Bbmaj7 | Ebmaj7 | Am7b5 | D7 | Cm7 | F7 | G | C/G | G | Eb7 | D7 | Gm | Gm/F | Eb | D7sus4 |
+v: f | ze D4e' D5q.> D4e' | D5q> C5e' Bb4q A4e' | G4q. zq D4e' | Eb5q> D5e' C5q Bb4e' | A4q. zq F4e' | F5q> D5e' Bb4q D5e' | Eb5q> C5e' G4q' Bb4e' | A4e' C5e' Eb5e' D5q C5e' | F#4q. zq. |
+v: f | ze G4e' G5q> zq | ze Eb5e' Bb4e' G4q' ze | ze C5e' C6q> zq | A5e' F5e' Eb5e' C5q' ze | Z | zq. zq D5e' | C5q' A4e' zq. | zq. zq A4e' | Eb5q> D5e' C5q G4e' | A4q' C5e' Eb5q F5e' |
+v: f | [B4 G5]q.> zq D5e' | E5q> D5e' C5q G4e' | [G4 D5]q. zq. | ze Db5e' Db6q> zq | C6e' A5e' F#5e' D5q' ze | mf zq. zq D4e' | D5q> C5e' Bb4q A4e' | G4q' Bb4e' Eb5q. | ze D5e'* C5e' A4q. |
+f: pp | Z | D6h._ | dim D6q. zq. | Z | zq. p A5q. | Bb5h._ | Bb5h. | Z | Z | Z4 | mp ( D6q. C6q Bb5e | G5q. Bb5q. ) | ( Eb6q. D6q C6e | A5h. ) | Z | Z | p B5h._ | ( B5h. | G5q. A5q. | Bb5h. | A5h. ) | Z | pp D6h._ | D6h. | Z |
+p: pp | Z | zq. [Bb3 D4]q. | ze [Bb3 D4]e' zq zq | zq. [C4 Eb4]q. | zq [C4 F#4]e' zq. | zq. [Bb3 D4]q. | ze [Bb3 Eb4]e' ze zq. | zq. [C4 Eb4]q. | zq ( F#4e A4e C5e D5e ) | [Bb3 D4]q' ze zq [Bb3 D4]e' | zq. [Bb3 Eb4]q' ze | [Bb3 Eb4]q' ze zq. | zq [A3 Eb4]e' zq. |
+p: p | ( F4e A4e D5e A4e F4e A4e ) | ( G4e Bb4e D5e Bb4e G4e ) ze | ( A4e C5e Eb5e C5e A4e C5e ) | ( F#4e A4e C5e A4e F#4e ) ze | zq. [Bb3 Eb4]q. | zq [A3 Eb4]e' zq. | mp ( D5e B4e G4e D5e B4e G4e ) | ( E5e C5e G4e E5e C5e G4e ) | ( D5e B4e G4e D4q. ) | p zq. [Db4 G4]q. | zq [C4 F#4]e' zq. | pp zq. [Bb3 D4]q. | Z | zq. [Bb3 Eb4]q. | ~[C4 G4 D5]h. |
+p2: p | Z | G2e D3e Bb3e G3q D3e | F2q. D3q. | Eb2e C3e G3e Eb3q C3e | D2q. A2q. | D2e Bb2e F3e D3q Bb2e | C2q. G2q. | A2e Eb3e C4e A3q Eb3e | D2q. zq. | G2q D3e Bb2q D3e | Eb2q Bb2e G2q Bb2e | C2q G2e Eb3q G2e | F2q C3e A2q. |
+p2: p | Bb1h. | Eb2h. | A1h. | D2h. | C2e G2e Eb3e G2q Eb3e | F2q. C3q. | mp G2e D3e B3e D3q B3e | G2e E3e C4e E3q C4e | G2q. D3q. | Eb2e Bb2e G3e Bb2q G3e | D2q. A2q. | pp G2e D3e Bb3e D3q. | F2h. | Eb2q. Bb2q. | D2h. |
+s: mp | Z13 | ( D3h. | G3q. Bb3q. | C4h. ) | ( A3q. F#3q. ) | ( G3h. | F3q. A3q. ) | mf ( B3h. | C4q. E4q. | D4h. ) | ( Db4h. | C4q. A3q. ) | p Bb3h. | Z3 |

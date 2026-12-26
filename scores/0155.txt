@@ -1,0 +1,24 @@
+# idea: he practises one call into the coats and always cracks on the top note; only when the neighbour has knocked, and he plays it for nobody, as soft as a moth, the top note comes
+# plan: 0 the call, velvet, slow swing; 8 first crack, he clears it away; 16 again, crack; 22 the coats sing it for him: B flat, piano low, he runs through his valves; 33 the climb, louder, cracks for the third time in the grandest place; 41.6 silence, listens; 45.4 three polite knocks; 50 a whisper: the call, and the top note, easy; 55 bow to the moth
+# tune: an upbeat of two and a dotted long note, a lazy fall, and a leap to a top note that breaks
+key D major
+transpose -1
+meter 4/4
+tempo 88
+swing .64
+start 0.4
+hit 41.6 = 16.1
+hit 45.4 = 17.3
+hit 50.0 = 19.1
+chords: | D6 | Bm7 | Em7 | A7 | D6 | G Gm | D/A A7 | Am7 D7 | Bb | Gm7 | Eb | A7sus4 | Bm7 | G G#dim7 | A7 | N | N | N | D6 | Em7 A7 | D6 |
+f: mp | zq ( A4e D5e F#5q. ) E5e' | ( D5e C#5e B4q' ) zh | zq ( B4e E5e G5q. ) F#5e' | ( E5e C#5e Bb4q A4q' ) zq | zq ( A4e D5e F#5e' ) A5e' ( B5g Bb5q'* ) | zh ze ( D5e C#5e Bb4e | A4e' ) ze ( A4e D5e F#5e' ) A5e' ( B5g Bb5q'* ) | Z |
+f: p | zq D5e' F5e' D5e' ze zq | zq ( Bb4e D5e F5e' ) D5e' zq | ze G4e' Bb4e' Eb5e' ( G5e F5e Eb5e' ) ze | zh zq mp ( A4e C#5e | mf D5e' F#5e' ) ze ( D5e F#5e' A5e' ) zq | cresc ( B5q. A5e G5e F5e D5e B4e' ) | f zq ( A4e C#5e E5e' ) G5e' ( B5g Bb5q'>* ) |
+f: pp | Z | Z | Z | zq ( A4e D5e F#5e ) A5e ( D6q_ | D6q. B5e A5q. F#5e | D5q' ) zh. |
+p: p | [F#3 B3]q' zq. [F#3 B3]e' zq | zq [A3 D4]q' zq ( F#4e A4e' ) | [G3 D4]q' zq. [B3 D4]e' zq | zq [G3 C#4]q' ze ( C#4e E4e G4e' ) | [F#3 B3]q' zq. [A3 D4]e' zq | [B3 D4]q' ze ( G4e F4e D4e' ) zq | [A3 D4]q' zq [G3 C#4]e' ze zq | mp ( C4e E4e G4e' ) ze ( F#4e D4e C4q' ) |
+p: mf | zq ( F3e Bb3e D4q. ) C4e' | ( Bb3e A3e G3q' ) zq ( D4e F4e' ) | zq ( G3e C4e Eb4q. ) D4e' | ( D4e B3e A3q' ) ze ( G4e E4e D4e' ) |
+p: p | zq [A3 D4]q' ze [A3 D4]e' [A3 D4]q' | [B3 D4]q' zq [B3 F4]q' [B3 F4]e' [D4 F4]e' | mf [C#4 G4]q' ze [C#4 G4]e' [C#4 G4]q' [C#4 G4]e'> ze |
+p: pp | zh ze ( F5s E5s F5e' ) ze | Z | Z | [F#3 B3]q' zq. [A3 D4]e' zq | [G3 D4]q' zq ze [G3 C#4]e' zq | ze ( F#4e A4e B4e' ) zh |
+b: mp | D2q A2q. A2e F#2q | B1q F#2q B2q A2q | E2q B2q. B2e G2q | A2q E2q C#2q E2q | D2q A2q. A2e F#2q | G2q D2q G2e' ze Bb2q | A2q E2q A1q C#2q | A1q C2e' ze D2q F#2q |
+b: p | Bb1q F2q. F2e D2q | G2q D2q Bb1q D2q | Eb2q Bb2q. G2e Eb2q | A1q E2q A2e' ze G2q | mp B1q F#2q B2q. A2e | G2q D2q G#2q' G#2e' G#2e' | A2q' ze A2e' G2e' E2e' A1e' ze |
+b: mf | Z | zh D2q' D2q' | D2q' zh. | pp D2q zq A2q zq | E2q zq A1q zq | D2q' zh. |
+# heard: a player in a cupboard misses his high note three times, the neighbour knocks three times, and then it comes in a whisper

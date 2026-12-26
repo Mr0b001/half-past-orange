@@ -1,0 +1,21 @@
+# idea: the day says goodbye with the sixth of its lullaby; when the light is out, four notes of tomorrow's sun come up alone, the fifth comes in another voice, and the old sixth is the answer to it
+# plan: 0 cello sings at once over rocking tenths; flute answers from the window; 22 A major, the moth: flute has the tune, cello circles; 33 home, both at once, the highest note, a minor four; 44.8 light out, breath; four notes up, the flute has the fifth; the cello's sixth stays open on F
+# tune: two small steps and a sixth up onto a long note that leans home; each time from a little higher
+key Db major
+meter 4/4
+tempo 88
+start 0.5
+hit 44.8 = 17.1
+rit 1
+chords: | Db | Ebm7 | Ab7 | Db/F | Db | Gb | Ebm7 Ab7 | Db | A | Bm7 | E7 | A Ab7 | Db | Gb Gbm6 | Db/Ab Bb7 | Ebm7 Ab7 | N | N | Gbmaj7 | Db |
+s: mf | ( Ab3e Bb3e F4q. Eb4e Db4q | Eb4q. Bb3e Gb3h ) | ( Ab3e C4e Gb4q. F4e Eb4q | F4q. Db4e Ab3h ) | ( Ab3e Db4e Ab4q. Gb4e F4q | Eb4q. Db4e Bb3q Db4q ) | ( Gb4q. F4e Eb4e C4e Ab3e C4e | Db4h. ) zq |
+s: p | ( E3q A3q C#4h | D4q. B3e F#3h ) | ( G#3q B3q D4q. C#4e | E4q. C#4e C4q Eb4q ) |
+s: mf | ( F4q Db4q F4h | Eb4q. Db4e A3h ) | ( Ab3q F4q. D4e Ab3q | Gb3q Bb3q C4q Gb3q ) | F3e' zq. zh | Z | p zh zq Ab3q_ | mp ( Ab3q F4h. ) |
+f: p | Z | zh ( Bb4e Db5e Gb5q | Eb5h. ) zq | zh ( Ab4e Db5e F5q | Ab5h. ) zq | zh ( Bb4e Db5e F5q | Eb5q ) zq zh | zh zq ( C5e D5e |
+f: mf | A5q. G#5e F#5q E5q | F#5q. D5e B4h ) | ( E5e G#5e B5q. A5e G#5q | A5q. E5e Eb5h ) | cresc ( Ab4e Bb4e F5q. Eb5e Db5q | f Bb5q. Ab5e Gb5q A5q ) | dim ( Ab5q. F5e D5q F5q | Eb5q. Db5e Bb4q C5q ) | p Db5e' zq. zh | Z | pp ( Db5h. ) zq | Z |
+p: p | ze Ab4q F4e zh | zq ( Gb4e Bb4e ) zh | ze Gb4q C5e zh | zq ( Ab4e F4e ) zh | ze F4q Ab4e zq ( Db5e C5e | Bb4q ) zq zh | ze Bb4q Gb4e zq [Gb4 C5]q | ze F4e Ab4e Db5e zh |
+p: pp | ze C#5e E5e A5e zq C#5e E5e | ze D5e F#5e B5e zh | ze D5e G#5e B5e zq D5e E5e | ze C#5e E5e zq. ( Gb4e C5e ) |
+p: p | ze Ab4e Db5q ze Ab4e F5q | ze Bb4e Db5q ze A4e Eb5q | ze Ab4e Db5q ze Ab4e D5q | ze Gb4e Bb4q zq [Gb4 C5]q | [F4 Ab4]e' zq. zq mp Db4q | F4q Ab4q Bb4q zq | pp ~[F4 Bb4]h zh | [Ab3 Db4]h. zq |
+p2: p | Db2q Ab2q F3q Ab2q | Eb2q Bb2q Gb3q Bb2q | Ab1q Eb2e C3e Gb3h | F2q Db3q Ab3q Db3q | Db2q Ab2q F3q Cb3q | Gb2q Db3e Bb3e zq Db3q | Eb2q Bb2q Ab1q Eb2q | Db2h Ab2h |
+p2: p | A1q E2q C#3q E2q | B1q F#2e D3e A2h | E2q B2e G#3e D3h | A1q E2q Ab1q Eb2q |
+p2: mp | Db2q Ab2q F3q Db3q | Gb2h A2q Eb3q | Ab2q F3q Bb1q Ab2q | Eb2q Bb2q Ab1q Eb2q | p Db2e' zq. zh | Z | pp [Gb1 Db2]w | [Db2 Ab2]w |

@@ -1,0 +1,30 @@
+# idea: as long as the arc burns, the boy's wish can be sung; every time it dies the last word of the wish is missing, and it is the welder without his mask, not the star, who sings it to the end
+# plan: 2.05 the arc strikes: glitter, the boy's tune (kalimba), F minor; 9 dead: one low note, black; 11.6 again, grandfather (bassoon) begins it, the boy goes on, grandfather ends; 18 black; 20.6 A flat, together; 27 black, longer; 30.1 the greatest light, D flat, climbing; 37 dead: silence; 38.6 the mask goes up, F major, the tune at last with its end, no sparks at all; 46.5 clapping; 54.6 one spark, and the missing note
+# tune: a wish: short, short, long, up a fourth and up a third; a hop back; and it breaks off one note before home
+key F minor
+meter 2/4
+tempo 100
+start 0.8
+hit 2.05 = 2.1
+hit 9.0 = 8.1
+hit 11.55 = 10.1
+hit 18.0 = 16.1
+hit 20.55 = 18.1
+hit 27.0 = 24.1
+hit 30.1 = 27.1
+hit 37.0 = 33.1
+hit 46.5 = 41.1
+chords: | N | Fm | Fm | Bbm | Bbm | C7 | C7 | N | N | Fm | Fm | Bbm | Db | C7 | C7 | N | N | Ab | Ab | Db | Db | Eb7 | Eb7 | N | N | N | Db | Db | Gb | Gb | C7 | C7 | N | N | F | F | Bb | Gm7 | F/C | C7 | F | Bb | Gm7 C7 | F | Db | C7 | Fm | F |
+k: mf | zq ze C4e' | F4s' F4s' Ab4e ze C5e | ( Ab4e. G4s ) F4e' C4e' | F4s' F4s' Bb4e ze Db5e | ( Bb4e. Ab4s ) F4e' ze | G4s' G4s' C5e ze Bb4e | ( Ab4e. Bb4s ) G4q' | Z | Z | Z | zq p Ab4e' ze | mf F4s' F4s' Bb4e ze Db5e | ( F5e. Db5s ) Ab4e' ze | Z | zq ze E4e' | Z | zq ze Eb4e' |
+k: mf | Ab4s' Ab4s' C5e ze Eb5e | ( C5e. Bb4s ) Ab4e' ze | zq ze F5e' | ( Db5e. C5s ) Ab4e' ze | G4s' G4s' Bb4e ze Db5e | ( C5e. Db5s ) Bb4q' | Z | Z | p zq ze Db4e' | mf F4s' F4s' Ab4e ze Db5e | ( F5e. Eb5s ) Db5e' Ab4e' | Bb4s' Bb4s' Db5e ze Gb5e | ( Db5e. Bb4s ) Gb4e' ze | cresc G4s' G4s' C5e ze E5e | ( Db5e. E5s ) G5q' |
+k: mp | Z | Z | Z | Z | Z | Z | Z | Z | C5s' C5s' A4e' ze C5e' | D5e' Bb4e' zq | zq ze Bb4e' | A4s' A4s' F4e' ze A4e' | Ab4s' Ab4s' F4e' zq | p zq ze Bb4e' | Ab4e' ze zq | Z |
+r: mf | Z | Z | Z | Z | zq p ze Db3e' | C3e' ze zq | Z | C2q' zq | mf zq ze C3e' | F3s' F3s' Ab3e ze C4e | ( Eb4e. C4s ) Ab3e' ze | Z | zq ze F3e' | G3s' G3s' C4e ze Bb3e | ( Ab3e. Bb3s ) G3q' | p C2q' zq | Z |
+r: mf | Z | zq ze Ab2e' | Db3s' Db3s' F3e ze Ab3e | F3e' ze zq | Z | zq ze G2e' | p Eb2q' zq | Z | Z | Z | zq ze Ab2e' | mf Bb2e' ze Gb2e' ze | Bb2e' ze ze Bb2e' | C3e' ze E3e' ze | G3e' Bb3e' C4q' |
+r: mf | Z | p zq ze C3e' | mf ( F3s G3s A3e_ A3e ) C4e | ( A3e. G3s F3e ) C3e' | ( F3s G3s Bb3e_ Bb3e ) D4e | ( Bb3e. A3s G3e ) D3e' | ( A3s Bb3s C4e_ C4e ) A3e | ( G3e. A3s Bb3e G3e | F3q' ) zq | mp zq F2e' Bb2e' | G2e' ze C3e' ze | F2q' zq | Z | p zq ze G3e' | F3e' ze zq | Z |
+p: mp | Z | C7s'> Ab6s' F6s' C6s' zq | Z | zq Bb6s' F6s' Db6e' | ze Bb5e' zq | C7s'> Bb6s' G6s' E6s' zq | zq C6e' ze | Z | Z | C7s'> Ab6s' F6s' C6s' zq | Z | Z | zq Ab6s' F6s' Db6e' | C7s'> G6s' E6s' C6s' zq | ze C6e' zq | Z | Z |
+p: mp | Eb7s'> C7s' Ab6s' Eb6s' zq | Z | F7s'> Db7s' Ab6s' F6s' zq | ze Db6e' zq | Eb7s'> Db7s' Bb6s' G6s' zq | zq Bb6s' G6s' Eb6s' Db6s' | Z | Z | Z | mf F7s'> Db7s' Ab6s' F6s' zq | ze Ab6s' F6s' Db6s' Ab5s' F5e' | Gb7s'> Db7s' Bb6s' Gb6s' zq | ze Bb6s' Gb6s' Db6s' Bb5s' Gb5e' | G7s'> E7s' C7s' G6s' zs Bb6s' G6s' E6s' | C6s' E6s' G6s' Bb6s' C7q' |
+p: p | Z | Z | ze [A3 C4]e' ze [A3 C4]e' | ze [A3 F4]e' zq | ze [Bb3 D4]e' ze [Bb3 F4]e' | ze [Bb3 D4]e' zq | ze [C4 F4]e' ze [C4 F4]e' | ze [Bb3 E4]e' ze [Bb3 E4]e' | mp ze [A4 F5]e' zs [A4 F5]s' [A4 F5]e' | ze [Bb4 F5]e' ze [Bb4 F5]e' | ze [Bb4 D5]e' zs [Bb4 E5]s' [Bb4 E5]e' | ze [A4 F5]e' zq | p ze [Ab4 Db5]e' ze [Ab4 Db5]e' | ze [Bb4 E5]e' zq | pp C7s' Ab6s' F6s' C6s' zq | p ~[A3 C4 F4]h |
+p2: p | Z | F2e' ze C3e' ze | F2e' C3e' ze Ab2e' | Bb2e' ze F2e' ze | Bb2e' ze zq | C3e' ze G2e' ze | C3e' ze E2e' ze | [C1 C2]h | Z | F2e' ze C3e' ze | C3e' ze zq | Bb2e' ze F2e' ze | Db3e' ze Ab2e' ze | C3e' ze G2e' ze | E2e' ze zq | [C1 C2]h | Z |
+p2: p | Ab2e' ze Eb3e' ze | Ab2e' ze zq | Db3e' ze Ab2e' ze | Db2e' ze Ab2e' ze | Eb3e' Bb2e' ze G2e' | Eb2e' ze Bb2e' ze | [Eb1 Eb2]h | Z | Z | mf Db2e' Ab2e' Db3e' ze | F2e' Ab2e' ze Db3e' | Gb2e' Db3e' Gb3e' ze | Bb2e' Gb2e' ze Db3e' | C3e' G2e' E2e' G2e' | C2e' E2e' [C2 C3]q' |
+p2: p | Z | Z | F2q C3e' ze | F2q ze C3e' | Bb2q F2e' ze | G2q ze D3e' | C3q A2e' ze | C3e' ze C2e' ze | mp F2e' ze C3e' ze | Bb2e' ze F2e' ze | G2e' ze C3e' ze | F2e' ze C2e' ze | p Db2e' ze Ab2e' ze | C2e' ze zq | Z | [F1 C2]h |
+# heard: a blinding light goes on and off, and the tune is cut each time, until a human voice finishes it in the dark

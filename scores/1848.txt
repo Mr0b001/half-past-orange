@@ -1,0 +1,35 @@
+# idea: in this waltz the clock always knows the last word of the flute one beat too soon; put right, it is too shy and says it one beat too late; only at the very end it hits the empty beat that Lev has kept for it
+# plan: 0 Lev ticks twice and leaves a hole; 3 station waltz, F major, flute, the bell always ahead; 25 rush, the bell far in front; 30 everything stops, the bell slides back in half steps, blushing; 32.7 D flat: the bassoon forgives, half the notes, bell late; 43.4 F again, in tenths, together; 53 tick, tick, and the bell in the hole
+# tune: a long lean, a quick turn and a drop of a third; next line leaps a step higher
+key F major
+meter 3/4
+tempo 134
+start 0.5
+hit 30.0 = 23.1
+rit 2
+chords: | F | C7 | F | Bb | Gm7 | C7 | Bb | F/A | G7 | C7 | F | Bb | A7 | Dm | Gm7 | Dm/F | C7 | F | Dm | Gm | Bdim7 | C7 | N | Ab7 | Db | Gb | Ebm7 | Ab7 | Gb | Db/F | G7 | C7 | F | Bb | Gm7 | C7 | Bbm | F/C | C7 | F | N | F |
+f: mf | Z | zh C5q' | ( A5q. G5e F5q ) | ( D5h C5q' ) | ( Bb5q. A5e G5q ) | E5q' zh | ( D5q E5q F5q | C6h> A5q ) | ( G5q. A5e B5q | C6q' ) zq C5q' |
+f: mf | ( A5q. G5e F5q ) | ( D5h F5q' ) | ( C#5q. E5e A5q | F5h ) D5q' | ( Bb5q. A5e G5q ) | F5q' A5q' D5q' | ( G5q. E5e ) C5q' | F5q' zh |
+f: mf | cresc ( D5e E5e F5q' ) A5q' | ( G5e A5e Bb5q' ) D5q' | ( G#5e A5e B5q' ) F5q' | f ( C6e Bb5e G5e E5e ) C5q' | Z | Z |
+f: pp | Z4 | zh ( Ab5q | F5h Db5q ) | Z | zh p C5q' |
+f: mf | ( A5q. G5e F5q ) | ( D5h C5q' ) | ( Bb5q. A5e G5q ) | E5q' zh | mp ( F5q G5q Bb5q | C6h A5q ) | dim ( G5q. A5e Bb5q | A5q' ) zh | Z | Z |
+r: mp | F3q' C3q' zq | F3q' C3q' zq | Z | zq ( F3e G3e A3q' ) | Z | zq ( C3e E3e G3q' ) | Z4 |
+r: mp | zh C3q' | ( Bb2q. D3e F3q' ) | Z | zq ( A2e C#3e D3q' ) | Z | Z | ( E3q G3q ) Bb3q' | A3q' zh |
+r: mf | cresc zq ( D3e E3e F3q' ) | zq ( G3e A3e Bb3q' ) | zq ( G#3e A3e B3q' ) | f C4q' C3q' zq | Z | pp zh Ab3q |
+r: mp | ( F4q. Eb4e Db4q ) | ( Bb3h Ab3q' ) | ( Db4q. C4e Bb3q ) | Gb3q' zh | ( Bb3q C4q Db4q | F4h Db4q' ) | ( D4q. B3e G3q ) | ( C4q Bb3e G3e ) E3q' |
+r: mp | ( F4q. E4e D4q ) | ( Bb3h A3q' ) | ( G4q. F4e Bb3q ) | C4q' ( E3e G3e Bb3q' ) | ( Db4q Bb3q F3q | A3h C4q ) | dim ( Bb3q. C4e E4q | F4q' ) zh | p C3q' C3q' zq | F2q' zh |
+g: p | Z | Z | zh D6q' | Z | zh E6q' | Z | zh C7q' | Z | zh C7q' | Z | zh D6q' | Z | zh F6q' | Z | Z | zh C6q' | zh F6q' | Z |
+g: p | A6q' zh | Bb6q' zh | B6q' zq B6q' | C7q' C7q' C7q' | pp zq C7q B6q | Bb6h zq |
+g: pp | Z | zq Bb6q zq | Z | zq Gb6q zq | Z | zq F6q zq | Z3 |
+g: p | D6q' zh | Z | E6q' zh | Z | C6q' zh | Z | F6q' zh | zh pp C7q | Z |
+p: p | zh A4q' | zh Bb4q' | zq [C4 F4]q' zq | zq [D4 F4]q' D4q' | ze ( D4e F4e Bb4e ) zq | mp zq ( E5e G5e Bb5e G5e ) | p zq [D4 F4]q' [D4 G4]q' | zh [C4 F4]q' | ze ( D4e F4e B4e ) zq | mp zq G5e' E5e' C5q' |
+p: p | zq [C4 F4]q' zq | zq [D4 F4]q' D4q' | zq [C#4 G4]q' zq | mp zq ( F4e A4e D5e F5e ) | p zq [D4 F4]q' zq | zq [D4 F4]q' zq | zq [E4 Bb4]q' zq | mp ze ( C5e F5e A5e ) zq |
+p: mp | cresc zq [F4 A4]q' zq | zq [G4 Bb4]q' zq | [F4 G#4]q' zq [F4 G#4]q' | f [E4 Bb4]q' [E4 Bb4]q' zq | Z | pp zq [C4 Gb4]h |
+p: pp | ze ( Ab4e Db5e F5e Ab5q ) | zq ( Db5e Gb5e Bb5q ) | ze ( Gb4e Bb4e Eb5e Db5q ) | zq [C5 Eb5]q zq | ze ( Gb4e Bb4e Db5e Gb5q ) | zq ( Ab4e Db5e ) zq | [F4 B4]h zq | zq [E4 Bb4]q' zq |
+p: p | zq C5q' [C5 F5]q' | zh ( F5e D5e ) | zq [D4 F4]q' zq | mp zq ( G5e E5e ) C5q' | p zq F4q zq | zq [F4 A4]q' zq | zq [E4 G4]q' zq | [A4 C5]q' zh | Z | ~[A3 C4 F4]h zq |
+p2: mp | F2q' zh | C2q' zh | F2h C3q' | Bb1h zq | G2h D3q' | C2h zq | Bb1h F2q' | A1h zq | G1h D2q' | C2q' zh |
+p2: mp | F2h zq | Bb1h F2q' | A1h zq | D2h A2q' | G2h zq | F2h zq | C2h G2q' | F2q' zh |
+p2: mp | cresc D2q' A2q' zq | G1q' D2q' zq | B1q' F2q' zq | f C2q' G1q' C2q' | Z | pp Ab1h. |
+p2: pp | Db2h Ab2q | Gb1h. | Eb2h Bb2q | Ab1h zq | Gb1h Db2q | F1h. | G1h G2q | C2h zq |
+p2: mp | F2h C3q' | Bb1h zq | G1h D2q' | C2q' zh | Bb1h F2q | C2h. | C2h G1q | F1q' zh | Z | F1h zq |
+# heard: a hall in waltz time with a bell that is always early; it is told so, turns shy, and is on time for the last tick

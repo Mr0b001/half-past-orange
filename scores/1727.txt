@@ -1,0 +1,24 @@
+# idea: marble may not move, so it holds one bare fifth and one note; the pigeon dances on it as on a table; when the orange has fallen, five notes tumble that were five notes up, and the stone tries the pigeon's dance with one finger
+# plan: 0 stone: a slow sarabande of bare fifths in F, bassoon on one note; 7 a twitch; 9.2 the pigeon lands, flute, a small habanera of hops on the stone's bars; 18 it weighs more and more, the chords sink E flat, D flat, C; 27.4 the orange: a fall over two octaves, it bounces, quicker and quicker, rolls off; 32 the fingers bend, the bassoon has the pigeon's dance, tender, A flat; 38.8 a tourist: stone again, nobody moved; 41.6 the orange rolls a last bit; 44 the dance on in whispers, F; 53 bare fifth; the bassoon's note goes up one step
+# tune: hop-hop and a long stand on one leg, a nod down, a nod up; the stone's answer is one note, again and again
+key F lydian
+meter 3/4
+tempo 74
+start 0.6
+hit 9.2 = 4.3
+hit 27.4 = 12.1
+hit 38.8 = 17.1
+chords: | F5 | G/F | F5 | F | F | G/F | Dm7 | Eb | Eb6 | Db | C7sus4 | N | N | Ab | Fm7 | Db | F5 | F5 | F | G/F | Am7 | Bbm6 C7 | F | F5 |
+p: p | ~[F3 C4]q [F3 C4]h | ~[F3 B3]q [G3 B3]h | ~[F3 C4]q [F3 C4]h | mp ~[F3 C4]q [F3 A3]h | zq [A3 C4]q. ze | zq [B3 D4]q. ze | zq [A3 C4]q ( F4e D4e ) | zq [G3 Bb3]q. ze | zq [G3 C4]q ( Eb4e C4e ) | zq [F3 Ab3]q. ze | zq [F3 Bb3]q cresc [G3 Bb3]q |
+p: f | ( C7s A6s G6s E6s C6s A5s G5s E5s C5e' ) ze | mp C5e' ze C5e' zs C5s' zs C5t' zt C5t' zt B4t' zt | p ze ( Eb4e Ab4e C5e Ab4e ) ze | ze ( Eb4e Ab4e C5e ) zq | ze ( F4e Ab4e Db5e Cb5e Ab4e ) |
+p: p | ~[F3 C4]q [F3 C4]h | Z | pp ze ( C4e F4e A4e C5e ) ze | ze ( D4e G4e B4e ) zq | ze ( C4e E4e G4e C5e ) ze | ze ( Db4e F4e G4e ) [E4 Bb4]q | ze ( C4e F4e A4e E5q ) | ~[F3 C4]q [F3 C4]h |
+p2: p | [F1 F2]h. | F2h. | [F1 F2]h. | F2h. | F2q. C3e F2q | F2q. D3e B2q | D2q. A2e D3q | Eb2q. Bb2e G2q | Eb2q. C3e Bb2q | Db2q. Ab2e F2q | C2q. G2e C3q |
+p2: mf | C2q' zh | zq p G2e' ze zs G2s' ze | Ab2q. Eb3e C3q | F2q. C3e Ab2q | Db2q. Ab2e F2q |
+p2: p | [F1 F2]h. | Z | pp F2q. C3e A2q | F2q. D3e B2q | E2q. C3e G2q | Bb1q. F2e C2q | F2q. C3e A2q | [F1 F2]h. |
+r: mp | zq C3q. C3e' | zq C3q. C3e' | zq C3q' ( C3s Db3s C3e' ) | zq C3q. ze | Z | zq zq C3q' | C3e' zq. zq | Z | zq C3q' zq | zq zq C3q' | Z | Z | zh ( C3e Eb3e |
+r: mf | Ab3s' Bb3s' C4q. Bb3s C4s Eb4e' | Ab3s' G3s' C4q. Bb3e Ab3e' | F3s' Ab3s' Db4q Cb4e Ab3e' ) ze | p zq C3q. C3e' | zq C3q' zq | pp C3q ( A3s G3s ) E3e' zq |
+r: p | B3s' A3s' G3q. F3e' ze | zq E3s' G3s' C4q G3e' | Db4q ( Bb3e G3e ) E3q' | F3q. ze C3e' C3e' | zq C3e D3q. |
+f: mf | Z3 | zh ( C5s' D5s' E5e' ) | F5s' G5s' ( A5q. G5s A5s ) C6e' | B5s' A5s' ( G5q. F5e E5e' ) | F5s' E5s' ( D5q ) ze ( A5e C6e' ) | Bb5s' C6s' ( D6q. C6s Bb5s ) G5e' | F5s' Eb5s' ( C5q ) ze ( G5e Bb5e' ) | Ab5s' Bb5s' ( C6q. Bb5s Ab5s ) F5e' | ( G5s A5s Bb5s C6s D6e' ) ze zq |
+f: mp | Z | Z | Z | zh ze ( Eb5s F5s | Ab5q' ) zh | Z | Z |
+f: p | F5s' G5s' ( A5q. G5s A5s ) C6e' | zq ze ( D5e B4e G4e' ) | E5s' F5s' ( G5q. F5s E5s ) C5e' | Db5q ( G5q. Bb5e | A5h' ) zq | Z |
+# heard: cold stone, somebody small dancing on it, a round thing that falls and bounces away, and the stone humming the dance when nobody looks

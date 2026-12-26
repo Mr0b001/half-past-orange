@@ -1,0 +1,16 @@
+# idea: rubbing is a tune: two notes, there and back, there and back; he plays it for the two who never get any
+# plan: 0 a small hand jumps up to the lucky nose, kalimba; 5 slow foxtrot, the cloth goes to and fro; 23 a proud middle part for the famous one; 30.6 the cloth changes hands: D flat, the same tune low and warm; 47 all three together; 51 he smiles, a minor fourth; 55 the small hand again, on the other nose
+# tune: four quick notes rock between two neighbours, two steps up, a long shining one
+key F major
+meter 4/4
+tempo 108
+start 0.5
+hit 30.6 = 15.1
+hit 51.3 = 24.1
+chords: | N | N | F | Dm | Gm7 | C7 | F/A | Bb | F/C C7 | F | Bb | A7 | Dm | G7 C7 | Db | Bbm | Ebm7 | Ab7 | Db/F | Gb | C7 | C7 | F | Bbm/Db | F/C C7 | F |
+k: mf | ( C4e F4e A4q' ) zh | Z7 | Z | zh ( C4e F4e A4q' ) | Z3 | Z8 | zh p ( G4e Bb4e C5q' ) | Z3 | mf ( C4e F4e A4q' ) zh |
+p: mf | Z | zh ( C5e F5e A5q' ) | ( A4e G4e A4e G4e A4q C5q | D5h. ) zq | ( Bb4e A4e Bb4e A4e Bb4q D5q | E5h. ) zq | ( F5e E5e F5e E5e F5q A5q | G5q. F5e D5h ) | ( C5q A4q G4q. A4e | F4h ) zh | ( D5q. Bb4e F5h | E5q. C#5e G5h ) | ( F5q. E5e D5q A4q | B4q D5q ) [E4 Bb4]q' zq |
+p: mp | ( F4e Eb4e F4e Eb4e F4q Ab4q | Bb4h. ) zq | ( Gb4e F4e Gb4e F4e Gb4q Bb4q | C5h. ) zq | cresc ( Db5e C5e Db5e C5e Db5q F5q | mf Eb5q. Db5e Bb4h ) | ( Bb4q G4q E4q G4q | C5h ) zh | ( A5e G5e A5e G5e A5q C6q | Db6h Bb5h ) | p ( C5q A4q G4q. A4e | F4q' ) zq zh |
+p2: p | Z2 | F2q [A3 C4]q' zq [A3 C4]q' | D2q ( A2q F3q A3q ) | G2q [Bb3 D4]q' zq [Bb3 D4]q' | C2q ( G2q E3q Bb3q ) | A2q [C4 F4]q' zq [C4 F4]q' | Bb2q ( F3q D4h ) | C3q [A3 C4]q' zq [Bb3 E4]q' | F2q [A3 C4]q' zh | Bb2q [F3 Bb3]q' [D3 F3 Bb3]q' zq | A2q [G3 C#4]q' [E3 G3 C#4]q' zq | D2q [F3 A3]q' D3q [F3 A3]q' | G2q [F3 B3]q' C3q' zq |
+p2: pp | Db2e Ab2e F3e Ab3e F3e Ab2e zq | Bb1e F2e Db3e F3e Db3e F2e zq | Eb2e Bb2e Gb3e Bb3e Gb3e Bb2e zq | Ab1e Eb2e C3e Gb3e C3e Eb2e zq | F2q [Ab3 Db4]q' zq [Ab3 Db4]q' | Gb2q ( Db3q Bb3h ) | p C2q [E3 Bb3]q' zq [E3 Bb3]q' | C2q [E3 Bb3]q' zh | mp F2q [A3 C4 F4]q' zq [A3 C4 F4]q' | [Db3 Bb3 F4]h zh | p C3q [A3 F4]q' zq [Bb3 E4]q' | [F2 C3]q' zq zh |
+b: mp | Z2 | F2h C2h | D2h A1h | G1h D2h | C2h E2q G2q | A2h F2h | Bb1h F2h | C2h C2q C2q | F1q C2q F2q' zq | Bb1q. F2e Bb2q F2q | A1q. E2e A2q E2q | D2h F2q D2q | G1h C2q' zq | Z4 | F1h Ab1h | Gb1h Db2h | C2h G1h | C2q' zq C2q D2q | F2h C2q A1q | Db2h zh | C2h C2h | F1q'> zq zh |

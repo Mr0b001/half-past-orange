@@ -1,0 +1,32 @@
+# idea: one ship, one jig, three tables: silver spoon (flute), tin spoon (piano), ladle (bassoon); the long note is the plate that slides away over the bar line, and everybody reaches after it
+# plan: 0 first class, flute, B flat; 9 second class, piano, G minor; 18 the crew: bassoon, F; 25.5 the captain does not sway: D flat, a stiff hymn in the tenor while the floor tilts; 34 big seas: flute and bassoon throw the plate to each other, higher each time, at last both at once; 50 calm soup, the tune in tenths; the ladle has the last word
+# tune: three quick notes up, a long one that slides over the bar line, three down and a stop
+key Bb major
+meter 6/8
+tempo 124
+start 0.5
+hit 34.0 = 24.1
+hit 50.0 = 35.1
+chords: | Bb6 | Bb6 | Cm6 | F13 | Bb Eb | F7 Bb | Gm | Gm | Am7b5 | D7 | Gm Cm | D7 Gm | F6 | F6 | Gm6 | C7 | F Bb | Db | Gb/Db | Ab7/Db | Db | Ebm7 | F7 | Bb6 | Bb6 | Cm6 | Cm6 | Db6 | Db6 | Ebm6 | Ebm6 | Gb | Cm7b5 | F7 | Bb6 | Bb6 | Cm7 F7 | Gb | Bb |
+f: mf | ( F4e Bb4e D5e G5q._ | G5e F5e D5e C5q' ) ze | ( G4e C5e Eb5e A5q._ | A5e G5e Eb5e D5q' ) ze | ( F5e D5e Bb4e ) ( G5e Eb5e C5e ) | A4q' C5e' Bb4q' ze |
+f: p | Z | zq. zq D5e' | C5q' ze zq. | zq. zq A4e' | zq. ( G5e Eb5e C5e ) | F#5q' D5e' G5q' ze |
+f: p | Z | zq. zq ( C5e | D5q. ) zq. | zq. zq ( E5e | F5q ) A5e' ( G5e F5e D5e ) | Z4 | zq. p ( Gb5q Eb5e | C5q. A4q. ) |
+f: f | ( F4e Bb4e D5e G5q._ | G5e F5e D5e ) zq. | Z | zq. ( Ab4e Db5e F5e | Bb5q. ) zq. | zq. ( Bb4e Eb5e Gb5e | C6q._ C6e Bb5e Gb5e ) | ( Eb5e Gb5e Bb5e C6q._ | C6e Bb5e Gb5e Db5q ) Gb5e' | ( Eb5e Gb5e Eb5e C5q. ) | dim ( A4q C5e Eb5q. ) |
+f: mp | ( F4e Bb4e D5e G5q._ | G5e F5e D5e Bb4q ) ze | ( G5q Eb5e C5q A4e | Bb4h. ) | zq. zq. |
+r: mp | Z | zq. zq F3e' | Eb3e' zq zq. | zq. zq A3e' | Bb3q' zq. ze | zq. zq D3e' |
+r: mp | Z2 | zq. ( C3e Eb3e A3e | F#3q. ) zq. | Z2 |
+r: mf | ( C3e F3e A3e D4q._ | D4e C4e A3e G3q' ) ze | ( D3e G3e Bb3e E4q._ | E4e D4e Bb3e G3q' ) ze | ( A3e F3e C3e ) ( D3e E3e F3e | Ab3q' ) ze zq. | Z | p ( Db3h._ | Db3h. ) | Z | cresc zq. ( F3e A3e C4e |
+r: f | D4q. ) zq. | zq. ( G3e C4e Eb4e | A3q. ) ( G3e C4e Eb4e_ | Eb4q. Db4e Bb3e Ab3e ) | zq. ( F3e Bb3e Db4e_ | Db4e C4e Bb3e ) zq. | ( Bb2e Eb3e Gb3e C4q. ) | ( C4e Bb3e Gb3e Db3q. ) | ( Bb2e Db3e Gb3e Bb3q. ) | ( Gb3e Eb3e C3e Gb2q. ) | dim F2q. ( A2q. |
+r: mp | Bb2q. Bb3q._ | Bb3e A3e F3e D3q ) ze | ( Eb3q C3e A2q Eb3e ) | ( Db3e Gb3e Bb3e Eb4q. | mf D4e' ) D3e' F3e' Bb2q'> ze |
+p: p | zq. D4q' ze | Z | zq. Eb4q' ze | zq A3e' zq. | D4q' ze Eb4q' ze | Eb4q' ze D4q' ze |
+p: mf | ( D4e G4e Bb4e Eb5q._ | Eb5e D5e Bb4e A4q' ) ze | ( Eb4e A4e C5e F#5q.*_ | F#5e Eb5e C5e A4q' ) ze | ( Bb4e G4e D4e ) ( Eb5e C5e G4e ) | F#4q' A4e' G4q' ze |
+p: p | zq. A4q' ze | Z | zq. Bb4q' ze | Z | A4q' ze Bb4q' ze |
+p: mp | ( F4q. Ab4q. | Bb4q. Gb4q Ab4e | C5q. Bb4q Ab4e | F4h. ) | ( Gb4q. Bb4q Db5e | cresc C5q. Eb5q. ) |
+p: mf | [D4 Bb4]q'> ze zq. | Z | [A4 C5]q'> ze zq. | Z | [Ab4 Db5]q'> ze zq. | Z | [Gb4 Eb5]q'> ze zq. | zq. [Gb4 C5]q' ze | Z | Z | dim zq. ( C4e Eb4e A4e ) |
+p: p | zq. F4q' ze | Z | G4q' ze A4q' ze | ~[Gb4 Bb4 Db5]h. | zq. [F4 Bb4 D5]q' ze |
+p2: p | Bb2q F3e D3q. | Bb2q. D3q. | C3q G3e Eb3q. | F2q. Eb3q. | D3q' ze zq. | F2q' ze Bb2q' ze |
+p2: p | G2q D3e Bb2q. | G2q. Bb2q. | A2q Eb3e C3q. | D2h. | G2q' ze C3q' ze | D3q' ze G2q' ze |
+p2: p | F2q. A2q. | F2q. A2q. | G2q D3e Bb2q. | C3q. C2q. | F2q' ze Bb2q' ze |
+p2: pp | Db2e Ab2q F3q. | Db2e Bb2q Gb3q. | Db2e Ab2e Gb3e C4q. | Db2e Ab2q F3q. | Eb2e Bb2e Gb3e Db4q. | cresc F2e C3e A3e Eb4q A3e |
+p2: mf | Bb1q'> ze zq. | D2q' ze zq. | C2q'> ze zq. | A1q' ze zq. | Db2q'> ze zq. | F2q' ze zq. | Eb2q'> ze zq. | C2q. Eb2q. | Gb1q. Db2q. | C2q. Gb2q. | F2q. F1q. |
+p2: p | Bb1q F2e D3q. | Bb1q. D3q. | C2q' ze F2q' ze | ~[Gb2 Db3]h. | Z |

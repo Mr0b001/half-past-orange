@@ -1,0 +1,24 @@
+# idea: statues' footsteps: he walks in heavy minor, behind his back they dance his own three notes as a cakewalk; when he turns, one of them is late
+# plan: 0 the bass is Pylyp and has the tune, the violin already twitches; 19.5 behind his back: A major, violin cakewalk; 33 he looks: a G major nobody expected, then nothing; 37 with the cap he plays their step himself, in the bass; 44.3 he goes, both tunes at once
+# tune: one heavy step, a hole, a small turn from the fifth; theirs: two steps, a skip, a landing
+key F# minor
+meter 4/4
+tempo 104
+start 0.6
+hit 19.5 = 9.1
+hit 33.0 = 15.1
+hit 44.3 = 20.1
+ped beat
+chords: | F#m | C#7/E# | F#m | Bm G#m7b5 | A | Bm | G#m7b5 | C#7 | A | F#7/A# | Bm7 | E7 | C#7/G# | F#m7 B7 | G | N | A | Bm7 | C#7 | F#m | C#7/E# | F#m | Bm C#7 | F#m | Dmaj7 |
+b: f | F#2q'> zq ( C#3e A2e ) F#2q' | E#2q' C#2q' zh | F#2q'> zq ( C#3e D3e ) C#3q' | ( B2q. A2e ) G#2q' zq | A2q'> zq ( E3e C#3e ) A2q' | ( B2q. C#3e ) D3q' zq | G#2q'> zq ( D3e B2e ) G#2q' | ( C#2q. E#2e ) G#2q' C#2q' |
+b: mp | A1q' E2q' A1q' E2q' | A#1q' F#2q' C#2q' zq | B1q' F#2q' B1q' F#2q' | E2q' B1q' E2q' zq | G#1q' C#2q' G#1q' C#2q' | F#1q' C#2q' B1q' D#2q' | G1h zh | Z |
+b: mf | E3e' A2e' ze C#3e' E3q' zq | D3e' B2e' ze D3e' F#3q' zq | ( E#2e G#2e ) C#3q' zq C#2q' |
+b: f | F#2q'> zq ( C#3e A2e ) F#2q' | E#2q'> zq ( G#2e B2e ) C#3q' | F#2q'> zq ( C#3e D3e ) C#3q' | ( B2q. A2e ) G#2q' C#3q' | F#2q'> zq C#2e' E#2e' F#2q' | D2h zh |
+v: mp | Z | zh ze C#5s' E#5s' G#5e' E#5e' | Z | zh ze B4s' D5s' F#5e' D5e' | Z | zh ze D5s' F#5s' B5e' F#5e' | Z | zh ze E#5e' G#5e' B4e' |
+v: f | E5e' A4e' ze C#5e' E5q' F#5e' E5e' | C#5e' A#4e' ze C#5e' E5q' zq | D5e' B4e' ze D5e' F#5q' G#5e' F#5e' | E5e' D5e' ze B4e' G#4q' E5e' F#5e' | G#5e' E#5e' ze C#5e' G#5q'> zq | A5e' F#5e' ze C#5e' D#5e' F#5e' A5q'> | p zq. A5e' zh | Z |
+v: p | Z | zh zq D5e' F#5e' | zh E#5e' G#5e' zq |
+v: mf | C#5e' F#4e' ze A4e' C#5q' D5e' C#5e' | B4e' G#4e' ze B4e' E#5q' zq | A5e' F#5e' ze C#5e' F#5q' G#5e' A5e' | F#5e' D5e' ze B4e' E#5q' C#5q' | F#5q'> zh. | p ze C#5e' F#4q' zh |
+p: p | zq [A3 C#4 F#4]q' zq [A3 C#4]q' | zq [B3 C#4 E#4]q' zh | zq [A3 C#4 F#4]q' zq [A3 C#4]q' | zq [B3 D4 F#4]q' zh | zq [A3 C#4 E4]q' zq [A3 C#4 E4]q' | zq [B3 D4 F#4]q' zh | zq [B3 D4 F#4]q' zq [B3 D4]q' | zq [B3 E#4 G#4]q' [B3 E#4 G#4]q' zq |
+p: p | ze [C#4 E4]e' ze [C#4 E4]e' ze [C#4 E4]e' zq | ze [C#4 E4]e' zq ze [C#4 E4]e' ze [C#4 E4]e' | ze [D4 F#4]e' ze [D4 F#4]e' ze [D4 F#4]e' zq | ze [D4 G#4]e' zq ze [D4 G#4]e' ze [D4 G#4]e' | ze [B3 E#4]e' ze [B3 E#4]e' ze [B3 E#4]e' zq | zq [A3 E4]q' [A3 D#4]q' zq | ~[D3 B3 D4 G4]w | Z |
+p: p | zq [C#4 E4]q' zq [C#4 E4]q' | zq [D4 F#4]q' zq [D4 F#4]q' | zq [B3 E#4]q' zh |
+p: p | zq [A3 C#4 F#4]q' zq [A3 C#4 F#4]q' | zq [B3 C#4 E#4]q' zq [B3 C#4]q' | zq [A3 C#4 F#4]q' zq [A3 C#4 F#4]q' | zq [B3 D4 F#4]q' [B3 E#4]q' [B3 E#4]q' | [A3 C#4 F#4]q' zh. | ~[A3 C#4 F#4]w |

@@ -1,0 +1,28 @@
+# idea: a tango for two who do not know that they are dancing together: each pulls the tune to his own end, and it gets two octaves too long before somebody sees who is holding the other half
+# plan: 0 night, a lazy tango, the bassoon has the first line, the flute thinks the second is his own; 7 and 9 nibbles; 11 the bite: bassoon pulls down in A minor; 19 flute pulls up in C; 27 half a bar each, then a beat; 35 one down, one up by semitones, the line sings on one note; 41.7 snap: nothing; 42.6 splash; 44 oh, you; 46 tea: C major, the same tune together in tenths; 55.8 the fish jumps
+# tune: a long note with a scrape of a semitone, back, and a pull of a fourth
+# heard: two voices each tug at one tune until it tears, there is a splash, a small embarrassed silence, and they play it together
+key A minor
+transpose -1
+meter 4/4
+tempo 114
+start 0.5
+hit 11.0 = 6.1
+hit 41.7 = 21.1
+chords: | Am | Am/C | Am | F | E7 | Am | E7/G# | Dm/F | E7 | C | G7 | F | E7 | Am | Bb | B7 | E7 | C7 | G7 | E7 | N | Am | C | G7 | F Fm | G7 | C |
+r: mp | ( E3q. F3e E3q ) A3q' | ( C4q. B3e A3q' ) zq | Z | Z | zq p E3e' ze zh |
+r: mf | ( E3q. F3e E3q' ) A3q'> | ( C4q. B3e G#3q' ) E3q'> | ( F3q. G3e F3q' ) D4q'> | ( C4e B3e A3e G#3e E3q' ) zq | Z | zh ( G3e F3e D3q' ) | zq C3q' ( F3e A3e ) zq | zh E3e' D3e' B2q'> |
+r: mf | ( E3q. F3e' ) zh | ( D3q. F3e' ) zh | D#3e' F#3e' zq A3e' F#3e' zq | E3q' zq B2e' D3e' zq | cresc ( C3q. B2e Bb2q' ) zq | ( A2q. Ab2e G2q' ) G2q' | ( G#2e F#2e E2h.> ) |
+r: p | Z | ( E3q. F3e E3q' ) zq | mp ( E3q. F3e E3q ) G3q' | ( F3q. A3e G3q' ) zq | ( F3q. G3e A3q ) F3q' | zh ( F3e E3e D3e B2e | C3q' ) zh. |
+f: mp | Z | zh. ( A4e B4e | E5q. F5e E5q ) A5q' | ( C6q. B5e A5q' ) zq | zh. p E5q' |
+f: mp | zh zq E5q'> | zq ( G#5q E5q' ) zq | zq D5q' ( F5e E5e D5q' ) | zh mf E5e' G#5e' B5q'> | ( G5q. A5e G5q' ) C6q'> | ( B5q. A5e F5q' ) D5q'> | ( A5q. Bb5e A5q' ) C6q'> | ( B5e A5e G#5e F5e E5q' ) zq |
+f: mf | zh ( E5q. F5e' ) | zh ( D5q. F5e' ) | zq F#5e' A5e' zq D#5e' B5e' | zq G#5e' E5e' zq G#5e' B5e' | cresc ( E5q. F5e G5q' ) G5q' | ( G5q. G#5e* B5q' ) zq | ( B5e C6e D6h.> ) |
+f: p | Z | zh ( E5q. F5e | mp G4q. A4e G4q ) C5q' | ( D5q. C5e B4q' ) zq | ( A4q. B4e C5q ) Ab4q' | ( G4q F4q' ) zh | zq p ( G4e A4e G4q' ) zq |
+p: p | zq [A3 C4]e' ze zq [A3 C4]q' | zq [C4 E4]e' ze zq ( E4s G4s A4e' ) | zq [A3 C4]e' ze zh | zq E6s' F6s' ze zq [A3 C4]q' | zh ( E6s F6s E6e' ) zq |
+p: mp | [E4 A4 C5]q'> zq zq [C4 E4]q' | zq [B3 D4]e' [B3 D4]e' zh | ze [D4 A4]e' zq zq [D4 A4]q' | zq [B3 D4]q' [B3 D4]q' zq | [E4 G4]e' ze [E4 G4]e' ze zq [E4 G4]q' | zq [D4 F4]e' [D4 F4]e' zh | ze [F4 A4]e' ze [F4 A4]e' zh | zq [D4 G#4]q' zh |
+p: p | zq [C4 E4]e' ze zh | zq [D4 F4]e' ze zh | [D#4 A4]q' zq [D#4 A4]q' zq | [D4 G#4]q' zq [D4 G#4]q' zq | cresc E4e' E4e' zq ze E4e' zq | ze F4e' F4e' ze F4e' F4e' ze F4e' | E4e' E4e' E4e3' E4e3' E4e3' [D4 G#4]h |
+p: mp | zh ( C6s A5s E5s C5s A4q ) | pp zh zq [A3 C4]q' | p zq [G3 C4]e' ze zq [G3 C4]q' | zq [B3 F4]e' ze zq ( B4s D5s G5e' ) | zq [A3 C4]e' ze zq [Ab3 C4]q' | zq [B3 D4]e' ze zh | ~[E4 G4 C5]h zq pp ze ( C6s E6s' ) |
+p2: p | A2q. E3e A3q E3q | C3q. E3e A3q zq | A2q. E3e A3q E3q | F2q. C3e F3q zq | E2q' zq B2q' zq |
+p2: mp | A1q. E2e A2q E3q | G#2q. E2e B2q zq | F2q. A2e D3q zq | E2q. B2e E3q' zq | C2q. G2e C3q zq | G2q zq B2q' zq | F2q. C3e F3q zq | E2q. B2e G#2q' zq |
+p2: p | A2q. E3e A2q zq | Bb2q. F3e Bb2q zq | B2q. F#3e B2q zq | E2q. B2e E3q zq | C2h Bb1q' zq | G1h zq G1q | E1w |
+p2: p | Z | zh A2q zq | C2q. G2e C3q G2q | G2q. D3e B2q zq | F2q. C3e F2q' C3q | G2q. D3e G1q' zq | [C2 G2]h zh |

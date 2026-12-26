@@ -1,0 +1,24 @@
+# idea: the tune opens like a fan and the reflection does the same downwards, until the reflection is tired; then half of the fan is missing and he has to finish the evening alone
+# plan: 0 the tune, piano alone, E minor, three with a lean; 8 the flute joins, exactly upside down, both meet on the same note; 15.5 the glass yawns, C major, he catches it; 23 it waves, he waves back too late; 28.6 the brush stops, one drip; 34.2 the flute walks off in plucked steps; 41.8 the tune with the holes where the answers were; 49.9 he taps on the glass; 53 far away one note, and he goes down the same steps
+# tune: a long note, two steps that open, a leap and a lean back home; everything returns to the B it began with
+key E minor
+transpose -1
+meter 3/4
+tempo 96
+start 0.5
+hit 28.6 = 16.1
+hit 34.2 = 19.1
+hit 41.8 = 23.1
+hit 49.9 = 27.1
+rit 2
+chords: | Em7 | G | Am6 | B7sus4 | Em7 | G | Am6 | B7 | C | Fmaj7 | C/E | G7 | Ab | Eb/G | Ab | N | N | B7 | Em | D | C | B7 | Em7 | G | Am6 | B7sus4 | Em7 | N | Am6 | E |
+p: mp | ( B4q. C5e D5q ) | ( G5q. F#5e D5q ) | ( E5q. C5e F#5q ) | B4h zq | ( B4q. C5e D5q ) | ( G5q. F#5e D5q ) | ( E5q. C5e F#5q ) | B4q' zq ze ( G4e |
+p: p | C5q ) zq ze G4e | ( A5q._> G5e E5e C5e | G4h ) zq | zq ( B4e D5e F5e D5e ) | mp zq Eb5e' C5e' Eb5q' | zq. Eb5e' C5e' Eb5e' | zq Eb5q' C5e' Eb5e' | Z | p zq B5e' zq. | zh ( A4e' F#4e' ) |
+p: mp | ( B4q. C5e D5q ) | ( F#5q. E5e D5q ) | ( E5q. C5e G4q ) | ( F#4q A4q ) zq | p ( B4q. C5e D5q ) | zq G5e' zq. | ( E5q. C5e ) zq | zq B5e' zq. | mp B4q' ze C5e' D5q' | Z | pp ( B4q. A4e G4q | E4h. ) |
+f: p | Z4 | ( B4q. A4e G4q ) | ( D4q. E4e G4q ) | ( F#4q. A4e E4q ) | B4h zq | mp ( E5q._ E5e F5e E5e | C5q A4h ) | ze ( G4e C5e E5e D5q | B4h ) zq | mf Eb5e' C5e' Eb5q' zq | Eb5e' C5e' Eb5e' ze zq | p ( C5q. Bb4e Ab4q' ) | Z3 |
+f: mp | ( B4q. A4e G4q' ) | dim ( A4q. G4e F#4q' ) | p ( G4q. F#4e E4q' ) | ( F#4q. E4e D#4q' ) | Z4 | Z | pp zq B4h | Z2 |
+p2: p | E2e B2e G3q zq | G2e D3e B3q zq | A2e E3e C4q zq | B2e F#3e A3q zq | E2e B2e G3e B2e zq | G2e D3e B3e D3e zq | A2e E3e C4e E3e zq | B2q F#3q' zq |
+p2: p | C2e G2e E3e G3e C3q | F2e C3e A3e C4e zq | E2e C3e G3e C4e E3q | G2e D3e F3q zq | Ab2e Eb3e C4e Eb3e zq | G2e Eb3e Bb3e Eb3e zq | Ab2e Eb3e C4q' zq | Z | Z | pp B1h zq |
+p2: p | E2q [B2 G3]q' zq | D2q [A2 F#3]q' zq | C2q [G2 E3]q' zq | B1q [F#2 D#3]q' zq | pp E2q zq G3q' | G2q zq B3q' | A2q zq C4q' | B2q zq A3q' | E2e B2e G3q zq | Z | A1e E2e C3q zq | ~[E2 B2 G#3]h. |
+b: p | Z18 | E3q' zq B2q' | D3q' zq A2q' | pp C3q' zq G2q' | B2q' zq B1q' | Z8 |
+# heard: a man and his mirror image move together until the image yawns, waves and walks off to bed, and he is left with half a tune

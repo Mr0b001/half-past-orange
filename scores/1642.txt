@@ -1,0 +1,18 @@
+# idea: the shoes are new, the bass on his back is old: the flute flies over every puddle, the bassoon has to land
+# plan: 0 a whistled tune in F mixolydian over walking bassoon; every line runs up, hangs in the air over the bar line, lands one beat late: 7, 15.5, 24; 26 behind the cranes, A flat, bassoon sings, thinking; 39 the longest run-up; 45.5 splash; silence; 49 the same tune, low and wet; 55 the bass has the last word
+# tune: a dotted step up and a jump to the top, a curl, then a run-up that breaks off before the beat
+key F mixolydian
+meter 4/4
+tempo 112
+start 0.5
+hit 45.5 = 22.1
+chords: | F | Eb F | C7 | F | Bb | Bb Gm | Eb/G | Bb | Dm | Bdim7 | C7 | Am | Ab | Eb/G | Fm | Db | Bbm | C7 | F | Eb Bb | C7 | N | N | F | Eb Bb | F |
+f: mf | ( F5q. G5e A5q ) C6q' | ( Bb5e A5e G5e Eb5e F5q ) zq | ze ( G4e Bb4e C5e E5e G5q. ) | Z | ( D5q. F5e Bb5q ) D6q' | ( C6e Bb5e A5e F5e G5q ) zq | ze ( G4e Bb4e Eb5e F5e G5q. ) | Z |
+f: mf | ( A5q. Bb5e C6q ) A5q' | ( Ab5e G5e F5e D5e B4q ) zq | ze ( C5e E5e G5e A5e Bb5q. ) | Z | p ( Ab5q. Bb5e C6h ) | ( Bb5e Ab5e G5e Eb5e G5h ) | zh ( C5q Eb5q | F5h ) zh | zh ( Db5q F5q | E5h ) zh |
+f: f | ( F5q. G5e A5q ) C6q' | ( Bb5e A5e G5e Eb5e D5q ) zq | cresc ze ( G4e Bb4e C5e E5e G5e Bb5e C6e ) | Z2 | p ( F4q. G4e A4q ) C5q' | ( Bb4e A4e G4e Eb4e F4q ) zq | zq C5q' zh |
+r: mp | F2q C3q A2q F2q | Eb3q G2q A2q F2q | C3q E3q C3q G2q | zq F3q'> C3q F2q | Bb2q F3q D3q Bb2q | D3q Bb2q G2q Bb2q | G2q Bb2q Eb3q G3q | zq Bb3q'> F3q Bb2q |
+r: mp | D3q A3q F3q D3q | B2q D3q F3q Ab3q | C3q G3q E3q C3q | zq A3q'> E3q A2q | Ab2h ( Eb3q C3q ) | G2h ( Bb2q Eb3q ) | mf ( Ab3q. Bb3e C4q ) Ab3q' | ( Ab3e Gb3e F3e Db3e F3q ) zq | ( Bb3q. C4e Db4q ) Bb3q' | ( Bb3e Ab3e G3e E3e C3q ) zq |
+r: mf | F2q C3q A2q F2q | Eb3q G2q Bb2q D3q | C3q G2q E2q C2q | f F2q'> zh. | p zh. ze C3e' | F2q zq C3q zq | Eb3q zq Bb2q zq | zq mf F2q'> zh |
+p: p | zq [C4 F4]q' zq [C4 F4]q' | zq [Bb3 Eb4]q' zq [A3 C4]q' | zq [Bb3 E4]q' zq [Bb3 E4]q' | zq [A3 C4 F4]q'> zh | zq [D4 F4]q' zq [D4 F4]q' | zq [D4 F4]q' zq [Bb3 D4]q' | zq [Bb3 Eb4]q' zq [Bb3 Eb4]q' | zq [Bb3 D4 F4]q'> zh |
+p: p | zq [D4 F4]q' zq [D4 F4]q' | zq [D4 F4]q' zq [D4 F4]q' | zq [Bb3 E4]q' zq [Bb3 E4]q' | zq [C4 E4]q'> zh | pp ze Eb4e Ab4e C5e Eb5h | ze Eb4e G4e Bb4e Eb5h | ze Ab4e C5e F5e C5h | ze F4e Ab4e Db5e F5h | ze F4e Bb4e Db5e Bb4h | [E4 Bb4]h zh |
+p: mp | zq [C4 F4]q' zq [C4 F4]q' | zq [Bb3 Eb4]q' zq [Bb3 D4]q' | zq [Bb3 E4]q' [Bb3 E4]q' [Bb3 E4]q' | f [F1 C2 Gb2 B2]q'> zh. | Z | pp zq [A3 C4]q' zq [A3 C4]q' | zq [Bb3 Eb4]q' zq [Bb3 D4]q' | zq [A3 C4]q' zh |

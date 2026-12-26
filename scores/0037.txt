@@ -1,0 +1,20 @@
+# idea: the plucked bass is the painted line, it knows its four bars by heart; at the cat it has to invent a way round, and the way round is the most beautiful place in the street
+# plan: 0 the line, dead straight; 10.8 the cat over it, lazy, always a beat late; the kalimba purrs in his rests; 31.4 the detour: the bass climbs by semitones and the piano opens, six bars instead of four; 47 straight again; 54.8 the purr has the last word
+# tune: Kefir's three steps after an empty beat, then a leap and a long stretch; each stretch is a different height
+key D major
+meter 4/4
+tempo 92
+start 0.5
+transpose -1
+swing .58
+hit 31.4 = 13.1
+chords: | D | G | Em7 | A7 | D | G | Em7 | A7 | D | G | Em7 | A7 | D | D#dim7 | Em7 | Fdim7 | F#m7 B7 | Em7 A7 | D | G | Em7 A7 | D |
+b: mf | D2q. D2e' F#2q A2q | G2q. G2e' B2q D3q | E2q. E2e' G2q B2q | A2q. A2e' G2q E2q | mp D2q. D2e' F#2q A2q | G2q. G2e' B2q D3q | E2q. E2e' G2q B2q | A2q. A2e' G2q E2q | D2q. D2e' F#2q A2q | G2q. G2e' B2q D3q | E2q. E2e' G2q B2q | A2q. A2e' E2q' zq |
+b: mp | D2q. A2e D2h | D#2q. A2e D#2h | E2q. B2e E2h | F2q. B2e F2h | F#2q. C#3e B1q. F#2e | E2q. B2e A1h | D2q. D2e' F#2q A2q | G2q. G2e' B2q D3q | E2q. E2e' A2q E2q | D2q' zq D2q' zq |
+p: mp | Z3 | pp zh [G4 C#5]h | mp zq ( A4e B4e A4e D5q. | B4h ) zh | zq ( G4e A4e G4e C#5q. | A4h ) zh | zq ( A4e B4e A4e F#5q. | D5h ) zq ( B4e D5e | E5q. D5e B4e G4e ) zq | A4h zq ( A4e B4e |
+p: mf | C#5q. D5e A4q D5q | C5q. B4e A4q F#4q ) | ( B4e C5e B4e E5q. D5e B4e | D5q. C5e B4q G#4q ) | ( C#5q. E5e D#5q B4q | G5q. E5e C#5h ) | p zq ( A4e B4e A4e D5q. | B4h ) zh | Z2 |
+p2: pp | Z4 | zh [F#3 D4]q' zq | zq [G3 D4]q' zq [B3 D4]q' | zh [G3 D4]q' zq | zq [G3 C#4]q' zh | zh [F#3 D4]q' zq | zq [G3 D4]q' zh | zh [G3 D4]q' zq | zq [G3 C#4]h zq |
+p2: p | ze D3e F#3e A3e D4q F#3q | ze F#3e A3e C4e F#4q A3q | ze E3e G3e B3e E4q G3q | ze F3e G#3e B3e F4q G#3q | ze E3e A3e C#4e D#4q A3q | ze G3e B3e D4e G4q C#4q | zh [F#3 D4]q' zq | zq [G3 D4]q' zh | zh [G3 C#4]q' zq | [F#3 A3]h zh |
+k: p | Z5 | zh zq F#4e' E4e' | Z | zh zq G4e' E4e' | Z | Z | zh. zq | Z8 | zh zq F#4e' E4e' | Z | zq F#4e' E4e' D4h |
+# Kefir himself: an ear twitches twice; when he wakes, the last stretch is his
+v: p | Z8 | pp E4e' F#4e' zh F#4e' G4e' | Z11 | p zq G4e' A4e' G4e' C#5q. | D5q' zq zh |

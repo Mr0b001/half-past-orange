@@ -1,0 +1,22 @@
+# idea: the word is two honest notes on top, the sausage is a fat accordion underneath with hips; hunger wins by numbers, and then the ear remembers
+# plan: 0 the last cadence first, unresolved; 3.9 habanera on suspended chords, thin flute call; 14.4 the smell: accordion, A minor; 26.5 call and smell at once; 38.6 given: all stop, bassoon chews; 47.4 the call again, he turns: A major, everyone
+# tune: the call E to C sharp, short then long; the sausage curls round C natural, slides down a sixth and winks
+key A major
+meter 2/4
+tempo 69
+start 0.5
+hit 14.4 = 9.1
+hit 38.6 = 23.1
+hit 47.4 = 28.1
+chords: | E7sus4 | E7sus4 | Asus2 | Asus2 | E7sus4 | E7sus4 | Dsus2 | Asus4 | Am | Am | Dm6/A | Am | F | Dm6 | E7sus4 | Am | Am | F | Dm6 | E7sus4 | F | E7 | N | N | N | E7sus4 | E7sus4 | A | D/A | Bm7 | E7 | A | A |
+f: mf | ( A5q G#5e F#5e | B4h* ) | zq zs E5s E5e_ | ( E5e. B4s B4q ) | ( D5e. E5s F#5e A5e | B5q ) zq | ( A5e. F#5s E5e D5e | E5h ) | Z4 |
+f: mp | Z2 | zq zs E5s' E5e_ | E5e C5q. | Z | zs E5s' E5e_ E5e C5e | zs F5s' F5e_ F5e D5e | mf zs E5s' E5e_ E5e B4e | cresc zs A5s' A5e_ A5e F5e | ( G#5q B5q ) |
+f: p | Z3 | Z | zq zs E5s E5e_ | f ( E5e C#5q. ) | zs F#5s A5e ( D6q | C#6e. B5s A5e F#5e ) | ( G#5e. A5s B5e D6e ) | mf ( C#6q A5q ) | A5q zq |
+a: p | [A3 E4]h | [A3 D4]h | Z6 |
+a: mf | ( A4e. B4s C5e E5e ) | ( D#5s E5s F5s E5s C5q ) | ( B4e. A4s F4e D4e | E4q ) zq | ( C5e. D5s C5e A4e ) | ( B4s C5s B4s A4s F4q ) | ( E4e. F#4s A4e B4e | C5q ) zq |
+a: mf | ( E5e. D5s C5e A4e ) | ( A4s B4s A4s G4s F4q ) | ( D5e. B4s A4e F4e | A4q ) B4e' D5e' | cresc ( C5e. D5s F5e A5e ) | ( G#5e E5e D5e B4e ) | Z |
+a: mp | Z4 | [C#4 E4]e. [C#4 E4]s zq | [D4 F#4]e. [D4 F#4]s zq | ze [D4 F#4 A4]e' zq | ze [D4 G#4]e' ze [D4 G#4]e' | ( [C#4 E4]q [E4 A4]q ) | [C#4 E4 A4]q zq |
+b: mp | Z2 | A1e. E2s A2e E2e | A1q zq | E2e. B2s E3e B2e | E2q zq | D2e. A2s D3e A2e | A1e. E2s A2q |
+b: mf | A1e. E2s A2e E2e | A1e. E2s zq | A1e. F2s A2e F2e | A1q zq | F2e. C3s F2e C2e | D2e. A2s B2q | E2e. B2s D3e B2e | A1e. E2s A2q | A1e. E2s A2e E2e | F2e. C3s zq | D2e. A2s B2e A2e | E2e. B2s E3q | F2e. C3s F2e A2e | E2e. B2s E2q | Z4 |
+b: mp | E2q zq | A1e. E2s A2e E2e | A1e. F#2s A2q | B1e. F#2s B2e A2e | E2e. B2s E3e B2e | A1e. E2s A2e E2e | A1q> zq |
+r: mp | Z8 | Z | zq zs A2s' A2e' | Z | zq zs C3s' C3e' | Z3 | zq C3s' D3s' E3e' | Z4 | A2e' C3e' F3e' A3e' | ( G#3e B3e E4q ) | mf zq E3s' C3s' A2e'> | zs F3s' E3s' C3s' A2e' ze | p zq A2e' A2e' | Z | mp ze B2e' zq | zq zs E3s E3e_ | ( E3e C#3q. ) | ( D3e. E3s F#3e A3e ) | ( G#3q E3q ) | zs E3s E3e_ E3e C#3e | A2q> zq |

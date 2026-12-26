@@ -1,0 +1,27 @@
+# idea: the man in the bowl has three notes and starts as a treble; with every sandwich his three notes sit lower, until he owns the lady's whole habanera and nobody can lift it any more
+# plan: 0 habanera; 2.2 the goldfish, flute, B minor, two bubbles after every line; 9 a small voice bites, very high for a bassoon; 15 G, bites lower; 22 D major, in tenths; 29 more bread, bites tumble down two octaves; 34 C major, wrong and fat: the bassoon has the tune on the floor; 43.8 he sits; 45.5 she is sorry, the tune without its long note, he has the hiccups; 52 two bubbles: another? 54 no
+# tune: a curl of three up to a long high note, and two bubbles; the bite: two quick ones and a drop
+key B minor
+transpose -1
+meter 2/4
+tempo 72
+start 0.5
+ped beat
+chords: | Bm | Bm | Bm | A7 | A7 | F#7 | Bm | Bm | Bm7/A | G | G | A7 | A7 | D | F#7/C# | Em7 A7 | D | D/F# | Bm | G7 | C | C/E | Dm7 | G7 | C G7 | C | N | Bm | Bm/A | Em6/G | F#7 | Bm | Cmaj7 | Bm |
+f: mf | Z | ( D5e3 E5e3 F#5e3 B5q_ | B5e A5e ) F#5e' F#5e' | ( C#5e3 D5e3 E5e3 A5q_ | A5e G5e ) E5e' E5e' | ( F#5e. G5s F#5e C#5e | D5q' ) zq | Z | zq F#5e' F#5e' |
+f: mf | ( B4e3 D5e3 E5e3 G5q_ | G5e F#5e ) D5e' D5e' | ( A4e3 C#5e3 E5e3 A5q_ | A5e G5e ) E5e' C#5e' | cresc ( F#5e. G5s A5e D6e | C#6e A#5e ) F#5e' F#5e' | ( G5e. F#5s E5e C#5e | D5q' ) zq | p A5e' A5e' ze A5e' | ze B5e' B5e' ze | cresc F5e' G5e' B5e' ze |
+f: p | Z | zq G5e' G5e' | Z | zq F5e' F5e' | zq. D5e' | Z | Z |
+f: p | ( D5e3 E5e3 F#5e3 ) F#5q | zq ( F#5e E5e ) | ( E5e3 F#5e3 G5e3 ) G5q | ( F#5e E5e C#5q' ) | Z | mp zq F#5e' F#5e' | Z |
+r: mp | Z5 | zq ze ( E4s F#4s | B3e' ) ze ( F#4s G4s D4e' ) | ze ( D4s E4s B3e' ) ze | ze ( C#4s D4s A3e' ) ze |
+r: mp | ( B3q. A3e | G3q' ) ze ( A3s B3s | E3e' ) zq. | ze ( G3s A3s C#3e' ) ze | cresc ( D3e. E3s F#3e B3e | A#3e F#3e ) C#4e' C#4e' | ( E3e. D3s C#3e A2e | D3q' ) ze ( F#3s G3s |
+r: mf | D3e' ) ( D3s E3s A2e' ) ze | ( C#3s D3s F#2e' ) ze ( B2s C#3s | F2e' ) ( A2s B2s G2e'> ) ze |
+r: f | ( E2e3 F2e3 G2e3 C3q_ | C3e B2e ) G2e'> G2e'> | ( F2e3 G2e3 A2e3 D3q_ | D3e C3e ) B2e'> B2e'> | ( E3e. F3s D3e B2e | C3e' G2e' C2q'> ) | dim B1h |
+r: p | Z | ze D4s' zs zq | Z | zq ze C#4s' zs | ( B2q. A#2e | B2h* ) | ( F#2s G2s B1e' ) zq |
+p: p | zq [D4 F#4]q' | zq [D4 F#4]q' | zq [D4 F#4]e' ze | zq [C#4 G4]q' | zq [C#4 G4]e' ze | zq [A#3 E4]q' | ( B5s F#5s D5s B4s ) zq | zq ( D5s B4s F#4s D4s ) | zq [D4 F#4]q' |
+p: p | [G4 B4]e' zs B4s' zq | zq [G4 B4]e' ze | [E4 G4]e' zs G4s' zq | zq [E4 G4]e' ze | mp ze [F#4 A4]e' ze [F#4 A4]e' | ze [E4 A#4]e' ze [E4 A#4]e' | ze [G4 B4]e' ze [E4 G4]e' | ( A5s F#5s D5s A4s ) zq | zq ( D6s A5s F#5s D5s ) | ( B5s F#5s D5s B4s ) zq | cresc zq ( F5s D5s B4s G4s ) |
+p: mf | zq [E4 C5]q'> | zq [E4 G4]e' ze | zq [F4 C5]q'> | zq [F4 B4]e' ze | [E4 G4 C5]q' [D4 G4 B4]q' | [E4 G4 C5]q'> zq | Z |
+p: pp | ze ( B4e D5e B4e ) | ze ( A4e D5e A4e ) | ze ( G4e C#5e B4e ) | ze ( E4e A#4e E4e ) | [D4 F#4]q' zq | ~[E4 G4 B4]h | [D4 F#4 B4]q' zq |
+p2: p | B1e. F#2s B2e F#2e | B1e. F#2s B2q | B1e. F#2s D3e B2e | A1e. E2s A2e E2e | C#2e. E2s A2q | F#2e. C#3s F#3e C#3e | B2q. F#2e | B1e. F#2s B2e D3e | A2q. F#2e |
+p2: p | G1e. D2s G2e D2e | G2q. B2e | A2e. E2s C#3e E2e | A1q. E2e | mp D2e. A2s D3e A2e | C#2e. F#2s A#2e F#2e | E2q A2e C#2e | D2e. A2s F#2e D2e | F#2q. A2e | B1q. F#2e | cresc G1e. D2s G2e B1e |
+p2: mf | [C2 G2]e.> G2s C3e G2e | [E2 G2]q' C2e' ze | [D2 A2]e.> A2s D3e A2e | [G1 D2]q' G1e' ze | [C2 G2]q' [G1 D2]q' | [C2 G2]q'> zq | Z |
+p2: pp | B1q. F#2e | A1q. F#2e | G1q. E2e | F#1q. C#2e | B1e. F#2s B2q' | [C2 G2]h | B1q' zq |

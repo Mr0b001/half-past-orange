@@ -1,0 +1,16 @@
+# idea: the bass rides the bicycle and never looks round; the orange jumps up like a small sun, once, and after that it has a gavotte and a street of its own
+# plan: 0 two chords like a door, bass pedals the tune; 11.6 the bump: five notes up; 12 the orange dances in the piano, bass follows out of habit, umbrellas in plucked violin; 26 bicycle gone, E minor, a little alone; 35 gutter, faster; 47 the grate, hop, splash; 50 a paper boat: it goes on alone
+# tune: gavotte with two short upbeats, then a bounce of a fourth on the lydian C sharp
+key G lydian
+meter 4/4
+tempo 103
+start 0.5
+hit 11.6 = 5.4
+hit 47.2 = 21.1
+chords: | G A/G | G | G A/G | G D/F# | Em A7 | G | A/G | G/B Em | A7 D | G | A/G | Em7 | Bm | Cmaj7 | Bm7 | Am7 D7 | G/B | A/C# | Bm7 Em | Cmaj7 D7 | G | A/G | G | G |
+b: f | G1q' zq A1q' zq | ( G2q B2e C#3e ) D3q' B2q' | ( C#3e B2e A2e C#3e ) D3q' G2q' | ( B2q D3e B2e ) F#2q' D2q' | E2q' G2q' A2q' zq |
+b: mp | G2h D2h | A2h E2h | B2h E2q G2q | A2h D2q F#2q | G2h zh | G2h A2h | E2h zh | B1h F#2h | C2h zh | B1h zq B1q | A1q C2q D2q F#2q | G2q D2q B1q D2q | C#2q E2q A2q C#3q | B2q F#2q E2q G2q | C2q E2q D2q D2q | G1q' zq zh | Z3 |
+p: p | [G3 B3 D4]q' zq [A3 C#4 E4]q' zq | zq pp [B3 D4]q' zq [B3 D4]q' | zq [C#4 E4]q' zq [B3 D4]q' | zq [B3 D4]q' [A3 D4]q' zq | zh zq mf ( G4e3 B4e3 D5e3 |
+p: mf | E5q G5h ) ( D5q | E5q' ) C#5q' ( D5e C#5e ) B4q' | ( D5q B4e C#5e ) G4q' B4q' | ( A4e B4e C#5e E5e ) F#5q' D5q' | ( E5q G5q ) zq D5q' | ( E5e D5e ) C#5q' A4q' zq | p ( G4q B4e D5e F#5h ) | ( F#5q. E5e D5q B4q ) | ( E5h. G5q ) | ( D5q. C5e B4h ) |
+p: cresc | ( C5q A4q ) D5q' F#4q' | mf ( G4e B4e D5e B4e ) G5q' D5q' | ( E5e C#5e A4e C#5e ) A5q' E5q' | ( F#5e D5e B4e D5e ) G5q' B4q' | ( E5e G5e ) E5q' ( F#5e A5e ) C6q' | f [B4 G5 B5]q> zq zh | p zh ( G5q E5q ) | ( A5q. G5e E5q C#5q ) | dim ( D5q E5q ) B4h |
+v: mp | Z6 | zh. A5q' | zq D5q' zq E5q' | Z | zq G5e' F#5e' B4q' zq | zq A5e' E5e' zh | zq B4e' D5e' zh | Z | zq G5e' E5e' ze B4e' zq | Z | zq E5e' C5e' A4q' zq | zq ze B5e' zh | zq ze A5e' zh | zq D5e' F#5e' zh | zq C6e' G5e' zh | zq G5e' D5e' B4e' G4e' zq | Z3 |

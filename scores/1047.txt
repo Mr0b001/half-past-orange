@@ -1,0 +1,19 @@
+# idea: the minuet is Happy Birthday's polite aunt: she starts four times and each time the wind takes the last bar, until it keeps the cake's tune for itself
+# plan: 0 tune at once, accordion; 7.7 puff, the bow goes to nobody; 12.5 again in E minor, again a puff; 23 third try, bass climbing, hemiola: the hand is a wall; 41 lit: D major, full; 44 out; 47 smoke: only flute and high piano; 53 the accordion begins once more, the flute ends it
+# tune: a dotted step up and a curtsey down; the wrong step is a beat that comes one too early in every fourth bar
+key D major
+meter 3/4
+tempo 119
+start 0.5
+hit 7.7 = 6.1
+hit 40.9 = 28.1
+hit 44.2 = 30.1
+chords: | D | D/F# | G | A7 | D | N | Em | Em/G | A7 | Bm | Em | N | N | D | D/F# | G | G#dim7 | D/A | D/A | A7 | D/F# | G | G#dim7 | A7sus4 | A7 | A#dim7 | Bm A7 A7 | D | D/F# G G | N | Bb | Bb | Gm | A7 | D | A7 | D |
+a: mf | ( F#4q. G4e A4q ) | ( D5q A4q ) F#4q' | ( B4q. C#5e D5q ) | ( C#5q A4q ) [G4 E5]q'> | [F#4 D5]q' zh | Z | ( G4q. A4e B4q ) | ( E5q B4q ) G4q' | ( C#5q. D5e E5q ) | ( D5q B4q ) [B4 G5]q'> | [G4 E5]q' zh | Z | zh A4q |
+a: mf | ( F#4q. G4e A4q ) | ( D5q A4q ) F#5q' | ( E5q. D5e B4q ) | ( D5h F5q | E5q D5q ) A4q' | ( F#4h A4q ) | ( G4q. F#4e E4q ) | cresc ( F#4q. G4e A4q ) | ( B4q. C#5e D5q ) | ( F5q. E5e D5q ) | ( E5h D5q | C#5h E5q ) | ( E5q. F#5e G5q ) | ( F#5q E5q ) C#5q' | f [F#4 A4 D5]h ( F#5e E5e ) | [F#4 D5]q [G4 B4]h |
+a: p | Z5 | ( F#4q. G4e A4q ) | ( C#5q A4q ) zq | Z |
+p: p | Z | zq [F#4 A4]q' zq | [D4 G4]h [D4 G4]q_ | [D4 G4]q [C#4 G4]h | zq [D4 F#4]q' [D4 F#4]q' | Z | [G3 E4]h zq | zq [G3 B3 E4]q' zq | [G3 C#4]h [G3 C#4]q_ | [F#3 B3]q [F#3 D4]h | zq [G3 B3]q' zq | Z | Z |
+p: p | [F#3 D4]h [F#3 D4]q_ | [F#3 D4]q [A3 D4]h | zq [G3 D4]q' zq | [B3 F4]h zq | [A3 D4 F#4]h [A3 D4 F#4]q_ | [A3 D4 F#4]q [A3 D4]h | zq [G3 C#4]q' [G3 C#4]q' | mp [A3 D4]h [A3 D4]q_ | [B3 D4]q [B3 D4]h | [B3 D4 F4]h [B3 D4 F4]q_ | [A3 D4]q [A3 D4]h | [A3 C#4 G4]h [A3 C#4 G4]q_ | [A#3 E4]q [A#3 C#4]h | [B3 D4]q' zq [A3 C#4 G4]q' | ze F#4e A4e D5e F#5e A5e | zq [B3 D4 G4]q' [B3 D4 G4]q' |
+p: pp | Z | D6e F5e Bb5e D6e F6q | ze F5e Bb5e D6e zq | ze G5e Bb5e D6e G6q | ze G5e C#6e E6e zq | Z | Z | ~[F#5 A5]h. |
+p2: p | D3h. | F#2h zq | G2h. | A2h zq | D3q zh | Z | E2h. | G2h zq | A2h. | B2h zq | E2q zh | Z2 | D2h. | F#2h. | G2h zq | G#2h. | A2h. | A2h zq | A2h. | F#2h. | G2h. | G#2h. | A2h. | A2h zq | A#2h. | B2q zq A2q | mp D2h. | F#2q G2h | pp Z | Bb2h._ | Bb2h. | G2h. | A2h. | Z2 | D3h. |
+f: mp | Z5 | ( A5s B5s C#6s D6s E6q ) zq | Z4 | zh zq | ( B5s C#6s D6s E6s F#6q ) zq | ( E6e D6e B5q ) zq | Z6 | ( B5s C#6s E6q. ) zq | Z7 | Z2 | mf ( A5s C#6s E6s G6s F#6q D6q | p Bb5h. ) | ( D6q. C6e Bb5q ) | ( G5q. A5e Bb5q | A5h. ) | Z | zh ( E6q | D6h. ) |

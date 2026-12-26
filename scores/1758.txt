@@ -1,0 +1,23 @@
+# idea: the jacket still dances the foxtrot of the old hotel; the man in his shirt can only yawn, in long falling bassoon notes; once they are buttoned together, they have one tune
+# plan: 0 foxtrot of the piano, yawns in its holes; 22 on tiptoe to the hook, D flat; 31 four buttons; 33.2 the salute: the bassoon stands straight and sings the tune twice as slow, no swing in it; 44 one man, one jacket, tenths; the bass turns off the light
+# tune: a long note, a little bow, home again; the second bar sits down on a wrong chord as if it were a chair
+key F mixolydian
+meter 4/4
+tempo 104
+swing .6
+start 0.5
+hit 22.2 = 10.1
+hit 33.2 = 15.1
+ped beat
+chords: | F | D7 | Gm7 | Db7 | F/C | Bb Bdim7 | F/C Gb7 | F | C7 | Db | Bb7 | Ebm7 | D7 | C7 | F | F/A | D7 | F/C | C7 | F | D7 | Gm7 Db7 | F/C C7 | F |
+p: mf | A4q. C5e' ( D5e C5e ) A4q' | ( F#4q. A4e C5q ) zq | Bb4q. D5e' ( E5e D5e ) Bb4q' | ( Ab4q. Cb5e F5q ) zq | E5q. D5e' ( C5e A4e ) F4q' | ( D5q. F5e Ab5q F5q ) | A5q F5q' ( E5q. Db5e ) | F5q' zq zh | zh ( C5e D5e Eb5e E5e ) |
+p: p | F4q. Ab4e' ( Bb4e Ab4e ) F4q' | ( D4q. F4e Ab4q ) zq | Gb4q. Bb4e' ( Cb5e Bb4e ) Gb4q' | ( F#4q. A4e C5q ) zq | mp [E4 Bb4]q' zq [E4 Bb4]q' [E4 G4]q' |
+p: p | zq [A4 C5]q' ze [A4 C5]e' [A4 C5]q' | zq [A4 C5]q' zh | zq [A4 C5]q' ze [A4 C5]e' [A4 C5]q' | zq [A4 F5]q' zh | zq [Bb4 E5]q' cresc [Bb4 E5]q' [Bb4 G5]q' |
+p: f | A5q. C6e' ( D6e C6e ) A5q' | ( F#5q. A5e C6q ) zq | Bb5q. D6e' ( Cb6e Ab5e ) F5q' | mp ( A5q. G5e E5q ) G5q' | F5q' zh. |
+p2: mp | F2q' [A3 Eb4]q' C2q' [A3 Eb4]q' | D2q' [F#3 C4]q' A1q' zq | G2q' [Bb3 F4]q' D2q' [Bb3 F4]q' | Db2q' [F3 Cb4]q' Ab1q' zq | C2q' [A3 F4]q' A1q' [A3 C4]q' | Bb1q' [Bb3 D4]q' B1q' [Ab3 D4]q' | C2q' [A3 C4]q' Gb1q' [Bb3 E4]q' | F1q' zq C2q' F2q' | C2q' [Bb3 E4]q' zh |
+p2: p | Db2q' zq Ab1q' zq | Bb1q' zq F2q' zq | Eb2q' zq Bb1q' zq | D2q' zq A1q' zq | C2q' zq C2q' C2q' |
+p2: p | F2q' zq C2q' zq | A1q' zq C2q' zq | D2q' zq A1q' zq | C2q' zq F2q' zq | C2q' zq E2q' G2q' |
+p2: mf | F2q' [A3 Eb4]q' C2q' [A3 Eb4]q' | D2q' [F#3 C4]q' A1q' [F#3 C4]q' | G2q' [Bb3 F4]q' Db2q' [F3 Cb4]q' | C2q' [A3 C4]q' C2q' zq | F2q' zq C2q' F1q'> |
+r: mp | Z | zh zq ( D4q | Bb3h. ) zq | zh zq ( Ab3q | F3h C3q ) zq | Z | Z | zq ( C4q. A3e F3q | E3h. ) zq | Z | zh zq ( F3q | Db3h. ) zq | zh zq ( C4q | G3h ) zq C3q |
+r: f | ( A3h. C4q | D4q. C4e A3h ) | ( F#3h. A3q | C4h ) zq C3q | ( Bb3q. A3e G3q E3q ) |
+r: mf | C4q. A3e' ( Bb3e A3e ) F3q' | ( D4q. C4e A3q ) zq | G3q. Bb3e' ( Ab3e F3e ) Db3q' | ( F3q. E3e G3q ) E3q' | F3q' zh. |

@@ -1,0 +1,22 @@
+# idea: he walks the corridor in one unbroken bossa and every door opens on the same tune in another key; the last door is his own and there the rhythm takes its shoes off
+# plan: 0 a rhythm without a tune: wheels; 4 the accordion in the corridor; 21.9 the cards: E flat minor, piano has the tune, quick; 35.8 the violin in a sock: muffled, very high and soft; 45.3 back in the corridor, both; 53 shoes: one, two, a long unison
+# tune: a long note that nods to its neighbour, two quick steps down, a catch before the bar
+key Bb minor
+meter 4/4
+tempo 128
+start 0.3
+hit 21.9 = 12.3
+hit 45.3 = 25.1
+chords: | Bbm7 | Bbm7 | Bbm7 | Bbm7 | Ebm7 | Ab7 | Dbmaj7 | Gbmaj7 | Cm7b5 | F7 | Bbm7 | Bbm7 Bb7 | Ebm7 | Ab7 | Dbmaj7 | Gbmaj7 | B7 | Emaj7 | F7 | F7 | Dmaj7 | Bm7 | Em7 | A7 F7 | Bbm7 | Ebm7 | Cm7b5 F7 | Bbm7 | N | Bbm |
+a: mf | Z2 | ( F5q. Gb5e F5q Db5q | C5e Db5e ) ze Ab4e_ Ab4h | ( Gb5q. Ab5e Gb5q Db5q | C5e Bb4e ) ze C5e_ C5h | ( F5q. Gb5e F5q C5q | Bb4e Ab4e ) ze F4e_ F4h | ( Eb5q. F5e Eb5q Bb4q | A4e Bb4e ) ze C5e_ C5q Eb5q' | Db5h. zq | Z |
+a: p | zh ze Bb4e' Db5e' ze | Z | zh ze C5e' Ab4e' ze | Z | zq F#5e' D#5e' zh | zh ( B4e D#5e G#5q ) | ( A4q. G4e Eb4h ) | Z | F#4w_ | F#4h. zq | G4w | ( G4h A4h ) |
+a: mf | ( F5q. Gb5e F5q Db5q | C5e Bb4e ) ze Gb5e_ Gb5h | ( Eb5q. F5e ) ( Eb5e C5e A4q ) | Bb4q' zh. | Z | p Bb4w |
+p: p | ze [Ab3 Db4]e' ze [Ab3 Db4]e' zq [Ab3 Db4]e' ze | zq [Ab3 Db4]e' [Ab3 Db4]e' ze [Ab3 F4]e' zq | ze [Ab3 Db4]e' ze [Ab3 Db4]e' zq [Ab3 Db4]e' ze | zq [Ab3 Db4]e' [Ab3 Db4]e' ze [Ab3 Db4]e' zq | ze [Gb3 Db4]e' ze [Gb3 Db4]e' zq [Gb3 Db4]e' ze | zq [Gb3 C4]e' [Gb3 C4]e' ze [Gb3 C4]e' zq |
+p: p | ze [F3 C4]e' ze [F3 C4]e' zq [F3 C4]e' ze | zq [F3 Bb3]e' [F3 Bb3]e' ze [F3 Bb3]e' zq | ze [Gb3 Bb3]e' ze [Gb3 Bb3]e' zq [Gb3 Bb3]e' ze | zq [Eb3 A3]e' [Eb3 A3]e' zh | mp zq ( F5e Gb5e F5q ) Db5q' | zh mf ( Bb5q. Cb6e |
+p: mf | Bb5q Gb5q ) F5e' Gb5e' ze Db5e | ( Eb5q. F5e Eb5q C5q ) | ( Ab5q. Bb5e ) Ab5e' F5e' ze C5e | ( Db5q. Eb5e Db5q Bb4q ) | ( F#5q. G#5e ) F#5e' D#5e' ze B4e | ( G#5q. A5e G#5h ) | ( A5q. G5e Eb5q C5q ) | A4q' zh. |
+p: pp | ( F#6q. G6e F#6q D6q | C#6e D6e ) ze A5e_ A5h | ( G6q. F#6e E6q B5q ) | ( C#6q. B5e ) mp ( A5e Eb5e C5e A4e ) |
+p: p | ze [Ab3 Db4]e' ze [Ab3 Db4]e' zq [Ab3 Db4]e' ze | zq [Gb3 Db4]e' [Gb3 Db4]e' ze [Gb3 Db4]e' zq | ze [Gb3 Bb3]e' ze [Gb3 Bb3]e' [Eb3 A3]q' zq | mf ( Db5q. Eb5e Db5q ) Bb4q' | p F4e' ze zq F4e' ze zq | Bb3w |
+p2: p | Bb2q. F2e zq Bb2q | Bb2q. F2e zq F2q | Bb2q. F2e zq Bb2q | Bb2q. F2e zq Db3q | Eb3q. Bb2e zq Eb3q | Ab2q. Eb2e C3q Ab2q | Db3h zq Ab2q | Gb2q. Db3e zq Gb2q | C3q. Gb2e zq C3q | F2q. C3e zq F2q | Bb2q. F2e zq Bb2q | Bb2q. F2e D3q Bb2q |
+p2: mp | Eb2e' ze Bb2e' Gb3e' ze Bb2e' Eb3e' ze | Ab2e' ze Eb3e' Gb3e' ze Eb3e' Ab2e' ze | Db3e' ze Ab2e' F3e' ze Ab2e' Db3e' ze | Gb2e' ze Db3e' F3e' ze Db3e' Bb2e' ze | B2e' ze F#3e' A3e' ze F#3e' D#3e' ze | E3e' ze B2e' G#3e' ze B2e' E3e' ze | F2q. C3e zq Eb3q | F2q. C3e zh |
+p2: pp | ( D3q A3q C#4h ) | ( B2q F#3q A3h ) | ( E3q B3q D4h ) | ( A2q E3q ) F2q C3q |
+p2: p | Bb2q. F2e zq Bb2q | Eb3q. Bb2e zq Gb2q | C3q. Gb2e F2q A2q | Bb2q. F2e zq Bb1q | Z | Bb2w |

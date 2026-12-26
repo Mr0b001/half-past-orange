@@ -1,0 +1,30 @@
+# idea: she runs up with a question, and the door has already turned; he comes down with the answer, and nobody is there; only the doorman has heard both halves, and he pins them together
+# plan: 0 flute, half a tune, up; the door whirls; 5 bassoon, the other half, down, four slow steps; the same in D, closer; 18.5 a deep bow; 23 again, and they miss each other by one beat; 29.5 the bow to the other side; 36.4 the lobby is empty: G major, the bassoon sings question and answer in one breath; 45 both at the same time, and it fits; 54 he has said it to the key board
+# tune: a rising triplet to a long note and a turn; the answer: four dignified steps down with a dot, and home
+key B minor
+meter 4/4
+tempo 108
+start 0.5
+hit 18.5 = 9.1
+hit 29.5 = 14.1
+hit 36.4 = 17.1
+chords: | Bm | F#7 | Bm/D Bm | F#7 Bm | D | A7 | D/F# Bm | A7 D | G | Em7 A7 | Bm | F#7/A# | Em F#7b9 | D | Bm7 E7 | A7 F#7/A# | G | G/B D7/A | Am7 | D7 G | F#7 | Bm G | Em F#7 | Bm |
+f: mf | ( F#4e3 B4e3 C#5e3 ) D5q.> C#5e B4q' | ( A#4e B4e ) C#5q' zh | Z | zh zq ze A4e' | ( A4e3 D5e3 E5e3 ) F#5q.> E5e D5q' | ( C#5e D5e ) E5q' zh | Z | Z |
+f: p | Z | zh ( C#5e D5e E5q' ) | mf ( F#4e3 B4e3 C#5e3 ) D5q.> C#5e B4q' | cresc ( A#4e3 C#5e3 E5e3 ) F#5q.> E5e C#5q' | ( B4e C#5e D5e E5e ) G5q'> zq |
+f: p | Z | zh ( G#5e F#5e E5q' ) | Z | Z4 |
+f: mp | ( F#4e3 A#4e3 C#5e3 ) E5q. C#5e A#4q' | ( F#4e3 B4e3 C#5e3 ) D5q. C#5e B4q | ( G4e3 B4e3 E5e3 ) G5q. E5e C#5q' | p D5h. zq |
+r: mp | Z | Z | ( F#3q. E3e D3q C#3q ) | ( A#2q C#3q ) B2q' zq | Z | zh ze E3e' ( C#3e A2e ) | ( A3q. G3e F#3q D3q ) | ( E3q C#3q ) D3q' zq |
+r: mf | ( D4h B3q. A3e | G3q E3q ) ( C#3q A2q' ) | zq ( F#3q. E3e D3q | C#3q A#2q ) zq ( F#3q | E3q D3q C#3q A#2q' ) |
+r: mf | ( F#3h A3q. G3e | F#3q D3q ) ( G#3q E3q' ) | p ( C#3q E3q ) ( A#2q C#3q' ) |
+r: mf | ( D3e3 G3e3 A3e3 ) B3q. A3e G3q | ( D4q. C4e A3q F#3q ) | ( E3e3 A3e3 B3e3 ) C4q. B3e A3q | dim ( F#3q. E3e D3q ) G2q' |
+r: mp | ( F#3q. E3e C#3q A#2q ) | ( D3q. C#3e B2q G2q ) | ( E3q. D3e C#3q A#2q ) | p B2h. zq |
+p: p | zq [D4 F#4]q' zq [D4 F#4]q' | zq [C#4 E4]q' ( F#5s E5s C#5s A#4s F#4s E4s C#4s A#3s ) | zq [B3 D4]q' zq [B3 D4]q' | zq [A#3 E4]q' zq ( D5s' B4s' F#4e' ) | zq [D4 F#4]q' zq [F#4 A4]q' | zq [C#4 G4]q' ( A5s G5s E5s C#5s A4s G4s E4s C#4s ) | zq [D4 F#4]q' zq [D4 F#4]q' | zq [C#4 G4]q' [D4 F#4]q' zq |
+p: mp | ~[B3 D4 G4]h ~[D4 G4 B4]h | ~[D4 G4]h p [C#4 G4]h | zq [D4 F#4]q' zq [D4 F#4]q' | zq [C#4 E4]q' [C#4 F#4]q' [C#4 F#4]q' | zq [B3 E4]q' [A#3 E4]q' [G4 A#4 E5]q'> |
+p: mp | ~[A3 D4 F#4]h ~[D4 F#4 A4]h | ~[D4 F#4]h p [B3 D4 G#4]h | [C#4 G4]q' zq [C#4 E4]q' zq |
+p: pp | ze ( D4e G4e B4e D5h ) | zh ze ( F#4e A4e D5e ) | ze ( E4e G4e C5e E5h ) | zh zq p B4e' D5e' |
+p: p | zq [E4 A#4]q' zq [E4 A#4]q' | zq [D4 F#4]q' zq [D4 G4]q' | zq [B3 G4]q' zq [A#3 E4]q' | zq [B3 D4 F#4]h. |
+p2: p | B2q' zq F#2q' zq | A#2q' zq zh | D3q' zq B2q' zq | F#2q' zq B2q' zq | D2q' zq A2q' zq | A2q' zq zh | F#2q' zq B2q' zq | A2q' zq D2q' zq |
+p2: mp | [G2 D3]h B2h | E2h p A2h | B2q' zq F#2q' zq | A#2q' zq F#2q' A#2q' | E2q' zq F#2q' C#2q' |
+p2: mp | [D2 A2]h F#2h | B2h p E2h | A2q' zq A#2q' zq |
+p2: pp | G2h. D3q | B2h A2h | A2h. E3q | D2h G2h |
+p2: p | F#2q' zq C#3q' zq | B2q' zq G2q' zq | E2q' zq F#2q' zq | B2q zq F#2q B1q |

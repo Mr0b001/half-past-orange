@@ -1,0 +1,21 @@
+# idea: he falls asleep two notes before the end of his sentence, and she misses her stop because she wants to know how it ends
+# plan: 0 bassoon tells it, E flat major, tram waltz; 13.5 asleep on the last note but two; flute repeats his last words, begins the sentence for him; 22.9 her stop: two chords like a door, she stands up, one high note, he snores; 26.6 she sits down again: B major, the sentence as a lullaby; 43.6 home, the piano has it, he mumbles along; 53 he wakes and finishes the sentence as if nothing had been, alone; oh, says the flute
+# tune: two quick steps up, a sway over a third and up again, down to a long note; the last two notes are missing for forty seconds
+key Eb major
+meter 3/4
+tempo 96
+start 0.4
+hit 22.9 = 13.1
+hit 53.0 = 29.1
+chords: | Eb | Eb | Cm7 | Fm7 | Eb/G | Eb7/Db | Ab/C | Bb7 | Bb7 | Eb | Cm7 | Fm7 | Bb7sus4 | Bb7 | B | B/D# | E | F#7 | G#m | E | C#m7 | F#7 | Bb7 | Eb | Cm7 | Fm7 | Abm6/Cb | Bb7 | N | Eb |
+r: mp | zh ( G3e Ab3e | Bb3q. G3e C4q | Bb3h ) ( Ab3e G3e | Ab3q. F3e Bb3q | G3h ) ( G3e Ab3e | cresc Bb3q. G3e Eb4q | dim D4q. C4e Ab3q | p F3h._ | F3h ) zq | Z |
+r: pp | ( Eb3q Bb2h ) | Z | Z | p ( Ab2q F2h ) | Z3 | pp ( C#3q F#2h ) | Z3 | ( C#3q F#2h ) | Z | Z | ( Bb2q. G2e C3q | Ab2h ) zq | Z | Z | mp ( F3q. G3e D3q | Eb3h. ) |
+f: p | Z4 | zq ( Eb5q D5q | Db5h. | C5h ) zq | zh ( D5e C5e | Ab4q. G4e Ab4q ) | zh mp ( G4e Ab4e | Bb4q. G4e C5q | Ab4h ) ( Bb4e C5e | cresc Eb5q F5q Bb5q | dim Ab5h. ) |
+f: p | ( F#5q. D#5e G#5q | F#5h ) ( E5e D#5e | E5q. C#5e F#5q | C#5h ) ( B4e C#5e | cresc D#5q. B4e G#5q | F#5q. E5e B4q | dim G#4h ) ( G#4e A#4e | C#5q. E5e C#5q | D5h. ) |
+f: pp | zq ( G5h | Eb5h. ) | zq ( C5q Ab5q | F5h Eb5q | p D5h ) zq | Z | zq ( C5q Bb4q ) |
+p: p | zq [Eb4 G4]q' [Eb4 G4]q' | zq [Eb4 G4]q zq | zq [Eb4 G4]q' [Eb4 G4]q' | zq [Eb4 Ab4]q zq | zq [Eb4 Bb4]q' [Eb4 Bb4]q' | zq [Eb4 G4]q zq | zq [Eb4 Ab4]h | zq [D4 Ab4]q' zq | Z | zq [G3 Bb3]q' [G3 Bb3]q' | zq [G3 Eb4]q zq | zq [Ab3 C4]q' zq | mp [Bb3 Eb4]q' [Bb3 Eb4]q' zq | Z |
+p: pp | ze ( F#3e B3e D#4e B3e F#3e ) | ze ( F#3e B3e F#3q ) ze | ze ( G#3e B3e E4e B3e G#3e ) | ze ( A#3e C#4e E4q. ) | ze ( G#3e B3e D#4e B3e G#3e ) | ze ( G#3e B3e E4q. ) | ze ( G#3e B3e E4e C#4e B3e ) | ze ( A#3e C#4e E4q. ) | zq [Ab3 D4]h |
+p: mp | ( Bb4q. G4e C5q | Bb4h ) ( Ab4e G4e | Ab4q. F4e Bb4q | Ab4q. F4e Eb4q | dim F4h. ) | Z | p ~[Eb4 G4]h. |
+p2: p | Eb2q Bb2q zq | Eb2q zq Bb2q | C3q G2q zq | F2q zq C3q | G2q Bb2q zq | Db3q zq Bb2q | C3q Ab2h | Bb1h. | Z | Eb2q Bb2q zq | C2q zq G2q | F2q C3q zq | mp Bb1q' Bb1q' zq | Z |
+p2: pp | B1h. | D#2h. | E2h. | F#2h. | G#2h. | E2h B1q | C#2h. | F#2h. | Bb1h. |
+p2: p | Eb2q Bb2q G3q | C2q G2q Eb3q | F2q C3q Ab3q | Cb2q Ab2q Eb3q | Bb1h. | Z | [Eb2 Bb2]h. |

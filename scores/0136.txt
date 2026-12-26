@@ -1,0 +1,23 @@
+# idea: she calls his name, two notes, a sixth down; he likes the two notes very much and takes them for the menu; when at last the tin rattles, it rattles his name, and late, from another house, he says it himself
+# plan: 0 the cat, plucked, a siciliana with holes in E minor, a tap drips into them; 11.3 something small runs along the gutter; 21.4 cello: the name, four times, each time from higher up, he goes on singing between; 36 he thinks; 39.7 the tin, E major, his tune in short shoes; 48.7 a jump, nothing; 51 the name once more, and from far away two plucked notes
+# tune: three dotted steps like a paw that tests the sill, a hop and a stop; the same a half step lower and higher; then all the way down
+key E minor
+transpose 1
+meter 6/8
+tempo 98
+start 0.4
+hit 21.4 = 12.1
+hit 32.4 = 18.1
+hit 48.7 = 27.1
+chords: | Em | B7 | C Am | B7 | Em | C | F#m7b5 B7 | Em | Em | F | B7 | Em | C | Am | F#7 | G | E7 | Am6 | B7 | C | B7 | E | A | F#7 B7 | E | F#7 B7 | N | Em | N | E |
+v: mf | ( B4e. C5s B4e ) E5q' ze | ( A#4e. B4s A#4e ) F#5q' ze | ( G5e. F#5s E5e ) ( C5e. B4s A4e ) | B4q' ze zq. | ( E5e. F#5s G5e ) B5q' ze | ( A5e. G5s E5e ) C5q' ze | ( A4e. C5s E5e ) ( D#5e. C#5s B4e ) | E5q' ze zq. |
+v: p | zq. zq E5s' F5s' | E5e' ze G#5e'> zq. | mp ( F#5e. E5s D#5e ) ( C5e. B4s A4e ) | G4q' ze zq. | ( E5e. F#5s E5e ) G5q' ze | zq. zq B4e' | ( A#4e. C#5s E5e ) F#5q' ze | zq. zq D5e' | ( G#4e. B4s D5e ) E5q' ze | zq. zq A4e' | ( D#5e. E5s F#5e ) A5q' ze |
+v: p | zq. G5e' ze B4e' | zq. G5e' ze B4e'> | f G#5e' B4e' G#5s' A5s' B5e' G#5e' E5e' | A5e' C#5e' A5s' B5s' C#6e' A5e' E5e' | A#4e' C#5e' E5e' D#5e' B4e' F#5e' | G#5e' B4e' G#5s' A5s' B5e' ze E5e' | cresc C#5e' E5e' A#5e' B5e' A5s' F#5s' D#5e' | f E6e'> zq zq. | Z | pp zq. zq G5e' | zq B4e' zq. |
+s: p | Z | Z4 | Z4 | Z2 | mf ( G4q. B3q. ) | Z | ( A4q. C4q. ) | Z | ( B4q. D4q. ) | Z | cresc ( C5q.> E4q. | F#4h. ) | dim ( G4q. E4q. | D#4h. ) |
+s: mp | Z | Z4 | Z | pp ( G4q. B3q._ | B3h. ) | ( E3h. ) |
+p: p | ze [G3 B3]e' ze zq G4e' | ze [A3 D#4]e' ze zq. | ze [G3 C4]e' ze ze [A3 E4]e' ze | zq. B5e' zq | ze [G3 B3]e' ze zq [G3 B3]e' | ze [G3 E4]e' ze zq. | ze [A3 C4]e' ze ze [A3 D#4]e' ze | zq. B5e' ze E5e' |
+p: p | ( E3s F#3s G3s A3s B3e' ) zq. | ( F3s G3s A3s C4s A3e' ) ze F4e' C4e' | zq [A3 D#4]e' zq. | ze ( B3e E4e ) ze ( B3e G4e ) | ze [G3 E4]e' ze zq [G3 E4]e' | ze ( C4e E4e ) ze ( E4e A4e ) | ze [E4 A#4]e' ze zq. | ze ( D4e G4e ) ze ( G4e D5e ) | ze [D4 G#4]e' ze zq [D4 G#4]e' | ze ( C4e F#4e ) ze ( E4e A4e ) | ze [A3 D#4]e' ze zq. |
+p: pp | [G3 C4 E4]q. zq. | [A3 D#4 F#4]q. zq. | mp ze [G#3 B3]e' [G#3 B3]e' ze [G#3 E4]e' [G#3 E4]e' | ze [A3 C#4]e' [A3 C#4]e' ze [A3 E4]e' [A3 E4]e' | ze [A#3 E4]e' ze ze [A3 D#4]e' ze | ze [G#3 B3]e' [G#3 B3]e' ze [B3 E4]e' ze | cresc ze [A#3 E4]e' [A#3 E4]e' [A3 D#4]e' [A3 D#4]e' [A3 D#4]e' | Z | pp zq. ~[G3 B3 E4]q. | Z | ~[G#3 B3 E4]h. |
+p2: p | E2q. B2q' ze | D#2q. B2q' ze | C2q. A1q' ze | B1q' ze zq. | E2q. G2q' ze | C2q. E2q' ze | F#2q. B1q' ze | E2q' ze zq. | Z | Z | B1q' ze zq B1e' |
+p2: p | E2q. B2q. | C2q. G2q' ze | A1q. E2q. | F#1q. C#2q' ze | G1q. D2q. | E2q. B2q' ze | A1q. F#2q. | B1q. F#2q' ze |
+p2: pp | C2q. zq. | B1q. zq. | mp E2q' B2e' G#2q' B2e' | A2q' E2e' C#3q' A2e' | F#2q' C#3e' B2q' F#2e' | E2q' B2e' G#2q' E2e' | F#2q' C#3e' B1q' B2e' | E1q'> ze zq. | [E2 B2]h. | Z | [E2 B2]h. |

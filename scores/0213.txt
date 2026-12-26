@@ -1,0 +1,27 @@
+# idea: every phrase is one stroke of the swimmer: two quick notes pull, the long one glides; in the glide the pigeons copy him, and in E major they swim better than he does
+# plan: 0 bassoon over rolling water, the flute copies the pull in his glides; 24 the school of pigeons, E major, flute leads, the bassoon now is the echo; 35 a wave of C major; 44 E minor, home; 49 he holds on to the tower; 55 last pull
+# tune: a snap of two sixteenths down, a leap up a fifth, a long glide
+key E minor
+meter 6/8
+tempo 98
+start 0.5
+transpose -1
+hit 24.2 = 14.1
+hit 44.0 = 25.1
+ped half
+chords: | Em | Em | F#m7b5 | B7 | G | Em | Am | F#m7b5 | B7 | Em | Am | B7 | B7 |
+chords: | E | E | F#m7 | A | F#m7 | B7 | C | C | F#m7b5 | B7 | B7 | Em | Em | Cmaj7 | Em | F#m7b5 | B7 | E5 |
+r: mf | ( G3s F#3s E3e ) B3q. A3e | ( G3q. E3q ) ze | ( A3s G3s F#3e ) C4q. B3e | ( A3q. F#3q ) ze | ( B3s A3s G3e ) D4q. C4e | ( B3q G3e E3q ) ze | ( C4q A3e E4q D4e ) | ( C4q A3e F#3q ) ze | ( D#4s C#4s B3e ) F#3q. A3e | G3q. zq. | ( C3q E3e A3q G3e ) | ( F#3q. D#3q ) ze | B2q. zq. |
+r: mp | E3q. zq. | ( G#3s F#3s E3e ) B3q. A3e | A3q. zq. | zq. ( C#4q A3e ) | zq. ( C#3q E3e ) | ( D#4q. A3q ) F#3e' | Z | ( G3s F3s E3e ) C4q. G3e | A3q. zq. | ( A3s G3s F#3e ) B2q. ze | Z |
+r: mf | ( G3s F#3s E3e ) B3q. A3e | ( G3q. E3q ) ze | ( E3q G3e C4q B3e ) | E3q. zq. | ( C4q A3e F#3q. ) | ( B2q. D#3q ) ze | ( G3s F#3s E3e ) B2q' zq |
+# pigeons
+f: mp | Z | zq. ( G5s F#5s E5e ) B5e' | Z | zq. ( A5s G5s F#5e ) C6e' | Z | zq. zq ( E5e | A5q. E5q ) ze | zq. ( C6s B5s A5e ) F#5e' | Z | ( G5s F#5s E5e ) B5q. A5e | G5q. zq. | ( A5q F#5e D#5q. ) | B4q. zq B4e |
+f: f | ( G#5s F#5s E5e ) B5q. C#6e | ( B5q G#5e E5q ) ze | ( A5s G#5s F#5e ) C#6q. B5e | ( A5q. E5q ) A5e | ( C#6s B5s A5e ) E6q C#6e A5e | ( B5q. F#5q ) ze | ( G5s F5s E5e ) C6q. B5e | ( G5q E5e C5q ) ze | mf ( C6q. E5q F#5e ) | ( D#5q. F#5q. | dim B4q ) ze zq. |
+f: p | Z | zq. ( G5s F#5s E5e ) B4e' | Z | ( G5s F#5s E5e ) B5q. ze | ( A5q. E5q C5e | F#5q. A5q ) ze | zq. ( G5s F#5s E5e ) B4e' |
+# water; it stops moving when he only glides
+p2: p | E2e B2e G3e B3q G3e | E2e B2e G3e B3q. | F#2e C3e A3e C4q A3e | B1e F#2e D#3e A3q. | G2e D3e B3e D4q B3e | E2e B2e G3e B3q. | A2e E3e C4e E4q C4e | F#2e C3e A3e E3q. | B1e F#2e D#3e A3q D#3e | E2q. B2q. | A1e E2e C3e A3q C3e | B1e F#2e D#3e A3q. | B1q. zq. |
+p2: mp | E2e B2e G#3e B3e E4e B3e | E2q. B2q G#3e | F#2e C#3e A3e C#4e E4e C#4e | A1q. E2q C#3e | F#2e C#3e A3e C#4e E4e C#4e | B1q. F#2q D#3e | C2e G2e E3e G3e C4e G3e | C2q. G2q E3e | A1e E2e C3e F#3q C3e | B1q. F#2q. | B1q. zq. |
+p2: p | E2e B2e G3e B3q G3e | E2q. B2q. | C2e G2e E3e G3q E3e | E2q. B2q. | A1e E2e C3e F#3q. | B1e F#2e D#3e A3q. | E2q. zq. |
+# lamps on the bottom
+p: pp | Z | zq. [G4 B4]q. | Z | zq. [D#4 A4]q. | Z | zq. [G4 B4]q. | Z | zq. [E4 A4]q. | Z | zq. zq [G4 B4]e | zq. [C4 E4]q. | Z | zq. [D#4 A4]q. |
+p: p | Z | zq. zq [G#4 B4]e | Z | zq. [C#4 E4]q. | Z | zq [D#4 A4]e zq. | Z | zq. [E4 G4]q. | Z | zq. [D#4 A4]q. | Z | Z | zq. [G4 B4]q. | Z | zq. zq [G4 B4]e | Z | zq. [D#4 A4]q. | ~[G3 B3 E4]q. zq. |

@@ -1,0 +1,37 @@
+# idea: two steel balls have the same tune to the last click, the bassoon's and the accordion's; the smallest player of all makes it one click shorter
+# plan: 0 the bassoon's ball rolls, slower, slower, click click (4.6); 6 the accordion's ball from the other side, click click (10.4); 12 a dry waltz round the question; 21 the lace: E flat, very soft, the same four bars measured left, measured right; 36.6 the quarrel, they cut each other short; 42.5 suddenly near the ground: the beetle, plucked, pushes, rests, pushes; 47.6 it rolls and everything lies a semitone higher; 51.4 the players look again; the last click is the beetle's
+# tune: a tick, three notes rolling up and round, a dotted slowing down, and two dry clicks
+key G major
+meter 3/4
+tempo 132
+start 0.5
+hit 4.6 = 4.1
+hit 10.4 = 8.1
+hit 36.6 = 27.1
+hit 42.5 = 31.1
+hit 47.6 = 35.1
+hit 51.4 = 38.1
+ped beat
+chords: | G | D7/F# | Em7 A7 A7 | D7 | G | D7/F# | Em7 A7 A7 | D7 | Bm | Em | Am7 | D7 | B7 | Em | Am7 D7 D7 | G Bb7 Bb7 | Eb | Bb7/D | Cm7 F7 F7 | Bb7 | Eb | Bb7/D | Cm7 F7 F7 | Bb7 | Ebmaj7 | D7 | G | D7 | G | C#dim7 | N | N | N | N | Ab | Eb7/G | Fm7 | Ab | Eb7 | Eb7 | Ab |
+r: mf | D3e' ( G3e B3e D4q B3e ) | ( C4q. A3e F#3q ) | ( A3q. G3e E3q ) | D3q'> D3q'> zq | Z4 |
+r: mp | F#3e' ze ( B2e D3e F#3q' ) | zq zq ( B3e G3e ) | E3q' zq zq | zq ( A2e C3e D3q' ) | F#3e' ze ( D#3e F#3e B3q' ) | ( B3e A3e G3q' ) zq | ( A3q. G3e F#3q' ) | G3q' zq zq |
+r: pp | Bb2e' ( Eb3e G3e Bb3q G3e ) | ( Ab3q. F3e D3q ) | ( F3q. Eb3e C3q ) | Bb2q' Bb2q' zq | Z | Z | Z | zq zq p Bb2q' | Z | zq mf F#3q' A3q' |
+r: f | D3e' ( G3e B3e D4e ) zq | zq zq ze D3e' | ( G3e B3e D4e ) zq B3e' | ( C#4e A#3e G3e ) E3q' ze | Z4 |
+r: p | Z | Z | Z | Eb3e' ( Ab3e C4e Eb4q C4e ) | Z | zq zq Eb3q' | Ab3q' zq zq |
+a: mf | Z4 | D4e' ( G4e B4e D5q B4e ) | ( C5q. A4e F#4q ) | ( A4q. G4e E4q ) | D4q'> D4q'> zq |
+a: mp | zq zq ( F#4e A4e | B4q' ) G4q' zq | ( C5q. B4e A4e G4e ) | F#4q' D4q' zq | zq zq ( B4e D#5e | E5q' ) B4q' zq | ( C5q. B4e A4e F#4e ) | G4q' zq zq |
+a: pp | Z4 | Bb3e' ( Eb4e G4e Bb4q G4e ) | ( Ab4q. F4e D4q ) | ( F4q. Eb4e C4q ) | Bb3q' Bb3q' zq | zq mp ( D4e G4e Bb4q' ) | ( C5q A4q ) zq |
+a: f | zq zq ze D4e' | ( A4e C5e D5e ) A4e' zq | ze D5e' ( B4e G4e ) zq | zq ( E5e C#5e A#4q' ) | Z4 |
+a: p | Z | Z | Z | Z | Eb4e' ( G4e Bb4e Db5q Bb4e ) | ( G4q. F4e ) Eb4q' | Z |
+p: p | zq [B3 D4]q' [B3 D4]q' | zq [C4 D4]q' zq | zq zq [C#4 G4]q' | Z | zq [B3 D4]q' [B3 D4]q' | zq [A3 C4]q' zq | zq zq [G3 C#4]q' | Z |
+p: p | zq [D4 F#4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq zq [C4 E4]q' | zq [A3 C4]q' [A3 C4]q' | zq [D#4 F#4]q' zq | zq [G4 B4]q' [G4 B4]q' | zq zq [C4 D4]q' | zq ( D5s Bb4s Ab4s F4s D4q' ) |
+p: ppp | zq G5q' zq | zq Ab5q' zq | zq zq A5q' | zq D5q' F5q' | zq G5q' zq | zq Ab5q' zq | zq zq A5q' | zq D5q' F5q' | pp zq [G4 D5]q' zq | [F#4 C5]q' zq zq |
+p: mf | zq [B3 D4]q' zq | [C4 F#4]q' zq [C4 F#4]q' | zq [B3 G4]q' zq | [G4 A#4]q' zq zq | pp ( E3e F3e ) zq zq | ( E3e F3e F#3e ) zq ze | Z | cresc ( E3e F3e F#3e G3e G#3e A3e ) |
+p: mf | ( Ab5e Eb5e C5e Ab4e Eb4e C4e ) | dim ( Db5e Bb4e G4e ) zq ze | ( Ab4e Eb4e C4e ) zq ze | pp zq [C4 Eb4]q' [C4 Eb4]q' | zq [Bb3 Db4]q' zq | zq zq [Bb3 Db4]q' | Z |
+p2: p | G2q' zq zq | F#2q' zq A2q' | E2q' zq A2q' | D2q' D2q' zq | G2q' zq zq | F#2q' zq A2q' | E2q' zq A2q' | D2q' D2q' zq |
+p2: p | B1q' zq F#2q' | E2q' zq zq | A2q' zq E2q' | D2q' zq zq | B1q' zq F#2q' | E2q' zq zq | A2q' zq D2q' | G2q' Bb1q' zq |
+p2: pp | Eb2q' zq zq | D2q' zq zq | C2q' zq F2q' | Bb1q' zq zq | Eb2q' zq zq | D2q' zq zq | C2q' zq F2q' | Bb1q' zq zq | mp Eb2q' zq Bb1q' | D2q' zq zq |
+p2: mf | G2q' zq D2q' | F#2q' zq zq | G2q' zq B2q' | C#3q' zq zq | Z4 |
+p2: mp | Ab1q' zq Eb2q' | dim G2q' zq zq | F2q' zq C2q' | p Ab1q' zq zq | G1q' zq zq | Eb2q' zq zq | Ab1q' zq zq |
+v: mp | Z6 | Z6 | Z4 | Z6 | Z4 | Z4 | G4e' G#4e' zq G4e' G#4e' | ( G4e G#4e A4e' ) zq ze | zq A4s' G#4s' A4e' zq | cresc A4e' Bb4e' B4e' C5e' C#5e' D5e' | Eb5q'> zq zq | mp C5e' Bb4e' ze G4e' ze Eb4e' | ze F4e' Eb4e' ze C4e' ze | Z | Z | zq zq p G4s' G4s' ze | ze C5e' zq zq |
+# heard: two balls roll in, one low, one high, equally long; long measuring, loud quarrel; something tiny pushes, and the world has moved by a hair

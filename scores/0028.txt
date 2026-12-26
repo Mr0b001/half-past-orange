@@ -1,0 +1,26 @@
+# idea: a moth flies in sevens, a circle with a corner, and the corner is the lamp, who only ever says the same two dry words; when he is gone she tries to say them herself
+# plan: 0 flute in E minor, bassoon the lamp; 11 she sits on the warm glass, piano has the circle in G; 21 the current fails: her question, no answer; 23.8 the real moon: A flat, seven without a corner, long notes; 40.6 the lamp says his two words; 46 circle and moon at once; 52 she says his words and he, for once, sings
+# tune: up three steps, a flutter that turns the corner, and a long stop: tock, tock
+key E minor
+transpose 1
+meter 7/8
+tempo 154
+start 0.5
+hit 21.0 = 16.1
+hit 40.6 = 30.1
+chords: | Em | B7 | C | G/B | Am | Am7 | B7 | Em | G | D/F# | Em7 | Cmaj7 | Am7 | F#m7b5 | B7 | N | N | Ab | Eb/G | Fm7 | Ab/Eb | Db | Cm7 | Eb7 | Db6 | C/E | Em7 | F#m7b5 | B7 | Em | B7 | C | G/B | Em | G | C | G/B | B7 | N | E | E |
+f: mf | ( E5e F#5e ) G5e' B5e' ( A5s G5s F#5e E5e ) | F#5q B4q' zq. | ( E5e F#5e ) G5e' C6e' ( B5s A5s G5e E5e ) | ( B5q. D5e' ) zq. | ( C6e B5e ) A5e' F#5e' ( G5s A5s B5e G5e ) | ( E5q C5q' ) zq. | ( D#5e E5e ) F#5e' A5e' ( G5s F#5s D#5e B4e ) | E5q' zq zq. |
+f: p | Z | zh ze D5e' D5e' | Z | ( G5h E5q. | C5e E5e ) A5q' ( G5s A5s G5e E5e ) | cresc ( C6q A5q F#5q. | mf D#5q B4q' ) zq. | mp zq B4e' B4e' zq. | p zq. ze B4e' B4e' ze |
+f: p | ( C5h Eb5q. | Ab5q. G5h | F5h C5q. | Eb5h+q. ) | mp ( F5h Ab5q. | C6q. Bb5h | G5h Eb5q. | dim F5h+q. ) | p ( E5h G5q. | B5q. G5h | A5h F#5q. | D#5h ) zq. |
+f: mf | ( E5e F#5e ) G5e' B5e' ( A5s G5s F#5e E5e ) | F#5q B4q' zq. | ( E5e G5e ) C6e' E6e' ( D6s C6s B5e G5e ) | ( B5q. D5e' ) zq. | mf ( G4h B4q. | E5q. D5h | C5h G4q. | B4h+q. ) | ( D#5e E5e ) F#5e' A5e' ( G5s F#5s D#5e B4e ) | p B4e' B4e' zq zq. | Z | zq. ze B4e' B4e' ze |
+r: mp | Z | zq. ze B2e' B2e' ze | Z | zq. ze B2e' B2e' ze | Z | zq. ze B2e' B2e' ze | Z | zq. ze B2e' B2e' ze | Z | zq. ze B2e' B2e' ze | Z | zq. ze B2e' B2e' ze | Z | zq. B2e' B2e' zq | zh B2e' B2e' ze | Z2 |
+r: p | Z4 | Z4 | Z4 |
+r: mf | zq. ze B2e' B2e' ze | zq. ze B2e' B2e' ze | Z | mp zq. ze B2e' B2e' ze | Z | zq. ze B2e' B2e' ze | Z | zq. ze B2e' B2e' ze | Z | zq p ( G#3q B3q. | E4q. D#4q C#4e B3e | G#3h+q. ) |
+p: p | zq [G3 B3]e' ze zq. | zq [A3 D#4]e' ze zq. | zq zq [G3 C4]e' zq | zq [G3 D4]e' ze zq. | zq [A3 C4]e' ze zq. | zq [G3 C4]e' ze zq. | zq zq [A3 D#4]e' zq | [G3 B3]q' zq zq. |
+p: mf | ( G4e A4e ) B4e' D5e' ( C5s B4s A4e G4e ) | A4q D4q' zq. | ( G4e B4e ) E5e' G5e' ( F#5s E5s D5e B4e ) | p zq [E4 B4]e' ze zq. | zq zq [C4 G4]e' zq | zq [C4 E4]e' ze zq. | zq [A3 D#4]e' ze zq. | Z2 |
+p: pp | Z4 | p ze ( F4e Ab4e Db5e C5q. | Eb5h Bb4q. ) | zq ( Db5q Bb4q. | Ab4h Db4q. ) | ze ( G4e C5e E5e D5q. | B4h E4q. ) | zq ( C5e E5e C5q. | A4q. ) zq zq |
+p: p | zq [G3 B3]e' ze zq. | ze ( F#4e A4e ) D#5e' zq. | zq zq [G4 C5]e' zq | zq [G3 D4]e' ze zq. | mp ( E5e F#5e ) G5e' B5e' ( A5s G5s F#5e E5e ) | ( D5e E5e ) G5e' B5e' zq. | ( E5e F#5e ) G5e' C6e' ( B5s A5s G5e E5e ) | D5q G4q' zq. | zq [A3 D#4]e' ze zq. | Z | pp ~[G#4 B4]h+q. | zq. ze [G#4 E5]e' [G#4 E5]e' ze |
+p2: p | E2q zq B2q. | B1q F#2q zq. | C2q zq G2q. | B1q G2q zq. | A1q zq E2q. | G2q C2q zq. | B1q zq F#2q. | E2q B2q E2q. |
+p2: p | G2q D3q B3q. | F#2e D3e A3q A2q. | E2q B2q G3q. | C2q G2q zq. | A1e E2e C3q G3q. | F#2q C3q zq. | B1q F#2q D#3q. | Z2 |
+p2: pp | Ab2e Eb3e Ab3e C4e Ab3e Eb3e C3e | G2q Eb3e Bb3e G3q. | F2e C3e Ab3e Eb3e Ab3e C3e Ab2e | Eb2q Ab2q C3q. | Db2q. Ab2h | C2q. G2h | Eb2q. Bb2h | Db2q. Ab2h | E2q. C3h | E2q. B2h | F#2q. C3h | B1h F#2q. |
+p2: p | E2q zq B2q. | B1q F#2q zq. | C2q zq G2q. | B1q G2q zq. | E2q B2q G3q. | G2e D3e B3q G3q. | C2q G2q E3q. | B1e G2e D3q B2q. | B1q F#2q zq. | Z | pp [E2 B2]h+q. | zq. ze [E2 B2]e' [E1 B1]e' ze |

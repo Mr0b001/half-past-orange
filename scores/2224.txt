@@ -1,0 +1,26 @@
+# idea: the toy has a polite little rag that only says "me? me!", the claw has no tune at all, it counts down in half steps and always closes on the key next door
+# plan: 0 kalimba's rag in D flat; 9.9 the claw comes down in the piano; 12.8 it snaps: A major, the rabbit; 14.2 "me?"; 17 blues of the breath on the glass, B flat minor; 22 the claw again, quicker, A major again; 25.6 then the toy tries its rag in A major, as a rabbit; 37 the claw at half speed; 39.9 it stands over us, one note; 42.8 it slips; 45 rag, shorter, on tiptoe; 53 A major. "Me."
+# tune: a wave of the hand, short-long; a hole; a wave again and a jump, and three embarrassed steps back
+key Db major
+meter 2/4
+tempo 84
+start 0.4
+hit 14.2 = 11.1
+hit 39.9 = 29.1
+chords: | Db | Db | Db | Gb | Eb7 | Db/Ab | Eb7 | N | N | A | Db | Ab7 | Bbm | Ebm6/Bb | F7 | N | N | A | A | A | D | B7 | A/E | B7 | E7 | A | N | N | Db | Db | G7b5 | Ab7 | Db | Gb | Eb7 Ab7 | Bbm | A | Db |
+k: mf | Z | ( F4s Ab4e. ) ze ( F4s Ab4s | C5e' ) Bb4s' Ab4s' F4e' ze | ( Gb4s Bb4e. ) ze ( Gb4s Bb4s | Db5e' ) C5s' Bb4s' G4e' ze | ( F4s Ab4e. ) ze ( F4s Ab4s | Eb5e' ) Db5s' C5s' Bb4e' G4s' Bb4s' | Ab4e' ze zq | ze Ab4s' Ab4s' ze Ab4s' Ab4s' | Z |
+k: p | ( F4s Ab4e. ) zq | zq ( Eb4s Gb4e. ) | Z | zq ze ( Db4s Gb4s | F4e' ) Eb4s' C4s' A3e' ze | ze Ab4s' Ab4s' zq | Ab4s' Ab4s' ze zq | Z |
+k: mf | ( C#4s E4e. ) ze ( C#4s E4s | G#4e' ) F#4s' E4s' C#4e' ze | ( D4s F#4e. ) ze ( D4s F#4s | B4e' ) A4s' F#4s' D#4e' ze | ( C#4s E4e. ) ze ( E4s A4s | C#5e' ) B4s' A4s' F#4e' D#4s' F#4s' | E4s' B3e' D4s' G#4e' F#4s' E4s' | A4e' ze zq | Z | Z |
+k: pp | ( Ab4s Ab4e. ) zq | zq ( F4s Ab4e. ) | ( G4s G4e. ) zq | p ze Ab3s' C4s' Eb4e' Gb4e' | mp ( F4s Ab4e. ) ze ( F4s Ab4s | Db5e' ) C5s' Bb4s' Gb4e' ze | ( G4s Bb4e. ) ( Gb4s C5e. ) | dim Db5e' Bb4s' Ab4s' F4e' ze | Z | mp ( F4s Ab4e. ) zq |
+b: mp | Db2e' Ab2e' ze Ab1e' | Db2e' ze Ab2e' ze | Db2e' ze Ab1e' ze | Gb2e' ze Db2e' ze | Eb2e' ze Bb1e' ze | Ab1e' ze Db2e' ze | Eb2e' G2e' Bb2e' ze | p Ab2e' ze zq | Ab2e' ze zq | f A1q'> zq |
+b: p | Z | zq Ab1e' C2e' | Bb1q. F2e | Bb2q. Gb2e | A2q. F2e | Z | Z | f A1q'> zq |
+b: mp | A1e' ze E2e' ze | A1e' C#2e' E2e' ze | D2e' ze A2e' ze | B1e' ze F#2e' D#2e' | E2e' ze A2e' ze | B1e' ze F#2e' ze | E2e' G#2e' B2e' ze | A1e' ze zq | Z | Z |
+b: p | pp Ab1h | Z | zq G2e' ze | Ab2e' Gb2e' Eb2e' C2e' | Db2e' ze Ab2e' ze | Gb2e' ze Db2e' ze | Eb2e' ze Ab1e' C2e' | Bb1e' ze F2e' ze | mf A1q'> zq | mp Db2e' ze Db2e' ze |
+p: p | ze [F4 Ab4]e' ze [F4 Ab4]e' | Z | ze [Ab3 Db4]e' ze F5s' Ab5s' | ze [Bb3 Db4]e' ze [Bb3 Db4]e' | ze [Bb3 Db4]e' ze G5s' Bb5s' | ze [Ab3 Db4]e' ze [Ab3 Db4]e' | ze [G3 Db4]e' ze [G3 Db4]e' | mf [Db6 F6]e' [C6 E6]e' [Cb6 Eb6]e' [Bb5 D6]e' | cresc [A5 C#6]e' [Ab5 C6]e' [G5 B5]s' [Gb5 Bb5]s' [F5 A5]s' [E5 G#5]s' | f [C#4 E4 A4]e'> ze A5s' E5s' C#5e' |
+p: p | Z | ze ( C5s Db5s C5s Bb4s Ab4s Gb4s | mp F4e Bb4e_ Bb4s Db5e C5s | Bb4e. G4s Db4q ) | ze ( A4s C5s Eb5e. C5s ) | mf [Db6 F6]s' [C6 E6]s' ze [Cb6 Eb6]s' [Bb5 D6]s' ze | cresc [A5 C#6]s' [Ab5 C6]s' [G5 B5]s' [Gb5 Bb5]s' [F5 A5]s' [E5 G#5]s' ze | f [C#4 E4 A4]e'> ze C#5s' E5s' A5e' |
+p: p | ze [A4 C#5]e' ze [A4 C#5]e' | ze [A4 C#5]e' ( C#6s A5s E5e' ) | ze [A4 D5]e' ze [A4 D5]e' | ze [A4 D#5]e' ( F#5s D#5s B4e' ) | ze [A4 C#5]e' ze [A4 C#5]e' | ze [A4 D#5]e' ( A5s F#5s D#5e' ) | ze [G#4 D5]e' ze [G#4 D5]e' | ze ( C#6s B5s A5e' ) ze | mp [Db6 F6]q' [C6 E6]q' | dim [Cb6 Eb6]q' [Bb5 D6]q' |
+p: pp | ~[Db5 F5 Ab5]h_ | [Db5 F5 Ab5]h | zq [F5 B5]e' ze | Z | ze [Ab3 Db4]e' ze [Ab3 Db4]e' | ze [Bb3 Db4]e' ze Gb5s' Bb5s' | ze [Bb3 Db4]e' ze [Ab3 C4]e' | mp Db6e' C6e' Cb6e' Bb5e' | f [C#4 E4 A4]e'> ze zq | p zq ze [Ab3 F4]e' |
+p2: p | Z4 | Z3 | [Db4 F4]e' ze zq | Z | f [A2 E3]e'> ze zq |
+p2: p | Z2 | ze [F3 Db4]e' ze [F3 Db4]e' | ze [G3 Db4]e' zq | ze [Eb3 C4]e' ze [Eb3 C4]e' | Z2 | f [A2 E3]e'> ze zq |
+p2: p | Z8 | Z2 |
+p2: pp | [Ab2 Ab3]h_ | [Ab2 Ab3]h | Z4 | Z2 | mf [A2 E3]e'> ze zq | Z |

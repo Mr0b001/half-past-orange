@@ -1,0 +1,27 @@
+# idea: the hotel knocks politely; the guest snores exactly into every cadence, and when he wakes he takes the knocking tune with him and does not pay
+# plan: 0 one snore; 2 flute knocks, E major, each time she must end on his snore; 18.5 C major, the door is wider, he snores earlier; 26.5 a cold drop, silence; 28.5 a yawn that is catching; 34.5 on tiptoe to the edge, minor; 43 the engine coughs, B seven; 50 off in thirds; 54 knock, knock, nobody
+# tune: two dry knocks, a hole, a curtsey that falls into somebody's arms
+key E major
+meter 6/8
+tempo 96
+start 0.5
+hit 26.5 = 14.1
+hit 43 = 22.1
+hit 50 = 26.1
+chords: | E | E | E/G# | F#m | B7 | E | C#m | F#7 | B7 | C | C | Dm7 | G7 | N | Em7 | Cmaj7 | Am6 | Em | F | F#dim7 | B7 | B7 | B7 | B7 | B7 | E | A B7 | E | E |
+f: mf | Z | B4e' B4e' ze ( E5q C#5e | B4q. ) zq. | C#5e' C#5e' ze ( A5q F#5e | D#5q. ) zq. | ( E5e. F#5s G#5e B5q G#5e | E5q C#5e G#4q ) ze | ( F#4e. G#4s A#4e C#5q E5e | D#5q. ) zq. |
+f: mf | G5e' G5e' ze ( C6q A5e | G5q. ) zq. | f F5e' F5e' F5e' ( A5q F5e | mf D5q. B4q ) ze | Z | Z | pp zq. ( G4q. | cresc C5q. F#5q_ F#5e | dim E5q. ) zq. |
+f: p | zq. C5e' C5e' ze | zq. ( D#5q F#5e | A5q ) ze B4e' B4e' ze | Z | mf zq. ( F#5q D#5e | B4q. ) ze ( F#4e A4e | cresc C5q.>* B4q ) ze |
+f: f | B4e' B4e' ze ( E5q G#5e | C#6q A5e F#5q D#5e ) | E5q' ze mp B4e' B4e' ze | Z |
+r: mp | ( E2q. B2q. ) | Z | zq. ( E2q. | B2q. ) zq. | zq. ( F#2q. | B2q. ) zq. | zq. ( C#3q. | E3q C#3e A#2q. ) | zq. mf ( G2q.* |
+r: mf | C3q. ) zq. | zq ( C2e_ C2q. | A2q. F2q. ) | ( B2q D3e G3q_ G3s ) zs | Z | pp ( E3q. B3q. | cresc mp D4h_* D4e E4e | dim F#4q E4e C4q A3e | G3q. ) zq. |
+r: p | F3e' F3e' ze ( A3q G3e | F#3e' ) F#3e' ze ( C4q A3e | B3q. ) zq. | mp B2e' zq B2e' zq | B2e' B2e' ze B2e' B2e' ze | cresc ( B2s C3s B2s C3s B2s C3s ) B2q' B2e' | ( B2s C3s B2s C3s B2s C3s ) ( D#3e F#3e A3e ) |
+r: f | G#3e' G#3e' ze ( C#4q B3e | A3q C#4e D#4q A3e ) | G#3q' ze zq. | pp E2e' zq zq. |
+p: p | zq. [G#3 B3 E4]e' zq | zq. [G#3 E4]e' zq | zq. ze ( E4e G#4e ) | zq. [A3 E4]e' zq | zq. [A3 D#4]e' zq | [G#3 B3 E4]e' zq zq. | ze [G#3 E4]e' [G#3 E4]e' zq. | zq. [A#3 E4]e' zq | zq. ( D#4e F#4e A4e ) |
+p: mp | zq. [E4 G4]e' zq | ze ( E5e D5e C5e ) zq | zq. [F4 C5]e' zq | ze [F4 B4]e' [F4 B4]e' zq. | mf ( E6s B5s G5s E5s ) ze zq. | pp ~[G4 B4 D5]h. | ~[E4 B4]h. | ~[E4 F#4 C5]h. |
+p: p | ze B3e' zq B3e' ze | ze C4e' zq C4e' ze | ze [C4 D#4]e' zq [D#4 A4]e' ze | zq. zq [D#4 A4]e' | Z | zq [D#4 A4]e' zq [D#4 A4]e' | cresc ze [D#4 A4]e' [D#4 A4]e' ze [D#4 A4]e' [D#4 A4]e' | mp [F#4 C5]e' [F#4 C5]e' [F#4 C5]e' [F#4 A4 D#5]e' ze ze |
+p: mf | [G#4 B4]e' ze [G#4 B4]e' [G#4 B4]e' ze [G#4 B4]e' | [A4 C#5]e' ze [A4 C#5]e' [A4 B4]e' ze [A4 B4]e' | [G#4 B4]q' ze zq. | pp [G#3 E4]e' zq zq. |
+p2: p | Z | E2e B2e E3e G#3q B2e | G#2e B2e E3e B2q. | F#2e C#3e A3e E3q C#3e | B1e F#2e A2e D#3q. | E2e B2e G#3e E3q B2e | C#2e G#2e E3e C#3q. | F#2e C#3e E3e A#3q C#3e | B1e F#2e A2e B2q. |
+p2: p | C2e G2e E3e G3q G2e | E2e G2e C3e E3q. | D2e A2e F3e C3q A2e | G1e D2e B2e F2q. | zq. zq E2e'> | pp [E2 B2]h. | [C2 G2]h. | [A1 E2]h. |
+p2: p | E2e' zq G2e' zq | F2e' zq A2e' zq | F#2e' zq A2e' zq | B2q. B1q. | B1e' zq zq. | B1e' zq F#2e' zq | cresc B1e' zq B1e' ze F#2e' | mp B1e' ze F#2e' B1e' F#2e' A2e' |
+p2: mf | E2q' B2e' E3q' B2e' | A2q' E2e' B2q' B1e' | E2q' ze zq. | pp E1e' zq zq. |

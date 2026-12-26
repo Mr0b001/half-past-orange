@@ -1,0 +1,22 @@
+# idea: six legs make one figure, two quick steps, two short ones and a look around; at each stop the whole street looks at her belly and she pretends to sing
+# plan: 0 upbeat; walk one, piano, B phrygian; 10 stop: flute, long line; 20 walk two, a third higher, plucked bass joins; 28 stop two, G major; 38 walk three, quicker answers; 45 stop three: everything holds; 53 the pane is open: B major, the walk figure flies off in the flute
+# tune: two quick notes up a semitone, two hops, a held fifth; the flute sings the same notes slowly at the stops
+key B phrygian
+meter 3/4
+tempo 130
+start 0.4
+hit 53.2 = 39.1
+chords: | N | Bm | Bm | C | Bm | Am7 | F#7 | Bm | Em7 | C | G/B | Am7 | C/E | F#7 | D | D | Em | D | G | A7 | G | D/F# | Em7 | Cmaj7 | Am7 | G/D | F#7 | Bm | Bm | C | C#dim7 | D | G | Gm6 | F#7sus4 | F#7sus4 | F#7 | N | B | B |
+p: mf | zh ( B4e C5e ) | D5q' B4q' zq | F#5h ( E5e D5e ) | C5q' E5q' zq | D5h ( C5e B4e ) | A4q' C5q' ( E5e C5e ) | ( A#4h C#5q ) |
+p: p | ze F#4e B4e F#4e D4q | ze G4e B4e G4e E4q | ze G4e C5e G4e E4q | ze G4e D5e B4e G4q | ze E4e A4e E4e C4q | ze G4e C5e G4e E4q | [E4 A#4]h mf ( D5e E5e ) |
+p: mf | F#5q' D5q' zq | A5h ( G5e F#5e ) | E5q' G5q' zq | F#5h ( E5e D5e ) | B4q' D5q' ( G5e F#5e ) | ( E5h C#5q ) |
+p: p | ze G4e B4e G4e D4q | ze A4e D5e A4e F#4q | ze G4e B4e G4e D4q | ze G4e C5e B4e E4q | ze G4e C5e A4e E4q | ze G4e B4e G4e D4q | [E4 A#4]h mf ( B4e C5e ) |
+p: mf | D5q' B4q' ( C5e D5e ) | F#5q' D5q' ( E5e F#5e ) | G5q' E5q' ( F#5e G5e ) | Bb5q' G5q' ( E5e C#5e ) | ( D5h A4q ) |
+p: p | ze G4e B4e D5e B4q | ze G4e Bb4e D5e Bb4q | [F#4 B4]h. | zh ( B4e C#5e ) | A#4h. | Z | mp ze B3e D#4e F#4e B4q | [D#4 F#4 B4]q' zh |
+p2: p | Z | B2q' F#3q' zq | B2q' zq F#3q' | C3q' G3q' zq | B2q' zq F#2q' | A2q' E3q' zq | F#2h. | B2h. | E3h. | C3h. | B2h. | A2h. | E3h. | F#2h. |
+p2: p | D3q' A3q' zq | D3q' zq A2q' | E3q' B3q' zq | D3q' zq A2q' | G2q' D3q' zq | A2h. | G2h D3q | F#2h D3q | E2h B2q | C3h G2q | A2h E3q | D3h G2q | F#2h. |
+p2: p | B2q' F#3q' zq | B2q' zq F#3q' | C3q' G3q' zq | C#3q' G3q' zq | D3h. | G2h. | G2h. | F#2h. | Z | F#2h. | Z | B2h. | B2q' zh |
+f: mp | Z7 | ( F#5h D5q ) | ( B5h A5q | G5q. F#5e E5q ) | ( D5h G5q | E5h C5q ) | ( G5q. F#5e E5q | C#5h ) zq |
+f: mp | Z6 | zq ( D5q G5q | A5h F#5q ) | ( G5q. A5e B5q | E5h. ) | ( C5q E5q A5q | B5h G5q ) | ( F#5q. E5e C#5q ) |
+f: mp | Z5 | ( D5h B4q ) | ( D5h G5q | F#5h._ | F#5h. | E5h. ) | zh mf ( F#5e G#5e ) | B5q' F#5q' ( B5e C#6e ) | D#6q'> zh |
+b: p | Z14 | D2q' zh | D2q' zq A1q' | E2q' zh | D2q' zq A1q' | G1q' zh | A1q' zh | Z7 | B1q' zq F#2q' | B1q' zq B2q' | C2q' zq G2q' | C#2q' zq G2q' | D2h. | Z5 | F#1q' zh | B1h zq | B1q' zh |

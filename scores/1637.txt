@@ -1,0 +1,26 @@
+# idea: the flute is the ring: its tune turns round and round the home note and never touches it; the snail sits on that note all the time and says so
+# plan: 0 it falls; 2 flute turns round D, foxtrot; 9 the snail (bassoon) has only opinions; 17 both, F major; 24 the wrench: A flat, piano alone, the left hand looks for the tune in the dark; 38.6 water: everything runs down; 45.6 the finger: D major, and for the first time the tune touches home; 54 it stays
+# tune: a long note, then a wheel of quavers with a hole in the middle, and a jump out of it
+key D minor
+meter 4/4
+tempo 112
+start 0.6
+hit 24.0 = 12.1
+hit 45.6 = 22.1
+chords: | A7 | A7 | Dm | A7 | Dm | Bb7 | Gm | A7 | F | C7/E | Eb7 | Ab | Ab/C | Fm | Db | Bbm6 | C7 | Gm7b5 | A7/E | A7/C# | A7 | D | G/B | Em7 A7 | Bb | D |
+f: mf | zh ( A5e G5e F5e E5e | C#5q. E5e F5q' ) E5q' | ( A5q. E5e F5e E5e C#5e E5e | G5q. ) E5e' Bb4q' C#5q' | ( A5h' ) zh | zh zq ( E5e F5e | G5q. E5e F5e E5e C#5e E5e | Bb5q. A5e G5q E5q ) |
+f: mf | ( F5q. E5e C5q A4q | Bb4q. C5e E5q G5q ) | ( Bb5q. G5e Db5h ) | C5q'> zh. | Z2 | p zh ( F5e Eb5e Db5e C5e | Db5h ) zh | zh ( G5e F5e E5e C5e | Db5h. ) zq |
+f: mf | ( G5e F5e E5e C#5e ) A5q' zq | zh ( E5e C#5e Bb4e A4e | C#5q' ) zh. |
+f: mf | ( F#5q. A5e F#5e E5e D5q' ) | ( G5q. B5e G5e F#5e D5q' ) | ( B5q. G5e E5q C#5q ) | ( D5h. F5q | D5h ) D6q' zq |
+r: mf | Z | Z | zh. A2q' | D3q'* zq E3q' A2q' | ( D3q. E3e F3q' ) D3q' | ( G#3q. A3e F3q' ) D3q' | ( Bb2q. D3e G3q F3q | E3q C#3q A2q' ) zq |
+r: mf | ( A2q C3q F3q. G3e | E3q. G3e C4q Bb3q ) | ( G3q. Bb3e Eb4h ) | Ab2q'> zh. | Z2 | p zh. Db3q' | Db3q' Db3q' zh | Z | mp zq ( G3q Bb3q. A3e |
+r: mp | G3q ) zq ( C#4e A3e G3e E3e | C#3q' ) zq zh | zh. A2q' |
+r: mf | D3q' zq ( D3q. F#3e | G3q' ) zq ( D3q. G3e | G3q E3q G3q. E3e | D3h. Bb2q | D3q A2q ) D2q' zq |
+p: p | mf A5s' G5s' E5s' C#5s' A4q' zh | p zq [C#4 G4]e' zh ze | zq [D4 F4]q' zq [D4 F4]q' | zq [C#4 G4]q' zh | zq [D4 F4]q' [D4 F4]e' ( E4e F4e A4e ) | zq [D4 Ab4]q' zq [D4 Ab4]q' | zq [D4 G4]q' zh | zq [C#4 G4]q' zq [C#4 G4]q' |
+p: p | ze [C4 F4]e' zq ze [C4 F4]e' zq | ze [C4 G4]e' zq ze [Bb3 E4]e' zq | zq [Db4 G4]q' [Db4 G4]q' zq | f [Eb4 Ab4 C5]q'> zq p Ab4e' zq Eb4e' | zq C5e' zq Ab4e' zq | mf [C5 F5]q'> zq p Ab4e' zq C4e' | zq Ab4e' zq F4e' zq | mf [Db5 G5]q'> zq p Bb4e' zq G4e' | zq Bb4e' zq. E4e' ze | [F4 Bb4]h zq Db4q |
+p: p | zq [C#4 G4]e' zh ze | Z | zq [Bb3 C#4 G4]q'> zh |
+p: mp | ze [D4 F#4]e' zq ze [F#4 A4]e' zq | ze [D4 G4]e' zq ze [G4 B4]e' zq | zq [D4 G4]q' zq [C#4 G4]q' | ze Bb3e D4e F4e Bb4h | [F#4 A4]q' zq [D4 F#4]q' zq |
+p2: p | zh A2q' zq | A2q' zq E2q' zq | D3q' zq A2q' zq | E3q' zq A2q' zq | D3q' zq A2q' zq | Bb2q' zq F2q' zq | G2q' zq D3q' zq | A2q' zq C#3q' zq |
+p2: p | F2q' C3q' A2q' F2q' | E2q' C3q' G2q' E2q' | Eb2q' Bb2q' G2q' Bb2q' | mp ( Ab2q. Bb2e C3e Bb2e G2e Bb2e | Eb3q. C3e Ab2h ) | ( C3q. Db3e E3e Db3e C3e Db3e | Ab3q. F3e Db3h ) | ( Db3q. E3e G3e E3e Db3e E3e | C3q. Bb2e G2h ) | ( G2h Db3h ) |
+p2: p | E3q' zq A2q' zq | C#3q' zh. | A1q'> zh. |
+p2: p | D2q' A2q' F#2q' A2q' | B2q' G2q' D3q' B2q' | E2q' B2q' A2q' C#3q' | Bb1q ( F2q D3h ) | D2q' zq D2q' zq |

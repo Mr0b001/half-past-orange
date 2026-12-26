@@ -1,0 +1,24 @@
+# idea: the whole hotel snores in three while the child hops in four; they only meet every third bar, and when the milk arrives they meet for good
+# plan: 0 kalimba hops, plucked bass snores in three from the first second; 13 the porter: piano on tiptoe, G flat; 28 the lift goes one storey too high: the hopping tune in B minor; 36.5 down by diminished doors; 43 the right door, D flat major: snore and tune on the same beat; bass has the last word
+# tune: short-long-short, two hops up; the same lower and a hole; three-bar breath
+key Bb minor
+meter 4/4
+tempo 112
+start 0.5
+hit 28.3 = 14.1
+hit 43.0 = 21.1
+ped beat
+chords: | Bbm | Ebm | Bbm | F7 | Ebm7 | F7 Bbm | Gb | Gb | Ebm | Cb | F7 | F7 | F#7 | Bm | Em | Bm | Em7 | Ddim7 | Bbdim7 | Ab7 | Db | Gb | Db | Gbm6 | Ab7 | Db |
+k: mf | F4e Bb4q F4e Db5q Bb4q | Ab4e Gb4q Eb4e Gb4q zq | Db4e F4q Db4e Bb4q Ab4q | Gb4e Eb4q C4e Eb4q zq | ze Eb4e Gb4e Bb4e Db5q Bb4q | C5e Bb4e A4q Bb4q zq |
+k: mp | Z | zh ze Eb4e Gb4q | Z | zh ze Eb4e Gb4q | Z | zh ze C4e Eb4q | Z |
+k: mf | F#4e B4q F#4e D5q B4q | A4e G4q E4e G4q zq | D4e F#4q D4e B4q A4q | ze E4e G4e B4e D5q B4q | Z3 |
+k: f | F4e Ab4q F4e Db5q Ab4q | Bb4e Gb4q Db4e Gb4q zq | F4e Ab4q F4e Db5q C5q | Bb4e A4q Gb4e Eb4q zq | mp ze Eb4e Gb4e Ab4e C5q Bb4q | Ab4q F4q Db4q zq |
+b: mp | Bb1q. F2e zq Bb1q | ze Gb2e zq Eb2q. Bb1e | zq Bb1q. F2e zq | F1q. C2e zq F1q | ze Db2e zq Eb2q. Bb1e | zq F2q. Bb1e zq |
+b: p | Gb1q. Db2e zq Gb1q | ze Db2e zq Gb1q. Bb1e | zq Eb2q. Bb1e zq | Cb2q. Gb1e zq Cb2q | ze C2e zq F2q. C2e | zq F1q. A1e zq | F#1q. C#2e zq F#1q |
+b: mp | B1q. F#2e zq B1q | ze G2e zq E2q. B1e | zq B1q. F#2e zq | E2q. B1e zq G2q | F2q. D2e zq F2q | E2q. Db2e zq E2q | Eb2q. C2e zq Ab1q |
+b: mp | Db2q. Ab1e Db2q zq | Gb1q. Db2e Gb2q zq | F2q. C2e Db2q zq | Gb1q. Db2e Eb2q zq | Ab1q. Eb2e Ab2q Gb2e Eb2e | Db2q. Ab1e zq Db2q' |
+p: p | zq [Db4 F4]q' zh | zh zq [Gb3 Bb3]q' | zq [Db4 F4]q' zh | zh zq [A3 Eb4]q' | zq [Gb3 Db4]q' zh | zq [Eb4 F4]q' [Db4 F4]q' ze F4e |
+p: mf | ( Db5q. Bb4e ) Gb4q' Bb4q' | ( Ab4q. Gb4e ) Db4q' zq | ( Bb4q. Gb4e ) Eb4q' Gb4q' | ( F4q. Eb4e ) Cb4q' zq | ( A4q. C5e ) Eb5q' C5q' | ( Gb5q. Eb5e ) C5q' A4q' | cresc ( A#4q. C#5e E5q ) F#5q' |
+p: p | zq [D5 F#5]q' zh | zh zq [B4 E5]q' | zq [D5 F#5]q' zh | zq [D5 G5]q' zq zq | mp ( F5e Ab5q F5e D5q ) B4q' | ( E5e G5q E5e Db5q ) Bb4q' | dim ( Eb5e Gb5q Eb5e C5q ) Ab4q' |
+p: pp | [F4 Ab4 Db5]h zq [F4 Ab4]q | [Gb4 Bb4]h zh | [F4 Ab4 Db5]h zq [Ab4 C5]q | [Gb4 A4 Eb5]h zh | [Gb4 C5]q' zq [Gb4 C5]q' zq | zq [F4 Ab4]q' zh |
+p2: p | Z6 | zq [Db3 Gb3]q' zq [Db3 Gb3]q' | zq [Db3 Gb3]q' zh | zq [Bb2 Gb3]q' zq [Bb2 Gb3]q' | zq [Cb3 Eb3]q' zh | zq [C3 A3]q' zq [C3 A3]q' | zq [C3 Eb3]q' zh | [C#3 A#3]h [E3 A#3]h | Z4 | [B3 D4]q' zq [Ab3 D4]q' zq | [Bb3 Db4]q' zq [G3 Db4]q' zq | [Ab3 C4]q' zq [Gb3 C4]q' zq | [Ab3 Db4]h zh | [Gb3 Db4]h zh | [Ab3 Db4]h zh | [A3 Eb4]h zh | Z2 |

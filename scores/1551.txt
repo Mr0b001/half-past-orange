@@ -1,0 +1,22 @@
+# idea: Marko's octave jump is his signature, and he signs every puddle with it; the piano is the wheels that write it down; at the end he brakes, reads what he wrote, and it is a question
+# plan: 0 signature alone; 3 chanson on wheels; 20 a long loop through E phrygian, water in both hands; 35 refrain in the piano, the flute waves to the people; 50 big wings; 52 brake: he reads it once more, low and slow
+# tune: a small note and its octave, a slide down through the chord, a sixth that sits askew
+key C major
+meter 4/4
+tempo 98
+start 0.5
+hit 35.0 = 15.1
+hit 52.0 = 22.1
+ped half
+chords: | N | G7 | C | Am7 | F | G7 | C Db | C | Em | F/E | Em | F/E | Dm7 | Db7 | C | Am7 | F | Dm7 G7 | E7 | Am Ab7 | C/G G7 | C | G7sus4 |
+f: mf | ze G4e' G5q.> E5e D5e' C5e' | ( D5q. E5e ) G4q' zq | ze G4e' G5q.> E5e F5e' D5e' | ( E5q. C5e ) A4q' zq | ze A4e' A5q.> G5e E5e' C5e' | ( D5e. E5s D5e B4e ) G4q' zq | ze G4e' G5q.> A5e F5e' Db5e' | C5q'> zh. |
+f: mp | zq ( B4e E5e G5q. F#5e | A5q. G5e E5h ) | zq ( B4e E5e B5q. A5e | C6q A5e G5e F5q E5q ) | ( D5q. F5e A5q C6q | B5q. Ab5e F5q ) zq |
+f: mp | C6q' zq ( G5e C6e ) E6q' | zq ( C6e B5e A5q ) G5q' | zq ( A5q. C6e F5q ) | zh ( B5e. A5s G5q' ) |
+f: f | ze E4e' E5q.> G#5e B5e' D6e' | ( C6q. A5e ) ( Gb5q Eb5q ) | ze G4e' G5q.> E5e F5e' D5e' | mp C5q' zh. | p ( G4e G5q. E5q D5q ) |
+p: p | Z | zq [F4 B4]q' ze [F4 B4]e' zq | zq [E4 G4]q' ze [E4 G4]e' zq | zq [C4 G4]q' ze [C4 G4]e' ( B5s G5s E5e' ) | zq [C4 F4]q' ze [C4 F4]e' zq | zq [B3 F4]q' ze [B3 F4]e' zq | [C4 E4]q' zq [Db4 F4]q' zq | [C4 E4]q' ze ( G5e E5e. D5s C5e B4e ) |
+p: p | ( G4e B4e E5e B4e ) G4q zq | ( A4e C5e F5e C5e ) zh | ( G4e B4e E5e G5e ) E5q zq | zh ( A4e C5e A5e C6e ) | ( F4e A4e C5e A4e ) zh | [F4 B4]q' zq [F4 Ab4 B4]q' zq |
+p: f | ze G4e' G5q.> E5e D5e' C5e' | E5q. C5e A4q' zq | ze A4e' A5q.> G5e E5e' C5e' | ( D5e. E5s F5e D5e ) B4q' G4q' |
+p: mp | zq [G#4 D5]q' ze [G#4 D5]e' zq | [A4 E5]q' zq [Gb4 C5]q' zq | mf ( G4s C5s E5s G5s C6e ) zq. ( B5s G5s F5s D5s ) | [E4 G4 C5]q' zh. | p zh ~[F3 C4 D4 G4]h |
+p2: mp | Z | G2q' D3q' B2q' zq | C3q. G2e C3q' B2q' | A2q. E2e A2q' G2q' | F2q. C3e F2q' A2q' | G2q. D3e G2q' F2q' | E2q' G2q' Ab2q' F2q' | C2q' G2q' C3q' zq |
+p2: p | E2q B2q E3h | E2q C3q F3h | E2q B2q E3h | E2q C3q F3h | D2q A2q F3h | Db2q Ab2q F2q' Db2q' |
+p2: mf | C3q. G2e [C3 E3]q' G2q' | A2q. E2e [A2 G3]q' E2q' | F2q. C3e [F2 A3]q' C3q' | D3q' A2q' G2q' B2q' | E3q. B2e E2q' G#2q' | A2q' E3q' Ab2q' Eb3q' | G2q C3q G2q F2q | E2q' zh. | G2w |

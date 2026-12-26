@@ -1,0 +1,19 @@
+# idea: two sisters play one tune, the second one exactly upside down, and only on the last note, C sharp, do they meet; first one is half a beat late, then somebody sneezes, and then they simply dance side by side
+# plan: 0 a question and its reflection; 2.8 gavotte in mirror, they meet on C sharp; 12 second strain; 26 a finger through the glass: C major; 31.4 she is late; 38.6 the sneeze, silence, a cat's step; 45 same direction, in thirds; 54 one last look into the frame
+# tune: two quick steps, a stop, a leap of a sixth into a hole; everything that rises falls next door
+key A major
+meter 4/4
+tempo 104
+start 0.5
+hit 31.4 = 14.1
+hit 38.6 = 17.1
+ped beat
+chords: | N | A | E9 | A E7 | E7 A | C#m7 | E7sus4 | E7 | A | A | E9 | C | G7 | A | E9 | A E7 | N | N | N | A | Bm7 | A E7 | E9 A | N |
+k: f | E4q' C#4q' zh | ( E4e D4e ) C#4q' A4q'> zq | ( F#4e E4e ) D4q' B4q'> zq | E4q' ( C#4e E4e ) A4q' G#4q' | ( F#4e D4e ) B3q' C#4q'> zq | ( A4e G#4e ) F#4q' C#4q' zq | ( G#4e F#4e ) E4q' B3q' zq | D4q' ( E4e F#4e ) G#4q' B4q' | ( A4e E4e ) D4q' C#4q'> zq |
+k: mf | ( E4e D4e ) C#4q' A4q'> zq | ( F#4e E4e ) D4q' B4q'> zq | mp C4q. D4e E4q' zq | ( F4e E4e ) D4q' zq B3q' | f ( E4e D4e ) C#4q' A4q'> zq | ( F#4e E4e ) D4q' B4q'> zq | E4q' ( C#4e E4e ) A4q' G#4q' | A4q'> zh. |
+k: f | zh zq mp C4q' | f E4q' C#4q' zh | ( E4e D4e ) C#4q' A4q'> zq | ( F#4e E4e ) D4q' B4q'> zq | E4q' ( C#4e E4e ) A4q' G#4q' | ( F#4e D4e ) B3q' C#4q'> zq | p E4q' C#4q' zh |
+p: mp | zh A4q' C#5q' | ( A4e B4e ) C#5q' E4q'> zq | ( G#4e A4e ) B4q' D4q'> zq | A4q' ( C#5e A4e ) E4q' F#4q' | ( G#4e B4e ) D5q' C#5q'> zq | ( E4e F#4e ) G#4q' C#5q' zq | ( F#4e G#4e ) A4q' D5q' zq | B4q' ( A4e G#4e ) F#4q' D4q' | ( E4e A4e ) B4q' C#5q'> zq |
+p: mp | ( A4e B4e ) C#5q' E4q'> zq | ( G#4e A4e ) B4q' D4q'> zq | p E5q. D5e C5q' zq | ( B4e C5e ) D5q' zq F5q' | mf ze ( A4e B4e ) C#5e' ze E4e' zq | ze ( G#4e A4e ) B4e' ze D4e' zq | ze A4e' zq ( C#5e A4e ) E4q' | f [G#4 D5 F5]q.> ze zh |
+p: mf | Z | zh A4q' C#5q' | ( G#5e F#5e ) E5q' C#6q'> zq | ( A5e G#5e ) F#5q' D6q'> zq | G#5q' ( E5e G#5e ) C#6q' B5q' | ( A5e F#5e ) D5q' E5q'> zq | p zh A4q' C#5q' |
+b: p | Z | A1q zq E2q C#2q | E2q zq B1q G#1q | A1q zq E2q zq | E2q zq A1q E2q | C#2q zq G#2q E2q | B1q zq E2q G#2q | E2q zq B1q zq | A1q zq A2q G#2q | A2q zq E2q C#2q | E2q zq B1q zq | C2h G2h | G1h zq G#1q' |
+b: mp | A1q zq E2q C#2q | E2q zq B1q G#1q | A1q zq E2q zq | E2q'> zh. | C2q' zq E2q' zq | zh E2q' G#2q' | A2q E2q C#2q A2q | B2q F#2q D2q F#2q | A2q E2q C#2q E2q | B1q G#1q A1q'> zq | Z |

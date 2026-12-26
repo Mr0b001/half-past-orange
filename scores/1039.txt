@@ -1,0 +1,26 @@
+# idea: a fugue on loose paper: every voice comes in with the same two bars, and every time something heavy has to be put on its last note; the last weight purrs
+# plan: 0 piano, plucks, flute, one after another, a stamp on each end; 16 the draught: flute in long loops, F sharp minor; 27 all the crockery, C major, F, B flat, tighter and tighter; 41 the cat: the subject on tiptoe at half speed, A minor; 46 the flute sings it, tired; 52 once more in tempo, and the stamp comes late and very softly
+# tune: a fifth up, a quick turn down, back up the chord and a thud on the flat seventh
+key A mixolydian
+meter 2/4
+tempo 88
+start 0.4
+hit 41.0 = 31.1
+ped half
+chords: | A | A7/G | E | E7/D | A | A7/G | D/F# | D7/C | G/B | E7 | A | A | F#m | C#7/E# | A/E | B7/D# | D | D | E7 | E7 | C | C7/Bb | F/A | F7/Eb | Bb | Bb7/Ab | G | E7/G# | E7 | E7 | Am | Am/G | F | E7 | A | D | F | E7 | A | A | A |
+f: mf | Z | zq ze E5e' | Z2 | A4e' E5e' D5s C#5s B4e' | C#5e' A4e' G4q'> | ( F#5h | A5q ) zq | ( B5e. A5s G5e D5e | E5e. F#5s G#5e B5e | C#6e A5e E5q' ) | Z |
+f: mf | ( C#5e F#5q A5e | G#5e E#5e C#5q' ) | ( E5e A5q C#6e | B5e F#5e D#5q' ) | ( D5e F#5q B5e | A5e F#5e D5q' ) | cresc ( G#5e B5e D6e B5e | E5q'> ) zq |
+f: mf | Z | zq ( G5q | F5q ) zq | Z | Bb4e' F5e' Eb5s D5s C5e' | D5e' Bb4e' Ab4q'> | f G5e' D6e' C6s B5s A5e' | B5e' G#5e' E5q'> | B5q'> D6q'> | Z |
+f: p | Z2 | zq ( C5q | B4q ) E4q' | mp ( A4q E5q | D5e C#5e B4q ) | ( C5q A4q | G#4q ) zq | Z | Z | E5q' zq |
+v: mf | zq. E4e' | Z | E4e' B4e' A4s G#4s F#4e' | G#4e' E4e' D4q'> | zq C#4e' E4e' | A4e' ze zq | A4e' D4e' F#4q' | zq C5q'> | B4e' ze zq | zq B4e' D5e' | C#5e' ze zq | A3e' E4e' D4s C#4s B3e' |
+v: mp | A3e' zq. | zq. G#4e' | C#5e' zq. | zq. F#4e' | A4e' zq. | F#4e' D4e' A4q' | B4e' ze B4e' D5e' | B4e' G#4e' E4q'> |
+v: mf | Z | Z | F4e' C5e' Bb4s A4s G4e' | A4e' F4e' Eb4q'> | zq D4e' F4e' | zq Ab4q'> | zq G4e' D5e' | C5s B4s G#4e' E4q'> | [G#4 D5]q'> [G#4 D5]q'> | Z |
+v: p | A3q' E4q' | D4e' C4e' B3q' | C4q' A3q' | G#3q' zq | zq. E4e' | F#4e' zq. | Z | zq. D4e' | Z | C#4e' A3e' zq | A3q' zq |
+p: mf | A3e' E4e' D4s C#4s B3e' | C#4e' A3e' G3q'> | p ( C#4q B3q ) | [G#3 B3]e' ze D4q'> | ze [A3 C#4]e' ze [A3 C#4]e' | ze [A3 E4]e' [A3 C#4]q'> | mf D4e' A4e' G4s F#4s E4e' | F#4e' D4e' C4q'> | p ze [G3 D4]e' ze [G3 D4]e' | ze [G#3 D4]e' ze [G#3 D4]e' | ze [A3 C#4]e' ze [C#4 E4]e' | Z |
+p: p | ze [A3 C#4]e' [A3 C#4]e' ze | mf F#4e' C#5e' B4s A4s G#4e' | p ze [A3 E4]e' [A3 E4]e' ze | mf B4s A4s F#4e' D#4q'> | p ze [A3 D4]e' [A3 D4]e' ze | ze [F#3 A3]e' zq | [G#3 D4]q [G#3 D4]q | [G#3 B3]q'> zq |
+p: mf | C4e' G4e' F4s E4s D4e' | E4e' C4e' Bb3q'> | p ze [A3 C4]e' ze [A3 C4]e' | zq [A3 C4]q'> | ze [Bb3 D4]e' ze [Bb3 D4]e' | zq [Bb3 D4]q'> | mf ze [B3 D4]e' [B3 G4]e' ze | zq [B3 D4]q'> | f [D4 E4 G#4]q'> [D4 E4 G#4]q'> | Z |
+p: pp | zq [C4 E4]q | zq [C4 E4]q | zq [A3 F4]q | zq [G#3 D4]q | zq ( [A3 C#4]q | [A3 D4]q ) zq | ~[A3 C4 F4]h | [G#3 D4]q zq | mp A3e' E4e' D4s C#4s B3e' | Z | p [C#4 E4]q' zq |
+p2: p | Z | zq G2q'> | A2q' E2q' | zq D2q'> | A2q' E3q' | zq G2q'> | F#2q' D3q' | zq C3q'> | B2q' G2q' | E2q' G#2q' | A2q' E2q' | A1q' zq |
+p2: p | ( F#2q C#3q ) | ( E#2q C#3q ) | ( E2q C#3q ) | ( D#2q B2q ) | ( D2q A2q ) | ( D3e A2e F#2e D2e ) | E2q E2q | E2q'> zq |
+p2: mp | C3q' G2q' | zq Bb2q'> | A2q' F2q' | zq Eb2q'> | Bb2q' F2q' | zq Ab2q'> | G2q' D3q' | zq G#2q'> | [E2 B2]q'> [E2 B2]q'> | Z |
+p2: pp | A2h | G2h | F2h | E2h | ( A2q E3q ) | ( F#2q D3q ) | F2h | E2h | Z | zq E2q' | p [A1 A2]q' zq |

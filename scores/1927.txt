@@ -1,0 +1,21 @@
+# idea: seven boats, seven notes: each time the melody is sung it has a lamp more, until it is a whole constellation; the piano rows it back upside down, as water does
+# plan: 0 the last bar of the song; 5 one note, then two, three, four, six; 24 all seven, the reflection under them; 31.5 grandmother names the stars: B flat, low flute, a dotted sway; 36 the boy's finger goes up: C minor, A flat, the top; 46 the song entire over full oars; 54 the flute stops one note early, the glockenspiel puts the last lamp in
+# tune: three lazy steps down to B flat, a drop to the low G, and a small bowl: A, C, B flat
+key G minor
+meter 6/8
+tempo 76
+start 0.4
+hit 46.0 = 20.1
+ped half
+chords: | F | Gm | Gm | F | Gm | F | Gm | Gm | Gm | F | Gm | F Gm | Gm | Bb | Eb Bb | Cm | Ab | Ab | D7 | Gm | F Gm | Bb | F | Gm |
+f: mp | ( A4q C5e Bb4q A4e ) | G4q. zq. | D5q. zq. | Z | ( D5q C5e_ C5q. ) | Z | ( D5q C5e Bb4q. ) | G4q. zq. | ( D5q C5e Bb4q. ) | ( G4q A4e C5q. ) | mf ( D5q C5e Bb4q. ) | ( G4q A4e C5q Bb4e_ | Bb4q. ) zq. |
+f: mp | ( F4e. G4s F4e Bb4q D5e ) | ( C5e. Bb4s G4e F4q. ) | mf ( G5e. Ab5s G5e C6q Bb5e ) | ( Ab5q G5e Eb5q. ) | cresc ( Ab5e. Bb5s Ab5e D6q C6e ) | dim ( A5q F#5e D5q. ) |
+f: mf | ( D5q C5e Bb4q. ) | ( G4q A4e C5q Bb4e ) | ( D5q C5e Bb4q. ) | dim ( G4q A4e C5q. ) | Z |
+# the lamps: each one repeats the newest note
+g: p | Z2 | zq. zq D6e | D6q. zq. | zq. zq C6e | C6q. zq. | zq. zq Bb5e | zq G5e G5q. | Z | zq. zq C6e | Z | zq. zq Bb5e | ( D6q C6e Bb5q. ) | Z2 | Z | zq. zq Eb6e | Z | zq. ( F#6q D6e ) | Z | zq. zq Bb5e | ( D6q C6e Bb5q. ) | Z | mp Bb5q. zq. |
+p: p | zq [A3 C4]e zq [A3 C4]e | zq [Bb3 D4]e ( G3q A3e | Bb3q. ) zq [Bb3 D4]e | zq [A3 C4]e zq [A3 C4]e | zq [Bb3 D4]e zq. | ( G3q A3e_ A3q. ) | zq [Bb3 D4]e zq [Bb3 D4]e | ( G3q A3e Bb3q. ) | zq [Bb3 D4]e zq. | zq [A3 F4]e zq [A3 F4]e | ( G3q A3e Bb3q. ) | ( D4q C4e Bb3q D4e ) | ( G4q A4e Bb4q. ) |
+p: pp | zq [Bb3 D4]e zq [Bb3 D4]e | zq [Bb3 Eb4]e zq [Bb3 D4]e | p ( C4e Eb4e G4e Eb4q. ) | ( C4e Eb4e Ab4e Eb4q. ) | ( C4e Eb4e Ab4e C5e Ab4e Eb4e ) | ( C4e F#4e A4e C5q. ) |
+p: p | ( G4q A4e Bb4q. ) | zq [A3 F4]e zq [Bb3 D4]e | zq ( F4e D4e Bb3e D4e ) | zq [A3 F4]e zq. | pp ~[Bb3 D4 G4]h. |
+p2: p | F2q C3e F2q C3e | G2q D3e G2q. | G2q D3e G3q D3e | F2q C3e F3q C3e | G2q D3e G3q D3e | F2q C3e F2q C3e | G2q D3e G3q D3e | G2q D3e G2q. | G2q D3e G3q D3e | F2q C3e F3q C3e | G2q D3e G2q D3e | F2q C3e G2q D3e | G2q D3e G3q. |
+p2: p | Bb2q F3e D3q F2e | Eb2q Bb2e Bb2q F2e | C3q G2e C3q G2e | Ab2q Eb3e Ab2q Eb2e | Ab2q Eb3e C3q Ab2e | D2q A2e F#3q. |
+p2: mp | G2e D3e G3e Bb3q D3e | F2e C3e A3e G2q D3e | Bb2e F3e Bb3e F3q Bb2e | F2q C3e A3q. | pp [G1 D2]h. |

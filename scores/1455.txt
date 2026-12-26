@@ -1,0 +1,32 @@
+# idea: the woman's hurry and the geranium's patience are one tune; alone in the storm the flower sings it at half speed and only learns its end when somebody runs for her
+# plan: 0 flute, "and me?"; 4.4 the woman, piano and plucked violin, E minor in a hurry, two pots, one bag, "and me?" in every hole; 19.2 the door slams; the flute has the hurried tune, slowly, over wind, petals fall from the violin; 38 "and me?" smaller and smaller; 42 door, E major, run, both together; 49.6 a warm kitchen, C and E; 55 not a question any more
+# tune: two quick steps up to a stop, and down the stairs with something under each arm; and me? = a little step and a fifth up
+key E minor
+meter 4/4
+tempo 131
+start 0.7
+hit 4.4 = 3.1
+hit 19.2 = 11.1
+hit 42.0 = 23.1
+hit 49.6 = 27.1
+ped half
+chords: | Em | Em | Em | D | C | B7 | Em | Am | F#m7b5 | B7 | Cmaj7 | Cmaj7 | D/C | D/C | Em/B | Am | F | F | B7 | Cm6 | B7 | N | E | A | F#m7 | B7 | E | C | E/B B7 | E |
+f: mp | zq ( B4e F#5q. ) zq | zq ( B4e G5q. ) E5e' ze | Z | zh zq ( A4e E5e' ) | Z | p zq ( B4e F#5q. ) zq | Z | zh ( C5e A5q. ) | Z | mp zh ( D#5e B5q. ) |
+f: mp | zh ( E5q F#5q | G5q. E5e ) B4h | zq ( F#5q G5e A5q. | F#5q D5q. ) ze D5q | ( G5q A5e B5q. G5q | E5q ) C6h> B5q | ( A5q. G5e F5q A5q | C5h ) zh |
+f: p | zq ( B4e F#5q. ) zq | zq ( C5e G5q. ) zq | zh pp ( B4e D#5q. ) | Z |
+f: f | ( E5s F#5s ) G#5e' E5e' B4e' zq B4e' E5e' | ( A5s B5s ) C#6e' A5e' E5e' zq ( C#5e E5e ) | ( A5s B5s ) C#6e' A5e' F#5e' E5e' C#5e' zq | ( F#5s G#5s ) A5e' F#5e' D#5e' ( B4e C#5e D#5e F#5e ) |
+f: mf | ( G#5q. E5e ) B4q' zq | ( G5q. E5e ) C5q' zq | mp ( G#5q F#5e E5e ) ( F#5q D#5q ) | ( E5h. zq ) |
+p: p | [G4 B4]e' ze zh. | zh zq [G4 B4]e' ze |
+p: f | ( E5s F#5s ) G5e' E5e' B4e' ze B4e' E5e' B4e' | ( F#5s G5s ) A5e' F#5e' D5e' zh | ( G5s A5s ) B5e' G5e' E5e' C6e' B5e' ( A5s G5s ) E5e' | F#5e' ze D#5e' ze zh |
+p: f | ( E5s F#5s ) G5e' E5e' B4e' G5e' E5e' zq | ( A5s B5s ) C6e' A5e' E5e' zh | ( A5s B5s ) C6e' A5e' F#5e' ze E5e' C5e' A4e' | ( B4s C5s ) D#5e' F#5e' ze zh |
+p: pp | mf [C4 E4]e'> ze pp zh ( G4s B4s E5e' ) | zh. ( E5s B4s G4e' ) | ze ( F#4e A4e D5e ) zh | zh. ( D5s F#5s A5e' ) | ze ( G4e B4e E5e ) zh | ze ( A4e C5e E5e ) zh | ze ( F4e A4e C5e ) zq ( E5s C5s A4e' ) | zh ze ( A4e F4e C4e ) |
+p: pp | ze D#4e' ze D#4e' zh | ze Eb4e' ze Eb4e' zh | ze D#4e' zh. | zh. cresc ( B4s C#5s D#5s F#5s ) |
+p: mp | [G#4 B4]e' ze [G#4 B4]e' ze ( G#5s A5s B5e' ) ze G#4e' | [A4 C#5]e' ze [A4 C#5]e' ze zh | [A4 C#5]e' ze [A4 C#5]e' ze zq ( C#5s D#5s E5e' ) | [A4 D#5]e' ze [A4 D#5]e' ze zh |
+p: p | ze ( B4e G#4e E4e ) zq ( B4e E5e' ) | ze ( G4e E4e C4e ) zq ( C5e G5e' ) | ze [G#4 B4]e' zq [A4 B4]e' ze zq | pp ~[G#4 B4]h. zq |
+b: p | Z | E2q' zh. | E2q' B2q' E3q' B2q' | D3q' A2q' F#2q' zq | C2q' G2q' C3q' E3q' | B2q' F#2q' B1q' zq | E2q' B2q' E3q' zq | A2q' E2q' C3q' A2q' | F#2q' C3q' A2q' F#2q' | B2q' F#2q' B1q' zq |
+b: p | mf C2q'> zq p zq G2q' | C2q' zh. | C2q' zq zq A2q' | C2q' zh. | B1q' zq zq G2q' | A1q' zq E2q' zq | F1q' zq zq C2q' | F2q' zq C2q' zq | B1q' zh. | B1q' zh. | B1q' zh. | Z |
+b: mp | E2q' B2q' E3q' B2q' | A2q' E2q' C#3q' A2q' | F#2q' C#3q' A2q' F#2q' | B1q' F#2q' B2q' A2q' | p E2q' zq B2q' zq | C2q' zq G2q' zq | B1q' zq B1q' zq | E2q' zh. |
+v: p | Z | Z | p zh zq G4e' B4e' | ze A4e' ze A4e' zh | Z | ze A4e' zh. | zh zq B4e' G4e' | ze C5e' ze A4e' zh | Z | ze A4e' F#4e' zq. zq |
+v: p | Z | zq E5e' ze B4q' zq | Z | zh. A4q' | zq E5q' zh | Z | zh. A4e' F4e' | zq C5e' ze zh | Z | zh. Eb5e' ze | zh. zq | Z |
+v: p | ze B4e' ze B4e' ze E5e' zq | ze E5e' ze C#5e' zh | ze C#5e' ze C#5e' zh | ze B4e' ze D#5e' zh | p zh. G#4e' B4e' | zh. G4e' C5e' | Z | Z |
+# heard: a rush in and out of a door that forgets somebody; that somebody sings the same tune slowly in the wind, until the rush comes back for her

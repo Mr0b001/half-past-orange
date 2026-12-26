@@ -1,0 +1,25 @@
+# idea: this is the waltz from upstairs after it has gone through a ceiling: one eighth got lost in the plaster, and he likes it better limping
+# plan: 0 a sixth asks, no chords; 5 the waltz in seven, muffled, on a drone; 17.6 his foot joins (bass, loud); 27 the key slips up to A for four bars; 40.5 upstairs they stop, his foot does not; 47 he stands up and dances the tune himself, in the bass; 54 wink
+# tune: Hanna and Jozef's short-long leap of a sixth, then two steps down that are too quick to be a waltz
+key Ab major
+meter 7/8
+tempo 196
+start 0.5
+hit 17.6 = 17.1
+hit 40.5 = 38.1
+hit 47.0 = 44.1
+chords: | N | N | N | N | Ab | Eb7 | Bbm7 | Ab | Ab | Fm | Bbm | Db | Eb7 | Eb7 | Ab | Ab | Fm | Db | Eb7 | C7 | Db | Bbm | Eb7 | Ab |
+chords: | Db | Ab/C | Eb7 | Ab | A | A/C# | Eb7 | Ab | Ab | N | Bbm | Eb7 | Eb7 | N | N | N | N | N | N | Ab | Eb7 | Bbm7 | Eb7 | Fm | A | Eb7 | Ab |
+a: p | ( Eb4e C5q ) zq zq | Z | ( F4e Db5q ) zq zq | Z | ( Eb4e C5q ) ( Bb4q Ab4q ) | ( G4q. Bb4h ) | ( F4e Db5q ) ( C5q Bb4q ) | ( Ab4q. C5h ) |
+a: mp | ( Eb4e C5q ) ( Eb5q Db5q ) | ( C5q. Bb4q Ab4q ) | ( F4e Db5q ) ( F5q Eb5q ) | ( Db5q. C5q Bb4q ) | ( Eb4e Bb4q ) ( Db5q C5q ) | ( Bb4e Ab4e G4e Bb4h ) | Ab4h. ze | Z |
+a: mf | ( C5q. F5q Eb5q ) | ( Db5e C5q ) Ab4h | ( Bb4q. Eb5q Db5q ) | ( C5e Bb4q ) G4h | ( Ab4q. Db5q C5q ) | ( Bb4e Ab4q ) F4h | ( G4e Ab4e Bb4e Eb5q Db5q ) | C5h. ze |
+a: mf | ( Ab4e F5q ) ( Eb5q Db5q ) | ( C5q. Ab4h ) | ( Bb4e G5q ) ( F5q Eb5q ) | ( Db5q. C5h ) | f ( C#5e A5q ) ( G#5q F#5q ) | ( E5q. C#5h ) | mf ( Db5e Bb4q ) ( G4q Bb4q ) | Ab4h. ze | mp ( Eb4e C5q ) zq zq | Z | ( F4e Db5q ) zq zq | dim ( Eb4e Bb4q ) ( Db5q C5q ) | Bb4h. ze |
+a: pp | Z6 | p [Eb4 C5]h._ [Eb4 C5]e | [Eb4 Bb4]h. ze | [Db4 F4]q. zh | ( Bb4q. Db5q Bb4q ) | mp ( Ab4q. C5q Eb5q ) | mf ( C#5e A5q ) ( G#5q E5q ) | ( Eb5e Db5q ) Bb4h | Ab4e' zq C5e' Eb5e' Ab5q'> |
+a2: pp | Z4 | [Ab3 Eb4]h._ [Ab3 Eb4]e | [G3 Eb4]h. ze | [Bb3 F4]h. ze | [Ab3 Eb4]h. ze | Z | [Ab3 C4]q. zh | [Bb3 F4]q. zh | Z | [G3 Db4]h. ze | [G3 Db4]h. ze | [Ab3 C4]h. ze | Z |
+a2: p | ze [Ab3 C4]q' ze [Ab3 C4]e' zq | Z | ze [G3 Db4]q' zq [G3 Db4]q' | zq. [Bb3 E4]q' zq | ze [Ab3 F4]q' ze [Ab3 F4]e' zq | Z | zq. [Bb3 Db4]q' [Bb3 Db4]q' | [Ab3 Eb4]q. zh |
+a2: p | ( F4q. Ab4h ) | [Eb4 Ab3]q. zh | ( Db4q. G4h ) | [Eb4 Ab4]q. zh | mp ( E4q. C#5q A4q ) | [C#4 A4]h. ze | [Db4 G4]q. zh | [C4 Eb4]q. [Ab3 C4]h | Z19 |
+# his slippers
+b: p | Z4 | Ab2q. zh | zq. Eb2q zq | Bb2q. zh | zq. Ab2q zq | Ab2q. zh | F2q. zh | Bb2q. zq F2q | Db2q. zh | Eb2q. zh | zq. Bb1q zq | Ab1q. zh | mf Ab2e' zq Eb2q' Eb2q' |
+b: mf | F2q. C3q' C3q' | Db3q. Ab2h | Eb2q. Bb2q' Bb2q' | C3q. zq G2q' | Db2q. Ab2q' Ab2q' | Bb2q. F2h | Eb2q. G2q' Bb2q' | Ab2q. Eb2q zq | Db2q. Ab2q' Ab2q' | C3q. Ab2h | Eb2q. Bb2q' Bb2q' | Ab2q. zq Ab2q' | A2q. E2q' E2q' | C#3q. A2h | Eb2q. Bb2q' Eb2q' | Ab2q. Eb2q zq |
+b: mp | Ab1q. zh | zq. Eb2q' Eb2q' | Bb1q. zh | Z | Eb2q. zq Eb2q' | mf Ab2q. Eb2q' Eb2q' | Ab2q. zq Eb2q' | Ab2e' Ab2q' zh | p zq. Eb2q' Eb2q' | Ab1q. zh | mf zq. Eb2q' G2q' |
+b: f | Eb2e C3q Bb2q Ab2q | G2q. Bb2h | F2e Db3q C3q Bb2q | G2q. Eb2h | mf F2q. C3q' Ab2q' | A2q. E2q' C#3q' | Eb2q. Bb1q' Eb2q' | Ab1q'> ze zq zq |

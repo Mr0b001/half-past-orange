@@ -1,0 +1,28 @@
+# idea: the crosses are two strokes that contradict each other, the noughts go round once and come home; every move has three bars like the board, and the winner is so sorry that he forgets his victory waltz
+# plan: 0 the board, E minor; 4 violin, a cross, B7; 8.5 bassoon, a round one, G; 13 cross, sharper; 17.5 nought, D; 22 cross, sly; 27 nought, C, rounder; 32 the last cross wobbles, both think aloud; 39.5 three noughts in one line, a proud waltz; 45.5 the cross house sinks: two strokes, falling, E flat; the bassoon bows, very gently; 53.6 same corner, first cross again
+# tune: slash up, slash down, and two dry dots; the other: a circle that ends where it began
+key E minor
+transpose -1
+meter 3/4
+tempo 120
+start 0.5
+ped beat
+hit 4.0 = 3.1
+hit 27.0 = 18.1
+hit 32.0 = 21.1
+hit 39.5 = 26.1
+hit 45.5 = 30.1
+hit 53.6 = 35.1
+chords: | Em | Em | Em | Am | B7 | G | Am7 | G | Em | A7/C# | F#7 | D | Em7 | D | Am | F7 | B7 | C | Dm7 | C | Am6 | B7 | C | A#dim7 | B7 | G | D7/A | D7 | G | Eb | Eb/G | Cm | Am7b5 | D7 B7 | Em | E |
+v: mf | Z2 | ( B4e G5e' ) zq ( A5e E5e' ) | ( C5e A5e' ) zq ( G5e E5e' ) | F#5q' D#5q' zq | Z | zh E5e' ze | Z | ( B4e B5e' ) zq ( A5e E5e' ) | ( C#5e A5e' ) zq ( G5e C#5e' ) | F#5q' A#4q' zq | Z | p zh B4e' E5e' | Z | p ( A4e E5e' ) zq ( C5e A4e' ) | ( Eb5e A5e' ) zq ( F5e C5e' ) | mf B4q' D#5q' zq |
+v: p | Z | zq F5e' ze D5e' ze | Z | mp ( E4e C5e' ) zq F#5e' ze | ( D#5e B5e' ) zq A5e' ze | cresc ( E5e C6e' ) zq ( G5e E5e' ) | ( C#5e Bb5e' ) ( G5e E5e' ) ( C#5e G4e' ) | f F#5q' D#5q' zq | Z | zh pp D5e' ze | Z | zq D5e' ze zq |
+v: mp | ( Bb4e G5e' ) zq ( Eb5e Bb4e' ) | p ( G4e Eb5e' ) zq zq | zh G4q' | Z | zh D#5q' | mf ( B4e G5e' ) zq ( A5e E5e' ) | zq G#5q' zq |
+r: mf | Z5 | ( B3q. C4e D4e C4e | C4q. B3e A3e B3e | C4e B3e ) G3q' zq | Z | zh A2e' ze | Z | ( F#3q. G3e A3e G3e | G3q. F#3e E3e F#3e | G3e F#3e ) D3q' zq | Z | p zh F2q' | Z |
+r: mf | ( E3q. F3e G3e F3e | F3q. E3e D3e E3e | F3e E3e ) C3q' zq | p zh ( C3e A2e' ) | zh ( D#3e B2e' ) | cresc zh ( G3e E3e' ) | zq ( E3e C#3e' ) zq | Z |
+r: f | ( B3q. C4e D4e C4e | C4q. B3e A3e B3e | F#3q. G3e A3e C4e | B3q' ) G3q' zq | Z | pp zh ( Bb3q | G3q. Ab3e G3e F3e | Eb3h ) ( G3q | F#3q. E3e D#3q' ) | Z | mp zq E2q' zq |
+p: p | zq [G4 B4]q' [G4 B4]q' | zq [G4 B4]q' zq | zq [G4 B4]q' zq | zq [E4 A4]q' zq | zq zq [A4 B4]q' | zq [D4 G4]q' [D4 G4]q' | zq [E4 G4]q' zq | zq [D4 G4]q' zq | zq [G4 B4]q' zq | zq [G4 A4]q' zq | zq zq [E4 A#4]q' | zq [F#4 A4]q' [F#4 A4]q' | zq [D4 G4]q' zq | zq [F#4 A4]q' zq | zq [C4 E4]q' zq | zq [C4 Eb4]q' zq | zq zq [D#4 A4]q' |
+p: mp | ze ( G4e C5e E5e C5q ) | ze ( A4e C5e F5e C5q ) | ze ( G4e C5e E5e ) zq | p zq [F#4 A4]q' zq | zq [F#4 A4]q' zq | cresc zq [G4 C5]q' zq | [E4 G4]q' zq [G4 C#5]q' | [F#4 A4 D#5]q' zh |
+p: mf | zq [D4 G4 B4]q' [D4 G4 B4]q' | zq [F#4 A4 C5]q' [F#4 A4 C5]q' | zq [F#4 C5]q' [F#4 C5]q' | zq ( D5e G5e B5q' ) | pp zq [G4 Bb4]q zq | ze ( Bb4e Eb5e Bb4e G4q ) | ze ( G4e C5e Eb5e C5q ) | ze ( Eb4e A4e C5e A4q ) | [C4 F#4 A4]h [D#4 A4]q' | p zq [G4 B4]q' zq | zq [G#4 B4]q' zq |
+p2: p | E2q' zh | E2q' zq B2q' | E2q' zh | C3q' zh | B2q' F#2q' zq | G2q' zh | A2q' zq E2q' | G2q' zh | E2q' zh | C#2q' zh | F#2q' C#3q' zq | D2q' zh | E2q' zq B2q' | D2q' zh | A1q' zh | F2q' zh | B1q' F#2q' zq |
+p2: p | C2q G2q E3q | D2q A2q F3q | C2q G2q zq | A1q' zh | B1q' zh | cresc C2q' zh | C#2q' zq E2q' | B1q' B2q' zq |
+p2: mf | G2q' zq D2q' | A2q' zq F#2q' | D2q' zq A2q' | G2q' zh | pp Eb2h Bb2q | G2h. | C2h G2q | A1h Eb2q | D2h B1q' | p E2q' zh | E2q' zq zq |

@@ -1,0 +1,30 @@
+# idea: the shadow is seven floors tall, so it needs twice as long for every step: it dances the cat's tune at half speed, and the cat, who has long since finished, must sit and wait for himself
+# plan: 0 slinky swing, pizzicato has the tune, the bassoon has the same tune in double values; 9 he stands, it does not; 15.5 a yawn seven floors high; 19.8 windows light up, E major, now the shadow dances as a star and the cat is its echo; 24 a dog barks twice, sees it, and goes; 30.5 D flat, shadow first, cat behind; 37 G flat and B, both sit, a tender talk; 47.6 he goes home and the shadow still has a bar to dance; 54 he looks back
+# tune: three small steps and a stop on the wrong stair, a hole, one long curl of the tail downwards
+key Ab mixolydian
+meter 4/4
+tempo 112
+swing .62
+start 0.5
+chords: | Ab7 | Ab7 | Ab7 | Db7/Ab | Ab7 | Ab7 | Db7 | Ddim7 | Eb7 | E | E | Gm7b5 | C7 | N |
+chords: | Db | Db7 | Fm7b5 Bb7 | Gb | Ebm7 | B | Bmaj7 | Bbm7b5 Eb7 | Ab7 | Ab7 | Ab7 | Ab |
+v: mf | C5e' Eb5e' C5e' ze D5q'> zq | ze ( Eb5e C5e Bb4e ) Ab4q' zq | F5e' Ab5e' F5e' ze Gb5q'> zq | ze ( Ab5e F5e Eb5e ) Db5q' ( C5e Bb4e ) | Ab4q' zh. | zh D5q'> zq | zq. Eb5e' E5e' zq. | Z | zh. Bb4e' ze |
+v: mp | Z | zh. A#4e' B4e' | Z | zq. ze G5s'> F#5s' ze zq | zh zq Ab4e' C5e' |
+v: mp | zh. G5q'> | F5e' Ab5e' F5e' ze G5q'> zq | ze ( Ab5e F5e Eb5e ) D5q' zq |
+v: p | zh ze Db5e' ( F5e Gb5e ) | Bb5q' zq zh | zh. ze F#5e' | ( D#5e C#5e ) B4q' zh | zq Db5e' E5e' zq G5q'> |
+v: mf | C5e' Eb5e' C5e' ze D5q'> zq | p ze ( Eb5e C5e Bb4e ) Ab4q' zq | Z | zh zq D5e' Eb5e' |
+r: mp | Z | C3q' Eb3q' C3q' zq | D3h.> zq | zq ( Eb3q C3q Bb2q | Ab2h ) zh | zh zq D3q'> | ( Db3q Eb3q E3h ) | ( F3h. Ab3q | dim G3q. Eb3e Bb2h ) |
+r: f | G#3e' B3e' G#3e' ze A#3q'> zq | ze ( B3e G#3e F#3e ) E3q' ze G#3e | mf ( Bb3q. Ab3e G3q F3q ) | p E3q' zh. | Z |
+r: mf | F3e' Ab3e' F3e' ze G3q'> zq | ze ( Ab3e F3e Eb3e ) Db3q' zq | zh ( D3q. F3e |
+r: p | Bb3q. Ab3e Gb3h ) | ( Bb2q Eb3q Gb3q. F3e ) | ( D#3q. F#3e B3q A#3q ) | ( F#3h. D#3q | E3h Db3q G2q ) |
+r: mf | zh C3q' Eb3q' | C3q' zq D3h> | mp zq ( Eb3q C3q Bb2q | Ab2q' ) zh. |
+b: mp | Ab1q Ab2q Gb2q Eb2q | Ab1q C2q Eb2q Gb2q | Ab2q F2q Eb2q C2q | Db2q F2q Ab2q F2q | Ab1q' zh. | p Ab1q' zh. | Db2h Cb3h | D2h B2h | Eb2h zq Eb2q |
+b: mf | E2q B2q G#2q B2q | E2q G#2q B2q D3q | G2q' zq Db2q' zq | C2q' zh. | Z |
+b: mp | Db2q F2q Ab2q F2q | Db2q Eb2q F2q Ab2q | B2q Ab2q Bb2q D2q |
+b: p | Gb2h Db2h | Eb2h Bb1h | B1h F#2h | B1h A#1h | Bb1h Eb2h |
+b: mp | Ab1q Ab2q Gb2q Eb2q | Ab1q C2q Eb2q Gb2q | p Ab2q' zq Eb2q' zq | Ab1q' zh. |
+p: p | zq. [Gb3 C4]e' zh | zh ze [Gb3 C4]e' zq | zq. [Gb3 C4]e' ze [Gb3 C4]e' zq | zh [F3 Cb4]q' zq | zq. [Gb3 C4]e' zh | zq [Gb3 C4]e' ze zh | ~[F3 Cb4 Eb4]h zh | ~[F3 Ab3 B3 D4]h zh | ~[G3 Db4 F4]h zh |
+p: mp | zq. [G#3 B3 E4]e' ze ( B4e G#4e E4e ) | zq [G#3 D4]e' ze zh | zq ( F4e Db4e ) zh | C2s'> ze. C2s'> ze. zh | zq pp ( G4e E4e Db4e Bb3e ) zq |
+p: p | zq. [F3 Ab3 Db4]e' zh | zh ze [F3 Cb4]e' zq | zq [Ab3 Eb4]e' ze zq. [Ab3 D4]e' |
+p: pp | Gb3e Bb3e Db4e F4e Bb4q zq | Gb3e Bb3e Db4e Gb4e Bb4h | F#3e B3e D#4e F#4e B4q zq | F#3e A#3e D#4e F#4e A#4h | [Ab3 Db4]q zq [G3 Db4]q zq |
+p: p | zq. [Gb3 C4]e' zh | zh ze [Gb3 C4]e' zq | zq [Gb3 C4]e' ze zh | ~[Eb3 C4 Ab4]h zh |

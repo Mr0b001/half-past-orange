@@ -1,0 +1,26 @@
+# idea: the brown waltz and the summer waltz are one tune on two sides of the varnish; with every row she cleans, the summer is allowed two bars more
+# plan: 0 an upbeat; 2 cello, low, D minor, dusty; 11.8 two bars of flute in major, wiped shut; 15 second row, the piano's left hand has the tune, the cello groans above; 23.7 four bars of summer in G; 28 the thickest layer, E flat, hardly moving; 34.5 six bars, climbing; 41 she puts down the rag: one breath; 43.1 D major, the whole tune, the cello is the second swing; 52 one brown spot left, on purpose
+# tune: a swing: a short push from below, a long float, a step back; push, float, back; and the third time over the hedge
+key D major
+meter 3/4
+tempo 166.15
+start 0.917
+hit 28.0 = 26.1
+hit 43.2 = 40.1
+chords: | Dm | Dm | Dm | Gm6 | A7 | Gm/Bb | A7 | Dm | Dm | Bb7 | D/A | D/A | A7 | Bb | Bb | Eb | F7 | Gm | Cm | D7 | D7 | G/D | G/D | D7 | D7 | Ebm | Ebm | Cb | Cb | Bb7 | A7 | D/A | D/A | G/A | G/A | A7 | A7 | N | A7 | D | D | G | A7 | G/B | A7/C# | D | B7/D# | Em7 | A7 | Gm6/D | D | D |
+s: mf | zh A2q | ( F3h E3q | D3h ) A2q | ( G3h F3q | E3h ) A2q | ( Bb3h A3q | G3q F3q E3q ) | ( D3h E3q | F3h ) zq | ( Ab3h F3q | D3h ) zq | Z | p ( C#3h E3q |
+s: p | D3h. ) | ( F3h. | G3h Bb3q | A3h. ) | ( Bb3h D4q | C4h. ) | ( A3h Bb3q | F#3h ) zq | Z4 |
+s: pp | ( Gb3h Eb3q | Bb2h. ) | ( Eb3h. | Cb3h. ) | ( D3h Ab2q | G2h. ) | Z | zh p ( A2q | cresc B2h D3q | E3h G3q | C#4h B3q | A3h. ) |
+s: mf | Z | zh A3q | ( D4h C#4q | F#3h ) F#3q | ( B3h A3q | C#4h ) A3q | ( D4h C#4q | E3q F#3q G3q ) | ( F#3h A3q | B3h A3q ) | ( G3h B3q | A3h G3q ) | p ( Bb3h G3q | F#3h._ | F#3h. ) |
+f: mp | Z8 | Z2 | mf ( F#5h E5q | D5h. ) | Z | Z8 |
+f: mf | ( B5h A5q | G5h ) D5q | ( C6h A5q | F#5h ) zq | Z | Z5 |
+f: mp | ( F#5h E5q | D5h ) A4q | cresc ( G5h F#5q | E5h ) A4q | ( B5h A5q | G5h. ) | Z |
+f: f | zh A4q | ( F#5h E5q | D5h ) A4q | ( G5h F#5q | E5h ) A4q | ( B5h A5q | G5q F#5q E5q ) | ( A5h F#5q | D#5h ) B4q | ( G5h E5q | C#5h ) A4q | p ( E5h Bb4q | D5h._ | D5h. ) |
+p: p | Z | zq [A3 D4]q' zq | zq [A3 D4]q' [A3 D4]q' | zq [Bb3 E4]q' zq | zq [G3 C#4]q' [G3 C#4]q' | zq [Bb3 D4]q' zq | zq [G3 C#4]q' zq | zq [A3 D4]q' [A3 D4]q' | zq [A3 D4]q' zq | zq [Ab3 D4]q' zq | mp ( A5q D5q A4q ) | ( F#5q D5q A4q ) | p zq [G3 C#4]q' zq |
+p: pp | zq [D4 F4]q' [D4 F4]q' | zq [D4 F4]q' zq | zq [Bb3 Eb4]q' [Bb3 Eb4]q' | zq [A3 Eb4]q' zq | zq [Bb3 D4]q' [Bb3 D4]q' | zq [C4 Eb4]q' zq | zq [C4 F#4]q' [C4 F#4]q' | zq [C4 F#4]q' zq | mp ( G5q D5q B4q ) | ( B4q D5q G5q ) | ( A5q F#5q C5q ) | ( D5q A4q F#4q ) |
+p: pp | [Gb3 Bb3]h. | Z | [Gb3 Cb4]h. | Z | [Ab3 D4]h. | [G3 C#4]h. | p ( A4q D5q F#5q ) | ( A5q F#5q D5q ) | cresc ( B4q D5q B4q ) | ( B5q G5q D5q ) | ( C#5q E5q G5q ) | ( A5q G5q E5q ) | Z |
+p: mf | Z | zq [F#4 A4 D5]q' [F#4 A4 D5]q' | ( D6q A5q F#5q ) | zq [G4 B4 D5]q' [G4 B4 D5]q' | ( C#6q A5q G5q ) | zq [G4 B4 D5]q' [G4 B4]q' | zq [G4 A4 C#5]q' zq | ( D5q F#5q A5q ) | zq [A4 B4 D#5]q' [A4 B4]q' | zq [G4 B4 D5]q' zq | dim zq [G4 C#5]q' [G4 C#5]q' | p zq [G4 Bb4]q' zq | ( A4q D5q F#5q | A5h. ) |
+p2: p | [D2 A2]q zh | D2q' zh | D2q' zh | Bb1q' zh | A1q' zh | Bb1q' zh | A1q' zq E2q' | D2q' zh | D2q' zq A1q' | Bb1q' zh | [A2 F#3]h. | [A2 F#3]h. | A1q' zh |
+p2: mf | ( D3h C3q | Bb2h ) F2q | ( Eb3h D3q | C3h ) F2q | ( G3h F3q | Eb3q D3q C3q ) | ( D3h C3q | D2h ) zq | p [D2 B2]h. | [D3 G3]h. | [D2 C3]h. | [D2 A2]h. |
+p2: pp | [Eb2 Bb2]h. | Eb2h. | [Cb2 Gb2]h. | Cb2h. | Bb1h. | A1h. | p [A1 A2]h. | F#3h. | [A1 A2]h. | G3h. | mp [A1 A2]h. | E3h. | Z |
+p2: mf | Z | D2q' zh | F#2q' zq A2q' | G2q' zh | A2q' zq A1q' | B1q' zh | C#2q' zq E2q' | D2q' zq A2q' | D#2q' zh | E2q' zq B2q' | A1q' zh | p D2q' zh | [D2 A2]h._ | [D2 A2]h. |

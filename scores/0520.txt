@@ -1,0 +1,22 @@
+# idea: fever is the right tune in the wrong key: the boy answers three half steps too high, then two, then one; and the cello waits until he is home
+# plan: 0 cello, lullaby in E minor, rocking piano; 4.5 the kalimba answers in G minor, too fast; 8.5 a cool palm, long notes; 12.5 answer in F sharp; 20.5 answer in F, slower; 22.5 waiting: C major, the piano tells a story; 36 it climbs by itself, note by note; 42.5 one bare note, nobody breathes; 44.6 E major: both, the same tune, the same key; 52 she teases him half a step too high, he puts her right
+# tune: rocks up a chord in long and short, leans on the top and sits down; the next bar tries it one step wider
+key E minor
+transpose -1
+meter 6/8
+tempo 90
+start 0.5
+hit 44.6 = 23.1
+chords: | Em | Em/D | Gm | Am6/C | B7 | Em | F#m | Cmaj7 | Am7 | B7 | Fm | C | F/C | C | Am7 | F | Dm7 | G7 | Ab | Am7b5 | B7 | N | E | A/E | B7/D# C#m | A Am | F E | E |
+s: mf | ( B3q E4e G4q F#4e | E4q. B3q ) ze | Z | ( C4q E4e A4q G4e | F#4q. D#4q ) ze | p ( G3h. | F#3h. ) | mf ( C4q E4e B4q G4e | A4q. E4q. ) | ( D#4q F#4e A4q F#4e ) | p ( Ab3h. ) |
+s: p | ( E3q. G3q. ) | Z | zq. ( G3q C4e | E4q. C4q. ) | ( A3q C4e F4q E4e | D4q. A3q. ) | ( B3q. F3q. ) | Z | zq. pp ( Eb4q. | D#4h._ | D#4q. ) zq. |
+s: mf | ( B3q E4e G#4q F#4e | E4q. C#4q ) ze | ( F#4q B3e E4q G#4e | cresc A4q. mp C4q. ) | p ( C4q F4e E4q. ) | pp E3h. |
+k: mp | Z | zq. zq D4e' | ( D4s G4s Bb4e A4e ) G4e' D4e' Bb3e' | Z | zq. zq C#4e' | ze C#4e' ze zq. | ( C#4s F#4s A4e G#4e ) F#4e' zq | Z | Z | zq. zq C4e' | ( C4e F4e Ab4e G4q F4e ) |
+k: p | E4e' zq zq. | Z | zq. zq G4e' | Z | Z | zq. zq A4e' | Z | Z | Z | zq. zq F#4e' | Z |
+k: mf | ( B3q E4e G#4q F#4e ) | zq C#4e' ( E4q A4e ) | ( B4q A4e G#4q E4e ) | ( E4q. C4q. ) | zq. mf ( B3q E4e | G#4q F#4e E4q' ) ze |
+p: p | ze G4e B4e ze B4e E4e | ze G4e B4e zq. | pp ze [Bb3 D4]e' ze zq. | p ze A4e E5e ze C5e A4e | ze A4e D#5e zq. | ze ( E5e B4e G4q. ) | zq. ze [A3 C#4]e' ze | ze E4e G4e ze B4e G4e | ze E4e C5e zq. | ze D#4e A4e ze B4e A4e | pp ze [Ab3 C4]e' ze zq. |
+p: mp | ( G5e. A5s G5e E5q C5e ) | ( D5e. E5s D5e A4q. ) | ( G5e. A5s G5e C6q G5e ) | ( E5q. C5q ) ze | ( A5e. Bb5s A5e F5q C5e ) | ( D5e F5e A5e G5q F5e ) | ( D5e. E5s F5e B4q. ) | pp Eb5e' zq Eb5e' zq | cresc Eb5e' zq Eb5e' ze Eb5e' | D#5e' ze D#5e' D#5e' ze D#5e' | mp D#5h. |
+p: mp | ze ( G#4e B4e E5e B4e G#4e ) | ze ( A4e C#5e E5q. ) | ze ( A4e D#5e ) ze ( G#4e C#5e ) | ze ( E4e A4e ) ze ( E4e A4e ) | p ze [A3 F4]e' ze zq [G#3 B3]e' | zq. ~[E4 G#4 B4]q. |
+p2: p | E2q B2e E3q B2e | D2q B2e G3q. | G2q' ze zq D3e' | C3q E3e A3q. | B1q F#2e D#3q. | E2q. B2q. | F#2q. C#3q' ze | C2q G2e E3q B2e | A1q E2e G3q. | B1q F#2e D#3q. | F2q. C3q' ze |
+p2: p | C3q G3e C4q G3e | F2q C3e A3q. | C3q G3e E3q. | A2q E3e C4q A3e | F2q C3e A3q. | D2q A2e F3q. | G2q D3e B3q. | Ab2q. Eb3q. | A2q. Eb3q. | B2q. F#3q. | B1h. |
+p2: mp | E2q B2e G#3q. | E2q A2e C#3q. | D#2q B2e C#2q G#2e | A1q E2e A2q. | p F2q. E2q' ze | E2q. zq. |

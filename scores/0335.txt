@@ -1,0 +1,21 @@
+# idea: the cello sings a stamping song and expects one big coin at the end of every line; the pig pays in small change, always after the stamp, and at last in a button
+# plan: 0 coins try the slot; 3 kolomyika of the cello on five notes, small change from above; 14.8 the pig sings it herself; 20.5 G major; 25.6 she is shaken: C major, coins tumble, the cello begs in a long line, C minor; 40 the stamp again, coins one beat behind; 50.4 plop: a button (F natural); 53 it is laid beside the right note
+# tune: two stamps, a dotted leap of a fifth, two hops and a stop; the answer sinks the same way and stamps on the ground
+key E minor
+transpose -1
+meter 2/4
+tempo 86
+start 0.5
+hit 25.6 = 19.1
+hit 50.4 = 37.1
+ped beat
+chords: | Em | Em | Em | Em | Am7 | Em7 | Em | G | Am7 | Em | Em | Em | Am7 | Em7 | G | Em | G | G | C | C | G/B | G/B | Am | Am | Cm | Cm | B7sus4 | B7 | Em | Em | Am7 | Em7 | Em | G | Am7 | B7sus4 | N | N | N | Em |
+s: mf | Z2 | E3e' E3e' ( B3e. A3s ) | B3e' D4e' B3q' | A3e' A3e' ( D4e. B3s ) | A3e' G3e' E3q'> | E4e' E4e' ( G4e. E4s ) | ( D4e E4e ) B3q' | ( A3e B3e ) ( D4e. B3s ) | A3q' E3q'> | p ( G3h | B3q E3q ) | ( D4q. C4e | B3e A3e G3q ) |
+s: mf | G3e' G3e' ( D4e. B3s ) | D4e' E4e' D4q' | E4e' D4e' ( B3e. A3s ) | G3q' G3q'> | ( G3q. A3e | E4q. D4e ) | ( B3q. C4e | D4e B3e G3q ) | ( A3q. B3e | C4q. E4e ) | ( G4q. F4e | Eb4q. C4e ) | ( B3h | A3q F#3q' ) |
+s: mf | E3e' E3e' ( B3e. A3s ) | B3e' D4e' B3q' | A3e' A3e' ( D4e. B3s ) | A3e' G3e' E3q'> | E4e' E4e' ( G4e. E4s ) | ( D4e E4e ) B3q' | cresc ( A3e B3e ) ( D4e. E4s ) | f A4q' B4q' | F4q'>* zq | Z | p ( F4q* E4q ) | E3q' zq |
+p: p | ze B4e' E5e' ze | zq E5e' G5e' | Z | zq ze B5e' | Z | zq G5e' E5e' | zq ze B5e' | zq G5e' D5e' | Z | zq E5e' G5e' | mf E4e' E4e' ( B4e. A4s ) | B4e' D5e' B4q' | A4e' A4e' ( D5e. B4s ) | A4e' G4e' E4q' |
+p: p | [G4 B4]q' zq | zq ze D5e' | [G4 B4]q' zq | zq D5s' G5s' B5e' | mp G5e' E5e' ze C5e' | ze G4e' ( E5e. G5s ) | D5e' B4e' ze G4e' | zq G5s' D5s' B4e' | E5e' C5e' ze A4e' | ze E5e' ( A5e. G5s ) | Eb5e' C5e' ze G4e' | zq G5s' Eb5s' C5e' | ( E5q F#5e E5e | D#5e' ) B4e' zq |
+p: p | zq E5e' E5e' | ( B5e. A5s ) B5e' ze | B5q' A5e' A5e' | ze ( B5s A5s ) G5e' E5e' | [G4 B4]q' zq | zq G5e' B5e' | [G4 C5]q' zq | cresc [E4 A4]q' [F#4 A4 E5]q' | Z | pp zq F5q'* | F5q'* zq | [G4 B4]q' zq |
+p2: p | Z | E2q' B2e' B2e' | E2q' [B2 E3]e' [B2 E3]e' | E2q' B2q' | A2q' [E3 G3]e' [E3 G3]e' | E2q' B2q' | E2q' [B2 E3]e' [B2 E3]e' | G2q' D3q' | A2q' [E3 G3]q' | E2q' B1q' | E2q' B2e' B2e' | E2q' B2q' | A2q' E3q' | E2e' G2e' B2q' |
+p2: p | G2q' [B2 G3]e' ze | E2q' [B2 G3]e' ze | G2q' [B2 G3]e' ze | G2q' D3e' B2e' | C2e G2e E3e G2e | C2q G2q | B1e G2e D3e G2e | B1q G2q | A1e E2e C3e E2e | A1q E2q | C2e G2e Eb3e G2e | C2q G2q | B1e F#2e E3e F#2e | B1q F#2q' |
+p2: mp | E2q' [B2 E3]e' [B2 E3]e' | E2q' B2q' | A2q' [E3 G3]e' [E3 G3]e' | E2q' D2q' | [E2 B2]q' [B2 E3]e' [B2 E3]e' | G2q' D3q' | A2q' G2q' | cresc F#2q' B1q' | Z3 | E2q' zq |

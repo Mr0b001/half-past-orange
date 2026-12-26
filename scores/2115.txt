@@ -1,0 +1,24 @@
+# idea: the choir's swing tune leaves every second bar empty for him, and he puts in one shy note; when the baton has stopped everybody he sings the tune himself, and has no holes in it at all
+# plan: 0 flute and piano are the choir, bass walks, the bassoon opens its mouth: one note; 24.6 cut off, whispers; 34.4 bassoon solo, whole tune, alone with the bass; 43 all together, flute and bassoon apart and together; 52 E major: what was that? and home
+# tune: two pick-up eighths, a long lean, one quick step down and a note that comes too soon and stays
+key Ab major
+meter 4/4
+tempo 113
+start 0.6
+swing .62
+hit 34.4 = 17.1
+ped beat
+chords: | Ab6 | Ab6 | Fm7 | Fm7 | Bbm7 | Bbm7 | Eb7 | Eb7 | Ab6 | Fm7 | Bb7 | Eb7 | N | N | N | Eb7sus4 | Ab6 | Fm7 | Bbm7 | Eb7 | Ab6 | Db9 | Ab/Eb F7 | Bbm7 Eb7 | Emaj7 | Ab6 |
+f: mf | zh. Eb5e F5e | ( Ab5q. F5e ) Eb5e' C5q. | zh. Eb5e F5e | ( Ab5q. Bb5e ) Ab5e' F5q. | zh. F5e Ab5e | ( Bb5q. Ab5e ) F5e' Db5q. | zh. Eb5e F5e | ( G5q. F5e ) Db5e' Bb4q. | zh. Eb5e F5e | ( C6q. Ab5e ) F5e' Eb5q. | ( D5q. F5e ) Ab5e' ( F5q. | Eb5q'> ) zh. |
+f: p | Z2 | zh zq ( Ab4e' Bb4e' ) | Z4 | mp ze Bb4e' Db5e' ze Eb5q' ( Eb5e F5e ) |
+f: mf | ( Ab5q. F5e ) Eb5e' C5q Eb5e | ( F5e Ab5e ) B5q. ( Ab5e F5e Eb5e ) | ( C6q. Bb5e ) A5e' Eb5q. | ( F5q. Ab5e ) G5e' Db5q. | mp ( B4q. D#5e G#5q F#5q ) | mf Eb5e' F5e' Ab5q'> zh |
+r: mp | Z | Z | zh Ab2q' zq | Z | zh Bb2q' zq | Z | zh Db3q' zq | Z | zq Ab2q' zq C3q' | Z2 | Z |
+r: p | Z | zq. Eb3e' zh | zh ze Eb3e' zq | mp zh zq cresc ( Eb3e F3e ) |
+r: f | ( Ab3q. F3e ) Eb3e' C3q Eb3e | ( F3e Ab3e ) C4q. ( Bb3e Ab3e F3e ) | ( Db4q. C4e ) Bb3e' F3q Ab3e | ( G3e Bb3e ) Eb4q.> ( Db4e C4e Bb3e ) |
+r: mf | ( C4q. Ab3e ) G3e' Ab3q. | ( Ab3q F3q ) ( Eb3e F3e ) Cb4q | ( Eb4q. Db4e ) C4e' A3q. | ( Db4q. F3e ) Bb3e' G3q. | mp ( G#3q. B3e D#4q B3q ) | mf C4e' Bb3e' Ab3q'> zh |
+p: mp | zh. C4e Db4e | [C4 F4]q. [C4 F4]e' zh | ze [C4 Eb4]e' zq [C4 Eb4]q' zq | [C4 Eb4]q. [C4 Eb4]e' zh | ze [Db4 F4]e' zq [Db4 F4]q' zq | [Db4 F4]q. [Db4 F4]e' zq [Db4 Ab4]q' | ze [Db4 G4]e' zq [Db4 G4]q' zq | [Db4 G4]q. [Db4 G4]e' zh | zq [C4 F4]e' ze zq [C4 F4]q' | [C4 Eb4]q. [C4 Eb4]e' zq [Eb4 Ab4]q' | [D4 Ab4]q. [D4 Ab4]e' ze [D4 Ab4]q. | [Db4 G4]q'> zh. |
+p: p | zh ze ( G4e Ab4q' ) | zq ( Bb4e Ab4e ) F4q' zq | Z | zq [Ab3 Db4]e' ze zh |
+p: p | Z | zq. [Ab3 Eb4]e' zh | zq [Db4 F4]q' zh | zq. [Db4 G4]e' zq [Db4 G4]q' |
+p: mp | [C4 F4]q. [C4 F4]e' zq [C4 F4]q' | [Cb4 F4]q. [Cb4 F4]e' ze [Cb4 F4]e' zq | [C4 Eb4]q. [C4 Eb4]e' ze [A3 Eb4]q. | [Ab3 F4]q. [Ab3 F4]e' ze [G3 Db4]q. | p ~[B3 D#4 G#4]w | mf zq [C4 F4]q'> zh |
+b: mp | Ab2q' Eb2q' F2q' G2q' | Ab2q' C3q' Eb3q' C3q' | F2q' G2q' Ab2q' C3q' | F3q' Eb3q' C3q' Ab2q' | Bb2q' F2q' Ab2q' Bb2q' | Db3q' C3q' Bb2q' F2q' | Eb2q' F2q' G2q' Bb2q' | Eb3q' Db3q' Bb2q' G2q' | Ab2q' C3q' Bb2q' G2q' | F2q' Ab2q' C3q' Eb3q' | D3q' Bb2q' F2q' Bb1q' | Eb2q'> zh. | Z | zq Eb2q' zh | Z | zh Bb1q' Eb2q' |
+b: mp | Ab2h Eb2h | F2h C3h | Bb2q' F2q' Db2q' F2q' | Eb2q' G2q' Bb2q' Db3q' | C3q' Ab2q' Eb2q' Ab2q' | Db2q' F2q' Ab2q' Cb3q' | Eb3q' Eb2q' F2q' A2q' | Bb2q' F2q' Eb2q' Bb1q' | E2q. B2e E3h | zq Ab1q'> zh |

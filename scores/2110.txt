@@ -1,0 +1,22 @@
+# idea: the radio's soprano takes the high C as one opens a window; the comb repeats every line behind her and always hangs one half step below, on B; with a sweet wrapper he gets it, and now she comes in late
+# plan: 0 old waltz, the cane; 3.3 flute, F minor, accordion under her last note; 20 her C, 25 his B; 26.4 the paper tears, he slides down alone; 30 rustling, the waltz hardly breathes; 37.2 C, F major, he sings on, the flute runs after him; 48 the cuckoo in the wrong bar, he answers him too; 54 B? C
+# tune: a rocking pick-up on one note, a leap of a fourth, one more step up, home
+key F minor
+meter 3/4
+tempo 127
+start 0.5
+hit 37.2 = 27.1
+hit 48.0 = 35.1
+ped bar
+chords: | Fm | Fm | Fm | Fm | Fm/Ab | Fm/Eb | Db | Bbm7 | Db | Eb7 | Ab | Ab/C | Eb7/Bb | Ab | G7 | C7 | Fm | C7/E | G7/D | N | N | Fm | Db7 | Db7 | C7sus4 | C7 | F | F | F/A | Bb | Gm7 | F/C | C7 | F | F | Dm7 | D7/F# | Gm7 C7 | F | F |
+f: mf | Z2 | ( C5q. Db5e C5q | F5h G5q | Ab5h G5q | F5h. ) | Z | Z | Z | ( Eb5q. F5e Eb5q | Ab5h Bb5q | C6h. | Bb5q Ab5q G5q | Eb5h. ) | Z | ( G5q. Ab5e G5q | cresc C6h. | dim C6h ) zq | Z |
+f: pp | Z3 | ( Ab5q. Gb5e F5q | Cb5h. ) | ( F5q. G5e F5q | E5h. ) |
+f: mp | Z | zh ( A5q | C6h A5q | F5h. ) | zh ( F5q | A5h G5q | E5h. ) | Z | mf C6q' A5q' zq | Z | C6q' A5q' zq | ( G5q Bb5q E5q | F5h. ) | Z |
+a: mf | Z4 | Z | mp ( C4q. Db4e C4q | F4h G4q | Ab4h G4q | F4h. ) | Z | Z | Z | ( Eb4q. F4e Eb4q | Ab4h Bb4q | mf B4h. | Bb4h ) zq | Z | ( G4q. Ab4e G4q | f B4h.* | mf ( B4q Bb4q A4q | dim Ab4h F4q ) | pp ( F4h. ) | Z | Z | Z | zh ( G4e B4e |
+a: f | C5h._ | C5q D5q C5q | F5h E5q | D5h C5q ) | ( Bb4q. C5e D5q | C5h A4q | G4q. A4e Bb4q | A4h. ) | Z | mf C5q' A4q' zq | Z | mp ( Bb4q. A4e G4q | A4h ) zq | p ( B4q* C5h ) |
+p: p | zq [Ab3 C4]q' [Ab3 C4]q' | zq [Ab3 C4]q' zq | zq [Ab3 C4]q' [Ab3 C4]q' | zq [Ab3 C4]q' zq | zq [C4 F4]q' [C4 F4]q' | zq [Ab4 C5]q' zq | zq [Ab4 Db5]q' [Ab4 Db5]q' | zq [Db5 F5]q' zq | ( Ab5q F5q Db5q ) | zq [G4 Db5]q' zq | zq [C4 Eb4]q' [C4 Eb4]q' | ( Eb4q Ab4q C5q ) | zq [G4 Db5]q' zq | zq ( C5q Eb5q ) | zq [F4 D5]q' [F4 D5]q' | [E4 C5]q' zh | zq [F4 Ab4]q' [F4 Ab4]q' | zq [Bb4 E5]q' zq | [F4 D5]q' zh |
+p: pp | Z | Z | zq [Ab3 C4]q' zq | ze ( F6s Eb6s ) Cb6e' ze ( F6s Ab6s ) Eb6e' | zq ( Eb6s F6s Eb6s Cb6s ) Ab5e' ze | ze ( Bb5s C6s ) F6e' ze zq | zq ( G5s Bb5s C6s E6s ) zq |
+p: mp | ( [A4 F4]q C5q A4q | F4q A4q C5q ) | zq [C4 F4]q' [C4 F4]q' | zq [D4 F4]q' zq | zq [D4 F4]q' [D4 F4]q' | ( A4q F4q ) zq | zq [Bb3 E4]q' [Bb3 E4]q' | zq [C4 F4]q' zq | p ( [A4 C5]h ) zq | [C4 F4]q' zh | [C4 F#4]h zq | [Bb3 F4]q' zq [Bb3 E4]q' | zq [A3 C4 F4]q' zq | zq ~[A4 F4 C4]h |
+p2: p | F2q' zh | C2q' zh | F2q' zh | F2q' zq C3q' | Ab2q' zh | Eb2q' zq C3q' | Db2q' zh | Bb1q' zq F2q' | Db2q Ab2q F3q | Eb2q' zq Bb2q' | Ab2q' zh | C3q' zq Ab2q' | Bb2q' zh | Ab2q' zq Eb2q' | G2q' zh | C2q' zq G2q' | F2q' zq C3q' | E2q' zq C3q' | D2q' zh |
+p2: pp | Z | Z | F2q' zh | Db2h. | Cb3q' zh | C2h. | C2q' zq C2q' |
+p2: mp | [F1 F2]h. | F2q ( C3q A3q ) | A2q' zq C3q' | Bb2q' zq F2q' | G2q ( D3q Bb3q ) | C3q' zq A2q' | C2q' zq G2q' | F2q ( C3q F3q ) | p F2h zq | D2q' zq A2q' | F#2h zq | G2q' zq C2q' | F2q' zq C3q' | F1h. |

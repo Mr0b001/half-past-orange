@@ -1,0 +1,31 @@
+# idea: every phrase stops one note before its end; the pops become quicker and quicker, the last note is looked at, circled and spared; in the evening a small finger comes and plays it
+# plan: 0 piano, G major, pops far apart, at 2.5, 5.1, 7.4, 9.4 and 11.1; then one on every bar line, bassoon and piano by turns, C, E minor; 24 the storm; 32.4 one bubble left: E flat, the tune slowly, almost to the end, twice; 43.6 kalimba on tiptoe, waits, comes back; 55.2 pop: the missing G
+# tune: two quick ones and a fat one, a squeeze, down; and the last note is not there
+key G major
+meter 2/4
+tempo 88
+start 0.5
+hit 2.5 = 2.2
+hit 5.1 = 4.2
+hit 7.4 = 6.1
+hit 9.4 = 7.2
+hit 11.1 = 9.1
+hit 30.14 = 23.1
+hit 32.4 = 25.1
+hit 55.2 = 42.1
+chords: | G | G | Am7 | D7 | G | E7 | Am7 | D7 | G | E7 | Am | D7 | C | A7 | D7 | D7 | Em | B7 | Em | A7 | G/D | E7 | Am7 | D7 | Eb | Bb7/D | Cm7 | Abmaj7 | Eb/Bb | Bb7 | Bb7 | D7 | G | G | Am7 | D7 | D7 | G | C | D7 | N | G | N |
+p: mf | ( B4s D5s G5e'> ) ( F#5e E5e | D5e ) ze [B4 D5]e'> ze | ( C5s E5s A5e'> ) ( G5e E5e | F#5e ) ze [C5 F#5]e'> ze | ( B4s D5s G5e'> ) ( F#5e E5e | [G#4 D5]e'> ) ze ( E5s D5s B4e' ) | ( C5s E5s A5e ) [E5 G5]e'> ze | ( F#5s E5s C5e A4e' ) F#4e' |
+p: p | [G4 B4]e'> ze zs [G4 B4]s' [G4 B4]e' | [G#4 B4]e'> ze ze [G#4 D5]e' | [A4 C5]e'> ze zs [A4 C5]s' [A4 C5]e' | [F#4 C5]e'> ze zq | mf ( E5s G5s C6e'> ) ( B5e A5e | [C#5 G5]e'> ) ze ( E5s F#5s G5e' ) | ( F#5s A5s D6e'> ) ( C6e A5e | F#5e'> ) ze zq |
+p: p | [G4 B4]e'> ze zs [G4 B4]s' [G4 B4]e' | [F#4 A4]e'> ze ze [D#4 A4]e' | [G4 B4]e'> [G4 B4]s' [G4 B4]s' ze G4e' | mf ( C#5s E5s G5e'> ) ( F#5s E5s C#5e' ) | f ( B4s D5s G5e'> ) ( F#5s E5s ) B4s' D5s' | ( [D5 G#5]e'> F#5s E5s ) ( D5s B4s ) G#4e' | ( C5s E5s A5e'> ) ( G5s E5s ) C5s' E5s' | dim ( F#5e'> E5s C5s A4s' ) F#4s' ze |
+p: mp | ( G4e Bb4e Eb5q_ | Eb5e D5e C5e Bb4e ) | ( Ab4e C5e G5q_ | G5e F5e Eb5q ) | p ( G4e Bb4e Eb5e. D5s | C5e Bb4e ) D5q | pp zq ( C5s D5e. ) | D5q ze ze |
+p: pp | zq ze [B3 D4]e' | Z | zq ze [C4 E4]e' | Z | [C4 F#4]q' zq | zq ze [B3 D4]e' | Z | zq [C4 F#4]q' | Z | mp [G3 B3 D4]q.' ze | Z |
+p2: p | G2e' ze D3e' ze | B2e' ze ze G2e' | A2e' ze E3e' ze | D2e' ze zq | G2e' ze ze D3e' | E2e' ze B2e' D3e' | A2e' ze C3e' ze | D3e' ze zq |
+p2: mp | G2e' ze D2e' ze | E2e' ze ze B1e' | A1e' ze E2e' ze | D2e' ze A2e' ze | C2e' G2e' ze G2e' | A1e' ze E2e' G2e' | D2e' A2e' ze A2e' | D2e' ze C3e' B2e' |
+p2: mp | E2e' ze B1e' ze | B1e' ze F#2e' ze | E2e' ze G2e' ze | A1e' E2e' A2e' C#2e' | D2e' B2e' D2e' G2e' | E2e' B2e' G#2e' E2e' | A1e' E2e' C2e' A1e' | D2e' ze D2e' ze |
+p2: p | ( Eb2e Bb2e G3e Bb2e ) | ( D2e Bb2e Ab3q ) | ( C2e G2e Eb3e G2e ) | ( Ab1e Eb2e C3q ) | ( Bb1e G2e Eb3e G2e ) | ( Bb1e F2e Ab3q' ) | Z | Z |
+p2: pp | G2e' ze zq | Z | A2e' ze zq | D2e' ze zq | Z | G2e' ze zq | C2e' ze zq | D2e' ze zq | Z | G1q.' ze | Z |
+r: mf | Z8 | ( B2s D3s G3e'> ) ( F#3e E3e | D3e'> ) ze ( E3s F#3s G#3e' ) | ( C3s E3s A3e'> ) ( G3e E3e | F#3e'> ) ze zq | p Z | zq zs A2s' C#3e' | Z | zq ( B3s C4s D4e' ) | mf ( G3s B3s E4e'> ) ( D4e B3e | A3e'> ) ze ( F#3s G3s A3e' ) | ( G3s B3s E4e'> ) ( D4s B3s G3e' ) | Z |
+r: mp | G2e' ze zs D3s' G3e' | Z | A2e' ze zs E3s' A3e' | D3e' ze D3e' ze | p Z | Z | zq ( Eb4e D4e | C4q' ) zq | Z | Z | Z | pp zq D2e' ze |
+r: p | Z7 | Z | Z | Z | Z |
+k: mp | Z32 | zq B3s' D4s' ze | G4e' ( F#4e E4e ) ze | zq C4s' E4s' ze | A4e' ze zq | Z | zq B3s' D4s' G4e' | ze ( F#4e E4e C4e | D4e' ) ze F#4e' ze | Z | mf G4q'> zq | Z |
+# heard: happy popping, faster and faster, one bubble spared with a long look, small tiptoe, and then the last pop after all

@@ -1,0 +1,27 @@
+# idea: two old painted people have had one waltz since 1887; they stop when he looks, and he turns out to know it
+# plan: 0 accordion whispers the waltz; 14.4 beyond the frame: D minor, the same waltz in huge plucked boots; 21 the sun: B flat, flute; 28 the hat is lifted: D flat, on tiptoe; 33.4 caught: one bare high note, one boot; 37 he hums the first notes himself; 40.4 the flute and the couple together, full light; 50.5 a hand says bye, bye; 54 minor four, home
+# tune: a sixth up, a look over the shoulder by a semitone, back, and one step further than allowed
+key F major
+transpose -1
+meter 3/4
+tempo 104
+start 0.5
+hit 33.4 = 20.1
+hit 50.5 = 30.1
+chords: | F | F/A | Gm7 | C7 | C7/E | C7 | F C7 C7 | F | Dm | Dm | Gm | Gm | Bb | Bb | Eb | C7 | Db | Db | C7 | N | N | F | F | F | F/A | Gm7 | C7 | Db | C7 | F | F | Bbm/F | F |
+a: mf | C4q' ( A4q. G#4e ) | ( A4q C5q ) A4q' | D4q' ( Bb4q. A4e ) | ( Bb4q D5q' ) zq | E4q' ( C5q. B4e ) | ( C5q E5q ) D5q' | ( C5q. A4e G4q ) | F4q' zh |
+a: p | Z | zq ze ( A4s G#4s A4q' ) | Z | zq ze ( Bb4s A4s Bb4q' ) | Z4 |
+a: p | Ab4q' ( F5q. E5e ) | ( F5q Ab5q ) F5q' | G4e' ze E4e' ze C4e' ze | Z4 |
+a: mp | zh ( F4e G4e ) | A4q' zh | zh ( G4e A4e ) | Bb4q' ( G4q E4q' ) | mf Ab4q' ( F5q. E5e ) | ( E5q. D5e C5q' ) | Z | mp ( C4q A4q' ) zq | zq pp ( Bb4e Ab4e F4q ) | F4q' zh |
+f: mp | Z12 | F4q' ( D5q. C#5e ) | ( D5q F5q ) D5q' | G4q' ( Eb5q. D5e ) | cresc ( E5q G5q ) ( F5e E5e ) | p F5q' zh | Z2 | pp A5h zq | Z3 |
+f: mf | C5q' ( A5q. G#5e ) | ( A5q C6q ) A5q' | D5q' ( Bb5q. A5e ) | ( Bb5q D6q' ) C6q' | Ab5q' zh | ( G5q. F5e E5q' ) | mp ( C5q A5q' ) zq | Z3 |
+p: p | zq [A3 F4]q' [A3 F4]q' | zq [C4 F4]q' zq | zq [Bb3 F4]q' [Bb3 F4]q' | zq [Bb3 E4]q' ( F5e E5e ) | zq [Bb3 G4]q' [Bb3 G4]q' | zq [Bb3 E4]q' zq | zq [A3 F4]q' [Bb3 E4]q' | ze ( A4e C5e F5e A5q' ) |
+p: p | zq [A4 D5]q' [A4 D5]q' | zq ( F5e E5e D5q' ) | zq [Bb4 D5]q' [Bb4 D5]q' | zq ( G5e F#5e G5q' ) | ( F4e Bb4e D5e Bb4e F4e Bb4e ) | ze ( F4e Bb4e D5e Bb4q' ) | ( G4e Bb4e Eb5e Bb4e G4e Bb4e ) | cresc ze ( G4e C5e E5e Bb5q' ) |
+p: pp | zq [F4 Ab4]q' zq | zq [F4 Db5]q' [F4 Db5]q' | Z | Z | Z | p C5q' ( A5q. G#5e | A5q ) zh |
+p: mp | ( F4e A4e C5e A4e F4e A4e ) | zq [F4 C5]q' [F4 C5]q' | ( F4e Bb4e D5e Bb4e F4e Bb4e ) | zq [E4 C5]q' [E4 C5]q' | ( F4e Ab4e Db5e Ab4e ) [F4 Ab4]q' | zq [E4 Bb4]q' [E4 Bb4]q' | p ze ( F4e A4e C5e ) zq | Z | [F4 Bb4]q' zh | ~[A4 C5 F5]h. |
+p2: p | F2q' zq C3q' | A2q' zh | G2q' zq D3q' | C3q' zq G2q' | E2q' zq C3q' | C3q' zq Bb2q' | A2q' C3q' C2q' | F2q' zh | Z4 |
+p2: p | Bb2q' F3q' D3q' | Bb2q' zq F3q' | Eb3q' Bb3q' G3q' | C3q' G3q' Bb2q' | pp Db3q' zh | Db3q' zq Ab2q' | C3q' zh | Z4 |
+p2: mp | F2q' C3q' A3q' | A2q' zh | G2q' D3q' Bb3q' | C3q' zq G2q' | Db3q' Ab3q' F3q' | C3q' zq Bb2q' | p ( F2q C3q ) zq | Z | zq ( F3q Db3q ) | [F2 C3]h. |
+b: mf | Z8 | A1q' ( F2q. E2e ) | ( F2q A2q ) F2q' | Bb1q' ( G2q. F#2e ) | ( G2q Bb2q ) G2q' | mp Bb1q' zh | F2q' zq D2q' | Eb2q' zh | C2q' zq E2q' | Z4 |
+b: mp | zh F2q' | Z | zh C2q' | F2q' zq C2q' | A1q' zq F2q' | G2q' zq D2q' | C2q' E2q' G2q' | Db2q' zq Ab2q' | C2q' zh | p F2q' zh | zh C2q' | F2q' zh | Z |
+# heard: an old couple's secret waltz, heavy steps in a dark hall, everybody freezes, the big man hums their tune, and they dance it openly

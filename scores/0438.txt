@@ -1,0 +1,21 @@
+# idea: a scientist with a beak: every experiment is a nudge and a wait; the wait is filled by a habanera on tiptoe, because the orange has long wanted to dance
+# plan: 0 the habanera alone; 3.5 flute nudges, the plucked bass rolls a little further each time; 14 piano nudges too, F major; 24.6 it falls: E flat, the flute sails, the bass and the triplets tumble; 38 head over the edge: bits and holes; 43 the nudge again; 49.5 light: D major, a sixth up, softly; 54 thud
+# tune: a semitone nudged there and back, then a leap of a sixth that hangs over the bar and slides down
+key D minor
+meter 2/4
+tempo 76
+start 0.5
+ped beat
+transpose -1
+hit 24.6 = 16.1
+hit 49.5 = 32.1
+chords: | Dm | Dm | Dm | Gm6 | A7 | Dm | Dm/C | Bbmaj7 | A7 | F | C7/E | F | Bb/D | Em7b5 | A7 | Eb | Eb/G | Ab | Ab/C | Fm7 | Bb7 | Eb | Eb/Bb | A7 | N | Gm6/Bb | A7 | Dm | Gm6 | A7 | A7 | D | D/F# | Em7 | A7 | D |
+f: mf | Z2 | ( A4s Bb4s A4e F5q_ | F5e E5e D5q ) | ( C#5s D5s C#5e G5q_ | G5e F5e D5q ) | ( A4s Bb4s A4e A5q_ | A5e. G5s F5e D5e | C#5q ) ze C5e' | zq ze A5e' | zq ze Bb5e' | Z | p ( F5q D5q | Bb4e Db5e G5q ) | ( E5s F5s E5e C#5q ) |
+f: mf | ( Bb4e Eb5q G5e | Bb5q. G5e | Ab5q. Eb5e | C5e Eb5e Ab5q ) | ( G5e F5q C5e | D5q. Ab4e | Bb4q G4q ) | dim Bb4h | Z |
+f: p | ze ( A5s Bb5s A5e ) ze | Z | ze ( E5s F5s E5e ) ze | mf ( A4s Bb4s A4e F5q_ | F5e E5e D5e Bb4e ) | ( C#5s D5s C#5e A5q_ | A5e G5e E5e C#5e ) | mp ( A4e F#5q E5e | D5q. A4e ) | ( B4e G5e F#5e E5e | C#5q A4q ) | D5q' zq |
+p: p | zq [F3 A3]e' [F3 A3]e' | ze [F3 A3]e' [F3 A3]q' | zq [F3 A3]e' [F3 A3]e' | ze [Bb3 E4]e' [Bb3 E4]q' | zq [G3 C#4]e' [G3 C#4]e' | ze [F3 A3]e' [F3 A3]q' | zq [F3 D4]e' [F3 D4]e' | ze [F3 D4]e' [F3 D4]q' | zq. ze |
+p: mf | ( C5s Db5s C5e A5q_ | A5e G5e E5q ) | ( C5s Db5s C5e Bb5q_ | p Bb5e A5e F5q ) | ze [Bb3 G4]e' [Bb3 G4]q' | zq [G3 C#4]e' [G3 C#4]e' |
+p: p | G4e3 Eb4e3 Bb3e3 G4e3 Eb4e3 Bb3e3 | G4e3 Eb4e3 Bb3e3 G4q | Ab4e3 Eb4e3 C4e3 Ab4e3 Eb4e3 C4e3 | Ab4e3 Eb4e3 C4e3 Eb4q | F4e3 C4e3 Ab3e3 F4e3 C4e3 Ab3e3 | F4e3 D4e3 Ab3e3 F4q | Eb4e3 Bb3e3 G3e3 Eb4e3 Bb3e3 G3e3 | [G3 Eb4]h | zq C#5e' ze |
+p: p | Z | zq [D4 E4]e' ze | zq. [C#4 G4]e' | zq [F3 A3]e' [F3 A3]e' | ze [Bb3 E4]e' [Bb3 E4]q' | zq [G3 C#4]e' [G3 C#4]e' | [G3 C#4 E4]h | ze F#4e A4e D5e | ze F#4e A4e D5e | ze G4e B4e D5e | [G4 C#5]h | [F#4 A4]q' zq |
+b: mp | D2e. A2s D3e' A2e' | D2e. A2s D3e' ze | D2e. A2s D3e' A2e' | Bb1e. G2s Bb2e' ze | A1e. E2s A2e' G2e' | D2e. A2s D3e' ze | C2e. A2s D3e' A2e' | Bb1e. F2s Bb2e' ze | A1e' C#2e' E2e' G2e' | F2e. C3s F3e' C3e' | E2e. C3s E3e' ze | F2e. C3s F3e' C3e' | D2e. Bb2s D3e' ze | E2e. Bb2s E3e' Bb2e' | A2e' G2e' E2e' C#2e' |
+b: mp | Eb2q Bb2q | G2q Eb2q | Ab2q Eb2q | C3q Ab2q | F2q C3q | Bb2q F2q | Eb2q G2q | Bb1h | mf A1q' zq | Z | p ze D2e' zq | ze A1e' C#2e' ze | mp D2e. A2s D3e' A2e' | Bb1e. G2s Bb2e' ze | A1e. E2s A2e' G2e' | A1q zq | D2q A2q | F#2q D2q | E2q B2q | A1q ze A1e' | ze D2e'> zq |

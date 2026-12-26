@@ -1,0 +1,26 @@
+# idea: a habanera with good manners puts its hip on the last, weak eighth of every bar, and nothing opens; once it comes down on the one, and there has been a cat behind it all the time
+# plan: 0 habanera, G sharp minor; 2 flute asks nicely, somebody inside plucks an answer; 13.5 piano tries, 17.3 a small shove, sorry; 20 she swings back; 26.5 hip on the first beat, the shutter flies up; 28 G major, very soft: the cat tells his night; 41 B major, first customer, flute and cat at once; 55 a last hip with two fingers
+# tune: a long sway with a flick, a step, and a shove of the hip where nobody expects a beat
+key A minor
+transpose -1
+meter 2/4
+tempo 74
+start 0.5
+ped half
+hit 26.5 = 17.1
+chords: | Am | Am | E7 | E7 | Am | F | Bb/D | E7 | Am | Dm | E7/B | C | F | Dm6 | E7 | E7 | C | Ab | Ab | Ab | Eb7 | Ab | Fm | Dbmaj7 | G7 | C | C | G7/B | Am | F | Fm6 | C/G | G7 | C |
+f: mf | Z | ( E5e. D#5s E5e ) C5e'> | ( D5e. C5s B4e ) G#4e'> | ze ( B4s C5s D5e ) E5e'> | ( C5q. A4e ) | ( F5e. E5s F5e ) C5e'> | ( D5e. F5s Bb5e ) F5e'> | ( G#5q E5e ) ze |
+f: p | Z | zq ( A4s D5s F5e | E5e. D5s B4e ) f B4e'> | p ( C5q. ) ze | mf ( A5e. G5s F5e ) C5e'> | ( B5e. A5s F5e ) D5e'> | cresc ( E5e. D#5s E5e ) G#5e'> | D6q'> zq | ff C6e'> zq. |
+f: p | Z2 | zq ze ( C5e | Db5q. ) ze | Z | zq ( G5s Ab5s C6e | Ab5e. F5s Db5e C5e ) | ze ( G4s A4s B4s D5s F5s G5s ) |
+f: mf | ( E5e. D#5s E5e ) G5e'> | ( C6e. B5s A5e ) E5e'> | ( D5e. F5s B5e ) G5e'> | ( C6q A5e ) E5e'> | ( F5e. E5s F5e ) A5e'> | ( Ab5e. G5s F5e ) D5e'> | ( E5q. ) ze | p ze ( D5s E5s F5e ) B4e' | C5e' zq mp E5e'> |
+v: p | Z3 | Z | zq E5s' F5s' E5e' | Z | Z | mp zq zs E5s' F5s' E5s' | A5e' zq. | Z2 | zq E5s' F5s' E5e' | Z2 | Z | zq B4s' C5s' B4e' | Z | Z |
+v: mp | ( C5e. B4s C5e ) Eb5e'> | Bb4e' C5e' Ab4e' ze | ze ( G4s Ab4s Bb4e ) Db5e'> | C5e' Eb5s' F5s' Eb5e' Ab5e'> | ze C5e' Ab4e' F4e' | ( F5e. Eb5s Db5e ) C5e' | B4e' D5e' ze G4e' |
+v: mp | ze C5s' D5s' C5e' ze | zq ze E5e' | ze G4s' A4s' G4e' B4e' | zq C5s' B4s' A4e' | ze A4s' B4s' C5e' ze | Z | mf G4e' C5s' D5s' C5e' E5e'> | D5e' ze zq | C5e' zq G4e'> |
+p: p | ze [C4 E4]e' ze [A3 C4]e' | ze C4e' zq | ze [G#3 D4]e' zq | Z | ze [C4 E4]e' zq | ze [A3 C4]e' zq | Z | ze [B3 E4]e' ( G#4s B4s ) ze |
+p: mf | ( E5e. D#5s E5e ) [C4 C5]e'> | ( F5e. E5s F5e ) [A4 A5]e'> | ( G#4e. A4s B4e ) f [G#3 D4 B4]e'> | pp [G3 E4]q zq | p ze [A3 C4]e' zq | ze D4e' zq | cresc ze [B3 D4]e' [B3 D4]e' [D4 G#4]e' | mf [D4 G#4 B4]q'> zq | ff [E4 G4 C5]e'> ( G4s C5s E5s G5s C6s E6s ) |
+p: pp | zq ~[Eb4 Ab4 C5]q | ze [Eb4 Ab4]e' zq | ze C4e' ze Ab4e' | zq G4e' ze | Z | [C4 F4]q zq | ze ( C5s Db5s F4e Ab4e ) | ( F4e D4e B3q ) |
+p: p | ze [C4 E4]e' zq | Z | ze F4e' zq | ze [C4 E4]e' zq | zq ( C5s A4s F4e ) | ze [Ab3 D4]e' zq | [G3 E4]q ( G4s E4s ) ze | p ze [F3 B3]e' zq | [C4 E4]e' zq [E3 G3 C4]e'> |
+p2: p | A2e. E3s A3e E3e | A2e. E3s C3e ze | E2e. B2s G#3e ze | E2e. B2s D3e ze | A2e. E3s C4e E3e | F2e. C3s A3e ze | D2e. Bb2s F3e ze | E2e. B2s E3q |
+p2: p | A2e. E3s A3e ze | D2e. A2s F3e ze | B1e. G#2s E3e f E2e'> | pp C2e. G2s E3e ze | p F2e. C3s A3e ze | D2e. A2s B2e ze | cresc E2e. B2s G#3e ze | mf [E2 B2]q'> zq | ff [C2 G2]e'> zq. |
+p2: pp | zq [Ab1 Eb2]q | Ab2e. Eb3s C4q | Ab2q zq | Eb2e. Bb2s G3q | Ab2q Eb3q | F2q C3q | Db2e. Ab2s F3q | G2q G1q |
+p2: p | C2e. G2s E3e ze | A2e. E3s C4e ze | B1e. G2s D3e ze | A1e. E2s C3e ze | F2e. C3s A3e ze | F2e. D3s Ab3e ze | G2q C3q | G1e. D2s G2e ze | C2e' zq C2e'> |

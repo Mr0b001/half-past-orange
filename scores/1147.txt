@@ -1,0 +1,26 @@
+# idea: the double bass is a big polite man with a song of his own; he does not know that behind his back two people are playing the two halves of another one
+# plan: 0 the bass has the tune, A major, strolling swing; her triplet on one side always too early, his four steps on the other always too late; 18.5 closer, the diminished door; 27.8 they walk round him: bass right on top of his register, she has his steps, he has her triplet, nobody hears it; 37 bass alone, puzzled; 39.5 the shop door: F major, she is outside; 43 he has understood and says her triplet to nobody; 46 the bass goes on strolling; 55 the last note is his, Teo's, one beat late
+# tune: a low step, a hole, a fifth up, a blue slide and two taps; then it leans back with its thumbs in its braces
+key A major
+meter 4/4
+tempo 104
+start 0.5
+swing .62
+hit 27.8 = 13.1
+hit 39.5 = 18.1
+ped beat
+chords: | A | F#m7 | Bm7 | E7 | A | F#7 | Bm7 E7 | A A7 | D | D#dim7 | A/E F#7 | B7 E7 | A | F#m7 | Bm7 | E7 | N | F | Bb | Dm6 E7 | A | F#7 | Bm7 E7 | N | A |
+b: mf | A1e' ze E2q'> ( G2e G#2e ) A2e' C#3e' | ( B2q.* A2e ) F#2q' zq | B1e' ze F#2q'> ( A2e A#2e ) B2e' D3e' | ( C#3q.* B2e ) G#2q' E2q' | A1e' ze E2q'> ( G2e G#2e ) A2e' E3e' | ( E3q. C#3e ) A#2q' F#2q' | B2e' D3e' ze B2e' E2q' G#2e' B2e' | ( A2q. E2e ) A1q' G2q' |
+b: p | F#2q' A2q' D2q' A2e' D2e' | D#2q' zq A2q' F#2q' | E2q' C#3q' F#2q' ze A#2e' | B2q' F#2q' E2q' zq |
+b: f | A2e' ze E3q'> ( G3e G#3e ) A3e' E3e' | ( E3q. C#3e ) A2q' F#2q' | B2e' ze F#3q'> ( A2e A#2e ) B2e' D3e' | ( C#3q.* B2e ) G#2q' E2q' | mp zq ( G2e G#2e ) zh |
+b: p | F2q' zq zh | Bb1q' zq zq F2q' | D2q' zq E2q' zq | mf A1e' ze E2q'> ( G2e G#2e ) A2e' C#3e' | ( E3q. C#3e ) A#2q' F#2q' | B2e' D3e' ze B2e' E2q' G#2e' B2e' | dim ( A2q. E2e ) ( G2e G#2e ) zq | Z |
+f: mp | Z | zh zq ( F#5e3 A5e3 C#6e3 | D6q' ) B5q' zh | Z | zh zq ( C#5e3 E5e3 A#5e3 | C#6q' ) A#5q' zh | Z | zh zq ( E5e3 A5e3 C#6e3 |
+f: mf | D6q.> A5e ) F#5q' zq | zq ( D#5e3 F#5e3 A5e3 C6q. A5e | C#6q' ) zq zq ( A#4e3 C#5e3 E5e3 | D#5q. A5e ) G#5q' zq | A4q' G#4q' F#4q' E4q' | zq C#5q' B4q' A4q' | F#4q' zq D5q' C#5q' | B4q' G#4q' zh | Z |
+f: p | zq ( C5e3 F5e3 A5e3 C6q. A5e | Bb5q' ) F5q' zh | Z5 | Z |
+r: mp | Z | Z | zq A3q' G3q'* F#3q' | E3q' zq zh | Z | Z | zq B3q' A3q'* G#3q' | E3q' zq zh |
+r: p | zq zq A3q' G3q'* | ( F#3q. E3e ) D#3q' zq | zq A3q' G3q'* F#3q' | ( D#3q. F#3e ) E3q' zq | mf zq ( E3e3 A3e3 C#4e3 E4q.> C#4e ) | zq zq ( C#3e3 F#3e3 A3e3 C#4q' ) | zq ( D3e3 F#3e3 B3e3 D4q.> B3e ) | G#3q' zq zh | Z |
+r: mp | Z | zh zq ( F3e3 Bb3e3 D4e3 | F4q. D4e ) B3q' G#3q' | Z | zq F#3q' E3q' C#3q' | B2q' zq zh | Z | pp zq A2q. ze zq |
+p: p | ze [C#4 E4]e' zq zq [C#4 E4]e' ze | zq [C#4 E4]q' ze [A3 E4]e' zq | ze [D4 F#4]e' zq zq [B3 D4]e' ze | zq [D4 G#4]e' [B3 D4]e' zh | ze [C#4 E4]e' zq [E4 A4]q' zq | zq [A#3 E4]e' ze ze [C#4 E4]e' zq | ze [D4 F#4]e' zq zq [D4 G#4]e' ze | zq [C#4 E4]e' ze ze [C#4 G4]e' zq |
+p: mp | [D4 F#4]q. [D4 F#4]e' zq [D4 A4]q' | [C4 F#4]q. [C4 A4]e' zh | [C#4 E4]q. [C#4 E4]e' zq [A#3 E4]q' | [A3 D#4]q. [A3 D#4]e' [G#3 D4]q' zq | p ze [C#5 E5]e' zq ze [C#5 E5]e' zq | zq [C#5 E5]e' ze ze [A4 E5]e' zq | ze [D5 F#5]e' zq ze [B4 F#5]e' zq | zq [B4 D5]e' ze zh | Z |
+p: p | ~[A3 C4 F4]h zq ( C5e A4e | F4q' ) zq [Bb3 D4]q' zq | zq [A3 F4]q' zq [G#3 D4]q' | ze [C#4 E4]e' zq zq [C#4 E4]e' ze | zq [A#3 E4]e' ze ze [C#4 E4]e' zq | ze [D4 F#4]e' zq zq [D4 G#4]e' ze | Z | ~[C#4 E4 B4]h* zh |
+# heard: a big bass strolls along humming; on his left somebody is always early, on his right somebody always late; when the door has closed, the late one says her phrase

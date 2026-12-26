@@ -1,0 +1,29 @@
+# idea: two old men are so deep in a tango that they do not notice the floor has left the dance; the bass goes up with the table, and only the last slam brings the ground back, in major
+# plan: 0 tango on solid ground, F sharp minor, accordion; 5 the bass climbs; 16 first tile, the bassoon answers; 21, 26 tiles; 27.5 a gull sits down: G major, the same tune in the air, hardly any bass; 36 both want to speak; 42.6 a hand in the air, one beat of nothing; 44 slam: F sharp major and the first low note since second five; the gull jumps; 47 he smiles; 54 they are still up there
+# tune: three quick steps into a long lean, a nudge, and two steps down that stop dead
+key F# minor
+meter 4/4
+tempo 92
+start 0.4
+ped beat
+hit 16.0 = 7.1
+hit 44.0 = 18.1
+chords: | F#m | F#m | C#7/G# | C#7/B | F#m/A | Bm C#7 | F#m | D | A/C# | Bm7 | C#7 | G | G/B | Em7 A7 | Dmaj7 | G#m7b5/D | C#7 | F# | F# D#7 | G#m7 C#7 | F# | F# |
+a: mf | zh zq ( G#4s A4s B4e | C#5q.> B#4e C#5e A4e ) F#4q' | ze G#4e' ( B4e D5e ) C#5h> | ze ( G#4e B4e E#5e ) ( F#5e E#5s D5s ) C#5q' | ( A5q.> G#5e F#5e E5e ) C#5q' | ze ( D5e F#5e A5e ) ( G#5e F#5s E#5s ) C#5q' |
+a: p | F#4q'> zq zh | zh ze A4s' A4s' ( D5e F#4e ) | E4q' zq zh | zh zq ( D5e F#5e | mf E#5q. D5e B4e G#4e ) E#4q' | Z | Z | Z |
+a: mf | zh ze ( A4e D5e F#5e | F#5q.> E5e D5e B4e ) G#4q' | ze ( G#4e B4e D5e E#5q.> ) ze | Z |
+a: p | Z | zh zq ( G#4s A#4s B4e | C#5q. B#4e C#5e A#4e ) F#4q' | pp ( [A#3 C#4]h. zq ) |
+r: mp | Z | zh zq ( F#3e C#3e | B2q' ) zq zh | zh zq ( G#3e B3e | A3q' ) zq zh | Z |
+r: mf | zh zq ( E3s F#3s G#3e | A3q.> G#3e A3e F#3e ) D3q' | ze E3e' ( G#3e B3e ) A3h> | ze ( A3e D4e F#4e ) ( E4e D4s C#4s ) B3q' | ( D4q. C#4e B3e G#3e ) E#3q' | p G3q' zq zh | Z | zh zq ( C#3s D3s E3e |
+r: mf | F#3q. E#3e F#3e D3e ) A2q' | ze ( B2e D3e F#3e ) ( G#3e B3e D4q | C#4h ) zh | zh zq mp ( G#3s A#3s B3e |
+r: mf | C#4q.> B#3e C#4e A#3e ) F#3q' | ze G#3e' ( B3e D#4e ) C#4h> | p ( A#3q. G#3e A#3e F#3e ) D#3q' | ( C#3q F#2h ) zq |
+f: p | Z | Z | Z4 | Z4 | zh ze ( G5e F#5e E5e | mp D5q. C#5e D5e B4e G4q ) | ze ( B4e D5e G5e B5h | A5q. G5e ) ( E5e C#5e ) A4q' | ( F#5h_ F#5q. ) ze |
+f: p | Z | Z | zq mf ( F#5s G#5s A#5s C#6s D#6q. C#6e | p A#5q. G#5e F#5q' ) zq | Z | zh ze F#5s' F#5s' ( A#5e G#5e | pp F#5h. ) zq |
+p: p | ze [A3 C#4]e' zq [A3 C#4]q' ze [A3 C#4]e' | ze [A3 C#4]e' zq [A3 C#4]q' zq | ze [B3 E#4]e' ze [B3 E#4]e' zh | zq [G#3 E#4]q' [B3 E#4]q' zq | ze [C#4 F#4]e' zq [C#4 F#4]q' ze [C#4 F#4]e' | ze [D4 F#4]e' zq [B3 E#4]q' [B3 E#4]q' |
+p: mf | [A3 C#4 F#4]q'> zq p ( C#5e A4e F#4q' ) | ze [F#4 A4]e' zq [F#4 A4]q' zq | [E4 A4 C#5]q'> zq zh | ze [F#4 A4]e' ze [F#4 A4]e' zh | [E#4 B4]q'> zq zh |
+p: pp | ze ( D4e G4e B4e ) ze ( D4e G4e B4e ) | [D4 G4 B4]q'> zq ze ( G4e D5q ) | ze ( G4e B4e D5e ) [G4 C#5]q' zq | p [F#4 A4 C#5]q'> zq [F#4 A4]q' zq | ze [F#4 B4]e' zq [F#4 B4]q' ze [F#4 B4]e' | ze [E#4 B4]e' ze [E#4 B4]e' [E#4 B4 C#5]q'> zq |
+p: f | [F#3 A#3 C#4 F#4]q'> zq zh | p ze [A#3 C#4]e' zq [G3 C#4]q' zq | ze [B3 D#4]e' zq [B3 E#4]q' [B3 E#4]q' | ze [A#3 C#4]e' zq [A#3 C#4]q' zq | pp zq ~[F#4 A#4 C#5]h. |
+p2: mp | F#2q. C#3e F#2q' C#3q' | F#2q. C#3e F#2q' ( F#2s G2s ) ze | G#2q. C#3e G#2q' C#3q' | B2q. G#3e E#3q' C#3q' | A2q. F#3e C#3q' A2q' | B2q. F#3e C#3q' E#3q' |
+p2: mp | F#3q'> zq zh | D3q. A3e F#3q' D3q' | C#3q'> zq E3q' C#3q' | D3q. A3e F#3q' D3q' | C#3q'> zq zh |
+p2: pp | G3q zq D3q zq | B3q'> zq D3q zq | E3q. B3e C#3q' zq | p D3q'> A3e' ze F#3q' zq | D3q. B3e G#3q' D3q' | C#3q. G#3e B3q'> zq |
+p2: f | [F#1 F#2]q'> zq zh | mp F#2q. C#3e D#2q' A#2q' | G#2q. D#3e C#3q' C#2q' | F#2q. C#3e F#2q' C#2q' | p [F#1 C#2]w |

@@ -1,0 +1,24 @@
+# idea: the flame has a wish of its own: that nobody blows; twice the big breath is drawn, and the second time, in the middle of it, a warm hand comes instead of the storm
+# plan: 0 the flame's tune, flute, E flat; 10.1 the girl breathes in: everything is sucked upward, hush; 13.7 the flame ducks, A flat minor, low; 19.6 the guests, bassoon and piano: go on, wish!; 29 the wish, G major, high and hardly there; 43 the breath again; 45.5 cut off: the hand, the bassoon carries the tune, the flame flickers over it; 55 it is still burning
+# tune: a flicker of two quick notes that stands still, a step down, and a leaning reach for the sixth
+key Eb major
+meter 6/8
+tempo 75
+start 0.5
+hit 10.1 = 5.1
+hit 29.0 = 13.1
+hit 45.5 = 20.1
+chords: | Eb | Cm7 Eb/G | Bb7 | Bb7 Eb | Fm7 | N Abm | Abm Fb | Cb Gb7 | Cm | Cm Fm | Fm G7 | Cm D7 | G | Em G/D | D7 | D7 G | C | Cm6 | Bb7 | Eb | Cm7 Eb/G | Ab Abm | Eb/Bb Bb7 | Eb |
+f: mp | ( G5s Ab5s G5q Eb5q F5e | G5q C6e Bb5q ) ze | ( F5s G5s F5q D5q Eb5e | F5q Bb4e G5q ) ze | cresc ( Ab5s Bb5s Ab5q ) ( C6q Eb6e' ) | p zq. ( Eb5s Fb5s Eb5q | Cb5q Db5e Eb5q* Ab4e | Gb4q Bb4e Db5q' ) ze | Z |
+f: p | zq. zq ( C5e | D5q ) ze zq. | Z | ( B5s C6s B5q G5q A5e | B5q E6e D6q ) ze | ( A5s B5s A5q F#5q G5e | A5q D5e B5q ) D5e | ( E5q G5e C6q B5e | A5q G5e Eb5q ) ze |
+f: mp | zq. ( D5e F5e Ab5e' ) | p zq. zq ( G5s Ab5s | G5e' ) ze ze zq ( Bb5s C6s | Bb5e' ) ze ze ( Cb6q Ab5e | G5q. F5q ) ze | pp ( G5s Ab5s G5h+e ) |
+r: p | Z | zq. zq Eb3e' | D3e' ze ze zq. | zq. Eb3e' ze ze | Z | Z | Z | zq. zq mp G3e' |
+r: mp | ( G3e. Ab3s G3e ) Eb3e' ze G3e' | ( C4e. Bb3s Ab3e' ) zq F3e' | ( F3e. G3s F3e ) D3e' ze G3e' | Eb3e' ze ze ze D3e' ze | Z | Z | Z | Z | zq. p ( G2e C3e E3e' ) | Eb3e' ze ze zq. | Z |
+r: mp | ( G3s Ab3s G3q Eb3q F3e | G3q C4e Bb3q ) ze | ( Ab3s Bb3s Ab3q Cb4q Ab3e | G3q Eb3e F3q D3e | Eb3e' ) ze ze zq. |
+p: p | ze ( Bb3e Eb4e G4e' ) ze Bb3e' | ze ( Bb3e Eb4e Eb4e' ) ze [Bb3 G4]e' | ze ( Ab3e D4e F4e' ) ze Ab3e' | ze ( Ab3e D4e [Bb3 Eb4]e' ) ze ze | cresc ( F4s Ab4s C5s Eb5s F5s Ab5s C6s Eb6s F6e' ) ze | pp zq. ze [Ab3 Cb4]e' [Ab3 Cb4]e' | ze [Ab3 Cb4]e' [Ab3 Cb4]e' ze [Ab3 Cb4]e' ze | ze [Gb3 Cb4]e' [Gb3 Cb4]e' ze [Bb3 E4]e' ze |
+p: mp | ze ( Eb5e C5e G4q ) ze | zq. ( Ab4s Bb4s Ab4q | F4q G4e Ab4q D4e | Eb4q C5e C5q ) ze | pp ze ( D5e G5e ) ze ( D5e B4e ) | ze ( G4e B4e ) ze ( D5e G5e ) | ze ( D5e F#5e ) ze ( C5e A4e ) | ze ( F#4e C5e ) ze ( B4e G4e ) |
+p: p | ze ( G4e C5e E5q' ) ze | ze ( G4e C5e ) ze ( A4e Eb4e ) | cresc ( F4s Ab4s Bb4s D5s F5s Ab5s Bb5e' ) ze ze | p ze [Bb4 Eb5]e' ze ze [Bb4 Eb5]e' ze | ze [C5 Eb5]e' ze ze [Bb4 Eb5]e' [Bb4 Eb5]e' | ze [C5 Eb5]e' ze ( Eb5q ) ze | ze [Bb4 Eb5]e' ze ze [Ab4 D5]e' ze | ~[G3 Bb3 Eb4]h. |
+p2: p | Eb2q. zq Bb2e' | C3q. G2q. | Bb2q. zq F2e' | Bb2q. Eb2q. | F2q. zq. | Z | Ab2q. Fb2q. | Cb2q. Gb2q. | C2q G2e' C3q G2e' | C2q G2e' F2q C3e' | F2q C3e' G2q D3e' | C3q G2e' D2q. |
+p2: pp | G2q ( D3e B3q. ) | E2q ( B2e ) D2q. | D2q ( A2e F#3q. ) | C3q. B2q. | C3q ( G3e C4q. ) | C3q ( G3e ) A2q. | Bb1q. zq. |
+p2: p | Eb2q Bb2e' G2q Bb2e' | C3q G2e' G2q Bb2e' | Ab2q Eb3e' Ab2q. | Bb2q. Bb1q. | Eb2h. |
+# heard: a small flame ducks from a great breath, makes a wish high up, and is saved by a warm hand

@@ -1,0 +1,20 @@
+# idea: every pencil adds one note to the tune, so it grows like a tower; under it a sleeper breathes in octaves and is the whole danger
+# plan: 0 bass snores, up and down an octave; every five seconds the engineers whisper the tune again with one storey more, light swing, D; 25 D minor, the flute builds higher and more carefully; 38 finished, a sigh; 40 only breathing, one held note, nobody dares; 48 one last pencil; 53 a snore: all of it falls; two small notes begin again
+# tune: two quick notes up a fourth; then a sixth, then a lean back, then a curl home
+key D major
+meter 4/4
+tempo 96
+swing .62
+start 0.5
+hit 53.0 = 22.1
+chords: | D | D | D | A7 | D | G | D | Em7 A7 | D7 | G A7 | Dm | Bb A7 | Gm | A7 | D | Em7 A7 | D | D | D | D | A7 | N | D |
+p: mf | zh A4e' D5e' zq | Z | zh A4e' D5e' F#5q' | E5q' zh. | zh A4e' D5e' F#5q' | ( E5q. D5e ) B4q' zq | zh A4e' D5e' F#5q' | ( E5q. D5e ) B4e' C#5e' A4q' | zh A4e' D5e' F#5q' | ( G5q. F#5e ) E5e' C#5e' A4q' |
+p: p | Z | zh zq D5e' E5e' | Z | zh zq E5e' C#5e' | Z2 | zq. F#5e' A5e' F#5e' D5q' | Z2 | pp zh A4e' D5e' zq | zh zq F5q | f ( F#6s D6s B5s A5s F#5s D5s B4s A4s ) F#4e' D4e' B3e' A3e' | p zq A4e' D5e' zh |
+# the second engineer
+f: p | Z | zh zq ( D6s B5s ) A5e' | Z | zq ( C#6s A5s ) G5e' zh | Z | zh. A5e' D5e' | Z | Z | Z | Z |
+f: mf | zh A4e D5e F5q | ( E5q. D5e Bb4q ) A4q' | zh D5e G5e Bb5q | ( A5q. G5e F5e E5e ) C#5q' | zh A4e D5e F#5q | ( B5q. A5e G5e E5e ) C#5q' | D5q' zh. | pp zh F#5h_ | F#5h. zq | Z | zh C#5h | Z2 |
+p2: p | Z2 | [F#3 A3]q. [F#3 A3]e' zh | zq. [G3 C#4]e' zh | [F#3 A3]q. [F#3 A3]e' zh | zq. [G3 B3]e' zq [G3 B3]q' | [F#3 A3 D4]q. [F#3 A3 D4]e' zh | zq [G3 D4]q' zq [G3 C#4]q' | [F#3 C4]q. [F#3 C4]e' zh | zq [G3 B3]q' zq [G3 C#4]q' |
+p2: p | [F3 A3 D4]q. [F3 A3 D4]e' zh | zq [F3 Bb3 D4]q' zq [G3 C#4]q' | [G3 Bb3 D4]q. [G3 Bb3 D4]e' zh | zq. [G3 C#4]e' zq [G3 C#4]q' | [F#3 A3 D4]q. [F#3 A3 D4]e' zh | zq [G3 D4]q' zq [G3 C#4]q' | [F#3 A3 D4]q' zh. | Z6 |
+# Marko
+b: mp | D2e' D3q. zh | D2e' D3q. zq A2q' | D2e' D3q. zh | A1e' A2q. zq C#2q' | D2e' D3q. zh | G1e' G2q. zq B1q' | D2e' D3q. zh | E2e' E3q. A2q' A1q' | D2e' D3q. zq C3q' | B2q. G2e A2q' A1q' |
+b: mp | D2e' D3q. zh | Bb1e' Bb2q. A2q' A1q' | G1e' G2q. zq Bb2q' | A2e' A1q. zq C#2q' | D2e' D3q. zq F#2q' | E2e' E3q. A2q' A1q' | D2e' D3q. zh | p D2e' D3q. zh | D2e' D3q. zh | D2e' D3q. zh | A1h zh | ff D3q'> D2q'> zh | p D2q' zh. |

@@ -1,0 +1,23 @@
+# idea: the left one has a tune that begins with a step and flies off with a fifth; the right one tries the same fifth and falls on its heel; so the left one comes back one floor lower
+# plan: 0 a thump, the joke first; 4 the flute flies, waltz in wide tenths; 20 first try of the bassoon, it falls; 29 the owner: C major where E was expected; 38 the big jump, three flaps, down; 45.2 the flute turns round; both together, an octave lower than the sky; 55 home
+# tune: a dotted step up, a leap of a fifth, a slow circle down; it always ends one step too high to be finished
+key E major
+meter 3/4
+tempo 100
+start 0.5
+hit 38.0 = 22.1
+hit 45.2 = 26.1
+ped bar
+chords: | N | B7 | E | C#m | A | B7 | E/G# | C#7 | F#m7 | B7 | E | C#m | F#m7 | B7 | C | C | F#m7b5 | B7 | E | C#7 | F#7 | B7 | B7 | N | B7 | E | C#m | A | F#m7 B7 | C D | E |
+f: mf | Z | zh ( D#5e E5e ) | ( G#5q. A5e B5q ) | ( E6h C#6q ) | ( B5q. A5e E5q ) | F#5h ( F#5e G#5e ) | ( B5q. C#6e B5q ) | ( F5q G#5q C#6q ) | ( A5q. G#5e E5q ) | D#5h zq | p zh E5q' | zq ( G#5e E5e C#5q ) | zh E5q' | zq ( A5e F#5e ) zq |
+f: mf | ( G5q. A5e B5q ) | ( E6h C6q ) | ( A5q. G5e E5q ) | F#5h ( D#5e E5e ) | ( G#5q. A5e B5q ) | ( C#6q. B5e G#5q ) | ( A#5q. C#6e E6q ) | D#6h zq | Z | p zq B5e' A5e' F#5q' | ( D#5h F#5q ) |
+f: f | ( G#4q. A4e B4q ) | ( E5h C#5q ) | ( B4q. C#5e E5q ) | ( A5q. F#5e D#5q ) | ( E5q G5q F#5q ) | E5q' zh |
+r: mf | E2q'> zq B2e' B2e' | B1q'> zh | Z | zh G#2q' | Z | zh B2q' | Z3 | zh ( D#3e E3e ) |
+r: mf | ( G#3q. A3e B3q ) | ( E4q.> C#4e G#3q ) | ( F#3q. G#3e A3q ) | B2q'> zq B1q'> | Z | p ( G3q. E3e C3q ) | ( A2q C3q E3q ) | D#3q' zh | Z | mf zh ( G#2e A2e ) | ( C#3q. D#3e E3q ) |
+r: f | ( F#3e A3e D#4q.> B3e ) | ( F#3e A3e C4q.> A3e ) | F#3q'> D#3q'> B1q'> | Z | mp ( E3q. F#3e G#3q ) | ( C#4h G#3q ) | ( E3q. A3e C#4q ) | ( C4q. A3e B3q ) | ( C4q G3q A3q ) | [G#3]q' zq E2q' |
+p: p | Z | zq [A3 D#4]q' zq | zq ( G#4e E4e B3q ) | zq ( G#4e E4e C#4q ) | zq ( C#4e E4e A4q ) | zq [A3 D#4]q' [A3 D#4]q' | zq ( G#4e E4e B3q ) | zq [B3 F4]q' [B3 F4]q' | zq ( C#4e E4e A4q ) | zq [A3 D#4]q' zq | ze B4e' ze B4e' zq | ze C#5e' ze C#5e' zq | ze [E4 A4]e' ze [E4 A4]e' zq | zq [A3 D#4]q' zq |
+p: p | zq ( E4e G4e B4q ) | zq ( G4e E4e C4q ) | zq ( C4e E4e A4q ) | zq [A3 D#4]q' [A3 D#4]q' | zq ( G#4e E4e B3q ) | zq [B3 F4]q' [B3 F4]q' | zq ( A#3e C#4e E4q ) | [A3 D#4]q' [A3 D#4]q' [A3 D#4]q' | [A3 D#4]q' [A3 D#4]q' zq | Z | zq ( F#4e D#4e A3q ) |
+p: p | zq ( E5e G#5e B5q ) | zq ( G#5e E5e C#5q ) | zq ( E5e A5e C#6q ) | zq [E4 A4]q' [D#4 A4]q' | [E4 G4]q' zq [D4 F#4]q' | [G#3 B3 E4]q' zh |
+p2: p | Z | B1q' zh | E2q B2q zq | C#2q G#2q zq | A2q E3q zq | B1q F#2q zq | G#2q E3q zq | C#2q' zh | F#2q C#3q zq | B1q' zq F#2q' | E2q' zq B2q' | C#3q' zq G#2q' | F#2q' zq C#3q' | B1q' zh |
+p2: p | C2q G2q zq | C2q G2q zq | A1q E2q zq | B1q' zq F#2q' | E2q B2q zq | C#2q G#2q zq | F#2q C#3q zq | B1q' zh | B1q' zh | Z | B1h F#2q |
+p2: mp | E2q B2q E3q | C#2q G#2q E3q | A1q E2q C#3q | F#2q' zq B1q' | C2q' zq D2q' | E2q' zh |

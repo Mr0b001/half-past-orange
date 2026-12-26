@@ -1,0 +1,31 @@
+# idea: the office weighs him with a ceremonial polonaise; he has one gesture of his own, a seventh that belongs to no key, and he puts it wherever the office takes breath; in the end the office writes it down
+# plan: 0 piano polonaise, flute the clerk, kalimba objects from bar two; 13 repeated, darker; 23.4 the pen: E major, smooth flute, tenor line in the left hand, he hums along; 38 the drums of the office; 43.4 the cap: he is alone; 45.3 everybody plays his seventh; the last word is his
+# tune: a stamp, two quick steps and a high heel, then a bow that sinks over the bar
+key Ab major
+meter 3/4
+tempo 96
+start 0.5
+hit 23.4 = 13.1
+hit 43.4 = 24.1
+ped beat
+chords: | Ab | Ab/C | Bbm7 | Eb7 | Cm | Fm | Bb7 | Eb7 | Ab | Db | Dbm6 | Eb7 | E | B7/D# | C#m | G#m/B | A | E/G# | F#m7 | B7 | Bbm7 | Eb7 | Eb7 | N | Ab | Db | Bb7 | E | Eb7 | Ab |
+p: mf | Ab4e' C5s Eb5s Ab5q'> ( G5e F5e ) | ( Eb5q. C5e ) Ab4q' | Bb4e' Db5s F5s Bb5q'> ( Ab5e F5e ) | ( G5q. Eb5e ) Db5q' | p zq [G4 C5]e' G4s' G4s' [G4 Eb5]q' | [Ab4 C5]q' zh | zq [Ab4 D5]e' Ab4s' Ab4s' [Ab4 F5]q' | [G4 Db5]q' zh |
+p: mf | Ab4e' C5s Eb5s Ab5q'> ( G5e Ab5e ) | ( F5q. Db5e ) Ab4q' | B4e' Db5s E5s Ab5q'> ( G#5e E5e ) | ( Eb5q. Db5e ) Bb4q' |
+p: p | zq ( B4e G#4e ) E4q' | ze F#4e' zq [A4 B4]q' | zq ( G#4e E4e ) C#4q' | ze D#4e' zq [G#4 B4]q' | zq ( C#5e A4e ) E4q' | zq [G#4 B4]q' zq | zq ( A4e F#4e ) E4q' | [D#4 A4]q' zh |
+p: mp cresc | zq [Db4 Ab4]e' Db4s' Db4s' [Db4 F4]q' | zq [Db4 G4]e' Db4s' Db4s' [Db4 Bb4]q' | f [G4 Db5]q'> [G4 Db5]q'> zq | Z |
+p: mf | Ab4e' C5s Eb5s Ab5q'> [Bb4 G5]q' | zq [Ab4 F5]e' Ab4s' Ab4s' [Ab4 Db5]q' | zq [D4 Ab4]e' D4s' D4s' [D4 F4]q' | mp B4e' E5s G#5s B5q'> ( G#5e E5e ) | mf [G4 Db5]q' [G4 Db5]e' [G4 Db5]e' [G4 Bb4]q' | f [C4 Eb4 Ab4]q'> zh |
+f: mf | Z | zh ( Ab5e. G5s | F5q ) zh | zh ( Bb4e. Db5s | Eb5e' ) G5s C6s G5q'> ( F5e Eb5e ) | ( C5q. Ab4e ) F4q' | D5e' F5s Ab5s Bb5q'> ( Ab5e F5e ) | ( Eb5q. G5e ) Bb5q' |
+f: mp | C6q'> zq ( Eb5e. C5s | Db5q ) zq ( F5e. Ab5s | B5q' ) zq ( E5e. Db5s | G4q' ) zq zq |
+f: mf | ( B4q G#5q. F#5e | A5q. F#5e D#5q ) | ( G#4q E5q. D#5e | F#5q. D#5e B4q ) | ( C#5q A5q. G#5e | B5q. G#5e E5q ) | ( A5q. G#5e F#5q | D#5h B4q ) |
+f: mf | ( Db5q F5q Ab5q | G5q. F5e Db5q ) | f Eb5q'> Eb5q'> zq | Z |
+f: mf | zh ( Eb5e. C5s | Db5e' ) F5s Ab5s Db6q'> ( C6e Ab5e ) | ( Ab5q. F5e ) D5q' | mp ( E5h G#5q ) | mf ( G5e F5e ) Eb5e' Db5e' Bb4q' | f Ab4q'> zh |
+k: mf | Z | zh zs D4s C5e'> | Z | zh zs Eb4s Db5e'> | Z | zq zs E4s D5e'> zq | Z | zh zs F4s Eb5e'> |
+k: mp | Z | zh zs Eb4s Db5e' | Z | zq zs F4s Eb5e' zs F4s Eb5e'> |
+k: p | zh ( F#4e E5e ) | Z | zh ( D#4e C#5e ) | Z | zh ( E4e D5e' ) | Z | zh ( E4e D#5e' ) | zq ( C#4e B4e' ) zq |
+k: mf | Z | zh zs Eb4s Db5e' | zh zs Eb4s Db5e'> | f zq zs Eb4s Db5e'> zq |
+k: mf | zq zs Eb4s Db5e' zq | zh zs Eb4s C5e' | zq zs Eb4s D5e' zq | zq zs E4s D#5e' zq | zq zs Eb4s Db5e' zs Eb4s Db5e' | zq zs Eb4s C5e'> zq |
+p2: p | Ab2q' [Ab3 C4]q' zq | C3q' [Eb3 Ab3]q' zq | Bb2q' [F3 Db4]q' zq | Eb3q' [Bb3 Db4]q' zq | C3q' G3q' C3q' | F2q' ( F3e. Eb3s ) C3q' | Bb2q' F3q' D3q' | Eb3q' Bb2q' Eb2q' |
+p2: p | Ab2q' [Ab3 C4]q' zq | Db3q' [Ab3 Db4]q' zq | Db3q' [Ab3 Fb4]q' zq | Eb3q' Bb2q' Eb2q' |
+p2: mp | ( E3q. D#3e E3q | D#3q F#3q B2q ) | ( C#3q. B#2e C#3q | B2q D#3q G#2q ) | ( A2q. G#2e A2q | G#2q B2q E3q ) | ( F#3q. E3e C#3q | B2h A2q ) |
+p2: mp | Bb2q' F2q' Bb2q' | Eb2q' Bb2q' Eb3q' | f [Eb2 Eb3]q'> [Eb2 Eb3]q'> zq | Z |
+p2: p | Ab2q' [Ab3 C4]q' Eb3q' | Db3q' Ab2q' Db3q' | Bb2q' F2q' Bb2q' | [E2 B2]h G#2q' | Eb2q' Bb2q' Eb2q' | f Ab1q'> zh |

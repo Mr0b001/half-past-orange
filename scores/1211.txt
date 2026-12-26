@@ -1,0 +1,29 @@
+# idea: the tune has a hole exactly four notes wide, and the crane keeps bringing everything except those four; when they finally come, the row is gone and it was B major all the time
+# plan: (kalimba and piano pass the bricks to each other) 0 kalimba alone, question; 8.4 landing, bass and piano pump, the hole again; 17.4 landing in E minor; 26.4 landing, higher, thinner, impatient; 34 the four notes; 35.4 full row: silence, then it falls out; 41 B major, two dockers shrug and dance
+# tune: two long, two short, a lean on G; every eighth bar is missing
+key B phrygian
+meter 7/8
+tempo 186
+start 0.4
+hit 8.4 = 8.1
+hit 26.4 = 24.1
+hit 41.0 = 37.1
+chords: | N | N | N | N | N | N | N | Bm | Bm | Am | Bm | C | G | Am | Bm | Em | Em | D | Em | F | C | D | Em | Bm | Am | Bm | G | C | Em | C | C | Bm | Bm | N | N | N | B | B | E | B | G#m | C#m7 | F#7 | B | D#7 | G#m | E | F#7 | B | B |
+k: mf | F#4q F#4e' E4e' ( G4q F#4e ) | D4q E4e' F#4e' B3q. | F#4q F#4e' E4e' ( G4q A4e ) | B4h zq. | C5q B4e' A4e' ( G4q A4e ) | F#4q G4e' E4e' zq. | Z |
+k: mf | F#4q F#4e' E4e' ( G4q F#4e ) | D4q E4e' F#4e' B3q. | Z | zh zq B4e' | C5q B4e' A4e' ( G4q E4e ) | Z | C5q B4e' A4e' zq. | Z |
+k: p | Z | Z | Z | zh ( G4q E4e ) | Z | zh zq G4e' | mf F#4q G4e' E4e' zq. | Z |
+k: mf | D5q D5e' C5e' ( E5q D5e ) | C5q A4e' C5e' E4q. | Z2 | E5q D5e' C5e' ( B4q C5e ) | Z | F#4q G4e' E4e' zq. | cresc C4q> D4q> ( G4q E4e ) |
+k: f | [B3 F#4]q.> zh | Z | p zq. zq [B3 D4]q' | Z2 |
+k: f | F#4q F#4e' E4e' ( G#4q F#4e ) | D#4q E4e' F#4e' B3q. | Z | zh zq D#5e' | mf B4q B4e' A#4e' ( D#5q B4e ) | Z | A#4q C#5e' E5e' zq. | B4q D#5e' F#5e' ( D#5q B4e ) |
+k: mf | Z | zh ( D#4q G#4e ) | B4q B4e' A4e' ( G#4q E4e ) | A#4q B4e' C#5e' zq. | mf C#4q D#4q ( G#4q F#4e ) | B4q'> zq zq. |
+p: mp | Z6 | p zh zq [E4 A4]e' | zq [D4 F#4]q' zq [D4 F#4]e' | zq [D4 F#4]q' zq. | mf E5q E5e' G5e' ( A5q B5e ) | F#5h zq. | p zq [E4 G4]q' zq [E4 G4]e' | mf D5q E5e' G5e' ( B5q D6e ) | p zq [C4 E4]q' zq [C4 A4]e' | zq zq [D4 F#4]q. |
+p: mf | B4q B4e' A4e' ( C5q B4e ) | G4q A4e' B4e' E4q. | A4q A4e' F#4e' ( D5q A4e ) | B4h zq. | F5q E5e' D5e' ( C5q D5e ) | E5q C5e' G4e' zq. | pp zq [D4 F#4]q' zq. | Z |
+p: p | zq [D4 F#4]q' zq [D4 F#4]e' | zq [C4 E4]q' zq. | mf D6q D6e' C6e' ( E6q D6e ) | G5h zq. | p zq [E4 G4]q' zq. | mf B5q C6e' G5e' E5q. | zh zq. | Z |
+p: f | [D4 F#4]q.> zh | pp ( F#5s D5s B4s F#4s D4s B3s ) zh | Z | Z | cresc zq. ( F#4s B4s D#5s F#5s B5s D#6s ) ze |
+p: mp | zq [D#4 F#4]q' zq [D#4 F#4]e' | zq [D#4 F#4]q' zq. | f G#5q G#5e' F#5e' ( B5q C#6e ) | D#6h zq. | mp zq [D#4 G#4]q' zq. | f G#5q C#6e' E6e' ( D#6q C#6e ) | mp zq [E4 F#4]q' ( A#5q F#5e ) | zq [D#4 F#4]q' zq. |
+p: mf | D#5q D#5e' C#5e' ( E5q D#5e ) | B4q C#5e' D#5e' G#4q. | p zq [E4 G#4]q' zq. | zq [E4 F#4]q' ( C#5q A#4e ) | zq [D#4 F#4]q' zq. | mf [D#4 F#4]q'> zq zq. |
+b: mf | Z7 | B1q'> F#2q' B1q. | B1q' zq F#2q' ze | A1q' E2q' A1q. | B1q' F#2q' zq. | C2q' G2q' C2q. | G1q' D2q' zq. | A1q' E2q' A1q. | B1q' zq zq. |
+b: mf | E2q'> B2q' E2q. | E2q' zq B2q' ze | D2q' A2q' D2q. | E2q' B2q' zq. | F2q' C3q' F2q. | C2q' G2q' zq. | D2q' A2q' D2q. | Z |
+b: mp | B1q'> F#2q' zq. | A1q' zq zq. | B1q' F#2q' zq. | G1q' zq D2q. | C2q' G2q' zq. | E2q' zq zq. | C2q' zq zq. | Z |
+b: f | B1q.> zh | Z4 |
+b: mf | B1q'> F#2q' B1q. | B1q' zq F#2q. | E2q' B2q' E2q. | B1q' F#2q' zq. | G#1q' D#2q' G#1q. | C#2q' G#2q' zq. | F#1q' C#2q' F#2q. | B1q' zq zq. | D#2q' A#2q' D#2q. | G#1q' zq zq. | E2q' B2q' E2q. | F#2q' zq C#2q. | B1q' zq zq. | B1q'> zq zq. |

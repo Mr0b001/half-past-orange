@@ -1,0 +1,27 @@
+# idea: a gavotte of six quick notes for a boy; with every chestnut he throws one note over to the old man, until the old man has them all and the boy none; then the boy puts one single low note on the plank and goes down
+# plan: 0 seventy (accordion), G flat major, upright; 7 eight (kalimba), the same upbeat, off the beat; 14.6 the old man hangs in the air, thin and high, in minor, the boy trots below; 21 the boy sings; 30 chestnuts: 6+1, 5+2, 4+3, 3+4, 2+5, 1+6, a new chord each time; 49 balance, one note for two; 52 the small low note: up he flies; 54 cadence, the boy ends it
+# tune: two upright steps before the bar, then a turn, and two more steps
+key G major
+transpose -1
+meter 4/4
+tempo 146
+start 0.4
+hit 14.6 = 10.1
+hit 30.0 = 19.1
+hit 46.0 = 29.1
+ped beat
+chords: | G | G/B | D7/A | G D7 | G | G/B | D7/A | Em A7 | D7 | Em | B7/D# | Em/D | Am/C B7 | Em | C | F | G7 | D7 | G | G | Am | Am | D/F# | D/F# | Bb | Bb | B7 | B7 | G/D | G/D D7 | N | N | N | G D7 | G |
+a: mf | zh G4q' A4q' | ( B4q D5e C5e ) B4q' G4q' | A4q' D4q' ( E4e F#4e G4e A4e | B4q. C5e ) A4q' F#4q' | G4q' zq zh | Z2 | Z | p zh ( D5q F#5q | G5h. E5q | F#5q. E5e D#5h | E5q. D5e B4h | C5h B4q' ) zq |
+a: p | Z | zh E4e' G4e' zq | Z | zh ( D5q B4q | C5q A4q F#4q' ) zq | Z | mp zh ( D4q.> C4e ) |  Z | zh ( E4e A4q. ) | Z | mf ( D4e F#4e A4q ) zh | Z | ( Bb3e D4e F4e Bb4e_ Bb4q ) zq | Z | ( B3e D#4e F#4e A4e C5q ) zq | Z | f D4e' G4e' B4e' D5e' ( G5q F#5q ) |
+a: p | D5w_ | D5h zh | zh mf ( G4e B4e D5e F#5e | G5q ) D5q' ( C5e B4e ) A4q' | [B3 G4]q' zq zh |
+k: mf | Z4 | zh G4q' A4q' | B4e' D5e' ze B4e' ze D5e' B4e' G4e' | A4e' D5e' ze A4e' F#4q' D4q' | ( G4e A4e ) B4e' G4e' E4q' C#4q' | D4q' zq zh | p E4e' G4e' ze E4e' B3q' zq | ze F#4e' A4e' F#4e' D#4q' zq | G4e' E4e' ze B3e' E4q' zq | zh mf B3q' D#4q' |
+k: mf | ( E4q. F#4e ) G4q' B4q' | ( C5q. B4e ) G4q' E4q' | A4e' C5e' ze A4e' F4q' C5q' | ( B4q. G4e F4q ) zq | Z |
+k: f | D4e' G4e' B4e' D5e' B4q' G4q' | Z | E4e' A4e' C5e' E5q' C5q' ze | Z | F#4e' A4e' D5q' F#5q' zq | Z | Bb4e' D5e' F5q' zh | Z | D#5e' B4q' ze zh | Z | D5q'> zq zh | Z |
+k: p | D4h zh | Z | f G3q'> zq zh | mf zh E4e' G4e' F#4e' D4e' | f G4q' zq G3q'> zq |
+p: p | Z | zq [G3 D4]q' zq [G3 D4]q' | zq [F#3 C4]q' zh | zq [B3 D4]q' [C4 D4]q' zq | [B3 D4]q' zq zh | zq [B3 D4]e' ze zq [G3 D4]e' ze | ze [F#3 C4]e' zq ze [F#3 C4]e' zq | zq [G3 B3]q' zq [G3 A3]q' | ( F#4e A4e C5e D5e ) zh |
+p: pp | zq ( B4e G4e ) zh | zh zq ( A4e F#4e ) | zq ( G4e B4e ) zh | zq [A3 E4]q' zq [A3 D#4]q' | p zq [G3 B3]q' zq [G3 B3]q' | ze [G3 C4]e' zq zq [G3 C4]q' | zq [A3 C4]q' [A3 C4]q' zq | zq [B3 D4]q' zq [B3 D4]q' | [C4 F#4]q' zq zh |
+p: p | zq [B3 D4]q' zq [B3 D4]q' | zq [B3 D4]q' zq [B3 D4]e' ze | zq [C4 E4]q' zq [C4 E4]q' | ze C4e' E4q' zh | zq [A3 D4]q' zq [A3 D4]q' | zq A3e' D4e' zq [A3 D4]q' | zq [Bb3 D4]q' zq [Bb3 D4]q' | [D4 F4]q' zq zq [D4 F4]q' | mp zq [A3 D#4]q' zq [A3 D#4]q' | zq [A3 D#4]q' [A3 D#4]q' [A3 D#4]q' | mf [B3 G4]q'> zq [B3 G4]q' zq | [B3 G4]q' zq [C4 F#4]q' [C4 F#4]q' |
+p: pp | Z | Z | Z | p zq [B3 G4]q' [C4 F#4]q' zq | [B3 D4]q' zq zh |
+p2: p | G2q' zq zh | B1q' zq D2q' zq | A1q' zq D2q' ( D3e C3e ) | G2q' zq D2q' zq | G2q' ( B2e A2e ) G2q' zq | B1e' ze zq D2e' ze zq | A1q' zq D2q' zq | E2q' zq A1q' zq | D2q' zq zh | Z | Z |
+p2: p | zh ( D3q B2q ) | C3q' zq B2q' zq | E2q' zq B2q' zq | C2q' zq G2q' zq | F2q' zq ( C3e Bb2e A2q' ) | G2q' zq D2q' G1q' | D2q' zq ( D2e E2e F#2e A2e ) | G2q' zq D2q' zq | G2q' zq B1q' zq | A1q' zq E2q' zq | A1q' zq C3q' zq |
+p2: p | F#2q' zq A2q' zq | F#2q' zq D2q' zq | Bb1q' zq F2q' zq | Bb1q' ( D3e C3e ) Bb2q' zq | mp B1q' zq F#2q' zq | B1q' zq C#2q' D#2q' | mf D2q'> zq D2q' zq | D2q' zq D2q' zq | Z | Z | f [G1 G2]q'> zq zh | p B1q' zq D2q' zq | G2q' zq [G1 G2]q'> zq |

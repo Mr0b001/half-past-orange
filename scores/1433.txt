@@ -1,0 +1,29 @@
+# idea: two tunes with holes in the same places; she always starts too early, he always stops before his last step, and only the column hears that they fit
+# plan: 1 flute, Ruta, over a slow habanera; 10.2 his four steps down, the last one missing; 15 the bassoon has her tune and she comes in too early; 23 steps again; 28 F major: she sings, he answers every bar, nearly happy; 36 steps; 40 both together at last, in tenths, up to the note before the last; 46 the column; 48.4 she goes up, he goes down; 53 the piano reads the end of it to itself
+# tune: an early triplet, a long note, a third down, and a dotted turn that asks
+key A dorian
+meter 2/4
+tempo 65
+start 1.0
+hit 10.2 = 6.1
+hit 28.0 = 16.1
+hit 46.0 = 26.1
+ped half
+chords: | Am | Am | Bb/A | Am | D/F# | Am | D | E7 | Am | Am | D/A | Bb | F/A | E7 | Am | F | C/E | Bb/D | Am/C | Bb | F | A7 | Dm | Am/C | Bb | E7 | E7 | Am | D | Bb | Am |
+f: mf | zq ( E5e3 F#5e3 A5e3 ) | ( E5q. C5e ) | ( D5e. C5s Bb4q ) | ( C5q. A4e ) | ( F#4e A4e B4q* ) | A4q' zq | Z | Z | Z |
+f: mp | zq ( E5e3 F#5e3 A5e3 ) | A5q' zq | zq ( F5e3 G5e3 A5e3 ) | C6q' zq | Z | mf zq ( C5e3 D5e3 E5e3 ) |
+f: mf | ( F5q. A5e ) | ( G5e. F5s E5q' ) | ( F5q. D5e ) | ( E5e. D5s C5q' ) | ( D5e Bb4e F4q' ) | Z | zq mf ( A4e3 B4e3* C#5e3 ) |
+f: mf | ( F5e. E5s D5e A4e ) | cresc ( E5e. D5s C5e E5e ) | ( D5e. C5s Bb4e F5e ) | f E5q'> zq | mp zq ( E5e3 F#5e3* G#5e3 ) | dim ( A5q C6e B5e | A5q' ) zq | Z | Z |
+r: mp | Z | Z | Z | zq ze A3e | D3q' zq | ( A3q G3q* | F#3q' ) zq | zq ( E3e3 F#3e3* G#3e3 ) |
+r: mf | ( E4q. C4e ) | ( D4e. C4s A3q' ) | ( F#4q. D4e ) | ( D4e. C4s Bb3q' ) | ( A3e C4e F3q' ) | mp ( B3q A3q* | G3q'* ) zq |
+r: mp | zq ( A3e C4e ) | zq ( G3e C4e ) | zq ( Bb3e F3e ) | zq ( A3e E3e ) | zq ( D3e F3e ) | ( A3q G3q* | E3q' ) zq |
+r: mf | ( D4e. C4s F3e D3e ) | cresc ( C4e. Bb3s A3e C4e ) | ( Bb3e. A3s G3e D4e ) | f G#3q'> zq | mp zq ( B3e G#3e ) | dim ( A3q G3q* | F#3q' ) zq | Z | Z |
+p: p | Z | ze [C4 E4]e' [C4 E4]q' | ze [D4 F4]e' zq | ze [C4 E4]e' [C4 E4]q' | ze D4e' zq | ze [C4 E4]e' [C4 E4]q' | ze [A3 D4]e' zq | ze [G#3 D4]e' [G#3 D4]q' |
+p: p | ze A4e' ( C5e E5e ) | ze [E4 A4]e' zq | ze [F#4 A4]e' [F#4 A4]q' | ze [F4 Bb4]e' zq | ze [F4 A4]e' ( C5e F5e ) | ze [E4 G#4]e' [E4 G#4]q' | ze [C4 E4]e' zq |
+p: mp | ze [A3 C4 F4]e' ( C5e A4e ) | ze [G3 C4 E4]e' zq | ze [D4 F4]e' ( Bb4e F4e ) | ze [C4 E4]e' zq | ze [Bb3 D4]e' [Bb3 D4]q' | p ze [A3 C4]e' [A3 C4]q' | ze [C#4 G4]e' zq |
+p: p | ze [D4 F4]e' [D4 F4]q' | ze [C4 E4]e' [C4 E4]q' | ze [D4 F4]e' [D4 F4]q' | [B3 D4]q'> zq | pp zh | ze [C4 E4]e' [C4 E4]q' | ze [A4 D5]e' zq | p ( D5e. C5s Bb4q ) | ( C5q. A4e ) |
+p2: p | A2q zq | A2e. E3s A3e E3e | A2e. F3s Bb3q | A2e. E3s A3e E3e | F#2e. D3s A3q | A2e. E3s C3e E3e | D2e. A2s F#3e A2e | E2e. B2s D3q |
+p2: p | A2e. E3s C3e E3e | A2e. E3s C4q | A2e. F#3s D3e F#3e | Bb2e. F3s D3e F3e | A2e. F3s C3q | E2e. B2s D3e B2e | A2e. E3s C3q |
+p2: p | F2e. C3s F3e C3e | E2e. C3s G3q | D2e. Bb2s F3e Bb2e | C3e. A3s E3q | Bb1e. F2s D3e F2e | F2e. C3s F3e C3e | A1e. E2s G2q |
+p2: p | D2e. A2s F3e A2e | C2e. A2s E3e A2e | Bb1e. F2s D3e F2e | E2q' zq | pp ze E2e' zq | A1e. E2s C3e E2e | D2e. A2s F#3q | Bb1q F2q | [A1 E2]h |
+# heard: two people walk past each other with one melody, each with a piece of it, stop on either side of something, and go

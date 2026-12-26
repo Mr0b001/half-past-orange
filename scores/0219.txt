@@ -1,0 +1,25 @@
+# idea: the school gets in politely, one fish at a time: every second bar one more note in the same gap, until the tram is full; then somebody comes who is as big as the bass
+# plan: 0 two notes of the bell, the bass drives off; 5 accordion tune down the old Spanish stairs; 14 doors: D major, one fish, two, three, a crowd; 32 the tune up in the piano, far away; 37 the grouper has it in the bass, too heavy, the steps creak; 45.5 bell, off, all aboard; 55 three fish
+# tune: a skip up on the second beat, two steps back and a drop; every bar starts one stair lower
+key B minor
+meter 4/4
+tempo 108
+start 0.4
+transpose -1
+hit 14.0 = 7.1
+hit 45.5 = 21.1
+ped beat
+chords: | Bm | Bm | Bm | A | G | F#7 | D | A/C# | Bm | F#m | G | D/F# | Em7 | F#7 | Bm | A | Em | D | C | F#7 | Bm | A | G | C F#7 | Bm |
+a: mf | Z2 | zq ( B4e. C#5s ) D5e' B4e' F#4q' | zq ( A4e. B4s ) C#5e' A4e' E4q' | zq ( G4e. A4s ) B4e' G4e' D4q' | ( F#4q. G4e ) A#4q' zq |
+a: mf | ( F#4q. A4e D5q. C#5e ) | ( B4e C#5e ) A4q' zh | ( D4q. F#4e B4q. A4e ) | ( G4e A4e ) F#4q' zh | ( G4q. B4e E5q. D5e ) | ( C#5e D5e ) A4q' zh | ( G4e A4e B4e C#5e ) D5q' B4q' | A#4q'> zh. |
+a: p | ze [D4 F#4]e' zq ze [D4 F#4]e' zq | ze [C#4 E4]e' zq [C#4 E4]e' zq. | Z | zh zq [F#4 A4]e' ze | Z | mf A#4e' ze A#4e'> ze zh |
+a: f | zq ( B4e. C#5s ) D5e' B4e' F#4q' | zq ( A4e. B4s ) C#5e' A4e' E4q' | zq ( G4e. A4s ) B4e' G4e' D4q' | ( E4q. G4e ) F#4q' A#4q' | [D4 B4]q' zh. |
+# bell, then fish
+p: mf | B5q' F#5q' zh | zh p [D4 F#4]q' zq | ze [D4 F#4]e' zq ze [D4 F#4]e' zq | ze [C#4 E4]e' zq [C#4 E4]e' zq. | ze [B3 D4]e' zq ze [B3 D4]e' zq | [A#3 E4]q' zh. |
+p: mp | zq [F#3 A3]q' zq [F#3 A3]q' | zh A5e' zq. | zq [F#3 B3]q' zq [F#3 B3]q' | zh F#5e' A5e' zq | zq [G3 B3]q' zq [G3 D4]q' | zh F#5e' A5e' D6e' ze | zq [G3 B3]q' zq [G3 D4]q' | mf ze F#5e' A#5e' C#6e' E6e' C#6e' A#5e' F#5e' |
+p: mp | zq ( B5e. C#6s ) D6e' B5e' F#5q' | zq ( A5e. B5s ) C#6e' A5e' E5q' | p zh zq [G4 B4]e' ze | Z | zh zq [E4 G4]e' [E4 G4]e' | Z |
+p: mf | B5q' F#5q' zh | p ze [C#4 E4]e' zq ze [C#4 E4]e' zq | mf zh D5e' G5e' B5e' ze | p zq [C4 E4 G4]q' [A#3 E4]q' [A#3 E4]q' | [B3 D4 F#4]q' mp F#5e' A5e' B5q' zq |
+b: mf | B1q. F#2e B2q F#2q | B1q. F#2e B2q zq | B1q. F#2e B2q F#2q | A1q. E2e A2q E2q | G1q. D2e G2q D2q | F#2q' C#2q' F#1q' zq |
+b: mp | D2q. A2e D3q zq | C#2q. A2e zh | B1q. F#2e B2q zq | F#2q. C#3e zh | G1q. D2e G2q B2q | F#2q. A2e zh | E2q. B2e E2q G2q | F#2q'> zh. |
+b: p | B1q' zq F#2q' zq | A1q' zq E2q' zq | f zq ( G2e. A2s ) B2e' G2e' E2q'> | zq ( F#2e. G2s ) A2e' F#2e' D2q'> | zq ( E2e. F#2s ) G2e' E2e' C2q'> | F#2q'> F#1q'> zh |
+b: mf | B1q. F#2e B2q F#2q | A1q. E2e A2q E2q | G1q. D2e G2q D2q | C2q' G2q' F#2q' F#1q' | B1q' zh. |

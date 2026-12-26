@@ -1,0 +1,25 @@
+# idea: a man who walks in a fingerprint walks behind himself: the piano is his own footprint, one bar late, note for note; when he stops, it does not; when the finger is tickled, the same canon runs at double speed and at last closes on one note
+# plan: 0 bassoon alone, G minor, plucked steps; 3 the piano follows one bar behind, two sentences of four bars; 27.5 he stops, the footprints walk on alone; 30 he tries three steps, they answer; 33 E flat, seen from above: the piano leads now, he follows in long notes; 44.4 tickle: G major, everything twice as fast and half a bar apart; 55 home
+# tune: a lazy dotted climb and a fall to the low fifth; a long sigh; a hurried turn, three steps up and a hole
+key G minor
+transpose -1
+meter 4/4
+tempo 89
+start 0.4
+ped beat
+hit 27.5 = 11.1
+hit 44.4 = 17.1
+hit 54.9 = 21.1
+chords: | Gm | Cm Cm Cm D7 | Eb Eb Cm D7 | Gm/D D7 | D7 | Gm D7 | Gm Gm7/F Ebmaj7 F#dim7 | Gm/Bb Cm | Gm | Cm | N | N | Eb | Ab | Eb/Bb | Am7b5 D7 | G G C D7 | Em Am7 D7 G | D7 Am7 G D7 | G Am6 G C | G |
+r: mf | ( G3q. A3e ) Bb3q' D3q' | ( Eb4h C4q' ) A3q' | ze ( Bb3e A3e Bb3e ) G3q' D3q' | ( F#3e G3e A3q' ) zh | ( D4q. Eb4e C4q. A3e ) | Bb3e' C4e' D4q' zq F#3q' | ( G3h Eb3q. C3e | Bb2q. A2e G2q' ) zq |
+r: mf | ( G3q. A3e ) Bb3q' D3q' | ( Eb4h C4q'> ) zq | Z | pp D3e' zq. D3e' D3e' zq |
+r: p | ( Eb3h. F3q | Ab3h. C4q | Bb3h G3h | A3h F#3h ) |
+r: mf | zh ( G3e. A3s ) B3e' D3e' | ( E4q C4e' ) A3e' zs ( B3s A3s B3s ) G3e' D3e' | ( F#3s G3s A3e' ) zq ( D4e. E4s C4e. A3s ) | B3s' C4s' D4e' ze F#3e' ( G3q E3e. C3s | mp B2e. A2s G2e' ) ze zh |
+p: p | Z | ( G4q. A4e ) Bb4q' D4q' | ( Eb5h C5q' ) A4q' | ze ( Bb4e A4e Bb4e ) G4q' D4q' | ( F#4e G4e A4q' ) zh | ( D5q. Eb5e C5q. A4e ) | Bb4e' C5e' D5q' zq F#4q' | ( G4h Eb4q. C4e ) |
+p: p | ( Bb4q. A4e G4q' ) zq | ( G4q. A4e ) Bb4q' D4q' | ( Eb5h C5q' ) A4q' | pp zq D4e' zq. D4e' D4e' |
+p: mp | ( Eb5q. F5e ) G5q Bb4q | ( C6h Ab5q ) F5q | ze ( G5e F5e G5e ) Eb5q Bb4q | dim ( D5e Eb5e F#5q ) zh |
+p: mp | ( G5e. A5s ) B5e' D5e' ( E6q C6e' ) A5e' | zs ( B5s A5s B5s ) G5e' D5e' ( F#5s G5s A5e' ) zq | ( D6e. E6s C6e. A5s ) B5s' C6s' D6e' ze F#5e' | dim ( G5q E5e. C5s B4e. A4s ) G4e' ze | pp zh ~[B3 D4 G4]h |
+p2: pp | Z4 | Z4 | Z4 | ( Eb2e Bb2e G3e Bb2e ) ( G2e Eb3e Bb3e ) ze | ( Ab2e Eb3e C4e Eb3e ) ( F2e C3e Ab3e ) ze | ( Bb1e G2e Eb3e G2e ) ( Bb2e Eb3e ) zq | ( A1e Eb2e C3e ) ze ( D2e A2e C3e ) ze |
+p2: p | Z4 | pp zh [G2 D3]h |
+b: mp | G2q' zq D2q' zq | C2q' Eb2q' C2q' D2q' | Eb2q' Bb1q' C2q' D2q' | D2q' zq A1q' D2q' | D2q' F#2q' A2q' C3q' | Bb2q' G2q' D2q' zq | G2q' F2q' Eb2q' F#2q' | Bb1q' zq C2q' D2q' | G2q' zq D2q' Bb1q' | C2q' Eb2q' C2q' zq | Z | Z | Z4 |
+b: mp | G2q' D2q' C2q' D2q' | E2q' A1q' D2q' G2q' | D2q' zq G2q' D2q' | G1q' A1q' B1q' C2q' | D2q' G1q' zh |

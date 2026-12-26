@@ -1,0 +1,19 @@
+# idea: a very polite march of hungry people; its first two notes are a knuckle on glass, and in the end the cheese answers with a sigh
+# plan: 0 knock knock; 2 accordion, tune A over a habanera; 23 E flat, everybody pushes nearer; 28.6 knock knock into the middle of a phrase; 34 knock again; 38 A flat out of nowhere, the long sinking sigh; 43 C major, to table; 54 a strange chord, knock knock
+# tune: one short upbeat, a dotted walk down from the top, stopped each time by a rest exactly as long as two knocks
+key C dorian
+meter 4/4
+tempo 102
+start 0.5
+hit 28.6 = 13.1
+hit 38.0 = 17.1
+chords: | N | Cm6 | F7 | Cm | Cm | Cm | F7/A | Bb | G7 | Eb | Bb/D | Cm | N | F7 | N | G7 | Abmaj7 | G7 Gm7 | C6 | F | C/G | G7 | Abmaj7 | C6 |
+a: mf | zh zq. G4e | ( C5q. Bb4e A4q G4q | A4q. G4e F4q' ) zq | ( Eb4e F4e G4q. Eb4e D4q | C4h ) zq. G4e | ( C5q. D5e Eb5q C5q | D5q. C5e A4q' ) zq | ( Bb4e A4e F4q. G4e A4q | G4h ) zq. Bb4e | ( Eb5q. D5e Eb5q F5q | D5q. C5e Bb4q' ) zq | ( Eb5q. D5e C5q' ) zq |
+a: p | Z | ( A4q. G4e F4q' ) zq | Z | zh zq. G4e' | mf C5w_ | dim C5q* B4q Bb4h |
+a: mf | ( C5q. B4e A4q G4q | A4q. G4e F4q' ) zq | ( E4e F4e G4q. E4e D4q | G4q. F4e D4q B3q ) | p C4h. zq | Z |
+p: p | Z | zq. [Eb4 G4]e' zq [Eb4 G4]q' | zq. [Eb4 A4]e' zh | zq. [G3 C4]e' zq [G3 B3]q' | zq [G3 Eb4]q' ( G4e Eb4e C4q ) | zq. [Eb4 G4]e' zq [Eb4 G4]q' | zq [C4 F4]q' zq [Eb4 F4]q' | zq. [Bb3 D4]e' zq [Bb3 D4]q' | [B3 F4]q' zq ( B3e D4e F4e G4e ) | mp zq [G4 Bb4]q' zq [G4 Bb4]q' | zq [F4 Bb4]q' zq [D4 F4]q' | [Eb4 G4]q' [Eb4 G4]q' [Eb4 G4]q' zq |
+p: p | Z | zq [C4 Eb4]q' zh | Z | pp ( B3e D4e F4e D4e B3e D4e F4e Ab4e ) | ( G4e Eb4e C4e Eb4e G4e Eb4e C4e Eb4e ) | [D4 F4]h [Bb3 F4]h |
+p: mp | zq. [E4 G4]e' zq [E4 G4]q' | zq. [C4 F4]e' ( A4e C5e F5q ) | zq. [G3 C4]e' zq [G3 B3]q' | zq [F3 B3]q' zq [F3 B3]q' | ~[C4 Eb4 G4 C5]h. zq | [E4 G4 A4]q' zq zh |
+# the knuckle, and the steps to the table
+b: mf | G1e' G1e' zq zh | C2q. G1e C2q G2q | F2q. C2e F2q' G1e' G1e' | C2q. G1e Eb2q G2q | C2q G1q C2q' zq | C2q. G1e C2q G2q | A2q. F2e A1q' A1e' A1e' | Bb1q. F2e Bb2q F2q | G1q. D2e G2q' zq | Eb2q. Bb1e Eb2q Bb2q | D2q. Bb1e F2q' D2e' D2e' | C2q D2q Eb2q' zq |
+b: f | G1e'> G1e'> zq zh | p F2q. C2e F2q' zq | f zq G1e'> G1e'> zh | p G1h. zq | mp Ab1h Eb2h | D2h G1h | C2q. G1e C2q G2q | F2q. C2e F2q' F2e' F2e' | G2q. G1e G2q G1q | G1q. D2e G2q G1q | Ab1h. zq | C2q'> G1e' G1e' zh |

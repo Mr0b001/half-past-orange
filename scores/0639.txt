@@ -1,0 +1,29 @@
+# idea: the lorry's working song has a soft inside; it is found in a bin, on a kalimba, and after that the big ones carry it on tiptoe
+# plan: 0 the lorry sings, A major, slow swing, bassoon over a walking bass; 8 a bin, short lifts; 15.5 the press: hands close in semitones, clack; 20.5 on it rolls, D major, the piano has the song, bassoon whistles under it, twice something small answers from ahead; 33.5 second bin, the same lift, 38.4 it stops: the kalimba, F major, the song so small; 43 they carry it to the front in tenths; 50.4 home key, the song with the bear on the bumper, the last word is his
+# tune: a long one that rocks down a third, two steps, and a busy little run that comes to rest
+key A major
+meter 4/4
+tempo 104
+swing .64
+start 0.5
+hit 8.0 = 4.1
+hit 20.5 = 9.1
+hit 33.5 = 15.1
+hit 38.4 = 17.1
+hit 43.0 = 19.1
+hit 50.4 = 22.1
+chords: | A | D E7 | A A/C# | Bm7 E7 | A | D | Bb7 B7 | N | D | G A7 | D D/F# | Em7 A7 | D D7 | Gm6 E7 | Bm7 E7 | A | Fmaj7 | Bb C7 | F Dm | Gm7 C7 | F E7 | A | D E7 | A |
+r: mf | ( A3q. F#3e ) E3q' C#3q' | D3e' E3e' F#3e' D3e' E3q' zq | ( A3q. F#3e ) E3q' A3q' | B3e' A3e' G#3e' F#3e' E3q' zq | zq A2e' C#3e' E3q'> zq | zq F#3e' E3e' D3q'> ze C#3e' | f ( D3q. Bb2e ) ( D#3q. B2e ) | Z |
+r: p | zq F#3q' zq F#3q' | zq G3q' zq G3e' A3e' | F#3e' E3e' D3q' zh | zq ( B3q. A3e G3e E3e ) | ( F#3q' ) zq C4e' A3e' F#3q' | Bb3e' G3e' E3q' D3e' E3e' G#3q' | mf D3e' E3e' F#3e' D3e' E3q' zq | zq A2e' C#3e' E3q'> zq |
+r: p | Z | zh zq E3q' | ( A3q. F3e ) D3q' F3q' | G3e' A3e' Bb3e' G3e' ( E3q. C3e ) | ( F3q. A3e ) G#3q' E3q' | mf ( A3q. F#3e ) E3q' C#3q' | D3e' E3e' F#3e' D3e' G#3e' B3q'> ze | A3q' zh. |
+# what is in the second bin
+k: p | Z4 | Z4 | Z | Z | zh ze F#4e' D4q' | Z | zh ze A4e' F#4q' | Z | Z | Z |
+k: mf | ( A4q. F4e ) E4q' C4q' | D4e' E4e' F4e' D4e' E4q' zq | ( C5q. A4e ) F4q' A4q' | Bb4e' C5e' D5e' Bb4e' ( G4q. E4e ) | ( A4q. C5e ) B4q' G#4q' | zh p C#5e' E5e' zq | F#4e' G#4e' A4e' F#4e' zq G#4q' | zq p C#5e' A4e' zh |
+p: p | zq [E4 A4]e' ze zq [E4 A4]e' ze | zq [F#4 A4]e' ze zq [D4 G#4]e' ze | zq [E4 A4]e' ze zq [F#4 A4]e' C#5e' | zq [D4 A4]e' ze [D4 G#4]e' ze zq |
+p: mp | [C#4 E4 A4]q' zq zq ( C#5e E5e | F#5q' ) zq zq ( F#4e A4e ) | f [D4 F4 Bb4]q' ze [D4 F4 Ab4]e' [D#4 F#4 A4]q' ze [D#4 F#4 A4]e' | [E4 G4 Bb4]q'>* zq zh |
+p: f | ( D5q. B4e ) A4q' F#4q' | G4e' A4e' B4e' G4e' A4q' ( C#5e E5e ) | ( D5q. B4e ) A4q' D5q' | E5e' D5e' C#5e' B4e' A4q' zq | ( F#5q. D5e ) C5q' A4q' | ( Bb4e D5e ) G5q' ( E5e D5e ) B4q' | p zq [D4 A4]e' ze [D4 G#4]q' zq | [C#4 E4 A4]q' zq zq [C#4 E4]q' |
+p: pp | zq [A3 C4]q' zh | zq [F4 Bb4]q' zq [E4 Bb4]q' | zq ( C4e F4e ) zq ( D4e F4e ) | zq ( D4e F4e ) zq [E4 Bb4]q' | zq ( C4e F4e ) zq [D4 G#4]q' | p zq [E4 A4]e' ze zq [E4 A4]e' ze | zq [F#4 A4]e' ze [D4 G#4]e' ze zq | [C#4 E4]q' zh. |
+p2: mf | Z4 | Z | Z | [Bb1 F2]q' zq [B1 F#2]q' zq | [C2 F#2]q'>* zq zh | Z6 | Z6 | Z4 |
+b: mp | A1q C#2q E2q F#2q | D2q F#2q E2q G#1q | A1q E2q F#2q C#2q | B1q D2q E2q G#2q | A2q' E2q' A1q' zq | D2q' A2q' D2q' zq | f Bb1q' zq B1q' zq | Z | p D2q F#2q A2q F#2q | G2q B2q A2q C#2q | D2q A2q B2q F#2q | E2q G2q A2q C#2q | D2q F#2q A2q C3q | Bb2q G2q E2q G#2q | B2q F#2q E2q G#1q | A1q' E2q' A1q' zq |
+b: pp | F2q' zh. | Bb1q' zq C2q' zq | p F2q C2q D2q A2q | G2q D2q C2q E2q | F2q C2q E2q G#1q | mp A1q C#2q E2q F#2q | D2q F#2q E2q G#1q | A1q' zq zq p E1q' |
+# heard: a good-humoured lorry rolls and squeezes, then in one bin there is something very small, and the men carry it to the front

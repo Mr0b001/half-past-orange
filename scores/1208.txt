@@ -1,0 +1,28 @@
+# idea: the builders' song needs a floor under every line, so it jumps, lands and goes on one storey higher; when lunch lifts the whole house away the song goes up with it, and one of them finishes it in the cellar
+# plan: 0 stride, G major, bassoon sings on the ground floor; 5, 9.4 slices land; 13.5 the flute has the upper floors; 26.6 a slice of B major: they put down the hammers and look at the view, two long lines; 35 the top bun, both sing; 41.5 the skewer goes through everything from top to bottom; 44 run!; 48.5 up it goes, E flat, thinner and thinner; 53 one bassoon, the last line, quite low
+# tune: three quick steps, a stroll up the chord with a late top note, three more steps, and a landing with both feet
+key G major
+meter 4/4
+tempo 111
+swing .6
+start 0.8
+ped beat
+hit 44.0 = 21.1
+hit 48.5 = 23.1
+chords: | G | G | C | A7 | D7 | D7 | G | G7 | C | Cm6 | E7 | A7 D7 | B | B/D# | Em | Em7 A7 | D7 | G | C C#dim7 | D7 | Gm | Eb7 D7 | Eb | Cm7 | D7 | G |
+r: mf | zh ze D3e' ( E3e F#3e | G3q' ) B3e' D4e_ D4e B3e' ( A#3e B3e ) | E4q'> zq ze ( D4e B3e G3e ) | A3q' C#4e' E4e_ E4e C#4e' A3q' | F#3q'> zq ze ( E3e F#3e A3e ) | C4q' B3e' A3e_ A3e F#3e' ( D3e E3e ) |
+r: mp | G3q'> zq zh | zq G2q' zq ( F3e D3e ) | E3q'> zq ( G3h | A3h. ) G3q' | G#3q'> zq zq B3q' | A3q' zq D3q' zq |
+r: mp | D#3q'> zq ( B2q D#3q | F#3h. B3q ) | G3q'> zq ( B2q E3q | G3h C#4q A3q ) | F#3q'> zq mf ze D3e' ( E3e F#3e | G3q' ) B3e' D4e_ D4e B3e' ( A#3e B3e ) | E4q' ze ( D4e C#4e Bb3e ) G3q' | zh ( C4s A3s F#3s D3s ) D2q'> |
+r: mp | G2q' ze D3e' G3e' ze Bb3e' ze | G3e' ze Bb2e' ze ( A2e C3e ) F#3q' | Z | Z | p zh ze D2e' ( E2e F#2e | G2h. ) zq |
+f: p | Z4 | Z | zh ze ( D5e E5e F#5e |
+f: mf | G5q' ) zq ze ( D5e E5e F#5e | G5q' ) B5e' D6e_ D6e B5e' ( A5e F5e ) | E5q'> zq ze ( G5e E5e C5e ) | Eb5q' D5e' C5e_ C5e A4e' G4q' | B4q'> zq ze ( G#4e B4e E5e ) | C#5e' A4e' ( G5q. F#5e E5e C5e ) |
+f: mp | D#5q'> zq ( F#5h_ | F#5e G#5e F#5e D#5e B4q D#5q ) | E5q'> zq ( G5h_ | G5e F#5e E5e C#5e A4q C#5q ) | mf D5q'> zq ze F#4e' ( G4e A4e | B4q' ) D5e' G5e_ G5e D5e' ( C#5e D5e ) | G5q' ze ( F#5e E5e C#5e ) Bb4q' | ( D6s C6s A5s F#5s D5s C5s A4s F#4s ) zh |
+f: mp | zq Bb4e' D5e' ze G5e' ze D5e' | ze Bb5e' G5e' ze ( F#5e Eb5e ) C5q' | p Eb5q' G5e' Bb5e_ Bb5e G5e' ( F5e G5e ) | pp C6w | Z | Z |
+p: p | zq [B3 D4]q' zq [B3 D4]q' | zq [B3 D4]q' zq [B3 G4]q' | [E4 G4 C5]q'> [E4 G4]q' zh | zq [C#4 G4]q' zq [C#4 G4]e' ze | [C4 F#4 A4]q'> zq [C4 F#4]q' zq | zq [C4 F#4]q' zq [C4 F#4]q' |
+p: p | [D4 G4 B4]q'> zq [B3 D4]q' zq | zq [B3 F4]q' zq [B3 F4]q' | [E4 G4 C5]q'> ( G4e E4e ) zq [E4 G4]q' | zq [Eb4 A4]q' zq [Eb4 A4]q' | [D4 G#4 B4]q'> zq [D4 G#4]q' zq | zq [C#4 G4]q' zq [C4 F#4]q' |
+p: pp | [B3 D#4 F#4]q'> zq ( F#4e B4e D#5e B4e ) | zq ( F#4e B4e D#5q ) zq | [B3 E4 G4]q'> zq ( G4e B4e E5e B4e ) | zq ( G4e B4e ) [C#4 G4]q zq | p [C4 F#4 A4]q'> zq [C4 F#4]q' zq | zq [B3 D4]q' zq [B3 G4]q' | zq [E4 G4]q' zq [E4 G4]q' | Z |
+p: p | [Bb3 D4]e' ze zq [Bb3 D4]e' ze zq | [Bb3 G4]e' ze zq [C4 F#4]q' zq | ( G4e Bb4e Eb5e G5e ) [Bb4 Eb5]q' zq | pp ( G5e C6e Eb6e G6e ) zh | Z | zq ~[B3 D4 G4]h. |
+p2: p | G2q' zq D3q' zq | G2q' zq D3q' zq | C2q'> zq G2q' zq | A2q' zq E2q' zq | D2q'> zq A2q' zq | D2q' zq F#2q' A2q' |
+p2: p | G2q'> zq D2q' zq | G2q' zq B2q' G2q' | C3q'> zq G2q' zq | C3q' zq Eb3q' zq | E2q'> zq B2q' zq | A2q' zq D2q' zq |
+p2: p | B1q'> zq [F#2 D#3]h | D#2q zq [B2 F#3]h | E2q'> zq [B2 G3]h | E2q zq A2q C#3q | D2q'> zq A2q' zq | G2q' zq D3q' zq | C3q' zq C#3q' zq | zh zq [D1 D2]q'> |
+p2: p | G2q' D3q' G2q' D3q' | Eb2q' Bb2q' D2q' A2q' | Eb3h zh | Z | Z | pp [G1 D2]w |

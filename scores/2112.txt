@@ -1,0 +1,24 @@
+# idea: whenever the tiptoeing stops, somebody under the bed takes one step too many; the nurse never hears it, the boy does
+# plan: 0 piano on tiptoe in C minor, stops; one low bassoon step in the silence; 6.5 the boy (kalimba): there!; 12.5 down on the knees, the bass slips by half steps; 16.5 torch, A flat, nobody breathes; 28.2 two eyes: D flat, the bassoon is shy and sings, high, four bars; 34 a hand grabs, he runs, a sock is caught; 38.3 all clear in E flat, one step too many; 44.3 C major, the boy steps, stops, waits; the answer fits; 54 all stop, and this time the step too many is his
+# tune: two steps apart, a shuffle of four, two steps, stop; and one more
+key C minor
+meter 4/4
+tempo 120
+start 0.5
+hit 28.2 = 15.1
+hit 44.3 = 23.1
+ped beat
+chords: | Cm | G7 | Cm | Fm | Cm | Ab D7 | Gm Gbdim7 | Fm6 G7 | Ab | Ab | Abm6 | Ab | Dm7b5 | G7 | Db | Db/F | Gb | Ab7 | G7 | Eb | Bb7 | Eb Bb7 | C | G7 | C | F Fm | C/G G7 | C |
+p: mp | G4q' Eb4q' G4e' Ab4e' G4e' Eb4e' | F4q' D4q' zh | G4q' Eb4q' G4e' C5e' Bb4e' G4e' | Ab4q' F4q' zh | zq Eb4q' zq Eb4q' | ( C5e Bb4e Ab4q' ) zq F#4q' | ( G4q Bb4e G4e ) ( Gb4q A4e Gb4e | F4q D4e F4e ) B3q' zq |
+p: pp | ~[Eb4 Ab4 C5 Eb5]h. zq | zh ( Eb5q C5q | Cb5h ) zh | zq ( Ab4e Bb4e C5q. ) ze | F4q' zq D4q' zq | [D4 F4 B4]q' zq zh |
+p: pp | ze ( Ab4e Db5e F5e ) zh | ze ( Ab4e Db5e F5e Ab5q ) zq | ze ( Bb4e Db5e Gb5e ) zh | ( C5e Gb4e ) zq cresc C5e' Eb5e' Gb5e' Ab5e' | f [F4 B4 F5]q'> zq G5e' F5e' D5e' B4e' |
+p: mf | G4q.> ( F4s Eb4s ) Bb4q' G4q' | Ab4q' F4q' zh | G4e' Bb4e' Eb5q' Bb4q' zq | p zq [E4 G4]q' zh | Z | zq [E4 G4]q' zq [E4 G4]q' | [F4 A4]q' zq [F4 Ab4]q' zq | mp ( E5e D5e C5q' ) ( D5e C5e ) B4q' | C5q' G4q' zh |
+p2: p | C2q' G2q' C3q' G2q' | B1q' G2q' zh | C2q' G2q' Eb2q' C2q' | F2q' C2q' zh | C2q' zq G2q' zq | Ab2q' zq D2q' zq | G2q Bb1q Gb2q A1q | F2q Ab1q G1q' zq |
+p2: pp | [Ab1 Eb2]h. zq | Ab1q' Eb2q' zh | [Ab1 Eb2]h. zq | Ab1q' Eb2q' Ab2q' zq | F2q' zq D2q' zq | G1q' zq zh | Db2h Ab2h | F2h Db2h | Gb2h Bb1h | Ab1h zh | f G1e' B1e' D2e' F2e' G2q' zq |
+p2: mp | Eb2q' Bb2q' Eb3q' Bb2q' | Bb1q' F2q' zh | Eb2q' G2q' Bb1q' zq | p C2q' zq G2q' zq | Z | C2q' zq E2q' zq | F2q' zq Ab2q' zq | mp G2q' zq G1q' zq | C2q' G2q' zh |
+r: mp | Z | zh ze G2e'> zq | Z | zh ze C3e'> zq | zh zq C2q' | Z | Z | zh ze G2e' zq |
+r: p | Z | zh Ab2q' zq | Z | zh zq ze ( G2e | Ab2q' ) zq zh | zh zq Ab3q | mp ( F3e Ab3e Db4h C4e Bb3e | Ab3q. Bb3e F3h ) | ( Gb3e Bb3e Eb4q. Db4e Cb4e Bb3e | Ab3h ) zq Gb3e' Eb3e' | mf D3e' B2e' G2e' F2e' D2e' B1e' zq |
+r: mf | Z | zh ze Bb2e'> zq | zh zq ze Bb2e' | Z | mp zh F3e' D3e' B2q' | zh zq G2q' | ( A3q. C4e ) ( Ab3q. F3e ) | ( G3e F3e E3q' ) ( F3e E3e ) D3q' | E3q' C3q' zh |
+k: mp | Z | Z | Z | zh zq ( C4e Eb4e | G4q. F#4e ) G4q' C5q'> | zh zq C5e' C5e' | Bb4q' zq zh | Z | Z | p zh zq G4e' G4e' | Z | zh zq ze Eb4e' | zq Ab4q' zq F4q' | Z |
+k: p | Z | zh zq F4e' Ab4e' | Z | Z | Z | mp zq Eb4e' Eb4e' zh | zh zq D4e' F4e' | zq G4q' zq Bb3q' |
+k: mf | G4q' E4q' G4e' A4e' G4e' E4e' | F4q' D4q' zh | G4q' E4q' G4e' C5e' B4e' G4e' | A4q' F4q' ( Ab4e G4e ) F4q' | ( G4e A4e G4q' ) ( F4e G4e ) F4q' | E4q' C4q' ze G4e'> zq |

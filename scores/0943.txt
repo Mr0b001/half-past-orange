@@ -1,0 +1,21 @@
+# idea: the owl sleeps in tango time; every knock lands exactly where she wanted to breathe
+# plan: 0–6 upbeat and cello tango; 6 knock; 19 ear caps on: D major, the knocks become a dream far above; 33 knock, louder; 36 the owl gets up: tango with claws; 48 tired; 55 one note below, one knock above
+# tune: a dotted fall from the fifth; the pauses are the woodpecker's
+key F# minor
+meter 4/4
+tempo 115
+start 0.5
+hit 6.8 = 4.1
+hit 19.3 = 10.1
+hit 36.0 = 18.1
+chords: | N | F#m | Bm/D | F#m | Gdim7 | G#m7b5 | C#7 | F#m | F#m | D | D#dim7 | Em7 | A7 | D | Bm | G#7 | C#7 | F#m | F#7/A# | Bm | G | F#m/C# | C#7 | F#m | C#7 | F#m | N |
+s: mf | zh zq ( G#3e A3e ) | ( C#4q. B3e A3q F#3q ) | ( D3q F#3q B3h ) | A3q' zq zh | ( E4q. C#4e Bb3q G3q ) | ( F#4q. D4e B3q G#3q ) | ( F4h C#4q B3q ) | ( A3h. G#3q ) | F#3q' zq zh |
+s: mp | ( F#4h. E4q ) | ( D#4q C4q A3h ) | ( G4h. F#4q ) | ( E4q C#4q A3h ) | cresc ( D4q. E4e F#4q A4q ) | mf ( B4h F#4h ) | ( D#4q. C4e G#3h ) | C#4h. zq |
+s: f | C#4q.> B3e' A3q' F#3q' | ( A#3q C#4q E4h ) | D4q.> C#4e' B3q' F#3q' | ( G3q B3q D4h ) | mf ( C#4q. D4e C#4q A3q ) | ( G#3q B3q D4q* C#4q ) | dim ( A3h F#3h ) | p ( F3h G#3h ) | F#3h. zq | pp F#2h. zq |
+# the woodpecker, on the right hand
+p: p | Z | zq [F#3 A3]q' [F#3 A3]q' zq | zq [F#3 B3]q' zq [F#3 B3]q' | f zq C#6s' C#6s' C#6s' C#6s' C#6s' C#6e' zs zq | p zq [G3 C#4]q' [G3 C#4]q' zq | zq [B3 D4]q' [B3 D4]q' [B3 D4]q' | zq [G#3 B3]q' zh | zq [A3 C#4]q' [A3 C#4]q' zq | f zq C#6s' C#6s' C#6s' zs zq C#6s' C#6s' ze |
+p: pp | zq ( F#5e A5e D6h ) | zh zq A5s' A5s' A5e' | zq ( G5e B5e D6h ) | zq C#6s' C#6s' zq. zq | zq ( F#5e A5e D6h ) | ( F#5e B5e D6h. ) | zh zq C6s' C6s' C6e' | f F6s' F6s' F6s' F6s' F6e' ze F6s' F6s' F6s' F6s' F6e' ze |
+p: mf | zq [A3 C#4]q' [A3 C#4]q' [A3 C#4]q' | zq [E4 F#4]q' zq [E4 F#4]q' | zq [B3 D4]q' [B3 D4]q' [B3 D4]q' | zq [B3 D4]q' zq ( D5s B4s G4e ) | mp zq [A3 C#4 F#4]q' zq [A3 C#4 F#4]q' | zq [B3 F4]q' [B3 F4]q' zq | p zq [A3 C#4]q' zh | zh [G#3 B3 F4]q' zq | zq [A3 C#4 F#4]q' zh | mp zh F#6s' F#6e. zq |
+p2: p | Z | F#2q> F#3q' C#3q' ze ( C#2s D#2s ) | D2q> D3q' B2q' zq | F#2q' zq zh | G2q> G3q' E3q' ze ( G2s A2s ) | G#2q> D3q' B2q' zq | C#3q> C#2q' zh | F#2q> F#3q' C#3q' zq | F#2q' zq zh |
+p2: pp | D2w | D#2w | E2w | A2h A1h | D2w | B1w | G#2h D#3h | C#2h zh |
+p2: mf | F#2q> F#3q' C#3q' ( C#2s D#2s ) ze | A#2q> F#3q' C#3q' zq | B2q> F#3q' D3q' ( F#2s A#2s ) ze | G2q> D3q' G2q' zq | mp C#2q> C#3q' A2q' zq | C#2q> G#2q' C#3q' zq | p F#2q zq C#3q zq | C#2h zh | F#2h. zq | Z |

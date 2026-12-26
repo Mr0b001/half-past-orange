@@ -1,0 +1,19 @@
+# idea: she adds up aloud, two taps, three taps, four taps, and every time the bass under the counter thinks of the sandwich, she loses count and has to begin again
+# plan: 0 strolling bass; 3 accordion counts, F; 10 the bass smacks its lips and sings; 15.3 oops, coins roll; 20 again, in thirds; 27.7 guilty: D flat, the bass has its whole aria, the piano on tiptoe; 40 third attempt, she gets as far as five; 52 six, and breaks off with her mouth full
+# tune: two dry taps and a long note that leans over the edge; next time three, next time four; the hunger: two half steps down and a slow leap
+key F major
+transpose -1
+meter 4/4
+tempo 97
+start 0.5
+chords: | F | F D7 | Gm7 C7 | F7/A | Bb Bbm6 | F/C D7 | G7 | C7 | F D7 | Gm7 C7 | A7 | Dbmaj7 | Ab7/C | Bbm7 | Gbmaj7 | C7 | F D7 | Gm7 C7 | Am7b5 D7 | Bb Bbm6 | F/C Db7 | C7 | F |
+a: mf | Z | zq C5e' C5e' ( F5q.* F#5e ) | ze D5e' D5e' D5e' ( G5q. E5e ) | C5e' C5e' C5e' C5e' ( A5h_ | dim A5q. G5e F5h_ | F5h ) zh | Z | mp zh ( Bb4e G4e ) F4e' E4e' |
+a: mf | zq [A4 C5]e' [A4 C5]e' ( [C5 F5]q. [C5 F#5]e ) | ze [Bb4 D5]e' [Bb4 D5]e' [Bb4 D5]e' ( [D5 G5]q. [C5 E5]e ) | C#5e' C#5e' C#5e' C#5e' ( G5q. Ab5e_ | p Ab5h. ) zq | Z2 | zq. ( Bb4e Db5q F5q | E5h. ) zq |
+a: mf | zq C5e' C5e' ( F5q.* F#5e ) | ze D5e' D5e' D5e' ( G5q. E5e ) | C5e' C5e' C5e' C5e' ( A5q. F#5e ) | cresc D5e' D5e' D5e' D5e' D5e' ( Bb5e_ Bb5q | f A5q. G5e F5q ) zq | mp ze Bb4e' Bb4e' Bb4e' zh | Z |
+b: mp | F2q. C3e_ C3q A2q | F2q. C3e D2q A2q | G2q. D3e C2q G2q | A2q F2q zq mf ( C3e B2e | Bb2q. D3e F3q Db3q | C3q. A2e D3q ) ( A2e F#2e ) | G1h zh | C2q zq ze E2e G2q |
+b: mp | F2q. C3e D2q A2q | G2q. D3e C2q E2q | A1h zq mf ( Bb2e A2e | f Ab2q. F3e_ F3q Db3q | C3q. Ab2e Gb2q Eb2q ) | ( Db3q. Bb2e_ Bb2q F2q ) | ( Gb2q. Db3e F3q Db3q | C3q. G2e E2q C2q ) |
+b: mp | F2q. C3e D2q A2q | G2q. D3e C2q G2q | A1q. Eb2e D2q F#2q | Bb1q. F2e Db3q Bb2q | C3q. A2e Db2q Ab2q | C2q zq zq mf ( C3e B2e | Bb2e A2e ) F2q' zh |
+p: p | zq [A3 C4 F4]e' ze zq [A3 C4 F4]q' | zq [A3 C4]e' ze zq [C4 F#4]e' ze | zq [Bb3 D4]e' ze zq [Bb3 E4]e' ze | zq [A3 Eb4]e' ze zh | ze ( F4e Bb4e D5e ) zq [Bb3 G4]q' | zq [A3 F4]e' ze zq [C4 F#4]e' ze | mf G5e'> ze ( D5s B4s G4s F4s D4e' ) ze zq | mp zq. ( E5e G5e Bb5e G5e' ) ze |
+p: p | zq [A3 F4]e' ze zq [C4 A4]e' ze | ( Bb4e A4e G4q ) zq [Bb3 E4]q' | zq [C#4 G4]e' ze zh | pp zq [F4 C5]e' ze zq [F4 C5]e' ze | zq [Gb4 C5]e' ze zh | zq. [F4 Db5]e' zq [F4 Ab4]e' ze | zq [F4 Bb4]e' ze zh | zq. [E4 Bb4]e' zq mp ( C5e E5e |
+p: mp | F5q' ) [A3 C4]e' ze zq [C4 F#4]e' ze | zq [Bb3 F4]e' ze ( G4e Bb4e E4q' ) | zq [A3 Eb4 G4]e' ze zq [C4 F#4]e' ze | [D4 F4]e' ze zq [Db4 G4]e' ze zq | zq [A3 F4]e' ze ( B4e F4e Ab4q ) | [E4 Bb4]e' ze zq zh | zq p [A3 D4 G4]q' zh |
+p2: pp | Z8 | ( F3h F#3h | G3h C3q Bb3q | A3h ) zh | zq Ab3h. | zq Eb3h. | Db3w | zq Db3q Bb2h | zh G3h | p ( A3h F#3h | G3h E3h | Eb3h F#3h | F3h Db3h | C3h B2h | Bb2q ) zh. | Z |

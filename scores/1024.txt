@@ -1,0 +1,24 @@
+# idea: the painter sings four clean bars and the wind puts one foreign note into each pause; what he scolds as a blot at the beginning is the harmony at the end
+# plan: 0 cello, the clean tune; the flute drops B flat, C, E flat; 10.9 he explodes on that E flat; 14.7 again, more patiently, B minor; 33 the gull goes for a walk, F major, piano sings in the tenor; 47 the tune as a duet, C and B flat are welcome; 55 D
+# tune: a dotted fall of a fourth, a sixth up, and a long note one step lower
+key D major
+meter 3/4
+tempo 88
+start 0.4
+hit 10.9 = 6.1
+hit 33.0 = 17.1
+hit 47.0 = 24.1
+ped half
+chords: | D | A7sus4 | Em7 | D/F# | G | Eb7 | A7 | D | A7sus4 | Em7/G | F#7/A# | Bm | G | Gm6/Bb | D/A | C7 | F | Bb/F | F | Dm7 | Gm7 | Em7b5 | A7 | D | C9 | Bb | A7 | D |
+s: mf | ( D4q. A3e F#4q | E4h. ) | ( E4q. B3e G4q | F#4h. ) | ( B3q. D4e G4q' ) | f G3q'> zq G3q'> | mp ( G3q C#4q E4q ) | mf ( D4q. A3e F#4q | E4h. ) | ( G4q. E4e B3q | C#4h. ) | ( D4q. F#4e B3q | G3h B3q ) | ( Bb3q. D4e G4q | F#4h A3q ) | ( C4h E4q ) |
+s: p | ( A3h. | Bb3h D4q | C4h. ) | Z | mp ( D4q. Bb3e G3q | E4h Bb3q ) | cresc ( C#4q E4q G4q ) |
+s: f | ( D4q. A3e F#4q | E4h. ) | ( D4q. Bb3e F4q | E4h C#4q | D4q' ) zh |
+f: mp | Z | zq ( Bb5q.* A5e | G5q ) zh | zq ( C6q.* B5e | A5q ) zq G5q' | f ( Eb5s G5s Bb5s Db6s Eb6q'> ) zq | p zq ( G5q E5q ) | Z | mp zq ( Bb5e* A5e F5e* E5e ) | ( D5q ) zh | zq ( E5q. G5e | F#5h ) zq | zq ( D5e E5e F#5e G5e | Bb5h A5q | F#5h ) zq | zq ( Bb5e G5e E5q ) |
+f: mf | C5e' F5e' A5q' zq | D5e' F5e' Bb5q' zq | C5e' F5e' A5e' C6e' A5q' | ( F5q. E5e D5q ) | Bb5e' G5e' D5q' zq | zq ( Bb5q. G5e ) | ( A5h G5q ) |
+f: mf | ( F#5q. D5e A5q | Bb5q. G5e E5q ) | ( F5q. D5e Bb5q | G5h E5q ) | A5e' F#5e' D5q' zq |
+p: p | zq [F#4 A4]q' [F#4 A4]q' | zq [D4 G4]h | zq [G4 B4]q' [G4 B4]q' | zq [F#4 A4]h | zq [D4 G4]q' [D4 G4]q' | f [Db4 G4 Bb4]q'> zq [Db4 G4 Bb4]q'> | p [C#4 G4]h zq | zq ( F#4e A4e D5q ) | zq ( G4e A4e D5q ) | zq ( B4e G4e E4q ) | [E4 A#4]h zq | zq ( B4e D5e F#5q ) | [D4 G4]h zq | zq ( G4q E4q ) | zq ( D5q A4q ) | [E4 Bb4]h zq |
+p: mp | ( C4q. F4e A4q | G4q F4q D4q ) | ( F4q. A4e C5q | D5q. C5e A4q ) | ( Bb4q. A4e G4q | G4h. ) | [E4 A4]h. |
+p: mp | zq ( F#4e A4e D5q ) | zq ( G4e Bb4e D5q ) | zq ( F4e Bb4e D5q ) | [G4 C#5]h zq | [F#4 A4]q' zh |
+p2: p | D2e A2e F#3e A3e F#3q | A2e E3e G3e D4e G3q | E2e B2e G3e B3e G3q | F#2e D3e A3q F#3q | G2e D3e B3q D3q | mf [Eb2 Bb2]q'> zq [Eb2 Bb2]q'> | p A2e E3e G3h | D2e A2e F#3e A3e F#3q | A2e E3e D3q A2q | G2e D3e B3e D3e G2q | A#2e E3e F#3h | B2e F#3e D4e B3e F#3q | G2e D3e B3h | Bb2e E3e G3e Bb3e G3q | A2e F#3e A3h | C3e G3e Bb3h |
+p2: p | F2q' zq C3q' | F2q' zq D3q' | F2q' zq A2q' | D3q' zq A2q' | G2q' zq D3q' | E2q Bb2q G3q | A2q E3q C#3q |
+p2: mp | D2e A2e F#3e A3e F#3q | C2e G2e E3e Bb3e E3q | Bb1e F2e D3e Bb3e F3q | A1e E2e C#3e G3e E3q | [D2 A2]q' zh |

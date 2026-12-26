@@ -1,0 +1,17 @@
+# idea: two small tugs quarrel all the way in one cheeky tune, a semitone apart; the ship knows only three slow notes, and those three notes turn out to be the bass of everything
+# plan: 0 toot, toot; 3 tug one, 8 tug two contradicts in E, 14 both pull; 22 dark water, G flat: the ship sings, the tugs are far away; 38 the rope is on: tug tune in thirds over the ship's notes; 46 deck lamps; 54 the first bar again, slower, one voice
+# tune: two knocks, a neighbour, a drop, then a long note that is cut off by the next toot
+key Eb major
+meter 4/4
+tempo 89.4
+start 0.4
+solo
+hit 38.0 = 15.1
+ped half
+chords: | Eb | Eb | Ab | Bb7 | E | E7 | Eb/Bb | Fm7 Bb7 | Gb | Ebm | Cb | Abm7 | Gb/Db | Bb7 | Eb | Ab Abm6 | Eb/Bb | Cm F7 | Fm7 Bb7 | Eb | Eb |
+p: mf | G5e' zs G5s' G5q'> zs [Ab5 Bb5]s' [Ab5 Bb5]e' zq | G5e' zs G5s' Ab5e' F5e' ( Eb5q. ) Bb4e' | C5e' zs C5s' Eb5e' C5e' ( Ab4q. ) Eb5e' | F5e' zs F5s' Ab5e' F5e' D5e' Bb4e' zq | G#5e' zs G#5s' A5e' F#5e' ( E5q. ) B4e' | D5e' zs D5s' E5e' D5e' ( B4q. ) zs B4s' | G5e' zs G5s' Bb5e' G5e' ( Eb6q> D6e C6e ) | Ab5e' C6e' ( Ab5e F5e ) D5e' F5e' Bb4q' |
+p: p | zq [Db5 Gb5]e' ze zq [Db5 Gb5]e' ze | zq [Bb4 Gb5]e' zs [Bb4 Gb5]s' zh | zh Eb5e' zs Eb5s' Fb5e' Db5e' | ( Cb5q. ) ze zh | zq [Bb4 Gb5]e' ze zq [Bb4 F5]e' ze | cresc ze F5e' D5e' F5e' Ab5e' zs Ab5s' Bb5e' D6e' |
+p: f | [Eb5 G5]e' zs [Eb5 G5]s' [F5 Ab5]e' [D5 F5]e' ( [G4 Eb5]q. ) Bb4e' | [Ab4 C5]e' zs [Ab4 C5]s' [C5 Eb5]e' [Ab4 C5]e' ( [F4 Ab4]q. ) Cb5e' | [Eb5 G5]e' zs [Eb5 G5]s' [G5 Bb5]e' [Eb5 G5]e' ( Eb6q. D6e | C6e' ) zs G5s' Eb5e' C5e' ( A5q. G5e | mp F5e' ) zs F5s' Ab5e' F5e' D5e' Bb4e' zq | p ( G4q. Ab4e Bb4q Eb4q ) | G4e' zs G4s' Ab4e' F4e' Eb4q' zq |
+p2: mp | zh zq Eb2q_ | Eb2q. Bb2e Eb3q' zq | Ab2q. Eb3e Ab3q' zq | Bb1q. F2e D3q' zq | E2q. B2e E3q' zq | E2q. B2e G#3q' zq | Bb1q. Bb2e G3q' Bb2q' | F2q. C3e Bb1q. F2e |
+p2: mf | ( Gb2e Db3e ) ( Bb3q. Cb4e Db4q | Gb3q. ) Bb2e ( Eb4q. Db4e | Cb4h ) ( Gb3q. Ab3e | Eb3h Ab3q. Gb3e | Db3q ) ( Bb3q. Ab3e Gb3q | F3q ) D3q' Bb2q' Ab2q' |
+p2: mf | Eb2q. Bb2e Eb3q' G3q' | Ab2q. Eb3e Cb3q' F3q' | Bb2q. Eb3e G3q' Eb3q' | C3q. G2e F2q. C3e | mp F2q. C3e Bb1q. F2e | p Eb2q. Bb2e Eb3q zq | Z |

@@ -1,0 +1,23 @@
+# idea: the cat asks the same question all minute, three soft steps and a stop that is too high; nobody on the roof understands it, because the answer is the bell, and it has not struck yet
+# plan: 0 habanera, plucked violin over piano and bass, A phrygian; 14.6 a moth, flute, flutters into every hole; 22.5 all ears: F major, the piano sings the question slowly, far away; 34.5 flute coos it, the pigeons think it is a dance; 45 the cat once more, faster; 49 the hammer goes up: one low note, silence; 51 three steps, no stop; the birds fly; 55 the missing note, from the tower
+# tune: three soft steps on two neighbouring notes and a stop a third higher, tail up; then a crooked walk back
+key A phrygian
+transpose -1
+meter 2/4
+tempo 60
+start 0.5
+hit 49.0 = 25.1
+chords: | A | Bb/A | Gm | A | Dm | Bb | Gm6 | A7 | Dm | Eb | Gm/Bb | A7 | F | F/A | Bb | Bbm6 | F/C | Dbmaj7 | A7/C# | Dm | Bb | Gm | A7 | Bb | N | N | Bb | A |
+v: mf | A4s' Bb4s' A4e' C#5q'> | ze D5e' C#5s' Bb4s' A4e' | G4s' A4s' Bb4e' D5q'> | ( C#5e Bb4e ) A4e' ze | D5s' E5s' D5e' F5q'> | ze G5e' F5s' E5s' D5e' | Bb4s' D5s' E5e' G5q'> | ( F5e E5e ) C#5e' ze |
+v: mp | D5s' E5s' D5e' F5q'> | zq ze Bb4e' | G4s' A4s' Bb4e' D5q'> | C#5e' ze zq | Z | zq A4s' Bb4s' A4e' | Z | zq G4s' Ab4s' G4e' | Z | zq F4s' Gb4s' F4e' |
+v: mp | G4s' A4s' G4e' zq | ze F4e' A4e' ze | ze D5e' Bb4e' ze | ze Bb4s' D5s' G4e' ze | cresc A4s' Bb4s' A4e' C#5s' D5s' C#5e' | mf F5s' G5s' F5e' Bb5q'> | Z | p A4s' Bb4s' A4e' zq | Z | Z |
+f: p | Z4 | Z2 | Z | ze ( E5s F5s E5s C#5s A4e' ) | ze ( A5s Bb5s A5e' ) ze | ( G5s Ab5s G5s Eb5s Bb4e' ) ze | ze ( D5s Eb5s D5s Bb4s G4e' ) | zq ( E5s G5s Bb5e' ) |
+f: pp | Z | Z | ze ( F5s G5s F5e' ) ze | Z | Z | zq ( C5e. Db5s |
+f: mf | E5q ) ze ( G4s A4s | D5e. E5s D5e F5e_ | F5e G5e F5s E5s D5e | Bb4e. D5s G5q | dim ( F5e E5e ) C#5q ) | p D5e' ze zq | Z | Z | mp D5s' F5s' Bb5s' D6s' ze ( Bb5s D6s ) | p E6e' ze zq |
+p: p | zq [E4 A4]e' ze | ze [D4 F4]e' ze [D4 F4]e' | zq [D4 G4]e' ze | ze [C#4 G4]e' [C#4 G4]e' ze | zq [F4 A4]e' ze | ze [D4 F4]e' ze [D4 F4]e' | zq [Bb3 E4]e' ze | ze [G3 C#4]e' [C#4 G4]e' ze |
+p: p | zq [D4 F4 A4]e' ze | ze [Eb4 G4]e' ze [Eb4 G4]e' | zq [D4 G4]e' ze | ze [C#4 G4]e' [C#4 G4]e' ze | mf ( C5e. D5s C5q | F5q. E5e ) | ( D5e. Eb5s D5q | G5q. F5e ) | ( A5e. G5s F5e C5e | dim Ab4h ) |
+p: p | zq [C#4 G4]e' ze | ze [A3 F4]e' ze [A3 F4]e' | zq [Bb3 F4]e' ze | ze [Bb3 D4]e' [Bb3 D4]e' ze | cresc zq [C#4 G4]e' [C#4 G4]e' | mf [D4 F4 Bb4]e' ze zq | Z | Z | p zq [D4 F4]e' ze | mp ~[E4 A4 C#5]h |
+p2: p | A2e. E3s A3e E3e | A2e. F3s Bb3e F3e | G2e. D3s Bb3e D3e | A2e. E3s A3e E3e | D2e. A2s F3e A2e | Bb1e. F2s D3e F2e | G2e. D3s Bb3e D3e | A2e. E3s A3e ze |
+p2: p | D2e. A2s F3e A2e | Eb2e. Bb2s G3e Bb2e | Bb1e. G2s D3e G2e | A1e. E2s C#3e ze | pp F2e3 C3e3 A3e3 C4e3 A3e3 C3e3 | A2e3 C3e3 F3e3 A3e3 F3e3 C3e3 | Bb2e3 F3e3 Bb3e3 D4e3 Bb3e3 F3e3 | Bb2e3 F3e3 G3e3 Db4e3 Bb3e3 G3e3 | C3e3 F3e3 A3e3 C4e3 A3e3 F3e3 | Db3e3 Ab3e3 C4e3 F4e3 C4e3 Ab3e3 |
+p2: p | C#3e. E3s A3e E3e | D3e. A3s D4e A3e | Bb2e. F3s Bb3e F3e | G2e. D3s G3e D3e | cresc A2e. E3s A3e E3e | mf Bb2e' ze zq | mp [A1 A2]h> | Z | p Bb1e. F2s Bb2e ze | [A1 E2]h |
+b: p | A2q' zq | A2q' zq | G2q' zq | A2q' ( E2e C#2e ) | D2q' zq | Bb1q' zq | G2q' zq | A1q' ( C#2e E2e ) | D2q' zq | Eb2q' zq | Bb1q zq | A1q zq | F2h | A2h | Bb2h | Bb1h | C2h | Db2h | C#2q A1e' ze | D2q zq | Bb1q F2e' ze | G2q zq | cresc A1q E2q | mf Bb1e' ze zq | mp A1h | Z | p Bb1q zq | A1h |

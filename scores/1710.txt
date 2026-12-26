@@ -1,0 +1,20 @@
+# idea: three soft steps and a stop, and every time the stop is one rung higher; there are only two chords, the third one is behind the window
+# plan: 0 in the middle of a step, bossa on D minor and B flat; 17.5 the man stands: the steps go into the left hand, the right hand looks up; 34 in through the window: the third chord, G, and the tune lies down there, long and pleased; 47 down the ladder again; 54 all stops, the left hand walks one bar more
+# tune: three quick steps on two notes, a leap to a note that hangs over the beat, then a lazy way back
+key D minor
+meter 4/4
+tempo 126
+start 0.5
+solo
+hit 17.5 = 10.1
+hit 34.0 = 19.1
+ped none
+chords: | Dm9 | Bbmaj7 | Dm9 | Bbmaj7 | Dm9 | Bbmaj7 | Dm9 | Bbmaj7 | Bbmaj7 | Dm9 | Dm9 | Bbmaj7 | Bbmaj7 | Dm9 | Dm9 | Bbmaj7 | Bbmaj7 | A7 | Gmaj7 | Gmaj7 | F#m7 | B7b9 | Gmaj7 | Gm6 | Dmaj7 | A7 | Dm9 | Bbmaj7 | Dm9 | Dm |
+p: mf | D5e' E5e' D5e' A5q. zq | zq ze G5e F5e E5e D5q' | D5e' E5e' D5e' Bb5q. zq | zq ze A5e F5e D5e E5q' | F5e' G5e' F5e' C6q. zq | zq ze A5e C6e A5e F5q' | E5e' F5e' E5e' D6q. C6e A5e | zq ze F5e A5e G5e F5e D5e | F5q' zh. |
+p: p | zh [F4 C5 E5]q. [F4 C5 E5]e_ | [F4 C5 E5]q zq zh | zh [F4 A4 D5]q. [F4 A4 D5]e_ | [F4 A4 D5]q ze D5e F5e A5e C6q | [F4 C5 E5]q' zh. | zq ze [F4 C5 E5]e' zq [F4 A4 E5]q' | [F4 A4 D5]q' zh. | zq ze [F4 A4 D5]e' zh | cresc ze E5e' F5e' G5e' ze A5e' Bb5e' C#6e' |
+p: f | D6h. B5q | ( A5q. F#5e D5h ) | mf zq C#5e' E5e' A5q. F#5e | ( G5e F#5e D#5e C5e ) B4q' zq | ( B5h. G5q | Bb5q. A5e E5h ) | zq C#5e' E5e' C#6q. A5e | G5e E5e C#5e A4e' zq A4q' |
+p: mf | D5e' E5e' D5e' A5q. F5e E5e | D5q' ze F5e E5e D5e A4q' | p D5e' E5e' D5e' D5q.> zq | Z |
+p2: p | D2q. A2e [F3 C4]e' A2q D2e | Bb1q. F2e [D3 A3]q' F2q | D2q. A2e [F3 C4]e' A2q D2e | Bb1q. F2e [D3 A3]q' F2e A2e | D2q. A2e [F3 E4]e' A2q D2e | Bb1q. F2e [D3 A3]e' F2q Bb1e | D2q. A2e [F3 E4]q' A2q | Bb1q. F2e [D3 A3]e' D3e F2q | Bb2q' F2q' D2q' zq |
+p2: mf | D3e' E3e' D3e' A3q. zq | zq ze G3e F3e E3e D3q' | Bb2e' C3e' Bb2e' A3q. zq | zq ze F3e D3e C3e Bb2q' | D3e' E3e' D3e' C4q. zq | zq ze A3e G3e E3e D3q' | Bb2e' D3e' F3e' D4q. zq | zq ze A3e F3e D3e Bb2q' | A2e' zq A2e' zq G2e' A2e' |
+p2: p | G2q. D3e [B3 F#4]q' D3q | G2q. D3e [B3 F#4]e' D3q G2e | F#2q. C#3e [A3 E4]q' C#3q | B2q. F#3e [A3 C4]q' B2q | G2q. D3e [B3 F#4]q' D3q | G2q. D3e [Bb3 E4]q' D3q | D2q. A2e [F#3 C#4]q' A2q | A2q. E3e [G3 C#4]q' zq |
+p2: p | D2q. A2e [F3 C4]e' A2q D2e | Bb1q. F2e [D3 A3]q' F2q | mp D2q. A2e D2q.> A2e | D2q' A2q' D2q' zq |

@@ -1,0 +1,22 @@
+# idea: two dry clops of her heels belong to every bar; when she takes his shoes the clops move to the low register, and his own steps are two silences everybody hears
+# plan: 0 upbeat; 1 milonga, tune in the kalimba, clop clop in the high piano; 15 first heel gone: one clop; 20 none; 24.7 the trade: D flat, piano sings; 43.4 they walk home: clop clop below, F major, the holes are his; 54 wrong note, right note
+# tune: an upbeat of three, a long blue note tied over the middle, a sad little hop down home
+key F minor
+meter 4/4
+tempo 105
+start 0.3
+hit 24.7 = 11.3
+hit 43.4 = 19.3
+chords: | N | Fm | Fm | Bbm6 | C7 | Fm | Db7 | Gm7b5 C7 | Fm | Ebm7 Ab7 | Fm C7 | Db | Db | Gbmaj7 | Bbm6 | Fm/C | Bb7 | Bbm7 Eb7 | F | F | D7 | Gm7 | Bbm7 Eb7 | F |
+k: mf | zh ze ( C4e F4e G4e | Ab4q. C5e_ C5q ) Bb4e' Ab4e' | F4q' zq ze ( F4e G4e Ab4e | Bb4q. Db5e_ Db5q ) C5e' Bb4e' | G4q' zq ze ( E4e G4e Bb4e | C5q. Ab4e_ Ab4q ) G4e' F4e' | ( Ab4q. Cb5e_ Cb5q ) Ab4q' | ( Bb4e G4e Db4q ) ( E4e G4e ) Bb4q' | Ab4e' F4e' zq ze ( F4e Ab4e C5e |
+k: mf | Db5q. Bb4e_ Bb4q ) Gb4q' | Ab4e' F4e' zq G4q' zq | p Z | zh ze ( Ab4e Db5e Eb5e ) | F5q' zq zh | zh ze ( F4e G4e Bb4e ) | C5q' zq zh | zh ( F4e Ab4e ) D5q' | ( Db5q. Bb4e ) G4q' Db4q' |
+k: mf | zh ze ( C4e F4e G4e | A4q. C5e_ C5q ) Bb4e' A4e' | ( F#4q. A4e_ A4q ) C5q' | ( Bb4q. D5e_ D5q ) C5e' Bb4e' | ( Ab4q. F4e ) ( G4e Bb4e ) Db5q' | F4q' zq p Gb4q'>* F4q' |
+p: mf | C6e' ze C6e' ze zh | Db6e' ze C6e' ze zh | p zq C6e' C6e' zh | Db6e' ze Db6e' ze zh | zq C6e' C6e' zh | C6e' ze C6e' ze zh | zq B5e' ze zh | Db6e' ze zq zh | zq C6e' ze zh | Z | zh mf ( Bb4e E5e G5e Bb5e ) |
+p: mf | ( Ab5q. F5e_ F5q ) Eb5e' Db5e' | ( F5h Ab4q ) zq | ( Bb5q. F5e_ F5q ) Db5e' Bb4e' | ( G5h Db5q ) zq | ( Ab5q. C6e_ C6q ) Bb5e' Ab5e' | ( F5q. D5e ) Ab4h | ( Ab5q. F5e ) ( G5e Eb5e ) Db5q |
+p: p | [C5 F5]q' zq zh | zh ze ( A5e F5e ) C5e' | zh ze ( Eb5e C5e ) A4e' | zh ze ( F5e D5e ) Bb4e' | zq [F4 Ab4 Db5]q' zq [G4 Db5]q' | [A4 C5]q' zh [A4 C5 F5]q' |
+p2: p | Z | zq. [Ab3 C4]e' zq [Ab3 C4]q' | zq. [Ab3 C4]e' zq [Ab3 C4]q' | zq. [G3 Db4]e' zq [G3 Db4]q' | zq. [Bb3 E4]e' zq [G3 Bb3]q' | zq. [Ab3 C4]e' zq [Ab3 C4]q' | zq. [Ab3 Cb4]e' zq [F3 Cb4]q' | zq. [Bb3 Db4]e' zq [G3 Bb3]q' | zq. [Ab3 C4]e' zq [Ab3 C4]q' | zq. [Gb3 Db4]e' zq [Gb3 C4]q' | zq. [Ab3 C4]e' [G3 Bb3]q' zq |
+p2: p | ( Db3e Ab3e F4e Ab3e Db4e Ab3e F3e Ab3e ) | ( Db3e Ab3e F4e Db4e Ab3q ) zq | ( Gb2e Db3e Bb3e F4e Db4e Bb3e F3e Db3e ) | ( Bb2e F3e Db4e G4e F4e Db4e ) zq | ( C3e Ab3e F4e C4e Ab3e F4e C4e Ab3e ) | ( Bb2e F3e D4e F4e D4q ) zq | ( Bb2e F3e Db4e F3e ) Eb3q' G3q' |
+p2: mp | F3q' zh [F2 C3]e'> ze | [F2 C3]e'> ze zq zh | [F#2 D3]e'> ze [F#2 D3]e'> ze zh | [G2 D3]e'> ze [G2 D3]e'> ze zh | [Bb2 F3]e'> ze zq [Eb2 Bb2]q' zq | [F2 C3]e'> ze [F2 C3]e'> ze zh |
+b: mf | Z | F2q. C2e zq F1q | F2q. C2e zq Ab1q | Bb1q. F2e zq Db2q | C2q. G2e zq E2q | F2q. C2e zq F1q | Db2q. Ab2e zq F2q | G2q. Db2e C2q G1q | F1q. C2e zq F2q | Eb2q. Bb2e Ab2q Eb2q | F2q. C3e C2q zq |
+b: mp | Db2w | Db2h Ab1h | Gb1w | Bb1h F2h | C2w | Bb1h D2h | Bb1q. F2e Eb2q G2q |
+b: mf | F2q. C2e zq F1q | F2q. C2e zq A1q | D2q. A2e zq F#2q | G2q. D2e zq G1q | Bb1q. F2e Eb2q Bb1q | F2q' zq zq F1q' |

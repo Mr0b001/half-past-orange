@@ -1,0 +1,26 @@
+# idea: a tango for a nose: the flute is the smell of meatballs and always one bar ahead; the bassoon follows with its own tune, a fifth up and one step back, and only when the smell is lost we hear how small he is
+# plan: 0 paws in rhythm; 4.5 flute lays the ribbon, bassoon steps after it; 21 the ribbon is gone: he stands among trousers, short questions, the piano keeps nearly still; 30.8 there it is, E flat, he runs along it in quavers; 47 flute and bassoon at last in the same bar; 55 bass, that is the paws, has the last word
+# tune: flute: a curl on the off-beat that hangs; bassoon: long step, a fifth up, two steps back, stamp
+key G dorian
+meter 4/4
+tempo 118
+start 0.4
+hit 21.0 = 11.1
+hit 31.0 = 16.1
+ped beat
+chords: | Gm | Gm | Gm | C7 | Gm/D | D7 | Gm | F | Ebmaj7 | D7 | N | Gm6 | N | Cm6 | D7 | Eb | F/Eb | Dm7 | Gm | Cm7 | F7 | Bb | Ebm6 | D7 | Gm | C7 | F7 D7 | Gm |
+f: mp | Z | zq. D5e ( G5e A5e Bb5q_ | Bb5e A5e G5e D5e ) zh | zq. E5e ( G5q. Bb5e | A5q. G5e D5q ) zq | zq. D5e ( F#5e A5e C6q_ | C6q Bb5e G5e D5q ) zq | zh ( C6e A5e F5e C5e | D5q. F5e G5h ) | dim zq. A4e ( C5e Eb5e F#5q ) | Z4 | pp zh zq. Bb4e |
+f: mf | ( Eb5e G5e Bb5q. C6e Bb5e G5e ) | ( A5q. F5e C5q ) zq | ( F5q. A5e D5h ) | zq ( G5e A5e Bb5q D5q ) | ( C6q. Bb5e G5e Eb5e C5q ) | zq ( F5e A5e C6q. A5e ) | f ( D5e F5e Bb5q. C6e D6q ) | ( C6q. Bb5e Gb5q Eb5q ) | ( F#5q. A5e C6h ) |
+f: f | Bb5q.> D5e ( G5e A5e Bb5q ) | ( E5q. G5e Bb5q ) C6q' | ( A5q F5q ) ( F#5q A5q ) | G5q'> zh. |
+r: mf | Z2 | G2q.> D3e ( C3e Bb2e ) A2q' | Bb2e' C3e' D3q'> zh | G2q.> D3e ( C3e Bb2e ) A2q' | F#2e' A2e' D3q'> zh | G2q.> D3e ( F3e Eb3e ) D3q' | C3e' A2e' F2q'> zh | G2q.> G3e ( F3e Eb3e ) D3q' | C3e' A2e' D2q'> zh |
+r: p | zq D3e' D3e' ( Eb3q D3q ) | zh. ( G3e A3e | Bb3q ) A3q' zh | zq G3e' G3e' ( Ab3q G3q ) | ( F#3q. A3e C4q ) zq |
+r: mf | zh Bb2q' Eb3q' | ( F3e G3e ) A3e' F3e' C3q' zq | D3q.> A3e ( G3e F3e ) E3q' | G2e' A2e' Bb2e' D3e' G3q' zq | C3q.> G3e ( F3e Eb3e ) D3q' | F2e' A2e' C3e' Eb3e' A3q' zq | Bb2q.> F3e ( Eb3e D3e ) C3q' | Eb3q' Gb3q' Bb3q' zq | ( A3e Bb3e C4e A3e ) F#3q' D3q' |
+r: f | G3q.> D4e ( C4e Bb3e ) A3q' | Bb3e' C4e' D4q'> ( C4e Bb3e G3q ) | ( A3q C4q ) ( C4q F#3q ) | G3q'> zh. |
+p: p | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [Bb3 D4]q' [Bb3 D4]q' zq | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [Bb3 E4]q' zq zq | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [C4 F#4]q' zq [C4 F#4]q' | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [A3 C4 F4]q' zh | zq [Bb3 D4 G4]q' zq [Bb3 D4]q' | [A3 C4 F#4]q' zh. |
+p: pp | Z | zq [G3 Bb3 E4]q' zh | Z | zq [Eb4 A4]q' zh | [C4 F#4]h zh |
+p: p | ze [G4 Bb4]e' zq ze [G4 Bb4]e' [G4 Bb4]q' | ze [A4 C5]e' zq [A4 C5]q' zq | zq [F4 A4]q' F4q' [F4 A4]q' | zq [Bb3 D4]q' [Bb3 D4]q' zq | zq [Eb4 G4]q' Eb4q' [Eb4 G4]q' | zq [Eb4 A4]q' [Eb4 A4]q' zq | zq [D4 F4]q' D4q' [D4 F4]q' | zq [C4 Gb4]q' [C4 Gb4]q' zq | [C4 F#4]q' [C4 F#4]q' zq [C4 F#4]q' |
+p: mp | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [Bb3 E4]q' zq zq | zq [A3 Eb4]q' zq [C4 F#4]q' | [Bb3 D4]q'> zh. |
+p2: mp | G2q> G2q' D2q' ( F#2s G2s ) ze | G2q> G2q' D2q' zq | G2q> G2q' D2q' zq | C2q> G2q' E2q' zq | D2q> G2q' D2q' ( C#2s D2s ) ze | D2q> A2q' F#2q' zq | G2q> G2q' D2q' ( E2s F2s ) ze | F2q> C3q' A2q' zq | Eb2q> Bb2q' G2q' Eb2q' | D2q'> zh. |
+p2: pp | Z | G2q' zh. | Z | C2q' zh. | zh zq A1q' |
+p2: mp | Eb2q> Bb2q' Eb2q' Bb2q' | Eb2q> C3q' A2q' zq | D2q> A2q' D2q' ( C#2s D2s ) ze | G2q> D2q' Bb1q' zq | C2q> G2q' C2q' zq | F2q> C2q' A1q' zq | Bb1q> F2q' Bb2q' ( A2s Bb2s ) ze | Eb2q> Bb1q' Gb2q' zq | D2q' D2q' D2q' F#2q' |
+p2: mf | G2q> G2q' D2q' zq | C2q> G2q' E2q' zq | F2q' A2q' D2q' F#2q' | G2q'> ze ( F#1s G1s ) G1q'> zq |

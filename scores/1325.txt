@@ -1,0 +1,17 @@
+# idea: a finger draws a coast in one lazy line (cello over a beguine); then a ladybird walks the same line on foot (piano, staccato), and at the very end puts one foot wrong
+# plan: 0.5 one note, the gait is there; 1.8 the coastline; 18 a colder bay with C and B flat; 27 inland, B minor, then E flat out of nowhere; 37.5 the X: stop; 39 the ladybird on the same road, the cello keeps an eye on it from below; 51 a wrong step, then the harbour
+# tune: from the low A up through the chord, a long B with a dot, and a loose skip down to the shore; the next bay begins behind the beat
+key D major
+meter 4/4
+tempo 72
+start 0.5
+swing .58
+hit 37.5 = 12.1
+ped half
+chords: | D | D6 | Em7 A7 | D | D7 | G Em | Gm6 | D F#7 | Bm | G | Eb6 | A7sus4 D | D6 | Em7 A7 | A7 | D |
+s: mf | A3q. ( A3e D4e F#4e A4q | B4q. A4e F#4e E4e ) D4q' | ze ( E4e G4e B4e A4q. F#4e | E4q.* F#4e D4h ) | ze ( D4e F#4e A4e C5q. A4e | B4q. G4e E4e D4e ) B3q' | ze ( D4e G4e Bb4e A4q.* G4e | F#4h. ) zq | zq ( F#4e A4e B4q. F#4e | G4q. F#4e D4q ) zq | ze ( Eb4e G4e Bb4e C5q. Bb4e ) | A4q'> zh. |
+s: p | ( D4q. E4e F#4q A3q ) | ( B3q. D4e C#4h ) | zq ( E4e G4e A4q. G4e ) | F#4h zh |
+p: p | ze [F#4 A4]e' zq A4e' D5e' zq | ze [F#4 A4]e' zq zq ( D5e F#5e ) | ze [G4 B4]e' zq ze [G4 C#5]e' zq | ze [F#4 A4]e' zq ( A5e F#5e D5q ) | ze [F#4 C5]e' zq ze [F#4 C5]e' zq | ze [G4 B4]e' zq zq ( G5e E5e ) | ze [Bb4 E5]e' zq ze [Bb4 E5]e' zq | ze [F#4 A4]e' ( A5e. F#5s E5e C#5e A#4q ) |
+p: p | ze [B4 D5]e' zq ze [B4 D5]e' zq | ze [B4 D5]e' zq zq ( B5e G5e ) | ze [G4 Bb4]e' zq ze [G4 Bb4]e' zq | mf [A4 D5 E5]q'> zq A4e' D5e' F#5e' A5e' | B5q' ze A5e' F#5e' E5e' D5q' | ze E5e' G5e' B5e' A5q' ze F#5e' | E5q' ze F#5e' G5e' E5e' C#5q' | Eb5q'*> D5q' zh |
+p2: p | D2q. A2e F#3q A2q | D2q. A2e F#3q D3q | E2q. B2e A2q. E3e | D2q. A2e F#3h | D2q. A2e F#3q D3q | G2q. D3e E2q. B2e | G2q. D3e Bb3q G2q | D2q. A2e F#2q. C#3e | B2q. F#3e D3q B2q | G2q. D3e B3h | Eb2q. Bb2e G3q Eb3q | A2q'> zh. |
+p2: pp | D2q. A2e F#3q A2q | E2q. B2e A2q. E3e | A2q. E3e G3q A2q | zq mp [D2 A2]q' zh |

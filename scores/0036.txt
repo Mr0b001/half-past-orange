@@ -1,0 +1,29 @@
+# idea: every other tune lies down on its last note; this one springs up a fifth instead. Hands may ruffle it into all keys, it springs back; only next to the lamp, when nobody looks, does it lie down, all but one hair
+# plan: 0 mazurka of the curl, pizzicato; 6.5 the piano combs it, the string only adds the jump; 12.5 the cap is off: minor, piano, the empty hook; 15.5 two hands ruffle: the tune in pieces, chords slide; 24.5 boing, all in place; 29 ruffled again; 33.5 boing, in E; 39.5 the cap sits on the lamp: A flat, piano, broad and warm; 48.5 the curl, very quiet, lies down; 53.5 one hair
+# tune: a dotted hop up to a long nose on the second beat, the same a step lower, a little curl of three - and the last note jumps up
+key C major
+transpose 1
+meter 3/4
+tempo 120
+start 0.5
+chords: | C | Dm/C | G7/B | Am | C/G | F | G7 | C | Cm | Ab | D7 | Db7 | C7 | F#7 | F | G7 | C | A7/C# | Dm7 | B7 | Bb7 | G7 | E | A | F#m7 | Eb7 | Ab | Db | Ab/Eb | Fm7 | Dm7b5 | G7 | C | Dm/C | Fm6 | G7 | C | C |
+v: mf | E5e.' F5s' G5q> E5q' | D5e.' E5s' F5q> D5q' | C5e3 D5e3 C5e3 B4q' G4q' | A4q' E5q> zq | Z | zh C5q' | zq B4e' ze D5q' | C5q' G5q> zq |
+v: p | Z | zh Eb5q' | mf F#5e3 A5e3 F#5e3 D5q' zq | zq F5e.' Ab5s' F5q' | E5e3 G5e3 E5e3 zq C5q' | cresc zq A#4e.' C#5s' E5q' | C5e3 A4e3 F4e3 zq F5q' | D5e' B4e' zq zq |
+v: f | E5e.' F5s' G5q> E5q' | mf C#5e.' D5s' E5q> G5q' | F5e3 G5e3 F5e3 D5q' A4q' | zq D#5e3 F#5e3 D#5e3 B4q' | F5e3 D5e3 Bb4e3 zq Ab4q' | cresc B4e' D5e' F5q' zq |
+v: f | G#4e.' A4s' B4q> G#4q' | A4e.' B4s' C#5q> A4q' | dim E5e3 F#5e3 E5e3 C#5q' A4q' | p G4q' Db5q> zq | Z | zh pp Ab4q' | zq C5q' zq | Z | zh Ab4q' | zq F4e' ze zq |
+v: p | E5e.' F5s' G5q E5q' | D5e.' E5s' F5q D5q' | dim C5e3 D5e3 C5e3 Ab4q' F4q' | G4q' B3q' zq | pp C4q' zq G4q' | Z |
+p: p | zq [E4 G4]q' [E4 G4]q' | zq [F4 A4]q' [F4 A4]q' | zq [F4 G4]q' zq | zq [E4 A4]q' ( C5e B4e ) | mp E5e. F5s G5q> E5q' | A5q> ( G5e F5e ) C5q' | B4e3 C5e3 B4e3 G4q' zq | E4q' zh |
+p: mp | ( Eb4e. F4s G4q Eb4q | C4e. D4s Eb4q ) zq | p zq ( A4e3 C5e3 A4e3 F#4e3 D4e3 C4e3 ) | ( B4e3 Ab4e3 F4e3 Db4q ) zq | zq ( G4e3 Bb4e3 G4e3 E4e3 C4e3 Bb3e3 ) | cresc ( C#5e3 A#4e3 F#4e3 E4q ) zq | zq ( A4e3 C5e3 A4e3 F4e3 C4e3 A3e3 ) | mf ze [F4 G4 B4]e' ze [F4 G4 B4]e' [F4 G4 B4]q'> |
+p: mf | [E4 G4 C5]q' zq [E4 G4]q' | p zq [E4 G4]q' [E4 G4]q' | zq [F4 A4]q' zq | ( D#5e3 B4e3 A4e3 F#4q ) zq | zq ( D5e3 Bb4e3 Ab4e3 F4e3 D4e3 Bb3e3 ) | cresc ze [F4 G4 B4]e' ze [F4 G4 B4]e' [F4 G4 B4]q'> |
+p: f | G#5e. A5s B5q> G#5q' | mf A5e. B5s C#6q> A5q' | zq [E4 A4]q' [E4 A4]q' | p zq [G4 Db5]q' zq |
+p: mp | ( C5e. Db5s Eb5q C5q | F5q. Eb5e Db5q | C5e3 Db5e3 C5e3 Bb4q Ab4q | Eb5h C5q | dim Bb4q. C5e Ab4q | G4h ) zq |
+p: pp | zq [E4 G4]q' zq | zq [F4 A4]q' zq | zq [D4 F4]q' zq | zq [D4 F4]q' zq | [E4 G4]q' zh | [G3 E4 C5]h. |
+p2: p | Z4 | zq [C3 G3]q' [C3 G3]q' | zq [C3 A3]q' zq | zq [F3 B3]q' [F3 B3]q' | zh [C3 G3]q' | C3q G3q G3q | Ab2q Eb3q zq | D3q' zh | Db3q' zh | C3q' zh | F#3q' zh | F3q' zh | G2q' zq G2q' |
+p2: p | C3q' G3q' zq | C#3q' A3q' zq | D3q' A3q' zq | B2q' zh | Bb2q' zh | G2q' zq G2q'> |
+p2: mf | E2q' [B2 G#3]q' [B2 G#3]q' | A2q' [C#3 A3]q' [C#3 A3]q' | p F#2q' [C#3 A3]q' zq | Eb2q' [Bb2 G3]q' zq |
+p2: p | Ab2e Eb3e C4q Eb3q | Db2e Ab2e F3q Ab2q | Eb2e C3e Ab3q C3q | F2e C3e Ab3q C3q | D2e Ab2e F3q Ab2q | G2e D3e B3q zq | pp C3h zq | C3h zq | [F2 C3]h zq | G2h zq | C2q' zh | [C2 G2]h. |
+b: mp | C2q' zq G1q' | C2q' zq A1q' | B1q' zq D2q' | A1q' zq C2q' | G1q' zq C2q' | F1q' zq A1q' | G1q' zq B1q' | C2q' G1q' zq |
+b: p | zq C2q' zq | zq ( Ab1q Eb2q ) | mf D2q' zq A1q' | zq Db2q' F2q' | C2q' zq E2q' | zq F#1q' A#1q' | F1q' zq A1q' | G1q' B1q' D2q' |
+b: mf | C2q' zq G1q' | C#2q' zq E2q' | D2q' zq F2q' | zq B1q' D#2q' | Bb1q' zq D2q' | G1q' B1q' D2q' | E2q' zq B1q' | A1q' zq C#2q' | F#1q' zq A1q' | p Eb2q' zq zq |
+b: p | Ab1h. | Db2h Ab1q | Eb2h. | F1h C2q | D2h F2q | G2e' F2e' D2q' B1q' |
+b: p | C2q' zq G1q' | C2q' zq A1q' | F1q' zq C2q' | G1q' zq zq | pp C2q' zh | Z |

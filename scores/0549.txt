@@ -1,0 +1,18 @@
+# idea: the leader falls back and becomes the honk behind the next one, and nobody can say in which bar it happened
+# plan: 0 a honk, wings in the bass; 3 accordion leads, the flute honks from behind; 15 flute leads in C, the accordion honks; 27 the river turns below: A flat, piano; 40 my turn: A major, both wings side by side; 52 the honk, together
+# tune: three rising swings, one step over the top, a shake of the feathers; the honk is a fourth, short-long
+key A dorian
+meter 12/8
+tempo 120
+start 0.5
+transpose -1
+hit 40.0 = 14.1
+chords: | Am | Am D | C G | Am D | Em7 | C F | Am7 G | C F | G E7 | Abmaj7 | Eb/G | Db/F | E7sus4 E7 | A D | A E | F#m D | A/E E7 | A F | A |
+a: mf | zh. zq. E4e' A4q'> | ( A4q C5e E5q. ) ( F#5q E5e D5q' ) B4e | ( C5q B4e G4q. ) zq. zq E4e | ( A4q C5e E5q. ) ( F#5q G5e A5q' ) E5e | ( G5q E5e B4q. ) zh. | mp zh. zq. C4e' F4q'> | zh. zq. D4e' G4q'> | zh. zq. C4e' F4q'> | ( D4q G4e B4q. ) ( D5q C5e B4q' ) ze | p ( C5h. G4h. ) | ( Bb4h. G4h. ) | ( Ab4h. F4h. ) | ( A4h. G#4q. ) zq E4e |
+a: f | ( A4q C#5e E5q. ) ( F#5q E5e D5q' ) B4e | ( C#5q B4e A4q. ) ( G#4q B4e E5q' ) E4e | ( A4q C#5e F#5q. ) ( A5q F#5e D5q' ) B4e | ( C#5q E5e A5q. ) ( G#5q F#5e E5q' ) B4e | ( C#5q. A4q. ) zq. C5e' F5q'> | E4e' A4q'> zq. zh. |
+f: mp | E5e' A5q'> zq. zh. | zh. zq. zq. | zq. zq. D5e' G5q'> zq. | zh. zh. | zq. E5e' B5q'> zq. zq mf G4e | ( C5q E5e G5q. ) ( A5q G5e F5q' ) D5e | ( E5q D5e C5q. ) ( B4q A4e G4q' ) G4e | ( C5q E5e G5q. ) ( A5q B5e C6q' ) G5e | ( B5q G5e D5q. ) zh. | p zh. zq. Eb5e' Ab5q'> | Z | zh. zq. Ab5e' Db6q'> | Z |
+f: mf | zq. zq. zq. A5e' D6q'> | zq. ( E5q A5e B5h. ) | zq. ( C#6q A5e F#5h. ) | ( E5q A5e C#6q. ) ( B5q A5e G#5q' ) ze | ( A5q. E5q. ) zq. F5e' A5q'> | E5e' A5q'> zq. zh. |
+p: p | Z | zq [A3 E4]e' zq [A3 E4]e' zq [A3 F#4]e' zq. | zq [G3 E4]e' zq. zq [G3 D4]e' zq [G3 D4]e' | zq [A3 E4]e' zq [A3 E4]e' zq [A3 F#4]e' zq. | zq [G3 D4]e' zq [G3 D4]e' ( E4e G4e B4e D5q ) ze | zq [G3 E4]e' zq [G3 E4]e' zq [A3 F4]e' zq. | zq [A3 E4]e' zq. zq [G3 D4]e' zq [G3 D4]e' | zq [G3 E4]e' zq [G3 E4]e' zq [A3 F4]e' zq. | zq [G3 D4]e' zq. ( G#3e B3e E4e G#4q ) ze |
+p: mf | ( Eb5q Ab5e C6q. ) ( Bb5q Ab5e G5q' ) Eb5e | ( G5q F5e Eb5q. ) ( D5q Eb5e Bb4q' ) Bb4e | ( Db5q F5e Ab5q. ) ( Bb5q Ab5e F5q' ) Db5e | ( E5q. D5q. ) ( D5q B4e G#4q ) ze | Z | p zq [C#4 E4]e' zq. zq [B3 D4]e' zq [B3 D4]e' | Z | zq [C#4 E4]e' zq [C#4 E4]e' zq [B3 D4]e' zq [B3 D4]e' | [A3 E4]q. [A3 E4]q. [A3 C4 F4]h. | [A3 C#4 E4]q'> ze zq. zh. |
+b: mp | A1q. E2q A2e A1q. zq E2e | A1q. E2q A2e D2q. zq A1e | C2q. zq G1e G1q. zq D2e | A1q. E2q A2e D2q. zq D2e | E2q. zq B1e E2q. zq B1e | C2q. G1q C2e F1q. zq C2e | A1q. zq E2e G1q. zq D2e | C2q. G1q C2e F2q. zq F2e | G2q. zq D2e E2q. zq E2e | p Ab1h. Eb2h. | G1h. Eb2h. | F1h. Db2h. | E2h. E2q. zq E2e |
+b: mf | A1q. E2q A2e D2q. zq A1e | A1q. zq C#2e E2q. zq B1e | F#1q. C#2q F#2e D2q. zq D2e | E2q. zq C#2e E2q. zq G#1e | A1q. A1q. F1h. | A1q'> ze zq. zh. |

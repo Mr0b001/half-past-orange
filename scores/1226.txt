@@ -1,0 +1,28 @@
+# idea: three times the milonga stands still in front of the lens and shows a face: stiff, sweet, tragic; the fourth time it only wants to sneeze, and that is the one that dances
+# plan: 0 stiff in B minor; 9 flash; sweet, D major, the piano smiles; 19 flash; tragic, G minor, the tune in the bass; 29 flash; 31 a tickle in the nose climbs by semitones; 38.6 burst; 40.6 the whole dance at last, everybody, B major looks in at the end; 55 one wrong note, then the right one
+# tune: three plus three plus two: a long step, a long step, a tap; then the same with a leap; then a curl back
+key B minor
+meter 4/4
+tempo 118
+start 0.43
+hit 9.0 = 5.1
+hit 19.2 = 10.1
+hit 29.0 = 15.1
+hit 38.6 = 20.1
+ped beat
+chords: | Bm | G | Em | F#7 | N | D | Bm | Em7 | A7 | N | Gm | Eb | Cm6 | D7 | N | F#7 | G7 | G#dim7 | A7 A#dim7 | N | Bm | G | Em | F#7 | Bm/A | G C#7 | F#7 | B |
+a: mf | D5q.' C#5q.' B4q' | G5q.' F#5q.' D5q' | ( E5e F#5e G5e E5e C#5q' ) B4q' | A#4q.' C#5q.' F#5q' | ff [D5 F#5]q'> zq zh |
+a: p | zq [F#4 A4]e' zq. zq | zh ze ( F#5e E5e D5e ) | B4q' zq zh | zh ze ( G4e A4e C#5e ) | ff [F#4 D5]q'> zq zh |
+a: mp | ( Bb4h. A4q | G4h. ) zq | ( C5h. Bb4q | A4h F#4h ) | ff [Bb4 D5]q'> zq zh |
+a: p | zh C#5e' C#5e' zq | zq D5e' D5e' zh | cresc D5e' D5e' zq D5e' F5e' zq | E5e' E5e' G5e' ze E5e' G5e' A5q' | ff [G#5 A5]q'>* ze mf ( F#5e E5e C#5e A#4e F#4e ) |
+a: f | ( D5q. C#5q. ) B4q' | ( G5q. F#5q. ) D5q' | ( E5e F#5e G5e E5e C#5q' ) B4q' | ( A#4q. C#5q. ) F#5q' | mp ( F#4h. A4q | B4h ) zq ( E5q | C#5q. A#4q. ) C#5e' D5e' | f [C5 E5]q'>* [B4 D#5]q'> zh |
+b: mp | B1q.' F#2q.' B2q' | G2q.' D3q.' B2q' | E2q.' B2q.' G2q' | F#2q.' C#3q.' A#2q' | f B1q'> zq zq A2q' |
+b: p | D2q. A2q. D3q | B1q. F#2q. B2q | E2q. B2q. G2q | A2q. E3q. C#3q | f D2q'> zq zq D2q' |
+b: mf | ( Bb2q. A2q. ) G2q' | ( Eb3q. D3q. ) Bb2q' | ( C3e D3e Eb3e C3e A2q' ) G2q' | ( F#2q. A2q. ) D3q' | f G1q'> zq zh |
+b: p | F#2q' zq zq F#2e' F#2e' | G2q' zq zh | cresc G#2q' zq zq G#2e' G#2e' | A2q' A2q' A#2q' A#2q' | f B1q'> zq zh |
+b: mf | B1q. F#2q. B2q | G2q. D3q. B2q | E2q. B2q. G2q | F#2q. C#3q. A#2q | mp A2q. F#2q. A2q | G2q. D3q. C#3q | F#2q. C#3q. F#2e' G2e' | zq f B1q'> zh |
+p: mp | zq [B3 D4]e' zq [B3 D4]e' zq | zq [B3 D4]e' zq [B3 D4]e' zq | zq [B3 G4]e' zq [B3 G4]e' zq | zq [A#3 E4]e' zq [A#3 E4]e' zq | ff [B3 D4 F#4]q'> zq zh |
+p: mf | ( F#5q. E5q. ) D5q' | ( B5q. A5q. ) F#5q' | ( G5e A5e B5e G5e E5q' ) D5q' | ( C#5q. E5q. ) A5q' | ff [A4 D5 A5]q'> zq zh |
+p: p | zq [Bb3 D4]e' zq [Bb3 D4]e' zq | zq [Bb3 Eb4]e' zq [Bb3 Eb4]e' zq | zq [C4 Eb4]e' zq [C4 Eb4]e' zq | zq [C4 D4]e' zq [C4 D4]e' zq | ff [G3 Bb3 D4]q'> zq zh |
+p: mf | ( A#4e B4e ) C#5e' ze zh | zh ( B4e C#5e ) D5e' ze | cresc ( B4e C#5e ) D5e' ze ( D5e E5e ) F5e' ze | ( C#5e D5e ) E5e' ze ( E5e F#5e ) G5e' ze | ff [G4 A#4 E5 G5]q'>* zq zh |
+p: mp | zq [F#4 B4]e' zq [F#4 B4]e' zq | zq [G4 B4]e' zq [G4 B4]e' zq | zq [G4 B4]e' zq [G4 B4]e' zq | zq [E4 A#4]e' zq [E4 A#4]e' zq | f ( F#5q. E5q. ) D5q' | ( B5q. A5q. ) G5q' | ( E5e F#5e G5e E5e C#5q' ) A#4q' | [C5 E5]q'>* [B4 D#5 B5]q'> zh |

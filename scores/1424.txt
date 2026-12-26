@@ -1,0 +1,33 @@
+# idea: a canon for people who do not know the way: everybody sings exactly what the one before him sang; when Bruno turns round the last is the first, and now he has to follow his own march
+# plan: 0 bassoon leads, F major; 4 the first one repeats him two bars late (piano); 11.4 D minor; 18.8 B flat, two of them; 26 G major, the whole street; 33.6 D flat: Kefir on the sill counts them, one, two, three, four; 41 faster; 43.8 the wall: they run into each other one by one; 45.6 he asks; 47.3 the smallest leads, Bruno two bars behind; everybody has stopped, he still has a bar to go
+# tune: a proud fifth, a lean on the note beside it, a climb, and two skips down the stairs
+key F major
+meter 6/8
+tempo 97.3
+start 0.3
+hit 43.8 = 25.1
+hit 55.4 = 32.1
+chords: | F | C7 | F | C7 | F | A7 | Dm | A7 | Dm | F7 | Bb | F7 | Bb | D7 | G | D7 | G | Ab7 | Db | Ab7 | Db | Ab7 | F#dim7 | C7 | N | N | F | C7 | F | C7 | F | F |
+r: mf | F3q' C4e' ( B3q C4e ) | ( E3q G3e C4q. ) | A3q' F3e' ( D4q C4e ) | Bb3q' G3e' E3q' C3e' | ( F3q. A3q F3e | E3q G3e C#3q. ) |
+r: mf | D3q' A3e' ( G#3q A3e ) | ( C#3q E3e A3q. ) | mp F3q' D3e' ( Bb3q A3e ) | ( G3q Eb3e C3q A2e ) |
+r: mf | Bb2q' F3e' ( E3q F3e ) | ( A2q C3e F3q. ) | D3q' Bb2e' ( G3q F3e ) | ( F#3q A3e C4q D4e ) |
+r: f | G3q' D4e' ( C#4q D4e ) | ( F#3q A3e D4q. ) | B3q' G3e' ( E4q D4e ) | ( Eb4q C4e Ab3q. ) |
+r: p | Db3q' Ab3e' ( G3q Ab3e ) | ( C3q Eb3e Ab3q ) ze | F3q' Db3e' ( Bb3q Ab3e ) | Gb3q' Eb3e' C3q' ze |
+r: mf | cresc A2q' C3e' ( D#3q E3e ) | G3q' Bb3e' ( B3q C4e | f F3q.> ) zq. | zq mp C3e ( F3q C4e | B3h. ) | Z |
+r: p | F3q' C4e' ( B3q C4e ) | ( E3q G3e C4q. ) | A3q' F3e' ( D4q C4e | F3q. ) zq. |
+p: mp | Z | Z | F5q' C6e' ( B5q C6e ) | ( E5q G5e C6q. ) | A5q' F5e' ( D6q C6e ) | A5q' G5e' ( E5q C#5e ) |
+p: p | Z | zq [G4 C#5]e' zq [G4 C#5]e' | mf D5q' A5e' ( G#5q A5e ) | ( Eb5q G5e C6q. ) |
+p: p | zq. zq [F4 Bb4]e' | zq [Eb4 A4]e' ze ( C5e Eb5e ) | mf [D5 Bb5]q' F5e' ( [C#5 E5]q [D5 F5]e ) | ( [A4 F#5]q [C5 A5]e [F#5 D6]q ) ze |
+p: mf | zq. zq [B4 D5]e' | zq [A4 C5]e' ze ( F#5e A5e ) | f [B4 G5]q' D6e' ( [E5 C#6]q [F5 D6]e ) | ( [Eb5 C6]q [C5 Ab5]e [Gb4 Eb5]q ) ze |
+p: pp | zq [F4 Ab4]e' zq. | zq [Gb4 C5]e' zq. | zq [F4 Ab4]e' zq [F4 Ab4]e' | zq [Gb4 C5]e' zq. |
+p: mp | cresc zq [C4 Eb4 A4]e' zq [C4 Eb4 A4]e' | [E4 Bb4]q' [E4 Bb4]e' [E4 Bb4 C5]q' [E4 Bb4 C5]e' | f zq [G4 A4]e'> zs [C5 Db5]s'> ze ze | Z | mf F5q' C6e' ( B5q C6e ) | ( E5q G5e C6q. ) |
+p: mf | A5q' F5e' ( D6q C6e ) | Bb5q' G5e' E5q' C5e' | F5q' zq zq | p zq. [A3 C4 F4]q. |
+p2: p | zq [A3 C4]e' zq. | Z | zq [A3 C4]e' zq [A3 C4]e' | zq [Bb3 E4]e' zq [Bb3 E4]e' | zq [A3 C4]e' zq [A3 C4]e' | zq [G3 C#4]e' zq [G3 C#4]e' |
+p2: p | zq [F3 D4]e' zq [F3 D4]e' | zq [E3 A3]e' zq. | zq [F3 A3]e' zq [F3 A3]e' | zq [Eb3 A3]e' zq [Eb3 A3]e' |
+p2: p | Z | Z | zq [F3 D4]e' zq [F3 D4]e' | zq [F#3 C4]e' zq [F#3 C4]e' | mp zq [B3 D4]e' zq [B3 D4]e' | zq [A3 C4]e' zq [A3 C4]e' | zq [B3 D4]e' zq [B3 D4]e' | zq [Gb3 C4]e' zq [Gb3 C4]e' |
+p2: pp | Z | Z | Z | Z | cresc F#2q' C3e' F#3q' C3e' | C2q' G2e' C3q' G2e' | f ze [B1 C2]e'> ze zq. | Z | p zq [A3 C4]e' zq. | zq [Bb3 E4]e' zq. |
+p2: p | zq [A3 C4]e' zq [A3 C4]e' | zq [Bb3 E4]e' zq [Bb3 E4]e' | Z | [F2 C3]q' ze [F1 F2]q' ze |
+v: mp | Z6 | Z4 | Z4 | Z4 | zq. ze Db5e'> ze | zq. C5e' Eb5e' ze | ze Db5e' F5e' Ab5e' zq | Eb5e' Gb5e' ze Ab5e' C5e' ze | zq. zq A4e' | Z | f zq. zs ze Db5s'> ze | Z4 | Z | Z | Z |
+b: mf | F2q. C2q. | C2q. G2q. | F2q. C2q. | E2q. C2q. | F2q. A2q. | A2q. E2q. | D2q. A1q. | A1q. E2q. | D2q. F2q. | Eb2q. F2q. |
+b: mf | Bb1q. F2q. | F2q. A1q. | Bb1q. D2q. | D2q. F#2q. | G2q. D2q. | D2q. A1q. | G1q. B1q. | Ab1q. Eb2q. | p Db2q' ze Ab1q' ze | Eb2q' ze C2q' ze | Db2q' ze F2q' ze | Ab2q' ze Ab1q' ze |
+b: mf | cresc F#1q. C2q. | C2q. E2q. | f F1q'> zq. ze | Z | p F2q. C2q. | C2q. G2q. | F2q. C2q. | E2q. C2q. | F2q. zq. | Z |

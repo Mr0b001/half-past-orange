@@ -1,0 +1,18 @@
+# idea: four crews and one cakewalk: nobody carries the tune longer than a bar and nobody drops it; when they lift, everything is a semitone higher
+# plan: 0 bassoon foreman, bar by bar passed to pizzicato and piano; 10 A minor, more hands; 21.8 they get under it, bass creeps; 26.6 heave! up a semitone, the tune broad in the bassoon, the others struggle; 38.5 it moves, on tiptoe, major; 45.6 all crews at once; 54.8 set down
+# tune: short, long, short, and two dry steps, twice; the last note is thrown to the next man
+key C major
+meter 4/4
+tempo 101
+start 0.5
+transpose -1
+hit 26.6 = 12.1
+chords: | C | C | G7 | C | Am | E7/G# | Am | D7 | G7 | Fm6/Ab | G7 | Db | Ab7/C | Bbm | Db7 | Gb | Db/Ab Ab7 | Db | Ab7 | Db | Bbm | Ebm Ab7 | Db |
+r: mf | ( G3s A3e C4s ) E4e' C4e' ( D4s E4e D4s ) C4q' | G3e' ze zq zh | ( G3s A3e B3s ) D4e' B3e' ( C4s D4e C4s ) B3q' | C4e' ze zq zh | ( A3s B3e C4s ) E4e' C4e' ( D4s C4e B3s ) A3q' | G#3e' ze zq zh | Z | zh F#3e' A3e' D4q' | ( D4s E4e D4s ) B3e' G3e' F3q' G3q' | ( Ab3q F3q D3q ) zq | p G2q' zq G2q' zq |
+r: f | ( Ab3q. Bb3e Db4h | C4q. Bb3e Ab3h ) | ( Bb3q. C4e Db4q F4q | Cb4h Ab3h ) | ( Bb3q. Cb4e Bb3q Gb3q | F3h Eb3q ) zq | mp Db3e' ze zq zh | ( Ab3s Bb3e C4s ) Eb4e' C4e' Ab3q' zq | mf ( Ab3s Bb3e Db4s ) F4e' Db4e' ( Eb4s F4e Eb4s ) Db4q' | ( Bb3s C4e Db4s ) F4e' Db4e' Bb3q' Ab3q' | ( Gb3s Ab3e Bb3s ) Db4e' Bb3e' C4e' Ab3e' Eb3e' Ab2e' | Db3q' Ab2q' Db3q' zq |
+v: mp | Z | ( G4s A4e C5s ) E5e' C5e' ( D5s E5e D5s ) C5q' | B4e' ze zq zh | zh zq G4e' C5e' | Z | ( E4s F#4e G#4s ) B4e' G#4e' ( A4s B4e A4s ) G#4q' | A4e' ze zq zh | zh zq A4e' F#4e' | zh zq D5e' B4e' | zq C5e' Ab4e' zh | zq B4e' G4e' zq F5e' D5e' |
+v: mf | zq Ab4e' F4e' zh | zq Eb5e' C5e' zq Ab4q' | zq F5e' Db5e' zh | zq F5e' Cb5e' zq Ab4q' | zq Db5e' Bb4e' zh | zq F5e' Db5e' zq C5e' Eb5e' | mp ( Ab4s Bb4e Db5s ) F5e' Db5e' ( Eb5s F5e Eb5s ) Db5q' | C5e' ze zq zh | zq Ab4e' Db5e' zq F5q' | zq F5e' Db5e' zh | zq Gb4e' Bb4e' zq Eb5e' C5e' | Db5q' C5q' Db5q' zq |
+p: p | zq [E4 G4]e' ze zq [E4 G4]e' ze | zq [E4 G4]e' ze zq [E4 G4]e' ze | zq [F4 B4]e' ze zq [F4 B4]e' ze | mp ( G4s A4e C5s ) E5e' C5e' ( D5s E5e D5s ) C5q' | p [C4 E4]q' zq zq [C4 E4]e' ze | zq [B3 D4]e' ze zq [B3 D4]e' ze | mp ( A4s B4e C5s ) E5e' C5e' ( D5s E5e D5s ) C5q' | [C4 F#4]e' ze zq zh | zq [B3 F4]e' ze zq [B3 F4]e' ze | [C4 F4]h. zq | cresc [B3 F4]q' zq [D4 F4]q' [F4 B4]q' |
+p: mf | ze [F4 Ab4]e' zq ze [F4 Ab4]e' zq | ze [Gb4 Ab4]e' zq ze [Gb4 C5]e' zq | ze [F4 Bb4]e' zq ze [F4 Bb4]e' zq | ze [F4 Cb5]e' zq ze [F4 Cb5]e' zq | ze [Gb4 Bb4]e' zq ze [Gb4 Bb4]e' zq | [F4 Ab4 Db5]h dim [Gb4 Ab4 C5]h | pp zq [F4 Ab4]e' ze zq [F4 Ab4]e' ze | zq [Gb4 C5]e' ze ( C5s Db5e Eb5s ) Gb5e' Eb5e' | mp F5e' ze [F4 Ab4]q' zq [F4 Ab4]q' | zq [F4 Bb4]q' zq ( Db5s Eb5e F5s ) | [Gb4 Bb4]q' zq [Gb4 C5]q' zq | [F4 Ab4 Db5]q' [Gb4 C5]q' [F4 Ab4 Db5]q' zq |
+p2: p | C3q' zq G2q' zq | C3q' zq G2q' zq | D3q' zq G2q' zq | C3q' zq E3q' G2q' | A2q' zq E3q' zq | G#2q' zq E2q' zq | A2q' zq C3q' zq | D3q' zq D2q' F#2q' | G2q' zq B2q' zq | Ab2q' zq Ab2q' zq | G2q' zq zq G2q' |
+p2: mf | Db2q Ab2q Db3q Ab2q | C2q Ab2q Eb3q Ab2q | Bb1q F2q Db3q F2q | Db2q Ab2q F3q Ab2q | Gb1q Db2q Bb2q Db2q | Ab1h Ab2h | p Db3q' zq Ab2q' zq | Ab2q' zq Eb2q' zq | mp Db3q' zq Ab2q' zq | Bb2q' zq F2q' zq | Eb3q' zq Ab2q' zq | Db3q' Ab2q' Db2q' zq |

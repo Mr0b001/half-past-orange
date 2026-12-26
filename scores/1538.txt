@@ -1,0 +1,26 @@
+# idea: the tune always sits down on F sharp, one half step above the ground, and will not take the last step; the drop takes it at 47.4
+# plan: 0 flute: up, up, up, and it hangs on F sharp; the bassoon asks: well? well?; 17 other beads fall at once, the bassoon dances to show how easy it is, E minor; 34.6 the drop swells: E flat, C minor, higher; 43 only the F sharp and a heartbeat; 47.4 it lets go, G; the whole tune, at last with its last note; the ladybird nods
+# tune: three quick notes up and a long lean on the seventh, that wants to go home and does not
+# heard: something hangs and hangs and nearly falls, somebody is impatient, then it drops, and all is easy
+key G major
+meter 6/8
+tempo 84
+start 0.5
+hit 47.4 = 23.1
+chords: | Gmaj7 | D/F# | Cmaj7 | D7 | Em7 | D7/F# | C6 Am7 | D7 | Em | G | Am | G | C | Bm7 | Am7 | D7 | Ebmaj7 | Cm | Am7b5 | D7b9 | D7 | N | G | C D7 | G | G |
+f: mp | ( B4e D5e G5e F#5q. ) | zq ( A5e F#5q E5e ) | ( C5e E5e G5e F#5q.* ) | zq. ( D5e E5e F#5e ) | mf ( B5q A5e F#5q E5e ) | ( D5e F#5e A5e C6q. ) | ( B5q G5e E5q A5e ) | dim F#5q. zq. |
+f: p | Z | zq. ze ( D5e G5e | F#5q.* ) zq. | Z | mp ( E5e G5e B5e* A5q G5e ) | ( F#5q D5e B4q. ) | ( C5e E5e A5e G5q E5e ) | F#5q. zq. |
+f: mp | ( G5e Bb5e D6e* C6q Bb5e ) | ( G5q Eb5e C5q. ) | cresc ( A5e C6e Eb6e D6q C6e ) | mf ( A5q F#5e Eb5q. ) | p F#5q. zq F#5e | dim F#5q ze zq. |
+f: f | G5e' zq zq D5e' | ( E5e G5e C6e ) ( B5e A5e F#5e ) | ( B4e D5e G5e F#5q G5e_ | dim G5q. ) zq. |
+r: mp | Z | zq. ze A2e' D3e' | Z | ze A2e' D3e' zq. | Z | zq. ze D3e' C3e' | Z | ze A2e' D3e' ze ( D3e D#3e ) |
+r: mf | ( E3q G3e ) B3e' A3e' G3e' | D3q' B2e' G2q' G#2e | ( A2q C3e ) E3e' D3e' C3e' | B2q' D3e' G2q' ze | ze ( G3e E3e ) C3q' ze | ze ( D3e F#3e ) B2q' ze | ( A2q C3e E3q ) G3e' | F#3e' ze D3e' zq. |
+r: p | zq. ze Bb2e' Eb3e' | Z | zq. ze Eb3e' C3e' | ( D3q C3e A2e ) ze ze | Z | zq. ze D3e' D3e' |
+r: mp | G2e' zq zq B2e' | ( C3e E3e A3e ) ( G3e F#3e D3e ) | G3q' ( B2e D3q B2e ) | p ze D3e' G2e' zq. |
+p: p | zq. ze [B3 D4]e' ze | zq. zq [A3 D4]e' | zq [E4 G4]e' zq. | zq. [C4 F#4]e' ze ze | zq [B3 D4]e' ze [B3 G4]e' ze | zq. zq [A4 C5]e' | zq [E4 G4]e' zq [C4 G4]e' | zq [C4 F#4]e' zq. |
+p: mp | zq [G4 B4]e' ze [G4 B4]e' ze | ( D6e' B5e' G5e' D5q' ) ze | zq [A4 C5]e' ze [A4 C5]e' ze | zq ( G6e' D6e' B5e' G5e' ) | p zq [E4 G4]e' zq [E4 G4]e' | zq [D4 A4]e' zq. | zq [C4 G4]e' ze [C4 G4]e' ze | mp ( D6e' A5e' F#5e' D5q' ) ze |
+p: p | ( G4e Bb4e D5e Bb4q ) ze | ( G4e C5e Eb5e C5q ) ze | cresc ( A4e C5e Eb5e G5e Eb5e C5e ) | mf ( A4e C5e Eb5e F#5e Eb5e C5e ) | pp zq. [D4 C5]e' ze [D4 C5]e' | zq. zq D4e' |
+p: mf | ( G6s D6s B5s G5s D5s B4s G4e' ) ze ze | p ze [E4 G4]e' [E4 G4]e' ze [C4 F#4]e' [C4 F#4]e' | ze [B3 D4]e' [B3 D4]e' zq. | pp zq. ~[B3 G4 B4]q. |
+p2: p | G2q. zq. | F#2q. D3q. | C3q. G2q ze | D3q. A2q ze | E2q B2e G3q. | F#2q C3e A3q. | C3q. A2q. | D3q. D2q ze |
+p2: p | E2q' ze B2q' ze | G2q' ze zq D3e' | A2q E3e C4q' ze | zq. B2q' G2e' | C3q. G2q. | B2q. F#2q. | A2q. E3q ze | D3q' ze D2q' ze |
+p2: p | Eb2q Bb2e G3q. | C2q G2e Eb3q. | cresc A1q Eb2e C3q. | mf D2q A2e F#3q. | pp D2q' ze D2q' ze | D2q' ze zq. |
+p2: mp | [G1 D2]q' ze zq. | p C2q' ze D2q' ze | G2q' ze D3q' ze | [G1 D2]q. zq. |

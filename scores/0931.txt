@@ -1,0 +1,34 @@
+# idea: one tune is thrown through the room; each desk catches the end of it and throws it on, and nobody but the listener hears it whole
+# plan: 0 folding: the throw is tried three times; 6 it flies: flute, piano, flute, bassoon, a phrase each, A lydian; 14 round again, higher; 22 over the heads; 27.4 read: D major, hushed, close; 37.8 the answer flies back upside down; 43.6 the boss walks through: the same tune in shoes, everybody types; 49.5 once more, flute, softer; 55 a throw, and it is not for us
+# tune: a flick of three notes, one long glide, a slow sinking curl; the next desk answers a little lower
+key A lydian
+meter 12/8
+tempo 184
+start 0.5
+hit 6.0 = 4.1
+hit 27.4 = 15.1
+hit 37.8 = 20.1
+hit 43.6 = 23.1
+ped half
+chords: | A | A | B/A | B/A A | E | F#m7 | B7 E | B/A A | E | B7 | B7 A | F#m7 | B7 | E7 | D | Bm | G | Gm6 | D/A A7 | A | F#m | B7 E | Am | F | E7 | B/A A | F#m | E7 A | A |
+f: mp | Z | zh. zq. ( E5e A5e B5e | C#6q.' ) zq. zq. mf ( E5e A5e B5e | D#6h. C#6q B5e A5q.' ) | zh. zq. ( E5e G#5e B5e | E6q. D#6q. C#6q A5e F#5q.' ) | zh. zq. ( E5e A5e B5e |
+f: mf | D#6q. E6q. C#6q B5e A5q.' ) | zh. zq. ( G#5e B5e D#6e | F#6q. E6q. D#6q B5e F#5q.' ) | Z | mp ( E6q. C#6q A5e E5q.' ) zq. | zq. ( D#6q B5e F#5h. ) | dim ( D6q. B5q G#5e E5q.' ) zq. |
+f: p | zh. zq. ( A4e D5e E5e | F#5q. E5q D5e B4q.' ) zq. | zh. zq. ( B4e D5e E5e | G5q. E5q D5e Bb4q.' ) zq. | zh. zq. mf ( E6e C#6e B5e |
+f: mf | A5h. B5q C#6e E6q.' ) | zh. zq. ( B5e G#5e F#5e | D#5q. F#5q. A5q G#5e E5q.' ) | Z | Z | zh. zq. mp ( E5e A5e B5e |
+f: mp | D#6h. C#6q B5e A5q.' ) | Z | Z | p ( E5e A5e B5e' ) zq. zh. |
+p: p | zq. ( E4e A4e B4e' ) zh. | Z | zh. ( D#4e F#4e B4e' ) zq. | zq. ze [D#4 F#4]e' ze mf zq. ( C#5e F#5e G#5e |
+p: mf | B5h. A5q G#5e E5q.' ) | p zq. ze [C#4 E4]e' ze zq. ze [C#4 E4]e' ze | zq. [D#4 A4]q.' zq. [E4 G#4]q.' | zq. ze [D#4 F#4]e' ze zq. mf ( C#5e E5e G#5e |
+p: mf | B5q. C#6q. G#5q F#5e E5q.' ) | p zq. ze [A4 B4]e' ze zq. ze [A4 B4]e' ze | zq. [D#4 A4]q.' zq. [C#4 E4]q.' | zq. ( A4e C#5e E5e ) zq. [C#4 E4]q.' | zq. ( F#4e A4e B4e ) zq. [D#4 A4]q.' | zq. ( G#4e B4e D5e ) zh. |
+p: p | ze ( F#4e A4e ) D5q.' zh. | ze ( F#4e B4e ) D5q.' zh. | ze ( G4e B4e ) D5q.' zh. | ze ( G4e Bb4e ) E5q.' zh. | ze ( F#4e A4e ) D5q.' [G4 C#5]q.' zq. |
+p: p | zq. ze [C#4 E4]e' ze zq. mf ( G#5e F#5e E5e | C#5h. E5q F#5e A5q.' ) | p zq. [D#4 A4]q.' zq. [E4 G#4]q.' |
+p: p | E5e' E5e' ze E5e' ze E5e' C5e' C5e' ze E5q.' | F5e' F5e' ze F5e' ze C5e' A4e' A4e' ze C5q.' | E5e' E5e' ze D5e' ze B4e' G#4q.' zq. |
+p: p | zq. ze [D#4 F#4]e' ze zq. mp ( C#5e F#5e G#5e | B5h. A5q G#5e F#5q.' ) | p zq. [D4 G#4]q.' zq. [C#4 E4]q.' | pp zq. ~[C#4 G#4 B4]h. zq. |
+p2: p | A2q.' zq. E2q.' zq. | A2q.' zq. E2q.' zq. | A2q.' zq. zh. | A2q. E3q.' C#3q. E3q.' | E2q. B2q.' G#2q. zq. | F#2q. C#3q.' A2q. zq. | B1q. F#2q.' E2q. zq. |
+p2: p | A2q. E3q.' C#3q. zq. | E2q. B2q.' C#3q. zq. | B1q. F#2q.' D#2q. zq. | B1q. F#2q.' A1q. zq. | F#2q. C#3q.' A2q. zq. | B1q. F#2q.' A2q. zq. | E2q. B2q.' zh. |
+p2: p | D2h. A2q.' zq. | B1h. F#2q.' zq. | G1h. D2q.' zq. | G1h. D2q.' zq. | A1h. E2q.' zq. |
+p2: p | A2q. E3q.' C#3q. E3q.' | F#2q. C#3q.' A2q. zq. | B1q. F#2q.' E2q. zq. | A1q.' zq. E2q.' zq. | F1q.' zq. C2q.' zq. | E2q.' zq. zh. | A2q. E3q.' C#3q. zq. | F#2q. C#3q.' zh. | E2q. B2q.' A2q.' zq. | pp zq. [A1 E2]h. zq. |
+r: mp | Z | Z | Z | Z | Z | zh. zq. ( D#3e F#3e B3e | mf D#4q A3e F#3q D#3e E3q.' ) zq. | Z | Z | zh. zq. ( D#3e F#3e B3e | D#4q. E4q. C#4q B3e A3q.' ) | Z | Z | Z |
+r: p | Z | zh. zq. ( F#3e B3e C#4e | D4q. B3q G3e D3q.' ) zq. | Z | zq. ( F#3q D3e C#3q.' ) zq. | Z | Z | Z |
+r: mf | A2q' E3e' A3q. C4q.'> B3q' A3e' | A2q' F3e' A3q. F3q.'> C3q' A2e' | E3q.' G#3q' B3e' E3q.' zq. |
+r: mp | Z | zh. zq. ( D#3e F#3e B3e | D4q G#3e E3q D3e C#3q.' ) zq. | Z |
+# heard: something light is thrown from hand to hand across a room, somebody reads it and smiles, heavy shoes pass, everybody works, and it flies again

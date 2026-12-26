@@ -1,0 +1,27 @@
+# idea: the same hello, sung three times to somebody who always answers with the same one polite note; when the glasses are clear it is a lamp post; and just then the hello comes back from the other side of the street
+# plan: 0 bassoon waves, F, the lamp (one bell note) replies; 13 he wipes one lens: his wave rubbed to and fro in the piano, D minor and fog; 24 second lens: he has given up waving, the piano remembers the hello in D flat, slow; 33 clearer by half steps; 41.6 clear: D major, dry, one bell note: oh; 45.5 flute: the hello, in F, he answers under it; 55 both wave
+# tune: hal-LO-o-o you THERE: an upbeat, a sixth up, a small wave of the hand to and fro
+key F major
+meter 3/4
+tempo 132
+start 0.5
+hit 13.0 = 10.1
+hit 24.0 = 18.1
+hit 41.6 = 31.1
+hit 45.5 = 34.1
+chords: | F | F | F/A | Gm7 | C7 | Gm7 | C7 | F | C7 | Dm | Dm/C | Bm7b5 | Bb7 | Dm/A | G#dim7 | Gm7 | A7 | Db | Db/F | Ebm7 | Ab7 | Db | Bbm | Gb | Gbm6 | Db/Ab | A7 | Dm | Em7b5 | A7 | D | D | C7 | F | F/A | Gm7 | C7 | F/A | Bbm6 | C7 | F |
+r: mf | zh C3q' | ( A3q. G3e A3q' ) | F3h C3q' | ( Bb3q. A3e Bb3q' ) | G3h zq | ze D3e' ( G3q Bb3q ) | ( D4q. C4e G3q' ) | ( A3q. G3e F3q' ) | Z |
+r: mf | zh D3q' | ( A3q. G#3e A3q' ) | F3h zq | zh D3q' | ( B3q. A#3e B3q' ) | ( Bb3q G3q ) zq | zh E3q' | C#3q' zh |
+r: p | Z | Z | Z | zh Eb3q' | ( F3q. Eb3e F3q' ) | Db3h zq | Z | Z | zh Ab3q' | ( G3q. F#3e G3q' ) | F3q' zh | zh E3q' | G3e' G3e' ze G3e' A3q' |
+r: mf | D3q' zh | Z | Z | Z | p zh C3q' | mp ( Bb3q. A3e Bb3q' ) | G3h C3q' | ( A3q. G3e A3q' ) | ( G3q F3q ) zq | zq E3e' F3e' G3q' | F3h. |
+g: p | Z4 | zh C6q' | Z | Z | Z | ze C6e' zh | Z4 | Z4 | Z4 | Z4 | Z4 | Z | ze C6e' zh | mp zq C6q' zq | Z4 | Z4 | Z |
+f: mp | Z4 | Z4 | Z4 | Z4 | Z4 | Z4 | Z4 | Z4 | mf zh C5q' | ( A5q. G5e A5q' ) | F5h C5q' | ( Bb5q. A5e G5q' ) | E5q' zq G5q' | ( C6q. Bb5e A5q' ) | ( Db5q. F5e ) zq | ( E5q G5q ) zq | p A5e' G5e' A5q' zq |
+p: p | zq [A3 F4]e' ze zq | zq [A3 F4]q' [A3 F4]e' ze | zq [C4 F4]e' ze zq | zq [D4 F4]q' [D4 F4]q' | ze [E4 Bb4]e' zq C5e' E5e' | zq [D4 F4]q' zq | zq [E4 Bb4]e' ze [E4 Bb4]q' | zq [F4 A4]q' zq | ze ( E5e G5e Bb5e ) zq |
+p: mp | ( A4s G#4s A4s G#4s A4e' ) ze zq | zq ( F4s E4s F4s E4s F4q' ) | ( A4s G#4s A4s G#4s A4e' ) D5e' zq | ( Bb4s A4s Bb4s A4s ) Ab4q' zq | zq ( D5s C#5s D5s C#5s D5e' ) ze | ( F5s E5s F5s E5s ) D5q' zq | zq ( Bb4s A4s Bb4s A4s Bb4e' ) ze | dim [G4 C#5]q' zq p Ab4q' |
+p: p | ( F5q. Eb5e F5q | Db5h Ab4q ) | ( Gb5q. F5e Gb5q | Eb5h ) zq | zh Db5q' | ( Bb5q. Ab5e F5q | Gb5q Db5h ) | ( A5q. Gb5e Eb5q | F5h ) zq | cresc zq ( C#5s E5s G5q' ) ze | zq ( D5s F5s A5q' ) ze | zq ( G4s Bb4s E5q' ) ze | ( G5s Bb5s C#6q ) ze zq |
+p: mf | [F#4 A4 D5]q' zq A5e' ze | Z | zq p [E4 Bb4]e' [E4 Bb4]e' zq | zq [A3 F4]q' [A3 F4]e' ze | ze [C4 F4]e' zq [C4 F4]q' | zq [D4 F4]q' zq | zq [E4 Bb4]e' [E4 Bb4]e' zq | zq [C4 F4]q' [C4 F4]e' ze | zq [Db4 G4]q' zq | zq [E4 Bb4]e' ze zq | pp ~[A3 C4 F4]h. |
+p2: p | F2q' zq C2q' | F2q' zh | A2q' zq F2q' | G2q' zh | C2q' zq G2q' | Bb2q' zh | C2q' zq E2q' | F2q' C2q' zq | C2q' zh |
+p2: p | D2q' zq D3q' | C2q' zh | B1q' zq A2q' | Bb1q' zh | A1q' zq D3q' | G#1q' zh | G1q' zq F2q' | A1q' zh |
+p2: pp | ( Db2e Ab2e F3e Ab3e F3q ) | ( F2e Db3e Ab3q ) zq | ( Eb2e Bb2e Gb3e Bb3e Gb3q ) | ( Ab2e Eb3e C4q ) zq | ( Db2e Ab2e F3q Ab2q ) | ( Bb1e F2e Db3e F3e Db3q ) | ( Gb2e Db3e Bb3q ) zq | ( Gb2e Eb3e A3e Eb3e Gb2q ) | ( Ab2q F3q ) zq | A1q' A2q' zq | D2q' zq A2q' | E2q' zq Bb2q' | A1q' zh |
+p2: p | [D2 A2]q' zh | Z | C2q' zq G2q' | F2q' zq C2q' | A2q' zh | G2q' zq D2q' | C2q' zq G2q' | A2q' zq F2q' | Bb2q' zh | C2q' zh | F1h. |
+# heard: a man says hello again and again to something that only goes ping, cleans his glasses, and is greeted by a real voice

@@ -1,0 +1,21 @@
+# idea: every night he sings her the line without its last two words, so that she can put them there; tonight the song puts the singer to sleep, and she is left alone with the end of it
+# plan: 0 piano rocks; 2 bassoon, high and soft, the line; 9 the kalimba adds "word, word"; 19.5 the hand like a roof: B major, the piano sings, he only hums; 36.5 home, his line has holes, she fills them; 47 he stops in the middle of a word; 50 the first of her two words, a long wait, a breath under her ear; 54 the last one
+# tune: long-short, long-short up to the bright A natural, and over it; then the hole for two words: step down, and home
+key Eb lydian
+meter 6/8
+tempo 84
+start 0.5
+hit 19.5 = 10.1
+chords: | Eb | Eb | F/Eb | Eb | Bb/D | Cm | F7 | Abm6 | Bb7 | B | B/D# | G#m7 | F#/A# | E | Fm7b5 | Bb7 | Bb7 | Eb | F/Eb | Cm7 | Bb/D | Cm7 | Abmaj7 | Abm6 | Bb7sus4 | Eb |
+r: mp | zq. zq ( Bb2e | G3q Bb3e Bb3q A3e | C4q. A3q ) ( F3e | G3q Bb3e D4q C4e | Bb3q. ) zq. |
+r: mp | ( G3q Bb3e Bb3q A3e | C4q. Eb4q ) ( D4e | Cb4q Ab3e F3q Ab3e | Bb3q. ) zq. |
+r: pp | Z | zq. ( F#3q. | G#3h. | A#3h. ) | ( B3h. | B3h. | Bb3h. | Ab3q. ) zq Bb2e |
+r: p | ( G3q Bb3e Bb3q A3e | C4q. ) zq. | zq ( F3e G3q Bb3e | D4q. ) zq. | zq. zq pp ( G3e | C4h. ) | Z | Eb2h. | Z |
+k: p | Z4 | zq. ( G4e F4q | Eb4q' ) ze zq. | Z | Z | zq. ( G4e F4q | D#4h. ) | zq. ( D#4e F#4q | B3q. ) zq. | zq. ( C#4e F#4q | E4q. ) zq. | Z | Z | Z |
+k: p | Z | zq. ( A3e C4q | F4q' ) ze zq. | zq. ( D4e C4q | Bb3q. ) zq. | Z | mp zq. ( G4e* F4q ) | Z | mp Eb4h. |
+p: p | zq. ze ( F4e G4e ) | zq. ( Eb4e G4q ) | zq. ( F4e C5q ) | zq. ( G4e Bb4q ) | ~[F4 Bb4]q. zq. | zq. ( Eb4e G4q ) | zq. ( Eb4e A4q ) | ~[F4 Ab4]h. | [Ab4 D5]q. zq. |
+p: mp | ( F#4q D#5e D#5q C#5e | B4q. F#4q. ) | ( G#4q D#5e F#5q D#5e | C#5q. A#4q. ) | ( G#4q B4e E5q D#5e | B4q. Ab4q. ) | dim ( F4q Ab4e D5q C5e | p Bb4h. ) |
+p: pp | zq. ( Eb4e G4q ) | ( F4e C5q. A4q ) | zq. ( Eb4e G4q ) | ~[F4 Bb4]q. zq. | [Eb4 G4]q. zq. | ~[Eb4 G4]h. | ppp ~[Cb4 Eb4 Ab4]h. | ~[Ab3 Eb4]h. | ~[Bb3 G4]h. |
+p2: p | ( Eb2e Bb2e G3e Bb2q. ) | ( Eb2e Bb2e G3e Bb2q. ) | ( Eb2e C3e F3e C3q. ) | ( Eb2e Bb2e G3e Bb2q. ) | ( D2e Bb2e F3e Bb2q. ) | ( C2e G2e Eb3e G2q. ) | ( F2e C3e A3e C3q. ) | ( Ab2e Eb3e F3e Eb3q. ) | ( Bb2q. Bb1q. ) |
+p2: p | ( B1e F#2e D#3e F#3q. ) | ( D#2e B2e F#3e B2q. ) | ( G#2e D#3e F#3e D#3q. ) | ( A#1e F#2e C#3e F#3q. ) | ( E2e B2e G#3e B2q. ) | ( F2e Cb3e Ab3e Cb3q. ) | ( Bb1e F2e D3e Ab3q. ) | Bb1h. |
+p2: pp | ( Eb2e Bb2e G3e Bb2q. ) | ( Eb2q. C3q. ) | ( C2e G2e Eb3e G2q. ) | ( D2e Bb2e F3e Bb2q. ) | ( C2q. Bb1q. ) | ( Ab1e Eb2e C3e Eb3q. ) | ppp ( Ab1e Eb2e Cb3e F3q. ) | Bb1h. | [Eb2 Bb2]h. |

@@ -1,0 +1,23 @@
+# idea: an inchworm sings in canon with itself: the front feet reach, the back feet come up half a bar later with the same notes; only the tune gets longer each time, by exactly one step
+# plan: 0 soft-shoe swing, F major: flute reaches a fourth, a fifth, a sixth, bassoon gathers; 21.4 two steps back to measure again; 29.2 a hand on the ruler: D flat, a warm hill, the tune goes over it upside down, slowly, the piano sings underneath; 42.2 the hand has gone: now the back feet lead; 50 one octave, exactly; two nods
+# tune: two quick steps to a long, long reach; two quick steps back to a rest; again, one step further
+key F major
+transpose -1
+meter 4/4
+tempo 92
+swing .62
+start 0.5
+hit 29.2 = 12.1
+chords: | F | Dm7 | C7/E | Gm7 | Bbmaj7 | G7/B | C7 | F | F7/Eb | Bb/D | C7sus4 C7 | Db | Bbm7 | Gb | Ab7 | Db/F C7/E | F | Dm7 | Gm7 | C7 | Bb Bbm6 | F |
+f: mp | ( C5e D5e F5h.> | E5e D5e A4h. ) | ( C5e D5e G5h.> | F5e D5e Bb4h. ) | cresc ( D5e F5e A5h.> | G5e F5e D5q ) ( E5e F5e B4q' ) | mf ( E5q. C5e ) ( D5e E5e G5q | F5h ) zh |
+f: p | ( C5e D5e Eb5h. | D5e C5e F4h. ) | ( Bb4e C5e F5q E5h ) | pp ( Ab5e Gb5e F5h. | Eb5e F5e Db5h. ) | ( Bb5e Ab5e Gb5h. | F5e Eb5e C5h. ) | zh ( E5e G5e Bb5q' ) |
+f: mp | zh ( C5e D5e F5q_ | F5q ) zq ( E5e D5e A4q ) | cresc zh ( C5e D5e G5q_ | G5q ) ( E5e G5e ) ( Bb5q. G5e | mf F5q ) zq ( C5e F5e C6q> | p A5h. ) zq |
+r: mp | zh ( C3e D3e F3q_ | F3q ) zq ( E3e D3e A2q' ) | zh ( C3e D3e G3q_ | G3q ) zq ( F3e D3e Bb2q' ) | cresc zh ( D3e F3e A3q_ | A3q ) ( G3e F3e ) D3q' G3q' | mf ( C4q. A3e ) ( Bb3e G3e E3q | F3q' ) ( C3e D3e ) F3q' zq |
+r: p | zh ( C3e D3e Eb3q_ | Eb3q ) zq ( D3e C3e F2q' ) | zh Bb2q' C3q' | Z | zh ( Ab3e Gb3e F3q_ | F3q ) ( Eb3e F3e ) Db3h | zh ( Bb3e Ab3e Gb3q | F3h E3q ) C3q' |
+r: mf | ( C3e D3e F3h.> | E3e D3e A2h. ) | ( C3e D3e G3h.> | F3e E3e Bb2q ) ( C3e E3e G3q | F3q' ) zq ( C3e F3e C4q> | p A3h ) F2e' F2e' zq |
+p: p | zh. ze [A3 C4]e' | [A3 C4]q' zh. | zh. ze [Bb3 E4]e' | [Bb3 D4]q' zq [Bb3 D4]e' ze zq | zq ze [D4 F4]e' zh | zq [B3 F4]q' zh | zq [Bb3 E4]q' zq [Bb3 E4]e' ze | zq [A3 C4]q' ( A4e C5e F5e' ) ze |
+p: p | zq [A3 F4]e' ze zh | zq [Bb3 F4]e' ze zh | [Bb3 F4]q zq [Bb3 E4]q zq | pp ze ( Ab4e F4e Ab4e Db5e Ab4e F4q ) | ze ( Ab4e F4e Ab4e Db5q ) zq | ze ( Bb4e Gb4e Bb4e Db5e Bb4e Gb4q ) | ze ( Gb4e Eb4e Gb4e C5q ) zq | [F4 Ab4 Db5]q zq [E4 Bb4]e' ze zq |
+p: p | zq [A3 C4]q' zh | zq [A3 F4]e' ze zh | zq [Bb3 D4]q' zh | zq [Bb3 E4]q' [Bb3 E4]e' ze zq | [D4 F4]q' zq [Db4 G4]q' zq | zq pp [A3 C4 F4]h. |
+p2: p | F2q' zq C2q' zq | D2q' zq A2q' zq | E2q' zq C2q' zq | G2q' zq D2q' zq | Bb1q' zq F2q' zq | B1q' zq G2q' zq | C2q' E2q' G2q' C2q' | F2q' zq zh |
+p2: p | Eb2q' zq A2q' zq | D2q' zq Bb2q' zq | C2q' zq C2q' zq | mp ( Db2q Ab2q F3h | Bb2q F3q Ab3h ) | ( Gb2q Db3q Bb3h | Ab2q Eb3q Gb3h ) | F2q zq E2q' zq |
+p2: p | F2q' A2q' C3q' A2q' | D3q' C3q' A2q' F2q' | G2q' Bb2q' D3q' Bb2q' | C3q' G2q' E2q' C2q' | Bb1q' zq Bb1q' zq | zq pp F2h. |

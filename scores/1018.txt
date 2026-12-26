@@ -1,0 +1,31 @@
+# idea: whoever the veil winds itself round has to sing the veil's tune; at the end the whole wedding sings it, tied together, and only then everybody stands still for the photograph
+# plan: 0 flute, D major, over a skipping bass; 4 and 6.8 a flash, hold still; 11.4 G major, round the bearded photographer: he starts with his own dignified line and comes out with hers; 18.8 round the lamp post, B minor, the piano winds; 26 a bird in B flat, at 28 it is caught and flutters; 33.5 the groom runs in with one shoe, limping bass; 37.2 a tug, a hole, small knots; 42.8 D major, all in one bow; 52 the flash, nobody moves; 53.9 the photographer hums the curl
+# tune: a hop, a curl of three quick notes round one note, a catch high up, and let go
+key D major
+meter 4/4
+tempo 130
+start 0.3
+hit 37.2 = 21.1
+hit 52.1 = 29.1
+chords: | D | Em7 A7 | D/F# | A7 | D | G D | G | Em | Am7 | D7 | Bm | G | Em | F#7 | Bb | Eb | F7 | A7 | A7 | A7 | Bb | Gm6 | A7 | D | Em7 A7 | D/F# B7 | G Gm6 | A7 | D | D | D |
+f: mf | A4q' ( D5e3 E5e3 D5e3 A5q. ) F#5e' | E5q' ( B4e3 C#5e3 B4e3 G5q. ) E5e' | zq F#5q' ( G5e F#5e E5e D5e ) | ( C#5e D5e E5q' ) zq A4q' | A4q' ( D5e3 E5e3 D5e3 B5q. ) A5e' | ( G5e F#5e E5e G5e F#5q' ) zq |
+f: mp | zq ( B5e3 C6e3 B5e3 G5q' ) zq | zh. ( B4e3 C5e3 B4e3 | C5q' ) zh. | zh ( C5e3 D5e3 C5e3 A4q' ) |
+f: mp | Z | zh ( B5q. G5e ) | Z | zh. ( F5e3 G5e3 F5e3 | mf D6q. ) Bb5e' ( C6e A5e F5q' ) | G5e' zq. Bb5s' G5s' Bb5e' zq | p zq A5s' F5s' A5e' zh | Z |
+f: mf | Z | mp zh ( G5q E5q ) | f F5q' zh p ( F5e3 G5e3 F5e3 | E5q' ) zh ( E5e3 F5e3 E5e3 | cresc C#5q' ) zq ( C#5e3 D5e3 C#5e3 E5q' ) |
+f: f | A4q' ( D5e3 E5e3 D5e3 A5q. ) F#5e' | E5q' ( B4e3 C#5e3 B4e3 G5q. ) E5e' | ( F#5e3 G5e3 F#5e3 D6q. ) B5e' A5q' | ( B5q. A5e G5e F5e E5q ) | dim ( F#5q. E5e C#5q' ) zq | mf D5q' zh. | Z | Z |
+r: mp | Z | Z | Z | zh. zq | Z | zh. D3q' | mf G2q' D3q' ( B3q. A3e ) | ( G3q E3q' ) zq B2q' | A2q' ( E3e3 F#3e3 E3e3 C4q. ) A3e' | ( B3e A3e F#3q ) D3q' zq |
+r: mp | Z | Z | B2q' ( E3q B3q. ) G3e' | ( A#3e C#4e E4q ) C#4q' zq | Z | Z | Z | Z | Z | Z |
+r: mp | f Bb2q' zh. | p zq ( Bb3e3 C4e3 Bb3e3 G3q' ) zq | Z | mf D3q' ( F#3e3 G3e3 F#3e3 D4q. ) A3e' | G3q' ( G3e3 A3e3 G3e3 E4q. ) C#4e' | ( D4q F#4q. ) D#4e' B3q' | ( D4q. C4e Bb3q G3q ) | dim ( A3q. G3e E3q' ) zq | p D3q' zh. | mp A2q' ( D3e3 E3e3 D3e3 A3q. ) F#3e' | D3q' zh. |
+g: p | Z | Z | [A6 D7]q' zh. | zh [G6 C#7]q' zq | Z11 | Z | Z9 | Z | Z | zh. D7e' ze | [A6 D7]q' zh. | Z | Z |
+p: p | zq [F#4 A4]e' ze zh | zq [G4 B4]e' ze zh | mf [A5 D6]e' ze zh. | zq [E4 G4]e' ze mf [G5 C#6]e' ze zq | zq [F#4 A4]e' ze zq F#4e' ze | zq [G4 B4]e' ze zh |
+p: p | zq [G4 B4]e' ze zh | zq [G4 B4]e' [G4 B4]e' zh | zq G4e' ze zh | zq [F#4 C5]e' ze zh |
+p: mf | F#4q' ( B4e3 C#5e3 B4e3 F#5q. ) D5e' | ( E5e D5e B4q ) zq ( D5e3 E5e3 D5e3 | mp G5q. ) E5e' B4q' G4q' | ( A#4e C#5e E5q ) ( F#5e3 G5e3 F#5e3 E5q' ) |
+p: p | zq [D4 F4]e' ze zh | mp Bb3q' ( Eb4e3 F4e3 Eb4e3 Bb4q. ) G4e' | ( A4e Bb4e C5q ) F4q' Eb4q' | p zq ( E4e3 F4e3 E4e3 C#5q' ) zq |
+p: mp | zq ( G4e3 A4e3 G4e3 E5q' ) zq | cresc A4q' ( C#5e3 D5e3 C#5e3 A5q. ) E5e' | f [Bb4 D5]q' zh. | p Z | zh ( G4e3 A4e3 G4e3 E4q' ) |
+p: mp | ze ( A4e D5e A4e F#4q' ) zq | ze ( G4e B4e G4e ) zh | ze ( A4e D5e F#4e ) zq A4e' ze | ze ( G4e B4e D5e ) zq Bb4e' ze | dim ( E4e A4e C#5q' ) zh | mf [F#5 A5 D6]q' zh. | Z | p ~[F#4 A4 D5]w |
+b: mf | D2q' ze D2e' A2q' zq | E2q' ze B1e' A1q' zq | F#2q' zh A2q' | A1q' zh E2q' | D2q' zq F#2q' zq | G2q' zq D2q' zq |
+b: mf | G2q' zq. D2e' G2q' | E2q' zq B1q' zq | A1q. E2e' zh | D2q' zh C#2q' |
+b: mp | B1q. F#2e' zq F#2q' | G2q' zq D2q' zq | E2q' zh zq | F#2q' zq F#1q' zq | Bb1q' zq F2q' zq | Eb2q' zh Bb1q' | F2q' zh zq | A1q' zh zq |
+b: mp | A1q' ze A1e' E2q' ze E2e' | cresc A1q' ze E2e' A2q' ze A2e' | f Bb1q' zh. | p G2q' zh. | cresc A1q' zh E2q' |
+b: mf | D2q' ze D2e' A2q' zq | E2q' zq A1q' zq | F#2q' zq B1q' zq | G2q. D2e' zq G1q' | A1q' zq E2q' zq | D2q' zh. | Z | p D2h. zq |
+# heard: a wind winds one curling tune round one guest after another until they all sing it, and then: click

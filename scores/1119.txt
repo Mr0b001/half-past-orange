@@ -1,0 +1,16 @@
+# idea: a waltz in which the singer may only sing on one breath: each breath begins with the same three notes and dares to go one bar further than the last
+# plan: 0 plucked bass and piano, the furnace swings; 3.9 first breath, two bars; 9.9 and every six seconds a longer one, until 28, the longest, up to B; 34 the neck: narrow, half steps, piano thin; 45.9 it stands; cut: a silence; 51.9 the first breath again, now over a major chord
+# tune: a short low note, a leap of a fifth across the beat, a third, a slide back
+key B dorian
+meter 3/4
+tempo 120
+start 0.9
+hit 27.9 = 19.1
+hit 45.9 = 31.1
+chords: | Bm7 | E9 | Bm7 | E9 | Bm7 | E9 | Bm7 | E9 | Amaj7 | F#7 | Bm7 | E9 | C#m7 | F#7 | Bm7 | E9 | Amaj7 | Dmaj7 | G#m7b5 | C#7 | F#m7 | F#m7/E | D#m7b5 | Dmaj7 | C#7 | C7 | B7sus4 | B7 | Em7 | F#7 | Bm7 | N | N | F#7 | Bm7 | E9 | B |
+b: mf | B2q zq F#2q | E2q zq B2q | B2q zq F#2q | E2q B2h | B2q zq F#2q | E2q zq G#2q | B2q zq F#2q | E2q B2h | A2q zq E2q | F#2q zq A#2q | B2q zq F#2q | E2q B2h | C#3q zq G#2q | F#2q zq A#2q | B2q F#2q B2q | E2q B2q G#2q | A2q zq C#3q | D3q A2q D2q |
+b: mf | G#2q zq D3q | C#3q G#2q C#2q | F#2q zq C#3q | E2q zq F#2q | D#2q zq A2q | D2q zq A2q | p C#2h. | C2h. | B1h. | B1q zq F#2q | E2q zq B2q | F#2q zq C#3q | B2q zh | Z2 | zq zq F#2q | mp B2q zq F#2q | E2q zq B2q | B1h. |
+f: mf | Z2 | ( F#4q C#5h_ | C#5h ) zq | Z2 | ( F#4q C#5h | E5q D5h ) | Z2 | ( F#4q C#5h | E5q D5q B4q | G#5h. ) | Z | ( F#4q C#5h | E5q D5q B4q | A5h G#5q | F#5h ) zq |
+f: f | ( F#4q C#5h | F5q E5q C#5q | A5h. | B5h A5q | F#5q E5q C#5q | F#5h ) zq | p ( F5h. | E5h. | E5h Eb5q | D#5h ) zq | ( D5h. | C#5h A#4q | B4h ) zq | Z3 | mp ( F#4q C#5h_ | C#5q D5q C#5q | D#5h ) zq |
+p: p | zq [D4 A4]q. [D4 A4]e' | zq [D4 G#4]h | zq [D4 A4]q' zq | zq [D4 G#4]q. [D4 G#4]e' | mp ( F#5q. E5e D5q | B4q. C#5e D5q ) | p zq [D4 A4]q' zq | zq [D4 G#4]q' zq | mp ( E5q. C#5e G#4q | A#4q. B4e C#5q ) | p zq [D4 A4]q' zq | zq [D4 G#4]q' [D4 G#4]q' | zq [B3 E4]h | mp ( E5q. C#5e A#4q ) | p zq [D4 A4]q' zq | zq [D4 G#4]q' zq | zq [C#4 G#4]q. [C#4 G#4]e' | zq [C#4 F#4]h |
+p: mp | zq [D4 F#4 B4]q. [D4 F#4 B4]e' | zq [B3 F4]q' [B3 F4]q' | zq [C#4 E4 A4]q. [C#4 E4 A4]e' | zq [C#4 E4 A4]h | zq [C#4 F#4 A4]q' [C#4 F#4 A4]q' | zq [C#4 F#4 A4]h | pp zq B4h | zq Bb4h | zq A4h | zq A4q zq | zq [D4 G4]q' [D4 G4]q' | zq [C#4 E4]h | [D4 F#4 A4]q' zh | Z2 | zq p ( A#4q E5q | zq ) [D4 A4]h | zq [D4 G#4]q. [D4 G#4]e' | ~[D#4 F#4 B4]h. |

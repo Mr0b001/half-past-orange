@@ -1,0 +1,23 @@
+# idea: two men have had the same talk for twenty years, so each of them finishes the other's sentences; only the last hair on the head can make them silent
+# plan: 0 the bass strolls; 1 bassoon begins, accordion knows the end; 11 the other way round; 20.6 they laugh; 27.4 the hair: one thin high note; 30 snip; it comes down; 34.6 a small obsequy in G flat major, two bars; 41.6 the talk again, both talking at once; 51 pay: he says the barber's last word, the barber his
+# tune: a lazy climb, a hole, "y'know, y'know": two quick ones and a shrug on the blue note
+key Db mixolydian
+meter 12/8
+tempo 106
+start 0.5
+ped beat
+hit 27.4 = 9.1
+hit 34.6 = 11.1
+chords: | Db7 | Gb7 | Db7 | Bb7 | Ebm7 Ab7 | Db7 Bb7 | Ebm7 Ab7 | Db7 | N | N | Gb Cbmaj7 | Gb/Db Db7 | Db7 | Gb7 | Ab7 | Db7 | Db7 |
+r: mf | ( F3q Ab3e Bb3q. ) ze Bb3e' Bb3e' Cb4q' Ab3e' | p ( Bb3h. ) zh. | mf ( F3q Ab3e Cb4q. ) ze Cb4e' Cb4e' D4q' Bb3e' | p zh. zq. ze ( F3e Ab3e | mp Bb3q Gb3e Eb3q. ) ze mf ( C3e Eb3e Gb3q Ab3e | F3q' ) ze zq. ze ( D3e F3e ) Ab3q' Bb2e' |
+r: f | Eb3e' Eb3e' ze Gb3e' Eb3e' ze C3e' C3e' ze Ab2e' Ab2e' ze | Db3e' ze ze ze Cb3e' ze Bb2q' ze zq. | Z | zh. zq. p ( Ab3q. | mp Bb3q. Db4q Bb3e Eb4h._ | Eb4q Db4e Bb3q. Ab3h. ) | mf ( F3q Ab3e Bb3q. ) ze Bb3e' Bb3e' Cb4q' Ab3e' |
+r: mp | ( Bb3q Gb3e E3q. ) ze E3e' Gb3e' Bb3q' Db4e' | ( C4q Ab3e Gb3q. ) zq. ze ( Eb3e Gb3e | p F3q' ) ze zq. mp ze ( Db4e Eb4e Fb4q Db4e | Ab3q' ) ze zq. zh. |
+a: mf | Z | zq. ze ( Db5e Eb5e Fb5q Db5e Bb4q Ab4e | F4q. ) zq. zh. | zq. ze ( D5e F5e Ab5q F5e D5q Bb4e | Gb4q ) ze ( Gb4q Bb4e C5q. ) ze C5e' C5e' | Eb5q' Db5e' zq ( Ab4e Bb4q. ) ze Bb4e' Bb4e' |
+a: f | [Gb4 Db5]e' ze ze [Gb4 Db5]e' [Gb4 Db5]e' ze [Gb4 C5]e' ze ze [Gb4 C5]e' [Gb4 C5]e' ze | dim F5e' Fb5e' ze Db5e' ze ze Ab4q' ze zq. | pp Ab5h.+h. | ( Gb5e F5e Fb5e Eb5q. Db5q Bb4e Ab4q. ) | Z | mp zh. zq ( Bb4e Cb5q Db5e | mf Eb5q' ) ze zq. ze ( Db5e Eb5e Fb5q Db5e |
+a: f | Bb4q. ) zq ( Gb4e Bb4q. ) ze Bb4e' Db5e' | Eb5q' C5e' zq. ( Gb5q Eb5e C5q Ab4e | mp F4q Ab4e Bb4q. ) ze Bb4e' Bb4e' Cb5q' Ab4e' | Ab4q' ze zq. zh. |
+b: mp | Db2q. F2q. Ab2q. Cb3q. | Bb2q. Gb2q. Db2q. E2q. | F2q. Db2q. F2q. Ab2q. | Bb2q. F2q. D2q. Bb1q. | Eb2q. Gb2q. Ab2q. C2q. | Db2q. F2q. Bb1q. D2q. |
+b: mf | Eb2q' ze Bb1q' ze Ab1q' ze C2q' ze | Db2q' ze zq. Ab1q' ze zq. | Z | Z | p Gb1h. Cb2h. | Db2h. Db2q. Ab1q. | mp Db2q. F2q. Ab2q. Cb3q. |
+b: mp | Bb2q. Gb2q. Db2q. E2q. | Eb2q. C2q. Ab1q. C2q. | Db2q. F2q. Ab2q. F2q. | Db2q' ze zq. zh. |
+p: p | zq [F4 Cb5]e' zq. zq [F4 Cb5]e' zq. | zq [E4 Bb4]e' zq. zh. | zq [F4 Cb5]e' zq. zq. zq [F4 Cb5]e' | zq [D4 Ab4]e' zq. zh. | zq [Db4 Gb4]e' zq. zq [C4 Gb4]e' zq. | zq. zq [Cb4 F4]e' zq [D4 Ab4]e' zq. |
+p: mf | zq Bb5e' zq Bb5e' zq C6e' zq C6e' | zq Ab5e' zq F5e' zq. zq. | pp zh. [B5 C6]e' ze [B5 C6]e' zq. | Z | ~[Db4 Gb4]h. ~[Eb4 Gb4 Bb4]h. | ~[Db4 Gb4]h. zq [Cb4 F4]e' zq. | p zq [F4 Cb5]e' zq. zq [F4 Cb5]e' zq. |
+p: p | zq [E4 Bb4]e' zq. zq [E4 Bb4]e' zq. | zq [Gb4 C5]e' zq. zq. zq [Gb4 C5]e' | zq [F4 Cb5]e' zq. zq [F4 Cb5]e' zq. | mp [D4 Ab4 C5]e' ze [Db4 F4 Cb5]e' zq. zh. |

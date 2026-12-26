@@ -1,0 +1,24 @@
+# idea: a stiff little Monday tune, wet and in F sharp minor, goes into a car wash; under the brushes it loosens, and inside it was a bossa in A major all the time
+# plan: 0 piano, dry and square, plucked steps in the rain; 9 foam: flute has the tune, softer, everything slides; 13.6 the brushes roll in the piano, the bass carries the tune; 25 rinse, one held breath; 29 palms: the same tune, major, bossa, flute the parrot; 45 the water is off, minor again, but the bass goes on dancing; 51 two wipers; 55.5 a last warm chord
+# tune: three steps up to a note that will not let go, and a lazy slide home
+key A major
+meter 4/4
+tempo 112
+start 0.5
+hit 29.0 = 14.1
+hit 45.0 = 22.1
+hit 55.0 = 27.1
+chords: | F#m | Bm7 | E7 | C#7 | F#m | D | F#m | F#m/E | Dmaj7 | G#m7b5 C#7 | F#m | Bm7 | E7sus4 | A6 | F#m7 | Bm7 | E7 | Dmaj7 | Dm6 | A/E F#7 | Bm7 E7 | F#m | Bm7 | G#m7b5 C#7 | D | Dm6 | A6 |
+p: mp | ze C#5e' E5e' F#5q' E5e' C#5q' | ( D5e C#5e ) B4q' A4q' zq | ze B4e' D5e' E5q' D5e' B4q' | ( C#5e B4e ) G#4q' E#4q' zq |
+p: pp | zq ( F#4e A4e C#5e ) ze zq | zq ( D4e F#4e A4e ) ze zq | ( F#4s A4s C#5s F#5s ) C#5e ze ( F#4s A4s C#5s F#5s ) A5e ze | ( E4s A4s C#5s E5s ) C#5e ze zq ( E4s A4s C#5s E5s ) | cresc ( D4s F#4s A4s C#5s ) F#5e ze ( D4s F#4s A4s C#5s ) A5e ze | ( D4s F#4s B4s D5s ) F#5e ze ( E#4s G#4s B4s C#5s ) E#5q' | mp [A4 C#5 F#5]q' ze ( C#5s A4s F#4e ) ze zq | dim ze ( F#5s D5s B4e ) ze ( D5s B4s F#4e ) zq | p ~[D4 A4 B4]h zh |
+p: p | [C#4 F#4]e' zq [C#4 F#4]e' zq [C#4 E4]e' ze | ze [C#4 E4]e' zq [A3 E4]e' zq [A3 E4]e' | [D4 F#4]e' zq [D4 F#4]e' zq ze [B3 D4]e' | ze [D4 G#4]e' zq [B3 D4]e' ze zq | [C#4 F#4]e' zq [C#4 F#4]e' zq [F#4 A4]e' ze | ze [F4 B4]e' zq [D4 F4]e' zq [B3 F4]e' | [C#4 E4]e' zq [C#4 E4]e' zq [A#3 E4]e' ze | ze [D4 F#4]e' zq [D4 G#4]e' ze zq |
+p: mp | ze C#5e' E5e' F#5q' E5e' C#5q' | ( D5e C#5e ) B4q' A4e' ze zq | p zq ( B4e D5e ) zq ( C#5e E#4e ) | pp ze ( F#5e A4q ) ze ( F#5e A4q ) | ze ( F5e A4q ) ze ( F5e B4q ) | ~[C#4 F#4 B4]h zh |
+f: mp | zh zq ze F#5e' | Z | zh zq ze E5e' | zh zq ze G#4e' | p ze C#5e' E5e' ( F#5q. E5e C#5e_ | C#5e B4e A4q_ A4q ) zq | zh zq ( C#6s A5s ) F#5e' | Z | zh zq ( D6s C#6s ) A5e' | Z | zh ( F#5e E5e ) C#5e' ze | zq ( D5q. C#5e B4q ) | ( A4h. ) ze G#4e' |
+f: mf | ze C#5e' E5e' ( A5q. G#5e E5e_ | E5q. ) F#5e' ( E5e C#5e ) A4q' | ze B4e' D5e' ( F#5q. E5e D5e_ | D5q. ) E5e' ( D5e B4e ) G#4q' | ze F#5e' A5e' ( C#6q. B5e A5e_ | A5q. ) F5e' ( D5e B4e ) A4q' | ( C#5q. E5e ) ze ( E5s F#5s E5e ) C#5e' | ( B4q. D5e C#5e ) B4e' zq |
+f: p | Z | zh zq ze F#5e' | ( E5q. D5e B4q ) zq | Z | zh zq ze F5e' | ( A5q. F#5e E5q' ) zq |
+b: mp | F#2q' zq C#2q' zq | B1q' zq F#2q' zq | E2q' zq B1q' zq | C#2q' zq G#1q' E#1q' | p F#1q. C#2e' F#2q' zq | D2q. A1e' D2q' zq | mf ze C#2e' E2e' F#2q'> E2e' C#2q' | ( D2e C#2e ) B1q' A1q' zq | ze D2e' F#2e' A2q'> F#2e' D2q' | ( B1e D2e ) G#1q' C#2q' zq | mp F#2q' zq C#2q' zq | B1q' zq F#2q' zq | p E2q' zq zh |
+b: mp | A1q. E2e' A2q. E2e' | F#2q. C#2e' F#2q' ze C#2e' | B1q. F#2e' B2q. F#2e' | E2q. B1e' E1q' G#1q' | D2q. A2e' D3q. A2e' | D2q. A2e' F2q' ze D2e' | E2q. C#2e' F#2q. A#1e' | B1q. F#2e' E2q' E1q' |
+b: mp | F#1q. C#2e' F#2q. C#2e' | B1q. F#2e' B2q' ze F#2e' | G#1q. D2e' C#2q. G#1e' | p D2q. A2e' D3q' zq | D2q. A2e' F2q' zq | A1h zh |
+p2: p | F#3q' zq [F#3 A3]q' zq | zq [F#3 B3]q' zq F#3q' | G#3q' zq [G#3 B3]q' zq | zq [E#3 B3]q' zq G#3q' | Z | Z | Z | Z | Z | Z | F#3q' zq [F#3 A3]q' zq | zq [F#3 B3]q' zh | ~[E3 A3]h zh |
+p2: p | Z4 | Z4 | F#3q' zq [F#3 A3]q' zq | zq [F#3 B3]q' zq F#3q' | Z | Z | Z | ~[A2 E3]h zh |
+# heard: a stiff rainy tune is scrubbed by rolling brushes until palms come out, and afterwards the foot still dances

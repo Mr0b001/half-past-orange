@@ -1,0 +1,31 @@
+# idea: every phrase of the jig stops one bar too early, on tiptoe, because something tickles; the sneeze is the cadence, and it is refused for fifty seconds
+# plan: 0 upbeat alone, jig of the waiter; 10 the plates get heavy: the bass has the tune, the flute tickles; 20 E flat: a slow proud walk with the tower of plates; 29 the jig a semitone too high, flute on top; 39 it breaks into pieces; 47 only a held breath; 51 plates stand; 54.35 the sneeze, and somebody else finishes the tune
+# tune: a jump up to the tonic, a curl, a stop on one foot; then the same from a step higher
+key G major
+meter 6/8
+tempo 150
+start 0.5
+hit 20.0 = 17.4
+hit 54.35 = 46.1
+ped beat
+chords: | G | G | G | G | C | Am7 | G | Am7 D7 | Eb | G | G | Em | C | Am7 | G/B | D7 | G G7 | Eb | Bb/D | Cm7 | Ab | Eb/G | Fm7 | Bb7 | Eb7 | Ab | Ab | Ab | Db | Bbm7 | Ab | Bbm7 Eb7 | E |
+chords: | Am7 | D7 | Bm7 | E7 | Am7 | D7 | N | N | N | N | D7 | D7 | G | G |
+p: mf | zq. zq D5e' | G5q' D5e' ( E5e D5e B4e ) | D5q. zq D5e' | G5q' A5e' ( B5e A5e G5e ) | E5q. zq E5e' | A5q' E5e' ( G5e E5e C5e ) | D5q' B4e' G4q' B4e' | C5q' E5e' ( D5e A4e F#4e ) | [G4 Bb4]q'> ze zq. |
+p: p | zq. zq [D4 G4]e' | zq [D4 G4]e' zq. | zq. [E4 G4]q' ze | Z | zq. zq [E4 G4]e' | zq [D4 G4]e' zq [D4 G4]e' | zq. ( C5e A4e F#4e ) | G4q' ze zq D5e' |
+p: mf | ( Eb5q. G5q Bb5e ) | ( Bb5q F5e D5q. ) | ( Eb5q. G5q F5e ) | ( Eb5q C5e Ab4q. ) | ( Bb4q. Eb5q G5e ) | ( Ab5q G5e F5q. ) | ( D5q. F5q Ab5e ) | ( G5q. Db5q' ) Eb5e' |
+p: f | Ab5q' Eb5e' ( F5e Eb5e C5e ) | Eb5q. zq Eb5e' | Ab5q' Bb5e' ( C6e Bb5e Ab5e ) | F5q. zq F5e' | Bb5q' F5e' ( Ab5e F5e Db5e ) | Eb5q' C5e' Ab4q' C5e' | Db5q' F5e' ( Eb5e Bb4e G4e ) | [E4 G#4 B4]q'> ze zq E5e' |
+p: mp | A5q' E5e' zq. | zq. zq D5e' | F#5q' D5e' zq. | zq. zq D5e' | p E5q' C5e' zq. | F#4q' ze zq. | pp [G4 A4]q' ze zq. | zq. [G4 A4]q' ze | Z | [G4 A4]q' ze zq. | mp zq. D5q' ze | D5q' ze zq. | f [B4 D5 G5]q'> ze zq D4e' | mf G4q' ze zq. |
+p2: p | Z | zq. [G3 B3]q' ze | zq [G3 B3]e' zq. | zq. [G3 B3]q' ze | zq [G3 C4]e' zq. | zq. [G3 C4]q' ze | zq [G3 B3]e' zq. | zq [G3 C4]e' zq [F#3 C4]e' | Z9 |
+p2: p | Eb3q Bb3e G3q. | D3q Bb3e F3q. | C3q Bb3e zq. | Ab2q Eb3e C4q. | G2q Eb3e Bb3q. | F3q C4e Ab3q. | Bb2q F3e zq. | [Eb3 Bb3]q. zq. |
+p2: p | zq. [Ab3 C4]q' ze | zq [Ab3 C4]e' zq. | Z | zq [Ab3 Db4]e' zq. | zq. [Ab3 Db4]q' ze | zq [Ab3 C4]e' zq. | zq [Ab3 Db4]e' zq [G3 Db4]e' | Z |
+p2: p | zq [G3 C4]e' zq. | Z | zq [F#3 A3]e' zq. | Z | zq [G3 C4]e' zq. | Z6 | Z | f [G2 D3 G3]q'> ze zq. | Z |
+b: mf | Z | G2q' ze D2q' ze | G2q' ze zq. | G2q' ze B2q' ze | C3q' ze G2q' ze | A2q' ze E2q' ze | G2q' ze D2q' ze | A2q' ze D2q' ze | Eb2q'> ze zq D2e' |
+b: f | G2q' D2e' E2q' D2e' | B1q. zq D2e' | G2q' A2e' ( B2e A2e G2e ) | E2q. zq E2e' | A2q' E2e' ( G2e E2e C2e ) | D2q' B1e' G1q' B1e' | D2q' ze D2q' D2e' | mf G1q' ze G2q' F2e' |
+b: mp | Eb2q. zq Bb1e | D2q. zq F2e | C2q. zq G2e | Ab1q. zq C2e | G2q. zq Eb2e | F2q. zq C2e | Bb1q. zq F2e | Eb2q' ze Eb2q' G2e' |
+b: mp | Ab2q' ze Eb2q' ze | Ab2q' ze zq. | Ab2q' ze C3q' ze | Db3q' ze Ab2q' ze | Bb2q' ze F2q' ze | Ab2q' ze Eb2q' ze | Bb2q' ze Eb2q' ze | E2q'> ze zq. |
+b: p | A2q' ze zq. | D2q' ze zq. | B1q' ze zq. | E2q' ze zq. | A1q' ze zq. | D2q' ze zq. | Z4 | p D2q' ze zq. | D2q' ze D2q' ze | f G1q'> ze zq. | zq G1e'> zq. |
+# the feather
+f: p | Z4 | Z3 | Z | zq. ( Bb5s A5s Bb5e ) ze | Z | zq. ( D6s C6s D6e ) ze | Z | zq. ( E6s D#6s E6e ) ze | Z | Z | ( A5q. C6q. ) | B5q' ze zq. |
+f: p | zq. zq ( Eb6e | D6q. ) zq. | zq. zq ( Bb5e | C6q. ) zq. | Z2 | zq. ( Ab5e Bb5e C6e ) | ( Db6q. Bb5q. ) |
+f: p | C6q. ( Ab5q G5e ) | ( Ab5e Bb5e C6e ) Eb6q' ze | C6q. ( Ab5q Eb5e ) | ( F5e Ab5e Bb5e ) Db6q' ze | Db6q. ( Ab5q F5e ) | ( Ab5q. C6q. ) | ( Bb5q. G5q. ) | zq. ( B5s A#5s B5e ) ze |
+f: mp | zq. ( C6s B5s C6e ) ze | ( C6q. A5q. ) | zq. ( D6s C#6s D6e ) ze | ( D6q. B5q. ) | zq. ( E6s D#6s E6e ) ze | ( C6h. | pp A5h._ | A5h._ | A5h. ) | Z | cresc ( C5q. E5q. | F#5q. A5q C6e ) | ff D6q'> ze zq. | Z |

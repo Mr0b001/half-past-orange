@@ -1,0 +1,15 @@
+# idea: while the shutter is open nothing is forgotten: the dots of the barcarolle, dry and single, run together into one river, and the cello, who had only three notes, finds that they were a melody
+# plan: 0 dots: the tune short and dry in the piano, cello hums its three notes; 10.8 shutter: pedal, rolling left hand, cello sings; 27 the moth, piano above in A flat minor; 42 closed: dots again, dark; 50 the picture: one long line, F major
+# tune: rocking long–short up a broken chord, a held neighbour, and the same stairs down another way
+key E minor
+meter 6/8
+tempo 96
+start 0.5
+transpose 1
+hit 42.3 = 23.1
+chords: | Em | Em | Am | B7 | Em | C B7 | Em | D/F# | G | Am | C | D7 | G | B7/D# | Em | Gm | Gm | Eb | Eb | Cm | Am7b5 | B7 | Em | Em | Am | F#m7b5 B7 | C | Am6 | E | E |
+s: mp | zq. ( B3q. | C4q. B3q. ) | zh. | zq. ( B3q. | C4q. B3q. ) | ( A3q. F#3q. ) | mf ( E3q G3e B3q E4e | D4q. A3q. ) | ( G3q B3e D4q G4e | F#4q E4e C4q. ) | ( E4q. G4q F#4e | A3q B3e C4q F#4e ) | ( B3q D4e G4q. | F#4q D#4e B3q. ) | ( G4q F#4e E4q. ) | p ( D4h._ | D4q. Bb3q. ) | ( G3q Bb3e Eb4q. | D4q. C4q. ) | ( Eb4q. G4q F4e | Eb4q. C4q. ) | ( B3h. | pp B3q. ) zq. | zq. ( B3q. | C4q. B3q. ) | ( A3q. B3q. ) | mp ( E3q G3e C4q E4e | F#4q E4e C4q. ) | ( B3h._ | B3h. ) |
+p: p | E4q' G4e' B4q' E5e' | D5q' B4e' G4q' ze | A4q' C5e' E5q' A5e' | G5q' F#5e' D#5q' ze | B4q' E5e' G5q' E5e' | F#5q' E5e' D#5q' ze | ze ( G4e B4e E5q. ) | ze ( F#4e A4e D5q. ) | ze ( G4e B4e D5q. ) | ze ( A4e C5e E5q. ) | ze ( G4e C5e E5q G5e ) | ( F#5q E5e C5q. ) | ze ( G4e B4e D5q. ) | ze ( A4e B4e D#5q F#5e ) | ( G5q. zq. ) |
+p: mf | ( G4q Bb4e D5q G5e | F5q D5e Bb4q. ) | ( G5q Bb5e Eb6q D6e | C6q Bb5e G5q. ) | ( C5q Eb5e G5q C6e | Bb5q A5e Eb5q. ) | dim ( D#5q F#5e A5q. ) | mp E4q' G4e' B4q' E5e' | D5q' B4e' G4q' ze | A4q' C5e' E5q' ze | ( C5q A4e ) D#4q' ze | ( G4q C5e E5q G5e | A5q G5e E5q. ) | ( G#5q F#5e E5q. ) | pp ~[G#4 B4 E5]h. |
+p2: p | E2q' ze B2q' ze | E2q' ze B2q' ze | A2q' ze E3q' ze | B2q' ze F#2q' ze | E2q' ze B2q' ze | C3q' ze B2q' ze | E2e B2e G3e B3q. | F#2e D3e A3e D3q. | G2e D3e B3e D3q. | A2e E3e C4e E3q. | C2e G2e E3e G3q. | D2e A2e F#3e C4q. | G2e D3e B3e D3q. | D#2e B2e A3e B2q. | E2e B2e G3e B3e G3e B2e |
+p2: pp | G1e D2e Bb2e D3q D2e | G1q. D2e Bb2e D3e | Eb2e Bb2e G3e Bb3q. | Eb2q. Bb2e G3e Bb2e | C2e G2e Eb3e G3q. | A1e Eb2e C3e G3q. | B1e F#2e D#3e A3q. | E2q' ze B2q' ze | E2q' ze B2q' ze | A2q' ze E3q' ze | F#2q' ze B2q' ze | C2e G2e E3e G3q. | A1e E2e C3e F#3q. | E2e B2e G#3e B3q. | [E2 B2]h. |

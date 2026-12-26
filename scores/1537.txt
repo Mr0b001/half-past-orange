@@ -1,0 +1,25 @@
+# idea: the line between rain and sun goes through the middle of the tune: it sets off in the minor under drops, and its long last note stands in the major, where nothing falls
+# plan: 0 flute, slowly to and fro, C minor wet, C major dry; the plucked bass, a dog, moves only on the dry side; 22.8 the umbrella: the piano sings, F minor and D flat wet, A and E dry, E minor and G seven; 39.2 the dog has the tune; 49.7 all of them; 52 one more wet step, 55 dry
+# tune: a fourth up and a turn that leans, then one long bright note with nothing under it
+key C major
+meter 4/4
+tempo 86
+start 0.5
+hit 22.8 = 9.1
+hit 39.2 = 15.1
+hit 49.7 = 19.1
+ped half
+chords: | Cm | C | Fm | G | Cm | C | Fm | G7 | Fm | Db | A | E | Em | G7 | C | F | F | G7 | C | Cm | C |
+f: mf | ( G4q. C5e Eb5q D5e C5e | E5h. ) zq | ( Ab4q. C5e F5q Eb5e C5e | D5h. ) zq | ( G4q. C5e Eb5q F5e Eb5e | G5h E5q' ) zq | ( F5q. Eb5e C5q Ab4q | G4q. A4e B4q D5q' ) |
+f: p | Z2 | Z | zh ( B5q. G#5e | E5q' ) zh. | zh ( D5e F5e B5q' ) |
+f: mp | Z | zh ( C6e A5e F5q' ) | zh zq ( A5e C6e | B5q. G5e D5q' ) zq | mf ( G4q. C5e E5q D5e C5e ) | p ( G4q. C5e Eb5q D5e C5e | E5h. ) zq |
+p: pp | ze C6e' zq ze G5e' zs Ab5s' ze | zq [E4 G4]q' zh | ze Ab5e' ze C6e' zq zs C6s' Ab5e' | zq [D4 G4]q' zh | zs C6s' G5e' zq ze Eb6e' C6e' ze | zq [E4 G4]q' zh | ze C6e' zq zs Ab5s' C6e' zq | zq [D4 F4]q' zq [D4 F4]q' |
+p: mf | ( C5q. F5e Ab5q G5e F5e | F5q. Eb5e C5q' ) zs Ab5s' Db6e' | ( C#5q. E5e A5q G#5e F#5e | G#5h ) zh | ( B4q. E5e G5q F#5e E5e | F5q. D5e B4q' ) zq |
+p: p | ze [E4 G4]e' zq ze [E4 G4]e' zq | ze [F4 A4]e' zh. | ze [F4 A4]e' zq ze [F4 C5]e' zq | ze [F4 B4]e' ze [F4 B4]e' zh | mf ze [E4 G4]e' zq ze [E4 G4]e' zq | pp ze C6e' zq ze G5e' zs Eb6s' ze | ~[G4 C5]w |
+p2: p | C2q' zh G2q' | C2q' zh. | F2q' zh C3q' | G1q' zh. | C2q' zh G2q' | C2q' zh. | F2q' zq Ab2q' zq | G1q' zq G2q' zq |
+p2: p | F2e C3e Ab3q' ze C3e F2q' | Db2e Ab2e F3q' ze Ab2e zq | A1q E3q' zh | E2q B2q' zh | E2e B2e G3q' ze B2e E2q' | G1q D3q' zq zs F3s' D3e' |
+p2: p | C2q' zh. | F2q' zh. | F2q' zh. | G2q' zh. | C2q' zq G2q' zq | C2q' zh. | [C2 G2]h. zq |
+b: mf | Z | zq C2e' G2e' E2q' zq | Z | zq G2e' D3e' B2e' G2e' zq | Z | zq C3e' G2e' E2e' G2e' C2q' | Z | zq G2e' B2e' zq G1q' |
+b: p | Z2 | zq A2e' E2e' C#2q' zq | zq E2e' B2e' G#2q' zq | Z | zh zq E2e' F2e' |
+b: f | G2q. C3e E3q' D3e' C3e' | A2q' zq ( F2e G2e ) A2q' | A2q. C3e F3q' E3e' C3e' | D3q' B2e' G2e' D2q' G2q' | G2q. C3e E3q' D3e' C3e' | Z | p ze G2e' C2q' zh |
+# heard: a tune walks out of the drops into the light and back again, and a dog who has understood it stays on the bright side

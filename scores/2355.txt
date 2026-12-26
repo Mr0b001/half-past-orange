@@ -1,0 +1,25 @@
+# idea: the town dances its last minuet the right way up; the owl turns her head and dances it upside down, and for her that is a beginning
+# plan: 0 upbeat; 2 flute minuet with a stamp on two, bass and piano; 13.4 the mouse says good morning, much too fast; 16 piano has the second strain, A flat; 27.7 the mouse again; 30.6 flute: the tune turned over, every rise a fall; 49 wings: D flat, wide, a chord that stays
+# tune: a step, a long leap, a stamp on the wrong foot; two bars ask, two bars answer
+key F minor
+meter 3/4
+tempo 126
+start 0.5
+hit 13.4 = 10.1
+hit 27.7 = 20.1
+hit 49.0 = 35.1
+ped beat
+chords: | C7 | Fm | Fm | Gm7b5 | C7 | Fm | Db | Fm/C Fm/C C7 | Fm | C7 | C7 | Ab | Ab | Db | Eb7 | Ab/C | Bbm7 | Eb7 | Ab | C7 | C7 | Fm | Fm | C7 | C7 | Fm | Fm7 | C7 | Fm | Dbm | Dbm | Ab/Eb | Bbm7b5 | C7 | Dbmaj7 | Dbmaj7 | Bbm6 | C7sus4 | C7sus4 |
+f: mf | zh C5q' | C5q' F5q. G5e | ( Ab5e G5e ) F5q'> zq | Db5q' Bb5q. Ab5e | ( G5e F5e ) E5q'> zq | C5q' Ab5q. G5e | F5q. Ab5e Db5q | ( C5q. F5e G4q ) | F4h zq | Z2 |
+f: p | zq ( Eb5q Ab5q | Eb5h ) zq | zq ( F5q Ab5q | G5h ) zq | zq ( Ab5q Eb5q | F5h Db5q ) | ( G5h Bb5q | Ab5q' ) zh | Z2 |
+f: mf | F5q' C5q. Bb4e | ( Ab4e Bb4e ) C5q'> zq | E5q' G4q. Ab4e | ( Bb4e C5e ) Db5q'> zq | F5q' Ab4q. Bb4e | C5q. Db5e Eb5q | ( E5q F5e G5e Bb5q ) | Ab5h zq |
+f: mp | zq ( Ab4e Db5e Fb5q | Eb5e Fb5e Ab5h ) | ( C6q Ab5q Eb5q | Db5q E5q G5q | cresc Bb5h. ) | f ( Ab5h F5e Ab5e | C6h. ) | dim ( Bb5q G5q Db5q | F5h. ) | Z |
+v: mf | Z9 | ze G5s' F5s' E5s' F5s' G5e' Bb5q' | C6e' G5e' E5q' zq | Z8 | ze G5s' F5s' E5s' F5s' G5e' C6q' | Bb5e' G5e' C5q' zq | Z8 | p zh Ab4q' | zq Ab4e' Fb5e' zq | zh Ab4q' | zq G4e' E5e' zq | zq zq C5q' | Z4 | mp ze G5s' F5s' C5q' zq |
+b: mp | Z | F2q zq C2q | F2q' Ab2q' zq | Bb2q zq Db2q | C2q' G2q' zq | F2q zq C2q | Db2q F2q Ab2q | C3q zq C2q | F2q' C2q' F1q' | C2q' zh | C2q' zq Bb1q' |
+b: p | Ab1q zq Eb2q | Ab2q zq C2q | Db2q zq Ab2q | Eb2q zq G2q | C2q zq Ab1q | Bb1q Db2q F2q | Eb2q zq Bb1q | Ab1q C2q Eb2q | C2q' zh | C2q' zq E2q' |
+b: mp | F2q zq Ab2q | F2q' C2q' zq | C2q zq E2q | G2q' C2q' zq | F2q zq C2q | Ab2q Eb2q C2q | C2q zq Bb1q | F1q' C2q' F2q' | Db2h. | Db2h Ab1q | Eb2h. | Bb1h Db2q | C2q E2q G2q |
+b: mf | Db2h. | Db2h Ab1q | G1h. | C2h. | p C2q' zh |
+p: p | Z | zq [Ab3 C4]q' [Ab3 C4]q' | zq [Ab3 C4]q'> zq | zq [Bb3 Db4]q' [Bb3 Db4]q' | zq [Bb3 E4]q'> zq | zq [Ab3 C4]q' [Ab3 C4]q' | [Ab3 Db4]q' zq [Ab3 F4]q' | zq [Ab3 C4]q' [G3 Bb3]q' | zq [Ab3 C4]q' zq | [Bb3 E4]q' zh | [Bb3 E4]q' zq mf Eb4q' |
+p: mf | Eb4q' Ab4q. Bb4e | ( C5e Bb4e ) Ab4q'> zq | F4q' Db5q. C5e | ( Bb4e Ab4e ) G4q'> zq | Eb4q' C5q. Bb4e | Ab4q. F4e Db4q | ( Eb4q F4e G4e Bb4q ) | Ab4q' C4q' zq | p [Bb3 E4]q' zh | [Bb3 E4]q' zh |
+p: p | zq [Ab3 C4]q' [Ab3 C4]q' | zq [Ab3 F4]q'> zq | zq [G3 Bb3]q' [G3 Bb3]q' | zq [G3 E4]q'> zq | zq [Ab3 C4]q' [Ab3 C4]q' | [Ab3 Eb4]q' zq [Ab3 Eb4]q' | zq [Bb3 E4]q' [Bb3 E4]q' | zq [Ab3 C4]q' zq | [Ab3 Db4 Fb4]q' zh | zq [Ab3 Fb4]q' zq | [Ab3 C4]q' zh | zq [Ab3 E4]q' zq | [Bb3 E4]q' zq [Bb3 E4]q' |
+p: mp | ( Db4e F4e Ab4e C5e F5q ) | ze ( F4e Ab4e C5e Ab5q ) | ze ( Db4e G4e Bb4e Db5q ) | ~[C4 F4 Bb4]h. | Z |

@@ -1,0 +1,20 @@
+# idea: two wheels and a hundred cobbles make a samba; carried in his arms like a child the suitcase turns out to be a lullaby
+# plan: 0 samba at once: kalimba, bass, piano, the tune never lands on one; every four bars another window complains (piano, wrong chord); 21.1 stop; heads look; 27.6 he lifts it: E flat, the same tune at half speed in the piano over wide waves, the kalimba only breathes; 46.4 smooth asphalt: samba on tiptoe, bass and kalimba; one forgotten cobble at the very end
+# tune: three knocks off the beat and a jump, then a tumble down that hangs over the bar line
+key G major
+meter 4/4
+tempo 126
+start 0.4
+transpose 1
+hit 21.1 = 12.1
+hit 27.6 = 15.3
+hit 46.4 = 25.3
+chords: | G6 | G6 | Am7 | D7 | G6 | E7 | Am7 | D7 | Bm7 | Bb7 | Am7 D7 | N | N | N | N Eb | Ab/Eb | Eb | Cm7 | Fm7 | Bb7 | Gm7 | Cb | Fm7 | Bb7 | D7 G6 | G6 | Am7 | D7 | G6 | G6 |
+k: f | ze G4e' G4e' B4e' ze D5e B4q' | ze A4e' ze G4e E4q' zq | ze A4e' A4e' C5e' ze E5e C5q' | ze B4e' ze A4e F#4q' zq | ze G4e' G4e' B4e' ze D5e B4q' | ze D5e' ze B4e G#4q' zq | ze A4e' A4e' C5e' ze E5e C5q' | ze D5e' ze C5e A4q' zq | ze D5e' D5e' F#5e' ze D5e B4q' | ze D5e' ze Bb4e F4q' zq | ze C5e' ze A4e F#4e' D4e' F#4q' |
+k: p | G4q'> zq zh | zh zq D4e' D4e' | zh. ze G4e' | zq G4q' zh | zh. Eb5q | Z | zh. Bb4q | Z | zh. D5q | Z | zh. Eb5q | Z | zh ( D5e C5e Ab4q ) | zh pp ze G4e' G4e' B4e' | ze D5e B4q' ze A4e' ze G4e | E4q' zq ze A4e' A4e' C5e' | ze E5e C5q' ze B4e' ze A4e | mp F#4q' zq ze G4e' G4e' B4e' | ze D5e' G4q'> zh |
+p: p | zq [D4 E4]e' ze zq. [D4 E4]e' | zq [D4 E4]e' ze zh | zq [E4 G4]e' ze zq. [E4 G4]e' | mp zh zq [Eb4 G4 C5]q'> | p zq [D4 E4]e' ze zq. [D4 E4]e' | zq [D4 G#4]e' ze zh | zq [E4 G4]e' ze zq. [E4 G4]e' | mp zh zq [Eb4 G4 C5]q'> | p zq [D4 A4]e' ze zq. [D4 A4]e' | zq [D4 Ab4]e' ze zh | zq [E4 G4]e' ze zq [C4 F#4]q' |
+p: mf | [D4 G4 B4]q'> zq zh | p zq [E4 F4]q' zh | zh ze [F#4 G4]e' zq | zh mp ( G4q G4e Bb4e_ | Bb4q Eb5q C5h_ | C5q Bb4q G4h ) | ( Bb4q Bb4e Eb5e_ Eb5q G5q | F5q. Eb5e C5h ) | ( D5q D5e F5e_ F5q Ab5q | G5q. F5e D5h ) | ( Eb5q Eb5e Gb5e_ Gb5q Eb5q | dim C5q. Ab4e F4q Ab4q | Bb4h ) [Ab3 D4]h | [C4 F#4]q zq zh |
+p: pp | zq [D4 E4]e' ze zq. [D4 E4]e' | zq [E4 G4]e' ze zq. [E4 G4]e' | zq [C4 F#4]e' ze zh | zq [D4 E4]e' ze zq. [D4 E4]e' | zh mf [G3 B3 E4]q'> zq |
+p2: p | Z11 | Z3 | zh Eb2e Bb2e G3e Bb3e | Eb2e C3e Ab3e C4e Ab3h | Eb2e Bb2e G3e Bb3e G3h | C2e G2e Eb3e Bb3e Eb3h | F2e C3e Ab3e C4e Ab3h | Bb1e F2e D3e Ab3e D3h | G2e D3e Bb3e D4e Bb3h | Cb2e Gb2e Eb3e Gb3e Eb3h | F2e C3e Ab3e C4e Ab3h | Bb1e F2e D3e F3e zh | Z6 |
+b: mp | G2q. D2e_ D2q D2e' D2e' | G2q. D2e_ D2q E2e' G2e' | A2q. E2e_ E2q E2e' A2e' | D2q. A2e_ A2q C2q' | G2q. D2e_ D2q D2e' D2e' | E2q. B1e_ B1q G#1q' | A1q. E2e_ E2q E2e' A2e' | D2q. A2e_ A2q C2q' | B1q. F#2e_ F#2q F#2e' B1e' | Bb1q. F2e_ F2q F2e' Bb1e' | A1q. E2e D2e' D2e' D2q' |
+b: p | G1q'> zq zh | Z | zq zq G1e' G1e' zq | zq zq Eb2h | Z8 | Z | zq zq G2q. D2e_ | D2q D2e' D2e' G2q. D2e_ | D2q E2e' G2e' A2q. E2e_ | E2q E2e' A2e' D2q. A2e_ | A2q C2q' mp G2q. D2e_ | D2q G1q'> zh |

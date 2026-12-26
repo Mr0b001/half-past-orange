@@ -1,0 +1,26 @@
+# idea: a counting tune that always lacks its last note; the cat has had it all along, gives it back, and takes it again
+# plan: 0–18 kalimba counts, a coin at 4.5, 9.3, 13.9, 18.5, one chord higher each time, the last note missing; 20 fingers tap; 30 the paw: the bass creeps in semitones, kalimba asks, piano answers slyly, A major; 41 the missing F in F major; 46 theft, stop; then offended C7
+# tune: upbeat C, short-long steps up through the chord to a held note; the climb stops on E, waiting for F
+key F minor
+meter 2/4
+tempo 78
+start 0.2
+hit 4.5 = 4.1
+hit 18.5 = 13.1
+hit 46.0 = 31.1
+chords: | Fm | Fm | C7/E | Fm | Fm | Dbmaj7 | Bbm | Bbm | Eb7 | Ab | Ab | C7 | Fm | Fm | Fm | Db7 | Db7 | Fm/C | C7 | Fm |
+chords: | A7 | F7 | E7 | A | Dm | C7sus4 | C7 | F | F/A | Bbm C7 | N | Db | Bbm6 | Fm/C | C7 | C7 | C7 |
+k: mf | zq ze C4e | F4e. G4s Ab4e C5e | Bb4q ze C4e | Ab4q ze C4e | F4e. G4s Ab4e Db5e | C5q ze Db4e | Bb4q ze Db4e | F4e. G4s Bb4e Db5e | Eb5q ze Eb4e | C5q ze Eb4e |
+k: mf | Ab4e. Bb4s C5e Eb5e | E5q zq | C5q zq | Z2 | p zq ze F4e | Ab4e. Bb4s Cb5q | Z | zq mp ze C4e | F4e. G4s Ab4q |
+k: p | mp zq ze E4e | A4e. G4s F4e' ze | zq ze E4e | A4e. B4s C#5e' C#4e | mp F4e. G4s A4e D5e | F4q G4e. Bb4s | Bb4e. C5s D5e E5e | f F5q> zq | mf A4e. G4s F4e C5e | Db5q C5e. E5s | Z2 | p Db4e. Eb4s F4e Bb4e | C5q zq | Z | F4e. G4s Ab4e Bb4e | C5q zq |
+# coins
+p2: p | Z3 | C6q zq | Z2 | Db6q zq | Z2 | Eb6q zq | Z2 | C6q zq | Z14 | p F6q zq | Z9 |
+b: mp | F2q zq | F2e. C3s F2e C2e | E2q zq | F2e. C3s F2q | Z | Db2e. Ab2s F2e Ab2e | Bb1q zq | Bb1e. F2s Bb2e F2e | G2q zq | Ab1e. Eb2s Ab2q | Z | C2q zq | F2q zq |
+b: pp | Z2 | Db2e. Ab2s Db2q | Z | C2e. Ab2s C2q | C2q zq | F2q zq | mp A2e' G#2e' G2e' F#2e' | F2q' zq | E2e' F2e' F#2e' G#2e' | A2q' zq | D2e. A2s D2q | mp C2q zq | C2e. G2s C2e E2e | F2q zq |
+b: mp | A1e. C3s A2e F2e | Bb1q C2q | Z | p Db2e. Ab2s Db2q | G1q zq | C2e. Ab2s C2q | Z | C2q zq | Z |
+p: p | Z | zq [Ab3 C4]e' ze | ze [G3 C4]e' zq | ze [Ab3 C4]e' zq | Z | ze [F3 Ab3]e' zq | ze [F3 Db4]e' [F3 Db4]e' ze | Z | ze [G3 Db4]e' zq | ze [Ab3 C4]e' [Ab3 C4]e' ze | Z | ze [Bb3 E4 G4]q. | ze [Ab3 C4 F4]q. |
+# four fingers on the counter
+p: p | zq C5s' Bb4s' Ab4s' F4s' | Z | ze C5s' Bb4s' Ab4s' F4s' ze | zq Cb5s' Bb4s' Ab4s' F4s' | ze C5s' Bb4s' Ab4s' F4s' ze | [Bb3 E4 G4]q zq | Z |
+p: p | ze [C#4 G4]e' zq | zq ze ( A4s F4s ) | D5s' C5s' B4s' G#4s' zq | ze [C#4 E4]e' zq | pp ze [A3 D4]e' zq | ze [Bb3 F4]e' zq | [Bb3 E4]h | mp ~[A3 C4 F4]h | ze [C4 F4]e' [C4 F4]e' ze | [Bb3 F4]q' [Bb3 E4]q' | Z | p ze [F3 Ab3]e' zq | [G3 Db4]h | ze [Ab3 C4]e' zq | [Bb3 E4]q' zq | Z | ze pp [E4 Bb4]q. |
+# the suspect
+v: mp | Z14 | mf C5e' Db5e' C5e' E5e' | Z4 | ze C5e' Db5e' ze | Z4 | Z6 | f F5s'> E5s' Db5s' C5s' Ab4e' ze | Z3 | mp C5e' Db5e' C5e' E5e' | Z2 |

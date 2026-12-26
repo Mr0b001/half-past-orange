@@ -1,0 +1,17 @@
+# idea: the river never stops; only when the boat stands exactly in the pupil does the eye hold still
+# plan: 0–2 upbeat of the flute; 2 long flute line over a running river with a wandering gap, bass climbs; 27 the train has gone, water alone; 40 the boat in the eye: one held A, drops mirrored above and below; 48 the river moves again; 54 unison D
+# tune: two quick steps into a long note, a leap over it, a sinking answer
+key D minor
+meter 4/4
+tempo 116
+start 0.4
+hit 40.5 = 20.1
+hit 48.0 = 24.1
+chords: | N | Dm | Dm/F | Gm | G#dim7 | Dm/A | A7 | Dm | F | Gm/Bb | A7/C# | Dm | F/A | Bb | Bb | F/C | Bb/D | Gm | A7 | Dm | Bbmaj7 | F/C | Dm/A A7 | Dm | Gm6 A7 | A7 | Dm |
+f: mf | zh zq ( A4e C#5e | D5h. ) ( E5e F5e ) | ( A5h G5q F5q ) | ( G5q. F5e D5h ) | ( F5h. D5q ) | ( F5q. E5e A5h ) | C#5h zq ( A4e C#5e | D5h. ) ( F5e A5e ) | ( C6h A5q F5q ) | ( Bb5q. A5e G5h ) | ( E5h. G5q ) | ( F5q. E5e D5q F5q ) | dim A5h. zq |
+f: f | Z2 | zh ( C5e F5e A5e C6e | D6h. C6q ) | ( Bb5q. A5e F5q G5q ) | dim E5h. zq | pp A5w_ | A5w_ | ( A5h G5h ) | ( F5h E5h ) | mf ( D5h. ) ( E5e F5e ) | ( Bb5q A5e G5e E5q C#5q ) | dim ( E5h. C#5q ) | p D5w |
+p: p | Z | D4e A4e F4e A4e D4e A4e ze A4e | D4e A4e F4e A4e D4e ze F4e A4e | D4e G4e Bb4e G4e ze G4e D4e G4e | D4e G#4e ze B4e F4e B4e D4e G#4e | F4e A4e ze A4e D4e A4e F4e ze | ze C#4e E4e G4e A4e G4e E4e ze |
+p: p | F4s D4s F4s A4s D5e A4e ze A4e F4e A4e | F4s C4s F4s A4s C5e A4e F4e ze A4e C5e | D4e G4e Bb4e ze D4e G4e Bb4e D5e | G4e E4e ze A4e C#5e A4e G4e E4e | F4e A4e D5e A4e ze A4e F4e A4e | ze C4e F4e A4e C5e A4e F4e C4e |
+p: mp | F4s D4s F4s Bb4s D5e F5e ze D5e Bb4e F4e | D4s F4s Bb4s D5s F5s D5s Bb4s F4s D4e F4e zq | p C4e F4e A4e ze zh | F4e Bb4e D5e Bb4e F4e ze D4e F4e | G4e Bb4e D5e ze Bb4e G4e D4e ze | C#4e E4e G4e A4e C#5e ze zq |
+p: pp | zq D6q zh | zh D5q zq | zq C6h zq | zh zq C#5q | p D4e A4e F4e A4e ze A4e F4e A4e | D4e G4e Bb4e G4e C#4e G4e A4e ze | C#4e E4e G4e A4e ze G4e E4e ze | [D3 D4]w |
+p2: p | Z | D3h A2h | F2h A2h | G2h D3h | G#2h zh | A2h D3h | A2h zq G2q | F2h D3h | F2h A2h | Bb2h G2h | C#3h A2h | D3h A2h | A2h F3h | Bb2h F3h | Bb2h zh | C3h A3h | D3h Bb2h | G2h D3h | A2h zh | pp zh D2q zq | zq Bb1q zh | zh C2h | zq A1q zh | p D3h A2h | G2h A2h | A2h E3h | D2w |

@@ -1,0 +1,29 @@
+# idea: every phrase of the salon piece is one bar too long, and that bar belongs to the sweet; after the pinch the wrapper has learned the rhythm and the phrase is right at last
+# plan: 0 flute, a prim schottische, stride piano; 8 and 16 the wrapper (pizzicato) in the seventh bar; 17.5 piano tune in F minor, flute answers; 26 E major, noble, slow flute, while the wrapper gets longer and longer; 37.1 pinch, silence; 39.5 the dance again, wrapper in time; the last three notes are the sweet
+# tune: a dotted nod on one note and two dry steps up; then a long high note that sits down on the weak beat
+key Ab major
+meter 2/4
+tempo 98
+start 0.5
+hit 37.1 = 31.1
+ped beat
+chords: | Ab | Db | Eb7 | Ab | Fm | Bb7 | Eb7 | Ab | Ab7/C | Db | Dbm6 | Ab/Eb | Eb7 | Ab | Fm | C7/E | Fm/Eb | Bb7/D | Db | G7 | C7 | E | E | B7/D# | B7/D# | E | C#m | A | Am6 | Eb7 | N | N |
+chords: | Ab | Db | Eb7 | Ab | Fm | Bb7 | Eb7 | E | Db | Ab/Eb | Eb7 | Ab | Ab |
+f: mf | ( C5e. Db5s ) C5e' Eb5e' | ( Ab5q F5e ) Db5e' | ( Bb4e. C5s ) Bb4e' Db5e' | ( Eb5q C5e ) Ab4e' | ( C5e. Eb5s ) Ab5e' C6e' | ( D5e. F5s ) Bb5q' | Z |
+f: mf | ( C5e. Db5s ) C5e' Eb5e' | ( Ab5q Gb5e ) Eb5e' | ( F5e. Gb5s ) F5e' Ab5e' | ( B5q Ab5e ) E5e' | ( Eb5e. F5s ) Eb5e' C6e' | ( Bb5e G5e ) Db5q' | Ab4q' zq |
+f: mp | Z | zq ( G5e E5e ) | C5q' zq | zq ( F5e. D5s ) | Bb4q' zq | ( B4q D5e F5e ) | E5q' zq |
+f: mf | ( G#5q. F#5e | E5q B4q ) | ( F#5q. E5e | D#5h ) | ( E5e. F#5s G#5q | C#6q. B5e ) | ( C#6q A5q ) | cresc ( F#5q. E5e ) | f G5q'> zq | Z | Z |
+f: mf | ( C5e. Db5s ) C5e' Eb5e' | ( Ab5q F5e ) Db5e' | ( Bb4e. C5s ) Bb4e' Db5e' | ( Eb5q C5e ) Ab4e' | ( C5e. Eb5s ) Ab5e' C6e' | ( D5e. F5s ) Bb5q' | ( Bb5e. G5s ) Eb5q' | mp ( B5e. C#6s ) B5e' G#5e' | ( Ab5q F5e ) Db5e' | mf ( Eb5e. F5s ) Eb5e' C6e' | ( Bb5e G5e ) Db5e' Bb4e' | Ab4q' zq | Z |
+v: mp | Z4 | Z | zq zs G5s' ze | Bb5s' G5s' zs C6s' zs Eb5s' ze | Z4 | Z | zq zs Bb5s' G5s' zs | C6s' Ab5s' zs Eb6s' zs Ab5s' ze |
+v: p | Z4 | Z | zq zs B5s' G5s' zs | E5s' G5s' zs Bb5s' ze C6e' | Z | zq ze G#5s' B5s' | Z | zs D#6s' ze A5s' F#5s' ze |
+v: mp | zq zs E6s' B5s' zs | ze C#6s' E6s' zs G#5s' ze | A5s' C#6s' zs E6s' ze A5s' zs | cresc F#5s' A5s' C6s' zs E6s' C6s' A5s' F#5s' | f G5q'> zq | Z | Z |
+v: mf | zq ze G5s' Ab5s' | Z | zq ze F5s' G5s' | zq C5s' Eb5s' ze | Z | zq zs D6s' Ab5s' zs | zq G5s' Bb5s' ze | Z | zq zs F5s' Ab5s' zs | Z | zq ze G5s' Bb5s' | zs Eb5s' C5s' Eb5s' Ab5e' ze | f Eb5s' C5s' Ab4e'> zq |
+p: p | ze [C4 Eb4]e' ze C4e' | ze [Db4 F4]e' zq | ze [Db4 G4]e' ze Db4e' | zq [C4 Eb4]e' ze | ze [C4 F4]e' ze C4e' | ze [D4 Ab4]e' zq | [Db4 G4]e' ze zq |
+p: p | ze [C4 Eb4]e' ze C4e' | zq [C4 Gb4]e' ze | ze F4e' ze Ab4e' | ze [Db4 Fb4]e' zq | ze C4e' zq | zq G4e' ze | [C4 Ab4]e' ze zq |
+p: mf | ( Ab4e. Bb4s ) Ab4e' C5e' | ( E5q C5e ) Bb4e' | ( Ab4e. C5s ) F5e' Eb5e' | ( D5q Bb4e ) Ab4e' | ( F4e. Ab4s ) Db5e' C5e' | ( B4q G4e ) F4e' | E4q' zq |
+p: p | ze B4e G#4q | zq G#4q | ze A4e ( F#4e B3e ) | zq ( F#4e A4e ) | ze B4e ( G#4e E4e ) | zq G#4q | ze C#5e ( A4e E4e ) | zq ( C5e A4e ) | f [G4 Db5]q'> zq | Z | Z |
+p: p | ze [C4 Eb4]e' ze C4e' | zq [Db4 F4]e' ze | ze [Db4 G4]e' ze G4e' | [C4 Eb4]e' ze zq | ze F4e' ze C4e' | zq Ab4e' ze | [Db4 G4]e' ze zq | pp ~[B3 E4 G#4]h | p ze [Db4 F4]e' ze ze | ze [C4 Eb4]e' zq | [Db4 G4]e' ze zq | [C4 Ab4]q' zq | zq f [C4 Eb4 Ab4]e'> ze |
+p2: p | Ab2q' Eb2q' | Db3q' Ab2q' | Eb3q' zq | Ab2q' C3q' | F2q' C3q' | Bb2q' zq | Eb2e' ze zq | Ab2q' Eb2q' | C3q' zq | Db3q' Ab2q' | E3q' zq | Eb3q' C3q' | Eb2q' zq | Ab2e' ze zq |
+p2: p | F2q' C3e' ze | E2q' G3e' ze | Eb2q' ( F3e C3e ) | D2q' F3e' ze | Db2q' Ab2e' ze | G2q' D3q' | C3q' C2q' |
+p2: p | ( E2q G#3q ) | ( B2q E3q ) | ( D#3e B2e F#3q ) | B2h | ( E2q G#3q ) | ( C#3q E3q ) | ( A2q C#4q ) | ( A2q C3q ) | f Eb2q'> zq | Z | Z |
+p2: p | Ab2q' Eb2q' | Db3q' zq | Eb3q' zq | Ab2q' G2q' | F2q' C3q' | Bb2q' zq | Z | E2h | Db2q' Ab2q' | Eb2q' zq | Eb2q' Eb2q' | Ab1q' zq | zq Ab1e'> ze |

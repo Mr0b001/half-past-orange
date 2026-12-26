@@ -1,0 +1,33 @@
+# idea: a dish goes round the table; every family has its own key, and at the end of its sentence knocks twice and passes it on; only the seventh does not pass it on, so the two knocks at last come home
+# plan: 0 Kefir begins, D; 6.1 flute, G; 12.5 bassoon, E minor, clumsy; 18.9 piano, C, shy; 25.3 flute and cat at once, A minor; 31.8 flute and bassoon, F; 38.2 an empty chair: only the two knocks, each time on another wall, and a hole; 45.4 the seventh: everybody, D; 48.5 the cat peeks; 51 the lid; 54.6 two knocks, home
+# tune: a dotted turn, a jump up, a dotted turn, and knock, knock: your turn
+key D major
+transpose -1
+meter 3/4
+tempo 112
+start 0.5
+hit 6.1 = 5.1
+hit 12.5 = 9.1
+hit 25.3 = 17.1
+hit 38.2 = 25.1
+hit 45.4 = 29.1
+hit 51.0 = 33.1
+chords: | D | G | D/A | D9 | G | C | G/D | B7 | Em | Am | Em/B | G7 | C | F | C/G | E7 | Am | Dm | Am/E | C7 | F | Bb | F/C | A7 | A7 | Bb/A | Gm/A | A7 | D | G | E7 | A7 | Bbmaj7 | A7 | D |
+v: mf | F#4q. G4e A4q' | D5q'> zq B4q' | A4q. F#4e G4q' | E4q' E4q' zq |
+v: p | Z | zq E4q' G4q' | zq D4q' zq | Z | zq B4e' ze G4q' | Z | zq B4e' ze G4q' | zq B4q' zq | Z4 |
+v: mp | Z | D5q'> A4e' F5e' zq | Z | Bb4q' Bb4q' zq | Z | zq F4e' Bb4e' zq | zq A4q' zq | Z |
+v: p | zq E5q' E5q' | Z | zq D5q' D5q' | Z | mp zq A4q' F#4q' | zq B4q' G4q' | mf E5e' F5e' E5e' zq G#5e' | A5q'> zq zq | Z | p A4q. F#4e E4q' | D4q' D4q' zq |
+f: mf | Z3 | zh ( B4e C5e | D5q. E5e F#5q | G5q' ) B5q'> E5q' | ( D5q. B4e C5q ) | A4q' A4q' zq | Z | p zh ( E5e C5e | B4h ) zq | Z5 |
+f: mp | ( C5q. D5e E5q' ) | zh ( F5e E5e ) | ( E5q. C5e D5q ) | G4q' G4q' ( G4e Bb4e | mf A4q. Bb4e C5q | F5h> D5q ) | ( C5q. A4e Bb4q ) | G4q' G4q' zq |
+f: p | Z | zq F5q' F5q' | Z2 | f ( F#5q. G5e A5q | D6h> B5q ) | dim B5q' zh | Z2 | Z | pp zq zq F#5q' |
+r: mp | Z4 | Z | zq C3q' E3q' | zq B3q' zq | zh ( B3e A3e | mf G3e' ) zs A3s' B3q' B3q' | E4q.> D4e C4q' | B3e' zs G3s' G3q' A3q' | F3q' F3q' zq |
+r: p | Z4 | Z | zh ( D4e C4e | C4q A3q ) zq | Z | mp ( F3q. G3e A3q | D4h> Bb3q ) | ( A3q. F3e G3q ) | E3q' E3q' zq |
+r: p | Z3 | zq E3q' E3q' | mf ( D3q. E3e F#3q | G3h D3q ) | dim ( E3q G#3q ) zq | Z | Z2 | pp D3q' zh |
+p: p | zq [A3 D4]q' [A3 D4]q' | zq [B3 D4]q' zq | zq [A3 D4]q' [A3 D4]q' | zq [C4 F#4]q' zq | zq [B3 D4]q' [B3 D4]q' | zq [C4 E4]q' [C4 G4]q' | zq [B3 G4]q' zq | zq [D#4 A4]q' [D#4 A4]q' |
+p: p | zq zq [G4 B4]q' | zq [E4 A4]q' [E4 C5]q' | zq [E4 G4]q' zq | zh ( B4e D5e | mp E5q. F5e [G4 G5]q | C6h A5q ) | ( G5q. E5e F5q ) | [G#4 D5]q' [G#4 D5]q' zq |
+p: p | ze ( E4e A4e C5e ) zq | ze ( F4e A4e D5e ) zq | zq [C4 A4]q' [C4 E4]q' | zq zq [E4 Bb4]q' | ze ( F4e C5e F5e C5e A4e ) | ze ( F4e Bb4e D5e ) zq | zq [C4 F4]q' [C4 A4]q' | zq zq ( [C#4 G4]q' ) |
+p: pp | Z | zq zq ( D5e F5e | G5h. ) | Z | mf zq [F#4 A4 D5]q' [F#4 A4]q' | zq [G4 B4 D5]q' [G4 B4]q' | p zq zq [D4 G#4]q' | Z | mp ~[D4 F4 A4 D5]h. | p zq [C#4 G4]q' zq | ~[F#4 A4 D5]q zh |
+p2: p | D2h A2q | G2h D3q | A2h F#2q | D3q A2q F#2q | G2h D3q | C3h G2q | D2h B2q | B2q F#2q B1q | E2h B2q | A2h E3q | B2h E2q | G2q D3q B2q |
+p2: p | C3e G3e E4q G3q | F2e C3e A3q C3q | G2e E3e C4q E3q | E2q B2q' zq | A2h E3q | D3h A2q | E3h A2q | C3q G2q Bb2q | F2h C3q | Bb2h F3q | C3h F2q | A2q E3q C#3q |
+p2: p | A1h. | A1h zq | A1h. | A1q zq zq | mf D2q A2q F#3q | G2q D3q B3q | p E2q B2q zq | A2q' zh | [Bb1 F2]h. | p A2h zq | D2q' [D2 A2]q' zq |
+# heard: a dish goes round a table with seven families, two knocks and pass it on, they wait for the one who is late, and the cat looks under the lid

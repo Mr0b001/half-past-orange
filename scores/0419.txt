@@ -1,0 +1,20 @@
+# idea: the stop bell of the bus is a falling fourth; her dream builds a bossa on it, so the more it rings the less she thinks of getting off
+# plan: 0 the bell; 2 the dream answers with a song, flute; 21 one dream deeper, A flat, piano sings, the bell far inside; 36 the first dream again, almost asleep; 44.6 the real bell: everything stops; 48 her stop goes by; 54 the bell once more, and she lets it
+# tune: two short notes like a push-button, the lower one hangs over the beat, a third to swing back up
+key F major
+meter 4/4
+tempo 114
+start 0.5
+transpose -1
+hit 44.6 = 22.1
+chords: | F | Fmaj7 | Fmaj7 | Fmaj7 | Gbmaj7 | Gbmaj7 | Fmaj7 | D7 | Gm7 | C7 | Abmaj7 | Abmaj7 | Dbmaj7 | Dbmaj7 | Bbm7 | Eb7 | Abmaj7 | C7 | Fmaj7 | Gbmaj7 | Gbmaj7 | N | Bbm6 | F/A | Gm7 C7 | F |
+g: p | F6q' C6q' zh | Z4 | pp zh F6q' Db6q' | Z5 | zh Eb6q' C6q' | Z3 | zh Eb6q' Bb5q' | Z4 | Z | mf F6q'> C6q'> F6q'> C6q'> | Z3 | mp zh F6q' C6q' |
+f: mf | Z | zh zq ( A4e C5e ) | F5e' C5q. zq ( A4e C5e ) | ( E5q. D5e C5h ) | F5e' Db5q. zq ( Bb4e Db5e ) | ( F5q. Eb5e Db5h ) | F5e' C5q. zq ( A4e C5e ) | ( F#5q. E5e D5q A4q ) | ( Bb4q. D5e F5h ) | ( E5q. D5e Bb4q ) zq |
+f: p | Z | zh zq ( C6e Ab5e ) | F5h. zq | zh ze ( Ab5e F5e Db5e ) | Z | ( Db5h Bb4q G4q ) | Ab4q zq zh | zh zq ( G4e Bb4e ) |
+f: mp | F5e' C5q. zq ( A4e C5e ) | dim ( F5q. Eb5e Db5h ) | pp F4h. zq | Z | mp ( F5q. Db5e Bb4h ) | ( A4q. C5e E5q ) zq | ( D5q. Bb4e G4q ) zq | zh F5q' C5q' |
+p: p | zh zq [A3 C4 E4]e' ze | [A3 C4 E4]e' zq [A3 C4 E4]e' zq [A3 C4 E4]e' ze | zq. [A3 C4]e' zq [A3 C4 E4]q' | [A3 C4 E4]e' zq [A3 C4 E4]e' zh | zq. [Bb3 Db4 F4]e' zq [Bb3 Db4]q' | [Bb3 Db4 F4]e' zq [Bb3 Db4 F4]e' zq [Bb3 Db4]e' ze | zq. [A3 C4 E4]e' zq [A3 C4]q' | [A3 C4 F#4]e' zq [A3 C4 F#4]e' zh | zq. [Bb3 D4 F4]e' zq [Bb3 D4]q' | [Bb3 E4]e' zq [Bb3 E4]e' zq ( C5e Eb5e ) |
+p: mf | Ab5e' Eb5q. zq ( C5e Eb5e ) | ( G5q. F5e Eb5h ) | Ab5e' F5q. zq ( Db5e F5e ) | ( C6q. Bb5e Ab5h ) | ( F5q. Ab5e Db5q C5q ) | ( Bb4q. Db5e G5h ) | Eb5e' C5q. zq ( Ab4e C5e ) | ( Bb4q. G4e E4q ) zq |
+p: pp | zq. [A3 C4 E4]e' zq [A3 C4]q' | [Bb3 Db4]e' zq [Bb3 Db4]e' zh | ~[Bb3 Db4]w | Z | p zq. [G3 Db4]e' zq [G3 Db4]q' | [A3 C4 E4]e' zq [A3 C4 E4]e' zh | zq [Bb3 D4 F4]e' ze [Bb3 E4]q' zq | ~[A3 C4 F4]h zh |
+p2: pp | Z10 | ze [G3 C4]e' zq [G3 C4]e' zq. | zq. [G3 C4]e' zh | ze [Ab3 C4]e' zq [Ab3 C4]e' zq. | zq. [Ab3 C4]e' zh | ze [Ab3 Db4]e' zq [Ab3 Db4]e' zq. | zq. [G3 Db4]e' zh | ze [G3 C4]e' zq [G3 C4]e' zq. | Z | Z8 |
+b: mp | Z | F2q. C3e C3q. F2e | F2q. C3e A2q C2q | F2q. C3e C3q. F2e | Gb2q. Db3e Db3q. Gb2e | Gb2q. Db3e Bb2q zq | F2q. C3e C3q. F2e | D2q. A2e A2q F#2q | G2q. D3e D3q. G2e | C2q. G2e G2q zq |
+b: mp | Ab2q. Eb3e Eb3q. Ab2e | Ab2q. Eb3e C3q Ab2q | Db2q. Ab2e Ab2q. Db2e | Db2q. Ab2e Ab2q zq | Bb2q. F2e F2q. Bb2e | Eb2q. Bb2e Bb2q zq | Ab2q. Eb2e Eb2q. Ab2e | C2q. G2e C2q zq | p F2q. C3e C3q. F2e | Gb2q. Db3e zh | Gb2w | Z | mp Bb1q. F2e Db2q. Bb1e | A1q. E2e C2q zq | G2q. D2e C2q zq | F2q' zq F1q' zq |

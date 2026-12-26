@@ -1,0 +1,26 @@
+# idea: the big bass walks four steps in a room of five beats; the fifth beat is to let. The cricket moves in with one note, then two, then furniture; in the end the landlord knocks politely and lives on the fifth beat himself
+# plan: 0 four steps and a hole, pizzicato in the hole; 9 the lodger's tune spills over the bar line; 17.8 piano has it, C major, B flat; 28.5 an eye at the window: one long low note; 30.7 he plays for the eye, F, alone, and the room gives every phrase back; 39.4 the bass on the fifth beat only; 43.7 A major, changed places; 54.6 the last fifth beat, both
+# tune: two quick steps into the bar and a stop; two more, and a small tumble down three
+key A minor
+transpose 1
+meter 5/4
+tempo 138
+swing .62
+start 0.5
+hit 28.5 = 14.1
+hit 43.7 = 21.1
+chords: | Am | Am | Dm7 | E7 | Am | F | Dm7 | E7 | C | G/B | Bbmaj7 | A7 | Dm E7 | N | F | Bb/F | Fm6 | C/E | Am | E7 | A | D | B7 | E7 | Fmaj7 | A |
+b: mf | A2q. G2e F2q E2q zq | A2q. B2e C3q B2q zq | A2q. G2e F2q D2q zq | E2q. G#2e B2q E2q zq | A2q. G2e F2q E2q zq | F2q. A2e C3q A2q zq | D3q. C3e A2q F2q zq | E2q. F2e G#2q B2q zq |
+b: p | C3q. B2e G2q E2q zq | B2q. A2e G2q D2q zq | Bb2q. A2e F2q D2q zq | A2q. G2e E2q C#2q zq | D2q. F2e E2q G#2q zq | pp A1h._ A1h | Z4 | p zw A2q' | zw B2q' |
+b: mp | zw E2e A2e | zw F#2e A2e | zw B2e D#3e | mf E3q. D3e C#3q B2q G#2q | A2q. G2e F2q C2q F1q | dim A1q' zq zq zq p A2q' |
+v: mp | zw E5q'> | zw D5e' E5e' | zw C5e3 D5e3 E5e3 | zh. E5e' D5e' E5e' F5e' | mf E5q'> zh. D5e' E5e' | C5q'> A4e' F4e' zh E5e' F5e' | F5q'> zh. E5e' D5e' | B4q'> G#4e' E4e' zh p E5q' |
+v: pp | zq G4e' E5e' zq. C5e' zq | zq G4e' D5e' zq. B4e' zq | zq F4e' D5e' zh A4q' | zq G4e' C#5e' zq E5e' G5e' E5q' | F5q'> D5e' A4e' B4e' D5e' zh | Z |
+v: mp | C5q'> A4e' F4e' zh. | D5q'> Bb4e' F4e' zh D5e' Eb5e' | D5q'> C5e' Ab4e' F4q' Ab4e' C5e' D5q' | cresc E5q'> G5q' zq E5e' C5e' G4q' | dim E5q'> C5e' A4e' zq F#4q' zq | p G#4q' B4q' D5q' E4q' zq |
+v: mf | C#5q. B4e A4q E5q zq | F#5q. E5e D5q A4q zq | A5q. F#5e D#5q B4q zq | G#4q' B4q' zq E5e' F#5e' E5e' D5e' | C5q'> A4e' F4e' zq E5e' F5e' E5q' | C#5q' zh. pp A4q' |
+v2: pp | Z4 | Z4 | Z4 | Z2 | zh C5q' A4e' F4e' zq | zh D5q' Bb4e' F4e' zq | zh. D5e' C5e' Ab4q' | zh E5q' G5q' zq | zh E5q' C5e' A4e' zq | Z | Z4 | Z2 |
+p: p | Z | zh. [C4 E4]q' zq | zh. [C4 F4]q' zq | zq [D4 G#4]q' zq [D4 G#4]q' zq | zq. [C4 E4]e' zq [C4 E4]q' zq | zh [C4 F4]q' [C4 F4]q' zq | zq. [C4 F4]e' zq [C4 F4]q' zq | zh [D4 G#4]q' [D4 G#4]q' ( G4e A4e |
+p: mf | G4q> ) zh. ( E5e F5e | D5q> B4e G4e ) zh ( F5e G5e | F5q> ) zh. ( E5e D5e | C#5q> A4e G4e ) zh ( D5e E5e | F5q> D5e A4e G#4q ) [G#4 D5]q' zq | Z |
+p: pp | ~[A4 C5 F5]w zq | ~[Bb4 D5 F5]w zq | ~[Ab4 C5 D5]w zq | ~[G4 C5 E5]w zq | Z | zq zq [D4 G#4]q' zh |
+p: p | zq [C#4 E4]q' zq [C#4 E4]q' ( E5e F#5e | D5q ) zq [D4 F#4]q' [D4 F#4]q' ( F#5e G#5e | F#5q ) zq [D#4 A4]q' [D#4 A4]q' zq | [G#4 D5]q' zq [G#4 D5]q' zq zq | [A4 C5 E5]q'> zq zq [A4 C5]q' zq | pp ~[A3 E4 C#5]w zq |
+p2: pp | Z4 | Z4 | [E3 C4]h zh. | [D3 B3]h zh. | [D3 A3]h zh. | [E3 C#4]h zh. | [F3 A3]h [E3 G#3]q' zh | Z | F2w zq | F2w zq | F2w zq | E2w zq | Z | Z |
+p2: p | A2q' zq E3q' zq zq | F#2q' zq D3q' zq zq | B2q' zq F#3q' zq zq | E2q' zq B2q' zq zq | F2q' zq C3q' zq zq | pp [A2 E3]w zq |

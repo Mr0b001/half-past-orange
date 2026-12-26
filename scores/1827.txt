@@ -1,0 +1,23 @@
+# idea: the camera shows only the top of grandma, so at first we get only the top of her tune, two notes and a gap; under the thumb, in the dark, she sings all of it
+# plan: 0 it rings; 4.5 bossa in G minor: accordion plays only what sticks out above, the piano fills in the chin; 21 she looks for the button, E flat, taps; 35 thumb on the lens: D flat, very low, the whole tune for the first time; 45.2 there she is: G major; the ringing has the last word
+# tune: a long note, a third down and back, one step over the top held across the beat, and a lazy fall into the chair
+key G minor
+meter 4/4
+tempo 114
+start 0.5
+hit 35.0 = 17.1
+hit 45.2 = 22.1
+chords: | N | D7 | Gm | Gm/F | Cm/Eb | D7 | Gm | Eb | Cm6 | D7 | Eb | Cm7 | Bb7 | G7/B | Cm | Ab7 | Db | Bbm | Ebm7 | Ab7 | D7 | G | Em7 | Am7 | D7 | Eb D7 | G |
+a: mf | Z | zh. D5q' | zh ze ( Eb5q D5e | Bb4q' ) zq zh | zh ze ( D5q C5e | A4q' ) zq zh | zh ze ( G5q F5e | Eb5q' ) zq ( D5e Eb5e G5e Eb5e | C5q. ) A4e_ A4h | zq F#4e' A4e' C5q' zq |
+a: mf | ( G4e Bb4e Eb5q. D5e C5e Bb4e | C5q. G4e_ G4q ) zq | ( F4e Ab4e D5q. C5e Bb4e Ab4e | B4q. G4e_ G4q ) zq | ze Eb5e' zq ze Eb5e' D5e' C5e' | ( C5q. Bb4e Ab4q ) zq |
+a: mp | ( Ab4q. F4e Ab4e Bb4q Ab4e | F4q. Db4e_ Db4h ) | ( Gb4q. Eb4e Gb4e Ab4q Gb4e | Eb4q. C4e_ C4q ) zq | cresc zh ( A4e C5e D5e F#5e ) |
+a: f | ( D5q. B4e D5e E5q D5e | B4q. G4e_ G4q ) zq | ( C5q. A4e C5e D5q C5e | A4q F#4e A4e C5e B4e A4e F#4e ) | ( G4e Bb4e G5q ) ( F#5q D5q' ) | G5q'> zh. |
+p: mp | ze D5e' G5e' D5e' A5q' zq | ze D5e' G5e' D5e' C6q' zq | p ( D4q. Bb3e ) zh | ze [Bb3 D4]e' zq ze ( G4e Bb4e D5e ) | ( C5q. G4e ) zh | ze [C4 F#4]e' zq ze ( A4e C5e F#5e ) | ( D5q. Bb4e ) zh | ze [Bb3 G4]e' zq [Bb3 G4]q' zq | zq ze [Eb4 A4]e' ze [Eb4 A4]e' zq | ze [C4 F#4]e' zq zh |
+p: p | ze [G3 Bb3 Eb4]e' zq ze [G3 Bb3]e' zq | ze [Bb3 Eb4]e' zq ze ( G4e C5e Eb5e ) | ze [Ab3 D4]e' zq ze [Ab3 D4]e' zq | ze [D4 F4]e' zq ze ( D5e F5e B5e ) | [Eb4 G4]q' ze G5e' G5e' ze zq | zq G5e' G5e' ze [C4 Gb4]e' zq |
+p: pp | Z | ze ( F4e Bb4e Db5e_ Db5h ) | Z | ze ( Gb4e C5e Eb5e_ Eb5h ) | mp [C4 F#4]q' zq ( F#4e A4e C5e A4e ) |
+p: p | ze [B3 G4]e' zq ze [B3 G4]e' [D4 G4]q' | ze [G3 D4]e' zq ze ( D5e G5e B5e ) | ze [C4 E4]e' zq ze [C4 E4]e' [E4 G4]q' | ze [C4 F#4]e' zq [C4 F#4]q' zq | [Bb3 Eb4]q' zq [C4 F#4]q' zq | ze mp D5e' G5e' D5e' B5q'> zq |
+p2: pp | Z16 | Db3q. F3e Ab3h | Bb2q. Db3e F3h | Gb3q. Bb3e Db4h | C3q. Eb3e Gb3h | Z7 |
+b: mp | Z | zh D2q' D2q' | G2q. D2e D2q. G2e | F2q. D2e D2q' zq | Eb2q. G2e C2q. Eb2e | D2q. A1e D2q' F#2q' | G2q. D2e D2q. G2e | Eb2q. Bb1e Eb2q' zq | C2q. G2e A2q. C2e | D2q' A1q' D2q' D2q' |
+b: mp | Eb2q. Bb1e Eb2q. G2e | C2q. G2e C2q' Eb2q' | Bb1q. F2e Bb1q. D2e | B1q. G2e B1q' D2q' | C2q' zq C2q' Bb1q' | Ab1q' zh. |
+b: p | Db2h Ab1h | Bb1h F2h | Eb2h Bb1h | Ab1h Eb2h | D2q' zq D2q' F#2q' |
+b: mf | G2q. D2e D2q. G2e | E2q. B1e E2q' G2q' | A2q. E2e A1q. E2e | D2q. A2e D2q' C2q' | Eb2q' Bb1q' D2q' A1q' | G1q'> zh. |

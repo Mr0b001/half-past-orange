@@ -1,0 +1,30 @@
+# He leads (accordion), she decides (cellos end every phrase their own way). Their motif is a leap of a sixth. One bar = one step
+key D minor
+meter 3/4
+tempo 189
+start 0.95
+transpose -2
+chords: | Dm | A7 | Dm | A7 | Dm | Dm | Gm | Gm | A7 | A7 | Dm | Dm | Dm | Dm/C | F | C7/E | Gm7 | C7 | F | F |
+chords: | F | F/A | Gm7 | C7 | C7 | C7 | Dm | F | D7/F# | D7 | Gm | Gm | Bb | Em7b5 | A7 | A7 | Bbmaj7 | Bbmaj7 | Gm6 | Gm6 | A7sus4 | A7 |
+chords: | Dm | Dm | Gm | Gm | A7 | A7 | Dm | D7/F# | Gm | Gm/F | A7/E | N | D | A7 | D | D |
+a: mf | Z4 | A4q F5h> | ( E5q. F5e D5q ) | Bb4q G5h> | ( F5q. G5e E5q ) | Z4 | A4q F5h> | ( E5q. F5e D5q ) | C5q A5h> | ( G5q. A5e F5q ) | Z4 |
+a: mf | C5q ( A4e Bb4e C5e D5e ) | ( C5h F5q ) | D5q ( C5e Bb4e A4e Bb4e ) | G4h. | mp Bb4q ( G4e A4e Bb4e C5e ) | ( Bb4h E5q ) | ( F5q. E5e D5q ) | C5h. |
+a: cresc | D5q ( C#5e D5e Eb5e D5e ) | ( C5h A4q ) | G5q ( F#5e G5e A5e G5e ) | ( F5h D5q ) | ( Bb4q D5q F5q ) | ( E5q G5q F5q ) | ( E5q C#5q A4q ) | f ( C#5q E5q G5q ) | Z6 |
+a: f | A4q F5h> | ( E5q. F5e D5q ) | Bb4q G5h> | ( F5q. G5e E5q ) | Z4 | mf Bb4q G5h> | ( F5q. Eb5e D5q ) | ( C#5q E5q ) G5q' | Z3 | p zq ( A4q D5q ) | F#5h. |
+s: mf | Z8 | C#4q A4h> | ( G4q. A4e F4q ) | ( E4q. F4e D4q ) | D4h. | Z4 | f Bb3q G4h> | ( E4q. F4e G4q ) | ( A4h C5q ) | F4h. |
+s: p | Z4 | ( G3h. | C4h. ) | ( A3h Bb3q | A3h. ) | cresc ( F#3h. | A3h. ) | ( Bb3h. | D4h. ) | ( F4h. | E4h G4q ) | ( E4h G4q | A4h. ) |
+s: f | ( D5h. | A4h F4q ) | mf ( Bb4h. | G4h E4q ) | mp ( D4h. | C#4h. ) |
+s: mf | F4q A4h> | ( G4q. A4e F4q ) | G4q Bb4h> | ( A4q. Bb4e G4q ) | f C#4q A4h> | ( G4q. A4e F4q ) | ( E4q. F4e D4q ) | ( C4h A3q ) | mp ( D4h. | Bb3h. ) | A3q zh | Z | mf F#3q D4h> | ( C#4q. D4e E4q ) | p F#4h._ | F#4h. |
+p: p | zq [F3 A3 D4]q' [F3 A3 D4]q' | zq [G3 A3 C#4]q' [G3 A3 C#4]q' | zq [F3 A3 D4]q' [F3 A3 D4]q' | zq [G3 A3 E4]q' [G3 A3 C#4]q' | zq [F3 A3 D4]q' [F3 A3 D4]q' | zq [F3 A3 D4]q' zq | zq [G3 Bb3 D4]q' [G3 Bb3 D4]q' | zq [G3 Bb3 D4]q' zq | zq [G3 C#4 E4]h | zq [G3 C#4 E4]q' zq | zq [F3 A3 D4]h | zq [F4 A4]q' [E4 A4]q' |
+p: | zq [F3 A3 D4]q' [F3 A3 D4]q' | zq [F3 A3 D4]q' zq | zq [A3 C4 F4]q' [A3 C4 F4]q' | zq [Bb3 C4 E4]q' zq | zq [Bb3 D4 F4]h | zq [Bb3 C4 E4]q' [Bb3 C4 E4]q' | zq [A3 C4 F4]h | zq ( A4e C5e F5e A5e ) |
+p: | zq [A3 C4 F4]q' [A3 C4 F4]q' | zq [A3 C4 F4]q' zq | zq [Bb3 D4 F4]q' [Bb3 D4 F4]q' | zq [Bb3 C4 E4]q' ( G4e E4e ) | zq [Bb3 C4 E4]q' [Bb3 C4 E4]q' | zq [Bb3 C4 E4]q' zq | zq [A3 D4 F4]q' [A3 D4 F4]q' | zq ( A4e C5e A4e F4e ) |
+p: cresc | zq [A3 C4 D4]q' [A3 C4 D4]q' | zq [A3 C4 F#4]q' zq | zq [Bb3 D4 G4]q' [Bb3 D4 G4]q' | zq [Bb3 D4 G4]q' zq | zq [Bb3 D4 F4]q' [Bb3 D4 F4]q' | zq [Bb3 D4 E4]q' [Bb3 D4 G4]q' | zq [A3 C#4 E4 G4]q' [A3 C#4 E4 G4]q' | zq [A3 C#4 E4 G4]q' zq |
+p: mp | ~[Bb2 F3 D4 F4 A4]h. | Z | p ~[G2 D3 Bb3 E4]h. | Z | pp ~[A2 E3 D4 G4]h. | ~[A2 E3 C#4 G4]h. |
+p: mp | zq [F3 A3 D4]q' [F3 A3 D4]q' | zq [F3 A3 D4]q' zq | zq [G3 Bb3 D4]q' [G3 Bb3 D4]q' | zq [G3 Bb3 D4]q' zq | zq [G3 C#4 E4]q' [G3 C#4 E4]q' | zq [G3 C#4 E4]q' zq | zq [F3 A3 D4]q' [F3 A3 D4]q' | zq [F#3 A3 D4]h | zq [G3 Bb3 D4]q' [G3 Bb3 D4]q' | zq [G3 Bb3 D4]q' zq | zq [G3 A3 C#4]q' zq | Z | p zq [F#3 A3 D4]h | zq [G3 A3 C#4]q' [G3 A3 E4]q' | ~[D3 A3 D4 F#4]h. | Z |
+b: mp | D2q zh | A1q zh | D2q zh | A1q C#2q E2q | D2q zh | A1q zh | G1q zh | Bb1q zh | A1q zh | E2q zh | D2q zh | D2q E2q F2q | D2q zh | C2q zh | F2q zh | E2q zh | G2q zh | C2q zh | F2q zh | F2q A2q C3q |
+b: mp | F2q zh | A2q zh | G2q zh | C2q zh | C2q zh | G1q zh | D2q zh | F2q zh | F#2q zh | D2q zh | G2q zh | D2q zh | Bb1q zh | E2q zh | A1q zh | mf A1q C#2q E2q | Bb1h. | Z | p G1h. | Z | A1h. | A1h. |
+b: mf | D2q zh | A1q zh | G1q zh | Bb1q zh | A1q zh | E2q zh | D2q zh | F#2q zh | G2q zh | F2q zh | E2q zh | Z | mp D2q zh | A1q zh | D2q zh | D2q zh |
+# the soup: a few bubbles, boils over in the silence, she turns it off without looking
+v: pp | Z24 | zh ze G5e' | Z | zq. D5e' A5e' ze | Z | zh ze A5e' | zq. F#5e' zq | zh G5e' D5e' | Z | zq. D5e' F5e' ze | zh E5e' G5e' | zq. C#5e' E5e' G5e' | zq A5e' G5e' E5e' C#5e' |
+v: p | zh D5e' A4e' | F4e' D4e' zh | Z | zq. Bb4e' G4e' E4e' | Z | zh E4e' G4e' |
+v: pp | Z | zq. A5e' F5e' ze | Z | zh D5e' G5e' | Z | zq. E5e' C#5e' ze | Z | zh F#5e' A5e' | p zq. D5e' G5e' Bb5e' | zq G5e' Bb5e' D6e' Bb5e' | A5e' G5e' E5e'> zq. | Z4 | zq [F#4 A4]q' zq |

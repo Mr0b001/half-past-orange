@@ -1,0 +1,19 @@
+# idea: the cold is not a pain, it is a foreign country, very quiet; and he would like to go there again
+# plan: 0–13 kalimba bossa, already in the middle of its phrase; 13.8 Eb instead of G: everything freezes, then a slow leaning flute song that crosses the map by thirds, the bossa bass walking under ice; 35 it thaws, bossa; 52.6 the second sip, the same wrong chord; 54.5 home
+# tune: two notes late, a lazy third, a sixth reached and let go; it is always interrupted before its last note
+key G major
+meter 4/4
+tempo 125
+start 0.5
+hit 13.8 = 8.1
+hit 35.0 = 19.1
+hit 52.6 = 28.1
+chords: | Gmaj7 | Em7 | G/B | C6 | Am7 | D7 | D7 | Ebmaj7 | Ebmaj7 | Abmaj7 | Abmaj7 | B | B | Em7 | Em7 | Cm6 | Cm6 | D7sus4 | Gmaj7 | Em7 | Am7 | D7 | B7/D# | Em7 | A7 | Am7 | D7 | Ebmaj7 | G |
+k: mf | zq. B4e ( D5q. B4e ) | ( E5q. D5e ) zq ( B4e A4e ) | G4q. A4e ( B4q. G4e ) | E4h. zq | zq. A4e ( C5q. A4e ) | ( D5q. C5e ) zq ( A4e F#4e ) | ( A4q. F#4e ) E4q D4q |
+k: p | Z5 | zh zq. D#4e | ( G4h. ) zq | Z | zh zq. D4e | G4h. zq | zh ( A4e G4e ) zq |
+k: mf | zq. B4e ( D5q. F#5e ) | ( G5q. E5e ) zq ( D5e B4e ) | C5q. B4e ( A4q. E4e ) | F#4h. zq | zq. B4e ( D#5q. F#5e ) | ( E5q. D5e ) zq ( B4e G4e ) | ( E4q. G4e ) C#5q. B4e | ( A4q. C5e ) zq ( E5e D5e ) | ( C5q. A4e ) F#4q D4q | Z | G4h. zq |
+f: p | Z7 | G5w_ | G5h. F5q | ( Eb5q. G5e C6h ) | ( Bb5q. G5e Eb5q ) zq | ( D#5q. F#5e B5h ) | zq ( A#5q F#5e D#5q. ) | ( G5q. B5e D6h ) | ( B5q G5e A5e B5q ) zq | ( Eb5q. G5e A5h ) | ( G5q. Eb5e C5h ) | D5h. zq | Z9 | mp Bb5w | p B5h. zq |
+p: p | [F#3 B3 D4]e' zq [F#3 B3 D4]e' zq [F#3 B3 D4]e' ze | zq. [G3 B3 D4]e' zq [G3 B3 D4]e' ze | [G3 D4]e' zq [G3 D4]e' zh | zq. [G3 A3 E4]e' zq [G3 A3 E4]q' | [G3 C4 E4]e' zq [G3 C4 E4]e' zq [G3 C4 E4]e' ze | zq. [F#3 C4 D4]e' zh | [F#3 C4 D4]e' zq [F#3 C4 D4]e' zh |
+p: pp | mp ~[Eb4 G4 Bb4 D5 G5]w | pp zh D6q G6q | ~[Ab4 C5 G5]w | zh G6e' zq C6e | ~[F#4 B4 D#5]w | zq F#6q zq D#6q | ~[G4 B4 D5]w | zq. D6e B5q zq | ~[Eb4 A4 C5]w | zh G5e Eb5e zq | ~[D4 G4 C5]h. zq |
+p: p | [F#3 B3 D4]e' zq [F#3 B3 D4]e' zq [F#3 B3 D4]e' ze | zq. [G3 B3 D4]e' zh | [G3 C4 E4]e' zq [G3 C4 E4]e' zq [G3 C4 E4]e' ze | zq [F#3 C4]e' zq [F#3 C4]e' zq | [A3 B3 F#4]e' zq [A3 B3 F#4]e' zh | zq. [G3 B3 D4]e' zq [G3 B3 D4]e' ze | [G3 C#4]e' zq [G3 C#4]e' zq [G3 C#4]e' ze | zq. [G3 C4 E4]e' zh | [F#3 C4]e' zq [F#3 C4]e' zh | mp ~[Eb4 G4 Bb4 D5 G5]w | p [G3 B3 D4]h. zq |
+b: mp | G1q. D2e D2q. G1e | E2q. B1e B1h | B1q. G2e D2h | C2q. G2e G2q. C2e | A1q. E2e E2q. A1e | D2q. A1e A1h | D2q. A1e D2q zq | Z2 | p Ab1q. Eb2e Eb2h | Ab1q. Eb2e Ab2h | B1q. F#2e F#2h | B1q. F#2e B2h | E2q. B1e B1h | E2q. B1e E2h | C2q. G2e G2h | C2q. Eb2e G2h | mp zh zq. D2e | G1q. D2e D2q. G1e | E2q. B1e E2h | A1q. E2e E2q. A1e | D2q. A1e D2h | D#2q. B1e F#2h | E2q. B1e B1q. E2e | A1q. E2e C#2h | A1q. E2e E2q. A1e | D2q. A1e D2q zq | Z | G1h. zq |

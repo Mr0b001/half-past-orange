@@ -1,0 +1,21 @@
+# idea: his tune is all run-up: three notes to the edge, and where the one should be there is only the board, nodding; a girl shows him how it goes; when he finds his downbeat at last, it is very deep
+# plan: 0 bassoon, B minor swing, always landing a beat late; 10 the knees, a step back; 16.5 kalimba, D major, the same tune with every downbeat in its place; 27.9 she is gone: a run down the piano, one small splash; 33 he again, C major far below, high and thin above, slower and slower; 46.5 the run; 48.5 the downbeat: a low B; 51 under water, B major, the piano has the tune, floating
+# tune: three swinging eighths up and a hole; then a late long note, a third down, and a fall
+key B minor
+meter 4/4
+tempo 96
+swing .62
+start 0.4
+hit 27.9 = 12.1
+hit 48.5 = 20.1
+chords: | N | Bm | Em7 | F#7 | Bm | Gmaj7 | C#m7b5 F#7 | D | G A7 | D G | A7 | D | Bm7 | Cmaj7 | F#7 | Bm | C | Bm/F# | F#7 | B | E6 | B/F# F#7 | B |
+r: mf | zh ze ( F#3e B3e C#4e ) | zq ( D4q. B3e ) F#3q' | ( G3e B3e ) E4q. D4e ( C#4e B3e ) | zq A#3q' ze ( F#3e B3e C#4e ) | zq ( D4q. C#4e ) B3q' | ( D4e B3e ) G3q' zq F#3q' | ( E3e G3e ) B3q. A#3e' zq | Z | Z | zq p B2q' G3q' zq | Z |
+r: p | Z | mp zh ze ( F#3e B3e C#4e ) | zq ( E4q. D4e ) B3q' | zq A#3q' ze ( F#3e B3e C#4e ) | zq ( D4q. B3e ) F#3q' | pp ( G3e C4e ) zq ( E3e G3e ) zq | zq D3q' zq C#3q' | mf zh ze ( F#3e A#3e C#4e ) | f B2q'> zh. | Z | pp zh ze ( F#3e D#3e C#3e ) | B2q' zh. |
+k: mp | Z7 | zq zh ( A3e B3e ) |
+k: mf | ( D4q. B3e ) A3q' ( D4e E4e ) | ( F#4q. E4e ) D4q' ( B3e D4e ) | G4q. F#4e ( E4e C#4e ) A3q' | D4q' zh. | Z | Z8 | Z | Z |
+p: p | Z | zq [D4 F#4]q' zq [D4 F#4]e' ze | zq [B3 E4]q' zh | zq [A#3 E4]q' zh | zq [D4 F#4]q' ze [D4 F#4]e' zq | zq [B3 D4]q' zq [B3 D4]q' | zq [B3 E4]q' zq [A#3 E4]q' | zq [F#4 A4]q' ( A5e F#5e ) D5q' | zq [B4 D5]e' ze zq [C#5 G5]e' ze | zq [A4 D5]e' ze zq [B4 D5]q' | cresc zq [C#5 G5]q' [C#5 G5]q' [C#5 G5]e' ze |
+p: mf | zq ( D6e3 A5e3 F#5e3 D5e3 A4e3 F#4e3 D4q' ) | pp zq B5e' F#5e' D6q' zq | zh ( B5q G5q ) | zq ( A#5q E5q' ) zq | zh ( F#5q D5q' ) | ( E6h G5q' ) zq | ( D6h F#5q' ) zq | ( C#6q' ) zh. |
+p: mp | zq zh ( F#5e B5e | D#6q.* C#6e ) B5q' G#5q' | p ( F#5e B5e D#6q. C#6e ) A#5q' | pp ~[F#4 B4 D#5]h zh |
+p2: mp | Z | zq B2q' zh | Z | Z | Z | Z | Z | p Z4 | Z | Z | pp C2h zq G2q | F#2h zh | B1h zq F#2q | C2h zq G1q | F#1h zh | F#1q' zh. | f [B0 B1]h.> zq | p ( E2q B2q G#3h ) | ( F#2q D#3q A#3q ) F#2q | pp B1h zh |
+b: mp | B1q' B1e' ze zh | B1q' zq F#2q' zq | E2q' zq G2q' zq | F#2q' F#2e' ze zh | B1q' zq B2q' F#2q' | G2q' zq D2q' zq | C#2q' zq F#1q' zq | p D2q' A2q' F#2q' A1q' | G1q' D2q' A1q' C#2q' | D2q' F#2q' G2q' B1q' | A1q' E2q' A1q' zq | D2q' zh. | B1q' zh. | Z | Z | Z | Z | Z | mp zq F#2q' zh | Z4 |
+# heard: somebody runs up and does not jump, a child runs up and does, he stands there very long, and then a low splash and it is beautiful down there

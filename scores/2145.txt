@@ -1,0 +1,28 @@
+# idea: the tram has a timetable, she has a reason; both play the same tune, but she always starts the next bar before the tram has finished this one
+# plan: 0 the tram bell, polite, she is gone before the second one; 3 her jig, piano and bass; 11 the tram takes the tune, she laughs in its rests; 19 they snatch bars from each other, no ground under them; 26 she is past: the tram plays it broad, far behind; 34 alone, long notes, B flat; 42 all of it one tone higher; 52.1 the door: stop; one chord with too much in it
+# tune: a leap of a fifth, the top note twice, two steps down; then the same a third higher
+key C dorian
+meter 6/8
+tempo 174
+start 0.4
+hit 26.1 = 26.1
+hit 52.1 = 51.1
+chords: | N | N | Cm | Bb/D | Eb | F | Cm/G | Ab | Bb | Cm | Cm | Bb/D | Eb | F | Cm/G | Ab | Bb | G7 | Ab | Bb | Eb/G | Cm | Ab | Bb | G7 |
+chords: | Cm | Cm | Bb/D | Bb/D | Eb | Eb | F | F7 | Bb | Dm | Eb | Bb/D | Cm7 | F7 | A7 | A7 | Dm | C/E | F | G | Dm/A | Bb | C | A7 | A7 | Dm | N | Bbmaj7 | Bbmaj7 |
+a: mf | ( G5q. D5q. ) | ( G5q. D5q ) ze | Z8 |
+a: mf | C4q G4e G4q F4e | ( Eb4q F4e D4q. ) | Eb4q Bb4e Bb4q A4e | ( F4q G4e A4q. ) | C5q G4e ( Eb4q G4e ) | ( Ab4e G4e F4e ) Eb4q C4e | D4q F4e Bb4q Ab4e | G4q.' zq. |
+a: mf | Z | Bb4q F5e F5q Eb5e | Z | C5q G5e G5q F5e | zq. zq C5e | D5q.' zq F5e | ( B4e D5e F5e ) G5q. |
+a: mf | ( G5h._ | G5q. F5q. ) | ( F5q. D5q. | Bb4h. ) | mp ( Bb4q. Eb5q. | G5h. ) | dim ( F5q. C5q. | A4h. ) | Z6 | Z2 |
+a: mp | zq [A3 D4]e' zq [A3 D4]e' | [G3 C4]q.' zq. | zq [A3 C4]e' ze [A3 C4]e' [A3 C4]e' | [B3 D4]q.' zq. | zq [A3 D4]e' zq [A3 D4]e' | [Bb3 D4]q.' zq. | cresc zq [G3 C4]e' ze [G3 C4]e' [G3 C4]e' | ( E5q. C#5q. | G4q. ) [A4 C#5]q.' | [A4 D5]q.'> zq. | Z | p [D4 A4]h._ | [D4 A4]h. |
+p: mf | Z | zq. zq C5e | C5q G5e G5q F5e | ( Eb5q F5e D5q. ) | Eb5q Bb5e Bb5q A5e | ( F5q G5e A5q. ) | C6q G5e ( Eb5q G5e ) | ( Ab5e G5e F5e ) Eb5q C5e | D5q F5e Bb4q D5e | C5q.' zq. |
+p: p | Z | zq. zq ( F5e | Bb5e ) G5e' ze zq. | zq. ( C6e A5e F5e ) | Z | zq. zq Eb6e' | D6e' Bb5e' F5e' zq. | mf zq. ( D5e F5e G5e ) |
+p: mf | Ab4q Eb5e Eb5q D5e | Z | Bb4q Eb5e G5q F5e | Z | C5q Ab5e ( Ab5q G5e ) | ( F5q D5e ) Bb5q.' | Z |
+p: mp | zq. G6e' Eb6e' C6e' | Z | zq. zq D6e' | F6e' D6e' Bb5e' zq. | Z | zq. G5e' Bb5e' Eb6e' | zh. | zq. ( Eb5e C5e A4e ) |
+p: mp | ( Bb4q. F5q. | F5h. ) | ( G5q. Bb5q. | F5h. ) | ( G5q. Eb5q. | C5q. Eb5q. ) | ( E5h. | cresc C#5e E5e G5e A5q ) D5e' |
+p: f | D5q A5e A5q G5e | ( F5q G5e E5q. ) | F5q C6e C6q B5e | ( G5q A5e B5q. ) | D6q A5e ( F5q A5e ) | ( Bb5e A5e G5e ) F5q D5e | E5q G5e ( C6q Bb5e ) | ( A5q. G5q. ) | ( E5e G5e Bb5e ) C#6q.' | D6q.'> zq. | Z | pp ~[F4 A4 E5]h. | Z |
+p2: p | Z10 | zq [Eb3 G3]e' zq [Eb3 G3]e' | [F3 Bb3]q.' zq. | zq [G3 Bb3]e' zq [G3 Bb3]e' | [A3 C4]q.' zq. | zq [Eb3 G3]e' ze [Eb3 G3]e' [Eb3 G3]e' | [Eb3 C4]q.' zq. | zq [F3 Bb3]e' zq [F3 Bb3]e' | [F3 B3]q.' zq. |
+p2: p | Z16 | [F3 D4]h. | [G3 Eb4]h. | [F3 Bb3]h. | [Eb3 Bb3]h. | [A3 Eb4]h. | [G3 C#4]h. | Z | Z6 | Z7 |
+b: mf | Z2 | C2q. zq G1e | D2q. zq. | Eb2q. zq Bb1e | F2q. C2q. | G2q. zq. | Ab2q. Eb2q. | Bb1q. zq. | C2q.' zq. |
+b: mf | C2q. G2q. | D2q. zq. | Eb2q. Bb1q. | F2q. zq. | G2q. Eb2q. | Ab1q. zq. | Bb1q. F2q. | G1q.' zq. | Z6 | G1q. zq. |
+b: mp | C2h. | G1q. zq. | D2h. | Bb1q. zq. | Eb2h. | Z | F1h. | F1q. zq. | p Bb1h. | D2h. | Eb2h. | D2h. | C2h. | F1h. | A1h. | A1q. zq. |
+b: f | D2q. A2q. | E2q. zq A1e | F2q. C2q. | G2q. zq. | A2q. D2q. | Bb1q. zq. | C2q. G2q. | A1h. | A1q. zq. | D2q.'> zq. | Z | pp Bb1h. | Z |

@@ -1,0 +1,28 @@
+# idea: they quarrel about one note of the lullaby: she sings it in major, he in minor; "A!", "A flat!"; at last both give in at the same moment, now he sings major and she minor, and the child in the cradle knows both by heart
+# plan: 0 the cradle rocks on an empty fifth, she (flute) sings A, he (bassoon) A flat; they cut in sooner each time; 18.3 hush, only the cradle, something stirs (kalimba); 22.8 again, nearer, softer; D flat to please him, D to spite him; 36 the tangle, note against note; 40.8 breath; 42.3 he sings hers, 45.3 she sings his; 48.3 the child: the tune, then "A, A", "A flat, A flat"; 54.3 A
+# tune: a long note, a little turn over it, a leap of a fourth up and a fall onto the note they cannot agree on; the note itself hissed twice
+key F major
+meter 3/4
+tempo 120
+start 0.5
+hit 18.3 = 13.1
+hit 42.3 = 29.1
+ped bar
+chords: | F5 | F | Fm | Fm | F | F | Fm | N | Bb | N | Fm/C | N | F5 | F5 | F5 | F | N | Fm | N | Db | Db | D7 | D7 | Gm | C7 | N | N | C7 | F | Dm7 | Fm/Eb | Dbmaj7 | F5 | F5 | F | Fm | F |
+# she
+f: mp | ( C5q. D5e C5q ) | ( F5h A4q' ) | Z2 | ( C5q. D5e C5q ) | F5q A4e' A4e' A4q' | Z | A4e'> ze zq A4q' | ( Bb4q. C5e D5q | C5h A4q' ) | zh A4e' A4e' | cresc A4e' ze A4q'>* zq |
+f: p | Z3 | ( C5q. D5e C5q | F5q' ) A4e' A4e' zq | zh F5q' | zh A4e' A4e' | mp ( F5q. Gb5e F5q | Ab5q' ) zh | zh F#5e' D5e' | ( C5q. A4e F#4q' ) | ( Bb4q. C5e D5q ) | Bb4e' ze Bb4e' Bb4e' zq | mf ze A4e' ze A4e' ze A4e' | cresc ze Bb4e' ze Bb4e' ze B4e'* | C5q'> zh |
+f: p | Z2 | ( C5q. Db5e C5q ) | dim ( F5h Ab4q ) | Z5 |
+# he
+r: mp | Z2 | ( C4q. Db4e C4q ) | ( F4h Ab3q' ) | Z | Z | zq Ab3e' Ab3e' Ab3q' | ze Ab3e'> Ab3q' zq | Z | zq ( Bb3e C4e Db4q* | C4h Ab3q' ) | cresc ze Ab3e' Ab3q'>* zq |
+r: p | Z4 | zh Ab3e' Ab3e' | ( C4q. Db4e C4q | F4q' ) Ab3e' Ab3e' zq | Z | mp zq ( Ab3e F3e Db3q' ) | ( A3q. B3e A3q | F#3q' ) zh | ( G3q. A3e Bb3q ) | ze Db4e' ze Db4e' C4q' | mf Ab3e' ze Ab3e' ze Ab3e' ze | cresc G3e' ze G3e' ze Ab3e' ze | G3q'> zh |
+r: p | ( C4q. D4e C4q ) | ( F4h A3q ) | Z7 |
+# the child
+k: p | Z13 | zq C4e' C4e' zq | Z18 | mf C4q. D4e C4q | F4h zq | zq A4e' A4e' zq | p zq Ab4e' Ab4e' zq | Z |
+p: p | zq [C4 F4]e' ze [C4 F4]q' | zq [C4 F4]q' zq | zq [F4 C5]e' ze [F4 C5]q' | zq [Ab4 C5]q' zq | zq [C4 F4]e' ze [C4 F4]q' | zq [C4 F4]q' zq | zq [F4 C5]q' zq | Z | zq [D4 F4]q' [D4 F4]q' | zq [C4 F4]q' zq | zq [F4 Ab4]q' zq | Z |
+p: pp | Z | zh ( C6q | G5h ) zq | zq [C4 F4]q' zq | Z | zq [F4 C5]q' zq | Z | zq [F4 Ab4]q' [F4 Ab4]q' | zq [F4 Db5]e' [F4 Db5]e' zq | zq [F#4 C5]q' [F#4 C5]q' | Z | zq [D4 G4]q' [D4 G4]q' | zq [E4 G4]q' zq | Z2 | [E4 Bb4]q' zh |
+p: p | ze ( F4e A4e C5e A4q ) | ze ( F4e A4e D5e A4q ) | ze ( F4e Ab4e C5e Ab4q ) | ze ( F4e Ab4e Db5e C5q ) | pp zq [C5 F5]q' zq | zq [C5 F5]q' zq | Z2 | ~[F4 A4 C5]h. |
+p2: p | F2q C3q' F3q' | F2q C3h | F2q C3q' G3q' | F2q C3h | F2q C3q' F3q' | F2q C3q' zq | F2q C3q' zq | F2q' zh | Bb2q F3q' Bb3q' | C3q F3q' zq | C3q F3q' zq | C2q G2q' zq |
+p2: pp | F2q ( C3q G3q ) | F2q C3h | F2q ( C3q F3q ) | p F2q C3q' F3q' | F2q C3q' zq | F2q C3q' G3q' | F2q C3q' zq | Db2q Ab2q' F3q' | Db2q Ab2q' zq | D2q A2q' F#3q' | D2q A2q' C3q' | G2q D3q' zq | C2q G2q' zq | Db2q Ab2q' zq | C2q zq C2q' | C2q' zh |
+p2: p | F2q C3h | D2q A2h | Eb2q C3h | Db2q Ab2h | pp F2q C3q' G3q' | F2q C3h | F2q' zh | F2q' zh | [F2 C3]h. |
+# heard: two people correct each other's lullaby in whispers, freeze when the cradle stirs, start again, give in at the same time, and the baby repeats the argument

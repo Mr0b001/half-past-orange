@@ -1,0 +1,27 @@
+# idea: whoever is pushed under comes up with a bigger leap; under a blanket the leaps get smaller: a fifth, a third, a step, nothing; and then, when nobody listens, a whole octave
+# plan: 0 kalimba, a bedtime waltz with a limp (D flat major), it sinks and pushes; bassoon = the orange, deep under water; 11.4 it pops up and dances; second push, shorter; 22.1 pops up on the wrong beat, in E; 25 she sits on it: heavy piano, the bassoon climbs by half steps; 33.5 bang, silence, tiptoe for a blanket, the orange whistles; 44.3 piano has the lullaby, the leaps shrink; 55.5 the octave
+# tune: long, short, long on a falling third, and one step up to be tucked in; the orange: a short low note and a jump
+key D major
+transpose -1
+meter 3/4
+tempo 131
+start 0.5
+hit 11.4 = 9.1
+hit 22.1 = 17.1
+hit 33.5 = 25.1
+hit 44.3 = 33.1
+chords: | D | D | Em | D | Bm | A7/C# | D | A7 | D | D7 | G | G | Em | Bm | A7/C# | A7 | F | F | F | D7/F# | Gm | E7/G# | A7 | A7b9 | Bb | N | Dm | Dm | Gm | Dm | A7 | A7 | D | D | Em | D/F# | Gm6 | D/A | A7 | D | D |
+k: mf | A4q. F#4e A4q | B4h* A4q | G4q. E4e G4q | A4h F#4q | F#4q. D4e F#4q | E4q. C#4e E4q | cresc D4q. B3e D4q | C#4q A3h | Z | Z | Z | zh D5e' B4e' |
+k: mf | G4q. E4e G4q | F#4q. D4e F#4q | cresc E4q C#4q B3q | A3h. | Z | p zh ( A4e C5e ) | f C5q. A4e C5q | D5h C5q | Bb4q. G4e Bb4q | B4q G#4q E4q | C#5q. A4e G4q | E4h. |
+k: p | Z8 | Z4 | Z | zq ( F#4e A4e D5q ) | Z | pp zq ( F#4e D4e A3q ) | Z |
+r: p | Z5 | ( E2h. | D2h. | cresc D2q* Eb2q E2q ) | f D3e' D4q'> ze ( A3e B3e | C4q. B3e A3q | B3q' ) G3q' ( D3e G3e | B3q. A3e G3q' ) | Z | p ( D3h. | C#3h. | cresc B2q* C#3q D3q ) |
+r: f | zq C3e' F4q'> ze | Z | p ( F2h. | F#2h. | mp G2h. | G#2h. | cresc A2h. | Bb2h.* ) | ff D2e' D4q'> ze zq | Z | Z | Z | mp ( D4q. C4e Bb3q | A3q' ) F3q' zq | ( E3q. F3e G3q | A3q' ) zh |
+r: mf | Z | zq D3e' A3q'> ze | Z | mp zq D3e' F#3q' ze | Z | p zq D3e' E3q'* ze | Z | Z | mp zq D3e' D4q' ze |
+p: p | zh [A3 D4]q' | zq. ( F#4e A4e D5e ) | zh [B3 E4]q' | zq. ( D5e A4e F#4e ) | zh [B3 D4]q' | zh [G3 E4]q' | ze ( F#4e A4e F#4e D4q ) | cresc [G3 C#4]q [G3 C#4]q [G3 C#4]q | f [F#4 A4 D5]q'> zh | p zq [F#4 C5]q' zq | zq [D4 B4]q' zq | ( D5e B4e G4q ) zq |
+p: p | zh [B3 E4]q' | zh [B3 D4]q' | zq [G3 E4]q' [G3 E4]q' | cresc [G3 C#4]q [G3 C#4]q [G3 D4]q | f zq [A4 C5 F5]q'> zq | Z | pp zq [A3 C4]q' zq | zq [C4 D4]q' zq | zq [Bb3 D4]q' zq | zq [B3 D4]q' zq | cresc zq [C#4 G4]q' [C#4 G4]q' | [C#4 G4 Bb4]h. |
+p: ff | [F4 Bb4 D5]q'> zh | Z | p zq D4e' F4e' A4q' | zh G#4e' A4e' | zq Bb4e' G4e' D4q' | zh D4e' E4e' | E4q' zq C#4e' E4e' | G4q' zh |
+p: mp | ( A4q. F#4e A4q | B4h A4q ) | ( G4q. E4e G4q | A4h F#4q ) | ( Bb4q. G4e E4q | D4h. ) | ( E4q. C#4e B3q | pp [F#3 A3 D4]h. ) | Z |
+p2: p | D2q. A2e F#3q | D2h A2q | E2q. B2e G3q | D2h zq | B1q. F#2e D3q | C#2h A2q | D2q A2q zq | cresc A1h. | f D2q' zh | p D2q' [A2 F#3]q' zq | G2q' zq [B2 G3]q' | G2q' [B2 G3]q' zq |
+p2: p | E2q. B2e G3q | B1q. F#2e D3q | C#2h A2q | cresc A1h. | f F2q' zh | Z | p [F1 F2]h C3q | [F#1 F#2]h C3q | [G1 G2]h D3q | [G#1 G#2]h E3q | cresc [A1 A2]h E3q | [A1 A2]h. |
+p2: ff | [Bb1 Bb2]q'> zh | Z | pp D2q' zh | zq F2q' zq | G2q' zh | zq D3q' A2q' | A2q' zh | zq A2q' zq |
+p2: p | D2q A2q F#3q | D2q A2q zq | E2q B2q G3q | F#2q D3q zq | G2q D3q Bb3q | A2q D3q zq | A1q E2q G2q | pp D2h. | Z |

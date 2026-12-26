@@ -1,0 +1,23 @@
+# idea: one whistled milonga; at every corner somebody takes it out of the other's mouth, in the middle of the bar
+# plan: 0 left hand, two bars; 4 flute whistles; 13 Ruta in a hurry, piano, same tune with quick feet; 22 the cyclist high up; 30 the pram: the tune in major, broad; 44 she is gone, the tune is in the basement; 48 everybody at once
+# tune: a long note, three quick ones over the beat, a short stop below; then a little hook up a sixth and down again
+key C dorian
+meter 4/4
+tempo 113
+start 0.4
+hit 13.1 = 7.1
+hit 29.9 = 15.1
+hit 43.9 = 22.1
+ped half
+chords: | Cm | Cm | Cm7 | F7 | Cm7 | Gm7 | Cm7 | F7 | Bb | Eb | Abmaj7 | Dm7b5 | G7 | G7 | C | F/C | G7/C | Am | Dm7 | Abmaj7 | Fm6 G7 | Cm7 | F7 | Cm7 | Abmaj7 | G7 | Cm |
+f: mf | Z2 | C5q. ( Eb5e D5e C5e ) A4q' | ( C5e A4e ) F5q' ( Eb5e C5e ) A4q' | Bb4q. ( D5e C5e Bb4e ) G4q' | ( Bb4e G4e ) D5q' zh | p zh. ( G5e A5e ) | C6q' zh. | zh. ( F5e A5e ) | Bb5q' zh. |
+f: f | C6q. ( Bb5e Ab5e Eb5e ) C5q' | ( D5e F5e ) Ab5q' ( F5e D5e ) C5q' | B4q' zh. | mp zq ( F5e3 G5e3 B5e3 D6q' ) zq |
+f: mf | E5q. ( G5e F5e E5e ) C5q' | ( E5e C5e ) A5q. ( G5e E5q ) | D5q. ( F5e E5e D5e ) B4q' | ( C5e E5e ) A4h zq | p ( A4h. D5q | C5h. Eb5q ) | ( D5h F5q ) zq |
+f: mp | zq G5e' G5e' zq Eb5q' | zq A5e' F5e' zq C5q' | f C5q. ( Eb5e D5e C5e ) A4q' | ( C5e Ab4e ) F5q' ( Eb5e C5e ) Ab4q' | B4q. ( D5e C5e B4e ) G4q' | C5q'> zq C5q'> zq |
+p: p | Z | zq. [Eb4 G4]e' zq [Eb4 G4]q' | zq. [Eb4 Bb4]e' zq [Eb4 G4]q' | zq. [Eb4 A4]e' zq [Eb4 A4]q' | zq. [Eb4 Bb4]e' zh | zh mf ( C5e Bb4e ) G4q' |
+p: mf | C5e' ( Eb5s D5s ) C5e' A4e' C5e' ( Eb5s D5s ) C5e' A4e' | F5q. ( Eb5e D5e C5e ) A4q' | D5e' ( F5s Eb5s ) D5e' Bb4e' D5e' ( F5s Eb5s ) D5e' Bb4e' | ( G4e Bb4e ) Eb5q' ( D5e Bb4e ) G4q' | p zq. [G4 C5]e' zq [G4 C5]q' | zq. [Ab4 C5]e' zh | mf zh ( D5e C5e ) B4q' | zh p [F4 B4]q' zq |
+p: p | ze G4e C5e G4e ze G4e E4e G4e | ze A4e C5e A4e ze A4e F4e A4e | ze G4e B4e G4e ze G4e F4e G4e | ze E4e A4e C5e E5q' zq | mf F5q. ( A5e G5e F5e ) D5q' | ( Eb5e C5e ) Ab5q. ( G5e Eb5q ) | ( D5q C5e D5e ) B4q. G4e |
+p: p | zq. [Eb4 Bb4]e' zq [Eb4 G4]q' | zq. [Eb4 A4]e' zq [Eb4 A4]q' | f C5q. ( Eb5e D5e C5e ) A4q' | ( C5e Ab4e ) F5q' ( Eb5e C5e ) Ab4q' | B4q. ( D5e C5e B4e ) G4q' | C5q'> zq C5q'> zq |
+p2: mp | C3q. G3q. C3q | C3q. G3e_ G3q A2e Bb2e | C3q. G3q. C3q | A2q. F3q. A2q | C3q. G3q. Bb2q | G2q. D3e_ D3q G2e B2e | C3q. G3q. C3q | F2q. C3q. F2q | Bb2q. F3q. Bb2q | Eb3q. Bb2e_ Bb2q G2e Bb2e | Ab2q. Eb3q. Ab2q | D3q. Ab2q. D3q | G2q. D3q. G2q | G2q' zq B2q' G2q' |
+p2: p | C3h G3h | C3h A3h | C3h G3h | A2q E3q A3h | D3q. A3q. D3q | Ab2q. Eb3q. C3q | F2q. C3e G2q. B2e |
+p2: mf | C3q. ( Eb3e D3e C3e ) A2q' | ( C3e A2e ) F3q' ( Eb3e C3e ) A2q' | C3q. G3q. C3q | Ab2q. Eb3q. Ab2q | G2q. D3q. G2q | [C2 C3]q'> zq [C2 C3]q'> zq |

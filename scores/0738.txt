@@ -1,0 +1,30 @@
+# idea: the ferry's one slow breath and the wheels of the bicycles are the same tune; what takes the ferry two bars, the bicycles whistle in two beats
+# plan: 0 accordion breathes in and out, B major, water in the piano; 10.2 the ramp goes down, step by step, first bell; 15 bicycles: flute, the same tune, quick; 24 through D major, the lane splits left and right; 34 one hat rolls after them, piano alone, slower and slower; 40 the last passenger walks, two steps to the bar, the left hand; 47 a bow, silence; 48.9 the hat is on, one bell; 51 the ferry breathes in
+# tune: a fourth up and a lean back; bicycles: the same with a skip and a freewheel at the end
+key B major
+meter 6/8
+tempo 108
+start 0.5
+ped half
+hit 10.2 = 7.1
+hit 34.0 = 21.1
+hit 48.9 = 30.1
+chords: | B E/B | Bmaj7 | G#m C#m | E | E6 F#7sus4 | F#7sus4 | F#7 | F#7 | B | E/B | F#7/B | B | G#m | E | C#m7 | F#7 | D | G/D | A7 | D F#7 | G#m | C#7/E# | E | Em6 | B/D# | G#m | C#7 | F#7 | N | B | E/B | Em6/B | B |
+a: mp | p cresc ( [B3 F#4]q. [E4 B4]q. | mp dim [D#4 A#4]q. ) zq. | p cresc ( [D#4 G#4]q. [G#4 C#5]q. | mp dim [G#4 B4]q. ) zq. | p ( [E4 G#4]q. [C#4 F#4]q. ) | zq. ( [B3 E4]q. | [A#3 E4]q. ) zq. | Z |
+a: p | ze [D#4 F#4]e' [D#4 F#4]e' zq. | Z | zq. ze [E4 A#4]e' [E4 A#4]e' | Z | ze [D#4 G#4]e' [D#4 G#4]e' zq. | Z | zq. ze [E4 G#4]e' [E4 G#4]e' | Z | mp ( D5e E5q D5q'* ) ze | Z | ( C#5e E5q D5q' ) ze | Z |
+a: p | Z | zq. ze [E#4 B4]e' [E#4 B4]e' | Z | zq. ze [E4 G4]e' [E4 G4]e' | Z | zq. ze [D#4 G#4]e' [D#4 G#4]e' | Z | Z | zq. ( [B3 F#4]e [A#3 E4]e ) ze |
+a: pp | Z | cresc ( [B3 E4]q. [E4 G#4]q. | dim [E4 G4]q. ) zq. | ( [D#4 F#4]q. ) zq. |
+f: mf | Z7 | zq. zq ( F#5e | B5e E5q D#5q' ) ( F#5e | B5e C#6e B5e G#5q' ) ( G#5e | A#5e E5q C#5q' ) ( E5e | D#5e F#5e E5e D#5q' ) ze |
+f: mf | ( D#5e G#5q F#5q' ) ( D#5e | E5e G#5e B5e C#6q' ) ( B5e | G#5e E5q F#5q' ) ( E5e | C#5e E5e A#4e F#4q' ) ( A5e |
+f: f | D6e F#5q E5q' ) ( A5e | B5e D6e B5e G5q' ) ( B5e | C#6e E5q G5q' ) ( G5e | mf F#5e E5e D5e C#5e A#4e' ) ze |
+f: p | Z4 | Z4 | Z | zq. zq ( F#5e | B5e E5q D#5q' ) ze | Z | Z |
+g: pp | Z7 | zq zs F#6s' F#6q' ze | Z | Z | zq. ze zs C#6s' C#6e' | Z | Z | zq zs E6s' E6q' ze | Z | Z | zq zs A6s' A6q' ze | Z | Z | Z | Z4 | Z4 | Z | p D#6e' ze ze zq. | Z | Z | Z |
+p: pp | zq. ze ( F#5e D#5e | B4e ) ze ze zq. | zq. ze ( D#5e B4e | G#4e ) ze ze zq. | Z | mp F#5e' E5s' ze. zq. | mf ( C#5e' ) A#4s' ze. ze ( G#4e F#4e' ) | E4e' C#4e' ze zq. |
+p: p | ( B3e F#4e D#4e ) B4e' ze ze | ( B3e G#4e E4e ) zq. | ( A#3e F#4e E4e ) C#4e' ze ze | zq. ( B3e D#4e F#4e | G#4e' ) ze ze ( G#3e D#4e B3e ) | ( G#3e E4e B3e ) G#4e' ze ze | zq. ( G#3e E4e C#4e ) | [A#3 E4]e' ze ze [A#3 E4]e' ze ze |
+p: mp | ( A3e F#4e D4e ) A4e' ze ze | ( B3e G4e D4e ) B4e' ze ze | zq. ( A3e G4e C#4e ) | [A3 F#4]e' ze ze [A#3 E4]e' ze ze |
+p: mf | ( D#5e G#5q F#5s G#5s F#5s E5s D#5e' | ) ze ( E#5e G#5q F#5e B4e' ) | ( E5e G#5e F#5e E5q ) ze | dim ( C#5e E5q ) ze ( G4e B4e ) | p F#4e' ze ze zq. | zq. zq D#5e' | zq. ( E#5e C#5e' ) ze | zq. ( E5e C#5e' ) ze | Z |
+p: pp | ~[D#4 F#4 B4 D#5]q. zq. | zq. ze ( G#5e E5e | G4e ) ze ze zq. | zq. ( B4e D#4e B3e ) |
+p2: p | B1q. zq. | F#2q. zq. | G#1q. zq. | E2q. zq. | C#2q. zq. | F#2q' ze zq. | F#2q' ze C#2q' ze | F#1q' ze zq. |
+p2: p | B2e' ze ze zq. | B2e' ze ze F#2e' ze ze | B2e' ze ze zq. | B2e' ze ze F#2e' ze ze | G#2e' ze ze zq. | E2e' ze ze B2e' ze ze | C#3e' ze ze zq. | F#2e' ze ze C#2e' ze ze | D2e' ze ze A2e' ze ze | D2e' ze ze B2e' ze ze | A2e' ze ze E2e' ze ze | D3e' ze ze F#2e' ze ze |
+p2: p | [G#2 D#3]q' ze zq. | Z | [E3 B3]q' ze zq. | [E3 G3]q' ze zq E2e' | mp D#2q' ze F#2q' ze | G#2q' ze D#2q' E2e' | E#2q' ze C#2q' ze | F#2q' ze zq. | Z | p B1q. zq. | [B1 G#2]q. zq. | [B1 G2]q. zq. | [B1 F#2]q. zq. |
+# heard: something big breathes, lowers its jaw and lets out a stream of ringing wheels; one hat trundles after them, somebody walks up, bows, puts it on

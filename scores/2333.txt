@@ -1,0 +1,25 @@
+# idea: the visitor has a small wheezing tune of his own and thinks nobody hears it; the sleepers breathe above him; the sock is the only thing in the whole tent that puts up a fight
+# plan: 0 the hedgehog comes, bassoon, sniff, sniff-sniff, F minor on tiptoe; the flute breathes in the sleeping bag; 16 a star falls, piano; 19 he sits down: A flat, his tune in the flute, dreaming, he only sniffs; 30 a star; 38 a toe is tickled; 43.2 he pulls: half step by half step, tighter; 45.4 snap; he trots off with it, F major; 55 the last star
+# tune: sniff, sniff-sniff, and a contented sigh; it noses back down
+# heard: a small animal snuffles round sleeping people, listens to the night, pulls at something till it snaps, and trots away with it
+key F minor
+meter 4/4
+tempo 92
+start 0.5
+hit 19.0 = 8.1
+hit 43.2 = 17.1
+hit 45.4 = 18.1
+ped half
+chords: | Fm | Fm Db | Bbm6 | C7 | Fm | Db Fm/C | Gm7b5 C7 | Ab | Db/Ab | Ab6 | Dbm6/Ab | Ab Eb7/G | F7 | Bbm7 | Eb7 | Dm7b5 G7 | C7 | F | Gm7 C7 | F Bbm6 | F |
+r: mp | C3e' ze ( Db3e C3e' ) ( F3q. Eb3e | Db3e C3e Ab2q' ) zh | Db3e' ze ( Eb3e Db3e' ) ( G3q. F3e | E3e C3e G2q' ) zq zq | C3e' ze ( Db3e C3e' ) ( Ab3q. G3e | F3e Db3e Ab2q' ) zq C3e' ze | ( Db3e F3e Bb3e G3e ) ( E3e C3e ) zq |
+r: p | Z | zh Ab2e' ze ( Bb2e Ab2e' ) | Z | zq ( Fb3e Db3e Ab2q' ) zq | Z | zh ( Eb3e F3e ) Eb3e' ze | Z | mp Bb2e' ze ( C3e Bb2e' ) zh | zq D3e' ze ( Eb3e D3e' ) B2e' ze | cresc ( C3q Db3q D3e Eb3e E3e E3e ) |
+r: mf | F3e' ze C3e' D3e' ( F3e. G3s A3e' ) C3e' | ( Bb3e G3e ) D3e' ze ( E3e G3e ) C3e' ze | mp F3e' ze ( G3e F3e' ) dim ( Db3e Bb2e G2e' ) ze | p F2e' ze C3e' ze F2q' zq |
+f: p | Z | zq ( Ab4q C5q. Bb4e | Bb4h ) zh | zq ( G4q Bb4q. Ab4e | Ab4h ) zh | zh ( C5q. Db5e | F5e Db5e Bb4q ) zh |
+f: mp | C5e' ze ( Db5e C5e' ) ( Ab5q. G5e | F5e Eb5e Db5q ) zq ( F5e Ab5e | C6q. Bb5e ) ( Ab5e F5e Eb5q ) | ( Fb5q. Eb5e Db5q' ) zq | C5e' ze ( Db5e C5e' ) ( Bb5q. Ab5e | G5e F5e A4q ) zq ( C5e F5e | Ab5q. F5e Db5q' ) zq | p zh ( G5e F5e ) Db5e' ze | zh. F5e' ze | cresc zq ( E5q F5q G5e Ab5e ) |
+f: mf | zq ( C5e F5e A5q' ) ( C6e A5e | G5e' ) ze ( D5e G5e Bb5q' ) ze G5e' | ( A5q. G5e F5q' ) zq | p zq ( C5e A4e' ) zh |
+p: p | ze [Ab4 C5]e' zq ze [Ab4 C5]e' zq | zq [Ab4 C5]e' ze zq F5e' ze | ze [G4 Db5]e' zq zq [G4 Db5]e' ze | zq [E4 Bb4]e' [E4 Bb4]e' zh | ze [Ab4 C5]e' zq ze [Ab4 C5]e' [Ab4 C5]e' ze | zq [F4 Ab4]e' ze zq [F4 Ab4]e' ze | pp ( Bb6s G6s F6s Db6s Bb5e ) ze zq [E4 Bb4]e' ze |
+p: pp | zq ( Eb4e Ab4e C5q ) zq | ze ( F4e Ab4e Db5e ) zq Ab4e ze | zq ( Eb4e Ab4e F5q ) C5e ze | ze ( Fb4e Ab4e Db5e ) zq Bb4e ze | ( C7s Ab6s Eb6s C6s Ab5e ) ze zq ( G4e Bb4e ) | zq ( Eb4e A4e C5e ) ze zq | ze ( F4e Ab4e Db5e ) zq ( Ab4e F4e ) | zq [G4 Db5]e' ze zq [G4 Db5]e' ze | ( D6s B5s Ab5s F5s D5e' ) ze zq [F4 B4]e' ze |
+p: p | cresc zq [G4 Bb4]e' ze [G4 Bb4]e' [G4 Bb4]e' [G4 Bb4]s' [G4 Bb4]s' [Bb4 E5]s' [Bb4 E5]s' | mf [A4 F5]e'> ze [A4 C5]e' ze p ze [A4 C5]e' zq | ze [Bb4 D5]e' ze [Bb4 D5]e' ze [Bb4 E5]e' zq | zq [A4 C5]e' ze zq [G4 Db5]e' ze | zq [A4 C5]e' ze pp zq ( F6s C6s A5e ) |
+p2: p | F2q ze C3e' Ab2q' zq | F2q ze C3e' Db2q' zq | Bb2q ze F2e' G2q' zq | C2q ze G2e' C3q' zq | F2q ze C3e' F2e' G2e' Ab2q' | Db2q ze Ab2e' C2q' zq | G2q Db2q' C2q' zq |
+p2: pp | [Ab2 Eb3]h. Ab2q | Ab2q. F3e Db3q zq | [Ab2 Eb3]h C3q zq | Ab2q. Fb3e Db3q zq | Ab2q Eb3q G2q zq | F2q. C3e Eb3q zq | Bb1q. F2e Db3q Bb2q | Eb2q' zq G2q' zq | D2q' zq G2q' zq |
+p2: p | cresc C2q' C2q' C2e' C2e' C2e' C2e' | mp F2e' ze C3e' ze A2e' ze C3e' ze | G2e' ze D3e' ze C2e' ze G2e' ze | F2e' ze C3e' ze Bb1e' ze zq | p F1q' zh. |

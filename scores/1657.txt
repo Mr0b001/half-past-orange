@@ -1,0 +1,26 @@
+# idea: the song belongs to the sky in the puddle; with every sip the sparrow swallows a little of it, and what she has drunk she can sing; when the water is gone the sky is up in the air again, where it always was
+# plan: 0 slow sarabande in F, the piano alone has the song; 9.3 she flutters down; 13 two sips, a long look up; every eight seconds again; 29 D flat: two bars are hers; 37 A major, she meets herself in the water, a mirror; 45 F: the whole song in the flute, the piano has only drops; 53 the last one, held up to the sun
+# tune: a step, a leap that leans on the second beat and slips back; a step, a higher lean; three small notes home
+key F major
+meter 3/4
+tempo 72
+start 0.5
+hit 13 = 6.1
+hit 21 = 9.1
+hit 29 = 12.1
+hit 37 = 15.1
+hit 45 = 18.1
+hit 53.2 = 21.1
+chords: | F | F/A | Bb Gm7 | Gm7 | C7 | F | Dm7 | Gm7 C7 | Bbmaj7 | A7/C# | Dm Dm/C | Db | Bbm7 | Ebm7 Ab7 | A | F#m7 | D Dm6 | F/A | Bb | Gm7 C7 | Bbm6/F | F |
+p: mp | F4q ( C5q. Bb4e | A4q ) ( D5q. C5e | Bb4e A4e G4h ) | G4q ( D5q. C5e | dim Bb4e G4e E4h ) |
+p: p | F4q ( C5q. Bb4e | A4q ) ( D5q. C5e | Bb4e A4e G4q. E4e ) | zq ( D5q. C5e | Bb4q ) ( E5q. D5e | C#5e D5e A4h ) |
+p: pp | ze ( Ab4e F4e Ab4e Db5e Ab4e | F4e Ab4e Db5q ) zq | p ( Bb4e Ab4e Gb4h ) | pp zh ( C#4e D4e | E4h ) ( D4e C#4e | B3q ) [B3 F4]h |
+p: pp | zq [C4 F4]q zq | zh [D4 F4]q | zq [Bb3 F4]q [Bb3 E4]q | zq [Db4 G4]h | zq ~[A3 C4 G4]h |
+p2: p | ( F2e C3e A3h ) | ( A2e F3e C4h ) | ( Bb2e F3e D4q ) ( G2e D3e | Bb3h ) F3q | ( C3e G3e Bb3h ) |
+p2: pp | ( F2e C3e A3e C4e A3q ) | ( D3e A3e C4e F4e C4q ) | ( G2e D3e Bb3q ) C3q | ( Bb2e F3e A3e D4e A3q ) | ( C#3e G3e A3e E4e A3q ) | ( D3e A3e F4q ) C3q |
+p2: pp | ( Db3e Ab3e Db4h ) | ( Bb2e F3e Ab3q Db3q ) | ( Eb3e Bb3e Db4q ) Ab2q | ( A2e E3e A3h ) | ( F#2e C#3e A3h ) | ( D3q D2h ) |
+p2: pp | A2h zq | Bb2h zq | G2q zq C3q | [F2 Db3]h zq | F2h. |
+f: p | Z3 | zh pp ( D6s C6s Bb5s G5s | E5s F5s E5e C5q' ) zq |
+f: p | ( D6s C6e.' ) zh | ( C6s A5e.' ) zh | ( G5e Bb5e D6h ) | ( D6s C6e.' ) zh | ( E6s C#6e.' ) zq ( A5e C#6e | D6e F6e A5h ) |
+f: mp | Db5q ( Ab5q. Gb5e | F5q ) ( Bb5q. Ab5e' ) | zq ( Eb5e Gb5e C6q ) | p E5q ( B5q. A5e | G#5q ) ( C#6q. B5e | A5e G#5e F5h ) |
+f: mp | F5q ( C6q. Bb5e | A5q ) ( D6q. C6e | Bb5e A5e G5q. E5e ) | p ( Db6s C6e. ) zh | F5h. |

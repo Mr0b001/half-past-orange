@@ -1,0 +1,32 @@
+# idea: the tram wakes left hand first: the tune already dances down there while the right hand is asleep; two pats on the cheek belong to the tune, and nobody can whistle while she drinks tea
+# plan: 0 left hand alone, drowsy, Ida's flute pats twice in the holes; 8 left eye: the bass rolls, the cakewalk stands up; 11 tea, no flute; 17.4 the right hand twitches and drops off again; 20 a long yawn on A flat; 23 right eye: both hands, new chords; 35 trio in E flat, light in the cab, the flute sings, he hops; 41 the wipers: one bar left, one bar right; 50 all together; 55 two pats, the tram does them itself, very low
+# tune: short long short, a hop and a dry step; a lean and two steps home; and in the hole, pat pat
+key G major
+transpose -1
+meter 2/4
+tempo 80
+start 0.5
+ped beat
+hit 8.0 = 6.1
+hit 23.0 = 16.1
+hit 41.0 = 28.1
+chords: | G6 | G | D7 | G | D7 | G | G | D7 | G | C | C#dim7 | G/D D7 | G | Ab7 | D7 | G | B7 | C | Cm6 | G/D | E7 | A7 D7 | G | Eb | Ab | Fm7 Bb7 | Eb D7 | Em | Em | Am | Am | F#m7b5 B7 | Am7 D7 | G | C | G/D D7 | G |
+p2: p | G3s E3e G3s A3e G3e' | ( E3q D3e' ) B2e' | C3s A2e C3s D3e C3e' | B2q' zq | ( A2e. Bb2s A2q ) |
+p2: mf | D4s B3e D4s E4e D4e' | ( B3q A3e' ) G3e' | A3s F#3e A3s C4e A3e' | B3q' zq | E4s C4e E4s G4e E4e' | ( E4q C#4e' ) Bb3e' | D4s B3e D4s C4e A3e' | G3q' zq | dim ( Gb3h | p F#3q ) zq |
+p2: p | G2e' [B3 D4]e' D2e' [B3 D4]e' | B1e' [A3 D#4]e' F#2e' ze | C2e' [G3 C4]e' G2e' [G3 C4]e' | Eb2e' [G3 C4]e' ze [G3 C4]e' | D2e' [G3 B3]e' G2e' [G3 B3]e' | E2e' ze B2e' [G#3 D4]e' | A2e' [G3 C#4]e' D2e' [F#3 C4]e' | G2e' ze zq |
+p2: p | Eb2e Bb2e G3q | Ab2e Eb3e C4q | F2e' [Ab3 Eb4]e' Bb2e' [Ab3 D4]e' | Eb2e' [G3 Bb3]e' D2e' [F#3 C4]e' |
+p2: mf | B3s G3e B3s C4e B3e' | p E2e' ze zq | mf A3s E3e A3s C4e A3e' | p A2e' ze zq | F#2e' [A3 E4]e' B2e' [A3 D#4]e' | A2e' [G3 C4]e' D2e' [F#3 C4]e' |
+p2: mf | G2e' [B3 D4]e' D2e' [B3 D4]e' | C2e' [G3 C4]e' G2e' E2e' | D2e' [G3 B3]e' D2e' [F#3 C4]e' | dim G2e' ze p D3e' G2e' |
+p: pp | Z5 | Z6 | ze ( B5s D6s ) ze ( A5s F#5s ) | Z | zq ( Gb4e Eb4e | C4q ) zq |
+p: mf | D5s B4e D5s E5e D5e' | ( D#5q B4e' ) F#5e' | E5s C5e E5s G5e E5e' | ( Eb5q C5e' ) A4e' | D5s B4e D5s G5e D5e' | E5s D5e B4s G#4e B4e' | ( C#5e E5e ) ( C5e A4e ) | G4e' ze zq |
+p: pp | ze [G4 Bb4]e' zq | ze [Ab4 C5]e' zq | ze [Ab4 C5]e' ze [Ab4 D5]e' | ze [G4 Bb4]e' ze [F#4 C5]e' |
+p: p | zq ze [E4 G4]e' | mf G5s B5e G5s F#5e G5e' | Z | mf E5s A5e E5s D5e E5e' | cresc C5s A4e C5s ( B4e D#5e ) | ( E5s G5e E5s ) ( D5e F#5e ) |
+p: f | [B4 G5]e' ze ze D5s' D5s' | [C5 E5]e' ze ze E5s' E5s' | D5s B4e D5s C5e A4e' | dim [B3 G4]q' zq |
+f: p | Z | zq ze D5s' D5s' | Z | zq ze D5s' D5s' | Z | mp zq ze ( G5s D5s ) | zq ze ( G5s D5s ) | Z | Z | Z | ze G5s' G5s' ze E5e' | Z | ze D5s' D5s' ze D5s' D5s' | ( Eb5h | D5q' ) zq |
+f: mp | zq ze ( B5s G5s ) | F#5e' ze ze D#5s' D#5s' | zq ze ( C6s G5s ) | ze C5s' C5s' Eb5e' ze | ( B5q. G5e | G#5q E5q ) | ( G5e C#5e ) ( F#5e D5e ) | G5e' D5s' D5s' G5e' ze |
+f: mf | ( G5q. F5s Eb5s | Eb5q C5e Eb5e | Ab5q. F5e | G5e Eb5e D5q' ) |
+f: p | Z | zq ze B5s' B5s' | Z | zq ze A5s' A5s' | cresc ( A5q F#5q | C6q A5q ) |
+f: mf | D6s B5e D6s E6e D6e' | ( C6q B5e' ) G5e' | ( B5s G5e B5s A5e ) F#5e' | dim G5q' zq |
+b: mp | Z5 | G1e' ze D2e' ze | G1e' ze D2e' B1e' | D2e' ze A1e' ze | G1e' ze D2e' ze | C2e' ze G2e' ze | C#2e' ze G2e' ze | D2e' ze D2e' ze | G1e' ze ze D2e' | p Ab1h | D2q zq |
+b: mp | Z8 | p Eb2q. Bb1e | Ab1q. Eb2e | F2q Bb1q | Eb2q D2q | mp E2e' ze B1e' ze | E2e' ze G1e' ze | A1e' ze E2e' ze | A1e' ze C2e' ze | F#2e' ze B1e' ze | A1e' ze D2e' ze |
+b: mf | G1e' ze D2e' ze | C2e' ze G1e' ze | D2e' ze D2e' ze | dim G1e' ze zq |

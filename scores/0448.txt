@@ -1,0 +1,26 @@
+# idea: one; one, two; the test is the tune: whoever counts into the dawn long enough has begun to sing; forty others heard it and have it better
+# plan: 0 test, and its echo in the empty street (piano); 6.5 the tune, C, light two-step; 14.8 a second bird puts it in A minor, the first interrupts; 23 the man on the bench hums it in A flat, high bassoon, too low at the end, they correct him; 31.5 one after the other joins in; 37.9 one tap: hush; 40 forty at once, canon; 46.5 off they fly, up and gone; 48.7 feathers; 50.8 the man, two bars late; 53 one; one, two
+# tune: tap, tap, a dotted curl, down a third; tap, tap, the curl turns up and lands on the roof
+key C major
+transpose -1
+meter 4/4
+tempo 116
+start 0.5
+hit 40.0 = 20.1
+hit 46.5 = 23.1
+chords: | C | C | G7 | C | F | Dm7 G7 | C | Am | F | Dm7 | E7 | Ab | Db | Bbm7 Eb7 | Ab G7 | C | Am | F | G7sus4 | C | F | Dm7 G7 | C | Fmaj7 | C/E | G7sus4 | C |
+f: mf | G5e' zq. zh | zq G5e' G5e' zh | G5e' G5e' G5e' zq ( A5e G5e F5e ) | G5e' G5e' ( A5e. G5s ) E5q' zq | G5e' G5e' ( A5e. B5s ) C6q'> zq | ( D5e. E5s F5e' A5e' ) G5q' E5e' D5e' | ( D5e. E5s D5e' B4e' ) C5q' zq |
+f: p | zh zq A5e' A5e' | Z | mp ( F5e. G5s A5e' C6e' ) A5q' F5e' D5e' | ( E5e. F5s E5e' D5e' ) B4q' zq | Z | p zh zq Ab5e' Ab5e' | Z | mf zh G5e' G5e' ( A5e. B5s ) |
+f: mf | G5e' G5e' ( A5e. G5s ) E5q' zq | E5e' E5e' ( F5e. G5s ) A5q'> zq | cresc A5e' A5e' ( Bb5e. A5s ) F5q' ( A5e B5e ) | C6q'> zq p G5e' zq. |
+f: f | G5e' G5e' ( A5e. G5s ) E5q' ( G5e B5e ) | C6e' C6e' ( D6e. C6s ) A5q'> C6e' A5e' | ( D5e. E5s F5e' A5e' ) ( B5e G5e D6e B5e ) | C6q' zq zh | Z | Z | p G5e' zq. zq G5e' G5e' | zq pp E5q' zh |
+f2: mf | Z7 | E5e' E5e' ( F5e. E5s ) C5q' zq | E5e' E5e' ( F5e. G5s ) A5q'> zq | ( D5e. E5s F5e' A5e' ) F5q' D5e' B4e' | ( C5e. D5s C5e' B4e' ) G#4q' zq | Z4 |
+f2: mp | zh zq C5e' C5e' | ( D5e. C5s ) A4q' zq E5e' E5e' | ( F5e. E5s ) C5q' zq ( F5e G5e ) | A5q'> zq zh | mf zh G5e' G5e' ( A5e. G5s | E5q' ) zq F5e' F5e' ( G5e. F5s | D5q' ) A4e' C5e' ( G5e D5e F5e D5e ) | E5q' zq zh | Z4 |
+r: mp | Z3 | Z | zh zq A3e' C4e' | Z | zh C3e' ze zq | Z | zh zq ( C4e A3e' ) | Z | zh zq ( E3e F3e | mf Eb4e' ) Eb4e' ( F4e. Eb4s ) C4q' zq | Eb4e' Eb4e' ( F4e. G4s ) Ab3q'> zq | ( Bb3e. C4s Db4e' F4e' ) Eb4q' C4e' Bb3e' | ( Bb3e. C4s Ab3q' ) zh |
+r: mp | Z | zq C4e' A3e' zh | zq A3e' F3e' C3q' zq | Z | mf C3q' G3e' G3e' E3q' zq | F3q' C4e' C4e' A3q' zq | D3q' zq G3q' B2q' | C3q' zq zh | Z | p G3e' G3e' ( A3e. G3s ) E3q' zq | Z | Z |
+p: p | zh zq G4e' ze | zh zq G4e' G4e' | zh zq [F4 B4]q' | zq [E4 C5]e' ze zq [E4 G4]e' ze | zq [F4 A4]e' ze zq [F4 C5]e' ze | zq [F4 C5]e' ze zq [F4 B4]e' ze | zq [E4 G4]e' ze ( E4e G4e C5e E5e ) |
+p: p | zq [C4 A4]e' ze zh | zq [C4 A4]e' ze zq C5q' | zq [F4 A4]e' ze zh | zq [D4 G#4]e' ze zh | ze ( Ab4e C5e Eb5e Ab5e Eb5e C5q ) | ze ( Ab4e Db5e F5e ) zh | ze ( F4e Bb4e Db5e ) ze ( G4e Bb4e Eb5e ) | ze ( C5e Eb5e ) ze [F4 B4]q' zq |
+p: mp | zq [E4 G4]e' ze zh | zq [E4 A4]e' ze zq C5e' ze | cresc zq [F4 A4]e' ze [F4 C5]e' ze [F4 A4 C5]e' ze | [F4 C5 D5]q' zq zh | f [E4 G4 C5]q' zq [E4 C5]q' G4e' ze | [F4 A4 C5]q' A4e' ze [F4 C5]q' zq | [F4 A4 C5]q' zq [F4 B4]q' ze B4e' | mp dim ( C5s E5s G5s C6s E6s G6s ) ze zh |
+p: pp | zq ( E6q. C6e A5q | G5q' ) zh. | zq [F4 C5]q' zh | ~[E4 G4 C5]h. zq |
+p2: p | Z3 | C3q' zq G2q' zq | F2q' zq C3q' zq | D3q' zq G2q' zq | C3q' G2q' C2q' zq | A2q' zh. | F2q' zq C3q' zq | D3q' zh. | E2q' zq E3q' D3q' | Ab2h Eb3h | Db3h Ab2h | Bb2h Eb2h | Ab2h G2q' zq |
+p2: p | C3q' zq G2q' zq | A2q' zq E2q' zq | F2q' zq F2q' A2q' | G2q' zq zh | mf C2q' zq G2q' zq | F2q' zh. | D2q' zq G2q' zq | C2q' zq zh | pp [F2 C3]w | [E2 C3]h zh | G2q' zq zh | [C2 G2]h. zq |
+# heard: a bird taps the microphone, one, one two, begins to sing, a man hums along wrongly, then the whole tree has an opinion, flies off, and the first one tests again

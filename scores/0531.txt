@@ -1,0 +1,19 @@
+# idea: the cello weeps for everybody; at the end we learn that its sobs were always the shape of a laugh
+# plan: 0 knife on the board: rhythm alone; 5 the cello cries, a sixth up; 15 refrain of little sobs; 25 a customer cries too, piano; 34 sobs from both sides, faster; 42.5 she laughs: the same tune in D major; 50 the one tear, a minor four; 55 major
+# tune: a sixth up on the upbeat, sinking; the refrain shakes: four quick notes and a drop
+key D minor
+meter 4/4
+tempo 97
+start 0.5
+transpose -1
+hit 42.5 = 18.1
+chords: | Dm | Dm | Dm | Gm/Bb | A7/C# | Dm | Bb | F/A | Em7b5 Eb7 | Dm | Dm | Gm/Bb | C7 | F | Bb | Gm6 Eb7 | A7 | D | G/B | A7/C# | Gm6/Bb | D/A A7 | D |
+s: mf | Z | zh zq A3q | ( F4h E4q.* D4e | D4q Bb3h ) A3q | ( G4h E4q. C#4e | D4h. ) zq | zq ( D4e E4e F4e D4e ) Bb3q | zq ( C4e D4e F4e C4e ) A3q | ( Bb3q. A3e G3q Db4q | D4h. ) zq |
+s: p | zq ( A3q D4h ) | ( G3q Bb3h. ) | ( E3h G3h ) | ( A3h. ) zq | Z | mp zq ( D4e E4e G4e E4e ) Db4q | p ( C#4h ) zq mf A3q |
+s: mf | ( F#4h E4q.* D4e | D4q B3h ) A3q | ( G4h E4q. C#4e | D4h ) p ( Bb3h ) | zq mf ( D4e E4e F#4e D4e ) C#4q | D4h. zq |
+p: p | zq [F4 A4]q' ze [F4 A4]e' zq | zq [F4 A4]q' ze [F4 A4]e' [F4 A4]q' | Z | Z | Z | zh ze [A4 F5]e' zq | [F4 D5]q' zh. | [F4 C5]q' zh. | zq [G4 D5]q' zq [G4 Db5]q | p zh zq mp A4q |
+p: mp | ( F5h E5q.* D5e | D5q Bb4h ) A4q | ( G5h E5q. C5e | C5h A4h ) | zq ( D5e E5e F5e D5e ) Bb4q | zh zq ( Eb5e G5e | E5h ) zh |
+p: p | zq [A4 D5]q' ze [A4 F#5]e' zq | zq [G4 D5]q' zq [G4 B4]q' | zq [A4 E5]q' ze [A4 G5]e' zq | pp zq ( D5e E5e G5e E5e ) D5q | [F#4 D5]q zq zh | zq ( D5e E5e F#5e D5e ) A5q |
+p2: p | Z7 | Z3 | D2q ( A2q F3h ) | Bb1q ( F2q D3h ) | C2q ( G2q E3q ) G2q | F2q ( C3q A3h ) | Z | Z8 |
+b: mp | D2q zq A1q zq | D2q zq A1q. A1e | D2q zq A1q zq | Bb1q zq G1q zq | C#2q zq A1q zq | D2q zq F2q D2q | Bb1h zq F2q | A1h zq C2q | E2q zq Eb2q zq | D2q A1q D2q zq | Z4 | Bb1h zq Bb1q | G1h Eb2h | A1q zh. |
+b: mp | D2q zq A1q zq | B1q zq G1q zq | C#2q zq A1q zq | Bb1h zh | A1h A1h | D2q> zh. |

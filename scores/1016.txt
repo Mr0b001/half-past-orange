@@ -1,0 +1,30 @@
+# idea: the fleet dances a jig; the smallest boat dances the same jig from the last note to the first, and it turns out that only this way round it ends at home
+# plan: 0 bass and a rhythm; 4.8 the jig in the piano, F sharp minor; 23 the buoy, a stop; 24.8 kalimba alone, calm, the jig backwards in major; 36 everybody looks round, F major, the bass climbs; 48.4 the line: backwards, all together, A major; 53 it breaks off, the piano puts the last note
+# tune: long, short, long: down a third and up a sixth; read backwards it steps up by itself
+key A major
+meter 6/8
+tempo 162
+start 0.4
+hit 23.0 = 21.1
+hit 48.4 = 44.1
+ped half
+chords: | F#m | F#m | F#m | F#m | F#m | A/E | D | E7/G# | F#m | Bm | C#7 | F#m | F#m | A/E | D | A/C# | Bm | E7 | C#7 | C#7 | D | N | D | E7 | Bm | F#m | E | D | A | F#m | A | C7 | F | C | Dm | G7 | Am | D7/F# | E7/G# | Am | B7 | E7 | E7 | A | F#m | Bm | E7 | F | E7 | A |
+p: mf | Z4 | ( C#5q A4e F#5q. | E5q C#5e A4q. ) | ( D5q F#5e A5q F#5e | E5q. B4q. ) | ( C#5q A4e F#5q. | D5q B4e F#4q. ) | ( B4q G#4e E#5q B4e | A4q. F#4q.' ) |
+p: mf | ( C#5q A4e F#5q. | E5q A5e C#6q. ) | ( B5q A5e F#5q D5e | C#5q. E5q. ) | ( D5q B4e F#5q. | D5q B4e G#4q. ) | cresc ( E#4q G#4e B4q C#5e | E#5q. G#5q. ) | f [F#4 A4 D5]q.'> zq. | Z |
+p: p | zq [F#4 A4]e' zq. | zq [G#4 D5]e' zq. | Z | zq. ( C#5q A4e | G#4q. ) zq. | zq [F#4 A4]e' zq. | Z | zq. ( C#5q A4e | E5q. ) zq. | mp zq. [E4 Bb4]e' zq |
+p: mf | ( C5q A4e F5q. | E5q C5e G4q. ) | ( F4q A4e D5q A4e | B4q. G4q. ) | ( C5q A4e E5q. | D5q A4e F#4q. ) | ( B4q G#4e D5q. | C5q A4e E5q. ) | cresc ( D#5q B4e F#5q. | G#5q E5e D5q B4e ) | Z |
+p: f | ( A4q. C#5e E5q | F#5q. A4e C#5q ) | ( B4q. D5e F#5q | B4e E5q G#4e B4q ) | ( A4q. C5e F5q ) | Z | mf [C#5 A5]q.'> zq. |
+p2: p | zq [A3 C#4]e' zq. | zq [A3 C#4]e' zq. | zq [A3 C#4]e' zq. | Z | zq [A3 C#4]e' zq. | zq [A3 C#4]e' zq. | zq [F#3 A3]e' zq. | zq. zq [G#3 D4]e' | zq [A3 C#4]e' zq. | zq [F#3 B3]e' zq. | zq [G#3 B3]e' zq. | zq [F#3 A3]e' zq. |
+p2: p | zq. [A3 C#4]q. | zq [A3 C#4]e' zq. | zq. [F#3 A3]q. | zq [E3 A3]e' zq. | zq. [F#3 B3]q. | zq [G#3 B3]e' zq. | [G#3 B3]q. [G#3 B3]q. | [G#3 B3]e' [G#3 B3]e' [G#3 B3]e' [G#3 C#4]q.' | [D3 A3]q.'> zq. | Z |
+p2: pp | Z10 |
+p2: p | zq [A3 C4]e' zq. | zq. zq [G3 C4]e' | zq [F3 A3]e' zq. | zq [F3 B3]e' zq. | zq [E3 C4]e' zq. | zq. zq [F#3 C4]e' | zq [E3 D4]e' zq. | zq [E3 C4]e' zq. | zq [F#3 A3]e' zq [F#3 A3]e' | [G#3 D4]q. [G#3 D4]q. | Z |
+p2: mp | zq. zq [E3 C#4]e' | zq [F#3 C#4]e' zq. | zq [F#3 D4]e' zq. | zq [G#3 D4]e' zq. | [A3 C4]q. [A3 C4]q. | Z | [A2 E3]q.' zq. |
+k: mp | Z | zq. C#4e' C#4e' C#4e' | Z | zq. C#4e' zq | Z3 | zq. zq E4e' | Z3 | zq. C#4e' C#4e' C#4e' | Z3 | zq. zq E4e' | Z4 | Z | zq. zq A3e' |
+k: mf | ( F#3q. A3q. | B3e E4q G#3e B3q ) | ( F#3q. B3e D4q | F#4q. A3e C#4q ) | ( B3q. E4q. | F#4e A4q F#4e D4q ) | ( A3q. C#4e E4q | F#4q. A3e C#4q | A3q.' ) zq. | Z |
+k: mp | Z3 | zq. zq G3e' | Z | zq. zq A3e' | zq. B3e' zq | Z | zq. B3e' B3e' B3e' | Z | mf B3e' E4q' G#3e' B3q' |
+k: mf | ( A3q. C#4e E4q | F#4q. A3e C#4q ) | ( B3q. D4e F#4q | B3e E4q G#3e B3q ) | ( A3q. C4e F4q ) | mp ( B3e E4q G#3e B3q ) | Z |
+b: mp | F#2q. C#2q' ze | F#2q. zq. | F#2q. C#2q' ze | F#2q. zq C#2e' | F#2q. zq. | E2q. A2q' ze | D2q. zq. | G#2q. E2q' ze | F#2q. zq. | B1q. F#2q' ze | C#2q. zq. | F#2q. zq C#2e' |
+b: mp | F#2q. zq F#2e' | E2q. zq. | D2q. zq A2e' | C#2q. zq. | B1q. zq F#2e' | E2q. zq. | C#2q. G#2q. | C#2q.' zq. | D2q.'> zq. | Z |
+b: p | D2h. | G#2q. E2q. | B1h. | F#2q. C#2q. | E2h. | D2q. A2q. | A1h. | F#2q. C#2q. | A1q. A2q' ze | C2q. G2q' ze |
+b: mp | F2q. zq C2e' | C2q. zq. | D2q. zq A2e' | G2q. zq. | A2q. zq E2e' | F#2q. zq. | G#2q. zq E2e' | A2q. zq. | B2q. zq F#2e' | E2q. E2q. | Z |
+b: mf | A1q. E2q' ze | F#2q. C#2q' ze | B1q. F#2q' ze | E2q. G#2q' ze | F2q. C2q' ze | Z | A1q.' zq. |

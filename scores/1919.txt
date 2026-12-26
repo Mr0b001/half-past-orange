@@ -1,0 +1,19 @@
+# idea: a dog's face arrives upside down, so he sings the evening song upside down; what he covers is the last note, and only when he goes do the two stars stand side by side, the question and its answer
+# plan: 0 flute, slow swing, B flat, lying on its back; 13 first star: A, a note that wants to go up; 22 the same way to 28, second star: B flat; 30.4 paws; 33 the bassoon turns the tune over; 40 a lick, and another, higher; 45 both at once, the tune and its reflection; 52.6 A; 55 B flat
+# tune: three easy steps up a chord to a long lean, then it lies down again; upside down: three steps down, and up it comes
+key Bb major
+meter 4/4
+tempo 95
+swing .62
+start 0.4
+hit 13.0 = 6.1
+hit 28.0 = 12.1
+hit 40.0 = 17.1
+chords: | Bb | Ebmaj7 | Gm7 | Cm7 | F7 | Bbmaj7 | Bbmaj7 Bb7 | Ab6 | F7/A | D7 | Gm7 F7 | Ebmaj7 | Ebm6 | Dm7 | Dm7 G7 | Gb7 | Gb7 | B7 | F7 | Bb | Ebmaj7 | Cm7 F7 | Bb |
+f: mf | zq ( F4e Bb4e D5q. C5e | Bb4q. G4e F4q' ) zq | zq ( F4e Bb4e D5q. F5e | Eb5q. C5e G4q' ) zq | zq ( A4e C5e Eb5q. G5e | p A5w_ | A5q ) mf ( G5e F5e D5q' ) zq | zq ( Eb4e Ab4e C5q. Bb4e | A4q. F4e Eb4q' ) zq | zq ( F#4e A4e D5q. F#5e | G5q. D5e ) cresc ( F5e G5e A5q | p Bb5w_ |
+f: p | Bb5h ) zh | Z | Z | zq E5e' Eb5e' zh | mf zh ze ( Db5s E5s Bb5e' ) ze | zh ze ( D#5s F#5s B5e' ) A5e' | F5e' D5e' ze C5e' A4q' zq | mf zq ( F4e Bb4e D5q. C5e | Bb4q. G4e F4q' ) zq | zq p ( G4e C5e A5h_ | A5e ) ( Bb5h. ) ze |
+r: p | Z | Z | Z4 | Z4 | Z | Z | ze D3e' ze D3e' ze Eb3e' zq | mf zq ( D4e A3e F3q. G3e | A3q. C4e D4q' ) zq | zq ( Db4e Ab3e E3q. F#3e* | cresc Bb2e3 Db3e3 E3e3 Bb3h> ) zq | ( B2e3 D#3e3 F#3e3 D#4h> ) zq | dim ( C4q. A3e F3q' ) zq | mp zq ( F4e C4e Bb3q. C4e | D4q. F4e G4q' ) zq | p ( Eb3h F3h | Bb2w ) |
+p: p | [D4 F4 A4]e' zq [D4 F4 A4]e' zh | [D4 G4]q. [D4 G4]e' zh | zh ze [D4 F4]e' zq | [Eb4 G4]q. [Eb4 G4]e' zq ( F5e3 G5e3 F5e3 | Eb5q' ) zq [Eb4 A4]q' zq | pp ze ( D4e F4e C5e D5h ) | [D4 F4]q. [D4 Ab4]e' zh | [C4 F4]q. [C4 F4]e' zq ( Eb5e3 F5e3 Eb5e3 | C5q' ) ze [Eb4 G4]e' zh | [C4 F#4]q. [C4 F#4]e' zh | zq [D4 F4]q' zq [Eb4 A4]q' | pp ze ( D4e G4e D5e F5h ) |
+p: pp | ze ( C4e Gb4e Eb5e ) zh | [F4 A4 C5]q. [F4 A4 C5]e' zh | zh ze [F4 B4]e' zq | [E4 Bb4]q. [E4 Bb4]e' zh | mp [E4 Bb4]q' zh [E4 Ab4]q' | [D#4 A4]q' zh [D#4 A4]q' | zh [Eb4 A4]q' ze ( F5e | p D5q' ) [D4 F4 A4]e' ze zq ze [D4 F4]e' | zq [D4 G4]e' ze zq ( Bb5e3 A5e3 G5e3 | Eb5q' ) zq [Eb4 A4]h | pp ~[D4 F4 Bb4]w |
+p2: p | Bb1q ( F2e D3e ) F2q zq | Eb2q ( Bb2e G3e ) Bb2q zq | G2q ( D3e Bb3e ) F2q zq | C2q ( G2e Eb3e ) G2q zq | F2q C3q F2q A2q | Bb1h F2h | Bb1q ( F2e D3e ) Ab2q zq | Ab1q ( Eb2e C3e ) Eb2q zq | A1q ( F2e C3e ) F2q zq | D2q ( A2e F#3e ) A2q C3q | Bb2q G2q A2q F2q | Eb2h Bb2h |
+p2: p | Eb2h zh | D2q ( A2e F3e ) A2q zq | D2q A2q G2q B2q | Gb2q ( Db3e Bb3e ) Db3q zq | Gb2q' zh Db2q' | B1q' zh F#2q' | F2q C3q F2q A1q | Bb1q ( F2e D3e ) F2q zq | Eb2q ( Bb2e G3e ) Bb2q zq | C2q G2q F1h | [Bb1 F2]w |

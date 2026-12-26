@@ -1,0 +1,19 @@
+# idea: they sing to a bronze lady and she nods; the piano never stops rocking its head, only at the smallest secret it holds quite still
+# plan: 0 flute at once, a light barcarolle; piano answers in the rests; 17 she ties a lace, coffee: piano has the tune, flute a second voice; 31 C major, low, almost spoken, the bass falls; 41 one bar of silence with the secret in it; 43 the tune home, both; 54 three short nods
+# tune: an upbeat, a sixth up, a swinging way down; every second phrase opens a step higher
+key E major
+meter 6/8
+tempo 85
+start 0.4
+hit 30.6 = 15.1
+chords: | E | E/G# | B7/A | E/G# | A | C#m | F#m7 B7 | E | E | B7/A | E/G# C#7 | F#m | F#m7b5 | B7 | C | G/B | Am | F | N | B7 | E | B7/A | A Am6 | E/B B7 | E | E |
+f: mf | zq. zq B4e | ( G#5q F#5e E5q C#5e ) | ( B4q. ) zq B4e | ( B5q A5e G#5q E5e ) | ( C#6q. B5q A5e ) | ( G#5q F#5e E5q C#5e ) | ( A4q C#5e F#5q D#5e ) | E5q. zq. |
+f: p | ( B4h. ) | ( D#5q. F#5q. ) | ( E5q. E#5q. ) | ( F#5q. A5q G#5e ) | ( F#5q E5e C5q. ) | ( D#5q. ) zq p G4e |
+f: p | ( E5q D5e C5q A4e ) | ( G4q. ) zq G4e | ( E5q D5e C5q E5e ) | ( A4q. Ab4q. ) | G4q.' zq. | zq. zq mf B4e |
+f: mf | ( G#5q F#5e E5q C#5e ) | ( B4q D#5e A5q F#5e ) | ( C#6q. C6q A5e ) | ( G#5q E5e F#5q D#5e ) | E5q.' zq. | zq B4e' E5e' ze E5e' |
+p: p | ze B3e E4e G#4q. | ze B3e E4e G#4q. | ze ( D#5e F#5e A5q F#5e ) | ze B3e E4e G#4q. | ze C#4e E4e A4q. | ze C#4e E4e G#4q. | ze C#4e E4e zq. | ze ( B4e G#4e E4q ) mp B4e |
+p: mf | ( G#5q F#5e E5q C#5e ) | ( B4q. zq ) B4e | ( B5q G#5e E#5q C#5e ) | ( A5q. F#5q E5e ) | ( C5q E5e A4q. ) | ( B4q. A4q. ) |
+p: pp | ze C4e E4e G4q. | ze B3e D4e G4q. | ze C4e E4e A4q. | ze C4e F4e zq. | Z | p ze ( D#4e F#4e A4q F#4e ) |
+p: p | ze B3e E4e G#4q. | ze ( A4e B4e D#5q. ) | ze C#4e E4e ze C4e E4e | ze B3e E4e zq [A3 D#4]e | ze ( E4e G#4e B4q G#4e ) | zq [G#4 D#5]e' [G#4 E5]e' ze [G#4 B4]e'> |
+p2: p | E2q. B2q. | G#2q. B2q. | A2q. F#3q. | G#2q. E3q. | A2q. E3q. | C#3q. G#2q. | F#2q. B2q. | E2q. B2q. | E2e B2e G#3e B3q. | A2e F#3e B3e D#4q. | G#2e E3e B3e C#3e G#3e B3e | F#2e C#3e A3e C#4q. | F#2e C3e A3e C4q. | B1e F#2e D#3e A3q. |
+p2: pp | C3q. G2q. | B2q. G2q. | A2q. E2q. | F2q. C2q. | Z | p B1q. B2q. | E2q. B2q. | A2q. F#3q. | A2q. A2q. | B2q. B1q. | E2q. B2q. | zq B2e' E2e' ze E2e'> |

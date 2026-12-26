@@ -1,0 +1,23 @@
+# idea: a song that grows like the basket: at every floor somebody puts one more bar into it, a cat gets in as well, and at the bottom it turns out they had only asked for the pinch of salt, three grains
+# plan: 0 musette waltz, G major: accordion lowers the rope, three dry grains; 9 the fourth floor adds a turn; 15.5 the third adds a run; 23.5 the cat steps in, plucked violin, E flat, the waltz sits lower and swings heavier; 33.8 soup: everything stops, he gives the grains; 37 up again, all the bars together, cat and accordion taking turns; 50 the rope slips, a flat; 54 three grains
+# tune: a long note that slides two steps down the rope, a bump; then three dry grains on one pitch
+key G major
+transpose -1
+meter 3/4
+tempo 150
+start 0.5
+hit 23.5 = 20.1
+hit 37.2 = 32.1
+chords: | G | G | G/B | D7 | D7 | G | Em | Am7 | D7 | G | G | G/B | Em | A7 | D7 | G | C | D7 | N | Eb | Eb | Ab | Bb7 | Eb | Cm7 | F7 | Bb7 | D7 | N | N | N | G | G/B | C | A7/C# | D7 | B7 | Em | Cm6 | G/D | E7 | Ab | D7 | N | N | G |
+a: mf | ( D5h. | B4q. A4e G4q ) | D4q' zh | A4e' A4e' A4q' zq | ( C5h. | B4q. D5e G4q ) | zh zq | Z | Z | ( D5h. | B4q. A4e G4q ) | D4q' zq ( D4e F#4e | G4e A4e B4e C#5e D5e E5e | C#5q' ) A4q' zq | F#4e' F#4e' F#4q' zq | ( G5q. F#5e E5e D5e | C5q E5q. C5e | A4q' ) F#4q' zq | Z |
+a: p | Z | zq [G4 Bb4]e' ze zq | Z | zq [Ab4 D5]e' ze zq | Z | zq ( G4e Bb4e D5q | Eb5q. C5e A4q | Ab4q ) zh | ( F#4q. A4e C5q' ) | Z | Z | Z |
+a: mf | ( G4q. A4e B4q | D5h. ) | ( E5q. D5e C5e B4e | A4q' ) C#5q' zq | Z | ( D#5q. C5e B4e A4e | G4e A4e B4e D5e E5e G5e | Eb5q ) C5q' zq | ( D5h. | B4q. G#4e E4q ) | f ( Eb5h.>* | C5q' ) zh | Z | Z | [B4 G5]q'> zh |
+v: mp | Z | Z | Z | Z | Z | zh G4q' | mf G4e' A4e' G4e' ze B4q' | C5q' zq A4q' | F#4e' F#4e' F#4q' zq | Z | Z | Z | Z | Z | Z | zh p G4q' | A4q' zh | Z | p D5e' Eb5e' D5e' ze ze ze |
+v: mf | G5q'> zq Eb5q' | Bb4q' zh | C5e' Db5e' C5e' ze F5q' | D5q' zq Bb4q' | G4e' Ab4e' G4e' ze Bb4q' | Eb5q' zh | Z | zq D5e' Eb5e' D5e' ze | F#5q'> zh | Z | Z | p D4e' D4e' D4q' zq |
+v: mf | Z | zq G4e' A4e' G4e' ze | C5q' zh | zh G4q' | mf F#4e' G4e' F#4e' ze A4q' | B4q' zh | Z | zh G4q' | mp B4e' C5e' B4e' ze D5q' | E5q' zh | Z | Z | Z | mf D4e' D4e' D4q' zq | G4q'> zh |
+p: p | zq [B3 G4]q' [B3 G4]q' | zq [B3 D4]q' zq | zq zq ( B4e D5e | F#5q' ) zh | zq [C4 F#4]q' [C4 F#4]q' | zq [B3 D4]q' zq | mp ( B4e D5e G5q. F#5e | E5q C5q ) zq | Z | p zq [B3 G4]q' [B3 G4]q' | zq [B3 D4]q' zq | zq [B3 G4]q' zq | zq [B3 E4]q' zq | zq [C#4 G4]q' [C#4 G4]q' | zq zq ( A5e F#5e | D5q' ) zh | zq [C4 G4]q' zq | zq [C4 F#4]q' zq | Z |
+p: p | zq [G3 Bb3]q' zq | zq ( Eb4e F4e G4q' ) | zq [Ab3 C4]q' zq | zq ( F4e Ab4e Bb4q' ) | zq [G3 Bb3]q' zq | zq [G3 Bb3 Eb4]q' zq | zq [A3 Eb4]q' zq | zq [Ab3 D4]q' zq | ~[A3 C4 F#4]h. | pp zq ( D5q C#5q | C5h. | B4q ) zh |
+p: p | zq [B3 D4]q' [B3 D4]q' | zq [B3 G4]q' zq | zq ( G4e E4e G4q' ) | zq [C#4 G4]q' [C#4 G4]q' | zq ( D5e C5e A4q' ) | zq [A3 D#4]q' zq | zq [B3 E4]q' zq | zq [Eb4 A4]q' zq | zq [B3 G4]q' [B3 G4]q' | zq [D4 G#4]q' zq | f [Eb4 Ab4 C5]h.> | p zq [C4 F#4]q' zq | Z | Z | [G3 D4]q'> zh |
+b: mp | G2q' zh | D2q' zq G2q' | B1q' zh | D2q' zq F#2q' | A2q' zh | G2q' zq F#2q' | E2q' zh | A2q' zq A1q' | D2q' zh | G2q' zh | D2q' zq G2q' | B1q' zq D2q' | E2q' zq B2q' | A2q' zq C#2q' | D2q' zh | G2q' zq B1q' | C2q' zq G2q' | D2q' zq D2q' | Z |
+b: mp | Eb2q'> zq Bb1q' | Eb2q' zh | Ab1q' zq Eb2q' | Bb1q' zq F2q' | Eb2q' zq Bb2q' | C2q' zh | F2q' zq A2q' | Bb1q' zq Ab2q' | D2q' zh | Z | Z | Z |
+b: mp | G1q' zq D2q' | B1q' zq G2q' | C2q' zq E2q' | C#2q' zq A2q' | D2q' zq A1q' | B1q' zq F#2q' | E2q' zq B2q' | C2q' zq Eb2q' | D2q' zq B2q' | E2q' zq B1q' | f Ab1h.> | p D2q' zh | Z | Z | mf G1q'> zh |

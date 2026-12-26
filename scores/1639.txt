@@ -1,0 +1,17 @@
+# idea: under water everything is upside down: the high voice walks on the beat, the bass on the off-beat; until a hand turns the picture round
+# plan: 0 in the middle of a phrase, flute struts in A phrygian, bass steps on two and four; 18 the crumb sinks, piano goes down by steps nobody expects, the flute only pecks; 27 one brave, then everybody, F, louder; 42 they freeze; 44.9 a hand in the sky: A major, bass on the beat at last; 54 two steps and gone
+# tune: a dotted lean of a semitone, a curl down, a short stop; the answer jumps back up
+key A phrygian
+meter 4/4
+tempo 104
+start 0.6
+hit 44.9 = 20.1
+chords: | Bb/D | Am | Bb | Am | Dm | Gm | Bb | Am | Fmaj7 | Em7b5 | Ebmaj7 | D7 | Gm | C7 | F | Bb | Gm | E7 | E7 | A | D/A | E7 | A E7 | A |
+f: mf | ( Bb5q. A5e G5e F5e E5q ) | E5q' zq ( A4e C5e E5q ) | ( F5q. E5e D5e C5e Bb4q ) | A4q' zh. | ( A5q. G5e F5e E5e D5q ) | D5q' zq ( G4e Bb4e D5q ) | zq ( D5e F5e Bb5h ) | A5q' zh. |
+f: p | zh zq ( C5s D5s ) E5e' | Z | zh zq ( Bb4s C5s ) D5e' | zh ( D5e F#5e A5q ) | mf ( Bb5q. A5e G5e F5e D5q ) | E5q' zq ( G4e C5e E5q ) | f ( A5q. G5e F5e E5e C5q ) | D5q' zq ( F5e Bb5e D6q ) | ( Bb5q. A5e G5e F5e D5q ) | ( E5q. D5e B4q G#4q ) | dim ( E5h. ) zq |
+f: f | ( C#6q. B5e A5e G#5e F#5q ) | F#5q' zq ( A4e D5e F#5q ) | ( G#5q. F#5e E5e D5e B4q ) | ( C#5q E5q G#5q B5q ) | A5q' zq A4q' zq |
+p: p | [F4 Bb4]q' zq [F4 Bb4]q' zq | [E4 A4]q' zh [E4 A4]q' | [D4 F4]q' zq [D4 F4]q' zq | [C4 E4]q' zq ( E4e F4e E4e C4e ) | [D4 F4]q' zq [D4 F4]q' zq | [D4 G4]q' zh [D4 G4]q' | [F4 Bb4]h. zq | [C4 E4]q' zq ( E4e F4e E4e C4e ) |
+p: mp | ( C5q. A4e E4h ) | ( Bb4q. G4e D4h ) | ( G4q. D4e Bb3h ) | ( C5q. A4e F#4h ) | p [D4 G4]q' zq [D4 G4]q' zq | [E4 Bb4]q' zh [E4 Bb4]q' | [F4 A4]q' zq [F4 A4]q' zq | [F4 Bb4]q' zh [F4 Bb4]q' | [D4 G4]q' zq [D4 G4]q' zq | [D4 G#4]h. zq | Z |
+p: mp | zq [E4 A4]q' zq [E4 A4]q' | zq [F#4 A4]q' zq [F#4 A4]q' | zq [D4 G#4]q' zq [D4 G#4]q' | zq [E4 A4]q' zq [D4 G#4]q' | [C#4 E4 A4]q' zq [C#4 E4]q' zq |
+b: mp | zq D2q zq F2q | zq A2q zq E2q | zq Bb2q zq F2q | zq A2q zh | zq D2q zq A2q | zq G2q zq D2q | zq Bb1q zq F2q | zq A1q zh | F2h zq C2q | E2h zh | Eb2h zq Bb1q | D2h zq D2q |
+b: mf | zq G2q zq D2q | zq C2q zq G2q | zq F2q zq C2q | zq Bb2q zq F2q | zq G2q zq D2q | zq E2q zh | zq E2q' zh | A1q zq E2q zq | A1q zq D2q zq | E2q zq B2q zq | A2q zq E2q zq | A2q' zq A1q' zq |

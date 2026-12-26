@@ -1,0 +1,24 @@
+# idea: the ray is one straight tune in one voice; the glass breaks it into a canon of three who each think they are the light; the spoon stirs them, and a palm catches what is left
+# plan: 0 cello alone knows where it goes, E major, a skipping nine; 18.6 it trips over the glass; 20.8 G major, canon of flute, piano, cello, one step apart; 32 a tiptoe; 37 the spoon: rings in the piano, a drunken cello in twos; 44.6 the spoon stands; 48 the first tune again, very soft, and where it tripped before the flute quietly steps over
+# tune: skip, skip, and a straight stand; it climbs by the stairs of a chord and never looks down
+key E major
+meter 9/8
+tempo 120
+start 0.5
+ped beat
+hit 18.6 = 9.1
+hit 37 = 17.1
+hit 48 = 22.1
+chords: | E | E | C#m | A | B7 | E | F#m7 | B7 | Gmaj7 | G | Em | C | Am7 | D7 | G | G#7 | C#m | C#m | A#dim7 | D7 | B7 | E | A | B7 | E |
+s: mf | zq. zq. zq B2e' | ( E3q G#3e B3q C#4e B3q. ) | ( G#3q E3e C#3q. ) zq C#3e' | ( A3q C#4e E4q F#4e E4q. ) | ( D#4q B3e F#3q. ) zq B2e' | ( E3q G#3e B3q E4e G#4q. ) | ( F#4q E4e C#4q A3e F#3q ) ze | cresc ( B3q D#4e F#4q A4e ) zq. |
+s: mf | Z | zq. zq. ( G3q B3e | D4q E4e D4q. B3q G3e | E3q. ) zq. ( C3q E3e | G3q A3e G3q. E3q C3e | D3q. ) zq. zq. | p zq. ( B3q G3e D3q. | D#3q. ) zq. zq G#2e' |
+s: mf | ( C#3q E3q G#3q A3q G#3e | E3q C#3q G#2q C#3q ) ze | ( E3q G3q A#3q C#4q A#3e | dim F#3q D3q A2q ) zq. | p B2q. zq. zq B2e' | pp ( E3q G#3e B3q C#4e B3q. ) | ( A3q C#4e E4q F#4e E4q. ) | ( B3q D#4e F#4q A4e ) zq. | Z |
+f: p | Z | zq. zq. zq B4e' | zq. zq. ( C#5q E5e | C#5q. ) zq. zq. | zq. zq. ( F#5q D#5e | B4q. ) zq. zq. | zq. ( C#5q. E5q. | cresc D#5h. ) zq. |
+f: mf | Z | ( G4q B4e D5q E5e D5q. ) | ( B4q G4e E4q. ) ( G4q A4e | C5q E5e G5q A5e G5q. | E5q C5e A4q. ) zq. | mp ( F#5q A5e C6q B5e A5q. | D5q. ) zq. zq. | zq. zq D#5e' ze ze D#5e' |
+f: mp | Z | ( G#5q E5q C#5q E5q ) ze | ( C#5q E5q G5q A#5q G5e | dim F#5q D5q C5q ) zq. | Z | pp zq. zq. ( G#4q. | A4q. ) zq. ( C#5q E5e | F#5q. D#5q. ) p ( B4q D#5e | E5q. ) zq. zq. |
+p: p | [G#3 B3 E4]q. zq. zq. | zq. [G#3 B3]e' zq zq. | zq. [E4 G#4]e' zq [E4 G#4]e' zq | zq. zq [C#4 E4]e' zq. | zq. ( A4e F#4e D#4e ) zq. | zq. zq [G#3 E4]e' zq. | zq. zq. [A3 E4]e' zq | [A3 D#4]q. [A3 D#4]q. zq. |
+p: f | [F#4 B4 D5 G5]q'> ze ( D6e B5e G5e F#5e D5e B4e | G4e ) ze ze mp ( G5q B5e D6q E6e | D6q. B5q G5e E5q. ) | zq. ( E5q G5e C6q D6e | C6q. A5q E5e C5q. ) | p ze ( F#4e A4e C5q. ) zq. | zq. [B3 D4 G4]e' zq zq. | pp ze [F#4 B#4]e' ze ze ze [F#4 B#4]e' zq. |
+p: mp | ( C#5e D#5e E5e D#5e C#5e B#4e C#5e D#5e E5e ) | ( G#5e E5e D#5e E5e C#5e B#4e C#5e ) zq | ( E5e F#5e G5e F#5e E5e D#5e E5e G5e A#5e ) | dim ( A5e F#5e D5e C5e A4e F#4e ) zq. | p zq. ze B5e' ze zq. | pp [G#3 B3 E4]h. zq. | [A3 C#4 E4]h. zq. | [A3 B3 D#4]q. zq. zq. | ~[G#3 B3 E4]h. zq. |
+p2: p | E2e B2e E3e G#3q B2e E2q. | E2e B2e G#3e B2q. zq. | C#2e G#2e E3e C#3q. zq. | A1e E2e C#3e E3q C#3e A2q. | B1e F#2e B2e D#3q. zq. | E2e B2e G#3e E3q. B2q. | F#2e C#3e A3e E3q. zq. | B1q. B2q. zq. |
+p2: mf | [G1 D2]q'> ze zq. zq. | p G2q. D3q. zq. | E2q. B2q. zq. | C2q. G2q. E3q. | A1q. E2q. C3q. | D2q. zq. A2q. | G1q. D2q. zq. | pp G#1q. zq. D#2q. |
+p2: p | C#2q. G#2q. E2q. | C#2q. G#2q. zq. | E2q. C#3q. A#2q. | D2q. A1q. zq. | B1q. zq. zq. | pp E2h. zq. | C#2h. zq. | B1h. zq. | [E2 B2]h. zq. |

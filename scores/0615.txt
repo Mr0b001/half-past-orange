@@ -1,0 +1,21 @@
+# idea: every flag is pulled up by the same sleepy "heave", each time in another country's manners; the fifth nation is a pair of trousers, and its anthem has legs
+# plan: 0.4 F, a hymn, bassoon pulls; 8.2 D minor, bolero, flute; 16 B flat, brass band, bassoon and flute one step apart; 24 A flat, piano half asleep; 29.7 the great yawn; 32 seven short pulls, up by half steps; 39.4 top, a hole; 40.6 wind: ragtime; 47.2 the owner; stop; 49 a salute, the hymn again, a minor four; 53 the boy salutes back, the trousers cannot keep still
+# tune: pull, and slip back; pull, higher, and slip back
+key F major
+transpose -1
+meter 4/4
+tempo 123
+start 0.4
+chords: | F | F C7 | F/C C7 | F | Dm | Dm A7 | Bbmaj7 A7 | Dm | Bb | Bb F7 | Bb/F F7 | Bb Eb7 | Ab | Ab Eb7 | Fm7 | Dbmaj7 | C7 | C7 | Db7 | C7 | F | C7 | F C7 | Bbmaj7 F | Db | F Bbm6/Db | F/C C7 | F | F |
+r: mf | ( C3q F3q. E3e ) C3q' | ( F3q A3q. G3e ) E3q' | ( A3q C4q. Bb3e G3q | F3h ) zh | p D3q' zq A2e' A2s' A2s' A2q' | D3q' zq A2q' zq | Bb2q' zq A2e' A2s' A2s' A2q' | ( D3h. ) zq | mf ( F2q Bb2q. A2e ) F2q' | ( Bb2q D3q. C3e ) A2q' | ( D3q F3q. Eb3e C3q | Bb2q' ) zh. |
+r: mf | Z3 | cresc ( Db3q C4h.> | dim Bb3q G3e E3e ) zh | mp ( E3e G3e ) Bb3q' zh | ( F3e Ab3e ) B3q' zh | cresc ( G3e Bb3e ) C4q' ze ( C4e D4e E4e ) |
+r: f | F2q'> zh F2q' | C3q' G2q' C3q' zq | ( A2e C3e F3q ) C3q' Bb2q' | ( Bb2q D3q C3q ) zq | Z | mp ( C3q F3q. E3e ) C3q' | ( F3q A3q. G3e E3q | F3h. ) zq | zq F2q' zh |
+f: mp | Z3 | zq C5e' C5s' C5s' F5q' zq | mf ( A4q D5q. C#5e ) A4q' | ( D5q F5q. E5e ) C#5q' | ( F5q A5e G5e F5e E5e C#5q | D5h ) zh | Z | mf ( F5q Bb5q. A5e ) F5q' | ( Bb4q D5q. C5e A4q | Bb5q' ) zh. |
+f: mp | Z4 | zh ( G4e Bb4e ) zq | zh ( G4e Bb4e ) C5q' | zh ( Ab4e B4e ) Db5q' | cresc ( Bb4e C5e ) E5q' ze ( G5e A5e B5e ) |
+f: f | F5e'> ze zq mf ze ( C5e F5e A5e_ | A5e G5e ) E5e' C5e' ze ( C5e F5e A5e_ | A5e Bb5e ) C6e' A5e' ( G5e E5q ) C5e' | D5e' F5e' ze A5e' ( G#5e A5e ) F5q' | Z3 | p ( C5q F5q. E5e ) C5q' | F5q' zh. |
+p: p | [A3 C4]h. C4q | [A3 C4]h [Bb3 C4]h | [A3 C4]h [Bb3 E4]h | [A3 C4]q' zh. | zq [D4 F4]e' [D4 F4]s' [D4 F4]s' [D4 F4]q' zq | zq [D4 F4]e' [D4 F4]s' [D4 F4]s' [C#4 G4]q' zq | [D4 F4]q' zq [C#4 G4]e' [C#4 G4]s' [C#4 G4]s' [C#4 G4]q' | [D4 F4]q' zq ( A4e G4e F4e E4e ) |
+p: p | zq [D4 F4]q' zq [D4 F4]q' | zq [D4 F4]q' zq [Eb4 F4]q' | zq [D4 F4]q' zq [Eb4 A4]q' | [D4 F4 Bb4]q' zq ~[Db4 G4]h | mp ( Eb4q Ab4q. G4e Eb4q ) | ( Ab4q C5q. Bb4e G4q ) | dim ( C5h Eb5q C5q ) | pp ( F5h. C5q ) | [E4 Bb4]h zh | p zq [Bb3 E4]q' zq E4q' | zq [B3 F4]q' zq F4q' | cresc zq [Bb3 E4]q' [Bb3 E4]q' [C4 Bb4]q' |
+p: f | [A3 C4 F4]e'> ze zq mp ze [A3 C4]e' zq | ze [Bb3 E4]e' zq ze E4e' zq | ze [A3 F4]e' zq ze E4e' zq | ze [A3 D4]e' zq ze [A3 C4]e' zq | [Ab3 F4]q' zh. | p [A3 C4]h [Bb3 Db4 G4]h | [A3 F4]h [Bb3 E4]h | pp ze ( C4e F4e A4e_ A4e G4e ) E4e' C4e' | [A3 C4 F4]q' zh. |
+p2: p | F2w | A2h C3h | C2w | F2q' zq F2q' zq | D2q' zq A2q' zq | D2q' zq A1q' zq | Bb1q' zq A1q' zq | D2q' zh. | Bb1q' zq F2q' zq | Bb1q' zq F2q' zq | F2q' zq F1q' zq | Bb1q' zq Eb2h |
+p2: pp | ( Ab1q Eb2q C3h ) | ( Ab1q Eb2q ) ( Eb2q Bb2q ) | ( F2q C3q Ab3h ) | ( Db2q Ab2q F3h ) | C2h zh | p C2q' zq C2q' zq | Db2q' zq Db2q' zq | cresc C2q' zq C2q' E2q' |
+p2: mf | [F1 F2]q'> zq p F2q' C3q' | E2q' zq C2q' G2q' | F2q' C3q' C2q' zq | Bb1q' D2q' C2q' A1q' | Db2q' zh. | F2h Db2h | C2w | pp F2q' C2q' F2q' C2q' | F2q' zh. |

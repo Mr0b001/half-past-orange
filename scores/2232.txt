@@ -1,0 +1,26 @@
+# idea: a hopping dance on a ladder: the accordion climbs one rung in every bar while the bass climbs down one; full glass at the top, the barrel at the bottom, and they only meet at the hatch
+# plan: 0 accordion up, bass down; 9.3 upside down: piano falls, bass climbs; 20.4 the cellar: D major, the bass has the tune in boots, a mouse in the high piano; 31.5 up by semitones; 42.6 the full glass: B flat major, both ways at once; 54 crisp
+# tune: a dotted nudge and a hop that holds on, every time one rung higher; then three heavy steps down
+key Bb minor
+meter 4/4
+tempo 108
+start 0.4
+ped beat
+hit 20.4 = 10.1
+hit 42.6 = 20.1
+chords: | Bbm | Bbm/Ab | Gb | F7 | Bbm | Ab7 | Db | C7 F7 | Bbm | D | A7/E | D/F# | G Gm6 | D/A A7 | Bb7/Ab | Ebm/Gb | Edim7 | F7 | F7 | Bb | Bb/D | Eb Ebm6 | Bb/F G7 | C7 F7 | Bb |
+a: mf | ( F4e. Gb4s F4e ) Bb4q.> zq | ( Bb4e. C5s Bb4e ) Db5q.> zq | ( Db5e. Eb5s Db5e ) Gb5q.> ( F5e Eb5e ) | C5q' A4q' F4q' zq |
+a: p | zh. ( F4e Db4e ) | zh. ( Gb4e Eb4e ) | zq Ab4e' F4e' zh | zh. ( C5e A4e ) | mp zq ( F4e Gb4e F4e ) Bb4q.> |
+a: p | Z | zh. ( G4e E4e ) | Z | zh ( G4e Bb4e ) D5q | ( C#5q. A4e ) F#4q' zq |
+a: mf | ( D4e. Eb4s D4e ) Ab4q.> zq | ( Eb4e. F4s Eb4e ) Bb4q.> zq | ( G4e. Ab4s G4e ) Db5q.> zq | ( A4e. Bb4s A4e ) Eb5q.> ( Eb5e F5e | cresc Gb5q ) Eb5q' C5q' A4q' |
+a: f | ( F4e. G4s F4e ) Bb4q.> ( C5e D5e ) | ( F5e. G5s F5e ) D5q.> ( Eb5e F5e ) | ( G5e. Ab5s G5e ) Eb5q> ( Gb5e Eb5e C5e ) | ( D5e. Eb5s D5e ) Bb4q> F5e' D5e' B4e' | ( C5e E5e ) G5q' ( F5e Eb5e ) A4q' | Bb4q' zq [D5 F5]q'> zq |
+p: p | zq [Db4 F4]q' zq [Db4 F4]q' | zq [Db4 F4]q' zq F5e' Bb5e' | zq [Bb3 Gb4]q' zq [Bb3 Gb4]q' | zq [A3 Eb4]q' zq mf ( F5e A5e ) |
+p: mf | ( Bb5e. Ab5s Bb5e ) F5q.> zq | ( Gb5e. F5s Gb5e ) C5q.> zq | ( F5e. Eb5s F5e ) Ab4q.> ( Bb4e C5e ) | ( E5e. C5s Bb4e ) G4e' ( A4e C5e ) Eb5q' | Db5q' Bb4q' F4q' zq |
+p: p | zq A5s' A5s' F#5e' zq. D6e' | zq G5s' G5s' E5e' zh | zq A5s' A5s' F#5e' ze D5e' A5e' ze | zh zq Bb5s' Bb5s' G5e' | zq [D4 F#4]q' zq [C#4 G4]q' |
+p: p | zq [Bb3 F4]q' ze Ab5e' F5e' D5e' | zq [Bb3 Gb4]q' ze Bb5e' Gb5e' Eb5e' | zq [Bb3 E4]q' ze Db6e' Bb5e' G5e' | zq [C4 Eb4]q' zq [C4 Eb4]q' | cresc zq [A3 Eb4]q' [C4 Eb4]q' [Eb4 A4]q' |
+p: mf | ( F5e. Eb5s F5e ) D5q.> zq | ( D5e. C5s D5e ) Bb4q.> zq | ( Bb4e. Ab4s Bb4e ) G4q> ( Bb4e C5e Eb5e ) | [D4 F4]q' [Bb3 D4]q' [B3 F4]q' zq | [Bb3 E4]q' zq [A3 Eb4]q' zq | [Bb3 D4 F4]q' zq [D4 F4 Bb4]q'> zq |
+b: mp | Bb2q' zq F2q' zq | Ab2q' zq F2q' zq | Gb2q' zq Db2q' zq | F2q' C2q' F1q' A1q' |
+b: mp | Bb1q' zq F2q' Bb1q' | C2q' zq Eb2q' C2q' | Db2q' zq Ab2q' Db2q' | E2q' G2q' F2q' A2q' | Bb2q' F2q' Bb1q' ( B1e C#2e ) |
+b: f | ( D2e. E2s D2e ) A2q.> zq | ( E2e. F#2s E2e ) A2q.> zq | ( F#2e. G2s F#2e ) D3q.> ( C#3e C3e ) | B2q' G2q' Bb2q' G2q' | mf A2q' D2q' A1q' zq |
+b: mp | Ab2q' zq F2q' zq | Gb2q' zq Eb2q' zq | E2q' zq Bb1q' zq | F1q' C2q' F2q' C2q' | cresc A1q' C2q' Eb2q' F2q' |
+b: mf | Bb2q' F2q' D3q' Bb2q' | D3q' Bb2q' F2q' Bb2q' | Eb2q' G2q' Gb2q' Eb2q' | F2q' Bb2q' G2q' G1q' | C2q' E2q' F2q' A2q' | Bb2q' F2q' Bb1q'> zq |

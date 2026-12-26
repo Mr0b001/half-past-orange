@@ -1,0 +1,23 @@
+# idea: a bossa so dull with dust that its top note cannot be seen; two rubs with the cloth and there it is, shining; and he bites off exactly that note
+# plan: 0 piano and bass, F major, the tune with a hole where its top should be; 4 and 13 the cloth: pizzicato rubs two notes; 16.5 the tune again, the plucked violin puts in the missing note; 28.5 the window: D flat, long and still, a bird crosses; 41 everything leans in; 44.3 bite; nothing; 46.5 he chews: the bass has the crumbs, the hole is back; 53 the top note, somewhere inside him
+# tune: comes in after the beat, two hops up a chord to a long top note, and lies down by steps
+key F major
+meter 4/4
+tempo 120
+start 0.5
+hit 44.3 = 23.1
+chords: | Fmaj7 | Fmaj7 | Gm9 | C7 | Am7 | D7 | Gm7 | Gb7 | Fmaj7 | Fmaj7 | Gm9 | C7 | Am7 | D7b9 | Dbmaj7 | Dbmaj7 | Gbmaj7 | Gbmaj7 | Bbm7 | Gm7b5 | C7sus4 | C7 | Gb7 | N | Fmaj7 | Gm7 C7 | Gb7 | Fmaj7 |
+p: mf | ze ( A4e C5e' ) zq. ( D5e C5e | A4h ) zh | ze ( Bb4e D5e' ) zq. ( E5e D5e | Bb4h ) zh | ze ( C5e E5e' ) zq. ( F5e E5e | F#5q. E5e C5q A4q ) | ( Bb4q. A4e G4q D5q | C5q. Bb4e Gb4h ) |
+p: mf | ze ( A4e C5e' ) zq. ( D5e C5e | A4q. G4e A4q C5q ) | ze ( Bb4e D5e' ) zq. ( E5e D5e | Bb4q. A4e Bb4q D5q ) | ze ( C5e E5e G5q. F5e E5e | F#5q. Eb5e C5q A4q ) |
+p: p | ( F5h. Eb5e Db5e | C5w ) | ( F5h. Eb5e Db5e | Bb4h Db5q F5q ) | ( Ab5h. Gb5e F5e | Db5h Bb4q G4q ) | cresc [Bb3 F4]e' zq [Bb3 F4]e' zq [Bb3 F4]q' | [Bb3 E4]e' zq [Bb3 E4]e' ze [Bb3 E4]e' [Bb3 E4]e' ze |
+p: ff | [E4 Bb4 Db5 F#5]q'> zh. | Z | p zq [A3 E4]e' zq [A3 E4]e' zq | zq [Bb3 F4]e' zq [Bb3 E4]e' zq | pp ~[Fb4 Bb4 Db5]w | zq ~[A3 E4 G4 C5]h. |
+p2: pp | zq [A3 E4]e' zq [A3 E4]e' zq | zq [A3 E4]e' ze zh | zq [Bb3 F4]e' zq [Bb3 F4]e' zq | zq [Bb3 E4]e' ze zh | zq [G3 C4]e' zq [G3 C4]e' zq | zq [F#3 C4]e' ze zh | zq [F3 Bb3]e' zq [F3 Bb3]e' zq | [Fb3 Bb3]e' zq. zh |
+p2: p | [A3 E4]e' zq [A3 E4]e' zq [A3 E4]q' | zq [A3 E4]e' ze zh | [Bb3 F4]e' zq [Bb3 F4]e' zq [Bb3 F4]q' | zq [Bb3 E4]e' ze zh | [G3 C4]e' zq [G3 C4]e' zq [G3 C4]q' | zq [F#3 C4]e' ze zh |
+p2: pp | ( Db3e Ab3e C4q Ab3h ) | ( Db3e Ab3e F4q Ab3h ) | ( Gb2e Db3e Bb3q Db3h ) | ( Gb2e Db3e F3q Bb3h ) | ( Bb2e F3e Db4q Ab3h ) | ( G2e Db3e Bb3h. ) | Z | Z | Z4 | Z | Z |
+v: pp | Z | Z | ze G4e' Bb4e' G4e' ze G4e' Bb4e' ze | ze G4e' Bb4e' G4e' zh | Z | Z | ze D4e' G4e' D4e' ze D4e' G4e' ze | ze Db4e' Gb4e' Bb4e' zh |
+v: mf | ze zq E5q.'> zq | p zh E4e' G4e' zq | mf ze zq F5q.'> zq | p zh ze G4e' Bb4e' E4e' | mf ze zq G5q.'> zq | p zh ze Eb4e' F#4e' ze |
+v: p | Z | ze Ab4e' C5e' F5e' zh | Z | zh ze Ab5e' F5e' ze | Z | zh ze Db5e' F5e' ze | mp ze F4e' C5e' F4e' ze G4e' C5e' G4e' | ze G4e' C5e' E5e' zh |
+v: p | Z | Z | Z | zq zh ze Bb4e' | Z | zh zq E5q' |
+b: p | F2q. C2e_ C2q F2q | F2q. C2e E2q F#2q | G2q. D2e_ D2q G2q | C2q. G2e G1q G#1q | A1q. E2e_ E2q A2q | D2q. A2e F#2q D2q | G2q. D2e_ D2q G2q | Gb2q. Db2e Gb1h |
+b: mp | F1q. C2e_ C2q F2q | F2q. C2e E2q F#2q | G2q. D2e_ D2q G2q | C2q. G2e E2q G#2q | A2q. E2e_ E2q A1q | D2q. A2e D2h | p Db2h Ab2h | Db2h. Ab1q | Gb1h Db2h | Gb1h. Ab1q | Bb1h F2h | G1h Db2h | cresc C2e' zq C2e' zq C2q' | C2e' zq C2e' ze C2e' C2e' ze |
+b: mf | ff Gb1q'> zh. | mp ze A2e' C3e' zq. D3e' C3e' | A2q' zh. | ze Bb2e' D3e' ze zq E2e' D2e' | p Gb2q' zh. | F2e' C2e' zq F1q zq |

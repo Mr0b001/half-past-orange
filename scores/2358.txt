@@ -1,0 +1,25 @@
+# idea: a waltz in which every phrase climbs to a window and then five lights go out, one after the other; the last window has never danced alone and stops, three times, before the lights should fall
+# plan: 0 accordion, E minor, piano, the cat plucks the last light of every row; 14.9 C major, the piano has it, the accordion goes to bed in the middle of a sentence; 29 rows of three, of two; 33.3 only a cat's steps and one shy voice: up to the window, and stop; again; again; 46.2 it blushes: E major, and somebody down in the street, very softly, plays along; 54 the light stays on
+# tune: a long note, a leap of a fourth to the window; then five quick notes fall down like dominoes
+key E minor
+transpose 1
+meter 3/4
+tempo 100
+start 0.5
+ped beat
+hit 33.3 = 19.1
+hit 46.2 = 26.1
+chords: | Em | Em | B7 | B7 | Am | Am/C | B7 | Em | C | C/E | G7 | G7 | F | Dm7b5 | G7 | C | Am | F#7 | N | N | N | N | N | Am6 | B7 | E | E/G# | A | F#m7b5 B7 | E |
+a: mf | ( B4h E5q | D5e C5e B4e A4e G4q ) | ( F#4h B4q | A4e G4e F#4e E4e D#4q ) | ( E4h A4q | C5h B4q ) | ( A4e G4e F#4e D#4e F#4q | E4h ) zq |
+a: p | zh G4q' | Z | zh ( F4q | D4h ) zq | ( C4h F4q | Ab4h ) zq | ( G4q F4q ) zq | Z | Z | Z |
+a: pp | Z4 | Z | Z | Z | zq ( G#4q B4q | E5h D#5q ) | ( C#5q A4q E4q | A4h F#4q ) | ( G#4h. ) |
+v: mp | Z | zh G4q' | Z | zh D#4q' | zh C5q' | Z | zq ze B4e' A4q' | G4e' ze B4e' G4e' E4q' |
+v: p | zh E5q' | zq zq E4q' | Z | zq zq B4q' | zh A4q' | zq ze C5e' Ab4q' | zq B4e' G4e' zq | E4q' zh | zh A4q' | zh C#4q' |
+v: p | E4q' ze B4e' zq | zq G4q' E4q' | Z | zq E4e' F#4e' G4q' | zq zq B4q' | Z | zq B4e' A4e' F#4q' | mp Z | zq G#4e' B4e' zq | zq zq E4q' | Z | p zq B4e' G#4e' E4q' |
+p: p | zq [G4 B4]q' [G4 B4]q' | zq [E4 G4]q' zq | zq [D#4 A4]q' [D#4 A4]q' | zq [D#4 F#4]q' zq | zq [E4 A4]q' [E4 A4]q' | zq [E4 A4]q' zq | zq [D#4 A4]q' zq | zq [G4 B4]q' ( F4q |
+p: mf | G4h C5q | B4e A4e G4e F4e E4q ) | ( D4h G4q | F4e E4e D4e C4e B3q ) | ( C5h F5q | Ab5h G5q ) | ( F5e E5e D5e B4e D5q | C5h ) zq | dim ( E5h A5q | G#5e F#5e E5q ) zq |
+p: p | ( B4h E5q_ | E5h ) zq | pp ( B4h F#5q_ | F#5h ) zq | p ( B4h G5q_ | G5q F#5q E5q | D#5h ) zq |
+p: mp | ( B4h E5q | dim D#5e C#5e B4e A4e G#4q ) | ( E5h C#5q | C5q. B4e A4q ) | pp ( G#4h E5q ) |
+p2: p | E2q' zh | B2q' zq ( E2e F#2e ) | B1q' zh | F#2q' zq B1q' | A1q' zh | C2q' zq A2q' | B1q' zq B1q' | E2q' zh |
+p2: p | C2q G2q E3q | E2q G2q C3q | G1q D2q B2q | G1q D2q G2q | F2q C3q A3q | D2q Ab2q F3q | G2q D3q zq | C2q G2q zq | A1q E2q C3q | F#2q A#2q zq |
+p2: pp | Z | Z | Z | Z | Z | ( A1q E2q C3q ) | ( B1q F#2q A2q ) | p E2q B2q G#3q | G#2q B2q E3q | A1q E2q C#3q | F#1q C2q B1q | pp [E1 B1]h. |

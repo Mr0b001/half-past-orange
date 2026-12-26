@@ -1,0 +1,33 @@
+# idea: the dragon behind the curtain can only roar as far as the cough; the cat says the missing word, quite softly, and from then on they do the part together
+# plan: 0 the dragon struts, G minor, coughs, starts again, sneezes; 12.4 three steps of a cat, she says the word he could not; 16.4 she reads, he prompts from below, a sword goes clang, she does not even look; 24.8 the castle falls; one last board; 28.8 a sausage: E flat, the dragon sings it long and grateful, she says yes, yes; 40.9 she is a loaf: G major, he has the whole tune, and where the cough was there are two small cat notes
+# tune: a dotted jump of a fifth and a stamp on top, a dotted turn, a crooked step down, and the cough
+key G minor
+meter 4/4
+tempo 120
+start 0.5
+hit 12.4 = 7.1
+hit 24.8 = 13.1
+hit 40.9 = 21.1
+ped beat
+chords: | Gm | D7/F# | Gm/F | Cm/Eb D7 | Gm | D7 | N | D7 Gm | Gm | D7/F# | Gm/F | C7/E | Adim7 | N | Eb | Bb7/D | Cm | G7/B | Ab | Am7b5 D7 | G | D7/F# | Em | Cm/Eb D7 | G/D | D7 | Eb | G |
+# the dragon
+r: mf | ( G2e. D3s ) G3q'> ( Bb3e. A3s ) G3q' | ( F#3e. G3s A3e C4e ) D3q'> zq | ( G2e. D3s ) Bb3q'> ( D4e. C4s ) Bb3q' | ( A3e. G3s Eb3e C3e ) D3s'> ze. D3s'> ze. | ( G2e. D3s ) G3q'> ( Bb3e. A3s ) G3e' Bb3e' | cresc ( C4e. A3s F#3e' ) ze ( A2s D3s F#3s A3s ) C4e'> ze |
+r: p | Z | Z | zh ze ( D3e Bb2e A2e | F#2e' ) ze zh zq | zh ( Bb2e. C3s ) D3e' ze | zh zq ( G2e E2e ) | Z | zh zq ( Bb2e D3e |
+r: mf | Eb3q. Bb3e Eb4h ) | ( F4e. Eb4s D4q Bb3q' ) zq | ( C3q. G3e C4h ) | ( D4e. C4s B3q G3q' ) zq | ( Ab3q. C4e Eb4q. C4e ) | dim ( C4q A3q F#3q' ) D3q' |
+r: mp | ( G2e. D3s G3q ) ( B3e. A3s G3q ) | ( F#3e. G3s A3e C4e ) D3q' zq | ( G2e. E3s B3q ) ( D4e. C4s B3q' ) | ( A3e. G3s Eb3e C3e ) zh | ( G3q. B3e D4q. B3e ) | dim ( C4e. A3s F#3q ) ( A2e D3e ) zq | p ( Eb3e. Bb2s G2q' ) zh | Z |
+# the cat
+v: mp | Z4 | Z | Z | p zq D4e' Eb4e' D4e' ze F#4q' | mp A4e.' C5s' D5e' F#4e' G4q'> zq |
+v: mp | G3e.' D4s' G4q'> Bb4e.' A4s' G4q' | F#4e.' G4s' A4e' C5e' D4q'> zq | G3e.' D4s' Bb4q'> D5e.' C5s' Bb4q' | A4e.' G4s' E4e' C4e' Bb4q'> zq | Z | p zh ze D5e' zq |
+v: mp | Z | zh zq Bb4e' D5e' | Eb5q' zh. | zh zq D5e' B4e' | C5q' zh Eb5e' C5e' | A4q' zq D5e' C5e' A4e' F#4e' |
+v: p | zh. G4e' B4e' | zh ze C5e' A4e' ze | zh. G4e' B4e' | zh C5s' ze. F#5s' ze. | G5q' zh D5e' B4e' | A4e' ze F#4e' ze zh | zh G4e' Bb4e' ze Eb5e' | pp zq D5e' B4e' G4q' zq |
+# booth, sword, castle
+p: p | zq ze [Bb3 D4]e' zq [Bb3 D4]e' ze | zh ze [A3 C4]e' [A3 C4]e' ze | zq ze [Bb3 D4]e' zq ze [Bb3 D4]e' | zh. [F#3 C4]e' ze | zq [Bb3 D4]e' ze zq [Bb3 D4]e' ze | zh zq mf [F#4 A4 Eb5]q'> |
+p: p | Z | zq ze [F#3 C4]e' zq ze [Bb3 D4]e' | zq ze [Bb3 D4]e' ze [Bb3 D4]e' zq | zh zq mf [Eb5 A5 D6]e'> ze | p zq ze [Bb3 D4]e' zq [Bb3 D4]e' ze | zh zq mf [E5 Bb5 D#6]e'> ze | f [A4 C5 Eb5]q'> ( A5s Gb5s Eb5s C5s A4s Gb4s Eb4s C4s ) A3q'> | Z |
+p: p | ze ( G4e Bb4e Eb5e ) zq [G4 Bb4]q' | ze [F4 Ab4]e' ze [F4 Ab4]e' zh | ze ( G4e C5e Eb5e ) zq [Eb4 G4]q' | ze [F4 B4]e' ze [F4 B4]e' zh | ze ( Ab4e C5e Eb5e G5q' ) zq | zq [G4 C5]q' zq [F#4 C5]q' |
+p: pp | zq ze [B3 D4]e' zq [B3 D4]e' ze | zq [A3 C4]e' ze zq ze [A3 C4]e' | ze [B3 E4]e' ze [B3 E4]e' zh | zq [C4 G4]q' zh | ze ( D5e G5e B5e ) zh | zq [C4 F#4]e' ze zh | zq ~[G3 Bb3 Eb4]q zh | zh. ~[G3 D4 B4]q |
+p2: f | Z6 | Z6 | [A1 A2]q'> zh [Eb1 Eb2]q'> | p zq C2e' ze zh | Z6 | Z6 | Z | zh. pp G1q |
+b: mp | G1q' zq D2q' zq | F#1q' zq D2q' zq | F1q' zq D2q' F2q' | Eb2q' zq D2q' zq | G1q' zq D2q' zq | D2q' A1q' D2q'> zq |
+b: p | Z | D2q' zq G1q' zq | G2q' D2q' G1q' zq | F#1q' zq D2q' zq | F1q' zq D2q' zq | E2q' C2q' G1q' zq | Z | Z |
+b: mp | Eb2q. Bb1e' Eb2q' G2q' | D2q' F2q' Bb1q' zq | C2q. G1e' C2q' Eb2q' | B1q' D2q' G1q' zq | Ab1q. Eb2e' Ab2q' Eb2q' | A1q' zq D2q' zq |
+b: p | G1q' zq D2q' zq | F#1q' zq D2q' zq | E2q' zq B1q' zq | Eb2q' zq D2q' zq | D2q' zq G2q' zq | D2q' zq zh | Eb2q' zq zh | Z |
+# heard: a big hoarse actor breaks down in his own roar, somebody small finishes the sentence, the scenery falls, and in the end they purr it as a duet

@@ -1,0 +1,26 @@
+# idea: the disc gives the same strange glint, one note too high for the chord; everybody else would be frightened, the sparrow hears yes
+# plan: 0 the sparrow's serenade over a lazy bass, B flat; glint in every hole of the tune; 17.6 he lands and looks: two chirps, silence, two chirps, while the piano hums his tune in a warm low voice; 30.2 he flies: G flat, one long line in the light; 38 two sparrows: the tune, and one beat later the same tune in the piano; 54 two chirps, and the glint fits the chord at last
+# tune: a chirp, a jump, a long look that hangs over the beat, two steps down; then a bow
+# heard: a sparrow courts something that only glitters, flies a round of joy and comes back with company
+key Bb major
+meter 4/4
+tempo 116
+start 0.4
+swing .6
+hit 17.6 = 9.1
+hit 30.2 = 15.1
+hit 38.0 = 19.1
+ped half
+chords: | Bb | Eb Bb/F | F7 | Bb/D | Gm7 | Bb/F D7 | Cm7 F7 | Bb | Bb | Bb | Eb | Ebm6 | Dm7 | Cm7 F7 | Gb | Abm7/Cb | Ebm7 | F7 | Bb | Eb Bb/F | F7 | Bb/D | Gm7 | G7 | Cm7 F7 | Bb | Bb |
+f: mf | ze F5e' ( Bb5e D6e_ D6q ) C6e' Bb5e' | ( G5q. A5e F5q' ) zq | ze F5e' ( Bb5e C6e_ C6q ) Bb5e' A5e' | ( F5q. G5e D5q' ) zq | ze D5e' ( G5e Bb5e_ Bb5q ) A5e' G5e' | ( F5q. Eb5e ) D5q' ( C5e D5e ) | ( Eb5q G5e C6e_ C6q ) Bb5e' A5e' | Bb5q' zh. |
+f: mp | F5e' F5e' zq zh | zh F5e' F5e' ze G5e' | Z | zh ze ( Gb5e Ab5e Bb5e | A5q' ) zq zh | zh ze ( F5e G5e A5e ) |
+f: f | ( Db6h. Bb5q | Cb6q. Bb5e Ab5h ) | ( Bb5h. Gb5q ) | ( F5q. A5e C6q ) zq |
+f: f | ze F5e' ( Bb5e D6e_ D6q ) C6e' Bb5e' | ( G5q. A5e F5q' ) zq | ze F5e' ( Bb5e C6e_ C6q ) D6e' Eb6e' | ( D6q. Bb5e F5q' ) zq | ze D5e' ( G5e Bb5e_ Bb5q ) A5e' G5e' | mf ( F5q. D5e B4q' ) zq | ( Eb5q G5e C6e_ C6q ) Bb5e' A5e' | Bb5q' zh. | p F5e' F5e' zq zh |
+p: p | zq [D4 F4]q' ze [D4 F4]e' zq | ze [Eb4 G4]e' zq mf ( F4e Bb4e E5q' ) | p zq [Eb4 A4]q' zq ze [Eb4 A4]e' | ze [F4 Bb4]e' zq mf ( F4e Bb4e E5q' ) | p zq [D4 F4]q' ze [D4 F4]e' zq | zq [D4 F4]q' zq [C4 F#4]q' | ze [Eb4 G4]e' zq ze [Eb4 A4]e' zq | zq mf ( D5e F5e Bb5e E6q. ) |
+p: mp | zh ze ( F4e G4e A4e | Bb4h. ) zq | ze Bb3e' ( Eb4e G4e_ G4q ) F4e' Eb4e' | ( C4q. Db4e Bb3q' ) zq | ze D4e' ( F4e A4e_ A4q ) G4e' F4e' | ( Eb4q. G4e F4q' ) zq |
+p: mp | ( Gb3e Db4e Gb4e Bb4e Db5q' ) zq | ( Gb3e Eb4e Gb4e Cb5e Eb5q' ) zq | ( Gb3e Db4e Gb4e Bb4e Db5q' ) zq | ( A3e Eb4e G4e C5e Eb5q' ) zq |
+p: mf | zq ze F4e' ( Bb4e D5e_ D5q ) | C5e' Bb4e' ( G4q. A4e F4q' ) | zq ze F4e' ( A4e C5e_ C5q ) | Bb4e' A4e' ( F4q. G4e D4q' ) | zq [D4 F4]q' ze [D4 F4]e' zq | ze [F4 B4]e' zq zq [F4 B4]q' | ze [Eb4 G4]e' zq ze [Eb4 A4]e' zq | zq mp ( D5e F5e Bb5e E6q. ) | zh p ~[D4 F4 Bb4 D5]h |
+b: mp | Bb1q. F2e zq D2q' | Eb2q. Bb2e zq F2q' | F2q. C3e zq A2q' | D2q. F2e Bb2q' zq | G2q. D3e zq Bb2q' | F2q' zq D2q' F#2q' | C3q' G2q' F2q' A2q' | Bb2q' F2q' Bb1q' zq |
+b: p | Bb1q. F2e zh | Bb1q. F2e zq D2q' | Eb2q. Bb2e zq G2q' | Eb2q. Bb2e zq C3q' | D2q. A2e zq F2q' | C2q' G2q' F2q' F1q' |
+b: mp | Gb1h Db2q' zq | Cb2h Gb2q' zq | Eb2h Bb2q' zq | F2h A2q' C3q' |
+b: mp | Bb2q. F2e zq D2q' | Eb2q. Bb2e zq F2q' | F2q. C3e zq A2q' | D2q. F2e Bb2q' A2q' | G2q. D3e zq Bb2q' | G2q. D2e B1q' G1q' | C2q' G2q' F2q' A2q' | Bb2q' F2q' Bb1q' zq | zq Bb1q' zh |

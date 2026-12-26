@@ -1,0 +1,22 @@
+# idea: a gentleman's habanera; every drop of rain washes one dark note out of it: B flat, then F, then C, and when he looks up because the drop is late, only G is left to wash
+# plan: 0 the bass, habanera, one hole; 5.4 first drop, phrygian verse; 13.4 minor; 21.4 dorian, the tune climbs; 29 mixolydian, he leans back; 36.8 no drop, no bass, he looks up; 39.5 there it is: A major, G sharp at last; 51 a drop, a cadence, a drop
+# tune: a long note that leans up, a triplet rolling down, and a stay; the answer limps in dots
+key A phrygian
+meter 2/4
+tempo 90
+start 0.3
+hit 5.4 = 5.1
+hit 13.4 = 11.1
+hit 21.4 = 17.1
+hit 39.5 = 31.1
+chords: | Am | Am | Bb | Am | Am | Bb | Am | F | Bb | Am | Am | E7 | Am | F | E7 | Am | Am | D7 | G | C | D | Em | A7 | A7/C# | D | D | A7/E | E7sus4 | N | N | A | C#m/G# | F#m7 | D | E7/G# | E7sus4 | A/E | E7 | A | A | Bb | A |
+p: mf | Z4 | ( E5q. F5e | E5e3 D5e3 C5e3 Bb4q | A4h ) | ( C5q. D5e | E5e. D5s Bb4q | A4h ) | ( E5q. F5e | E5e3 D5e3 C5e3 B4q | A4h ) | ( C5q. D5e | E5e. D5s B4q | A4h ) |
+p: mf | ( E5q. F#5e | G5e3 F#5e3 E5e3 D5q | B4h ) | ( E5q. G5e | F#5e. E5s D5q | E5h ) | ( E5q. F#5e | A5e3 G5e3 E5e3 C#5q | D5h ) | ( F#5q. A5e | G5e. E5s C#5q | A4h ) | Z | p zq. ( E5e |
+p: f | E5q. F#5e | G#5e3 F#5e3 E5e3 C#5q | A5h ) | ( F#5q. A5e | G#5e. E5s D5q | B4h ) | mf ( E5q. F#5e | dim E5e3 D5e3 C#5e3 B4q | A4h ) | Z | p ( F5e. D5s Bb4q | A4q' ) zq |
+p2: p | Z2 | ze [D3 F3 Bb3]e' zq | ze [A3 C4]e' zq | ze [A3 C4]e' zq | ze [F3 Bb3]e' zq | ze [A3 C4]e' zq | ze [F3 A3]e' zq | ze [F3 Bb3]e' zq | ze [A3 C4]e' zq | ze [A3 C4]e' zq | ze [G#3 D4]e' zq | ze [A3 C4]e' zq | ze [F3 A3]e' zq | ze [G#3 D4]e' [E3 B3]q | ze [A3 C4]e' zq |
+p2: p | ( A2e E3e C4q ) | ( D3e A3e C4q ) | ( G2e D3e B3q ) | ( C3e G3e E4q ) | ( D3e A3e F#4q ) | ( E3e B3e G4q ) | ze [E3 G3 C#4]e' zq | ze [E3 A3]e' zq | ze [F#3 A3 D4]e' zq | ze [F#3 A3]e' [F#3 D4]q | ze [G3 C#4]e' zq | [E3 A3 B3 D4]h | Z2 |
+p2: mp | ( A2e E3e C#4e E4e ) | ( G#2e E3e C#4q ) | ( F#2e C#3e A3e C#4e ) | ( D3e A3e F#4q ) | ( G#2e E3e B3e D4e ) | ( E3e A3e D4q ) | p ze [A3 C#4]e' zq | ze [G#3 D4]e' zq | ze [A3 C#4]e' zq | Z | ze [F3 Bb3 D4]e' zq | [E3 A3 C#4]q' zq |
+b: p | A2e. E2s A2e E2e | A2e. E2s zq | Bb1e. F2s Bb2e F2e | A1e. E2s A2q | A2e. E2s A2e E2e | Bb1e. F2s Bb2q | A1e. E2s A2e E2e | F2e. C2s F2q | Bb1e. F2s Bb2e F2e | A2e. E2s zq | A2e. E2s A2e E2e | E2e. B1s E2q | A1e. E2s A2e E2e | F2e. C2s F2q | E2e. B1s E2e G#2e | A2e. E2s A1q |
+b: p | Z | D2q zq | G1q zq | C2q zq | D2q zq | E2q B1q | A1e. E2s A2e E2e | C#2e. E2s A2q | D2e. A1s D2e A2e | D2e. A1s zq | E2e. C#2s A1q | E2h | Z2 |
+b: mp | A1e. E2s A2e E2e | G#1e. E2s zq | F#2e. C#2s F#2q | D2e. A1s D2e F#2e | G#2e. E2s zq | E2e. B1s E2q | E2e. A1s E2e A2e | E2e. B1s zq | A1e. E2s A2e E2e | A1q zq | Bb1e. F2s Bb2q | A1q' zq |
+v: p | Z4 | E5e' ze A4e' ze | Z | zq zs E4e.' | Z3 | E5e' ze B4e' ze | Z | zq zs E4e.' | Z3 | E5e' ze B4e' ze | Z | zq zs G4e.' | Z11 | mp E5e' ze C#5e' ze | Z | zq zs E4e.' | Z6 | p E5e' ze C#5e' ze | Z | zq E5e' ze |

@@ -1,0 +1,24 @@
+# idea: every floor is a minor third lower than the last; four floors, and the staircase has gone round the whole circle and stands where it began
+# plan: 0 top floor, E flat minor, flute, a swinging waltz; 14 the coin takes all floors at once, faster and faster; 22 it has landed, he only begins to walk: C minor, bassoon; 33 A minor, piano; 41 F sharp minor, flute again; 48 E flat, all together; the coin says it once more, in major
+# tune: a dotted slide down a chord, a long step and a tiny upbeat; every two bars one stair lower
+key D minor
+transpose 1
+meter 3/4
+tempo 134
+start 0.5
+swing .62
+hit 14.0 = 11.1
+hit 22.0 = 17.1
+hit 48.0 = 36.1
+chords: | Dm | A7/E | Bb | F/A | Gm6 | A7 | Dm | F#7 | F#7 | F#7 | Bm | G#m | Fm | Dm | Bm | F#7 | Bm | F#7/C# | G | D/F# | Em6 | F#7 | Bm | D#7 | G#m | D#7/A# | E | B/D# | C#m6 | C7 | Fm | C7/G | Db | C7 | A7 | Dm | A7/E | Bb | A7 | D | D |
+f: mf | ( A5q. F5e D5q ) | ( E5h ) ze D5e | ( F5q. D5e Bb4q ) | ( A4h. ) | ( G5q. E5e Bb4q ) | ( C#5h ) ze E5e | ( D5q. A4e F4q ) | ( F#4h. ) | Z2 | Z8 | p Z | zq ( F#5e D5e A4q ) | Z | zq ( E5e C#5e A#4q ) | Z2 | Z4 | zq ( G#5e E5e C#5q ) | Z |
+f: mf | ( C6q. Ab5e F5q ) | ( G5h ) ze F5e | ( Ab5q. F5e Db5q ) | ( C5q. Bb4e G4q ) | ( E5h. ) | ( A5q. F5e D5q ) | ( E5h ) ze D5e | ( F5q. D5e Bb4q ) | ( A4h C#5q ) | D5h. | Z |
+r: mp | Z3 | zq ( A3e C4e A3q ) | Z | zq ( G3e E3e C#3q ) | Z | ( C#3q. A#2e F#2q ) | Z2 | Z6 | mf ( F#4q. D4e B3q ) | ( C#4h ) ze B3e | ( D4q. B3e G3q ) | ( F#3h. ) | ( E4q. C#4e G3q ) | ( A#3h ) ze C#4e | ( B3q. F#3e D3q ) | ( A#3h. ) | p Z2 | zq ( G#3e B3e E3q ) | Z | ( E3h C#3q ) | ( C3q. Bb2e G2q ) |
+r: mp | ( F2q C3q. Eb3e ) | ( E3q. G3e Bb3q ) | ( Ab3h F3q ) | ( E3q. C3e Bb2q ) | ( A2q C#3q E3q ) | ( F3q. A3e D4q ) | ( C#4h A3q ) | ( D4q. Bb3e F3q ) | ( G3q. E3e C#3q ) | D3h. | Z |
+p: p | zq [F3 A3 D4]q. ze | zq. [G3 C#4]q. | zq [F3 Bb3 D4]q. ze | zq. [F3 C4]q. | zq [E3 Bb3]q. ze | zq. [G3 C#4]q. | zq [F3 A3]q. ze | [E3 A#3]q' zh | mp ( C#5e E5e F#5e A#5e F#5e E5e | C#5q. A#4e F#4q ) | mf D6e' B5e' F#5e' ze zq | B5e' G#5e' D#5e' ze zq | Ab5e' F5e' C5e' F5e' C5e' Ab4e' | F5e3' D5e3' A4e3' D5e3' A4e3' F4e3' zq | dim D5e3' B4e3' F#4e3' B4e3' F#4e3' D4e3' B4e3' F#4e3' D4e3' | C#4e3' A#3e3' F#3e3' E3e' zq. |
+p: p | zq [B4 D5]q' zq | zh [A#4 E5]q' | zq [B4 D5]q' [B4 D5]q' | Z | zq [B4 E5]q' zq | Z | zq [B4 D5]q' zq | ( G5e D#5e C#5e A#4e ) zq | mf ( D#5q. B4e G#4q ) | ( A#4h ) ze G#4e | ( B4q. G#4e E4q ) | ( D#4h. ) | ( C#5q. A#4e E4q ) | ( G4q. E4e C4q ) |
+p: p | zq [Ab4 C5]q. ze | zq. [Bb4 E5]q. | zq [F4 Ab4]q. ze | zq [E4 Bb4]q' [E4 Bb4]q' | ( C#4e E4e G4e A4e C#5q ) | mp zq [D4 F4]q. ze | zq. [G4 C#5]q. | zq [D4 F4]q. ze | [G3 C#4]h zq | ~[F#3 A3 D4]h. | F#5e' D5e' A4e' D4q'> ze |
+p2: p | Z24 | zq [D#3 B3]q' zq | zq [G3 C#4]q' [G3 C#4]q' | zq [E3 B3]q' zq | zq [F#3 B3]q' [F#3 B3]q' | zq [E3 A#3]q' zq | zq [E3 Bb3]q' zq | Z11 |
+# the staircase
+b: mp | D2h A1q | E2h C#2q | Bb1h D2q | A1h C2q | G1h Bb1q | A1h E2q | D2h A1q | F#1q' zh | F#2h C#2q | A#1q C#2q E2q | B1q' zh | G#1q' zh | F1q' zh | D2q' zh | B1q' zh | Z | mf B1h F#2q | C#2h A#1q | G1h B1q | F#1h A1q | E1h G1q | F#1h C#2q | B1h F#2q | D#2q A#1q D#2q |
+b: mp | G#1h D#2q | A#1h D#2q | E1h G#1q | D#2h B1q | C#2h E2q | C2q G1q C2q | F1h C2q | G1h C2q | Db2h Ab1q | C2h G1q | A1q B1q C#2q | D2h A1q | E2h C#2q | Bb1h D2q | A1h zq | D2h. | zh D2q'> |

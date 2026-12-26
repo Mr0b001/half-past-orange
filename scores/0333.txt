@@ -1,0 +1,22 @@
+# idea: on the bottom of the sea everybody walks sideways, even the harmony: the waltz slips from G to A flat and back without turning its head
+# plan: 0 bassoon waltz, flute nods; 13 one step to the side, A flat: the piano has it, the bassoon nods; 27.8 the crab on the keys, E minor; 30 the gull glides in, lands on C, the bassoon sings to her in the minor four; 40.5 crab down, the water comes; 47 she flies with the waltz; 53.5 one last step aside, home
+# tune: a wave: three notes up a chord, the top held over the bar line, two quick steps and a fall back
+key G major
+transpose -1
+meter 3/4
+tempo 112
+start 0.5
+hit 27.8 = 18.1
+hit 47.0 = 30.1
+ped bar
+chords: | G | Em | Am | D7sus4 | D7 | D7/C | C | D7 | Ab | Fm | Bbm | Eb7sus4 | Eb7 | Eb7/Db | Db | Eb7 | D7 | Em | B7/D# | Em/D | A7/C# | C | Am7 | Cm | Cm6 | B7 | Em | A7 | D7 | G | Em | Am7 | D7 | Ab | G |
+r: mf | ( D3q G3q B3q_ | B3e A3e E3h ) | ( C3q E3q A3q_ | A3e G3e D3h ) | ( F#3q A3q D4q_ | D4e C4e F#3q A3q ) | ( B3q. G3e E4q ) | ( D4q C4q F#3q ) | p Z | zq ( Ab3e G3e F3q ) | Z | zq ( Ab3e F3e Eb3q ) | ( Bb2h. | G3h ) Eb3q' | ( F3q Ab3q Db4q ) | ( Db4h Bb3q ) | A3q' zh |
+r: mp | Z4 | ( G3q C4q E4q_ | E4e D4e A3h ) | ( G3q C4q Eb4q_ | Eb4e D4e A3h ) | B2q' zh | Z | zq zq G3q' | cresc ( F#3h A3q ) | mf ( B2q. D3e G3q ) | ( G3h F#3e E3e ) | ( E3q. C3e A2q ) | ( C3q D3q F#3q ) | ( Eb3h C3q ) | G2q' zh |
+f: p | Z | zq ( G5e F#5e E5q ) | Z | zq ( A5e G5e D5q ) | Z | zq ( F#5e A5e C6q | B5h G5q ) | ( F#5h Eb5q' ) | Z8 | zh ( F#5q |
+f: mp | G5h.) | zq zq ( F#5q | B5q. A5e G5q | G5h E5q ) | p ( G5h. ) | zq ( E5e D5e C5q ) | ( G5h. ) | zq ( C6e A5e Eb5q ) | Z3 | zq zq ( F#5e C5e ) | f ( D5q G5q B5q_ | B5e A5e E5h ) | ( C5q E5q A5q_ | A5e G5e D5q F#5q ) | mp ( Eb5q Ab5q C6q ) | B5q' zh |
+p: p | zq [D4 G4]q' [D4 G4]q' | zq [E4 G4]q' zq | zq [E4 A4]q' [E4 A4]q' | zq [C4 G4]q' zq | zq [F#4 C5]q' [F#4 C5]q' | zq [F#4 A4]q' zq | zq [E4 G4]q' [G4 C5]q' | zq [F#4 C5]q' zq |
+p: mf | ( Eb4q Ab4q C5q_ | C5e Bb4e F4h ) | ( Db4q F4q Bb4q_ | Bb4e Ab4e Eb4h ) | ( G4q Bb4q Eb5q_ | Eb5e Db5e G4q Bb4q ) | ( C5q. Ab4e F5q ) | ( Eb5q Db5q Bb4q ) | [F#4 C5]q' zq [F#4 C5]q' |
+p: mp | B3e' E4e' zq D4e' G4e' | zq F#4e' B4e' zq | G4e' B4e' zq E5q' | zq ( G5e E5e ) C#5q' | p zq [E4 G4]q zq | zq [E4 G4 C5]q zq | zq [Eb4 G4]q zq | zq [Eb4 A4]q zq | mp D#5e' B4e' zq A4e' F#4e' | zq G4e' E4e' B3q' | C#5e' A4e' zq G4e' E4e' | cresc ( F#4e A4e C5e F#4e A4e C5e ) |
+p: p | zq [G4 B4]q' [D4 G4]q' | zq [G4 B4]q' zq | zq [E4 A4]q' [C5 E5]q' | zq [F#4 C5]q' zq | [Eb4 Ab4 C5]h. | [D4 G4 B4]q' zh |
+p2: p | G2q zh | E2q zh | A2q zh | D2q zh | F#2q zh | C3q zh | E2q zh | D2q A2q zq | Ab2q Eb3q zq | F2q C3q zq | Bb2q F3q zq | Eb2q Bb2q zq | G2q Eb3q zq | Db3q G2q zq | Db2q Ab2q F3q | Eb2q Bb2q G3q | D2q' zq D2q' |
+p2: p | E2q zh | D#2q zq B2q' | D2q zh | C#2q zq A2q' | C2q G2q E3q | A1q E2q C3q | C2q G2q Eb3q | C2q A2q Eb3q | B1q' zq B2q' | E2q' zh | A2q' zq C#3q' | D2h. | G2q D3q zq | E2q B2q zq | A2q E3q zq | D2q A2q zq | Ab1h. | [G1 G2]q' zh |

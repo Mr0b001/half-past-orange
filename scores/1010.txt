@@ -1,0 +1,24 @@
+# idea: the hat whistles as people whistle who have no ticket; at the end the driver catches herself humming its tune
+# plan: 0 two notes of the tram bell, bossa in the left hand; 2.2 the flute whistles, B minor; 16.8 the brakes, the whistle breaks off in mid word; 18.7 the bell; the cello asks who is there; the hat: two notes, innocent; 22.4 the street, D major: cello sings, wide, flute above; 41.5 it slips down the roof, all half steps; 45.3 the cello hums the whistled tune; 50.8 the bell smiles; 54.5 the first two notes, left hanging
+# tune: a long note, a step down that ties itself over the middle of the bar, a little curl, and home by a third
+key B minor
+meter 4/4
+tempo 130
+start 0.4
+hit 18.7 = 11.1
+hit 41.5 = 23.1
+hit 50.8 = 28.1
+chords: | Bm | Bm7 | Bm7/A | Gmaj7 | A7 | Dmaj7 | Gmaj7 | F#7 | Bm | Em7 F#7 | N | N | D | Gmaj7 Em7 | Em7 | A7 | D7 | G | Gm6 | D/F# | Fdim7 | A7 | Bb7 | F#7 | Bm7 | Bm7/A | Gmaj7 | A7 | Gm6/A | D6/9 |
+g: p | A6e' E6e' zq zh | Z9 | mp A6e' E6e' zq zh | Z16 | pp zh A6e' E6e' zq | Z2 |
+f: mf | zh ze ( C#5e D5e E5e | F#5q. E5e_ E5e D5e C#5e D5e | B4h. ) ze ( F#4e | G4q. B4e_ B4e D5e E5e F#5e | E5h. ) zq | ( F#5q.> A5e_ A5e F#5e E5e D5e | G5h ) ze ( F#5e E5e D5e | C#5q. E5e_ E5e D5e C#5e A#4e | B4q. ) ze zq ( D5e E5e | F#5q. G5e_ G5e F#5e E5e' ) ze |
+f: pp | Z | zh ze F#5e' E5e' ze | Z | p zh ze ( B4e D5e G5e | F#5q. E5e ) zh | zh ze ( C#5e E5e A5e ) | Z | zh ze ( D5e G5e B5e | Bb5h. ) G5q | ( F#5h A5h ) | cresc ( G#5q. B5e_ B5q D6q ) | ( C#6h. A5q ) |
+f: mf | ( Ab5h. F5q ) | dim ( E5h ) zh | Z | p zh ze A5e' F#5e' E5e' | ( D5h. ) zq | ze ( C#5e E5e G5e_ G5h ) | ( E5h D5q Bb4q ) | pp zq ( F#5q. E5e_ E5q ) |
+s: p | Z2 | zh ( B3q. C#4e | B3h. ) zq | zh ( G3q B3e C#4e | D4h. ) zq | ( B3h. D4q | C#4h A#3h ) | ( B3q. ) ze zh | zq. ( G3e_ G3q A#3q' ) | zh ze ( B2e D3e F#3e | G#3h ) zh |
+s: mf | ( D4q. F#4e A4h ) | ( G4q. F#4e E4q B3q ) | ( E4q. G4e B4h ) | ( A4q. G4e E4h ) | ( F#4q. A4e C5h ) | dim ( B4q. A4e G4q D4q ) | ( Bb4q. A4e G4h ) | ( A4h F#4q D4q ) | cresc ( G#3q. B3e D4q F4q | E4h. C#4q ) | dim ( F4h D4h | C#4h A#3h ) |
+s: mf | ( F#4q. E4e_ E4e D4e C#4e D4e | B3h. ) ze ( F#3e | G3q. B3e_ B3e D4e E4e F#4e | dim E4h. ) zq | p ( Bb3q. D4e_ D4h ) | ( D3h. ) zq |
+p: p | [D4 F#4]e' zq D4e' zq [D4 F#4]e' ze | zq [A3 D4]e' ze ze D4e' zq | ze [A3 D4]e' zq zh | zq [B3 F#4]e' ze ze B3e' zq | ze [C#4 G4]e' zq [C#4 G4]e' ze zq | zq [C#4 F#4]e' ze ze C#4e' zq | ze [B3 F#4]e' zq D4e' ze zq | zq [A#3 E4]e' ze ze E4e' zq | [A3 D4]e' zq. zh | zq [B3 G4]e' ze [A#3 E4]e' E4e' zq |
+p: p | Z | Z | zh ze ( F#5e E5e D5e | B4q' ) zq zh | zh zq ( G5e F#5e | E5q' ) zq zh | zq [F#4 C5]q' zh | ze [G4 B4]e' zq zh | zq [G4 Bb4]q' zh | [A4 D5]h. zq | zq G#4q B4q D5q | cresc [G4 C#5]h ( E5q A5q ) |
+p: mp | ( Bb5s A5s Ab5s G5s ) zs ( Gb5s F5s E5s D5h ) | pp [E4 A#4]h. zq | p zq [A3 D4]e' ze zh | ze [A3 D4]e' zq D4e' ze zq | zq [B3 F#4]e' ze zh | ze [C#4 G4]e' zq zh | [Bb3 E4]h. zq | pp ~[F#3 B3 E4]w |
+p2: p | B1q. F#2e_ F#2h | B1q. F#2e_ F#2q B1q | A1q. F#2e_ F#2h | G1q. D2e_ D2q G1q | A1q. E2e_ E2h | D2q. A2e_ A2q D2q | G1q. D2e_ D2q B1q | F#1q. C#2e_ C#2q F#1q | B1q. F#2e_ F#2q D2q | E2q. B1e F#1q.' ze | Z | Z |
+p2: p | ( D2e A2e F#3e A3e_ A3h ) | ( G1e D2e B2e D3e_ D3h ) | ( E2e B2e G3e B3e_ B3h ) | A1q ( E2e C#3e G3h ) | ( D2e A2e F#3e C4e_ C4h ) | ( G1e D2e B2q ) zh | G1q ( Bb2e E3e_ E3h ) | ( F#1h D3h ) | cresc ( F1e D2e G#2e B2e_ B2h ) | ( A1e E2e G2e C#3e_ C#3h ) |
+p2: mf | [Bb1 F2]w | dim F#1w | p B1q. F#2e_ F#2h | A1q. F#2e_ F#2q A1q | G1q. D2e_ D2h | A1q. E2e_ E2h | A1w | pp [D2 A2]w |

@@ -1,0 +1,26 @@
+# idea: the tune opens like a hand, a sixth wide; when the pain comes it is squeezed: a fifth, a third, a half step; the bassoon, the official hand, only says two dry notes: go on
+# plan: 0 G minor in five, flute, wide; 6.5 first wave, the leap shrinks, the bass climbs; 15.8 it lets go; 22 the bassoon alone, two notes, twice; 25 second wave, tighter and higher, only half steps left; 40.4 the hand is pulled away: one small ow, silence, two dry notes; 43.5 G major, the wide leap again, as if nothing had been; 52.7 a half step: the next one is coming; the bassoon is ready
+# tune: a wide leap up and two steps back into the palm; long, short, long, long, and a breath
+key G minor
+meter 5/4
+tempo 97.5
+start 0.4
+hit 40.4 = 14.1
+chords: | Gm | Am7b5 D7 | Eb/G | G#dim7 | D7/A | Ebmaj7 | Cm6 | D7 | Gm | G#dim7 | A7 | Bbdim7 | D7b9 | N | G | C Cm6 | G/D D7 | Gm |
+f: mp | ( D5q. Bb5e A5q G5q' ) zq | ( C5q. A5e G5q F#5q' ) zq | ( D5q. Ab5e G5q Eb5q' ) zq | cresc ( D5q. F5e F5q D5q' ) zq | mf ( F#5q. G5e F#5q ) G5e' F#5e' zq |
+f: p | ( Bb4q. G5e F5q D5q ) zq | ( C5q. A5e G5q Eb5q' ) zq | D5q' zh zh |
+f: mp | ( D5q. Bb5e A5q G5q' ) zq | cresc ( F5q. B5e B5q G#5q' ) F5q' | mf ( G5q. A5e ) ( Bb5q A5q ) G5q' | ( Bb5q. C#6e ) C#6e' Bb5e' ( C#6q Bb5q' ) | f ( C6q C#6e ) C6e' C#6e' C6e' ( C#6e D6e C#6e ) D6e'> |
+f: p | Z | mp ( D5q. B5e A5q G5q' ) zq | ( C5q. A5e G5q Eb5q' ) zq | dim ( B4q. G5e F#5q A5q' ) zq | pp ( D5q. Eb5e D5q' ) zh |
+r: mp | Z | zh zh D3q' | zh. Bb3q' G3q' | zh. B3q' G#3q' | zh zq C4e' A3e' F#3q' |
+r: mp | zh. zq ( Bb2e D3e | Eb3q. ) G3e' ( C4q A3q' ) zq | zq C4e' A3e' zq C4e' A3e' D3q' |
+r: mp | zh. Bb3q' G3q' | zh. zq ( G#3e B3e ) | zh ( C#4q A3q' ) E3q' | zq ( Bb3e G3e ) zq ( Bb3e G3e ) E3q' | mf F#3q' zq A3q' C4q' Eb4q'> |
+r: mp | zh Bb3q' G3q' zq | zh. B3q' G3q' | zq zq ( E3e G3e ) ( C4e A3e ) Eb3q' | zh zq zq ( D3e F#3e ) | zh. p Bb3q' G3q' |
+p: p | zq [Bb3 D4]q' zq [Bb3 D4]e' ze zq | ze ( C4e Eb4q' ) zq [C4 D4]q' ( F#4e A4e ) | zq [Bb3 Eb4]q' zq [Bb3 Eb4]q' zq | [B3 F4]e' [B3 F4]e' zq [B3 F4]e' [B3 F4]e' zq [B3 F4]q' | [C4 D4]e' [C4 D4]e' [C4 D4]q' zq [C4 D4]e' [C4 D4]e' [C4 D4]q' |
+p: pp | ze ( G4e Bb4e D5e Bb4q ) zq ( F5e D5e ) | ze ( G4e A4e Eb5e ) zq [Eb4 A4]q zq | [F#4 C5]q' zh zh |
+p: p | zq [Bb3 D4]q' zq [Bb3 D4]e' [Bb3 D4]e' zq | cresc [D4 F4]e' ze [D4 F4]q' zq [D4 F4]e' [D4 F4]e' zq | mp [C#4 G4]e' [C#4 G4]e' zq [C#4 G4]q' zq [C#4 G4]e' [C#4 G4]e' | [E4 G4]e' [E4 G4]e' [E4 G4]q' ze [E4 G4]e' [E4 G4]e' [E4 G4]e' zq | mf [Eb4 F#4]e' [Eb4 F#4]e' [Eb4 F#4]e' [Eb4 F#4]e' zq [Eb4 F#4]e' [Eb4 F#4]e' [Eb4 F#4 C5]q'> |
+p: p | A5g G#5e'* ze zq zh. | pp ze ( G4e B4e D5e B4q ) zq ( D5e B4e ) | ze ( G4e C5e E5e ) zq [Eb4 A4]q zq | ze ( G4e B4e D5e ) zq [C4 F#4]q zq | [G3 Bb3]q' zh zh |
+p2: p | G2q. D3e Bb3q G2q' zq | A2q. Eb3e zq D2q' A2q' | G2q. Eb3e zq G2q' zq | cresc G#2q. D3e zq G#2q' zq | mp A2q D3q' A2q' D2q' zq |
+p2: pp | Eb2q ( Bb2q G3q ) Eb2q zq | C2q ( G2q Eb3q ) A2q zq | D2q' zh zh |
+p2: p | G2q. D3e Bb3q G2q' zq | cresc G#2q. D3e B3q G#2q' zq | A2q. E3e zq A2q' C#3q' | Bb2q. E3e zq Bb2q' G2q' | mf F#2q' A2q' C3q' F#2q' D2q'> |
+p2: pp | Z | G1q ( D3q G3q ) G2q zq | C2q ( G2q E3q ) C2q zq | D2q ( B2q D3q ) D2q zq | G1h zh. |
+# heard: a hand squeezes tighter and tighter, somebody dry says go on; it is pulled away with a small ow, and then the next one begins

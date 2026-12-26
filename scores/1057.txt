@@ -1,0 +1,29 @@
+# idea: a shanty has shrunk so far that it fits through the neck of a bottle; the real storm outside knows the same song, and through the glass each hears the other as an echo
+# plan: 0 the bottle: small shanty, B minor, high rocking piano, one gust of flute under the last word; 14.5 the gust stays; 19 the storm has the song: cello, wide waves, flute a bar behind; 31 the ship runs before it: G minor, the small tune in the big sea; 41 the cork: one short breath of nothing, twice; 46 the song in B major, big and small together; 52 the bottle again, and the sea says the last word softly
+# tune: an upbeat, two knocks and a turn, then a fifth up that stands on its toes
+key B minor
+meter 6/8
+tempo 100
+start 0.4
+hit 19.2 = 11.1
+hit 31.0 = 18.1
+hit 46.0 = 26.1
+chords: | Bm | Bm | A | F#m | Bm | Em | F#7 | Bm | Bm | F#7 | Bm | Bm/D | A/C# | F#m | G | Em6 | F#7 | Gm | Gm/Bb | F | Dm | Eb | Cm6 | F#7 | N | B | B/D# | A | F#7 | Bm Em | Bm |
+p: mp | ( B4q B4e D5e C#5e B4e | F#5q. D5q ) B4e' | ( A4q A4e C#5e B4e A4e | F#4q. ) zq F#4e' | ( B4q B4e D5e C#5e D5e | E5q G5e F#5q ) E5e' | ( C#5e D5e E5e A#4q F#4e | B4q. ) zq. |
+p: pp | zq. ( F#4e B4e D5e ) | ( C#5q. ) ( F#4e A#4e E5e ) |
+p: mp | ( D4e F#4e B4e D5e B4e F#4e ) | ze ( F#4e B4e D5q. ) | ( C#4e E4e A4e C#5e A4e E4e ) | ze ( A4e C#5e F#5q. ) | ( D4e G4e B4e D5e B4e G4e ) | ze ( G4e C#5e E5q. ) | cresc ( E4e A#4e C#5e E5e C#5e A#4e ) |
+p: mf | ( G4q G4e Bb4e A4e G4e | D5q. Bb4q ) G4e' | ( F4q F4e A4e G4e F4e | D4q. ) zq D4e' | ( G4q G4e Bb4e A4e Bb4e | C5q Eb5e D5q ) C5e' | cresc ( A#4e C#5e E5e F#5e E5e C#5e ) | f [E4 A#4 C#5]e'> zq p [E5 A#5]e' zq |
+p: mf | [D#4 F#4 B4]e' ze [D#4 F#4 B4]e' ze ( D#5e F#5e ) | ze [B4 D#5]e' [B4 D#5]e' zq. | [C#4 E4 A4]e' ze [C#4 E4 A4]e' ze ( C#5e E5e ) | dim ze [A#4 E5]e' [A#4 E5]e' zq. | p ( D5q D5e B4e C#5e E5e | pp F#4q. ) zq. |
+p2: p | B3e F#3e B3e F#3q. | B3e F#3e D3e F#3q. | A3e E3e C#3e E3q. | F#3e C#3e A2e C#3q. | B3e F#3e B3e F#3q. | G3e E3e B2e E3q. | F#3e C#3e E3e C#3q. | B2q' F#3e' B3q' ze |
+p2: pp | B2q. F#2q. | F#2q. C#2q. |
+p2: mf | B1e F#2e B2e D3e B2e F#2e | D2e B2e F#3e B2q. | C#2e A2e E3e A2e E2e A2e | F#2e C#3e A3e C#3q. | G2e D3e B3e D3e B2e G2e | E2e C#3e G3e C#3q. | cresc F#2e C#3e E3e F#3e E3e C#3e |
+p2: mf | G2e D3e G3e D3q. | Bb2e D3e G3e D3q. | F2e C3e A3e C3q. | D2e A2e F3e A2q. | Eb2e Bb2e G3e Bb2q. | C2e G2e Eb3e A2q. | cresc F#2e C#3e A#3e C#3q. | f F#2e'> zq p F#3e' zq |
+p2: mf | B1e F#2e D#3e F#2q. | D#2e B2e F#3e B2q. | A1e E2e C#3e E2q. | dim F#1e C#2e A#2e C#2q. | p B1e F#2e D3e E2q. | pp B1q. zq. |
+f: pp | Z | Z | Z | ( C#5q. A4q. ) | Z | Z | Z | ( F#5h. | D5q. ) ( F#5q. | E5h. |
+f: mp | F#5q. ) zq. | ( B4q B4e D5e C#5e B4e | A5q. E5q. ) | ( A4q A4e C#5e B4e A4e | G5q. D5q. ) | ( E5q E5e G5e F#5e E5e | cresc C#5h. ) |
+f: p | ( D5q. ) zq. | zq. ( G5e F5e G5e | A5q. F5q. ) | zq. ( F5e E5e F5e | G5q. Bb5q. ) | ( A5q. G5q. | F#5h. ) | Z |
+f: mf | zq. ( B5e A#5e B5e | F#5q. D#5q. ) | zq. ( A5e G#5e A5e | dim E5q. C#5q. ) | Z | Z |
+s: mp | Z | Z | Z | Z | Z | Z | Z | Z | ( F#2h. | C#3q. F#3q ) F#3e |
+s: f | ( B3q B3e D4e C#4e B3e | F#4q. D4q ) B3e | ( A3q A3e C#4e B3e A3e | F#3q. ) zq F#3e | ( B3q B3e D4e C#4e D4e | E4q G4e F#4q ) E4e | ( C#4e D4e E4e A#3q F#3e ) |
+s: mp | ( G3h. | D3q. G3q. | A3h. | F3q. D3q. | Eb3h. | cresc G3q. Eb3q. | F#3q. C#4q. ) | f E4e'> zq zq. |
+s: f | ( B3q B3e D#4e C#4e B3e | F#4q. D#4q ) B3e | ( A3q A3e C#4e B3e A3e | dim F#3q. ) zq. | p ( D3q. E3q. | pp B2h. ) |

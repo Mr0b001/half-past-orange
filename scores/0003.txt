@@ -1,0 +1,25 @@
+# idea: the same run-up leads twice to a shoe: the first time it ends in a bang that wakes the house, the second time in a feather
+# plan: 0 he comes home, bassoon with a limp, heavy step and light step; 13 tugging, stuck on two notes; 17.4 BANG, a hole; 20 light under the door: F major, the tune at half speed in the piano, the sleeper peeps, the bassoon says two innocent notes; 33 dark; 35 the second shoe, the bass creeps down by semitones; 46.4 it lands: a feather; 49 off on tiptoe in major, arm in arm; one heavy step is left
+# tune: two quick steps up, a long lean on the high foot, and three shuffles back
+key A minor
+transpose 1
+meter 4/4
+tempo 86
+swing .62
+start 0.5
+hit 17.4 = 7.1
+hit 46.4 = 17.1
+ped half
+chords: | Am | E7/G# | Am | Dm6 E7 | F | B7 E7 | Am | F | F | C7/E | Bbm6 | E7 | Am | E7/G# | D7/F# | F7 E7 | A | A | E7 F | A |
+r: mf | ( E3e A3e ) C4q.> B3e A3e' E3e' | ( G#3e B3e ) D4q.> C4e B3q' | mp ( A3e C4e ) E4q. ( D4e C4e A3e' ) | ( F3e A3e ) D3q' ( G#3e A3e B3e' ) ze | mf ( F3e A3e ) C4q.> D4e C4e' A3e' | ze D#3e' F#3e' ze cresc ( G#3e D4q. ) | Z | Z |
+r: p | Z | zh. ( G3e C4e' ) | Z | zh. ze E3e' | pp ( E3e A3e ) C4q. B3e A3e' ze | p ( G#3e B3e ) D4q. E4e D4e' ze | mp ( A3e C4e ) F#4q.> E4e C4q' | Eb4q' zq D4q' zq |
+r: p | zh ( C#4e A3e' ) zq | ( C#3e F#3e ) A3q. G#3e F#3e' C#3e' | ( E3e G#3e ) B3q' zh | Z |
+p: p | zq [E4 C5]e' ze zq [E4 C5]e' E5e' | zq [D4 B4]e' ze zq ( E5s D5s B4e' ) | zq [E4 C5]e' ze zq [E4 A4]e' ze | zq [F4 A4]e' ze zq. ( E5s F5s ) | ( E5q. C5e ) A4e' zq. | cresc ze [D#4 A4]e' zq ze [D4 G#4]e' ze [D4 B4]e' | f [A2 E3 A3]q> zh. | pp ~[A4 C5 F5]h. zq |
+p: p | ( C5q F5q A5h_ | A5q G5q ) E5q' C5q' | ( Bb4q Db5q F5h ) | dim ( E5q D5q ) [G#4 B4]q' zq | pp zq [E4 C5]e' ze zh | zh zq [D4 B4]e' ze | zq. [F#4 C5]e' zh | [Eb4 A4]q' zq [D4 G#4]q' zq |
+p: pp | [E5 A5]e' ze zh. | mp ( E4e A4e ) C#5q. B4e A4e' E4e' | p ( G#4e B4e ) D5q' ( C5e A4e ) F4e' ze | pp ~[A3 E4 C#5]w |
+p2: ff | Z6 | [A0 A1]q> zh. | Z | p ze ( C3e A3e C4e F4e C4e A3e C3e ) | ze ( C3e Bb3e C4e ) E4e' ze zq | ze ( Bb2e F3e Db4e G4e Db4e F3e ) ze | ze ( E3e B3e D4e ) G#3e' ze zq | Z8 |
+b: mf | A1q'> A2e' ze E2q' zq | G#1q'> zq E2q' B1e' ze | A1q'> zq E2q' A2e' ze | D2q' zq E2q' G#2q' | F2q'> zq C2q' A2e' ze | B1q' zq E2q' ze E2e' | f A1q> zh. | Z |
+b: p | F2h C3q' zq | E2h zh | Bb1h F2q' zq | E2h zh | A1q' zq E2q' zq | G#1q' zq zq E2q' | F#1q' zq zq A2q' | F1q' zq E1q' zq |
+b: p | Z | A1q' E2q' A2q' E2q' | E2q' zq F2q' zq | zq mp A1h zq |
+g: pp | Z7 | C6e' F6e' zh. | Z8 | A6e' ze zh. | Z3 |
+# heard: a heavy man creeps home, one shoe goes off like a cannon, a sleeper looks out, and the other shoe is put down like an egg

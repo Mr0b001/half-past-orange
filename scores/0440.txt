@@ -1,0 +1,26 @@
+# idea: spider's work is a tarantella, and every line of it has a net for its last note; the note never comes, only a drop of dew
+# plan: 0 the web jerks; 3 bassoon dances, every fourth bar is an empty net, the flute drips into it; 17 the fly: flute, F major, light as nothing; 27 hunt: bassoon and piano chase, a drum of fifths, up in semitones; 40 the shower: everything pours down; 43 they drink: A major, the dance in half tempo; 53 and now the net has its note
+# tune: a stamped note, a twist round it, two hops down; again one step lower; then the net
+key A minor
+meter 6/8
+tempo 150
+start 0.5
+ped beat
+transpose -1
+hit 27.0 = 23.1
+hit 40.0 = 34.1
+chords: | Am | Am | Am | Am | Dm | E7 | Am | Am/G | F | E7 | E7 | C | G7/B | Am | E7 | F | F | C/E | Dm | Bb | C7 | F | Am | Am | Bbm | Bbm | Bm7b5 | Bm7b5 | C | C | C#dim7 | Dm | E7 | F | Dm | E7 | A | A/C# | D | Dm | A/E | F#m | Bm7 | E7 | A | E7 | A |
+r: mf | Z2 | E4q' E4e' ( F4e E4e D#4e | E4q' ) C4e' A3q' ze | D4q' D4e' ( E4e D4e C4e | B3q' ) G#3e' zq. | E4q' E4e' ( F4e E4e D#4e | E4q' ) C4e' G3q' ze | A3q' A3e' ( C4e B3e A3e ) | G#3q' E3e' zq. | Z |
+r: mf | G3q' G3e' ( A3e G3e F#3e | G3q' ) D3e' B2q' ze | C3q' C3e' ( D3e C3e B2e ) | E3h._ | p E3q. zq. | ( F3h. | G3h. | A3h. | Bb3q. F3q. | E3h. ) | F3q. zq. |
+r: f | A2q' A2e' ( B2e A2e G#2e | A2q' ) C3e' E3q' ze | Bb2q' Bb2e' ( C3e Bb2e A2e | Bb2q' ) Db3e' F3q' ze | B2q' B2e' ( D3e B2e A#2e | B2q' ) D3e' F3q' ze | C3q' E3e' G3q' C4e' | E4h. | G4q' E4e' C#4q' G3e' | F4q' D4e' A3q' F3e' | E3q' ze E3q'> ze | Z3 |
+r: p | ( C#4h. | E4q. C#4q. | D4h. | F4q. D4q. ) | ( C#4h. | A3q. F#3q. | D3h. | G#3h. ) | mf E3q' E3e' ( F#3e E3e D#3e | E3q' ) G#3e' B3q' ze | A3q' ze zq. |
+f: p | Z5 | zq. zq E5e' | zq. zq A5e' | Z | Z | zq. zq E5e' | zq G#5e' zq B5e' | Z | zq. zq G5e' | Z | zq G#5e' zq E5e' |
+f: mf | ( C5e D5e C5e A5q. | G5q F5e C5q. ) | ( Bb4e C5e Bb4e G5q. | F5q E5e A4q. ) | ( D5e E5e D5e Bb5q. | A5q G5e E5q. ) | F5q' ze zq. | Z4 | mf zq. zq F5e' | zq. zq B5e' | Z | mf ( G5h._ | G5q. E5q. | F5q D5e A5q. ) | G#5q' ze G#5q'> ze | Z3 |
+f: mp | ( E5h. | A5q. E5q. | F#5h. | A5q. F5q. ) | ( E5h. | C#5q. A4q. ) | ( F#5q. D5q. | B4h. ) | p Z | zq. zq E5e' | A5q' ze zq. |
+p: p | A3e' ze A3e' zq. | zq A3e' zq A3e' | zq [A3 C4]e' zq. | Z | zq [A3 F4]e' zq. | zq [G#3 D4]e' zq. | zq [A3 C4]e' zq. | zq [A3 C4]e' zq [A3 C4]e' | zq [A3 C4]e' zq. | zq [G#3 D4]e' zq. | Z |
+p: p | zq [E4 G4]e' zq. | zq [D4 F4]e' zq. | zq [C4 E4]e' zq. | [B3 D4]q' ze zq. | ze A3e C4e F4q. | ze A3e C4e F4q. | ze G3e C4e E4q. | ze A3e D4e F4q. | ze Bb3e D4e F4e D4e Bb3e | ze Bb3e C4e E4q. | [A3 F4]q' ze zq. |
+p: mf | zq. [A3 E4]q' ze | Z | zq. [Bb3 F4]q' ze | Z | zq. [B3 F4]q' ze | zq [B3 F4]e' zq [B3 F4]e' | [C4 G4]q' ze [C4 G4]q' ze | [C4 G4]q' ze zq. | [E4 Bb4]q' ze zq. | [F4 A4]q' ze zq. | [E4 G#4 D5]q' ze [E4 G#4 D5]q'> ze |
+p: f | A6e F6e C6e A5e F5e C5e | dim A5e F5e D5e A4e F4e D4e | G#4e E4e D4e B3e G#3e E3e | pp zq. [A3 E4]q. | Z | zq. [A3 F#4]q. | zq. [A3 F4]q. | zq. [A3 E4]q. | Z | zq. [A3 D4]q. | [G#3 D4]h. | p Z | zq [G#3 D4]e' zq. | [A3 C#4]q' ze zq. |
+p2: p | Z2 | A2q. E2q. | A2q. zq. | D2q. A2q. | E2q. zq. | A2q. E2q. | G2q. zq. | F2q. C3q. | E2q. zq. | Z | C3q. G2q. | B2q. zq. | A2q. E2q. | E2q. zq. |
+p2: p | F2h. | F2q. A2q. | E2h. | D2h. | Bb1q. F2q. | C2h. | F2q' ze zq. | mf A1q' ze zq. | A1q' ze zq. | Bb1q' ze zq. | Bb1q' ze zq. | B1q' ze zq. | B1q' ze B1q' ze | C2q' ze C2q' ze | C2q' ze C2q' ze | C#2q' ze C#2q' ze | D2q' ze D2q' ze | [E1 E2]q' ze [E1 E2]q'> ze |
+p2: mf | [F1 F2]h. | D2h. | E2h. | p A2q. E3q. | C#3h. | D3q. A2q. | D2h. | E2q. C#3q. | F#2h. | B2h. | E2h. | A2q. E2q. | E2q. zq. | A1q' ze zq. |

@@ -1,0 +1,21 @@
+# idea: the painted snow is a refrain she can open whenever she likes; the neighbour only hears it through the wall of heat
+# plan: 0–13 flute song over a hot stride, B minor; 14 the fan opens: D mixolydian, snow, long breaths; 31 the neighbour (piano) tries the verse and gets it wrong; 45 the fan closes, two bars of melting; 54 the first bar, slower, flute alone
+# tune: verse hangs on the fifth and hops down a chord; refrain rises from the same note and stays up there
+key B minor
+meter 4/4
+tempo 107
+start 0.5
+hit 13.7 = 7.1
+hit 45.0 = 21.1
+rit 1
+chords: | Bm F#7/A# | Bm7/A G | Bm/F# E7/G# | Em7/G A7 | D B7/D# | Em F#7 | D | C/D | G/D | D | D | C/D | G/D Gm6/D | D | Bm F#7/A# | Bm7/A E7/G# | G A7 | F#m7 B7 | Em C#m7b5 | F#7 | D | C/D | G/D F#7 | Bm | N |
+f: mf | ( F#5q. E5e ) D5e' B4e' zq | ( C#5e D5e F#5e D5e ) G5h | ( F#5q. G#5e ) B5e' G#5e' zq | ( G5e F#5e E5e C#5e ) A5h | ( A5q. F#5e ) D#5e' B4e' zq | ( G5e F#5e E5e D5e C#5h ) |
+f: p | ( A5h. B5q ) | ( G5h E5h ) | cresc ( B5q. A5e G5q D5q ) | F#5h. zq | mf ( A5h. D6q ) | ( C6h G5h ) | dim ( B5q. C6e Bb5q G5q ) | A5h. zq |
+f: p | Z | zq ( F#5e E5e ) D5e' B4e' zq | Z | zq ( E5e C#5e A4e B4e D#5e F#5e ) | mp ( G5q. F#5e ) E5e' C#5e' zq | ( E5e D5e C#5e B4e A#4h ) |
+f: mp | ( A5h. B5q ) | dim ( G5h E5h ) | p ( B5q. A5e F#5q A#4q ) | B4h zh | pp ( F#5q. E5e D5q B4q ) |
+p: p | zq [D4 F#4 B4]q' zq [C#4 E4 A#4]q' | zq [D4 F#4 B4]q' zq [D4 G4 B4]q' | zq [D4 F#4 B4]q' zq [D4 E4 B4]q' | zq [D4 G4 B4]q' zq [C#4 G4]q' | zq [D4 F#4 A4]q' zq [D#4 F#4 A4]q' | zq [E4 G4 B4]q' zq [E4 A#4]q' |
+p: pp | ze F#6e D6e A5e zq D6e A5e | zq E6e C6e G5q zq | ze D6e B5e G5e zh | zq A5e F#5e A5e D6e F#6q | ze F#6e zq D6e A5e zq | E6e C6e zq zq G6e E6e | ze D6e zq ze Bb5e D6q | zq F#6e D6e A5e F#5e D5q |
+p: mp | ( F#5q. E5e ) D5e' B4e' zq | zh zq ( B4e* C5e* ) | ( B4q. A4e ) G4e' E4e' zq | ( C#5e D5e E5e F#5e ) zh | p zq [E4 G4 B4]q' zq [E4 G4 B4]q' | zq [E4 A#4]q' zq [E4 F#4 A#4]q' |
+p: pp | ze F#6e D6e A5e zh | zq E6e C6e G5h | zq [B4 D5]q zq [A#4 E5]q | ~[B3 D4 F#4]h. zq | Z |
+p2: p | B2q' zq A#2q' zq | A2q' zq G2q' zq | F#2q' zq G#2q' zq | G2q' zq A2q' zq | D3q' zq D#3q' zq | E3q' zq F#2q' zq | pp [D2 A2]w | [D3 G3 C4]w | [D3 G3 B3]w | [D2 A2 F#3]w | [D2 A2]w | [D3 G3 C4]w | [D3 G3]w | [D2 A2 F#3]w |
+p2: p | B2q' [F#3 B3]q' A#2q' [F#3 C#4]q' | A2q' [F#3 B3]q' G#2q' [E3 B3]q' | G2q' zq A2q' [E3 C#4]q' | F#2q' [E3 A3]q' B2q' zq | E2q' zq C#3q' zq | F#2q' zq F#1q' zq | pp [D2 A2]w | [D3 G3 C4]w | [D3 G3]h F#2h | B1h. zq | Z |

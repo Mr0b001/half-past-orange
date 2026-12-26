@@ -1,0 +1,27 @@
+# idea: the broom sweeps in the tempo of the names; the longer she looks up, the longer her strokes, until there is no broom any more, only the song; it was his song from the start
+# plan: 0 flute, two strokes of the broom over a walking bass, F minor swing; names roll up in the piano; 15 he hums along, bassoon; 21 she looks, the strokes slow down; 23.8 she sits: A flat, the same strokes are a song for two; 28.5 popcorn, high and dry; 36 A major, a step too bright; 44 her tune, both; 48.5 the last name: nothing; 50.6 two strokes, quite slow, and the broom leans on a chair
+# tune: a long stroke and a short one, falling a third; again, a step lower; then a flick of dust upward
+key F minor
+meter 4/4
+tempo 112
+swing .62
+start 0.5
+ped half
+hit 23.8 = 12.1
+hit 48.5 = 24.1
+chords: | Fm7 | Bb7 | Fm7 | Bb7 | Dbmaj7 | Gm7b5 C7 | Fm7 | Bb7 | Dbmaj7 | Gm7b5 | C7 | Abmaj7 | Fm7 | Bbm7 | Eb7 | Abmaj7 | C7/G | Amaj7 | Amaj7 | Dbmaj7 | C7 | Fm7 | Bb7 | Dbmaj7 | N | Fm7 | Fm9 |
+f: mf | ( Ab5q. F5e ) ( G5q. Eb5e ) | F5q' ze ( D5e F5e Ab5e ) zq | ( Ab5q. F5e ) ( G5q. Eb5e ) | ( D5e F5e ) Bb4q' zh | ( Ab5q. F5e ) ( C6q. Ab5e ) | ( Bb5e Db5e ) F5q' ( E5e G5e ) Bb4q' | C5q' zq zh | zq ze ( D5e F5e Ab5e ) C6q' | mp ( Ab5q. F5e ) ( G5q. Eb5e ) | ( Db5h Bb4q ) zq | p ( G4q. E4e ) zq ( Bb4e C5e |
+f: mf | Eb5q. C5e G5q. Eb5e | Ab5q. ) ( G5e F5e Eb5e C5q ) | ( Db5q. F5e Ab5q. F5e | G5q. Db5e Bb4q ) zq | ( Eb5q. C5e G5q. Eb5e | C6q. ) ( Bb5e G5e E5e C5q ) | p ( C#5q. E5e G#5q. E5e | B5q. A5e G#5q E5q ) | ( Ab5q. F5e C6q. Ab5e | Bb5q. G5e E5q ) zq |
+f: mf | ( Ab5q. F5e ) ( G5q. Eb5e ) | dim F5q' ze ( D5e F5e Ab5e ) Bb5q' | p ( C6q. Ab5e F5q' ) zq | Z | p ( Ab4q. F4e ) zh | Z |
+# he, and later both
+r: mp | Z6 | zq ze ( Eb3e F3e Ab3e ) C4q' | ( D4q. Bb3e Ab3q' ) zq | Z | zh zq ( Bb3e G3e | E3q. C3e ) zq ( G3e Ab3e |
+r: p | C4q. Ab3e Eb4q. C4e | C4q. ) ( Bb3e Ab3e G3e Eb3q ) | ( Bb3q. Db4e F4q. Db4e | Db4q. Bb3e G3q ) zq | ( C4q. Ab3e Eb4q. C4e | E4q. ) ( Db4e Bb3e G3e E3q ) | p ( A3q. C#4e E4q. C#4e | D#4q. C#4e B3q G#3q ) | ( F3q. Ab3e Ab3q. F3e | G3q. E3e C3q ) zq |
+r: mf | ( C4q. Ab3e ) ( Bb3q. G3e ) | dim Ab3q' ze ( F3e Ab3e D4e ) D4q' | p ( F4q. Db4e Ab3q' ) zq | Z | zh p ( Bb3q. G3e | F3h ) zh |
+# names, rolling up; then popcorn
+p: p | zq [C4 Eb4]q' zq [C4 Eb4]q' | zq [D4 Ab4]q' zh | zq [C4 Eb4]q' zq [Eb4 Ab4]q' | zh [Ab4 D5]q' [D5 F5]q' | zq [C4 F4]q' zq [C4 F4]q' | zq [Db4 F4]q' zq [Bb3 E4]q' | [C4 Eb4]q' [Eb4 Ab4]q' [Ab4 C5]q' zq | zq [D4 Ab4]q' zh | zq [C4 F4]q' zq [C4 F4]q' | ~[F4 Bb4 Db5]h. zq | ~[E4 Bb4]h zh |
+p: pp | zq [G4 C5]q zq [G4 C5]q | zq [Eb4 Ab4]q zh | zq [F4 Ab4]q ze Db6e' ze Ab5e' | Bb5e' zq F6e' zq G5e' ze | zq [G4 C5]q zq ze Eb6e' | ze G5e' zq C6e' ze zq | ~[E4 G#4 C#5]h zh | zq [E4 G#4]q zq [E4 G#4]q | zq [F4 Ab4]q zq C6e' Ab5e' | zq [E4 Bb4]q' zh |
+p: p | zq [C4 Eb4]q' zq [C4 Eb4]q' | zq [D4 Ab4]q' zh | pp ~[F4 Ab4 C5]q zq zh | Z | Z | zq ~[G4 C5 Eb5]h. |
+b: mp | F2q Ab2q C3q Ab2q | Bb2q F2q D2q Bb1q | F2q C2q Eb2q F2q | Bb1q D2q F2q Ab2q | Db2q F2q Ab2q F2q | G2q Db2q C2q E2q | F2q Eb2q C2q F2q | Bb2q Ab2q F2q D2q | Db2q F2q Ab2q Db3q | Bb2q G2q Db2h | C2h zq G2q |
+b: p | Ab2h Eb2h | F2h C3q Ab2q | Bb2h F2h | Eb2h Bb2q G2q | Ab2h Eb2q C3q | G2h C3q Bb2q | A2h E2h | A2q. E2e C#2h | Db2h Ab2q F2q | C2h G2q E2q |
+b: mp | F2q Ab2q C3q Ab2q | Bb2q F2q D2q Bb1q | p Db2q' zq zh | Z | zh zq C2q | F2h. zq |
+# heard: someone sweeps an empty cinema, looks up, sits down beside the last spectator, and they hum the credits to the end

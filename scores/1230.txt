@@ -1,0 +1,27 @@
+# idea: she draws a calm tune with four corners; somebody inside knocks in every corner, too early, twice, until the knock belongs to the house
+# plan: 0 flute over a rocking piano, D major; 4 the knock, kalimba, in the hole; 14 it knocks into the middle of the word, and she has to begin again; 17.7 pencil in the mouth: B flat, everything waits, bass alone; 22 she goes on, a little bothered; 31 two kicks: a window opens in F, and he has the tune himself, she hums under it; 39.5 back in D, both at once; 46.5 one more; 54 the house is finished, the last knock is his
+# tune: a sixth thrown up, a dotted step down, and a corner; next line a step lower; then up to the roof and down the other side
+key D major
+meter 4/4
+tempo 112
+start 0.4
+hit 17.7 = 9.1
+hit 31.0 = 15.1
+hit 46.5 = 22.3
+chords: | D | Bm7 | Em7 | A7 | D | G | Em7 A7 | D | Bb | Gm7 A7 | D | Bm7 | Em7 | A7 | C7 | F | Dm7 | Gm7 C7 | F A7 | D | G Gm6 | D/A | A7 | Em7 A7 | D | D |
+f: mf | A4q F#5q. E5e D5q' | ( C#5e D5e ) B4q' zh | G4q E5q. D5e C#5q' | ( B4e C#5e ) A4q' zh | A4q F#5q. E5e D5q' | ( E5e F#5e ) B5q. A5e G5q' | ( F#5e E5e ) zq ( C#5e E5e D5e C#5e | D5q' ) zh. |
+f: p | zh Bb4q' D5q' | ( E5q. D5e ) C#5q' zq | mp A4q F#5q. E5e D5q' | ( C#5e D5e ) B4e' ze ( C#5e D5e ) F#5q' | G4q E5q. D5e B4q' | cresc ( C#5e E5e ) A5q. G5e E5q' | Bb4q' zh. |
+f: p | zh ( A4q C5q ) | D5q' zq ( C5e A4e ) F4q' | ( Bb4q D5q ) C5q' zq | A4q' zq ( C#5e D5e E5e G5e ) |
+f: mf | A4q F#5q. E5e D5q' | ( E5e F#5e ) B5q. A5e G5q' | ( F#5e D5e ) A4q' zh | p ( G4q E5q. D5e ) C#5q' | ( B4e C#5e ) E5q. D5e C#5q' | D5q' zh. | zq F#5q' D5q' zq |
+k: mf | Z | zh ze F#4e' F#4e' ze | Z | zh ze E4e' E4e' ze | Z | Z | zq A4e' A4e' zh | zh D4e' D4e' zq |
+k: p | Z | zh zq A3e' A3e' | Z | Z | zh. D4e' D4e' | Z | f E4e' E4e' zq zq ( G4e Bb4e ) |
+k: f | C4q A4q. G4e F4q' | ( E4e F4e ) D4q' F4e' F4e' zq | Bb3q G4q. F4e E4q' | ( F4e A4e ) C5q' zh |
+k: mf | zh zq F#4e' F#4e' | zh zq E4e' D4e' | zh A4e' A4e' D5q' | Z | zh. E4e' E4e' | zq F#4e' F#4e' ( A4e F#4e ) D4q' | p zh ze F#4e' D4e' ze |
+p: p | ze ( D4e F#4e A4e ) zq [D4 F#4]q' | zq ( B3e D4e F#4q' ) zq | ze ( B3e E4e G4e ) zq [B3 E4]q' | zq ( C#4e E4e G4q' ) zq | ze ( D4e F#4e A4e ) zq [D4 F#4]q' | zq [B3 D4]q' ze [B3 D4]e' zq | [B3 E4]q' zq [C#4 G4]q' zq | zq ( A3e D4e F#4q' ) zq |
+p: pp | [D4 F4 Bb4]q' zh. | zq [D4 G4]q' [C#4 G4]q' zq | Z | p zh zq [B3 D4]q' | ze ( B3e E4e G4e ) zq [B3 E4]q' | cresc zq [C#4 G4]q' zq [C#4 G4]e' [C#4 G4]e' | mf [E4 Bb4]q' [E4 Bb4]q' zh |
+p: pp | F3q' ( C5e F5e A5q' ) zq | D3q' ( A5e F5e D5q' ) zq | G3q' ( D5e G5e ) zq [Bb4 E5]q' | zq [A4 C5]q' zq [G4 C#5]q' |
+p: p | ze ( D4e F#4e A4e ) zh | zq [B3 D4]q' zq [Bb3 E4]q' | Z | zq [C#4 G4]q' zh | [B3 E4]q' zq [C#4 G4]q' zq | zq ( A3e D4e ) zq [D4 F#4]q' | pp zq [D4 F#4 A4]h zq |
+b: mp | D2q. A1e D2q F#2q | B1q. F#2e B1q zq | E2q. B1e E2q G2q | A1q. E2e A1q zq | D2q. A1e D2q F#2q | G2q. D2e G1q B1q | E2q' zq A1q' zq | D2q' A1q' D2q' zq |
+b: p | Z | Z | D2q. A1e D2q F#2q | B1q. F#2e B1q D2q | E2q. B1e E2q G2q | A2q G2q E2q C#2q | mf C2q' C2q' zh | p Z | zh zq A1q' | G1q. D2e C2q E2q | F2q zq A1q C#2q |
+b: mp | D2q. A1e D2q F#2q | G2q. D2e G1q Bb1q | A1q' zh. | A1q. E2e A2q G2q | E2q' zq A1q' zq | D2q' A1q' D2q' zq | p D2q' zh. |
+# heard: a woman draws and hums, somebody knocks in every pause, at last he gets the tune and his window, and the house is finished with a knock

@@ -1,0 +1,23 @@
+# idea: in this sleepy waltz the top note is a pair of glasses: every time the tune leaps up to it, it has slipped a semitone; she catches it and lifts it back, semitone by semitone, and nobody has woken up
+# plan: 0 his waltz, accordion, D, top F sharp; 8.7 top F, minor; 15.2 top E; 21.8 top E flat, far too low; 26.7 breath held; 29.4 the fall; 30 caught, a soft B flat chord; 31.6 the flute, she, lifts the top again: E flat, E, F; 43 F sharp at last, D major, both; but now the flute's own note slides; 52 it falls too, 53 his sleeping hand, the leap itself, has it
+# tune: a leap of a sixth up to a long note, then two sleepy steps and a sway back to the pillow
+key D major
+meter 3/4
+tempo 110
+start 0.5
+hit 30.0 = 19.1
+chords: | D | D | Bm7 | D/A | A7 | Dm | Bb | Dm/A | A7 | A/C# | F#m | Em7 | A7 | Cm | F7 | Gm | A7 | D#dim7 | Bbmaj7 | Cm7 | F7 | A/C# | A7 | Dm | Gm6 | A7 | D | Bm6 | D7/A | A7 | B7 | Em7 A7 | D | D |
+a: mf | zh A4q | ( F#5h E5q ) | ( D5q. C#5e B4q ) | ( A4q. B4e D5q | A4q' ) zq A4q | ( F5h E5q ) | ( D5q. C5e Bb4q ) | ( A4q Bb4e C5e D5q | A4q' ) zq A4q |
+a: mp | ( E5h D5q ) | ( C#5q. B4e A4q ) | ( G4q. B4e E5q | C#5q' ) zq A4q | ( Eb5h D5q ) | ( C5q. Bb4e A4q ) | ( G4q A4e Bb4e D5q | C#5h ) zq | Z |
+a: p | [D4 F4]h zq | Z | zh ( A3q | C#4h ) zq | zh ( G3q | A3q. ) ze zq | zh ( D4q | C#4q' ) zq mp A4q |
+a: mf | ( F#5h E5q ) | ( D5q. C#5e B4q ) | ( A4q. B4e D5q | A4q' ) zq zq | Z | Z | p ( A4q F#5h | E5q D5h ) |
+f: p | Z4 | zq ( F#5e F5e' ) zq | Z3 | zq ( F5e E5e' ) zq | Z3 | zq ( E5e Eb5e' ) zq | Z3 | Z | mf zq zs ( C6s A5s F#5s D#5s C5s A4s F#4s ) |
+f: mp | zh p A4q | ( Eb5h D5q ) | ( C5q. Bb4e A4q ) | ( E5h D5q ) | ( C#5q. B4e A4q ) | mf ( F5h E5q ) | ( D5q. E5e Bb5q ) | ( A5q. G5e E5q' ) |
+f: mp | zq A5h | ( A5q* G#5h ) | ( G#5q* G5h ) | ( F#5q* F5h ) | ( E5q* D#5h ) | D5q' ( C#5s A4s G4s E4s' ) zq | Z | Z |
+p: p | zq [F#3 A3]q' [F#3 A3]q' | zq [F#3 A3]q' [F#3 A3]q' | zq [F#3 A3]q' zq | zq [F#3 A3]q' [F#3 D4]q' | zq [G3 C#4]q' zq | zq [F3 A3]q' [F3 A3]q' | zq [F3 Bb3]q' zq | zq [F3 A3]q' [F3 D4]q' | zq [G3 C#4]q' zq |
+p: p | zq [E3 A3]q' [E3 A3]q' | zq ( F#3e A3e C#4q' ) | zq [G3 B3]q' [G3 B3]q' | zq [G3 E4]q' zq | zq [Eb3 G3]q' [Eb3 G3]q' | zq ( Eb3e A3e C4q' ) | zq [G3 Bb3]q' [G3 D4]q' | [G3 A3 E4]q' zh | Z |
+p: pp | ~[Bb3 A4]h. | zq ( G3e Bb3e Eb4q' ) | zq ( A3e C4e Eb4q' ) | zq ( E3e A3e E4q' ) | zq ( G3e A3e C#4q' ) | p zq ( A3e D4e F4q' ) | zq ( G3e Bb3e E4q' ) | zq [G3 C#4]q' [G3 C#4]q' |
+p: p | zq [F#3 A3]q' [F#3 D4]q' | zq [G#3 B3]q' zq | zq [F#3 C4]q' [F#3 C4]q' | zq [G3 C#4]q' zq | zq [F#3 A3]q' zq | [G3 D4]q' zh | pp zq ~[F#3 A3]h | Z |
+b: p | D2q zh | D2q zq A2q' | B1q zq F#2q' | A1q zq D2q' | A1q C#2q' E2q' | D2q zq A2q' | Bb1q zq F2q' | A1q zq D2q' | A1q E2q' zq | C#2q zq E2q' | F#2q zq C#2q' | E2q zq B1q' | A1q B1q' zq | C2q zq G2q' | F1q zq C2q' | G1q zq D2q' | A1q' zh | Z |
+b: p | Bb1h. | C2q zq G2q' | F2q zq C2q' | C#2q zq E2q' | A1q zq E2q' | D2q zq A2q' | G2q zq Bb2q' | A2q E2q' A1q' | D2q zq A2q' | B1q zq G#2q' | A1q zq D2q' | A1q E2q' zq | B1q zq zq | E2q' zh | D2h. | zq zq pp D2q' |
+# heard: somebody sleeps, something slips lower and lower, falls, is caught, and is put back without a word

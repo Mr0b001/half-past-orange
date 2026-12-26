@@ -1,0 +1,27 @@
+# idea: the baker hums himself to sleep; the dough knows the same tune, but in the dough the last note of every bar comes up higher than it should
+# plan: 0 the bell; bassoon hums a lullaby, soft, A dorian; 10.5 he is off, the piano takes the tune and lets it rise, he only breathes; 20.5 one eye opens: all flat again; 26.5 it rises through F and A flat to a B that hangs; 38.5 the eye, and the B gets no answer; 44.5 A major, hum and dough at once; 52.5 caught, silence; 54.5 he smiles, and the tune comes up one last small step
+# tune: a rocking dotted turn round one note, and a third up; in the dough the third becomes a fourth, a fifth, a sixth
+key A dorian
+transpose -1
+meter 6/8
+tempo 90
+start 0.5
+hit 20.5 = 11.1
+hit 38.5 = 20.1
+hit 52.5 = 27.1
+chords: | Am | Am | Em7 | Fmaj7 | E7 | Am | G/B | C | D | E7 | Am | Em7 | F E7 | F | G/F | Ab | Bb/Ab | Cm/G | G7 | Am | Dm6 | E7 | A | D/F# | F#m | Bm7 E7 | N | A |
+r: p | zq. zq E3e | ( A3e. B3s A3e C4q A3e ) | ( G3e. A3s G3e E3q ) E3e | ( F3e. G3s F3e A3q F3e ) | dim ( E3q. B2q' ) ze | Z | pp zq. ( D3e. C3s B2e ) | Z | zq. ( F#3e. E3s D3e ) | ( E3q. B2q' ) ze |
+r: mp | ( A3e. B3s A3e C4q' ) A3e' | ( G3e. A3s G3e E3q' ) ze | dim ( F3e. G3s F3e E3q. ) | Z | pp zq. ( D3e. C3s B2e ) | Z | zq. ( F3e. Eb3s D3e ) | ( Eb3q. C3q' ) ze | Z |
+r: mf | ( A3e. B3s A3e C4q' ) ze | p zq. ( B3e. A3s F3e ) | dim ( E3e. F#3s E3e G#3q E3e ) | mp ( A3e. B3s A3e C#4q A3e ) | ( F#3e. G#3s F#3e D3q' ) ze | ( C#3e. E3s F#3e A3q C#4e | B3q F#3e G#3q' ) ze | p zq. ( E3e. F#3s E3e | A2q. ) zq. |
+p: pp | Z | ze [E4 A4]e' ze zq. | zq [D4 G4]e' ze [D4 G4]e' ze | ze [E4 A4]e' ze zq [C4 A4]e' | zq. zq E4e |
+p: p | ( A4e. B4s A4e C5q E5e ) | ( B4e. C5s B4e D5q G5e ) | cresc ( E5q. C5e D5e E5e | F#5e. G5s F#5e A5q D5e ) | ( E5q. B4e G#4q' ) |
+p: pp | zq [E4 A4]e' zq. | ze [D4 G4]e' ze zq [D4 G4]e' | zq. zq C5e |
+p: p | ( A4e. B4s A4e C5q F5e ) | ( B4e. C5s B4e D5q G5e ) | cresc ( C5e. D5s C5e Eb5q Ab5e ) | mp ( Bb5q Ab5e F5q D5e ) | ( Eb5e. F5s Eb5e G5q C6e ) | dim B5q. zq. |
+p: pp | zq. ze [E4 A4]e' ze | ( B4e. A4s F4e ) zq. | zq [D4 G#4]e' zq E5e |
+p: mp | ( E5e. F#5s E5e A5q C#6e ) | ( D6q. A5e F#5q ) | cresc ( E5e. F#5s E5e A5q C#6e ) | mf ( D6e. C#6s B5e G#5q' ) ze | Z | pp ~[C#4 E4]q. ( A4e. B4s C#5e ) |
+p2: pp | A2q. E3q ze | A2q. E3q ze | E2q. B2q ze | F2q. C3q ze | E2q. zq. |
+p2: pp | A2e E3e A3e C4q. | B2e D3e G3e B3q. | C3e G3e C4e E4q G3e | D3e A3e D4e F#4q. | E3e G#3e D4e zq. |
+p2: pp | A2q. E3q ze | E2q. B2q ze | F2q. E2q. |
+p2: pp | F2e C3e A3e C4e A3e C3e | F2e D3e G3e B3q. | Ab2e Eb3e Ab3e C4e Ab3e Eb3e | Ab2e F3e Bb3e D4q. | G2e Eb3e G3e C4e G3e Eb3e | G2e D3e F3e zq. |
+p2: pp | A2q. zq. | D2q. A2q. | E2q. B2q ze | p A2e E3e A3e C#4e E4e C#4e | F#2e D3e A3e D4q. | F#2e C#3e A3e C#4e F#4e C#4e | B2e F#3e D4e E3e B3e D4e | Z | pp [A1 E2]h. |
+# heard: a sleepy man hums, and as soon as he stops something soft comes up and up; he looks, it lies flat; in the end he lets it

@@ -1,0 +1,23 @@
+# idea: at a red light only the bass must stand; the dream goes on moving above it and goes nowhere. One low D for half a minute, and the whole street of beds waits for the note that is allowed to leave
+# plan: 0 two strokes of the bell and a kalimba upbeat; 2.2 waltz lullaby, G, over the D that never moves; 11.9 flute, somebody hums along; 19.9 E flat, B flat, E, colours change, the D does not; fingers on the wheel; 33.5 yellow: the D trembles up to E flat; 36 green: the bass runs, the tune for the first time without a stop; 49 she lies down, the bass is home on G; 55 good night
+# tune: an upbeat, a skip down a fourth and up again, two steps up, and a wait; the wait is the hook
+key G major
+transpose -1
+meter 3/4
+tempo 112
+start 0.6
+hit 36.0 = 23.1
+chords: | N | G/D | Am/D | A7/D | G/D | G/D | C/D | Am7/D | D7 | G/D | Em7/D | A7/D | C/D | Ebmaj7/D | Ebmaj7/D | Bb/D | Gm/D | E7/D | E7/D | Am7/D | D7 | Eb7 | G | G/B | C | A7/C# | D7 | Em | Am7 | D7 | Ebmaj7 | Cm6 | G | D7 | G |
+k: mp | zh D4q | G4q. D4e' G4e' B4e' | A4h E4q | A4q. E4e' A4e' C#5e' | B4h D4q | B4q. G4e' B4e' D5e' | C5h A4q | E5q. D5e' C5e' A4e' | F#4q' F#4q' zq |
+k: mp | Z | zh B4e' D5e' | C#5q' zh | zh G4q' | Bb4q. G4e' Bb4e' D5e' | D5h zq | Z | zh D4e' D4e' | mf G#4q. E4e' G#4e' B4e' | D5h B4q' | C5q' A4q' zq | F#4e' F#4e' F#4q' zq | cresc G4e' G4e' G4e' Bb4e' Db5q' |
+k: f | G4q. D4e' G4e' B4e' | D5q. B4e' G4e' B4e' | E5q. C5e' G4e' C5e' | C#5q E5q G5q | F#5q. D5e' A4e' C5e' | B4q' zq ze G4e' | dim C5q A4q' zq | F#4q' zq D4q' | p Bb4h G4q | Eb4h D4q | G4q. D4e' G4e' B4e' | A4q' pp ze D4e' E4q' | G4h. |
+f: p | Z4 | Z4 | zh ( D5q | G5q. D5e G5e B5e | A5h E5q | G5q. E5e C#5e E5e | D5h. ) | Z | Z | zh ( F5q | Bb5q. F5e D5e F5e | G#5h E5q | E5h. ) | zh ( E5q | F#5h. ) | cresc ( G5h Db5q ) |
+f: p | ( B4q. D5e G5q | G5h ) zq | zq ( G5e E5e C5q | A5h ) zq | mp zq ( A5q. F#5e | G5h E5q | dim C5q. E5e A5q | F#5h ) zq | p ( G5q. D5e Bb4q | C5h. | B4h. ) | Z | zq pp D5h |
+p: p | Z | zq [G3 B3]q' [G3 B3]q' | zq [A3 C4]q' [A3 C4]q' | zq [G3 C#4]q' [G3 C#4]q' | zq [G3 B3]q' zq | zq [B3 D4]q' [B3 D4]q' | zq [C4 E4]q' [C4 E4]q' | zq [A3 C4]q' [G3 C4]q' | zq ( A3e C4e F#4q ) |
+p: pp | zq [B3 G4]q' [B3 G4]q' | zq [B3 G4]q' zq | zq [G3 E4]q' [G3 C#4]q' | zq [G3 E4]q' zq | ( G4e Bb4e D5e Bb4e G4e Eb4e ) | ( G4e Bb4e D5e G5e ) zq | ( F4e Bb4e D5e Bb4e F4e D4e ) | ( G4e Bb4e D5e G5e ) zq | zq [G#3 D4]q' [G#3 D4]q' | zq [B3 D4]q' [B3 D4]q' | zq [A3 E4]q' zq | zq [A3 C4]q' [A3 C4]q' | cresc [G3 Bb3 Db4]q' [G3 Bb3 Db4]q' [G3 Bb3 Db4]q' |
+p: p | zq [G3 B3]q' ( D4e G4e ) | zq [G3 D4]q' [G3 D4]q' | zq [G3 E4]q' ( G4e E4e ) | zq [G3 E4]q' [A3 E4]q' | zq [A3 F#4]q' ( A4e F#4e ) | zq [G3 E4]q' [B3 E4]q' | dim zq [G3 E4]q' [A3 E4]q' | zq [C4 F#4]q' zq | pp ( G4e Bb4e D5h ) | ( Eb4e A4e C5h ) | zq [B3 D4]q' [B3 D4]q' | zq [C4 F#4]q' zq | ~[G3 D4 B4]h. |
+p2: pp | [D2 D3]h. | Z4 | Z4 | Z4 | Z4 | Z | Z | Z | Z | Eb3h. |
+p2: p | G2h D3q | B2h D3q | C3h G3q | C#3h A3q | D3h A3q | E3h B2q | A2h E3q | D2h A2q | pp Eb2q Bb2q G3q | C3h Eb3q | G2h D3q | G2h D3q | [G1 D2]h. |
+b: p | Z | D2h' zq | D2h' zq | D2h' zq | D2h' A1q' | D2h' zq | D2h' zq | D2h' zq | D2q' D2q' zq |
+b: p | D2h' zq | D2h' zq | D2h' zq | D2h' A1q' | D2h' zq | D2h' zq | D2h' zq | D2q' zq D2e' D2e' | D2h' zq | D2h' zq | D2q' zq D2e' D2e' | D2q' D2q' D2q' | cresc Eb2q' Eb2q' Eb2q' |
+b: mp | G2q D2q B1q | G1q B1q D2q | C2q E2q G2q | C#2q E2q A1q | D2q F#2q A2q | E2q G2q B2q | A2q E2q C2q | dim D2q A1q F#1q | pp Eb2h. | C2h. | G1h' D2q' | G1h' D2q' | Z |

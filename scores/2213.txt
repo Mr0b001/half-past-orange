@@ -1,0 +1,28 @@
+# idea: the waltz has two halves, "one" and "two-three"; upstairs each is waiting for the other to begin, so half a waltz is all we hear; below, the two coats put the halves together
+# plan: 0 the flute dares only two-three, holes; 6 the bassoon coughs a "one", much too late; 9.5 in the cloakroom the bassoon coat gives the ones, the flute coat the rest, a hocket down the rail; 22 the embrace: tune whole, A flat, bass and piano swing; 33 E major, sleeves, they turn each other; 46.5 the attendant opens an eye: one bar in which nobody has ever danced; 48.5 on tiptoe, halves again; 53 upstairs both at last begin on the same one
+# tune: (one), a little turn on two and a tap on three; the last line stretches an arm up and comes down slowly
+key Ab major
+meter 3/4
+tempo 132
+start 0.5
+ped half
+hit 22.0 = 17.1
+hit 46.5 = 35.1
+chords: | Ab | Ab | Bbm7 | Eb7 | Ab | N | Eb7 | Eb7 | Ab | Ab | Bbm | Bbm | Eb7 | Eb7 | Ab | Eb7 | Ab | Ab | Bbm | Bbm | Eb7 | Eb7 | Ab | C7/G | Fm | Db | Ab/Eb Eb7 | E | E | F#m7 | B7 | E | Eb7 | Eb7 | N | Ab | Bbm7 | Eb7 | Ab | Eb7 | Ab |
+f: mp | zq ( Eb5e F5e Eb5q' ) | Z | zq ( F5e G5e F5q' ) | zh zq | zq ( Ab5e G5e F5q' ) | Z | zq ( F5e G5e F5q' ) | Z | zq ( Eb5e F5e Eb5q' ) | zq ( Ab5e G5e F5q' ) | zq ( F5e G5e F5q' ) | zq ( Bb5e Ab5e G5q' ) | zq ( F5e G5e F5q' ) | zq ( Db6e C6e Bb5q' ) | zq ( Eb5e F5e Eb5q' ) | cresc zq ( G5e Ab5e Bb5q' ) |
+f: f | C6q.' ( Eb5s F5s Eb5q' ) | C6q' ( Ab5e G5e F5q' ) | Db6q.' ( F5s G5s F5q' ) | Db6q' ( Bb5e Ab5e G5q' ) | Bb5q' ( F5e G5e F5q' ) | G5q' ( Db6e C6e Bb5q' ) | ( C6q. Bb5e Ab5q | G5q. Bb5e E5q' ) | mf ( Ab5q. G5e F5q' ) | ( F5e Ab5e Db6q Bb5q' ) | ( C6q Ab5q G5q' ) |
+f: mp | zq ( B4e C#5e B4q' ) | zq ( E5e D#5e C#5q' ) | ( E5q. C#5e A4q' ) | zq ( F#5e E5e D#5q' ) | ( G#5q. F#5e E5q' ) | zq ( G5e Ab5e G5q' ) | cresc zq ( Db6e C6e Bb5q' ) | Z |
+f: p | zq ( Eb5e F5e Eb5q' ) | Z | zq ( Db5e C5e Bb4q' ) | mp C5q' ( Eb5e F5e Eb5q' ) | ( G5q. F5e Eb5q' | Ab5q' ) zh |
+r: mp | Z | Z | Z | Z | Z | zh Eb3q' | Z | zh. | C4q' zh | C4q' zh | Db4q' zh | Db4q' zh | Bb3q' zh | G3q' zh | C4q' zq ( Bb3e Ab3e | G3q' ) zh |
+r: mp | ( Ab3h Eb3q ) | ( Ab3q. Bb3e C4q' ) | ( Bb3h F3q ) | ( Bb3q. C4e Db4q' ) | ( Db4q Bb3q G3q ) | ( Eb3q. F3e G3q' ) | ( Ab3q. Bb3e C4q ) | Bb3q' zh | ( C4q. Bb3e Ab3q' ) | Ab3q' zq F3q' | Eb3q' zq zq |
+r: mf | ( G#3q. A3e B3q ) | ( E4q. D#4e B3q' ) | ( C#4q. B3e A3q ) | ( D#4q. C#4e A3q' ) | ( B3q. A3e G#3q' ) | Bb3q' zh | G3q' zh | Z |
+r: p | Z | F3q' zh | Z | mp ( Ab3q. G3e Ab3q' ) | ( Bb3q. Ab3e G3q' | C4q' ) zh |
+p: p | zq [C4 Eb4]e' ze zq | zh. | zq [Db4 F4]e' ze zq | zh. | zq [C4 Eb4]e' ze zq | Z | zq [Db4 G4]e' ze zq | Z | zh [C4 Eb4]q' | zq [C4 Eb4]q' zq | zh [Db4 F4]q' | zq [Db4 F4]q' zq | zh [Db4 G4]q' | zq [Db4 G4]q' zq | zh [C4 Eb4]q' | zq [Db4 G4]q' [Db4 G4]q' |
+p: mp | zq [C4 Eb4]q' [C4 Eb4]q' | zh [C4 Eb4]q' | zq [Db4 F4]q' [Db4 F4]q' | Z | zq [Db4 G4]q' zq | Z | zq [C4 Eb4]q' [Eb4 Ab4]q' | zq [Bb3 E4]q' [Bb3 E4]q' | zq [C4 F4]q' zq | zq [Db4 F4]q' [Db4 F4]q' | zq [C4 Eb4]q' [Db4 G4]q' |
+p: p | ( G#4e B4e E5q' ) zq | zq [G#4 B4]q' [G#4 B4]q' | ( A4e C#5e E5q' ) zq | zq [A4 D#5]q' zq | ( G#4e B4e E5q' ) zq | zq [Db4 G4]q' zq | zq [Db4 G4]q' zq | Z |
+p: pp | zh [C4 Eb4]q' | zq [Db4 F4]q' zq | zh [Db4 G4]q' | zq [C4 Eb4]q' [C4 Eb4]q' | zq [Db4 G4]q' [Db4 G4]q' | zq [C4 Eb4 Ab4]h |
+b: mp | Z | Ab1q' zh | Z | Eb2q' zh | Z | Z | Z | Bb1q' zq Eb2q' | Ab2q' zh | Ab2q' zq Eb2q' | Bb2q' zh | Bb1q' zq F2q' | Eb2q' zh | G2q' zq Eb2q' | Ab2q' zq zq | Eb2q' F2q' G2q' |
+b: mf | Ab2q' zq Eb2q' | Ab2q' Eb2q' C2q' | Bb1q' zq F2q' | Bb2q' F2q' Db2q' | Eb2q' zq Bb2q' | G2q' F2q' Eb2q' | Ab2q' zq Eb2q' | G2q' C2q' E2q' | F2q' zq C3q' | Db2q' F2q' Ab2q' | Eb2q' zq Eb2q' |
+b: mp | E2q' zq B2q' | E2q' G#2q' B2q' | F#2q' zq C#3q' | B1q' F#2q' A2q' | E2q' zq B2q' | Eb2q' zq Bb2q' | Eb2q' Db2q' Bb1q' | Z |
+b: p | Ab1q' zh | Z | Eb2q' zh | Ab1q' zq Eb2q' | Eb2q' zq Bb1q' | Ab1h. |
+# heard: two people wait for each other to begin, two others already waltz, somebody looks, nobody moves, and then all begin together

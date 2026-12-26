@@ -1,0 +1,25 @@
+# idea: she hums in slow swing and is kicked where there is no beat; she knocks twice, waits, he knocks twice, and from then on it is he who sings her tune and she who only keeps time
+# plan: 0 piano strolls, B major; 2 flute hums; 8 a kick, 14 two, 23 four notes; 25.5 G major, low: who are you? 29.9 knock, knock, a long wait; 35.4 knock, knock; 37 kalimba has her whole tune, flute taps; 44 the big kick, the cup, nothing; 47.7 both, very carefully; 55 they are neighbours
+# tune: an upbeat and a lazy sixth up, sinking like somebody into a sofa; the lodger owns only two thumps, then all of it
+key C major
+transpose -1
+meter 4/4
+tempo 96
+start 0.5
+swing .62
+ped half
+hit 8 = 4.1
+hit 23 = 10.1
+hit 44 = 18.3
+chords: | C6 | Am7 | Dm7 | G7 | Em7 A7 | Dm7 | G7 | C6 C7/E | F6 F#dim7 | C/G | Ab | Ab | Fm7 | Dbmaj7 | G7sus4 | C6 | Am7 D7 | G7 | G7 | C6 | Dm7 G7 | C6 | C6 |
+f: mp | zh. ze ( G4e | E5q. D5e C5q A4q | F4h_ F4e ) ze ze ( A4e | G4q' ) zh ze ( B4e | G5q. F#5e E5q C#5q | D5q. ) ze zh | ze ( B4e D5e F5e E5q. D5e | C5q. ) ( E5e G5q Bb5q | A5q. C5e D#5q. A4e | G4q ) zh. |
+f: p | zq ( Eb5q C5q Ab4q | Eb5h ) zh | Z | pp zq ( F4h. | G4q ) zh. | mp ze G4e' ze G4e' zq G4e' ze | ze A4e' ze A4e' zq C5e' ze | B4q' D5q' f F6e'> zq. | Z |
+f: p | ( E5q. D5e C5q A4q | F4q. A4e B4q. ) ( D5e | C5h. ) ze ( B4e | C5q' ) zh. |
+k: mp | Z3 | mf [G3 C4]q'> zh. | Z | zh E4q'> G3q'> | Z2 | Z | mf [C4 G4]q'> E4e' G4e' ze C4e' zq | Z4 | mf [D4 G4]q'> zq [D4 G4]q'> ze ( G3e |
+k: f | E4q. D4e C4q A3q | C4q. E4e F#4q A4q | G4q' B4q' ) f [C4 G4]q'> zq | Z | f zq ze G3e' zq C4q' | zq ze A3e' ze G3e' zq | C4e' E4e' ze G3e' zq [C4 G4]q' | [C4 E4]q' zh. |
+p: p | zq [E4 A4]e' ze ze [E4 A4]e' zq | zq [E4 G4]q' zh | ze [C4 F4]e' zh ( E5e D5e | B4q' ) ze [B3 F4]e' zq [B3 F4]q' | zq [D4 G4]e' ze [C#4 G4]q' zq | zq [C4 F4]e' ze zh | [B3 F4]q' zq ze [B3 F4]e' zq | zq [E4 A4]q' ze [E4 Bb4]e' zq | [C4 F4]q' zq ze [C4 Eb4]e' zq | [C4 E4]q' zh. |
+p: pp | ~[C4 Eb4 Ab4]h zh | zh zq mf [Eb4 Ab4 C5]q'> | zq [Eb4 Ab4 C5]q'> zh | Z | pp zq [C4 F4]q' zh | p zq [C4 G4]q' zq [C4 A4]q' | zq [C4 G4]q' [C4 F#4]q' zq | [B3 F4]q' zq ff [Db4 F4 B4]q'> zq | p zh ( G5e Ab5e G5e ) ze |
+p: pp | Z | zq [C4 F4]q' zh | zq [E4 A4]e' ze zh | [E3 A3 D4]q' zh. |
+p2: p | C2q G2q E3q G2q | A2q E2q C3q A2q | D2q A2q F2q D2q | G2q D2q G1q B1q | E2q B2q A2q C#2q | D2q A2q C3q A2q | G2q F2q D2q B1q | C2q G2q E2q G2q | F2q C3q F#2q C3q | G2q' zh. |
+p2: pp | ( Ab1q Eb2q C3h ) | ( Ab2q Eb2q C2h ) | Z | ( Db2q Ab2q F3h ) | G1q' zq G2q' zq | p C2q G2q E2q G2q | A1q E2q D2q F#2q | G1q' B1q' ff [G1 Db2]q'> zq | Z |
+p2: pp | C2q G2q E3q G2q | D2q A2q G2q G1q | C2q G2q A2q G2q | C2q' zh. |

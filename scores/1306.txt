@@ -1,0 +1,40 @@
+# idea: the bass nods off again and again, C, B, A, A flat, G; the fly plays every sleeper the same rag, dressed in that sleeper's dream, and the bassoon does the snoring
+# plan: 0.6 take-off; 2 the big man; 10 grandmother rocks in triplets; 18 twins, everything twice; 26 the man in the soup: C minor, the bassoon hums the rag; 34 the newborn: piano alone, wide awake and tender; 42 the cat: A flat, tiptoe; 50 snap! missed; 55 the fly bows, somebody snores on
+# tune: a gap, a third up that arrives early and hangs, two hops down; every bar one step lower
+key C major
+meter 2/4
+tempo 89
+start 0.6
+hit 10.0 = 8.1
+hit 18.0 = 14.1
+hit 26.0 = 20.1
+hit 34.0 = 26.1
+hit 42.0 = 32.1
+hit 50.0 = 38.1
+ped half
+chords: | G7 | C | E7/B | Am | Ab7 | G7 | G7 | C | E7/B | Am | Ab7 | G7 | G7 | C | E7/B | Am | Ab7 | G7 | G7 | Cm | G7/B | Am7b5 | Abmaj7 | G7 | G7 | C | E7/B | Am | Ab7 | G7 | G7 | Ab | C7/G | Fm | E7 | Eb7 | G7 | G7 | C | Ab7 G7 | C | C |
+f: mf | zq ( D5s E5s F5s F#5s ) | ze E5s G5s_ G5s E5s C5e' | ze D5s E5s_ E5s D5s B4e' | ze C5s E5s_ E5s A5s E5e' | Eb5s C5e Ab4s C5e' ze | D5s F5e D5s B4e' G4e' | Z |
+f: p | ( G5e3 E5e3 G5e3 ) E5q' | ( G#5e3 E5e3 G#5e3 ) D5q' | ( A5e3 E5e3 A5e3 ) C5q' | ( Gb5e3 Eb5e3 C5e3 ) Ab4q' | ( F5e3 D5e3 B4e3 F5e3 D5e3 B4e3 ) | G4q' zq |
+f: mf | ( E5s G5s ) E5e' zq | ( E5s G#5s ) E5e' zq | ( E5s A5s ) E5e' zq | ( Eb5s Gb5s ) Eb5e' ze C5e' | ( D5s F5s ) D5e' B4e' ze | ( D5s F5s D5s B4s ) G4e' ze |
+f: p | Z4 | zq ( D5s Eb5s D5s B4s ) | G4e' ze ze G5e' | Z4 | ( G5h | F5q D5q ) |
+f: pp | ze Eb5s' Ab5s' zs Eb5s' C5e' | ze E5s' G5s' zs E5s' C5e' | ze F5s' Ab5s' zs F5s' C5e' | D5s' E5e' G#5s' zq | ze Eb5s' G5s' zs Bb5s' G5e' | cresc zq ( D5s E5s F5s F#5s ) |
+f: f | G5e'> ze zq | mf ze E5s G5s_ G5s E5s C5e' | Eb5s C5e Ab4s ( D5s F5s D5s B4s ) | C5e' ze E5s' G5s' C6e' | Z |
+r: mp | Z | zq ze G2e' | Z | zq ze E3e' | Z2 | ( G2q A#2s B2s ) G2e' |
+r: mp | ( C4q. B3e | G#3q E3q ) | ( A3q. C4e | Eb4q C4q ) | ( B3q. A3e | G3q ) ( F3e D3e ) |
+r: mf | zq ( E3s G3s ) E3e' | zq ( E3s G#3s ) E3e' | zq ( E3s A3s ) E3e' | zq ( Eb3s Gb3s ) C3e' | zq ( D3s F3s ) D3e' | zq ( B2s D3s ) G2e' |
+r: mf | ze Eb3s G3s_ G3s Eb3s C3e' | ze D3s F3s_ F3s D3s B2e' | ze Eb3s G3s_ G3s C4s G3e' | C4s Ab3e Eb3s C3q' | D3s F3e D3s B2e' G2e' | ( G2q. F2e ) | Z6 |
+r: mf | Z5 | G2q' zq | f G2e'> ze zq | mf zq ( E3s G3s ) E3e' | C3e' Ab2e' G2q' | C3e' ze zq | mp ( C3q A2s B2s ) C3e' |
+p: p | [F4 B4]e' ze zq | ze [E4 G4]e' ze [E4 G4]e' | ze [D4 G#4]e' zq | ze [C4 E4]e' zq | zq ze [C4 Gb4]e' | ze [B3 F4]e' zq | Z |
+p: pp | Z5 | ze [B3 F4]e' zq |
+p: p | zq ze [C4 G4]e' | Z | zq ze C5e' | Z | zq ze [B3 F4]e' | Z |
+p: p | ze [Eb4 G4]e' zq | Z | ze [Eb4 G4]e' zq | Z | ze [F4 B4]e' zq | zq [F4 B4]e' ze |
+p: mp | ( E5q. G5e | D5q. B4e ) | ( C5q E5s A5s G5s E5s | Gb5e Eb5e C5q ) | ( D5e F5q D5e | B4e D5e G4q ) |
+p: pp | ze [C4 Eb4]e' zq | ze [Bb3 E4]e' zq | ze [C4 F4]e' zq | Z | ze [Bb3 Db4]e' zq | Z |
+p: f | [F4 B4 D5]e'> ze zq | mp ze [E4 G4]e' zq | zq ze [B3 F4]e' | [C4 E4 G4]e' ze zq | Z |
+p2: p | G2e' ze zq | C3e' ze G2e' ze | B2e' ze E2e' ze | A2e' ze E2e' ze | Ab2e' ze Eb2e' ze | G2e' ze D2e' ze | G1q zq |
+p2: pp | C3q G3q | B2h | A2q E3q | Ab2h | G2q D3q | G2q zq |
+p2: p | C3e' E3e' G2e' ze | B2e' ze E2e' G#2e' | A2e' ze C3e' ze | Ab2e' ze Gb2e' ze | G2e' ze F2e' D2e' | G2e' ze zq |
+p2: p | C2h | B1q G2q | A1h | Ab1q Eb2q | G1h | G1q zq |
+p2: pp | ( C3e G3e E4q ) | ( B2e G#3e D4q ) | ( A2e E3e C4e E3e ) | ( Ab2e Gb3e C4q ) | ( G2e D3e B3q ) | ( G2e D3e F3q ) |
+p2: pp | Ab2e' ze zq | G2e' ze zq | F2e' ze zq | E2e' ze zq | Eb2e' ze Bb2e' ze | G2e' ze G2e' ze |
+p2: f | [G1 G2]e'> ze zq | mp C3e' ze G2e' ze | Ab2e' ze G2e' ze | C2e' ze zq | Z |

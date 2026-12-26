@@ -1,0 +1,24 @@
+# idea: the landlord advertises louder than the sea can count; the tenant packs politely, and it is from his bucket that the grand advertisement at last sounds true
+# plan: 0 habanera; 2.2 the giant child (kalimba) proclaims, C major, a small crab (bassoon) bows in the gaps; 15.5 he inspects the rooms, A minor; 20.5 first wave, D flat, bare and wide; 25.5 all is well, says the landlord; 30.5 second wave, D major, the crab departs in his longest phrase; 39 plop; 41 third tide: the advertisement loses its letters, the crab sings the whole of it from the bucket; 53.8 two crab steps
+# tune: a dotted knock on one note, two leaps up like a flag; a dotted bow and a full stop
+key C major
+meter 2/4
+tempo 72
+start 0.5
+ped half
+chords: | C | C | G7 | Dm | G7 | C7/E | F | G7 | C | Am | E7/G# | Dm/F | Db | Gb/Db | Db | C | G7 | C | D | G/D | A7/D | D | G7 | C | Cm | Db | G7sus4 | C | G7/D | F | G7 | C | C |
+k: f | Z | G4e.> G4s C5e' E5e' | ( D5e. C5s ) B4q' | A4e.> A4s D5e' F5e' | ( E5e. D5s ) B4q' | ( C5e. D5s E5e ) G5e' | ( F5e D5e ) A4q' | G4e. A4s B4e' D5e' | C5q' zq | Z |
+k: p | zq ze B4e' | zh | Z | Z | Z | mf G4e.> G4s C5e' E5e' | ( D5e. C5s ) B4q' | C5q' zq | Z | Z | Z | zh | p zq ze G4e' | Z |
+k: mp | G4e. G4s C5e' Eb5e' | dim ( Db5e. C5s ) Ab4q' | p G4e. G4s C5q' | zh | zq ze B4e' | zh | pp G4e. G4s zq | zh | Z |
+r: mp | Z | Z | zq ze ( D3s F3s | A3e' ) ze zq | zq ze ( D3s F3s | G3e' ) ze zq | zq ze ( C3s F3s ) | D3e' ze G2e' ze | zq ( C3s D3s D#3e' ) |
+r: mf | E3e.> E3s A3e' C4e' | ( B3e. A3s ) G#3q' | D3e. D3s F3e' A3e' | p ze Ab3s' Ab3s' F3e' ze | ze Bb3s' Bb3s' Gb3e' Db3e' | F3e' ze zq | Z | zq ze ( D3s F3s ) | E3e' ze ( E3e F3e |
+r: mf | F#3e. F#3s A3e D4e | cresc E4q. D4e | dim C#4e. B3s A3e G3e | F#3q A3q | mp D4e. C4s B3e F3e ) | E3e' ze C2e'> ze | p Z | Z | zq ( G3s A3s B3e ) |
+r: mf | G3e.> G3s C4e' E4e' | ( D4e. C4s ) B3q' | ( A3e. C4s F4e ) D4e' | ( D4e B3e ) G3q' | C4q' zq | p ze D#3s' D#3s' E3e' ze |
+p: pp | Z | ze [E4 G4]e' zq | ze [F4 G4]e' ze [F4 G4]e' | ze [F4 A4]e' zq | ze [F4 G4]e' zq | ze [Bb3 E4]e' zq | ze [A3 C4]e' zq | ze [B3 F4]e' zq | [C4 E4]e' ze zq | ze [C4 E4]e' ze [C4 E4]e' | ze [D4 E4]e' zq | ze [D4 A4]e' ze [D4 F4]e' |
+p: pp | cresc ( Ab4s Db5s F5s Ab5s F5e Db5e ) | mp ( Bb4s Db5s Gb5s Bb5s Gb5q ) | dim ( Ab4s F4s Db4s Ab3s ) zq | p ze [E4 G4]e' zq | ze [F4 G4]e' ze [F4 G4]e' | [E4 G4]e' ze zq |
+p: p | cresc ( A4s D5s F#5s A5s F#5e D5e ) | mp ( B4s D5s G5s B5s G5q ) | ( A4e C#5e G5q ) | dim ( F#5s D5s A4s F#4s D4q ) | p ( F4e B4e ) zq | [E4 G4]e' ze ze ( E5s D5s ) |
+p: pp | ( Eb4s G4s C5s Eb5s G5q ) | ( F4s Ab4s Db5s F5s Ab5e ) ze | ( F4s G4s C5s D5s F5e ) ze | ( E4s G4s C5s E5s G5q ) | ze ( F4e B4e D5e ) | ( F4s A4s C5s F5s A5q ) | ( F4s G4s B4s D5s G5e ) ze | ( E5s C5s G4s E4s ) zq | ~[E4 G4 C5]h |
+p2: p | C2e. G2s C3e G2e | C2e. G2s C3q' | G1e. D2s G2q' | D2e. A2s D3q' | G1e. D2s G2q' | E2e. G2s C3e G2e | F2e. C3s F2q' | G2e. D2s G1q' | C2q' zq | A1e. E2s A2e E2e | G#1e. E2s G#2q' | F2e. A2s D3e A2e |
+p2: mp | [Db2 Ab2]h | [Db2 Gb2]h | [Db2 Ab2]h | p C2e. G2s C3e G2e | G1e. D2s G2q' | C2q' zq |
+p2: mp | [D2 A2]h | [D2 G2]h | [D2 A2]h | [D2 A2]h | p G1e. D2s G2q' | C2q' zq |
+p2: p | [C2 G2]h | [Db2 Ab2]h | [G1 D2]h | C2e. G2s C3e G2e | D2e. G2s B2q' | F2e. C3s F3e C3e | G1e. D2s G2q' | C2e. G2s C3q' | pp [C2 G2]h |

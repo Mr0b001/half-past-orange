@@ -1,0 +1,25 @@
+# idea: the house would like to dry one habanera to the end, but every quarter of a minute the dog shakes himself, and the tune has to be hung out again one floor lower
+# plan: 0 fifth floor, accordion, A minor; 5 the dog, first shake; 8.6 the whole tune at last; 20 second shake; 23.7 third floor, F major, bassoon sings for himself, rubbed dry; 33.8 everybody looks up at the bucket; 36 it tips: from the top of the piano to the cellar; 42 cellar, D minor, the tune lies on its back; 47.5 the high note at last; 50 a shake out of pure politeness; 53.5 A major, dry
+# tune: a dotted turn round one note, a drop, and a long note that drips one step
+key A minor
+meter 2/4
+tempo 62
+start 0.5
+hit 5.0 = 3.1
+hit 20.0 = 11.1
+hit 36.0 = 19.1
+hit 50.0 = 27.1
+ped half
+chords: | Am | Am/C | E7 | E7 | Am | Dm/A | E7/G# | Am | Dm | F7 | E7 | C7 | F | Gm7 | C7/E | F | Bb | Bbm Bdim7 | Bdim7 | E7 | A7 | Dm | Gm/D | A7/C# | Am/C | E7/B | N | E7 | A | A |
+a: mf | ( E5e. F5s E5e A4e ) | ( C5q. B4e ) | Z | Z | ( E5e. F5s E5e A4e ) | ( D5q. C5e ) | ( B4e. C5s B4e G#4e ) | ( C5q A4e ) ze | ( F5e. G5s F5e D5e ) | ( C5q. Eb5e ) | Z | zq zs ( G4s Bb4s E5s |
+a: p | F5h | D5h | C5q. Bb4e | A4q. ) ( F4e | D5q. F4e | cresc Db5q D5q ) | Z | Z | Z | p ze [A4 F5]s' zs zq | ze [Bb4 D5]s' zs ze [Bb4 D5]s' zs | ze [G4 E5]s' zs zq |
+a: mf | ( E5e. F5s E5e A5e_ | A5q. G#5e ) | Z | p ( E5e. F5s E5e ) ze | ( C#5q. B4e | pp A4h ) |
+r: mp | zq ze E3e' | A2e' ze zq | f ( E3t F3t E3t F3t E3t F3t E3t F3t G#3t A3t G#3t A3t B3t C4t B3t C4t | D4e' ) ze p E2e' ze | zq ze A2e' | F2e' ze ze A2e' | zq ze B2e' | A2e' ze C3e' ze | zq ze A3e' | ( A3q. Eb3e ) |
+r: f | ( D3t E3t D3t E3t D3t E3t F3t G#3t A3t B3t A3t B3t A3t B3t C4t D4t | E4e' ) ze p zq | mf ( C4e. D4s C4e F3e ) | ( Bb3q. A3e ) | ( G3e. A3s G3e E3e ) | ( A3q. C4e ) | ( D4e. Eb4s D4e Bb3e ) | cresc ( F3q F3e ) ze | Z | Z | Z |
+r: mp | ( A2e. Bb2s A2e D2e ) | ( G2q. F2e ) | ( E2e. F2s E2e C#2e ) | zq ( A2e E3e | D3q. E3e ) | p ( E3t F3t E3t F3t E3t F3t E3t ) zt zq | zq ze ( G#3e | A3q. F#3e | pp E3h ) |
+p: p | ze. [C4 E4]s' ze [C4 E4]e' | ze. [E4 A4]s' zq | mf E6s' zs B5s' G#5s' zs D6s' ze | p B5s' ze zs zq | ze. [C4 E4]s' ze [C4 E4]e' | ze. [D4 F4]s' ze [D4 F4]e' | ze. [D4 E4]s' zq | ze. [C4 E4]s' ze [C4 E4]e' | ze. [D4 A4]s' ze [D4 A4]e' | ze. [Eb4 A4]s' zq |
+p: mf | D6s' zs G#5s' zs B5s' E6s' ze | p G#5s' ze zs zq | pp ( A4e3 C5e3 F5e3 C5e3 A4e3 F4e3 ) | ( Bb4e3 D5e3 F5e3 D5e3 Bb4e3 G4e3 ) | ( G4e3 Bb4e3 E5e3 ) zq | ze ( A4e C5e A4e ) | ( F4e3 Bb4e3 D5e3 Bb4e3 F4e3 D4e3 ) | cresc [Db4 F4 Bb4]e' ze [D4 F4 B4]e' ze |
+p: f | ( D7t B6t G#6t F6t D6t B5t G#5t F5t D6t B5t G#5t F5t D5t B4t G#4t F4t | dim E5t D5t B4t G#4t E4t D4t B3t G#3t D4s B3s G#3s E3s ) | p zq G4s' ze zs | F5s' ze zs zq | zq D5s' ze zs | zq ze C#5s' zs | mp ze. [E4 A4]s' ze [E4 A4]e' | ze. [E4 G#4]s' ze [D4 G#4]e' | p zq ze D6s' B5s' | zs G#5s' ze zq | pp ~[E4 A4 C#5]h | ~[C#4 E4 A4]h |
+p2: p | A1e. E2s A2e E2e | C2e. E2s A2e E2e | E2e' ze zq | E2e' ze B1e' ze | A1e. E2s A2e E2e | A1e. F2s A2e D2e | G#1e. E2s B2e E2e | A1e. E2s C3e E2e | D2e. A2s D3e A2e | F2e. C3s A2e C3e |
+p2: p | E2e' ze zq | C2e' ze G2e' ze | F2e. C3s F3e C3e | G2e. D3s F3e D3e | E2e. C3s G3e C3e | F2e. C3s F3e A2e | Bb1e. F2s D3e F2e | cresc Bb1e' ze B1e' ze | f [B1 F2]q' zq | zq dim ze ( D3t B2t G#2t E2t | p C#2e G2e E2e A1e ) |
+p2: p | D1q zq | D1q zq | C#1q zq | C2e. E2s A2e E2e | B1e. E2s D3e E2e | Z | E2e' ze zq | pp A1e. E2s C#3e E2e | [A1 E2]h |

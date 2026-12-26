@@ -1,0 +1,19 @@
+# idea: the shirt is a tango singer with the whole speech ready; the man can do two short nods, and he does them even where nobody asked anything
+# plan: 0 the step; 5 the cello speaks, he nods; 20 the piano tries the speech himself; 35.5 fright: C major, only the nods, in the wrong place; 45 the speech again; 50 it lands on the wrong note; 53 two nods put it right
+# tune: a pushed upbeat, a sixth up, a curl and a drop back to the first note; the second time the leap is a sixth from one step higher
+key B minor
+meter 4/4
+tempo 96
+start 0.5
+transpose -1
+hit 35.5 = 15.1
+chords: | Bm | Bm | Bm | Bm | Em | Em/G | D/F# | F#7 | Bm | Bm/A | Em/G | Em | G A7 | F#7 | C | C | C/E | F#7 | Bm | Bm/A | Em F#7 | Bm |
+s: mf | Z | zh zq. F#3e' | ( D4q. C#4e B3e C#4e ) D4q' | F#3q'> zq zq. G3e' | ( E4q. D4e C#4e D4e ) E4q' | G3q'> zq zq. A3e' | ( F#4q. E4e D4e C#4e ) B3q' | ( A#3q. C#4e F#3h ) |
+s: p | ( B3h F#3q. G3e | A3h ) zh | ( G3h B3q. C#4e | E4h ) zh | ( D4h C#4q. B3e | A#3q ) zh. | pp Z | ( G3e C4q. B3e G3e ) E3q' | Z | cresc ( F#3q. A#3e C#4e E4e ) F#4q' |
+s: mf | ( D4q. C#4e B3e C#4e ) D4q' | F#3q'> zq zq. G3e' | ( E4q. D4e C#4e A#3e ) C4q'>* | p B3e' B3e' zq zh |
+p: mp | zq [D4 F#4]e' [D4 F#4]e' zq [D4 F#4]q' | zq [D4 F#4]e' [D4 F#4]e' zh | zq [F#4 B4]q' zq [F#4 B4]q' | zq mf [D4 F#4 B4]e' [D4 F#4 B4]e' zh | mp zq [G4 B4]q' zq [G4 B4]q' | zq mf [E4 G4 B4]e' [E4 G4 B4]e' zh | mp zq [A4 D5]q' zq [F#4 A4]q' | zq [E4 A#4]q' zq. F#4e' |
+p: mf | ( D5q. C#5e B4e C#5e ) D5q' | F#4q'> [D4 A4]e' [D4 A4]e' zq. G4e' | ( E5q. D5e C#5e D5e ) E5q' | G4q'> [E4 B4]e' [E4 B4]e' zq. A4e' | ( G5q. F#5e E5e D5e ) C#5q' | ( A#4q. C#5e F#4h ) | p ze [E4 G4 C5]e' [E4 G4 C5]e' ze zh | zh zq. [E4 G4 C5]e' | [E4 G4 C5]e' zq. zq [E4 G4 C5]e' [E4 G4 C5]e' | [E4 A#4 C#5]h zh |
+p: mp | zq [F#4 B4]q' zq [F#4 B4]q' | zq mf [D4 F#4 A4]e' [D4 F#4 A4]e' zh | mp zq [G4 B4]q' [E4 A#4]q' zq | zh p [D4 F#4 B4]e' [D4 F#4 B4]e' zq |
+p2: mp | B1q.> F#2e B2q' F#2q' | B1q.> F#2e B2q' zq | B1q.> F#2e B2q' F#2q' | B1q.> F#2e D3q' F#2q' | E2q.> B2e E3q' B2q' | G2q.> B2e E3q' zq | F#2q.> A2e D3q' A2q' | F#2q.> C#3e F#3q' C#3q' |
+p2: mp | B1q.> F#2e D3q' F#2q' | A1q.> F#2e D3q' zq | G1q.> E2e B2q' E2q' | E2q.> B2e G3q' zq | G2q.> D3e A2q' E3q' | F#2q.> C#3e E3q' zq | p C2w | C2q.> G2e zh | E2h zh | mp F#2q.> C#3e E3q' C#3q' |
+p2: mp | B1q.> F#2e B2q' F#2q' | A1q.> F#2e D3q' zq | G1q.> E2e F#2q' zq | B1q.> F#2e B1q' zq |

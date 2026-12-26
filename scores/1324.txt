@@ -1,0 +1,24 @@
+# idea: the storm of knees and the long calm legs swim the same tune; the child just gets through it three times as fast and has to begin again
+# plan: 0.4 knees; 4 the calm one, bassoon, long strokes over a barcarolle, the kalimba splashes into its breaths; 20.6 the child dives and sings a serenade of its own, E minor, the bassoon answers from below; 32 the deep end: piano alone, E flat; 41.2 both speeds at once and they fit; 54 the last note is missing, the piano finds it on the bottom like a coin
+# tune: a wide sixth up, two steps back, and down to rest; two bars long in the bassoon, one splash in the kalimba
+key G major
+meter 6/8
+tempo 90
+start 0.4
+hit 20.6 = 11.1
+hit 41.2 = 22.1
+chords: | G | G | G | C | D7 | D7 | G/B | C | D7 | B7 | Em | D | C | B7 | Em | Em/D | Eb | Bb/D | Cm | Abmaj7 | D7 | G | C | D7 | B7 | Em | Am7 | D7 | G |
+k: mp | G3e' G3e' ze B3e' zq | G3e' zq D4e' B3e' ze | Z | zq. ( D4e B4e A4e | G4e' ) E4e' ze zq. | zq. ( D4e C5e B4e | A4q' ) ze zq. | zq. ( E4e C5e B4e | A4e' ) F#4e' ze D4q' ze | D#4e' F#4e' ze B4q'> ze |
+k: mf | ( E4q G4e B4q ) ze | A4e' F#4e' ze D4q' ze | ( G4q E4e C5q ) ze | B4e' F#4e' D#4e' zq. | ( E4q G4e B4q ) E5e' | D5e' B4e' ze G4q' ze | Z5 |
+k: mp | zq. ( D4e B4e A4e | G4e' ) E4e' ze zq. | zq. ( D4e C5e B4e | A4e' ) F#4e' ze D#4q' ze | zq. ( E4e G4e B4e | C5e' ) A4e' ze ( E4e A4e C5e | mf D4e B4e A4e ) F#4e' zq | Z |
+r: mf | Z2 | ( D3q. B3q A3e | G3q. E3q. ) | ( F#3q. C4q B3e | A3q. D3q. ) | ( G3q. D4q C4e | B3e A3e G3e E3q. ) | ( F#3q A3e D4q. | D#4q. B3q ) ze |
+r: p | Z | zq. ( F#3e E3e D3e ) | Z | zq. ( B2e D#3e F#3e ) | G3q' ze zq. | ( G3q. E3q. | Eb3h. ) | Z4 |
+r: mf | ( D3q. B3q A3e | G3q. E3q. ) | ( F#3q. C4q B3e | A3q. B3q D#4e ) | ( E4q. B3q G3e | A3q. C4q. ) | ( B3q A3e F#3q. ) | Z |
+p: p | zq. zq [B4 D5]e' | zq. [B4 D5]e' zq | zq [G4 B4]e' zq. | zq [G4 C5]e' zq. | zq [F#4 C5]e' zq. | zq [F#4 A4]e' zq. | zq [G4 B4]e' zq. | zq [G4 C5]e' zq. | zq [F#4 C5]e' zq [F#4 A4]e' | zq. [A4 D#5]q'> ze |
+p: p | zq [E5 G5]e' zq [E5 G5]e' | zq [D5 F#5]e' zq. | zq [E5 G5]e' zq [E5 G5]e' | zq [D#5 A5]e' zq. | zq [G5 B5]e' zq. | zq [G5 B5]e' zq ( A4e |
+p: mp | Bb4q. G5q F5e | D5q. Bb4q. ) | ( C5q. Ab5q G5e | Eb5q C5e G4q. ) | ( A4q C5e F#5e E5e D5e ) |
+p: p | zq [B4 D5]e' zq. | zq [C5 E5]e' zq [C5 E5]e' | zq [C5 F#5]e' zq. | zq [D#5 A5]e' zq [D#5 A5]e' | zq [G5 B5]e' zq. | zq [E5 A5]e' zq. | zq [C5 F#5]e' zq. | mf [G2 D3 G4]q'> ze zq. |
+p2: p | G2q D3e G3q. | G2q D3e B2q. | G2q D3e B2q. | C3q G2e E3q. | D3q A2e F#3q. | D2q A2e C3q. | B2q D3e G2q. | C3q G2e E2q. | D2q A2e F#2q. | B1q. F#2q. |
+p2: p | E2e B2e G3e B2q. | D2e A2e F#3e A2q. | C2e G2e E3e G2q. | B1q F#2e A2q. | E2e B2e G3e B2q. | D2q B2e E3q. |
+p2: pp | Eb2e Bb2e G3e Bb3q. | D2e Bb2e F3e Bb3q. | C2e G2e Eb3e G3q Eb3e | Ab1e Eb2e C3e G3q. | D2q A2e F#3q. |
+p2: p | G2q D3e B2q. | C3q G2e E3q. | D3q A2e F#3q. | B2q F#2e D#3q. | E2q B2e G3q. | A2q E3e C3q. | D3q A2e D2q. | G1q' ze zq. |

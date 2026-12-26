@@ -1,0 +1,21 @@
+# idea: with foam under his nose he is somebody else for ten seconds: a gentleman in C sharp major who has never had to shave for work
+# plan: 0 tango at once in C# minor; 18 the razor goes round, E major; 32 it stops; 33.5 the moustache: same tune in major, slow bass, he looks at himself; 44 the last stroke, minor again and shorter; 54.5 a chord that does not know who he is
+# tune: three-note swing up to a long note that leans down a step, then a dotted sigh back to the start
+key C# minor
+meter 4/4
+tempo 112
+start 0.6
+hit 33.5 = 16.1
+hit 43.9 = 21.1
+chords: | C#m | C#m/B | F#m/A | G#7 | C#m | A | D#m7b5 G#7 | C#m | F#m7 | B7 | Emaj7 | A | D#m7b5 | G#7 | G#7sus4 | C# | C#/B | F#/A# | F#m/A | C#/G# | C#m | A | D#m7b5 G#7 | C#m | F#m | G#7sus4 |
+p: mf | ( G#4e C#5e E5h D#5q ) | ( C#5q. B4e G#4h ) | ( A4e C#5e F#5h E5q ) | ( D#5q. B#4e G#4h ) | ( G#4e C#5e G#5h F#5q ) | ( E5q. D#5e C#5h ) | ( A4q C#5q B#4q F#5q ) | ( E5h C#5q ) zq |
+p: mp | ( A4q. C#5e E5h ) | ( D#5q. C#5e A4h ) | ( G#4q. B4e D#5h ) | C#5h. zq | cresc ( A4e C#5e F#5h C#5q ) | ( D#5h B#4h ) | dim C#5h. zq |
+p: p | ( G#4e C#5e E#5h D#5q ) | ( C#5q. B4e G#4h ) | ( A#4e C#5e F#5h E#5q ) | ( C#5q. A4e F#4h ) | G#4h. zq |
+p: mf | ( G#4e C#5e E5h D#5q ) | ( E5q. D#5e C#5h ) | ( A4q F#5q D#5q B#4q ) | C#5h zh | p zq ( A4q C#5h ) | pp ~[F#4 G#4 C#5]w |
+p2: p | zq [E3 G#3]q' [E3 G#3]q zq | zq [E3 G#3]h [E3 G#3]q' | zq [F#3 C#4]q' [F#3 C#4]q zq | zq [F#3 B#3]h zq | zq [E3 G#3]q' zq [E3 G#3]q' | zq [E3 A3]h zq | zq [F#3 A3]q' zq [F#3 B#3]q' | zq [E3 G#3]h zq |
+p2: p | zq ( E3q A3q C#4q ) | zq ( D#3q A3h ) | zq ( G#3q B3h ) | zq ( E3q A3h ) | zq [F#3 A3]h zq | zq [F#3 B#3]h zq | [F#3 C#4]h. zq |
+p2: pp | C#3q ( G#3q C#4q E#4q ) | B2q ( G#3q C#4h ) | zq ( F#3q C#4h ) | zq ( F#3q C#4h ) | zq ( G#3q E#3h ) |
+p2: p | zq [E3 G#3]q' [E3 G#3]q zq | zq [E3 A3]h zq | zq [F#3 A3]q' zq [F#3 B#3]q' | zq [E3 G#3]h zq | Z | Z |
+b: mp | C#2q. C#2e G#2q zq | B1q. B1e E2q zq | A1q. A1e C#2q zq | G#1q. G#1e D#2h | C#2q. C#2e G#2q zq | A1q. A1e E2q zq | D#2q zq G#1q zq | C#2h zh | F#1h C#2h | B1h F#2h | E2h B1h | A1h E2h | D#2h A1h | G#1h D#2h | G#1h zh |
+b: p | Z2 | A#1h. zq | A1h. zq | G#1h. zq | mp C#2q. C#2e G#2q zq | A1q. A1e E2q zq | D#2q zq G#1q zq | C#2q G#1q C#2q zq | F#1h zh | G#1w |
+v: p | Z7 | zh zq ( E5s F#5s G#5e' ) | Z | zh zq ( D#5s E5s F#5e' ) | Z | zh E5q' C#5q' | Z | zh zq ( F#5s G#5s A5e' ) | Z | Z4 | zh C#5q' zq | Z2 | Z | zh ze G#4e' E5q' | ze C#5e' zq zh | Z |

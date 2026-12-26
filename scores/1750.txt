@@ -1,0 +1,26 @@
+# idea: the light plays first and the cat arrives when it has gone; the sly habanera belongs to neither of them; when the paw finally covers the light, the tune sings on underneath
+# plan: 0 the light: a flick up to a long high note, piano; 3 the cat, three steps and a stop; 13 both at once, tighter; 23.4 caught: D major, the tune deep in the piano, the cat purrs; 31.6 he looks: nothing; 33 the chase in canon, G minor to a wrong E flat minor; 48 the wrist sleeps, the light rests on the watch; 55 three small steps
+# tune: two quick notes and a leap that stays in the air, a dotted sway back; the cat walks in dry eighths and stops a half step too high
+key Bb lydian
+meter 2/4
+tempo 73
+start 0.5
+hit 23.4 = 15.1
+hit 48.0 = 30.1
+chords: | Bb | Bb | C/Bb | C/Bb | Gm | Gm | Eb | F7 | Bb | D7/A | Gm | C7/E | F7 | F7 | D | D | G/D | A7/D | D | N | Gm | D7/F# | Gm/F | C7/E | Ebm | Bb/D | C7 | F7 | F7 | Bb | C/Bb | Ebm6/Bb | Bb | Bb |
+p: mf | ( F5s A5s D6q. ) | ( C6e. A5s F5e ) ze | ( E5s G5s C6q. ) | ( Bb5e. G5s E5e ) ze | ( D5s G5s Bb5q. ) | ( A5e. G5s D5e ) ze | ( G5s Bb5s Eb6q. ) | ( D6e. C6s A5e ) ze | ( F5s Bb5s D6q. ) | ( C6e. A5s F#5e ) ze | ( G5s Bb5s D6e ) zq | ( G5s Bb5s E6e ) zq | ( A5s C6s Eb6e ) A5s C6s Eb6e | F5s A5s C6e F5s A5s C6e |
+p: p | ( A3s D4s F#4q. | E4e. D4s A3e ) ze | ( B3s D4s G4q. | F#4e. E4s C#4e ) ze | ( A3s D4s F#4q ) ze | Z |
+p: mf | ( G5s Bb5s D6q. ) | ( C6e. A5s F#5e ) ze | ( G5s Bb5s D6q. ) | ( Bb5e. G5s E5e ) ze | ( Gb5s Bb5s Eb6q. ) | ( D6e. Bb5s F5e ) ze | ( E5s G5s Bb5q. ) | ( A5e. G5s Eb5e ) ze | dim ( C5s Eb5s A5e ) zq |
+p: p | ( F4s Bb4s D5q. ) | ( C5e. G4s E4e ) ze | ( Gb4s Bb4s C5q. ) | pp ( D5q. F5e | Bb5q' ) zq |
+p2: p | zq. [D4 F4]e' | ze [D4 F4]e' zq | zq. [E4 G4]e' | ze [E4 G4]e' zq | zq. [D4 G4]e' | ze [Bb3 D4]e' zq | zq. [Bb3 G4]e' | ze [C4 Eb4]e' zq | zq. [D4 F4]e' | ze [C4 F#4]e' zq | ze [Bb3 D4]e' zq | ze [Bb3 E4]e' zq | [C4 Eb4]e' ze [C4 Eb4]e' ze | [A3 Eb4]e' ze zq |
+p2: pp | D2e A2e F#3q | D2e A2e zq | D2e B2e G3q | D2e A2e G3e ze | D2e A2e zq | Z |
+p2: p | zq. [Bb3 D4]e' | ze [C4 D4]e' zq | zq. [Bb3 D4]e' | ze [Bb3 E4]e' zq | zq. [Bb3 Gb4]e' | ze [Bb3 F4]e' zq | zq. [Bb3 E4]e' | ze [A3 Eb4]e' zq | [A3 Eb4]e' ze zq |
+p2: pp | zq. [D3 Bb3]e | zq. [E3 Bb3]e | zq. [Eb3 Bb3]e | F3e Bb3e zq | [D4 F4]q' zq |
+v: mf | Z | zq ze D5e' | E5e' D5e' F#5e' ze | zq ze C5e' | D5e' C5e' E5e' ze | zq ze Bb4e' | C5e' Bb4e' D5e' ze | zq ze A4e' | Bb4e' A4e' C#5e' ze | zq zs D5s' C5s' D5s' | F#5e' ze D5s' C5s' D5s' G5s' | ze zs G4s' Bb4s' G4s' C5e' | ze C5e' ze C5e' | ze A4e' ze A4e' |
+v: p | D5e'> ze zq | zq ze A4e' | ze A4e' zq | zq ze A4e' | A4e' G4e' B4e' ze | zq ze C#5e' |
+v: mf | ze ( G4s Bb4s D5e' ) ze | zq C5e' A4s' F#4s' | ze G4s' Bb4s' D5e' ze | zq Bb4e' G4s' E4s' | ze Gb4s' Bb4s' Eb5e' ze | zq D5e' Bb4s' F4s' | ze E4s' G4s' Bb4e' ze | zq A4e' G4s' Eb4s' | dim ze C4s' Eb4s' A4e' ze |
+v: p | Z | zq ze D5e' | E5e' D5e' zq | pp zq ze F5e' | G5e' F5e' A5e' ze |
+b: mp | Bb1e. F2s Bb2e F2e | Bb1q. F2e | Bb1e. G2s Bb2e G2e | Bb1q. G2e | G1e. D2s G2e D2e | G1q. D2e | Eb2e. Bb2s G2e Eb2e | F2q. C2e | Bb1e. F2s Bb2e F2e | A1q. D2e | G1e. D2s G2e D2e | E2e. C2s G2e C2e | F2e' ze F2e' ze | F2e' ze C2e' ze |
+b: p | D2q. A1e | D2q zq | D2q. G2e | A2q zq | D2q zq | F#1q' zq |
+b: mp | G1e. D2s G2e D2e | F#2q. D2e | F2e. D2s G2e D2e | E2q. C2e | Eb2e. Bb1s Gb2e Bb1e | D2q. Bb1e | C2e. G1s E2e G1e | F2q. C2e | F1q zq |
+b: p | Bb1e. F2s Bb2e F2e | Bb1q. G2e | Bb1q. Gb2e | Bb1e. F2s Bb2q | ze F2e' Bb1e' ze |

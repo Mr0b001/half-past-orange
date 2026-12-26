@@ -1,0 +1,24 @@
+# idea: the old gentleman is a gavotte in white major, and with every snip the gavotte loses its longest note; then he finds one black hair, and it is still dancing a tango; he combs the gavotte carefully over it
+# plan: 0 accordion, gavotte, G; 3.9, 7.4, 10.9 snip, snip, snip, plucked, each time the phrase is shorter; 18 the loupe: G minor, tango, accordion low, the piano answers; 30 the tweezers climb by half steps; 34.6 no; one bare note; 36.5 the comb: piano gavotte with one dark step inside; 45 both, in good order; 53 the hair stands up again
+# tune: two polite steps before the bar and a long bow, three steps back; in black: the same bow, too early, with a half step in its hip
+key G major
+transpose -1
+meter 4/4
+tempo 136
+start 0.4
+hit 10.9 = 7.1
+hit 18.0 = 11.1
+hit 34.6 = 20.1
+ped beat
+chords: | G | G | D7/F# | D7 | G | Em | A7 | D7 | G/B C | D7 | Gm | Eb | Cm6 | D7 | Gm Gm/F | Eb | Cm6 | C#dim7 | D7 | N | G | G/B | C Cm6 | G/D D7 | G | Em | Am7 | D7 | Eb | D7 G | Gm | G |
+a: mf | zh D4q' G4q' | ( B4h_ B4e C5e ) B4e' A4e' | G4e' ze zq A4q' B4q' | ( C5q. D5e ) C5q' B4q' | A4q' zq B4q' D5q' | ( G5e F#5e ) E5q' D5q' zq | C#5e' ze zq E4q' A4q' | ( C5q B4e A4e ) F#4q' zq | B4q' D5q' E5q' C5q' | ( A4q. B4e ) F#4q' zq |
+a: mf | zq ze ( D4e G4e Bb4e_ Bb4e A4e | G4q.> F#4e ) ze G4e' Bb4q' | zq ze ( C4e Eb4e A4e_ A4e G4e | F#4q.> G4e ) ze A4e' C5q' | zq ze ( D4e G4e D5e_ D5e C5e | Bb4q.> A4e ) ze G4e' Eb4q' | cresc ( Eb4e C5q.> ) ( Bb4e A4q. ) | ( E4e C#5q.> ) ( Bb4e G4q. ) | f ( F#4e D5q.> ) ( Eb5e C5q.> ) | p D5h. zq |
+a: p | Z4 | Z | mf zh D4q' G4q' | ( C5h_ C5e B4e ) A4e' G4e' | ( F#4q. A4e ) C5q' A4q' | ( Bb4h_ Bb4e C5e ) Bb4e' G4e' | A4q' F#4q' G4q' zq | p zq ze ( D4e G4e Bb4e_ Bb4e A4e | G4h. ) zq |
+v: mp | Z | Z | B5s' E5s' ze zh. | Z | B5s' E5s' ze zh. | Z | B5s' E5s' ze zh. | Z | Z | zh. mp A4e' C5e' | Z | zh. D5e' C#5e' | Z | zh. Eb5e' D5e' | Z | zh. G5e' F#5e' | p Z | Z | Z | Z |
+v: p | Z | zh D5e' B4e' zq | Z | zh A4e' C5e' zq | mp B4q' zq D5q' zq | zq B4e' D5e' zh | Z | zq C5e' A4e' zh | Z | Z | Z | Z |
+p: p | Z | zq [D4 G4]q' [D4 G4]q' zq | zq [C4 F#4]q' zh | zq [D4 F#4]q' [D4 F#4]q' zq | zq [D4 G4]q' zh | zq [G4 B4]q' [G4 B4]q' zq | zq [G4 C#5]q' zh | zq [C4 F#4]q' zq ( D5e C5e | [D4 G4]q' ) zq [E4 G4]q' zq | zq [C4 F#4]q' zq [C4 F#4]q' |
+p: p | [Bb3 D4]q' zq zh | zq [G3 Bb3]q' [G3 Bb3]q' zq | [A3 Eb4]q' zq zh | zq [C4 D4]q' [C4 D4]q' zq | [Bb3 D4]q' ze ( D5e G5e Bb5e_ Bb5e A5e | G5q' ) zq zh | cresc zq ( Eb5e D5e C5q' ) zq | zq ( E5e Eb5e C#5q' ) zq | f [C4 F#4]q'> zq [C4 F#4]q'> zq | pp zh mp D5q' G5q' |
+p: mf | ( B5h_ B5e C6e ) B5e' A5e' | G5q' D5q' ( Bb4e B4e D5q' ) | ( E5q. G5e ) ( Eb5q. D5e | B4q' ) D5q' ( C5e B4e ) A4q' | [B3 G4]q' zq p zh | zq [G4 B4]q' [G4 B4]q' zq | zq [E4 G4]q' [E4 G4]q' zq | zq [C4 D4]q' [C4 D4]q' zq | zq [Eb4 G4]q' [Eb4 G4]q' zq | [C4 F#4]q' zq [B3 D4]q' zq | Z | pp ~[B3 D4 B4]h. zq |
+b: mp | G1q' D2q' zh | G1q' zq D2q' zq | F#2q' zq D2q' zq | A1q' zq D2q' ( C2e A1e ) | G1q' zq B1q' zq | E2q' zq B1q' zq | A1q' zq C#2q' zq | D2q' zq A1q' zq | B1q' zq C2q' zq | D2q' A1q' D2q' zq |
+b: mf | G1q. D2e_ D2q G1q' | Eb2q. Bb1e_ Bb1q Eb2q' | C2q. G2e_ G2q C2q' | D2q. A1e_ A1q D2q' | G2q. D2e F2q D2q' | Eb2q. Bb1e_ Bb1q Eb2q' | cresc C2q. G2e_ G2q C2q' | C#2q. G2e_ G2q C#2q' | f D2q'> zq D2q'> zq | Z |
+b: mp | G1q' zq D2q' zq | B1q' zq D2q' zq | C2q' zq Eb2q' zq | D2q' zq D2q' F#2q' | G2q' ( F#2e E2e ) D2q' B1q' | E2q' zq B1q' zq | A1q' zq C2q' E2q' | D2q' zq F#2q' D2q' | Eb2q' zq Bb1q' zq | D2q' zq G1q' zq | p G1q. D2e_ D2q G1q' | G1h. zq |

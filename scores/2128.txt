@@ -1,0 +1,25 @@
+# idea: the choir has the tune, but the basses have the place: whatever is sung above, they answer with two notes, every time one tile deeper, and when they reach the bottom of the pool, the pool answers with water
+# plan: 0 the conductor gives the notes; 8.2 sopranos (flute) sing, the basses answer bom, bom, sinking C, B flat, A flat, G; 21 turned upside down: the basses sing, the flute says bom, bom; 34.6 the basses go down alone, tile by tile, the others hold their breath; 44.5 drops, then running water: the tune in C major; 54.6 bom
+# tune: a dotted push up a third, a leap that stays; and underneath, off the beat, two round low notes
+key C dorian
+meter 3/4
+tempo 112
+start 0.5
+hit 8.2 = 6.1
+hit 44.5 = 28.1
+chords: | N | Cm | N | G7 | N | Cm | Cm | Bb | Bb | Ab | Ab | Gm | G7 | Cm | Cm | Eb/Bb | Bb7 | Eb | Ab | D7 | G7 | Fm | Eb | D7 | Db | Cm/G | N | C | C | F | G7 | C/E | F G7 | C | C |
+f: mp | Z | ( C5e Eb5e G5q' ) zq | Z | ( B4e D5e F5q' ) zq | Z | mf ( C5q. D5e Eb5q | G5h ) zq | ( F5q. Eb5e D5q | Bb4h ) ze Bb4e | ( Eb5q. F5e G5q | C6h ) zq | ( Bb5e. Ab5s G5q Eb5q | D5h ) zq |
+f: p | Z | zq Eb5q' G5q' | Z | zq D5q' F5q' | Z | zq Eb5q' C5q' | ( A5q. G5e F#5q | F5h ) zq | Z | zq pp Bb4q' G4q' | Z | zq F4q' Ab4q' | Z | Z |
+f: mf | Z | zq zq G5e. G5s | ( C6q. D6e E6q | D6e B5e G5q ) zq | ( E5q. F5e G5q | A5q. F5e D5q | C5h ) zq | Z |
+r: mp | C3q' zh | zq zq C3q' | G2q' zh | zq zq G2q' | Z | Z | zq C3q' G2q' | Z | zq Bb2q' F2q' | Z | zq Ab2q' Eb2q' | Z | zq G2q' D2q' |
+r: mf | ( C3q. D3e Eb3q | G3h ) zq | ( F3q. Eb3e D3q | Bb2h ) ze Bb2e | ( Eb3q. F3e G3q | C4h ) ze Bb3e | ( A3q. G3e F#3q | G3q F3q D3q ) | mp zq F2q' C3q' | zq Eb2q' Bb2q' | zq D2q' A2q' | zq Db2q' Ab2q' | dim zq C2q' G2q' | p B1h. |
+r: mp | C2q' zh | Z | zq F2q' C3q' | zq G2q' D3q' | Z | Z | zq p E3q' C3q' | C2q' zh |
+b: mp | Z | Z | Z | Z | Z | C2q' zh | zq C2q' G1q' | Bb1q' zh | zq Bb1q' F1q' | Ab1q' zh | zq Ab1q' Eb2q' | G1q' zh | zq G1q' D2q' |
+b: mp | C2q' zq G2q' | C2q' zq zq | Bb1q' zq Eb2q' | Bb1q' zq zq | Eb2q' zq Bb1q' | Ab1q' zq C2q' | D2q' zq A1q' | G1q' zq zq | F1q' F2q' zq | Eb2q' G1q' zq | D2q' F#1q' zq | Db2q' F1q' zq | dim G1q' zh | p E1h. |
+b: mp | Z | C2q' zq G1q' | F1q' zq zq | G1q' zq B1q' | C2q' zq E1q' | F1q' zq G1q' | C2q' zh | C2q' zh |
+p: mp | C5q' zh | Z | B4q' zh | Z | zq [G4 B4 F5]q' zq | p zq [Eb4 G4]q' [Eb4 G4]q' | zq zq ( G4e Eb4e | D4q' ) [D4 F4]q' zq | zq zq ( F4e D4e | C4q' ) [C4 Eb4]q' [C4 Eb4]q' | zq zq ( Ab4e Eb4e | D4q' ) [D4 G4]q' zq | zq zq [B3 F4]q' |
+p: p | zq [Eb4 G4]q' [Eb4 G4]q' | zq zq ( Eb5e C5e' ) | zq [Eb4 G4]q' [Eb4 G4]q' | zq zq ( D5e Bb4e' ) | zq [Eb4 Bb4]q' [G4 Bb4]q' | zq ( Eb5e C5e Ab4q' ) | zq [F#4 C5]q' zq | zq [F4 B4]q' [F4 B4]q' | pp Ab4q' zh | G4q' zh | F#4q' zh | F4q' zh | Eb4q' zh | Z |
+p: mp | G6q' ze zs E6s' zq | C6e' ze ( G6s E6s C6s G5s ) zq | ( A6s F6s C6s A5s ) ( F5s A5s C6s A5s ) ze F5e' | ( D6s B5s G5s F5s ) ze B5e' ( D5s F5s G5s B5s ) | ( C6s G5s E5s G5s ) C5e' ze ( G5s E5s C5s G4s ) | zq ( A5s F5s C5s A4s ) ( B4s D5s ) F5e' | ( E5s C5s G4s C5s ) ~[E4 G4 C5]h | Z |
+p2: p | Z | zq G3q' zq | Z | zq F3q' zq | Z | Z14 | Z | Z | Z | Z | Z | Z | Z | Z |
+p2: p | Z | zq [E3 G3]q' zq | zq [F3 A3]q' zq | zq [F3 B3]q' zq | zq [G3 C4]q' zq | zq [F3 A3]q' [F3 B3]q' | zq [E3 G3]q' zq | Z |
+# heard: a choir and its basses, who sink step by step to the bottom until the water comes

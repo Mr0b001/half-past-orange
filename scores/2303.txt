@@ -1,0 +1,34 @@
+# idea: every sleeper he wakes takes his little tune away from him and sings it wide awake, one carriage further, in another light; when he sits down he cannot finish it himself, and they finish it for him, as a lullaby
+# plan: 0 bassoon on his round, plucked steps, A flat; 10 a yawn in the flute; 17.8 second carriage, C major: the flute is awake and has the tune; 30.8 third carriage, E major: the piano has it, the flute in thirds; 40 his steps get slow, minor four; 45.5 he sits, alone, his tune stops in the middle; 50.7 the flute sings the missing half; 54.5 he nods
+# tune: a rest, three steps down and a long lean, down again; three steps up to the one high note, and home like somebody closing a door softly
+key Ab major
+meter 4/4
+tempo 97
+swing .6
+start 0.5
+hit 17.8 = 8.1
+hit 30.8 = 13.1
+hit 45.5 = 19.1
+rit 2
+ped half
+chords: | Ab Fm7 | Ab/C | Db Bbm7 | Ab/Eb Ab | Fm7 | Bbm7 Eb7 | Ab G7 | C Am7 | C/E | F Dm7 | C/G C | Am6 B7 | E C#m7 | E/G# | A F#m7 | E/B E | Dbm6 | Eb7 | Ab Fm7 | Ab/C | Db Dbm6 | Ab |
+# the conductor
+r: mf | ze ( C4e Bb3e Ab3e ) ( F3q. Ab3e | Eb3q' ) zq ze ( Eb3e Ab3e C4e | F4q.> Eb4e Db4q Bb3q' ) | ( C4q. Bb3e Ab3q' ) zq | Z | mp zh zq ( Bb3e Db4e | C4q' ) ze Ab3e' B3q' zq |
+r: p | Z | zq ( E3e G3e C4q' ) zq | Z | zh ze ( G3e A3e C4e | A3q' ) ze C4e' B3q' zq |
+r: p | Z3 | zh ze ( G#3e F#3e E3e | Fb3q. Db3e Ab2q' ) zq | ze ( Eb3e G3e Bb3e Db4q' ) zq |
+r: mp | ( C4q Bb3e Ab3e ) ( F3q. Ab3e | dim Eb3q' ) ( Eb3e Ab3e C4q' ) zq | Z | pp zh ( Eb3e Ab2q. ) |
+# the sleepers
+f: mp | Z3 | zh zq p ( Eb5q | Ab5q. G5e Eb5q C5q' ) | ze ( Db5e F5e Ab5e G5q' ) zq | Z |
+f: mf | ze ( E5e D5e C5e ) ( A4q. C5e | G4q' ) zq ze ( G4e C5e E5e | A5q.> G5e F5q D5q' ) | ( E5q. D5e C5q' ) zq | mp ze ( C5e E5e A5e F#5q' ) zq |
+f: p | Z | zq ( E5e G#5e B5q' ) zq | mp ( A5q. G#5e F#5q C#5q' ) | ( E5q. D#5e B4q' ) zq | Z4 |
+f: p | ( F5q. Eb5e Db5q Bb4q ) | dim ( C5q. Bb4e Ab4h ) |
+p: p | zq [Ab4 C5]q' zq [Ab4 C5]e' ze | zq ( Ab4e C5e Eb5q' ) zq | zq [Ab4 Db5]e' ze zq [Bb4 Db5]e' ze | zq [Ab4 C5]q' zh | ze [Eb4 Ab4]e' zq ze [Eb4 Ab4]e' zq | ze [Db4 F4]e' zq ze [Db4 G4]e' zq | ( Eb5e C5e Ab4q' ) ze [F4 B4]e' [F4 B4]q' |
+p: p | zq [C4 E4]q' zq [C4 E4]e' ze | zq [C4 E4]e' [C4 G4]e' zh | ( F4e A4e ) C5e' ze zq [D4 F4]q' | zq [E4 G4]q' zh | ze [C4 F#4]e' zq ze [D#4 A4]e' zq |
+p: mf | ze ( G#5e F#5e E5e ) ( C#5q. E5e | B4q' ) zq ze ( B4e E5e G#5e | C#6q.> B5e A5q F#5q' ) | ( G#5q. F#5e E5q' ) zq | mp ( Ab5q. Fb5e Db5q Bb4q ) | dim ze ( G4e Bb4e Db5e Eb5q' ) zq |
+p: pp | [Eb4 Ab4]h zh | zh [Eb4 Ab4]h | [F4 Ab4]q zq [Fb4 Ab4]q zq | zh ~[C4 Eb4 Ab4]h |
+p2: p | Z12 | E3e B3e E4e B3e zq ( G#3e E4e ) | zq ( B3e E4e G#4q' ) zq | ( E3e C#4e E4e C#4e ) ( C#3e A3e C#4q' ) | ( G#3e E4e ) B3q' zh | ( Ab3e Db4e Fb4q ) zh | [Bb3 Db4]q zq zh | Z | Z | pp Ab3q zq Ab3q zq | zh [Ab2 Eb3]h |
+# his feet
+b: mp | Ab2q' Eb2q' F2q' C2q' | C2q' Eb2q' Ab2q' zq | Db2q' Ab2q' Bb1q' F2q' | Eb2q' C2q' Ab1q' zq | F2q zq C2q zq | Bb1q' F2q' Eb2q' Bb1q' | Ab1q' C2q' G2q' zq |
+b: mp | C2q. G2e A2q' E2q' | E2q' G2q' C3q' zq | F2q' C2q' D2q' A2q' | G2q' E2q' C2q' zq | A1q' E2q' B1q' F#2q' |
+b: p | E2q zq C#2q zq | G#1q zq B1q zq | A1q' E2q' F#2q' C#2q' | B1q' G#1q' E1q' zq | Db2q zq Ab1q zq | Eb2q zq zh | Z2 | pp Db2q zq zh | Ab1q zq zh |
+# heard: a man on his round sings somebody awake in every carriage, sits down, falls silent in the middle of his song, and the others sing it to its end for him

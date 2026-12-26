@@ -1,0 +1,24 @@
+# idea: the lamp plays its waltz without thinking and is cut off in the middle of a sentence; the moth keeps the last note warm in the dark until the candle, much smaller, says the rest of that same sentence
+# plan: 0 musette in A minor, accordion, the moth (flute) flutters in the long notes; 9 it flickers, beats are missing; 15.2 gone, on an E; the E goes on in the flute, round and round; 23.5 a match, no; no; 28 yes: A major, six bars long; 36.4 the piano says the unfinished bar and ends it; 40 the whole waltz, by candle, all three, quiet; 55.6 warm
+# tune: a dotted lean on one note, a fall of a third, then a crooked step back up to where it leaned
+key A minor
+meter 3/4
+tempo 150
+start 0.3
+hit 28.0 = 24.1
+hit 40.0 = 34.1
+hit 55.6 = 46.1
+chords: | Am | Am | Am/C | E7 | E7/D | E7 | Bm7b5 | Am | F | C/G | Dm | E7 | Am | N | N | Bb/D | Bb/D | Am | F7 | Bb | E7 | N | N | A | A | A | A/C# | E7 | D | Dm6 | Am | E7 | Am | Am | Am | Am/C | E7 | E7/D | E7 | Bm7b5 | A7 | Dm | C | Bm7b5 | E7 | A |
+a: mf | ( E5q. F5e E5q | C5h D#5q ) | ( E5q. F5e E5q | B4h. ) | ( D5q. E5e D5q | B4h G#4q ) | ( D5q. E5e F5q | E5h. ) | ( A5q. G#5e A5q | G5q' ) zq E5q' | ( F5q. G5e F5q | D5q' ) zq B4q' | ( C5q. D5e E5q' ) |
+a: pp | Z | Z8 | Z | Z8 | Z | Z | Z4 | [G#3 D4]h. | [G#3 D4]h. | [A3 D4]h. | ( [A3 C#4]h. | p D4h F4q | E4h G4q | F4h D4q | dim E4q. D#4e E4q | C#4h. ) |
+f: p | Z | Z | Z | zq ( B5e3 C6e3 B5e3 G#5q' ) | Z | zq ( D5e3 E5e3 D5e3 B4q' ) | Z | zq ( C6e3 D6e3 C6e3 A5q' ) | Z | ze ( D6e3 E6e3 D6e3 ) ze zq | Z | ze ( B5e3 C6e3 B5e3 ) ze zq | zq zq ( E5q_ |
+f: p | E5h._ | E5q F5e E5e D#5e E5e | D5h. ) | zq ( F5e E5e D5e Bb4e | C5q. D#5e E5q_ | E5h ) ( Eb5q | D5q. Eb5e D5q | G#4h. ) | Z | Z | zq ( C#5e E5e A5q ) | mp ( E5q. F#5e E5q | C#5h D#5q ) | ( E5q. F#5e E5q | B4h. ) | ( D5q. E5e F#5q | dim F5h B4q ) |
+f: p | Z | zq zq ( E5q_ | E5h. ) | Z | zq ( E5e3 F5e3 E5e3 C5q' ) | Z | zq ( G#5e3 A5e3 G#5e3 E5q' ) | Z | ( B4q D5h ) | ( B4q. C5e D5q | C#5h. ) | mp ( F5q. G5e F5q | E5h C5q ) | ( D5q. E5e D5q | dim G#4h. | A4h. ) |
+p: p | zq [C4 E4]q' [C4 E4]q' | zq [C4 E4]q' [C4 E4]q' | zq [C4 E4]q' zq | zq [G#3 D4]q' [G#3 D4]q' | zq [G#3 B3]q' [G#3 B3]q' | zq [G#3 D4]q' zq | zq [A3 D4]q' [A3 D4]q' | zq [A3 C4]q' [A3 C4]q' | zq [A3 C4]q' zq | zq [G3 C4]q' [G3 C4]q' | zq zq [A3 D4]q' | Z | zq [A3 C4]q' zq |
+p: pp | Z | Z | zq zq [F3 Bb3]q | zq zq [F3 Bb3]q | zq zq [E3 A3]q | zq [A3 C4]q zq | p ( F4t F#4t G4t G#4t ) A4e' zh | zq zq ( F4t F#4t G4t G#4t ) A4e' | Z | mp ( F4t F#4t G4t G#4t A4t B4t C5t C#5t ) D5e' ze zq | ~[A3 E4 A4 C#5]h. |
+p: p | zq [A3 C#4]q [A3 C#4]q | zq [A3 C#4]q zq | zq [A3 E4]q [A3 E4]q | zq [G#3 D4]q [G#3 D4]q | zq [A3 D4]q [A3 D4]q | zq [B3 F4]q zq | mp ( C5q. D5e E5q | G#4q. B4e D5q | A4h. ) |
+p: mp | ( E5q. F5e E5q | C5h D#5q ) | ( E5q. F5e E5q | B4h. ) | ( D5q. E5e D5q | B4h G#4q ) | ( D5q. E5e F5q | E5h. ) | pp zq ( A4e D5e F5q ) | zq ( G4e C5e E5q ) | zq ( F4e A4e D5q ) | zq ( D4e G#4e B4q ) | ~[E4 A4 C#5]h. |
+p2: p | A2q' zh | A2q' zq E2q' | C3q' zh | E2q' zh | D3q' zh | E2q' zq B2q' | B2q' zh | A2q' zq E2q' | F2q' zh | G2q' zh | D2q' zh | E2q' zh | A2q' zh |
+p2: pp | Z | zq zq E2q | D2h. | zq zq D2q | A1h. | F2h. | Bb1h. | E2h. | E2q' zh | Z | [A1 E2]h. |
+p2: p | A2q zh | E2q zh | C#3q zh | E2q zh | D2q zh | D2q zh | A2h. | E2h. | A2q E2q A1q |
+p2: p | A2q E3q A3q | A2q E3q zq | C3q E3q A3q | E2q B2q zq | D3q B2q E2q | E2q B2q zq | B2q D3q F3q | A2q E3q G3q | D3q A3q zq | G2q E3q zq | B2q F3q zq | E2q B2q E3q | [A1 E2]h. |

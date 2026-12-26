@@ -1,0 +1,19 @@
+# idea: the fish grows with every telling: the leap in the tune is a fifth, then a seventh, then more than an octave; when the quiet one gets the glass, the same tune comes with the smallest step there is
+# plan: 0 a cloth turns in a glass, B flat minor blues; 3 bassoon, a fifth; 8.5 flute does not believe it; 11 a seventh; 16.5 "THIS big", all stop to look; 21 the flute has a bigger one, D flat; 34.5 the glass slides down the counter; 36.5 piano alone with the bass, G flat, the leap is one tone; 48.5 the cloth turns again, somebody begins the fish again
+# tune: two notes of run-up, a leap, and a proud slouching walk home
+key Bb minor
+meter 12/8
+tempo 90
+start 0.5
+ped half
+chords: | Bbm | Bbm | Ebm7 | Bbm Gb7 | F7 | Bbm | Db Ab7 | Gb7 F7 | Bbm N | Gb | Db/F | Ebm7 F7 | Bbm | Bbm |
+r: mf | zh. zq. ( Bb2q Db3e | F3q.> E3q Eb3e Db3q Eb3e Bb2q' ) ze | zh. zq. ( Bb2q Db3e | Ab3q.> F3q Ab3e Gb3q E3e ) ( F2q A2e | f Eb4h.> dim Db4e C4e A3e F3q' ) ze | mp zq. ( F3q Db3e Bb2q' ) ze zq. | zh. zq ( Ab3e Gb3q Eb3e | E3q. ) zq. ( C3q Eb3e A2q' ) ze | Z |
+r: pp | Z3 | zh. zq. ( Bb2q Db3e | F3q.> ) zq. zh. |
+f: p | Z2 | zq ( Gb4e Bb4e Db5e Bb4e Gb4q' ) ze zq. | Z | zh. mp zq F5e' Eb5e' C5e' A4e' | zh. zq. mf ( Db5q F5e | Ab5q.> Gb5q F5e Eb5q F5e C5q ) Eb5e' | ( E5q. Db5q Bb4e C5q A4e Eb5q Gb5e | F5q' ) ze zq. zh. | Z5 |
+# the cloth, then the quiet one
+p: p | ( F4s Gb4s F4s E4s F4e ) C5e' zq ( Bb4s C5s Bb4s A4s Bb4e ) F5e' zq | zq. zq [Db4 Ab4]e' zq. ( F4s Gb4s F4s E4s F4e ) | Db5e' zq zq. ( Bb4s C5s Bb4s A4s Bb4e ) Gb5e' zq | zq. zq [Db4 F4]e' zq [Bb3 E4]e' zq. | mf ~[Eb4 A4 C5]q' ze zq. zh. | p ( Bb4s C5s Bb4s A4s Bb4e ) F5e' zq ( F4s Gb4s F4s E4s F4e ) zq. | zq [F4 Ab4]e' zq [F4 Ab4]e' zq [Gb4 C5]e' zq. | zq [E4 Bb4]e' zq. zq [Eb4 A4]e' zq [Eb4 A4]e' | ( F4s Gb4s F4s E4s F4e ) Db5e' zq mp ( Bb5s Ab5s F5s Db5s Bb4s Ab4s F4e ) zq |
+p: mp | ( F4q Ab4e Bb4q. ) zq. ( F4q Ab4e | Bb4q. Ab4q F4e Eb4q F4e Db4q' ) ze | zq ( Eb4e Gb4q Bb4e A4q. ) zq. | p ( F4s Gb4s F4s E4s F4e ) C5e' zq ( Bb4s C5s Bb4s A4s Bb4e ) zq. | zq. zq. pp [Db4 F4]q [Db4 F4]e' zq. |
+p2: pp | Z4 | [F2 C3]q' ze zq. zh. | Z3 | Z | Gb2e Db3e Bb3e Db3q. Gb2e Db3e Bb3q. ze | F2e Db3e Ab3e Db3q. Ab2e F3e Bb3e Ab3q. | Eb2e Bb2e Gb3e Db3q. F2e C3e Eb3q. ze | Bb2q. zq. zh. | Z |
+b: mp | Bb1q. F2q Ab2e Bb2q. F2q E2e | Bb1q. Db2q F2e Bb2q Ab2e F2q' ze | Eb2q. Bb2q Gb2e Db3q Bb2e Gb2q' ze | Bb2q. F2q Db2e Gb2q. zq. | F1q'> ze zq. zq. F2q' A1e' | Bb1q. F2q Ab2e Bb2q A2e Ab2q G2e | F2q. Db2q F2e Ab2q. Eb2q C2e | Gb2q. Bb2q Gb2e F2q. A1q C2e | Bb1q. F2q' ze zh. |
+b: p | Gb1q. zq. zh. | Z2 | Bb1q. F2q Ab2e Bb2q. zq. | zh. zq. Bb1q. |
+# heard: a man shows how big his fish was, a glass slides along the bar, and somebody who caught nothing is listened to best

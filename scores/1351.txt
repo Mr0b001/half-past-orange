@@ -1,0 +1,26 @@
+# idea: the hammock is still swinging in him: he comes to the door in six-eight, pats his pockets in six-eight, and pays with the swing itself; she runs off and has it in her legs
+# plan: 0.6 her triplet, early, up the stairs over a rocking piano, G major; 4.5 the bell, two notes, twice; 8 the bassoon yawns itself to the door and has the hammock tune; 23 pockets: dry little pats, empty, E minor; 31.4 the idea: E major, the flute lifts the sleepy tune up into the light; 39 both have it, in turn; 47.2 she runs, triplets, but swinging; 53 far off he yawns once more, and lies down
+# tune: a long lean and a short swing down, back up halfway, and a rest in which the hammock comes home by itself
+key G major
+meter 6/8
+tempo 92
+start 0.6
+hit 31.4 = 17.1
+hit 47.2 = 25.1
+chords: | G | D/F# | Em7 | A7 | Dm7 | G7 | Cmaj7 | Cm6 | G/B | Bbdim7 | Am7 | D7 | Em | B7/D# | Em/D | C#m7b5 | E | C#m7 | A | Am6 | G/B | E7 | Am7 | D7 | G | D/F# | Em7 A7 | Cm6 | G |
+f: mf | zq. ( D5e G5e B5e | A5q' ) ze ( D5e F#5e A5e | G5q' ) ze B5q'> G5e' | zq. p B5q' G5e' | Z | Z | zq. ( E5e G5e B5e' ) | Z | zq. zq D5e' | Z | zq. ( E5e G5e A5e' ) | Z |
+f: p | zq. ( E5e G5e B5e' ) | Z | zq. ( G5e E5e B4e' ) | Z |
+f: mf | ( B5q. G#5q F#5e ) | ( E5q F#5e G#5q. ) | ( C#6q. A5q G#5e ) | ( F#5q E5e C5q' ) ze | ze ( D5e G5e B5q' ) ze | Z | ze ( C5e E5e A5q' ) ze | zq. ( F#5e A5e C6e |
+f: mf | B5e' ) ze ( D5e G5e B5e D6e' | zq ) ( D5e F#5e A5e C6e' ) | ze ( E5e G5e ) B5e' zq | p zq. ( Eb5e G5e A5e' ) | Z |
+r: mp | Z4 | zq. ( F4q. | E4e D4e B3e G3q' ) ze | ( B3q. G3q E3e ) | ( C3q Eb3e G3q' ) ze | ( D4q. B3q A3e ) | ( G3q Bb3e C#4q' ) ze | ( C4q. A3q G3e ) | ( F#3q E3e D3q' ) ze |
+r: p | G3e' ze G3e' zq. | F#3e' ze F#3e' zq. | zq. E3e' ze E3e' | ( E3e G3e B3e ) C#4q' ze |
+r: mp | Z | zq. ( B3q C#4e | E4q' ) ze zq. | zq. ( E4q C4e | D4q. B3q A3e ) | ( G#3q B3e D4q' ) ze | ( C4q. A3q G3e ) | ( F#3q A3e D3q' ) ze | Z | Z | Z | p ( D4q. C4q A3e | G3q. D3q' ) ze |
+p: p | ze [B3 D4]e' ze ze [D4 G4]e' ze | ze [A3 D4]e' ze ze [D4 F#4]e' ze | ze [B3 D4]e' ze zq. | ze [C#4 G4]e' ze zq [C#4 G4]e' | ( A4e F4e D4e A4e C5e F5e ) | ( D5e B4e F4e B4q. ) | ze ( E4e G4e B4e G4e E4e ) | ze ( Eb4e G4e C5e A4e G4e ) | ze ( G4e B4e D5e B4e G4e ) | ze ( E4e G4e C#5q ) ze | ze ( E4e G4e C5e G4e E4e ) | ze ( F#4e A4e C5q ) ze |
+p: p | B4e' ze B4e' ze ( G4e B4e ) | A4e' ze A4e' ze ( F#4e A4e ) | G4e' ze B4e' ze E4e' ze | ( G4e B4e E5e ) G5q' ze |
+p: mp | ze ( G#4e B4e E5e B4e G#4e ) | ze ( G#4e C#5e E5q ) ze | ze ( A4e C#5e E5e C#5e A4e ) | ze ( E4e A4e C5e A4e F#4e ) | ze ( G4e B4e D5q ) ze | ( D5e B4e G#4e ) ( B4e D5e E5e ) | ze ( E4e G4e C5q ) ze | ze ( F#4e A4e C5q. ) |
+p: mp | ze [B3 D4]e' ze [D4 G4]e' zq | ze [A3 D4]e' ze [D4 F#4]e' ze [D4 F#4]e' | ze [B3 D4]e' ze zq [C#4 G4]e' | pp ze ( G4e A4e C5e A4e G4e ) | ~[D4 G4 B4]h. |
+p2: p | G2q. ( D3q B2e ) | F#2q. ( D3q A2e ) | E2q. ( D3q B2e ) | A2q. E3q' ze | D2q ( A2e F3q. ) | G2q ( D3e F3q. ) | C2q ( G2e E3q. ) | C2q ( A2e Eb3q. ) | B1q ( G2e D3q. ) | Bb1q ( G2e C#3q. ) | A1q ( E2e C3q. ) | D2q ( A2e F#3q. ) |
+p2: p | E2e' zq B2e' zq | D#2e' zq B2e' zq | D2e' zq B2e' zq | C#2q ( G2e B2q ) ze |
+p2: p | E2q ( B2e G#3q B2e ) | C#2q ( G#2e E3q. ) | A1q ( E2e C#3q E2e ) | A1q ( F#2e C3q. ) | B1q ( G2e D3q. ) | E2q ( B2e G#3q. ) | A1q ( E2e C3q. ) | D2q ( A2e F#3q. ) |
+p2: p | G2q' ze D3e' zq | F#2q' ze D3e' zq | E2q' ze A2e' zq | pp C2q ( A2e Eb3q. ) | G1h. |
+# heard: somebody quick rings, somebody sleepy comes swinging, finds nothing in his pockets and gives away the swing

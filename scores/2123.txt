@@ -1,0 +1,20 @@
+# idea: the habanera runs on a torch battery: every second bar loses a note until only the bass is left in the dark; then somebody changes the key, and says nothing
+# plan: 0 kalimba upbeat, habanera in A flat; 14 he shakes the torch: the piano rattles, the tune comes in pieces; 21 dark, F minor, bass alone feels its way with the tune; 32.8 the hand: C major, full light; 45 home to A flat by fifths, the smile; 55.5 a deep note and a high one
+# tune: a fourth up as a pick-up, a long note that leans back, a dotted slip down and a triplet curl
+key Ab major
+meter 2/4
+tempo 63
+start 0.4
+hit 32.8 = 18.1
+chords: | Ab | Ab | Db | Bbm7 | Eb7 | Ab | Fm | Bb7 | Eb7 | Ab | Dbm | Bbm7b5 | N | Fm | Bbm | C7 | N | C | C | F | G7 | C | A7 | Dm7 G7 | Gm7 C7 | Fm7 | Bbm7 | Eb7 | Ab | Ab |
+k: mf | zq ( Eb4e Ab4e ) | ( C5q. Bb4e | Ab4e. F4s ) Ab4e' ze | ( Db4e3 Eb4e3 Db4e3 ) F4e' Bb3e' | ( Db5q. C5e | Bb4e. G4s ) Ab4e' ze | zq ( F4e Ab4e ) | ( D5q. C5e | Bb4e3 C5e3 Bb4e3 ) G4e' Eb4e' |
+k: mp | ( C5q. ) ze | ( Ab4e. Fb4s ) ze zs Ab4s' | p ( Db4e3 Eb4e3 ) ze3 Fb4e' ze | zq. Ab4e' | Z | zq zs C4s' ze | Z | mp zq ( G4e C5e ) |
+k: f | ( E5q. D5e | C5e. A4s ) C5e' ze | mf ( F4e3 G4e3 F4e3 ) A4e' D4e' | ( F5q. E5e | D5e. B4s ) C5e' ze | zq ( A4e C#5e ) | ( F5q. E5e | D5e3 E5e3 D5e3 ) Bb4e' G4e' |
+k: mf | ( C5q. Bb4e | Ab4e. F4s ) Db4e' ze | ( Eb4e3 F4e3 Eb4e3 ) Db5e' Bb4e' | p ( Ab4q. ) Eb4e' | ( C4e Eb4e ) zq |
+b: p | Ab2e. Eb3s Ab2e' Eb2e' | Ab2e. Eb3s Ab2e' C3e' | Db3e. Ab2s F3e' Ab2e' | Bb2e. F2s Bb2e' Db3e' | Eb3e. Bb2s Eb2e' G2e' | Ab2e. Eb3s Ab2e' G2e' | F2e. C3s F3e' C3e' | Bb2e. F2s D3e' Bb2e' | Eb2e. Bb2s Eb3e' Bb2e' | Ab2e. Eb3s zq | Db3e. Ab2s ze Ab2e' | Bb2e' ze zq | mf zq ( C2e F2e ) |
+b: mf | ( Ab2q. G2e | F2e. Db2s ) F2e' ze | ( E2e3 F2e3 E2e3 ) C2e' ze | zq G2e' G2e' | mp C3e. G2s E3e' G2e' | C3e. G2s C2e' E2e' | F2e. C3s A2e' F2e' | G2e. D3s B2e' G2e' | C3e. G2s E3e' C3e' | A2e. E2s C#3e' A2e' | D3e. A2s G2e' B2e' | G2e. D3s C3e' E2e' |
+b: mp | F2e. C3s Ab2e' F2e' | Bb2e. F2s Db3e' Bb2e' | Eb2e. Bb2s G2e' Eb2e' | Ab2e. Eb3s Ab2q' | Ab2e' ze zq |
+p: p | Z | ze [C4 Eb4]e' ze [C4 Eb4]e' | ze [Db4 F4]e' ze [Db4 Ab4]e' | ze [Db4 Ab4]e' zq | ze [Db4 G4]e' ze [Db4 G4]e' | ze [C4 Eb4]e' ( C5s Eb5s Ab5e' ) | ze [C4 Ab4]e' ze [C4 Ab4]e' | ze [D4 Ab4]e' ze [D4 Ab4]e' | ze [Db4 G4]e' ( Bb4s Db5s G5e' ) |
+p: mp | zq Eb5s' Eb5s' Eb5s' zs | zq ( Fb5s Db5s ) Ab4e' | zs Fb5s' Fb5s' zs zq | pp ze Eb5s' zs zq | Z | ze [Db4 F4]e' zq | zq [Bb3 E4]q' | cresc ( G3s B3s D4s F4s ) ( G4s B4s D5s F5s ) |
+p: p | ( G5s E5s C5s E5s ) ze [E4 C5]e' | ( G5s E5s C5s E5s ) ze [G4 C5]e' | ( A5s F5s C5s F5s ) ze [A4 C5]e' | ( G5s F5s B4s D5s ) ze [F4 B4]e' | ze [E4 G4]e' ( E5s G5s C6e' ) | ze [E4 G4]e' ze [E4 G4]e' | ze [F4 A4]e' ze [F4 B4]e' | ze [F4 Bb4]e' ze [E4 Bb4]e' |
+p: p | ( Eb5s C5s Ab4s C5s ) ze [Ab4 C5]e' | ( F5s Db5s Ab4s Db5s ) ze [Ab4 Db5]e' | ze [Db4 G4]e' ze [Db4 G4]e' | ze [C4 Eb4]e' ( C5s Eb5s Ab5e' ) | [Ab1 Ab2]e' Ab5e' zq |

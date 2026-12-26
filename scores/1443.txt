@@ -1,0 +1,24 @@
+# idea: she has the first half of a waltz and he has the first half too, in the wrong key; nobody ever hears the second half until they count to three together
+# plan: 0 her waltz, flute, G; 6.6 bang, his, cello, B flat; 12 hers; 17.2 his, B minor; then bar against bar; 29 both windows open: long notes in the wind, the bass sinks; 38 one, two, three; 41 the whole waltz in sixths; 51.8 the dresser opens: E flat; they leave it
+# tune: their short–long leap of a sixth, a dotted turn, a second leap, and a question that is cut off
+key G major
+meter 3/4
+tempo 156
+start 0.5
+hit 6.6 = 6.1
+hit 17.2 = 15.1
+hit 41.0 = 35.1
+hit 51.8 = 44.1
+chords: | G | G | Am7 | D7 | D7 | Bb | Bb | Cm | F7 | F7 | G | C | Am | D7 | Bm | Bm | Em | F#7 | F#7 | G | C#dim7 | D7 | D#dim7 | B7 | Cmaj7 | Cmaj7 | Cm6 | Cm6 | G/B | Bbdim7 | Am7 | Am7 | D7 | N | G | E7/G# | Am | D7/F# | G | C | Cm6/Eb | D7 | G | Eb7 | G | D7 | G |
+f: mf | ( D4q B4h> ) | ( A4q. G4e B4q ) | ( C5q E5h> ) | ( D5q. C5e A4q ) | ( F#4q A4q C5q' ) | Z4 | zh C5q' | ( D5q B5h> ) | ( A5q. G5e E5q ) | ( C5q A5h> ) | ( F#5q D5q A4q' ) | Z4 | zh F#5q' |
+f: f | ( D4q B4h> ) | zh E5q' | ( F#4q C5h> ) | zh C5q' | ( D#5h. ) | mp ( G5h. | E5h. ) | ( Eb5h. | C5h. ) | ( D5h B4q ) | ( C#5h. ) | ( C5h E5q ) | ( A4h. ) | mf D5q' D5q' D5q' | Z |
+f: f | ( D5q B5h> ) | ( A5q. G#5e B5q ) | ( C6q A5h> ) | ( F#5q. E5e D5q ) | ( D5q B5h> ) | ( A5q. G5e E5q ) | ( Eb5q A5h> ) | ( F#5q. E5e A5q ) | ( G5h. ) | Z | mp ( D4q B4h ) | ( A4q F#4q ) C5q' | B4q' zh |
+s: mf | Z4 | zh A3q' | ( F3q D4h> ) | ( C4q. Bb3e D4q ) | ( Eb4q G4h> ) | ( F4q. Eb4e C4q ) | ( A3q C4q Eb4q' ) | Z3 | zh F#3q' | ( F#3q D4h> ) | ( C#4q. B3e D4q ) | ( E4q G4h> ) | ( F#4q. E4e C#4q ) | ( A#3q C#4q E4q' ) |
+s: f | zh D4q' | ( E3q C#4h> ) | zh A3q' | ( A3q F#4h> ) | ( F#3h. ) | Z | mp ( G3q E4h ) | Z | ( G3q Eb4h ) | ( D4h G3q ) | ( E3q G3q Bb3q ) | ( A3h C4q ) | ( E4h C4q ) | mf F#3q' F#3q' F#3q' | Z |
+s: mf | ( B3q D4h> ) | ( C4q. B3e D4q ) | ( E4q C4h> ) | ( A3q. G3e F#3q ) | ( G3q D4h> ) | ( C4q. B3e C4q ) | ( C4q Eb4h> ) | ( D4q. C4e F#3q ) | ( G3h. ) | Z | Z | mp ( C4q A3q ) F#3q' | G3q' zh |
+p: p | zq [B3 D4]q' zq | zq [B3 D4]q' [B3 D4]q' | zq [C4 E4]q' zq | zq [C4 F#4]q' zq | [C4 F#4]q' zh | f [Bb3 D4 F4]q'> zh | p zq [Bb3 D4]q' [Bb3 D4]q' | zq [C4 Eb4]q' zq | zq [A3 Eb4]q' [A3 Eb4]q' | [A3 Eb4]q' zh | zq [D4 G4]q' [D4 G4]q' | zq [E4 G4]q' zq | zq [E4 A4]q' [C4 E4]q' | [C4 F#4]q' zh | f [B3 D4 F#4]q'> zh | p zq [B3 D4]q' [B3 D4]q' | zq [B3 E4]q' zq | zq [A#3 E4]q' [A#3 E4]q' | [A#3 E4]q' zh |
+p: mp | zq [B3 G4]q' zq | zq [E4 Bb4]q' zq | zq [C4 A4]q' zq | zq [C4 A4]q' zq | [D#4 A4]q' zh | p zq ( E4e G4e B4q ) | zq ( G4e E4e B3q ) | zq ( Eb4e G4e A4q ) | zq ( G4e Eb4e A3q ) | zq ( D4e G4e B4q ) | zq ( G4e E4e C#4q ) | zq ( E4e G4e C5q ) | zq ( G4e E4e C4q ) | mf [C4 F#4]q' [C4 F#4]q' [C4 F#4]q' | Z |
+p: mp | zq [D4 G4]q' zq | zq [E4 G#4]q' zq | zq [E4 A4]q' zq | zq D4q' zq | zq ( G4e B4e D5q ) | zq E4q' zq | zq ( G4e A4e C5q ) | zq [F#4 C5]q' zq | [D4 G4 B4]h. | f [G4 Db5 Eb5]q'> zh | Z | p [C4 F#4]h zq | [B3 D4 G4]q' zh |
+p2: mp | G2q' zh | G2q' zq D2q' | A2q' zh | D2q' zq A2q' | D2q' zh | f [Bb1 Bb2]q'> zh | p Bb2q' zq F2q' | C3q' zh | F2q' zq C3q' | F2q' zh | G2q' zq B2q' | C3q' zh | A2q' zq E2q' | D2q' zh | f [B1 B2]q'> zh | p B2q' zq F#2q' | E2q' zh | F#2q' zq C#3q' | F#2q' zh |
+p2: mp | G2q' zh | C#3q' zh | D3q' zh | D#3q' zh | B2q' zh | p [C2 G2]h. | C2h. | [C2 G2]h. | C2h. | B1h. | Bb1h. | A1h. | A1h E2q | mf D2q' D2q' D2q' | Z |
+p2: mp | G2h D3q | G#2h E3q | A2h E3q | F#2h D3q | G2h D3q | C3h G2q | Eb2h C3q | D2h A2q | [G1 G2]h. | f [Eb2 Bb2]q'> zh | Z | p D2h zq | G2q' G1q' zq |

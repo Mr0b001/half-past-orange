@@ -1,0 +1,27 @@
+# idea: a digger sings to his spade, each verse a step deeper in the earth; at the bottom iron rings on iron, and somebody down there has always known the same song, in major
+# plan: 0 B minor, bassoon and plucked bass: scoop, scoop, throw; 6 the bucket goes up in the piano; 8.6 A minor; 16.6 G minor, thinner; 24.6 F sharp minor, bottom; 30.6 clink; a silence; two unbelieving notes; 35.5 grandfather, accordion, D major, softly, the digger answers; 43.9 water: the piano runs, both sing; 54.6 the bucket goes up once more
+# tune: two quick scoops and a throw, a hole for the breath, then the earth slides back down
+key B minor
+meter 4/4
+tempo 90
+swing .62
+start 0.6
+hit 30.6 = 12.1
+hit 43.9 = 17.1
+chords: | Bm | Em Bm | Bm | Am | Dm Am | Am | Gm | Cm Gm | Gm | F#m | Bm F#m | N | Em7 | D | G/D D | Em7 A7 | D | D7/F# | G Gm | D/A A7 | D |
+r: mf | ( B2e D3e ) F#3q'> ze F#3e' ( A3e F#3e ) | ( E3e. F#3s E3e C#3e ) D3q' B2q' | Z | ( A2e C3e ) E3q'> ze E3e' ( G3e E3e ) | ( D3e F3e E3e D3e ) C3q' A2q' | Z |
+r: mp | ( G2e Bb2e ) D3q'> zq ( F3e D3e ) | ( C3e. D3s C3e A2e ) Bb2q' G2q' | Z | p ( F#2e A2e ) C#3q'> zq ze C#3e' | ( B2e C#3e B2e G#2e ) A2q' F#2q' |
+r: p | Z | zq ze B2e' ( D3e B2e ) zq | Z | zh ze ( D3e F#3e A3e | G3e F#3e E3q' ) zq C#3e' E3e' |
+r: mp | ( F#3e A3e ) D4q'> ze D4e' ( C4e A3e ) | ( F#3e. G3s A3e C4e ) D4q' A3q' | ( B3e G3e ) D3q' ( Bb3e G3e ) D3q' | ( F#3e. G3s F#3e E3e ) C#3q' A2q' | D3q' zh. |
+a: mp | Z13 | ( D4e F#4e ) A4q'> ze A4e' ( C5e A4e ) | ( G4e. A4s G4e E4e ) F#4q' D4q' | ( E4e G4e ) B4q' ( A4e G4e ) E4q' |
+a: f | ( D4e F#4e ) A4q' ze A4e' ( C5e A4e ) | ze C5e' ( D5e C5e ) A4q' F#4q' | ( G4e B4e ) D5q' ( G4e Bb4e ) D5q' | dim ( A4e. B4s A4e F#4e ) G4q' E4q' | p F#4q' zh. |
+p: p | zq [F#3 B3]e' ze zh | zh [F#4 B4]q' zq | ze F#4e' ze B4e' ze D5e' ze F#5e' | zq [E3 A3]e' ze zh | zh [E4 A4]q' zq | ze E4e' ze A4e' ze C5e' E5e' A5e' | Z | zh zq [D4 G4]q' | pp ze D4e' zq ze Bb4e' zq | Z | zh zq [A3 C#4]q' |
+p: mf | [F#5 G5]e'>* ze zh. | Z | pp ze [F#3 A3]e' zq ze [F#3 A3]e' zq | ze [G3 B3]e' zq ze [F#3 A3]e' zq | ze [G3 B3]e' zq ze [G3 C#4]e' zq |
+p: pp | ( D5e3 F#5e3 A5e3 D6q' ) ze A5e' F#5q' | ( C6e3 A5e3 F#5e3 D5q' ) zh | ( G5e3 B5e3 D6e3 B5q' ) ( G5e3 Bb5e3 D6e3 Bb5q' ) | ze D6e' zq ze C#6e' zq | pp ze A4e' ze D5e' F#5e' A5e' zq |
+p2: p | Z11 | mf [B1 B2]e'> ze zh. | Z4 | mp D2q A2q F#3q A2q | F#2q C3q A3q zq | G2q D3q G2q D3q | A2q D3q A1q C#3q | D2q' zh. |
+g: p | Z11 | F#6q zh. | Z4 | ze D6e zq zh | Z | zh zq D6q | Z2 |
+b: mf | B1q' F#2q' ze B1e' zq | G2q' E2q' B1q' zq | zq F#2e' ze zq F#2e' ze | A1q' E2q' ze A1e' zq | D2q' F2q' A1q' zq | zq E2e' ze zq E2e' ze |
+b: mp | G1q' D2q' zh | C2q' Eb2q' G1q' zq | zq D2e' ze zh | F#1q' zq zh | B1q' zq F#1q' zq |
+b: p | Z2 | D2q' zq A1q' zq | D2q' zq D2q' A1q' | E2q' zq A1q' zq |
+b: mp | D2q' zq ze D2e' A1q' | F#2q' zq D2q' F#2q' | G2q' zq G1q' zq | A1q' zq A1q' zq | D2q' zh. |
+# heard: a man digs deeper and deeper to his own song, hits iron, hears his grandfather sing it, and then the water comes

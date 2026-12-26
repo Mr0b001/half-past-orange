@@ -1,0 +1,22 @@
+# idea: two old partners own one lullaby and one mouth: whoever sings his half, the other holds his breath; when both sleep, the chair goes on rocking and remembers it by itself
+# plan: 0 the man, a high tired bassoon, the wooden knee knocks once in each phrase; 14 he sleeps: the wooden one (pizzicato) says the same words, cheekier, the bassoon only breathes; 28 the wiping: they finish each other's bars; 39 nobody: G flat, the piano finds the tune in the tenor, over a sinking bass; 48 both, for once together; the wooden one closes the lid
+# tune: a short note, a long one held over the middle of the bar, two short steps down; the raised fourth like an eyebrow
+key Bb lydian
+meter 6/8
+tempo 80
+start 0.5
+hit 14.0 = 7.1
+hit 28.0 = 13.1
+hit 39.2 = 18.1
+rit 1
+ped half
+chords: | Bb | Gm | C7/E | F/Eb | Dm7 | Eb F7 | Bb | Gm | C7/E | F/Eb | D7/F# | Gm C7 | Bb | Gm | C7/E | F/Eb | Dbmaj7/Ab | Gb | Gb/F | Ebm7 | Cbmaj7 F7 | Bb | Gm | Ebm6 F7 | Bb |
+r: mf | ( D4e F4q_ F4e E4e C4e ) | ( D4e Bb3q_ Bb3q. ) | ( C4e E4q_ E4e D4e Bb3e ) | ( C4e A3q_ A3q. ) | ( A3e D4q_ D4e C4e A3e ) | ( Bb3e G3q F3q ) ze | pp Bb2q. zq. | Z | zq. ( C3q. | F3q. ) zq. | Z | zq. ( Bb2q. |
+r: mp | D3q. ) zq E4e' | ( D4e Bb3q ) zq. | zq. zq D4e' | ( C4e A3q ) zq. | zq. ( F3q. | Gb3q. ) zq. | Z | Z | zq. zq C4e | mf ( D4e F4q_ F4e E4e C4e ) | ( D4e Bb3q_ Bb3q. ) | ( C4e Eb4q A3q. ) | p ( Bb3h. ) |
+# the wooden one
+v: mp | Z | zq. zq D5e' | Z | zq. zq C5e' | Z | zq. ze A4e' C5e' | mf D5e' F5q'> ze E5e' C5e' | D5e' Bb4q'> zq G4e' | C5e' E5q'> ze D5e' Bb4e' | C5e' A4q'> zq A4e' | C5e' F#5q'> ze Eb5e' C5e' | Bb4e' D5q'> zq. |
+v: mf | D5e' F5q'> zq. | zq. ze G4e' Bb4e' | C5e' E5q'> zq. | zq. ze A4e' C5e' | F5e' Ab5q'> zq. | Z4 | mp Bb4e' D5q'> ze C5e' A4e' | Bb4e' G4q'> zq. | Ab4e' C5q'> A4q.' | p D5e' Bb4q' zq. |
+p: p | zq. ze [D4 F4]e [D4 F4]e | zq. ze [D4 G4]e ze | zq. ze [E4 Bb4]e [E4 Bb4]e | zq. ze [F4 A4]e ( C5e | D5q. ) ze [F4 A4]e [F4 A4]e | zq [Eb4 G4]e [Eb4 A4]q. | zq [D4 F4]e' zq [D4 F4]e' | zq [Bb3 D4]e' zq. | zq [E4 G4]e' zq [Bb3 E4]e' | zq [A3 F4]e' zq. | zq [A3 F#4]e' zq [C4 F#4]e' | zq [Bb3 D4]e' ( Bb3q C4e |
+p: p | D4q. ) ze [D4 F4]e ze | zq [D4 G4]e zq. | zq. ze [G4 Bb4]e ze | zq [F4 A4]e zq. | zq [F4 C5]e zq [F4 Ab4]e | mp ( Bb3e Db4q_ Db4e C4e Ab3e ) | ( Bb3e Gb3q_ Gb3q. ) | ( Ab3e Db4q_ Db4e Bb3e Gb3e ) | ( Bb3e Gb3q A3q. ) | p ze [D4 F4]e [D4 F4]e zq. | ze [D4 G4]e [D4 G4]e zq. | ze [Eb4 Gb4]e [Eb4 Gb4]e [Eb4 A4]q. | ~[D4 F4 E5]h. |
+p2: p | Bb2q F3e Bb3q F3e | G2q D3e Bb3q. | E2q C3e G3q C3e | Eb2q C3e A3q. | D2q A2e F3q A2e | Eb2q Bb2e F2q C3e | Bb1q F2e D3q F2e | G1q D2e Bb2q. | E2q C3e G3q C3e | Eb2q C3e A3q. | F#2q C3e A3q C3e | G2q D3e E2q C3e |
+p2: p | Bb1q F2e D3q F2e | G1q D2e Bb2q. | E2q C3e G3q C3e | Eb2q C3e A3q. | Ab1q F2e C3q F2e | pp Gb1q Db2e Bb2q Db2e | F1q Db2e Bb2q. | Eb1q Bb1e Gb2q Db3e | B1q F#2e F1q Eb2e | p Bb1q F2e D3q F2e | G1q D2e Bb2q. | Eb2q Bb2e F2q C3e | Bb1q. F2q. |

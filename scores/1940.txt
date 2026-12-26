@@ -1,0 +1,17 @@
+# idea: a man hums over his plates and the yard has a remarkably good echo; then the echo starts a line of its own
+# plan: 0 bassoon scrubs, accordion across the yard repeats one bar late, bass walks between; 28 the echo speaks first; 34.6 wave, F sharp major out of the soap; 43 D major, both at once, plates in the air; 50 a minor four; 52 the first line, and its echo
+# tune: a neighbour note and a tumble down the chord to a short full stop, round as a plate; every line begins somewhere else
+key D minor
+meter 4/4
+tempo 102
+start 0.5
+hit 34.6 = 15.3
+hit 43.0 = 19.1
+chords: | Dm | Dm | C7 | C7 | Bb | Bb | A7 | A7 | Dm | Dm | Gm | Gm | Bb | A7 | A7 F# | F# | Bm | Em7 A7 | D | A7 | D/F# | Gm6 | Dm | Dm |
+r: mf | ( A3e Bb3e A3e F3e D3q' ) zq | p F3h. zq | mf ( G3e A3e G3e E3e C3q' ) zq | p E3h. zq | mf ( F3e G3e F3e D3e Bb2q' ) zq | p ( D3q. F3e Bb3q' ) zq | mf ( C#4q. Bb3e A3q G3q | p A3h. ) zq | mf ( D4e E4e D4e A3e F3q' ) zq | p A3h. zq | mf ( Bb3e C4e Bb3e G3e D3q' ) zq | p G3h zh | Z | mf ( A3q. G3e E3q' ) zq | zh mp ( A#3h_ | A#3h G#3q* F#3q ) |
+r: mf | ( B3q. C#4e D4h ) | ( E4q D4q C#4q B3q ) | ( F#3e G3e F#3e D3e A2q' ) zq | ( E3e F#3e E3e C#3e A2q' ) zq | ( D3q F#3q A3h ) | ( D4q. C4e Bb3h ) | ( A3e Bb3e A3e F3e D3q' ) zq | Z |
+# across the yard
+a: mp | Z | ( A4e Bb4e A4e F4e D4q' ) zq | p E4h. zq | mp ( G4e A4e G4e E4e C4q' ) zq | p D4h. zq | mp ( F4e G4e F4e D4e Bb3q' ) zq | p E4h. zq | mp ( C#5q. Bb4e A4q G4q ) | p F4h. zq | mp ( D5e E5e D5e A4e F4q' ) zq | p D4h. zq | mp ( Bb4e C5e Bb4e G4e D4q' ) zq | mf ( D5q. C5e Bb4q F4q | E4q ) zq ( E4e G4e C#5q' ) | zh mf ( C#5h_ | C#5h B4q* A#4q ) |
+a: mf | ( D5q. C#5e B4q F#4q | G4q. F#4e E4q G4q ) | f ( A4e B4e A4e F#4e D4q' ) zq | ( G4e A4e G4e E4e C#4q' ) zq | ( F#4q A4q D5h ) | mf ( Bb4q. A4e G4h ) | p F4h. zq | mp ( A4e Bb4e A4e F4e D4q' ) zq |
+b: mf | D2q' zq zq A1q | D2q A2q F2q D2q | C2q' zq zq G1q | C2q G2q E2q C2q | Bb1q' zq zq F2q | Bb2q F2q D2q Bb1q | A1q' zq A2q G2q | E2q C#2q A1q C#2q | D2q' zq zq A1q | D2q F2q A2q F#2q | G2q' zq zq D2q | G2q D2q Bb1q G1q | Bb1q. F2e Bb2q F2q | A1q E2q A2q' zq | Z | p F#2h. C#2q |
+b: mf | B1q. F#2e B2q A2q | E2q G2q A2q A1q | D2q. A2e D2q A1q | A1q. E2e A2q A1q | F#2q. D2e F#2q A2q | G2q. D2e Bb2q G2q | D2q' zq zq A1q | D2q' zq zq D2q' |

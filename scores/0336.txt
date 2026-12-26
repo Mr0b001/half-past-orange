@@ -1,0 +1,29 @@
+# idea: the road decides nothing, the song does: it is sung once for the way, once for the friend, goes on in the dark of the tunnel where nobody hears it, and when it comes out the sea has turned it into the major
+# plan: 0 already rolling, A flat minor, flute sings, piano and bass drive; 18.6 a hare: three hops on the wrong beats, then on as if nothing had happened; 22.7 the piano sings, the flute answers from the roadside; 34.7 tunnel: F flat minor, no flute, the song low and muffled, the same wheels; 44.7 the sea, A flat major, wide; 54 the bass parks
+# tune: a step down, a step down, and a late leap of a fifth that hangs over the road
+# heard: a lorry rolls through the night with one song, a hare makes it skip, a tunnel swallows it, and then there is the sea
+key A minor
+transpose -1
+meter 4/4
+tempo 120
+start 0.7
+hit 34.7 = 18.1
+hit 44.7 = 23.1
+ped half
+chords: | Am9 | Am9 | Fmaj7 | G6 | Dm7 | Am7 | Bm7b5 | E7 | Fmaj7 | N | E7 | Am9 | Am9 | Fmaj7 | G6 | Dm7 | E7 | Fm | Fm | Dbmaj7 | Bbm7 | E7 | A | F#m7 | D6 | Dm6 | A/E E7 | A |
+f: mf | ( C5q. B4e A4e E5q. ) | ( D5q. C5e B4q' ) zq | ( A4q. G4e F4e C5q. ) | ( B4h. ) zq | ( F5q. E5e D5e A5q. ) | ( G5q. E5e C5q' ) ze C5e | ( D5q C5q B4e F5q. ) | ( E5h G#4q' ) zq | ( A5q. G5e E5e C5q._ | C5e ) ze zq zh | zh ze ( B4e C5e B4e |
+f: mp | A4h. ) zq | zh zq ( E5e G5e | A5q. E5e C5q' ) zq | zh ze ( D5e G5q | F5h ) zh | zq [G#5]e' ze zq G#5e' ze | Z | Z | Z | Z | p cresc zh ( B4e E5e G#5e B5e |
+f: mf | C#6q. B5e A5e E5q. ) | ( A5q. G#5e F#5q' ) zq | ( F#5q. E5e D5e B5q. ) | dim ( A5q. F5e D5q' ) zq | p ( C#5q. B4e A4q' ) zq | Z |
+p: p | ( E4e G4e B4e ) ze zh | ( E4e G4e B4e ) ze ze G4e' zq | ( E4e A4e C5e ) ze zh | ( D4e G4e B4e ) ze zq ( D5e B4e ) | ( F4e A4e C5e ) ze zh | ( E4e G4e C5e ) ze ze ( G5e E5e C5e ) | ( D4e F4e A4e ) ze zh | ( D4e G#4e B4e ) ze zq ( B4e G#4e ) | ( E4e A4e C5e ) ze zq ( E5e C5e ) |
+p: mp | [A4 E5]q'> ze B5e' ze E6e' zq | zq ( G#5e E5e D5e' ) ze zq |
+p: mf | ( C5q. B4e A4e E5q. ) | ( D5q. C5e B4q' ) zq | ze ( A4e G4e F4e C5h ) | ( B4q. D5e G5h ) | ( F5e3 G5e3 F5e3 E5e D5e A5h ) | ( G#5h E5q' ) zq |
+p: pp | ze C4e' ze C4e' zq ze C4e' | ze C4e' ze C4e' zh | ze C4e' ze C4e' zq ze C4e' | ze Db4e' ze Db4e' zh | ze D4e' ze D4e' cresc ( G#4e B4e D5e G#5e ) |
+p: mp | ( E5e A5e C#6e ) ze ( A5e E5e ) zq | ( C#5e E5e A5e ) ze ( E5e C#5e A4q' ) | ( D5e F#5e B5e ) ze zq ( F#5e D5e ) | dim ( D5e F5e B5e ) ze ( F5e D5e ) zq | p ( E4e A4e ) zq ( D4e G#4e ) zq | zq ( E4e A4e C#5h ) |
+p2: p | A2q. E3e zq C3q' | A2q. E3e zq G2q' | F2q. C3e zq A2q' | G2q. D3e zq B2q' | D3q. A2e zq F3q' | A2q. E3e zq C3q' | B2q. F3e zq D3q' | E2q. B2e zq G#2q' | F2q. C3e zq F3q' | Z | E2q. B2e zq E3q' |
+p2: p | A2e E3e C4q' zq E3q' | A2e E3e C4q' ze G3e zq | F2e C3e A3q' zq C3q' | G2e D3e B3q' zh | D3e A3e C4q' ze A3e F3q' | E2e B2e G#3q' ze D3e B2q' |
+p2: p | ( Ab3q. G3e F3e C4q. ) | ( Bb3q. Ab3e G3q' ) zq | ( F3q. Eb3e Db3e Ab3q. ) | ( Db3q. F3e Ab3q G3q' ) | E3q. B2e G#2q' E2q' |
+p2: mp | A2e E3e C#4e E3e A3h | F#2e C#3e A3e C#3e E3h | D2e A2e F#3e A2e B3q A2q' | D2e A2e F3e A2e B3q A2q' | p E2q B2q E2q B2q' | [A1 E2]w |
+b: mp | A1h' zh | A1h' zq E2q' | F1h' zh | G1h' zq D2q' | D2h' zh | A1h' zq C2q' | B1h' zh | E2h' zq G#1q' | F1h' zq C2q' | Z | E2h' zq G#1q' |
+b: mp | A1h' ze A1e' E2q' | A1h' zh | F1h' ze F1e' A1q' | G1h' zh | D2h' ze D2e' F2q' | E2h' zq G#1q' |
+b: p | F1q. F1e' zq C2q' | F1q. F1e' zh | Db2q. Db2e' zq Ab1q' | Bb1q. Bb1e' zh | cresc E2q. E2e' zq G#1q' |
+b: mp | A1h' zh | F#1h' zq C#2q' | D2h' zh | D2h' zq F1q' | p E2q' zq E2q' zq | zh E2q' A1q' |

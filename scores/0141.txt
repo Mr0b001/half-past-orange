@@ -1,0 +1,20 @@
+# idea: a musette that has to breathe: out for a bar, in for a bar, and each breath a little deeper; when he does up the strap the houses have no air, and the last sigh belongs to them
+# plan: 0 in the middle of the waltz; 10 the piano runs along in its rests; 19 C major, piano has the tune, accordion only sighs in thirds; 31 deep breaths: A flat; 38 the first tune, high; 45.3 shut, two pats, silence; 50.3 one last breath, slowly
+# tune: a leap up to a long leaning note, a quick turn down, then two short and one long, like the bellows
+key E minor
+meter 6/4
+tempo 156
+start 0.4
+transpose 1
+hit 45.3 = 20.1
+hit 50.3 = 22.1
+chords: | Em | B7/D# | Em/D | A7/C# | Am/C | Em/B | F#7 B7 | Em | C | G/B | Am7 D7 | G | C | F | Ab | Eb/G | Fm6 | B7 | Em Am6 | B7 | N | Am6 B7 | Em |
+a: mf | ( B4q G5h ) ( F#5e G5e F#5q E5q ) | ( D#5q F#5h A4h. ) | ( B4q G5h ) ( F#5e E5e D5q B4q ) | ( C#5q E5h G4h. ) | ( A4q E5h ) ( D5e E5e D5q C5q ) | ( B4q E5q F#5q G5h. ) | ( E5q C#5q A#4q D#5q ) A4q' B4q' | ( G4h E4q' ) zh. |
+a: p | zh. ( [E4 G4]h [G4 C5]q' ) | zh. ( [D4 G4]h [G4 B4]q' ) | zh. ( [F#4 A4]h [F#4 C5]q' ) | zh. ( [G4 B4]h D5q' ) | cresc ( [G4 E5]h. [G4 C5]h. ) | ( [A4 F5]h. [A4 C5]h. ) | mf ( Eb5q Ab5h ) ( G5e Ab5e G5q Eb5q ) | ( D5q G5h Eb5h. ) | ( C5q F5h ) ( Eb5e F5e D5q C5q ) | ( B4q D#5q E5q F#5h ) zq |
+a: f | ( B4q G5h ) ( F#5e G5e F#5q E5q ) | [A4 D#5]q'> zq zq zh. | Z | mp ( F#5h. D#5q B4q ) zq | p [G4 B4 E5]q' zh zh. |
+b: mp | E2q' zh B1q' zh | D#2q' zh B1q' zh | D2q' zh B1q' zh | C#2q' zh A1q' zh | C2q' zh E2q' zh | B1q' zh G2q' zh | F#2q' zh B1q' zq D#2q' | E2q' zq B1q' E1q' zh |
+b: p | C2q' zh G2q' zh | B1q' zh G2q' zh | A1q' zh D2q' zq F#2q' | G2q' zh D2q' zq B1q' | C2q' zh G2q' zq E2q' | F2q' zh C2q' zq F2q' | mp Ab1q' zh Eb2q' zh | G1q' zh Eb2q' zh | F1q' zh C2q' zh | B1q' zq F#2q' B2q' A2q' F#2q' |
+b: mf | E2q' zh A1q' zq C2q' | B1q'> zq zq zh. | zq mp E2e' E2e' zq zq E2e' E2e' zq | p A1h. B1h. | E2q' zh E1q' zh |
+p: p | zq [G3 B3 E4]q' [G3 B3 E4]q' zq [G3 B3 E4]q' zq | zq [A3 B3]q' [A3 B3 F#4]q' zq zh | zq [G3 B3 E4]q' [G3 B3 E4]q' zq [G3 B3 E4]q' zq | zq [G3 A3 E4]q' zq ze A4e C#5e E5e G5e E5e | zq [A3 C4 E4]q' [A3 C4 E4]q' zq [A3 E4]q' zq | zq [G3 B3 E4]q' zq zq ( D#5e E5e G5q ) | zq [A#3 E4]q' zq zq [A3 D#4]q' zq | zq [G3 B3]q' zq mf ( G4q B4e C5e D5e D#5e |
+p: mf | E5h. ) ( G5e E5e D5q C5q ) | ( D5h. ) ( G5e D5e C5q B4q ) | ( C5q A4q C5q ) ( F#5e E5e D5q C5q ) | ( B4h. ) ( G4q B4q D5q ) | ( E5h C5q ) ( G5e E5e D5q C5q ) | ( A5h F5q ) ( C6e A5e G5q F5q ) | p zq [Ab3 C4 Eb4]q' [C4 Eb4]q' zq [Ab3 C4 Eb4]q' zq | zq [Bb3 Eb4]q' zq zq ( Bb4e C5e Bb4e G4e ) | zq [Ab3 D4]q' [Ab3 D4]q' zq [Ab3 D4 F4]q' zq | zq [A3 D#4]q' zq [A3 D#4 F#4]q' zq [A3 D#4 A4]q' |
+p: mp | zq [G3 B3 E4]q' [G3 B3 E4]q' zq [A3 C4 F#4]q' zq | [B3 F#4]q'> zq zq zh. | Z | pp [A3 C4]h. [A3 D#4]h. | zh. ze B4e' G4e' E4e' E5q' |

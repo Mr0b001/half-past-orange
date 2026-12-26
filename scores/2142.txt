@@ -1,0 +1,26 @@
+# idea: the whole room reaches for one note and cannot find it; the first cry is that note, and it opens the lullaby she could not finish at 03:17
+# plan: 0–7 piano reaches a fourth, a fifth, waits; 7 the cry completes the sixth; 9 cellos sing the lullaby; 25 the child is in her arms: a third higher, piano sings; 34 cellos again, the top; 43 everybody stops, cellos alone finish the tune; 50 the two notes of the cry, asleep
+# tune: a sixth up on the upbeat, then steps down; second verse in another key, third verse climbs over E and Eb and comes home
+key G major
+meter 3/4
+tempo 80
+start 0.25
+transpose 1
+hit 7.0 = 4.1
+hit 25.0 = 12.1
+hit 43.0 = 20.1
+rubato 4
+rit 1
+chords: | Em7 | Cmaj7 | D7sus4 | G | G | Em | Am7 | D7 | G/B | Em | Cm7 Cm7 F7 | Bb | Gm7 | Ebmaj7 | Cm6/Eb Cm6/Eb D7 | G/D | C | Cm6 | G/D | Am7 | D7 | G | Cm/G | G | G |
+# piano: reaches, answers in the holes, sings the second verse
+p: p | zq ( D4q G4q ) | zq ( D4q A4q ) | zq D4h | ~[G4 B4]h. | pp ze D4e G4e B4e G4q | zq ( G4e B4e E5q ) | zq p ( A4q. B4e | D5q. C5e ) A4q | pp ze D4e G4e B4e D5q | ze G4e B4e E5e B4q | [Eb4 G4]h mf F4q |
+p: mf | ( D5h C5q ) | ( Bb4q. C5e D5q ) | ( G4h F4q ) | cresc ( Eb4q F#4q A4q ) | p ze B4e D5e G5e D5q | zq ( E5e G5e C5q ) | pp ze G4e C5e Eb5e zq | dim ~[B4 D5 G5]h. | Z | pp zq [A4 C5]h | zq ( D5q B5q ) | ~[C4 G4]h. | ~[D4 G4 B4]h. | Z |
+p2: pp | [E3 B3]h. | [C3 G3]h. | [D3 A3]h. | G2h. | G2h D3q | E2h B2q | A2h E3q | D2h. | B2h. | E2q B2q G3q | C3h F2q |
+p2: p | Bb2q ( F3q D4q ) | G2q ( D3q Bb3q ) | Eb2q ( Bb2q G3q ) | Eb2h D2q | p D2q ( D3q B3q ) | C2h E3q | C2h. | D2h. | Z | pp D2h. | G1h. | [G2 Eb3]h. | [G1 D2]h. | Z |
+# the cellos carry it where a voice cannot
+s: mf | Z3 | zh mp D3q | ( B3h A3q | G3q. A3e B3q ) | E3h. | zh D3q | mf ( B3h A3q | G3q. A3e B3q ) | C4h. |
+s: p | ( F3h. | D3h. ) | ( Eb3h. | C4q. B3e A3q ) | mf ( D4h B3q ) | cresc ( E4h D4q ) | f ( Eb4h D4q | dim B3q. A3e G3q ) | p ( C4q. B3e A3q ) | ( G3h* F#3q | G3h._ ) | dim G3h. | Z2 |
+# the baby: two notes, that is all it knows
+k: mp | Z2 | zq zq. D4e | B4h. | Z18 | p zh D4q | pp B4h. | Z |
+# one window hears about it
+g: ppp | Z24 | D6h. |

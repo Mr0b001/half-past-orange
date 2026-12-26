@@ -1,0 +1,29 @@
+# idea: the belt has seven steps, one too few, and the suitcase says its little sentence and trembles in the hole; the wrong person whistles past; when the right one comes the sentence is said to the end for the first time
+# plan: 0 the belt; 3.9 bassoon, half a sentence, the plucked shiver; 10.5 steps, a careless whistle in the piano, A flat, the bassoon leans after it; 21 gone; the sentence smaller, the shiver alone, then hardly the belt; 37.9 running: F major; 41 bassoon has the whole sentence, leaps for joy; 45.4 the hug, slow, D flat; 49 the wheels roll away with the tune; 55 one last happy shiver
+# tune: two notes that rub, a stop, three notes that ask; the answer is only one short low note, until the end
+key F minor
+meter 7/8
+tempo 124
+start 0.5
+hit 10.5 = 7.1
+hit 37.9 = 23.1
+hit 45.4 = 27.1
+ped half
+chords: | Fm | Fm | Fm | Bbm/F | C7/E | Fm | Ab | Ab | Db | Eb7 | Ab | Fm7 | Bbm7 | C7 | Fm | Gbmaj7 | Fm | Dbm/Fb | Cm7b5/Eb | Db | Gb/Db | C7 | F | Bb/F | F/A | Gm7 C7 | Db | Bbm6 | F/C | Dm7 | Gm7 C7 | F | F |
+r: mp | Z | Z | ( C4e Db4e ) C4e' ze ( Ab3e Bb3e C4e ) | F3q' zq zq. | ( Db4e Eb4e ) Db4e' ze ( Bb3e C4e Db4e ) | G3q' zq zq. |
+r: mf | Z | zq zq ( C4e Eb4e F4e | Eb4q' ) zq zq. | zq zq ( Bb3e Db4e Eb4e | C4q' ) zq zq. | zq ( Eb4q. C4e Ab3e | F3q' ) zq zq. | Z |
+r: p | ( C4e Db4e ) C4e' ze ( Ab3e Bb3e C4e ) | Bb3q' zq zq. | ( C4e Db4e ) C4e' ze ze Ab3e' ze | Z | ( Gb3e Bb3e ) A3e' ze zq. | Z | pp ( Db4e Eb4e ) Db4e' ze zq. | zq zq cresc ( Bb3e C4e E4e ) |
+r: mf | F4q' zq zq. | Z | ( C4e D4e ) C4e' ze ( A3e Bb3e C4e ) | ( D4q Bb3q ) ( G3e A3e Bb3e ) | mp ( Ab3q. F4e Eb4e Db4q | Db4q. Bb3e G3q. ) | mf ( C4e D4e ) C4e' ze ( A3e Bb3e C4e ) | ( F4q. D4e A3q. ) | ( Bb3e D4e ) ( C4e Bb3e ) ( G3e A3e E3e ) | F3q' zq zq. | Z |
+v: p | Z | zq zq ze C5s' C5s' Db5e' | Z | zq C5s' C5s' Db5e' zq. | Z | zq Db5s' Db5s' E5e' zq. |
+v: p | Z | Z | zq C5s' C5s' Eb5e' zq. | Z | zq C5s' C5s' Eb5e' C5e' zq | Z | Z | Z |
+v: p | Z | zq Db5s' Db5s' F5e' ze Bb4e' ze | Z | zq zq ze Ab4s' Ab4s' B4e' | zq zq ze C5s' C5s' Eb5e' | pp zq zq ze Db5s' Db5s' C5e' | Z | zq zq C5s' C5s' E5e' ze |
+v: mp | A4e' C5e' F5e' ze A5e' ze F5e' | zq D5s' D5s' F5e' D5e' ze Bb4e' | Z | Z | Z | Z | zq zq p ze C5s' C5s' D5e' | Z | Z | Z | zq C5s' C5s' F5e' zq. |
+p: p | zq [Ab3 C4]e' ze [Ab3 C4]e' zq | zq [Ab3 C4]e' ze [Ab3 C4]e' zq | zq zq ze [C4 F4]e' ze | zq [Db4 F4]e' ze zq. | zq zq ze [E4 G4]e' ze | zq [Ab3 C4]e' ze zq. |
+p: mf | ( Eb5q. F5e Eb5e C5e Ab4e ) | ( Bb4e C5e ) Eb5q' zq. | ( F5q. Ab5e F5e Eb5e Db5e ) | ( Bb4e Db5e ) G5q' zq. | mp ( Eb5q. F5e Eb5e C5e Ab4e ) | ( C5e Eb5e ) Ab4q' zq. | p ( Db5q. F5e Db5e Bb4e Ab4e ) | [E4 G4]q' zq zq. |
+p: pp | zq zq ze [C4 F4]e' ze | Z | zq [C4 F4]e' ze zq. | zq zq ze [Ab4 Db5]e' ze | Z | zq [F4 Ab4]e' ze zq. | zq zq ze [Gb4 Bb4]e' ze | Z |
+p: mf | ( C5s F5s A5s C6s ) F6e' C6e' ( A5e F5e C5e ) | ( D5s F5s Bb5s D6s ) F6e' D6e' ( Bb5e F5e D5e ) | mp zq [A4 F5]e' ze zq. | zq [Bb4 D5]e' ze [Bb4 E5]e' zq | p ~[F4 Ab4 C5]q. zq ze ( F5e | G5q. F5e Db5q. ) | zq [F4 A4]e' ze zq. | zq zq ( C5e A4e F4e ) | zq [F4 Bb4]e' ze [E4 Bb4]e' zq | mp ( C5e D5e ) C5e' ze ( A4e Bb4e C5e ) | F4q' zq zq. |
+p2: p | F2e' ze C3e' ze F2e' C3e' ze | F2e' ze C3e' ze F2e' zq | F2e' ze C3e' ze F2e' C3e' ze | F2e' ze Db3e' ze F2e' Bb2e' ze | E2e' ze C3e' ze E2e' zq | F2e' ze C3e' ze F2e' C3e' ze |
+p2: mp | Ab2q' Eb3q' Ab2q' ze | Ab2q' Eb3q' C3q' ze | Db3q' Ab2q' F2q' ze | Eb2q' Bb2q' G2q' ze | Ab2q' Eb3q' C3q' ze | F2q' C3q' Ab2q' ze | p Bb2q' F3q' Db3q' ze | C3q' zq C2e' zq |
+p2: pp | F2e' ze C3e' ze F2e' C3e' ze | Gb2e' ze Db3e' ze Gb2e' zq | F2e' ze C3e' ze F2e' C3e' ze | Fb2e' ze Db3e' ze zq. | Eb2e' ze C3e' ze Eb2e' zq | Db2e' ze Ab2e' ze zq. | Db2e' ze Bb2e' ze Db2e' zq | C2e' ze zq cresc C3e' C3e' ze |
+p2: mf | F2e' C3e' A3e' ze F2e' C3e' ze | F2e' D3e' Bb3e' ze F2e' D3e' ze | A2e' ze F3e' ze A2e' zq | G2e' ze D3e' ze C3e' zq | p Db2q Ab2q F3q. | Bb1q F2q Db3q. | mp C2e C3e F3e ze C3e zq | D2e A2e F3e ze D3e zq | G2e D3e zq C3e G2e ze | p F2e C3e A3e ze F2e C3e ze | pp F2e C3e A3e ze zq. |
+# heard: somebody small waits by a turning belt and trembles; the wrong steps go by; the right ones run, and then two of them roll home

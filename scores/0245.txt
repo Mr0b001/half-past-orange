@@ -1,0 +1,23 @@
+# idea: a shanty with a disputed third: the big one hauls it in minor, the small one on lookout sings it in major; the whale knows it too, slower and in a third key, and nobody dares to correct a whale
+# plan: 0 bassoon hauls, E minor; 9.8 flute, the same in E major; 19 one bar each, then both pull; 30.2 the whale under the keel: C major, deep octaves, high water; 44 all in step, major; 51 the flute stops in the middle of the line, the bassoon finishes it, minor
+# tune: a long pull, a short one, two hops; then up to the fifth and down again hand over hand
+key E minor
+meter 4/4
+tempo 102
+start 0.4
+transpose -1
+hit 30.2 = 14.1
+ped beat
+chords: | Em | Em | D | Em | E | E | B7 | E | Em | E | Am | A | B7 | C | C/G | F | C/E | Fm | B7 | E | E | A B7 | E | Em |
+r: mf | E3q. F#3e G3q' E3q' | ( B3q. A3e G3q ) zq | A3q. G3e F#3q' D3q' | ( G3q. F#3e E3q ) zq | mp zq B2q' zq B2q' | zh E3q' G#3q' | zq B2q' zq D#3q' | E3q' zh. | mf E3q. F#3e G3q' B3q' | zh zq G3q'> | C4q. B3e A3q' E3q' | zh zq C4q'> | cresc B3e' A3e' F#3e' D#3e' B2q' B2q'> |
+r: p | Z2 | zq A3e' C4e' F4q' zq | Z | zq Ab3e' C4e' F4q' zq | cresc ( D#3q F#3q A3q B3q ) | f E3q. F#3e G#3q' E3q' | ( B3q. A3e G#3q ) B3q' | A3q. G#3e F#3q' D#3q' | Z | mf ( G3q. F#3e* E3h ) |
+f: mf | Z3 | zh zq G#5q'> | E5q. F#5e G#5q' E5q' | ( B5q. A5e G#5q ) zq | A5q. G#5e F#5q' D#5q' | ( G#5q. F#5e E5q ) zq | zh zq G#5q'> | E5q. F#5e G#5q' B5q' | zh zq C#5q'> | C#6q. B5e A5q' E5q' | cresc B5e' A5e' F#5e' D#5e' B4q' B4q'> |
+f: p | Z5 | cresc ( F#5q. A5e B5h ) | f G#5q. A5e B5q' G#5q' | ( E5q. F#5e G#5q ) E5q' | C#6q. B5e A5q' F#5q' | mf G#5q. F#5e' zh | Z |
+p: p | zq [G4 B4]q' zq [G4 B4]q' | zq [G4 B4]q' ze [G4 B4]e' zq | zq [F#4 A4]q' zq [F#4 A4]q' | zq [G4 B4]q' ze [E4 G4]e' zq | [G#4 B4]q' zq [G#4 B4]q' zq | ze [G#4 B4]e' zq [G#4 B4]q' zq | [F#4 A4]q' zq [F#4 A4]q' zq | ze [E4 G#4]e' [E4 G#4]q' zh | zq [G4 B4]q' zq [G4 B4]q' | zq [G#4 B4]q' zq [G#4 B4]q' | zq [A4 C5]q' zq [A4 C5]q' | zq [A4 C#5]q' zq [A4 C#5]q' | cresc [A4 D#5]q' [A4 D#5]q' [A4 D#5]q' zq |
+p: pp | G4e C5e E5e G5e E5e C5e G4q | G4e C5e E5e G5e zh | A4e C5e F5e A5e F5e C5e A4q | G4e C5e E5e G5e zh | Ab4e C5e F5e Ab5e F5e C5e Ab4q | cresc F#4e A4e D#5e F#5e D#5e A4e zq |
+p: mp | zq [G#4 B4]q' zq [G#4 B4]q' | ze [G#4 B4]e' [G#4 B4]q' zq [G#4 B4]q' | zq [A4 C#5]q' zq [A4 D#5]q' | [G#4 B4 E5]q' zh. | p ~[E4 G4 B4]h zh |
+p2: mp | E2q. B2e E2q' G2q' | E2q. B2e E2q' zq | D2q. A2e D2q' F#2q' | E2q. B1e E2q' zq | E2q' G#2q' B2q' G#2q' | E2q' G#2q' B2q' zq | B1q' D#2q' F#2q' B2q' | E2q' B1q' E2q' zq | E2q. B2e E2q' G2q' | E2q' G#2q' B2q' G#2q' | A2q. E2e A2q' C3q' | A2q' C#3q' E3q' A2q' | cresc B2q' A2q' F#2q' D#2q' |
+p2: mf | [C2 C3]q. [D2 D3]e [E2 E3]q [C2 C3]q | [G2 G3]h. zq | [F2 F3]q. [G2 G3]e [A2 A3]q [F2 F3]q | [E2 E3]h. zq | [F2 F3]q. [Eb2 Eb3]e [C2 C3]q [Ab1 Ab2]q | [B1 B2]h. zq |
+p2: mp | E2q. B2e E2q' G#2q' | E2q' G#2q' B2q' E2q' | A2q' E2q' B2q' B1q' | E2q' zh. | [E2 B2]h zh |
+# Kefir on the edge of the bed: he counts the first pulls, and he is the only one who answers the whale
+v: mp | zh zq E5e' E5e' | zh zq B4e' E5e' | zh zq D5e' D5e' | Z11 | p zh E4e' G4e' C5q' | Z | zh G4e' E4e' C4q' | Z7 |

@@ -1,0 +1,27 @@
+# idea: a hundred go gold and green as the hand wants, one says B; it sings the whole tune on its B, until the hundred try all their chords and find one in which B is right
+# plan: 0.9 the girl's tune, kalimba, F major; 5, 8.7, 12.4 strokes upward, gold, each answered by one plucked B; 19, 22, 25 strokes downward, green, D minor; 28.6 the stubborn one alone: the tune on one note; the piano holds chord after chord under it; 43 the fingertip: G major, B is at home, all together; 50.5 back into F, a tongue put out, and again: B
+# tune: a hole, three hops up a chord and a lazy step back; the answer: a single dry B
+key F major
+meter 4/4
+tempo 130
+start 0.9
+hit 5.0 = 3.1
+hit 12.4 = 7.1
+hit 19.0 = 11.1
+hit 25.2 = 15.1
+hit 43.0 = 25.1
+ped half
+chords: | F | Bb C | F | C7 | Bb | C7 | F | Gm7 C7 | F | F | Dm | Gm | Am | Dm | Bb | A7 | N | N | Bb | E7 | Am | Em/G | F#m7b5 | D7 | G | C D7 | G | Gm7 C7 | F | F | F |
+k: mp | ze C4e F4e' A4e' ( G4q. F4e ) | D4e' F4e' ze C4e' E4q' zq | ze C4e F4e' A4e' ( C5q. A4e ) | G4q' E4e' C4e' zh | ze D4e F4e' Bb4e' ( A4q. F4e ) | G4q' E4e' G4e' zh | ze C4e F4e' A4e' ( D5q. C5e ) | Bb4e' G4e' ze E4e' G4q' zq | F4q' zh. | Z |
+k: mp | ze A3e D4e' F4e' ( E4q. D4e ) | Bb3e' D4e' zq G4q' zq | ze A3e C4e' E4e' ( A4q. G4e ) | F4q' D4e' A3e' zh | ze Bb3e D4e' F4e' ( D5q. Bb4e ) | A4q' zh. | Z2 |
+k: p | Z | Z | ze C4e E4e' A4e' G4q' zq | Z | ze C4e E4e' A4e' G4q' zq | F#4q' zh D4q' | mf ze D4e G4e' B4e' ( A4q. G4e ) | E4e' G4e' ze D4e' F#4q' zq | ze D4e G4e' B4e' ( D5q. B4e ) | Bb4e' G4e' ze E4e' G4q' zq | mp ze C4e F4e' A4e' ( G4q. F4e ) | F4q' zh. | Z |
+v: mf | Z3 | zh zq B4q'>* | Z | zh ze B4e'>* zq | Z | Z | zh ze B4e'>* zq | zq B4e'* B4e'* zh | Z | zh ze B4e'* zq | Z | zh zq B4q'* | Z | zh zq B4q'* |
+v: mf | ze B4e B4e' B4e' B4q. B4e | B4e' B4e' ze B4e' B4q' zq | p zq B4q'* zh | zh ze B4e' B4q' | Z | zq B4e' B4e' zh | zh ze B4e' B4q'* | zq B4q' zq B4e' ze | mf ze B4e B4e' D5e' ( C5q. B4e ) | zq C5e' ze ze A4e' zq | ze B4e B4e' D5e' B4q' zq | Z | Z | Z | p zq B4e'* zq. zq |
+p: p | [A4 C5]q' zh. | zq [F4 Bb4]q' zq [E4 G4]q' | mp ( F4s A4s C5s F5s A5e' ) ze ( C5s F5s A5s C6s F6q ) | p zq [E5 Bb5]q' zh | mp ( Bb4s D5s F5s Bb5s ) ze ( D5s F5s Bb5s D6s F6e' ) zq | p zq [Bb5 E6]q' zh | mp ( F4s C5s F5s A5s C6e' ) ( F5s A5s C6s F6s A6e' ) zq | p zq [F5 Bb5]q' zq [E5 Bb5]q' | ( A6e F6e C6q A5q ) zq | zh. [A4 C5]q' |
+p: p | ( D6s A5s F5s D5s A4e' ) ze ( A5s F5s D5s A4s F4q ) | zq [Bb4 D5]q' zh | ( E6s C6s A5s E5s ) ze ( C6s A5s E5s C5s A4e' ) zq | zq [F5 A5]q' zh | ( F6s D6s Bb5s F5s D5e' ) ( Bb5s F5s D5s Bb4s F4e' ) zq | [C#5 G5]q' zh. | Z2 |
+p: pp | ~[D4 F4 Bb4]h.* zq | ~[D4 G#4 E5]h. zq | [E4 C5]h zh | ze ( G4e B4e E5e G5q ) zq | ~[E4 A4 C5]h zh | cresc [F#4 C5]q' zq [F#4 A4 C5]q' zq |
+p: mp | ( G4s B4s D5s G5s B5e' ) ze ( D5s G5s B5s D6s G6q ) | p zq [E5 G5]q' zq [F#5 C6]q' | mp ( G5s B5s D6s G6s B6e' ) ze zh | p zq [F5 Bb5]q' zq [E5 Bb5]q' | [A4 C5]q' zq ( C6s A5s F5s C5s A4e' ) ze | pp ~[A4 C5 F5]h zh | Z |
+p2: p | F2q' zq C3q' zq | Bb2q' zq C3q' zq | F2h C3h | C3q' zq G2q' zq | Bb2h F2h | C3q' zq C2q' zq | F2h A2h | G2q' zq C3q' zq | F2h zh | F2q' zh. |
+p2: p | D3h A2h | G2q' zq D3q' zq | A2h E2h | D3q' zq A2q' zq | Bb2h F2h | A2q' zq A1q' zq | Z2 | pp Bb2h. zq | E2h. zq | A2h E2q zq | G2h B2q zq | F#2h zh | D2q' zq D3q' zq |
+p2: p | G2h D3h | C3q' zq D3q' zq | G2h B2h | G2q' zq C3q' zq | F2q' zq C3q' zq | F2h zh | Z |
+# heard: glittering strokes go up and down, one plucked voice always says the same wrong note, sings the whole tune on it, is right for once, and then does it again

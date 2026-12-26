@@ -1,0 +1,20 @@
+# idea: on the warm side the thought turns over and never lies well; on the cold side it is suddenly clear, from beginning to end, once; then the warmth comes up through it from below
+# plan: 0 warm: piano, close thirds that push off the beat, E dorian; 13 the thought tries again, higher, ends as a question; 25.8 the pillow is turned: A flat, open fifths, flute and a touch of frost; one whole sentence, four bars; 38 the inner voices come back, the flute sinks, 44 E minor, the thought turns over again; 50.4 cold: the sentence begins, and sleep takes its last note
+# tune: a breath, an upbeat, a long note that leans over and rolls back; then a lower one that lies down too early
+key E dorian
+meter 4/4
+tempo 76
+transpose -1
+start 0.6
+hit 25.8 = 9.1
+hit 50.4 = 17.1
+ped half
+chords: | Em | A | Em | Bm7 | C | A7 | F#m7b5 | B7 | Ab | Db | Fm7 | Eb7 | E | Am6 | Em | B7 | Ab | Db |
+p: mp | ze ( B4e D5q. C#5e B4q | A4q. G4e E4q' ) zq | ze ( E4e G4e A4e B4q. G4e | F#4h' ) zh | ze ( C5e E5q. D5e C5q | A4q. B4e C#5q' ) zq | ze ( C5e E5q D5e C5e A4q | F#4q. A4e D#5q' ) zq |
+p: pp | [Eb5 Ab5]q' zh. | zh. ( Ab5e F5e | Eb5q' ) zh. | zh. [Db4 G4]q | p ze [G#3 B3]q [G#3 B3]e zq [G#3 B3]q' | ze ( E4e A4q. G4e F#4q | mp ze B4e D5q. C#5e B4q | A4q. C5e D#4q' ) zq | pp [Eb5 Ab5]q' zh. | zh ~[Ab4 Db5 F5]h |
+f: p | Z4 | Z | zh zq ( E5e G5e | A5q' ) zh. | Z | mf ze ( Eb5e G5q. F5e Eb5q | Db5q. C5e Ab4q' ) zq | ze ( Ab4e C5e Db5e Eb5q. C5e | Bb4q. C5e Db5q' ) zq |
+f: p | ze ( G#4e B4q. A4e G#4q | E4q' ) zh. | zh. ( G5e E5e | F#5q' ) zh. | mp ze ( Eb5e G5q. F5e Eb5q | dim Db5q. C5e' ) zh |
+g: pp | Z8 | zq Eb6q' zh | Z6 | Z | zq Eb6q' zh | Z |
+p2: p | E2q [G3 B3]q zq [G3 B3]e' ze | A2q. [G3 C#4]e zq [G3 C#4]q' | E2q [G3 B3]q zq [G3 B3]q' | B2q. [A3 D4]e zq [F#3 A3]e' ze | C3q [G3 C4]q zq [G3 C4]q' | A2q. [G3 C#4]e zq [E3 G3]q' | F#2q [A3 C4]q zq [A3 C4]e' ze | B2q. [A3 D#4]e zh |
+p2: p | [Ab2 Eb3]h. zq | [Db3 Ab3]h. zq | [F2 C3]h. zq | [Eb2 Bb2]h zh | E2q. B2e zq E2q | A2q. [E3 C4]e zq [E3 C4]q' | p E2q [G3 B3]q zq [G3 B3]q' | B2q. [A3 D#4]e zh | pp [Ab2 Eb3]h. zq | [Db3 Ab3]w |
+# heard: somebody turns in a warm bed with one thought; the pillow is turned, for one sentence everything is cool and clear; it gets warm; turned again, and asleep before the end

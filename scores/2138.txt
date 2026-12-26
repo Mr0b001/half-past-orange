@@ -1,0 +1,22 @@
+# idea: every turn comes sooner; his path is a phrase that gets shorter and shorter, and only when he stands still does it find its cadence
+# plan: 0 two bars of bass; he walks up to the window, down to the door: 7, 5, 5, 5, 4, 4, 3, 3, 4, 6 bars; from 20 a second voice walks against him; 37 almost on the spot; 49.9 he stops; the cat waits; a cadence, and the cat's two notes
+# tune: up by thirds with a limp, a turn on a held note, then the same way down
+key C dorian
+meter 3/4
+tempo 173
+start 0.5
+hit 20.1 = 20.1
+hit 36.8 = 36.1
+hit 49.9 = 49.1
+chords: | Cm | Cm | Cm | F | Cm | Eb | F | Gm | Bb | Cm | F | Cm | Gm | F | Cm | Eb | Bb | F | Gm | Cm | F | Eb | Dm | Gm | Cm | F | Bb | Eb | Dm | Gm | Cm | F |
+chords: | Ab | Bb | Cm | Eb | F | Gm | Ab | Bb | C7 | Fm | Dm7b5 | G7 | Cm | Fm6 | G7 | G7 | Cm | N | N | G7sus4 | G7 | Cm |
+p: mp | Z2 | C4q ( Eb4q G4q ) | A4h C5q' | ( Bb4q G4q ) C5q' | Eb5h D5q' | ( C5q A4q ) F5q' | ( G5h. | F5h. ) |
+p: mp | Eb5q ( C5q G4q ) | A4h F4q' | ( G4q Eb4q ) C4q' | ( D4h. | F4h. ) | Eb4q ( G4q Bb4q ) | ( G4q Bb4q ) Eb5q' | F5h D5q' | ( A5h. | G5h. ) |
+p: mf | [Eb5 G5]q ( C5q Eb5q ) | [C5 F5]h A4q' | ( Bb4q G4q ) Eb5q' | ( D5h A4q | Bb4h. ) | C5q ( Eb5q G5q ) | [C5 A5]h F5q' | ( D5q F5q Bb5q ) | [G5 Bb5]h. | A5q ( F5q D5q ) | ( Bb4h D5q ) | ( Eb5q C5q G4q ) | A4h. |
+p: mf | C5q ( Eb5q Ab5q ) | ( F5q Ab5q Bb5q ) | [Eb5 G5 C6]h. | Bb5q ( G5q Eb5q ) | ( C5q A4q F4q ) | [D4 G4 Bb4]h. | Ab4q ( C5q Eb5q ) | [D5 F5 Bb5]h. | G5q' E5q' C5q' | Ab5h F5q' | Ab5q' F5q' D5q' | B5h. | cresc G5q' Eb5q' C5q' | D5q' F5q' Ab5q' | ( G5q D5q B4q | F5q D5q B4q ) |
+p: p | Eb5h. | Z | pp zq G5q' zq | p ( F5q C5q D5q | B4h. ) | [Eb4 G4 C5]q' G4q' C4q' |
+p2: p | C2q ( G2q C3q | Eb3q C3q G2q ) | C2h. | F2h [C3 F3]q_ | [Eb3 G3]q [Eb3 G3]h | Eb2h [Bb2 G3]q | F2q [C3 F3]h | [G2 D3]h [G2 D3]q | [Bb2 F3]h. |
+p2: p | C2h [G2 Eb3]q | [A2 F3]q [A2 F3]h | C2h [G2 Eb3]q | [Bb2 G3]q [Bb2 G3]h | [A2 C3]h. | C2h [Bb2 G3]q | [Eb2 Bb2]q [Bb2 G3]h | Bb1h [F2 D3]q | [A2 C3]q [C3 F3]h | [G2 D3]h. |
+p2: mp | C3h D3q | Eb3q F3h | G3h. | ( F3h D3q | G2h. ) | Eb3h C3q | F2q ( A2q C3q ) | Bb2h D3q | Eb3h. | F3h D3q | G3q G2h | C3h Bb2q | A2h. |
+p2: mp | Ab2h Eb3q | Bb2q F3h | C3h. | Eb2q Bb2h | F2h C3q | G2h. | Ab2h Eb3q | Bb2h. | C2q ( G2q Bb2q ) | F2h C3q | D2q Ab2h | G2h. | C2q G2h | F2q Ab2h | G1h ( D2q | G2q F2q D2q ) |
+p2: p | C2h. | Z2 | [G2 C3]h. | [G1 F2]h. | C2h. |

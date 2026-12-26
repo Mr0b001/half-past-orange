@@ -1,0 +1,23 @@
+# idea: one breath in, which belongs to the flute, one breath out, which belongs to the bassoon; nobody has a whole tune until they take the same breath
+# plan: 0 five beats: two up, three down, G minor, piano under it like a hand; 13 the outs grow shorter; 20 the wave: they change every beat, the bass climbs in half steps, B flat minor, B; 38.7 top: one bare fifth, nobody breathes; 45.5 G major: both at once, in tenths, the whole line; 55 in, and out
+# tune: a small upbeat and a sixth up, held; the answer sinks, dotted, three steps
+key G minor
+meter 5/4
+tempo 92
+start 0.5
+hit 45.5 = 15.1
+hit 54.4 = 18.1
+ped half
+chords: | Gm | Gm | Cm | D7 | Gm | Ebmaj7 | Cm6 | D7b9 | Ebm | Ebm/Gb | G7b9 | Abm | A7b9 | N | G | Em Am7 | Cm6 D7 | G |
+f: mf | Z | ( D5e Bb5h ) ze zh | ( Eb5e C6q. Bb5q ) zh | ( F#5e A5h ) ze zh | ( D5e Bb5q. A5q G5q ) zq | mp ( G5e D6h ) ze zh | cresc ( Eb5e C6q. ) zq ( A5e Eb5e ) zq |
+f: f | ( F#5e C6q. ) zq D5e' F#5e' zq | ( Eb5e Bb5e ) zq ( Gb5e Bb5e ) zq ( Bb5e Db6e_ | Db6q ) zq ( Bb5e Eb6e ) zq ( Gb5e Bb5e ) | f ( B5e D6e ) zq Ab5e' B5e' zq ( D6q | Eb6q. ) Cb6e' zq ( Ab5e Cb6e ) zq | dim ( C#6q Bb5e G5e ) zq E5q zq | Z |
+f: mf | ( D5e B5q. A5e G5e D5q. E5e | G5q. F#5e E5q C5q. B4e | A4e Eb5h_ Eb5e D5q. C5e | p B4q ) ( D5e G5q. ) zh |
+r: p | zh ( Bb3q. A3e G3q | F#3q ) zq ( G3q. F3e D3q ) | zh ( Eb4q. D4e C4q ) | zh ( C4q. Bb3e A3q | Bb3q ) zq zq ( D4q. C4e | Bb3h_ ) ( Bb3q. A3e G3q ) | zq ( Eb4q. C4e ) zq ( C4e A3e ) |
+r: mp | zq ( Eb4q. D4e ) zq C4e' A3e' | zq ( Gb4e Eb4e ) zq ( Db4e Bb3e ) zq | zq ( Eb4e Bb3e ) zq ( Gb4e Eb4e ) zq | mf zq ( F4e D4e ) zq B3e' Ab3e' zq | zq ( Gb4e Eb4e ) zq ( Eb4e Cb4e ) zq | dim zq zq ( E4e C#4e ) zq ( Bb3e A3e ) | Z |
+r: mp | ( B3e D4q. C4e B3e B3q. C4e | E4q. D4e C4q A3q. G3e | F#3e C4h_ C4e A3q. F#3e | p G3q ) ( B3q. G3e ) zh |
+p: pp | [Bb3 D4]q zq zh. | ze ( G4e Bb4e D5e ) zq [Bb3 D4]q zq | ze ( G4e C5e Eb5e ) zq [G3 Eb4]q zq | ze ( A4e C5e F#5e ) zq [C4 F#4]q zq | ze ( G4e Bb4e D5e ) zh. | ze ( G4e Bb4e D5e G5q D5q ) zq | ze ( G4e A4e Eb5e ) zq [Eb4 A4]q zq |
+p: p | cresc ze ( F#4e A4e C5e ) zq ( Eb5e C5e A4e F#4e ) | ( Eb4e Gb4e Bb4e Eb5e ) ( Gb4e Bb4e Eb5e Bb4e ) zq | ( Eb4e Bb4e Eb5e Gb5e ) zq ( Eb5e Bb4e Gb4e Bb4e ) | mp ( F4e Ab4e B4e D5e ) ( F5e D5e B4e Ab4e ) zq | ( Eb4e Ab4e Cb5e Eb5e ) zq ( Ab5e Eb5e Cb5e Ab4e ) | dim ( E4e G4e Bb4e C#5e ) ( Bb4e G4e E4q ) zq | pp zh. zq D4q |
+p: p | ~[G3 D4]q zq ( G4e B4e D5q ) zq | ze ( G4e B4e E5e ) zq [C4 E4 G4]q zq | ze ( Eb4e G4e C5e ) zq [C4 D4 F#4]q zq | pp ~[B3 D4 G4]h. zh |
+p2: p | G2h Bb2h. | G2h D2h. | C2h G2h. | D2h A2h. | G2h F2h. | Eb2h Bb2h. | A1h Eb2h. |
+p2: p | D2h A2h. | Eb2h Bb2h Eb2q | Gb2h Bb2h Gb2q | mp G2h D2h G1q | Ab1h Eb2h Ab2q | dim A1h E2h. | pp [D2 A2]h. zh |
+p2: p | G1q ( D2e G2e D3q ) zh | E2h A2h. | C2h D2h. | pp G1h. zh |

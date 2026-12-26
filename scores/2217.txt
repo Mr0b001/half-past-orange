@@ -1,0 +1,16 @@
+# idea: he says one shy sentence and she says another; when the stranger's back is gone we hear that hers was the other half of his, and they fit note into note
+# plan: 0 a tram waltz in the piano; 3 bassoon, his sentence with holes; 13 flute, hers, sitting exactly in those holes; 24 fog: the piano gropes in F flat; 31.5 the back leaves, a clear view; 34 both sentences at once, hole into hole; 47 one phrase in tenths; 54 the first bar, one voice
+# tune: his: two quick steps and a leap that stays; then nothing for a whole bar. Hers: waits, slips in after the beat, and curls down
+key G mixolydian
+meter 3/4
+tempo 118
+start 0.4
+transpose 1
+hit 31.5 = 21.1
+chords: | G | G | G | F/A | C | G/B | Am7 | D7 | G | F/A | C | G/B | Am7 | Cm6 | G/D | Eb | Eb | Abmaj7 | Fm | Bb7 | D7 | D7 | G | F/A | C | G/B | Am7 | Cm6 | G/D | E7 | Am7 | Ab | D7 | G | G | G |
+r: mf | Z | zh ( D3e E3e | G3q B3h ) | zh ( E3e F3e | G3q E4h ) | zh ( D4e B3e | C4q A3h ) | zh ( F#3e A3e | G3h. ) | Z | p E3h. | ( D3h G3q | E3h. ) | ( Eb3h. | D3h. ) | Z4 | Z | zh ( F#3e A3e | C4h ) mf ( D3e E3e | G3q B3h ) | zh ( E3e F3e | G3q E4h ) | zh ( D4e B3e | C4q A3h ) | zh ( C4e Eb4e | D4q B3h ) | zh ( B3e D4e | C4q. B3e A3q | Ab3q. C4e Eb4q | D4q C4q F#3q ) | G3h. | p zh ( D3e E3e | G3h. ) |
+f: mf | Z8 | p zh ( B4e D5e | mf F5h E5e D5e | E5h ) zq | ze ( B4e D5e G5e F5e D5e | E5h ) zq | ze ( C5e Eb5e A5e G5e Eb5e | D5h ) zq | Bb4h. | Z | pp ( C5h. | Ab4h. ) | ( F4h Ab4q | A4h ) zq | Z | mf zh ( B4e D5e | F5h E5e D5e | E5h ) zq | ze ( B4e D5e G5e F5e D5e | E5h ) zq | ze ( C5e Eb5e A5e G5e Eb5e | D5h ) zq | ze ( E5e G#5e B5e A5e G#5e | E5q. D5e C5q | C5q. Eb5e Ab5q | F#5q E5q C5q ) | B4h. | Z | Z |
+p: p | zq [D4 B4]q' [D4 B4]q' | zq [D4 B4]q' zq | zq [D4 G4]q' [D4 G4]q' | zq [C4 F4]h | zq [E4 G4]q' [E4 G4]q' | zq [D4 G4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq ( C5e A4e F#4q ) | zq [D4 G4]q' [D4 G4]q' | zq [C4 A4]h | zq [E4 G4]q' [E4 G4]q' | zq [D4 G4]q' zq | zq [C4 G4]q' [C4 G4]q' | zq [Eb4 G4]q' zq | zq [D4 G4]h |
+p: mp | ( G4q. Ab4e Bb4q | Eb5h Bb4q ) | ( Ab4q. Bb4e C5q | F5h C5q ) | ( D5q. C5e Bb4q | p A4h F#4q ) | zq [F#4 C5]q' zq | p zq [D4 G4]q' [D4 G4]q' | zq [C4 A4]h | zq [E4 G4]q' [E4 G4]q' | zq [D4 G4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq [Eb4 A4]h | zq [D4 G4]q' [D4 G4]q' | zq [D4 G#4]h | [C4 G4]h. | [C4 Eb4 Ab4]h. | [C4 F#4]h. | zq [D4 G4]q' [D4 G4]q' | Z | zq [B3 D4]q' zq |
+p2: p | G2h D3q' | G2h B2q' | G2h D3q' | A2h F2q' | C3h G2q' | B2h G2q' | A2h E2q' | D2q A2q F#2q | G2h D3q' | A2h C3q' | C3h G2q' | B2h D3q' | A2q E2q C3q | Eb2h C3q' | D2q B2h | Eb2q Bb2h | Eb2q G2q Bb2q | Ab1q Eb2h | F2q C3h | Bb1q F2h | D2h. | D2q A2q F#2q |
+p2: p | G2h D3q' | A2h F2q' | C3h G2q' | B2h G2q' | A2h E3q' | Eb2q C3h | D2h B2q' | E2q B2q G#3q | A2h E2q | Ab1h Eb2q | D2h A2q | G2q D2q B1q | G1h. | [G1 D2]q' zh |

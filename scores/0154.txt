@@ -1,0 +1,17 @@
+# idea: the milonga always stops on the last note but one; the machine cannot decide to let it fall, and then it lets three fall
+# plan: 0 upbeat alone, the coin; 3 milonga for two, flute and bassoon; 17 stuck on the leading note: flute asks, bassoon turns and turns in half steps; 28 she shakes it, G minor; 40 it gives: one, two, three; 43 the tune runs, finds its note; 53 it breaks off and the bassoon says the end
+# tune: two quick notes up, a dotted lean, three short steps that turn back too soon; the home note is always missing
+key D major
+meter 4/4
+tempo 100
+start 0.4
+transpose -1
+hit 40.2 = 17.3
+chords: | N | D | G/D | D | A7 | D | A7sus4 A7 | A7sus4 | A7 | Bm | A7sus4 | Gm | Gm6 | D/A | A#dim7 | A7sus4 | A7 N | D | D | G | A7 | D | D |
+f: mf | A4e' D5e' zh ( A4e D5e | F#5q. E5e ) ze D5e' C#5e' E5e' | ( D5q. B4e ) G4q' ( B4e D5e | A5q. F#5e ) ze E5e' D5e' F#5e' | ( E5q. C#5e ) A4q' ( A4e D5e | F#5q. E5e ) ze D5e' E5e' F#5e' | ( G5q. E5e ) D5e' C#5e' zq | p C#5e' zq C#5e' ze C#5e' zq | ze C#5e' C#5e' ze ( E5q. C#5e ) | ( D5q. F#5e ) B4q' zq | zq ze C#5e' zq C#5e' C#5e' |
+f: mf | ( D5q. Bb4e ) G4e' Bb4e' D5e' G5e' | ( Bb5q. G5e ) ze E5e' D5e' E5e' | ( F#5q. D5e ) A4e' D5e' F#5e' A5e' | ( G5q. E5e ) ze C#5e' A#4e' C#5e' | mp D5e' C#5e' zq D5e' C#5e' zq | C#5e' zq. zh | f D5q'> ze F#5q'> ze A5q'> | ( D6q. A5e ) ze F#5e' D5e' F#5e' | ( G5q. E5e ) B4q' ( D5e G5e | F#5q. E5e ) ze D5e' C#5e' E5e' | mp ( D5q. A4e ) ze D5e' C#5e' ze | Z |
+p: p | Z | zq. [F#4 A4]e' zq [F#4 A4]q' | zq. [G4 B4]e' zq [G4 B4]q' | zq. [F#4 A4]e' zh | zq. [G4 C#5]e' zq [G4 C#5]q' | zq. [F#4 A4]e' zh | zq. [G4 D5]e' zq [G4 C#5]q' | Z | pp zq [G3 C#4]q' zh | mp ( B3e D4e F#4e B4e ) zq [B3 F#4]q' | zq. [G3 C#4]e' zq. [G3 C#4]e' |
+p: pp | ( G3e Bb3e D4e G4e ) zq [Bb3 D4]q' | ( G3e Bb3e E4e G4e ) zq [Bb3 E4]q' | ( A3e D4e F#4e A4e ) zq [D4 F#4]q' | ( A#3e E4e G4e C#5e ) zq [E4 G4]q' | p zh zq. [G4 C#5]e' | Z | f [F#4 A4]q'> ze [A4 D5]q'> ze [D5 F#5]q'> | mp zq. [F#4 A4]e' zq [F#4 A4]q' | zq. [G4 B4]e' ze ( G4e B4e D5e ) | zq. [G4 C#5]e' zq [G4 C#5]q' | p zq. [F#4 A4]e' zh | zq [F#4 A4 D5]q'> zh |
+p2: p | Z9 | pp B1q. F#2e B2q zq | A1q. E2e zh | G1q. D2e G2q zq | G1q. E2e G2q zq | A1q. D2e A2q zq | A#1q. E2e G2q zq | A1h zh | Z | mp D2q'> ze D2q'> ze D2q'> | D2q. A2e zq A2q' | G2q. D3e zq G2q' | A2q. E3e zq A2q' | Z2 |
+r: mp | Z | D3q. A2e ze F#3e' D3q' | D3q. B2e ze G3e' D3q' | D3q. A2e ze F#3e' A3q' | A2q. E3e ze G3e' E3q' | D3q. A2e ze F#3e' D3q' | A2q. D3e E3e' G3e' zq | ( G#2e A2e ) ze ( G#2e A2e ) ze ( G#2e A2e ) | A2q' zq ( C#3e D3e C#3e ) ze | ( B2q. F#3e ) D3q' ( C#3e B2e ) | ( G#2e A2e ) ze ( D#3e E3e ) ze ( G#2e A2e ) |
+r: mf | G2q. D3e ze Bb3e' G3q' | E3q. Bb2e ze G3e' E3q' | A2q. F#3e ze D3e' A2q' | A#2q. E3e ze G3e' C#3q' | p ( G#2e A2e G#2e A2e ) ( D3e E3e ) zq | A2e' zq. zh | f zq. D3e' zq. D3e' | mf D3q. A2e ze F#3e' A3q' | G2q. D3e ze B3e' G3q' | A2q. E3e ze G3e' A2q' | mp D3q. A2e zq ze E3e' | F#3e' E3e' D3q'> zh |

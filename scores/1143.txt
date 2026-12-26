@@ -1,0 +1,18 @@
+# idea: a comb runs through a five-legged tune and every stroke pulls one note out; from the pulled notes somebody makes himself a tune of his own, and it has only one word: more
+# plan: 0 the joke: two notes, begging; 3 limping dance, kalimba, the hole in the left hand wanders; 18 A major without the leading note, piano leads; 28 strokes quicker, both; 38 the heap breathes: D, slow triplets; 46 he wakes: more! more! 53 a bowl; the bass has the last word
+# tune: short long, short long, and one step too many; the begging is a third upwards, twice
+key F# minor
+meter 5/4
+tempo 119
+start 0.5
+hit 38.0 = 16.1
+chords: | N | F#m | F#m | E/F# | F#m | Bm | C#7 | F#m | A | G/A | A | G E7 | F#m | Bm C#7 | Dmaj7 B7 | D | G/D | D | A7 | F#7 | Bm D#dim7 | C#7 | F#m |
+k: mf | ze F#4e' A4q' zq ze F#4e' A4q' | Z | ( C#4e F#4e ) A4q' ( G#4e F#4e ) B4q' A4q' | ( G#4e E4e ) B4q' ( A4e G#4e ) F#4h | ( C#4e F#4e ) A4q' ( G#4e A4e ) C#5q' zq | ( D5e C#5e ) B4q' ( F#4e B4e ) A4q' G#4q' | ( E#4e G#4e ) B4q' G#4q' C#4h | F#4q' zq zh. |
+k: mp | Z | zq ze B3e' D4q' zq ze B3e' | C#4q' zh. zq | zq ze D4e' G4q' zq G#4q' | mf ( C#4e F#4e ) A4e' G#4e' ( F#4e A4e ) C#5q' zq | ( D5e B4e ) F#4e' B4e' ( C#5e B4e ) G#4q' zq | ( F#4e A4e ) C#5e' E5e' D#5q'> zh |
+k: pp | Z | zh. ze F#4e A4q | zh zq ze F#4e* A4q | mp ze C#4e' E4q' zq ze C#4e' G4q' | mf ze E4e' A#4q' ze E4e' A#4e' A#4e' zq | f ze F#4e' B4q' ze F#4e' C5e' C5e' C5q'> | mp ( B4e G#4e ) E#4q' ( G#4e E#4e ) C#4q' zq | Z |
+p2: p | Z | F#2e' C#3e' F#3e' ze C#3e' F#2e' C#3e' ze C#3q' | F#2e' C#3e' F#3e' ze C#3e' F#2e' C#3e' ze C#3q' | F#2e' B2e' ze G#3e' B2e' F#2e' B2e' G#3e' zq | F#2e' ze F#3e' A3e' C#3e' F#2e' zq C#3q' | B1e' F#2e' B2e' ze D3e' B1e' F#2e' ze F#2q' | C#2e' G#2e' ze E#3e' G#2e' C#2e' ze G#2e' zq | F#2e' C#3e' F#3e' A3e' ze F#2e' E2q' zq |
+p2: p | A1q E2q C#3q A1q E2q | A1q D2q B2q A1q zq | A1q E2q C#3q E3q C#3q | G1q D2q B2q E2q G#2q | F#2e' C#3e' ze F#3e' C#3e' F#2e' ze C#3e' F#2q' | B1e' F#2e' ze D3e' F#2e' C#2e' ze G#2e' E#2q' | D2e' A2e' F#3q' B1q'> zh |
+p2: pp | D2e3 A2e3 F#3e3 A3e3 F#3e3 A2e3 D2h. | D2e3 B2e3 G3e3 B3e3 G3e3 B2e3 D2h. | D2e3 A2e3 F#3e3 A3e3 F#3e3 A2e3 D2h zq | A1e3 E2e3 C#3e3 G3e3 E3e3 C#3e3 A1h zq | mp F#1q' zq E2q' zh | B1q' F#2q' zq D#2q' zq | C#2q' G#2q' zq C#3q' C#2q' | p F#2e' mf F#1q'> ze zq zh |
+p: p | Z4 | zh. zq C#5e' F#5e' | zh. zq [B3 E4]q' | zh. zq E#5e' C#5e' | ze ( C#5e F#5e G#5e ) A5e' C#6e' A5q' ( F#5e E5e ) |
+p: mf | ( C#5e E5e ) A5q' ( G5e E5e ) B5q' A5q' | ( G5e D5e ) B5q' ( A5e G5e ) E5q. D5e | ( C#5e E5e ) A5q' ( G5e A5e ) C#6q' E6q' | ( D6e B5e ) G5q' ( B5e A5e ) G#5q' E5q' | p zq [A3 C#4]q' zh. | zq [B3 D4]q' zh [B3 E#4]q' | zq [A3 C#4]q' [A3 D#4]q'> zh |
+p: pp | zh. ( A5h | B5h. ) ( G5h | F#5h. ) zh | zh. ( E5q C#5q ) | p zq [E3 A#3 C#4]q' zq [E3 A#3 C#4]q' zq | zq [F#3 B3 D4]q' zq [A3 C4 F#4]q' [A3 C4 F#4]q' | zq [B3 E#4]q' zq [B3 E#4]q' zq | mp [A3 C#4 F#4]q' zh. zq |

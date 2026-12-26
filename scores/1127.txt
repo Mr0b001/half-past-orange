@@ -1,0 +1,30 @@
+# idea: she gives the clay six hard little notes that he has never had; to deserve them he holds his breath through ten keys, and what falls out at the end is one round one
+# plan: 0 polonaise, G major, the bassoon struts; 16 the flute repeats it and adds the six muscles; 22 he breathes in; 24.2 E flat: the statue sings, noble and slow, he squeezes one note at a time, each a half step higher; 40 red; 47.5 it all falls out, two octaves; 49.5 the same tune with a belly, a lazy waltz; 53 six little notes once more, then one round one
+# tune: a dotted swagger up five steps to a long top, and a bow with a full stop
+key G major
+meter 3/4
+tempo 92
+start 0.4
+ped beat
+hit 24.2 = 13.1
+hit 47.5 = 25.1
+chords: | G | G | Am7 D7 | D7 | G | C | B7 Am | Em7 D7 | G | G | Am7 D7 | D7 | Eb | Ab | F7 | Bb | G7 | Cm | A7 | D | B7 | Em | F | D7 | N | G | Am7 | D7 | G |
+r: mf | zh ze D3s' D3s' | G3e.> A3s B3e' D4e' ( E4q | D4e. ) B3s C4e' A3e' F#3q' | A3e.> B3s C4e' E4e' ( F#4q | E4e. ) C#4s D4e' B3e' G3q' | ( B3e. C4s ) E4e' G4e'> ( F#4e E4e | D#4e' ) B3e' zq ( E4e. C4s | B3e A3s G3s ) E3e' C3e' D3q' |
+r: mp | G2q'> zh | zh ( G3e B3e | C4q ) zh | zq ( D3e E3e F#3e A3e ) |
+r: p | ze G3e'> zq zq | zq ze Ab3e'> zq | ze A3e'> zq zq | zh Bb3e'> Bb3e' | ze B3e'> zq zq | zq C4e'> zq C4e' | mp ze C#4e'> ze C#4e' zq | D4e' zq D4e'> zq |
+r: mf | D#4e'> ze D#4e'> ze D#4e'> ze | E4e' E4e' ze E4e'> ze E4e' | F4e'> F4e' F4e'> F4e' F4e'> F4e' | cresc F#4s' F#4s' F#4s' F#4s' F#4s' F#4s' F#4s' F#4s' F#4q> |
+r: f | G4e'> ( F#4s E4s D4s C4s B3s A3s G3s F#3s E3s D3s ) | p ( G2q A2e B2e D3q | E3h D3q ) | ( C3q. B2e A2q | G2h. ) |
+f: p | Z | Z | Z | Z4 | zh mp ( E5e. C5s | B4q' ) zq mf ze D5s' D5s' | G5e.> A5s B5e' G5e' ( E5q | D5q ) C5e3' E5e3' B4e3' D5e3' A4e3' F#4e3' | dim ( A4h. ) |
+f: mf | ( Eb5q F5e G5e Bb5q | C6h Ab5q ) | ( A5q. G5e F5e Eb5e | D5h. ) | ( D5q F5e G5e B5q | C6q. G5e Eb5q ) | ( E5q. G5e A5e C#6e | A5h F#5q ) |
+f: mf | ( F#5e A5e B5q. A5e | G5q. F#5e E5q ) | cresc C6e3' A5e3' G5e3' A5e3' F5e3' E5e3' ( F5q | A5q C6h ) |
+f: p | Z | Z | zq ( C5q. B4e ) | A4e3' C5e3' G4e3' B4e3' F#4e3' A4e3' zq | pp ( G4h. ) |
+p: mp | ze [B3 D4]s' [B3 D4]s' [B3 D4]e' [B3 D4]e' [B3 D4]e' ze | ze [B3 D4]s' [B3 D4]s' [B3 D4]e' ze zq | ze [C4 E4]e' zq [C4 F#4]q' | ze [C4 F#4]s' [C4 F#4]s' [C4 F#4]e' ze zq | zq [B3 D4]e' [B3 D4]e' [B3 D4]q' | ze [C4 E4]e' zq [C4 G4]q' | [B3 D#4]e' zq. [C4 E4]q' | ze [B3 G4]e' zq [C4 F#4]q' |
+p: p | ze [B3 D4]s' [B3 D4]s' [B3 D4]e' [B3 D4]e' zq | ze [B3 D4]e' zq [B3 G4]q' | ze [C4 E4]e' zq [C4 F#4]e' ze | zh. |
+p: pp | zq [G3 Bb3 Eb4]q zq | zq [Ab3 C4 Eb4]q zq | zq [A3 C4 Eb4]q zq | zq ( F4e D4e Bb3q ) | ze [B3 F4]e' ze [B3 F4]e' ze [B3 F4]e' | ze [C4 Eb4]e' ze [C4 G4]e' zq | p ze [C#4 G4]e' ze [C#4 G4]e' ze [C#4 G4]e' | ze [D4 F#4]e' ze [D4 A4]e' zq |
+p: mp | [D#4 A4]e' [D#4 A4]e' ze [D#4 A4]e' [D#4 A4]e' ze | [E4 G4]e' [E4 G4]e' ze [E4 G4]e' [E4 B4]e' ze | cresc [C4 F4 A4]e' [C4 F4 A4]e' [C4 F4 A4]e' [C4 F4 A4]e' [C4 F4 A4]e' [C4 F4 A4]e' | [C4 F#4 A4]e' [C4 F#4 A4]e' [C4 F#4 A4]e' [C4 F#4 A4]e' [C4 F#4 A4]q'> |
+p: f | [B3 D4 G4]e'> ze zh | p zq [B3 D4]q [B3 D4]q | zq [C4 E4]q [C4 E4]q | zq [C4 F#4]e ze zq | pp ~[G3 B3 D4]h. |
+p2: mp | G2q' D3q' G2q' | G2q' D3q' B2q' | A2q' E3q' D2q' | D2q' A2q' C3q' | G2q' D3q' G2q' | C3q' G2q' E2q' | F#2q' B2q' A2q' | B2q' C3q' D3q' |
+p2: p | G2q' D3q' zq | G2q' D3q' B2q' | A2q' zq D2q' | [D2 A2]h. |
+p2: p | Eb2e3 Bb2e3 G3e3 Bb3e3 G3e3 Bb2e3 Eb2q | Ab2e3 Eb3e3 C4e3 Eb3e3 C3e3 Ab2e3 zq | F2e3 C3e3 A3e3 C4e3 A3e3 C3e3 F2q | Bb1e3 F2e3 D3e3 Bb3e3 F3e3 D3e3 zq | G2q' D3q' B2q' | C3q' G2q' Eb2q' | A2q' E3q' C#3q' | D3q' A2q' F#2q' |
+p2: mp | B2q' F#3q' D#3q' | E2q' B2q' G2q' | cresc F2q' C3q' F2q' | D2q' A2q' D2q'> |
+p2: f | [G1 G2]e'> ze zh | p G1h. | A1h. | D2h. | [G1 D2]h. |

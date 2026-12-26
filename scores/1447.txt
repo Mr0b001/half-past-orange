@@ -1,0 +1,23 @@
+# idea: the head (plucked) has a gavotte with full stops, the tail (flute) a life of its own; at the second thunder it is the head that squeals, and the tail remembers it
+# plan: 0 gavotte, A minor; 2.7 the tail sways along, a little late; 9.6 thunder: the tail bolts, B flat minor; 14.5 the head begins again, coldly, over a tail that is still stiff; 25.6 both jump, a beat of nothing, a small cough; 28 the tail alone, F, the gavotte in slow frightened notes, the head says no; 37 truce in A major; 45.6 the head squeals; nobody saw it; 55 the tail did
+# tune: two short steps, a bow with a grace note, two steps, a full stop
+key A minor
+meter 2/4
+tempo 100
+start 0.3
+hit 9.6 = 9.1
+hit 25.6 = 22.1
+hit 45.6 = 39.1
+chords: | Am | Am | E7 | E7/G# | Am | Dm | B7 | E7 | Bbm | Bbm | Gbmaj7 | F7 | Bbm | E7 | Am | E7/G# | Am/G | D7/F# | F | B7 | E7 | N | N | F | C/E | Dm | Bb | Gm7 | Dm/A | Bb6 | E7 | A | E7/G# | F#m | D | Bm7 | E7 | E7 | N | N | A | Dm6/A | A | E7 | A | Bbmaj7 | A |
+v: mf | zq E4e' A4e' | B4g C5q'> B4e' A4e' | G#4e' ze E4e' B4e' | C5g D5q'> C5e' B4e' | A4e' ze A4e' E5e' | E5g F5q'> D5e' A4e' | B4e' D#5e' F#5e' A5e' | G#5e'> ze zq | Z | zq ze E4e' | Z | zq ze E4e' | ze E4e' ze E4e' |
+v: mf | zq E4e' A4e' | B4g C5q'> B4e' A4e' | G#4e' ze E4e' B4e' | D5q'>* C5e' A4e' | F#4e' ze A4e' D5e' | E5g F5q'> E5e' C5e' | D#5e' ze B4e' F#5e' | E5e' ( D5s B4s ) G#4e' ze | ff E6s'> zs ze zq | p zq E4s' F4s' E4e' | Z | zq ze G4e' | Z | zq ze D4e' | zq D4s' Eb4s' D4e' | Z | zq ze F4e' | mp E4e' ze E4e' G#4e' |
+v: mp | A4e' ze A4e' C#5e' | D5g E5q'> D5e' B4e' | C#5e' ze A4e' F#5e' | F#5g A5q'> F#5e' D5e' | C#5e' D5e' B4e' F#4e' | G#4e' ze zq | zq B4e' E5e' | ff ( D6s C6s B5s Bb5s A5e' ) ze | Z | p zq E4e' A4e' | B4g C5q'>* B4e' A4e' | C#5e' ze zq | zq E4e' B4e' | C#5g E5q'> C#5e' A4e' | Z | A4e' ze zq |
+f: p | Z2 | ( E5q. C5e | B4h ) | ze ( E5q C5e | A4h ) | ze ( A5q F#5e | E5h ) | f ( F5s Gb5s F5s Gb5s ) Bb5e' Db6e' | ( C6s Bb5s A5s Bb5s ) F5e' Db5e' | ( Gb5s Ab5s Bb5s Db6s ) C6e' ze | ( A5s Bb5s A5s G5s ) F5e' Eb5e' | dim ( Db5s Eb5s F5s Gb5s F5q ) |
+f: p | E5h_ | E5h_ | E5q. ( F5s E5s | E5h ) | ( D5h_ | D5q* C5q ) | ( B4h_ | B4q. C5s B4s ) | ff ( D6s Eb6s D6s Eb6s D6e' ) ze | Z | mp zq ( C5q | G5h | F5q D5q | Bb5h | G5q D5q ) | ( F5q. G5e | Bb5q G5q | dim E5h ) |
+f: p | ze ( E5q C#5e | B4h ) | ze ( A5q F#5e | D5h ) | ze ( F#5q D5e | E5h_ | E5q D5q ) | Z | Z | ze ( E5q C#5e | B4q. F5e | E5h ) | ze ( D5q B4e | A4h ) | pp ze ( D6s C6s B5s Bb5s A5e' ) | Z |
+p: p | [A3 C4]e' ze zq | ze [C4 E4]e' zq | ze [B3 D4]e' zq | ze [B3 E4]e' zq | ze [A3 C4]e' zq | ze [A3 D4]e' zq | ze [A3 D#4]e' zq | [G#3 D4]e' ze zq | mf [Db4 F4 Bb4]e'> ze [Db4 F4]e' ze | ze [Db4 F4]e' zq | ze [Db4 F4]e' zq | ze [C4 Eb4]e' zq | p [Bb3 Db4]e' ze zq |
+p: p | [G#3 D4]e' ze zq | ze [C4 E4]e' zq | ze [B3 D4]e' zq | ze [C4 E4]e' zq | ze [A3 C4]e' zq | ze [A3 C4]e' zq | ze [A3 D#4]e' zq | [G#3 D4]e' ze zq | f [G#4 C#5 D5]s'> zs ze zq | Z | pp ( A3e C4e F4q ) | ( G3e C4e E4q ) | ( A3e D4e F4q ) | ( F3e Bb3e D4q ) | ( G3e Bb3e F4q ) | ( F3e A3e D4q ) | [Bb3 D4]h | [G#3 D4]q zq |
+p: p | ze [C#4 E4]e' zq | ze [B3 D4]e' zq | ze [A3 C#4]e' zq | ze [A3 D4]e' zq | ze [A3 D4]e' zq | [G#3 D4]e' ze zq | cresc [G#3 D4]e' ze [G#3 E4]e' ze | f [Bb3 E4 G4]s'> zs ze zq | Z | p ze [C#4 E4]e' zq | ze [B3 F4]e' zq | ze [C#4 E4]e' zq | ze [G#3 D4]e' zq | [A3 C#4]e' ze zq | pp [D4 F4 A4]h | [C#4 E4 A4]e' ze zq |
+p2: p | A2q' zq | A2q' zq | E2q' zq | G#2q' E2q' | A2q' zq | D2q' A2q' | B1q' zq | E2q' zq | mf [Bb1 Bb2]q'> F2q' | Bb1q' zq | Gb1q' Db2q' | F1q' A1q' | p Bb1q' zq |
+p2: p | E2q' zq | A2q' E2q' | G#2q' zq | G2q' zq | F#2q' zq | F2q' C2q' | B1q' zq | E2q' zq | f [E1 E2]s'> zs ze zq | Z | pp F2h | E2h | D2h | Bb1h | G1h | A1h | Bb1h | E2q zq |
+p2: p | A2q' E2q' | G#2q' zq | F#2q' C#2q' | D2q' zq | B1q' F#2q' | E2q' zq | cresc E2q' E2q' | f [E1 E2]s'> zs ze zq | Z | p A1q' E2q' | A1q' zq | A1q' E2q' | E2q' zq | A1q' zq | pp Bb1h | A1e' ze zq |

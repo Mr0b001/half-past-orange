@@ -1,0 +1,21 @@
+# idea: heart, heart: these two beats belong to the bass, and the tune may only be painted in the three after them; the one sneeze is the one stroke that falls on the heart
+# plan: 0 two beats of pulse, the flute paints in the pause; 18 the piano takes the brush, darker, the hand gets surer; 27 F major, the flute again, from farther away; 36 the nose itches; 39.3 a very small sneeze, on the beat; the heart alone, twice; 45 the drop, the tune again with a minor sixth; 54 heart, heart
+# tune: it always begins on the third of five beats: a long dotted stroke, two steps on, and a short landing on the next heartbeat
+key D major
+meter 5/4
+tempo 102
+start 0.5
+hit 39.3 = 14.1
+ped half
+chords: | D | Bm | G | C | A7 | D | F#m | Bm | E7/G# | F | Bbmaj7 | G#dim7 | A7 | Eb | D | D | Gm | A7 | D |
+f: mf | zh ( F#5q. G5e A5q | D5q' ) zq ( B5q. A5e F#5q | G5q' ) zq ( B5q. C#6e D6q | E5q' ) zq ( C6q. B5e G5q | F#5q E5q G5q. A5e C#6q | D6h ) zh. |
+f: mp | Z2 | zh. zq ( G#4e B4e | C5q' ) zq p ( A5q. G5e F5q | D5q' ) zq ( D5q. E5e F5q | B4q' ) zq ( F5q. E5e D5q | mp E5e' F5e' ) zq E5e' F5e' zq ( E5e F5e | G5e'> ) Eb5e' zh zh |
+f: p | Z | zh ( F#5q. G5e A5q | D5q' ) zq ( Bb5q. A5e G5q | F#5q E5q ) G5q. ( F#5e E5q | D5q' ) zh. zq |
+p: p | Z | ze [D4 F#4]e' [D4 F#4]q' zh. | Z | ze [E4 G4]e' [E4 G4]q' zh. | Z | zh mp ( D5q. C#5e A4q |
+p: mp | C#5q' ) zq ( C#5q. B4e A4q | F#4q' ) zq ( D5q. C#5e B4q | E4q' ) zq ( B4q. D5e G#5q | A4q' ) zh. zq | zq p [F4 A4]q' zh. | Z | ze [C#4 G4]e' [C#4 G4]q' zh. | mp [G4 Bb4]e' ze zh zh |
+p: p | Z | zh. zq pp ( A5e D6e ) | Z | ze [C#4 G4]e' [C#4 G4]q' zh. | zh ~[F#4 A4 D5]h zq |
+p2: p | zh ( D3e A3e F#4q A3q ) | zh ( B2e F#3e D4q F#3q ) | zh ( G2e D3e B3q D3q ) | zh ( C3e G3e E4q G3q ) | zh ( A2e E3e C#4q G3q ) | zh ( D3e A3e F#4q D3q ) |
+p2: p | zh ( F#2e C#3e A3q C#3q ) | zh ( B2q F#3q D3q ) | zh ( E2e B2e G#3q D3q ) | zh ( F2e C3e A3q C3q ) | zh ( Bb2q F3q D3q ) | zh ( B2e F3e G#3q F3q ) | zh A2q' zh | Eb3e' ze zh zh |
+p2: p | Z | zh ( D3e A3e F#4q A3q ) | zh ( G2e D3e Bb3q D3q ) | zh ( A2e E3e C#4q E3q ) | zh D2h zq |
+b: mp | D2q' D2q zh. | B1q' B1q zh. | G2q' G2q zh. | C2q' C2q zh. | A1q' A1q zh. | D2q' D2q zh. | F#2q' F#2q zh. | B1q' B1q zh. | E2q' E2q zh. | F2q' F2q zh. | Bb1q' Bb1q zh. | G#1q' G#1q zh. | A1q' A1q zh A1q' | Eb2q' zh. zq | D2q' D2q zh. | D2q' D2q zh. | G2q' G2q zh. | A1q' A1q zh. | p D2q' D2q zh. |
+# heard: a pulse, and between the beats somebody holds his breath and draws a line; one sneeze, the pulse alone, and the hand is steady again

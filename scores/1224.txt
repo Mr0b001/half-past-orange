@@ -1,0 +1,24 @@
+# idea: a tango cannot be danced dry: three times it begins and he runs from it; the fourth time the water leads
+# plan: 0 a question, flute alone; 3 tango steps begin, 8 he runs; again, 13 he runs; 19 a third time; 21.4 caught: chord, drips; 27.9 the tango itself, C minor to C by the back door; 38 the only spectator lands; 46 a spin; 54 the first bar, slower, alone
+# tune: a chromatic lean into G, a proud drop of a sixth, a snap
+key C minor
+meter 4/4
+tempo 111
+start 0.4
+hit 21.4 = 11.1
+hit 27.9 = 14.1
+rit 1
+chords: | N | Cm | Cm | G7 | N | Cm | Ab7 | G7 | Cm Ab7 | G7 | Db | N | G7 | Cm | Cm/Bb | Ab | G7 | Cm C7 | Fm | Fm7 Bb7 | C | C | Fm7 Bb7 | C A7 | Dm7 G7 | C |
+f: mf | ( F#5e G5e ) Bb4q ( D5s Eb5s ) D5e' zq | Z2 | zh zq ( G5s Ab5s G5s F5s ) | ( D5e B4e ) G4q' zh | Z | zh ( F#5e G5e ) Eb5q' | ( F5s D5s B4s D5s ) F5q' zh | zq ( F#5e G5e ) ( Ab5q F#5q ) | ( G5s F5s D5s B4s D5s F5s B5s D6s ) F6q' zq |
+f: p | Z | zh zq ( Ab5e G5e | F5h D5q B4q ) |
+f: f | ( F#5e G5e ) Bb4q ( D5s Eb5s ) D5e' C5q' | zq ( C5e D5e Eb5q. D5e ) | ( B4e C5e ) Ab5q> ( G5e F5e ) Eb5q' | ( D5q. F5e B4q ) zq | ( F#5e G5e ) Bb4q ( C5s Db5s ) C5e' Bb4q' | ( Ab4q C5q F5q. Ab5e ) | ( G5e F5e ) Eb5q ( D5e Eb5e ) F5q' | mf ( E5q. D5e C5h ) |
+f: f | ( F#5e G5e ) E5q ( D5s E5s ) D5e' C5q' | ( Eb5e F5e ) Ab5q ( G5e F5e ) D5q' | ( E5s G5s C6s G5s ) E6q ( C#6e Bb5e ) G5q' | ( A5q. F5e ) ( F5e D5e ) B4q' | p ( F#5e G5e ) E5q ( D5s E5s ) C5q ze |
+p: p | Z | mp zq [G3 C4 Eb4]q' [G3 C4 Eb4]q' [G3 C4 Eb4]q' | zq [G3 C4 Eb4]q' [G3 C4 Eb4]q' zq | zq [G3 B3 F4]q' zh | Z4 | mp zq [G3 C4 Eb4]q' zq [Gb3 C4 Eb4]q' | Z |
+p: f | ~[Db3 Ab3 F4 Ab4 Db5]w | pp zq Ab5e' zq F5e' zq | p ze D5e' zq [B3 F4]h |
+p: mf | zq [G3 C4 Eb4]q' [G3 C4 Eb4]q' [G3 C4 Eb4]q' | zq [G3 C4 Eb4]q' [G3 C4 Eb4]q' zq | zq [Ab3 C4 Eb4]q' [Ab3 C4 Eb4]q' [Ab3 C4 Eb4]q' | zq [G3 B3 F4]q' zq ( G4s Ab4s G4s F4s ) | zq [G3 C4 Eb4]q' [Bb3 C4 E4]q' [Bb3 C4 E4]q' | zq [Ab3 C4 F4]q' [Ab3 C4 F4]q' zq | zq [Ab3 C4 Eb4]q' [Ab3 D4 F4]q' [Ab3 D4 F4]q' | zq [G3 C4 E4]q' ( G4e C5e E5e G5e ) |
+p: mf | zq [G3 C4 E4]q' [G3 C4 E4]q' [G3 C4 E4]q' | zq [Ab3 C4 Eb4]q' zq [Ab3 D4 F4]q' | zq [G3 C4 E4]q' zq [G3 C#4 E4]q' | zq [A3 C4 F4]q' [G3 B3 F4]h | Z |
+b: mf | Z | C2q> zq G2q' ( B1s C2s ) ze | C2q> zq Eb2q' zq | G1q> zq zh | Z | C2q> zq G2q' ( B1s C2s ) ze | Ab1q> zq zh | G1q' G1e' G1e' zh | C2q> zq Ab1q> zq | G1q' zq zh | f Db2q> zq zh | Z | p zh G1q' ( Ab1s B1s ) ze |
+b: mf | C2q> zq G2q' ( B1s C2s ) ze | Bb1q> zq G2q' zq | Ab1q> zq Eb2q' ( F#1s G1s ) ze | G1q> zq D2q' zq | C2q> zq E2q' ( E2s F2s ) ze | F2q> zq C2q' zq | F2q> zq Bb1q' ( B1s C2s ) ze | C2q> zq zh |
+b: mf | C2q> zq G2q' zq | F2q> zq Bb1q' ( B1s C2s ) ze | C2q> zq A1q' ( C#2s D2s ) ze | D2q> zq G1q' zq | Z |
+# the sprinkler: comes round every six seconds
+v: p | Z3 | zh ze A5e' F5e' D5e' | A4e' zq. zh | Z | zh zq ze Ab5e' | F5e' D5e' zq zh | Z | zq A5e' ze F5e' D5e' B4e' ze | mf [F5 Ab5]e' zq. p zq C#5e' ze | zq. Ab4e' zh | Z4 | zh zq. A5e' | Z6 | pp zq. A5e' zh | Z2 |

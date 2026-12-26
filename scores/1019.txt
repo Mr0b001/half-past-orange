@@ -1,0 +1,24 @@
+# idea: against the wind every phrase is pushed up and slides back; then he turns round, and the very same tune costs half the time and no strength at all
+# plan: 0 G minor, bassoon pushes the pedals; 8.6 an overtaker whistles by, flute, quick; 21 B flat, the wind is strongest, the tune loses its end; 34 one foot on the ground, piano: B flat slips to B natural; 39.3 round he goes, G major, twice as fast, flute, then bassoon; 49.5 somebody comes towards him, still pushing the old tune in minor; 54.6 the tail of a smile
+# tune: a kick, a long push, two steps up to a high note, and a slide back down
+key G minor
+meter 4/4
+tempo 94
+start 0.5
+hit 34.0 = 14.1
+hit 39.3 = 16.1
+ped half
+chords: | Gm | Gm/F | Eb | D7 | Gm | Eb/G | Am7b5 | D7 | Bb | F/A | Cm | Ab | D7 | Gm/D | G/D D7 | G Em | C D7 | G C | Am7 D7 | Gm | D7 | G |
+r: mf | D3q' ( G3q. A3e Bb3q | D4h Bb3q. ) G3e' | ( C4q. Bb3e G3q ) Eb3q' | ( A3q. G3e F#3q' ) zq | D3q' ( G3q. A3e Bb3q | Eb4h D4q. ) Bb3e' | ( C4q. Bb3e A3q ) G3q' | ( F#3q. E3e D3q' ) zq |
+r: mp | zq ( F3q. G3e Bb3q | C4q. A3e F3q' ) zq | zq ( Eb3q. F3e G3q | C4q. Bb3e Ab3q' ) zq | dim ( F#3q A3q C4q ) zq | Z2 |
+r: mp | G3e' zq B3e' E3e' zq G3e' | C3e' ze E3e' G3e' D3q' zq | f D3e' ( G3e. A3s B3e E4q D4e. B3s ) | ( C4e. B3s A3e ) G3e' ( F#3e. E3s D3q' ) | Z | mp ( A3e. G3s F#3e ) E3e' D3q' zq | zq. p G2q' zq. |
+f: mp | Z3 | zh zq ( D5e F#5e | Bb5e. A5s G5e ) D5e' zh | zq p ( G5e. F5s Eb5e ) Bb4e' zq | Z2 |
+f: mp | ( F5e Bb5e. C6s D6e' ) zq ( D6e. C6s | A5q. F5e C5q' ) zq | zh zq p ( G5e Eb5e | C5q' ) zh ( Eb5e C5e | A4q' ) zh. | Z2 |
+f: f | D5e' ( G5e. A5s B5e D6q B5e. G5s ) | ( C6e. B5s G5e ) E5e' ( A5e. G5s F#5q' ) | mp zq ( G5q. F#5e G5e E5e ) | cresc ( E5q. C5e D5e F#5e A5e C6e ) | mf Bb5q' zh. | zq. p D5e' ( F#5e. A5s C6e' ) ze | D5e' ( G5e. A5s B5q. ) zq |
+p: p | ze [G4 Bb4]e' zq ze [G4 Bb4]e' zq | zq [F4 Bb4]q' ze [F4 Bb4]e' zq | ze [G4 Bb4]e' zq [G4 Bb4]q' zq | zq [F#4 C5]q' zh | ze [G4 Bb4]e' zq. [G4 Bb4]e' zq | ze [G4 Bb4]e' ze [G4 Bb4]e' zh | zq [Eb4 G4]q' ze [Eb4 G4]e' zq | [C4 F#4]q' zq ( A4e C5e D5q' ) |
+p: p | zq [D4 F4]q' ze [D4 F4]e' zq | zq [C4 F4]q' zq ( A4e C5e | Eb5q' ) zq ze [Eb4 G4]e' zq | zq [Eb4 Ab4]q' zh | [C4 F#4]q' zh. | mp zq ( G4q. A4e Bb4q | B4h C5e A4e F#4e D4e ) |
+p: mp | ze [G4 B4]e' zq ze [G4 B4]e' ze B4e' | ze [E4 G4]e' zq [F#4 C5]e' ze zq | ze [G4 B4]e' zq ze [G4 C5]e' ze [G4 C5]e' | zq [E4 G4]e' ze ze [F#4 C5]e' zq | mp D3q' ( G3q. A3e Bb3q ) | p zq [F#4 C5]e' ze [F#4 C5]q' zq | [D4 G4]q' zh. |
+p2: mp | G2q D3q Bb2q D3q | F2q D3q Bb2q zq | Eb2q Bb2q G2q Bb2q | D2q A2q C3q zq | G2q D3q Bb2q D3q | G2q Eb3q Bb2q zq | A2q Eb3q C3q Eb3q | D2q A2q D3q zq |
+p2: mp | Bb1q F2q D3q zq | A1q F2q C3q zq | C2q G2q Eb3q zq | Ab1q Eb2q C3q zq | dim D2h. zq | p D2h. zq | D2h D2q zq |
+p2: mp | G2e D3e G3e' ze E2e B2e E3e' ze | C2e G2e E3e' ze D2e A2e D3q' | G2e' ze B2e' D3e' C2e G2e E3e' ze | A2e' ze C3e' ze D2e A2e C3e' ze | p G1q G2q D2q G2q | D2q' zq A2q' zq | G2q' zh. |
+# heard: a cyclist labours into the wind, stops, turns round and sails home on the same tune, past somebody who still labours

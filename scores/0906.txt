@@ -1,0 +1,24 @@
+# idea: a mazurka stamps on the ground, on beat two; when the tree hangs on the crane there is no ground, so every chord hangs too and swings in long twos; the first real E major is the roof
+# plan: 0 the flute asks, no chords; 6 the dance over a drone; 17 lifted: nothing resolves, the swing of the load goes across the bars; 29 above the city, G major, the father bird after his address; 43.5 landed: everybody stamps on two; 52 he looks around: a question on B
+# tune: a dotted upbeat on the beat, a stamp on two, a skip on; second bar long and proud
+key E major
+meter 3/4
+tempo 135
+start 0.5
+hit 43.5 = 33.1
+ped beat
+chords: | N | N | N | N | E | E | B7 | E | C#m | G#m | A | B7 | E | A | Asus2 | Asus2 | B7sus4 | B7sus4 | C#m7 | C#m7 | F#7sus4 | F#7sus4 | Gmaj7 | Gmaj7 | Cmaj7 | Cmaj7 | Am7 | Am7 | C7 | C7 | B7sus4 | B7 | E | C#m | A | B7 | E | Am6 | E/B | B7 | B7sus4 | B7sus4 |
+f: mf | ( B4e. C#5s ) E5q> G#5q' | ( F#5e. E5s ) C#5h> | ( B4e. C#5s ) E5q> B5q' | ( A5e. G#5s ) F#5h> | ( B4e. C#5s ) E5q> G#5q' | ( F#5e. E5s ) C#5h> | ( B4e. C#5s ) F#5q> A5q' | ( G#5e. F#5s ) E5q'> zq |
+f: p | Z | zh ( D#5e E5e | C#5h E5q | D#5h ) zq | mf ( B4e. C#5s ) E5q> G#5q' | ( F#5e. E5s ) C#5h> |
+f: mp | ( B4q E5h_ | E5q B4q ) zq | ( C#5q F#5h_ | F#5q E5q ) zq | ( E5q B5h_ | B5q G#5q ) zq | ( F#5q C#6h_ | C#6q B5q ) zq |
+f: mf | zq ( D5e E5e ) F#5e' D5e' | ( B5q. A5e F#5q ) | zq ( E5e F#5e ) G5e' E5e' | ( D6q. B5e G5q ) | ( E5q C5q ) A5q' | ( G5e. E5s ) C5q' zq | cresc zq ( E5e G5e ) Bb5e' G5e' | ( E5q G5q ) C6q' | ( B5q A5h_ | A5q ) zq zq |
+f: f | ( B4e. C#5s ) E5q> G#5q' | ( F#5e. E5s ) C#5h> | ( B4e. C#5s ) E5q> C#6q' | ( B5e. A5s ) F#5h> | ( B5e. A5s ) G#5q> E5q' | ( F#5e. E5s ) C5h> | mf ( B4e. C#5s ) E5q> G#5q' | ( F#5e. E5s ) D#5q'> zq | p ( B4e. C#5s ) E5q> A5q' | B5h zq |
+p: p | Z4 | [E4 G#4]q' [E4 G#4]q'> zq | zq [E4 A4]q'> zq | [D#4 A4]q' [D#4 A4]q'> zq | zq [E4 B4]q'> zq |
+p: mf | ( E5e. D#5s ) G#5q> C#5q' | ( D#5e. E5s ) B4h> | ( C#5e. D#5s ) E5q> A5q' | ( F#5e. E5s ) D#5q' zq | p [E4 G#4]q' [E4 G#4]q'> zq | zq [E4 A4]q'> zq |
+p: p | ( E4q A4q B4q | E5h. ) | ( E4q A4q B4q | F#5h. ) | ( E4q G#4q B4q | G#5h. ) | ( E4q F#4q B4q | A#4q C#5h ) |
+p: p | [D4 F#4 B4]q' zq [D4 F#4]q' | zq [D4 F#4 B4]q' zq | [E4 G4 B4]q' zq [E4 G4]q' | zq [E4 G4 B4]q' zq | [C4 E4 G4]q' zq [C4 E4]q' | zq [C4 E4 G4]q' [C4 E4]q' | [C4 E4 Bb4]q' [C4 E4 Bb4]q' zq | zq [E4 Bb4]q' [E4 Bb4]q' | [E4 F#4 A4]h zq | mf zh ( B4e D#5e ) |
+p: mf | [G#4 B4]q' [G#4 B4 E5]q'> zq | zq [E4 G#4 C#5]q'> [E4 G#4]q' | [E4 A4]q' [E4 A4 C#5]q'> zq | zq [D#4 A4 B4]q'> zq | [E4 G#4]q' [E4 G#4 B4]q'> zq | zq [E4 F#4 C5]h> | [E4 G#4]q' [E4 G#4 B4]q'> zq | zq [D#4 A4]q'> zq | p ~[E4 F#4 A4]h. | Z |
+p2: p | Z4 | [E2 B2]h. | [E2 B2]h. | [E2 B2]h. | [E2 B2]h zq | [C#3 G#3]q' zq zq | [G#2 D#3]q' zq zq | [A2 E3]q' zq [A2 E3]q' | [B2 F#3]q' zq B2q' | [E2 B2]h. | [E2 B2]h zq |
+p2: pp | Z | A2h B2q_ | B2h. | zq B2h | C#3h. | zq G#2h | F#2h. | zq C#3h |
+p2: p | G2q' zq D3q' | zq G2q' zq | C3q' zq G2q' | zq C3q' zq | A2q' zq E3q' | A2q' zq G2q' | C3q' zq G2q' | C3q' G2q' C2q' | B1h. | B2q' F#2q' B1q' |
+p2: mf | [E2 B2]q' zq B2q' | [C#2 C#3]q' zq G#2q' | [A1 A2]q' zq E2q' | [B1 B2]q' zq F#2q' | [E2 B2]q' zq G#2q' | [A1 A2]q' zq C3q' | B2q' zq E2q' | B1q' F#2q' B1q' | p B1h. | Z |

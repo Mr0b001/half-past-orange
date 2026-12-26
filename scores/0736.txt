@@ -1,0 +1,26 @@
+# idea: the shy march of the owner has a hole in every second bar, and the parrot says hello into every hole; the day Hanna answers, the hole is filled and the march turns out to be a love song
+# plan: 0 pedals, two bars; 3.2 bassoon, incognito, C sharp minor; hello (flute) in the holes; 14 people answer: the piano has the march in A, the bassoon mutters excuses; 27.4 two streets on, F major, hiding on tiptoe, hellos from everywhere; 42.4 Hanna: A major, flute and bassoon in one long duet; 52 the march again, two bars; the last word is hello
+# tune: march in six: long-short, long-short, then a lean and a hole; the hello is a short note and a fourth up
+key C# minor
+meter 6/8
+tempo 132
+start 0.5
+hit 27.4 = 21.1
+hit 42.4 = 32.1
+chords: | C#m | C#m | C#m | C#m | A | F#m | D | D#m7b5 | G#7 | C#m | A | A | D | Bm | F#m | B7 | E7 | A | G#7 | C7 | F | F | Bb | Gm7 | C7 | F | Db | Db | Gm7b5 | C7 | E7 | A | F#m7 | Bm7 | E7 | C#7/F | F#m | D E7 | C#m | G#7 | C#m |
+r: mf | Z2 | C#3q' G#3e' C#4q' D#4e' | ( E4q D#4e ) zq. | C#4q' B3e' A3q' G#3e' | ( F#3q G#3e ) zq. | A3q' B3e' D4q' F#4e' | ( D#4q C#4e ) zq. | ( C4q. D#4q G#3e ) | C#3q' ze zq. |
+r: mp | Z | zq. ( E3q C#3e ) | Z | zq. ( D3q B2e ) | Z | zq. ( D#3q B2e ) | ( G#2q B2e E3q G#3e ) | A3q' ze zq. | ( G#3q F#3e D#3q C3e ) | ( C3q. Bb2q. ) |
+r: p | F2q' C3e' F3q' G3e' | ( A3q G3e ) zq. | D3q' C3e' Bb2q' D3e' | ( G3q F3e ) zq. | E3q' F3e' G3q' Bb3e' | ( A3q G3e ) zq. | Ab3q' Bb3e' Db4q' Eb4e' | ( F4q Eb4e ) zq. | ( Db4q Bb3e G3q Db3e ) | C3q' ze zq. | cresc ( E3q F#3e G#3q B3e ) |
+r: mf | ( C#4q. E4q C#4e ) | ( A3q B3e C#4q. ) | ( D4q. F#4q D4e ) | ( B3q C#4e D4q. ) | ( C#4q B3e G#3q C#4e ) | ( A3q. C#4q. ) | ( D4q B3e G#3q. ) | C#3q' G#3e' C#4q' D#4e' | ( D#4q C4e ) zq. | C#3q' ze zq. |
+f: mf | Z | zq. ze G#5e' ze | Z | zq. G#5e' C#6q'> | Z | zq. F#5e' A5q'> | Z | zq. F#5e' B5q'> | Z | zq. G#5e' C#6q'> |
+f: f | Z | zq. E5e' A5q'> | Z | zq. F#5e' B5q' | Z | zq. F#5e' B5q'> | zq. ( D5q E5e ) | ( C#5q ) ze E5e' A5q' | Z | zq. G5e' C6q' |
+f: mp | Z | zq. C5e' F5q'> | zq. zq D5e' | F5q' ze D5e' G5q'> | Z | C5e' F5q'> ze C5e' F5e' | Z | zq. Ab5e' Db6q' | zq. ( Bb5q G5e ) | ( E5q G5e Bb5q. ) | cresc ( G#5q. D5q E5e ) |
+f: f | ( A5q. C#6q B5e ) | ( A5q G#5e E5q. ) | ( F#5q. A5q F#5e ) | ( G#5q F#5e D5q. ) | ( F5q G#5e B5q G#5e ) | ( A5q. E5q. ) | ( F#5q D5e B4q D5e ) | mp C#5q' ze zq. | mf zq. D#5e' G#5q'> | zq. G#5e' C#6q'> |
+p: p | zq [C#4 E4]e' zq E4e' | zq [C#4 E4]e' zq. | zq E4e' zq G#4e' | zq. zq G#4e' | zq E4e' zq [C#4 E4]e' | zq. zq [C#4 F#4]e' | zq [F#4 A4]e' zq A4e' | zq. zq [F#4 A4]e' | [F#4 B4]q. zq. | zq [E4 G#4]e' zq. |
+p: mp | A4q' E4e' A4q' B4e' | ( C#5q B4e ) zq. | A4q' G#4e' F#4q' A4e' | ( B4q A4e ) zq. | A4q' B4e' C#5q' E5e' | ( D#5q C#5e ) zq. | p [G#4 B4]q. zq. | zq [E4 A4]e' zq. | [F#4 B#4]q. zq. | [E4 Bb4]q. zq. |
+p: pp | zq [F4 A4]e' zq. | zq. zq A4e' | zq [D4 F4]e' zq. | zq. zq Bb4e' | zq [E4 Bb4]e' zq. | zq. zq A4e' | ( F4e Ab4e Db5e F5q. ) | ( Db5e Ab4e F4e Db4q. ) | [G4 Bb4]q. zq. | zq [E4 G4]e' zq [E4 Bb4]e' | [D4 G#4]q. zq. |
+p: p | ze E4e A4e C#5q. | ze E4e A4e C#5q. | ze F#4e A4e D5q. | zq G#4e B4q. | zq [G#4 B4]e zq [F4 B4]e | ze F#4e A4e C#5q. | [F#4 A4]q. [E4 G#4]q. | zq E4e' zq [E4 G#4]e' | zq. zq [F#4 B#4]e' | zq [E4 G#4]e' zq. |
+p2: p | C#2q' ze G#2q' ze | C#2q' ze G#2q' ze | C#2q' ze G#2q' ze | C#2q' ze zq. | A2q' ze E2q' ze | F#2q' ze zq B2e' | D2q' ze A2q' ze | F#2q' ze zq. | G#2q. D#2q. | C#2q' ze G#2q' A#2e' |
+p2: p | A2q' ze E2q' ze | A2q' ze zq C#3e' | D3q' ze A2q' ze | B2q' ze zq. | F#2q' G#2e' A2q' C#3e' | B2q' ze zq. | E2q. zq. | A2q' ze zq. | G#2q. zq. | C2q. zq. |
+p2: pp | Z | F2q' ze C3q' ze | Z | G2q' ze D2q' ze | Z | F2q' ze C3q' ze | Db2q. Ab2q. | Db2q. Ab2q. | G2q. Db2q. | C2q' ze zq. | E2q. B2q. |
+p2: p | A2q. E3q. | F#2q. C#3q. | B2q. F#3q. | E2q. B2q. | F2q. C#3q. | F#2q. C#3q. | D2q. E2q. | C#2q' ze G#2q' ze | G#2q' ze zq. | zq C#2e' zq. |

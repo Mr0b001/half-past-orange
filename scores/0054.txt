@@ -1,0 +1,27 @@
+# idea: a watch has two legs and a heart has three; he cures the watch until it walks, holds it to his ear, and there they limp along together for four bars, the best dance of the night
+# plan: 0 bench: slow stride of the doctor, F sharp minor, the patient (bells) gets out two notes and dies; 20.3 it walks: A major, piano in even eighths, bells and piano share the tune; 31 at the ear: the heart, plucked bass, three against its two, F major; 42.6 watch laid down, he feels his own pulse: one beat missing; 52.5 there it is
+# tune: two ticks a fourth apart, two ticks, and then the little wheel that falls down the stairs
+key F# minor
+transpose -1
+meter 4/4
+tempo 120
+start 0.5
+hit 20.3 = 11.1
+hit 42.4 = 22.1
+chords: | F#m | C#7/E# | F#m/E | D#m7b5 | Bm | F#m/A | G#m7b5 | C#7 | C#7 | N | A | A/C# | D | A | Bm7 | E7 | F | C7/E | Dm | Bbm6 | E7 | F#m | C#7/E# | Bm6 | C#7 | N | F# | F# |
+p: mf | zq ( C#4e D4e C#4q. A4e | G#4q. F#4e E#4q ) zq | zq ( A4e B4e A4q. C#5e | B4e A4e F#4e A4e D#4q' ) zq | zq ( D5e C#5e B4q. F#4e | A4q. G#4e F#4q' ) zq | zq ( B4e C#5e D5e B4e G#4e E4e | F4q. G#4e C#4q' ) zq | p ze [E#4 B4]e' zh [E#4 B4]e' ze | Z |
+p: mf | A4e' E4e' A4e' E4e' ( C#5e B4e A4e G#4e ) | A4e' E4e' ze E4e' ( C#5e E5e A4q' ) | B4e' F#4e' B4e' F#4e' ( D5e C#5e B4e A4e ) | C#5q' ( E5e C#5e A4q' ) zq | D5e' B4e' D5e' B4e' ( F#5e E5e D5e C#5e ) | ( B4e D5e G#4e B4e ) E4q' zq |
+p: p | ( A4h. C5e A4e | G4q. Bb4e E4q' ) zq | ( F4h. A4e D5e | Db5q. Bb4e G4q ) zq | ze ( G#4e B4e D5e G#5q' ) zq |
+p: mp | zq ( C#4e D4e C#4q. A4e | G#4q. F#4e E#4q ) zq | zq ( D4e E4e D4q. B4e | G#4h. ) zq | Z | p ( C#5e A#4e F#4e E4e D#4e C#4e A#3q' ) | zq [A#3 C#4 F#4]q'> zh |
+p2: p | F#2q' [A3 C#4]q' C#2q' [A3 C#4]q' | E#2q' [G#3 B3]q' C#2q' zq | E2q' [A3 C#4]q' C#2q' [A3 C#4]q' | D#2q' [F#3 A3]q' zq A2q' | B1q' [F#3 B3]q' F#2q' [F#3 B3]q' | A1q' [F#3 C#4]q' zq C#2q' | G#1q' [F#3 B3]q' D2q' [F#3 B3]q' | C#2q' zq G#2q' zq | C#2q' zh. | Z |
+p2: p | [C#3 E3]q' zq [E3 A3]q' zq | ( C#3h E3h ) | [D3 F#3]q' zq [F#3 A3]q' zq | ( E3q G3q C#3q' ) zq | [D3 F#3]q' zq [F#3 B3]q' zq | [E3 G#3]q' [D3 G#3]q' [E3 B3]q' zq |
+p2: pp | F3e C4e F3e C4e zq F3e C4e | E3e C4e E3e C4e Bb3q' zq | D3e A3e D3e A3e zq D3e A3e | Db3e Bb3e Db3e Bb3e G3q' zq | [D3 G#3]q' zh. |
+p2: p | F#2q' [A3 C#4]q' zq [A3 C#4]q' | E#2q' [G#3 B3]q' zh | B1q' [F#3 G#3]q' zq [F#3 G#3]q' | C#2q' zh. | Z | F#2q' zh C#3q' | F#2q'> zh. |
+g: p | Z | zh. C#6e' F#6e' | Z | zh. C#6e' F#6e' | Z | zh zq C#6e' F#6e' | Z | zh. C#6e' F#6e' | C#6e' ze zh. | zh mp C#6e' E6e' C#6e' E6e' |
+g: mp | A6e' E6e' zh. | zh. zq | B6e' F#6e' zq zh | Z | zq B5e' F#6e' zh | zh zq E6e' G#6e' |
+g: p | F6e' C6e' zh. | Z | zq D6e' A5e' zh | Z | Z |
+g: p | Z4 | Z | zh zq C#6e' F#6e' | Z |
+b: mp | Z4 | B1q' zq F#2q' zq | A1q' zh zq | G#1q' zq D2q' zq | C#2q' zq ( G#2e F#2e E#2e C#2e ) | Z | Z |
+b: mp | A1q' zq E2q' zq | A1q' zq C#2e' ze E2q' | D2q' zq A2q' zq | A1q' E2q' A2q' zq | B1q' zq F#2q' zq | E2q' B2q' E2q' zq |
+b: mf | F1q. C2q. F2q' | E2q. C2q. zq | D2q. A1q. D2q' | Db2q. Bb1q. zq | E2q' zh. |
+b: mf | Z | Z | Z | zh zq C#2e' C#2e' | zh. C#2e' C#2e' | F#2q. F#2e zh | F#1q'> zh. |

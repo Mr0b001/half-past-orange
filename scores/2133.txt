@@ -1,0 +1,18 @@
+# idea: the feet march, the heart beats somewhere else; the braver the feet, the higher the key, and the duck sits exactly there
+# plan: 0 two chords like a door; 3 tiptoe march over a heartbeat; 21 the toy train steals the tiptoe tune and stamps through it in heavy shoes; 30 frozen; 32 the march a semitone higher, too brave; 44 the duck; 46 a sleepy complaint in the crib, sinking; 52.5 three steps; a low F, and the duck again, very small
+# tune: a dotted step up to the fifth, a quick look over the shoulder, stop
+key F minor
+meter 4/4
+tempo 108
+start 0.6
+hit 44.0 = 20.3
+solo
+ped beat
+chords: | Fm C7 | Fm | Fm | Bbm | C7 | Fm | Bbm | Ab | C7 | Fm | Fm | Gb | C7 | Fm | F#m | Bm | F#m/A | Bm | C#7 | N | C7 | C7 | Fm | Fm | Fm |
+p: mp | [Ab4 C5 F5]q' zq [G4 C5 E5]q' zq | p F4e' zs Ab4s C5e' ze ( B4s C5s ) Db5e' C5q' | ze Ab4e' ( G4e Ab4e ) F4q' zq | Bb4e' zs C5s Db5e' ze ( C5s Db5s ) F5e' Db5q' | ze C5e' ( Bb4e Ab4e ) G4q' zq |
+p: p | F4e' zs Ab4s C5e' ze ( E5s F5s ) Ab5e' F5q' | ze Eb5e' ( Db5e C5e ) Bb4q' zq | Ab4e' zs Bb4s C5e' ze ( B4s C5s ) Eb5e' zq | [G4 Bb4 E5]q' zq zh | ze [Ab4 C5]e' zq ze [Ab4 C5]e' [Ab4 C5]e' ze | mp ze [Ab4 C5]e' zq [Ab4 C5 F5]q'> ze [Ab4 C5]e' | ze [Bb4 Db5]e' zq [Bb4 Db5 Gb5]q'> ze [Bb4 Db5]e' | ( Bb5e G5e E5e ) C5e' ( Db5e Bb4e ) G4q' | [F4 Ab4]e' zq. zh |
+p: mf | F#4e' zs A4s C#5e' ze ( C5s C#5s ) D5e' C#5q' | ze A4e' ( G#4e A4e ) B4q' zq | A4e' zs B4s C#5e' ze ( F5s F#5s ) A5e' F#5q' | ze E5e' ( D5e C#5e ) B4q' zq | C#5e' zs F5s G#5e' ze ( G5s G#5s ) B5e' zq | zh f C6g [E5 F5 B5]e'>* ze D6g [E5 F5 C6]q'>* |
+p: p | zq ( Ab5h* G5q ) | ( Ab5q* G5q E5h ) | dim ( C5h Ab4q G4q ) | zq pp F4e' zs Ab4s C5e' ze zq | zh ppp C6g [E5 F5 B5]e'>* ze zq |
+p2: p | F2q' zq C3q' zq | pp F2e' F2q. zh | zh F2e' F2q. | Bb2e' Bb2q. zh | zh C3e' C3q. | F2e' F2q. zh | zq Bb1e' Bb1q. zq | Ab2e' Ab2q. zh | C3q' zq C2q zq | ( F2q Gb2q F2h ) |
+p2: mf | F2e' C3e' Ab2e' C3e' F2e' C3e' Ab2q' | F2e'> zs Ab2s C3e' ze ( B2s C3s ) Db3e' C3q' | Gb2e'> zs Bb2s Db3e' ze ( C3s Db3s ) F3e' Db3q' | ( E3e C3e ) G2e' E2e' C2q' zq |
+p2: p | F#2e' F#2q. zh | zh B1e' B1q. | A1e' A1q. zq F#2q' | zh B1e' B1q. | C#2e' C#2e' zq C#2e' C#2e' zq | Z | pp ~[C3 Bb3]w | ( Bb2h G2h ) | [F2 C3]w | Z | F1w |

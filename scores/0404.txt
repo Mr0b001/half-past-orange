@@ -1,0 +1,19 @@
+# idea: oh four, oh four: a tune of fourths that always stops in front of its last note; the missing note is the very first one, he had it on him all the time
+# plan: 0 the slippers have the tune, bass alone; 5 he hums it, walks; 10 the fridge; 18.9 another room, F minor, piano; 28 parrot, torch, the walk stops dead; 37.5 found: the note, D major; 42 the whole tune, landing; 51 on crooked, a semitone too high; 54 straight
+# tune: two dry fourths up, a hole, the same twice as fast, a turn downwards, and it stops one step before home
+key D dorian
+meter 4/4
+tempo 104
+swing .6
+start 0.4
+transpose -1
+hit 37.5 = 17.1
+chords: | N | N | Dm7 | Am7 | Dm7 | Em7 A7 | Dm7 G | C6 | Fm7 | Bb7 | Fm7 | Bb7 E7 | A7 | Dbmaj7 | Gbmaj7 | A7sus4 | D | D A7 | D | A7 D | G | A7 | Ab | D |
+f: mf | Z2 | D5q' G5q' zq D5e' G5e' | ( A5q. G5e ) E5q' zq | D5q' G5q' zq D5e' G5e' | ( B5q. A5e G5q ) E5q' | ( F5q. E5e D5q ) B4q' | ( C5q E5q ) G5q' zq | mp Z | zh zq ( Ab5e F5e ) | zq. C5e' zq. Ab5e' | F5q' zq E5q' zq | D5q' G5q' zh | Z2 | p zh ( A4q. C#5e ) |
+f: f | D5h.> zq | zh zq ( A4e C#5e ) | D5q' G5q' zq D5e' G5e' | ( A5q. F#5e E5q ) D5q' | ( B5q. A5e G5q ) E5q' | ( F#5q. E5e C#5q ) A4q' | mp Eb5q' Ab5q' zq Eb5e' Ab5e' | D5q' zq D5q'> zq |
+p: p | Z | zh zq [C4 E4]q' | zq [F3 A3 C4]e' zq [F3 A3 C4]e' zq | zq. [G3 C4 E4]e' zq [G3 C4]q' | zq [F3 A3 C4]e' zq [F3 A3 C4]e' zq | zq [G3 B3 D4]q' zq [G3 C#4]q' | zq [F3 A3 C4]e' zq [F3 B3 D4]e' zq | zq. [G3 A3 E4]e' zh |
+p: mf | F4q' Bb4q' zq F4e' Bb4e' | ( C5q. Ab4e F4q ) D4q' | F4q' Bb4q' zq F4e' Bb4e' | ( D5q. C5e Bb4q ) G#4q' | p zh [C#4 G4]q' zq | pp ~[Db4 F4 Ab4 C5]w | zh ~[Db4 F4 Bb4]h | ~[G3 D4 E4]w |
+p: mf | [D4 F#4 A4]q'> zq ( A4e F#4e D4q ) | zq [D4 F#4]q' [C#4 G4]q' zq | p zq [F#3 A3 D4]e' zq [F#3 A3 D4]e' zq | zq [G3 C#4]q' zq [F#3 A3 D4]q' | zq [G3 B3 D4]e' zq [G3 B3 D4]e' zq | zq [G3 C#4 E4]q' [G3 C#4]q' zq | zq [Ab3 C4 Eb4]q' zh | [F#3 A3 D4]q' zq [F#3 A3 D4]q' zq |
+p2: pp | Z13 | [Db2 Ab2]w | [Gb2 Db3]w | A2w | Z8 |
+b: mf | D2q' G2q' zq D2e' G2e' | ( A2q. F2e ) E2q' zq | mp D2q A2q B2q C3q | A2q G2q E2q C2q | D2q F2q A2q D3q | E2q B2q A2q C#3q | D3q A2q G2q B2q | C3q G2q C2q' zq | p F2q C3q D3q Eb3q | Bb2q F2q D2q Bb1q | F2q Ab2q C3q F3q | Bb2q D3q E2q' zq | A2q' zh. | Z | p Db2q' Gb2q' zh | Z |
+b: f | D2h.> zq | mf zq D3q' A2q' F#2q' | D2q F#2q A2q B2q | A2q C#3q D3q A2q | G2q B2q D3q C#3q | A2q E2q A2q' zq | mp Eb2q' Ab2q' zq Eb2e' Ab2e' | D2q' zq D2q'> zq |

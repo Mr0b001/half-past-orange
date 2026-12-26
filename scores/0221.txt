@@ -1,0 +1,25 @@
+# idea: the moon wants to sing a tune but is stuck on one note; the whole street pushes a new chord under it in every bar, until it slips over the edge and can sing on
+# plan: 0 bass tango, the cello stuck on B; 14.4 the crew: the piano pushes from above, the harmony climbs; 28 quieter, everybody tired, low; 37 three blows, silence; 41 free: G major, the same upbeat runs on and up; 54 the piano gets stuck in its turn
+# tune: two quick notes up, a long third one, and the same note knocked again and again; free, it leaps on up the chord
+key E minor
+meter 4/4
+tempo 105
+start 0.4
+transpose -1
+hit 14.4 = 7.1
+hit 41.0 = 19.1
+ped half
+chords: | Em | Em | C#m7b5 | Cmaj7 | Em/B | B7 | Em | E7/G# | A9 | Cmaj7 | G/B | B7/A | Em/G | F#7 | E7/G# | Cmaj7 | B7 | N | G | G/F# | Em7 | Cm6/Eb | G/D | D7 | G |
+s: mf | zh zq ( G3e A3e | B3q.> ) B3e' B3q' ( G3e A3e | B3q.> ) B3e' B3q' ( G3e A3e | B3q.> ) A3e' ( G3e F#3e E3q ) | zh ze ( E3e G3e A3e | B3q ) B3e' B3e' zq ( A3e F#3e ) |
+s: mp | E3q' zh. | zq ( B3q. A3e G#3q | G3q. A3e C#4q ) zq | zq ( B3q. A3e G3q | D3q. E3e G3q ) zq | zq ( A3q. G3e F#3q ) |
+s: mf | zh zq ( G3e A3e | A#3q. ) A#3e' A#3q' ( G#3e A3e | B3q.> ) B3e' B3q' ( G3e A3e | B3q.> ) B3e' B3e' B3e' ( G3e A3e | f B3q'> ) B3q'> B3q'> zq | zh pp B3e' zq. |
+s: f | ( B3e C4e D4q.> B3e G3q ) | ( F#4q. D4e B3h ) | ( G3e A3e B3q.> D4e G4q ) | ( Eb4q. D4e C4h ) | mf ( B3e C4e D4q.> B3e G3q ) | ( C4q. A3e F#3h ) | p G3h. zq |
+# the street, at its windows; then with a beam
+p: p | zq [G3 B3]q' zq [G3 B3]q' | zq [G3 B3]q' ze [G3 B3]e' zq | zq [G3 E4]q' zq [G3 E4]q' | zq [G3 E4]q' zh | zq [G3 E4]q' ze [G3 E4]e' zq | zq [A3 D#4]q' zq mf ( G4e A4e |
+p: mf | B4q.> ) B4e' B4q' ( G4e A4e | B4q.> ) B4e' ( D5e C5e B4q ) | zq ( G4e A4e B4q.> ) B4e' | B4q' ( A4e G4e E4q ) ( G4e A4e | B4q.> ) B4e' ( D5e C5e B4q ) | zq ( F#4e A4e B4q.> ) D#5e' |
+p: p | E5q' zq [G4 B4]q' zq | zq [E4 C#5]q' zq [E4 C#5]q' | zq [D4 E4]q' ze [D4 E4]e' zq | zq [E4 G4]q' ze [E4 G4]e' zq | mf [A4 B4 D#5]q'> [A4 B4 D#5]q'> [A4 B4 D#5]q'> zq | Z |
+p: p | [B3 D4 G4]q zq zq ( B4e D5e ) | F#5q zq zq ( D5e B4e ) | zq [D4 G4]q' zq [D4 G4]q' | zq ( G4e A4e C5e Eb5e G5q ) | [D4 G4]q' zq zq ( B4e G4e ) | [F#4 C5]q' zq mp zq ( G4e A4e | B4q ) B4q' B4e' zq. |
+b: mp | E2q. B2e E3q B2q | E2q. B2e G2q zq | C#2q. G2e C#3q G2q | C2q. G2e E2q C2q | B1q. E2e G2q E2q | B1q. F#2e B1q zq |
+b: mp | E2q. B2e E3q B2q | G#2q. E2e B2q G#2q | A2q. E2e A1q C#2q | C2q. G2e E3q C3q | B2q. G2e D2q B1q | A1q. F#2e B2q A2q |
+b: p | G2q' zq E2q' zq | F#2q' zq C#2q' zq | G#1q. E2e G#2q zq | C2q. G2e C3q zq | mf B1q'> B1q'> B1q'> zq | Z |
+b: mp | G1q. D2e G2q D2q | F#2q. D2e B1q D2q | E2q. B2e G2q E2q | Eb2q. C2e G2q Eb2q | D2q. B2e G2q D2q | D2q. A2e D2q zq | G1q'> zh. |

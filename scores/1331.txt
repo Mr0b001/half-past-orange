@@ -1,0 +1,26 @@
+# idea: every try at the wheel ends one note too early, because that note is hot; the ice lolly is the first who can hold it
+# plan: 0 lazy whistle, C swing, flute over plucked bass; 4.5 the silver screen folds up, zigzag in the piano; 11 the hand creeps nearer in half steps; 14.6 ouch (plucked violin), shake it, blow; 18.7 under a towel, E flat, low and muffled, it slides off; 26.6 a hat, E major, proud, slides off the other way; 35.1 both hands, ouch; only the bass goes on thinking; 41.8 the lolly: long cool notes at last, and it drips
+# tune: a smear from the half step below, a hop, and a lazy lean back; the last note is missing
+key C major
+meter 4/4
+tempo 118
+swing .62
+start 0.5
+hit 14.6 = 8.1
+hit 35.1 = 18.1
+hit 41.8 = 21.1
+ped beat
+chords: | C6 | A7 | D7 | G7 | C/E | F Fm | C/G G7 | Ab7 | G7 | Eb | Cm7 | Fm7 | Bb7 | E | C#m7 A | F#m7 | B7 | Ab7 | N | G7 | C | A7 | Dm7 | G7 | C C7 | Fm6/Ab G7 | C6 |
+f: mf | ( D#5e E5e ) G5q' ( E5q. C5e ) | ( C#5e E5e ) G5q' zh | ( C#5e D5e ) F#5q' ( D5q. A4e ) | B4e' D5e' F5q'> zh | ( D#5e E5e ) G5q' ( E5q. G5e ) | ( A5q. G5e ) ( Ab5q F5q' ) | p ( E5q F5q F#5q. ) ze | mf Ab5e'> ze zq zh | p zq ( D6s C6s A5s G5s F5e' ) ze zq |
+f: mf | Z4 | ( G5e G#5e ) B5q' ( G#5q. E5e ) | ( D#5e E5e ) G#5q' ( A5q. C#6e ) | dim ( C#6e C6e B5e Bb5e A5e Ab5e G5e F#5e ) | p D#5q' zq zh | mf Ab5e'> ze zq zh | Z | Z |
+f: mf | ( D#5e E5e ) G5h. | ( C#5e E5e ) G5q. ( A5e E5q ) | ( C#5e D5e ) F5h. | ( B4e D5e F5q ) ( A5q. G5e ) | ( E5q. D5e C5h ) | ( Ab5q. G5e F5e D5e B4q ) | C5h. zq |
+v: mf | Z | zh ze E5e' C#5q' | Z | zh ze D5e' B4q' | Z | Z | Z | f [Ab4 Gb5]e'> ze mf Gb5e' Eb5e' zq C5e' ze | p zq zh ze B4e' |
+v: p | Z2 | Z | zq Ab4e' F4e' zh | mp zh zq B4e' ze | zh ze E5e' C#5q' | Z | p ( F#4q G4q A4q. ) ze | f [Ab4 Gb5]e'> ze [C5 Ab5]e'> ze mf zq Eb5e' C5e' | p zh zq Gb4e' G4e' | B4e' D5e' F5q' zh |
+v: p | zq E4e' G4e' zh | zh zq C#5e' ze | Z | zh ze B4e' zq | zh zq Bb4q' | Z | zh ze C5e' zq |
+p: p | zq. [E4 A4]e' zh | zq [C#4 G4]q' zh | mp C6e' A5e' F#5q' zq A5e' F#5e' | D5q' zq F5e' D5e' B4q' | p zq. [G4 C5]e' zh | zq [A4 C5]q' zq [Ab4 C5]q' | pp zq [G4 C5]q' zq ze [F4 B4]e' | f [Gb4 C5]e'> ze zq zh | p zq [F4 B4]q' zh |
+p: p | ( F#4q G4q Bb4q. G4e ) | ( D4q Eb4q G4h ) | cresc Ab4e' G4e' ( Gb4e F4e E4e Eb4e D4e Db4e ) | pp D4q' zh. | mp zq. [G#4 B4]e' zq [G#4 B4]q' | zq [G#4 B4]q' zq [A4 C#5]q' | zq [E4 A4]q' zh | p zq zq ( D#4q E4e ) ze | f [Gb4 C5]e'> ze [Gb4 C5]e'> ze zh | Z | zh zq [F4 B4]q' |
+p: p | ze ( G5e C6e E6e zh ) | ze ( E5e G5e C#6e zq ) [G4 C#5]q' | ze ( F5e A5e D6e zh ) | zq [F4 B4]q' zh | ze ( G4e C5e E5e ) zq [Bb4 E5]q' | [Ab4 D5]q' zq zq [F4 B4]q' | ~[E4 A4]h. zq |
+b: mp | C2q E2q G2q B2q | A2q G2q E2q C#2q | D2q F#2q A2q Ab2q | G2q F2q D2q B1q | E2q G2q C3q E2q | F2q A2q Ab2q F2q | G2q zq G2q' zq | Ab2e'> ze zh. | zq zq G2q D2q |
+b: p | Eb2h Bb1h | C2h G2h | F2q. C2e Ab1h | Bb1q' zq zq B1q | mp E2q G#2q B2q G#2q | C#3q B2q A2q G2q | F#2q E2q C#2q C2q | B1q' zq B1q' zq | Ab1e'> ze zh. | mp D2q F2q G2q A2q | B2q A2q G2q D2q |
+b: mp | C2q. G2e G2h | A2q. E2e C#2h | D2q. A2e A2h | G2q F2q D2q B1q | C2q E2q G2q Bb2q | Ab2q F2q G2q G1q | C2h zh |
+# heard: a lazy driver tries his hot steering wheel, burns himself twice, hides it under a cloth and a hat that slip off, and glides away behind something cold and dripping

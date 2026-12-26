@@ -1,0 +1,28 @@
+# idea: the tune is a dachshund: it began before we came and every time it ought to end another pair of legs arrives; when the head comes at last, it finds that its own tail is the missing cadence
+# plan: 0 in the middle of a trot, accordion; 9.6 piano takes over without a stop, E minor; 18.9 even the bass gets a piece of the dog, C major; 28 the middle of the dog, warm and low: E flat; 37 legs again, D pedal; 46.5 the head, one breath; 48 dog and stranger, the first bar as a question; 54 at last the G everybody waited for
+# tune: short legs: long–short and a stretched note; then three quick ones and two hops
+key G major
+meter 6/8
+tempo 156
+start 0.4
+ped beat
+chords: | G | G/B | C | C#dim7 | G/D | Em | Am D7 | B7 | Em | Em/D | C | F#m7b5 | B7 | Em | Am7 | D7 | C | C | F | D7/F# | G7 | C | A7 | D7 |
+chords: | Eb | Eb | Ab | Fm7 | Bb7 | Eb/G | Ab6 | D7 | G/D | A7/D | D7 | G/D | Cm6/D | D7 | D7 | D7 | N | G | G/B | C | Cm6 | D7 | D7 | G |
+a: mf | B4q' D5e' G5q.> | ( F#5e E5e D5e ) B4q' D5e' | E5q' G5e' A5q.> | ( G5e E5e C#5e ) Bb4q' E5e' | ( D5q B4e G4q. ) | ( E5q. ) ( D5e B4e G4e ) | ( A4q C5e F#4q. ) | A4q' G4e' F#4q.> |
+a: p | Z | Z | zq. zq [E4 G4]e' | Z | ( D#4q. B3q. ) | Z | ( C5q. A4q. ) | ( F#4q. ) zq. |
+a: p | Z | zq [E4 G4]e' zq. | Z | zq. mp ( C5e B4e A4e ) | Z | Z | Z | mp ( F#5e E5e C5e ) A4q' F#4e' |
+a: mp | ( G4q. Bb4q Eb5e | D5q. Bb4q. ) | ( C5q Ab4e Eb5q. | C5h. ) | ( F4q Ab4e D5q C5e | Bb4q. G4q. ) | ( F4q Ab4e C5q Eb5e | D5q. C5q. ) |
+a: mf | B4q' D5e' G5q.> | ( F#5e E5e C#5e ) A4q' C#5e' | D5q' F#5e' A5q.> | ( G5e F#5e D5e ) B4q' D5e' | cresc Eb5q' G5e' A5q.> | ( A5e G5e F#5e ) D5q' C5e' | f A4q' D5e' F#5q.> | ( A5e G5e E5e ) C5q' F#5e' |
+a: mf | Z | p B4q' D5e' G5q. | zq. zq D5e' | mp E5q' G5e' A5q. | ( A5e G5e Eb5e ) C5q. | ( A4q. D5q. ) | ( F#5e E5e D5e ) A4q' F#4e' | G4q'> ze [B4 G5]q'> ze |
+p: p | zq. zq [B3 D4]e' | Z | zq [C4 E4]e' zq. | Z | zq [B3 D4]e' zq. | Z | Z | zq. mf ( F#4e G4e A4e ) |
+p: mf | B4q' E5e' G5q.> | ( F#5e E5e D5e ) B4q' G4e' | C5q' E5e' A5q.> | ( G5e E5e C5e ) A4q' E5e' | ( D#5q F#5e B4q D#5e ) | ( E5q. B4e G4e E4e ) | ( G4q C5e B4q G4e ) | ( A4e C5e D5e ) F#5q'> ze |
+p: p | zq. zq [G4 C5]e' | Z | zq. zq [A4 C5]e' | zq [D4 A4]e' zq. | zq. zq [F4 B4]e' | zq. ( E5e D5e C5e ) | zq [E4 G4]e' zq. | Z |
+p: p | Z | zq. ( G4e F4e Bb3e ) | Z | Z | Z | zq. ( Eb4e D4e Bb3e ) | Z | zq [C4 F#4]e' zq [C4 F#4]e' |
+p: p | zq [B3 G4]e' zq. | zq. zq [C#4 G4]e' | Z | Z | zq [C4 Eb4]e' zq. | Z | cresc ( D4e F#4e A4e ) C5q' A4e' | [C5 F#5]q'> ze zq. |
+p: p | Z | zq. zq [B3 D4]e' | mp ( F#5e E5e D5e ) B4q' ze | zq. zq [E4 G4]e' | zq [Eb4 A4]e' zq. | zq [C4 F#4]e' ( F#4e E4e D4e ) | zq [C4 F#4]e' zq. | zq. mf [B3 D4 G4]q'> ze |
+p2: p | Z8 | E2q' ze G3q' ze | D2q' ze zq. | C2q' ze G3q' ze | A2q' ze zq. | B2q' ze zq. | E2q' ze zq. | A2q' ze zq. | Z |
+p2: p | Z8 | Eb2e Bb2e G3e Eb3q. | Bb2q. G2q. | Ab2e Eb3e C4e Ab3q. | F2q. C3q. | Bb1e F2e D3e Ab3q. | G2q. Eb3q. | Ab2e F3e C4e Ab3q. | D3q. zq. | Z8 | Z | Z5 | Z | zq. [G2 D3]q'> ze |
+b: mp | G2q' ze D2q' ze | B1q' ze zq. | C2q' ze E2q' ze | C#2q' ze zq. | D2q' ze B1q' ze | E2q' ze zq. | A2q' ze D2q' ze | B1q' ze D#2q' ze | E2q' ze zq. | Z5 | zq. C3q' ze | D3q' ze C3q' B2e' |
+b: mf | C3q' G2e' E3q.> | ( D3e C3e B2e ) G2q' E2e' | F2q' A2e' C3q.> | ( D3e C3e A2e ) F#2q' A2e' | G2q' B2e' D3q.> | ( E3e D3e C3e ) G2q' E2e' | A2q' C#3e' E3q.> | ( D3q' C3e' A2q' ) F2e' |
+b: p | Z | zq. ( G2q Bb2e | Ab2q. ) zq. | zq. ( C2q D2e | Bb1q. ) zq. | zq. ( Eb2q G2e | Ab2q. ) zq. | D2q' ze zq. | mp D2q' ze D3q' ze | D2q' ze zq. | D2q' ze D3q' ze | D2q' ze zq. | D2q' ze C3q' ze | D2q' ze zq D2e' | D2q' D2e' F#2q' A2e' | D3q'> ze zq. |
+b: mp | Z | G2q' ze zq. | B1q' ze G2q' ze | C2q' ze E2q' ze | Eb2q' ze C3q' ze | D2q' ze A2q' ze | D3q' A2e' F#2q' D2e' | G2q'> ze G1q'> ze |

@@ -1,0 +1,21 @@
+# idea: the tower counts nine and every stroke puts one tune-bar to bed; the ninth child strikes a tenth by herself, because one more is always possible
+# plan: 0 kalimba sings between the strokes, bass on tiptoe; 20 the tenth stroke is hers, piano takes the chanson; 28 streets in E flat; 37 Neapolitan; 41.5 she pops up: please, please, please, and the bass says no three times; 50 a deal, crisp
+# tune: a rest, two short upbeats, a dotted sigh; the second bar limps over the beat (short, long, tied)
+key C minor
+meter 4/4
+tempo 114.3
+start 1.2
+hit 41.5 = 20.1
+ped beat
+chords: | Cm | Gm | Fm7 | Cm | Ab | Eb Bb/D | Cm/G G7 | Cm | N | Cm | Gm | Fm7 | Cm | Ebmaj7 | Cm7 | Fm7 | Bb7 | Db/F | G7 | N | Ab | Db | G7 | Cm | Gm G7 | Cm |
+k: mp | zq G3e' C4e' ( Eb4q. D4e ) | C4e' D4q' G3e_ G3h | zq G3e' C4e' ( F4q. Eb4e ) | D4e' Eb4q' C4e_ C4h | zq C4e' Eb4e' ( Ab4q. G4e ) | F4e' G4q' Eb4e_ Eb4q D4q | C4e' Eb4q' D4e' B3e' D4q' G3e | C4q' zh. | Z |
+k: mf | G4q'> zh. | p zh zq D4e' G4e' | F4q' zh. | zh Eb4e' G4e' C5q' | mf ( G4h F4q. Eb4e ) | C4e' Eb4q' G4e_ G4h | ( Ab4h G4q. F4e ) | D4e' F4q' Bb4e_ Bb4q' zq | Z | zh G4e' zq G4e' |
+k: mf | zq G4e' G4e' B4q' zq | zq G4e' G4e' C5q'> zq | zq F4e' Ab4e' ( Db5q. C5e ) | ( B4q. G4e ) F4e' D4e' B3e' G3e' | zq G3e' C4e' ( Eb4q. D4e ) | C4e' D4q' G3e_ G3q B3q' | C4q' zq C4q'> zq |
+b: p | C2q' zh. | G2q' zq zq D2q' | F2q' zh. | C2q' zq G2q' zq | Ab2q' zq zq G2q' | Eb2q' zq D2q' zq | G2q' zq G1q' zq | C2q' zh. | Z |
+b: mp | zq C2q' zq G2q' | G2q' zq D2q' zq | F2q' zq C3q' A2q' | C3q' zq G2q' zq | Eb2q. Bb2e Eb3q' zq | C2q. G2e C3q' zq | F2q. C3e F2q' zq | Bb2q' D3q' Bb2q' Ab2q' | F2q' zq Db2q' F2q' | G2q' zq zh |
+b: mf | zh. G2q'> | zh. Ab2q'> | zh. F2q'> | G2q' zq zh | C2q' zq G2q' zq | G2q' zq G1q' zq | C2q' zq C2q' zq |
+p: p | Z2 | zh zq [Ab3 C4]q' | zh. [Eb4 G4]q' | Z | zq [G3 Bb3]q' zq [F3 Bb3]q' | Z | zh [Eb4 G4]e' zq [Eb4 G4]e' | Z |
+p: mf | zq G4e' C5e' ( Eb5q. D5e ) | C5e' D5q' G4e_ G4h | zq G4e' C5e' ( F5q. Eb5e ) | D5e' Eb5q' C5e_ C5q zq |
+p: p | pp ze Bb4e D5e Bb4e zq Bb4q' | ze G4e Bb4e G4e zh | ze Ab4e C5e Ab4e zq C5q' | ze Ab4e D5e F5e Ab5q' zq |
+p: mf | zq F4e' Ab4e' ( Db5q. C5e ) | B4e' D5q' G4e_ G4q zq | Z | p zh zq [Eb4 Ab4]q' | zq [F4 Ab4]q' zq [F4 Ab4]q' | zq [F4 B4]q' zh | mp [Eb4 G4]q' zq zq [Eb4 G4]q' | [D4 G4]q' zq [D4 F4]q' zq | [C4 Eb4 G4]q' zq [C4 Eb4 G4]q'> zq |
+p2: p | Z9 | zq [Eb3 G3]q' zq [Eb3 G3]q' | zq [D3 Bb3]q' zq [D3 Bb3]q' | zq [Ab3 C4]q' zq [Ab3 C4]q' | zq [Eb3 G3]q' zq [Eb3 G3]q' | [G3 D4]h. zq | [Eb3 Bb3]h. zq | [Ab3 Eb4]h. zq | [Ab3 D4]q' zh. | zq [Ab3 Db4]q' zq [Ab3 Db4]q' | [B3 F4]q' zh. | Z7 |

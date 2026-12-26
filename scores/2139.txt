@@ -1,0 +1,30 @@
+# idea: one pen draws the way up, the other the way down, and only together is it a mountain; whoever rests holds the rope
+# plan: 0 already on the slope: accordion climbs one bar and holds, the piano comes down in the next; 15 (12.3 s) they change sides; 23 both in every bar; 25.6 two climbers as small as commas: single steps, bass and piano; 32 the mountain from far away, one long accordion line; 39 the wall, bass by half steps; 47.8 the top: G major, wide and slow
+# tune: a turn round the fifth, then a jump up that is held; the answer walks down from there
+key G minor
+meter 2/4
+tempo 142
+start 0.5
+hit 25.6 = 31.1
+hit 47.8 = 57.1
+chords: | Eb | Eb | D7 | D7 | D7 | D7 | Gm | Gm | F | F | Eb | Eb | D7 | D7 | Gm | Gm | F/A | F | Eb/G | Eb | D7/F# | D7 | Gm | Gm | F | F | Eb | Eb | D7 | D7 |
+chords: | Gm | Gm | F | F | Eb | Eb | D7 | D7 | Gm | Gm | F | F | Eb | Eb | D7 | D7 | Gm | Gm | Abmaj7 | Abmaj7 | Am7b5 | Am7b5 | Bbmaj7 | Bbmaj7 | D7 | D7 |
+chords: | G | G | C/G | C/G | G/B | Em | Am7 | D7 | G | G |
+a: mf | ( Bb4e C5e Bb4e G4e ) | Eb5h | ( A4e Bb4e A4e F#4e ) | D5h | ( F#4e A4e C5e Eb5e ) | D5q zq | ( D5e Eb5e D5e Bb4e ) | G5h | ( C5e D5e C5e A4e ) | F5h | ( Bb4e C5e D5e Eb5e ) | G5h | ( F#5e G5e F#5e D5e ) | A5q zq |
+a: p | [Bb4 D5]h | ( Bb4e A4e G4e D4e ) | [A4 C5]h | ( C5e A4e F4e C4e ) | [G4 Bb4]h | ( G4e F4e Eb4e Bb3e ) | [F#4 C5]h | A4q' D4q' |
+a: mp | ( D5e G5e ) zq | ( Bb4e G5e ) zq | ( C5e F5e ) zq | ( C5e A5e ) zq | ( Bb4e Eb5e ) zq | ( Bb4e G5e ) zq | F#5q'> D5q'> | Z |
+a: mf | Z8 | ( D5h | Bb4q G4q ) | ( C5h | A4q F5q ) | ( Eb5h | D5q Bb4q ) | ( C5h | A4q ) zq |
+a: mf cresc | ( D5e Eb5e D5e Bb4e ) | G5q' zq | ( Eb5e F5e Eb5e C5e ) | Ab5q' zq | ( Eb5e G5e F#5e G5e ) | A5q' zq | ( F5e G5e F5e D5e ) | Bb4h | C5h | Z |
+a: f | ( G4q B4q | D5h ) | ( E5q. D5e | C5q E5q ) | ( D5q. C5e | B4q G4q ) | ( A4q C5q ) | mp F#4h | G4h | Z |
+p: mp | Z | ( G5e F5e Eb5e Bb4e ) | Z | ( A5e F#5e D5e C5e ) | Z | A4q' zq | Z | ( Bb5e A5e G5e D5e ) | Z | ( A5e G5e F5e C5e ) | Z | ( Bb5e G5e Eb5e Bb4e ) | Z | ( C6e A5e F#5e D5e ) |
+p: f | ( D6e Eb6e D6e Bb5e ) | G6h | ( C6e D6e C6e A5e ) | F6h | ( Bb5e C6e D6e Eb6e ) | G6h | ( F#6e G6e F#6e D6e ) | A6q zq |
+p: f | zq ( D6e Bb5e ) | zq ( G6e D6e ) | zq ( C6e A5e ) | zq ( F6e C6e ) | zq ( Bb5e G5e ) | zq ( Eb6e Bb5e ) | [C5 F#5 A5]q'> zq | Z |
+p: mf | G5e' zq Bb5e' | ze D6e' zq | F5e' zq A5e' | ze C6e' zq | Eb5e' zq G5e' | ze Bb5e' zq | F#5e' ze A5e' zs C6s' | ze D6e' zq |
+p: p | ze [Bb3 D4]e' ze [Bb3 D4]e' | ze [Bb3 D4]e' zq | ze [A3 C4]e' ze [A3 C4]e' | zq ( A5e F5e ) | ze [G3 Bb3]e' ze [G3 Bb3]e' | ze [G3 Bb3]e' zq | ze [A3 C4]e' ze [A3 C4]e' | zq ( F#5e A5e ) |
+p: mp | ze [Bb3 D4]e' ze [Bb3 D4]e' | zq ( D6e Bb5e ) | ze [C4 Eb4]e' ze [C4 Eb4]e' | zq ( Eb6e C6e ) | ze [C4 Eb4]e' ze [C4 Eb4]e' | zq ( Eb6e C6e ) | ze [D4 F4]e' ze [D4 F4]e' | zq ( F6e D6e ) | [A4 C5 F#5]h | Z |
+p: mp | ze ( G3e D4e G4e ) | B4q D5q | ze ( G3e E4e G4e ) | C5q E5q | ze ( D4e G4e B4e ) | zq [B3 E4]q | [C4 E4]h | [C4 D4]h | p ze ( D5e G5e B5e ) | [B4 D5 G5]h |
+b: mp | Eb2q zq | Bb1q zq | D2q zq | A1q zq | D2q zq | Z | G1q D2q | G2q zq | F2q C2q | A1q zq | Eb2q Bb1q | Eb2q zq | D2q A1q | D2q zq |
+b: mp | G1q D2q | G2q D2q | A1q C2q | F2q zq | G1q Bb1q | Eb2q zq | F#1q A1q | D2q zq | G1q zq | Bb1q zq | F1q zq | A1q zq | Eb2q zq | G1q zq | D2q'> zq | Z |
+b: p | zq G2q' | Z | zq F2q' | Z | zq Eb2q' | Z | zq D2q' | Z | p G1h | D2q zq | F1h | C2q zq | Eb2h | Bb1q zq | D2h | A1q zq |
+b: mp cresc | G1q G1q | Z | Ab1q Ab1q | Z | A1q A1q | Z | Bb1q Bb1q | F2q zq | D2h | Z |
+b: mf | G1h | D2q zq | G1h | E2q zq | B1h | E2q zq | A1h | D2h | G1h | Z |

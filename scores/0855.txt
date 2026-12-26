@@ -1,0 +1,26 @@
+# idea: over, under, through, pull: a tie is one small tune; hurried it always slips on the last note, taken at half speed by older hands it simply holds
+# plan: 0 first try, flute, A major, out of breath; 10.9 it slips; 12 second try, piano leads, flute has the other end, F sharp minor; 19.1 slips the other way; 20 third, shorter and higher, on C sharp; 28.9 falls apart; 31 the crooked one: polite, in B flat; the tap drips; 37.4 the cleaner: accordion, the same tune twice as slow, A major; 48.6 both; 50.5 pat, pat; 54.3 flute alone feels the knot
+# tune: an anxious breath in, a weave of four small loops, and a pull upwards that must hold
+key A major
+meter 4/4
+tempo 128
+start 0.5
+hit 10.9 = 6.3
+hit 19.1 = 11.1
+hit 28.9 = 16.3
+hit 37.4 = 21.1
+chords: | A | A/C# | Bm7 | E7 | A | Dmaj7 Bb7 | F#m | C#7/E# | F#m/E | D | G#dim7 | C#7 | F#m | C#7/G# | A7 | D Eb7 | Bb | Bb | Eb | N | A | A/C# | D | E7 | A/C# | D E7 | A | Bm7 E7 | D A/C# | A |
+f: mf | ze A4e ( C#5e. B4s D5e C#5e ) E5q'> | ze F#5e' ( E5e C#5e A4q' ) zq | ze B4e ( D5e. C#5s E5e D5e ) F#5q'> | ze G#5e' ( F#5e D5e B4q' ) ze E5e' | ( C#5e E5e ) A5q'> ze G#5e ( A5e B5e ) | C#6q'> zq ( Bb5s Ab5s F5s D5s ) Bb4q' |
+f: mp | zh ze F#4e ( A4e. G#4s | B4e A4e ) C#5q'> zh | zh ze C#5e ( E5e. D5s | F#5e E5e ) A5q'> zh | ( B5s G#5s F5s D5s B4s G#4s F4e' ) zh |
+f: mf | ze C#5e ( E#5e. D#5s F#5e E#5e ) G#5q'> | ze C#5e ( F#5e. E5s G#5e F#5e ) A5q'> | ze G#5e' ze G#5e' ( B5e. A5s B5e G#5e ) | ze A5e' ze C#6e' ( B5e A5e G5e E5e ) | F#5q' zq ( Eb5e Db5s Bb4s G4e' ) ze |
+f: p | ze Bb4e' ( D5e. C5s Eb5e D5e ) F5q' | ze G5e' ( F5e D5e Bb4q' ) zq | ze G4e' ( Bb4e. A4s C5e Bb4e ) E5q'* | Z |
+f: p | Z | zh. ze E5e' | F#5q' zh. | zh ze G#4e ( B4e. A4s | C#5e B4e ) E5q' zh | zh ze B4e' G#4e' B4e' | mf ze A4e ( C#5e. B4s D5e C#5e ) E5q | ( F#5q. E5e D5q' ) zq | p zh zq. A4e' | ( C#5e. B4s D5e C#5e ) E5h |
+p: p | zq [C#4 E4]e' ze zh | zq [E4 A4]e' ze ze ( E5s C#5s A4e' ) ze | zq [D4 F#4]e' zh ze | ze [D4 G#4]e' zq zh | [C#4 A4]q' zq zq [D4 E4]e' ze | mf [D4 F#4 A4]q'> zq zq [Ab3 D4 F4]e' ze |
+p: mf | ze F#4e ( A4e. G#4s B4e A4e ) C#5q'> | ze D5e' ( C#5e B4e G#4q' ) zq | ze A4e ( C#5e. B4s D5e C#5e ) E5q'> | ( F#5e E5e ) D5e' C#5e' ( B4e A4e ) F#4q' | [B3 F4 G#4]q'> zq pp E6e' zq. |
+p: p | zq [E#4 B4]e' zh ze | zq [F#4 A4]e' ze ze [F#4 A4]e' zq | [E#4 B4]e' ze zq zh | [G4 C#5]e' ze zq [G4 C#5]q' zq | [F#4 A4 D5]q' zq mf [G4 Db5]q'> zq | pp zq E6e' ze zq [D4 F4]e' ze | zq [D4 F4]e' ze zq E6e' ze | zq [Eb4 G4]e' ze zh | ze E6e' zq zq. E6e' |
+p: p | ( C#4e E4e A4q' ) zh | ( E4e A4e C#5q' ) zq ( A4e E4e ) | ( D4e F#4e A4q' ) zh | zh ( D4e G#4e B4e E5e ) | ( E4e A4e C#5q' ) zh | ( D4e F#4e A4q' ) ( D4e G#4e B4q' ) | ( E4e A4e C#5e A4e ) zq [E4 A4 C#5]q' | mp zq [F#4 A4 D5]e'> ze zq [G#4 D5 E5]e'> ze | p ze ( D5s F#5s A5e' ) ze ze ( C#5s E5s A5e' ) ze | pp zh zq ~[C#4 E4 A4]q |
+p2: p | A2q' zq E2q' zq | C#3q' zq A2q' zq | B2q' zq F#2q' zq | E2q' zq G#2q' B2q' | A2q' zq A2e' G2e' zq | D2q'> zq Bb1q'> zq |
+p2: p | F#2q' zq C#3q' zq | F2q' zq C#3q' zq | E2q' zq A2q' zq | D2q' zq F#2q' A2q' | G#1q'> zq zh | C#2q' zq G#2q' zq | F#2q' zq C#3q' zq | G#2q' zq C#3q' B2q' | A2q' zq C#2q' zq | D2q' zq Eb2q'> zq | Bb1q' zq zh | Bb1q' zq F2q' zq | Eb2q' zq zh | Z |
+p2: p | A2h E3q' zq | C#3h A2q' zq | D2h A2q' zq | E2h B2q' zq | C#3h A2q' zq | D3q F#2q E2q G#2q | A2h E2q' zq | B1q' zq E2q' zq | D2q' zq C#2q' zq | A1h. zq |
+a: mp | Z20 | zq A4q ( C#5q. B4e | D5q* C#5q ) E5q' zq | zq F#5q ( E5q.* C#5e | B4q G#4q' ) zh | zq A4q ( C#5q. B4e | D5q C#5q ) E5q' zq | p zh zq A4q | ( F#4q. G#4e B4q' ) zq | Z2 |
+# heard: a nervous young man starts the same thing three times and it slips every time; somebody calm shows him slowly; it holds, a pat on the chest, and off he goes

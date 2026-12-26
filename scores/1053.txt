@@ -1,0 +1,26 @@
+# idea: a house that hums has one rule, feet wiped; the wind outside knows only one long note, and at the end the house sings that note as well, as if it had always been in the family
+# plan: 0 E minor, a buzzing bourree: flute hums, piano knits, bassoon keeps the list; 15.4 the slit: knitting stops, long wind note, one small bee tries the tune three times, each time blown half a step off; 25 list, stamp; 27.2 G major, both at the honey, C major drips slowly; 41 the bourree again with the wind note inside it, low, in the bassoon; 55 door shut
+# tune: a buzz round one note, a hop, and a long lean on the note above
+key E minor
+meter 2/4
+tempo 112
+start 0.5
+hit 15.4 = 15.1
+hit 27.2 = 26.1
+chords: | Em | Em | B7 | B7/D# | Em | C | Am6 B7 | Em | Em | G | D7 | B7/D# | C | F#7 B7 | N | N | N | N | N | N | N | N | B7 | B7 | N | G | C/G | D7 | G | C | C | F | F | Dm7 | G7 | C | Am | F#7 | B7 | Em | Em | B7 | B7/A | Em/G | C | Am6 | B7 | Em | F | B7 | Em | Em |
+f: mf | ( B4s C5s B4s A#4s B4e' ) E5e' | ( G5q F#5e' ) E5e' | ( D#5s E5s D#5q ) F#5e' | ( A5q G5e' ) F#5e' | ( G5s A5s G5q ) B5e' | E5e' ze ( C5s D5s E5e' ) | F#5e' E5e' D#5e' B4e' | E5q' zq | p zq ze E5s' E5s' | D5e' ze zq | zq ze A5s' A5s' | F#5e' ze zq | mf ( E5s F5s E5q ) G5e' | F#5e' C#5e' D#5q' |
+f: p | ( B5h_ | B5h | A5q B5q_ | B5h | G5h_ | G5q A#5q | B5h_ | dim B5h | F#5h ) | Z | Z |
+f: mf | ( D5s E5s D5q ) G5e' | ( B5q A5e' ) G5e' | ( F#5s G5s F#5q ) A5e' | ( C6q B5e' ) A5e' | p ( G5q. E5e | C5h ) | ( A5q. F5e | C5h ) | ( F5q. D5e | B4q D5q | E5h ) | ze ( E5s D5s C5e' ) A4e' | cresc ( A#4s B4s A#4s G#4s A#4e' ) C#5e' | ( B4s C5s B4q ) D#5e' |
+f: f | ( G5q F#5e' ) E5e' | ze ( G5s F#5s E5e' ) B4e' | ( D#5s E5s D#5q ) F#5e' | ( A5q G5e' ) F#5e' | ( G5s A5s G5q ) B5e' | ( C6q B5e' ) G5e' | F#5e' E5e' C5e' A4e' | ( B4s C5s B4q ) D#5e' | E5q' zq | p ( F5s G5s F5q ) A5e' | F#5e' ze D#5e' ze | mf E5e' ze zq | Z |
+r: mp | Z | ze E3e' ze B2e' | Z | ze B2e' ze F#3e' | Z | zq ze G2e' | ( C3q B2e' ) B2e' | E3e' B2e' E2q' | mf ( E3s F#3s E3s D#3s E3e' ) G3e' | ( B3q A3e' ) G3e' | ( F#3s G3s F#3q ) A3e' | ( B3q A3e' ) F#3e' | G3e' ze C3e' ze | A#2e' F#2e' B2q' |
+r: p | Z | Z4 | Z | Z | Z | mf ( F#3q B2e' ) B2e' | ( F#3q B2e' ) B2e' | f E2q'> zq |
+r: mf | ( B2s C3s B2q ) B3e' | ( G3q F#3e' ) E3e' | ( A2s B2s A2q ) F#3e' | ( D3q G2e' ) ze | p ( E3h | G3h ) | ( F3h | A3h ) | ( D3h | F3q G2q | C3h ) | zq ( A3s G3s E3e' ) | cresc F#3e' ze C#3e' ze | D#3e' ze B2e' ze |
+r: mf | ( B3h_ | B3h | A3q B3q_ | B3h | G3h_ | G3q E3q | F#3h | B2h ) | E3e' B2e' E2q' | p ( C3h | B2q ) B2q' | mf E3e' ze ze E2e' | E2q'> zq |
+p: p | zs E4s' G4s' zs zq | ze [E4 G4]e' zq | zs F#4s' A4s' zs zq | Z | zs G4s' B4s' zs zq | ze G4e' zq | [E4 A4]e' ze [D#4 A4]e' ze | zs E4s' G4s' B4s' zq | ze G4e' ze B4e' | ze [G4 B4]e' zq | ze A4e' ze C5e' | Z | zs G4s' C5s' zs zq | [E4 A#4]e' ze [D#4 A4]e' ze |
+p: pp | Z | zq ze mp ( B4s C5s | B4s A#4s B4e' ) E5e' ze | pp Z | mp ze ( Bb4s B4s Bb4s A4s Bb4e' ) | Eb5e' ze zq | ze ( A4s Bb4s A4s G#4s A4e' ) | D5e' ze zq | Z | zq ze p B4s' B4s' | f [E4 G4 B4]q'> zq |
+p: p | zs G4s' B4s' zs zq | ze [G4 C5]e' zq | zs A4s' C5s' zs zq | Z | pp ( E4e G4e C5q | G4q ) zq | ( F4e A4e C5q | A4q ) zq | ( F4e A4e D5q ) | ( F4e B4e ) zq | ( E4e G4e C5q ) | [E4 A4]e' ze zq | cresc zs [E4 A#4]s' ze zs [E4 A#4]s' ze | zs [D#4 A4]s' ze zs [D#4 A4]s' ze |
+p: mp | zs E4s' G4s' zs zq | ze G4e' ze B4e' | zs F#4s' A4s' zs zq | ze A4e' zq | zs G4s' B4s' zs zq | ze G4e' ze E4e' | [E4 A4]e' ze [C4 F#4]e' ze | [D#4 A4]e' ze zq | zs E4s' G4s' B4s' zq | pp [C4 F4 A4]h | [D#4 A4]e' ze zq | mf ( B4s C5s B4s A#4s B4e' ) [E4 G4 B4]e' | [E4 G4 B4]q'> zq |
+p2: p | E2e' ze B2e' ze | E2e' ze zq | F#2e' ze B2e' ze | D#2e' ze zq | E2e' ze B2e' ze | C2e' ze zq | A1e' ze B1e' ze | E2e' ze zq | E2e' ze B2e' ze | G2e' ze zq | D2e' ze A2e' ze | D#2e' ze zq | C2e' ze G2e' ze | F#1e' ze B1e' ze |
+p2: pp | [E2 B2]h_ | [E2 B2]h_ | [E2 B2]h | Z | [Eb2 Bb2]h_ | [Eb2 Bb2]h | [D2 A2]h_ | [D2 A2]h | B1h_ | B1q zq | f [E1 E2]q'> zq |
+p2: p | G2e' ze D2e' ze | G2e' ze zq | D2e' ze A2e' ze | G2e' ze zq | pp C2h | E2q G2q | F2h | A2q F2q | D2h | G1h | C2q G2q | A1e' ze E2e' ze | cresc F#1e' ze C#2e' ze | B1e' ze F#2e' ze |
+p2: mp | E2e' ze B2e' ze | G2e' ze zq | F#2e' ze B1e' ze | A2e' ze zq | G2e' ze ze E2e' | C2e' ze G2e' ze | A1e' ze E2e' ze | B1e' ze zq | E2e' ze zq | pp [F1 C2]h | B1e' ze B1e' ze | mf E2e' ze ze B1e' | [E1 E2]q'> zq |

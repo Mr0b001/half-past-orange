@@ -1,0 +1,26 @@
+# idea: each wave licks the last note off his proud sentence, one bite more every time; he digs for his honour, the sea fills it in one go, and in the puddle somebody sings his tune upside down
+# plan: 0 bassoon struts, B minor; 4 a small ripple, 8 a larger one, 16 one that goes over his feet; 25.2 he digs, D major, short and furious, the gulls laugh; 42.9 the wave, B flat, everything gone; 47 bubbles; 48.6 he looks in: tune and mirror, contrary motion; 52.7 he sits down in it
+# tune: a stamp, a fifth up, a proud little nod, then five steps down that never reach the floor
+key B minor
+meter 4/4
+tempo 116
+start 0.5
+hit 25.2 = 13.1
+hit 42.9 = 22.1
+hit 48.6 = 25.1
+ped half
+chords: | Bm | F#7 | Bm | Em | Em/G | F#7 | G Bm | F#7 | G | Em | C#m7b5 | F#7 | D | G A7 | D/F# D7 | G | Gm | C7 | F | Gm6 A7 | A7 | Bb | Gm6 | F#7/A# | Bm | A7/C# | D | D |
+r: mf | B2q' ( F#3q. E3e F#3q' ) | ( G3e F#3e E3e D3e C#3q' ) zq | B2q' ( F#3q. E3e F#3q' ) | ( B3e A3e G3e F#3e E3q' ) zq | ( G3q. F#3e E3q' ) C#3e' E3e' | ( A#2q C#3q E3q' ) zq | ( D3e E3e F#3q' ) ( B3e A3e F#3q' ) | ( E3e D3e C#3q' ) F#2q'> zq |
+r: mp | Z | zh zq B2e' D3e' | ( E3q. D3e C#3q' ) zq | ( A#2e C#3e E3e G3e F#3q' ) zq |
+r: f | D3e' A3e' D3e' A3e' ( B3q. A3e ) | ( G3e F#3e E3e D3e ) E3q' zq | D3e' A3e' D3e' A3e' ( C4q. A3e ) | ( B3e A3e G3e F#3e ) G3q' zq | mf D3e' Bb3e' zq D3e' Bb3e' D4q' | ( Bb3e A3e G3e E3e ) C3q' zq | ( C3e E3e A3q' ) ( C4q. A3e ) | ( Bb3e A3e G3e E3e ) C#3q' zq | cresc ( A2e C#3e E3e G3e ) A3q' C#4q'> |
+r: mp | Z | Z | zq C#3e' zq C#3e' zq | p B2q ( F#3q. E3e F#3q ) | ( G3e F#3e E3e D3e C#3q ) zq | mp D3q. A2e D2q' zq | Z |
+p: p | zq [D4 F#4]e' ze zq [D4 F#4]e' ze | zq [E4 A#4]e' ze ze ( C#5e F#5e C#5e ) | zq [D4 F#4]e' ze [D4 F#4]e' ze zq | zq [E4 G4]e' ze ( E4e3 G4e3 B4e3 E5e3 B4e3 G4e3 ) | zq [E4 B4]e' ze zq [E4 B4]e' ze | zq [E4 A#4]e' ze [E4 A#4]e' ze zq | zq [D4 G4]e' ze zq [D4 F#4]e' ze | zq [C#4 E4]e' ze zq mp ( G3e B3e |
+p: mf | D4e3 G4e3 B4e3 D5e3 G5e3 B5e3 dim G5e3 D5e3 B4e3 G4e3 D4e3 B3e3 ) | p ( G4q E4q ) zh | zh zq [E4 G4]e' ze | zh zq [E4 A#4]e' [E4 A#4]e' |
+p: mp | zq [F#4 A4]e' ze zq [F#4 A4]e' ze | zq [D4 B4]e' ze ( C#5s E5s G5e' ) zq | zq [F#4 A4]e' ze zq [F#4 C5]e' ze | ze [D4 G4]e' zq ( B4s D5s G5e' ) zq | zq [D4 G4]e' ze [D4 G4]e' ze zq | zq [E4 Bb4]e' ze ( C5s E5s Bb5e' ) zq | ze [F4 A4]e' zq zq [F4 A4]e' ze | zq [D4 E4]e' ze ( A4s C#5s E5e' ) zq | cresc zq [C#4 G4]e' ze [E4 G4]e' ze [E4 A4]e' ze |
+p: f | ( Bb3e3 D4e3 F4e3 Bb4e3 D5e3 F5e3 Bb5e3 F5e3 D5e3 Bb4e3 F4e3 D4e3 ) | dim ( E4e3 G4e3 Bb4e3 D5e3 Bb4e3 G4e3 ) ( E4q D4q ) | p [C#4 E4]q' zh. | mp F#5q ( B4q. C#5e B4q ) | ( A4e B4e C#5e D5e E5q ) zq | p [F#4 A4]q' zq ze ( F#5e E5e C#5e | D5h ) zh |
+p2: mp | Z8 | G2h zh | Z3 | Z9 | f [Bb1 F2]h. zq | mf [G1 D2]h zh | Z | Z3 | Z |
+b: mp | B1q' zq F#2q' zq | F#2q' zq A#1q' zq | B1q' zq F#2q' zq | E2q' zq B1q' zq | G2q' zq E2q' zq | F#2q' zq C#2q' zq | G2q' zq B1q' zq | F#1q' zh. | Z | E2q' zq G2q' zq | C#2q' zq E2q' zq | F#2q' zq F#1q' zq |
+b: mf | D2q' A2q' D2q' A2q' | G2q' zq A2q' zq | F#2q' A2q' D2q' F#2q' | G2q' zq G1q' B1q' | G2q' D2q' Bb1q' D2q' | C2q' zq E2q' G2q' | F2q' C2q' A1q' C2q' | G1q' zq A1q' zq | A1q' C#2q' E2q' G2q' |
+b: p | Bb1q' zh. | Z2 | B1q' zq F#2q' zq | C#2q' zq A1q' zq | zh D2q' zq | zh mp D2q' zq |
+f: p | Z8 | Z4 | Z | zh. ( B5e F#5e' ) | Z | zh. ( D6e B5e' ) | Z | zh. ( C6e G5e' ) | Z3 | Z2 | zh ( E6e C#6e' ) A#5q' | Z4 |
+# heard: a proud dog is licked by wave after wave, digs like mad, one wave fills the hole, and he meets himself in it

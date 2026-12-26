@@ -1,0 +1,17 @@
+# idea: every ball knows its way to the end of the line; the eighth stops on the last note but one, and the whole bar, two players and a blues, must wait until it makes up its mind
+# plan: 0 two chords like a door; 5 bassoon, slow swing over a plucked bass; 28 the piano aims from Eb; 40 the ball on the lip: one held D, the bass steps down in semitones; 48.2 it drops, and the tune falls in after it; 55 the cue goes back in the rack
+# tune: late off the beat, three quick steps up to a blue third that leans, then two lazy ones down
+key G mixolydian
+meter 4/4
+tempo 104
+start 0.5
+swing .64
+ped half
+transpose 1
+hit 40.0 = 18.1
+hit 48.2 = 22.1
+chords: | G7 | G7 | G7 | C7 | G7 | G7 | C7 | C7 | G7 | E7 | A7 | D7 | G7 | D7 | Ebmaj7 | Abmaj7 | D7 | G7/F | C/E | Cm6/Eb | D7 | G7 | C7 | A7 D7 | G7 |
+r: mf | Z2 | ze ( D3e G3e A3e B3q. D4e | C4q A3q ) zh | ze ( D3e G3e A3e B3q. D4e | F4q. D4e ) zh | ze ( E3e G3e Bb3e C4q. Bb3e | G3q E3q ) zh | ze ( D4e C4e A3e B3q. G3e | G#3h ) zq E3q' | ( G3q. A3e C#4q. E4e | D4q. C4e A3q F#3q ) | G3h' zh | Z3 | ze ( F#3e A3e C4e Eb4q. C4e | mp D4w_ | D4w_ | D4w_ | dim D4h. ) zq | mf ze ( D3e G3e A3e B3q. D4e | C4q A3q ) zh | ( G3q. A3e C4q. F#3e | G3q' ) zq zh |
+p: mp | [F3 B3 E4]q. [F3 B3 E4]e' zh | zq. [F3 B3 E4]e' zq [F3 A3 D4]q' | p Z | zh ze [E4 Bb4]e' ( D5e C5e ) | [F3 B3 E4]q. [F3 B3 E4]e' zh | zh ze ( G4e B4e D5e ) | [E3 Bb3 D4]q. [E3 Bb3 D4]e' zh | zh ze [E4 Bb4]e' ( G5e E5e ) | [F3 B3 E4]q. [F3 B3 E4]e' zh | zh zq. ( D5e | C#5q ) [G3 C#4]e' zq. zq | [F#3 C4 E4]q. [F#3 C4 E4]e' zh | ze ( D5e F5e D5e B4q. G4e | A4e C5q. ) zh |
+p: mf | ze ( Bb4e D5e Eb5e G5q. F5e | Eb5q C5q ) zq [G4 C5]q | [F#4 C5]h' zh | pp Z | zq. [G4 C5]e' zh | zq. [Eb4 A4]e' zh | zq. [F#4 C5]e' zh | mf [F3 B3 E4]q> zq. [F3 B3 E4]e' zq | zh ze [E4 Bb4]e' ( D5e C5e ) | [G3 C#4]q. [F#3 C4 E4]e' zh | [F3 B3 E4]q. [F3 B3 E4]e' zh |
+b: mp | G2q zq D2q zq | G2q zq D2q F#2q | G2q D2q G2q B2q | C3q G2q E2q C2q | G2q D2q G2q A2q | B2q A2q G2q D2q | C2q E2q G2q A2q | Bb2q G2q E2q C2q | G2q F2q D2q B1q | E2q G#2q B2q E2q | A2q E2q C#2q A1q | D2q F#2q A2q C3q | G2q D2q B1q G1q | D2q F#2q A2q D2q | Eb2h Bb2q G2q | Ab2h Eb2q C2q | D2q' A2q' D2q' zq | F2h zh | E2h zh | Eb2h zh | D2q zh. | mf G1q> D2q G2q B2q | C3q G2q E2q C2q | A1q E2q D2q F#2q | G2q. G1e' zh |

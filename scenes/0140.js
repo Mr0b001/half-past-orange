@@ -1,0 +1,37 @@
+export default {
+  uk: 'Перше зерно завжди боїться, що воно одне',
+  en: 'The first kernel always fears it will be the only one',
+  draw(g, t, k) { // macro: the inside of a microwave is a theatre
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, done = k.seg(t, 50, 50.4), hum = (1 - done) * 1.2 * k.sin(t * 70), TT = k.tall; k.bg(k.mix(bg, deep, .1), k.mix(bg2, bg, .4)); for (let i = -9; i < 10; i++) for (let j = -12; j < 13; j++) if ((i + j) & 1) k.box(i * 104, j * 104, 100, 100, k.a(mid, .08), 6);
+    k.box(k.L, 410, k.W, k.B, k.mix('#6B3F5A', deep, .35)); k.box(k.L, 402, k.W, 12, k.mix('#A8708A', bg2, .4));
+    k.at(hum, TT ? 0 : 6, 0, 1, () => {
+      k.box(-560 + (TT ? 90 : 0), -390, TT ? 940 : 1120, 800, k.mix(mid, deep, .45), 40); k.box(-560 + (TT ? 90 : 0), -390, TT ? 940 : 1120, 800, k.grain(k.a(deep, .8), 200, -300, -300, 460), 40); const X0 = TT ? -440 : -510, W = TT ? 880 : 760;
+      if (!TT) { k.box(280, -340, 236, 690, k.mix(deep, bg2, .3), 22); k.box(300, -312, 196, 92, deep, 10); k.digits(398, -266, 52, pop, { style: 'seg', off: k.a(pop, .08) }); for (let i = 0; i < 12; i++) k.circle(336 + (i % 3) * 62, -160 + k.floor(i / 3) * 62, 21, k.mix(mid, soft, i === 10 ? .7 : .2)); k.box(312, 130, 172, 58, '#C7485E', 14); k.box(312, 210, 172, 90, k.mix(mid, deep, .2), 14); }
+      else { k.box(-440, 270, 880, 110, k.mix(deep, bg2, .3), 18); k.digits(-250, 325, 60, pop, { style: 'seg', off: k.a(pop, .08) }); k.box(120, 296, 280, 58, '#C7485E', 14); }
+      const Yb = TT ? 250 : 350, opn = k.anti(t, 56.3, 57.8, 0, .06), L = 1 - done * .72 + .6 * k.seg(t, 56.1, 56.4), inC = k.mix(k.mix(deep, bg2, .4), '#F2C98A', L * .72); k.box(X0, -345, W, Yb + 345, deep, 26); k.clip(c => c.roundRect(X0 + 14, -331, W - 28, Yb + 317, 18), () => {
+        const cx = X0 + W / 2, z = TT ? .86 : 1; k.box(X0, -345, W, 800, k.mix(inC, deep, .25)); k.box(X0 + 90, -270, W - 180, 470, inC); k.poly([[X0, Yb], [X0 + 90, 200], [X0 + W - 90, 200], [X0 + W, Yb]], k.mix(inC, deep, .18)); k.line([[X0 + 90, -270], [X0 + 90, 200], [X0 + W - 90, 200], [X0 + W - 90, -270]], k.a(deep, .35), 5, { smooth: false }); k.glow(cx + 200, -240, 720, glow, .7 * L); k.range(12, i => k.circle(X0 + W - 130 + (i % 3) * 22 - 40, -180 + k.floor(i / 3) * 22, 5, k.a(deep, .5)));
+        // turntable and glass bowl
+        const by = Yb - 60, sp = t * .55 * (1 - done) + 27 * done; k.at(cx, by, 0, z, () => { k.shadow(0, 30, 340, 40, deep, .5); k.oval(0, 14, 320, 44, 0, k.a(pale, .5), pale, 5); k.range(8, i => { const q = sp + i * .785; k.line([[k.cos(q) * 200, 14 + k.sin(q) * 27], [k.cos(q) * 296, 14 + k.sin(q) * 40]], k.a(mid, .5), 4); });
+          const N = 46, pt = i => i === 0 ? 9 : i < 4 ? 14 + i * 1.5 : i === N - 1 ? 99 : 19.5 + 26 * k.rand(i + 5) ** 1.25, slot = i => { const r = i === 0 ? 4 : k.floor(i / 9), c = i % 9; return [(c - 4) * (50 + 3 * r) + (r % 2) * 24 + 9 * (k.rand(i) - .5), -40 - r * 44 - 12 * k.rand(i + 77)]; }, seed = i => { const a = k.rand(i + 300) * k.TAU + sp, r = 150 * Math.sqrt(k.rand(i + 400)); return [k.cos(a) * r, -26 + k.sin(a) * r * .15]; };
+          k.poly([[-250, -210], [250, -210], [170, 8], [-170, 8]], k.a(pale, .12)); const puff = (x, y, s, i, rot) => k.at(x, y, rot, s, () => { const c = '#FFF3DC', d = '#E3B98A'; for (const [a, b, r] of [[-22, 4, 21], [20, 6, 20], [-2, -18, 23], [2, 16, 19]]) k.circle(a, b + 3, r, d); for (const [a, b, r] of [[-22, 2, 20], [20, 3, 19], [-2, -20, 22], [2, 13, 17]]) k.circle(a, b, r, c); k.circle(-4, 0, 9, '#D98F4A'); k.circle(8, -22, 6, '#FFFFFF'); });
+          const kernel = (x, y, s, sh) => k.at(x + sh * 2.4 * k.sin(t * 63 + x), y - sh * 3 * k.abs(k.sin(t * 41 + x)), .4 * k.sin(x), s, () => { const P = [[0, -17, 1], [13, 0], [10, 13], [-10, 13], [-13, 0]]; k.blob(P, '#E9A93C'); k.blob(P, k.grain('#A8602A', 0, -8, -8, 16)); k.oval(3, -3, 3, 5, .3, k.a('#FFFFFF', .6)); });
+          const ready = i => k.clamp((t - pt(i) + 3.2) / 3.2); for (let i = 0; i < N; i++) if (t < pt(i)) { const [x, y] = seed(i), last = i === N - 1; kernel(x, y, 1 + .22 * ready(i), last ? k.pulse(t, 46, 49.6, .5) * 1.5 : k.pulse(t, 2, 50, 1) * .25 + ready(i)); }
+          for (let i = 0; i < N; i++) { const s = pt(i); if (t < s) continue; const u = k.clamp((t - s) / 1.05), [x0, y0] = seed(i), [x1, y1] = slot(i), up = 130 + 190 * k.rand(i + 9), land = t - s - 1.05, bob = land > 0 ? k.sin(land * 14) * Math.exp(-land * 6) * 9 : 0; const nx = i === 0 ? k.lerp(x0, 0, u) : k.lerp(x0, x1, u), fill = i === 0 ? k.keys(t, [[10, -34], [19, -34], [44, -214]]) : y1 + 30 * (1 - k.seg(t, 19, 46)); puff(nx, k.lerp(y0, fill, u) - up * 4 * u * (1 - u) * .8 - bob, k.lerp(.3, i === 0 ? 1.16 : 1, k.E.out(k.min(1, u * 2.6))), i, k.rand(i) * 6 + u * 4); const f = (t - s) / .45; if (f < 1) k.range(7, j => { const a = j * .9; k.line([[x0 + k.cos(a) * (18 + 60 * f), y0 - 10 + k.sin(a) * (18 + 60 * f)], [x0 + k.cos(a) * (40 + 80 * f), y0 - 10 + k.sin(a) * (40 + 80 * f)]], k.a(i === 0 ? '#FFFFFF' : glow, 1 - f), 7); }); }
+          k.line([[-250, -210], [-170, 8], [170, 8], [250, -210]], k.a('#FFFFFF', .75), 8, { smooth: false }); k.oval(0, -210, 250, 22, 0, null, k.a('#FFFFFF', .7), 6); k.line([[-214, -176], [-168, -46]], k.a('#FFFFFF', .7), 11);
+        });
+        // sound of the machine: warm bars rolling through
+        k.range(5, i => { const u = k.loop(t, 6, i / 5), x = X0 + W * u, p = []; for (let j = 0; j <= 16; j++) p.push([x + 16 * k.sin(j * .9 + t * 2), -330 + j * 44]); k.line(p, k.a(glow, .2 * L * k.sin(u * k.PI)), 16); }); for (let y = -331; y < Yb; y += 16) k.box(X0, y, W, 2.5, k.a(deep, .13));
+        // somebody waits: nose and eyes reflected in the glass
+      const near = k.seg(t, 22, 27) * (1 - k.seg(t, 52, 55)); k.alpha(.17 * near, () => k.at(X0 + W * .5, -30 + 200 * (1 - near), 0, 1, () => k.face(0, 0, 205, { look: { hair: '#1E1A26', style: 'curly', glasses: 1, topC: pale }, view: 'front', turn: .25 * k.sin(t * .8), mouth: t > 44 ? 'open' : .5, brow: .7, amb: 0 })));
+        k.poly([[X0 + 40, -345], [X0 + 170, -345], [X0 - 10, Yb], [X0 - 140, Yb]], k.a('#FFFFFF', .09));
+      });
+      // the finger that ends the performance: the latch gives, light and steam get out
+      const bx = TT ? 260 : 398, byy = TT ? 325 : 159, pr = k.seg(t, 55.85, 56.05) * (1 - k.seg(t, 56.5, 56.8)), hi = k.seg(t, 53.6, 55.7) * (1 - k.seg(t, 57, 58.8, 'in2'));
+      if (opn > 0) { const xr = X0 + W; k.poly([[xr - 14, -331], [xr - 14 + 30 * opn, -345], [xr - 14 + 30 * opn, Yb + 6], [xr - 14, Yb - 14]], k.mix(glow, pale, .35)); k.poly([[xr - 14 + 30 * opn, -345], [xr + 44 * opn, -352], [xr + 44 * opn, Yb + 14], [xr - 14 + 30 * opn, Yb + 6]], k.mix(mid, deep, .3)); k.glow(xr + 20, 40, 460, glow, .7 * k.min(1, opn)); k.range(3, i => k.steam(xr + 14, 120 - i * 170, { h: 330, w: 36, alpha: .4 * k.min(1, opn), n: 3, speed: 1.4 })); }
+      if (pr > 0) k.box(bx - (TT ? 140 : 86), byy - 29, TT ? 280 : 172, 58, k.dark('#C7485E', .25 * pr), 14);
+      if (hi > 0) { const p = k.arc([bx + 560, byy + 420], [bx + 178, byy + 86], hi, 40), s = 236; k.tube([[p[0] + 420, p[1] + 260], [p[0] + 900, p[1] + 560]], [130, 180], '#E9E2EE'); k.hand(p[0] - 9 * pr, p[1] - 5 * pr, s, { rot: k.PI + .5, flip: true, pose: 'point', skin: '#A8745A', sleeve: '#E9E2EE', amb: .16 }); }
+      if (done > 0) k.range(3, i => { const u = (t - 50.2 - i * 1.5) / 1.3; if (u > 0 && u < 1) k.range(3, j => k.circle(TT ? 0 : 398, TT ? 325 : -266, 80 + 400 * u + j * 30, null, k.a(pop, (1 - u) * .8), 8)); });
+    });
+    k.vignette(deep, .5);
+  },
+};

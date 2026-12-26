@@ -1,0 +1,27 @@
+# idea: he shouts in B minor so that the whole market hears it, and between the shouts he hums, in D major, how well the dog runs
+# plan: 0 a question without chords; 4 the shout, hey and hold him; 9 a hum under the moustache; 15.5 fist, C major crashes in; 20 he listens; 23 the grin: the hum in D, the bass skips and its hole wanders; 34 he hangs a new string a bit lower: the hum an octave down, in the left hand; 46 one more shout, for decency; 50 a bite; 54 three short notes
+# tune: the shout: two quick ones and a crash, too high; the hum: one long note, a curl, two dotted steps down like a man with his hands in his pockets
+key B minor
+meter 2/4
+tempo 113
+start 0.3
+hit 15.5 = 15.1
+hit 34.0 = 32.1
+ped beat
+chords: | N | N | N | N | Bm | G | Em | F#7 | D | G | D | A7 | Em | A7 | C | C | F#7 | F#7 | Bm | N | N | D | Bm | G | D | Em | A7 | F#7 | Bm | Bb | A7 | D | Bm | G | D | Em | A7 | F#7 | Bm | Em | A7 | D | Bm | C | F#7 | N | N | D | G | A7 | D | N |
+p: mf | zs B4s' C#5e' D5q'> | zq ze F#4e' | zs B4s' C#5e' E5q'> | Z | f zs F#5s' A5e' [B4 D5 B5]q'> | zs G5s' B5e' [B4 D5 D6]q'> | zs B5s' G5e' E5e' G5e' | [A#4 C#5 F#5]q'> zq |
+p: p | F#5q ( E5s D5s E5e ) | ( D5e. B4s G4e' ) ze | F#5q ( E5s D5s E5e ) | ( C#5e. B4s A4e' ) ze | ze ( B4e E5e. D5s | C#5e' ) zq. |
+p: f | [E5 G5 C6]q'> zs G5s' C6e' | [G5 C6 E6]q'> zs E6s' D6e' | [E5 A#5 C#6]q'> zs A#5s' G5e' | [A#4 C#5 F#5]q'> zs F#5s' F#5e' | [B4 D5 F#5 B5]q'> zq | Z | p zq ze ( A4e |
+p: mf | F#5q ) ( E5s D5s E5e ) | ( D5e. C#5s B4e' ) F#4e' | ( G4e. B4s D5e' ) G5e' | ( F#5e E5e D5e' ) ze | G5q ( F#5s E5s F#5e ) | ( E5e. D5s C#5e' ) A4e' | ( A#4e. C#5s E5e' ) G5e' | ( F#5e D5e B4e' ) ze | F5q ( Eb5s D5s Eb5e ) | ( D5e. C#5s B4e' ) A4e' |
+p: p | zq [F#4 A4 D5]e' ze | ze [F#4 B4 D5]e' zq | zq [G4 B4 D5]e' ze | ze [F#4 A4 D5]e' zq | ze ( G5s F#5s E5e' ) ze | zq [G4 C#5]e' ze | ze [A#4 E5]e' zq | zq [F#4 B4 D5]e' ze | mp G5q ( F#5s E5s F#5e ) | ( E5e. D5s C#5e' ) A4e' | D5q' zs D5s' F#5e' |
+p: f | [B4 D5 B5]q'> zs B5s' D6e' | [E5 G5 E6]q'> zs C6s' G5e' | [A#4 C#5 F#5]q'> zq | Z | p zq ze ( A4e | F#5q ) ( E5s D5s E5e ) | ( D5e. B4s G4e' ) B4e' | ( C#5e E5e ) G5e' C#5e' | D5q' zq | mf ze D5e' A4e' D5e' |
+p2: mf | Z4 | ze F#3e' zs F#3s' F#3e' | ze G3e' zs G3s' G3e' | ze [G3 B3]e' ze [G3 B3]e' | [F#2 F#3]q'> zq | p zq [F#3 A3]e' ze | ze [G3 B3]e' zq | zq [F#3 A3]e' ze | ze [G3 C#4]e' zq | zq [G3 B3]e' ze | ze [G3 C#4]e' ze [G3 C#4]e' |
+p2: mf | ze [G3 C4]e' zs G3s' G3e' | ze [G3 C4]e' zs G3s' G3e' | ze [F#3 C#4]e' zs F#3s' F#3e' | [F#2 F#3]q'> zq | [B1 B2]q'> zq | Z2 |
+p2: p | zq [F#3 A3]e' ze | ze [F#3 B3]e' ze [F#3 B3]e' | zq [G3 B3]e' ze | ze [F#3 A3]e' zq | ze [G3 B3]e' ze [G3 B3]e' | zq [G3 C#4]e' ze | ze [F#3 C#4]e' ze [F#3 C#4]e' | zq [F#3 B3]e' ze | ze [F3 Bb3]e' ze [F3 Bb3]e' | zq [G3 C#4]e' ze |
+p2: mf | F#3q ( E3s D3s E3e ) | ( D3e. C#3s B2e' ) F#2e' | ( G2e. B2s D3e' ) G3e' | ( F#3e E3e D3e' ) ze | G3q ( F#3s E3s F#3e ) | ( E3e. D3s C#3e' ) A2e' | ( A#2e. C#3s E3e' ) G3e' | ( F#3e D3e B2e' ) ze | p ze [G3 B3]e' zq | zq [G3 C#4]e' ze | [F#3 A3]q' zq |
+p2: mf | ze F#3e' zs F#3s' F#3e' | ze [G3 C4]e' zs G3s' G3e' | [F#2 F#3]q'> zq | Z | Z | p ze [F#3 A3]e' zq | zq [G3 B3]e' ze | [G3 C#4]e' ze zq | [F#3 A3]q' zq | Z |
+b: mp | Z4 | B1q' F#2q' | G2q' D2q' | E2q' B2q' | F#2q' ze F#2e' | D2q' A2q' | G2q' zq | D2e' F#2e' A2e' ze | A2q' E2q' | E2q' B2q' | A2q' A1q' |
+b: mf | C2q' G2q' | C3q' G2q' | F#2q' C#3q' | F#2q' ze F#2e' | B1q'> zq | Z | zq p ze A2e' |
+b: mf | D2e' A2e' ze A2e' | B1e' ze F#2e' B2e' | ze G2e' D2e' G2e' | D2e' F#2e' A2e' ze | E2e' B2e' ze G2e' | A2e' ze C#2e' E2e' | ze F#2e' A#2e' F#2e' | B2e' F#2e' B1e' ze | Bb1e' F2e' ze Bb2e' | A2e' ze A1e' ze |
+b: p | D2q' zq | B1q' ze F#2e' | G2q' zq | D2q' ze A2e' | E2q' zq | A2q' ze E2e' | F#2q' zq | B1q' ze D2e' | E2e' B2e' ze G2e' | A2e' E2e' A1e' ze | D2q' A2q' |
+b: mf | B1q' F#2q' | C2q' G2q' | F#2q'> zq | Z | Z | p D2q' A2q' | G2q' D2q' | A2q' A1q' | D2q' zq | mf ze D2e' A1e' D2e' |

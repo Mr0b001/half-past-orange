@@ -1,0 +1,20 @@
+# idea: two climates of one song: behind the door it is cool, E minor, kalimba and its echo off the ice; outside the same swing sweats in G, low in the piano
+# plan: 0.4 in the middle of the song; 4.6 its beginning, everything over a pedal E; 17 cold C seven; 21.6 he steps out: fat piano, walking bass, a boy at the wall taps the end of each line; 39 the heat is too much; 41 back in, door shut; crisp cadence
+# tune: a pick-up kicks into a stopped B, a gap, and three swung steps down; the next bar hangs over the middle
+key E minor
+meter 4/4
+tempo 115
+start 0.4
+swing .62
+hit 21.6 = 11.1
+hit 41.0 = 20.1
+chords: | Am/E | Em | Em | A/E | Em | Em | Am/E | Em | C7 | B7 | G | G | C7 | G | E7 | A7 | D7 | G | F#7 B7 | Em | A/E | Em | Am/E | Em | C7 B7 | Em |
+k: mf | ( C5e B4e ) A4q' ze G4e F#4e A4e | G4q. E4e_ E4q zq | ( G4e A4e ) B4q' ze A4e G4e E4e | C#4q. E4e_ E4q zq | ( G4e A4e ) B4q' ze D5e B4e A4e | B4h zh | ( C5e B4e ) A4q' ze G4e F#4e A4e | G4q. E4e_ E4q zq | ( G4e Bb4e ) C5q' ze Bb4e G4e E4e | F#4q' D#4e B3e zh |
+k: p | Z | zh zq G4e E4e | Z | zh zq B4e G4e | Z | zh zq E5e C#5e | Z | mp zh zq G4e D4e | C#4q' zh. |
+k: mf | ( G4e A4e ) B4q' ze A4e G4e E4e | C#4q. E4e_ E4q zq | ( G4e A4e ) B4q' ze D5e E5e D5e | ( C5e B4e ) A4q' ze G4e F#4e A4e | G4q. E4e_ E4q zq | ( G4e Bb4e ) C5q' ( B4e A4e ) F#4q' | E4q'> zh. |
+p: p | zq [E4 A4]q' zh | zq [G3 B3]q' zq B5e G5e | zq [G3 B3 D4]q' zh | zq [G3 C#4]q' zq C#6e A5e | zq [G3 B3 D4]q' zh | zq. [G3 B3]e' zq F#5e B5e | zq [E3 A3 C4]q' zh | zq. [G3 B3]e' zq B5e G5e | zq [Bb3 E4]q' zq. [Bb3 E4]e' | zq [A3 D#4]q' zh |
+p: mf | ( D4e E4e ) G4q. E4e D4q' | B3q. D4e_ D4q zq | ( E4e G4e ) Bb4q. G4e E4q' | D4q. B3e_ B3q zq | ( D4e E4e ) G#4q. B4e D5q' | C#5q. A4e_ A4q zq | ( C5e A4e ) F#4q. D4e C4q' | B3q' D4q' [B3 D4 G4]q'> zq | p zq [A#3 E4]q' zq [A3 D#4]q' |
+p: p | zq [G3 B3 D4]q' zh | zq [G3 C#4]q' zq C#6e A5e | zq [G3 B3 D4]q' zq. [G3 B3]e' | zq [E3 A3 C4]q' zh | zq. [G3 B3]e' zq B5e G5e | zq [Bb3 E4]q' zq [A3 D#4]q' | mf [G3 B3 E4]q'> zh. |
+b: mp | E2q' zq E2q' zq | E2q' zq zq. E2e | E2q' zq B2q' E2q' | E2q' zq A2q' zq | E2q' zq B2q' E2q' | E2q' zq zq. E2e | E2q' zq A2q' E2q' | E2q' zh B1q' | C2q' zq G2q' C2q' | B1q' zh D2q' |
+b: mf | G2q B2q D3q B2q | G2q F#2q G2q B2q | C3q E3q G2q Bb2q | B2q G2q D2q D#2q | E2q G#2q B2q D3q | C#3q B2q A2q E2q | D2q F#2q A2q C3q | B2q A2q G2q G2q | F#2q C#3q B2q F#2q |
+b: mp | E2q' zq B2q' E2q' | E2q' zq A2q' zq | E2q' zq B2q' G2q' | E2q' zq A2q' E2q' | E2q' zq zq. E2e | C2q' G2q' B2q' F#2q' | mf E2q'> zh. |

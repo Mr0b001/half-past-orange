@@ -1,0 +1,29 @@
+# idea: every shape of the flock is three quick notes and an empty place for the fourth; two violins vote, the second always hears it late; at the very end the fourth bird arrives
+# plan: 0 bossa step, shape and echo; 11 the man looks up: the piano sings what he thinks, the violins change places below; 26 votes again, higher; 34 the whole flock turns: F, G, G sharp, wide piano; 45 the ground stands still on A; 53.6 the missing note
+# tune: three short notes up and a hole, then a long leaning note that falls by thirds
+key A major
+meter 4/4
+tempo 126
+start 0.4
+hit 11.1 = 7.1
+hit 53.6 = 29.1
+ped half
+chords: | A | A | B/A | A | B/A | A | F#m7 | F#m7 | Bm7 | E7 | A | D#m7b5 | D | E7 | A | B/A | A | B/A | Fmaj7 | Fmaj7 | G | G | G#dim7 | E7 | A | Dm6/A | A | E7 | A | A |
+v: mf | Z | E5e' F#5e' A5e' ze zh | ( G#5q.* F#5e ) D#5q' B4q' | E5e' F#5e' A5e' ze zh | ( B5q. A5e ) F#5q' D#5q' | E5q' C#5q'> zh |
+v: mp | Z | zh F#4e' A4e' C#5e' ze | Z | zh E4e' G#4e' B4e' ze | Z | zh F#4e' A4e' C#5e' ze | Z | zh zq E5e' G#5e' |
+v: mf | zh A5e' B5e' C#6e' ze | zh zq. B5e' | zh A5e' B5e' C#6e' ze | zh zq D#5e' F#5e' | A5q' zq zh | zh C5e' E5e' A5e' ze | Z | zh D5e' G5e' B5e' ze | Z2 |
+v: p | E5e' F#5e' A5e' ze zh | F5e' A5e' B5e' ze zh | E5e' F#5e' A5e' ze zh | cresc D5e' E5e' G#5e' ze G#5e' B5e' D6e' ze | mf E5e' F#5e' A5e' zq C#6q'> ze | [C#5 A5]q' zq zh |
+v2: mp | Z | zh C#5e' E5e' F#5e' ze | Z | zh C#5e' E5e' F#5e' ze | zh zq. B4e' | zh E5e' F#5e' A5e' ze |
+v2: p | C#4e' E4e' A4e' ze zh | Z | zh F#4e' B4e' D5e' ze | Z | C#4e' E4e' A4e' ze zh | Z | zh D4e' F#4e' A4e' ze | Z |
+v2: f | E5e' F#5e' A5e' ze zh | ( G#5q.* F#5e ) D#5q' B4q' | E5e' F#5e' A5e' ze zh | ( B5q. A5e ) F#5q' zq | Z | Z5 |
+v2: p | zh E5e' F#5e' A5e' ze | zh D5e' F5e' A5e' ze | zh C#5e' E5e' F#5e' ze | cresc B4e' D5e' E5e' ze E5e' G#5e' B5e' ze | mf Z | [E4 C#5]q' zq zh |
+p: p | zq [C#4 E4]e' zq [C#4 E4]e' zq | zq [C#4 E4]e' ze zh | zq [D#4 F#4]q' ze [D#4 F#4]e' zq | [C#4 E4]e' zq [C#4 E4]e' zh | zq [D#4 F#4]q' ze [D#4 F#4]e' zq | [C#4 E4]q' zq zh |
+p: mf | ( C#5h. E5q ) | ( F#5q. E5e C#5h ) | zq ( D5q F#5q B5q ) | ( A5q.* G#5e E5h ) | zq ( E5q. A5e C#6q ) | ( C#6q. A5e F#5q D#5q ) | ( F#5h. A5q ) | ( G#5h D5h ) |
+p: p | [C#4 E4]e' zq [C#4 E4]e' zq [C#4 E4]e' ze | zq [D#4 F#4]q' ze [D#4 F#4]e' zq | [C#4 E4]e' zq [C#4 E4]e' zh | zq [D#4 F#4]q' zq ( A4e C5e |
+p: f | E5h. C5q ) | ( A5q. G5e E5h ) | ( D5h. B4q ) | ( B5q. A5e G5h ) | ( F5q D6h B5q ) | dim ( G#5h E5q ) zq | Z4 | Z | p [C#4 E4]q' zq zh |
+p2: p | Z6 | zq [A3 C#4 E4]q' ze [A3 C#4 E4]e' zq | [A3 C#4]e' zq [A3 C#4]e' zh | zq [A3 B3 D4]q' ze [A3 D4]e' zq | [G#3 D4]e' zq [G#3 D4]e' zh | zq [A3 C#4]q' ze [A3 C#4]e' zq | [A3 C#4]e' zq [A3 C#4]e' zh | zq [A3 D4]q' ze [A3 D4]e' zq | [G#3 D4]e' zq [G#3 D4]e' zh | Z4 |
+p2: mp | F2e C3e A3e C4e E4q zq | zq A3e C4e F4q zq | G2e D3e B3e D4e G4q zq | zq B3e D4e G4q zq | G#2e D3e F3e B3e D4q zq | E3q B3q D4q zq | Z6 |
+b: mf | A1q. E2e E2q. A1e | A1q. E2e E2h | A1q. F#2e F#2q. A1e | A1q. E2e E2h | A1q. F#2e B2q A2q | A1q E2q A2q G#2q |
+b: mp | F#2q. C#2e C#2q. F#2e | F#2q. C#2e F#2h | B1q. F#2e F#2q. B1e | E2q. B1e E2h | A1q. E2e E2q. A1e | D#2q. A2e A1h | D2q. A2e A2q. D2e | E2q. B2e E2q G#2q |
+b: mf | A2q. E2e E2q. A1e | A1q. F#2e F#2h | A1q. E2e E2q. A1e | A1q. F#2e F#2h | F2h zh | F2h zh | G2h zh | G2h zh | G#2h zh | E2q zq G#2h |
+b: p | A2q' zq zh | zh zq A2q' | A2q' zq zh | cresc zq A2q' zq A2q' | mf zh zq. A1e' | A1q' zq zh |

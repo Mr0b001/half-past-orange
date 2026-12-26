@@ -1,0 +1,24 @@
+# idea: the sea behind the door has a tune, and the key has only three teeth and a wrong last note; when something below gives it the right one, the door is the tune
+# plan: 0 a small sea in the keyhole, piano; 10.9, 13, 15.6 the key: three teeth and a wrong note, in three places of the bar; 17 the sea closes over it; 20.9 dark: the same tune very low and slow in the bassoon, shimmer above, somebody large looks; 31 light, F major; 41 the key again, and the last note is right; 45 all together; 51 it turns; 53 A major opens, a last wave
+# tune: a long note on the crest, three quick steps down the wave; against it tk-tk-tk and a stubborn one
+key A minor
+transpose -1
+meter 6/8
+tempo 90
+start 0.5
+hit 10.9 = 6.1
+hit 20.9 = 11.1
+hit 53.0 = 27.1
+ped half
+chords: | Am | Em/G | F | C/E | Dm6 E7 | Am | E7 | N | Am/C | F7 | Fm | C/E | Dbmaj7 | Bbm6 | C7 | C7 | F | C/E | Dm | E7 | Am | Am/G | F | C/G | Dm6 | E7 | A | A |
+p: mp | ( E5q. C5e B4e A4e ) | ( B4q E4e G4q. ) | ( A4e C5e E5e A5q G5e ) | ( E5q. D5q C5e ) | ( D5q F5e B4q. ) | Z | p zq. ( D5e B4e G#4e ) | Z | ( C5q. B4e A4e G4e ) | dim ( A4q Eb4e C4q. ) |
+p: pp | ( F5s C6s Ab5s C6s F5e ) zq. | zq. ( G5s C6s E5s C6s G5e ) | ( Ab5s F5s C6s F5s Db5e ) zq. | zq. ( Db6s G5s Bb5s G5s F5e ) | ( E5s G5s Bb5s C6s E6e' ) zq. | zq. ze C6e' Bb5e' |
+p: mp | ( C5q. A4e G4e F4e ) | ( G4q C4e E4q. ) | ( F4e A4e D5e F5q E5e ) | ( D5q B4e G#4q' ) ze | p zq. ( C5e B4e A4e ) | mf ( E5e A5e C6e B5q A5e ) | mf ( A5q. F5e E5e C5e ) | ( E5q G4e C5q. ) | ( D5e F5e A5e B5q A5e ) | dim G#5q. zq. | mf ~[E4 A4 C#5 E5 A5]h. | p ( E5q C#5e A4q' ) ze |
+p2: p | A1e E2e A2e C3q. | G1e E2e B2e E3q. | F1e C2e A2e C3e A2e F2e | E2e C3e G3e C3q. | D2e A2e F3e E2e B2e G#3e | A1q. zq. | E2e B2e D3e G#3q. | Z | C2e A2e E3e A3q. | F2e C3e A3e Eb3q. |
+p2: pp | F1h. | E2h. | Db2h. | Bb1h. | C2h. | C2e G2e E3e Bb3q. |
+p2: p | F2e C3e A3e F3q. | E2e C3e G3e C3q. | D2e A2e F3e A3e F3e A2e | E2e B2e G#3e D3q. | A1e E2e A2e C3q. | G1e E2e A2e C3q. | F1e C2e A2e F3e C3e A2e | G1e E2e C3e E3q. | D2e A2e F3e A3q. | E2q. zq. | mp ~[A1 E2 C#3]h. | pp [A1 E2]h. |
+r: p | Z3 | zq. ( G3e E3e C3e' ) | Z5 | Z | mp ( C3q. Ab2e G2e F2e ) | ( G2q C2e E2q' ) ze | ( F2e Ab2e Db3e F3q Eb3e ) | ( Db3q. Bb2q G2e ) | C3q' ze zq. | Z |
+r: p | zq. ( A3e G3e F3e' ) | Z | Z | zq. ( B2e D3e E3e' ) | Z | zq. ( C3e B2e A2e' ) | ( F3q. A3q G3e ) | ( G3q. E3q' ) ze | ( F3q. D3q' ) ze | E3q' ze zq. | mp ( A2e E3e A3q. ) ze | Z |
+v: mf | Z5 | E4s' A4s' C5e' D#5e'> zq. | E4s' G#4s' B4e' D#5e'> zq. | zq E4s' Bb4s' Eb5e'> zq | Z12 |
+v: mp | E4s' A4s' C5e' E5q.> ze | Z | zq F4e' zq A4e' | zq G4e' zq. | zq A4e' zq D5e' | zq. E4s' G#4s' B4e' D5e' | A4s' C#5s' E5q' zq. | Z |
+# heard: waves in a keyhole, a key that fits badly three times, a huge shadow passes, the key clicks and the sea opens

@@ -1,0 +1,17 @@
+# idea: the crayon dog is his own tune drawn by a child: only five notes, a little too big, one note wrong, and it is the truer one
+# plan: 0 the last bar first; 3 Bruno, his song on five notes over a drone; 21.3 he sits; the piano, with the child's kalimba, draws the same song high up, simple; 29 he compares, phrase against phrase, round the fifths; 42.3 off he runs: B major, wrong direction; 49.5 Solia: four notes of the kalimba; 55 cadence
+# tune: a fifth up and stay there, a small hill, and four steps home; all of it on five notes
+key Eb major
+meter 4/4
+tempo 92
+start 0.5
+hit 21.3 = 9.1
+hit 42.3 = 17.1
+chords: | Bb7 Eb | Eb5 | Eb5 | Eb5 | Eb5 | Eb5 | Ab/Eb | Bb7sus4 | Eb | Eb | Ab6 | Eb | Gm7 | C7 | Fm7 | Bb7 | B | B | Bb7sus4 | Eb | Fm7 Bb7 | Eb |
+r: mf | ( F3q D3q Eb3h ) | ( Eb3q Bb3h. | C4q Bb3q G3h ) | ( F3q. G3e Bb3q G3q | F3h. ) zq | ( Eb3q Bb3h. | C4q Eb4q C4h | Bb3h. ) zq |
+r: mp | Z4 | ( G3q Bb3h. ) | Z | ( F3q Ab3h. ) | zh. Bb3q | f ( B3q F#4h. | G#4q F#4q D#4h ) | dim ( C4h Bb3h ) | p ( Eb3q Bb3h. | C4q. Bb3e G3q F3q | Eb3h. ) zq |
+p: p | ( [F4 Ab4]h [Eb4 G4]h ) | Z4 | zh pp [Eb4 Bb4]h | zh [Eb4 Ab4]h | zh [Eb4 F4]h | mf ( Eb5q Bb5h. | C6q Bb5q G5h ) | ( F5q. G5e C6q G5q | Eb5h. ) zq |
+p: mp | zh ( Bb5q F5q | E5h. ) zq | zh ( Ab5q Eb5q | D5h. ) zq | p zq [D#4 F#4]q' [D#4 F#4]q' zq | zq [D#4 F#4]q' zq [D#4 F#4]q' | zh [F4 Ab4]h | zh [G4 Bb4]h | zq [Eb4 Ab4]q zq [D4 Ab4]q | [Eb4 G4]h. zq |
+p2: p | Bb1h Eb2h | pp [Eb2 Bb2]w | [Eb2 Bb2]w | [Eb2 Bb2]w | [Eb2 Bb2]w | [Eb2 Bb2]w | [Eb2 C3]w | Bb1w | Eb2q ( Bb2q G3h ) | Eb2q ( Bb2q G3h ) | [Ab2 Eb3]w | Eb2q. Bb2e G3h |
+p2: p | G2h ( D3q F3q ) | C2q G2q E3h | F2h ( C3q Eb3q ) | [Bb1 F2]w | mp B1q F#2q D#3h | B1q F#2q D#3h | p Bb1w | Eb2q ( Bb2q G3h ) | F2h Bb1h | [Eb2 Bb2]h. zq |
+k: p | Z8 | ( Eb4q Bb4h. ) | Z | ( F4q. G4e C5q G4q ) | Z7 | zh. ( Bb4q | Eb5q Bb4q C5h ) | Z2 |

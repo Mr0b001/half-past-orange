@@ -1,0 +1,26 @@
+# idea: a gigue with a time clock: each phrase must be stamped with two dry strokes; the last bat comes when the machine is off, and stamps for himself
+# plan: 0 bass and stamp; 3 bats: plucked strings, light gigue; 13.5 the pigeons go off duty: the piano, fat, G major; 24 both shifts at once; 34.4 the empty tower: C minor, a quiet wide tune, one bat stammering; 45.8 he dances alone, late; 51 everybody; 55 stamp, stamp
+# tune: skips from the top note through the chord and back, then a turn on the next step; the pigeons: a rolling long-long-short that sits down
+key E minor
+meter 6/8
+tempo 138
+start 0.5
+transpose -1
+hit 34.4 = 27.1
+hit 45.8 = 36.1
+chords: | Em | Em | Em | Em | D | D | C | C | B7 | Em | G | G | Am7 | C | G/B | C | D7 | B7 | Em | Em | D | D | C | Am | B7 | G7 | Cm | Cm | Ab | Ab | Fm | G7 | Cm | F#m7b5 | B7 | Em | Em | D | D | C | Am | B7 | Em |
+v: mf | Z2 | E5q' B4e' G4q' B4e' | E5e' F#5e' G5e' E5q' ze | D5q' A4e' F#4q' A4e' | D5e' E5e' F#5e' zq. | C5q' G4e' E4q' G4e' | C5e' D5e' E5e' C5q' ze | B4q' D#5e' F#5q' A5e' | G5q' ze zq. |
+v: p | Z | zq. D5e' D5e' ze | Z | zq. E5e' E5e' ze | Z2 | zq A4e' zq C5e' | zq. D#5e' D#5e' ze |
+v: mf | G5q' E5e' B4q' E5e' | G5e' F#5e' G5e' B5q' ze | F#5q' D5e' A4q' D5e' | F#5e' E5e' F#5e' A5q' ze | E5q' C5e' G4q' C5e' | C5e' D5e' E5e' A5q' ze | F#5q' D#5e' B4q' A4e' | G4q' ze zq. |
+v: p | Z | zq. G5e' zq | Z | zq. Eb5e' zq | Z | zq. D5e' G5e' ze | Z | zq. C5e' ze E5e' | zq D#5e' zq. |
+v: mf | E5q' B4e' G4q' B4e' | E5e' F#5e' G5e' zq B4e' | D5q' A4e' F#4q' A4e' | D5e' E5e' F#5e' zq. | E5q' C5e' G4q' C5e' | A5e' G5e' E5e' C5q' ze | F#5q' D#5e' B4q' D#5e' | E5q' ze B4e' E5e' ze |
+p: p | Z | mp zq. [E4 B4]e' [E4 B4]e' ze | p zq [E4 G4]e' zq. | zq. zq [E4 G4]e' | zq [D4 F#4]e' zq. | mp zq. [D4 A4]e' [D4 A4]e' ze | p zq [E4 G4]e' zq. | zq. zq [E4 G4]e' | zq [D#4 A4]e' zq [D#4 A4]e' | mp zq. [E4 B4]e' [E4 B4]e' ze |
+p: f | ( B4q. A4q G4e | D4q. ) zq. | ( C5q. B4q A4e | E4q. ) zq. | ( D5q. C5q B4e | G4q. E4q. ) | ( F#4q. A4q C5e | B4q. ) zq. |
+p: mp | ( G4q. F#4q E4e | B3q. ) zq [B3 E4]e' | ( F#4q. E4q D4e | A3q. ) zq [A3 D4]e' | ( E4q. D4q C4e | E4q. C4q. ) | ( D#4q. F#4q A4e | G4q. F4q. ) |
+p: mp | ( G4q. C5q. | Eb5q D5e C5q. ) | ( C5q. Eb5q. | G5q F5e Eb5q. ) | ( Ab4q. C5q F5e | D5q. B4q. ) | ( Eb5q D5e C5q G4e | A4q. C5q. ) | ( B4q. A4q. ) |
+p: p | Z3 | mp zq. [D4 A4]e' [D4 A4]e' ze | p zq [E4 G4]e' zq [E4 G4]e' | zq [E4 A4]e' zq [E4 A4]e' | [D#4 A4]q. [D#4 A4]q' ze | mf zq. [E4 B4]e' [E4 B4]e' ze |
+p2: p | Z10 | G2q. [D3 G3]q. | G2q. [D3 B3]q' ze | A2q. [E3 G3]q. | C3q. [E3 G3]q' ze | B2q. [D3 G3]q. | C3q. G2q. | D2q. [C3 F#3]q. | [B1 B2]q. zq. | Z8 |
+p2: pp | C2e G2e Eb3e G3q Eb3e | C2e G2e Eb3e G3q. | Ab2e Eb3e C4e Eb4q C4e | Ab2e Eb3e C4e Ab3q. | F2e C3e Ab3e C4q Ab3e | G2e D3e B3e F3q. | C2e G2e Eb3e G3q Eb3e | F#2e C3e A3e E3q. | B1e F#2e D#3e A3q. | Z7 | [E2 B2]q' ze zq. |
+b: mp | E2q' ze B1q' ze | E2q' ze zq. | E2q' ze B1q' ze | E2q' ze G2q' ze | D2q' ze A2q' ze | D2q' ze zq. | C2q' ze G2q' ze | C2q' ze E2q' ze | B1q' ze F#2q' ze | E2q' ze zq. | Z8 |
+b: mp | E2q' B2e' G2q' E2e' | E2q' ze B1q' ze | D2q' A2e' F#2q' D2e' | D2q' ze A1q' ze | C2q' G2e' E2q' C2e' | A1q' ze E2q' ze | B1q' F#2e' B2q' A2e' | G2q' ze G1q' ze | Z8 | zq. zq B1e' |
+b: mp | E2q' ze B1q' ze | E2q' ze G2q' ze | D2q' ze A2q' ze | D2q' ze zq. | C2q' G2e' E2q' C2e' | A1q' E2e' A2q' G2e' | F#2q' D#2e' B1q' ze | E2q' ze E2e' E2e' ze |

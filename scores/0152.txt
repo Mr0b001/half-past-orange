@@ -1,0 +1,16 @@
+# idea: the cactus has practised one dance for a year; the children clap it before it is ready, and it opens exactly one note at a time, until even the moth has to dance three against two
+# plan: 0 kalimba alone with the question, piano joins, the dance goes long–long, then three quick stamps; 11 the bud repeats it with one note more each time; 17 B flat, wide open tune in the piano, kalimba in the holes; 34 E flat, full bloom; 40.3 the moth: hush, B minor; 46 everybody; 54 a wrong note and the right one
+# tune: a short note jumps to a long one, then three even stamps down; next bar the same a tone lower
+key D mixolydian
+meter 12/8
+tempo 127
+start 0.5
+transpose -1
+hit 40.3 = 15.1
+chords: | D | C | D | C G | D | Am7 | Bb | F/A | Gm7 | C | F | Bb | Eb | A7 | Bm7 | Em7 A7 | D | C | Gm7 C7 | D |
+k: mf | D4e' zq A4q. B4q' A4q' F#4q' | C4e' zq G4q. A4q' G4q' E4q' | F#4e' zq D5q. A4q' B4q' A4q' | E4e' zq C5q. B4q' G4q' D4q' | mp zh. F#4q' A4q' D5q' | zh. E4q' G4q' C5q' | zq. D4e' F4e' ze zq Bb4q' F4q' | zq. C4e' F4e' ze zq A4q' F4q' | zq. D4e' G4e' ze Bb4q' G4q' D4q' | zq. E4e' G4e' ze C5q' G4q' E4q' |
+k: mf | F4e' zq C5q. D5q' C5q' A4q' | D4e' zq Bb4q. C5q' Bb4q' F4q' | Eb4e' zq Bb4q. D5q' Bb4q' G4q' | E4e' ze G4e' C#5q. zq A4q' zq | p zh. zq F#4q' zq | zh. zq G4q' C#4q' | f D4e' F#4e' A4e' D5q. B4q' A4q' F#4q' | C4e' E4e' G4e' C5q. A4q' G4q' E4q' | mf Bb3e' D4e' G4e' Bb4q. G4q' E4q' C4q' | D4q' ze zq. zh. |
+p: p | Z | zh. ze [E4 G4]e' ze [E4 G4]e' zq | zq. [F#4 A4]e' zq ze [F#4 A4]e' ze [F#4 A4]e' zq | zq. [E4 G4]e' zq ze [D4 G4]e' ze [D4 G4]e' zq | mp ( D5e E5e F#5e A5q. ) zh. | ( C5e D5e E5e G5q. ) zh. | mf ( D5e Eb5e F5e Bb5q. ) A5q Bb5q F5q | ( C5e D5e F5e A5q. ) G5q A5q F5q | ( Bb4e D5e F5e G5q. ) F5q D5q Bb4q | ( C5q. E5q. ) G5q' E5q' C5q' |
+p: mf | zq. [A4 C5 F5]e' zq ze ( A5e G5e F5q C5e ) | zq. [Bb4 D5]e' zq ze ( G5e F5e D5q Bb4e ) | ( G4e Bb4e Eb5e G5q. ) F5q G5q Bb5q | ( A5e G5e E5e C#5q. ) A5q' zh | pp ( F#5q. D5q A5e ) ( F#5q D5q B4q ) | ( E5q. B4q G5e ) ( E5q C#5q A4q ) | mf zq. [F#4 A4 D5]e' zq ze ( F#5e A5e F#5e D5q ) | zq. [E4 G4 C5]e' zq ze ( E5e G5e E5e C5q ) | ( D5e Eb5e G5e Bb5q. ) A5q G5q E5q | [F#4 A4 D5]q' ze D#5e' zq D5q' zh |
+p2: p | zh. D3q' A2q' zq | C3q. G2q. C3q' G2q' zq | D3q. A2q. D3q' A2q' zq | C3q. G2q. G2q' D3q' zq | D2q. A2q. F#3q' D3q' A2q' | A2q. E3q. C3q' G3q' E3q' | Bb2q. F3q. D3q' Bb2q' F2q' | A2q. F3q. C3q' A2q' zq | G2q. D3q. Bb2q' D3q' G3q' | C3q. G3q. E3q' C3q' G2q' |
+p2: mp | F2q. C3q. A3q' F3q' C3q' | Bb2q. F3q. D3q' Bb2q' zq | Eb2q. Bb2q. G3q' Eb3q' Bb2q' | A2q. E3q. G3q' E3q' C#3q' | pp B2h. F#3h. | E2h. A2h. | mp D2q. A2q. D3q' A2q' F#2q' | C2q. G2q. C3q' G2q' E2q' | G2q. D3q. C3q' G2q' E2q' | [D2 A2]q' ze zq. D2q' zh |

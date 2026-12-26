@@ -1,0 +1,31 @@
+# idea: what climbs up on top goes home upside down below; the steps in the piano go up, and the bassoon in the pit has the same steps on their head
+# plan: 0 the pit: a dry low tick, the bassoon looks for the fault, two notes and a question; 11 the lever; 15 it runs, A minor, steps up in the piano, plucked bass; 19.2 the bassoon has the underside; 23.3 plucked violin, the first shoes; 29.5 F major, the whole thing in the other light, below; 33.7 a coin falls down the stairs, note by note; 37.9 caught: a stop, a smile, C major; 42 all of it at once; 51 going on, 55 the bassoon steps off last
+# tune: step, step, and a hop that waits; step, step, and a hop back
+key A minor
+meter 4/4
+tempo 112
+start 0.5
+transpose -1
+hit 15.0 = 7.1
+hit 37.9 = 18.1
+chords: | Am | Am | Dm/A | E7 | E7 | E7 | Am | Dm7 G7 | C E7 | Am E7 | Am | Dm7 G7 | C E7 | F | Bb | Gm7 | C7 | F | C | Am | Dm7 G7 | C E7 | Am | F E7 | Am | Am |
+# the underside, and the man who listens to it
+r: mp | zh zq E3e' D#3e' | zh. zq | zh zq ( F3e. D3s | B2q' ) zh. | zq ( E3s F3s E3s D#3s ) E3q' zq | cresc E2e' ze G#2e' ze B2e' D3e' ( E3e G#3e ) |
+r: mf | A3q'> zh. | Z | Z | zh zq mp ( G#3e B3e | A3e' ) E3e' D3e' C3q'> E3e' A2q' | ( F3e D3e ) A2e' B2q'> D3e' G2q' | G3e' E3e' D3e' C3q'> B2e' E3q' |
+r: mf | C4e' A3e' G3e' F3q'> A3e' C3q' | ( D4e Bb3e ) A3e' F3q'> D3e' Bb2q' | Bb3e' G3e' zq zh | Z | p zq ( A3e C4e ) F3q' zq |
+r: mf | zh zq ( E3e G3e | A3e' ) E3e' D3e' C3q'> E3e' A2q' | ( F3e D3e ) A2e' B2q'> D3e' G2q' | G3e' E3e' D3e' C3q'> B2e' E3q' | ( C4e A3e ) E3e' C3q'> A2e' E3q' | F3e' A3e' C4e' A3e' ( G#3q. E3e ) | p A3e' E3e' D3e' C3e' zh | zq pp E3e' A2e' zh |
+# the shoes
+v: p | Z6 | Z | Z | Z | zh. E4e' G#4e' | p zq E5q' zq E5q' | zq F5q' zq D5q' | zq G4q' zq D5e' B4e' | zq C5q' zq C5e' A4e' | zq D5q' ze F5e' D5q' | Z | Z | Z |
+v: mp | G4q' E5q' G4q' E5e' G5e' | A4e' C5e' D5e' E5q'> C5e' A5q' | ( G5e F5e ) D5e' B4q'> D5e' G5q' | E5e' G5e' A5e' G5q'> E5e' D5q' | C5e' E5e' A5e' E5q'> C5e' A4q' | A4q' C5q' B4q' D5q' | p A4e' C5e' zq zh | Z |
+# the steps on top
+p: p | Z | zq [C4 E4]q' zh | Z | zh [D4 G#4]q' zq | Z | cresc zq [D4 G#4]e' ze [D4 G#4]e' [D4 G#4]e' ze [D4 G#4]e' |
+p: f | A4e' C5e' D5e' E5q'> C5e' A5q' | ( G5e F5e ) D5e' B4q'> D5e' G5q' | E5e' G5e' A5e' G5q'> E5e' D5q' | C5e' E5e' A5e' G#5q'> E5e' B4q' |
+p: p | ze [C4 E4]e' zq ze [C4 E4]e' ( A5s E5s C5e' ) | ze [C4 F4]e' zq ze [B3 F4]e' zq | ze [C4 E4]e' zq ze [B3 D4]e' ( G#4e B4e ) | ze [F4 A4]e' zq ze [F4 A4]e' zq | ze [F4 Bb4]e' zq ze [F4 Bb4]e' zq |
+p: mf | G6e' D6e' ze Bb5e' G5e' ze F5e' D5e' | ( Bb4e3 G4e3 E4e3 ) C5e' ze ( Bb4e3 G4e3 E4e3 ) zq | f [A3 C4 F4]q'> zh. |
+p: mf | ze ( E5e G5e C6e ) G5q' zq | p ze [C4 E4]e' zh. | ze [C4 F4]e' ( A5e F5e ) ze [B3 F4]e' zq | ze [C4 E4]e' zq ze [B3 D4]e' ( B5e G#5e ) | ze [C4 E4]e' ( E5e C5e ) ze [C4 E4]e' zq | [A3 C4 F4]q' zq [G#3 D4]q' [G#3 D4]q' | mp A4e' C5e' D5e' E5q'> C5e' A5q' | Z |
+# the machine
+p2: p | A1s' ze. zq A1s' ze. zq | A1s' ze. zq A1s' ze. zq | A1s' ze. zq A1s' ze. zq | G#1s' ze. zq G#1s' ze. zq | G#1s' ze. zq zh | Z | Z4 | Z4 | Z | Z | Z | Z4 | Z4 | Z |
+b: p | Z | Z | zq A1q' zh | Z | E2q' zq E2q' zq | cresc E2q' D2q' B1q' G#1q' |
+b: mf | A1q' E2q' A1q' C2q' | D2q' A2q' G2q' B1q' | C2q' G2q' E2q' G#1q' | A1q' E2q' E2q' G#2q' | mp A2q' E2q' A1q' E2q' | D2q' A1q' G1q' B1q' | C2q' G2q' E2q' B1q' | F2q' C2q' F1q' A1q' | Bb1q' F2q' Bb2q' F2q' | G2q' zq D2q' zq | C2q' zq G1q' zq | F1q'> zh. |
+b: mp | C2q' G2q' E2q' G2q' | A2q' E2q' A1q' C2q' | D2q' A2q' G2q' B1q' | C2q' G2q' E2q' G#1q' | A1q' E2q' C2q' A1q' | F1q' C2q' E2q' G#1q' | A1q' E2q' A1q' zq | Z |
+# heard: a man feels in a dark pit for the fault, pulls a lever, stairs run up while their undersides run home, feet pass, a coin tumbles down and is caught

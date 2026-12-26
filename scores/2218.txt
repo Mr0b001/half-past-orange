@@ -1,0 +1,19 @@
+# idea: a ticket dictates its report in small brisk sentences, and after each one the machine stamps it, twice; the shell at the bottom of the pocket has the same sentence, four times slower, and nobody has ever stamped the sea
+# plan: 0 foxtrot letter, accordion, stamp; 19.6 down in the pocket: A major, the flute sings the sentence slowly over waves; 34 one stamp, far off; 37 fingers: the letter goes on, flute hums along; 54 stamped
+# tune: a quick little wave round the fifth and a leap up to a long note, then two stamps in the hole
+key C major
+meter 4/4
+tempo 112
+start 0.3
+ped half
+transpose 1
+hit 19.6 = 10.1
+chords: | C | C | C#dim7 | A7 | Dm | Fm6 | C/G | G7 | G7 | Ab | Db | Cm7 | Gm7 | Dbmaj7 | Ab/C | G7sus4 | G7 | C | C | C#dim7 | A7 | Dm | Fm6 | C/G G7 | C | C |
+a: mf | ( G4e A4e G4e E4e C5h_ | C5q ) zq zh | ( G4e A4e G4e E4e Bb4h_ | Bb4q ) ( A4e G4e C#4q ) zq | ( A4e B4e A4e F4e D5h | C5q. Ab4e F4h ) | ( E4e G4e C5e E5e D5q. C5e | B4q ) zq zh | Z | Z8 | ( G4e A4e G4e E4e C5h_ | C5q ) zq zh | ( G4e A4e G4e E4e Bb4h_ | Bb4q ) ( A4e G4e C#4q ) zq | ( A4e B4e A4e F4e D5h | C5q. Ab4e F4h ) | ( G4q. C5e B4q. D5e | C5q' ) zq zh | Z |
+# the sea, and later a memory of it
+f: mp | Z9 | ( G5q Ab5q G5q Eb5q | C6h. Bb5q ) | ( G5q Ab5q G5q Eb5q | Bb5h. ) zq | ( Ab5q. G5e F5q Db5q | Eb5h C5h ) | ( D5w | B4h ) zh | p Z | zh ( E5e G5e E5q ) | Z | zh zq ( E5q | F5h A5h | Ab5h. ) zq | Z | mp ( E5e F5e E5e C5e G5q' ) zq | Z |
+# the stamp
+p: mp | zq [E4 G4]q' zq [E4 G4]q' | zh ze [E3 C4]e> [E3 C4]q' | p zq [E4 G4]q' zq [E4 G4]q' | zh zq mp [G3 C#4]e> [G3 C#4]e' | p zq [F4 A4]q' zq [F4 A4]q' | zq [D4 F4 Ab4]q' zh | zq [E4 G4]q' zq [E4 G4]q' | zh ze mp [F3 B3]e> [F3 B3]q' | p ( F4e D4e B3e G3e F3h ) |
+p: pp | ze Eb4e Ab4e C5e Eb4e C5e Ab4q | ze F4e Ab4e Db5e F4e Db5e Ab4q | ze Eb4e G4e C5e Eb4e C5e G4q | ze D4e G4e Bb4e F4q D4q | ze F4e Ab4e C5e F4e C5e Ab4q | ze Eb4e Ab4e C5e Eb4h | ze D4e G4e C5e D4e C5e G4q | zh ze p [F3 B3]e' [F3 B3]q' |
+p: p | zq [E4 G4]q' zq [E4 G4]q' | zh ze mp [E3 C4]e> [E3 C4]q' | p zq [E4 G4]q' zq [E4 G4]q' | zh zq mp [G3 C#4]e> [G3 C#4]e' | p zq [F4 A4]q' zq [F4 A4]q' | zq [D4 F4 Ab4]q' zh | zq [E4 G4]q' zq [F4 G4]q' | [E4 G4]q' zq zh | ze mf [E3 C4]e> [E3 C4]q' zh |
+b: mf | C2q zq G2q zq | C2q zq zq. C2e | C#2q zq G2q zq | A1q zq E2q C#2q | D2q zq A2q zq | F2q zq Ab2q zq | G2q zq E2q C2q | G1q zq zq. G1e | Z | mp Ab1h Eb2h | Db2h Ab2h | C2h G2h | G1h D2h | Db2h Ab2h | C2h Ab2h | G1h D2h | G1q zq zh | mf C2q zq G2q E2q | C2q zq zq. C2e | C#2q zq G2q Bb2q | A1q zq E2q C#2q | D2q zq A2q zq | F2q zq Ab2q zq | G2q E2q G1q B1q | C2q G2q E2q G2q | ze C2e> C2q' zh |

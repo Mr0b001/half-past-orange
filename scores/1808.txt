@@ -1,0 +1,30 @@
+# idea: he hums his small supper alone and in the minor; she has the same hum with a family round it; between them lies one bar of D, and in the end the D is the note they share
+# plan: 0 cello: one potato, G minor over a sinking bass; 12 the grey bar, only D; 14.2 flute, B flat, stride, all the thirds; 26 his tune in the middle of the piano, C minor, he counts his coins; 35.6 the apple comes over: G flat, both in contrary motion; 46.5 a smile: G major, both have the tune, hers above his
+# tune: a long note, two quick steps up, a dotted look back, and home; asked again one fourth higher
+key G minor
+meter 3/4
+tempo 120
+start 0.5
+hit 14.2 = 10.1
+hit 35.6 = 24.1
+hit 46.5 = 31.1
+chords: | Gm | D7/F# | Gm/F | Cm/Eb | Gm/D | Am7b5 | D7 | D | N | Bb | F7/A | Gm7 | Eb | C7/E | F7 | D7/F# | Gm | Cm | G7/B | Cm/Bb | Ab | Ebm/Bb | Db7 | Gb | Db7/F | Ebm | Cb | Abm | D7 | D7 | G | D/F# | Em7 | C | D7 | Cm6 | G |
+s: mf | ( D3h G3e A3e | Bb3q.* A3e F#3q | G3h ) D3q | ( Eb3h G3e C4e | D4q. C4e Bb3q | A3h ) zq | ( G3q.* A3e F#3q | D3h. ) | Z |
+s: p | zh ( D4q | C4h Eb4q | D4h. ) | zh ( Bb3q | C4h Bb3q | A3q ) zh | ( F#3h A3q | G3q ) zq zq | Z4 | ( Eb3h Gb3q | Ab3h F3q ) |
+s: mp | ( Bb3h. | Db4h Ab3q | Bb3q. Ab3e Gb3q | Eb3h Gb3q | Cb4h Bb3e Ab3e | A3h. | C4h A3q ) |
+s: mf | ( D3h G3e A3e | B3q.* A3e F#3q | G3h ) D3q | ( E3h G3e C4e | B3q.* A3e F#3q | G3h. ) | G3q' zh |
+f: mp | Z | zh ( D5q | Bb4h. ) | Z | zh ( D5q | Eb5h C5q ) | Z | zq ( F#5e A5e D5q ) | Z |
+f: mf | ( F5h Bb5e C6e | D6q.* C6e A5q | Bb5h ) F5q' | ( G5h Bb5e Eb6e | D6q.* C6e G5q | A5h ) C5q' | ( Bb5q.* C6e A5q | G5q ) zq zq |
+f: p | Z | zh ( G5q | Eb5h C5q ) | Z | ( Bb4h Eb5q | F5h. ) |
+f: mp | ( Db5h Gb5e Ab5e | Bb5q.* Ab5e F5q | Gb5h ) Db5q' | ( Eb5h Gb5e Cb6e | Bb5q.* Ab5e Eb5q | F#5h. ) | cresc ( D5q E5e F#5e A5e C6e ) |
+f: mf | ( B5h D5e F#5e | A5q. F#5e D5q | E5h ) B4q' | ( C5h E5e G5e | G5q.* F#5e C5q | dim D5q* Eb5q C5q ) | D5q' zh |
+p: p | zq [G3 Bb3]q' zq | zq [C4 D4]q' [C4 D4]q' | zq [Bb3 D4]q' zq | zq [G3 C4]q' [G3 C4]q' | zq [G3 Bb3]h | zq ( C4e Eb4e G4q ) | zq [C4 F#4]q' zq | [F#3 A3 D4]q' zh | pp D4q' D4q' D4q' |
+p: mp | zq [D4 Bb4]q' [D4 F4]q' | zq [Eb4 A4]q' zq | zq [Bb3 F4]q' [D4 Bb4]q' | zq [Bb3 G4]q' zq | zq [Bb3 E4 G4]q' [Bb3 E4]q' | zq ( F4e A4e Eb5e C5e ) | zq [C4 F#4 A4]q' [C4 F#4]q' | [Bb3 D4 G4]q' zq zq |
+p: mp | ( G4h C5e D5e | Eb5q.* D5e B4q | C5h ) G4q | ( Ab4h C5e Eb5e | Gb5q. F5e Eb5q | Cb5h Ab4q ) |
+p: p | ze ( Db4e Gb4e Bb4e ) zq | zq [F4 Ab4]h | ze ( Bb3e Eb4e Gb4e ) zq | zq [Eb4 Gb4]h | ze ( Cb4e Eb4e Ab4e ) zq | zq [C4 F#4]q' [C4 F#4]q' | zq [C4 F#4 A4]h |
+p: mp | zq [B3 G4]q' [B3 D4]q' | zq [A3 D4]q' [A3 F#4]q' | zq [G3 D4 E4]h | zq [G3 E4]q' [C4 E4 G4]q' | zq [C4 F#4]q' zq | [Eb4 A4]h. | [B3 D4 G4]q' zh |
+p2: p | G2h D3q | F#2h D3q | F2h D3q | Eb2h G2q | D2q G2q Bb2q | C3h A2q | D2q A2q C3q | D2q' zh | Z |
+p2: mp | Bb2q' F3q' F3q' | A2q' F3q' C3q' | G2q' D3q' F3q' | Eb2q' Bb2q' G2q' | E2q' C3q' G2q' | F2q' C3q' A2q' | F#2q' D3q' A2q' | G2q' D2q' G1q' |
+p2: p | ( C3q G3q Eb3q | B2h D3q | Bb2q G3q Eb3q | Ab2h C3q | Bb2q Gb3q Eb3q | Db3q Ab2q Db2q ) |
+p2: p | Gb2h Db3q | F2h Db3q | Eb2h Bb2q | Cb3h Gb2q | Ab2q Eb3q Cb3q | D3h C3q | A2q F#2q D2q |
+p2: mp | G2h D3q | F#2h D3q | E2h B2q | C3h G2q | D2q A2q D3q | C3h Eb2q | G2q' zh |

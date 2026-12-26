@@ -1,0 +1,19 @@
+# idea: the tune does nothing but fall; the bass climbs step by step to meet it, and when a child waves, the tune learns to go up
+# plan: 0 flute falls, C minor, piano triplets, the bass one step higher every bar; 14 cello falls, warmer; 22 it burns: flute highest, D flat; 31 both hang over G; 36 the girl: C major, kalimba has the tune upside down, climbing; flute answers falling; 47 minor four; 53 the flute stops one step above, the kalimba has the note
+# tune: long-short, long-short, long: a sway down the stairs with one foot always turning back
+key C minor
+meter 9/8
+tempo 99
+start 0.5
+hit 36.0 = 14.1
+chords: | Cm | Cm | Bb/D | Cm/Eb | Fm | Eb/G | Ab | Bb7 | Cm | Dbmaj7 | Db/Ab | G7 | G7 | C | G7/D | Am | F | Fm6/Ab | C/G G7 G7 | C |
+f: mf | zq. zq. zq G5e | ( C6q G5e Ab5q F5e G5q. ) | ( Bb5q F5e G5q Eb5e F5q. ) | ( G5q Eb5e F5q D5e Eb5q. ) | ( C5q. F5q Ab5e C6q. ) | ( Bb5q. ) zq. zq. | Z | zq. zq. ( Bb5q D6e ) | f ( Eb6q C6e D6q Bb5e C6q. ) | ( C6q Ab5e Bb5q G5e Ab5q. ) | ( F5h. ) zq Ab5e | ( D6q B5e C6q Ab5e G5q. ) | dim ( F5q D5e Eb5q C5e B4q. ) |
+f: mf | Z | ( B5q G5e A5q F5e G5q. ) | Z | ( A5q F5e G5q E5e F5q. ) | p ( Ab5q F5e G5q E5e F5q. ) | ( G5q E5e F5q D5e D5q. ) | Z |
+s: mp | Z4 | zq. zq. zq C4e | mf ( G4q Eb4e F4q D4e Eb4q. ) | ( Eb4q C4e D4q Bb3e C4q. ) | ( Ab3q. D4q. F4q. ) | ( G4h. Eb4q. ) | p ( F4q. Eb4q. C4q. ) | mf ( F4q Db4e Eb4q C4e Db4q. ) | ( B3q. D4q F4e G4q. ) | ( Ab4q. G4q. F4q. ) |
+s: p | E4h. zq. | ( D4h. B3q. ) | ( C4h. E4q. ) | ( F4h. C4q. ) | mp ( D4q. C4q. Ab3q. ) | ( G3h. F3q. ) | pp E3h. zq. |
+k: mp | Z3 | zq. zq. ze G4e' Eb4e' | Z4 | Z | zq. zq. ze Ab4e' F4e' | Z | Z2 | f ( C4q E4e D4q F4e G4q. ) | zq. zq. zq D4e | ( E4q G4e F4q A4e C5q. ) | zq. zq. zq C4e | ( D4q F4e E4q G4e Ab4q. ) | ( G4q C5e B4q D5e F4q. ) | mf C5h. zq. |
+p: pp | zq. ze Eb4e G4e C5q. | zq. zq. ze Eb4e G4e | zq. ze F4e Bb4e D5q. | zq. zq. ze G4e C5e | p ( F4e Ab4e C5e ) zq. zq. | ze Bb4e Eb5e G5q. zq. | zq. ( Ab5q Eb5e C5q. ) | ze D5e F5e Ab5q. zq. | mp ( C5e Eb5e G5e ) zq. ( G5e Eb5e C5e ) | ( Ab4e C5e F5e ) zq. ( F5e C5e Ab4e ) | ze Ab4e Db5e F5q Db5e Ab4q. | mf ( B4e D5e F5e ) zq. ( F5e D5e B4e ) | mp ( B4e D5e F5e ) zq. zq. |
+p: pp | zq. ze C5e E5e G5q. | zq. zq. ze B4e D5e | zq. ze C5e E5e A5q. | zq. zq. ze A4e C5e | zq. ze Ab4e C5e D5q. | zq. ze B4e D5e zq. | ~[E4 G4 C5]h. zq. |
+p2: p | C2e G2e Eb3e G3q Eb3e G2q. | C2e G2e Eb3e G3q Eb3e G2q. | D2e Bb2e F3e Bb3q F3e D3q. | Eb2e C3e G3e C4q. G3q. | F2q. C3e Ab3e C4e Ab3q. | G2e Eb3e Bb3e Eb4q Bb3e Eb3q. | Ab2e Eb3e C4e Ab3q Eb3e C3q. | Bb2q. F3q. Ab3e F3e D3e |
+p2: mp | C3e G3e Eb4e C4q G3e C3q. | Db3e Ab3e F4e C4q Ab3e Db3q. | Ab2e F3e Db4e Ab3q F3e Ab2q. | G2e D3e B3e F3q D3e G2q. | G2e D3e B3e F3q. G2q. |
+p2: pp | C3q. G3q. C3q. | D3q. G3q. B2q. | A2q. C3q. A3q. | F2q. C3q. A3q. | Ab2q. D3q. F3q. | G2q. D3q. G2q. | [C2 G2]h. zq. |

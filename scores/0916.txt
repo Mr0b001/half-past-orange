@@ -1,0 +1,20 @@
+# idea: a sarabande with one note missing, and it is the note home: every line walks down to it and finds an empty chair; no A, high or low, until second 46.8, and then it is the whole music
+# plan: 0 piano, sarabande in A, breaks off on G sharp; 15 the empty chair, three times; she hums the neighbours, too low, too high (flute); 24 the mouse carries something soft uphill: F sharp major, kalimba, the same tune very small; 32 F sharp minor, flute and piano look for it; 42 the last G sharp waits; 46.8 A, one key, alone; then the flute on the same A, and the tune comes home
+# tune: one step, a long lean on the second beat, and down; the last step into the hole
+key A major
+meter 3/4
+tempo 74
+start 0.5
+hit 46.8 = 20.1
+ped beat
+chords: | A | E/G# | D/F# | A/C# | E7 | E7 | N | N | N | F# | F#/A# | B | F# | F#m | D | Bm | E7/G# | N | E7 | N | A | E7 | A |
+p: mp | ( C#5q E5q. D5e | C#5q* B4h ) | ( D5q F#5q. E5e | D5q* C#5h ) | ( B4q E5q. D5e | dim C#5e B4e G#4h ) | Z | zq pp B4e' G#4e' zq | Z |
+p: ppp | zq ( C#5e A#4e F#4q ) | zq ( C#5e G#4e E#4q ) | zq ( D#5e B4e F#4q ) | zq ( C#5e A#4e C#5e F#5e ) |
+p: mp | ( C#5q F#5q. E5e | D5q C#5h ) | ( B4q D5q. C#5e | dim B4e C#5e G#4h ) | Z | p ~[D4 E4 G#4]h zq | mf A4h. | mp ( C#5q E5q. D5e | C#5e B4e A4q G#4q | p [C#4 E4 A4]h. ) |
+p2: p | [C#3 E3]q ( G#3h | E3q ) [G#3 E4]h | D3q ( F#3h | C#3q ) [G#3 E4]h | [E2 B2]q ( G#3q B3q | D3q E3h ) | E2q zh | Z | Z |
+p2: pp | F#2q C#3h | A#2q C#3h | B2q D#3h | F#2q C#3q zq |
+p2: p | F#2q ( C#3q F#3q ) | D3q ( F#3h ) | B2q ( F#3q B3q ) | [G#2 D3]q ( E3h ) | zh E2q | [E2 B2]h zq | Z | A2q ( E3q A3q ) | E3q ( D3h | [A1 A2]h. ) |
+f: p | Z | zh ( G#4e B4e | F#4h ) zq | zh ( E4e G#4e | B4h ) zq | Z | zh E4q | ( G#4h. | Bb4h G#4q ) |
+f: p | Z | Z | Z | Z | zh ( C#4e E4e | F#4h G#4q | F#4h. | E4h ) zq | ( G#4q Bb4h | G#4h. ) | zh A4q_ | mp ( A4h E5q | F#5q* E5q D5q | p C#5h. ) |
+k: p | Z | Z | Z | Z4 | zq E4e' zq. | zq E4e' zq. | ( A#3q C#4q. B3e | A#3q G#3h ) | ( B3q D#4q. C#4e | A#3h ) F#3e' G#3e' |
+k: p | Z4 | zh E4e' ze | Z | Z | Z | zh D4e' B3e' | zq E4e' A3q' ze |

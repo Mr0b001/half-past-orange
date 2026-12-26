@@ -1,0 +1,28 @@
+# idea: the head only knocks, but the tablet makes a scene; it scolds until there is nothing left of it, and its tune, sung slowly, was a cure all the time
+# plan: 0 two knocks and a groan, bassoon, E minor; 3.2 plop; 5.8 the scolding tune, flute, 12/8; 19 F minor: the pain swells and drags the same tune along, the flute has holes in it; 30 back in E minor, more bubbles missing each bar; 40 a few, two, one; 46 relief: G major, the bassoon sings the scolding tune as a lullaby; 53 the last bubble
+# tune: three quick steps up, a jab, and a cross tumble down
+# heard: a head throbs, a tablet fizzes with indignation, fizzles out, and then it is quiet in the head
+key E minor
+transpose -1
+meter 12/8
+tempo 135
+start 0.4
+hit 46.0 = 18.1
+ped beat
+chords: | Em | B7 | Em | Am | Am B7 | Em | F#m7b5 B7 | Fm | Dbmaj7/F | Gm7b5 C7 | Fm | Em | Am | C F#7 | B7 | Em Cm | D7 | G | C Cm | G/D D7 | G |
+r: mf | B2e' ze B2e' ( C3q.> B2q. ) zq. | Z | B2e' ze B2e' zq. zh. | zh. zq. C3e' ze C3e' | Z | zh. B2e' ze B2e' ( C3q. | A2q.) zq. ( D#3q E3e F#3q' ) ze |
+r: mf | ( F3q G3e Ab3q ) C4e' ( Bb3q G3e E3q' ) ze | ( F3q G3e Ab3q ) Db4e' ( C4q Ab3e F3q' ) ze | ( Bb3q. Db4q Bb3e ) ( G3q. E3q ) G3e' | F3q' ze zq. C3e' ze C3e' ( Db3q. |
+r: mf | B2q' ) ze zq. B2e' ze B2e' zq. | ( C3q. E3q A3e ) C4q' ze zq. | ( G3q E3e C3q' ) ze ( C#3q E3e A#3q' ) ze | ( B3q. A3q F#3e D#3q' ) ze zq. | dim B2e' ze B2e' zq. ( Eb3q. D3q' ) ze | p zq. ( A2q C3e F#3q. ) zq ( D3e |
+r: mp | G3q A3e B3q. ) ( A3q F#3e D3q' ) ze | ( G3q A3e C4q. ) ( Eb4q C4e G3q' ) ze | dim ( B3q. A3q F#3e G3h. ) | Z |
+f: mf | Z | zh. zq. ze F#5e' A5e' | E5e' F#5e' G5e' B5q'> G5e' ( A5e F#5e D#5e ) B4q' ze | E5e' F#5e' G5e' C6q'> A5e' ( G5e E5e C5e ) E5q' ze | A5e' A5e' A5e' ( C6q A5e ) F#5e' F#5e' F#5e' ( A5q D#5e ) | ( G5e F#5e E5e ) B4q' G5e' E5q' ze zq. | mp zq. C6e' A5e' ze zq. zq B5e' |
+f: mp | zh. zq. zq C6e' | zh. zq. ze Ab5e' C6e' | zh. zq. C6e' Bb5e' G5e' | zq Ab5e' C6q' ze zh. |
+f: mf | E5e' F#5e' G5e' B5q'> G5e' ( A5e F#5e D#5e ) zq. | E5e' ze G5e' C6q'> ze ( G5e E5e ) ze zq. | mp zq G5e' E5q' ze zq. zq A#5e' | A5e' ze ze zq F#5e' zh. | p zq. zq B5e' zh. | zq F#5e' zq. zh. |
+f: pp | Z | Z | zh. zq. B5e' zq | Z |
+p: p | [G3 B3 E4]q.' zq. [G3 C4 E4]q.' zq. | mf ( F#6e D#6e B5e A5e F#5e D#5e ) p ze B4s D#5s F#5e ze C5s D#5s A5e | zq. [G4 B4]q' ze zq. [F#4 A4]q' ze | zq. [A4 C5]q' ze zq. ( E5s A5s C6e ) ze | zq. [E4 A4]q' ze zq. [D#4 A4]q' ze | zq. [E4 G4]q' ze ( B4s E5s G5e ) ze ( E5s G5s B5e ) ze | zq. ( A4s C5s F#5e ) ze [D#4 A4]q' ze ( B4s D#5s A5e ) ze |
+p: p | zq. [C4 Ab4]e' ze [C4 Ab4]e' zq. ( G4s C5s E5e ) ze | zq. [C4 Ab4]e' ze [C4 Ab4]e' zq. ( Ab4s C5s F5e ) ze | zq. [Db4 G4]e' ze [Db4 G4]e' zq. [Bb3 E4]q' ze | ( C5s F5s Ab5e ) ze zq. ( Ab4s C5s F5e ) ze zq. |
+p: mp | zq. [G4 B4]q' ze zq. [F#4 A4]q' ze | zq. [E4 A4]q' ze zq. ( A4s C5s E5e ) ze | zq. [E4 G4]q' ze zq. [E4 F#4]q' ze | [D#4 A4]q.' zq. ( F#5s A5s B5e ) ze zq. | p ( E5s G5s B5e ) ze zq. zh. | [F#4 C5]q. zq. zh. |
+p: pp | zq ( D4e G4q B4e ) zq ( D4e F#4q A4e ) | zq ( E4e G4q C5e ) zq ( Eb4e G4q. ) | zq ( D4e G4q. ) zq ( C4e D4q. ) | ~[B3 D4 G4]h. zh. |
+p2: mp | E2q' ze B2q' ze E2q' ze zq. | B1h. zq. F#2q' ze | E2q' ze B2q' ze D#3q' ze B2q' ze | A2q' ze E3q' ze A2q' ze zq. | C3q' ze A2q' ze B2q' ze F#2q' ze | E2q' ze B2q' ze E3q' ze zq. | F#2q' ze A2q' ze B2q' ze B1q' ze |
+p2: mp | F2q' ze C3q' ze C2q' ze C3q' ze | F2q' ze C3q' ze Ab2q' ze C3q' ze | G2q' ze Db3q' ze C2q' ze G2q' ze | F2q' ze C3q' ze F2q' ze zq. |
+p2: mp | E2q' ze B2q' ze D#3q' ze B2q' ze | A2q' ze E3q' ze A2q' ze zq. | C3q' ze G2q' ze F#2q' ze C#3q' ze | B1h. zq. B2q' ze | p E2h. C2h. | D2h. zh. |
+p2: p | G2h. D3h. | C3h. C2h. | D2h. D3q. G2q. | G1h. zh. |

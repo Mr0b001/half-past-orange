@@ -1,0 +1,23 @@
+# idea: a thin little tune takes a bite after every line and comes back a voice fatter, until it cannot get through its own two-note cadence; read backwards it goes in at once
+# plan: 0 plucked paws alone, B flat, three bars and a gulp; 4.1 again with a third under it; 7.7 two; 11.3 the nut: the bassoon carries the tune, fat; 18.5 a very long thing is pushed into the cheek, heave by heave; 27.4 pop, he turns round; 30.5 full gallop, everybody; 33 bonk, wrong chord, 34.7 bonk; 38.9 he thinks, G flat; 42.5 the tune from its last note to its first, on tiptoe; 47.4 in; he chews; 54.6 asleep
+# tune: two hops up, a snap and a landing, a scurry down to a door of two notes
+key Bb major
+meter 2/4
+tempo 100
+start 0.5
+hit 33.0 = 28.1
+hit 47.4 = 40.1
+chords: | Bb | F7 | Bb | Cm | F7 | Bb F7 | Bb | Eb F7 | D7 | Gm | C7 | F7 | Bb | Eb F7 | Bb | Cm7 | F7 | Bb/F | F#dim7 | Gm | C7/E | F7 | F7 Bb | Bb | F7 | Bb | Eb F7 | Gb7 | Gb7 | N | N | N | Gb | Gb/Bb | Cb F7 | F7 | F7 | Eb/G | Bb/F F7 | Bb | Eb | Bb/D | Ebm6 | Bb/F | F7 | Bb |
+v: mp | Bb4e' D5e' F5e.' G5s' | F5s' Eb5s' C5e' A4e.' F4s' | Bb4q' zq | C5e' Eb5e' G5e.' A5s' | G5s' F5s' D5e' C5e.' A4s' | Bb4q' zq | mf Bb4e' D5e' F5e.' G5s' | G5s' Eb5s' C5e' A4e.' C5s' | D5e' F#4e' zq | mp Bb4q' D5e' ze | ze Bb4e' G4e' ze | ze A4e' ze C5e' | F5q' ze G5s' F5s' | Eb5q' ze A4e' | Bb4q' ze D5e' | ze Eb5e' C5e' ze | A4e' ze zq |
+v: p | zq ze D5s' F5s' | Eb5e' ze zq | zq ze D5s' G5s' | E5e' ze C5e' ze | A4e' ze C5e' ze | Eb5e' ze mf D5e' F5e' | Z | zq ze p A4s' C5s' | f Bb4e' D5e' F5e.' G5s' | G5s' Eb5s' C5e' A4e.' F4s' | Gb4q' zq | mf A4e.' F4s' Gb4q' | Z | p Bb4e' ze zq | Z |
+v: pp | Z | zq ze Db5e' | Z | p F4s' A4s' ze C5e' ze | ze Eb5e' ze F5e' | G5s' F5s' ze D5e' ze | ze D5s' D5s' zq | mp Bb4q' zq | pp zq G4s' Bb4s' G4e' | Z | zq Eb5s' C5s' Bb4e' | Z | pp zq C5e' A4e' | Bb4e' ze zq |
+r: mp | Z | Z | zq F3s' F3s' Bb2e' | Z | Z | zq F3s' F3s' Bb2e' | Z | Z | zq A3s' A3s' D3e' | mf Bb3e' G3e' D4e. Eb4s | D4s' C4s' Bb3e' G3e.' E3s' | F3q' C3e' A2e' | Bb2e' D3e' F3e. G3s | G3s' Eb3s' C3e' A2e.' F2s' | Bb2q' ( D3e F3e ) | Eb3q' G2e' ze | F2q' ze ( C3e |
+r: mf | D3q. ) ( D3e | Eb3q. ) ( Eb3e | D3e F3e G3q' ) | ( G3e Bb3e C4q' ) | ( A3e C4e Eb4q_ | Eb4e ) ze Bb2e' ze | p F2s' F2s' Bb2e' zq | Z | f Bb2e' D3e' F3e.' G3s' | G3s' Eb3s' C3e' A2e.' F2s' | mf [Gb2]q' zq | A2e.' F2s' Gb2q' | Z | Z | p zq ( Bb2e A2e |
+r: p | Bb2e Db3e Gb3e. Ab3s | Gb3q Db3q' ) | ( Eb3e Gb3e A3q' ) | Z | zq ze A2e' | Bb2e' ze G2e' ze | F2e' ze F2e' ze | mf ( Bb2q. D3e | G3e. F3s Eb3q ) | ( D3e. Eb3s F3q ) | mp ( Gb3e. F3s Eb3e C3e | D3q ) zq | ( C3e. Bb2s A2q | Bb2h ) |
+p: p | Z | Z | Z | [Eb4 G4]e' ze zq | [A3 Eb4]e' ze zq | [Bb3 D4]e' ze zq | F4e' Bb4e' D5e.' Eb5s' | Eb5s' G4s' Eb4e' C4e.' Eb4s' | F#4e' ze zq | mp ze [D4 G4]e' ze D4e' | ze E4e' zq | ze [Eb4 A4]e' ze Eb4e' | ze F4e' ze F4e' | G4e' ze A4e' ze | [D4 F4]e' ze zq | ze Eb4e' zq | [Eb4 A4]e' ze zq |
+p: p | ( Bb3e D4e F4e ) D4e' | ( C4e Eb4e A4q' ) | ( D4e G4e Bb4q' ) | cresc ( E4e G4e C5e ) E4e' | ( Eb4e A4e C5e ) F4s' A4s' | mf [Eb4 A4]e' ze [D4 F4 Bb4]e'> ze | p zq D4e' F4e' | ze C4e' Eb4e' ze | mf ze [F4 Bb4]e' ze [F4 Bb4]e' | [G4 Bb4]e' ze [Eb4 A4]e' ze | [Bb3 E4]q'> zq | zq [Bb3 E4]q' | Z | pp zq ( Db4e Bb3e_ | Bb3q ) zq |
+p: pp | ze ( Db4e Gb4e Bb4e ) | ze ( Db4e Gb4e Bb4e ) | ( Eb4e Gb4e ) [Eb4 A4]q' | [Eb4 A4]e' ze zq | ze C4e' ze Eb4e' | [Bb3 Eb4]e' ze zq | [Bb3 D4]e' ze [A3 Eb4]e' ze | p ~[D4 F4 Bb4]q zq | pp ( Eb4e G4e Bb4q ) | ( F4e Bb4e D5q ) | ( Eb4e Gb4e C5q ) | ( D4e F4e Bb4q ) | pp [Eb4 A4]q zq | ~[D4 F4 Bb4]h |
+p2: p | Z6 | Bb2e' ze F2e' ze | Eb2e' ze F2e' ze | D2e' ze zq | G2e' ze D2e' ze | C3e' ze E2e' ze | F2e' ze zq | Bb2e' ze D2e' ze | Eb2e' ze F2e' ze | Bb1e' ze zq | C2e' ze zq | F2e' ze zq |
+p2: p | F2q' zq | F#2q' zq | G2q' zq | E2q' zq | F2q' F2e' F2e' | F2e' ze Bb1e'> ze | Z | Z | mf Bb1e' ze D2e' ze | Eb2e' ze F2e' ze | [Gb1 Db2]q'> zq | mp zq [Gb1 Db2]q' | Z3 |
+p2: pp | Gb2h | Bb2h | Cb2q F2q' | F2e' ze zq | Z | G2e' ze zq | F2e' ze F2e' ze | p Bb1h | Eb2h | D2h | Eb2h | F2h | F2q' zq | [Bb1 F2]h |
+# heard: something small eats after every line and gets fatter, bumps into its own ending twice, thinks, and walks in backwards

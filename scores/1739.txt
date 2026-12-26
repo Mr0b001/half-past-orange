@@ -1,0 +1,34 @@
+# idea: every round of the horses brings the tune in another key, and every time dad's wave is the same two notes, G and E, and fits; in the fourth round they do not fit and nobody waves them; in the fifth he has the whole tune, on a heavy horse
+# plan: 0 round one, C, accordion; 4.2 dad waves; 7.8 round two, F, piano; 11.5 dad; 15.2 round three, D minor, kalimba; 18.9 dad; 22.6 round four, A flat: she calls, the slot is empty, then again; 30 the wheel turns with nobody in it; 35 hoofs from below; 39.4 a breath; 40.6 round five, C: bassoon rides; 48 all; 54 her two notes, his two notes
+# tune: up on the horse, down, up again; and a wave: one low note, one high one
+key C major
+meter 6/8
+tempo 147
+start 0.5
+hit 11.7 = 10.1
+hit 40.6 = 34.1
+chords: | C | Am | Dm | G7 | C | C7 | F | Dm | Gm | C7 | F | A7/C# | Dm | Bb | Gm | A7 | Dm | Eb7 | Ab | Fm | Bbm | Eb7 | Ab | Ab | Fm | Db | Db | G7 | D7 | D7 | G7 | G7 | G7 | C | Am | Dm | G7 | C | C7 | F | Fm6 | C/G | G7 | C | C |
+a: mf | ( G4q C5e E5q D5e | C5q D5e E5q ) E5e' | ( F5q E5e D5q A4e | D5h. ) | ( E5q D5e C5q G4e | C5q. ) zq. |
+a: p | zq [F4 A4]e' zq [F4 A4]e' | zq [F4 A4]e' zq. | zq [G4 Bb4]e' zq [G4 Bb4]e' | zq. [E4 Bb4]e' ze ze | zq [F4 A4]e' zq [F4 A4]e' | zq [E4 A4]e' zq. |
+a: p | Z | zq [D5 F5]e' zq [D5 F5]e' | Z | zq. ze ( C#5e E5e | F5q. D5q. | Db5h. ) |
+a: mp | ( Eb4q Ab4e C5q Bb4e | Ab4q Bb4e C5q ) C5e' | ( Db5q C5e Bb4q F4e | Bb4h._ | Bb4q. ) ( Ab4q Eb4e | Ab4q. ) zq. |
+a: p | Z5 | zq. ( F#5q. | cresc D5h. | F5h. | G5q.' ) zq. |
+a: mf | Z3 | ( G4q.> E5q. ) | Z | zq. ( G4e A4e Bb4e ) |
+a: f | ( C5q F5e A5q G5e | F5q G5e Ab5q ) Ab5e' | ( G5q E5e C5q G4e | B4q. D5q. ) | C5q. zq. | Z |
+k: mf | Z2 | zq. G4e' ze E4e' | Z4 | Z | zq. G4e' ze E4e' | Z2 | zq. zq A3e' |
+k: mf | ( A3q D4e F4q E4e | D4q E4e F4q ) F4e' | ( G4q F4e E4q Bb3e | E4h. ) | ( F4q E4e D4q A3e | D4q. ) zq. |
+k: mp | Z2 | zq. G4e' ze E4e' | Z | Z | p zq. G4e' ze E4e' | Z4 | Z | Z | Z3 |
+k: mf | zq G4e' zq E4e' | zq A4e' zq E4e' | zq A4e' zq F4e' | G4e' ze E4e' zq. | zq G4e' zq E4e' | zq Bb4e' zq G4e' | A4e' ze C5e' zq. | Z | zq. G4e' ze E4e' | Z | mp zq. G4e' ze E4e' | Z |
+r: mf | Z3 | ( G2q.> E3q. ) | Z4 | Z | ( G2q.> E3q. ) | Z4 | Z | ( G2q.> E3q. ) | Z2 |
+r: pp | Z10 | F#2e' ze A2e' zq. | C3e' ze D3e' zq. | cresc G2e' ze B2e' D3e' ze F3e' | G3e' ze F3e' ( G3e F3e D3e ) | G2q.'> zq. |
+r: f | ( G2q C3e E3q D3e | C3q D3e E3q ) E3e' | ( F3q E3e D3q A2e | D3h. ) | ( E3q D3e C3q G2e | C3q. ) ( G3e A3e Bb3e ) | mp ( A3q C4e F3q E3e | D3q C3e Ab3q ) F3e' | ( G3q C3e E3q C3e | D3q. G2q. ) | C3q. zq. | p ( G2q. E3q. ) |
+p: p | zq [E4 G4]e' zq [E4 G4]e' | zq [E4 A4]e' zq. | zq [F4 A4]e' zq [F4 A4]e' | [F4 B4]e' ze ze zq. | zq [E4 G4]e' zq [E4 G4]e' | zq. ( C5e E5e Bb5e' ) |
+p: mf | ( C5q F5e A5q G5e | F5q G5e A5q ) A5e' | ( Bb5q A5e G5q D5e | G5h. ) | ( A5q G5e F5q C5e | E5q. ) zq. |
+p: p | zq. [A4 D5]e' ze ze | Z | zq. [Bb4 D5]e' ze ze | zq [G4 C#5]e' zq. | zq. [A4 D5]e' ze ze | ze ( G4e Bb4e Db5e Bb4e G4e ) |
+p: pp | zq [Eb4 Ab4]e' zq. | zq [F4 Ab4]e' zq. | zq [F4 Bb4]e' zq. | Z | zq. [Eb4 Ab4]e' ze ze | Z |
+p: p | ( C5e Ab4e F4e C5e Ab4e F4e ) | ( Db5e Ab4e F4e Db5e Ab4e F4e ) | ( Db5e Ab4e F4e Db5q ) ze | ( D5e B4e F4e D5q ) ze | pp ( F#4e A4e C5e ) zq. | ( A4e C5e D5e ) zq. | cresc ze [F4 B4]e' [F4 B4]e' ze [F4 B4]e' [F4 B4]e' | ze [G4 D5]e' [G4 D5]e' ze [B4 F5]e' [B4 F5]e' | mf [B4 F5]q.'> zq. |
+p: mp | zq ( C6e G5q ) E5e' | Z | zq ( D6e A5q ) F5e' | Z | zq ( E6e C6q ) G5e' | zq. ze [E5 Bb5]e' [E5 Bb5]e' | p zq [F4 A4]e' zq. | zq [F4 Ab4]e' zq. | zq [G4 C5]e' zq. | zq [F4 B4]e' zq. | p [E4 G4]q. zq. | pp ~[G4 C5]h. |
+p2: p | C2q. G2q. | A2q. E2q. | D2q. A2q. | G1q.' zq. | C2q. G2q. | C2q. Bb1q. | A1q. F2q. | D2q. A2q. | G1q. D2q. | C2q.' zq. | F2q. C2q. | C#2q. A2q. |
+p2: p | D2q A2e F3q A2e | Bb1q F2e D3q F2e | G1q D2e Bb2q D2e | A1q.' zq. | D2q A2e F3q A2e | Eb2q. Bb2q. |
+p2: pp | Ab1h. | F2h. | Bb1h. | Z | Ab1h. | Z | F2h. | Db2h. | Db2h. | G1h. | D2h. | D2h. | cresc G2q. D2q. | G2q. B2q. | mf [G1 G2]q.'> zq. |
+p2: mp | C2q' ze G2q' ze | A1q' ze zq. | D2q' ze A2q' ze | G1q. zq. | C2q' ze G2q' ze | C2q D2e E2q G2e | F2q. C2q. | Ab1h. | G1q. E2q. | G1q. G2q. | p C2q. zq. | pp [C2 G2]h. |

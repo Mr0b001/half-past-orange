@@ -1,0 +1,23 @@
+# idea: the house climbs home with a polka that goes up; Nina goes to work with the same polka upside down; the lunch box is the only one who knows both directions
+# plan: 0 polka going up: accordion, B flat; 7 Nina coming down in the piano, G minor, softly; 13.5 the child adds its bit; 22 up and down at the same time; 30 she is nearly at the door, D minor, thin; 35.2 the box: three notes go from hand to hand, always lower: child, accordion, piano, bass; 47.6 she has it; both tunes together, in B flat; 52.4 the door; one goes on down two steps
+# tune: a dotted hop, three quick stairs up and a stand; hers: the same hop, three stairs down
+key Bb major
+meter 4/4
+tempo 111
+start 0.5
+hit 35.2 = 17.1
+hit 47.6 = 23.1
+chords: | Bb | F7 | Bb/D | Gm | D7 | Gm | Eb | F7 | Bb | F7 | Gm | Eb F7 | Bb D7 | Gm | Dm | A7 | Eb | Bb/D | Cm7 | F7 | Gb | F7 | Bb | Eb F7 | Bb | Bb |
+a: mf | ( F4e. G4s ) A4e' Bb4e' D5q' zq | ( C5e. D5s ) C5e' A4e' F4q' zq | ( F4e. Bb4s ) C5e' D5e' F5q'> D5q' | Eb5e' D5e' ze Bb4e' G4q' zq | Z2 | zh p [G4 Bb4]e' ze [G4 Bb4]e' ze | mf ze ( C5s D5s Eb5e' ) C5e' A4q' zq |
+a: mf | ( F4e. G4s ) A4e' Bb4e' D5q' zq | ( C5e. D5s ) Eb5e' C5e' A4q' zq | ( G4e. A4s ) Bb4e' D5e' G5q'> D5q' | ( Eb5e. D5s ) C5e' Bb4e' A4q' C5e' ze | ( Bb4e D5e ) zq ( A4e C5e ) zq | Bb4q' zq zh | Z2 |
+a: mp | Z | zh mf ( Bb4s A4s F4e' ) zq | Z2 | zh mf ( Db5s Bb4s Gb4e' ) zq | mp [A3 Eb4]q' zq [A3 Eb4]e' [A3 Eb4]e' ze ( Eb4s F4s | mf ( F4e. G4s ) A4e' Bb4e' D5q'> zq | ( Eb5e. D5s ) C5e' G4e' A4e' C5e' ze Eb5e' | p D5q' zq zh | Z |
+k: mp | Z7 | zh zq ze F4e' | D4e' ze F4e' ze zh | Z | zh zq ze G4e' | Bb4e' G4e' ze Eb4e' C4e' ze zq | Z3 | Z | mf ( G4s F4s Eb4e' ) zq zq ze ( G4s F4s | mp D4e' ) ze zq zh | Z | Z | Z | Z | mp D4e' ze F4e' ze zq F4e' ze | G4e' ze zq zq C4e' ze | Bb3e' ze zq zh | Z |
+p: p | ze [D4 F4]e' ze [D4 F4]e' ze F4e' zq | ze [Eb4 A4]e' ze Eb4e' ze [C4 Eb4]e' zq | ze [D4 F4]e' zq ze [F4 Bb4]e' ze [F4 Bb4]e' | ze [D4 G4]e' ze [D4 G4]e' zq ( Bb4e A4e |
+p: mf | ( C5e. Bb4s ) A4e' F#4e' D4q zq | ( Bb4e. A4s ) G4e' D4e' Bb3q zq | ( Bb4e. G4s ) F4e' Eb4e' ze C4e' zq | ze [Eb4 A4]e' ze Eb4e' ze [Eb4 F4]e' zq |
+p: mp | ( D5e. C5s ) Bb4e' A4e' F4q' zq | ( Eb5e. C5s ) A4e' F4e' Eb4q' zq | ( D5e. C5s ) Bb4e' A4e' G4q' zq | ze [Eb4 G4]e' ze G4e' ze [Eb4 F4]e' zq | ze [D4 F4]e' zq ze [C4 F#4]e' zq | mf ( Bb4e. A4s ) G4e' F4e' D4q zq | p ( A4e. G4s ) F4e' D4e' A3q zq | ( G4e. E4s ) C#4q zh |
+p: p | ze [Bb3 G4]e' zq ze [Bb3 Eb4]e' zq | ze [Bb3 D4]e' zq zq ze [D4 F4]e' | mf ( Eb4s D4s C4e' ) zq ze [Eb4 G4]e' zq | p ze [Eb4 A4]e' zq mf ( C5s A4s F4e' ) ze [Eb4 A4]e' | p ze [Db4 Gb4]e' zq zq ze [Db4 Gb4]e' | mf ( Eb4s C4s A3e' ) zq zh |
+p: mf | ( D5e. C5s ) Bb4e' A4e' F4q'> zq | ( G4e. F4s ) Eb4e' C4e' [Eb4 A4]e' ze zq | p ( D4e. C4s ) Bb3e' A3e' F3q zq | zq pp [D4 Bb4]q zh |
+b: mf | Bb2q' F2q' Bb2q' zq | C3q' F2q' A2e' ze F2q' | D3q' Bb2q' D3q' zq | G2q' D3q' G2e' F#2e' zq | mp D2q' zq A2q' zq | G2q' zq D2q' G2q' | Eb2q' zq Bb2q' zq | F2q' C3q' F2e' G2e' A2q' |
+b: mf | Bb2q' F2q' Bb2q' zq | C3q' F2q' zq F2q' | G2q' D3q' G2q' zq | Eb2q' Bb2q' F2q' A2q' | Bb2q' zq D3q' D2q' | mp G2q' zq D2q' zq | D2q' zq zq A2e' ze | A1q' zq zh |
+b: mp | Eb2q' zq Bb2q' zq | D2q' zq F2q' zq | C2q' zq G2q' zq | F2q' zq C2q' zq | Gb2q' zq Db3q' zq | F2q' zq mf ( C3s A2s F2e' ) ze F2e' | Bb2q' F2q' Bb2q' zq | Eb2q' G2q' F2q' A2q' | p Bb2q' zq zh | zh ( F2e. D2s ) Bb1q' |
+# heard: a cheerful crowd goes upstairs, one goes down against it; a little thing is handed down from one to the next until she has it, and she goes out

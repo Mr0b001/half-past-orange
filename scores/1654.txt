@@ -1,0 +1,33 @@
+# idea: the whole art of it is one leap every ten seconds; above it is a leap, below it is one more line in the ledger, and one swimmer in four is a beat late
+# plan: 0 flute waltz over dry bass, G minor; 8.7 the leap, an octave, and a plucked note that comes one beat late; 18.7 again, B flat, wider, late again; 21 under water: the bass has the waltz, the pizzicato keeps the books, the leap at 28.7 is only a shadow; 31 up again, G major, a swimmer less late; 38.7 almost together; 48.7 all together at last; 55 now the crab is late
+# tune: a lean, a step, a rise and a long slide down; then a crouch, and an octave straight up
+# heard: a water ballet with one late leg, the same thing seen from below by a bookkeeper, and one perfect leap at the end
+key G minor
+meter 3/4
+tempo 144
+start 0.7
+hit 8.7 = 7.1
+hit 28.7 = 23.1
+hit 38.7 = 31.1
+hit 48.7 = 39.1
+ped half
+chords: | Gm | Gm/Bb | D7/A | D7 | Cm | Am7b5 | Gm/D | F7 | Bb | Eb | F7 | Gm | Cm | F7 | Ebmaj7 | F7 | Gm | Eb | Cm | Ab | Bbm | Am7b5 | Gm/D | D7 | G | Em | Am7 | D7 | C | Cm | G/D | D7 | Gm | Gm/Bb | D7/A | D7 | Cm | Am7b5 | Gm/D | D7 | Eb | Cm6 | D7 | Gm |
+f: mf | ( D5q. Eb5e D5q' ) | ( Bb5h A5e G5e ) | ( A5q. Bb5e A5q' ) | ( F#5h D5q' ) | ( Eb5q. D5e C5q' ) | mp ( C5q. D5e Eb5q' ) | f D6h> zq | mf ( C6e A5e F5q' ) zq |
+f: mf | ( D5q. Eb5e D5q' ) | ( Bb5h A5e G5e ) | ( A5q. Bb5e C6q' ) | ( Bb5h G5q' ) | ( Eb5q. F5e G5q' ) | mp ( F5q. Eb5e C5q' ) | f Eb6h> zq | mf ( D6e C6e A5q' ) zq |
+f: pp | Z2 | zq ( G5e Eb5e C5q' ) | Z | zq ( Db6e Bb5e F5q' ) | Z | ( D5q G5q Bb5q | A5h. ) |
+f: mf | ( D5q. E5e D5q' ) | ( B5h A5e G5e ) | ( A5q. B5e C6q' ) | ( F#5h D5q' ) | ( E5q. F#5e G5q' ) | mp ( Eb5q. D5e C5q' ) | f D6h> zq | mf ( C6e A5e F#5q' ) zq |
+f: mf | ( D5q. Eb5e D5q' ) | ( Bb5h A5e G5e ) | ( A5q. Bb5e A5q' ) | ( F#5q. A5e C6q' ) | ( Bb5q. A5e G5q' ) | mp ( C5q. D5e Eb5q' ) | f D6h> ( C6e Bb5e | A5q F#5e ) ze D5q' | p ( Bb5q. A5e G5q' ) | ( Eb5q. D5e C5q' ) | ( A4q C5e F#5q. ) | G5q' zh |
+v: mp | Z6 | zq mf D5q'> D5e' ze | Z | Z6 | zq mf Eb5q'> Eb5e' ze | zh p A4q' |
+v: mp | zq D4e' D4e' G4e' ze | zq zq Bb4q' | zq C4e' C4e' Eb4e' ze | zq zq C5q' | zq Db4e' Db4e' F4e' ze | zq A4e' G4e' zq | zq p D5q' ze D5e' | zh F#4q' |
+v: p | Z | zh B4e' C5e' | ze E4e' zq C5q' | Z | zh E4e' G4e' | ze C5e' zh | ze mf D5q'> D5e' zq | Z |
+v: p | Z5 | zh Eb4q' | mf D5q'> zh | Z | Z3 | zq pp D5q' zq |
+p: p | zq [D4 G4]q' zq | zq [D4 G4]q' [D4 G4]q' | zq [C4 F#4]q' zq | ze ( F#4e A4e C5e A4q' ) | zq [Eb4 G4]q' [Eb4 G4]e' ze | zq [Eb4 G4]q' zq | mf ( G4e Bb4e D5e G5e Bb5q' ) | p zq [Eb4 A4]q' zq |
+p: p | zq [D4 F4]q' ze D4e' | zq [Eb4 G4]q' zq | zq [Eb4 A4]q' [Eb4 A4]q' | ze ( D4e G4e Bb4e D5q' ) | zq [Eb4 G4]q' zq | zq [Eb4 A4]q' zq | mf ( G4e Bb4e D5e G5e Bb5q' ) | p zq [Eb4 A4]q' zq |
+p: pp | zh. | Z | Z | ze ( C5e Eb5e Ab5e C6q' ) | Z | ze ( C5e Eb5e G5e A5q' ) | [G4 Bb4]h zq | zq [F#4 C5]q' zq |
+p: p | zq [D4 G4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq [E4 G4]q' zq | zq [C4 F#4]q' zq | zq [E4 G4]q' zq | zq [Eb4 G4]q' zq | mf ( G4e B4e D5e G5e B5q' ) | p zq [F#4 C5]q' zq |
+p: mp | zq [D4 G4]q' ze D4e' | zq [D4 G4]q' zq | zq [C4 F#4]q' [C4 F#4]q' | zq [C4 F#4]q' zq | zq [Eb4 G4]q' zq | zq [Eb4 G4]q' zq | f ( G4e Bb4e D5e G5e Bb5q' ) | p zq [F#4 C5]q' zq | zq [G4 Bb4]q' zq | zq [Eb4 A4]q' zq | zq F#4q' zq | [D4 G4 Bb4]h. |
+b: mp | G2q' zq D2q' | Bb2q' zh | A2q' zq F#2q' | D2q' zh | C2q' zq G2q' | A2q' G2q' Eb2q' | D2q'> zq G2q' | F2q' zq A2q' |
+b: mp | Bb2q' zq F2q' | Eb2q' zq Bb2q' | F2q' zq C3q' | G2q' zh | C3q' zq G2q' | F2q' G2q' A2q' | Eb2q'> zq Bb2q' | F2q' Eb2q' F2q' |
+b: mf | D3q. Eb3e D3q' | G3h F3e' Eb3e' | C3q. D3e C3q' | Ab2h Eb2q' | Bb2q. C3e Bb2q' | C3q. Bb2e A2q' | p D2h. | D2h D2q' |
+b: mp | G2q' zq D3q' | E2q' zh | A2q' zq E2q' | D2q' zq F#2q' | C3q' zq G2q' | C2q' zq Eb2q' | D2q'> zq B2q' | D2q' zh |
+b: mp | G2q' zq D2q' | Bb2q' zq G2q' | A2q' zh | D2q' E2q' F#2q' | C3q' zq G2q' | A2q' G2q' Eb2q' | D2q'> zh | D2q' zh | p Eb2q' zq Bb1q' | C2q' zh | D2q' A1q' D2q' | G1h. |

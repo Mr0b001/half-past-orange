@@ -1,0 +1,16 @@
+# idea: in the stadium the figure runs from voice to voice, always the same size; the sea takes it over and gives it back four times slower and a semitone higher
+# plan: 0 the last cadence first; 3 subject, flute; 9 piano; 14 bass; 19 B flat, then on top of each other; 30 the bass climbs; 36 it leaves: A flat major, one long flute wave over triplets; 49 back on land, small again; 54 a question
+# tune: it sits out the beat, three jump up one after another, the last one leans back and tumbles
+key G minor
+meter 4/4
+tempo 88
+start 0.5
+hit 36.0 = 14.1
+chords: | D7 Gm | Gm D7 | Gm D7 | Dm A7 | Dm A7 | Gm D7 | Gm Cm | Bb F7 | Bb F7 | Cm G7 | G7 Cm | Cm/Eb Edim7 | D7 | Ab | Db/Ab | Eb7/G | Ab/Eb | Fm7 | Gm D7 | Gm |
+f: mf | ( C5e Bb4e A4q ) G4q' zq | ze D5e' G5e' Bb5e' ( A5q. F#5e | G5e D5e ) Eb5e' D5e' ( C5e Bb4e A4q ) | mp ( F5q. A5e G5q ) E5q' | F5q' zq ( E5e D5e C#5q ) | ( Bb4q. D5e C5q. A4e | Bb4q G4q ) zh | mf ze F5e' Bb5e' D6e' ( C6q. A5e | Bb5e F5e ) G5e' F5e' ( Eb5e D5e C5q ) |
+f: mf | zh ze B4e' D5e' G5e' | ( F5q. D5e Eb5q ) zq | cresc ( Eb5e G5e C6q ) ( Bb5e G5e E5q ) | ( A5q. D6e C6h_ | mf C6h. ) ( Eb5e Ab5e | Db6q. Ab5e F5h ) | ( G5h. Bb5e Db6e | C6q. Bb5e Ab5q Eb5q ) | dim Ab5q zq zh | p ze D5e' G5e' Bb5e' ( A5q. F#5e | G5e D5e ) Eb5e' D5q.' zq |
+p: mp | [F#4 C5]q' zq [Bb3 D4]q' zq | zq [Bb3 D4]q' zq [C4 D4]q' | zq [Bb3 D4]q' zq [C4 F#4]q' | mf ze A4e' D5e' F5e' ( E5q. C#5e | D5e A4e ) Bb4e' A4e' ( G4e F4e E4q ) | p zq [Bb3 D4]q' ze [C4 F#4]e' zq | zq [Bb3 D4]q' zq [C4 Eb4]q' | ze [D4 F4]e' zq [Eb4 A4]q' zq | [D4 F4]q' zq ze [C4 A4]e' zq |
+p: mf | ze G4e' C5e' Eb5e' ( D5q. B4e ) | ze G4e' B4e' D5e' ( G5q. Eb5e ) | p [G4 C5]q' zq [G4 Bb4 C#5]q' zq | [F#4 C5]q' zq ( D4e F#4e A4e C5e ) | pp zq C5e3 Eb5e3 C5e3 Ab4q zq | zq Db5e3 F5e3 Db5e3 Ab4q zq | zq Bb4e3 Db5e3 Bb4e3 G4q zq | zq Ab4e3 C5e3 Ab4e3 Eb4q zq | p ze C4e' F4e' Ab4e' ( G4q. Eb4e | D4q ) zq [C4 F#4]q' zq | zq [Bb3 D4]q' zh |
+p2: p | Z3 | [D3 A3]q' zq [A2 G3]q' zq | [D3 F3]q' zq zh | Z4 | [C3 G3]q' zq [G2 F3]q' zq | [G2 F3]q' zq [C3 G3]q' zq | Z2 | Ab2e3 Eb3e3 C4e3 Eb4q Ab3e3 Eb3e3 C3e3 Ab2q | Ab2e3 F3e3 Db4e3 F4q Db4e3 Ab3e3 F3e3 Ab2q | G2e3 Eb3e3 Db4e3 Eb4q Bb3e3 G3e3 Eb3e3 G2q | Eb2e3 C3e3 Ab3e3 C4q Ab3e3 Eb3e3 C3e3 Eb2q | F2q ( C3e Ab3e ) C3h | Z2 |
+b: mp | D2q' zq G2q' zq | G2q Bb2q D3q D2q | G2q Bb2q A2q F#2q | D3q zq A2q zq | D3q F2q A2q A1q | mf ze D2e' G2e' Bb2e' A2q. F#2e | G2e D2e Eb2e' D2e' C3q' Eb2q' | mp Bb2q F2q A2q F2q | Bb2q D3q C3q A2q |
+b: mf | C3q G2q B2q G2q | ze D2e' G2e' B2e' C3q. G2e | cresc Eb2q Eb2e' G2e' E2q E2e' G2e' | F#2q A2q D3q C3q | mp Ab2w | Z | G2h zh | Eb2h zq Eb2q | F2h zq F2q | G2q' zq D2q' zq | G2q' zq zh |

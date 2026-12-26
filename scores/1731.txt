@@ -1,0 +1,26 @@
+# idea: the whole tower walks out to a quick foxtrot, shadows first; the cleaner walks in to the same tune at half the speed, and does not let herself be hurried; when nobody is left she tries it at full speed, on tiptoe
+# plan: 0 the shadows alone, low piano; 4 the people after them: flute, B flat; 18 shadows run ahead again; 21.4 D major: bassoon, long bows against the stream, crowd in scraps; 35.3 rush hour, G minor; 42 E flat, it thins out; 47.5 one last pair of shoes; 49.2 the bassoon has the hall and the foxtrot; 55 somebody whistles, far down the street
+# tune: two short steps and a stride, and three quick ones to catch up; a tone higher again
+key Bb major
+meter 4/4
+tempo 138
+swing .6
+start 0.5
+hit 21.4 = 13.1
+chords: | Bb | F7 | Bb | Cm7 | Bb | F7 | Bb | C7 | F7 | Bb | Bb | A7 | D | D | Em7 | A7 | D | Bm7 | Em7 A7 | D | Gm | C7 | F | F7 | Eb | Ebm | Bb/F | F7 | Bb | Cm7 | F7 | Bb |
+f: mf | Z2 | Bb4e' D5e' F5q.> ( G5e F5e D5e ) | C5e' Eb5e' G5q.> ( A5e G5e Eb5e ) | cresc D5e' F5e' Bb5q.> ( A5e G5e F5e ) | ( Eb5q C5e D5e ) C5q' zq | mf Bb4e' D5e' F5q.> ( G5e F5e D5e ) | ( E5q. G5e ) E5q' C5q' | ( F5q. Eb5e ) C5e' A4e' C5q' | Bb4q' zh. | Z2 |
+f: p | zh zq F#5e' A5e' | B5q' zh. | zq ( B5e A5e G5e E5e ) zq | zh G5e' E5e' C#5q' | Z | zh ze ( F#5e A5e ) ze | zq ( B5e G5e ) E5e' ze zq | Z |
+f: f | G4e' Bb4e' D5q.> ( Eb5e D5e Bb4e ) | C5e' E5e' G5q.> ( A5e G5e E5e ) | F5e' A5e' C6q.> ( Bb5e A5e G5e ) | dim ( A5q. G5e ) Eb5e' C5e' A4q' |
+f: p | zh G5e' Eb5e' zq | Z | zh F5e' D5e' zq | Z4 | pp zh ( G5e F5e D5q ) |
+r: p | Z9 | zq ( D3q F3h ) | Z | zq ( C#3q E3h ) |
+r: mf | ( D3q F#3q A3h_ | A3q B3q A3q F#3q ) | ( E3q G3q B3h_ | B3q C#4q B3q G3q ) | cresc ( F#3q A3q D4h_ | D4q. C#4e B3q A3q ) | dim ( G3h E3q F#3q | D3h. ) zq |
+r: mf | ( Bb2q D3q G3h_ | G3q E3q C3h ) | ( A2q C3q F3h_ | F3q Eb3q C3h ) | ( G3q Bb3q Eb4h_ | Eb4q. Db4e Bb3q Gb3q ) | dim ( F3h. D3q | C3h. ) zq |
+r: mp | Bb2e' D3e' F3q.> ( G3e F3e D3e ) | C3e' Eb3e' G3q.> ( A3e G3e Eb3e ) | ( F3q. Eb3e ) C3e' A2e' C3q' | Bb2q' zh. |
+p: p | Z | zh. [Eb4 A4]q' | zq [D4 F4]q' zq [D4 F4]q' | zq [Eb4 G4]q' ze [Eb4 G4]e' zq | zq [D4 F4]q' zq [D4 F4]q' | zq [Eb4 A4]q' ( C5e A4e F4q' ) | zq [D4 F4]q' ze [D4 F4]e' zq | zq [E4 Bb4]q' zq [E4 Bb4]q' | zq [Eb4 A4]q' ze [Eb4 A4]e' zq | zh ( D5e Bb4e F4q' ) | Z | zh. [C#4 G4]q' |
+p: pp | ze [F#4 A4]e' zq ze [F#4 A4]e' zq | zq [F#4 A4]e' [F#4 A4]e' zh | ze [G4 B4]e' zq ze [G4 B4]e' zq | zq [G4 C#5]e' [G4 C#5]e' zh | ze [A4 D5]e' zq ze [A4 D5]e' zq | zq [F#4 A4]e' [F#4 A4]e' zh | ze [G4 B4]e' zq ze [G4 C#5]e' zq | zq ( A4e F#4e D4q' ) zq |
+p: mp | zq [Bb3 D4]q' ze [Bb3 D4]e' zq | zq [Bb3 E4]q' ze [Bb3 E4]e' zq | zq [C4 F4]q' ze [C4 F4]e' zq | zq [C4 Eb4]q' zh | p zq [G4 Bb4]e' [G4 Bb4]e' zh | zq [Gb4 Bb4]e' [Gb4 Bb4]e' zh | zq [F4 Bb4]e' ze zh | pp zq A4e' zh ze |
+p: pp | zq [D4 F4]q' zh | zq [Eb4 G4]q' zh | zq [Eb4 A4]q' zq [Eb4 A4]q' | [D4 F4 Bb4]h. zq |
+p2: mf | Bb2e' D3e' F3q.> ( G3e F3e D3e ) | ( F3q. Eb3e ) C3e' A2e' F2q' | p Bb2q' zq F2q' zq | C3q' zq G2q' zq | Bb2q' zq D3q' zq | F2q' A2q' C3q' zq | Bb2q' zq F2q' zq | C3q' zq G2q' Bb2q' | A2q' zq F2q' zq | Bb2q' F2q' Bb1q' zq | mf D3e' F3e' Bb3q.> ( A3e G3e F3e ) | ( E3q. G3e ) E3e' C#3e' A2q' |
+p2: p | D2q' F#2q' A2q' F#2q' | D2q' F#2q' A2q' zq | E2q' G2q' B2q' G2q' | A1q' C#2q' E2q' zq | D2q' F#2q' A2q' F#2q' | B1q' D2q' F#2q' zq | E2q' B2q' A2q' A1q' | D2q' A2q' D2q' zq |
+p2: mp | G1q' D2q' G2q' D2q' | C2q' G2q' C2q' Bb1q' | A1q' F2q' A2q' F2q' | F1q' C2q' F2q' zq | p Eb2q' Bb2q' zq Bb2q' | Eb2q' zq Bb2q' zq | F2q' zh. | pp F1q' zh. |
+p2: pp | Bb1q' zh. | C2q' zh. | F1q' zq A1q' zq | [Bb1 F2]h. zq |

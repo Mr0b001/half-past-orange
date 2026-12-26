@@ -1,0 +1,32 @@
+# idea: the card goes in with a swing and the clock bites it twice; four cards, four voices, and the one they cheat for is heard running closer all the time; when he arrives there is nobody left to bite
+# plan: 0.8 first card, flute, A major, stamp of bass and piano; 14.1 the card for Myron, forged by the piano in a lower voice, D major; from 18 small running feet of the bassoon, far away; 28.6 the machine jams: F major, half a stamp, the tune floats; 41 all cards at once, one on the heels of the other; 47.7 a hole, he races up the stairs; 49.9 Myron, out of breath, his own tune, no stamp; 55 ka-chunk, very small
+# tune: a long and a short swing upwards, two short bites below it; then a whole sentence that runs down to the bite
+key A major
+meter 4/4
+tempo 104
+start 0.8
+hit 14.1 = 7.1
+hit 28.6 = 13.1
+hit 41.0 = 19.1
+hit 49.9 = 23.1
+ped half
+chords: | A | Bm7 | E7 | A F#m | D F#7 | Bm7 E7 | D | Em7 | A7 | D Bm | G B7 | Em7 A7 | F | Gm7 | C7 | F Dm | Bb | E7 | A | Bm7 | E7 | F7 E7 | A | Dm6 E7 | A |
+f: mf | ( C#5q. E5e ) A4e' A4e' zq | ( D5q. F#5e ) B4e' B4e' zq | ( E5e F#5e G#5e D5e ) ( B4q. G#4e ) | A4e' A4e' zq ( C#5e E5e A5q' ) | ( F#5q. A5e ) E5e' E5e' zq | ( D5e C#5e B4e D5e ) G#4e' A4e' zq |
+f: p | Z | zh zq ( B5e G5e ) | E5q' zh. | zh zq. F#5e' | ( G5q. D5e ) zh | zh zq ( E5e G5e ) |
+f: mp | ( A5q. C6e ) F5e' zq. | ( Bb5q. D6e ) G5e' zq. | ( C6e Bb5e G5e E5e ) C5q' zq | zq ( C5e F5e A5q. F5e ) | ( D6q. Bb5e ) F5q' zq | ( G#5e F5e E5e D5e ) B4e' zq. |
+f: mf | ( C#5q. E5e ) A4e' A4e' zq | ( D5q. F#5e ) B4e' B4e' zq | cresc ( E5e F#5e G#5e B5e ) ( D6q. B5e ) | f A5q'> zh. | Z | p zh zq ( D5e B4e ) | C#5q' zh. |
+r: pp | Z7 | zh. ( D3s E3s F#3e' ) | Z | zq ( D3s E3s F#3e' ) zh | p zh. ( B2s C#3s D#3e' ) | zq ( E3s F#3s G3e' ) zh |
+r: p | zh ( C3s D3s E3s F3s A3e' ) ze | zh. ( D3s E3s F3e' ) | mp zh zq ( G3s A3s Bb3e' ) | ( A3s G3s F3e' ) zq zh | zh ( D3s F3s Bb3e' ) zq | zq ( B2s D3s E3s F3s G#3e' ) ze zq |
+r: mf | zh zq ( A2s C#3s E3e' ) | zh zq ( B2s D3s F#3e' ) | zh ( G#2s B2s D3e' ) ( E3s G#3s B3e' ) | zh ( E3s F#3s G#3s E3s A3s B3s C#4s D#4s | E4q'> ) ze ( C#4e E4q ) A3e' A3e' | ( D4q. F4e ) B3e' B3e' zq | mp ( C#4e A3e E3q ) A2q' zq |
+p: p | zh [E4 A4]e'> [E4 A4]e' zq | zh [F#4 B4]e'> [F#4 B4]e' zq | [D4 G#4]e' zq. zq [D4 G#4]e' ze | [C#4 E4]e' [C#4 E4]e' zq [C#4 F#4]e' ze zq | zh [C#4 A#4]e'> [C#4 A#4]e' zq | zq [D4 F#4]e' ze [D4 G#4]e' [D4 G#4]e' zq |
+p: mf | ( F#4q. A4e ) D4e' D4e' zq | ( G4q. B4e ) E4e' E4e' zq | ( A4e B4e C#5e G4e ) ( E4q. C#4e ) | D4e' D4e' zq ( F#4e A4e D5q' ) | ( B4q. D5e ) A4e' A4e' zq | ( G4e F#4e E4e G4e ) C#4e' D4e' zq |
+p: p | ( C4e3 F4e3 A4e3 ) ( C5e3 A4e3 F4e3 ) [A3 F4]e'> zq. | ( D4e3 G4e3 Bb4e3 ) ( D5e3 Bb4e3 G4e3 ) [Bb3 F4]e'> zq. | ( E4e3 G4e3 Bb4e3 ) C5q' ( Bb4e3 G4e3 E4e3 ) zq | ( C4e3 F4e3 A4e3 ) zq ( D4e3 F4e3 A4e3 ) zq | ( D4e3 F4e3 Bb4e3 ) ( D5e3 F5e3 D5e3 ) Bb4q' zq | ( G#4e3 B4e3 D5e3 ) zq [D4 G#4]e'> [D4 G#4]e' zq |
+p: mp | zh ( E4q. A4e | C#4e' ) C#4e' zq ( F#4q. B4e | cresc D4e' ) D4e' zq ( G#4e B4e D5e E5e ) | f [Eb4 A4 C5]q'> zh. | p [C#4 E4]e' zq. zh | zq [F4 B4]e' zq. [D4 G#4]e' ze | zh pp [C#4 E4]e' [C#4 E4]e' zq |
+p2: p | Z6 | ( D3q A3q ) zh | ( B2q G3q ) zh | ( C#3q E3q ) A2q' zq | zh ( B2q F#3q ) | ( G2q D3q ) zh | ( E3q B2q ) zh |
+p2: p | F2q ( C3q ) zq F2e' ze | G2q ( D3q ) zq G2e' ze | C3q ( G3q ) zq C3q' | F2q ( C3q ) D2q ( A2q ) | Bb1q ( F2q D3q ) zq | E2q ( B2q ) E2e' E2e' zq |
+p2: mp | A2q' zq A2e' A2e' zq | B2q' zq B2e' B2e' zq | E2q' zq G#2q' B2q' | f F2q'> zh. | p A2q' zq E2q' zq | D2q' zq E2q' zq | pp A1w |
+b: mp | A1q' E2q' A1e'> A1e' zq | B1q' F#2q' B1e'> B1e' zq | E2q' B1q' G#1q' E1q' | A1e'> A1e' zq F#2q' C#2q' | D2q' A2q' F#2e'> F#2e' zq | B1q' D2q' E2e'> E2e' zq |
+b: mp | D2q' A1q' D2e'> D2e' zq | E2q' B1q' E2e'> E2e' zq | A1q' C#2q' E2q' A2q' | D2e'> D2e' zq B1q' F#2q' | G2q' D2q' B1e'> B1e' zq | E2q' G2q' A1e'> A1e' zq |
+b: p | F2q' zq ze F2e' zq | G2q' zq ze G1e' zq | C2q' zq ze G1e' C2q' | F2q' zq D2q' zq | Bb1q' zq ze F2e' zq | E2q' zq E1e'> E1e' zq |
+b: mf | A1q' E2q' A1e'> A1e' zq | B1q' F#2q' B1e'> B1e' zq | E2q' B1q' G#1q' B1q' | f F1q'> zh. | p A1q' zh. | D2q' zq E2q' zq | zh p A1e' A1e' zq |
+# heard: cards go into a punch clock and are bitten twice, somebody runs nearer and nearer, and arrives when it is over

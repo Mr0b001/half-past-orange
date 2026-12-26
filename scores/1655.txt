@@ -1,0 +1,28 @@
+# idea: the tuba stamps a tarantella for the whole street; then a bee flies in, and he plays the longest rest of his life, on the softest note he has
+# plan: 0 stamp; 2.7 bassoon tarantella, G minor; 11 the flute whistles it after him in B flat, he pumps; 20 E flat, he sings, puffs on top; 33.5 the bee: flute in semitones, the piano sinks, the tuba dares two tiny notes; 45.6 one very large D; 47 both, laughing; 55 suddenly G major
+# tune: a turn on one spot, a stamp down a fourth, a stamp down a third; the answer tumbles and sits
+key G minor
+meter 6/8
+tempo 168
+start 0.6
+hit 33.5 = 32.1
+hit 45.6 = 43.1
+chords: | Gm | Gm | Gm | Cm | D7 | Gm | Gm | Cm | D7 | Gm | Bb | F7 | Gm | D7 | Bb | F7 | A7 | D7 | Eb | Eb | Bb/D | Bb/D | Cm | Cm | G7/B | G7 | Cm | Cm6 | D7 | D7 | D7 | Gm | Gm/F# | Gm/F | C7/E | Eb | Eb | Ab | Ab | D7 | D7 | N | D7 | Gm | Cm | D7 | Gm | Eb | Cm6 | D7 | G | G |
+r: mf | G2q' D3e' G2q. | G2q' D3e' G2q' D3e' | G3e' F#3e' G3e' D3q' Bb2e' | Eb3e' D3e' C3e' G2q. | F#2q' A2e' D3q' C4e' | Bb3e' A3e' G3e' D3q. | G3e' F#3e' G3e' D3q' Bb2e' | Eb3e' F3e' G3e' C4q. | C4e' Bb3e' A3e' F#3q' D3e' | G3q' D3e' G2q. |
+r: mp | Bb2q. F3q. | F2q. F2q. | G2q. D3q. | D3q. D2q. | Bb2q' F3e' D3q. | F2q. A2q. | A2q' E3e' C#3q. | mf D3q' D3e' C3e' Bb2e' A2e' |
+r: mf | ( Bb3q. G3q Bb3e | Eb4q. Bb3q. | Bb3q Ab3e F3q D3e | F3h. ) | ( C4q. G3q C4e | Eb4q. D4q. | D4q B3e G3q F3e | G3h. ) | cresc ( Eb4q. C4q G3e | A3q. C4q Eb4e | D4h. | F#3q. A3q. | D3q' ) ze zq. |
+r: pp | Z4 | zq. zq D3e' | Z3 | zq. zq D3e' | Z2 |
+r: f | D2h.> | mf G3e' F#3e' G3e' D3q' Bb2e' | Eb3e' D3e' C3e' G2q. | F#2q' A2e' D3q' C4e' | Bb3e' A3e' G3e' D3q. | Eb3e' F3e' G3e' Bb3q' G3e' | ( A3e Bb3e C4e Eb4q ) C4e' | D3q' F#3e' A3q' C4e' | B3q' G3e' D3q' B2e' | G2q' ze zq. |
+f: mp | Z5 | zq. zq D5e' | Z | zq. Eb5e' D5e' C5e' | Z2 |
+f: mf | D5e' C5e' D5e' F5q' D5e' | Eb5e' D5e' C5e' A4q. | Bb4e' A4e' Bb4e' D5q' G5e' | F#5e' E5e' D5e' A4q. | F5e' E5e' F5e' Bb5q' F5e' | G5e' F5e' Eb5e' C5q. | C#5e' E5e' G5e' A5q' G5e' | F#5q' D5e' A4q. |
+f: p | Z | zq. zq G5e' | Z | ( D5e F5e Ab5e F5q. ) | Z3 | zq. ( F5q D5e ) | Z | zq. zq C5e' | ( F#5e G5e A5e C6q. | A5q. F#5q. | D5q' ) ze zq. |
+f: mf | ze ( D5e Eb5e E5e Eb5e D5e | C#5q. ) ( D5e F5e E5e | Eb5q. D5q. ) | ze ( Ab5e G5e F#5e F5e E5e | Eb5h. ) | zq. ( F5e Gb5e G5e | Ab5q. G5q. ) | ( Ab5e G5e Ab5e A5q. | Bb5h. ) | zq. ( A5e Bb5e B5e | C6q' ) ze zq. |
+f: mf | Z | Bb5e' A5e' Bb5e' G5q' D5e' | G5e' F5e' Eb5e' C5q. | Z | zq. G5e' A5e' Bb5e' | D5q. zq. | zq. ( Eb5e D5e C5e ) | A4e' C5e' D5e' F#5q' A5e' | G5q' D5e' B4q. | zq. ( C#5e D5q' ) |
+p: p | Z2 | zq [Bb3 D4]e' zq. | zq Eb4e' zq. | zq C4e' zq. | zq D4e' zq. | zq D4e' zq. | zq Eb4e' zq. | zq C4e' zq. | zq D4e' zq. | zq [D4 F4]e' zq. | Z | zq D4e' zq. | Z | zq F4e' zq. | Z | zq [C#4 G4]e' zq. | [C4 F#4]q' ze zq. |
+p: p | ze G4e Bb4e Eb5q. | Z | ze F4e Bb4e D5q. | Z | ze G4e C5e Eb5q. | Z | ze G4e B4e F5q. | Z | ze G4e C5e Eb5q. | Z | [C4 F#4]q. zq. | Z2 |
+p: pp | zq D4e' zq. | zq. zq D4e' | Z | zq. zq Bb3e' | zq G3e' zq. | Z | zq C4e' zq. | zq. zq Eb4e' | zq [C4 F#4]e' zq. | Z2 |
+p: mf | [F#3 C4]h. | zq [Bb3 D4]e' zq. | zq Eb4e' zq. | Z | zq D4e' zq. | zq Bb3e' zq. | zq Eb4e' zq. | Z | zq D4e' zq. | [B3 D4 G4]q' ze zq. |
+p2: p | Z2 | G2q' ze zq. | C3q' ze zq. | D3q' ze zq. | G2q' ze zq. | G2q' ze zq. | C3q' ze zq. | D3q' ze zq. | G2q' ze zq. | Z7 | D2q' ze zq. |
+p2: p | Eb2h. | G2h. | D2h. | D3h. | C3h. | Eb3q. C3q. | B2h. | G2q. F2q. | C2h. | A2h. | D2h. | D2h. | D2q' ze zq. |
+p2: pp | G2h. | F#2h. | F2h. | E2h. | Eb2h. | G2h. | Ab2h. | C2h. | D2q. zq. | Z2 |
+p2: mf | [D1 D2]h. | G2q' ze zq. | C3q' ze zq. | D3q' ze zq. | G2q' ze zq. | Eb3q' ze zq. | C3q' ze zq. | D3q' ze zq. | G2q' ze zq. | G1q' ze zq. |

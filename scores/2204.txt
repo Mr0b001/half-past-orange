@@ -1,0 +1,29 @@
+# idea: three rooms bawl the same hit, each in its own key and tempo; the shy one sings it alone and right, and after that everybody is suddenly in A flat
+# plan: 0 the lady, flute, A flat, far too much heart; 8 the two colleagues, bassoon, sure that it is in A; 15.6 the girl who jumps, plucked violin, double speed; 23 all three at once, and it falls apart; 27 the shy one: the piano, one finger, no pump; 38.3 the chorus, all of them, for eight bars a choir; 53 the colleagues have one more idea in A
+# tune: two quick steps, a long one, a longer one on top; then the same way down
+key Ab major
+meter 4/4
+tempo 126
+start 0.5
+hit 27.0 = 15.1
+hit 38.3 = 21.1
+hit 55.2 = 30.1
+ped half
+chords: | Ab | Fm7 | Db6 | Eb7 | A | F#m7 | D6 | E7 | Ab | Fm7 | Db6 | Eb7 | N | N | Ab | Fm9 | Dbmaj7 | C7 | Fm | Bb7 Eb7 | Ab | Fm7 | Db6 | Eb7 | Ab | C7 | Fm Db | Eb7 Ab | N | Ab |
+f: f | ( C5e Db5e ) Eb5q. ( G5g Ab5q. ) | ( G5e F5e ) Eb5q. C5q.> | ( Db5e Eb5e ) F5q. ( A5g Bb5q. ) | ( Ab5e G5e ) Eb5h' zq | Z6 | Z | mp zh. ( C5e Db5e ) | f Eb5q. Ab5q. ( G5e F5e | Eb5q. ) C5e' zh |
+f: pp | Z4 | Z | zh ( G4q Bb4q ) |
+f: f | ( C5e Db5e ) Eb5q. Ab5q. | ( G5e F5e ) Eb5q. C5q. | ( Db5e Eb5e ) F5q. Bb5q. | ( Ab5e G5e ) Eb5h' zq | ( C5e Db5e ) Eb5q. Ab5q. | ( Bb5e Ab5e ) G5q. E5q. | ( F5e G5e ) Ab5q ( F5q Db5q ) | ( C5q. Bb4e ) Ab4q' zq | Z | Z |
+r: f | Z4 | ( C#3e D3e ) E3q. A3q. | ( G#3e F#3e ) E3q. C#3q.> | ( D3e E3e ) F#3q. B3q. | ( A3e G#3e ) E3h' zq | Z3 | mp zh. E3q' | f ( C#3e D3e* ) E3q.* A3q.* | ( G#3e F#3e* ) E3e'* ze zh |
+r: pp | Z3 | zh ( C3e E3e G3q ) | ( Ab3q. G3e F3q' ) zq | zh ( Eb3q Db3q ) |
+r: mf | ( Ab3e Bb3e ) C4q. C4q. | ( Eb4e Db4e ) C4q. Ab3q. | ( Bb3e C4e ) Db4q. Db4q. | ( C4e Bb3e ) G3h' zq | ( Ab3e Bb3e ) C4q. C4q. | ( Db4e C4e ) Bb3q. G3q. | ( Ab3e Bb3e ) C4q ( Ab3q F3q ) | ( Eb3q. Db3e ) C3q' zq | mp ze ( C#3e D3e ) E3h ze | p Eb3q Ab2q' zh |
+v: mf | Z8 | C5e' C5s' Db5s' Eb5e' Ab5e' ze Ab5e' zq | G5e' G5s' F5s' Eb5e' C5e' ze C5e' zq | Db5e' Db5s' Eb5s' F5e' Bb5e' ze Bb5e' zq | Ab5e' G5e' Eb5e' ze zh | C5e' C5s' Db5s' Eb5e' ze C5e' Db5s' Eb5s' Ab5e' ze | ze C5e' zq zh |
+v: mp | Z5 | Z | ze Ab4e' ze C5e' zh | ze Ab4e' zq zh | Z | zq ze Db5e' Bb4e' G4e' zq | Z | ze Bb4e' zq ze G4e' Bb4e' ze | zq F4e' Ab4e' zq Db5e' ze | zq ze G4e' Ab4e' ze zq | Z | Z |
+p: p | zq [Eb4 Ab4]e' ze zq [Eb4 Ab4]e' ze | zq [Eb4 Ab4]e' ze ze [C4 Eb4]e' zq | zq [F4 Ab4]e' ze zq [F4 Bb4]e' ze | zq [Db4 G4]e' ze zq [Eb4 G4]e' [E4 G#4]e' |
+p: mp | zq [E4 A4]e' ze zq [E4 A4]e' ze | zq [E4 A4]e' ze zh | zq [F#4 A4]e' ze zq [F#4 B4]e' ze | zq [D4 G#4]e' ze zq [E4 G#4]e' [Eb4 G4]e' |
+p: p | zh zq [Eb4 Ab4]q' | zh ze [C4 Eb4]e' zq | zh zq [F4 Ab4]q' | zq [Db4 G4]e' ze [Db4 G4]q' zq | [C4 Eb4]q' zh. | Z |
+p: p | ( C5e Db5e ) Eb5q. Ab5q. | ( G5e F5e ) Eb5q. C5q. | ( Db5e Eb5e ) F5q. Bb5q. | ( Ab5e G5e ) E5h. | mp ( F5e G5e ) Ab5q ( G5q F5q ) | cresc ( F5e Eb5e D5q ) ( Db5q Bb4q ) |
+p: mf | zq [Eb4 Ab4]q' zq [Eb4 Ab4]e' ze | zq [Eb4 Ab4]q' zh | zq [F4 Bb4]q' zq [F4 Bb4]e' ze | zq [Db4 G4]q' ( G4e Bb4e Db5q' ) | zq [Eb4 Ab4]q' ze [Eb4 Ab4]e' zq | zq [E4 G4]q' zq [E4 Bb4]e' ze | zq [C4 F4]q' zq [Db4 F4]q' | [Db4 G4]q' zq [C4 Eb4]q' zq | Z | p ~[C4 Eb4 Ab4]h. zq |
+p2: mp | Ab2q. Eb3e Ab2q' Eb2q' | F2q. C3e F2q' C3q' | Db3q. Ab2e Db2q' Ab2q' | Eb2q. Bb2e Eb2q' E2q' | A2q. E3e A2q' E2q' | F#2q. C#3e F#2q' C#3q' | D3q. A2e D2q' A2q' | E2q. B2e E2q' Eb2q' | Ab2q' zq Eb3q' zq | F2q' zq C3q' zq | Db3q' zq Ab2q' zq | Eb2q' Bb2q' Eb2q' zq | Ab1q' zh. | Z |
+p2: pp | Z | zh ( C3q Eb3q | Db3h ) zh | C3h. zq | F2q C3h zq | Bb2h Eb2h |
+p2: mf | Ab2q. Eb3e Ab2q' Eb2q' | F2q. C3e F2q' Ab2q' | Db3q. Ab2e Db2q' F2q' | Eb2q. Bb2e Eb2q' G2q' | Ab2q. Eb3e Ab2q' Eb2q' | C3q. G2e C2q' E2q' | F2q' C3q' Db2q' Ab2q' | Eb2q' zq Ab1q' zq | Z | p Ab1h. zq |
+# heard: three bad singers behind three walls, a shy clean voice alone, then a real chorus, and two old men who are still in the wrong key

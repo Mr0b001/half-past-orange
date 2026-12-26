@@ -1,0 +1,28 @@
+# idea: the kalimba walks until it touches a wall, always on the third beat, where nothing is; the pigeon in the flute struts straight over the third beat and sees no wall at all
+# plan: 0 kalimba, wall, hole, over walking bass, B minor; 17 he feels along it; 19.4 the pigeon sits down on it: G major, the same steps, nothing missing, he taps to be sure; 33.7 he tries it the pigeon's way, both talk; 45.9 bump: the wall has moved a beat; a silence, two pecks; 50 B major, both; 54 the pigeon has the last two pecks
+# tune: two swinging steps up, a flat hand, a hole; the pigeon: two steps, and two pecks into the hole
+key B minor
+meter 4/4
+tempo 118
+swing .64
+start 0.5
+hit 19.4 = 10.1
+hit 33.7 = 17.1
+hit 45.9 = 23.1
+chords: | Bm | A | G | F#7 | Bm | A | G | F#7 | F#7 | G6 | Em7 | Am7 D7 | Gmaj7 | C9 | Bm7 Em7 | C#m7b5 F#7 | Bm | A | G | F#7 | Bm D | Em7 F#7 | N | F#7 | B | E F#7 | B | B |
+k: mf | ( B3e D4e ) F#4q'> zq ze F#4e' | ( E4e C#4e ) E4q'> zq ze A4e' | ( G4e B4e ) D5q'> zq B4e' G4e' | A#4q'> F#4q'> zh | ( D4e F#4e ) B4q'> zq ze B4e' | ( A4e F#4e ) A4q'> zq ze C#5e' | ( B4e G4e ) D4q'> zq B3e' D4e' | C#4q'> E4q'> zh | p zq A#4e' A#4e' zq A#4e' ze |
+k: mp | Z | zh zq ze B4e' | B4e' ze zq zh | Z | zq C4e' C4e' zh | zh zq ze B3e' | zh E4e' F#4e' A#4e' C#5e' |
+k: mf | ( D5e B4e ) F#4q'> zh | ( E4e A4e ) C#5q'> zq ze C#5e' | D5q' B4e' G4e' zh | ( C#5e A#4e ) F#4q' zq C#5e' E5e' | ( D5e B4e ) F#4e' B4e' ( A4e F#4e ) D4q' | ( E4e G4e ) B4q' ze C#5e' E5e' A#4e' | f [F#4 B4]q'> zh. | Z |
+k: mf | ( B3e D#4e ) F#4q'> ze F#4e' B4q'> | ( G#4e B4e ) C#5q' ze A#4e' C#5q' | ( D#4e F#4e ) B4q'> zh | Z |
+f: mp | Z9 | ( D5e E5e ) G5q'> G5e' G5e' D5q' | ( B4e D5e ) E5q' G5e' E5e' B4q' | ( C5e E5e ) A5q'> A5e' A5e' ( F#5e D5e ) | G5q' ze D5e' B4e' D5e' ( E5e G5e ) | ( Bb5e G5e ) E5q' ze C5e' E5e' G5e' | ( F#5e D5e ) B4e' B4e' G4q' zq | ( E5e G5e ) B5q' A#5q' zq |
+f: mp | zh F#5e' F#5e' D5q' | Z | zq ze G5e' G5e' D5e' ( B4e D5e ) | zh A#4e' A#4e' zq | ze F#5e' ( A5e F#5e ) D5q' F#5e' A5e' | ( B5e G5e ) E5q' ( A#5e G5e ) E5q' | Z | p zh F#5e' F#5e' zq |
+f: mp | zh zq ( D#5e F#5e ) | G#5q' E5e' E5e' ( A#5e F#5e ) E5q' | p zh ( D#5e F#5e ) B5e' B5e' | Z |
+p: p | zh [D4 A4]e' zq. | zh ze [C#4 G4]e' zq | zh [B3 F#4]e' zq. | zh ze [A#3 E4]e' zq | zh [D4 A4]e' zq. | zh ze [C#4 G4]e' zq | zh [B3 F#4]e' zq. | zh zq [A#3 E4]q' | ze [A#3 E4]e' zq zh |
+p: p | ze [B3 E4]e' zq ze [B3 D4]e' zq | zq [G3 D4]q' zh | ze [C4 G4]e' zq [C4 F#4]q' zq | zq ze [B3 F#4]e' zq [B3 F#4]q' | ze [Bb3 E4]e' zh [Bb3 D4]e' ze | zq [A3 D4]q' ze [G3 D4]e' zq | [B3 E4]q' zq [A#3 E4]q' zq |
+p: p | ze [D4 F#4]e' zq zh | zh ze [C#4 G4]e' zq | ze [B3 F#4]e' zh zq | zq ze [A#3 E4]e' zh | zq [B3 D4]q' ze [A3 F#4]e' zq | [G3 D4]q' zq [A#3 E4]q' zq | f [C4 F#4]q'>* zh. | Z |
+p: p | zh [D#4 A#4]e' zq. | ze [G#3 C#4]e' zq ze [A#3 E4]e' zq | zq [F#3 D#4]q' zh | pp [D#4 F#4]q' zh. |
+b: mp | B1q D2q F#2q B2q | A2q G2q E2q A1q | G1q B1q D2q G2q | F#2q E2q C#2q A#1q | B1q F#2q B2q F#2q | A2q E2q C#2q A1q | G1q D2q G2q E2q | F#2q C#2q F#1q' zq | F#1q' zh. |
+b: mp | G1q D2q E2q G2q | E2q G2q B2q B1q | A1q E2q D2q F#2q | G2q. F#2e D2q B1q | C2q E2q G2q Bb2q | B2q F#2q E2q G2q | C#2q G2q F#2q A#1q |
+b: mp | B1q F#2q B2q D3q | C#3q. A2e E2q A1q | G1q B1q D2q F2q | F#2q A#2q C#3q A#2q | B2q A2q D2q F#2q | E2q B1q F#2q F#1q | B1q'> zh. | zq F#1q' zh |
+b: mp | B1q D#2q F#2q D#2q | E2q G#2q F#2q C#2q | B1q D#2q F#2q zq | p B1q' zh. |
+# heard: a mime keeps touching a wall that is not there, a pigeon walks through it twice, and when he believes the pigeon he bumps his nose

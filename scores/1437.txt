@@ -1,0 +1,28 @@
+# idea: five umbrellas have one secret and pass it on in the dark; the smallest cannot keep it, pops open and shouts it in the major, and has to fold it up again note by note
+# plan: 0.5 the old black one (bassoon) knows it, A minor, dry; 9 the lady's (pizzicato) has heard it too; 13.5 a shiver, B flat; 18 they stretch, F, the same words yawned by the piano; 26.6 pst; 31 pop! the child's (kalimba) in A major; 39.5 everybody looks, it folds, a step lower each bar; 48 the door, thunder far away; 50 the black one is taken, upwards, mid-sentence; 54.4 whispering, and one last major third
+# tune: a dry tap, a hole, two creeping notes to the fifth, a shiver under it, then the jump and the slide back
+key A minor
+meter 4/4
+tempo 112
+swing .6
+start 0.5
+hit 31.0 = 15.1
+hit 48.0 = 23.1
+ped beat
+chords: | Am | F E7 | Am | Dm6 E7 | Am/C | Dm7 E7 | Bb | E7 | F | F Bbm | F/A | C7/G | Am | E7 | A | D E7 | A/C# | E7 | Am | Dm6 | Am | E7 | N | Am | Am | A5 |
+r: mf | A2e' ze E3e' F3e' E3q' ( D#3e E3e ) | C4q. ( B3e A3e ) F3e' E3q' | A2e' ze E3e' F3e' E3q' ( D#3e E3e ) | ( D3q. C3e ) B2e' G#2e' A2q' | mp C3q' zq zh | zh. ( B2e D3e ) |
+r: p | ( Bb2e D3e ) F3q' zh | ( B2e D3e ) E3q' zh | mp zh ( F2q C3q_ | C3q. ) A2e' zh | zh ( C3e F3e ) A3q_ | A3e G3q' ze zh | pp A2e' ze E3e' F3e' zh | zh. ze G#2e' |
+r: mp | Z | zh. ( E2e G#2e | A2q' ) zh. | zh E2q' E2q' | Z | p zh. ( C3e B2e | A2q' ) zh. | Z |
+r: mf | Z | A2e' ze E3e' F3e' E3q' ( D#3e E3e ) | cresc ( A3e C4e ) E4q. ( F4e E4q' ) | Z |
+v: mp | Z4 | zq E4e' F4e' E4q' ( D#4e E4e ) | C5q. ( B4e A4e ) F4e' E4q' | p zq F4s' F4s' F4e' zq D4s' D4s' D4e' | ze G#4s' G#4s' G#4e' ze zh | Z | Z | zh. ( A4e C5e ) | Bb4q' zq zh |
+v: pp | zh ze E4e' F4e' ze | E4q' zh. | Z | Z | mp zh. ( C#5e E5e ) | D5q' zq B3s' B3s' ze zq | p Z | zq F4e' D4e' zh | Z | zq D4e' B3e' zh | Z | Z | Z | pp zq E4e' F4e' E4q' zq |
+k: p | Z | Z | Z | zh. B4s' B4s' ze | Z | Z | Z | zh. ze D4s' E4s' | Z | Z | Z | zh. ze G4e' | Z | Z |
+k: f | zq E4e' F#4e' E4q' ( D#4e E4e ) | C#5q. ( B4e A4e ) F#4e' E4q' | A3e' ze E4e' F#4e' A4q' ( B4e A4e ) | ( C#5q. D5e ) C#5e' B4e' A4e' ze | p zq E4e' F4e' E4q' zq | zq D4e' E4e' D4q' zq | zq C4e' ze zh | zq B3e' ze zh | Z | Z | Z | p zh. ze C#5e' |
+p: p | zq [E4 A4]q' zq [E4 A4]q' | zq [F4 A4]q' zq [D4 G#4]q' | zq [E4 A4]q' ze [E4 C5]e' zq | zq [F4 B4]q' zq [E4 G#4]q' | [E3 A3]q' zq zq [E3 A3]q' | zq [F3 A3]q' zq [E3 G#3]q' | zh. ( F5e D5e | B4q' ) zq zh |
+p: mf | ( C5q. Db5e ) C5q ( B4e C5e ) | ( A5q. G5e F5e ) Db5e' C5q' | ( C5q. Db5e ) C5q ( B4e C5e ) | dim ( Bb5q. A5e G5e ) E5e' C5q' | Z | pp [G#3 D4]q' zh. |
+p: mf | ( A4t C#5t E5t A5t ) C#6e' zq zq [C#4 E4]q' | zq [D4 F#4]q' zq [D4 G#4]q' | zq [C#4 E4]q' ze [C#4 E4]e' zq | zq [D4 E4]q' zq [D4 G#4]q' | pp zh. [C4 E4]q' | zh. [B3 F4]q' | zh. [A3 E4]q' | zh [G#3 D4]q' zq |
+p: p | Z | zq [E4 A4]q' zq [E4 A4]q' | zq [E4 C5]q' ze ( A5e C6q' ) | Z |
+p2: p | A2q' zq E2q' zq | F2q' zq E2q' zq | A2q' zq C3q' zq | D3q' zq E2q' zq | C3q' zq A2q' E2q' | D2q' zq E2q' zq | Bb2q' zq F2q' zq | E2q' zh. |
+p2: mp | F2q' [A3 C4]q' zq [A3 C4]q' | F2q' [A3 C4]q' Bb2q' [Bb3 Db4]q' | A2q' [A3 C4]q' zq [A3 F4]q' | G2q' [Bb3 E4]q' C3q' zq | p A2q' zh. | E2q' zh. |
+p2: mf | A2q'> zq E3q' zq | D3q' A2q' E2q' zq | C#3q' zq A2q' C#3q' | E3q' B2q' E2q' zq | p A2q zq zh | F2q zq zh | E2q zq zh | E2q' zh. | mp ( A1e3 Bb1e3 A1e3 Bb1e3 A1e3 E2e3 ) A1h | p A2q' zq E2q' zq | A2q' zq A1q' zq | pp [A2 E3]q zh. |
+# heard: a secret goes round in the hall, the smallest one blurts it out, blushes and folds up; a door, thunder, one of them is taken along

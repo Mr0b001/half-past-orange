@@ -1,0 +1,35 @@
+# idea: the boy's song goes up hand over hand, and on every floor somebody takes out one bar and pays with another; only the grandmother at the top still knows how it went
+# plan: 0 rope; 3 kalimba, the song, E mixolydian in a limping seven; 11.8 piano swaps the second bar; 19.2 kalimba in C, the first bar is upside down; 26.8 the bass pays in A minor with heavy shoes; 34.4 everything swapped, all at once; 40.2 she lifts the cloth: accordion alone, G major, the song as it was; 49 all together, home; the last note is somebody else's
+# tune: two running steps, one short, and a long haul; it answers downwards, with a flat seventh in its pocket
+key E mixolydian
+meter 7/8
+tempo 144
+start 0.5
+ped half
+hit 11.8 = 9.1
+hit 19.2 = 14.1
+hit 26.8 = 19.1
+hit 34.4 = 24.1
+hit 40.2 = 28.1
+chords: | E | E | E | D | A | E | E/G# | B7 | C#m | F#m | A | E | B7 | Cmaj7 | Am | Em/G | C | B7 | Am | Dm | G | C | E7 | E | C | A | F7 | G | G | F | F | C/G | B7 | E | D | A | Am6 | E |
+k: mf | Z2 | ( E4e F#4e ) G#4q' ( B4q. ) | ( A4e G#4e ) F#4q' ( D4q. ) | ( E4e F#4e ) G#4q' ( A4q B4e ) | ( F#4e D4e ) E4q' zq. | Z | zh zq ( F#4e | G#4e' ) ze zq zq. | Z | zh ( E4q. | G#4e' ) ze B3q' zq. | Z |
+k: mf | ( B4e A4e ) G4q' ( E4q. ) | ( C5e A4e ) E4q' ( G4q. ) | ( E4e F#4e ) G4q' ( A4q B4e ) | ( F4e D4e ) E4q' zq. | Z | zh p E4q' ze | Z | zh D4q' ze | Z2 |
+k: f | zh ( B4q. | C5e' ) ze zq zq. | ( E4e F#4e ) G#4q' ( A4q. ) | C5q'> zh ze | Z3 | p ( C4e B3e ) A3q' zq. | Z | zh zq ( F#4e |
+k: mf | E4e F#4e ) G#4q' ( B4q. ) | ( A4e G#4e ) F#4q' ( D4q. ) | ( E4e F#4e ) G#4q' ( A4q B4e ) | ( C5e A4e ) F#4q' zq. | E4e' zq zq D4e' ze |
+a: mp | zq ( B3q E4q. ) | zq ( B3q E4q. ) | Z2 | zh ( C#4q. | B3q. ) zh | mf zq ( E4q G#4q. ) | zq ( F#4q A4q. ) | p zh ( E4q. | C#4q. ) zh | Z2 | mf zq ( F#4q B4q. ) |
+a: p | Z | Z | Z | zh ( G4q. | mf F#4q ) ( A4q B4q. ) | Z | Z | Z | zh ( E4q. | mf G#4q ) ( B4q D5q. ) |
+a: f | ( B4e A4e ) G#4q' ( E4q. ) | ( G4e E4e ) C5q' ( E5q. ) | ( C#5e D5e ) E5q' ( A4q B4e ) | Eb5q'> zh ze |
+a: mp | ( G4e A4e B4q D5q._ | D5h+q. ) | ( C5e B4e A4q F4q._ | F4h+q. ) | ( G4e A4e B4q C5q D5e | cresc A4e F#4e B4q ) zq. |
+a: mf | zh ( G#4q. | F#4q. ) zh | zh ( C#5q. | C5q. A4q. ) ze | G#4e' zq zq G#4e' ze |
+p: p | Z | zq [G#3 E4]e' ze ze [G#3 E4]e' ze | zq E4e' ze ze G#4e' ze | zq D4e' ze zq. | zq [C#4 E4]e' ze zq. | zq B3e' ze ( E5e F#5e D5e | mp E5q' ) E4e' ze E4e' zq | zq [A3 D#4]e' ze zq. |
+p: mf | ( E5e F#5e ) G#5q' ( B5q. ) | ( A5e F#5e ) C#5q' ( E5q. ) | ( E5e F#5e ) G#5q' ( A5q B5e ) | ( F#5e D5e ) E5q' zq. | mp zq [A3 D#4]e' ze [A3 D#4]e' zq |
+p: pp | zq [E4 G4]e' ze zq. | zq C4e' ze ze C4e' ze | zq B3e' ze zq. | zq [E4 G4]e' ze ( G5e E5e C5e | mp D#5q' ) [A3 D#4]e' ze [A3 D#4]e' zq |
+p: p | zq [C4 E4]e' ze ze [C4 E4]e' ze | zq [D4 F4]e' ze zq. | zq [B3 G4]e' ze ze [B3 G4]e' ze | zq [C4 G4]e' ze zq. | mp zq [D4 G#4]e' ze ze [D4 G#4]e' ze |
+p: mf | E5q' [G#4 B4]e' ze zq. | zq [G4 C5]e' ze ze [G4 C5]e' ze | zq [E4 C#5]e' ze zq. | f [F4 A4 C5]q'> zh ze |
+p: pp | Z | zq ~[B3 D4 G4]q. zq | Z | zq ~[A3 C4 F4]q. zq | Z | zh ( D#4e F#4e A4e ) |
+p: p | [G#3 B3]e' ze [E4 G#4]e' ze ze [E4 G#4]e' ze | zq [D4 F#4]e' ze zq. | zq [C#4 E4]e' ze ( E5e C#5e A4e ) | zq [C4 E4]e' ze [C4 F#4]q' ze | [B3 E4]e' zq zq [B3 E4]e' ze |
+b: mf | E2q' E2q' B2q. | E2q' E2q' B2q. | E2q' B2q' G#2q. | D2q' A2q' F#2q. | A1q' E2q' C#3q. | E2q' G#2q' B2q. | G#2q' B2q' E3q. | B2q' F#2q' B1q. |
+b: mp | Z | zq C#3q' A2q. | A1q' E2q' A2q. | E2q' B2q' E2q. | B1q' F#2q' B2q. | C2q' zq G2q. | Z | Z | C2q' zq G2q. | B1q' F#2q' B2q. |
+b: f | ( A2e B2e ) C3q' E3q. | ( F3e D3e ) A2q' F2q. | ( G2e A2e ) B2q' ( D3q B2e ) | ( C3e G2e ) E2q' C2q. | mf E2q' G#2q' B2q. | E2q' B2q' E3q. | C2q' G2q' C3q. | A1q' E2q' C#3q. | f F1q'> zh ze |
+b: p | Z | G1q' zq D2q. | Z | F1q' zq C2q. | zh G2q. | B1q' zq F#2q. |
+b: mf | E2q' B2q' G#2q. | D2q' A2q' F#2q. | A1q' E2q' C#3q. | A1q' C3q' F#2q. | E2e' zq zq E1e' ze |

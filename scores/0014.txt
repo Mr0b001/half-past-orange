@@ -1,0 +1,27 @@
+# idea: she digs in the tune for its two last notes and pulls out wrong ones; the left hand has been playing the right ones since the first bar
+# plan: 0 the bass: click-clack, nobody listens; 1.9 flute digs, D flat; 11.9 the first wrong thing opens a wrong door, E flat minor; 20.9 the screwdriver tumbles into E major, there she turns the tune over slowly; 28 digging in a hurry; 36.9 silence, and the bass alone: click-clack; two small keys answer; 38 she tries it; 45.3 the whole tune with its right end
+# tune: four quick rummaging notes, a jump, a dotted "aha"; at the end two notes like a key in a lock, a fourth up
+key D major
+transpose -1
+meter 2/4
+tempo 84
+start 0.5
+hit 20.9 = 15.1
+hit 36.9 = 26.1
+hit 45.3 = 32.1
+chords: | D | D | D/F# | Em7 | A7 | D | G | A7 | B7 | Em | Em/G | D7 | D7 | C7 | F | F | F/A | Gm7 | C7 | Dm | E7/G# | A7 | Bb7 | Gm6 | A7 | N | N | D | D/F# | G | A7 | D | D/F# | Em7 | A7 | D/F# | G | A7 | D |
+f: mf | Z | ( A4s B4s A4s F#4s ) D5e' A4e' | ( F#5e. E5s ) D5q' | ( B4s C#5s B4s G4s ) E5e' B4e' | ( G5e. F#5s ) E5q' | ( A4s B4s A4s F#4s ) D5e' F#5e' | ( A5q> G5e F#5e' ) | ( E5e. C#5s B4e C#5e' ) | A4e' D#5e'> zq |
+f: mf | ( B4s C5s B4s G4s ) E5e' B4e' | ( G5e. F#5s ) E5q' | ( C5s D5s C5s A4s ) F#5e' C5e' | ( A5e. G5s F#5e D5e' ) | ze E5e' Bb5e'> ze |
+f: p | Z2 | zq ze ( A5s G5s | F5e' ) ze zq | Z | mp ( A4s Bb4s A4s F4s ) D5e' ze | ( B4s C5s B4s G#4s ) E5e' ze | cresc ( C#5s D5s C#5s A4s ) G5e' E5e' | f ( Ab5q> F5e D5e' ) | dim ( Bb4q G4q' ) | Z |
+f: p | Z | zq A4e' D5e' | mp ( A4e B4e A4e F#4e | D5q. ) A4e' | ( B4e C#5e B4e G4e | E5q ) zq |
+f: mf | ( A4s B4s A4s F#4s ) D5e' A4e' | ( F#5e. E5s ) D5q' | ( B4s C#5s B4s G4s ) E5e' G5e' | ( B5e. A5s G5e E5e' ) | ( A4s B4s A4s F#4s ) D5e' F#5e' | ( A5q> G5e F#5e' ) | dim ( E5e. C#5s B4e C#5e' ) | p A4e' D5e' zq |
+g: p | Z25 | zq A5e' D6e' | Z | Z12 |
+p: p | ze [F#3 A3]e' ze [F#3 A3]e' | ze [F#3 A3]e' ze [F#3 A3]e' | ze [A3 D4]e' zq | ze [G3 D4]e' ze [G3 D4]e' | ze [G3 C#4]e' zs ( E4s G4s C#5s ) | ze [F#3 A3]e' ze [A3 D4]e' | ze [B3 D4]e' ze [B3 D4]e' | ze [G3 C#4]e' ze [G3 C#4]e' | zq ze [A3 D#4]e' |
+p: p | ze [G3 B3]e' ze [G3 B3]e' | ze [B3 E4]e' zs ( G4s B4s E5s' ) | ze [A3 C4]e' ze [A3 C4]e' | ze [C4 F#4]e' zq | ze [Bb3 E4]e' zq |
+p: mf | ( C6s A5s F5s C5s A4s F4s C4e' ) | mp ( C5e D5e C5e A4e | F5q. ) C5e' | ( Bb4e C5e Bb4e G4e | E5q Bb4e C5e' ) | p ze [F4 A4]e' ze ( F5s D5s ) | ze [D4 G#4]e' ze ( E5s B4s ) | ze [E4 G4]e' [E4 G4]e' ze | [D4 Ab4]q' zq | [Bb3 E4]q' zq | pp [G3 C#4]q zq |
+p: p | Z2 | ze ( D4e F#4e A4e' ) | ze ( A3e D4e F#4e' ) | ze ( B3e D4e G4e' ) | ze ( C#4e G4e C#5e' ) | ze [F#3 A3]e' ze [F#3 A3]e' | ze [A3 D4]e' zs ( D5s F#5s A5s' ) | ze [G3 D4]e' ze [G3 D4]e' | ze [G3 C#4]e' [G3 C#4]e' ze | ze [A3 D4]e' ze [A3 D4]e' | ze [B3 D4]e' ze [B3 D4]e' | ze [G3 C#4]e' ze [G3 C#4]e' | ze [F#3 A3]e' zq |
+# the other hand: click-clack from the first bar
+b: mf | D2q' ze A1e' | D2e' ze ze A1e' | F#2e' ze ze B1e' | E2e' ze ze B1e' | A1e' ze C#2e' A1e' | D2e' ze ze D2e' | G2e' ze ze D2e' | E2e' ze A1e' ze | B1e' ze ze B1e' |
+b: mf | E2e' ze ze B1e' | G2e' ze ze E2e' | A1e' ze ze A1e' | D2e' ze ze G1e' | C2e' ze zq | F1q'> zq | p F2q ze C2e' | A2q ze F2e' | G2q ze D2e' | C2q ze E2e' | D2e' ze ze A1e' | G#1e' ze ze E2e' | A1e' ze C#2e' A1e' | Bb1e' ze zq | G1e' ze zq | A1q zq |
+b: mf | A1e' D2e' zq | A1e' D2e' zq | mp D2q ze A1e' | F#2q ze D2e' | G2q ze D2e' | A1q C#2e' A1e' | D2e' ze ze A1e' | F#2e' ze ze B1e' | E2e' ze ze B1e' | A1e' ze C#2e' A1e' | F#2e' ze ze D2e' | G2e' ze ze D2e' | E2e' ze A1e' ze | p zq A1e' D2e' |
+# heard: somebody rummages, finds a wrong thing twice, something clatters down; then in the silence two quiet notes, the right ones, that were there all the time

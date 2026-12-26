@@ -1,0 +1,17 @@
+# idea: the tune is thrown upwards like a vase, and each time it sinks and becomes wide; when it finally collapses, the bass finds that the low, wide version was the better tune
+# plan: 0 blues of twelve bars, bassoon up, up, and down again; 16 the piano pulls higher; 33 the collapse on the fifth degree, alone; 37 F major, a round thing; 41 the bowl: the same tune, upside down, bass and bassoon; 53 a drop rings, three short notes
+# tune: out of a hole two steps push a long blue third upwards; it bends, sits down, two notes in the back pocket
+key D dorian
+meter 12/8
+tempo 90
+start 0.4
+hit 33.0 = 9.1
+ped beat
+chords: | D7 | G7 | D7 | Am7 D7 | G7 | G#dim7 | D7/A | B7 | Em7 A7 | F7 | D7 | Bb7 A7 | D7 | D7 |
+r: mf | ze A2e D3e ( F3q F#3e A3q. ) G3e' F3e' D3e' | ze D3e E3e ( F3q G3e B3q. ) A3e' G3e' ze | ze A2e D3e ( F3q F#3e C4q. ) A3e' G3e' F3e' | ( A3q G3e E3q. ) zq. p zq A2e' |
+r: mf | ze D3e G3e ( Bb3q B3e D4q. ) C4e' Bb3e' G3e' | ( B3q G#3e F3q. ) zq. ze ( D3e G#3e | A3q C4e D4q. ) C4e' A3e' F3e' ( F#3q A3e | D#4q. C4q B3e A3q' ) ze zq. |
+r: f | G4q'> E4e' C#4q'> A3e' G3q'> E3e' C#3q'> A2e' | p zq. zq ( A3e C4q. ) A3q' F3e' | mf ze ( A3e F#3e D3q C3e A2q. ) B2e' C3e' D3e' | ( F3q D3e Bb2q. ) ( G3q E3e C#3q ) A2e' | ze ( A3e F#3e D3q C3e A2q. ) D2e' zq | D2q'> ze zq. zq. zq. |
+b: mp | D2q. zq A1e D2q. F2q F#2e | G2q. zq D2e G2q. F2q E2e | D2q. zq A1e D2q. A2q F#2e | A2q. E2q G2e F#2q. A2q D2e | G2q. zq D2e G2q. B2q G2e | G#2q. zq D2e G#2q. F2q G#2e | A2q. zq F#2e A2q. D3q A2e | B2q. zq F#2e B2q' ze zq. | Z |
+b: mf | F2q. ( C3q A2e ) F2q. ( Eb3q C3e ) | D3q. C3q A2e F#2q. A2q C3e | Bb2q. F2q D2e A2q. G2q E2e | D3q. C3q A2e F#2q. D2q' ze | D2q'> ze zq. zq. zq. |
+p: p | zq. ze ze [F#3 C4 E4]e zq. zq [F#3 C4]e' | zq. ze ze [F3 B3 E4]e zq. [F3 B3 D4]q' ze | zq. ze ze [F#3 C4 E4]e zq. zq [F#3 C4]e' | zq. [G3 C4 E4]q' ze ( A4q C5e F5q F#5e | D5q. ) ze ze [F3 B3 E4]e zq. zq [F3 B3]e' | zq. [F3 B3 D4]q' ze ( G#4q B4e D5q F5e | D5q. ) ze ze [F#3 C4 E4]e zq. zq [F#3 C4 D4]e' | zq. [A3 D#4 F#4]q' ze zq. [A3 D#4 F#4]q' ze |
+p: mp | [G3 C#4 E4]q'> ze zq. zh. | ( A4q C5e F5q Eb5e C5q. ) ( A4q C5e ) | p zq. ze ze [F#3 C4 E4]e zq. ( F5q F#5e | D5q. ) [Ab3 D4 F4]q' ze zq. [G3 C#4 E4]q' ze | zq. ze ze [F#3 C4 E4]e zq. zq [F#3 C4]e' | mp [F#4 C5]q'> ze F5e' F#5e' D5e' zq. zq. |

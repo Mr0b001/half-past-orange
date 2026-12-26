@@ -1,0 +1,30 @@
+# idea: the cooks have a tune that is all bites and gulps; the lift carries it upstairs, and there, with a napkin, nobody knows it again
+# plan: 0 bassoon, G minor, bites; 15 a toast, E flat; 21 the lift goes up, the bite is handed from bassoon to piano to flute; 26 bell: the guests, the same tune walked slowly by the flute, candles in the piano, a dark table at 36; now and then a bite from below; 41 bell: the lift comes down, both floors at once; 51 one bite too many, the door opens, G major
+# tune: a quick bite of three notes, one dry chew, and a long swallow that sinks a semitone and comes back
+key G minor
+meter 4/4
+tempo 116
+start 0.5
+hit 26.0 = 13.1
+hit 41.0 = 20.1
+ped half
+chords: | Gm | Gm | D7 | D7 | Gm7 | Cm | D7 | Gm | Eb | Cm7 | F7 | Bb7 | Eb | Ab | Fm7 | Bb7 | Eb/G | Abm | Bb7 D7 | Gm | Gm | D7 | D7 | Gm7 | Eb7 | D7 | G |
+r: mf | ( G3s A3s Bb3e' ) G3e' ze ( D4q. C#4e | D4e' ) Bb3e' ( G3s A3s Bb3e' ) G3q' zq | ( A3s Bb3s C4e' ) A3e' ze ( Eb4q.* D4e | C4e' ) A3e' ( F#3s G3s A3e' ) D3q' zq |
+r: mf | ( G3s A3s Bb3e' ) G3e' ze ( D4q. F4e | Eb4e' ) C4e' ( C4s Bb3s A3e' ) G3q' zq | ( F#3s G3s A3e' ) C4e' Eb4e' ( D4e. C4s A3e' ) F#3e' | G3e' ze zq zq D2q'> |
+r: f | ( Eb3s F3s G3e' ) Bb3e' ze ( G4q. F4e | Eb4e' ) C4e' zq ( G3s A3s Bb3e' ) G3e' ze | mp ( F3s G3s A3e' ) C4e' ze zh | Z |
+r: p | Z | zh zq G3e' Eb3e' | Z | zh zq ( F3s G3s Ab3e' ) | Z | zq zq. Ab3e' Eb3q' | zh ( F#3s G3s A3e' ) C4e' ze |
+r: mf | ( G3s A3s Bb3e' ) G3e' ze ( D4q. C#4e | D4e' ) Bb3e' ( G3s A3s Bb3e' ) G3q' zq | ( A3s Bb3s C4e' ) A3e' ze ( Eb4q.* D4e | C4e' ) A3e' ( F#3s G3s A3e' ) D3q' zq | ( G3s A3s Bb3e' ) G3e' ze ( D4e. F4s D4e' ) Bb3e' | Db4q' zq ( G3s Ab3s Bb3e' ) G3e' ze | mp ( F#3s G3s A3e' ) zq zh | p zh zq G2q' |
+f: mp | Z3 | zh zq ( A5s Bb5s A5e' ) | Z2 | Z | zq ( Bb5e. A5s G5q' ) zq | Z | zq ( G5e. F5s Eb5q' ) zq | Z | zh mp ( G4e Ab4e Bb4q |
+f: mp | G4q Eb5q. D5e Eb5q ) | ( F5q.* Eb5e C5q' ) ( Ab4e Bb4e | C5q Ab4q F5q. Eb5e ) | ( D5q. C5e Bb4q' ) ( G4e Ab4e | Bb4q G4q G5q. F5e | Eb5q. B4e Ab4q' ) zq | ( Ab4e Bb4e D5q ) ( C5q A4q' ) |
+f: mf | Z | zq ( D5e. C5s Bb4q ) ( Bb4e D5e | C5q. D5e Eb5q* C5q | A5q. G5e F#5q' ) zq | zq ( D5e. C5s Bb4q G5q | F5e Eb5e Db5q. ) zq. | zq p ( A5s Bb5s C6e' ) A5e' ze F#5e' ze | Z |
+g: p | Z10 | zq C6q zh | Z | Eb6q zh. | Z6 | D6q zh. | Z7 |
+p: p | zq [Bb3 D4]e' ze zq [Bb3 D4]e' ze | zq zh ( D5s C5s Bb4e' ) | zq [C4 F#4]e' ze ze [C4 F#4]e' zq | zq [C4 F#4]q' ze ( D5s Eb5s D5e' C5e' ) |
+p: p | zq [Bb3 D4]e' ze zq [Bb3 F4]e' ze | zq [Eb4 G4]e' ze ze [Eb4 G4]e' [Eb4 G4]e' ze | zq [C4 F#4]q' zq [C4 F#4]q' | [Bb3 D4]e' ze ( G5s A5s Bb5e' ) G5e' ze zq |
+p: mp | [G4 Bb4 Eb5]q'> zq zq [G4 Bb4]e' [G4 Bb4]e' | zq [Eb4 G4]e' ze ze [Eb4 Bb4]e' zq | zh ( C5s D5s Eb5e' ) A4e' ze | ( D5s Eb5s F5e' ) Ab4e' ze zh |
+p: pp | zq Bb5e' ze zh | zh zq C6e' ze | zq Ab5e' ze zh | zq F5e' ze zq D6e' ze | zh Bb5e' ze zq | zh zq B5e' ze | zq [D4 Ab4]q' zq [C4 F#4]q' |
+p: p | zq [Bb3 D4]e' ze zh | zq [Bb3 D4]e' ze zq [Bb3 D4]e' ze | zq [C4 F#4]e' ze zh | zq [C4 F#4]e' ze zq ( A4s G4s F#4e' ) | zq [Bb3 F4]e' ze zq [Bb3 F4]e' ze | zq [G4 Bb4]e' [G4 Bb4]e' zh | zh zq [C4 F#4]e' ze | ~[B3 D4 G4]h. zq |
+p2: p | G2q' zq D2q' zq | G2q' zq zh | F#2q' zq A2q' zq | D2q' zq zh | G2q' zq F2q' zq | C2q' zq G2q' zq | D2q' zq A2q' D2q' | G2q' zq zh |
+p2: mp | Eb2q' zq Bb2q' zq | C2q' zq G2q' zq | F2q' zq zh | Bb1q' zq zh |
+p2: p | Eb2q Bb2q G3q Bb2q | Ab2q Eb3q C4h | F2q C3q Ab3q C3q | Bb1q F2q D3h | G2q Eb3q Bb3q Eb3q | Ab2q Eb3q B3h | Bb2q F2q D2q A2q' |
+p2: p | G2q' zq D2q' zq | G2q' zq Bb2q' zq | F#2q' zq A2q' zq | D2q' zq F#2q' zq | G2q' zq F2q' zq | Eb2q' zq zq Bb1q' | D2q' zq zh | [G1 D2]h. zq |
+# heard: somebody gulps his supper below, a lift carries the tune up to candles and good manners, and down again

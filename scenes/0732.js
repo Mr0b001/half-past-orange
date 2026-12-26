@@ -1,0 +1,40 @@
+export default {
+  uk: 'У кишені весь цей час тривав березень',
+  en: 'It had been March in that pocket all along',
+  draw(g, t, k) { // section through a winter coat: the first cold morning of autumn
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, WOOL = k.mix(pop, bg2, .22), LIN = k.mix(pop, pale, .72), S0 = '#D8A08A';
+    const inn = k.seg(t, 2.2, 5.4) * (1 - k.anti(t, 27, 30.6, .04, 0)), inn2 = k.seg(t, 37.4, 40.4) * (1 - k.anti(t, 47.6, 51.4, .03, 0)), pr = k.max(inn, inn2), warm = k.max(k.seg(t, 17, 25), t > 30 ? 1 : 0), room = k.seg(t, 16, 25) * (1 - .55 * k.seg(t, 51, 58));
+    k.bg(k.mix(bg, pale, .3), bg2, k.mix(bg2, soft, .3));
+    // the coat fills the frame: wool, seam, big button
+    k.box(k.L, -300, k.W, 2000, WOOL); k.box(k.L, -300, k.W, 2000, k.speck(k.a(deep, .28), .2)); k.box(k.L, -300, k.W, 2000, k.lin(-300, -100, 900, 900, k.a(deep, 0), k.a(deep, .42))); g.beginPath(); for (let i = 0; i < 24; i++) { g.moveTo(-1200 + i * 104, -300); g.lineTo(-1160 + i * 104, 1700); } g.strokeStyle = k.a(deep, .07); g.lineWidth = 26; g.stroke();
+    for (const [x, y] of [[-700, -80], [-700, 330]]) { k.circle(x + 6, y + 9, 62, k.a(deep, .4)); k.circle(x, y, 60, '#7A4630'); k.circle(x, y, 60, k.grain('#3A1E18', x, y - 20, x + 50, y + 60)); k.circle(x, y, 44, null, k.a('#3A1E18', .6), 6); for (const a of [-1, 1]) for (const b of [-1, 1]) k.circle(x + a * 13, y + b * 13, 6, deep); }
+    // lining: the pocket as a small room, bulges round whatever is inside
+    const bul = 26 * pr + 7 * k.osc(t, 3.2), pk = [[-350 - bul * .5, -250, 1], [350 + bul * .5, -250, 1], [384 + bul, 0], [350 + bul, 300], [210, 432 + bul * .4], [0, 456 + bul * .5], [-210, 432 + bul * .4], [-350 - bul, 300], [-384 - bul, 0]]; k.blob(pk.map(([x, y, c]) => [x * 1.075, y * 1.06 + 10, c]), k.dark(WOOL, .3)); k.blob(pk.map(([x, y, c]) => [x * 1.05, y * 1.04 + 4, c]), null, k.a(pale, .75), 5); k.blob(pk, LIN);
+    k.clip(pk, () => {
+      k.box(-460, -300, 920, 820, k.lin(0, -260, 0, 460, k.a(glow, .85), k.a(LIN, 0), k.a(k.mix(pop, deep, .35), .55))); g.beginPath(); for (let i = 0; i < 9; i++) for (let j = 0; j < 8; j++) for (let q = 0; q < 3; q++) { const x = -400 + i * 100 + (j % 2) * 50, y = -200 + j * 90, c = 9 * k.cos(q * 1.047), e = 9 * k.sin(q * 1.047); g.moveTo(x - c, y - e); g.lineTo(x + c, y + e); } g.strokeStyle = k.a('#FFFFFF', .75 * (1 - .7 * room)); g.lineWidth = 3; g.stroke(); // frost pattern of the lining
+      for (const x of [-250, -90, 120, 270]) k.line([[x, -240], [x + 14 * k.sin(x), 60], [x * .9, 440]], k.a(k.mix(pop, deep, .3), .22), 12);
+      k.glow(0, 260, 620, '#F2A66A', .75 * room);
+    }, true);
+    // residents, exactly as they lay down in March
+    const F = 418 + 4 * k.osc(t, 1.6), skin = k.mix(k.mix('#B9A3B4', S0, .45), S0, warm);
+    // touches: ticket 7.5, sugar 10.5, snowdrop 13.5, folded paper 16; autumn pays with a chestnut
+    const HX = k.spline(t, [[3, 0], [6.4, 20], [7.4, 8], [8.4, 8], [10, -150], [11.2, -150], [12.8, -262], [14.2, -262], [15.8, -46], [27, -46], [30, 40], [37, 80], [40.6, 150], [44, 150], [47, 120], [51, 60]]), dip = k.pulse(t, 7, 8.8, .5) * 14 + k.pulse(t, 10, 11.6, .5) * 92 + k.pulse(t, 12.9, 14.4, .5) * 40 + k.pulse(t, 15.6, 27.6, .7) * 84 + k.pulse(t, 40.4, 44, .6) * 60, HYt = k.lerp(-900, 6, pr) + dip;
+    // ticket, sugar, snowdrop
+    k.at(6, F - 118, -.14 + k.settle(t, 7.6, .12, 1.4, 1.6), 1, () => { k.box(-62, -92, 124, 204, '#F2D9A0', 6); k.box(-62, -92, 124, 204, k.grain(k.a('#B98A52', .7), 0, -40, 70, 130), 6); k.box(-46, -76, 92, 58, null, 4, '#B2523A', 5); k.text('14', 0, -45, 50, '#B2523A', { weight: 800 }); k.range(3, i => k.line([[-42, 8 + i * 22], [42 - i * 16, 8 + i * 22]], k.a('#7A4630', .6), 6)); k.circle(30, 82, 9, LIN); k.line([[-62, 60], [62, 48]], k.a('#7A4630', .3), 4); });
+    k.at(-176, F - 40, .2 + k.settle(t, 10.6, .22, 1.7, 2), 1, () => { k.box(-58, -36, 116, 72, pale, 8); k.poly([[-58, -30], [-88, -44], [-84, 0], [-90, 36], [-58, 30]], k.dark(pale, .1)); k.poly([[58, -30], [88, -44], [84, 0], [90, 36], [58, 30]], k.dark(pale, .1)); for (const x of [-34, 0, 34]) k.line([[x, -34], [x, 34]], '#D8456A', 10); k.box(-58, -36, 116, 72, k.grain(k.a(mid, .7), 0, -10, 50, 50), 8); });
+    k.at(-296, F - 64, -.5 + .05 * k.osc(t, 3.2) + k.settle(t, 13.4, .2, 1.2, 1.4), 1.1, () => { k.tube([[30, 90], [6, 20], [-10, -44], [-34, -52]], [9, 8, 6, 5], '#7E9A6A'); k.blob([[-36, -56], [-62, -20], [-52, 10], [-36, -10], [-24, 14], [-12, -18]], '#FBFBF4'); k.blob([[-36, -56], [-62, -20], [-52, 10], [-36, -10], [-24, 14], [-12, -18]], k.grain(k.a(pop, .5), -40, -30, -20, 20)); k.tube([[22, 70], [44, 10], [66, -30]], [12, 11, 3], '#7E9A6A'); });
+    k.range(16, i => k.oval(-290 + 580 * k.rand(i), F + 6 + 22 * k.rand(i + 30), 5 + 5 * k.rand(i + 60), 4, k.rand(i) * 3, k.a(k.mix(mid, deep, .3), .7)));
+    // folded paper and chestnut change owners
+    const paper = (x, y, r, s) => k.at(x, y, r, s, () => { k.poly([[-84, -58], [80, -64], [86, 56], [-80, 62]], pale); k.poly([[-84, -58], [80, -64], [6, 6]], k.dark(pale, .07)); k.poly([[-80, 62], [86, 56], [6, 6]], '#FFFFFF'); k.poly([[-84, -58], [80, -64], [86, 56], [-80, 62]], k.grain(k.a(mid, .55), 0, 0, 90, 90)); k.line([[-84, -58], [6, 6], [80, -64]], k.a(mid, .7), 4, { smooth: false }); k.blob([[6, 20], [-12, 0], [-4, -12], [6, -4], [16, -12], [24, 0]], '#D8456A'); });
+    const nut = (x, y, r) => k.at(x, y, r, 1, () => { const b = [[-52, 6], [-42, -34], [0, -52], [42, -34], [52, 6], [30, 42], [-30, 42]]; k.blob(b, '#8A3E1E'); k.blob(b, k.grain('#3E1710', -8, -20, 34, 50)); k.blob([[-44, 18], [0, 8], [44, 18], [30, 42], [-30, 42]], '#D9B07E'); k.oval(-20, -26, 9, 17, .8, k.a('#FFFFFF', .7)); });
+    const rot = k.PI / 2 + .1 * k.sin(HX * .01) + .02 * k.osc(t, 3.3), R = 300, take = k.seg(t, 26, 26.7), has = t >= 26.4 && t < 34;
+    const finger = k.pulse(t, 7, 8.8, .3) + k.pulse(t, 10, 11.6, .3) + k.pulse(t, 12.9, 14.4, .3), hold2 = t > 34 && t < 43, open2 = k.seg(t, 42.4, 43.2), curl = hold2 || t >= 43 && t < 52 ? [k.lerp(.42, .1, open2), k.lerp(.5, .1, open2), k.lerp(.52, .08, open2), k.lerp(.56, .12, open2), k.lerp(.6, .16, open2)] : t > 15.4 && t < 30.6 ? [k.lerp(.3, .55, take), k.lerp(.2, .62, take), k.lerp(.16, .6, take), k.lerp(.2, .62, take), k.lerp(.26, .66, take)] : [.3, k.lerp(.2, .02, finger), .3 + .25 * finger, .36 + .3 * finger, .42 + .3 * finger];
+    const wx = HX + 20, wy = HYt - 40; const at2 = (X, Y) => [wx + X * k.cos(rot) + Y * k.sin(rot), wy + X * k.sin(rot) - Y * k.cos(rot)], hp = at2(.62 * R + 14, .13 * R), hn = at2(.62 * R + 6, .13 * R - 24), tk = k.seg(t, 26, 26.7); if (t < 34) paper(k.lerp(-44, hp[0], tk), k.lerp(F - 34 + 4 * k.pulse(t, 16, 26, .5), hp[1], tk), k.lerp(.06, rot - k.PI / 2 - .1, tk), [-1 + .05 * tk, 1 - .05 * tk]);
+    const nutHeld = t >= 34 && t < 42.7, drop = t >= 42.7 ? k.drop(t, 42.7, hn[1], F - 34, { bounce: .2, g: 1500 }) : null, top = k.seg(pr, 0, .3);
+    if (nutHeld) nut(hn[0], hn[1], rot - k.PI / 2); else if (drop) nut(k.lerp(hn[0], 214, k.seg(t, 42.7, 43.2)), k.min(drop.y, F - 34), .5 * k.seg(t, 42.7, 43.6) + (rot - k.PI / 2) * (1 - k.seg(t, 42.7, 43.2)) + k.settle(t, 43, .25, 1.2, 1.4));
+    k.clip([[k.L, k.T], [k.R, k.T], [k.R, k.B], [k.L, k.B]], () => { if (pr > .003 && k.tall) k.tube([[wx - k.cos(rot) * R * 2.2, wy - k.sin(rot) * R * 2.2], [wx - k.cos(rot) * R * 6, wy - k.sin(rot) * R * 6]], R * .54, k.mix(WOOL, deep, .35), true); if (pr > .003) k.hand(wx, wy, R, { rot, flip: t > 0, curl, skin, sleeve: k.mix(WOOL, deep, .35), amb: 0, behind: q => { void q; } }); });
+    // front lip of the pocket: a stitched band, parted by the arm
+    for (const q of [-1, 1]) { const gap = top * 1, l = [[q * 420, -262], [q * k.lerp(0, 316, gap), -262], [q * k.lerp(0, 262, gap), -166 + 6 * gap], [q * 424, -176]]; k.poly(l, WOOL); k.poly(l, k.grain(k.a(deep, .55), 0, -256, 0, -120)); k.line([[q * 408, -192], [q * k.lerp(0, 290, gap), -186]], k.a(pale, .85), 5, { dash: [22, 15] }); }
+    k.vignette(k.mix(mid, pop, .4), .32);
+  },
+};

@@ -1,0 +1,31 @@
+# idea: the alarm clock rings three times on one note and every ring ends in its own yawn; it is the sleeper who has to put it to bed
+# plan: 0 night in five, somebody snores in the bassoon; 7.2 the clock: three rings and a yawn, over a shuffling bass that nods off on five; each time higher, until it only rings; 26.4 the lid falls: E minor, the yawn at full length; 31 tiptoe in B minor along the shelf, the glass tinkles; 41.8 it tips, runs down; 44 caught in a warm hand: the ring as a lullaby in the bassoon; 52 two last rings, and the yawn is finished, with the key in its last note
+# tune: three knocks on one note, a lazy leap of a sixth, and down in a dotted slump
+key B major
+meter 5/4
+tempo 132
+start 0.5
+hit 7.2 = 4.1
+hit 26.4 = 12.1
+hit 31.0 = 14.1
+hit 44.0 = 20.1
+chords: | B | G#m | F#7 | B | F#7 | G#m | B | E | D#7 | G#m | F#7 | Em | F#7 | Bm | F#7b9 | G | Em | C | F#7 | B | C#m7 | F#7 | B | B | B |
+p: pp | zq [D#4 F#4]q' zq [D#4 F#4]q' zq | zq [D#4 B4]q' zh zq | zq [E4 A#4]q' zq [E4 F#4]q' zq |
+p: mf | B4e' B4e' B4q'> ( G#5q. F#5e D#5q ) | C#5e' C#5e' C#5q'> ( A#5q. G#5e E5q ) | D#5e' D#5e' D#5q'> ( B5q. A#5e G#5q ) | ( F#5q D#5e C#5e ) B4q' zh | E5e' E5e' E5q'> ( C#6q. B5e G#5q ) | ( A#5q G5e D#5e ) C#5q' zh | ze D#5e' D#5e' ze ( B5q. A#5e G#5q ) | cresc E5e' E5e' E5q'> F#5e' F#5e' F#5e' F#5e' zq |
+p: p | ( B4q G5h F#5q E5q ) | ( C#5h A#4q' ) zh |
+p: p | B4e' B4e' B4q' ( G5q. F#5e D5q ) | C#5e' C#5e' C#5q' ( A#5q. G5e E5q ) | D5e' D5e' D5q' ( B5q. A5e G5q ) | G5e' ze E5q' zq B4e' B4e' zq | cresc E5e' E5e' E5e' G5e' G5e' G5e' C6q' zq | dim zh ( C#6e A#5e F#5e E5e C#5e A#4e ) |
+p: pp | zq ( F#4e B4e D#5q ) zh | zq ( G#4e B4e E5q ) zh | zq ( E4e A#4e C#5q ) zh | zh zq ( D#5e F#5e B5q ) | p B4e' B4e' B4q' zq ( G#5h | F#5h. ) zh |
+p2: pp | B1q' zh F#2q' zq | G#1q' zh D#2q' zq | F#1q' zh C#2q' zq |
+p2: p | zq [D#3 F#3]q' zq [D#3 F#3]q' zq | zq [E3 A#3]q' zh zq | zq [D#3 B3]q' ze [D#3 B3]e' zq [D#3 B3]q' | zq [D#3 F#3]q' zh zq | zq [G#3 B3]q' zq ze [G#3 B3]e' [G#3 B3]q' | zq [G3 C#4]q' zh zq | zq [B3 D#4]q' zq [B3 D#4]q' zq | [A#3 E4]q' zq [A#3 E4]q' [A#3 E4]q' zq |
+p2: pp | E2h. B1h | [F#2 C#3]h. zh |
+p2: pp | zq [D3 F#3]q' zq ze [D3 F#3]e' zq | zq [E3 A#3]q' zh zq | zq [D3 G3]q' zq [D3 B3]q' zq | zh [G3 B3]q' zh | [E3 G3]q' zq [G3 C4]q' zq [G3 C4]q' | [F#2 E3]q' zh zh |
+p2: pp | [B1 F#2]h. zh | [C#2 G#2]h. zh | [F#1 C#2]h. zh | [B1 F#2]h. zh | Z | ~[B1 F#2 D#3]h. zh |
+r: p | ( F#2q. D#3e B2q' ) zh | ( G#2q. D#3e B2q' ) zh | Z | Z | Z | Z | mp zh. ( D#3e F#3e B2q' ) | Z | zh zq ( D#3e G3e A#2q' ) | Z | Z |
+r: p | Z | zh. ( F#3e E3e C#3q' ) | Z | Z | Z | ( E3q. G3e B2q' ) zh | Z | Z |
+r: mp | F#3e F#3e F#3q ( D#4q. C#4e B3q ) | G#3e G#3e G#3q ( E4q. D#4e B3q ) | ( C#4q. A#3e F#3q ) E3q' zq | ( F#3q D#3e C#3e B2q' ) zh | Z | Z |
+b: mp | Z3 | B1q' zq F#2q' B1q' zq | F#1q' zq C#2q' E2q' zq | G#1q' zq D#2q' G#2q' D#2q' | B1q' F#2q' zq B1q' zq | E2q' zq B1q' G#1q' zq | D#2q' zq A#1q' D#2q' zq | G#1q' zq D#2q' B1q' G#1q' | F#1q' zq C#2q' F#2q' zq |
+b: p | Z | Z | B1q' zh F#1q' zq | F#1q' zq zq C#2q' zq | G1q' zq D2q' G2q' zq | E2q' zh B1q' zq | cresc C2q' zq G1q' C2q' zq | F#1q' zh zh |
+b: pp | B1q' zh F#1q' zq | C#2q' zh G#1q' zq | F#1q' zh C#2q' zq | B1q' zh zh | Z | Z |
+g: p | Z3 | B5e' B5e' zh zh | Z | D#6e' D#6e' zh zh | zh. B5e' F#5e' zq | Z | zh. G5e' D#6e' zq | Z | ze E6e' zq ze F#6e' ze F#6e' zq |
+g: pp | Z | Z | Z | zh zq C#6e' F#6e' zq | Z | zh G5e' E6e' zh | Z | Z | Z4 | Z | Z |
+# heard: a clock rings, yawns, rings itself off the shelf and is rocked to sleep by the person it should have woken

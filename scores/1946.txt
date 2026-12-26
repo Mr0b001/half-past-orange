@@ -1,0 +1,26 @@
+# idea: she scolds in a tarantella; without his ear he hums a tune of his own over it; what she tells him then are the very notes of the scolding, four times as slow, and he hums on
+# plan: 0 the spoon; 2.4 accordion patters, D minor, bassoon says yes, yes; 13.1 click, in the middle of a word: her patter is far away, he hums, F major; 27.6 she gives up, a sigh; 29.5 D major: the patter as a slow song over rolling piano, he eats; 43 it is over; 45.1 click: nothing. Pardon? 47 a bar of patter that breaks off; 48.9 she says it again, he takes the lower voice; 54.7 and the salt
+# tune: three hammered notes and a stab, twice, and a spin of quick ones; slowed down, a heartbeat and a fourth up
+key D minor
+meter 12/8
+tempo 186
+start 0.5
+hit 13.1 = 7.7
+hit 45.1 = 24.1
+chords: | Dm | Dm | Gm | A7 | Dm/F | Gm6 | A7 F | F | Bb | C7 | F | Dm7 | Gm7 | C7 | A7sus4 | D | D/F# | G | Em7 | Bm7 | Gm6 | D | A7 | N | Dm | D | G Gm6 | D/A A7 | D |
+a: mf | Z | A4e' A4e' A4e' D5q'> C#5e' D5e' E5e' F5e' E5q'> D5e' | G4e' G4e' G4e' D5q'> C5e' Bb4e' A4e' G4e' Bb4q'> G4e' | A4e' A4e' A4e' E5q'> C#5e' D5e' E5e' F5e' G5q'> E5e' | cresc F5e' F5e' F5e' A5q'> F5e' G5e' F5e' E5e' F5q'> D5e' | f Bb4e' Bb4e' Bb4e' G5q'> E5e' F5e' E5e' D5e' E5q'> Bb4e' | A4e' A4e' A4e' G5e' E5e' C#5e' pp A4e' zq zq. |
+a: pp | A4e' A4e' A4e' zq. C5e' zq zq. | zq. D5q' C5e' zq. Bb4e' zq | G4e' G4e' G4e' zq. Bb4e' zq zq. | zq. C5q' A4e' zq. zq. | D5e' D5e' D5e' zq. C5e' zq A4e' zq | zq. zq. D5q' Bb4e' zq. | G4e' zq zq. zh. | p ( E5q. D5h. ) zq. |
+a: mp | A4q. A4q. A4q. ( D5q. | D5h. C#5q D5e E5q. ) | ( F#5q. E5q. D5h. ) | zq. B4q. B4q. ( E5q. | ( F#5h.+q. ) zq. | ( G5q. F#5q. E5q. D5q. | dim F#5h. E5q D5e A4q. | A4h.+h. ) | Z |
+a: mf | A4e' A4e' A4e' D5q'> C#5e' D5e' zq zq. | p zh. A4q. A4q. | ( B4q. D5q. ) ( G5q. E5q. | F#5h. E5q. C#5q. ) | D5q' ze A4e' A4e' A4e' D5q' ze zq. |
+r: mp | zh. zh. | zh. zh. | zh. zq. zq D3e' | G2q' ze zq. zh. | zh. zq. zq A2e' | D3q' ze zq. zh. | zq. zq G2e' mp ( A2q. C3q. |
+r: mf | ( F3q. ) A3q C4e D4q. C4q A3e | ( F3q. D3q. ) zq. ( D3q F3e | E3q. ) G3q Bb3e ( C4q. Bb3q G3e | A3h. ) zq. ( F3q A3e | C4q. ) D4q C4e ( A3q. F3q A3e | G3q. Bb3q. ) zq. ( D3q F3e | E3q G3e C3h. ) zq. | Z |
+r: p | Z | zh. zq. ( F#3q A3e | B3q. G3q. ) zh. | Z | zq. ( F#3q A3e B3q. D3q. ) | Z | zq. ( F#3q A3e D3h. ) | zh. zq. zq mp C3e' |
+r: mf | zq. zq. ( B2q E3e G#3q. ) | zh. zq. zq G#2e' | p zq. ( D3q. F#3q. F#3q. ) | ( G3q. B3q. ) ( Bb3q. G3q. | A3h. G3q. E3q. ) | F#3q' ze zq. D3q' ze zq. |
+p: p | zq. [F4 A4]q' ze zq. [F4 A4]q' ze | zq. [F4 A4]q' ze zq. F4q' ze | zq. [D4 Bb4]q' ze zq. D4q' ze | zq. [C#4 G4]q' ze zq. C#4q' ze | mp zq. [D4 A4]q' D4e' zq. [D4 A4]q' ze | zq. [E4 Bb4]q' E4e' zq. [E4 Bb4]q' ze | [C#4 G4]q' ze [C#4 G4]q' ze pp zh. |
+p: pp | zh. [A3 F4]q. zq. | zh. [Bb3 F4]q. zq. | zh. [Bb3 E4]q. zq. | zh. [A3 F4]q. ( C5q A4e ) | zh. [A3 F4]q. zq. | zh. [Bb3 F4]q. zq. | zh. [Bb3 E4]q. zq. | zh. ~[D4 G4 A4]h. |
+p: pp | ze ( A3e D4e F#4e D4e A3e ) zh. | ze ( A3e D4e F#4e D4e A3e ) zq. [A3 D4]q. | ze ( B3e D4e G4e D4e B3e ) zh. | ze ( B3e E4e G4e E4e B3e ) zq. [B3 D4]q. | ze ( A3e D4e F#4e D4e A3e ) zh. | ze ( Bb3e E4e G4e E4e Bb3e ) zq. [Bb3 E4]q. | ze ( A3e D4e F#4e D4e A3e ) zh. | ~[C#4 G4]h. zh. | Z |
+p: mp | zq. [F4 A4]q' ze zh. | pp ze ( A3e D4e F#4e D4e A3e ) zh. | ze ( B3e D4e G4e D4e B3e ) ze ( Bb3e E4e G4q. ) | ze ( A3e D4e F#4q. ) [G3 C#4]q. zq. | mp [D4 F#4 A4]q' ze zq. [D4 F#4 A4]q' ze zq. |
+p2: mp | D2q' ze zq. A2q' ze zq. | D2q' ze zq. A2q' ze zq. | G2q' ze zq. zh. | A1q' ze zq. E2q' ze zq. | F2q' ze zq. A2q' ze zq. | G2q' ze zq. zh. | A1q' ze zq. pp F2h. |
+p2: pp | F2q. C3q. zh. | Bb1h. zh. | C2q. G2q. zh. | F2h. zh. | D2q. A2q. zh. | G1h. zh. | C2q. G2q. zh. | A1h.+h. |
+p2: pp | D2h. A2h. | F#2h. D2h. | G2h. D2h. | E2h. G2h. | B1h. F#2h. | G1h. Bb1h. | A1h. D2h. | A1h.+h. | Z |
+p2: mp | D2q' ze zq. A2q' ze zq. | pp D2h. A2h. | G2h. Bb2h. | A2h. A1h. | mp D2q' ze zq. D2q' ze zq. |

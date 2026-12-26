@@ -1,0 +1,27 @@
+# idea: a folding chair on the back makes seven out of eight; he runs in seven, the sun goes down in slow half steps without hurrying; at the top he has no breath left for his last note, and the sun plays it
+# plan: 0 bass and the slap of the chair; 3 accordion runs, B flat; 11.8 downstairs neighbour, bass has the tune, the sun appears high in the piano; 24.3 G flat: he walks, the bellows pant; 31.3 off again in B flat minor, breathless, bits of tune; 39 major, both at once; 50.5 the top: one held breath; 52 the sun finishes the tune; two puffs
+# tune: four quick steps and a long one with the chair behind it
+key Bb major
+meter 7/8
+tempo 168
+transpose -1
+start 0.5
+hit 24.3 = 20.1
+hit 31.3 = 25.1
+hit 50.5 = 40.1
+chords: | Bb | Bb | Bb | Gm7 | Cm7 | F7 | Bb | Bb7 | Eb | F7 | Gm | Gm/F | Cm/Eb | D7 | Gm | Eb | Cm7 | F7 | F7 | Gb | Gb | Ebm7 | Cb | Db7 | Bbm | Bbm | Ebm | F7 | Bbm | Gb7 | Bb/F | F7 | Bb | Gm7 | Cm7 | A7b9 | Bb/F | Ebm6/F | F7 | F7sus4 | F7 | Bb | Bb |
+a: f | Z | zh zq F4e' | Bb4e' C5e' D5e' Bb4e' F5q.> | F5e' Eb5e' D5e' C5e' ( D5q Bb4e' ) | G4e' Bb4e' Eb5e' D5e' C5q.> | C5e' Bb4e' A4e' F4e' G4q' F4e' | cresc Bb4e' C5e' D5e' F5e' Bb5q.> | f ( Ab5e G5e F5e D5e ) Eb5q.> | dim G5e' Eb5e' C5e' Bb4e' ( G4q Bb4e | A4q' ) zh ze |
+a: p | zq [Bb3 D4]e' ze [Bb3 D4]q' ze | zq [Bb3 D4]e' ze zq. | zq [C4 G4]e' ze zq. | zq [C4 F#4]e' ze zq. | mp zh ( D5q. | G4e' ) Bb4e' Eb5e' D5e' ( G5q. | F5e' ) Eb5e' D5e' C5e' ( Eb5q. | C5h zq. ) | Z |
+a: p | zq [Db4 Gb4]e' ze zq. | zq [Db4 Gb4]e' ze [Db4 Gb4]e' zq | zq [Db4 Bb4]e' ze zq. | zq [Eb4 Bb4]e' ze [Eb4 Cb5]e' zq | zh zq mf F4e' |
+a: mf | Bb4e' C5e' Db5e' Bb4e' zq. | F5e' Eb5e' Db5e' C5e' zq. | zq Eb5e' Db5e' ( Gb5q. | F5e' ) Eb5e' C5e' A4e' zq. | Bb4e' C5e' Db5e' F5e' zq. | zh ( Fb5q Db5e ) | cresc D5e' F5e' zq ( Bb5q. | A5e G5e F5e Eb5e C5q. ) |
+a: f | Bb4e' C5e' D5e' Bb4e' F5q.> | F5e' Eb5e' D5e' C5e' ( D5q Bb4e' ) | G4e' Bb4e' Eb5e' G5e' ( Bb5q. | A5e G5e E5e C#5e ) Bb4q.> | D5e' F5e' ( Bb5h_ Bb5e | Gb5e Eb5e ) zq ( C5q. | Eb5h_ Eb5e C5e A4e | dim C5h.+e ) | Z | Z | p zq. D4e' ze D4e' ze |
+b: mf | Bb1q' F2q' Bb1q' ze | Bb1q' F2q' D2q' ze | mp Bb1q' zq F2q' ze | G1q' zq D2q' ze | C2q' G2q' zq G1e' | F2q' zq F1q' ze | Bb1q' zq F2q' ze | Bb1q' D2q' Ab2q' ze | Eb2q' zq E2q' ze | F2q' C2q' F1q' ze |
+b: mf | G2e' A2e' Bb2e' G2e' D3q.> | D3e' C3e' Bb2e' A2e' Bb2q' G2e' | Eb2e' G2e' C3e' Bb2e' G2q.> | A2e' G2e' F#2e' D2e' E2q' F#2e' | mp G2q' D2q' G1q. | Eb2q' Bb1q' Eb2q' ze | C2q' G2q' C2q' ze | F2q' C2q' F2q. | dim Eb2h Db2q. |
+b: p | Gb1q' zq Db2q' ze | Gb1q' zq Bb1q. | Eb2q' zq Bb1q' ze | Cb2q' zq Gb1q. | Db2q' Ab1q' Db2q' C2e' |
+b: mf | Bb1q' zh F2e' | Bb1q' zq Db2q' ze | Eb2q' Bb1q' zq. | F2q' C2q' F1q' ze | Bb1q' zh F2e' | Gb1q' Db2q' Fb2q. | F1q' F2q' F1q' F2e' | F1q' F2q' Eb2q' C2e' |
+b: mf | Bb1q' zq F2q' ze | G1q' zq D2q' ze | C2q' G2q' zq Eb2e' | A1q' zq E2q' G2e' | F2q' zq Bb1q' ze | F2q' zq C2q' ze | F2q' Eb2q' C2q' A1e' | dim F1h.+e | Z | p Bb1h.+e | Bb1q' zh ze |
+p: p | zh zq [D4 F4]e' | zh zq [D4 F4]e' | zh zq [D4 F4]e' | Z | zh zq [C4 Eb4]e' | Z | zh zq [D4 F4]e' | zq [D4 Ab4]e' ze zq [D4 Ab4]e' | zq [Eb4 G4]e' ze zq [E4 Bb4]e' | mp ( F4e A4e C5e Eb5e ) F5q' ze |
+p: mp | D6h.+e | zh ( D6q Db6e ) | C6h.+e | p zq [F#4 A4]e' ze zq [F#4 A4]e' | mp Bb5h.+e | zq [G4 Bb4]e' ze zq [G4 Bb4]e' | A5h.+e* | p zq [A4 C5]e' ze zq [A4 C5]e' | mp Ab5h.+e* |
+p: mf | ( Gb5h Bb4e Db5e Gb5e | Bb5h Ab5q. ) | ( Gb5h Bb4e Db5e F5e | Eb5h.+e ) | ( F5h Eb5q. ) |
+p: p | zh zq [Db4 F4]e' | zh zq [Db4 F4]e' | mp F5h.+e* | p zh [C4 Eb4]e' [A3 Eb4]e' ze | zh [Db4 F4]e' [Db4 F4]e' ze | mp Fb5h.+e | p zq [D4 F4]e' ze zq. | zq [Eb4 A4]e' ze zq [Eb4 A4]e' |
+p: mp | zh ze ( F4e D4e ) | Bb4e' F4e' zh ze | zq Bb4e' G4e' zq. | zq [G4 C#5]e' ze zq. | ze ( Bb4e D5e F5e ) zq. | ze ( C5e Eb5e Gb5e ) zq. | ze ( A4e C5e Eb5e ) zq. | p zh [Bb3 Eb4]q. | mp ( D5e Eb5e F5e Eb5e C5q. | D5e C5e Bb4e F4e Bb4q. ) | Z |

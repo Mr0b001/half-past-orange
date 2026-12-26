@@ -1,0 +1,24 @@
+# idea: for three hundred years she has held a tune like marble, one beat exactly like the other; one foot in warm water, and the same notes begin to sway
+# plan: 0 flute and piano, square as a pedestal, B minor; 12 a sigh; 14.2 the foot goes in: bossa, the same tune off the beat; 30 the piano sings it; 34 caught: one tone, then marble again; 40 the guard's boots in the bass, but at the third bar they sway too; 54.4 a chord, crisp, major
+# tune: two equal notes, a leap of a fourth, back; a third down and a long rest on the lower note
+key B minor
+meter 4/4
+tempo 121
+start 0.4
+transpose -1
+hit 14.2 = 8.1
+hit 34.0 = 18.1
+hit 40.0 = 21.1
+hit 54.4 = 28.1
+ped beat
+chords: | Bm | A | A7/C# | Bm | G | F#7 | F#7 | Bm7 | Em7 | A7 | Dmaj7 | Gmaj7 | C#m7b5 | F#7 | Bm7 | Em7 | Gm6 | N | N | F#7 | Bm | Bm | Gmaj7 | Gm6 | D/F# | F7 | Em7 F#7 | B6 |
+f: mp | F#5q' F#5q' B5q' F#5q' | G5q' E5q' C#5h | E5q' E5q' A5q' E5q' | F#5q' D5q' B4h | D5q' D5q' G5q' D5q' | E5q' C#5q' A#4h | zq pp ( A#4e C#5e F#5h ) |
+f: mf | ( F#5q. F#5e_ F#5e B5q F#5e ) | ( G5q. E5e B4h ) | zq. ( E5e_ E5e A5q E5e ) | ( F#5q. D5e A4h ) | ( D5q. D5e_ D5e G5q D5e ) | ( E5q. C#5e G4h ) | ( F#4e A#4e C#5e E5e_ E5h ) | ( D5q. C#5e B4h ) | p zh ( G5h | E5h ) cresc ( Bb5h ) |
+f: p | F#5w | F#5q' F#5q' B5q' F#5q' | ( G5q' E5q' C#5q' ) zq | pp F#5w_ | F#5h zh | mf ( D5q. D5e_ D5e G5q D5e ) | ( E5q. D5e Bb4h ) | ( F#5q. F#5e_ F#5e B5q A5e ) | ( G5q. Eb5e C5h ) | ( B4q. E5e C#5e A#4q. ) | B4e' zq D#5e'> zh |
+p: p | [D4 F#4]q' zq [D4 F#4]q' zq | [C#4 E4]q' zq [C#4 E4]q' zq | [C#4 G4]q' zq [C#4 G4]q' zq | [B3 D4]q' zq [D4 F#4]q' zq | [B3 D4]q' zq [B3 D4]q' zq | [A#3 E4]q' zq [A#3 E4]q' zq | [A#3 E4]q' zq zh |
+p: p | [D4 F#4 A4]e' zq [D4 F#4 A4]e' zq [D4 F#4]e' ze | zq. [D4 G4]e' zq [D4 G4]q' | [C#4 G4]e' zq [C#4 G4]e' zq [C#4 G4]e' ze | zq. [C#4 F#4]e' zh | [B3 F#4]e' zq [B3 F#4]e' zq [B3 D4]e' ze | zq. [B3 G4]e' zq [B3 E4]q' | [A#3 E4]e' zq [A#3 E4]e' zh | zh ze ( F#4e B4e D5e |
+p: mf | E5q. E5e_ E5e G5q E5e ) | ( D5q. Bb4e G4h ) | Z | p zq [D4 F#4]q' zq [D4 F#4]q' | zq [C#4 E4]q' zh |
+p: p | zq [D4 F#4]q' zq [D4 F#4]q' | zq [D4 F#4]q' zq. [D4 F#4]e' | [B3 F#4]e' zq [B3 F#4]e' zq [B3 D4]e' ze | zq. [Bb3 E4]e' zq [Bb3 D4]q' | [A3 D4]e' zq [A3 D4]e' zq [A3 D4]e' ze | zq. [A3 Eb4]e' zh | [G3 D4]e' zq [G3 D4]e' [A#3 E4]q' zq | [B3 D#4 G#4]e' zq [B3 D#4 G#4]e'> zh |
+b: mp | B1q' zq F#2q' zq | A1q' zq E2q' zq | C#2q' zq A2q' zq | B1q' zq F#2q' zq | G1q' zq D2q' zq | F#1q' zq C#2q' zq | F#1q' zq zh |
+b: mp | B1q. F#2e F#2q. B1e | E2q. B2e B2q G2q | A1q. E2e E2q. A1e | D2q. A2e A2q F#2q | G1q. D2e D2q. G1e | C#2q. G2e G2q E2q | F#1q. C#2e C#2q. F#2e | B1q. F#2e B2q A2q | E2q. B2e G2q E2q | G1q. D2e Bb2q G2q | Z | Z | F#1q' zq F#1q' zq |
+b: mf | B1q' B1q' F#2q' B1q' | A1q' A1q' F#2q' B1q' | mp G1q. D2e D2q. G1e | G1q. D2e Bb2q G2q | F#1q. D2e A2q. F#2e | F2q. C3e C3q A2q | E2q. B1e F#1q. A#1e | B1e' zq B1e'> zh |

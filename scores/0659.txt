@@ -1,0 +1,20 @@
+# idea: two lifts, two tunes on one milonga: the day shift goes up in quick thirds, Nina comes down in the same thirds, slower; they fit only while the lifts pass
+# plan: 0 yawn: a question without chords; 4 milonga, day shift in the flute, coffee and chatter; 15 Nina (cello) falls a third, twice, C sharp minor; 28.4 doors close: both tunes at once, up and down, G major at the crossing; 45.6 she is outside, F major, slow light; 54 one wrong note, then the right one
+# tune: day: a third up, a third up, a skip on the off-beat; Nina: a third down, twice, and the breath between
+key E major
+meter 4/4
+tempo 112
+start 0.4
+hit 28.4 = 14.1
+hit 45.6 = 22.1
+chords: | N | N | E | E | A | B7 | E | C#7 | C#m | A | F#m7 | G#7 | B7 | E | A | F#7 | B7 | G | C | F#7 | B7 | F | F/A | Bb Bbm | F/C C7 | E |
+f: mf | Z | zh ( E5e G#5e F#5e A5e | G#5q. ) B5e' zq E5e' G#5e' | B5e' G#5q> E5e ( F#5e G#5e ) B4q' | ( C#5e E5e C#5e A5e_ A5q ) E5q' | ( D#5e F#5e D#5e B5e_ B5q ) A5e' F#5e' | G#5e' B5q> G#5e E5q' ( E5e G#5e | E#5e G#5e B5e C#6e_ C#6q ) G#5q' |
+f: p | zh. G#5e' E5e' | zh. E5e' C#5e' | zh ( E5e F#5e A5e C#6e | B#5q. ) G#5e' zh | ( F#5e A5e F#5e B5e_ B5e D#6e ) zq |
+f: mf | ( E5e G#5e E5e B5e_ B5q ) G#5q' | ( A5e C#6e A5e E6e_ E6q ) C#6q' | ( A#5e C#6e A#5e E6e_ E6q ) C#6e' A#5e' | ( B5e D#6e B5e F#5e_ F#5q ) D#5q' | ( D5e G5e D5e B5e_ B5q ) G5q' | ( E5e G5e E5e C6e_ C6q ) G5q' | ( A#5e C#6e A#5e E6e_ E6q ) zq | dim ( D#6e B5e A5e F#5e D#5q ) zq | Z | pp zh ( A5e C6e A5q ) | Z | Z | Z |
+s: mp | ( B4h G#4q. E4e | F#4h ) zh | Z6 | zq ( G#4q E4q. F#4e | E4q C#4q._ C#4e D#4e E4e | F#4q. E4e C#4h | D#4h B#3q ) zq | zq ( A4q F#4q D#4q ) |
+s: mf | ( G#4h E4q. F#4e | E4h C#4q ) ( D#4e E4e | F#4h C#4q. E4e | D#4h B3q ) zq | ( B4h G4q. A4e | G4h E4q ) ( F#4e G4e | A#4h F#4q. E4e | D#4h. ) zq | p ( A4h F4q. G4e | F4h C4q ) ( D4e E4e | F4q. D4e Db4q F4q | A3h Bb3q ) A#3q* | ( B3h. ) zq |
+p: p | Z | Z | [G#3 B3 E4]q. [G#3 B3]e' zq [G#3 B3 E4]q' | zq [G#3 B3 E4]e' [G#3 B3 E4]e' zh | [A3 C#4 E4]q. [A3 C#4]e' zq [A3 C#4 E4]q' | zq [A3 B3 D#4]q' zh | [G#3 B3 E4]q. [G#3 B3]e' zq [G#3 B3 E4]q' | zq [G#3 B3 E#4]e' [G#3 B3 E#4]e' zh |
+p: p | ze G#3e C#4e E4e zq C#4q | ze A3e C#4e E4e zq C#4q | ze A3e C#4e E4e zq A3q | ze G#3e B#3e F#4e zh | [A3 D#4 F#4]q. [A3 D#4]e' zh | [G#3 B3 E4]q. [G#3 B3]e' zq [G#3 B3 E4]q' | zq [A3 C#4 E4]q' zh | [A#3 C#4 E4]q. [A#3 C#4]e' zh | zq [A3 B3 D#4]q' zh | [G3 B3 D4]q. [G3 B3]e' zq [G3 B3 D4]q' | zq [G3 C4 E4]q' zh | [F#3 A#3 E4]q. [F#3 A#3]e' zq [F#3 A#3]q' | zq [F#3 A3 B3]q' zh |
+p: pp | F3e A3e C4e F4e C4e A3e C4q | F3e A3e C4e F4e zh | Bb3e D4e F4q Bb3e Db4e F4q | [F3 C4]h [E3 Bb3]h | mp zq [G#3 E4]q' [G#3 B3 E4]q' zq |
+p2: mp | Z | Z | E2q. B2q. E3q' | E2q. B2q. G#2q' | A2q. E3q. A2q' | B2q. F#2q. B2q' | E2q. B2q. E3q' | C#3q. G#2q. E#2q' | C#2h. zq | A2h E2h | F#2h. C#3q' | G#2h zh | B2q. F#2q. D#2q' |
+p2: mp | E2q. B2q. E3q' | A2q. E3q. C#3q' | F#2q. C#3e' zq A#2q' | B2q. F#2q. B2q' | G2q. D3q. B2q' | C3h G2q' E2q' | F#2q' F#2q' C#3q' F#2q' | B2q' F#2q' B1q' zq | p F2w | A2w | Bb2h Bb2h | C3h C2h | E2q' zh. |

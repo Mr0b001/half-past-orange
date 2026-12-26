@@ -1,0 +1,22 @@
+# idea: the string needs exactly one bar for a sentence, so every whisper is heard twice; with the sock on it the second one comes out short, damp and in minor; and then a third person has been listening
+# plan: 0 the string swings; 2.9 whisper of the kalimba, one bar later it arrives in the piano; 9.4 the piano answers, arrives in the kalimba; 15.8 and 22 again; bassoon below clears his throat; 28.9 the sock: a wet thump, G minor, drops; 35 the whisper with holes; 41 shouted; 46.8 the neighbour has a tin: bassoon has the whole sentence, then kalimba, then piano, a canon of three; 55 all at once
+# tune: a siciliana that skips on one note, jumps a sixth, and comes down on a dotted step
+key G major
+transpose -1
+meter 6/8
+tempo 84
+start 0.8
+hit 28.9 = 14.1
+hit 46.8 = 22.1
+chords: | G | G | Em | G/D | Am7 | D7 | G | C | Am | Em | E7 | E7/G# | Am D7 | Gm | Eb | D | Gm | Cm | D7 | Gm/Bb | Eb D7 | G | Em | Am7 D7 | G | G |
+k: mp | Z | D4e. E4s D4e B4q A4e' | G4e. A4s B4e D4q' ze | Z | Z | p D5e. C5s B4e A4q C5e' | B4e. A4s F#4e G4q' ze | mp E4e. F#4s G4e C5q B4e' | A4e. G4s A4e E4q' ze | Z | Z | p B4e. D5s B4e G#4q B4e' | C5e. A4s F#4e D4q' ze |
+k: mp | Z | Z | zq. zq D4e' | D4e. Eb4s D4e Bb4q' ze | G4e. ze. D4q' ze | Z | zq. p Bb4e' ze ze | G4e' ze ze F#4q' ze | Z | mp D4e. E4s D4e B4q A4e' | G4e. A4s B4e D4q' D4e' | ( B4e. A4s G4e ) D4q' ze | G4q' ze zq. |
+p: p | zq. ze ( D5e B4e | G4q' ) ze zq. | D5e. E5s D5e B5q A5e' | G5e. A5s B5e D5q' ze | mp D5e. C5s B4e A4q C5e' | B4e. A4s F#4e G4q' ze | Z | zq. zq ( E5e | E5e. F#5s G5e C6q B5e' | A5e. G5s A5e E5q' ) ze | mp D5e. E5s D5e F5q E5e' | D5e. B4s G#4e A4q' ze | zq. ze F#5e' A5e' |
+p: p | zq. ze ( Bb5e G5e | Eb5q' ) ze zq. | ze ( A5e F#5e D5q' ) ze | zq. ze Bb5e' G5e' | D5e. ze. Bb4q' ze | mf Eb5e. D5s C5e A5q G5e' | F5e. D5s Bb4e G4q' ze | zq. ze ( F#4e A4e | p D5q' ) ze zq. | zq. ze G5e' B5e' | mp D5e. E5s D5e B5q A5e' | G5e. A5s B5e ( D5e B4e G4e ) | p [B4 D5 G5]q. zq. |
+p2: p | G2e D3e G3e B3e G3e D3e | G2e D3e G3e B3q' ze | E2e B2e G3e E3q' ze | D3e G3e B3e D3q' ze | A2e E3e G3e C4e G3e E3e | D3e A3e C4e F#3q' ze | G2e D3e B3e G3q' ze | C3e G3e E3e C4q' ze | A2e E3e C4e A3q' ze | E2e B2e G3e B3e G3e B2e | E3e B3e D4e G#3q' ze | G#2e E3e B3e D4q' ze | A2e E3e C4e D3q' ze |
+p2: p | mf [G1 G2]q.> zq. | p Eb2q' ze zq Bb2e' | D2q' ze zq. | G2q' ze D3e' ze ze | C2q' ze zq G2e' | D2e A2e F#3e C4q' ze | Bb1q' ze G3e' ze D3e' | Eb2q' ze D2q' ze | G2e D3e B3e G3q' ze | E2e B2e G3e E3q' ze | A2e E3e C4e D3e A3e C4e | G2e D3e B3e D3q' ze | G2q. zq. |
+b: p | G1q. D2q' ze | G1q. zq. | E2q. B1q' ze | D2q. zq. | A1q. E2q' ze | D2q. A1q' ze | G1q. zq. | C2q. G2q' ze | A1q. zq. | E2q. B1q' ze | E2q. zq. | G#1q. B1q' ze | A1q. D2q' ze |
+b: p | G1q' ze zq. | Z | zq. D2q' ze | G1q' ze zq. | C2q' ze zq. | D2q' ze A1q' ze | Bb1q' ze zq. | Eb2q' ze D2q' ze | G1q. D2q' ze | E2q. B1q' ze | A1q. D2q' ze | G1q. D2q' ze | G1q. zq. |
+r: p | Z6 | zq. zq D3e' | E3q' ze zq. | Z | Z | zq. zq B2e' | E3q' ze zq. | zq. ( A2e. B2s C3e |
+r: mp | D3q' ) ze zq. | zq. ( Bb2e. C3s Bb2e | A2q' ) ze zq. | Z4 | zq. zq D3e' | mf D3e. E3s D3e B3q A3e' | G3e. A3s B3e D3q' ze | ( C4e. B3s A3e F#3q ) A3e' | B3e. A3s D3e G3q' ze | p ze D3e' G2e' zq. |
+# heard: two children whisper along a string, something wet hangs on it, and a grown man joins in with their sentence

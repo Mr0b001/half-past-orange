@@ -1,0 +1,26 @@
+# idea: the wheel of the barcarolle stops every time one tooth later; when it finally goes round, two voices remember that forty years ago they sang in sixths
+# plan: 0 one note and its echo; 3 the wave tries: two notes, three, four, five, the cello waits over it with short sighs; 20 the wheel is out, held breath, D major; 27 the tweezers: once more from the first tooth; 33 it runs: flute and cello in sixths; 44 the loupe comes near: they go apart; 53 top and bottom
+# tune: a short note leans into a long one, a fifth up, and turns back through D natural
+key C# minor
+meter 6/8
+tempo 96
+start 0.6
+hit 33.0 = 18.1
+ped bar
+chords: | N | N | C#m | C#m | D/C# | C#m | F#m/C# | C#m | Dmaj7 | G#7 | D | D | N | C#m | C#m | D/C# | G#7 | C#m | C#m | F#m | C#m | Dmaj7 | A | F#m6 | G#7 | C#m | E | A | D6 | C#m |
+s: p | G#3e> zq zq. | Z | zq. zq G#3e | ( C#4q. E4q ) D#4e | ( D4q. C#4q ) ze |
+s: mp | zq ( G#3e C#4q G#3e ) | ( A3q. F#4q E4e ) | ( C#4q. ) zq G#3e | ( F#4q. E4q C#4e | B#3q. D#4q ) ze | p A3h. | ( F#3q A3e D4q. ) | Z |
+s: p | zq. zq G#3e | ( C#4q. E4q ) ze | ( D4q ) ze zq C#4e | ( B#3q. F#3q ) G#3e |
+s: mf | ( C#4q. E4q D#4e | C#4q G#3e E4q. ) | ( F#4q E4e C#4q A3e | G#3q. ) zq G#3e | ( F#4q. A4q G#4e | E4q C#4e A3q. ) | ( D#4q. F#4q E4e | D#4q B#3e G#3q ) G#3e |
+s: mp | ( E4q. D#4q C#4e | B3q. G#3q ) ze | ( A3q. C#4q B3e | A3q. F#3q. ) | p C#3q. zq. |
+f: pp | zq. G#5e zq | Z | Z6 | zq. zq ( C#5e | D#5q. F#5q ) ze | mp A5h. | ( F#5q E5e D5q. ) | Z2 | zq. zq p G#4e | ( F#5q. D5q ) ze | zq. ( D#5q E5e |
+f: mf | E5q. G#5q F#5e | E5q C#5e G#5q. ) | ( A5q G#5e F#5q C#5e | E5q. ) zq E5e | ( D6q. C#6q B5e | C#6q A5e E5q. ) | ( F#5q. A5q G#5e | F#5q D#5e B#4q ) G#4e |
+f: mp | ( G#5q. A5q B5e | G#5q. B5q ) ze | ( C#6q. A5q G#5e | F#5q. B5q. ) | p C#6q. zq. |
+p: p | Z | zq. G#5e' zq | Z4 | zq. ze ( C#5e A4e ) | zq. ze G#4e' ze | zq ( A4e C#5q F#5e | F#5q D#5e B#4q ) ze |
+p: pp | [D4 F#4 A4]h. | Z | zq. G#5e' zq | Z4 |
+p: p | zq [E4 G#4]e zq E4e | zq [E4 G#4]e zq. | zq [F#4 A4]e zq C#4e | zq [E4 G#4]e zq. | zq [F#4 A4]e zq C#4e | zq [E4 A4]e zq. | zq [D#4 A4]e zq C#4e | [B#3 F#4]q. zq. |
+p: p | zq ( G#4e B4e C#5e E5e ) | zq ( G#4e B4e E5e ) ze | zq ( A4e C#5e E5e A5e ) | zq ( B4e D5e F#5e ) ze | ze ( G#4e C#5e E5q. ) |
+p2: p | Z2 | C#2e G#2e ze zq. | C#2e G#2e E3e zq. | C#2e A2e D3e F#3e zq | C#2e G#2e E3e C#3e G#2e ze | C#2e A2e F#3e C#3e zq | C#2e G#2e E3e G#3e E3e G#2e | D2e A2e F#3e C#3e A2e ze | G#2e D#3e F#3e zq. |
+p2: pp | D2h. | D2q. A1q. | Z | p C#2e G#2e ze zq. | C#2e G#2e E3e zq. | C#2e A2e D3e F#3e zq | G#2e D#3e F#3e B#3e F#3e ze |
+p2: mp | C#2e G#2e E3e G#3e E3e G#2e | C#2e G#2e E3e C#3q. | F#2e C#3e A3e F#3e C#3e A2e | C#2e G#2e E3e G#3q. | D2e A2e F#3e C#4e A3e F#3e | A2e E3e C#4e A3q. | F#2e D#3e A3e C#4e A3e D#3e | G#2e D#3e F#3e B#3q ze |
+p2: p | C#2e G#2e E3e G#3e E3e G#2e | E2e B2e G#3e E3q ze | A2e E3e C#4e A3e E3e C#3e | D2e A2e F#3e B3e F#3e ze | C#2e G#2e E3e zq. |

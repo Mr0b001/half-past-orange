@@ -1,0 +1,39 @@
+# idea: two masts, one tune, two ways to count seven: the flute swears by two-two-three, the violin by three-two-two; only the harbour bell makes them stand straight
+# plan: 0 flute's dance at once; 9 the violin corrects it, the piano politely changes sides; 18 bar against bar, then both together; 27.2 the bell: all in one count, E flat major, broad; 34 F minor, the swell, low piano, long flute line across every bar; 44 quarrel in scraps; 50 in step: unison, two stamps
+# tune: two notes run up to a stamp, then a tumble of three down; the wrong half always comes too soon
+key C dorian
+meter 7/8
+tempo 190
+start 0.4
+hit 27.2 = 25.1
+hit 50.0 = 46.1
+ped half
+chords: | Cm | F | Cm | Gm | Cm | Bb | F7 | Cm | Cm | F | Cm | Gm | Cm | Bb | F7 | Cm | Cm | F | Gm | Eb | Ab | Bb | D7 | G7 | Eb | Bb/D | Cm | Bb | Eb/G | Ab Bb | Fm | Fm | Db | Db | Bbm | Bbm | C7 | C7 | Fm | D7/F# | G7 | Cm | G7 | Cm | G7 | Cm | F | Cm | Gm | Cm | Cm |
+f: mf | ( G5e A5e ) Bb5q'> zq Eb5e' | ( F5e G5e ) A5q'> ( F5q D5e ) | ( Eb5e F5e ) G5q'> zq C5e' | D5q' D5q' zq. | ( G5e A5e ) Bb5q'> ( C6e Bb5e A5e ) | ( Bb5e A5e ) F5q'> ( D5q F5e ) | ( Eb5e F5e ) A5q'> ( G5e F5e D5e ) | C5q' C5q' zq. |
+f: mp | Z | zq zq zq A5e' | Z | zq zq G5q' G5e' | Z | zq zq zq F5e' | Z | zq zq mf ( G5e A5e B5e ) |
+f: mf | ( C6e Bb5e ) G5q'> ze zq | Z | ( Bb5e A5e ) G5q'> ze zq | Z | ( C6e Bb5e ) Ab5q'> ( Eb5e F5e G5e ) | ( F5e G5e ) Bb5q'> ( F5e G5e A5e ) | ( A5e Bb5e ) C6q'> ( A5e F#5e D5e ) | G5q' G5q' zq. |
+f: f | ( G5e Ab5e ) Bb5q> ( G5e F5e Eb5e ) | ( F5e G5e ) Bb5q> ( Ab5q F5e ) | ( G5e Ab5e ) C6q> ( G5e F5e Eb5e ) | ( F5q D5q Bb4q. ) | ( G5e Ab5e ) Bb5q> ( Eb6q C6e ) | ( C6e Bb5e ) Ab5q ( G5q F5e ) |
+f: mp | ( Ab5h C6q. | Ab5q. F5h ) | ( Ab5h F5q. | Db5q. F5h ) | cresc ( Bb5h Db6q. | Bb5q. F5h ) | ( G5h Bb5q. | E5q. G5h ) | ( Ab5q F5q C5q. ) | ( A5q F#5q D5q. ) |
+f: f | G5q'> B5q'> zq. | Z | ( F5e G5e ) B5q'> zq. | Z | cresc ( G5e A5e ) B5q' ( D6e B5e G5e ) |
+f: ff | ( G5e A5e ) Bb5q'> zq Eb5e' | ( F5e G5e ) A5q'> ( F5q D5e ) | ( Eb5e F5e ) G5q'> zq C5e' | ( D5e Eb5e ) G5q'> ( F5e Eb5e D5e ) | C5q' C5q'> zq. | Z |
+v: mp | Z | zq zq zq F4e' | Z | zq zq G4q' G4e' | Z | zq zq zq F4e' | Z | zq zq G4q' Bb4e' |
+v: f | ( G5e F5e Eb5e ) zq Bb4q'> | ( F5q D5e ) ( F4e G4e ) A4q'> | ( Eb5e D5e C5e ) zq G4q'> | zq. D5q' D5q' | ( C5e Bb4e A4e ) zq Bb4q'> | ( D5q F5e ) ( Bb4e A4e ) F4q'> | ( Eb5e D5e C5e ) zq A4q'> | zq. C5q' C5q' |
+v: mf | zq. zq Bb4q'> | ( F5q D5e ) ( F4e G4e ) A4q'> | zq. zq Bb4q'> | ( Eb5e D5e C5e ) ( Bb4e C5e ) Eb5q'> | ( C5e Bb4e Ab4e ) Eb5q' C5q'> | ( D5e C5e Bb4e ) F5q' D5q'> | ( C5e Bb4e A4e ) F#5q' D5q'> | zq. B4q' B4q' |
+v: mp | ( Eb5e F5e ) G5q'> zq. | ( D5e Eb5e ) F5q'> zq Bb4e' | ( Eb5e F5e ) G5q'> zq. | D5q' Bb4q' F4q' ze | ( Eb5e F5e ) G5q'> zq. | ( Ab5e G5e ) Eb5q'> D5q' Bb4e' |
+v: p | zq. C5q' zq | zq. zq Ab4q' | zq. Db5q' zq | zq. zq Ab4q' | zq. Db5q' zq | zq. zq F4q' | zq. E5q' zq | zq. zq Bb4q' | zq. C5q' F4q' | zq. C5q' A4q' |
+v: mp | Z | ( G5e F5e Eb5e ) G4q' zq | Z | ( Eb5e D5e C5e ) G4q' zq | zq. B4q' D5q' |
+v: mf | ( G4e A4e ) Bb4q'> zq Eb4e' | ( F4e G4e ) A4q'> zq D4e' | ( Eb4e F4e ) G4q'> zq C4e' | ( D4e Eb4e ) G4q'> zq D4e' | C4q' C4q'> zq. | Z |
+p: p | zq zq [Eb4 G4]q' ze | zq [F4 A4]q' zq. | zq zq [Eb4 G4]q' ze | [D4 G4]q' D4q' zq. | zq zq [Eb4 G4]q' ze | zq [D4 F4]q' zq. | zq zq [Eb4 A4]q' ze | [Eb4 G4]q' [Eb4 G4]q' zq. |
+p: p | zq. [Eb4 G4]q' zq | zq. zq [F4 A4]q' | zq. [Eb4 G4]q' zq | zq. [D4 G4]q' [D4 G4]q' | zq. [Eb4 G4]q' zq | zq. zq [D4 F4]q' | zq. [Eb4 A4]q' zq | zq. [Eb4 G4]q' [Eb4 G4]q' |
+p: p | zq [Eb4 G4]q' zq. | zq. [F4 A4]q' zq | zq [D4 G4]q' zq. | zq. [G4 Bb4]q' zq | mf [Eb4 C5]q'> zq. [Eb4 C5]q'> | [F4 D5]q'> zq. [F4 D5]q'> | [F#4 C5]q'> zq. zq | [F4 B4]q' [F4 B4]q' zq. |
+p: p | [G4 Bb4]h zq. | [F4 Bb4]h zq. | [G4 C5]h zq. | [F4 D5]h zq. | [G4 Bb4]h zq. | [Ab4 C5]h Bb4q. |
+p: pp | Z10 | p zq. [F4 B4]q' [F4 B4]q' | zq. zq [Eb4 G4]q' | zq. [F4 B4]q' [F4 B4]q' | zq. zq [Eb4 G4]q' | [F4 B4]q' [F4 B4]q' zq [F4 B4]e' |
+p: p | zq zq [Eb4 G4]q'> ze | zq zq [F4 A4]q'> ze | zq zq [Eb4 G4]q'> ze | zq zq [D4 G4]q'> ze | [Eb4 G4]q' [Eb4 G4]q'> zq. | zq. [C4 Eb4 G4]q'> zq |
+p2: mp | C3q' zq G2q' ze | F2q' zq C3q' ze | C3q' zq G2q' ze | G2q' G2q' zq. | C3q' zq G2q' ze | Bb2q' zq F2q' ze | F2q' zq A2q' ze | C3q' C3q' zq. |
+p2: mp | C3q' ze zq zq | F2q' ze zq zq | C3q' ze zq zq | G2q' ze G2q' zq | C3q' ze zq zq | Bb2q' ze zq zq | F2q' ze zq A2q' | C3q' ze C3q' C3q' |
+p2: mp | C3q' zq zq. | F2q' ze zq zq | G2q' zq zq. | Eb2q' ze zq zq | [Ab2 Ab3]q' zq Ab2q' ze | [Bb2 Bb3]q' zq Bb2q' ze | [D2 D3]q' zq D2q' ze | G2q' G2q' zq. |
+# the harbour bell
+p2: mf | [Eb2 Eb3]h> Bb2q. | [D2 D3]h> Bb2q. | [C2 C3]h> G2q. | [Bb1 Bb2]h> F2q. | [G2 G3]h> Eb2q. | [Ab2 Ab3]h> [Bb2 Bb3]q. |
+p2: mp | ( F2q C3e Ab3q F3q ) | ( F2q C3e Ab3q ) zq | ( Db2q Ab2e F3q Db3q ) | ( Db2q Ab2e F3q ) zq | ( Bb1q F2e Db3q Bb2q ) | ( Bb1q F2e Db3q ) zq | ( C2q G2e E3q Bb2q ) | ( C2q G2e E3q ) zq | ( F2q C3e Ab3q F3q ) | ( F#2q D3e A3q ) zq |
+p2: p | G2q'> zq. zq | C3q' ze zq zq | G2q'> zq. zq | C3q' ze zq zq | G2q' G2q' G1q' ze |
+p2: mf | [C2 C3]q'> zq zq. | [F2 F3]q'> zq zq. | [C2 C3]q'> zq zq. | [G2 G3]q'> zq zq. | C3q' C3q'> zq. | zq. [C2 G2]q'> zq |

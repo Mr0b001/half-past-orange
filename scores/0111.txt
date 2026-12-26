@@ -1,0 +1,18 @@
+# idea: he does not want silence, he wants to choose; the quarrel upstairs and the cat downstairs sing the same four notes
+# plan: 0 the hammer (bass, piano) and the quarrel (flute) on top of each other, the bass climbs in half steps; 20.6 click: nothing; 25 he tries the quarrel's motif slowly, with one finger; 37.4 the cat: the motif as a warm swing in F; 47 back to A minor, quiet; 55 the bass purrs on
+# tune: comes in one eighth late: a half step up and back, then two falls; fast it nags, slow it is a caress
+key A minor
+meter 4/4
+tempo 100
+start 0.4
+transpose 1
+swing .58
+hit 20.6 = 9.3
+hit 37.4 = 16.3
+chords: | Am | Am | Bb | Bb | Bdim | Bdim | C | E7 | E7 E7 N N | N | Am | Dm7 | E7 | Am | Dm7 | C7 | F | F | Bb | Dm E7 | Am | Dm E7 | Am | Am |
+f: mf | Z | ze E5e ( F5e E5e ) C5q' A4q' | zh ze F5e ( G5e F5e ) | D5q' Bb4q' zh | ze F5e ( G5e F5e ) D5q' B4q' | zq. F5e ( G#5e F5e ) D5q' | ze E5e ( F5e E5e ) G5q. E5e | f ( G#5q. F5e ) ze E5e ( F5e E5e ) | D5q' E5q' zh |
+f: mp | Z7 | ze A4e ( Bb4e A4e C5q. A4e | F5h. ) ze E5e | ( F5q. D5e Bb4q D5q ) | ( F5q. E5e ) ze E5e ( F5e E5e | C5q. A4e E4h ) | p ze D5e ( E5e D5e ) B4q G#4q | A4h. zq | Z |
+p: mf | [A3 E4]q' zq [A3 E4]e' [A3 E4]e' zq | [A3 E4]q' zq [A3 C4]q' zq | [Bb3 F4]q' zq [Bb3 F4]e' [Bb3 F4]e' zq | ze D4e ( Eb4e D4e ) [Bb3 F4]q' zq | [B3 F4]q' zq [B3 F4]e' [B3 F4]e' zq | [B3 F4]q' ze D4e' [B3 F4]q' zq | [C4 G4]q' zq [C4 G4]e' [C4 G4]e' [C4 G4]q' | [D4 G#4]q' zq [D4 G#4]e' [D4 G#4]e' zq | [D4 G#4]q' [D4 G#4]q' zh |
+p: p | Z | mp ze E4e ( F4e E4e C4q. A3e | D4h. ) ( C4e D4e | E4q. ) D4e ( B3q G#3q | A3h ) zh | ze A4e ( Bb4e A4e F4q. D4e | E4h ) zq. p [Bb3 E4]e | zq. [A3 C4]e zq [A3 C4]q | zq. [A3 C4]e zh | zq. [Bb3 D4]e zq [Bb3 D4]q | [A3 D4]q. [A3 D4]e [G#3 D4]h | zq. [A3 C4]e zh | [A3 F4]h [G#3 D4]h | ze E4e ( F4e E4e C4q ) A3q | [A3 E4]h zh |
+b: mf | A1q' zq A1q' A1q' | A1q' zq C2q' A1q' | Bb1q' zq Bb1q' Bb1q' | Bb1q' zq D2q' Bb1q' | B1q' zq B1q' B1q' | B1q' zq D2q' B1q' | C2q' zq C2q' C2q' | E2q' zq E2q' E2q' | E2q' E1q' zh |
+b: p | zq pp A1e' A1e' zq A1e' A1e' | A2h zh | D2h zh | E2h zq E1q | A1h zq C2q | D2h A2h | C2q G2q mp C2h | F2q. C2e A1q C2q | F2q. C2e F2q A2q | Bb2q. F2e Bb1q C2q | D2h E2h | A2q. E2e C2q E2q | D2h E2h | A1q. E2e A1h | A1e A1e A1h zq |

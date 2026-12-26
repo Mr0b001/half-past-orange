@@ -1,0 +1,23 @@
+# idea: the examiner's minuet is made of iron; one F becomes F sharp and all the iron is velvet, and then nobody has seen anything
+# plan: 0 the engine coughs; 3 flute, strict little minuet, the bassoon changes gear in its long notes; 15.5 the bassoon drives alone, the pen ticks; 27.5 the bass climbs by half steps; 33.5 a bare F, and at 35 it is F sharp: D major, the flute sings; 48 straight faces again; 56 one major chord
+# tune: a dotted nod on one note, a leap up, and a long lean on the wrong beat; every time one step lower
+key D minor
+meter 3/4
+tempo 120
+start 0.4
+hit 35.0 = 24.1
+chords: | Dm | A7 | Dm | A7/C# | C | F | Gm | Dm/A | A7 | Dm | Bb | F/A | Gm | D7/F# | Gm | Gm/F | Em7b5 | A7 | Bb | Bdim7 | C7 | C#dim7 | A7 | D | F#m/C# | Bm | F#7/A# | G | D/F# | Em7 | A7 | D | Gm6/D | D | Dm | A7 | Dm | D |
+f: mf | Z2 | ( F5e. E5s F5q' ) A5q' | ( G5h E5q ) | ( E5e. D5s E5q' ) G5q' | ( F5h C5q ) | ( D5e. C#5s D5q' ) Bb5q'> | ( A5q. G5e F5q ) | ( E5q G5q C#5q ) | D5h zq |
+f: mp | zh F5e' F5e' | A5q' zh | zh D5e' D5e' | F#5q' zh | zq G5e' G5e' zq | zq ( Bb5q G5q ) | ( E5q G5q Bb5q ) | ( A5q. G5e E5q ) |
+f: mf | ( F5e. E5s F5q' ) D5q' | ( F5e. E5s F5q' ) Ab5q' | ( G5e. F5s G5q' ) Bb5q' | ( Bb5h G5q ) | p F5h.* | mf ( F#5h. | A5q. F#5e C#5q ) | ( D5h F#5q | E5q. D5e C#5q ) | ( B4q D5q G5q | F#5q. E5e D5q ) | ( G5q B5q E5q | C#5h E5q ) | dim ( D5h. ) | Z2 | mp ( F5e. E5s F5q' ) A5q' | ( G5q E5q C#5q | D5q' ) zh | F#5q' zh |
+r: mp | zq A2e' A2e' D3q' | zq A2e' A2e' E3q' | D3q' zh | zq E3e' G3e' A3q' | Z | zq F3e' A3e' C4q' | Z | zq ( D4q A3q ) | ( G3h E3q ) | D3q' zh |
+r: mf | ( F3e. E3s F3q' ) D4q' | ( C4h A3q ) | ( Bb3e. A3s Bb3q' ) D4q' | ( C4q. Bb3e A3q ) | ( G3e. F#3s G3q' ) Eb4q'> | ( D4q. C4e Bb3q ) | ( Bb3q G3q E3q ) | ( A3h C#3q ) |
+r: mp | zq D3e' F3e' Bb3q' | zq D3e' F3e' B3q' | zq E3e' G3e' C4q' | zq ( E3q C#4q ) | A3q' zh |
+r: mp | zq ( F#3e. E3s F#3q | A3h. ) | zq ( B3e. A#3s B3q | C#4h. ) | ( D4h B3q ) | ( A3h F#3q ) | ( G3h B3q ) | ( A3h G3q | F#3h. ) | p zq ( G3e. F#3s G3q | F#3h. ) | Z | zq A2e' A2e' E3q' | zq A2e' A2e' D3q' | D3q' zh |
+p: p | Z2 | zq [F4 A4]q' zq | [E4 A4]q' zq [C#4 G4]q' | zq [E4 G4]q' zq | [F4 A4]q' zq [C4 F4]q' | zq zq [D4 Bb4]q' | [D4 F4]q' zh | zq [C#4 G4]q' zq | D4q' ( A4e G4e F4e E4e ) |
+p: p | zq [D4 F4]q' zq | zq [C4 F4]q' [F4 A4]q' | zq [D4 G4]q' zq | zq [C4 F#4]q' [D4 A4]q' | zq [Bb3 G4]q' zq | [D4 G4]q' zh | zq [G4 Bb4]h | zq [E4 G4]q' [C#4 G4]q' |
+p: mp | zq [D4 F4]q' [D4 F4]q' | zq [D4 Ab4]q' [D4 Ab4]q' | zq [E4 Bb4]q' [E4 Bb4]q' | zq [E4 Bb4]h | Z |
+p: p | zq ( A4e D5e A4q ) | zh ( C#5e A4e ) | zq ( F#4e B4e F#4q ) | zh A#4q | zq ( D4e G4e B4q ) | zq A4h | zq ( B4e G4e E4q ) | [E4 G4]q zh | zq ( A4e. G#4s A4q | Bb4h. | A4h. ) | zq [D4 F4]q' zq | [C#4 G4]q' zh | [D4 F4]q' zh | [D4 A4]q' zh |
+p2: p | D2q' zh | A1q' zh | D2q' zq A2q' | C#2q' zq A2q' | C2q' zq G2q' | F2q' zq A2q' | G2q' zq D2q' | A2q' F2q' D2q' | A1q' zq E2q' | D2q' A2q' D3q' |
+p2: p | Bb2h D3q | A2h C3q | G2h Bb2q | F#2h A2q | G2h D3q | F2h D3q | E2h Bb2q | A1q' E2q' A2q' | mp Bb1h F2q | B1h F2q | C2h G2q | C#2h G2q | A1q' zh |
+p2: p | D2q A2q F#3q | C#2q A2q F#3q | B1q F#2q D3q | A#1q F#2q E3q | G1q D2q B2q | F#2q D3q A3q | E2q B2q G3q | A1q E2q C#3q | D2h A2q | [D2 Bb2]h. | [D2 A2]h. | D2q' zq A2q' | A1q' zh | D2q' zh | [D2 A2]q' zh |

@@ -1,0 +1,24 @@
+# idea: the tune goes round the table and always stops one note before home; everybody has a bite, the last note is for the child, and the bass brings it
+# plan: 0 upbeat alone; 2 rag in the accordion, bass climbs under it, stops on the leading note; 11 the piano helps itself to the tune, same stop; 23 it flies past, seat by seat; 28 a hand reaches, too late; 32 F minor, the same turn in slow notes; 44.3 it lands: all three; 54 one hole, then the bass says the last note
+# tune: a quick step up with a limp on the second sixteenth, a fifth that opens, and G where everybody waits for A flat
+key Ab lydian
+meter 2/4
+tempo 88
+start 0.5
+hit 32.0 = 24.1
+hit 44.3 = 33.1
+ped beat
+chords: | N | Ab | Ab/C | Db6 | Ddim7 | Ab/Eb | F7 | Bb7 | Eb7 | Ab | Ab/C | Db6 | Ddim7 | Ab/Eb | C7/E | Fm | Bb7 Eb7 | Db | C7 | Fm | Bb7 | Bb7/D | Eb7 |
+chords: | Fm | Fm/Eb | Dm7b5 | Dbm6 | Ab/C | Db | Ddim7 | Eb7 | Eb7 | Ab | Ab/C | Db6 | Ddim7 | Ab/Eb | F7 | Bb7 | Eb7 | Ab |
+a: mf | zq ( Eb4e Ab4e ) | ( C5s D5e C5s ) Eb5q' | ( C5s D5e C5s ) Ab4q' | ( Bb4s C5e Bb4s ) F5q' | ( Eb5s D5e C5s ) B4q' | ( C5s D5e C5s ) Eb5e' Ab5e' | ( G5s F5e Eb5s ) C5e' A4e' | ( Bb4s D5e F5s ) D5e' Bb4e' | G4q'> zq |
+a: p | Z | zq ( Ab4e C5e ) | ( Db5q. C5e | B4q ) zq | Z | zq ( G4e Bb4e ) | ( Ab4q. C5e ) | ( D5e Bb4e ) zq | mf ( F5s Ab5e F5s ) Db5q' | Z | ( C5s F5e C5s ) Ab4q' | Z | p ( F5q. Ab5e | G5h ) |
+a: mp | ( C5q. Db5e | C5e Ab4q. ) | ( Ab4q. Bb4e | Ab4e E4q. ) | ( Eb4e. Ab4s C5q ) | ( Db5e. C5s F5q ) | cresc ( Ab5e F5e ) D5e' B4e' | ( Bb4e Db5e G5q ) | zq ( Eb4e Ab4e ) |
+a: f | ( C5s D5e C5s ) Eb5q' | ( C5s D5e C5s ) Ab4q' | ( Bb4s C5e Bb4s ) F5q' | ( Ab5s F5e D5s ) B4q' | ( C5s D5e C5s ) Eb5e' Ab5e' | ( G5s F5e Eb5s ) C5e' A4e' | ( Bb4s D5e F5s ) Ab5q' | G5e'> zq. | Z |
+p: p | Z | ze [C4 Eb4]e' ze [C4 Eb4]e' | ze [C4 Eb4]e' zq | ze [Db4 F4]e' ze [Db4 F4]e' | ze [D4 F4]e' ze [B3 F4]e' | ze [C4 Eb4]e' zq | ze [A3 Eb4]e' ze [A3 Eb4]e' | ze [Ab3 D4]e' ze [Ab3 D4]e' | ze [Db4 Eb4]e' ( Eb5s G5s Bb5e ) |
+p: mf | ( C6s D6e C6s ) Eb6q' | ( C6s D6e C6s ) Ab5q' | ( Bb5s C6e Bb5s ) Db6q' | ( B5s Ab5e F5s ) D5q' | ( C6s D6e C6s ) Eb6q' | ( C6s Bb5e G5s ) E5q' | ( F5s Ab5e C6s ) Ab5q' | ( D5s F5e Ab5s ) G5q'> | p ze [Ab3 Db4]e' ze [Ab3 Db4]e' | mf ( E5s G5e E5s ) C5q' | p ze [Ab3 C4]e' zq | mf ( D5s F5e D5s ) Bb4q' | Z2 |
+p: pp | Z4 | ze [C4 Eb4]q' ze | ze [Db4 F4]q' ze | ze [D4 F4]q' ze | cresc ze [Db4 G4]q' [Db4 G4]e' | Z |
+p: mp | ze [C4 Eb4]e' ( Ab5s C6s Eb6e ) | ze Eb4e' ze Eb4e' | ze [Db4 F4]e' ( Ab5s Db6s F6e ) | ze [B3 F4]e' ze [B3 F4]e' | ze [C4 Eb4]e' zq | ze [A3 Eb4]e' ( A5s C6s Eb6e ) | ze [Ab3 D4]e' ze [D4 Ab4]e' | [Db4 G4]e' zq. | Z |
+p2: p | Z9 | ze [Ab3 Eb4]e' zq | ze Eb4e' ze Eb4e' | ze [F3 Db4]e' zq | ze B3e' ze D4e' | ze [Ab3 Eb4]e' zq | ze [G3 C4]e' ze C4e' | ze [Ab3 C4]e' ze [Ab3 C4]e' | ze [Ab3 D4]e' ze [G3 Db4]e' | Z | ze [G3 Bb3]e' ze [G3 Bb3]e' | Z | ze [F3 Ab3]e' ze [F3 Ab3]e' | Z2 |
+p2: p | F2e C3e Ab3e C3e | Eb2e C3e Ab3q | D2e C3e F3e C3e | Db2e Ab2e E3e Bb3e | Z14 |
+b: mp | Z | Ab2q' Eb2q' | C3q' Ab2q' | Db3q' Ab2q' | D3q' Ab2q' | Eb3q' Eb2q' | F2q' C3q' | Bb2q' F2q' | Eb2q' F2e' G2e' | Ab2q' Eb2q' | C3q' zq | Db3q' Ab2q' | D3q' B2q' | Eb3q' Eb2q' | E2q' C3q' | F2q' zq | Bb2q' Eb2q' | Db3q' Ab2q' | C3q' G2q' | F2q' C3q' | Bb2q' F2q' | D2q zq | Eb2h |
+b: mp | Z4 | C3q zq | Db3q zq | D3q zq | Eb3q Eb2q | Eb2q' F2e' G2e' | mf Ab2q' Eb2q' | C3q' Bb2q' | Db3q' Db3e' Ab2e' | D3q' B2q' | Eb3q' C3q' | F2q' A2q' | Bb2q' F2q' | Eb2e' zq. | Ab2e' ze Ab1q> |

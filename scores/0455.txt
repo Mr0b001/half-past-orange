@@ -1,0 +1,30 @@
+# idea: "until six": the fog can count only to five; each line stops with the sixth note missing, until the ticket is torn off and the kiosk clock gives it the sixth
+# plan: 0 the kiosk sways softly, she yawns, bassoon; 4 the fog asks, flute, four lines of five notes; 19.8 the hand of the fog comes in: A flat, the tune low, she reads it back to him; 27 the roll of tickets turns; 33 torn off, the sixth note at last, C major, now every line is whole; 48 the fog goes; five notes; the sixth comes late
+# tune: long, short, low, two steps up, and a hole on six
+key C major
+transpose -1
+meter 3/4
+tempo 95
+start 0.5
+hit 19.8 = 11.1
+hit 33.0 = 18.1
+rit 2
+chords: | C | C | C | F6 G7 | Dm7 | G7 | Em7 | Am7 | F | Fm6 | Ab | Fm7 | Db | Eb7 | Ab7 | Db7 | G7 | C | C | F6 G7 | Dm7 | G7 | Em7 | Am | F | Fm6 | C | F6 G7 | C |
+f: mp | Z2 | ( E5q. D5e G4q | A4q B4q' ) zq | ( F5q. E5e A4q | B4q C5q'* ) zq | ( G5q. F#5e B4q | C5q D5q' ) zq | mf ( A5q. G5e C5q | D5q Eb5q'* ) zq |
+f: p | Z | zh ( C5e3 Eb5e3 G5e3 | Ab5q' ) zh | Z | zq ( Ab5s Gb5s Eb5e ) zq | zq ( F5s Eb5s Db5e ) zq | Z |
+f: mf | zq. ( G4e C5e D5e | E5q. D5e G4q | A4q B4q C5q' ) | ( F5q. E5e A4q | B4q C5q D5q' ) | ( G5q. F#5e B4q | C5q D5q E5q' ) | f ( A5q. G5e C5q | mf D5q Eb5q Ab5q' ) | p ( E5q. D5e G4q | A4q B4q' ) zq | Z |
+r: mp | zh ( G3e C4e | E4q D4e3 C4e3 B3e3 A3e3 G3e3 E3e3 | C3q' ) zh | zh D3e' B2e' | Z | zh ( G3e F3e | E3q' ) zh | zh ( E3e G3e | F3q' ) zh | zh ( C4e D4e ) |
+r: mf | ( C4q. Bb3e Eb3q | F3q G3q' ) zq | ( Db4q. Ab3e F3q | G3q Ab3q' ) zq | Z | Z | p zq ( G3q F3q ) |
+r: mp | E3q' zh | Z | zh ( F3e D3e | A3q' ) zh | zh ( G3e B3e | E3q' ) zh | zh ( C4e B3e | A3q' ) zh | ( Ab3q. G3e F3q' ) | Z | zh ( G3e F3e | p E3h. ) |
+g: p | Z4 | Z | zh D6e' ze | Z4 |
+g: p | Z4 | Z3 | mp C6e' ze zh | Z | zh C6e' ze | Z | Z | Z | zh E6e' ze | Z4 | Z |
+p: p | zq [E4 G4]q' [E4 G4]e' ze | zq [E4 A4]q' zq | zq [E4 G4]e' ze C4e' ze | zq [C4 F4]e' ze zq | zq [F4 A4]q' [D4 F4]e' ze | zq [D4 F4]e' ze zq | zq [D4 G4]e' ze [E4 G4]e' ze | zq [C4 G4]q' zq | zq [F4 A4]e' ze ( A4e C5e | F5q ) [D4 Ab4]e' ze zq |
+p: pp | ze ( Ab4e C5e Eb5e C5e Ab4e ) | ze ( Ab4e C5e F5q' ) ze | ze ( F4e Ab4e Db5e Ab4e F4e ) | ze ( G4e Bb4e Db5q' ) ze | p ( C5e Bb4e Ab4e Gb4e ) zq | ( Cb5e Bb4e Ab4e F4e ) zq | cresc ( D5s C5s B4s A4s G4e F4e ) ze ( G5s B5s |
+p: p | mf C6e' ) ze [E4 G4]q' zq | p zq [E4 G4]q' ( C5e E5e | F5q' ) [D4 F4]q' zq | zq [F4 A4]q' ( D5e F5e | G5q' ) [F4 G4]q' zq | zq [D4 G4]q' ( E5e G5e | A5q' ) [E4 A4]q' zq | mp ze ( F4e A4e C5e F5e A5e ) | ( Ab5e F5e D5e Ab4e ) zq | p zq [E4 G4]q' zq | zq [C4 F4]q' zq | pp ~[E4 G4 C5]h. |
+p2: pp | Z4 | Z | Z | Z | Z | Z | Z |
+p2: pp | Z4 | [Ab2 Gb3]h zq | [Db3 Ab3]h zq | [G2 D3]q zh |
+p2: pp | ze ( C3e G3e E4e ) zq | Z | Z | D3e A3e F4q' zq | Z | E3e B3e G4q' zq | Z | F3q zh | Z | C3e G3e E4q' zq | Z | Z |
+b: mp | C2q' zq G2q' | C2q' zq E2e' G2e' | C2q' zq B1q' | F1q' zq G1q' | D2q' zq A1q' | G1q' zq B1e' D2e' | E2q' zq B1q' | A1q' zq C2q' | F2q' zq C2e' A1e' | Ab1q' zh |
+b: mp | Ab1q. Eb2e C2q' | F1q. C2e Ab1q' | Db2q. Ab1e F2q' | Eb2q. Bb1e G1q' | Ab1q' zq Gb1q' | Db2q' zq Ab1q' | G1q' zh |
+b: mp | C2q' G2q' E2q' | C2q' zq G1q' | F1q' zq G1e' B1e' | D2q' A2q' F2q' | G1q' zq D2q' | E2q' zq B1e' G1e' | A1q' E2q' C2q' | F1q' zq C2q' | Ab1q' zq zq | p C2q' zq G1q' | F1q' zq G1q' | C2q' zh |
+# heard: a sleepy counter, somebody soft asks four times and never finishes, a paper is torn, now the sentence is whole, and he drifts off

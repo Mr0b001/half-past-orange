@@ -1,0 +1,24 @@
+# idea: she can never finish her sentence: on the very last note the floor creaks, half a step beside it; her mother finishes it for her without looking, she learned this corridor when she was sixteen
+# plan: 0 tiptoe, plucked, A minor, the creak is the bassoon; 17.8 the portraits wake: grandfather sings of his own nights, F major, the piano remembers it with him; 35 the last boards, the creak comes sooner every time; 44 light: nobody moves; 48 mother, piano, A major; 52 finger to the lips, and the floor gives the right note, softly
+# tune: two toes, a heel, wait, a high step; then three small ones back and the foot hangs in the air
+key A minor
+transpose 1
+meter 4/4
+tempo 110
+start 0.4
+hit 44.0 = 21.1
+hit 52.0 = 25.1
+ped half
+chords: | Am | E7/G# | Am/C | E7 | Am/C | F | Dm6 | E7 | F | Gm7 C7 | F/A | Bb | Gm7 | C7/E | Dm Bm7b5 | E7 | Am | F7 | Dm6 | E7 | Fmaj7 | N | A | E7/G# | A E7 | A |
+v: mf | A4e' B4e' C5q'> zq E5q' | ze ( D5e C5e B4e ) G#4q' zq | A4e' B4e' C5q'> zq F5q' | ze ( E5e D5e B4e' ) zh | A4e' C5e' E5q'> zq A5q' | ze ( G5e F5e E5e ) C5q' zq | D5e' E5e' F5q'> zq B4q' | ze ( E5e D5e G#4e' ) zh |
+v: p | Z | zh ze Bb4e' C5e' ze | zq F5q' zh | Z | zq D5e' ze Bb4e' ze zq | zh ze E5e' D5e' ze | zh zq D5e' B4e' | G#4q' zh. |
+v: mp | A4e' B4e' C5q' zq E5q' | Eb5e' D5e' C5q' zq A4q' | cresc D5e' E5e' F5e' ze G#5q' ze B5e' | f ze ( E5e D5e B4e' ) zh | Z | zh. pp E5e' E5e' | Z | Z | p A4e' B4e' C#5q' ( D5e C#5e B4e' ) ze | Z |
+r: mp | Z | zh. ( D#3e E3e' ) | Z | zh ( G#2q.> A#2e' ) | Z | zh. ( B2e C3e' ) | Z | zh ( D#3q.> D3e' ) |
+r: mf | ( C3q. D3e F3q A3q | Bb3q. A3e G3h ) | ( A3q. Bb3e C4q F3q | D4h. ) zq | p ( Bb3h D3h | C3h. ) E3q | ( F3q. E3e D3h | E3h ) zh |
+r: mf | zh. ( D#3e E3e' ) | Z | zh ze ( D#3e E3q' ) | zh f ( G#2q. A#2e' ) | Z | Z | Z | Z | Z | pp ( E3q A2h. ) |
+p: p | zq [C4 E4]e' ze zh | zh. [D4 E4]e' ze | zq [C4 E4]e' ze zh | zq [B3 D4]e' ze zh | zq [E4 A4]e' ze zh | zh. [A3 E4]e' ze | zq [F4 A4]e' ze zh | zq [B3 D4]e' ze zh |
+p: p | ze ( A4e C5e F5e C5e A4e ) zq | ze ( Bb4e D5e F5e E5e C5e ) zq | ze ( A4e C5e F5e A5q G5e F5e | Bb5h ) ( F5e D5e Bb4q ) | mf ( D5q. E5e F5q A5q | G5q. E5e C5h ) | ( A5q. G5e F5q D5q | E5h_ E5e D5e B4e G#4e ) |
+p: p | zq [C4 E4]e' ze zh | zq [A3 Eb4]e' ze zh | cresc zq [F4 A4]e' ze zq [F4 A4]e' ze | f [G#3 D4]q' zh. | pp ~[C5 E5 A5]w | Z | mp ( A4e B4e C#5h E5q | ze D5e C#5e B4e G#4h ) | Z | pp zq ~[C#4 E4 A4]h. |
+p2: p | A2q' zq E2q' zq | G#2q' zq E2q' zq | C3q' zq A2q' zq | E2q' zq zh | C3q' zq A2q' zq | F2q' zq C2q' zq | D2q' zq F2q' zq | E2q' zq zh |
+p2: p | F2h C3h | G2h C3h | A2h F2h | Bb2h D3q Bb2q | G2h D3h | E2h C3h | D2q A2q B1q F2q | E2h zh |
+p2: p | A2q' zq E2q' zq | F2q' zq C2q' zq | cresc D2q' zq B1q' zq | f E2q' zh. | Z | Z | p ( A2q E3q C#4h ) | ( G#2q E3q B3h ) | A2q' zq E2q' zq | pp zq [A1 E2]h. |

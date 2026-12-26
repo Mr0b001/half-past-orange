@@ -1,0 +1,20 @@
+# idea: the machine has waltzed by itself so long that it hums both partners; the fox comes for the biscuit and leaves with the gentleman's part
+# plan: 0 the machine's waltz, piano; two soft paws in it; 14.3 something drops, the hum goes on; 19.5 the fox, cello, E minor, the machine offers its first three notes; 28.4 head in the hatch: E flat, whispered; 37 the cello has the waltz, the piano dances round it; 53 a bow, top and bottom
+# tune: two quick steps up into a long second beat, then a short one and a long one leaning on the bright raised fourth
+key G lydian
+meter 3/4
+tempo 104
+start 0.5
+transpose -1
+hit 28.4 = 17.1
+hit 37.0 = 22.1
+chords: | G | A/G | D7/F# | G | C | G/B | Am7 | D7 | G | G | G | Em | Em/D | Am/C | B7 | Em | Eb | F/Eb | Cm7 | Ab7 | D7 | G | A/G | D7/F# | G | C | Cm6 | Am7 | D7 | G | D7 | G |
+p: mf | ( G4e B4e D5h ) | ( C#5q A4h ) | ( F#4e A4e C5h ) | ( B4h. ) | ( E4e G4e E5h ) | ( D5q B4h ) | ( C5q. B4e A4q ) | F#4h zq | p ( G4e B4e D5h ) | Z | zq ( B4q D5q ) | Z | mp zq ( G4e B4e D5q ) | Z | zq ( F#4e A4e D#5q ) | zh ( G4e B4e ) |
+p: p | ( Eb4e G4e Bb4h ) | ( A4q F4h ) | ( C4e Eb4e Bb4h ) | ( Gb4q Eb4h ) | cresc zq ( C5q A4q ) | p zq [B4 D5]q' [B4 D5]q' | zq ( E5e C#5e A4q ) | zq [A4 C5]q' [A4 C5]q' | zq ( D5e B4e G4q ) | ze E4e G4e C5e E5e G5e | ( G5q. Eb5e C5q ) | ze E4e A4e C5e E5q | zq ( C5q. A4e ) |
+p: mf | ( D5e G5e B5h ) | ( A5q F#5h ) | pp ~[G4 B4 D5]q zq G5q' |
+p2: p | zq [B3 D4]q' [B3 D4]q' | zq [C#4 E4]q' zq | zq [A3 D4]q' [A3 D4]q' | zq [B3 D4]q' [B3 D4]q' | zq [G3 C4]q' zq | zq [G3 D4]q' [G3 D4]q' | zq [A3 E4]q' [G3 E4]q' | zq [F#3 C4]q' [F#3 C4]q' | zq [B3 D4]h | Z | pp [G3 D4]h. | Z | [D3 B3]h. | Z | [B2 A3]h. | Z |
+p2: pp | Eb2q ( Bb2q G3q ) | Eb2q ( C3q A3q ) | C2q ( G2q Eb3q ) | Ab1q ( Eb2q C3q ) | D2q ( A2q F#3q ) | Z | zq [G3 C#4]h | Z | zq [G3 D4]h | Z | zq [Eb3 A3]h | Z | zq [F#3 C4]q' zq | zq [B3 D4]q' [B3 D4]q' | zq [A3 C4]q' zq | Z |
+s: mp | Z3 | zh E3q' | E3q' zh | Z | zh A2q' | A2q' zh | Z3 | mf ( E3q. G3e F#3q ) | ( B3h A3q ) | ( C4q. B3e A3q ) | ( F#3h D#3q ) | E3h zq |
+s: pp | ( Eb3h. | F3h. ) | ( Eb3h G3q | Gb3h. ) | mp cresc ( F#3h A3q ) | f ( G3e B3e D4h ) | ( C#4q A3h ) | ( F#3e A3e C4h ) | ( B3h. ) | ( E3e G3e E4h ) | ( Eb4q C4h ) | ( C4q. B3e A3q ) | F#3h zq | mf ( G3e B3e D4h ) | ( C4q A3h ) | G3h. |
+b: mp | G2h zq | G2q zq E2q' | F#2h zq | G2q D2q' zq | C2h zq | B1q zq D2q' | A1q zq E2q' | D2q A2q' zq | G2h zq | mf A2q'> zq D2q'> | G1q' zh | p E2q zh | D2q zh | C2q zq E2q' | B1q zh | E2q zq B1q' | Z4 | zh D2q' |
+b: mp | G2h D2q' | G2h E2q' | F#2h D2q' | G2q zq B1q' | C2h G2q' | C2h Eb2q' | A1h E2q' | D2q zq A2q' | G2h D2q' | D2h A1q' | G2q zq G1q' |

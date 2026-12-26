@@ -1,0 +1,28 @@
+# idea: the wind pushes the whole aeroplane a semitone to the side in the middle of a sentence, and she goes on with the sentence as if nothing had happened; the last note she keeps until the tea is finished
+# plan: 0 the captain, piano, D major, a dry waltz; 6 a gust of the flute: E flat, same sentence; 16.4 pushed the other way, D flat: birds and fields, the flute has the tune at half speed; 21.7 pushed again, D; 27 the approach: bassoon and piano, B minor, C minor, D, E flat, D; 40.4 the breath before the ground; 43 two wheels; 44.4 straight and light in D; 51 a sip, nothing else; 53.7 the last two notes
+# tune: a long lean, two dry steps down, a drop and a small raised eyebrow
+key D major
+meter 3/4
+tempo 135
+start 0.4
+hit 43.0 = 33.1
+hit 51.1 = 39.1
+chords: | D | Bm7 | Em7 | A7 | D | Cm7 | Fm7 | Bb7 | Eb | Ab | Fm7 | Eb | Db | Bbm7 | Ebm7 | Ab7 | D | Bm7 | Gm6 | A7 | Bm | Bm | Cm | Cm | F#7 | F#7 | D | Eb | D | Eb | A7sus4 | N | D | D | Bm7 | Em7 | A7 | A7 | N | N | A7 | D | N |
+p: mf | F#5q. E5e' D5q' | ( A4h B4q' ) | ( D5q. E5e G5q' ) | ( E5h C#5q' ) | F#5q. E5e' D5q' | ( Bb4h C5q' ) | ( Eb5q. F5e Ab5q' ) | ( F5h D5q' ) | G5q. F5e' Eb5q' | ( C6h Bb5q' ) | ( Ab5q. G5e F5q' ) | ( Eb5q Bb4e G4e Eb4q' ) |
+p: p | ze ( F4e Ab4e Db5e Ab4e F4e ) | ze ( F4e Ab4e Bb4e ) zq | ze ( Gb4e Bb4e Db5e Bb4e Gb4e ) | ze ( Gb4e C5e Eb5e ) zq | ze ( F#4e A4e D5e A4e F#4e ) | ze ( F#4e A4e D5e F#5q' ) | ze ( Bb4e D5e G5e D5e Bb4e ) | ze ( C#5e E5e C#5e ) G4q' |
+p: mp | zq [D4 F#4]e' ze [D4 F#4]e' ze | zq [D4 F#4]e' ze zq | zq [Eb4 G4]e' ze [Eb4 G4]e' ze | zq [Eb4 G4]e' ze zq | E5q. D5e' C#5q' | ( A#4h C#5q' ) | F#5q. E5e' D5q' | G5q. F5e' Eb5q' | F#5q. E5e' D5q' | G5q. F5e' Eb5q' | ( E5h D5q | p D5q' ) zh |
+p: f | [F#4 A4]e' ze zh | zq [F#4 A4]e' ze zq | f F#5q. E5e' D5q' | ( B4h G4q' ) | ( E5q. G5e B5q' ) | dim ( A5h G5q' ) | Z | pp zh ( D5e E5e | G5h. ) | zq ~[F#4 A4]h | Z |
+p2: p | zq [A3 D4]e' ze [A3 D4]e' ze | zq [A3 D4]e' ze zq | zq [G3 D4]e' ze [G3 D4]e' ze | zq [G3 C#4]e' ze zq | zq [A3 D4]e' ze [A3 D4]e' ze | zq [Bb3 Eb4]e' ze zq | zq [Ab3 Eb4]e' ze [Ab3 Eb4]e' ze | zq [Ab3 D4]e' ze zq | zq [G3 Eb4]e' ze [Bb3 Eb4]e' ze | zq [C4 Eb4]e' ze [C4 Eb4]e' ze | zq [C4 Eb4]e' ze [Bb3 D4]e' ze | zq [G3 Bb3]e' ze zq |
+p2: p | Z8 | Z4 | zq [A#3 E4]e' ze [A#3 E4]e' ze | zq [A#3 E4]e' ze zq | zq [A3 D4]e' ze zq | zq [Bb3 Eb4]e' ze zq | zq [A3 D4]e' ze zq | zq [Bb3 Eb4]e' ze zq | Z | Z |
+p2: pp | [D2 D3]e' ze zh | Z | zq [F#3 D4]e' ze zq | zq [G3 D4]e' ze zq | zq [G3 C#4]e' ze zq | Z | Z | Z | Z | Z | Z |
+f: mf | Z4 | zh ( D5s F5s Ab5s C6s | Bb5q' ) zh | Z | zh ( F5e Ab5e | Bb5q' ) zh | Z | Z | zh ( C6s Bb5s Gb5s Eb5s ) |
+f: mf | ( F5h Eb5e Db5e | Ab4q. ) ze Bb4q' | ( Db5q. Eb5e Gb5q | Eb5h ) ( G5s A5s C#6s E6s ) | ( F#5h E5e D5e | A5q. ) ze B5q' | ( D6h Bb5q ) | ( A5q. G5e E5q' ) |
+f: mp | Z | zh ( F#5s G5s A5s B5s | C6q' ) zh | zh ( G5s F#5s E5s C#5s | A#4q' ) zh | Z | Z | zh ( Bb5s G5s Eb5s Bb4s ) | Z | p zh ( G5s A5s B5s C#6s | D6h. | E6q' ) zh |
+f: p | Z | Z | Z | zh ( A5e B5e ) | C#6q' zh | Z | Z | Z | Z | p zh D5q' | Z |
+r: mf | Z12 | Z4 | Z | Z | mp zq ( G3q Bb3q | A3q' ) zh | mf D3q. C#3e' B2q' | ( F#3h G3q' ) | Eb3q. D3e' C3q' | ( G3h Ab3q' ) | F#3q' zh | zh ( F#3e G#3e | A3q' ) zh | Bb3q' zh | A3q' zh | Bb3q' zh | Z | Z |
+r: p | D3e' ze zh | zq D3e' ze A2q' | ( D3q. F#3e B3q' ) | Z | ( C#4q. B3e A3q' ) | Z | Z | Z | Z | Z | Z |
+b: mf | D2q' zq A2q' | B1q' zq F#2q' | E2q' zq B2q' | A1q' zq E2q' | D2q' zh | C2q' zq G2q' | F2q' zq C2q' | Bb1q' zq F2q' | Eb2q' zq Bb2q' | Ab2q' zq Eb2q' | F2q' zq Bb1q' | Eb2q' zh |
+b: mp | Db2q. Ab2e Db3q' | Bb1q. F2e Bb2q' | Eb2q. Bb2e Eb3q' | Ab1q. Eb2e Ab2q' | D2q. A2e D3q' | B1q. F#2e B2q' | G2q. D3e Bb2q' | A1q. E2e A2q' |
+b: mp | B1q' zq F#2q' | B1q' zh | C2q' zq G2q' | C2q' zh | F#2q' zq C#2q' | F#2q' zq E2q' | D2q' zh | Eb2q' zh | D2q' zh | Eb2q' zh | A1q' zh | Z |
+b: mp | D2q' zh | zq D2e' ze A2q' | B1q' zq F#2q' | E2q' zq B1q' | A1q' zq E2q' | A1q' zh | Z | Z | p zq A1q' zq | D2h. | Z |
+# heard: a cool lady is blown sideways again and again in the middle of her sentence, sets two wheels down, drinks, and says the last word

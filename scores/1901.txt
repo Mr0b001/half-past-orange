@@ -1,0 +1,24 @@
+# idea: the whole street swings its lamps on, one says "not yet", two notes, the same two whatever the harmony does; after the tap of the cane its two notes turn out to be the right ones
+# plan: 0 flute tune over walking bass, bar four belongs to the stubborn lamp; 15.7 the gentleman and his cane: the bass has the tune, E flat; 31 he stands, everything stops, "not yet"; 34.8 he persuades: D flat and further down; 46.4 tap: C major, the lamp swings with the others; 55.9 its two notes, as last word
+# tune: waits a beat, climbs a broken chord, hangs on the off-beat; four bars go down Cm, Bb, Ab, G
+key C minor
+meter 4/4
+tempo 126
+start 0.5
+swing .62
+hit 31.1 = 17.1
+hit 46.4 = 25.1
+ped beat
+chords: | Cm7 | Bb | Abmaj7 | G7 | Cm7 | Bb7 | Abmaj7 | G7 | Eb | Bb7/D | Cm | G7/B | Ab | Eb/G | F7/A | G7 | Cm | N | Dbmaj7 | Fm/C | Dbmaj7 | Gb7 | Fm | G7 | C | Bb | Ab | G7 | C | C |
+f: mf | zq ( G4e C5e Eb5q. D5e ) | zq. F5e' ( D5e Bb4e ) C5q' | zq ( C5e Eb5e G5q. F5e ) | D5q'> zh. | zq ( G4e C5e Eb5q. D5e ) | zq. F5e' ( Ab5e F5e ) D5q' | ( Eb5e D5e C5e Ab4e C5q. B4e ) | B4q'> zh. |
+f: p | Z | zh ( F5e Ab5e ) F5q' | Z | zh ( D5e F5e ) D5q' | zq. Eb5e' ( C5e Ab4e ) C5q' | zh zq ( Bb4e Eb5e ) | ( Eb5h C5q A5q ) | mf cresc ( G5q. F5e D5q ) B4q' | C5q'> zh. | Z |
+f: mp | ( F5h. Eb5e Db5e ) | ( C5q. Ab4e F4h ) | zq ( Ab4e Db5e F5q. Ab5e ) | ( Gb5h. E5q ) | ( Ab5q. F5e C5h ) | ( D5h B4q ) zq |
+f: f | zq ( G4e C5e E5q. D5e ) | zq. F5e' ( D5e Bb4e ) D5q' | zq ( C5e Eb5e Ab5q. G5e ) | ( F5q. D5e ) B4q' ( D5e G5e ) | E5q'> zq ( G5e E5e ) D5q' | Z |
+p: p | [Eb4 G4 Bb4]q. [Eb4 G4 Bb4]e' zh | [D4 F4 Bb4]q. [D4 F4 Bb4]e' zh | [C4 Eb4 G4]q. [C4 Eb4 G4]e' zh | mf zh F#5e' G5q'> ze | p [Eb4 G4 Bb4]q. [Eb4 G4 Bb4]e' zh | zq. [D4 F4 Ab4]e' zq [D4 F4]q' | [C4 Eb4 G4]q. [C4 Eb4]e' zh | mf zh F#5e' G5q'> ze |
+p: p | [G4 Bb4]q. [G4 Bb4]e' zq [G4 Bb4]q' | zq. [F4 Ab4]e' zh | [Eb4 G4]q. [Eb4 G4]e' zq [Eb4 G4]q' | zq. [F4 G4]e' zh | [Eb4 Ab4]q. [Eb4 Ab4]e' zh | zq [Eb4 G4]e' zq [Eb4 G4]e' zq | zq. [Eb4 F4 A4]e' zq [Eb4 A4]q' | [F4 B4]q' zq zq [F4 B4]q' | [Eb4 G4]q'> zh. | mf zh F#5e' G5q'> ze |
+p: pp | [F3 Ab3 C4]h. zq | zq. [F3 Ab3 C4]e' zq [Ab3 C4]q' | [F3 Ab3 C4]q. [F3 Ab3 C4]e' zh | zq. [E3 Bb3 Db4]e' zq [E3 Bb3]q' | [F3 Ab3 C4]q. [F3 Ab3 C4]e' zh | zh p F#5e' G5q' ze |
+p: mp | [E4 G4 C5]q. [E4 G4 C5]e' zh | [D4 F4 Bb4]q. [D4 F4 Bb4]e' zq [D4 F4]q' | [C4 Eb4 Ab4]q. [C4 Eb4 Ab4]e' zh | mf F#5e' G5q'> ze zq [F4 B4]q' | zq. [E4 G4 C5]e' zh | F#5e' G5q'> ze zh |
+b: mp | C2q Eb2q G2q C3q | Bb1q D2q F2q Bb2q | Ab2q G2q F2q Eb2q | G2q' zh. | C2q G2q Eb2q C2q | Bb1q F2q D2q Bb1q | Ab1q C2q Eb2q F#2q | G2q' zh G1q |
+b: f | Eb2q. G2e Bb2q' G2q' | D2q. F2e Bb2q' zq | C2q. Eb2e G2q' Eb2q' | B1q. D2e G2q' zq | Ab1q. C2e Eb2q' Ab2q' | G2q. Eb2e Bb1q' zq | mf A1q C2q F2q A2q | G2q F2q D2q G1q | C2q'> zh. | Z |
+b: p | Db2h Ab2h | C2h F2q Ab2q | Db3h Ab2h | Gb2h Db2q E2q | F2h C2h | G2q' zh. |
+b: mf | C2q E2q G2q C3q | Bb2q F2q D2q Bb1q | Ab1q C2q Eb2q Ab2q | G2q D2q G1q B1q | C2q G2q E2q G1q | ze C2q'> ze zh |

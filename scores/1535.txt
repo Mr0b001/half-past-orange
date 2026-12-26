@@ -1,0 +1,34 @@
+# idea: in the basement a person is a rhythm first and a tune later: the same jig comes down in light heels, in boots (all of it in the left hand), and in slippers, which always miss the first step
+# plan: 0 a rhythm on one note; 4 the jig, accordion; 12 heels, piano up high; 20.1 boots, G minor, deep; 28 he pours, a long line; 35.2 slippers, A flat, soft, first eighth missing; 43 everybody on the stairs; 48.2 all at the bar; the accordion breaks off with a full mouth, the piano finishes
+# tune: a broken chord down, a hop up to the flat seventh, and it leans there
+key C mixolydian
+meter 6/8
+tempo 174
+start 0.5
+hit 20.1 = 20.1
+hit 35.2 = 35.1
+hit 48.2 = 48.1
+ped beat
+chords: | N | N | C | C | Bb | F | Bb C | C | Bb | C7 | C | C | Bb | F | Bb C | Am7 | Dm7 | G7 | D7 |
+chords: | Gm | F | Eb | F | Gm | F | Eb | D7 | G7 | C | F/A | Bb | C | F | Eb7 | Ab | Gb | Db | Gb Ab | Ab | Gb | Db | G7 |
+chords: | G7 | F/G | G7 | F/G | G7 | C | Bb | F | Bb C | C | Bb | C7 | C |
+a: mf | Z3 | ( C5e G4e E4e ) G4q' A4e' | Bb4q.> ( A4q G4e ) | ( F4e A4e C5e ) D5q' C5e' | ( Bb4e A4e F4e ) G4q. | ( C5e G4e E4e ) G4q' A4e' | Bb4q.> ( D5q C5e ) | ( Bb4e G4e E4e ) ( F4e G4e E4e ) | C4q' ze zq. |
+a: p | ( E4q. G4q. ) | F4h. | ( A4q. F4q. ) | ( F4q. E4q. ) | zq. ( E4q A4e | F4h. ) | ( D4q. B3q. ) | C4q' ze zq. |
+a: mp | zq. ( D5q C5e | A4q. ) zq. | zq. ( Bb4q G4e | F4q. ) zq. | zq. ( D5q F5e | C5q. ) zq. | zq. ( Eb5q C5e | A4q. F#4q. ) |
+a: mf | ( B4q. D5q F5e | E5q. C5q. ) | ( A4q C5e F5q A5e | G5q F5e D5q. ) | ( E5q G5e E5q C5e | A4q. C5q. ) | ( Db5q Bb4e G4q. ) | Z8 |
+a: mp cresc | Z | zq. ( C5e A4e F4e ) | G4q. zq. | zq. ( F5e C5e A4e ) | ( B4e D5e F5e ) G5q' ze |
+a: f | ( C5e G4e E4e ) G4q' A4e' | Bb4q.> ( A4q G4e ) | ( F4e A4e C5e ) D5q' C5e' | ( Bb4e A4e F4e ) G4q. | ( C5e G4e E4e ) G4q' A4e' | Bb4q.> ( D5q C5e ) | E5e' D5e' ze zq. | Z |
+p: p | Z | zq Bb3e' zq. | zq C4e' zq C4e' | zq. zq C4e' | zq Bb3e' zq. | zq. zq C4e' | zq Bb3e' zq. | zq C4e' zq C4e' | zq. zq Bb3e' | zq Bb3e' zq. | E4q' ze zq. |
+p: mf | ( C6e G5e E5e ) G5q' A5e' | Bb5q.> ( A5q G5e ) | ( F5e A5e C6e ) D6q' C6e' | ( Bb5e A5e F5e ) G5q. | ( C6e A5e E5e ) G5q' A5e' | F5q.> ( D5q A5e ) | ( G5e F5e D5e ) ( B4e D5e F5e ) | F#5q' ze zq. |
+p: mf | ( G3e D3e Bb2e ) D3q' E3e' | F3q.> zq. | zq [G3 Bb3]e' zq. | zq. zq [A3 C4]e' | zq. zq Bb3e' | zq C4e' zq. | zq [G3 Bb3]e' zq. | [F#3 C4]q' [F#3 C4]e' [F#3 C4]q' ze |
+p: p | ze G5e' B5e' D6q' ze | zq. ze E6e' C6e' | Z | zq. ze D6e' Bb5e' | ze G5e' E5e' zq. | zq. ze C6e' A5e' | ( G5e Db5e Bb4e ) G4q. |
+p: p | ze ( Eb5e C5e ) Eb5q' F5e' | Gb5q. ( F5q Db5e ) | ze ( F5e Ab5e ) Bb5q' Ab5e' | ze ( Db5e Bb4e ) C5q. | ze ( Eb5e C5e ) Eb5q' F5e' | Gb5q. ( Bb5q Ab5e ) | ze ( F5e Db5e ) ( Ab4e Db5e F5e ) | ( D5e B4e G4e ) F4q' ze |
+p: p cresc | zq D4e' zq D4e' | zq C4e' zq. | zq F4e' F4e' ze F4e' | zq F4e' zq. | [D4 F4 B4]q' ze [D4 F4 B4]q' ze |
+p: mf | [E5 C6]q' ze zq. | zq F5e' zq. | C6q' ze zq. | zq F5e' G5q' ze | [E5 C6]q' ze ( E5e G5e C6e ) | D6q' ze zq. | zq. ( E4e F4e A4e ) | [E4 G4 C5]q'> ze zq. |
+p2: mp | C3q' C3e' C3q' ze | C3q' C3e' C3q' ze | C3q' ze G2q' ze | C3q' ze G2q' ze | Bb2q. zq. | F2q' ze A2q' ze | Bb2q' ze C3q' ze | C3q' ze zq E2e' | Bb2q. F2q. | C3q' ze zq. | C3q' G2e' C2q' ze |
+p2: p | C3q' ze zq G2e' | Bb2q. zq. | F2q' ze zq A2e' | Bb2q' ze C3q. | A2q' ze zq E2e' | D2q. A2q. | G2q' ze zq B2e' | D3q' ze ( C3e A2e F#2e ) |
+p2: f | ( G2e D2e Bb1e ) D2q' E2e' | F2q.> ( E2q C2e ) | ( Eb2e G2e Bb2e ) C3q' Bb2e' | ( A2e G2e F2e ) C2q. | ( G2e D2e Bb1e ) D2q' E2e' | F2q.> ( A2q G2e ) | ( Bb2e G2e Eb2e ) ( G2e Eb2e Bb1e ) | D2q' D2e' D2q' ze |
+p2: p | G2q. B2q. | C3q. G2q. | A2q. F2q. | Bb2q. D3q. | C3q. E3q. | F3q. C3q. | Eb3q. Bb2q. |
+p2: pp | Ab2q. zq Eb3e' | Gb2q. zq Db3e' | Db3q. zq Ab2e' | Gb2q. Ab2q. | Ab2q. zq C3e' | Gb2q. zq Db3e' | Db3q. F3q. | G2q' ze zq. |
+p2: p cresc | G2q' G2e' G2q' ze | G2q.> G2q. | G2q' G2e' G2q' ze | G2q.> G2q. | G2e' G2e' G2e' G2q' ze |
+p2: mf | C2q' ze G2q' ze | Bb2q. zq. | F2q' ze A2q' ze | Bb2q' ze C3q' ze | C3q' ze zq E2e' | Bb2q. zq. | C3q' ze zq. | C2q'> ze zq. |

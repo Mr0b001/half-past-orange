@@ -1,0 +1,29 @@
+# idea: a busy market has one tune and its back to us; the boy blows at it twice and gets air and water; the third time two notes come out, and the market has to begin again in his key
+# plan: 0 market, bass and piano, a brisk two-step in G; 2 the porter shows, accordion, two notes and a wink; 10 first try: air; 14.8 shown again; 20 second try, 22.4 spit; 25 the handkerchief, very dignified, C minor, slower steps; 33.8 breath, the market runs on; 38.2 THE WHISTLE, everything stops; pigeons; 41 the same market in B flat, turned round, with his two notes in it; 48.6 the cap; one small whistle more
+# tune: two fingers: a slide up a fifth and a fall; around it the market haggles in dotted steps
+key G major
+transpose -1
+meter 4/4
+tempo 118
+start 0.5
+ped beat
+hit 22.4 = 12.1
+hit 38.2 = 20.1
+chords: | G | G | C | D7 | G | N | G/B | Em | Am7 | D7 | G | N | Cm | Fm6 | Cm/G | Ab | Am7 | D7 | D7 | N | N | Bb | Eb | F7 | Bb | Gm C7 | Eb F7 | Bb |
+p: mf | ( B4e. D5s ) G5e' D5e' ( E5e. D5s ) B4q' | ( B4e. D5s ) G5e' B5e' A5q' zq | p zq [E4 G4]e' ze zq [E4 G4]e' C5e' | zq [F#4 C5]e' ze ( A5e F#5e D5q' ) | mf ( B4e. D5s ) G5e' D5e' ( E5e. D5s ) B4q' | p [B4 D5]e' zq. zh | zq [D4 G4]e' ze zq [D4 G4]e' B4e' | zq [E4 G4]e' ze ( B5e G5e E5q' ) | zq [C4 G4]e' ze zq [E4 A4]e' C5e' | mp ( F#5e. E5s ) D5e' C5e' A4q' F#4q' | [G4 B4]e' ze [G4 B4]e' ze zh |
+p: mf | F#6s' C#6s' A5e' D#5s' G#5s' E5e' ze C5e' zq | pp zq [Eb4 G4]q' zq [Eb4 G4]q' | zq [D4 Ab4]q' zq [F4 Ab4]e' D5e' | zq [Eb4 G4]q' zq [G4 C5]q' | zq [Eb4 Ab4]q' ( C5e Ab4e Eb4q' ) | mp ( C5e. E5s ) A5e' E5e' ( G5e. E5s ) C5q' | ( C5e. D5s ) F#5e' A5e' ( C6e. A5s ) F#5q' | cresc ( C5e. D5s ) F#5e' A5e' C6e' A5e' F#5e' D5e' |
+p: p | Z | ze ( G5s A5s Bb5s D6s Eb6s G6s ) ze ( F5s A5s C6s Eb6s F6e' ) |
+p: mf | ( D5e. F5s ) Bb5e' F5e' ( G5e. F5s ) D5q' | ( Eb5e. G5s ) Bb5e' G5e' Eb5q' zq | zq [Eb4 A4]e' ze ( C6e A5e F5q' ) | ( D5e. F5s ) Bb5e' F5e' ( G5e. F5s ) D5q' | mp zq [D4 Bb4]e' ze zq [E4 Bb4]e' ze | zq [Eb4 G4]e' ze ( A5e. G5s Eb5e' C5e' ) | [D4 Bb4]q' zq p zh |
+p2: p | zq [D3 B3]e' ze zq [D3 B3]e' ze | zq [D3 B3]e' ze zq [D3 C4]e' ze | Z | Z | zq [D3 B3]e' ze zq [D3 B3]e' ze | Z3 | Z | zq [D3 C4]e' ze zq [D3 C4]e' ze | Z |
+p2: pp | Z | C3q' zq G2q' zq | F2q' zq C3q' zq | G2q' zq Eb3q' zq | Ab2q' zq Eb2q' zq | zq [E3 C4]e' ze zq [E3 C4]e' ze | zq [D3 C4]e' ze zq [D3 C4]e' ze | cresc zq [D3 C4]e' ze [D3 C4]q' [D3 C4]q' |
+p2: p | Z | Z | zq [F3 D4]e' ze zq [F3 D4]e' ze | zq [G3 Eb4]e' ze zq [G3 Eb4]e' ze | Z | zq [F3 D4]e' ze zq [F3 D4]e' ze | Z | Z | zh. ~[F3 D4]q |
+a: mp | Z | zh. ( G4e D5e_ | D5q. C5e B4e' ) ze zq | zh. ze D4e' | ( G4e D5q. ) ( E5e D5e B4q' ) | Z | zh ( G4e D5q B4e' ) | Z | zq ( C5e E5e ) D5e' C5e' zq | Z | Z |
+a: p | Z | ( G4q. F4e ) Eb4q' D4q' | ( F4q. Eb4e ) D4q' zq | ( Eb4q C5q ) G4q' F4e' Eb4e' | ( Eb4q. D4e C4q' ) zq | Z | Z | Z |
+a: p | Z | Z | zh. ( Bb4e F5e_ | F5e Eb5e G4q' ) zh | zq ( A4e C5e ) Eb5e' C5e' zq | Z | ( D5q. F5e E5q' ) zq | mp ( G4e Bb4e ) Eb5q' C5q' zq | [D4 Bb4]q' zq zh |
+f: pp | Z4 | Z | zh ( D4e F#4e ) zq | Z4 | zh ( D4e A4s G#4s ) F4e' ze |
+f: p | Z4 | Z | Z | Z | Z |
+f: f | ( F5s A5s C6q. ) ( C6e A5e F5q_ | F5q' ) zq zh | Z | zh mp ( F5e C6q A5e' ) | Z | zh ( F5e D6q Bb5e' ) | Z | Z | zq p ( F5e C6e_ C6e Bb5q. ) |
+b: mf | G1q' D2q' G2q' D2q' | G1q' B1q' D2q' F#2q' | mp C2q' G2q' E2q' C2q' | D2q' A1q' F#2q' D2q' | mf G2q' D2q' B1q' D2q' | G1e' zq. zh | mp B1q' D2q' G2q' D2q' | E2q' B1q' G2q' E2q' | A1q' E2q' A2q' E2q' | mf D2q' A2q' F#2q' D2q' | G1e' ze G1e' ze zh |
+b: p | Z | C2q' zh zq | F1q' zh zq | G1q' zh zq | Ab1q' zh Ab1q' | mp A1q' E2q' C2q' E2q' | D2q' A2q' F#2q' A2q' | cresc D2q' A2q' D2q' C2q' |
+b: mp | Z | zh. F1q' | Bb1q' F2q' D2q' F2q' | Eb2q' Bb1q' G2q' Eb2q' | F2q' C2q' A2q' F2q' | Bb1q' D2q' F2q' D2q' | mp G2q' D2q' C2q' E2q' | Eb2q' G1q' F2q' F1q' | Bb1q' zq p zh |
+# heard: a market chatters, somebody practises a whistle: air, spit, a patient handkerchief; then two notes, dead silence, pigeons, and everybody chatters in his key

@@ -1,0 +1,23 @@
+# idea: she fans herself with the plan of the house, and whoever lives inside knocks: tok, tok; in the end the two knocks get a room of their own at the end of her tune
+# plan: 0 the fan sways, flute, G major, lazy six-eight; 14 knock, knock (kalimba): the fan stops, she listens; 20 on again, E minor, piano; 26.5 a knock out of time, and the tune is pushed into E flat; 36 two real kicks, stillness: the kalimba sings her whole tune, slowly, in E major, it has been listening; 46.2 she draws one more room: flute and kalimba; the knocks close the piece
+# tune: a lazy swing up a sixth and three steps down again, like a fan; and two dry knocks
+key G major
+meter 6/8
+tempo 87
+start 0.5
+hit 14.0 = 7.1
+hit 26.5 = 13.1
+hit 36.0 = 18.1
+hit 46.2 = 23.1
+chords: | G | Am7 | D7 | G | C | A7 D7 | N | Em7 | Am7 | Em | Am6 | B7 | Eb | Eb | Ab | Fm7 | D7 | N | E | A | B7 | E | G | Am7 | D7 | G | G |
+f: mf | ( D5q B5e A5q G5e ) | ( E5q. C5q ) ze | ( C5q A5e G5q F#5e ) | D5h zq | ( E5q C6e B5q A5e ) | ( G5e A5e C#5e D5q' ) ze | Z | zq. zq p D5e | A5q. zq. |
+f: p | Z | zq. ( E5e A5e C6e | B5q. A5q F#5e ) | G5q' ze zq. | mf ( Bb4q G5e F5q Eb5e ) | ( C5q. Ab4q ) ze | ( Ab4q F5e Eb5q C5e ) | cresc ( F#5e A5e C6e D6q' ) ze |
+f: pp | Z | Z | zq. zq ( C#5e | F#5q. ) zq. | zq. ( E5e G#5e B5e ) | mf ( D5q B5e A5q G5e ) | ( E5q. C5q ) ze | ( C5q A5e G5q B5e ) | ( D6q. B5q ) ze | G5q. zq. |
+k: mp | Z5 | Z | D4e' G4e' ze zq. | zq. D4e' G4e' ze | zq. zq p D4e' | Z | zq. zq C4e' | Z | f ze Bb3e' Eb4e'> zq. | p zq. zq G4e' | mp ze C4e' Eb4e' zq. | zq. zq C4e' | Z |
+k: mp | mf G3e' D4e' ze zq G3e'> | p ( B3q G#4e F#4q E4e ) | ( C#4q. A3q ) ze | ( A3q F#4e E4q D#4e ) | E4q. zq. | mp zq. zq B3e' | zq. ( C4e E4e G4e | F#4q. ) zq A3e' | zq. ( B3e D4e G4e | p zq. D4e' G4e' ) ze |
+p: p | ze ( B3e D4e G4e D4e ) ze | ze ( C4e E4e G4q ) ze | ze ( C4e F#4e A4e D4e ) ze | ze ( B3e D4e ) zq G4e' | ze ( C4e E4e G4e E4e ) ze | [C#4 G4]q' ze [C4 F#4]q' ze | Z | pp ~[D4 G4 B4]h. | zq. ~[C4 F#4 A4]q. |
+p: mp | ( B4q G5e F#5q E5e ) | ( C5q. A4q ) ze | ( A4q F#5e D#5q. ) | p zq. zq [G4 Bb4]e' | ze ( G3e Bb3e Eb4e Bb3e ) ze | ze ( Ab3e C4e ) zq Eb4e' | ze ( Ab3e C4e F4e C4e ) ze | [C4 F#4]q' ze [C4 F#4 A4]q' ze |
+p: pp | Z | zq. ~[G#4 B4 E5]q. | zq. ~[A4 C#5]q. | zq. ~[A4 B4 D#5]q. | ze ( G#4e B4e E5q. ) | p ze ( B3e D4e G4e D4e ) ze | ze ( C4e E4e ) zq G4e' | ze ( C4e F#4e A4e D4e ) ze | [B3 G4]q. zq. | pp zq. zq ~[B4 D5 G5]e |
+p2: p | G2h. | A2h zq | D2q. A2q. | G2h B2e C3e' | C3h zq | A2q. D2q. | Z | E2h. | A2q. D2q. | E2q B2e E3q. | A2q E3e F#3q. | B1q F#2e B2q. | Eb2q' ze Bb2q' ze | Eb2h zq | Ab2q. Eb2q. | F2h zq | D2q' ze A2q' D3e' |
+p2: p | G2q' ze zq. | pp E2h. | A2h. | B1q. B2q. | E2h. | p G2h zq | A2q. E2q. | D2q. A2q. | G2h zq | pp G2h. |
+# heard: somebody sways in the heat, something knocks from inside, she stops and listens, and it answers with her own tune

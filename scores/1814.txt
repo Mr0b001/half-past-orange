@@ -1,0 +1,19 @@
+# idea: all day long her triplet has arrived too early; now it is so slow that it has become a tango for one bicycle
+# plan: 0 a question, flute without chords; 4.6 tango in F, long lazy flute; 21 the others overtake: piano sings in D minor, flute only turns its head; 39.7 a cobble, the cake jumps: A flat, a third away; 48 through the tritone home; 53 the question once more, slower, alone
+# tune: three even steps up a chord, the top one held over the beat, a sigh; what was a hurry is now a stretch
+key F major
+meter 4/4
+tempo 117
+start 0.5
+hit 39.7 = 20.1
+rit 2
+chords: | N | N | F | Fmaj7 | Gm7 | C7 | Gm7 | Gb7 | F | A7 | Dm | Dm/C | Bbmaj7 | Gm7 | Em7b5 | A7 | Dm | G7 | C7 | Ab | Ab | Bbm7 | Eb7 | Gm7 | Gb7 | N | F |
+f: mf | ( C5q F5q A5q. G5e | E5h ) zh | ( C5q F5q A5q. G5e | E5h. ) zq | ( D5q G5q Bb5q. A5e | G5h. ) zq | ( Bb5q. A5e G5q D5q | E5h Db5h | C5h. ) zq |
+f: p | Z | Z | zh ( E5e3 G5e3 C6e3 ) A5q' | Z | zh ( D5e3 G5e3 Bb5e3 ) A5q' | Z2 | zq A5q' zh | Z | zh. ( Bb4q |
+f: f | Eb5q Ab5q C6q. Bb5e | G5h. ) zq | mf ( Db5q F5q Ab5q. G5e | F5q. Eb5e Db5h ) | ( D5q F5q Bb5q. A5e | Ab5h Db5h ) | p ( C5q F5q A5q. G5e | F5h. ) zq |
+p: p | Z2 | zq [F3 A3 C4]q' [F3 A3 C4]q' [F3 A3 C4]q' | zq [E3 A3 C4]q' zh | zq [F3 Bb3 D4]q' [F3 Bb3 D4]q' zq | zq [E3 Bb3 C4]q' zq [E3 Bb3 C4]q' | zq [F3 Bb3 D4]q' [F3 Bb3 D4]q' zq | zq [Fb3 Bb3 Db4]h. | zq [F3 A3 C4]q' zh | mf zh ( A4q C#5q |
+p: mf | F5h. E5q ) | ( D5q. C5e A4h ) | ( D5h. C5q | Bb4q. A4e G4h ) | ( Bb4q. A4e G4q E4q | C#5h ) ( E5q G5q | F5q. E5e D5h ) | ( B4q D5q F5h | E5q. D5e C5h ) |
+p: mp | zq [Eb4 Ab4]q' [Eb4 Ab4]q' [Eb4 Ab4]q' | zq [Eb4 Ab4]q' zh | zq [Db4 F4]q' [Db4 F4]q' zq | zq [Db4 G4]q' zq [Db4 G4]q' | zq [D4 F4]q' [D4 F4]q' zq | p ~[Bb3 E4]w | Z2 |
+p2: mp | Z2 | F2q> C3q' F2q' ( E2s F2s ) ze | A2q> C3q' F2q' zq | G2q> D3q' G2q' ( F#2s G2s ) ze | C2q> G2q' C3q' zq | G2q> D3q' G2q' zq | Gb2q> Db3h. | F2q> C3q' F2q' zq | A2h zh |
+p2: p | D2q A2q F3h | C2q A2q F3h | Bb1q F2q D3h | G2q D3q Bb3h | E2q Bb2q D3h | A1q E2q G3h | D2q A2q F3h | G2q D3q B3h | C2q G2q zh |
+p2: mp | Ab2q> Eb3q' Ab2q' ( G2s Ab2s ) ze | C3q> Eb3q' Ab2q' zq | Bb2q> F3q' Bb2q' ( A2s Bb2s ) ze | Eb2q> Bb2q' Eb3q' zq | G2q> D3q' G2q' zq | p Gb2w | Z2 |

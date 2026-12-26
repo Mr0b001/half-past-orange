@@ -1,0 +1,27 @@
+# idea: everybody else counts to four and runs for the bus; he counts to five, and the fish always bite on five
+# plan: 0 the colleagues, piano and bass, four quick beats, and on the fifth one dry note of the bassoon: he stays; 12 alone at last, his tune, D minor; 19.7 first fish, B flat, a somersault; 31.4 second, D flat; 34 the piano dreams in G flat while he hums; 38 lightning, one chord, nothing, a tug; 42.2 third, E major, two somersaults; 48.5 one more falls into the hat, on five; 49 D major, his tune over the steps of those who left; 55 four beats of them, one of him
+# tune: a thump, a sigh from the sixth down, long-short-long, and one dry note on five
+key D minor
+meter 5/4
+tempo 130
+start 0.5
+hit 19.7 = 9.1
+hit 31.4 = 14.1
+hit 42.2 = 19.1
+chords: | Dm | A7/C# | Dm/C | G7/B | Bbmaj7 | Dm | D7/F# | Gm A7 | Bb7 | Gm | Em7b5 | A7 | A7 | Db7 | Gbmaj7 | Ebm7 | B7 | B7 | E7 | A | A7 | D | C/D | D |
+r: mp | zw D3q' | zw D3q' | zh. zq ( C4q | B3h ) zh D3q' | mf ( Bb3q. A3e F3h ) A2q' | D3q' ( Bb3q. A3e F3q ) A2q' | D3q' ( C4q. A3e F#3q ) D3q' | cresc G3q' ( Bb3q. G3e E3q ) C#3q' |
+r: f | zq ( D4q. C4e Bb3q ) F3q' | mp G2q' ( Eb4q. D4e Bb3q ) G3q' | zq ( D4q. Bb3e G3q ) E3q' | p ( C#4q. Bb3e A3h ) A2q' | cresc zq A2q' ze A2e' A2q' A2q' |
+r: f | zq ( F4q. Eb4e Db4q ) Ab3q' | p ( Db4h. Bb3h ) | ( Gb3h. Db4h ) | zh. B2q' B2q' | cresc ( C4q. B3e A3q ) F#3q' D#3q' |
+r: f | E3q' ( G#3q. B3e D4q ) E4q' | dim ( E4q. D4e C#4q ) A3q' E3q' | p zw f A2q'> | mp D3q' ( B3q. A3e F#3q ) A2q' | E3q' ( D4q. C4e G3q ) E3q' | zw D3q' |
+p: f | D5e' F5e' E5e' D5e' A4q' D5q' zq | E5e' G5e' F5e' E5e' C#5q' A4q' zq | mf F5e' A5e' G5e' F5e' D5q' ze ( A5s G5s F5q' ) | dim ze B5e' A5e' G5e' zq F5q' zq | p A5e' ze F5e' ze zh. | pp zh zq [F4 A4]q' zq | zh [F#4 C5]q' zq [F#4 C5]q' | zh [G4 Bb4]q' [G4 C#5]q' zq |
+p: f | ( F4s Bb4s D5s F5s Bb5q ) ( Ab5s F5s D5s Bb4s F4q ) [D4 Ab4]q' | pp zq [G4 D5]q' zq zq ( D5s G5s ) ze | zh [G4 D5]q' ze ( Bb4s D5s G5e' ) ze | zq [G4 C#5]q' zq ( E5s G5s Bb5e' ) zq | cresc [G4 C#5]q' zq ( C#5s E5s G5e' ) zq ( G5s Bb5s C#6e' ) |
+p: f | ( Ab4s Db5s F5s Ab5s Db6q ) ( Cb6s Ab5s F5s Db5s Ab4q ) [F4 Cb5]q' | p Bb4q ( Gb5q. F5e Db5q ) F5q | ( Eb5h. Bb4q Gb5q ) | f [A4 D#5 B5]q'> zw | p zh ( D#5s F#5s ) ze zq ( F#5s A5s B5e' ) |
+p: f | ( B4s E5s G#5s B5s E6e' ) ( D6s B5s G#5s E5s B4e' ) ze [G#4 D5]e' [G#4 D5]q' | mp zq [E4 A4]q' zq zq [E4 A4]q' | cresc zh ( E5s G5s Bb5s C#6s E6q ) zq | p zh A4q' ze ( D5s E5s F#5e' ) ze | zq [G4 C5]q' zq [G4 C5]q' zq | mp D5e' F#5e' E5e' D5e' A4q' D5q' zq |
+p2: pp | ze A3e' zq ze A3e' zh | Z | ze A3e' zq zh. | Z | Z | Z3 |
+p2: mf | [Bb2 F3]q' zq [F3 Bb3]q' zq Bb2q'> | Z | Z | Z | Z |
+p2: mf | [Db3 Ab3]q' zq [Ab3 F4]q' zq Db3q'> | pp ( Gb2e Db3e Bb3e Db3e Gb3e Bb3e F4e Bb3e Gb3e Db3e ) | ( Eb2e Bb2e Gb3e Bb2e Db3e Gb3e Bb3e Gb3e Db3e Bb2e ) | f [B2 F#3 D#4]q'> zw | Z |
+p2: mf | [E3 B3]q' zq [G#3 D4]q' zq E3q'> | Z | zw f [A1 E2]q'> | pp zq [A3 D4]q' zh. | Z | mp zw [D3 A3]q' |
+b: p | D2q' F2q' A2q' D3q' zq | C#2q' E2q' A2q' G2q' zq | C2q' A2q' F2q' A2q' zq | B1q' D2q' zq G2q' zq | p Bb1q' zq zh A1q' | mp D2h. A2h | F#2h. A2q D2q | G2h. A2q A1q |
+b: f | Bb1q' zq F2q' zq Bb1q' | mp G2h. D2h | E2h. Bb1h | A1h. E2h | cresc A1q' zq A1q' A1q' A1q' |
+b: f | Db2q' zq Ab2q' zq Db2q' | p Gb1h. Db2h | Eb2h. Bb1h | f B1q'> zw | p B1q' zq B1q' zq cresc B1q' |
+b: f | E2q' zq B2q' zq E2q' | mp A1h. E2h | A1q' zh. f A1q'> | mp D2q' F#2q' A2q' D3q' zq | D2q' G2q' C3q' G2q' zq | D2q' F#2q' A2q' D3q' zq |

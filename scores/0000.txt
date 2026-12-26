@@ -1,0 +1,21 @@
+# idea: the orange sings its five notes up like a small moon and never reaches the fifth; the cat, who counts in tango while the tower counts to twelve, has had it all the time: he ate it
+# plan: 0 one bar to one stroke, tiptoe tango of the cat, A minor; 9.6 the piano steals it; 18 he sits, C major, the orange sings four notes; 26.4 the thirteenth stroke does not come, he puts his G sharp there and it is A flat: wide tango of the piano, he steps into its rests; 48.2 eclipse: four notes, dark; 53 the bite
+# tune: three small steps and a stop, a semitone higher than anybody expected
+key A minor
+transpose 1
+meter 4/4
+tempo 114
+start 1.2
+hit 26.4 = 13.1
+hit 48.2 = 23.1
+chords: | Am | E7/B | E7/G# | Am | Dm | Am/E | B7/D# | E7 | Cmaj7 | Am7 | Fmaj7 | G7 | N | Ab | Eb7/G | Fm7 | Db | Ab/C | Bbm7 | Ddim7 | E7 | E7 | Fmaj7 | Fmaj7 | E7 | Am |
+v: mf | zq E4e' F4e' E4e' ze G#4q'> | zq G#4e' A4e' G#4e' ze B4q'> | zq B4e' C5e' B4e' D5e' ( C5s B4s ) G#4e' | zq A4e' E4e' A4q'> zq | Z | p zq. E5e' zq C5e' B4e' | A4q' zh F#4e' A4e' | mf B4e' ze E4e' F4e' E4q'> zq |
+v: p | Z | zh C4q' zq | Z | zh. D4e' G4e' | mf zq E4e' F4e' E4e' ze zq | Ab4q'> zh. | Z | zh. p G4e' C5e' | Ab4e' ze ze F4e' Gb4e' F4e' ze Ab4e' | Z | zh ze Bb4e' Cb5e' Bb4e' | D5q'> zh. | mp zq E4e' F4e' E4e' ze G#4q'> | zq G#4e' A4e' G#4e' ze E5q'> |
+v: p | Z | Z | zh ze mf E4e' F4e' E4e' | f C5q'> zh. |
+p: p | ( C4h. D4e C4e | B3h ) zq ( D4e E4e | D4h. C4e B3e | C4h ) zh | mf zq ( A4e Bb4e A4e D5q. | C5q. B4e A4q ) E4q' | zq ( D#4e E4e D#4e F#4e A4q | G#4h. ) zq |
+p: p | ( C5e E5e G5e A5e_ A5h | A5h ) zh | ( A4e C5e E5e F5e_ F5h | F5q. E5e D5q B4q ) | Z | mf ( Ab4q. C5e Eb5q. F5e | Eb5h_ Eb5e Db5e C5e Bb4e | Ab4q. C5e Eb5q Ab5q | F5h. ) zq | ( Eb5q. F5e Eb5q C5q | Db5h. ) ( Bb4e Db5e | cresc F5q. Ab5e G5q F5q | dim E5h. ) zq | Z |
+p: pp | ( C5q E5q G5q A5q_ | A5w ) | p ( C5e E5e G5e A5e' ) zh | mf [A3 E4]q'> zh. |
+p2: p | Z4 | D3q. A3e F3q A2q | E3q. A3e C4q E3q | D#3q. A3e B3q F#3q | E3q. B3e D4q zq | C3e G3e B3e E4e G3h | A2e E3e G3e C4e E3h | F2e C3e A3e E4e C3h | G2e D3e B3e F4e D3q G2q | Z |
+p2: p | zq ( Eb3e C4e ) zq ( Eb3e C4e ) | zq ( Eb3e Db4e ) zq G3q | zq ( C3e Ab3e ) zq ( Eb3e C4e ) | zq ( F3e Db4e Ab3e F3e Db3q ) | zq ( Eb3e C4e ) zh | zq ( F3e Db4e ) zq ( Ab3e F3e ) | zq ( F3e D4e B3e Ab3e F3q ) | [E3 D4]h. zq | Z | pp [F2 C3]w | Z | Z | mf A2q'> zh. |
+b: mp | A1q. E2e A2q' E2q' | B1q. E2e G#2q' E2q' | G#1q. E2e B2q' E2q' | A1q. E2e A2q' zq | D2q. A2e F2q' zq | E2h. zq | D#2q. B2e F#2q' zq | E2q' zq E2e' F2e' E2q'> | p C2h. zq | A1h. E2q | F1h. C2q | G1h B1q D2q | Z |
+b: p | Ab1q. Eb2e Ab2q Eb2q | G1q. Eb2e Bb2q Eb2q | F1q. C2e F2q Eb2q | Db2q. Ab2e F2q Db2q | C2q. Ab2e Eb2q Ab1q | Bb1q. F2e Bb2q Ab2q | D2q. F2e Ab2q B2q | E2q. B2e G#2q' zq | E2q' zq E2e' F2e' E2e' ze | pp F1h. zq | Z | p E2q' zh. | mf A1q'> zh. |

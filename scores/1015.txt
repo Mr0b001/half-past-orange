@@ -1,0 +1,44 @@
+# idea: every corner they hold down is a note that must be held down too; after the fourth gust every finger is busy with a chord and nobody has a hand left for the tune, so the sparrow walks in and plays it
+# plan: 0.3 bassoon and piano, a lazy tune on the back; 8 first gust, 11 caught: a low D is held; 16 second, 19: the A; 24 third, from the other side, B flat; 27: the F sharp; 32 the big one; 35.5 all four held, silence of effort; 40 flute on tiptoe with the tune; 48.5 gone with the last note; 51.9 they laugh; 54.7 D
+# tune: a dotted push, two easy steps up, and a flop back down with a yawn in the middle
+key D major
+meter 4/4
+tempo 120
+start 0.3
+hit 8.0 = 5.1
+hit 16.0 = 9.1
+hit 24.0 = 13.1
+hit 32.0 = 17.1
+hit 40.0 = 21.1
+hit 48.5 = 25.1
+ped half
+chords: | D | Em7 A7 | D/F# | G A7 | Bb | A7 D | D | G A7 | Bb | A7 D | Bm | Em7 A7 | Gm7 | A7 D | Gm | Bb A7 | C7 | A7 A7 D D | D | D | D | Em7/D | D | G/D A7/D | Eb | N | D A7 | D |
+r: mf | ( D3q. F#3e ) A3q' B3q' | ( G3q. E3e C#3q' ) zq | ( D3q. F#3e ) A3q' D4q' | ( B3q. G3e E3e C#3e ) A2q' |
+r: mf | zh D3e' D3e' zq | zq E3e' C#3e' f D3h> | mf ( D3q. F#3e ) A3q' B3q' | ( D4e B3e G3q ) E3q' zq |
+r: mf | zq F3e' F3e' Bb3q' zq | zq C#3e' E3e' f A2h> | mf ze ( F#3e A3e B3e ) D4q' zq | ( G3q. E3e ) C#3q' zq |
+r: mf | zq D3e' G3e' zq Bb3e' G3e' | ze E3e' ze G3e' f F#3h> | p ( G2q. Bb2e ) D3q' zq | ( D3q. F3e ) E3q' zq |
+r: mf | zq C3e' E3e' G3e' Bb3e' zq | cresc ze C#3e' E3e' A3e' f D4h> | dim D4q' zq zh | p zh zq D3q' |
+r: p | Z | zh. E3e' ze | Z | zq B2q' zh | mf zh zq Bb2e' ze | Z |
+r: mp | zq D3e' C#3e' D3e' ze G3e' F#3e' | D3q'> zq zh |
+f: mp | Z | zh. ( G5s A5s G5e' ) | Z | Z |
+f: mf | ( D5s F5s Bb5q. ) zh | Z | Z | zh. ( B5s A5s F#5e' ) |
+f: mf | ( F5s Bb5s D6e' ) ( F5s Bb5s D6q' ) zq. | Z | Z | Z |
+f: mf | ( D6s Bb5s G5e' ) ze ( D6s Bb5s G5e' ) zq. | Z | Z | Z |
+f: f | ( E5s G5s Bb5e' ) ( G5s Bb5s C6e' ) ( Bb5s C6s E6q' ) ze | Z | Z | Z |
+f: mp | ( D5q. F#5e' ) A5q' zq | G5e' ze B5e' ze G5q' zq | ( D5q. F#5e' ) A5e' ze D6q' | B5e' ze G5e' E5e' ze C#5e' E5q'_ | f ( E5s G5s Bb5s D6s Eb6q' ) zh | Z |
+f: mp | Z | pp zq ze ( F#5s A5s D6q' ) zq |
+p: p | zq [F#4 A4]e' ze zq [F#4 A4]e' ze | zq [G4 B4]q' ze [G4 C#5]e' zq | zq [F#4 A4]e' ze zq F#4e' A4e' | zq [G4 B4]q' zq [G4 C#5]q' |
+p: mf | ( D4s F4s Bb4s D5s F5s Bb5s D6e' ) zh | [G4 C#5]q' zq [F#4 A4]q'> zq | p zq A4e' F#4e' zq [F#4 A4]e' ze | zq [G4 B4]q' zq [G4 C#5]q' |
+p: mf | zq ( D4s F4s Bb4s D5s F5s Bb5s D6e' ) zq | [G4 C#5]q' zq [F#4 A4]q'> zq | p zh ze [F#4 B4]e' zq | zq [G4 B4]q' zq [G4 C#5]q' |
+p: mf | ( D6s Bb5s G5s D5s Bb4s G4s D4e' ) zh | [G4 C#5]q' zq [F#4 A4]q'> zq | p zq ( D5q. C5e Bb4q ) | zq ( F4q. G4e A4q ) |
+p: f | ( C4s E4s G4s Bb4s C5s E5s G5s Bb5s C6q' ) zq | [G4 C#5]q' zq [F#4 A4 D5]h> | Z | Z |
+p: pp | Z | zh. [E4 G4]e' ze | Z | zh. [C#4 G4]e' ze | f ( G4s Bb4s Eb5s G5s Bb5q' ) zh | Z |
+p: mp | ze F#4e' A4e' ze C#5e' A4e' G4e' ze | [F#4 A4]q'> zq pp ~[A3 F#4 D5]h |
+p2: p | D2q' zq A2q' zq | E2q' zq A1q' zq | F#2q' zq D2q' zq | G2q' zq A2q' zq |
+p2: p | Bb1q' zq zh | A1q' zq mf D2h> | p D2h A2q' zq | D2h E2q' zq |
+p2: p | Bb1q' zq zh | A1q' zq mf [D2 A2]h> | p [D2 A2]h zh | [D2 A2]h zh |
+p2: p | G1q' zq zh | A1q' zq mf [D2 A2 F#3]h> | p [D2 G2]h Bb2q' zq | Bb1q' zq A1q' zq |
+p2: mf | C2q' zq G2q' zq | A1q' zq f [D2 A2 F#3]h> | p [D2 A2]w | pp [D2 A2]w |
+p2: pp | [D2 A2]w | D2w | [D2 A2]w | D2w | f [Eb2 Bb2]q' zq zh | Z |
+p2: p | D2q' zq A1q' zq | D2q' zq pp [D2 A2]h |
+# heard: four gusts, four times somebody grabs and holds on; then nobody can move, small feet come nearer, snatch, and they laugh

@@ -1,0 +1,26 @@
+# idea: two people move nearer by one step in every phrase; when the lamp looks, they talk about the weather in D major; in the dark they go on exactly where they were interrupted, and find one and the same note
+# plan: 0 flute from high above, cello from below, nearer; 15.1 the lamp: D major, stiff little sentences, a few sparks of glockenspiel; 28.4 it winks; 29 it turns away and dims, three notes, two; 33.4 dark: B flat, the tune, warm and soft; 45.3 the same note; 53 the lamp peeps, one spark; 55 off
+# tune: a dotted sigh round one note, a long look, and a step nearer
+# heard: two voices come close, a light catches them, they pretend; the light goes out politely and they meet
+key Bb major
+meter 3/4
+tempo 76
+start 0.5
+hit 15.1 = 7.1
+hit 33.4 = 15.1
+hit 45.3 = 20.1
+hit 53.0 = 23.1
+chords: | Bb | Gm7 | Ebmaj7 | C7 | Bb/F | F7 | D | A7 | D | G | D/F# | Em7 A7 | Bbmaj7 | Cm7b5 F7 | Bb | Gm7 | Ebmaj7 | C7 | F7 | Bb | Ebm6 | Bb | N | Bb |
+f: mp | ( D6e. Eb6s D6q. Bb5e | G5q' ) zh | ze ( Bb5e C6e. D6s C6e Bb5e | E5q' ) zh | ze ( F5e G5e. F5s D5q' ) | ( Eb5e. F5s Eb5q. C5e ) |
+f: mp | Z | zq C#5e' E5e' G5e' E5e' | F#5q' zh | ze G5s' G5s' B5e' D5e' ze B4e' | A4q' zh | ze E5e' G5e' ze C#5e' E5e' | p D5q' zh | Z |
+f: p | ( F5e. G5s F5q. D5e | Bb4q' ) zh | ze ( D5e Eb5e. F5s D5e Bb4e | G4q. A4e Bb4q ) | mp ( C5e. D5s C5q. A4e ) | p ( F4h_ F4e ) ze | ze ( Eb4e Gb4e. F4s Eb4q ) | ( D4h ) zq | Z | Z |
+s: mp | Z | zq ( D3e. Eb3s D3q | G3e Bb3e G3q' ) zq | zq ( E3e. F3s E3e C3e | F3q. Bb3e D4q' ) | zq ( C4e. D4s Eb4q ) |
+s: mp | Z | Z | zq A3e' F#3e' D3e' A3e' | B3q' zh | ze D3s' D3s' F#3e' A3e' ze C#4e' | B3q' zq G3q' | Z | Z |
+s: p | Z | zq ( D4e. Eb4s D4e Bb3e | G3q' ) zq ( G3e. A3s | Bb3q. C4e E4q ) | mp ( Eb4e. F4s Eb4q. C4e ) | p ( F4h_ F4e ) ze | ze ( Bb3e C4e. Bb3s Gb3q ) | ( F3h ) zq | Z | Z |
+g: p | Z4 | Z | Z | A6e' ze zq zq | Z | zh ze A6e' | Z | zh A6e' ze | zq F#6e' ze zq | Z | Z8 | Z | F#6e' ze zq zq | Z |
+p: p | zq [D4 F4]q' ze F4e | zq ze [F4 Bb4]e' zq | zq [G4 D5]q' zq | zh ( G4e Bb4e ) | zq [D4 Bb4]q' zq | zq ze [Eb4 A4]e' ze A4e' |
+p: mf | [D5 F#5 A5 D6]e'> ze [A4 D5]e' ze [A4 D5]e' ze | p [G4 C#5]e' ze zq [G4 C#5]e' ze | [F#4 D5]e' ze [A4 D5]e' ze zq | [G4 D5]e' ze zq [G4 B4]e' ze | [F#4 D5]e' ze zq [A4 D5]e' ze | [G4 B4]e' ze zq [G4 C#5]e' ze | dim ( A5e. Bb5s A5q. F5e | D5q ) ( Eb5e C5e A4q ) |
+p: pp | zq ( Bb4e D5e Bb4e F4e ) | ze D4e ( F4e Bb4e ) zq | zq ( G4e Bb4e D5e Bb4e ) | ze E4e ( G4e C5e E5q ) | zq ze [Eb4 A4]e zq | ze ( D5e F5e Bb5e. A5s F5e ) | zq ( Gb4e C5e Eb5q ) | ze ( F4e Bb4e D5e. C5s Bb4e ) | [A4 D5 F#5]e' ze zq zq | ~[F3 D4 Bb4]h. |
+p2: p | Bb1e F2e D3q' zq | G1e D2e Bb2e D3q. | Eb2e Bb2e G3q' zq | C2e G2e E3q' zq | F2e D3e Bb3q' zq | F2e C3e Eb3q. ze |
+p2: p | D2e' ze zq zq | A2e' ze zq A2e' ze | D3e' ze zq A2e' ze | G2e' ze zq D3e' ze | F#2e' ze zq D3e' ze | E2e' ze zq A2e' ze | dim Bb2q. F3e A3q | C2q Gb2q F2q |
+p2: pp | Bb1e F2e D3e F3e D3q | G1e D2e Bb2e F3e D3q | Eb2e Bb2e G3e D3e Bb2q | C2e G2e E3q. G2e | F2e C3e Eb3e A3e Eb3q | Bb1e F2e D3e F3e D3q | Eb2e Bb2e Gb3e C4e Gb3q | Bb1e F2e D3e F3q. | D3e' ze zq zq | [Bb1 F2]h. |

@@ -1,0 +1,25 @@
+# idea: a crack is a zigzag; lie down and listen to it sideways and it is a tune from the north, and it only needs water under it
+# plan: 0 the crack: piano alone, dry, jagged, E flat dorian; 12 the sea pours in: the same zigzag in G flat, flute over rocking left hand; 21 the lighthouse: D major, piano has it, flute flashes; 30.2 the whale: all stop, one deep breath and a spray; 34 bassoon and flute sail together; 49 the water runs out of the tune; bare crack again, but its last note has stayed in the major
+# tune: the northern fall, a leading note and a fourth down, then a leap up to where nobody drew a line
+key Eb dorian
+meter 6/8
+tempo 78
+start 0.5
+hit 12.1 = 6.1
+hit 30.2 = 14.1
+hit 48.9 = 22.1
+chords: | Ebm | Ebm | Ab | Bbm | Ebm Db7 | Gb | Gb/Db | Ebm7 | Db7 | D | Bm7 | G | A7 | N | Cbmaj7 | Gb/Bb | Cb | Gb/Db | Abm7 | Cb | Db7 | Gb | Ebm | Db7sus4 | Gb |
+p: mp | Eb5e.> D5s Bb4e Gb5q' F5e' | Db5e. C5s' Gb4e' Bb4q. | ( C5e. D5s Eb5e ) Ab5q'> Eb5e' | ( F5e Db5e ) Bb4q.> ze | dim ( Eb5e. D5s Bb4e ) ( Cb5e Ab4e F4e ) |
+p: p | ze [Bb3 Db4]e zq [Bb3 Gb4]e ze | zq [Ab3 Db4]e ze ( F5e Ab5e | Gb5q' ) [Bb3 Db4]e zq. | ze [B3 F4]e zq [Ab3 F4]e ze |
+p: mf | ( D5e. C#5s A4e ) F#5q'> E5e' | ( D5e. C#5s F#4e ) A4q. | ( B4e. C#5s D5e G5q ) B5e' | ( A5e. G5s E5e ) C#5q'> ze |
+p: pp | zq. ze ( Bb4s Eb5s F5s Bb5s | mp Eb6e ) ze ( Bb5s Gb5s Eb5q' ) ze | p ze [Bb3 Db4]e zq [Bb3 Gb4]e ze | ( Db6e. Cb6s Gb5e ) Eb5q' ze | ze [Ab3 F4]e zq [Bb3 Gb4]e ze | zq [Cb4 Gb4]e zq ze | ( Eb5e. Gb5s Bb5e ) Eb6q' Db6e' | ( Cb6s Ab5s F5s Eb5s Db5s Cb5s Ab4s F4s Eb4e ) ze |
+p: p | Gb5e.> F5s Db5e' Bb5q' Ab5e' | zq. ( Eb5e. D5s Bb4e | Cb5q. ) zq. | pp ~[Bb4 Db5]h. |
+p2: p | Z | zq. zq Eb3e' | ( Ab2e Eb3e C4e ) zq. | Bb2q. ( F3e Db3e Bb2e ) | [Eb2 Bb2]q zq zq |
+p2: p | Gb2e Db3e Bb3e Db4q Bb3e | Db2e Ab2e F3e Bb3q. | Eb2e Bb2e Gb3e Db4e Bb3e Gb3e | Db2e Ab2e F3e Cb4q F3e |
+p2: mp | D2e A2e F#3e D4q A3e | B1e F#2e D3e A3q. | G2e D3e B3e D4e B3e D3e | A2q' G3e' E3q' ze |
+p2: pp | [Eb1 Eb2]q.> zq. | Cb2e Gb2e Eb3e Bb3q. | p Bb1e Gb2e Db3e Bb3q Db3e | Cb2e Gb2e Eb3e Gb3q Eb3e | Db2e Ab2e Db3e Gb3q. | Ab1e Eb2e Cb3e Gb3q Eb3e | Cb2e Gb2e Eb3e Gb3q. | Db2q. zq. | Z | Eb2q ( Bb2e Gb3q. ) | Db2q ( Ab2e Gb3q. ) | [Gb1 Db2]h. |
+f: p | Z4 | zq. zq ( Db5e | mf Gb5e. F5s Db5e ) Bb5q' Ab5e' | ( F5e. Eb5s Bb4e ) Db5q. | ( Eb5e. F5s Gb5e Cb6q ) Bb5e' | ( Ab5e. Gb5s Eb5e ) F5q'> ze |
+f: p | zq. zq ( A5s D6s | C#6e' ) ze ze zq. | zq. zq ( D6s C#6s | A5e' ) ze ze zq. | Z | zq. zq ( Db5e | mf Gb5e. F5s Db5e ) Bb5q' Ab5e' | ( Gb5e. F5s Eb5e ) Cb5q. | ( Db5e. Eb5s F5e ) ( Gb5q Bb5e ) | ( Db6e.> Cb6s Ab5e ) Eb5q ( F5e | Gb5e. Ab5s Bb5e ) ( Cb6q Bb5e | dim Ab5e. Gb5s Eb5e' ) zq. | Z2 | p zq. ( Db5e. Cb5s Ab4e | Gb4h. ) |
+r: p | Z4 | Z4 | Z4 | Z | mf ( Eb2e. F2s Bb2e Eb3q. ) | ( F3e. Eb3s Bb2e ) Eb3q' ze | mp zq. ( Db3q F3e | Eb3e. F3s Gb3e Cb4q ) Bb3e' | ( Ab3e. Gb3s F3e ) Db3q' ze | ( Eb3q Gb3e Cb4e. Bb3s Ab3e ) | ( Gb3q Eb3e ) Cb4q' Bb3e' | ( Ab3q. F3e' ) zq | Z4 |
+g: pp | Z4 | Z4 | Z | zq. F#6e' ze ze | Z4 | zq Bb6s' F6s' Eb6e' zq | Z4 | Z4 | Z2 |
+# heard: somebody stares at a jagged line in the dark until the sea runs into it; a whale breathes; then the sea runs out and the line is a line again

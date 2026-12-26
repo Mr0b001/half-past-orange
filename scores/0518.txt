@@ -1,0 +1,27 @@
+# idea: every letter is one bar long and ends with a knock on four, in another pigeonhole each time; the blank one is the same tune without the knock, so it cannot be put anywhere and simply goes on, until it flies; in the last bar, all by itself, it knocks
+# plan: 0 accordion throws, bass and piano knock on beat four, a letter every 2.2 s, C major; the pile gets thinner: first the chords go, then the bass; 26.4 the thirteenth: four comes, nothing; 28 A flat, piano; it is turned over (the tune upside down); 37.5 folded: the tune in smaller and smaller pieces; 42 a bird, flute, E flat, over a walking bass; 51 C major; 54.6 the knock, very soft
+# tune: a flick of the wrist, two long steps up, and a knock
+# heard: letters flicked into pigeonholes, tock, tock; one that does not land; it is turned round, folded, takes off, and lands after all
+key C major
+transpose -1
+meter 4/4
+tempo 109
+start 0
+hit 26.4 = 13.1
+hit 42.0 = 20.1
+ped beat
+chords: | C | Dm | G7 | C | Am | Dm | G7 | C | F | Fm | C/G | G7 | C | Ab | Ab | Fm | Db | G7sus4 | G7 | Eb | Eb/G | Ab | Dm7 G7 | C | C |
+a: mf | ( G4e. A4s C5q' ) E5q' zq | ( D5e. C5s A4q' ) F4q' zq | ( G4e. A4s B4e D5e F5q' ) zq | ( E5q D5s C5e. ) G4q' zq | ( A4e. B4s C5q' ) E5q' zq | ze ( F5s E5s D5e C5e A4q' ) zq |
+a: mf | ( B4e. C5s D5q' ) G5q' zq | E5e' ze C5e' ze G4q' zq | mp ( C5e. D5s E5e C5e A4q' ) zq | ( Ab4q C5e ) F5e' D5q' zq | ze E5e' D5e' C5e' G4q' zq | p B4e' A4e' G4q' zh |
+a: mp | ( G4e. A4s C5q E5h ) | Z | p ( C5e. Bb4s Ab4q Eb4q' ) zq | Z | ( F4e. Ab4s Db5q F5q' ) zq | Z | Z |
+a: p | Z | Z | zh. ( Eb4e Ab4e | A4q' ) zh. | Z | Z |
+f: p | Z4 | Z4 | Z4 | Z4 | Z3 |
+f: mp | ( G5e. Ab5s Bb5q Eb6h ) | ( D6e. C6s Bb5q G5q' ) ( Eb5e G5e ) | ( Ab5q. Bb5e C6e Eb6e C6q' ) | ( A5e. F5s D5q' ) ( B4e D5e G5q' ) | dim ( G5e. A5s C6q E6q' ) zq | p ( D6e. C6s G5q E5q' ) zq |
+p: p | zq [E4 G4]e' ze zq mf C4e'> ze | p zq [D4 F4]e' ze zq mf F3e'> ze | p zq [D4 F4]e' ze zq mf B4e'> ze | p zq [E4 G4]e' ze zq mf E3e'> ze | p zq [C4 E4]e' ze zq mf A4e'> ze | p zh. mf D4e'> ze |
+p: p | zq [F4 B4]e' ze zq mf G3e'> ze | zh. C5e'> ze | zh. mp A3e'> ze | zh. F4e'> ze | zh. E3e'> ze | zh. p G4e' ze |
+p: pp | Z | mp ( Eb5e. F5s Ab5q C6q' ) zq | Z | ( Ab5e. G5s F5q C5q' ) zq | Z | p ( C5e. D5s G5e' ) ze ( C5s D5s G5e' ) zq | cresc ( B4s D5s G5e' ) ze ( B4s D5s ) ( G5s B5s D6e' ) zq |
+p: p | zq ( G4e Bb4e Eb5e Bb4e G4q ) | zq ( G4e Bb4e ) zq G4q | zq ( Ab4e C5e Eb5e C5e ) zq | zq [F4 A4]q' zq [F4 B4]q' | ze ( G4e C5e E5e G5q' ) zq | zh. pp C4e' ze |
+p2: p | Z4 | Z4 | Z4 | pp [C3 G3]h zh | ( Ab2e Eb3e Ab3e C4e Eb3q ) zq | ( Ab2e Eb3e C4e Ab3e ) zh | ( F2e C3e Ab3e C4e F3q ) zq | ( Db2e Ab2e F3e Ab3e ) zh | G2h zh | G2q zq D3q zq |
+p2: p | Eb2e Bb2e G3e Bb2e Eb3q zq | G2e Bb2e Eb3e G3e Bb2q zq | Ab2e Eb3e C4e Eb3e Ab2q zq | D2q A2q G2q D3q | C2e G2e E3e G3e C3q zq | [C2 G2]h zh |
+b: mf | C2q' zq G2q' C3e'> ze | D2q' zq A2q' F2e'> ze | G2q' zq D2q' B2e'> ze | C2q' zq G2q' E2e'> ze | A1q' zh A2e'> ze | D2q' zh D3e'> ze | G1q' zh G2e'> ze | mp zh. C3e' ze | zh. A1e' ze | Z | Z | Z |
+b: p | Z4 | Z3 | mp Eb2q' zq Bb1q' zq | G1q' zq Bb1q' zq | Ab1q' zq Eb2q' C2q' | D2q' zq G1q' zq | C2q' zq G1q' zq | zh. pp C2e' ze |

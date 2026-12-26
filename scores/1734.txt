@@ -1,0 +1,31 @@
+# idea: the family is a polonaise that stands still for the picture; two plucked notes of Aunt Lida's always come a moment after the flash, and at the sixth photograph, because everybody laughs, on it
+# plan: 0 flute, D major, chins up; 7 flash, blink; B minor, and somebody has to sneeze; 14.5 it lands in the wrong key, blink; G major, Lida has the tune herself; 22 flash, blink; D minor, grandpa nods, the dog runs through the left hand; 30 flash, blink; F major, the hat; 38.5 it sails down over E flat; 41 nobody breathes, one note marches on the spot; 46.6 laughter; 50 flash and blink together; 51 the print: the tune once more, softly, with a dark spot in it
+# tune: a proud step, a curl, two hops up, and a long note that leans back in its chair
+key D major
+meter 3/4
+tempo 114
+start 0.5
+hit 7.0 = 5.1
+hit 14.5 = 10.1
+hit 22.0 = 15.1
+hit 30.0 = 20.1
+hit 38.5 = 25.1
+hit 46.6 = 30.1
+hit 50.0 = 32.1
+chords: | D | G | Em7 | A7 | D | Bm | Em | F#7 | F#7 | G7 | G | C | Am7 | D7 | G | Dm | Bb | Gm6 | A7 | F | F | Bb | Gm7 | C7 | Eb | Eb | Cm7 | A7 | A7 | D | A7 | D | D | Gm6/D | A7 | D |
+f: mf | D5q' ( F#5s E5s D5s E5s ) F#5e' A5e' | ( B5q. A5e ) G5q' | E5q' ( G5s F#5s E5s F#5s ) G5e' B5e' | cresc ( C#6q.> B5e ) A5q' | D6q'> zh | F#5q' ( B5s A#5s B5s C#6s ) D6e' B5e' | ( C#6q. B5e ) G5q' | ( E5q. F#5e ) A#5q' | cresc A#5e' zq C#6e' zq | f ( F6e> D5e' ) zh |
+f: p | Z | zh ( E5e G5e ) | Z | zh ( C5e A5e ) | mf B5q'> zh | p ( D5h F5e E5e | D5h. ) | ( E5h G5e F5e | E5h. ) | mf A5q'> zh |
+f: mf | F5q' ( A5s G5s F5s G5s ) A5e' C6e' | ( D6q. C6e ) Bb5q' | G5q' ( Bb5s A5s G5s A5s ) Bb5e' D6e' | cresc ( E6q.> D6e ) ( Bb5s C6s D6s E6s | f F6e* Eb6e dim C6h | Bb5q. G5e Eb5q | p C5h. ) | Z | zh C#5e' E5e' |
+f: f | F#5e3' E5e3' D5e3' A5e3' F#5e3' D5e3' D6q'> | ( C#6q. B5e ) A5q' | D6q'> zh | p D5q' ( F#5s E5s D5s E5s ) F#5e' A5e' | ( Bb5q. A5e ) G5q' | dim ( G5q. E5e ) C#5q' | D5h. |
+v: mp | Z | zh D5e' B4e' | Z | zh E5e' C#5e' | zh G#4s' A4s' ze | Z | Z | zq. A#4e' zq | Z | zh G#4s' A4s' ze |
+v: mf | G4q' ( B4s A4s G4s A4s ) B4e' D5e' | E5q'> ze D5e' C5q' | A4q' ( C5s B4s A4s B4s ) C5e' E5e' | F#5q'> ze E5e' D5q' | zh G#4s' A4s' ze | Z | zq. D5e' F5e' ze | Z | zq. C#5e' E5e' ze | zh G#4s' A4s' ze |
+v: mp | zh C5e' A4e' | zq. F5e' D5q' | zh D5e' Bb4e' | zq. Bb4e' G4e' ze | zh B4s' C5s' ze | Z | zq. Eb4e' G4e' ze | Z | Z |
+v: f | D5q' F#5q' A5e3' F#5e3' D5e3' | E5e' C#5e' zq E5e' C#5e' | G#4s' A4s' ze zh | p F#4q' zq A4e' F#4e' | G4q' zq Bb4e' G4e' | E4q' zq A4e' ze | Z |
+p: p | [F#4 A4]e' [F#4 A4]s' [F#4 A4]s' [F#4 A4]e' [F#4 A4]e' [F#4 A4]e' [F#4 A4]e' | zq [G4 B4]e' [G4 B4]s' [G4 B4]s' [G4 B4]q' | [G4 B4]e' zq. [G4 B4]q' | zq [G4 C#5]e' [G4 C#5]e' zq | mf [F#4 A4 D5]q'> zh | p zq [F#4 B4]q' [F#4 B4]q' | zq [G4 B4]e' [G4 B4]e' zq | zq [E4 A#4]e' [E4 A#4]e' zq | [E4 A#4]e' zq [E4 C#5]e' zq | f [F4 G4 B4]q'> zh |
+p: p | zq [B3 D4]q' [B3 D4]q' | zq [C4 E4]q' zq | zq [G3 C4]q' [G3 C4]q' | zq [A3 C4]q' zq | mf [B3 D4 G4]q'> zh | pp zq [F4 A4]q' zq | zq [F4 Bb4]q' zq | zq [E4 Bb4]e' [E4 Bb4]s' [E4 Bb4]s' [E4 Bb4]q' | Z | mf [F4 A4 C5]q'> zh |
+p: p | [A4 C5]e' [A4 C5]s' [A4 C5]s' [A4 C5]q' [A4 C5]q' | zq [F4 Bb4]q' [F4 Bb4]q' | [F4 Bb4]e' zq. [F4 Bb4]q' | zq cresc [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]q' | mf [Eb4 G4 Bb4]q'> zh | p ze ( G4e Bb4e Eb5e Bb4q ) | ze ( Eb4e G4e Bb4e G4q ) | pp A4e' A4s' A4s' A4e' A4e' A4e' A4e' | A4e' A4s' A4s' A4e' ze zq |
+p: mf | [F#4 A4 D5]e' [F#4 A4]s' [F#4 A4]s' [F#4 A4]e' [F#4 A4]e' [F#4 A4]q' | zq [G4 C#5]q' [G4 C#5]q' | [F#4 A4 D5]q'> zh | pp zq [F#4 A4]e' [F#4 A4]s' [F#4 A4]s' zq | zq [E4 Bb4]e' [E4 Bb4]s' [E4 Bb4]s' zq | [C#4 G4]h zq | ~[D4 F#4 A4]h. |
+p2: mp | D3q' A2q' D2q' | G2q' B2q' G2q' | E2q' B2q' E3q' | A2q' E2q' A1q' | D2q'> zh | B1q' F#2q' B2q' | E2q' G2q' E2q' | C#2q' F#2q' zq | F#2e' zq F#1e' zq | G1q'> zh |
+p2: p | G2q' D3q' zq | C3q' G2q' E2q' | A2q' E2q' zq | D2q' A2q' F#2q' | G2q'> zh | pp D2h. | Bb1h. | G1h D2q | A1h mp ( E3s F3s G3s A3s | Bb3s A3s G3s F3s E3s D3s C3s Bb2s A2s C3s F3s A3s |
+p2: p | F2q' ) C3q' F2q' | Bb2q' F2q' D2q' | G2q' D2q' G2q' | C2q' G2q' C3q' | Eb2q'> zh | Eb2h Bb2q | C2h. | pp A1h. | Z |
+p2: mf | D3q' A2q' F#2q' | A2q' E2q' A1q' | D2q'> zh | pp D2h. | D2h. | A1h. | [D2 A2]h. |

@@ -1,0 +1,22 @@
+# idea: three cats, one proud tango: each begins it on its own note and corrects the others; when the lamp has blinked they sing it together, in thirds, and would never admit it
+# plan: 0 first cat, high; 8.5 second, G minor, low; 16.5 third, F, the piano; 24.5 they forget to be proud: B flat, wide; 40.5 all at once; 43.5 the lamp blinks: nothing but the bass on tiptoe; 46.5 together; 55 D major
+# tune: a proud long first note, two quick steps down, a hole and one flick of the tail; then a twirl round the leading note
+key D minor
+meter 4/4
+tempo 120
+start 0.5
+transpose -1
+hit 43.5 = 22.3
+chords: | Dm | Dm | A7 | Dm | Gm | Gm | D7 | Gm | F | F | C7 | F A7 | Bb | Gm7 | Ebmaj7 | F7 | Ebm6 | Bb/F | E7 | A7 | Dm | Gm6 Dm | N | Bbmaj7 | Bbmaj7 | A7 | Dm | D |
+v: mf | F5q'> E5e' D5e' zq A4q' | Bb4e' A4e' G#4e' A4e' D5q' zq | G5q'> F5e' E5e' zq C#5q' | E5e' D5e' C#5e' D5e' A4q' zq | pp Z | zh zq D5e' Eb5e' | D5q' zh zq | zq Bb4e' A4e' G4q' zq | zh ze A4e' C5q' | Z | zh ze E5e' G5q' | F5q' zq E5e' D5e' C#5q' |
+v: p | Z | zq ze F5e' D5q' zq | Z | zq ze A5e' F5q' zq | zq Gb5e' Eb5e' zh | Z | zq ze G#5e' E5q' zq | zh E5e' G5e' ze A4e' |
+v: f | F5q'> E5e' D5e' zq A4q' | Bb4e' A4e' G#4e' A4e' D5q'> zq | Z | mf F5q'> E5e' D5e' zq A4q' | Bb4e' A4e' G4e' A4e' D5q' zq | G5q'> F5e' E5e' zq C#5q' | E5e' D5e' C#5e' D5e' A4q' zq | F#5q'> zq D5q'> zq |
+v2: mf | p Z | zh zq F4q' | Z | zh zq D4e' F4e' | mf Bb4q'> A4e' G4e' zq D4q' | Eb4e' D4e' C#4e' D4e' G4q' zq | C5q'> Bb4e' A4e' zq F#4q' | A4e' G4e' F#4e' G4e' D4q' zq | pp Z | zh zq A4q' | Z | zh zq A4q' |
+v2: p | zq Bb4e' F4e' zh | Z | zq G4e' Bb4e' zh | Z | Z | zq F4e' D4e' zq Bb4q' | Z | zq A4e' G4e' zh |
+v2: f | zq A4q'> G4e' F4e' zq | D4e' E4e' G4e' E4e' F4q'> zq | Z | mp D5q'> C5e' Bb4e' zq F4q' | G4e' F4e' Eb4e' F4e' Bb4q' zq | E5q'> D5e' C#5e' zq A4q' | C#5e'* Bb4e'* A4e' Bb4e'* F4q' zq | A4q'> zq F#4q'> zq |
+p: p | zq [F4 A4]q' zq [F4 A4]q' | zq [F4 A4]q' zh | zq [G4 A4]q' zq [G4 A4]q' | zq [F4 A4]q' zh | zq [D4 G4]q' zh | zq [D4 G4]q' zq [Bb3 D4]q' | zq [C4 D4]q' zh | Z |
+p: f | A5q'> G5e' F5e' zq C5q' | D5e' C5e' B4e' C5e' F5q' zq | Bb5q'> A5e' G5e' zq E5q' | G5e' F5e' E5e' F5e' C#5q' zq | mf ( D5q. Eb5e F5h ) | ( Bb4q. C5e D5h ) | ( G5q. F5e Eb5q Bb4q ) | ( C5h. A4q ) | ( Gb5q. F5e Eb5q C5q ) | ( D5q. C5e Bb4h ) | ( B4q. D5e G#5q E5q ) | ( G5h E5q ) zq |
+p: f | zh D6q'> C6e' Bb5e' | G5e' E5e' Bb4e' C#5e' [F4 A4 D5]q'> zq | Z | p zq [D4 F4]q' zq [D4 F4]q' | Z | zq [E4 G4]q' zq [E4 G4]q' | zq [D4 F4]q' zh | mf [F#4 A4 D5]q'> zq [F#4 A4 D5]q'> zq |
+p2: pp | Z12 | Bb2e F3e D4e F3e Bb3e F3e D4q | G2e D3e Bb3e D3e F3e D3e Bb3q | Eb3e Bb3e G4e Bb3e D4e Bb3e G3q | F2e C3e A3e C3e Eb3q zq | Gb2e Eb3e C4e Eb3e Bb3e Eb3e C4q | F2e D3e Bb3e D3e F3e D3e Bb3q | E2e B2e G#3e B2e D3q zq | A2e E3e C#4e E3e G3q zq | Z8 |
+b: mp | D2q'> zq A2q' C#3e' D3e' | D2q' zq A1q' zq | A1q'> zq E2q' G#2e' A2e' | D2q' zq A2q' F2q' | G2q'> zq D2q' F#2e' G2e' | G2q' zq D2q' zq | D2q'> zq A2q' C3e' D3e' | G2q' zq D2q' G2q' | p F2q'> zq C3q' zq | F2q' zq A2q' zq | C2q'> zq G2q' zq | F2q' zq A1q' C#2q' |
+b: p | Bb1q zq zh | Z | Eb2q zq zh | zh zq F1q' | Z4 | mf D2q'> zq A2q' C#3e' D3e' | G2q' C#2q' D2q'> zq | p D2q' zq zq D2e' D#2e' | mp Bb1q'> zq F2q' A2e' Bb2e' | Bb2q' zq F2q' zq | A1q'> zq E2q' G#2e' A2e' | D2q' zq A2q' A1q' | D2q'> zq D2q'> zq |

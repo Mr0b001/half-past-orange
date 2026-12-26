@@ -1,0 +1,18 @@
+# idea: the whole street is hanging from one held note; it cannot go on until the note lets go
+# plan: 0–5 bass and a bassoon that tries its first three notes; 5 verse, bassoon; 15 refrain: one hanging C while the bass steps down under it; 33 the drop stretches: F, then E, nothing else dares; 43.5 it falls; 46 refrain again, relieved; 55 the bass has the last word
+# tune: verse steps round a third; refrain jumps to a high note and simply stays there
+key F major
+meter 4/4
+tempo 99
+start 0.5
+hit 43.5 = 18.1
+chords: | N | N | F | Gm7 C7 | F | Bb C7 | F | Fmaj7/E | F7/Eb | D7 | Gm7 | Bbm6/Db | F/C | Dm | Db | C7 | C7 | F | Fmaj7/E | F7/Eb | Bb/D Bbm/Db | F/C C7 | F |
+b: mf | F2q. C3e zq A2q | E2q. C3e zq C2q | mp F2q. C3e zh | G2q. D2e C2q zq | F2q. C3e zq A2q | Bb2q. F2e C2q E2q | F2q. C3e zh | E2q. C3e zh | Eb2q. A2e zh | D2q. F#2e A2q zq | G2q. D3e zh | Db3q zq Bb2q zq | C3q zq A2q zq |
+b: p | D2h zh | Db2h zh | C2q zq zh | Z | mf F2q> zh A2q | E2q. C3e zh | Eb2q. A2e zq Eb2q | D2h Db2h | C2q. A2e C3q C2q | zq F1q zh |
+r: mf | zh zq C3e' D3e' | F3q' zq zq C3e' D3e' | F3q' C3e' D3e' ( F3q. A3e ) | ( G3q Bb3q ) E3q' zq | F3q' C3e' D3e' ( A3q. C4e ) | ( Bb3q. G3e ) ( E3q G3q ) |
+r: mf | ( F3e A3e C4h._ ) | C4h. A3e' C4e'_ | C4h ( D4q C4q ) | ( F#3q. A3e C4q A3q ) | dim ( Bb3q. A3e G3q D3q ) | ( G3h F3q Db3q ) | p C3h. zq |
+r: mp cresc | ( D3e A3e F4h._ | F4w | E4w_ | mf E4h. ) zq | f F2q> zq zq C3e' D3e' | mf ( E3e A3e C4h._ ) | C4h ( D4q C4q ) | ( Bb3q. D4e ) ( Db4q Bb3q ) | ( A3q. G3e ) ( E3q G3q ) | F3q' zq zh |
+# short chords in the holes; then nothing but the drop
+p: p | Z2 | zh zq [A3 C4 F4]q' | zq. [Bb3 D4 F4]e' zq [Bb3 C4 E4]q' | zh [A3 C4 F4]q' zq | zq. [Bb3 D4 F4]e' zq. [Bb3 C4 E4]e' |
+p: p | zq [A4 C5]q. [A4 C5]e' zq | zq [A4 E5]q. [A4 C5]e' zq | zq [A4 C5]q. [G4 C5]e' zq | zh zq. [F#4 C5]e' | zq [Bb4 D5]q. [F4 Bb4]e' zq | [Bb4 Db5 G5]h zh | zq ( A4e C5e F5q ) zq |
+p: pp | zh zq A5q | zh Ab5h | zq G5q zq Bb5q | zq C6h.* | mf ~[A4 C5 F5 A5]q> ( C6s A5s F5s C5s ) zh | p zq [A4 E5]q. [A4 C5]e' zq | zq [A4 Eb5]q' zq [G4 Eb5]q' | zq. [F4 Bb4 D5]e' zq [F4 Bb4 Db5]q' | zq [F4 A4 C5]q' zq [E4 Bb4]q' | [A3 C4 F4]q' zq zh |

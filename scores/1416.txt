@@ -1,0 +1,17 @@
+# idea: she walks her tune one joint higher each time and always stops at a hole; at the tip the next note is not there, twice; so she takes one that is much too far away
+# plan: 0 light swing in F, flute on short legs, plucked bass; 7 a stop to breathe; 18 the bass walks the tune, the flute rides; 27 the tip: D flat, two steps and nothing; the other side, G flat, two steps and nothing; 34 wings unfold in the piano; 41 off: A major, no bass under her feet, long lines; 47.7 a wide curve home; 52 on the finger below, the next one, in the bass
+# tune: two quick steps, a hole, a late long one, two steps back; then two steps, a hole and a stop a third higher
+key F major
+meter 4/4
+tempo 108
+start 0.5
+hit 41.0 = 19.1
+swing .62
+chords: | F6 | Dm7 | Gm7 | C7 | F7 | Bb7 | Am7 D7 | Gm7 C7 | F6 | D7 | Gm7 Bbm6 | F/C C7 | Dbmaj7 | Db6 | Gbmaj7 | Gb6 | Gm7b5 | C7 | A | F#m7 | Bm7 E7 | Gm7 | C7 | F6 | F6 |
+f: mf | F4e' G4e' ze A4e_ A4e G4e' F4e' ze | F4e' A4e' ze C5e'> zh | G4e' A4e' ze Bb4e_ Bb4e A4e' G4e' ze | G4e' Bb4e' ze D5e'> zh | A4e' Bb4e' ze C5e_ C5e Bb4e' A4e' G4e' | Ab4e' D5e' ze F5e'> zq ( Eb5e D5e | C5e' ) E5e' ze G5e_ G5e F#5e' D5e' A4e' | Bb4e' D5e' ze F5e'> zq ( E5e Bb4e | A4q' ) zh. | p zh zq ( F#5e A5e | Bb5h Db5h | C5q. A4e E4q' ) zq |
+f: mp | F5e' G5e' zh. | Z | Gb5e' Ab5e' zh. | zh zq pp ( Eb5q_ | Eb5h F5h | cresc G5h. ) ( C5e E5e | f A5e C#6q.> B5e A5e E5q | C#6q. A5e F#5h ) | ( D6q. B5e G#5e F#5e E5q | mf F5e Bb5q. D6h ) | dim ( C6q. A5e G5e E5e C5q | p A4h. ) zq | Z |
+b: mp | F2h C2q zq | D2h A2q zq | G2h D2q zq | C2h zh | F2q A2q C3q A2q | Bb2q F2q Ab2q Bb2q | A2q E2q D2q F#2q | G2q Bb2q C3q C2q | mf F2e' G2e' ze A2e_ A2e G2e' F2e' ze | F#2e' A2e' ze C3e'> zq ( B2e A2e | G2q' ) Bb2q Db3q Bb2q | C3q A2q G2q' zq |
+b: mp | zh ze Ab2e Db2q' | Z | zh ze Db3e Gb2q' | Z | p Db2h. zq | C2h C2h | Z | Z2 | Z | p C2h zh | mf F2e' G2e' ze A2e_ A2e G2e' F2e' ze | F2e' A2e' ze C3e'> zh |
+p: p | ze [A3 D4]e' zh [A3 D4]q' | zq [F3 C4]q' zq ( E5e C5e ) | ze [F3 D4]e' zh [Bb3 D4]q' | zq [E3 Bb3]q' zq ( F5e D5e ) | ze [A3 Eb4]e' zq [A3 Eb4]e' ze zq | zq [Ab3 D4]e' ze zh | ze [G3 C4]e' zq [F#3 C4]e' ze zq | zq [F3 Bb3]e' ze zh | mp zh ze ( C5e D5e F5e | Eb5q' ) zq zh | ze [Bb3 F4]e' zq [Bb3 G4]e' ze zq | zq [A3 F4]e' ze [Bb3 E4]q' zq |
+p: pp | zq ~[F4 C5 F5]h. | ze ( Bb4e F4e Db4e Bb3q ) zq | zq ~[F4 Bb4 Db5]h. | ze ( Eb5e Bb4e Gb4e Eb4q ) zq | ( Db4e3 F4e3 Bb4e3 ) ( Db5e3 Bb4e3 F4e3 ) zh | cresc ( E4e3 G4e3 Bb4e3 ) ( C5e3 E5e3 G5e3 ) ( Bb5e3 G5e3 E5e3 ) zq | mp ze ( C#4e E4e A4e C#5e A4e E4e ) ze | ze ( C#4e E4e A4e ) zh | ze ( D4e F#4e B4e ) ze ( D4e G#4e B4e ) | ze ( D4e F4e Bb4e D5e Bb4e F4e ) ze | p ze ( E4e Bb4e ) ze zh | zq [A3 D4]q' zh | zh zq pp [A3 D4 G4]q' |
+p2: p | Z12 | Db2h. zq | Db2h zh | Gb2h. zq | Gb2h zh | Z2 | mp A2q E3q C#3h | F#2q C#3q A3h | B2q F#3q E2q B2q | G2q D3q Bb3h | C3h zh | Z2 |

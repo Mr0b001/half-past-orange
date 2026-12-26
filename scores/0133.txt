@@ -1,0 +1,24 @@
+# idea: his sentence always breaks off one note before the end, because he looks at his feet; the marble lady puts the missing note in, exactly on time; in the end he goes and that one note stays with her, like the cap
+# plan: 0 the watchman alone, bassoon, a waltz with a stiff knee, E minor; 13.4 a hole where the last note should be; 15.2 she gives it and dances, flute has his tune, he treads the bass; 29.6 the great turns, C major, the floor sinks under them; 40.5 up and up, and he treads wrong: nothing; 44 very softly together; 51 she stays
+# tune: long, short, long, and a leap to a note that is too high; then it sinks past a wrong step and stops before the door
+key E minor
+transpose 1
+meter 3/4
+tempo 100
+start 0.5
+hit 15.2 = 9.1
+ped beat
+chords: | Em | C | A#dim7 | B7 | G | C | Am6 | B7 | Em | C | A#dim7 | B7 | G | D/F# | Dm/F | G7 | C | G/B | Gm/Bb | F/A | Fm/Ab | C/G | F#7 | N | Em | C | A#dim7 | B7 | Em | Am6 | E |
+r: mf | ( E3q. F#3e G3q | C4h>_ C4e B3e ) | ( A#3q. G3e E3q | F#3h ) zq | ( G3q. A3e B3q | E4h>_ E4e D4e ) | ( C4q. B3e A3q | G3q F#3q' ) zq |
+r: mp | zq G2q' B2q' | zq E3q' C3q' | zq E3q' G3q' | ( B2q. C#3e D#3q ) | zq D3q' B2q' | zq A2q' D3q' | ( F3q. E3e D3q | G2q' ) zh |
+r: p | zq ( C3q E3q | G3h B3e A3e | Bb3h G3q ) | ( A3q C4h ) | ( C4q. Bb3e Ab3q | G3h ) E3q' | cresc ( F#3q A#3q C#4q' ) | f G2q'> zh |
+r: pp | ( G3q. A3e B3q | E4h_ E4e D4e ) | ( C#4q. B3e G3q | A3q F#3q' ) zq | zq E3q' B2q' | ( E3q. F#3e G3q' ) | Z |
+f: mp | Z | Z4 | Z | Z | Z | E5q' zq ( B4q | E5q. F#5e G5q | C6h>_ C6e B5e ) | ( A#5q. G5e F#5q ) | ( G5q. A5e B5q | D6h>_ D6e C6e | A5q. B5e A5q | F5q D5q' ) zq |
+f: p | ( G5h. | D6q. C6e B5q | Bb5h_ Bb5e A5e | C6q A5h ) | ( Ab5q. G5e F5q | E5h ) G5q' | cresc ( F#5q A#5q C#6q' ) | Z |
+f: p | ( E5q. F#5e G5q | C6h_ C6e B5e ) | ( A#5q. G5e E5q | F#5h ) zq | pp E5h._ | E5h. | ( G#5h. ) |
+p: p | zq [G4 B4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq [E4 G4]q' zq | zq ( B4q D#5e A5e ) | zq [D4 G4]q' zq | zq [G4 C5]q' [G4 C5]q' | zq [F#4 A4]q' zq | ze [D#4 A4]e' zh |
+p: p | ze ( G4e B4e G4e E4e B3e ) | ze ( G4e B4e E4e G4q ) | ze ( G4e C5e G4e E4e C4e ) | zq [A3 D#4]q' [A3 D#4]q' | ze ( G4e B4e G4e D4q ) | ze ( F#4e A4e D5e A4q ) | zq [A4 D5]q' zq | [F4 B4]q' ze ( D4e F4e B4e ) |
+p: pp | ze ( E4e G4e C5e E5e C5e ) | ze ( D4e G4e B4e G4q ) | ze ( D4e G4e Bb4e D5e Bb4e ) | ze ( C4e F4e A4e F4q ) | ze ( C4e F4e Ab4e C5e Ab4e ) | ze ( C4e E4e G4e E4q ) | cresc ( E4e A#4e C#5e E5e F#5e A#5e' ) | Z |
+p: pp | zq [G4 B4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq [E4 G4]q' zq | zq ( D#5e A5e B5q' ) | zq [G4 B4]q' zq | zq [F#4 A4]q' [F#4 C5]q' | zq ~[G#4 B4 E5]h |
+p2: p | E2h zq | C2h zq | C#2h zq | B1h zq | G2h zq | E2h zq | A1h zq | B1q' zh | E2q zq B1q | C2h G2q | C#2q zq E2q | D#2h B1q | G2q B2q D2q | F#2h. | F2h A2q | G2q' zq G1q |
+p2: pp | C2h G2q | B1h G2q | Bb1h G2q | A1h F2q | Ab1h F2q | G1h E2q | cresc [F#1 F#2]h.  | Z | E2h zq | C2h zq | C#2h zq | B1h zq | E2h. | A1h. | [E1 B1]h. |

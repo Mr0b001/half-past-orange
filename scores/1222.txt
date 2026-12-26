@@ -1,0 +1,17 @@
+# idea: hot and cool are two instruments who disagree: pizzicato can never stay on a note, the piano never wants to leave one; one slipper each means both must limp in the same rhythm
+# plan: 0 the last unison of the piece, thrown away; 2 violin hops, piano answers with shade, never together; 17 the newspaper: longest shade, F, then F minor; 24 hot again, faster quarrel; 30 the old lady: A major, piano alone, kind; 41 a limping march for two, bass on every slippered foot; 55 the same unison, now deserved
+# tune: hot: three hops up and a yelp; cool: the same three notes, lying down
+key A minor
+meter 4/4
+tempo 105
+start 0.4
+hit 41.3 = 19.1
+chords: | N | Am | Am | E7 | E7 | Am/C | F | Dm7 | F | Fm | C/E | B7/D# | E7 | A | A7/C# | D | Dm6 | A/E E7 | Am | Am/G | Dm/F E7 | Am | F | C/E B7/D# | N |
+v: f | [A4 E5]q'> A3q'> zh | mf ze A4e' C5e' E5e' A5q' G#5e' ze | Z | ze G#4e' B4e' E5e' G#5e' F5e' E5q' | Z | ze C5e' E5e' A5e' C6q' B5e' ze | Z | mp zq D5e' F5e' A5q' zq | Z2 |
+v: mf | ze G4e' C5e' E5e' G5e' C6e' B5e' A5e' | F#5e' A5e' D#5q' zq B4e' D#5e' | E5e' D5e' B4e' G#4e' E5q' zq | Z2 | p zq A5e' F#5e' zh | zq A5e' F5e' zh | Z |
+v: mf | A4q' C5e' E5q' zq E5e' | G5q' E5e' C5q' zq. | F5q' D5e' G#5q' zq B5e' | A5q' E5e' C5q' zq E5e' | F5q' A5e' C6q' zq A5e' | G5q' E5e' A5e' F#5e' D#5e' zq | f [A4 E5]q'> A3q'> zh |
+p: f | [A3 E4 A4]q'> A2q'> zh | p zh zq zq | mp ( A4q C5q E5h ) | Z | mp ( G#4q B4q D5h ) | Z | mp ( A4q C5q F5q. E5e ) | Z | mf ( A4q C5q ) ( F5h | Ab5q. G5e F5q C5q ) |
+p: p | zh ( C5h | B4h ) zh | zh zq ( G#4q | mf A4q C#5q E5q. F#5e | ( G5q E5q ) ( C#5q E5q ) | ( F#5q. E5e ) D5h | ( F5q. E5e ) D5q B4q | ( C#5h B4h ) |
+p: mf | zq. C4e' ze [C4 E4 A4]q' ze | zq. C4e' ze [C4 E4 G4]q' ze | zq. [A3 D4 F4]e' ze [G#3 D4 E4]q' ze | mf A4q' ( C5e E5q ) A5q' G5e | ( F5q. E5e C5q ) A4q' | ( G4q E5q ) ( D#5q A4q ) | f [A3 E4 A4]q'> A2q'> zh |
+p2: p | Z2 | A2w | Z | E2w | Z | F2h C3h | Z | F2h C3h | F2w | Z | Z | Z | [A2 E3]h zh | C#3h A2h | D3h F#3h | D3h F3h | E3h E2h | Z7 |
+b: mf | Z18 | A1q' zq E2q' zq | G1q' zq C2q' zq | F1q' zq E2q' zq | A1q' zq E2q' A2q' | F2q' zq C2q' zq | E2q' zq D#2q' B1q' | f A1q'> A1q'> zh |

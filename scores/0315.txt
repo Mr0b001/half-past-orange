@@ -1,0 +1,24 @@
+# idea: a sleepy student sings her questions, and after each there is a hole with two dry bones in it: he knows, he says nothing; only when she sleeps does he dance all the answers, and then puts them softly into her holes
+# plan: 0 flute asks over a slow habanera, A minor; bones; asks higher; bones; 14 asks yawning and does not finish; 21.3 the skeleton gets up: violin and piano answer everything, dry and quick; 30.5 with the blanket, F, her tune in the piano, he goes round it on tiptoe; 39.5 she sings asleep, now each hole is answered; 53.4 a new question; two bones
+# tune: a dotted climb that leans over at the top; then a long low step and two that go up like a question mark; then nothing
+key A minor
+meter 4/4
+tempo 104
+transpose -1
+start 0.5
+hit 21.3 = 10.1
+hit 39.5 = 18.1
+ped beat
+chords: | Am | E7 | N | Dm | A7 | N | F | E7 | N | Am | E7 Am | Dm | A7 Dm | F | Bb | Gm6 | E7 | Am | E7 | E7 Am | Dm | A7 | A7 Dm | F E7 | N |
+f: mp | ( A4e C5e E5q. D5e C5q | B4q. C5e D5q' E5q' ) | Z | ( D5e F5e A5q. G5e F5q | E5q. F5e G5q' A5q' ) | Z | p ( F5q. E5e C5q A4q | dim B4q. G#4e E4q' ) zq | Z | Z8 |
+f: p | ( A4e C5e E5q. D5e C5q | B4q. C5e D5q' E5q' ) | Z | ( D5e F5e A5q. G5e F5q | E5q. F5e G5q' A5q' ) | Z | pp ( A4e C5e E5q. D5e ) D5q' | E5q' zh. |
+v: mp | Z2 | zq E4e' ze A3e' ze zq | Z2 | zq A4e' D4e' zh | Z2 | zh E4e' ze zq |
+v: mf | E5q'> C5e' A4e' ze B4e' C5q' | D5e' C5e' B4e' G#4e' A4q'> zq | A5q'> F5e' D5e' ze E5e' F5q' | G5e' E5e' C#5e' A4e' D5q'> zq | p Z | zq D5e' ze Bb4e' ze F4e' ze | zh ze E5e' D5e' Bb4e' | G#4q' zh. |
+v: p | Z | Z | D5e' C5e' B4e' G#4e' A4q' zq | Z | Z | G5e' E5e' C#5e' A4e' D5q' zq | Z | zq E4e' ze A3e' ze zq |
+p: p | zq. [C4 E4]e' zq [C4 E4]q' | zq. [B3 D4]e' zq [G#3 D4]q' | zq [E3 B3]e' ze [E3 A3]e' ze zq | zq. [F4 A4]e' zq [D4 F4]q' | zq. [C#4 G4]e' zq [E4 G4]q' | zq [E4 B4]e' ze zh | zq. [A3 C4]e' zq [C4 F4]q' | zq. [G#3 D4]e' zh | zh [E3 B3]e' ze zq |
+p: mp | ze [C4 E4]e' zq ze [C4 E4]e' zq | ze [D4 G#4]e' zq zq E5s' C5s' A4e' | ze [F4 A4]e' zq ze [F4 A4]e' zq | ze [E4 G4]e' zq zq A5s' F5s' D5e' | ( F4e A4e C5q. Bb4e A4q | G4q. A4e Bb4q' D5q' ) | ( Bb4q. A4e G4q E4q | B3q. C4e D4q' ) zq |
+p: pp | zq. [C4 E4]e' zq [C4 E4]q' | zq. [B3 D4]e' zq [G#3 D4]q' | zq [E4 G#4]e' ze [C4 E4]e' ze zq | zq. [F4 A4]e' zq [D4 F4]q' | zq. [C#4 G4]e' zq [E4 G4]q' | zq [E4 G4]e' ze [D4 F4]e' ze zq | zq. [A3 C4]e' zq [G#3 B3]q' | zq [E3 B3]e' ze [E3 A3]e' ze zq |
+p2: p | A2q. E3e A3q' E3q' | G#2q. E3e B2q' E2q' | Z | D3q. A2e F3q' D3q' | C#3q. A2e E3q' A2q' | Z | F2q. C3e A2q' F2q' | E2q. B2e E2q' zq | Z |
+p2: mp | A2q' E3q' C3q' A2q' | G#2q' B2q' A2q' zq | D3q' A2q' F2q' A2q' | C#3q' A2q' D3q' zq | p F2q. C3e F3q' C3q' | Bb1q. F2e D3q' Bb2q' | G2q. D3e Bb2q' G2q' | E2q. B2e E3q' zq |
+p2: pp | A2q. E3e A3q' E3q' | G#2q. E3e B2q' E2q' | E2q' zq A2q' zq | D3q. A2e F3q' D3q' | C#3q. A2e E3q' A2q' | A2q' zq D3q' zq | F2q. C3e E2q' B2q' | Z |
+# heard: a tired voice asks and asks, dry bones shrug; when she sleeps the bones dance all the answers and whisper them to her; awake she asks again, and they shrug

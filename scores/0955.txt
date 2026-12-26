@@ -1,0 +1,32 @@
+# idea: his sneaking tune always freezes one note before its end, and the last note falls down late; the teacher hears it, sings the whole tune kindly, and gives it back with the end
+# plan: 0 kalimba on tiptoe, C sharp minor, two steps and a stop in the plucked bass; 9.4 freeze, the last note comes too late; 13.3 on, bassoon as his shadow; 21.3 freeze, D major, pencils roll; 26.7 on, bolder; 37.4 the classroom, E major, hushed, bassoon and piano sing the tune to its end; 46.4 he creeps after the plant; 54 without the last note; the bassoon has it
+# tune: two quick steps up and a stop, three back and a stop; the same with a wrong step in it; then a dash over the top, and the last note missing
+key C# minor
+meter 3/4
+tempo 120
+swing .62
+start 0.5
+hit 9.4 = 7.1
+hit 13.3 = 10.1
+hit 21.3 = 15.1
+hit 26.7 = 19.1
+hit 37.4 = 26.1
+hit 46.4 = 32.1
+ped half
+chords: | C#m | F#m | G#7 | C#m | A | G#7 | N | N | N | C#m | F#m | G#7 | A | G#7 | D | D | D | G#7 | C#m | F#m | B7 | E | A | D#m7b5 | G#7 | E | A | B7 | E/G# | F#m7 B7 | E | C#m | F#m | G#7 | A | G#7 | N | C# |
+k: mf | C#4e' E4e' G#4q' zq | ( A4e G#4e F#4q' ) zq | D#4e' F#4e' B#4q'> zq | ( C#5e B#4e G#4q' ) ze G#4e' | ( E5q D#5e C#5e A4q' ) | ( G#4e F#4e D#4e B#3e ) zq | Z | p zq ze C#4e' zq | Z |
+k: mf | C#4e' E4e' G#4q' zq | ( A4e G#4e F#4q' ) ze C#4e' | D#4e' F#4e' B#4q'> zq | ( C#5e E5e C#5e A4e F#4q' ) | ( G#4e B#4e D#5q'> ) zq | Z | p ( A4e F#4e zq D4e' ) ze | Z | zq zq C#4e' ze |
+k: mf | C#4e' E4e' G#4q' ze G#4e' | ( A4e C#5e F#5q' ) zq | ( D#5e C#5e B4q' ) ze B4e' | ( E5e D#5e B4q' ) zq | cresc ( C#5e E5e C#5e A4e E4q' ) | ( F#4e A4e C#5e D#5e F#5q' ) | ( D#5e C#5e B#4e G#4e ) zq |
+k: p | Z3 | zh G#4e' ze | Z | Z | mp C#4e' E4e' G#4q' zq | ( A4e G#4e F#4q' ) zq | D#4e' F#4e' B#4q' zq | ( E5q D#5e C#5e A4q' ) | dim ( G#4e F#4e D#4e B#3e ) zq | Z | Z |
+b: mp | C#2q' G#2q' zq | F#2q' C#2q' zq | G#1q' D#2q' zq | C#2q' G#2q' zq | A1q' E2q' C#2q' | G#1q' zh | Z3 | C#2q' G#2q' zq | F#2q' C#2q' zq | G#1q' D#2q' zq | A1q' E2q' C#2q' | G#1q' zh |
+b: mp | Z4 | C#2q' G#2q' B2q' | F#2q' C#2q' zq | B1q' F#2q' A2q' | E2q' B1q' zq | A1q' E2q' C#2q' | D#2q' A2q' zq | G#1q' zh |
+b: p | E2q' zh | A1q' zh | B1q' zh | G#1q' zh | F#2q' zq B1q' | E2q' zh | mp C#2q' G#2q' zq | F#2q' C#2q' zq | G#1q' D#2q' zq | A1q' E2q' C#2q' | p G#1q' zh | Z | Z |
+p: p | zq ze [E4 G#4]e' zq | zq ze [C#4 F#4]e' zq | zq ze [B#3 F#4]e' [B#3 F#4]e' ze | zq ze [E4 G#4]e' zq | zh [C#4 E4]q' | zq [D#4 F#4]q' zq | pp ~[C#4 G#4 D#5]h.* | Z | Z |
+p: p | zq ze [E4 G#4]e' zq | zq ze [A4 C#5]e' [A4 C#5]e' ze | zq ze [D#4 F#4]e' zq | zh [E4 A4]q' | zq [B#3 F#4]q' zq | pp ~[D4 F#4 A4]h. | zh ( A5e F#5e | D5e' ) ze ( A4e F#4e D4e' ) ze | zq [B#3 F#4]q' zq |
+p: mp | zq ze [E4 G#4]e' zq | zq ze [F#4 A4]e' [F#4 A4]e' ze | zq ze [A4 D#5]e' zq | ( E5e G#5e B5q' ) zq | zh [E4 A4]q' | zq ze [F#4 A4]e' zq | zq [F#4 B#4]q' zq |
+p: pp | ze ( B4e E5e G#5e B5q ) | ze ( A4e C#5e E5e A5q ) | ze ( A4e D#5e F#5e ) A5q' | ze ( B4e E5e B4e G#4q ) | zq ( A4e C#5e D#5q' ) | ~[G#4 B4 E5]h zq |
+p: p | zq ze [E4 G#4]e' zq | zq ze [C#4 F#4]e' zq | zq ze [B#3 F#4]e' zq | zh [C#4 E4]q' | zq [D#4 F#4]q' zq | Z | pp zq ~[E#4 G#4 C#5]h |
+r: mp | Z | zh ze C#3e' | Z | zh ( E3e D#3e | C#3q' ) zh | Z | Z3 | zh C#3e' E3e' | F#3q' zh | zh D#3e' F#3e' | ( E3e C#3e A2q' ) zq | ( G#2e B#2e D#3q' ) zq | Z4 |
+r: mp | zh C#3e' E3e' | F#3q' zh | zh D#3e' F#3e' | G#3q' zq ( G#3e B3e | C#4q A3e E3e C#3q' ) | zh ( C#4e A3e | G#3q' ) zh |
+r: mf | ( E3e G#3e B3q. ) G#3e' | ( C#4e B3e A3q' ) ze E3e' | ( F#3e A3e D#4q. ) B3e' | ( E4e D#4e B3q' ) zq | ( A3q F#3e G#3e D#3q' ) | ( E3q. B2e ) zq | Z | p zh ze C#3e' | Z | Z | Z | Z | pp C#3q' zh |
+# heard: somebody tiptoes, freezes, drops a last step too late; behind a door a kind voice sings the same steps to the end, and he sneaks on

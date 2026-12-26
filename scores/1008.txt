@@ -1,0 +1,22 @@
+# idea: four turbines turn in fours; the bar has five beats, and the fifth is the hole where number five ought to wave
+# plan: 0 the wheel, four beats and a hole; 3 kalimba, her tune, D major, with the same hole; 13 the bassoon tries and blushes, in minor; 18.2 she blows, G, E minor; 28 they all look at him: B flat, he sings it to himself in long notes; 36 nobody turns; 38 he waves: the hole is full, dance in three and two; 50 her pinwheel flies off; four beats, and the fifth is his
+# tune: a long step, a skip, up to the sixth and down again on tiptoe, then a beat for somebody who is missing
+key D major
+meter 5/4
+tempo 124
+start 0.5
+hit 18.2 = 8.1
+hit 38.0 = 16.1
+chords: | D | D | Em/D | D/F# | A7 | D | Dm | G | D/F# | Em | A7 | Bb | Eb/Bb | Gm7 | A7 | D | Em/D | G | Gm6 | D/A | Bb C | D | D |
+k: mf | Z | D4q. F#4e A4q' B4q' zq | G4q. E4e B3q' C#4q' zq | A4q. D5e C#5q' A4q' zq | B4e' A4e' G4e' E4e' C#4q' A3q' zq | p Z | zh. zq A4q' |
+k: mf | B4q. D5e B4q' G4q' zq | A4q. F#4e D4q' F#4q' zq | G4q. B4e E5q' D5q' zq | C#5e' B4e' A4e' G4e' E4q' C#4q' zq | Z2 | pp zh. zq D4q' | E4q' zq zh. |
+k: mf | zq F#4e' A4e' D5q' zq D5e' A4e' | zq G4e' B4e' E5q' zq E5e' B4e' | zq G4e' B4e' D5q' zq B4e' G4e' | zq G4e' Bb4e' E5q' zq D5e' Bb4e' | A4q. F#4e E4q' D4q' zq | p D4q. F4e Bb4q' C5q' E5q' | pp A4q. D5e F#5q' zq zq | Z |
+r: p | Z | Z | Z | Z | Z | mp ( D3q. F#3e A3q ) zh | p ( D3q. F3e ) zq zh |
+r: p | Z | zh. zq pp D3q' | Z | zh. zq p E3q' | mp ( F3h. D3h | G3h. Eb3h ) | ( Bb2q. D3e F3q G3h | E3h. ) zh |
+r: f | ( D3q. F#3e A3q' ) B3q'> A3q'> | ( G3q. E3e B2q' ) C#3q'> E3q'> | ( B3q. D4e B3q' ) G3q'> B3q'> | ( Bb3q. C#4e E4q' ) D4q'> Bb3q'> | mf ( A3q. F#3e E3q' ) D3q' A2q' | Z | p zh. zq D3q_ | D3w zq |
+p: p | ( F#4e A4e ) D5q' ( A4e F#4e ) D4q' zq | [F#4 A4]q' zq [F#4 A4]q' zh | zq [G4 B4]q' zq [E4 G4]q' zq | [F#4 A4]q' zq [F#4 A4]q' zh | zq [E4 G4]q' [C#4 G4]q' zh | ( F#4e A4e ) D5q' ( A4e F#4e ) D4q' zq | ( F4e A4e ) D5q' zq zh |
+p: p | mp ( D5s E5s F#5s G5s A5s B5s C#6s D6s G6q' ) zh | p zq [D4 A4]q' zq [D4 F#4]q' zq | mp ( B4s C#5s D5s E5s F#5s G5s A5s B5s E6q' ) zh | p zq [G4 C#5]q' [E4 G4]q' zh | pp zq [D4 F4]q zq zq [D4 F4]q | zq [Eb4 G4]q zq zq [Eb4 G4]q | zq [F4 Bb4]q zq zh | [C#4 G4]h. zh |
+p: mf | [F#4 A4]q' zq [F#4 A4]q' [D4 F#4]q' zq | [G4 B4]q' zq [G4 B4]q' [E4 G4]q' zq | [G4 B4]q' zq [G4 D5]q' [D4 G4]q' zq | [G4 Bb4]q' zq [G4 E5]q' [E4 Bb4]q' zq | p ( F#4e A4e ) D5q' ( A4e F#4e ) D4q' zq | pp [F4 Bb4]h. [G4 C5]h | ( F#5e A5e ) D6q' ( A5e F#5e ) D5q' zq | [A3 F#4]w zq |
+p2: p | D2q' zq A2q' zh | D2h. A2q' zq | D2h. G2q' zq | F#2h. D2q' zq | A2h. E2q' zq | D2q' zq A2q' zh | D2q' zq A2q' zh |
+p2: p | G2h. D3q' zq | F#2h. A2q' zq | E2h. B2q' zq | A2h. E2q' zq | pp Bb1h. F2h | Bb1h. G2h | G2h. D2h | A1h. zh |
+p2: mf | D2q. A2e D3q' A2q' F#2q' | D2q. B2e E3q' B2q' G2q' | G2q. D3e G3q' D3q' B2q' | G2q. Bb2e E3q' C#3q' Bb2q' | p A2h. A1q' zq | pp Bb1h. C2h | D2q' zq A2q' zh | [D2 A2]w zq |

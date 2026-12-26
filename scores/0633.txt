@@ -1,0 +1,20 @@
+# idea: two voices look for each other in the fog, the second always one bar behind; when the sheet is lifted they are suddenly in the same street
+# plan: 0 a note and its echo; 4 strict canon at the octave below, two sharp shoulders of bar lines; 21 the fog snags, canon turns upside down; 36 the sheet goes: C major light, piano rolls, flute flies; 46 G sharp minor again, together in tenths; 55 crisp close
+# tune: three repeated knocks, a leap of a sixth, a sly half step back
+key G# minor
+meter 3/4
+tempo 126
+start 0.5
+hit 36.0 = 26.1
+rit 1
+chords: | G#m | G#m | G#m | G#m | C#m | D#7 | G#m | G#m | E | F#7 | B | D#7 | G#m | C#m | D#7 | G#m | E | C#m | A | A | D#7 | D#7 | B7 | B7 | G7 | C | C | F | F | C/E | Am | Fm | Fm | D#7 | G#m | G#m | C#m | D#7 | G#m D#7 | G#m |
+f: mf | D#5q' zh | zh zq | D#5e' D#5e' D#5q' B5q'> | ( A#5q G#5q ) D#5q' | ( E5q. F#5e G#5q ) | ( F##5e G#5e A#5q ) D#5q' | D#5e' D#5e' D#5q' B5q'> | ( D#6q. B5e G#5q ) | ( B5q G#5q ) E5q' | ( A#5e B5e C#6q ) E5q' | ( D#5q F#5q. B5e ) | A#5q' G4q' zq |
+f: mp | B4e' B4e' B4q' G#5q'> | ( G#5q E5q ) C#5q' | ( D#5e E5e C#5q ) A#4q' | zq B4q' D#5q' | E5e' E5e' E5q' B4q'> | ( C#5q E5q ) G#5q' | ( A5h. | E5h ) zq | D#5e' D#5e' D#5q' G4q'> | ( A#4q C#5q ) zq | p D#5e' D#5e' D#5q' A5q' | F#5q' zq A5q' | cresc ( B5q G5q D5q ) |
+f: f | ( E5e G5e C6h_ | C6q. B5e G5q ) | ( A5h. | F5q A5q C6q ) | ( E6h D6e C6e | A5h ) zq | mf ( Ab5h C6q | Ab5q. G5e F5q ) | mp D#5e' D#5e' D#5q' G5q' |
+f: mf | D#5e' D#5e' D#5q' B5q'> | ( A#5q G#5q ) D#5q' | ( E5q. F#5e G#5q ) | ( G5e G#5e A#5q ) D#5q' | ( B5e A#5e G#5q ) F##5q' | G#5q' zh |
+p: mp | zq D#4q' zq | zh zq | Z | D#4e' D#4e' D#4q' B4q'> | ( G#4q C#4q ) E4q' | ( D#4q. C#4e A#3q ) | zq B3q' D#4q' | D#4e' D#4e' D#4q' B4q'> | ( G#4q. F#4e E4q ) | ( C#4q E4q ) A#4q' | ( F#4q. D#4e B3q ) | C#4e' D#4e' ( G4q A#4q ) |
+p: mp | zq [B3 D#4]q' zq | G#4e' G#4e' G#4q' E4q'> | ( G4q A#4q ) C#4q' | B3e' B3e' B3q' G#4q' | zq [G#3 B3]q' zq | G#4e' G#4e' G#4q' E4q'> | ( E4q C#4q A3q ) | C#4e' E4e' A4q' E4q' | zq [C#4 G4]q' zq | C#4e' C#4e' C#4q' A#4q' | zq [A3 D#4]q' zq | zq [A3 D#4 F#4]q' zq | [B3 D4 F4]h. |
+p: mf | ~[C4 E4 G4]h. | zq [E4 G4]q ( C5q | A4q F4q C4q ) | zq [F4 A4]q ( C5q | G4q E4q C4q ) | zq [C4 E4]q [A3 E4]q | zq [Ab3 C4 F4]h | zq [Ab3 C4 F4]h | [G3 C#4]q' zh |
+p: mf | B4e' B4e' B4q' D#5q'> | ( C#5q B4q ) B4q' | ( G#4q. A#4e C#5q ) | ( A#4e B4e C#5q ) G4q' | ( D#5e C#5e B4q ) A#4q' | [B3 D#4 G#4]q' zh |
+p2: mp | Z4 | C#3q' zq G#2q' | D#3q' zq A#2q' | G#2h. | G#2q' zq D#3q' | E3h. | F#3q' zq F#2q' | B2h. | D#3q' zq D#2q' | G#2q' zq D#3q' | C#3h. | D#3q' zq A#2q' | G#2h. | E2q' zq B2q' | C#3h. | A2h. | A2q' zh | D#2q' zq A#2q' | D#3q' zh | B2q' zq F#2q' | B1q' zh | G2h. |
+p2: mf | C3e G3e E4q zq | C3e G3e E4q G3q | F2e C3e A3q C3q | F2e C3e A3q zq | E2e C3e G3q C3q | A2e E3e C4q zq | F2e C3e Ab3q C3q | F2h. | D#2q' zq A#2q' | G#2q' zq D#3q' | G#2q' zq B2q' | C#3q' zq G#2q' | D#3q' zq D#2q' | G#2q' zq D#2q' | G#1q' zh |

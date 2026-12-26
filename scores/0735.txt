@@ -1,0 +1,18 @@
+# idea: whoever comes in too early tears a hole; the refrain waits one long note, and then everything melts by itself, half a step upwards
+# plan: 0 left hand counts, two bars; 3 the accordion hurries and tears (a wrong G); 10 patience; 15 the refrain, late and lazy; 27 it finds the hole: A minor in the major; 39 a semitone higher without a word, F major; 54 crisp, eaten
+# tune: the first long note does nothing for three beats, then two quick steps push the next one over the edge
+key E major
+meter 4/4
+tempo 100
+swing .62
+start 0.5
+ped beat
+chords: | E | E | B7 | A#dim7 | B7sus4 | B7 | E | C#m7 | F#m7 | B7 | E | E7 | A | Am6 | E/B | C7 | F | Dm7 | Gm7 | C7 | F | C7 | F |
+a: mf | Z | zq B4e' B4e' ( C#5e B4e ) G#4q' | zq B4e' B4e' ( D#5e B4e ) F#5q'> | G5e'> E5e' C#5q'> zh | Z | p zh zq ( F#4e G#4e ) |
+a: mf | ( B4h. G#4e B4e ) | ( C#5q. B4e G#4q ) zq | zq ( F#4e A4e C#5q. B4e ) | ( A4q. G#4e ) F#4q' ( F#4e G#4e ) | ( B4h. G#4e B4e ) | ( D5q. C#5e B4q ) zq | zq ( C#5e E5e A5q. G#5e ) | ( F#5q. E5e C5h ) | ( B4q. C#5e E5q G#4q ) | cresc ( Bb4h. G4e A4e ) |
+a: f | ( C5h. A4e C5e ) | ( D5q. C5e A4q ) zq | zq ( G4e Bb4e D5q. C5e ) | ( Bb4q. A4e ) G4q' ( C5e E5e ) | ( F5h. C5e A4e ) | mp ( Bb4q. G4e E4q ) C4q' | F4q' zh. |
+p: p | Z | zh zq [G#3 E4]q' | zq [A3 D#4]q' zq [A3 D#4]q' | [G3 C#4 E4]q'> zh. | zq ( F#4e G#4e A4q ) zq | zq ( A4e G#4e F#4q ) zq | mp zq [G#3 E4]q' ze ( G#5e F#5e E5e ) | zq [G#3 B3 E4]q' zq ( E5e G#5e ) | A5q' zq zq [A3 E4]q' | zq [A3 D#4]q' zh |
+p: mp | zq [G#3 E4]q' ze ( E5e G#5e B5e ) | zh ze ( G#5e E5e D5e ) | C#5q' zq zq [A3 C#4 E4]q' | zq ( A5e F#5e E5q C5q ) | zq [G#3 E4]q' zq [G#3 B3 E4]q' | zq [Bb3 E4]q' [Bb3 E4]q' [Bb3 E4]q' |
+p: mp | zq [A3 F4]q' ze ( A5e G5e F5e ) | zq [A3 C4 F4]q' zq ( F5e A5e ) | Bb5q' zq zq [Bb3 D4 F4]q' | zq [Bb3 E4]q' ( G5e E5e ) [Bb3 E4]q' | zq ( C5e F5e A5q. G5e ) | zq [Bb3 E4]q' zq [Bb3 E4]q' | [A3 C4 F4]q' zh. |
+p2: mp | E2q' B2q' E3q' ( C#3e B2e ) | E2q' B2q' E3q' ( C#3e B2e ) | F#2q' B2q' D#3q' B2q' | A#2q'> zh. | B1q' zq B2q' zq | B1q' zq B2q' ( C#3e D#3e ) | E3q' B2q' G#2q' E2q' | C#3q' G#2q' E2q' C#2q' | F#2q' C#3q' A2q' F#2q' | B2q' F#2q' B1q' D#2q' | E2q' zq E3q' B2q' |
+p2: mp | E3q' D3q' B2q' G#2q' | A2q' E3q' C#3q' A2q' | A2q' E3q' F#2q' A2q' | B2q' E3q' G#2q' E2q' | C2q' G2q' Bb2q' C3q' | F2q' zq C3q' ( D3e C3e ) | D3q' A2q' zq D2q' | G2q' D3q' Bb2q' G2q' | C3q' G2q' E2q' C2q' | F2q' C3q' A2q' F2q' | C2q' G2q' C3q' C2q' | F2q' zh. |

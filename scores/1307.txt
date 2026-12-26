@@ -1,0 +1,21 @@
+# idea: a man asleep hums a habanera; a gull reads it as an invitation, a child as a question; he never wakes up more than one semitone
+# plan: 0.5 habanera in E minor, sun through the holes of the hat; 2.4 bassoon, half asleep; 16 the gull (flute) on stiff legs, G major, he snores under it; 31.1 it bites the toe: F minor, a jump; 37 the gull leaves, he sinks back; 43.9 the hat is lifted: E major, the child (kalimba) has his tune, awake; 54 the hat falls back, minor again, one last sigh
+# tune: two steps up, a long note, a slow triplet rocking on the top, and a sigh down
+key E minor
+meter 4/4
+tempo 94
+start 0.5
+hit 31.1 = 13.1
+hit 43.9 = 18.1
+chords: | Em | Em | B7/F# | B7 | Em | C | Am6 | B7 | G | D7/F# | G7/F | C Cm | Fm | Bbm6 | C7 | Fm/Ab | B7 | E | B7/F# | B7 | E | Em |
+r: mp | zh zq ( E3e F#3e | G3q. A3e B3e3 C4e3 B3e3 A3q | F#3h. ) ( D#3e F#3e | A3q. B3e C4e3 B3e3 A3e3 F#3q | G3h. ) ( B3e D4e | mf E4q.> D4e B3e3 C4e3 B3e3 G3q | A3q. G3e E3h ) | dim ( F#3q. E3e D#3e3 E3e3 F#3e3 B2q | p E3q D3q G2h ) | ( F#2h A2q ) zq | ( G2h. ) zq | ( C3h Eb2q ) zq |
+r: f | F4q.> ( Eb4e Db4e3 C4e3 Bb3e3 Ab3q' ) | ( Bb3q. C4e Db4e3 C4e3 Bb3e3 G3q' ) | E4q'> zq zh | p ( Ab3h. G3q | F#3h. ) zq | Z | zh. p B2q' | ( D#3h F#3q A3q | G#3h. ) ( E3e F#3e | pp G3q. F#3e E3h ) |
+f: p | Z6 | zh ze C5e' C5e' E5e' | zh. ze B4e' | mp D5e' D5e' G5q'> zq ( F#5e E5e | D5e' ) D5e' A5q'> zq ( G5e F#5e | F5q. E5e ) D5e' D5e' B4q' | E5e' G5e' ( Eb5q ) zh |
+f: mf | Ab5e'> Ab5e' zq zh | zq F5e' F5e' Db5q' zq | C6q'> ( Bb5e3 G5e3 E5e3 C5q' ) zq | p ( F5q. Eb5e C5e ) C5e' F5q' | pp zq A5e' A5e' zh | Z | Z3 | Z |
+k: mf | Z16 | zh zq p ( E4e F#4e | f G#4q. A4e B4e3 C#5e3 B4e3 A4q | F#4h. ) ( D#4e F#4e | A4q. B4e A4e3 G#4e3 F#4e3 B3q | E4h. ) zq | Z |
+p: p | zq. [G3 B3]e [G3 B3]q' zq | zq. [G3 B3]e [G3 B3]q' E5q' | zq ( D#5e B4e A4q ) zq | zq. [A3 D#4]e [A3 D#4]q' zq | zq ( G5e E5e B4q ) zq | zq. [C4 E4]e [C4 E4]q' zq | zq ( F#5e E5e C5q ) zq | zq. [A3 D#4]e [A3 D#4]q' zq |
+p: p | [B3 D4]e' zq. [B3 D4]e' zq. | [C4 D4]e' zq. [C4 D4]e' zq. | [B3 F4]e' zq. [B3 F4]e' zq. | [C4 G4]e' zq. [C4 Eb4]e' zq. | f [Ab3 C4 F4]e'> ze ze [Ab3 C4]e' [Ab3 C4]q' zq | zq. [G3 Db4]e [G3 Db4]q' zq | [Bb3 E4]q'> zq zh | pp zq ( C5e Ab4e F4q ) zq | zq ~[A3 D#4]q zh |
+p: pp | zq ( G#5e B5e E6q ) zq | zq ( D#5e F#5e B5q ) zq | zq. [A3 D#4]e [A3 D#4]q' zq | zq ( B4e E5e G#5q ) zq | pp zh ~[G3 B3 E4]h |
+p2: p | E2q. B2e E3q' B2q' | E2q. B2e E3q' B2q' | F#2q. B2e D#3q' B2q' | B1q. F#2e B2q' A2q' | E2q. B2e E3q' B2q' | C2q. G2e E3q' C3q' | A1q. E2e C3q' A2q' | B1q. F#2e B2q' zq |
+p2: p | G1q' zq D2q' zq | F#1q' zq D2q' zq | F1q' zq D2q' zq | C2q' zq C2q' zq | mf F2q. C3e F3q' C3q' | Bb1q. F2e Db3q' Bb2q' | C2q'> zq zh | p Ab1h. C2q | B1h. zq |
+p2: p | E2q. B2e E3q' B2q' | F#2q. B2e D#3q' B2q' | B1q. F#2e B2q' A2q' | E2q. B2e E3q' D3q' | pp [E2 B2]h. zq |

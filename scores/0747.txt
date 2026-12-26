@@ -1,0 +1,33 @@
+# idea: the spider's walking tune never changes; the world under it begins to turn, and it thinks it has done that itself
+# plan: 0 plucked violin walks the thread, two steps and a turn, piano hangs drops between; 14 ready, it waits; 19 down the thread, quick, piano and violin in turns, E; 31.8 a hand: the bassoon pushes once, the web shivers; 35 pushes again, higher; 38.3 the wheel turns, B major, the same tune wide on top of it, bassoon beneath; 47 a thread tears, A; 48.8 and it rides on, G sharp major, softer and softer
+# tune: a wavering step on one note, two hops down; the same one thread lower; then boldly up
+key G# minor
+meter 3/4
+tempo 108
+start 0.5
+hit 14.0 = 9.1
+hit 31.8 = 20.1
+hit 47.1 = 29.1
+chords: | G#m | F# | G#m | D#m | E | B/F# | C#m | D#7 | G#m | G#m | C#m | A | E | A | B7 | E | C#m | F#m | D#7 | G#m | G#m | A | A | B | F#/A# | G#m | F# | E | A | G# | C#m | G# | D#7 | G# |
+v: mf | ( D#5e E5e ) D#5e' B4e' G#4q'> | ( C#5e D#5e ) C#5e' A#4e' F#4q'> | B4e' C#5e' D#5q' G#5q'> | ( F#5q. E5e ) D#5q' | ( G#5e F#5e ) E5e' B4e' G#4q'> | ( F#5e E5e ) D#5e' B4e' F#4q' | E4e' G#4e' C#5q' zq | ( D#5q. C#5e ) A#4q' |
+v: p | G#4q' zh | zh D#5q' | zh E5e' G#5e' |
+v: mp | zq C#5e' E5e' zq | zh ( G#4e B4e ) | zq C#5e' E5e' A5q' | zq ( F#5e D#5e ) B4q' | Z | ze E5e' C#5e' G#4e' zq | zq A4e' C#5e' F#5q' | zq D#5q' zq |
+v: p | Z | zh D#5e' D#5e' | Z | zh ( C#5e E5e ) |
+v: mf | ( F#5e G#5e ) F#5e' D#5e' B4q'> | ( E5e F#5e ) E5e' C#5e' A#4q'> | D#5e' E5e' F#5q' B5q'> | ( A#5q. G#5e ) F#5q' | ( G#5e F#5e ) E5e' B4e' G#4q' | A4e' zq. zq |
+v: mp | ( D#5e E5e ) D#5e' C5e' G#4q' | ( C#5e D#5e ) C#5e' G#4e' E4q' | p C5e' C#5e' D#5q' G#5q'> | Z | pp zh G#4q' |
+p: p | zh ze ( D#6e | C#6e A#5e' ) zh | zh ze ( B5e | D#6e F#6e D#6q' ) zq | zh ze ( E6e | D#6e B5e' ) zh | zq ( G#5e C#6e E6q ) | Z |
+p: pp | ( G#5e D#6e B5e D#6e G#5q ) | ( G#5e B5e D#6h ) | ( G#5e C#6e E6e C#6e ) zq |
+p: mf | ( E5e F#5e ) E5e' C#5e' A4q' | ( D#5e E5e ) B4e' G#4e' E4q' | C#5e' D5e' E5q' A5q'> | ( F#5q. E5e ) D#5q' | ( G#5e F#5e ) E5e' B4e' G#4q' | ( C#5e D#5e E5q' ) zq | ( A5e G#5e F#5e C#5e ) A4q' | dim G4q' zq [G4 C#5]q' |
+p: pp | Z | ( D#6e B5e D#6e B5e G#5q ) | Z | ( E6e C#6e E6e C#6e ) zq |
+p: p | zq [D#4 F#4]q' zq | zq [C#4 F#4]q' [C#4 F#4]q' | zh [D#4 G#4]q' | zq [A#3 C#4]q' zq | zq [B3 E4]q' [B3 E4]q' | mf ( E6e3 C#6e3 A5e3 E5e3 C#5e3 A4e3 ) zq |
+p: pp | Z | zh ( G#5e C#6e | D#6q ) zh | ( A#5e G5e D#5e C#5e A#4q ) | ~[C5 D#5 G#5]h. |
+p2: p | G#2q [D#3 B3]q' zq | F#2q [C#3 A#3]q' zq | G#2q [D#3 B3]q' [D#3 B3]q' | D#2q [A#2 F#3]q' zq | E2q [B2 G#3]q' zq | F#2q [D#3 B3]q' [D#3 B3]q' | C#2q [G#2 E3]q' zq | D#2q zq [C#3 G3]q' |
+p2: pp | G#1h. | Z | C#2h. |
+p2: p | A2e' E3e' C#3e' E3e' zq | E2e' B2e' G#2e' B2e' zq | A2e' E3e' C#3e' E3e' A2q' | B1q' F#2e' A2e' D#3q' | E2e' B2e' G#2q' zq | C#2e' G#2e' E3q' zq | F#2e' C#3e' A2q' zq | D#2q' zh | Z | Z | Z | Z |
+p2: mp | B1e F#2e D#3e F#3e D#3e F#2e | A#1e F#2e C#3e F#3e C#3q | G#1e D#2e B2e D#3e B2e D#2e | F#1e C#2e A#2e C#3e F#3q | E2e B2e G#3e B2e E2q | [A1 E2]q' zh |
+p2: p | G#1e D#2e C3e D#3e C3e D#2e | C#2e G#2e E3e G#2e C#2q | dim G#1e D#2e C3e D#3e G#3q | D#2h. | [G#1 D#2]h. |
+r: p | Z3 | Z | zh ( E3e D#3e | B2q' ) zh | Z | zq ( D#3e C#3e A#2q' ) | Z | zq ( B2e D#3e G#2q' ) | Z | Z8 |
+r: mf | ( G#2e D#3e ) B2q'> zq | Z | ( A2e E3e ) C#3q'> zq | Z |
+r: mp | Z | zq ( C#4q A#3q' ) | ( B3q. D#4e B3q' ) | ( C#4q. A#3e F#3q' ) | ( B3e G#3e E3q' ) zq | Z |
+r: p | Z | zq ( E3e G#3e C#4q ) | ( C4q. A#3e G#3q' ) | ( G3q. A#3e D#3q' ) | Z |
+# heard: something tiny walks and hangs up its thread, waits, is pushed twice, and then its whole world turns while it goes on walking

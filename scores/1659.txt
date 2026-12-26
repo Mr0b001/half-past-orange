@@ -1,0 +1,21 @@
+# idea: the sun rings and is gone before the door opens; the postman comes one house later with the very same tune, and every window gives him another answer
+# plan: 0 a wheel in five, B flat; 2.8 the flute leaves a flash at the window, the piano answers from inside; the bassoon brings the tune one house behind; 19 the second street, D minor, answers in the bass; 28 the bend: one long bar in G flat, wheel free, everybody glides; 33 uphill, G minor to F; 42 the top row, B flat, sun and postman at the same door at last; 53 one window has no answer; it comes late
+# tune: three turns of the pedal, up, up and over, then two short rings on one note, like a finger on a bell
+key Bb major
+meter 5/4
+tempo 134
+start 0.5
+chords: | Bb | Bb | F/A | Gm7 | Eb | Bb/D | Cm7 | F7 | Dm | Dm/C | Bbmaj7 | A7 | Gb | Gb/Bb | Cb | F7 | Gm | Eb | C7/E | F7 | Bb | F/A | Gm7 Eb | F7 | Bb |
+f: mf | zh. zq ( F4s G4s A4s C5s | D5q. C5e F5q' ) Bb5e' Bb5e' zq | Z | ( Bb4q. A4e D5q' ) G5e' G5e' zq | zh. zq ( Bb4s C5s D5s Eb5s | F5q. Eb5e Bb5q' ) D6e' D6e' zq | Z | ( A5q. G5e Eb5q' ) C5e' C5e' zq |
+f: mf | Z | ( F5q. E5e A5q' ) D6e' D6e' zq | Z | ( E5q. C#5e G5q' ) A5e' A5e' ze ( Ab5e | mp Bb5h. Ab5q Gb5q | Db6h. Bb5q Ab5q | Gb5h Eb5q Cb5h | cresc C5q' ) zq Eb5q' A5e' A5e' zq |
+f: f | ( Bb4q. A4e D5q' ) G5e' G5e' zq | Z | ( E5q. D5e G5q' ) C6e' C6e' zq | zh. zq ( F5s G5s A5s C6s | f D6q. C6e F5q' ) Bb5e' Bb5e' zq | ( C6q. Bb5e F5q' ) A5e' A5e' zq | ( Bb5q. A5e G5q' ) ( Eb5q G5q | mp F5h ) zq Eb5e' Eb5e' zq | Z |
+r: mp | Z | zh. zq ( F3e G3e | A3q. G3e C4q' ) F3e' F3e' zq | zh. zq ( D3e F3e | G3q. F3e Bb3q' ) Eb3e' Eb3e' zq | zh. zq ( Bb2e D3e | Eb3q. D3e G3q' ) C4e' C4e' zq | zh. zh |
+r: mp | ( F3q. E3e A3q' ) D4e' D4e' zq | Z | ( D3q. C3e F3q' ) Bb3e' Bb3e' zq | Z | p Db3q' zh. Db3q' | zq Bb2q' zq Db3q' zq | Z | cresc zh. ( C3e Eb3e F3e A3e |
+r: mf | Bb3q' ) zq zq zq ( Bb2e D3e | Eb3q. D3e G3q' ) Bb3e' Bb3e' zq | zh. zh | ( F3q. Eb3e A3q' ) C4e' C4e' zq | mf ( Bb3q. A3e D4q' ) F4e' F4e' zq | ( A3q. G3e C4q' ) F4e' F4e' zq | ( G3q. F3e Eb3q' ) ( G3q Bb3q | mp A3h ) zq C3e' C3e' zq | p zh. zh |
+p: p | zq [D4 F4]e' ze F4e' ze zh | zh. zq [D5 F5]e' F5e' | zq C4e' ze F4e' ze zh | zh. zq ( D5e Bb4e' ) | zq Eb4e' ze G4e' ze zh | zh. zq [F5 Bb5]q' | zq Bb4e' ze Eb4e' ze zh | zh. zq ( A4e C5e' ) |
+p: p | zq [F4 A4]e' ze F4e' ze zh | zh. zq A4e' F4e' | zq [D4 A4]e' ze F4e' ze zq ( D5e F5e | G5e' ) zq. zq zq ( E5s C#5s A4e' ) | pp ( Gb4e Bb4e Db5e Gb5e Db5e Bb4e Gb4e Bb4e Db5q ) | ( Gb4e Bb4e Db5e F5e Db5e Bb4e Gb4q ) zq | ( Gb4e Cb5e Eb5e Gb5e Eb5e Cb5e Bb4e Gb4e Eb4q ) | cresc ze [Eb4 A4]e' zq [Eb4 A4]e' ze zh |
+p: mp | zq D4e' ze zq zq [G4 Bb4]q' | zq G4e' ze Bb4e' ze zh | zq Bb4e' ze zq zq ( E5e G5e' ) | zq [A4 Eb5]e' ze C5e' ze zh | mp [D5 F5]q' zq F5e' ze zq ( D6s Bb5s F5e' ) | [C5 F5]q' zq F5e' ze zq ( C6s A5s F5e' ) | [Bb4 D5]q' zq D5e' ze ( Bb4e Eb5e G5e Bb5e ) | mp A5q' zh zh | pp zq. F5e' F5e' ze ~[D4 Bb4]h |
+b: mf | Bb1q' zq D2q' F2q' zq | Bb1q' zq D2q' zh | A1q' zq C2q' F2q' zq | G1q' zq Bb1q' F2q' zq | Eb2q' zq G2q' zh | D2q' zq F2q' D2q' zq | C2q' zq Eb2q' zh | F2q' C2q' A1q' F1q' zq |
+b: mp | D2q' zq F2q' zq A2e' D2e' | C2q' zq F2q' zh | Bb1q' zq D2q' zq F2e' Bb1e' | A1q' E2q' C#2q' zh | p Gb1h. Db2h | Bb1h. zh | Cb2h. Gb1h | mp cresc F1q' F1q' A1q' C2q' D2e' F2e' |
+b: mp | G2q' zq Bb1q' G1q' zq | Eb2q' zq G2q' zh | E2q' zq G2q' E2q' zq | F2q' C2q' A1q' F1q' A1q' | mf Bb1q' zq D2q' F2q' zq | A1q' zq C2q' F2q' zq | G1q' zq G2q' Eb2q' zq | mp F2q' zh zh | p zh. Bb1h |
+# heard: a bicycle wheel that never tires, somebody rings at every window and each house answers in its own voice

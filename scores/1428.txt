@@ -1,0 +1,28 @@
+# idea: the tram's bell has two notes; between the wheels they become a tune, and every stop it asks the same question to a darker sky, until the question itself is the answer
+# plan: 0.4 wheels: three, three, two; 2 the bell; 4 flute, D minor, the bell sings; 15 the piano drives, flute answers; 22 the last swallow: B flat, the flute high above, wheels far below; 33 a crossing, the bell in earnest; 38.3 the gust: wheels gone, leaves in the piano, one held breath; 44.6 on again, faster at heart; 51.5 into the blue: D major, the bell a last time, far
+# tune: a high note, a fourth down, a hole, three quick steps up again; the answer hangs on one note over the wheels
+key D minor
+meter 4/4
+tempo 132
+start 0.4
+hit 38.3 = 22.1
+ped half
+chords: | Dm | Dm | Dm7 | Gm7 | C7 | Fmaj7 | Bbmaj7 | Em7b5 A7 | Dm | Bb7 | A7 | Dm D7 | Gm7 | C7 | F | Bbmaj7 | Gm7 | Eb | Ab7 | A7 | A7 | Bbmaj7 | Gm6 | Em7b5 | A7 | Dm7 | Gm7 | A7 | Bb C | D | D |
+f: mf | Z | zh A5q' E5q' | ( A5q. E5e ) ze ( F5e G5e A5e | Bb5q. G5e D5q' ) zq | ( G5q. D5e ) ze ( E5e F5e G5e | A5h ) zq ( C6e A5e | F5q. D5e ) ze ( Bb4e D5e F5e | E5q G5q C#5q' ) zq |
+f: p | Z | zq ( F5e Ab5e D6q' ) zq | Z | zq ( D5e F5e A5e C6e' ) zq |
+f: mf | ( Bb5h. A5e G5e | E5q. G5e Bb5q' ) zq | ( A5h. G5e F5e | D5q. F5e A5q' ) zq | ( D6q. Bb5e G5q. Bb5e | G5h Eb5q' ) zq | ( C6q. Ab5e Gb5q Eb5q' ) | f A5q' E5q' zh | A5q' E5q' A5q'> zq |
+f: p | zh ( D5e F5e A5q | G5q. E5e Bb4q ) zq | zh ( E5e G5e Bb5q | A5q' ) zh ( A5e B5e |
+f: f | C6q. A5e ) ze ( F5e G5e A5e | Bb5q. G5e D5q' ) ( D5e E5e | C#5e E5e G5e A5e C#6q. A5e ) | ( D6q. Bb5e ) ( C6q. G5e ) | mp ( A5q. F#5e ) ze ( D5e E5e F#5e | A5h ) p E5q' zq |
+g: p | Z | zh A5q' E5q' | Z17 | mp A6q' E6q' zh | A6q' E6q' zh | Z8 | zh pp A6q' E6q' | Z |
+p: p | D4e' A4e' F4e' D4e' A4e' F4e' D4e' A4e' | D4e' A4e' F4e' D4e' A4e' ze zq | ze [F4 A4]e' ze [F4 A4]e' zq [F4 A4]e' ze | ze [D4 F4]e' ze [D4 F4]e' ze [F4 Bb4]e' zq | ze [E4 Bb4]e' ze [E4 Bb4]e' zq [E4 Bb4]e' ze | ze [E4 A4]e' ze [E4 A4]e' ze ( F4e A4e C5e ) | ze [D4 F4]e' ze [D4 F4]e' zq [D4 A4]e' ze | ze [D4 G4]e' ze [D4 G4]e' ze [C#4 G4]e' zq |
+p: mf | ( A4q. E4e ) ze ( F4e G4e A4e | Ab4q. F4e D4q' ) zq | ( A4q. E4e ) ze ( G4e A4e C#5e | D5h C5q' ) zq |
+p: pp | ze ( D4e F4e Bb4e ) D5e' Bb4e' F4q' | ze ( E4e G4e Bb4e ) C5q' zq | ze ( C4e F4e A4e ) C5e' A4e' F4q' | ze ( D4e F4e A4e ) Bb4q' zq | ze ( D4e G4e Bb4e ) D5e' Bb4e' G4q' | ze ( Eb4e G4e Bb4e ) G4q' zq | cresc ze ( Eb4e Gb4e C5e ) Eb5e' C5e' Ab4q' | mf [C#4 G4]e' ze [C#4 G4]e' ze [C#4 G4]e' [C#4 G4]e' ze [C#4 G4]e' | [E4 G4]e' ze [E4 G4]e' ze [C#4 G4]q'> zq |
+p: mp | ( D6e3 A5e3 F5e3 Bb5e3 F5e3 D5e3 ) A4q' zq | ( E5e3 Bb5e3 G5e3 D5e3 G5e3 E5e3 ) Bb4q' zq | dim ( D6e3 Bb5e3 G5e3 E5e3 G5e3 D5e3 ) Bb4q' zq | p C#4e' A4e' G4e' C#4e' cresc A4e' G4e' C#4e' G4e' |
+p: mp | ze [F4 A4]e' ze [F4 A4]e' zq [F4 A4]e' [F4 A4]e' | ze [D4 F4]e' ze [D4 F4]e' ze [F4 Bb4]e' zq | ze [E4 G4]e' ze [E4 G4]e' zq [E4 G4]e' [E4 G4]e' | ze [F4 Bb4]e' ze [F4 Bb4]e' [E4 G4]e' ze [E4 G4]e' ze | p D4e' A4e' F#4e' D4e' A4e' F#4e' D4e' A4e' | pp ~[D4 F#4 A4]h zh |
+p2: p | Z8 | D3q. A2e zq D3q' | Bb2q. F2e zq Bb2q' | A2q. E3e zq G3q' | D3q. A2e zq F#3q' | Z9 | ( Bb1q F2q D3h ) | ( G1q E2q Bb2h ) | ( E2q Bb2q D3h ) | Z | D3q. A2e zq D3q' | G2q. D3e zq G3q' | A2q. E3e zq C#3q' | Bb2q. F3e C3q. G2e | Z | D2h zh |
+b: mp | D2q.' D2e' ze A1e' D2q' | D2q.' D2e' ze A1e' D2q' | D2q.' A1e' zq D2q' | G2q.' D2e' zq G1q' | C2q.' G1e' zq E2q' | F2q.' C2e' zq A1q' | Bb1q.' F2e' zq D2q' | E2q.' E2e' A1q' C#2q' |
+b: mf | D2q.' D2e' ze A1e' D2q' | Bb1q.' Bb1e' ze F1e' Bb1q' | A1q.' A1e' ze E2e' C#2q' | D2q.' D2e' F#2q' A2q' |
+b: p | G2q' zh D2q' | C2q' zh G1q' | F2q' zh C2q' | Bb1q' zh F2q' | G1q' zh D2q' | Eb2q' zq Bb1q' zq | cresc Ab1q' zq Eb2q' Ab1q' | mf A1q.' A1e' ze A1e' A1q' | A1q.' A1e' A1q'> zq |
+b: p | Z3 | A1q.' A1e' ze A1e' C#2q' |
+b: mf | D2q.' D2e' ze A1e' D2q' | G1q.' D2e' ze G1e' Bb1q' | A1q.' E2e' ze A1e' C#2q' | Bb1q.' F2e' C2q.' E2e' | mp D2q.' D2e' ze A1e' D2q' | p D2q' zh. |
+# heard: wheels and a two-note bell drive on, a swallow passes high above, a gust stops everything, and the tram goes on into a clear major

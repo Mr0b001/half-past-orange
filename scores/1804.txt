@@ -1,0 +1,23 @@
+# idea: four steps and a kick: the last note of every line flies further than the foot that sent it; when the pebble moves into the pocket the same note has no need to fly any more
+# plan: 0 kalimba walks home in a slow swing, B flat, the bass is his soles, the piano is where the pebble lands; 17 the pebble leads, he is one beat behind; 23.1 the lady in heels, G flat, tune turned round, and the pass comes back; 31 E flat, warm, the two of them are old friends; 39 teetering on the kerb; 43.6 stop; 47.7 pocket: the tune low, the leap is only a step; 54 a knock from inside
+# tune: step, step, tap-tap, a hole, and a kick up a sixth that hangs over the bar line
+key Bb major
+meter 4/4
+tempo 116
+swing .62
+start 0.5
+hit 23.1 = 12.1
+hit 43.6 = 22.1
+chords: | Bb | Gm7 | Eb | Cm7 F7 | Bb | G7/B | Cm7 F7 | Bb | Bb | Gm7 | Cm7 F7 | Gb | Ebm7 | Abm7 Db7 | F7 | Eb | Ebm6 | Bb/D | C#dim7 | Cm7 | F7 | N | N | Bb | Eb Ebm | Bb/F F7 | Bb |
+k: mf | D4q' F4q' ( G4e F4e ) ze D5e>_ | D5h zq ( C5e A4e ) | Bb4q' G4q' ( A4e G4e ) ze Eb5e>_ | Eb5q. D5e ( C5q A4q ) | D4q' F4q' ( G4e F4e ) ze F5e>_ | cresc F5q. D5e ( B4q D5q ) | ( C5e D5e C5e A4e ) F4q' ( Eb4e E4e | dim F4q. D4e ) Bb3q' zq |
+k: mp | zq D4q' F4q' ( G4e F4e ) | ze D5q.> zq F4q' | zq ( C4e Eb4e ) A4q' zq | Z | p zh ze Db5e' Bb4e' Gb4e' | mf Eb4q' Gb4q' ( Ab4e Gb4e ) ze F5e>_ | F5q. Eb5e ( C5q A4q ) |
+k: mp | ( G4h. Bb4q | C5q. Bb4e Gb4h ) | ( F4h. Bb4q | cresc Db5q. Bb4e G4h ) | p G4e' Ab4e' G4e' Ab4e' G4q' zq | mp cresc A4e' Bb4e' A4e' Bb4e' C5e' B4e' C5e' Db5e' | mf D5q'> zh. | Z |
+k: mp | D4q' F4q' ( G4e F4e ) ze Bb4e_ | Bb4q. G4e ( Gb4q F4q ) | ( D4e Eb4e D4e C4e ) D4q' ( C4e A3e | Bb3h ) zh |
+p: pp | zh zq [D4 A4]e' ze | zq F5e3' D5e3' Bb4e3' G4q' zq | zh zq [Bb3 G4]e' ze | zh zq [A3 Eb4]q' | zh zq [D4 A4]e' ze | zq G5e3' F5e3' D5e3' B4q' zq | zq [Bb3 Eb4]q' zq [A3 Eb4]q' | zh F5e3' D5e3' Bb4e3' ze A5e' |
+p: mf | D5q' F5q' ( G5e F5e ) ze D6e>_ | D6h zq ( C6e A5e ) | ( C6e D6e C6e A5e ) F5q' zq | mp Db6q' Bb5q' ( Ab5e Bb5e ) ze Db5e>_ | Db5q zq zh | p zh Eb6q' Cb6q' | pp ( Bb5e Ab5e ) A5q' zh |
+p: pp | ze3 G4e3 Bb4e3 Eb5e3 Bb4e3 G4e3 zh | ze3 Gb4e3 C5e3 Eb5e3 C5e3 Gb4e3 zh | ze3 F4e3 Bb4e3 D5e3 Bb4e3 F4e3 zh | ze3 G4e3 Bb4e3 E5e3 Bb4e3 G4e3 zh | zq ze D6e' Eb6e' ze zq | zq ze Eb6e' Db6e' C6e' zq | ~[C4 Eb4 A4]h. zq | mp zh F5e3' D5e3' Bb4e3' zq |
+p: pp | zq ze [D4 F4]e' zh | zq [Bb3 G4]q' zq [Bb3 Gb4]q' | zq [Bb3 F4]q' zq [A3 Eb4]q' | ~[D4 F4]h ze3 D5e3' Bb4e3' zq |
+b: p | Bb1q' D2q' F2q' D2q' | G2q' F2q' D2q' G1q' | Eb2q' G2q' Bb2q' G2q' | C2q' Eb2q' F2q' A1q' | Bb1q' D2q' F2q' Bb2q' | B1q' D2q' G2q' B2q' | C3q' G2q' F2q' A2q' | Bb2q' F2q' D2q' A1q' |
+b: mp | Bb1q' D2q' F2q' D2q' | G1q' Bb1q' D2q' G2q' | C2q' G2q' F2q' F1q' | p Gb1h Db2h | Eb2q' zq zh | mp Ab1q' Cb2q' Db2q' F2q' | F2q' Eb2q' C2q' A1q' |
+b: p | Eb2h. Bb1q | Eb2h C2h | D2h. Bb1q | C#2h E2h | C2q' zq G2q' zq | F2q' zq F1q' zq | Z | Z |
+b: p | Bb1q' D2q' F2q' D2q' | Eb2q' G2q' Eb2q' Gb2q' | F2q' D2q' F2q' F1q' | Bb1h zh |

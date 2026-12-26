@@ -1,0 +1,25 @@
+# idea: the tower has a cold: at the end of every row it sneezes, a sharp little falling tritone; when the scarf is on, the bell says a gentle third, and now it is the knitter who sneezes
+# plan: 0 first row, flute, F major, the needles click in the piano; 11.6 sneeze; 12.7 second row, cello, D minor, flute stitches over it; 24.6 colder: D flat, piano alone high, two sneezes at once; 34 the scarf is lifted, bass by half steps; 40 round and round the neck: both; 46 pat, pat, pat; 49 the tower is cured; 53 low, soft: ha-tchi
+# tune: a loop and a loop, rocking over a third, then three small stitches up to a long one
+key F major
+transpose -1
+meter 9/8
+tempo 88
+start 0.5
+hit 40.0 = 14.1
+hit 46.0 = 16.1
+ped beat
+chords: | F | Gm7 Gm7 C7 | F/A Dm Bb | C7 F C7 | Dm | Em7b5 Em7b5 A7 | Dm/F Bb Gm | A7 Dm A7 | Db | Ebm7 Ebm7 Ab7 | Db Db7 Db7 | C7 C7/Bb C7/G | Gm G#dim7 C7 | F F7/A Bb | Gm7 Gm7 C7 | F Bbm6 C7 | F Dm F | C7 F C7 | F |
+f: mp | ( C5q A4e D5q C5e A4q. ) | ( G4e A4e Bb4e D5q. C5q. ) | ( C5q A4e F5q E5e D5q. ) | ( C5e Bb4e G4e A4q. ) zq. |
+f: p | zh. ( A4e D5e F5e | G5q. E5q. C#5q. | D5q. ) zq. ( Bb4e D5e G5e | E5q. D5q. ) zq. | Z3 | zq. mp ( G4e Bb4e C5e E5q. | cresc D5q G5e F5q D5e E5q G5e ) |
+f: mf | ( A5q F5e C6q A5e F5q. ) | ( G5e A5e Bb5e D6q. C6q. ) | A5e' zq zh. | p ( C5q A4e F5q E5e C5q. ) | ( C5e Bb4e G4e A4q. ) zq. | Z |
+s: p | Z2 | zh. ( F3q. | G3q. F3q. ) zq. | mf ( A3q F3e Bb3q A3e F3q. ) | ( E3e F3e G3e Bb3q. A3q. ) | ( A3q F3e D4q C4e Bb3q. ) | ( A3e G3e E3e F3q. ) zq. |
+s: pp | Z2 | zh. ( F3q. | mp E3q. G3q. Bb3q. | cresc D4q. B3q. C4q. ) | mf ( F3q. Eb3q. D3q F3e | G3q. Bb3q. E3q. ) | p ( C4q A3e Db4q C4e G3q. | A3q. F3q. A3q. | Bb3q. A3q. ) zq. | pp F3h. zq. |
+p: p | ze [F4 A4]e' ze ze F4e' ze ze [C4 F4]e' ze | ze D4e' F4e' ze D4e' ze ze [C4 E4]e' ze | ze [C4 F4]e' ze ze [D4 F4]e' ze ze D4e' F4e' | ze [C4 E4]e' ze ze [C4 F4]e' ze zq. |
+p: p | ze [A4 D5]e' ze zq. ze A4e' D5e' | ze [G4 Bb4]e' ze ze Bb4e' ze ze [G4 A4]e' ze | ze [A4 D5]e' ze ze F4e' Bb4e' zq. | ze [G4 A4]e' ze ze [F4 A4]e' ze zq. |
+p: mp | ( Ab5q F5e Bb5q Ab5e F5q. ) | ( Eb5e F5e Gb5e Bb5q. Ab5q. ) | ( Ab5q F5e Db6q Cb6e Ab5q. ) | p zq. ze ( E4e G4e ) ze ( G4e Bb4e ) | cresc ze ( Bb4e D5e ) ze ( B4e D5e ) ze ( Bb4e E5e ) |
+p: mp | ( F4e A4e C5e ) ( Eb5e C5e A4e ) ( Bb4e D5e F5e ) | ( Bb4e D5e F5e ) ( G5e F5e D5e ) ( E5e C5e Bb4e ) | p [A3 F4]e' zq [Bb3 Db4 G4]e' zq [Bb3 E4]e' zq | ze [C4 F4]e' ze ze [D4 F4]e' ze zq. | ze [Bb3 E4]e' ze ze [C4 F4]e' ze zq. | pp ~[A3 C4 F4 C5]h. zq. |
+p2: p | F2q. C3q. F2q. | G2q. D3q. C3q. | A2q. D3q. Bb2q. | C3q. F2q. C3e' ze ze | D3q. A2q. D3q. | E2q. Bb2q. A2q. | F2q. Bb2q. G2q. | A2q. D3q. A2e' ze ze |
+p2: pp | Db3e Ab3e F4e Db4e Ab3e F3e Db3q. | Eb3e Bb3e Gb4e Eb4e Bb3e Gb3e Ab2q. | Db3e Ab3e F4e Cb3q. Ab2q. | p C2q. Bb1q. G2q. | cresc G2q. G#2q. C3q. |
+p2: mp | F2e C3e A3e A2e F3e C4e Bb2e F3e Bb3e | G2e D3e Bb3e D3e Bb3e G3e C3e G3e C4e | mf [F1 F2]e' zq [Bb1 Bb2]e' zq [C2 C3]e' zq | p F2q. D3q. F2q. | C3q. F2q. mp E2s' E2s' Bb1e'> ze | pp [F2 C3]h. zq. |
+g: pp | Z3 | zh. E6s' E6s' Bb5e'> ze | Z3 | zh. E6s' E6s' Bb5e'> ze | Z2 | zh. B5s' B5s' F5e'> ze | E6s' E6s' Bb5e'> ze zh. | Z4 | zh. C6q A5e | Z | Z |

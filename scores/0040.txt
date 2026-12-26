@@ -1,0 +1,26 @@
+# idea: the sentence always begins without its first word: beat one stays empty; the blot falls exactly there, and now the sentence can be written
+# plan: 0 the piano starts three times, always after an empty first beat, each time a little further; 16.5 the pen hangs; 19 the drop: a fat low B on the empty place; it gets up and walks, bassoon and bass, delighted; 32 G flat major: flute and piano write the whole sentence in one go, first word included; 47.7 she reads it over, very softly; 53 the blot signs
+# tune: (nothing) – three eighths climbing like a loop of ink, a long leaning note, a curl back
+key A minor
+transpose 1
+meter 4/4
+tempo 92
+start 0.5
+hit 19.0 = 8.1
+hit 32.0 = 13.1
+hit 47.7 = 19.1
+chords: | Am | Am | Dm7 | Am/C | F | E7 | E7 | Bb | Bb | Gm7 | C7 | C7 | F | Bb | Gm7 | C7 | F/A | Dm6 E7 | Am | Dm6 | Bb | A |
+p: mp | ze ( E4e A4e B4e C5h ) | ze ( E4e A4e B4e C5q. B4e | D5q C5e A4e' ) zh | ze ( E4e A4e B4e C5q. E5e | F5q. E5e C5q A4q | B4q. C5e D5q G#4q' ) | p ze ( E4e A4e* B4e' ) zh |
+p: p | Z | zq [D4 F4]e' ze ze [D4 F4]e' zq | ze [D4 F4]e' zq [Bb3 F4]q' zq | zq [E4 Bb4]e' ze ze [E4 Bb4]e' zq | ze [E4 Bb4]e' zq ( G4e Bb4e C5e' ) ze |
+p: p | zq [A3 C4]e' ze ze [A3 C4]e' ( F4e A4e | D5q' ) [Bb3 D4]e' ze ze [Bb3 D4]e' zq | zq [Bb3 D4]e' ze ze [Bb3 D4]e' ( G4e Bb4e | E5q' ) [Bb3 E4]e' ze ze [Bb3 E4]e' zq | zq [C4 F4]e' ze ze [C4 F4]e' zq | zq [B3 F4]q' zq [B3 D4]q' |
+p: pp | A4q' ( E4e A4e C5q. B4e | D5q C5e A4e' ) zh | zq [D4 F4]q' zh | zq ~[C#4 E4 A4]q zh |
+p2: p | A2q' zq zh | A2q' zq E3q' zq | D3q' zq A2q' zq | C3q' zq E3q' zq | F2q. C3e A3q zq | E2q. B2e G#3q zq | Z |
+p2: p | Z5 |
+p2: mp | F2q. C3e F3q zq | Bb2q. F3e Bb2q zq | G2q. D3e G3q zq | C3q. G3e C3q zq | A2q. F3e A3q zq | F2q A2q E2q G#2q' | pp A2q. E3e zh | F2q. D3e B3q zq | Bb1q' zq zh | Z |
+# the finished sentence
+f: mf | Z12 | F4q ( C5e F5e A5q. G5e | Bb5q A5e F5e D5q' ) zq | G4q ( D5e G5e Bb5q. A5e | C6q. Bb5e G5q E5q ) | ( A5q. G5e F5q C5q ) | dim ( D5q. F5e E5q G#4q' ) | Z | p zh ( F5q E5e D5e' ) | Z | Z |
+# the blot
+r: mf | Z7 | Bb2h> zh | Bb2q' ( F3e Bb3e C4q. Bb3e | D4q C4e Bb3e' G3q' ) zq | C3q' ( G3e C4e D4q. C4e | E4q D4e Bb3e' G3q' ) zq | mp zh zq ( C3e E3e' ) | Z | zh zq ( D3e F3e' ) | Z | zh zq ( A3e G3e | F3q. D3e E3q' ) zq | Z2 | mp Bb2q' ( F3e Bb3e C4e' ) Bb3e' zq | p ze A2e' A2q' zh |
+b: mf | Z7 | Bb1q'> zq zh | Bb1q. F2e Bb1q' zq | G1q. D2e G2q' D2q' | C2q. G2e C2q' zq | C2q. G1e C2q' E2q' |
+b: mp | F1q. C2e F2q' C2q' | Bb1q. F2e Bb1q' zq | G1q. D2e G2q' D2q' | C2q. G1e E2q' C2q' | A1q. F2e C2q' A1q' | D2q' zq E2q' zq | p A1q' zq zh | Z | Bb1q' zq zh | A1q' zq zh |
+# heard: a pen begins and stops, begins and stops; a blot drops, gets up and dances off, and then the letter pours out in one breath

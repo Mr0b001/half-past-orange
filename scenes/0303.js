@@ -1,0 +1,32 @@
+export default {
+  uk: 'Ще одне відео, і точно спати',
+  en: 'One more video and then definitely sleep',
+  draw(g, t, k) { // close-up: a face lit by strangers’ dances
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P; k.bg(k.dark(bg, .25), bg);
+    const cols = [soft, '#7FC8E8', glow, '#7FC8E8', pop, soft, '#7FC8E8', glow, pale], ci = t / 5, a = k.floor(ci), scr = k.mix(cols[a % 9], cols[(a + 1) % 9], k.seg(ci - a, .82, 1));
+    const fall = k.seg(t, 27, 27.7, 'in2'), up = k.seg(t, 41, 44.5), dn = fall * (1 - up), hit = t > 27.7 ? k.sin((t - 27.7) * 18) * Math.exp(-(t - 27.7) * 3) : 0, lit = 1 - .82 * dn;
+    k.at(0, k.tall ? 20 : 0, 0, 1, () => {
+      // pillow and duvet
+      const pil = [[-640, -300], [-300, -440], [0, -420], [320, -445], [650, -290], [600, 60], [640, 330], [0, 380], [-650, 340], [-600, 40]]; k.blob(pil, k.mix(bg2, soft, .3)); k.blob(pil, k.grain(k.a(deep, .8), 0, -60, 0, -520)); for (const s of [-1, 1]) { k.line([[s * 300, 60], [s * 430, -30], [s * 540, -170]], k.a(deep, .35), 9); k.line([[s * 310, 130], [s * 460, 110], [s * 580, 40]], k.a(deep, .3), 8); }
+      // hair spilled over the pillow
+      const hr = '#6B2F3E', hc = k.mix(hr, bg2, .35); k.blob([[-150, -150], [-60, -262], [70, -258], [190, -200], [330, -170], [430, -70], [470, 60], [520, 150], [430, 190], [340, 150], [250, 215], [150, 160], [-120, 190], [-240, 230], [-330, 160], [-400, 170], [-370, 40], [-310, -60], [-230, -90]], hc); k.blob([[-150, -150], [-60, -262], [70, -258], [190, -200], [330, -170], [430, -70], [470, 60], [520, 150], [430, 190], [340, 150], [250, 215], [150, 160], [-120, 190], [-240, 230], [-330, 160], [-400, 170], [-370, 40], [-310, -60], [-230, -90]], k.grain(k.a(deep, .8), 0, 0, 90, 330)); for (const q of [[[60, -210], [220, -150], [340, -40], [400, 110]], [[90, -170], [220, -90], [280, 40], [350, 120]], [[-60, -210], [-190, -80], [-260, 40], [-310, 130]], [[-90, -170], [-190, -30], [-220, 90], [-235, 180]], [[20, -240], [240, -190], [390, -60], [470, 130]]]) k.line(q, k.mix(hc, pale, .16), 7);
+      const doze = k.keys(t, [[0, .9], [12, .85], [18, .5], [20, .85], [23, .55], [26, .12], [27.6, .05], [28, 1.15], [30, 1], [35, .55], [39, .5], [42, .95], [60, .8]]), shock = k.pulse(t, 27.7, 31, .25);
+      k.face(0, 10 - 8 * hit, 188, { view: 'front', bust: false, amb: .42, look: { skin: '#E8B99A', hair: hr, style: 'short' }, eyes: k.min(1, doze) * (shock > .1 ? 1 : k.blink(t, 3)), gaze: [.12 * k.osc(t, 2.7), k.lerp(.7, -.1, dn)], mouth: shock > .3 ? 'o' : k.keys(t, [[0, .1], [7, .1], [8, .8], [11, .7], [13, .1], [32, -.35], [40, -.3], [46, .3], [52, .8]]), brow: k.keys(t, [[0, .1], [8, .6], [13, 0], [27.6, 0], [27.9, 1], [32, -.4], [42, -.2], [47, .3]]), tilt: k.keys(t, [[0, 0], [20, .06], [26, .13], [28, -.04], [42, 0]]) });
+      if (shock > 0) k.circle(6, 32, 27, k.a(pop, .6 * shock)); k.circle(6, 32, 24, k.a(pop, .3 * k.seg(t, 28, 29))); // the nose will remember
+      k.blend('screen', () => k.circle(0, 60, 330, k.rad(0, 210, 20, 380, k.a(scr, .55 * lit), k.a(scr, 0))));
+      const du = [[k.L - 50, 300], [-420, 250], [-160, 275], [0, 290], [170, 272], [430, 246], [k.R + 50, 300], [k.R + 50, k.B + 300], [k.L - 50, k.B + 300]]; k.blob(du, k.mix(mid, bg, .3)); k.blob(du, k.grain(k.a(deep, .9), 0, 330, 0, 620)); k.range(9, i => k.line([[-800 + i * 200, 300], [-770 + i * 190, 420], [-820 + i * 205, 640]], k.a(deep, .22), 8)); k.line([[k.L - 50, 304], [-420, 254], [-160, 279], [0, 294], [170, 276], [430, 250], [k.R + 50, 304]], k.mix(mid, soft, .5), 22);
+      k.glow(0, 290, 420, scr, .34 * lit);
+      // phone seen from behind
+      const px = k.lerp(0, 26, dn) + 4 * k.osc(t, 5), py = k.lerp(330, 36, dn) + hit * 14 - 60 * k.sin(k.seg(t, 26.2, 27.7) * k.PI) + 6 * k.osc(t, 3.1), slide = k.seg(t, 30.5, 33) * (1 - k.seg(t, 40, 42)), X = px + slide * 120, YY = py + slide * 190, R = k.lerp(0, .22, dn) + slide * .6;
+      const th = k.sin(k.clamp((t % 5 - 4.1) / .6) * k.PI) * (1 - dn);
+      const skin = k.mix('#E8B99A', k.ambC, .3), slv = k.mix('#D8C7B0', k.ambC, .35), slip = k.seg(t, 26.3, 27.1) * (1 - k.seg(t, 40.2, 41.2)), lo = 0, C = s => [k.lerp(X + s * 128, s * 390, slip), k.lerp(YY + 70, 330, slip)], let0 = k.seg(slip, 0, .3), lets = k.seg(slip, .1, .6), w0 = 1 - k.seg(t, 28.4, 30);
+      // sleeves and palms go behind the phone, only fingertips come round to its back
+      const arm = (s) => { const [cx, cy] = C(s), ro = -k.PI / 2 + s * k.lerp(-.42, .2 + .05 * k.osc(t, 2.6), lets), wx = cx + s * k.lerp(34, 20, lets), wy = cy + k.lerp(84, 70, lets), P = [[wx - 40 * k.cos(ro), wy - 40 * k.sin(ro)], [wx + s * k.lerp(96, 40, lets), wy + 170], [wx + s * k.lerp(210, 90, lets), k.B + 160]]; k.tube(P, [112, 150, 190], slv); k.tube(P, [112, 150, 190], k.grain(k.a(deep, .7), wx, wy + 120, wx + s * 160, wy + 400)); k.hand(wx, wy, 178, { rot: ro, flip: s < 0, skin: '#E8B99A', sleeve: '#D8C7B0', amb: .3, spread: k.lerp(.2, .4 + .5 * w0, lets), curl: [.1, .12, .1, .14, .2].map((v, i) => k.lerp([.2, .5, .52, .55, .6][i], v + .22 * (1 - w0), lets)) }); };
+      const tips = (s) => { const [cx, cy] = C(s), op = slip * 26, q = 1 - let0; if (q > .03) k.range(4, i => { const y = cy - 62 + i * 34, l = [72, 84, 80, 60][i] * q; k.tube([[cx + s * 8, y + 8], [cx - s * (l * .5 - op), y - 6 * (1 - slip) + op * .4], [cx - s * (l - op * 1.8), y + 2 + op]], [32 * q, 31 * q, 25 * q], k.mix(skin, deep, .05 * i)); k.oval(cx - s * (l - op * 1.8 - 3), y - 2 + op, 7 * q, 9 * q, 0, k.mix(skin, pale, .45)); }); };
+      arm(-1); k.at(-th * 10, 0, 0, 1, () => arm(1));
+      k.at(X, YY, R, 1, () => { k.box(-98, -168, 196, 336, deep, 34); k.box(-91, -161, 182, 322, k.mix(pop, bg2, .25), 28); k.box(-91, -161, 182, 322, k.grain(k.a(deep, .8), 0, 0, 120, 210), 28); k.box(-74, -144, 62, 62, k.mix(pop, deep, .45), 18); k.circle(-55, -125, 12, deep); k.circle(-31, -101, 12, deep); k.circle(-55, -125, 4, soft); k.circle(40, 60, 26, k.mix(pale, pop, .2)); k.circle(31, 52, 4, deep); k.circle(49, 52, 4, deep); k.line([[28, 68], [40, 76], [52, 68]], deep, 4); k.line([[-98, -140], [-98, 140]], k.a(scr, .9 * lit), 5); k.line([[98, -140], [98, 140]], k.a(scr, .9 * lit), 5); });
+      tips(-1); k.at(-th * 10, 0, 0, 1, () => tips(1));
+      k.range(6, i => { const s = 6.5 + i * .8, u = (t - s) / 4; if (u > 0 && u < 1) k.at(70 + 40 * k.sin(u * 5 + i) + i * 18, 180 - 330 * u, .3 * k.sin(u * 6), .6 + .5 * k.rand(i), () => k.blob([[0, 26, 1], [-28, -4], [-14, -24], [0, -10, 1], [14, -24], [28, -4]], k.a(pop, .9 * (1 - u)))); });
+    }); k.vignette(deep, .6);
+  },
+};

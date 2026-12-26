@@ -1,0 +1,41 @@
+export default {
+  uk: 'Листя виходить на роботу ще до двірника',
+  en: 'The leaves start work before the street sweeper does',
+  draw(g, t, k) { // straight down: a neat square of leaves gets up and takes the broom's job
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, list = (n, f) => Array.from({ length: n }, (_, i) => f(i, i / (n - 1)));
+    k.bg(k.mix(bg, mid, .3)); k.range(26, j => { for (let i = -11; i < 12; i++) { const r = k.rand(i * 13 + j), x = i * 124 + (j % 2) * 62, y = -1120 + j * 92; k.box(x, y, 118, 86, k.mix(bg, mid, .05 + .13 * r), 9); if (r > .72) k.box(x + 6, y + 74, 106, 7, k.a(mid, .3), 4); } });
+    k.at(0, 0, 0, k.tall ? .98 : 1, () => {
+      // one plane tree leans in from the corner: a single shadow, then the crown itself
+      const wv = 9 * k.osc(t, 6), sh = (dx, dy, m) => list(11, i => { const a = i * 2.4; return [-690 + 200 * k.cos(a) * m * (.5 + .5 * k.rand(i)) + dx + wv * (.6 + k.rand(i + 3)), -420 + 170 * k.sin(a) * m * (.5 + .5 * k.rand(i + 8)) + dy, 88 + 46 * k.rand(i + 5)]; }), puff = (l, c) => { g.beginPath(); for (const [x, y, r] of l) { g.moveTo(x + r, y); g.arc(x, y, r, 0, k.TAU); } g.fillStyle = c; g.fill(); };
+      puff(sh(120, 100, 1.15), k.a(deep, .16));
+      const cols = ['#D9A227', '#B8713F', '#E8C558', '#B9482F', '#A5963E'], N = 280, gust = 36, a0 = -2.2, TR = 26, W = q => a0 + 2 * k.TAU * k.clamp((q - 1.5) / TR), rad = q => k.keys(q, [[0, 440], [14, 400], [27.5, 300], [30.5, 345]]);
+      // the giant broom: pivot, angle, the furthest place its bristles have been
+      const PV = [350, -330], A = k.keys(t, [[42.4, 1.95], [43.3, 1.68], [44.5, 2.45, 'in2'], [45.6, 1.62], [46.8, 2.62, 'in2'], [48.8, 2.16], [51, 2.2]]), M = k.max(t > 43.3 ? k.keys(t, [[43.3, 1.68], [44.5, 2.45, 'in2']]) : 0, t > 45.6 ? k.keys(t, [[45.6, 1.62], [46.8, 2.62, 'in2']]) : 0), up = k.seg(t, 42, 43) * (1 - k.seg(t, 48.4, 50.5)), leaves = []; let nh = 0, nf = 0, nr = 0;
+      k.range(N, i => { const c = i % 5, th = k.rand(i) * k.TAU, wide = i % 9 === 0, r0 = 60 + 400 * k.sqrt?.(k.rand(i + 400)) || 60 + 400 * k.rand(i + 400) ** .55, x0 = k.cos(th) * r0 * (wide ? 2.1 : 1), y0 = k.sin(th) * r0 * (wide ? 1.6 : 1); let x = x0, y = y0, rot = k.rand(i + 900) * 7, lift = 0;
+        if (!wide) { // swept into the square, one after another
+          const late = r0 < 300 ? 1 : 0, dA = ((th - a0) % k.TAU + k.TAU) % k.TAU, T = 1.5 + (dA / k.TAU + late) * 13, u = k.seg(t, T, T + 1.2, 'out2'), gx = (i % 18 - 8.5) * 14 + 6 * k.rand(i + 5), gy = (k.floor(i / 18) - 9) * 14 + 6 * k.rand(i + 6); x = k.lerp(x0, gx, u); y = k.lerp(y0, gy, u); rot += u * 4; lift = k.sin(u * k.PI) * .25;
+          const u2 = k.rand(i + 77), v = (k.rand(i + 78) - .5) * 2; let q; if (c === 1 || c === 4) { q = [nh++ / 100 * 330, (nh % 2 ? 1 : -1) * 10 + 4 * v, .05 * v]; } else if (c === 3) { const z = nr++; q = z < 26 ? [332 + (z % 3) * 17, (z / 25 - .5) * 104, 1.57] : [598 + 14 * v, ((z - 26) / 24 - .5) * 420, ((z - 26) / 24 - .5) * .9]; } else { const z = nf++, row = z % 9, l = k.floor(z / 9) / 11, s = (row / 8 - .5) * 2; q = [386 + 215 * l + 10 * v, s * (46 + 156 * l) + 5 * u2, s * .6]; }
+          const go = t - gust - .9 * u2; if (go > 0) { const w = k.seg(go, 0, 5.4, 'soft'), a = A + .02 * k.wob(t, i, .8), cx = PV[0] + k.cos(a) * q[0] - k.sin(a) * q[1], cy = PV[1] + k.sin(a) * q[0] + k.cos(a) * q[1], sp = 5.2 * k.seg(go, 0, 5.4, 'out2') * (1 - w * 0), R = k.hypot(x, y) + 190 * k.sin(k.PI * w), an = k.atan2(y, x) + sp; x = k.lerp(k.cos(an) * R, cx, w * w); y = k.lerp(k.sin(an) * R, cy, w * w); const target = a + q[2]; rot = k.lerp(rot + go * 4 * (1 - w), target, w * w); lift = k.max(k.sin(k.PI * w) * 1.5, .55 * up * w); }
+        } else { const dx = x - PV[0], dy = y - PV[1], r = k.hypot(dx, dy); let a = k.atan2(dy, dx); if (a < 0) a += k.TAU; const e = M + .34; if (r > 340 && r < 660 && a > 1.5 && a < e) { a = e + .05 * k.rand(i) ; x = PV[0] + k.cos(a) * r; y = PV[1] + k.sin(a) * r; rot += (a - 2) * 5; } }
+        leaves.push([x, y, rot, lift, i]); });
+      const leaf = ([x, y, r, l, i], z = 1) => k.at(x, y, r, (1.12 + l * .4) * z, () => { const c = cols[i % 5]; k.poly([[-20, 0, 1], [-4, -7], [-2, -17, 1], [8, -9], [20, -7, 1], [14, 2], [18, 12, 1], [4, 8], [-6, 13, 1], [-8, 4]], c); k.line([[-26, 1], [12, 0]], k.dark(c, .28), 2.2); });
+      if (t > 28 && t < 37.5) k.box(-128, -112, 278, 268, k.a(deep, .2 * (1 - k.seg(t, 36, 37.4)) * k.seg(t, 26, 28)), 16);
+      for (const [x, y, r, l] of leaves) if (l > .2) k.oval(x + 40 * l, y + 32 * l, 17, 10, r, k.a(deep, .17)); leaves.filter(l => l[3] <= .2).forEach(l => leaf(l));
+      // the sweeper: walks two rounds, rests, is asked to step aside
+      const q = k.min(t, 30.5), a = W(q), R = rad(q), back = k.anti(t, 44.1, 46.4, .04), work = k.seg(t, .3, 1.5) * (1 - k.seg(t, 27, 28)), sw = k.sin(t * 4.6) * work, rest = k.seg(t, 28, 30.4), look = t > 36 ? k.seg(t, 36.5, 37.5) : 0, sx = k.cos(a) * R - 150 * back, sy = k.sin(a) * R - 74 * back, face = a + k.PI + .5 * (1 - rest) + .25 * rest, st = k.sin(t * 3.6) * (1 - rest) + k.sin(t * 9) * k.pulse(t, 44.2, 46.3, .3), Z = 2;
+      k.at(sx + 44, sy + 36, face, Z, () => k.oval(0, 0, 34, 50, 0, k.a(deep, .22)));
+      k.at(sx, sy, face, Z, () => { const S = '#C98D6A', V = '#D9C23A', slv = '#5B6F9A';
+        for (const s of [-1, 1]) { k.oval(4 + st * s * 17, s * 15, 19, 10, 0, deep); k.oval(9 + st * s * 17, s * 15, 9, 8, 0, k.light(deep, .15)); }
+        const ba = k.lerp(.42 * sw, .95, rest) - .5 * back, ox = 34, oy = 8 * sw + 18 * rest, P = d => [ox + k.cos(ba) * d, oy + k.sin(ba) * d], lag = -.16 * k.cos(t * 4.6) * work;
+        k.at(ox, oy, ba, 1, () => { k.line([[-26, 0], [96, 0]], '#8F6234', 8); k.line([[-26, -1.5], [96, -1.5]], '#C08C4E', 4); k.at(94, 0, lag, 1, () => { const b = [[0, -11], [14, -20], [58, -44], [63, 0], [58, 44], [14, 20], [0, 11]]; k.blob(b, '#D9B25A'); k.blob(b, k.grain('#8A5F2C', 20, -10, 40, 50)); k.range(9, i => k.line([[8, (i - 4) * 3], [58 + 5 * k.cos(i * 2), (i - 4) * 10.4]], k.a('#8A5F2C', .8), 2)); k.line([[13, -17], [13, 17]], '#B9482F', 6); }); });
+        const h1 = P(-8), h2 = P(34); for (const [s, h] of [[-1, h1], [1, h2]]) { k.tube([[0, s * 36], [h[0] * .5 + 4, s * 40 + h[1] * .35], h], [21, 18, 13], slv); k.oval(h[0], h[1], 9.5, 8, ba, S); k.line([[h[0] - 1, h[1] - 5], [h[0] + 3, h[1] + 5]], k.dark(S, .25), 1.6); }
+        const T = [[-24, -34], [-6, -47], [16, -38], [23, 0], [16, 38], [-6, 47], [-24, 34], [-28, 0]]; k.blob(T, V); k.blob(T, k.grain('#8A7A1E', 6, 0, -30, 20)); for (const s of [-1, 1]) k.line([[-25, s * 23], [18, s * 25]], pale, 6); k.line([[-10, -44], [-10, 44]], pale, 5);
+        k.at(6, 0, .3 * k.wob(t, 2, .5) * (1 - look) + look * k.lerp(k.keys(t, [[36.5, 0], [38, .7], [40, -.7], [42.4, .1], [43.3, .5], [44.5, -.4], [45.6, .5], [46.8, -.5], [49, 0]]), 0, 0), 1, () => { k.oval(-3, -21, 5, 7, 0, S); k.oval(-3, 21, 5, 7, 0, S); k.blob([[10, -17], [31, -13], [35, 0], [31, 13], [10, 17]], k.dark(pop, .28)); k.circle(0, 0, 21, pop); k.circle(0, 0, 21, k.grain('#7A2036', 2, -2, -18, 16)); for (const b of [0, 1.05, 2.1]) k.line([[20 * k.cos(b), 20 * k.sin(b)], [-20 * k.cos(b), -20 * k.sin(b)]], k.a('#7A2036', .5), 1.4); k.circle(0, 0, 3.6, k.dark(pop, .35)); }); });
+      leaves.filter(l => l[3] > .2).forEach(l => leaf(l));
+      k.range(4, i => { const u = (t - gust + .7 - i * .3) / 3.2; if (u > 0 && u < 1) { const p = list(14, j => { const th = -2.6 + (u * 2 + j * .05) * 3.2 + i, r = 150 + i * 80 + u * 140; return [k.cos(th) * r, k.sin(th) * r]; }); k.tube(p, v => 9 * k.sin(k.PI * v) + .5, k.a(pale, .75 * k.sin(u * k.PI))); } });
+      // the last one reports straight to his cap
+      if (t > 50) { const u = k.clamp((t - 50) / 5.6), e = u * u * (3 - 2 * u), x = k.lerp(sx + 330, sx + 6, e) + 70 * k.sin(u * 10) * (1 - u), y = k.lerp(sy - 330, sy, e) + 34 * k.cos(u * 10) * (1 - u); k.oval(x + 90 * (1 - u) + 8, y + 70 * (1 - u) + 7, 26, 15, u * 5, k.a(deep, .18 * k.min(1, u * 4))); leaf([x, y, 5 * u + .5 * k.sin(u * 10) * (1 - u), 0, 0], k.lerp(2.5, 1.35, e)); }
+      puff(sh(-60, -60, 1), '#A5963E'); puff(sh(-60, -60, 1), k.grain('#5F6330', -760, -470, -560, -280)); puff(sh(-90, -90, .72), '#C9A83C');
+    });
+  },
+};

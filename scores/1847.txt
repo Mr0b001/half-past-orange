@@ -1,0 +1,21 @@
+# idea: the tune is a loaf, four bars long; every crunch bites a bar off the front, and what is left for the family is the heel, which was the best part anyway
+# plan: 0 the whole loaf: accordion swings over a walking bass, G minor; 8.6 crunch: the first bar is a hole; 15 red light, everybody on one foot; 21.4 crunch; 25.7 stairs, E flat, up and up, the second half only; 33.6 crunch, a guilty silence, three notes; 40.5 the kitchen, G major: the heel goes round the table, everybody gets it once; 55 one soft last bite
+# tune: a pick-up and a syncopated lean; the heel: down the stairs from the fifth, round the corner, home, off the beat
+key G minor
+meter 4/4
+tempo 116
+swing .62
+start 0.5
+hit 8.6 = 5.1
+hit 21.4 = 11.1
+hit 33.6 = 17.1
+hit 40.5 = 20.1
+chords: | Gm | Bb/F | Cm7/Eb | D7 Gm | Gm | Bb/F | Cm7/Eb | D7 Gm | D7 | D7 | N | Gm | Bb7 | Ab6 | Bb7 Eb | Edim7 F#dim7 | N | N | N | D7 G | G7/B C | D7 G | C Cm6 | G/D Em | Am7 D7 | D7 G | G |
+a: mf | ( D4e G4e ) Bb4q. A4e G4q' | ( F4e G4e Bb4e D5e_ D5e C5e ) Bb4q' | ( C5q. Eb5e_ Eb5q D5e C5e ) | ze ( D5e C5e Bb4e A4e F#4e ) G4q' | Z | ( F4e G4e Bb4e D5e_ D5e C5e ) Bb4q' | ( C5q. G5e_ G5e Eb5e D5e C5e ) | ze ( D5e C5e Bb4e A4e F#4e ) G4q' |
+a: p | Z | zh. ze D4e' | Z | Z | zh. ( G4e Bb4e | mp C5q. Eb5e_ Eb5q F5e Eb5e ) | ze ( F5e Eb5e Db5e C5e A4e ) Bb4q' | cresc ( C#5q. E5e_ E5q Eb5q ) | Z | pp zq A4e' F#4e' G4q' zq | Z |
+a: mp | ze ( D5e C5e B4e A4e F#4e ) G4q' | zh. ( B4e C5e | D5h C5q B4q' ) | mf ze ( G5e E5e D5e C5e A4e ) Eb5q | ( D5q. B4e_ B4q ) G4q' | p ( C5q. E5e_ E5q D5e C5e ) | ze ( D5e C5e B4e A4e F#4e ) [B3 G4]q_ | [B3 G4]h zh |
+b: mp | G1q D2q Bb1q G2q | F2q D2q Bb1q D2q | Eb2q G2q C2q Eb2q | D2q A1q G1q ze D2e | mf G1q'> zh D2q | F2q D2q Bb1q D2q | Eb2q G2q C2q Eb2q | D2q A1q G1q' zq | pp zq A1e' ze zh | zq A1e' ze zq D2e' ze | f D2q'> zh. | p G1q' zh Ab1q |
+b: mp | Bb1q D2q F2q Bb2q | Ab2q Eb2q C2q Ab1q | Bb1q F2q Eb2q G2q | cresc E2q Bb2q F#2q C3q | f G1q'> zh. | Z | Z | p D2h G1h | B1h C2q E2q | mp ze ( D3e C3e B2e A2e F#2e ) G2q | mf C2q G2q C2q Eb2q | D2q. B1e E2q B1q | p A1h D2h | D2q. A1e G1h_ | G1h zh |
+p: p | Z | zh. [D4 F4]e' ze | ze [G3 Bb3]e' zq zq [G3 Bb3]q' | [F#3 C4]q' zq zq [Bb3 D4]e' ze | f [F#3 G3 C#4]e'>* [F#3 G3 C#4]s'* zs p ( D5s Bb4s G4e' ) zh | zq [Bb3 D4]e' zq [Bb3 D4]e' zq | ze [G3 Bb3]e' zq ze [Bb3 Eb4]e' zq | [F#3 C4]q' zq zq [Bb3 D4]e' ze |
+p: pp | ze D5e' C5e' Bb4e' ze A4e' zq | ze D5e' C5e' Bb4e' ze A4e' F#4e' ze | f [F#3 G3 C#4]e'>* [F#3 G3 C#4]s'* zs p ze ( D5s Bb4s G4e' ) ze zq | zq [Bb3 D4]e' zq [Bb3 D4]e' zq | mp ( Bb3e D4e F4e Ab4e Bb4e' ) ze zq | zq [C4 Eb4]e' zq [Eb4 Ab4]e' zq | zq [D4 Ab4]e' ze [Eb4 G4]q' zq | cresc zq [G4 Bb4]q' zq [A4 C5]q' | f [F#3 G3 C#4]e'>* [F#3 G3 C#4]s'* zs zh. | Z | zh ( E4e A4e C5e F#5e ) |
+p: p | [F#3 C4]h [G3 B3]h | mp ze ( G5e F5e D5e C5e B4e ) [C4 E4 C5]q | zq [F#3 C4]e' ze zq [G3 B3]q' | zq [E4 G4]q' zq [Eb4 A4]q' | zq [D4 G4]e' zq [E4 G4]e' zq | pp ze ( E4e G4e A4e C5e F#5e ) zq | [F#4 C5]h ( D5e B4e G4q ) | p zh ze [B3 D4 A4]e' [B3 D4 G4]q' |

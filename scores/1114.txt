@@ -1,0 +1,36 @@
+# idea: the tune is the fringe: every time the scissors bite, a piece of it is gone, and every time the cowlick at the end jumps up again as if nothing had happened
+# plan: 0 a neat little gavotte, flute, D major; 7, 13, 19 snip (plucked violin), each verse shorter, the third one in the piano in B minor; 19 hair falls slowly, B flat; 31 only the first notes are left; 37 snip, and nothing at all; 38.5 the cowlick; 40 the mirror, F major, piano, very careful; 47.5 a tooth is missing: she laughs, the tune with a hole in it; 55 the cowlick has the last word
+# tune: long-short, two dry hops, a sigh from above; and the cowlick: three quick notes straight up
+key D major
+meter 2/4
+tempo 104
+start 0.5
+hit 7.0 = 6.1
+hit 19.0 = 16.1
+hit 37.0 = 31.1
+hit 47.5 = 40.1
+ped beat
+chords: | D | G D/F# | Em7 | A7 | D | D | Bm | Em7 | A7 | D | Bm | G | C#m7b5 | F#7 | Bm | Bb | Bb/D | Eb | Ebm6 | A7 | D | G | Em7 | A7 | D | D/F# | D/F# | G#dim7 | A7 | N | N | D | F | Dm | Gm | Bb | E7 | A7 | A7 | D | G | Em7 | A7 | Bb | Em7 A7 | D | D |
+f: mf | ( F#5e. G5s ) A5e' D5e' | ( B5q A5e ) F#5e' | ( G5e. A5s ) B5e' E5e' | ( C#6q B5e ) A5e' | zq mp ( A5s D6s F#6e' ) |
+f: mf | ( F#5e. G5s ) A5e' D5e' | ( D6q B5e ) F#5e' | ( G5e. A5s ) B5e' G5e' | ( E5e. F#5s ) G5e' ze | mp ze ( A5s D6s F#6e' ) ze |
+f: p | zq ze D5e' | ( B4q D5q | C#5q. ) ze | zq. C#5s' E5s' | mp zq ( F#5s B5s D6e' ) |
+f: p | ( D5q. C5e | F5q ) Bb4q | ( G5q. F5e | Eb5q ) C5q' | mp zq ( A5s C#6s E6e' ) |
+f: mf | ( F#5e. G5s ) A5e' D5e' | B5q' zq | ( G5e. A5s ) B5e' ze | C#6e' ze zq | mp ( A5s D6s F#6e' ) zq |
+f: mf | ( F#5e. G5s ) A5e' ze | Z | mp ( F#5e. G5s' ) zq | p F#5e' ze zq | Z | Z | p zq ( A5s D6s F#6e' ) |
+f: p | Z2 | zq zs ( D5s E5s F5s | D5q. ) ze | zq zs ( E5s F#5s G#5s | E5q. ) ze | Z |
+f: mf | ( F#5e. G5s ) ze D6e' | B5s' B5s' A5e' ze F#5e' | ( G5e. A5s ) ze E6e'> | C#6s' C#6s' B5e' ze A5e' | ( D6q. Bb5e ) | ( B5e. A5s G5e C#5e ) | D5e' ze zq | p zs ( A5s D6s F#6s' ) zq |
+v: p | Z4 | mf G#5s' A5s' ze zq | p Z | zq ze D5e' | Z | zq ze mf A5s' G#5s' | Z | p B4e' ze zq | ze B4e' ze D5e' | zq ze E5e' | zq mf A#5s' B5s' ze | Z |
+v: pp | zq ze D5e' | zq F5e' ze | zq ze Bb4e' | Z | mf A5s' G#5s' ze zq | p Z | zq ze mf G#5s' A5s' | p Z | zq mf A5s' G#5s' ze | Z | zq ze G#5s' A5s' | p zq ze D5e' | zq ze mf G#5s' A5s' | zq A5s' G#5s' ze | G#5s' A5s' ze ze G#5s' A5s' | f G#5s'> A5s' ze zq | Z |
+v: p | ze C5e' zq | zq ze A4e' | Z | Z | Z | Z | zq C#5e' E5e' | mp ze A4e' ze F#5e' | ze D5s' D5s' G5e' ze | zq ze G5e' | ze E5s' E5s' G5e' ze | Z | Z | zq mf G#5s' A5s' ze | Z |
+p: p | ze [F#4 A4]e' ze A4e' | ze G4e' zq | ze B4e' zq | ze G4e' ze G4e' | [D4 F#4]e' ze zq | ze [F#4 A4]e' ze D4e' | zq. [D4 F#4]e' | ze G4e' zq | ze [C#4 G4]e' zq | [D4 F#4]e' ze zq |
+p: mf | ( D5e. E5s ) F#5e' B4e' | ( G5q F#5e ) D5e' | ( E5e. F#5s ) G5e' C#5e' | ( A#5q' ) zq | p ze [B3 D4 F#4]e' zq |
+p: pp | zq ( F6s D6s Bb5e ) | ze ( D6s Bb5s F5e ) ze | zq ( Eb6s Bb5s G5e ) | ze ( C6s Gb5s Eb5e ) ze | [C#4 G4]e' ze zq |
+p: p | ze [F#4 A4]e' ze A4e' | ze G4e' zq | ze B4e' ze D4e' | ze G4e' zq | F#4e' ze zq | ze [D4 F#4]e' zq | Z | ze [F4 B4]e' zq | Z | Z | Z | Z |
+p: p | ( A4e. Bb4s ) C5e' F4e' | ( D5q C5e ) A4e' | ( Bb4e. C5s ) D5e' G4e' | ( F5q D5e ) Bb4e' | ( G#4e. A4s ) B4e' E4e' | ( G5q. E5e | C#5q ) zq |
+p: mp | ze [F#4 A4]e' zq | G4e' ze ze G4e' | ze B4e' zq | G4e' ze ze [C#4 G4]e' | ~[D4 F4 Bb4]q. ze | G4e' ze [C#4 G4]e' ze | [D4 F#4]e' ze zq | pp ~[F#4 A4 D5]h |
+p2: p | D3e' ze A2e' ze | G2e' ze F#2e' ze | E2e' ze B2e' ze | A2e' ze A2e' C#3e' | D3e' ze zq | D3e' ze F#2e' ze | B2e' ze ze A2e' | E2e' ze zq | A2e' ze zq | D3e' ze C#3e' ze |
+p2: p | B2e' ze F#3e' ze | G2e' ze zq | C#3e' ze ze G3e' | F#3e' ze zq | B2e' ze zq | pp ( Bb2e F3e D4q ) | ( D3e Bb3e F3q ) | ( Eb3e Bb3e G4q ) | ( Eb3e C4e Gb3q ) | A2e' ze zq |
+p2: p | D3e' ze A2e' ze | G2e' ze zq | E2e' ze zq | A2e' ze zq | D3e' ze zq | F#2e' ze zq | F#2e' ze zq | F2e' ze zq | E2e' ze zq | Z | Z | Z |
+p2: pp | ( F2e C3e A3e C3e ) | ( D3e A3e F3q ) | ( G2e D3e Bb3e D3e ) | ( Bb2e F3e Bb3q ) | ( E2e B2e G#3e B2e ) | ( A2e G3e C#4q ) | A2q' zq |
+p2: mp | D3e' ze zq | G2e' G2e' ze B2e' | E2e' ze B2e' ze | A2e' A2e' ze C#3e' | Bb1q. F2e | G2e' ze A2e' ze | D2e' ze zq | pp [D2 A2]h |
+# heard: a tidy little tune is clipped shorter and shorter until nothing is left but the tuft that keeps springing up, and then a gap-toothed laugh

@@ -1,0 +1,24 @@
+# idea: he sleeps in E major, a key in which nobody needs him, and every poke of the finger turns the dream into minor; when he has begged for peace and everybody else is played, there is a hole in their waltz, and it hurts; so he puts himself in
+# plan: 0 bassoon sings himself to sleep, slow waltz, E major; the kalimba pokes G at 5, 9, 12.5 and then faster and faster, each time the harmony has to bend; 29.5 enough!; 31.5 the white flag: his song without a poke, high and thin; 40.4 two hands, G major, piano and kalimba, very pretty, one note missing in every line; 50 he listens; 53.6 all stop before the last note; he
+# tune: a dotted step up on to a pillow a third higher; one more turn, and a long breath out
+key G major
+meter 3/4
+tempo 105
+start 0.5
+hit 40.4 = 24.1
+chords: | E | E/G# | A | F#m7 B7 | F#m7 | C#m7b5 | B7 | Em | E | Em/G | C | Am7 | D#dim7 | Em | C#m7b5 | C7 | Cm6 | F#7b9 | N | E | E/G# | A Am6 | E | G | D7 | Em | Bm/D | C | G/B | Am7 | D7 | G | G |
+r: mp | ( E3q. F#3e G#3q | B3h G#3q ) | ( C#4q. B3e A3q | F#3h ) zq | ( F#3q. G#3e A3q | C#4h B3q ) | ( A3q. F#3e D#3q | E3h. ) |
+r: mp | ( E3q. F#3e G3q | B3h ) zq | ( C4q. B3e A3q | E3q' ) zq A3q' | mf ( C4q. B3e A3q ) | B3e' zq B3e' E3q' | ze C#4e' ze C#4e' E3q' | cresc ze Bb3e' ze Bb3e' C4e' ze | ze Eb4e' ze Eb4e' C4e' Eb4e' | f E4q'> A#2q'> zq |
+r: p | zh E3q' | ( E3q. F#3e G#3q | B3h E4q ) | ( C#4q. B3e A3q | G#3h. ) |
+r: p | Z | Z | zh ( B2q | D3h ) zq | Z | zh ( B2q | C3h E3q | F#3h ) zq | G3h._ | G3h. |
+k: mf | Z | Z | zh G4q' | Z | Z | G4q' zh | Z | G4q' zh | zh G4q' | Z | mf zq G4q' zq | zq G4q' zq | zq A4q' G4q' | G4q' zq ze G4e' | zq G4q' zq | cresc G4q' ze G4e' zq | G4q' G4q' G4q' | Z |
+k: p | Z | Z | Z | Z | Z |
+k: mp | zq B4e' D5e' B4q' | zh C5e' A4e' | zq B4e' E5e' B4q' | F#4q' zh | zq E4e' C5e' E4q' | zh D4e' B4e' | zq E4e' A4e' C5q' | p A4e' F#4e' ze D4e' zq | Z | Z |
+p: p | zq [G#3 B3]q' [G#3 B3]q' | zq [B3 E4]q' zq | zq [C#4 E4]q' [C#4 E4]q' | zq [C#4 E4]q' [A3 D#4]q' | zq [A3 E4]q' [A3 E4]q' | zq [B3 E4]q' zq | zq [A3 D#4]q' [A3 D#4]q' | zq [B3 E4]q' zq |
+p: p | zq [G#3 B3]q' [G3 B3]q' | zq [B3 E4]q' zq | zq [C4 E4]q' [C4 E4]q' | zq [C4 E4]q' zq | zq [C4 F#4]q' [C4 F#4]q' | zq [B3 E4]q' [B3 E4]q' | zq [B3 E4]q' [B3 E4]q' | cresc [Bb3 E4]q' [Bb3 E4]q' [Bb3 E4]q' | [A3 Eb4]q' [A3 Eb4]q' [A3 Eb4]q' | f [G4 A#4 E5]q'> [E4 G4 C#5]q'> zq |
+p: pp | Z | ze ( G#4e B4e E5e B4q ) | ze ( B4e E5e G#5e E5q ) | ze ( A4e C#5e E5e C5q ) | ze ( B4e E5e G#5e B5q ) |
+p: mf | ( D5q. E5e F#5q ) | ( A5h F#5q ) | ( B5q. A5e E5q | D5h ) zq | ( E5q. F#5e A5q ) | ( B5h D5q | C5q. D5e E5q | F#5h' ) zq | Z | zq p ~[B3 D4 B4]h |
+p2: p | E2q' zh | G#2q' zq B2q' | A2q' zh | F#2q' zq B1q' | F#2q' zh | C#2q' zq G2q' | B1q' zq F#2q' | E2q' zh |
+p2: p | E2q' zh | G2q' zq B2q' | C3q' zh | A2q' zq E2q' | D#2q' zq A2q' | E2q' zq B1q' | C#2q' zq G2q' | cresc C2q' zq G2q' | C2q' zq C2q' | f F#1q'> F#2q'> zq |
+p2: pp | Z | E3h. | G#3h. | A2h. | E3h. |
+p2: p | ( B1q D3q B3q ) | ( F#2q D3q C4q ) | ( E2q B2q E3q ) | ( D2q B2q F#3q ) | ( C2q E2q C3q ) | ( B1q D2q B2q ) | ( A1q E2q C3q ) | ( D2q A2q ) zq | Z | [G1 D2]h. |

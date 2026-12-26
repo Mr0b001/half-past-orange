@@ -1,0 +1,29 @@
+# idea: it is a cradle song without a child; the phone hums, and for the first time a child's voice sings the tune back
+# plan: 0 piano, C minor, stitches in the left hand; 12.5 she looks at the phone: A flat minor, only a heartbeat; 18.5 she knits on; 27 the sock is done, E flat; 30 the wool runs away in G flat with a kitten behind it; 38.6 the phone hums, everything stops; 41.4 the kalimba, E flat; 47 the second sock, together; 55 the small voice has the last word
+# tune: in, over, and a long loop; two small ones slip off the needle
+key C minor
+meter 4/4
+tempo 81
+start 0.5
+hit 12.5 = 5.1
+hit 18.5 = 7.1
+hit 27.0 = 10.1
+hit 38.6 = 14.1
+hit 47.0 = 17.1
+hit 54.6 = 20.1
+ped beat
+chords: | Cm | Fm | G7 | Cm | Abm | Gsus4 | Cm | Ab | Bb7 | Eb | Eb | Gb | B | N | Eb | Ab | Eb | Ab | Bb7 | Eb |
+p: mp | ( G4e C5e ) Eb5q ( D5e C5e ) G4q | ( Ab4e C5e ) F5q. ( Eb5e D5e C5e ) | ( B4e D5e ) G5q ( F5e D5e ) B4q | ( C5q. D5e Eb5q' ) zq |
+p: pp | zq ( Eb5q. Cb5e Ab4q ) | zq ( D5q C5q' ) zq |
+p: mp | ( G4e C5e ) Eb5q ( F5e Eb5e ) C5q | ( C5e Eb5e ) Ab5q. ( G5e F5e Eb5e ) | cresc ( D5e F5e ) Bb5q ( Ab5e F5e ) D5q | mf [G4 Eb5]h ( Bb4e. C5s Bb4q' ) |
+p: p | [G4 Bb4]q' zq zh | zh ( Db5e3 Bb4e3 Gb4e3 ) Db4q' | zq ( F#4e3 B4e3 D#5e3 ) F#5q' zq | Z | pp zh. [G5 Bb5]q' | zh. ( C6e Ab5e ) |
+p: mp | ( Bb4e Eb5e ) G5q ( F5e Eb5e ) Bb4q | ( C5e Eb5e ) Ab5q. ( G5e F5e Eb5e ) | dim ( D5e F5e ) Ab5q ( G5e F5e ) D5q | p [G4 Eb5]h. zq |
+p2: p | C3e' G3e' zq C3e' Eb3e' G3q' | F2e' C3e' zq Ab3e' F3e' C3q' | G2e' D3e' zq F3e' D3e' zq | C3e' G3e' Eb3e' G3e' C3q' zq |
+p2: pp | Ab2e' Ab2e' zq Ab2e' Ab2e' zq | G2e' G2e' zq zh |
+p2: p | C3e' G3e' zq Bb2e' G3e' zq | Ab2e' Eb3e' C4e' Eb3e' zq Ab2q' | Bb2e' F3e' zq D3e' F3e' Bb2q' | [Eb2 Bb2]h. zq | Eb3q' zq Bb2q' zq | Gb2q' zq Db3q' zq | B2q' zq F#2q' zq |
+p2: pp | Bb3s' Bb3s' Bb3s' Bb3s' Bb3s' Bb3s' ze Bb3s' Bb3s' Bb3s' Bb3s' Bb3s' Bb3s' ze | [Eb2 Bb2]h zh | [Ab2 Eb3]h zh |
+p2: p | Eb3e' Bb3e' zq Eb3e' G3e' Bb3q' | Ab2e' Eb3e' zq C4e' Ab3e' zq | Bb2e' F3e' zq Ab3e' F3e' zq | pp [Eb2 Bb2]h. zq |
+v: p | Z3 | zh. C5s' D5s' Eb5e' | Z2 | ze G4e' zq ze G4e' zq | ze Ab4e' zq zh | ze F4e' zq ze Bb4s' C5s' D5e' ze | Z |
+v: mp | ze Bb4s' C5s' Db5e' ze zq Bb4s' Ab4s' G4e' | Db4e' Gb4e' Bb4q' Ab4e' Gb4e' Db4q' | D#4e' F#4e' B4q' ze A#4s' G#4s' F#4e' ze | Z4 | p zh. Eb5s' D5s' C5e' | Z | Z |
+k: mp | Z14 | ( Bb3e Eb4e ) G4q ( F4e Eb4e ) Bb3q | ( C4e Eb4e ) Ab4q. ( G4e F4e Eb4e ) | p zh. ( Bb3e Eb4e | Ab4q. ) ze zh | zh ( Ab4e F4e ) D4q' | ze ( F4e Eb4h ) zq |
+# heard: someone knits and hums, holds her breath, knits on, a kitten steals the wool, the phone buzzes, and a very small voice joins in

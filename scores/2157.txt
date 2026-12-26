@@ -1,0 +1,16 @@
+# idea: with his glasses on he plays for them, politely, in two-bar phrases; without them the phrases forget to end
+# plan: 0 the last cadence of the song, piano; 5 the refrain, trombone (bassoon) neat and short; 14.2 glasses off: a held B flat, the room dissolves into broken tenths; 17 the solo, one ribbon through a diminished door up to the top G at 41; 46 the refrain, now sung; 53 all stop, he goes on alone for a bar
+# tune: a fifth-leaning fall, G E flat, up to C, then four steps down
+key C minor
+meter 4/4
+tempo 93
+start 0.4
+hit 14.2 = 6.2
+rubato 4
+chords: | Abmaj7 G7 | Cm | Cm | Fm7 | G7 | Cm7 | Eb/Bb | Edim7 | Fm | F#dim7 | Cm/G | Abmaj7 | Dm7b5 G7 | Cm | Db | F#dim7 | Cm/G | Fm7 | Dm7b5 | G7 | Cm | N |
+r: mf | Z | zh zq G3q | ( G3q. Eb3e ) C4q' zq | ( D4e C4e Bb3e Ab3e ) G3q' zq | ( F3q. G3e ) B3q' D3q' | Eb3q' p Bb3h.>_ | cresc ( Bb3q G3e Bb3e Eb4q. D4e | C#4h. Bb3e G3e ) | mf ( Ab3q C4q F4q. Eb4e | D#4h C4q A3q ) |
+r: mf | ( G3h. Ab3e G3e | Eb3q G3q C4q. G3e ) | ( F4q. Eb4e D4q B3q ) | p ( C4h. Eb3q | cresc F3q Ab3q Db4q F4q ) | f ( F#4h. Eb4q ) | ( G4h. Eb4e C4e ) | mf ( D4e C4e Bb3e Ab3e G3q F3q ) | ( Ab3q. G3e F3q D3q | B2h D3q G3q ) | ( G3q. Eb3e C4h_ | C4e D4e C4e Bb3e G3h ) |
+p: mp | ( G5q. F5e D5q B4q ) | [Eb4 G4 C5]q' zq zh | zq [Eb4 G4]q' zq [Eb4 G4]q' | zq [Eb4 Ab4]q' zq [F4 C5]q' | zq [F4 B4]q' zh | [Eb4 G4]q' zq pp zh | Z | ze Bb4e C#5e E5e G5h | zh. ( C5e Ab4e ) | ze C5e Eb5e F#5e A5h | zh ( Eb5q D5q ) | zq ( G4e C5e Eb5h ) | Z | ze G4e C5e Eb5e G5h |
+p: p | ( Ab5q F5q Db5q ) zq | ze A4e C5e Eb5e F#5h | Z | zh ze C5e Eb5e Ab5e | [F4 C5]h [F4 Ab4]h | [F4 B4]h ( D5q F5q ) | [Eb4 G4 C5]q' zq zh | Z |
+p2: p | Ab2h G2h | C3q' zq zh | C2q' zq G2q' zq | F2q' zq C3q' zq | G2q' zq G1q' zq | C2q' zq pp ( C3q Bb2q ) | Bb2q ( G3q Eb4q G3q ) | E2q ( C#3q G3q ) zq | F2q ( C3q Ab3q C4q ) | F#2q ( C3q A3q ) zq | G2q ( Eb3q C4q ) zq | Ab2q ( Eb3q C4q G3q ) | F2h G2h | C2q ( G2q Eb3q ) zq |
+p2: p | Db2q ( Ab2q F3q Ab3q ) | F#2q ( Eb3q C4q ) zq | G2q ( Eb3q C4q Eb3q ) | F2q ( C3q F3q ) zq | D2q ( Ab2q F3q ) zq | G2h G1h | C2q' zq zh | Z |

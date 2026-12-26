@@ -1,0 +1,31 @@
+# idea: the queue needs five bars for a tune of four, because one bar goes politely round the puddle; the girl jumps exactly into that bar, and the man in the hat finds that the tune is shorter and better straight through
+# plan: 0 piano and bass, the queue, G major, the bar on tiptoe; 6 the bassoon, a man in the queue; 11 the kalimba stands at the edge and tries; 22 splash, 25.2, 28.4, 31.6 splash, every three bars in another key, the queue forgets to walk; 36 the big one, E flat; 38 the queue again, thinner; he stays behind, tries her run-up, breaks off, nothing; 44.4 he is in; both, cakewalk, four bars straight; 53 the queue goes round, pp; 55 splash
+# tune: up the chord and back in polite short steps, a stop, one bar of tiptoe by semitones, and home; her answer: run, run, run, splash
+key G major
+meter 2/4
+tempo 112
+start 0.5
+hit 22.0 = 21.1
+hit 31.6 = 30.1
+hit 36.0 = 34.1
+hit 44.4 = 42.1
+chords: | G | D7 | D7 | D7 | G | Em | Am | Am | D7 | G | C | G/B | N | D7 | G | Em | A7 | A7 | D7 | D7 | C | C | D7 | E | E | F7 | Bb | Bb | C7 | A | A | Bb7 | Bb7 | Eb | Eb | Am7 | D7 | D7 | N | D7 | N | G | D7 | D7 | G | E7 | Am | Cm6 | D7 | N | G | G |
+p: mf | G4e' B4e' D5e' B4e' | C5e' A4e' F#4q' | pp ( F#4e F4e E4e Eb4e ) | mf D4e' F#4e' A4e' C5e' | B4e' G4e' ze D5e' | p zq G4e' ze | zq [E4 A4]e' ze | Z | zq [F#4 C5]e' ze | zq B4e' ze |
+p: mf | C5e' E5e' G5e' E5e' | D5e' B4e' G4q' | pp ( B4e Bb4e A4e Ab4e ) | mf F#4e' A4e' C5e' F#5e' | G5e' D5e' ze B4e' | p E5e' zq B4e' | C#5e' zq. | E5e' zq C#5e' | Z | zq pp [F#4 C5]e' ze |
+p: f | ( G5s E5s C5s G4s E4e ) ze | p ze [E4 G4]e' zq | zq. [F#4 C5]e' | f ( B5s G#5s E5s B4s G#4e ) ze | p ( B4s G#4e B4s ) E4e' ze | ze [Eb4 A4]e' zq | f ( D6s Bb5s F5s D5s Bb4e ) ze | p ze [D4 F4]e' zq | zq. [E4 Bb4]e' |
+p: f | ( C#6s A5s E5s C#5s A4e ) ze | p ( C#5s A4e C#5s ) E4e' ze | cresc [D4 Ab4]e' ze [D4 Ab4]e' ze | [F4 Bb4]e' [F4 Bb4]e' [Ab4 D5]e' ze | ff ( G6s Eb6s Bb5s G5s Eb5s Bb4s G4s Eb4s | p Bb3q ) zq | pp C5e' E5e' G5e' E5e' | D5e' ze A4e' ze | ( F#4e F4e ) zq | Z3 |
+p: mf | zq [D4 G4 B4]e' ze | ze F#4s' F#4s' zq | zq [C4 F#4]e' ze | ze [B3 G4]e' ze ( B5s D6s | E6e' ) D6s' B5s' G#5e' ze | ze A4s' A4s' ze [E4 C5]e' | zq [Eb4 G4]e' ze | ze [C4 F#4]e' zq | pp ( F#5e F5e E5e Eb5e ) | f [B3 D4 G4]q'> zq | Z |
+b: mp | G2q' D2q' | D2q' A2q' | p F#2e' ze zq | mp D2q' F#2q' | G2q' zq | E2q' B2q' | A2q' zq | A2e' ze zq | D2q' A2q' | G2q' zq |
+b: p | C2q' G2q' | B1q' D2q' | pp B2e' ze zq | p D2q' A2q' | G2q' zq | E2q' B2q' | A2q' E2q' | C#2q' zq | D2q' zq | D2e' ze zq |
+b: mf | C2q'> zq | zq G2q' | D2e' zq F#2e' | E2q'> zq | zq B2q' | F2e' zq A2e' | Bb2q'> zq | zq F2q' | C2e' zq E2e' |
+b: mf | A2q'> zq | A2q' E2q' | Bb1e' zq F2e' | Bb1e' ze D2e' F2e' | f Eb2q'> zq | p zq Eb2q' | pp A2q' E2q' | D2q' A2q' | D2e' ze zq | Z | p zq D2q' | Z |
+b: mf | G1q'> D2q' | D2q' zq | F#2q' D2q' | G2q' zq | E2q' G#2q' | A2q' zq | C2q' Eb2q' | D2e' ze zq | Z | G2e' ze D2e' ze | G1q' zq |
+r: mp | Z4 | zq ze D3e' | mf G3e' B3e' D4e' B3e' | C4e' A3e' E3q' | pp ( E3e Eb3e D3e Db3e ) | mf C3e' F#3e' A3e' C4e' | B3e' G3e' zq |
+r: p | zq E3e' C3e' | zq D3e' B2e' | Z | zq A3e' F#3e' | G3e' ze zq | ( G3q F#3e E3e ) | ( E3q. ) ze | Z4 |
+r: mp | zq ze D#3e' | D#3e' zq. | Z | Z | zq ze E3e' | F3e' zq. | Z4 | Z | Z4 |
+r: p | Z | zq ( F3e E3e ) | mp D3e' ze zq | cresc D3e' E3e' F#3e' A3e' | Z |
+r: f | G2q'> ze D3e' | mf ( F#3s A3e C4s ) A3e' F#3e' | D3e' F#3e' A3e' C4e' | ( B3s D4e B3s ) G3e' D3e' | ( G#3s B3e D4s ) B3e' G#3e' | A3e' C4e' E4e' C4e' | ( Eb4s C4e A3s ) G3e' Eb3e' | F#3e' A3e' zq | Z | f G3e' ze zq | G2q'> zq |
+k: mp | Z4 | Z4 | Z2 | Z | zq ze D4e' | E4e' F#4e' zq | Z | zq ze B3e' | D4e' E4e' G4e' ze | zq ze C#4e' | E4e' F#4e' A4e' ze | cresc D4e' E4e' F#4e' A4e' | C5e' D5e' zq |
+k: f | [G4 E5]q'> ze E4e' | ( G4s E4e G4s ) C4q' | D4e' E4e' F#4e' A4e' | [B4 E5]q'> ze G#4e' | Z | F4e' G4e' A4e' zs C5s' | [D5 F5]q'> ze D4e' | ( F4s D4e F4s ) Bb3q' | C4e' E4e' G4e' Bb4e' |
+k: f | [C#5 E5]q'> ze A4e' | Z | F4e' Ab4e' zq | Bb4e' C5e' D5e' F5e' | [Eb5 G5]q'> zq | mp ( Bb4s G4e Bb4s ) Eb4e' ze | Z4 | p zq ze D4e' | Z |
+k: mf | zq ze D5e' | ( D4s F#4e A4s ) F#4e' D4e' | zq C5e' A4e' | ( G4s B4e G4s ) D4e' ze | zq G#4e' E4e' | zq C5e' A4e' | ( G4s Eb4e G4s ) C5e' ze | D5e' C5e' zq | Z | f [G4 D5]q'> zq | Z |

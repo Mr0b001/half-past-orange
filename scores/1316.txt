@@ -1,0 +1,33 @@
+# idea: the dodger sings his tune whenever nobody looks; when Ida starts to whistle it herself, he cannot help joining in, and that is how he is caught
+# plan: 0 tram bell, bassoon struts, D; 12.4 she looks: he freezes one note before the end, she whistles the tune, B minor, he hums after her, bolder each time; 24.4 one bassoon note too many, all alone; bell; then they do it together; 32.9 a cat on the rails, B flat, on tiptoe, the bell is polite, then less so; 46.4 off, everybody; 54 ticket please; woof
+# tune: two short steps on the spot, a jump of a fifth, and proudly down again
+key D major
+meter 4/4
+tempo 120
+start 0.4
+hit 12.4 = 7.1
+hit 24.4 = 13.1
+hit 32.9 = 17.1
+hit 46.4 = 23.1
+ped beat
+chords: | D | D | G | Em7 | D/F# G | Em7 A7 | Bm | Bm | Em | F#7 | Bm G | Em7 A7 | D | D | G | A7 | Bb | Cm7 | Bb | Gm | Cm7 | A7 | D | G | Em7 A7 | D | G6 |
+r: mf | zh zq D3e' D3e' | ( A3q. G3e F#3q' ) zq | ( E3e F#3e ) G3q' zq B3q' | E3e' E3e' ( B3q. A3e G3q' ) | ( F#3e G3e ) A3q' zq D4q' | ( C#4e B3e ) ( A3e G3e ) E3q' C#3q' | Z |
+r: p | zh zq F#3q' | Z | zh ( G3e F#3e ) E3q' | mp zh ( D3e E3e ) F#3q' | mf zh ( A3e G3e ) E3q' | f D3q'> zh. | mf F#3e' F#3e' ( D4q. B3e A3q' ) | ( G3e A3e ) B3q' zq D4q' | ( C#4e B3e ) ( A3e G3e ) E3q' zq |
+r: p | Z3 | zq ( F3q. Eb3e D3q' ) | Z2 |
+r: mf | D3e' D3e' ( A3q. G3e F#3q' ) | ( E3e F#3e ) G3q' zq D4q' | ( C#4e B3e ) ( A3e G3e ) E3q' A2q' | D3q'> zh. | p zh ze F#3e' B2q' |
+f: mf | A5e' E5e' zh. | Z4 | Z | mp zh zq B4e' B4e' | ( F#5q. E5e D5q' ) zq | ( C#5e D5e ) E5q' zq G5q' | C#5e' C#5e' ( G5q. F#5e E5q' ) | ( D5e E5e ) F#5q' zq B5q' | ( A5e G5e ) ( F#5e E5e ) C#5q' zq |
+f: mf | zh A5e'> E5e' zq | D5e' D5e' ( A5q. G5e F#5q' ) | ( E5e F#5e ) G5q' zq B5q' | ( A5e G5e ) ( F#5e E5e ) C#5q' zq |
+f: p | Z | Z | zh. A5e' E5e' | Z | Z | mf zh A5e' E5e' A5e' E5e' |
+f: mf | D5e' D5e' ( A5q. G5e F#5q' ) | ( E5e F#5e ) G5q' zq B5q' | ( A5e G5e ) ( F#5e E5e ) C#5q' E5q' | D5q'> zh. | mp A5e' E5e' zh. |
+v: mp | Z16 | Bb4e' Bb4e' zq F5q' ( Eb5e D5e ) | zq C5e' D5e' Eb5q' zq | D5e' Eb5e' D5e' ze F#5q'* zq | Z | C5e' C5e' zq G5q' ( F5e Eb5e ) | ( D5e C#5e ) E5q' zh | Z5 |
+p: mp | [F#3 A3 D4]q'> zq [F#3 A3 D4]q' zq | p zq [F#3 A3 D4]q' ze [F#3 A3]e' [F#3 A3 D4]q' | zq [B3 D4]q' [B3 D4]q' zq | zq [G3 D4]q' ze [G3 D4]e' zq | zq [A3 D4]q' ze [B3 D4]e' [B3 D4]q' | zq [B3 D4]q' zq [C#4 G4]q' |
+p: pp | ~[D4 F#4 B4]h. zq | zq [D4 F#4]q' zq [D4 F#4]q' | zq [B3 G4]q' zh | zq [C#4 E4]q' ze [C#4 E4]e' zq | zq [D4 F#4]q' zq [D4 G4]q' | zq [B3 G4]q' [C#4 G4]q' zq |
+p: p | Z | zq [F#4 A4]e' ze zq [F#4 A4]q' | zq [B3 D4]q' ze [B3 D4]e' zq | [C#4 G4]q' zq [C#4 G4]q'> zq |
+p: pp | zq [Bb3 D4]q' zh | zh zq [Bb3 Eb4]q' | zq [Bb3 D4]q' zh | zh zq ( Bb4e G4e ) | zq [Bb3 Eb4]q' zh | zq [C#4 G4]q' zq [C#4 G4]q' |
+p: p | zq [F#4 A4]q' ze [F#4 A4]e' [F#4 A4]q' | zq [B3 D4]q' ze [B3 D4]e' zq | zq [B3 D4]q' zq [C#4 G4]q' | [F#4 A4 D5]q'> zh. | pp zh. [G3 B3 E4]q |
+p2: p | D2q' zq A2q' zq | D2q' zq A2q' zq | G2q' zq D2q' zq | E2q' zq B2q' zq | F#2q' zq G2q' zq | E2q' zq A2q' zq |
+p2: p | B1h. zq | B2q' zq F#2q' zq | E2q' zq B1q' zq | F#2q' zq C#2q' zq | B1q' zq G2q' zq | E2q' zq A2q' zq |
+p2: p | Z | D2q' zq A2q' zq | G2q' zq D2q' zq | A1q' zq E2q' zq |
+p2: pp | Bb1q' zh. | C2q' zq G2q' zq | Bb1q' zh. | G2q' zq D2q' zq | C2q' zq G2q' zq | A1q' zq E2q' zq |
+p2: p | D2q' zq A2q' zq | G2q' zq D2q' zq | E2q' zq A2q' zq | D2q'> zh. | pp zh. G1q |
+# heard: a proud tune goes silent when somebody looks, betrays itself by one note, waits politely for a cat and gets away with a woof

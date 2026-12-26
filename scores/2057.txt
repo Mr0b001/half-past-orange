@@ -1,0 +1,26 @@
+# idea: the bass puts one question to an empty room, and the chairs can only creak on the wrong beat; when somebody comes in, she knows the answer, all but the last word
+# plan: 0 the bass has the tune, jazz waltz, F minor, and a dry creak after each question; 13.8 the lamp: piano sings, somebody hums far behind a door; 20.5 tuning, one string too low; 27 one deep note, and it goes through all the furniture; 38.5 the barwoman: accordion, A flat, the whole answer over a walking bass; 51.8 the last word is the bass's; one creak, this time in tune
+# tune: a long step, a quick one, up to a high chair, then a slide off it, and a question that stands
+key F minor
+meter 3/4
+tempo 108
+swing .62
+start 0.5
+ped half
+hit 27.0 = 17.1
+hit 38.5 = 24.1
+chords: | Fm | Fm6 | Dbmaj7 | N | Gm7b5 | Fm/Ab | C7 | N | Ab | Ab7/C | Db | Dbm6 | N | N | N | N | N | N | Fm | Bbm7 | Bbm7 | C7 | C7 | Ab | Ab/C | Db | Bb7/D | Eb7 | C7/E | F7 | Bbm7 Bbm7 Eb7 | Ab | N | Abmaj7 |
+b: mf | F2q. Ab2e C3q | Eb3h D3e C3e | Db3q. C3e Ab2q | Bb2h. | G2q. Bb2e Db3q | C3h Bb2e Ab2e | G2q. C2e E2q | F2h zq |
+b: p | Ab2h Eb2q | C2h Ab2q | Db2h F2q | Db2h. | mp D2h. | Ab1h zq | [A1 D2]h zq | Z |
+b: mf | F1h.> | Z | Z | mp Bb1h. | Z | C2h. | p C2q zq G1q |
+b: mp | Ab1q Eb2q Ab2q | C3q Ab2e Eb2e C2q | Db2q F2q Ab2q | D2q. F2e Bb2q | Eb2q G2q Bb2q | E2q. G2e C3q | F2q A2q Eb3q | Bb2q F2q Eb2q' | Z | p Ab1h. | Ab1h. |
+p: p | zq [Ab4 C5]q' [Ab4 C5]e' ze | zq [Ab4 D5]q' zq | zq [F4 C5]q' [F4 C5]e' ze | zq. [G4 Ab4]e' zq | zq [F4 Db5]q' zq | zq [F4 C5]q' [F4 Ab4]e' ze | zq [E4 Bb4]q' zq | zq. [G4 Ab4]e' [G4 Ab4]e' ze |
+p: mp | ( Eb5q. C5e Ab4q | Gb5h F5e Eb5e ) | ( F5q. Db5e Ab4q | Bb4h ) zq | pp Z | Z | zq. [A4 D5]e' zq | Z |
+p: pp | Z | ( G4e C5e Eb5e G5q. ) | ( F4q. Ab4e C5q | F5h Eb5e Db5e ) | ( Db5q. C5e Ab4q | Bb4h. ) | Z |
+p: p | Z | zq. ( Eb5e G5e Eb5e' ) | Z | zq. ( F5e Ab5e F5e' ) | Z | zq. ( E5e G5e Bb5e' ) | Z | zh [G4 Db5]q' | Z | zq. pp [C4 Eb4]e' zq | [C4 Eb4 G4]h. |
+p2: p | Z4 | Z4 |
+p2: p | zq [C4 Eb4]q' zq | zq [Gb3 C4]q' [Gb3 C4]e' ze | zq [F3 Db4]q' zq | zq [Fb3 Db4]q' zq | Z4 |
+p2: pp | zq ( C3e Ab3e C4e Eb4e ) | Z | zq [Ab3 C4]q' zq | zq ( F3e Ab3e Db4q ) | zq [F3 Ab3]q' zq | zq ( G3e Bb3e E4q ) | Z |
+p2: p | zq [Eb3 C4]q' [Eb3 C4]e' ze | zq [Eb3 Ab3]q' zq | zq [F3 Ab3]q' [F3 Ab3]e' ze | zq [F3 Ab3]q' zq | zq [G3 Db4]q' [G3 Db4]e' ze | zq [G3 Bb3]q' zq | zq [Eb3 A3]q' [Eb3 A3]e' ze | zq [F3 Db4]q' zq | Z | Z | pp [Ab2 Eb3]h. |
+a: pp | Z8 | Z2 | zh ( F4q | Fb4q. Eb4e Db4q | C4h ) zq | Z3 | Z6 | zh p ( G3e Bb3e |
+a: mf | C4q. Eb4e Ab4q | C5h Bb4e Ab4e ) | ( F4q. Ab4e Db5q | D5h C5e Bb4e ) | ( Bb3q. Db4e G4q | Bb4h Ab4e G4e ) | ( A4q. C5e Eb5q | Db5q. Bb4e G4q' ) | Z | Z | Z |

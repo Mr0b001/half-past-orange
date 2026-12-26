@@ -1,0 +1,23 @@
+# idea: the mole digs his tune out of dry ground, note by note; when the water comes it is the same tune, but it can swim
+# plan: 0 bassoon, E minor, short dry digging in six-eight; 7 the gardener whistles upstairs, flute, D major, he has no idea; 14 mole again, crosser; 21 the hose in the wrong hole: a hush, then the piano runs, ripple by ripple, a semitone at a time; 33.5 the armchair floats: E major, the tune long and lazy, flute and bassoon by turns over waves; 44 the whistle goes home; 51.3 a guest dives in; 54 he orders nothing more
+# tune: three short digs up to a stone, and one down; a lean and a grunt; later the same three notes are one stroke of the arm
+key E minor
+meter 6/8
+tempo 99
+start 0.4
+hit 21.0 = 12.1
+hit 33.5 = 19.1
+hit 51.3 = 29.1
+chords: | Em | Am | B7 | Em | D | G | A7 | D7 | Em | Am | B7 | Em | Em | F | F | F#m7b5 | B7 | B7 | E | A | B7 | E | C#m | A | F#m7 | B7 | Em6 | E | F#7 | B7 | E |
+r: mf | E3e' F#3e' G3e' B3q> G3e' | ( A3q. E3q' ) ze | D#3e' E3e' F#3e' ( A3q F#3e ) | ( G3q. E3q' ) ze | Z | zq. zq D3e' | Z | zq. zq B2e' | E3e' F#3e' G3e' B3q> G3e' | C4e' B3e' A3e' ( E3q A3e ) | cresc D#3e' F#3e' A3e' ( C4q B3e ) | f E3q'> ze zq. |
+r: p | zq E3e' G3e' zq | Z | zq F3e' A3e' zq | Z | mp zq D#3e' F#3e' zq | Z | Z | zq. ( C#4q E4e ) | Z |
+r: mp | zq. ( G#3e B3e E4e ) | ( E3e F#3e G#3e B3q ) G#3e' | ( A3q. E3q' ) ze | Z | ( D#3e F#3e A3e C#4q ) B3e' | ( G3q. E3q' ) ze | Z | p zq E3e' E3e' zq | Z | zq B2e' E3q' ze |
+f: p | Z4 | mp ( F#4e G4e A4e D5q ) A4e' | ( B4q D5e G5q ) D5e' | ( E5e F#5e E5e C#5q A4e' ) | F#4q' ze zq. | Z | Z | Z | Z |
+f: p | Z6 |
+f: mf | ( E4e F#4e G#4e B4q. ) | ( C#5q. A4q' ) ze | ( D#5e E5e F#5e A5q ) F#5e' | ( G#5q. E5q' ) ze | Z | zq. ( E5q C#5e | A4e B4e C#5e E5q C#5e | B4q. ) zq. | p zq. ( B4e C#5e E5e | G#5q. E5q' ) ze | mp ( F#5s C#6s A#5s F#5s E5e' ) zq. | Z | Z |
+p: p | zq. ze [G3 B3]e' ze | ze [C4 E4]e' ze zq. | zq. ze [A3 D#4]e' ze | ze [G3 B3]e' ze zq [G3 B3]e' | ze [F#3 A3]e' ze ze [F#3 A3]e' ze | ze [G3 B3]e' ze zq [B3 D4]e' | ze [G3 C#4]e' ze ze [G3 C#4]e' ze | ze [F#3 C4]e' ze zq. | zq. ze [G3 B3]e' ze | ze [C4 E4]e' ze zq [C4 E4]e' | zq. ze [A3 D#4]e' [A3 D#4]e' | Z |
+p: pp | ( E4e G4e B4e E5e B4e G4e ) | mp ( F4e A4e C5e F5e A5e C6e ) | ( A5e F5e C5e A4q' ) ze | ( F#4e A4e C5e E5e F#5e A5e ) | cresc ( B5s A5s F#5s D#5s B4e' ) ( B4e D#5e F#5e ) | mf ( A5e B5e D#6e F#6q. ) |
+p: p | ( E5e B4e G#4e ) zq. | ( E4e A4e C#5e E5q' ) ze | ( B4e A4e F#4e ) zq. | ( E4e G#4e B4e E5q' ) ze | ( G#4e C#5e E5e G#5q' ) ze | ( E5e C#5e A4e ) zq. | zq. ( A4e F#4e E4e ) | ( D#4e F#4e A4e B4q' ) ze | pp ( E4e G4e C#5e ) zq. | zq. ( E5e B4e G#4e ) | Z | zq. zq [D#4 A4]e' | ~[G#3 E4 B4]h. |
+p2: p | E2q. B2q' ze | A2q. E2q' ze | B1q. F#2q' ze | E2q. zq. | D2q. A2q' ze | G2q. D2q' ze | A1q. E2q' ze | D2q. zq. | E2q. B2q' ze | A2q. C2q' ze | B1q. F#2q' ze | mf E2q' ze zq. |
+p2: p | Z | F2q. zq. | F2q. C3q. | F#2q. zq. | B1q. zq. | B1q. zq B2e' | E2q ( B2e G#3q ) B2e | A2q ( E3e C#4q ) ze | B2q ( F#3e D#3q ) ze | E2q ( B2e G#3q ) ze | C#2q ( G#2e E3q ) G#2e | A1q ( E2e C#3q ) ze | F#2q ( C#3e A3q ) ze | B1q ( F#2e D#3q ) ze | E2q. zq. | B1q ( G#2e E3q ) ze | F#2q. zq. | B1q. zq. | pp E2h. |
+# heard: somebody grumbles while digging, somebody whistles above him, water comes in, and the grumbler finds that he can float

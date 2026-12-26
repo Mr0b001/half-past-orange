@@ -1,0 +1,21 @@
+# idea: they wait back to back under one awning with one and the same tune: she starts it too early, he plucks it a bar too late; the only time they say it together she is already running
+# plan: 0 drops on the awning, F major, slow swing; 2.4 flute, three quick notes before the bar; he repeats them in the bass, late; 23 A flat: they chew, the piano hums it to the wall; 33 both at once, for three bars; 40.7 she runs, up and out; the case falls, bounces; 43.9 he turns round: a chord like raised eyebrows; 45.5 he says it alone, to the end
+# tune: three steps in a hurry, a long lean, a small slide down: early in the flute, late in the bass
+key F major
+meter 4/4
+tempo 96
+swing .62
+start 0.5
+hit 40.7 = 17.1
+chords: | F | F | Dm | Gm | C7 | F/A | Bb Bbm | F/C C7 | F Eb7 | Ab | Fm | Bbm | C7 | F | Bb Bbm | F/C C7 | Db7 | Db7 | F | Gm C7 | F | F |
+f: mf | zh zq ( C5e3 D5e3 F5e3 | A5q.> G5e F5q' ) zq | zq ( C5e3 D5e3 F5e3 G5q. F5e | D5h ) zq ( D5e3 F5e3 G5e3 | Bb5q.> A5e G5q' ) zq | zq ( E5e3 G5e3 Bb5e3 A5q. G5e | F5q ) D5q' zq ( F5e Db5e | C5q. A4e G4q' ) zq |
+f: mp | zh zq ( Eb5e3 F5e3 Ab5e3 | C6q. Bb5e Ab5q' ) zq | Z | zq ( F5e Gb5e F5q Db5q' ) | zh zq mf ( C5e3 D5e3 F5e3 | A5q.> G5e F5q' ) ( F5e A5e | Bb5q. A5e Ab5q. F5e ) | cresc ( G5e3 A5e3 Bb5e3 A5q' ) ( A5e3 Bb5e3 C6e3 Bb5q' ) |
+f: f | ( Ab5s Bb5s Cb6s Db6s F6e' ) ze zh | Z5 |
+b: mf | F2q' zq C3q' zq | F2q zq zq ( C3e3 D3e3 F3e3 | A3q.> G3e F3q' ) zq | G2q. D3e G3q' zq | C3q G2q' zq ( D3e3 F3e3 G3e3 | A3q.> G3e F3q' ) E3q' | Bb2q zq Bb2q. Db3e | C3q' zq C2q. G2e |
+b: mp | F2q zq Eb2q' zq | Ab1q. Eb2e zq Ab2q' | F2q zq C2q' zq | Bb1q. F2e Bb2q' zq | C2q zq zq mf ( C3e3 D3e3 F3e3 | A3q.> G3e F3q' ) ( D3e F3e | D3q. F3e F3q. Db3e ) | cresc ( E3e3 F3e3 G3e3 A3q' ) C3q' C2q' |
+b: f | zq F1q.> F1e' ze Ab1e' | p Db2e' ze zq zq mf ( C3e3 D3e3 F3e3 | A3q.> G3e F3q ) zq | ( C3e3 D3e3 F3e3 G3q. F3e D3q ) | C3h zq p ( C2e3 D2e3 E2e3 | F2h ) zh |
+p: mp | ze C5e' zq zq A4e' ze | zq ze [C4 E4]e' zh | [C4 F4]q' zq ze ( E4e D4q' ) | ze [D4 F4]e' zq [Bb3 D4]q' zq | zq [E4 Bb4]e' ze zh | [C4 F4]q' zq zq [C4 E4]e' ze | zq [D4 F4]q' ze [Db4 F4]e' zq | zq [C4 F4]e' ze zq ( E4e Bb4e |
+p: mp | A4q' ) zq ( G4e Db4e ) zq | ze [C4 G4]e' zq zh | zq ( Eb4e3 F4e3 Ab4e3 C5q. Bb4e | Ab4q F4q' ) zh | ( Bb4e3 A4e3 Bb4e3 G4q' ) E4q' zq | ze [C4 A4]e' zq zq [C4 A4]e' ze | zq [D4 F4]q' zq [Db4 F4]q' | [C4 F4]q' zq [Bb3 E4]q' [Bb3 E4]q' |
+p: p | [Ab3 F4 Cb5]q'> zq zh | zq [F4 Cb5]q. ze zq | zh ze [C4 A4]e' zq | zh zq [Bb3 E4]q' | ze C5e' zq zq A4e' ze | zq p [A3 E4 G4]h zq |
+p2: p | Z | Z | D2q zq A2q' zq | Z | zh E2q' zq | A1q zq C2q' zq | Z | Z | Z | Z | ze C3e Ab2q' zh | Z | Z | F2q zq C2q' zq | Bb1q zq Bb1q' zq | C2q zq zh | Z5 | Z |
+# heard: two people wait, say the same thing one after the other and never hear it; one runs, something heavy falls, and the other finishes the sentence alone

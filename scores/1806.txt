@@ -1,0 +1,26 @@
+# idea: the man hums his shopping list in honest G minor and at every line end the wheel pulls him a half step to the sweet side; when the chocolate has jumped in by itself, he hums the wheel's tune, and it was his own, in major
+# plan: 0 the lame wheel, plucked, and a bass; 4.9 bassoon: bread, milk, onions; 13 again, and the wheel answers sooner; 20 the wheel has him, A flat, tango, he trots after it; 28 tug of war, half step by half step; 38 the chocolate flies in: whoosh, thud; 41 a second one; 43 G major, he hums the sweet version, the wheel purrs; 55 "well"
+# tune: two firm knocks, a turn up over the third and back; the wheel's answer is a slide into the wrong note and a skip
+key G minor
+meter 4/4
+tempo 109
+start 0.5
+hit 38.0 = 18.1
+hit 41.0 = 19.3
+ped half
+chords: | Gm | Gm | Gm | D7/F# | Eb | D7 | Gm | Cm | A7b5/Eb | D7 | Ab | Eb7/G | Ab | Db | Gm/D | Ab/Eb | A7/E | D7 | D7 | G | D7/F# | Em7 | Cm6/Eb | G/D | D7 | G |
+v: mp | ze ( C#5s D5s ) Eb5e' ze zq D5e' ze | ze ( C#5s D5s ) Eb5e' D5e' zh | Z | zh ze ( G#4s A4s ) Bb4e' ze | Z | zh ze ( C#5s D5s ) Eb5e' C5e' | Z | zq ze ( F#4s G4s ) Ab4e' ze zq | zh ze ( G#4s A4s ) Eb5e' C5e' | zq ze ( C#5s D5s ) F5e' Eb5e' zq |
+v: mf | Eb5q' Eb5q' ( C5e Db5e ) Eb5q' | ( G5q. F5e ) Eb5e' ze ( D5s Eb5s Db5e' ) | C5q' C5q' ( Ab4e C5e ) Eb5q' | ( F5q. Eb5e ) Db5e' ze zq | ze ( C#5s D5s ) Eb5e' ze zq D5e' ze | ze ( D5s Eb5s ) E5e' ze zq Eb5e' ze | cresc ze ( D#5s E5s ) F5e' ze ze ( D#5s E5s ) G5e' ze | Z | Z |
+v: p | Z | zh ze ( B4s C5s ) D5e' ze | Z | zh ze ( F#4s G4s ) A4e' G4e' | zh zq ( C#5s D5s ) B4e' | Z | zq ze ( C#5s D5s ) B4e' ze zq |
+r: mf | Z | Z | D3q' D3q' ( Bb2e C3e ) D3q' | ( F#3q. E3e ) D3e' ze zq | G3q' G3q' ( Eb3e F3e ) G3q' | ( A3q. G3e ) F#3e' ze zq | D3q' D3q' ( Bb2e D3e ) G3q' | ( Eb4q. D4e ) C4e' ze zq | ( Bb3q A3e G3e ) Eb3e' ze zq | ( D3q. F#3e ) C4e' ze zq |
+r: mp | ze Ab3e' zq ze Eb3e' ze Ab3e' | ze G3e' zq zh | ze Ab3e' zq ze C3e' ze Eb3e' | ze F3e' ze Ab3e' ( Ab3q G3e' ) ze | mf Bb3q'> zq ( G3e A3e ) Bb3q' | C4q'> zq ( Ab3e Bb3e ) C4q' | cresc C#4q'> zq E4q'> zq | Z | Z |
+r: mf | D3q' D3q' ( B2e C3e ) D3q' | ( A3q. G3e F#3e E3e ) D3q' | G3q' G3q' ( E3e F#3e ) G3q' | ( C4q. Bb3e A3e G3e ) Eb3q' | D3q' ( B3q. A3e G3e E3e ) | ( F#3q. E3e ) C3q' D3q' | G2q' zq p ( D3q G3q' ) |
+b: mf | G2q. D3e zq D2q | G2q. D3e zh | G2q zq D3q zq | F#2q zq A2q D2q | Eb2q zq Bb2q zq | D2q zq A2q F#2q | G2q zq D3q Bb2q | C3q zq G2q zq | Eb2q zq A2q zq | D2q A2q D2e' ze zq |
+b: mf | Ab2q. Eb3e C3q Eb2q | G2q. Eb3e Bb2q Eb2q | Ab2q. Eb3e C3q Ab2q | Db3q. Ab2e F2q Db2q | D2q zq D3q' zq | Eb2q zq Eb3q' zq | cresc E2q E2q E3q' zq | Z | Z |
+b: p | G2q zq D3q zq | F#2q zq D3q A2q | E2q zq B2q zq | Eb2q zq G2q A2q | D2q zq G2q zq | D2q zq A2q D2q | G2q zh. |
+p: p | Z | zh ze [Bb3 D4]e' ze [Bb3 D4]e' | zq [Bb3 G4]e' ze zq [Bb3 D4]e' ze | zq [C4 D4]e' ze zh | zq [Bb3 Eb4]e' ze zq [Bb3 Eb4]e' ze | zq [C4 F#4]e' ze zh | zq [Bb3 D4]e' ze zh | zq [G4 C5]e' ze zq [Eb4 C5]e' ze | zq [C#4 G4]e' ze zh | zh zq [C4 F#4]q' |
+p: p | zq ze [C4 Eb4]e' [C4 Eb4]e' ze [C4 Ab4]e' ze | zq ze [Db4 G4]e' zh | zq ze [C4 Eb4]e' [C4 Ab4]e' ze zq | zq ze [F4 Ab4]e' [F4 Ab4]e' ze ( G4s Ab4s F4e' ) | zq [Bb3 G4]e' ze [Bb3 G4]e' ze zq | zq [C4 Ab4]e' ze [C4 Ab4]e' ze zq | cresc zq [C#4 A4]e' ze zq [C#4 G4 A4]e' ze |
+p: f | ( D4s F#4s A4s C5s D5s F#5s A5s C6s ) D6e'> ze zq | zh p ( A5s C6s Eb6e' ) mf [D2 D3]e'> ze |
+p: p | ~[B3 G4]q. [D4 G4]e' zq [B3 D4]e' ze | zq [C4 A4]e' ze zh | zq ( B4e D5e G5q ) [G4 B4]e' ze | zq [Eb4 A4]e' ze zh | ze ( G4e B4e D5e ) zh | zq [C4 F#4]e' ze zh | p ~[B3 D4 G4]h. zq |
+p2: f | Z17 | zh zq [D1 D2]e'> ze | Z8 |
+# heard: a man with a list, a cart with a will of its own, a bar of chocolate that throws itself in, and nobody is sorry

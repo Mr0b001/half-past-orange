@@ -1,0 +1,30 @@
+# idea: the same three small notes push the lid open, each time one hinge wider; when the box is a cafe, the sweeper tries the same words and they fit him too
+# plan: 0 flute, E major, a jig on tiptoe: fourth, sixth, octave; 13 the inside comes up like a lift, bass climbs; 19.5 stripes, flaps; 26 the sweeper, accordion, C major, short strokes with the broom on the weak half of the bar; 40 the cup: one note and silence; 43.2 the first sip, everybody; 54.4 somebody late runs in on the same three notes
+# tune: a little push of three notes and a leap; the same push and a bigger leap; the same push and the biggest, and down the steps
+key E major
+meter 6/8
+tempo 115
+start 0.5
+hit 13.0 = 9.1
+hit 26.0 = 17.1
+hit 40.0 = 26.1
+hit 43.2 = 28.1
+hit 54.4 = 35.1
+ped half
+chords: | E | C#m | G#m7 | B7 | E | G#m | C#m7 | B7 E | A | A#dim7 | E/B | C#7 | F#m | B7 | G7 | G7 | C | C/E | F | G7 | C | C/E | Dm7 | G7 C | B7 | N | B7 | E | C#m | G#m7 | Am6 | E/B | F#m7 B7 | E | B7 | E |
+f: mf | ( B4e C#5e B4e ) E5q' B4e' | ( B4e C#5e B4e ) G#5q' B4e' | ( B4e C#5e B4e ) B5q ( A5e | G#5e F#5e E5e F#5q' ) ze | ( B4e C#5e B4e ) E5q' G#5e' | ( B4e C#5e B4e ) B5q' G#5e' | ( B4e C#5e B4e ) E6q ( D#6e | C#6e A5e F#5e E5q' ) ze |
+f: mp | zq. ( E5e F#5e E5e | G5q. ) ( E5e F#5e E5e | B5q. ) ( G#5e A5e G#5e | cresc E#6q. ) C#6e' B5e' G#5e' | mf A5e' ze C#6e' ze A5e' ze | F#5e' ze B5e' ze A5e' ze | mp ( G5e A5e G5e ) D6q' B5e' | dim ( G5e A5e G5e ) F5q' ze |
+f: p | Z | zq. zq ( G5e | A5e' ) ze ze zq. | zq. ( B5e A5e F5e | E5e' ) ze ze zq. | Z | Z | zq. zq. | zq. ( D#5e F#5e A5e ) | mp E6e' ze ze zq. | pp ( B4e C#5e B4e ) zq. |
+f: f | ( B4e C#5e B4e ) E5q' B4e' | ( B4e C#5e B4e ) G#5q' B4e' | ( B4e C#5e B4e ) B5q. | ( C6e B5e A5e F#5q ) E5e' | mf ( E5e F#5e E5e ) E6q ( C#6e | B5e A5e F#5e D#5q' ) F#5e' | E5q' ze zq. | mp cresc ( B4s C#5s B4s E5s D#5s G#5s F#5s B5s A5s D#6s ) C#6e' | p B5e' G#5e' E5e' zq. |
+a: mp | Z4 | Z4 | Z4 | Z4 |
+a: mf | zq. ( G4e A4e G4e | E5q' ) ze ( G4e A4e G4e | F5q E5e D5e C5e A4e | D5q' ) ze zq. | zq. ( G4e A4e G4e | G5q' ) ze ( E5e F5e E5e | D5q C5e A4q F4e ) | ( B4e D5e B4e C5q' ) ze | p ( F#4e A4e B4e' ) zq. | Z | Z |
+a: mp | zq. zq G#4e' | zq. ( E4e G#4e C#5e | B4q' ) ze zq ( F#4e | A4q. ) F#4e' E4e' C4e' | zq. ( G#4e A4e G#4e | C#5q A4e F#4q' ) A4e' | G#4e' ze B4e' ( G#4e A4e G#4e | F#4q' ) ze zq. | p zq G#4e' zq. |
+p: p | ze [E4 G#4]e' ze zq. | ze [E4 G#4]e' ze zq [E4 G#4]e' | ze [D#4 F#4]e' ze zq. | ze [D#4 A4]e' ze ( A4e F#4e D#4e' ) | ze [E4 G#4]e' ze ze [E4 G#4]e' ze | ze [D#4 G#4]e' ze zq. | ze [E4 G#4]e' ze zq. | [D#4 A4]e' ze ze [E4 G#4]e' ze ze |
+p: mp | ( C#5e D5e C#5e ) A4q' ze | ( C#5e D#5e C#5e ) A#4q' ze | ( E5e F#5e E5e ) B4q' ze | ( F5e G5e F5e ) C#5q' ze | ze B4e' ze C#5e' ze A4e' | ze A4e' ze F#4e' ze D#4e' | p ze [B4 D5]e' [B4 D5]e' zq. | ze ( D5e B4e ) G4e' ze ze |
+p: p | ( G5s E5s C5e' ) ze zq. | zq [G4 C5]e' zq. | zq [A4 C5]e' ze [A4 C5]e' ze | ze [F4 B4]e' ze zq. | ze [E4 C5]e' ze zq. | zq [G4 C5]e' zq. | ze [F4 A4]e' ze zq. | Z | ( D#5e B4e A4e F#4q' ) ze | Z | pp zq. ( F#4e A4e D#5e ) |
+p: mp | ze [E4 G#4]e' ze ze [E4 G#4]e' ze | ze [E4 G#4]e' ze zq. | ze [D#4 F#4]e' ze ze [D#4 F#4]e' ze | ze [E4 F#4]e' [E4 F#4]e' zq. | ze [G#4 B4]e' ze ze [G#4 B4]e' ze | [E4 A4]e' ze ze [D#4 A4]e' ze ze | ze [G#4 B4]e' ze zq. | [D#4 A4]e' ze ze zq. | p zq [E4 G#4]q. ze |
+p2: p | E2q' ze B2q' ze | C#2q' ze zq. | G#2q' ze D#3q' ze | B1q' ze F#2e' A2e' B2e' | E2q' ze zq B2e' | G#2q' ze zq. | C#2q' ze zq G#2e' | B1q' ze E2q' ze |
+p2: p | A2q. E3q' ze | A#2q. E3q' ze | B2q. G#3q' ze | C#3q. G#3q' ze | F#2e' ze ze C#3e' ze ze | B2e' ze ze F#2e' ze ze | G2q' ze D3q' ze | G2q' ze zq. |
+p2: p | C3q' ze G2q' ze | E2q' ze zq. | F2q' ze C3q' ze | G2q' ze zq. | C3q' ze G2q' ze | E2q' ze zq. | D2q' ze A2q' ze | G2q' ze C2q' ze | B1q' ze F#2q' ze | Z | Z |
+p2: mp | E2q' ze B2q' ze | C#2q' ze zq G#2e' | G#1q' ze D#2q' ze | A1q. E2q' ze | B1q' ze zq G#2e' | F#2q' ze B1q' ze | E2q' ze B2q' ze | B1q' ze zq. | p zq [E2 B2]q. ze |
+# heard: a box unfolds itself, hinge by hinge, an old man with a broom comes by, a cup is put down, a sip, and the one who should have opened comes running

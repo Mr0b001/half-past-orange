@@ -1,0 +1,25 @@
+# idea: while the attendant is in the room the waltz stands on its feet; when he has gone the umbrellas dance it as they hang, upside down; and the two fit together like a handle and a hand
+# plan: 0 his dutiful waltz, piano, D minor, his steps in the bass; 9.4 he goes, the steps get smaller; 14 accordion opens: the same waltz upside down; 23 both forms at once, faster in the bass; 34.4 the door: cut in the middle; one of them closes too late; 38 a stranger's steps; 41 one umbrella trembles; 49.3 D major, both forms, hand in hand; 54 open
+# tune: long short up a chord and stand, three steps round, stand; hanging: the same, downwards
+key D minor
+meter 3/4
+tempo 162
+start 0.5
+hit 34.4 = 31.1
+hit 49.3 = 45.1
+hit 54.0 = 49.1
+chords: | Dm | Dm | C7 | F | A7 | A7 | Dm A7 | Dm | Dm | Dm | Bb | A7 | A7 | Dm | Bb | C7 | Bb | C7/E | Eb | Dm A7 | A7 | Dm | Dm/F | C7/E | F | A7/C# | A7 | Dm A7 | D7 | Gm | N | N | N | Dm | Dm | C7 | F | A7 | A7 | Bb | Gm6 | Gm6 | A7 | A7 | D | D | A7 | D | D | D |
+p: mp | ( D4q. E4e F4q | A4h. ) | ( Bb4q. A4e G4q | A4h. ) | ( G4q. F4e E4q | C#4h. ) | ( D4e E4e F4q E4q | D4h ) zq | dim zq [F3 A3]q' zq | Z | zq [F3 Bb3]q' zq | Z | pp zq zq [G3 C#4]q' |
+p: p | zq [F3 A3]q' [F3 A3]q' | zq [D3 Bb3]q' zq | zq [E3 Bb3]q' [E3 Bb3]q' | zq [F3 Bb3]q' zq | zq [G3 C4]q' [G3 C4]q' | zq [G3 Bb3]q' zq | zq [F3 A3]q' [G3 C#4]q' | mp ze ( A4e C#5e E5e G5e E5e ) |
+p: f | ( D5q. E5e F5q | A5h. ) | ( Bb5q. A5e G5q | A5h. ) | cresc ( G5q. F5e E5q | C#5h. ) | ( D5e E5e F5q E5q | F#5h A5q ) | f ( Bb5h D6q | Z | Z | Z | Z | pp zq zq [A3 F4]q' | Z | zq zq [A3 F4]q' | Z |
+p: p | zq ( E4q G4q ) | ( F4h D4q | Bb3h ) zq | zq ( D4q E4q | cresc G4h E4q | C#4q E4q G4q ) | mp ( D5q. E5e F#5q | A5h. | B5q. A5e G5q | F#5h. ) | mf ~[F#4 A4 D5]h. | p zq zq A4q' |
+p2: p | Z4 | Z4 | Z4 | Z | D3q zh | Bb2q zh | C3q zh | Bb2q zh | E3q zh | Eb3q zh | D3q zq A2q | A2q zh |
+p2: mp | D3q ( A3q F3q' ) | F3q ( A3q D4q' ) | E3q ( Bb3q G3q' ) | F3q ( C4q A3q' ) | cresc C#3q ( A3q G3q' ) | A2q ( E3q G3q' ) | D3q A3q G3q | D3q C4q A3q | f G2q ( D3q Bb3q | Z | Z | Z | Z | Z | Z | Z | Z |
+p2: p | A2h. | Bb2h. | G2h. | Bb2h. | cresc A2h. | A2h. | mp D3q ( A3q F#3q ) | D3q ( A3q D4q ) | A2q ( G3q C#4q ) | D3q ( A3q F#3q ) | mf ~[D3 A3 F#4]h. | p D3h. |
+b: mp | D2q' zq A1q' | D2q' zh | C2q' zq G2q' | F2q' zh | A1q' zq E2q' | A1q' zh | D2q' zq A1q' | D2q' zq A1q' | dim D2q' zq A1q' | D2q' zq A1q' | p Bb1q' zq zq | A1q' zh | Z |
+b: p | D2q' zh | Bb1q' zh | C2q' zh | Bb1q' zh | C2q' zh | Eb2q' zh | D2q' zq A1q' | A1q' zq C#2q' |
+b: mf | D2q' zq A2q' | F2q' zq D2q' | E2q' zq C2q' | F2q' zq A2q' | cresc C#2q' zq E2q' | A1q' zq C#2q' | D2q' zq E2q' | F#2q' zq D2q' | f G2q'> zh | Z | Z | p D2q' zq A1q' | D2q' zh | D2q' zq A1q' | C2q' zq G1q' | F1q' zh |
+b: p | A1q' zh | Z | Z | Z | Z | Z | Z | mp D2q' zq A1q' | F#2q' zq D2q' | A1q' zq E2q' | D2q' zq A1q' | mf D2q'> zh | zq zq p A1e' D2e' |
+a: p | Z4 | Z4 | Z4 | Z | mp ( A4q. G4e F4q | D4h. ) | ( C4q. D4e E4q | D4h. ) | ( E4q. F4e G4q | Bb4h. ) | ( A4e G4e F4q G4q | A4h. ) |
+a: mf | ( A4q. G4e F4q | D4h. ) | ( C4q. D4e E4q | F4h. ) | cresc ( E4q. F4e G4q | Bb4h. ) | ( A4e G4e F4q G4q | A4h C5q ) | f ( D5h Bb4q | Z | pp zq zq A4e' F4e' | Z | Z | Z | Z |
+a: pp | Z | Z | zq zq A4e' G4e' | p Bb4e' F4e' ze Bb4e' zq | zq Bb4e' G4e' D4q' | Bb4e' G4e' ze Bb4e' G4e' ze | cresc ( A4q G4q ) A4q' | ( A4q C#5q E5q ) | mf ( A5q.> G5e F#5q | D5h. ) | ( C#5q. D5e E5q | D5h. ) | mf ~[A4 D5 F#5]h. | p ( E5q D5q' ) zq |

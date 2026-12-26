@@ -1,0 +1,19 @@
+# idea: a gavotte lives on its two upbeats: while the bell strikes, nine offices slip in on tiptoe with one scrap each and pretend it was always a dance; the late man enters one beat behind
+# plan: 0–17 after every stroke a scrap of the tune, bass creeps in; 17 the upbeat, 19 the whole gavotte in the flute; 36 the boiler room, where the cat has been all night: D major over a drone; 45 the boss looks at his watch: stop; 47 the late man, one beat behind and running; 53 on his chair; 55 the first bar, slower, alone
+# tune: two notes of upbeat, a fourth up, a hole, then a sixth that jumps too high for an office
+key F# minor
+meter 4/4
+tempo 114
+start 0.1
+rit 1
+ped beat
+chords: | N | F#m | F#m | C#7 | Bm | D | C#7 | F#m | C#7 | F#m | C#7 | Bm | C#7 | F#m | E | D C#7 | F#m | D | A/D | Gm/D | D | C#7 | F#m | C#7 | Bm C#7 | F#m | F#m |
+f: mf | Z8 | zh C#5q' ( E5e D5e ) | C#5q' F#5q'> zq ( G#5e A5e ) | G#5q' C#5q' zq ( B4e C#5e ) | D5q' B5q'> A5q' ( G#5e F#5e ) | E#5q' C#5q'> zq ( E5e D5e ) | C#5q' F#5q'> zq ( G#5e A5e ) | B5q' G#5q'> zq ( E5e F#5e ) | ( A5q. G#5e ) F#5q' E#5q' | F#5q'> zh. |
+f: p | Z | zh zq ( A5e F#5e ) | ( D5q. G5e Bb5q. A5e ) | ( F#5q. E5e D5q ) zq | Z | f zq C#5q' F#5q'> ( G#5e A5e ) | zq G#5q' C#5q'> ( B4e C#5e ) | ze D5e' B5q'> ( A5e G#5e ) F#5e' E#5e' | F#5e' A5e' C#6q'> zh | p C#5q' F#5h zq |
+p: p | zh C#5q' zq | zh F#5q' zq | zq ( G#5e A5e ) zh | zh C#5q' ( B4e C#5e ) | zq D5q' B5q' zq | zq. A5e' ( G#5e F#5e ) zq | mp zh E#5q' C#5q' | zq [F#4 A4]q' zq [F#4 A4]q' | zq [E#4 B4]q'> zh |
+p: p | zq [A3 C#4]q' zq [A3 C#4]q' | zq [G#3 B3 E#4]q' zq [G#3 B3]q' | zq [B3 D4 F#4]q' zh | zq [G#3 B3 E#4]q' ( G#4e B4e ) zq | zq [A3 C#4 F#4]q' zq [A3 C#4]q' | zq [G#3 B3 E4]q' ( B4e C#5e ) zq | [A3 D4 F#4]q' zq [G#3 C#4]q' [G#3 B3]q' | [A3 C#4]q' zq mp A4q' ( B4e C#5e ) |
+p: mp | ( D5q. B4e A4e F#4e ) D4q' | ( E4e F#4e A4q. F#4e ) E4q' | ( D4q Bb4q. A4e G4q ) | ( F#4e A4e ) D5q' zh | f [B4 E#5]q'> zh. |
+p: p | [A3 C#4 F#4]q' zh [A3 C#4]q' | [G#3 B3 E#4]q' zh [G#3 B3]q' | [B3 D4 F#4]q' zq [G#3 B3 E#4]q' zq | [A3 C#4 F#4]q' zq mf [A3 C#4 F#4]q'> zq | Z |
+p2: p | Z2 | zh zq F#2q' | zq C#3q' zh | zq B2q' zq F#2q' | zq D3q' zq A2q' | zq C#3q' zq G#2q' | zq F#2q' zq A2q' | zq C#3q' C#2q'> zq |
+p2: p | F#2q' zq C#3q' zq | E#2q' zq C#3q' zq | D3q' zq B2q' zq | C#3q' zq B2q' G#2q' | A2q' zq F#2q' zq | E3q' zq G#2q' zq | D3q' B2q' C#3q' C#2q' | F#2q' C#2q' F#1q' zq |
+p2: p | [D2 A2]w | [D2 A2]h. zq | [D2 Bb2]w | [D2 A2]h zq D2q' | mf [C#2 C#3]q'> zh. | p F#2q' zq C#3q' zq | E#2q' zq C#3q' zq | D3q' B2q' C#3q' C#2q' | F#2q' C#3q' F#1q'> zq | Z |

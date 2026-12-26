@@ -1,0 +1,22 @@
+# idea: a lazy swing song that cannot reach its last line: whoever gets to the top note must yawn on it, and the yawn sags in semitones while the bass falls asleep
+# plan: 0 accordion sings, first yawn at 6; 10 the piano takes over, yawns at 12.4; 17 accordion again; 21.9 even the bass; 26 middle in D: everybody keeps the song short and dry and stops just below the top note; 38 nobody breathes; 40.4 all together; 45 the tram bell wakes them, the song as if nothing had happened; 53.4 the piano, outside, has caught it, and wakes in major
+# tune: comes in after the beat, climbs by a fourth and two steps, skips back; the yawn is its top note and four half steps down
+key B minor
+meter 4/4
+tempo 100
+swing .62
+start 0.5
+hit 12.4 = 6.1
+hit 21.9 = 10.1
+hit 40.4 = 18.1
+hit 53.4 = 23.3
+ped beat
+chords: | Bm7 | F#m7 | Bm7 | G#m7b5 E7 | A7 F#7 | Bm7 | G#m7b5 E7 | Gmaj7 | G7 Cm6 | Bm/D | F#7 | D | G | Em7 | A7 | C#m7b5 | F#7 | Bm | B7 E7 | A | Bm7 | F#7 | Bm7 | C7 B |
+a: mf | ze F#4e B4e' C#5e D5q' B4q' | zq ( C#5e A4e ) F#4q' zq | ze F#4e B4e D5e ( F#5h_ | F#5q F5q E5q. D5e ) | C#5q' zq zh | Z | zh zq ( F#4e A4e | B4e' ) G4e B4e D5e ( F#5h | F5q. E5e Eb5q D5q ) | Z | zq p [E4 A#4]e' zq [E4 A#4]e' zq |
+a: mp | ze A4e D5e' E5e F#5q' zq | ze B4e D5e' E5e G5q' zq | Z | zq ( G5e E5e ) C#5q' A4q' | zq G4e' zq E4e' zq | Z |
+a: f | [B4 F#5]h [B4 F5]q [B4 E5]q | dim [A4 Eb5]h [G#4 D5]h | p C#5q' zh. | mf ze F#4e B4e' C#5e D5q' B4q' | zq ( C#5e A#4e ) F#4q' zq | ze F#4e B4e D5e E5q' zq | Z |
+b: mp | B1q F#2q B2q A2q | F#2q A2q C#3q A2q | B2q F#2q B1h | pp G#2h E2h | mp A2q E2q F#2q A#2q | B2q F#2q p B1h | pp G#2h E2h | mp G2q B2q D3q B2q | p G2h C3h | mf ( D3h C#3q C3q | B2q A#2h. ) |
+b: mp | D2q zq A2q zq | G2q zq D2q zq | E2q zq B2q zq | A2q G2q E2q C#2q | p C#2q zq G2q zq | F#2q' zh. | mf B1w | B1h E2h | mp A2q' zh A#2q' | B2q F#2q B1q D2q | F#2q E2q C#2q A#1q | B1q D2q F#2q zq | zh p B1h |
+p: p | zq. [A3 D4]e' zq [A3 D4]q' | zq. [A3 C#4 E4]e' zh | zq [A3 D4]q' zh | Z | mf ze F#5e B5e' C#6e D6q' ( B5e C#6e ) | ( D6h C#6q C6q | B5q. A5e G#5q ) zq | p zq. [B3 D4]e' zh | Z | zq. mp ( F#5e B5e C#6e D6q ) | zq p ( C#6e A#5e ) F#5q' zq |
+p: p | zq. [A3 D4]e' zq [A3 F#4]q' | zq. [B3 D4]e' zh | mp ze G5e B5e' C#6e D6q' zq | p zq. [G3 C#4]e' zh | zq B4e' zq G4e' zq | zq [E4 A#4]q' zh |
+p: mf | ~[F#3 B3 D4 F#4]w | Z | mf zq A5e' E5e' zq A5e' E5e' | p zq. [A3 D4]e' zq [A3 D4]q' | zq. [A#3 E4]e' zh | zq. [A3 D4]e' mf ( F#6h | F6q E6q D#6h ) |

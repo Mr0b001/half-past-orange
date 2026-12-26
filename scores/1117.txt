@@ -1,0 +1,42 @@
+# idea: a barber's soft-shoe for a hill: the comb pulls smoothly from the crown to the ear, and in every pause a sheep complains, always on one note
+# plan: 0 piano hums the barber's tune, the house is lifted by semitones; 6 flute combs the right half, G major, the bassoon is the sheep; 22 the bassoon combs the left half in E flat, now the lambs bleat in the flute; 30 the comb sticks in a sheep, three tugs, and through; 36 the house comes down, 40.5 sits; both comb together; 49.5 gust, hair on end, silence; 53.5 patted flat; the sheep has the last word
+# tune: a long catch at the top, a quick slide down through the teeth, a flick; the sheep: me-e-eh, three on one note
+key G major
+meter 4/4
+tempo 118
+swing .62
+start 0.5
+hit 6.2 = 4.1
+hit 22.0 = 12.1
+hit 40.5 = 21.1
+hit 49.5 = 26.1
+ped half
+chords: | G | D7 | D7 | G | G/B | C A7 | D7 | G | C7 | G/D D7 | G | Eb | Eb/G | Ab F7 | Bb7 | Eb | Eb | Ebmaj7 D7 | D7 | D7 | G | G/B | C A7 | G/D D7 | G | Eb7 | N | G/D D7 | G |
+f: mp | Z | zh ( D5e D#5e E5e F5e ) | ( F#5e G5e G#5e A5e ) C6q' zq |
+f: mf | D6q.> B5e ( A5e G5e ) E5q' | ( G5e A5e ) G5e' E5e' D5q' zq | C6q.> A5e ( G5e E5e ) C#5q' | ze D5e' ( F#5e A5e ) D6q' zq |
+f: mf | D6q.> B5e ( A5e G5e ) E5e' G5e' | ( A5e Bb5e ) A5e' G5e' E6q'> zq | ( D6e B5e G5e E5e ) ( A5q. F#5e ) | G5q' zh. |
+f: p | Z | zh. Bb5e3' Bb5e3' Bb5e3' | Z | zh D5e3' D5e3' D5e3' zq | Z | zh mp Bb5e3' Bb5e3' Bb5e3' ( C6e Db6e' ) | Z |
+f: p | ze ( C6e B5e Bb5e ) A5q' zq | ze ( A5e Ab5e G5e ) F#5e' ze zq |
+f: mf | D6q.> B5e ( A5e G5e ) E5q' | ( G5e A5e ) G5e' B5e' D6q' zq | C6q.> A5e ( G5e E5e ) C#5e' E5e' | ( D6e B5e G5e E5e ) ( A5q. F#5e ) | G5q' D5q' G5q' zq |
+f: f | ( G5s A5s Bb5s C6s ) Db6e' ze ( Bb5s C6s Db6s Eb6s ) E6q' | Z | p zq ( A5e G5e ) E5e' ze zq | Z |
+r: p | zh. D3e3' D3e3' D3e3' | Z | zh. ( C3e A2e' ) |
+r: mp | Z | zh. D3e3' D3e3' D3e3' | Z | zh. C3e3' C3e3' C3e3' | Z | zh. E3e3' E3e3' E3e3' | Z | ze D3e' ( E3e F#3e ) G3e3' G3e3' G3e3' zq |
+r: mf | Bb3q.> G3e ( F3e Eb3e ) C3q' | ( Eb3e F3e ) Eb3e' C3e' Bb2q' zq | Ab3q.> F3e ( Eb3e C3e ) A2q' | ze Bb2e' ( D3e F3e ) Bb3q' zq | Bb3q.> G3e G3e' G3e' zq | G3e' G3e' zh. | f ( Eb4e D4e C4e Bb3e ) ( A3e F#3e ) D3q' |
+r: p | Z | zh ze A2e' D3e' ze |
+r: mp | ( B3q. G3e ) ( F#3e E3e ) C3q' | zh zq D3e3' D3e3' D3e3' | ( E3q. C3e ) ( B2e C3e ) G3e' A3e' | ( B3e G3e D3e B2e ) ( F#3q. C4e ) | B3q' F#3q' G3q' zq |
+r: mf | ze ( Bb2e Db3e G3e ) Bb3e' ze zq | Z | p ( B3q. G3e ) ( F#3e E3e ) C3e' ze | zq pp G2e3' G2e3' G2e3' zh |
+p: mp | D5q. B4e ( A4e G4e ) E4e' ze | zq [F#4 C5]e' ze zq [G4 C5]e' ze | zq [A4 C5]e' ze ( F#4e E4e ) D4e' ze |
+p: p | zq [B3 D4]e' ze zq E4e' ze | zq G4e' ze ze ( B4e D5e ) B4e' | zq [E4 G4]e' ze zq C#4e' ze | ( F#4e A4e ) C5e' ze zh |
+p: p | zq [B3 D4]e' ze ze E4e' zq | zq [E4 Bb4]e' ze zh | zq G4e' ze zq [C4 F#4]e' ze | [B3 G4]e' ze zh. |
+p: p | zq [G4 Bb4]e' ze zq C5e' ze | zh ( G5e Eb5e ) Bb4e' ze | zq [Ab4 C5]e' ze zq Eb5e' ze | ze ( D5e F5e ) Ab5e' zh | zq [G4 Bb4]e' ze ze Bb4e' Bb4e' ze | ze Bb4e' Bb4e' ze zh | mf [G4 D5]e' ze [G4 Bb4]e' ze [F#4 C5]e' ze zq |
+p: pp | ( [F#5 A5]e [F5 Ab5]e ) [E5 G5]e' ze zq [C#5 E5]e' ze | ( [C5 Eb5]e [B4 D5]e ) [Bb4 Db5]e' ze zq ( F#4e C4e ) |
+p: mp | f [B3 D4 G4]q'> [B3 D4]e' ze mp zq E4e' ze | ze [D4 G4]e' zq zh | zq [E4 G4]e' ze ze C#4e' zq | zq G4e' ze [C4 F#4]e' ze zq | B3q' C4q' [B3 G4]q' zq |
+p: mf | [Db5 G5]e'> ze ( Bb4s Db5s Eb5s G5s ) Bb5e' ze zq | Z | p zq [B3 G4]e' ze [C4 F#4]e' ze zq | pp ~[B3 D4 G4]w |
+p2: p | G2q' D3e' ze B2q' zq | D2q' zq zh | F#2q' zq D2q' zq |
+p2: p | G2q' zq D3q' zq | B2q' zq G2q' zq | C3q' zq A2q' E2q' | D2q' zq D3q' zq |
+p2: p | G2q' zq D2q' zq | C3q' zq Bb2q' zq | D3q' B2q' D2q' zq | G2q' D2q' G1q' zq |
+p2: p | Eb2q' zq Bb2q' zq | G2q' zq Eb2q' zq | Ab2q' zq F2q' C3q' | Bb2q' zq D2q' zq | Eb2q' zq Eb2e' ze zq | Eb2e' ze zh. | Eb2q' zq D2q' zq |
+p2: pp | D2q zq A2q zq | D2q zq D2e' ze zq |
+p2: mf | [G1 G2]q'> D2q' mp G2q' zq | B2q' zq G2q' zq | C3q' zq A2q' E2q' | D2q' G2q' D2q' zq | G2q' D2q' G1q' zq |
+p2: mf | Eb2q'> Bb2e' ze Eb3e' ze zq | Z | p D2q' zq D2e' ze zq | pp [G1 D2]w |
+# heard: somebody is combed smoothly down one side, then the other, the comb sticks once, the wind ruins it, and a sheep has the last word

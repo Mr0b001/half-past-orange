@@ -1,0 +1,18 @@
+# idea: the bass walks down four steps and leaves the fourth beat open for her; her triplet falls into it too early every time, and when he finally sings, she has turned round
+# plan: 0 bass alone; 5 flute over a charleston; 26 bass has the tune, she is silent; 31 a third higher, she answers his back; 38 tune again, shorter; 52 she breaks off on F sharp, the bass says the last word
+# tune: an early triplet up, a long note, a lazy walk down; it never ends on the home note while he is playing
+key G major
+meter 4/4
+tempo 101
+start 0.4
+swing .62
+ped half
+transpose 1
+chords: | Am7 | D9 | Am7 | Am7 | D9 | Am7 | D9 | Gmaj7 | Em7 | Am7 | B7 | Em7 | A7 | Cm7 | F9 | Am7 D7 | Am7 | D9 | Gmaj7 | E7b9 | Am7 D7 | Gmaj7 | G |
+f: mf | Z2 | zh zq ( D5e3 F#5e3 A5e3 | C6q. B5e A5q E5q | F#5h. ) zq | zq ( G5e E5e G5q. E5e | D5h. ) ( D5e3 F#5e3 A5e3 | B5q. A5e F#5q D5q | G5h. ) zq | zq ( C5e E5e G5q. F#5e | D#5h. ) zq | Z2 | zh ( C5e3 Eb5e3 G5e3 Bb5q_ | Bb5q A5e F5e G5h ) | zh zq ( D5e3 F#5e3 A5e3 |
+f: mf | C6q. B5e A5q G5q | E5h. ) zq | zq ( D5e F#5e B5q. A5e | G#5h F5h ) | ( E5q. C5e F#5q A5q | F#5h. ) zq | Z |
+p: p | Z2 | [G3 C4 E4]q. [G3 C4 E4]e' zh | Z | [F#3 C4 E4]q. [F#3 C4 E4]e' zh | zq. [G3 C4 E4]e' zh | [F#3 C4 E4]q. [F#3 C4 E4]e' zh | zh zq. [F#3 B3 D4]e' | [G3 B3 D4]h zh | zq. [G3 C4 E4]e' zh | [F#3 A3 D#4]q. [F#3 A3 D#4]e' zh | zh ~[D4 G4 B4]h | zh ~[C#4 G4 A4]h | [G3 Bb3 Eb4]q. [G3 Bb3 Eb4]e' zh | zh [A3 Eb4 G4]h | Z |
+p: p | [G3 C4 E4]q. [G3 C4 E4]e' zh | zq. [F#3 C4 E4]e' zq [F#3 C4]q' | [F#3 B3 D4]h zh | [G#3 D4 F4]q. [G#3 D4 F4]e' zh | zq. [G3 C4]e' zq [F#3 C4]q' | [F#3 B3 D4]w | Z |
+# Teo
+b: mp | A2q G2q E2h | D2q F#2q A2h | A2q G2q F#2q E2q | A1q C2q E2q A2q | D2h F#2q A2q | A2q G2q F#2q E2q | D2h A2h | G2q F#2q E2q D2q | E2h B2q G2q | A2q G2q E2q C2q | B1h F#2h | f E3q. D3e B2q G2q | A2q. G2e E2q C#2q | mp C2h G2q Bb2q | F2q G2q A2q C3q | mf A2q G2q F#2h |
+b: mp | A1h E2q G2q | D2q F#2q A2q D3q | G2q F#2q D2h | E2h G#2q B2q | A2q E2q D2q F#2q | G2h. zq | A2q F#2q G1h> |

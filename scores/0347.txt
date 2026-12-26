@@ -1,0 +1,23 @@
+# idea: every phrase is a throw, and where it lands is always wrong by one step: plop; the dog picks the tune up in his own mouth, and brings it back to where it should have landed
+# plan: 0 sleepy rag of the kalimba in A minor, plop on B flat, plop on C; 11.4 the piano rides past the gardens in C major; 22 kalimba again over a sinking bass; 33 a ramp; 38.5 the dog: the bass has the rag, a semitone higher, kalimba yelps; 48.7 he sits: a breath; 51 the throw, and this time it lands
+# tune: short–long–short and a toss, a third higher the same, then a tumble down the steps and a hole for the landing
+key A minor
+transpose -1
+meter 2/4
+tempo 88
+start 0.5
+hit 38.5 = 29.1
+hit 48.7 = 37.1
+ped beat
+chords: | Am | C | Dm | E7 | Am | C | D7 | E7 | C | F | D7 | G7 | C | A7 | D7 G7 | C E7 | Am | Am/G | F#m7b5 | Fm6 | C/E | A7 | D7 | E7 | F | F#dim7 | G | G#dim7 | Bbm | Db | Ebm | F7 | Bbm | Gb | Ebm | F7 | N | N | Am | C | Dm6 E7 | A |
+k: mf | E4s C4e E4s A4e' ze | G4s E4e G4s C5e' ze | B4s A4e F4s D4e F4e | E4q' zq | E4s C4e E4s A4e' ze | G4s C5e G4s E5e' ze | D5s C5e A4s F#4e A4e | G#4q' zq | Z3 | B4e' ze zq | Z2 | zq ze B4e' | C5e' ze zq |
+k: mf | E4s C4e E4s A4e' ze | G4s E4e G4s C5e' ze | C5s A4e C5s E5e' ze | D5s C5e Ab4s F4q' | E4s G4e E4s C5e' ze | Bb4s A4e G4s E4e' ze | F#4s A4e C5s D5e C5e | B4q' G#4q' | p Z2 | zq ze D5e' | cresc zq B4e' D5e' |
+k: mp | zq ze Bb4e' | zq ze Ab4e' | zq ze Bb4e' | zq ze A4e' | zq Db5e' ze | zq ze Db5e' | zq Eb5e' ze | f C5e' A4e' Eb5q'> | Z2 | mf E4s C4e E4s A4e' ze | G4s E4e G4s C5e' ze | B4s A4e F4s D4e E4e | A4q'> zq |
+p: p | ze [E3 C4]e' ze [E3 C4]e' | ze [G3 C4]e' zq | ze [F3 A3]e' ze [F3 A3]e' | ze [G#3 D4]e' mf [Bb2 Bb3]e'> ze | p ze [E3 C4]e' ze [E3 C4]e' | ze [G3 C4]e' zq | ze [F#3 C4]e' ze [F#3 C4]e' | ze [G#3 D4]e' mf [C3 C4]e'> ze |
+p: mf | G4s E4e G4s C5e' [E4 G4]e' | A4s F4e A4s D5e' C5e' | F#5s E5e D5s A4e C5e | B4e' D5e' G4e' ze | E5s C5e E5s G5e' [E5 G5]e' | G5s E5e C#5s A4e' ze | F#5s D5e A4s F5s D5e B4s | [E4 C5]e' ze [D4 G#4]e' ze |
+p: p | ze [E3 C4]e' zq | ze [E3 C4]e' ze [E3 C4]e' | ze [E3 A3]e' zq | ze [D4 F4]e' [Ab3 D4]e' ze | ze [G3 C4]e' zq | ze [C#4 G4]e' ze [G3 C#4]e' | ze [F#3 C4]e' zq | ze [G#3 D4]e' [G#3 D4]e' ze |
+p: p | A4s F4e A4s C5e' ze | A4s F#4e A4s C5e' ze | cresc B4s G4e B4s D5e' ze | B4s G#4e B4s D5e' F5e' | mf [F4 Bb4 Db5]e' ze zq | ze [F4 Ab4]e' zq | ze [Gb4 Bb4]e' zq | zq ze [Eb4 A4]e' | [F4 Bb4]e' ze zq | ze [Gb4 Bb4]e' zq | zq ze [Gb4 Bb4]e' | [Eb4 A4 C5]e' [Eb4 A4 C5]e' [F4 A4 Eb5]q'> |
+p: p | Z | zq ze E4e' | ze [E3 C4]e' ze [E3 C4]e' | ze [G3 C4]e' ze [G3 C4]e' | [F3 B3]e' ze [G#3 D4]e' ze | mp [A2 E3 C#4]q'> zq |
+b: mp | A2e' ze E2e' ze | C3e' ze G2e' ze | D3e' ze A2e' ze | E2e' ze zq | A2e' ze E2e' G2e' | C3e' ze G2e' ze | D3e' ze F#2e' A2e' | E2e' ze zq | C2e' ze G2e' ze | F2e' ze C3e' A2e' | D2e' F#2e' A2e' ze | G2e' ze D2e' B1e' | C2e' ze G2e' ze | A2e' ze C#3e' E2e' | D2e' A2e' G2e' B1e' | C2e' ze E2e' G#2e' |
+b: mp | A2q E2e' ze | G2q E2e' ze | F#2q C3e' ze | F2q D3e' ze | E2q G2e' ze | A2q E2e' ze | D2q A2e' ze | E2q' B1e' ze | F2e' ze C3e' ze | F#2e' ze C3e' ze | G2e' ze D3e' ze | G#2e' D3e' E2e' ze |
+b: f | F2s Db2e F2s Bb2e' ze | Ab2s F2e Ab2s Db3e' ze | C3s Bb2e Gb2s Eb2e Gb2e | F2q' A2q' | F2s Db2e F2s Bb2e' ze | Db3s Bb2e Db3s Gb3e' ze | Eb3s Db3e Bb2s Gb2e Eb2e | F2e' F2e' F1q'> | Z2 | mp A2e' ze E2e' ze | C3e' ze G2e' ze | D3e' ze E2e' ze | A1q'> zq |

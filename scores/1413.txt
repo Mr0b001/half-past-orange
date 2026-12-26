@@ -1,0 +1,33 @@
+# idea: the melon rolls away with the truck's own polka; the truck's bass cannot keep up, a boy on wheels plays the same tune in major and cannot either; only a child in a goal can
+# plan: 0 A minor polka, bassoon on the truck's oom-pah; 5.5 it slides off, 6.6 bump; 9 it rolls, the truck's bass falls behind and is gone by 16; 19.8 a cat jumps over it; 24 the boy, kalimba, C major, race; 39 he falls behind; 44 alone, slower, deep; 48 hardly turning; 51 caught, soft, F major; 53 the child keeps the tune
+# tune: two steps up and a push, a quick turn round itself, two steps down
+key A minor
+meter 2/4
+tempo 132
+start 0.5
+hit 6.6 = 8.1
+hit 51.0 = 56.1
+ped half
+chords: | Am | E7 | E7 | Am | Am | C | N | Am | Am | Am | E7 | Am | E7 | E7 | Am | Am | G7 | Dm E7 | Am | Dm | Dm | N | A7 | Dm | Dm | G7 | C | G7 | G7 | C | C | G7 | F Dm | C | C | G7 | G7 | C | C7 | F | Fm | C | G7 | C | E7 | Am | Am | E7 | E7 | Am | Dm | Dm | E7 | E7 | N | F | F | C | G7 | F | F |
+r: mf | ( E3e A3e ) C4q'> | ( B3s C4s B3s A3s ) G#3e' E3e' | ( E3e G#3e ) B3q'> | ( A3s B3s A3s G#3s ) A3e' ze | ( A3e C4e ) E4q'> | ( D4s E4s D4s C4s ) G3e' ze | f ( E4s D4s C4s B3s A3s G3s F3s E3s ) | A2e'> ze zq |
+r: mp | zq ( A2s B2s A2s G#2s ) | A2e' ze ( A2s B2s C3s D3s ) | E3e' ze zq | mf ( E3e A3e ) C4q'> | ( B3s C4s B3s A3s ) G#3e' E3e' | ( E3e G#3e ) B3q'> | ze A3e' G#3e' A3e' | ( A3e C4e ) E4q'> | ( D4s E4s D4s C4s ) B3e' G3e' | ( F3e A3e ) D4e' B3e' | C4e' A3e' zq |
+r: mf | ( D3e F3e ) A3q'> | ze G3e' F3e' D3e' | Z | ( E3e G3e ) C#4q'> | ( A3s Bb3s A3s G3s ) F3e' D3e' | ( F3e A3e ) D4q'> | ( B3s C4s B3s A3s ) G3e' ze |
+r: mp | C3e' ze G2e' ze | zq ( G2s A2s B2s D3s ) | G3e' ze zq | zq G2e' B2e' | C3e' ze zq | zq ( G2s B2s D3s F3s ) | A3e' ze zq | mf ( G3s A3s G3s F3s ) E3e' C3e' |
+r: mf | ( G3e C4e ) E4q'> | ( D4s E4s D4s C4s ) B3e' G3e' | ( G3e B3e ) D4q'> | ze C4e' B3e' G3e' | ( C4e E4e ) G4q'> | ( F4s G4s F4s E4s ) C4e' A3e' | ( Ab3e C4e ) F4q'> | E4e' ze C4e' G3e' |
+r: mp | ( F3e D3e ) B2e' ze | C3e' ze ( G2e A2e | G#2q ) zq | ( E2e A2e ) C3q' | dim ( B2s C3s B2s A2s ) E2e' ze | zq ( E2e G#2e | B2q' ) zq | p ( A2s B2s A2s G#2s ) A2q' | ( F2q A2q | D3q. C3e ) | ( B2e C3e B2e A2e | G#2q E2q' ) | Z |
+r: p | F2e' ze zq | Z3 | zh | pp zq F2q' |
+k: mf | Z26 | ( G3e C4e ) E4q'> | ( D4s E4s D4s C4s ) B3e' G3e' | ( G3e B3e ) D4q'> | ze C4e' B3e' C4e' | ( C4e E4e ) G4q'> | ( F4s G4s F4s E4s ) D4e' B3e' | ( A3e C4e ) F4e' D4e' | E4e' C4e' zq |
+k: mf | zq ze G3e' | ze C4e' E4e' ze | zq ze G3e' | ze B3e' D4e' ze | mp zq ze C4e' | zq E4e' G4e' | zq zq | p ze G4e' E4e' ze | Z | zq E4e' C4e' | Z11 |
+k: mp | zq ( G3e C4e ) | A4q' ze G4e' | ( E4e D4e ) C4e' G3e' | p ( A3e B3e ) D4e' B3e' | C4q' zq | Z |
+p: p | ze [C4 E4]e' ze [C4 E4]e' | ze [B3 D4]e' ze [B3 D4]e' | ze [B3 D4]e' ze [B3 D4]e' | ze [C4 E4]e' zq | ze [C4 E4]e' ze [C4 E4]e' | ze [C4 E4]e' ze ze | Z | mp [A2 E3 A3]e' ze zq |
+p: p | Z3 | ze [C4 E4]e' zq | Z | ze [B3 D4]e' zq | zq ze ( E5s A5s | C6e' ) ze zq | ze [B3 F4]e' zq | [D4 A4]e' ze [D4 G#4]e' ze | zq ( E5s A5s C6e' ) |
+p: mp | ze [D4 F4]e' zq | ze [D4 F4]e' zq | f ( E5s A5s C#6s E6s ) A6e' ze | p ze [C#4 G4]e' zq | zq [D4 F4]e' ze | ze [D4 A4]e' zq | ze [F4 B4]e' zq |
+p: p | [E4 G4]e' ze zq | zq ze [F4 B4]e' | ze [F4 B4]e' zq | zq ze ( G5s C6s | E6e' ) ze zq | zq ze [F4 B4]e' | ze [F4 A4]e' zq | zq ze [E4 G4]e' |
+p: mp | ze [E5 G5]e' zq | Z | ze [D5 F5]e' ze [D5 F5]e' | Z | ze [E5 Bb5]e' zq | ze [F5 A5]e' zq | ze [F5 Ab5]e' ze [F5 Ab5]e' | [E5 G5]e' ze zq |
+p: p | zq [B3 F4]e' ze | zq [C4 E4]e' ze | ze ( B4e D5e G#5e' ) | zq ze [C4 E4]e' | Z | ze ( D5e B4e' ) ze | zq [B3 E4]e' ze | Z | pp ze ( A4e D5e F5e | A5q ) zq | ze ( G#4e B4e D5e | E5q' ) zq | Z | p ~[A3 C4 F4]h | Z | zq [E4 G4]q' | zq [D4 F4]q' | pp ~[A3 C4 F4]h | Z |
+b: mf | A1e' ze E2e' ze | E2e' ze B1e' ze | E2e' ze G#2e' ze | A2e' ze E2e' ze | A1e' ze E2e' ze | C2e' ze G2e' ze | C2e' ze zq | A1e' ze zq |
+b: mp | A1e' ze E2e' ze | A1e' ze zq | E2e' ze zq | p A1e' ze zq | zq E2e' ze | Z | pp zq A1e' ze | Z11 |
+b: mp | C2e' ze zq | zq G2e' ze | G1e' ze zq | zq C2e' ze | C2e' ze E2e' ze | G2e' ze G1e' ze | F2e' ze D2e' ze | C2e' ze zq |
+b: mf | C2e' ze G2e' ze | B1e' ze zq | G1e' ze D2e' ze | C2e' ze zq | Bb1e' ze C2e' ze | A1e' ze zq | Ab1e' ze F2e' ze | G1e' ze zq |
+b: p | G1e' ze zq | C2e' ze zq | Z11 | F1q' zq | Z | C2q' zq | G1q' zq | F1q' zq | Z |
+# heard: something round falls off a chugging truck, leaves it behind, races a child, gets slower and slower and is caught in two arms

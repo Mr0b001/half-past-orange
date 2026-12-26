@@ -1,0 +1,29 @@
+# idea: two walkers round a column have half a tune each, and whoever has it hears nothing of the other; only the pigeon on top has heard both halves, and sings them in the right order when nobody is there any more
+# plan: 0.5 the pigeon, flute, two notes left, two notes right; 3 she walks: violin, first half, his bass always on the far side; 10.5 stop, coo left, coo right; 15.5 he: bass and bassoon have the second half, a slow walk down; 23 stop; 28 F, both at once and never together, quicker; the coos come faster; 40 last quarter of the ring; 46 one chord, nearly; 48.5 they go; two things fall; 50 the pigeon sings the whole tune, alone over the piano; 55.5 left, right?
+# tune: hers: a triplet that comes too early and a leap; his: four slow steps down and a turn home
+key D minor
+meter 4/4
+tempo 96
+start 0.5
+hit 3.0 = 2.1
+hit 15.5 = 7.1
+hit 28.0 = 12.1
+hit 40.0 = 17.1
+hit 48.5 = 20.1
+hit 55.2 = 23.1
+chords: | N | Dm | Gm/D | Dm A7 | Dm | Bb A7 | Dm Dm/C | Bb F/A | Gm Dm/F | Em7b5 A7 | A7 | F | C7/E | Dm | Bb C7 | F A7 | Dm Dm/C | Bb F/A | Gm A7 | N | Dm Bb | Gm A7 | Dm |
+f: p | ( D5e A4e ) zq ( F5e A4e ) zq | zh. ze A4e' | Z | Z | mp ( D5e A4e ) zq ( F5e A4e ) zq | ( D5e Bb4e ) ze ( E5e C#5e ) zq. | Z | p zq. A4e' zh | Z | mp ( D5e Bb4e ) zq ( E5e C#5e ) zq | ( D5s C#5s A4e ) ze E5e' ( D5s C#5s A4e ) zq |
+f: p | zh ze ( C5e A4e ) ze | zh ( Bb5e G5e ) zq | ( F5e D5e ) zq ( A5e F5e ) zq | ( D5e Bb4e ) ( F5e D5e ) ( E5e C5e ) ( G5e E5e ) | F5q' zq zh | zh ( A5e F5e ) zq | ( F5e D5e ) zq zh | ( D5e Bb4e ) ( G5e D5e ) E5e' C#5e' zq | Z |
+f: mf | ( D5e3 E5e3 F5e3 A5q. G5e F5e D5e ) | ( D5q. Bb4e C#5q E5q | p D5q ) ( A4e' F5e' ) zh |
+v: mp | Z | ( D4e3 E4e3 F4e3 ) A4q'> ze G4e' F4e' D4e' | ( G4e3 A4e3 Bb4e3 ) D5q'> ze C5e' Bb4e' G4e' | A4q' ze F4e' E4e' C#4e' zq | D4q' zq zh | Z | Z | zh. zq | zh ( D4e3 E4e3 F4e3 ) A4q' | zq G4e' ze zh | Z |
+v: mf | ( F4e3 G4e3 A4e3 ) C5q'> ze Bb4e' A4e' F4e' | ( G4e3 A4e3 Bb4e3 ) C5q'> ze Bb4e' G4e' E4e' | ( A4e3 Bb4e3 C5e3 ) D5q'> ze C5e' A4e' F4e' | Bb4e' ze D5e' ze C5e' ze E5e' ze | C5q' zq C#5q' zq | f ( D4e3 E4e3 F4e3 ) A4q'> ze G4e' F4e' D4e' | Bb4q' D5q' C5q' A4q' | Bb4q' G4q' ( A4e3 C#5e3 E5e3 ) G5q' | Z |
+v: p | Z | Z | zq zq zh |
+b: p | Z | D2q' zh. | Bb2q' zq G2q' zq | D2q' zq A1q' zq | D2q' zh. | Bb1q' zq A1q' zq | mf D3q. A2e C3q' A2q' | Bb2q. F2e A2q' F2q' | G2q. D2e F2q' D2q' | E2q' G2q' A2q' zq | A1q' zq zh |
+b: mp | F2q' zq C2q' zq | E2q. G2e C3q' Bb2q' | D3q. A2e C3q' A2q' | Bb2q. F2e C3q' G2q' | F2q' C2q' A1q' E2q' | D3q. A2e C3q' A2q' | Bb2q. F2e A2q' F2q' | G2q. D2e A2q' A1q' | Z |
+b: pp | Z | Z | zq zq zh |
+p: pp | Z | zq [F4 A4]e' ze zh | zq [G3 D4]e' ze zq D4e' ze | zq [A3 D4]e' ze zq [G3 C#4]e' ze | p [F3 A3 D4]q' zq zq [F3 A3]q' | [F3 D4]q' zq [G3 C#4]q' zq | zq [F4 A4]e' ze zq [F4 A4]e' ze | zq [D4 F4]e' ze zq [C4 F4]e' ze | zq [D4 G4]e' ze zh | zq [D4 G4]e' ze zq [C#4 G4]e' ze | zq [C#4 G4]q' zh |
+p: p | zq [F3 A3]e' ze zq A3e' ze | zq [G3 C4]e' ze zh | zq [F3 A3]e' ze zq A3e' ze | zq [F3 D4]e' ze zq [G3 E4]e' ze | zq [A3 F4]q' zq [G3 E4]q' | zq [F3 A3]e' ze zq A3e' ze | zq [F3 D4]e' ze zq C4e' ze | zq D4e' ze [G3 C#4]q' zq | mp ~[D4 G4 Bb4 E5]h zq ( Bb4s G4s E4e ) |
+p: pp | ze ( D4e A4e D5e ) ze ( D4e F4e Bb4e ) | ze ( D4e G4e Bb4e ) zq [C#4 G4]q | zh ~[F4 A4]h |
+p2: pp | Z4 | Z4 | Z3 | Z4 | Z4 | mf D2q'> ze A1e'> zh |
+p2: p | D2h Bb1h | G1h A1h | D2q zq zh |
+# heard: a triplet hurries round and a slow step follows on the other side, a bird turns its head faster and faster, and at last the bird alone puts the tune together

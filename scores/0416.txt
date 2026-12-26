@@ -1,0 +1,29 @@
+# idea: she says the same two cold notes all night; he winds a tune round them like a scarf, she sings it, and now the two cold notes are his
+# plan: 0 water runs out of a picture, piano; bassoon, the guard, G sharp minor; 14 the draught, she shivers; 22.8 the sash is shut, no more water, she alone; 25.6 he unwinds the scarf, major, very near; 33.4 she sings it in the other major key, he answers; 47.8 he goes, lighter and freezing, with her two notes
+# tune: wound once round a note, a step up to the third, then the fringe hangs down
+# heard: water trickles in a night museum, it is stopped, and something warm changes its owner
+key A minor
+transpose -1
+meter 4/4
+tempo 86
+start 0.5
+hit 22.8 = 9.1
+hit 33.4 = 13.1
+hit 47.8 = 18.1
+chords: | Am | Am | Dm | E7 | Am | Fmaj7 | Dm6 | E7 | Am | C | F Fm | G7 | A | D Dm | E7 | F#m | Bm7 E7 | A | Am | A | A |
+r: mf | zh. ze E3e' | ( A3e G#3e A3e B3e C4q. ) A3e' | ( D4q. C4e A3q' ) zq | ( E3e D#3e E3e G#3e B3q. ) G#3e' | ( C4e B3e A3q' ) zh | Z | mp zq ( D3e F3e A3q. ) F3e' | ( G#3e A3e B3q' ) zh | Z |
+r: mf | ( G3e F#3e G3e A3e E4q. ) C4e' | ( C4q. Bb3e Ab3q' ) ze F3e' | ( F3e E3e F3e G3e B3q ) G3q' |
+r: mp | C#3q' zh. | zh ( A3e G#3e A3e D4e' ) | B3q' zq zh | zq ( A3e G#3e A3e B3e C#4e A3e' ) | ( F#3q. A3e G#3q ) E3q' |
+r: mp | A3q' zq E3q' ze C#3e' | p ( E3q. F3e E3q' ) zq | Z | Z |
+f: p | zh ( E5q. F5e | E5q' ) zh. | Z | zh. ( E5e F5e | E5q' ) zh. | zh ( E5q. F5e | E5q' ) zh. | zh ze ( E5s F5s E5s F5s E5e' ) | zh ( E5e F5e E5q' ) |
+f: p | Z | Z | zh. ze mf E5e' |
+f: mf | ( E5e D#5e E5e F#5e A5q. ) E5e' | ( F#5q. E5e D5q' ) ( F5e E5e | C#5e B4e C#5e D5e G#5q. ) E5e' | ( F#5e E5e C#5q' ) zh | ( D5e C#5e D5e F#5e B5q. ) G#5e' |
+f: mp | A5q' zh. | Z | p ( E5e D#5e E5e F#5e E5h_ | E5q ) zh. |
+p: p | ( A4e3 C5e3 E5e3 ) A5e' ze ( C5e3 B4e3 A4e3 ) zq | zq ( E5e3 C5e3 A4e3 ) zh | zh ( A5e3 F5e3 D5e3 A4q' ) | ( G#4e3 B4e3 D5e3 E5q' ) zh | zh ( E5e3 C5e3 A4e3 ) ( E5e3 A5e3 C6e3 ) | ( A5e3 F5e3 C5e3 A4q' ) zq ( C5e3 A4e3 F4e3 ) | mp ( B4e3 D5e3 F5e3 ) A5e' ze zq ( F5e3 D5e3 B4e3 ) | ( G#4e3 B4e3 D5e3 ) ( F5e3 E5e3 D5e3 ) cresc ( B4e3 D5e3 G#5e3 ) B5q' |
+p: mf | [E4 A4]q'> zh. | p zq [E4 G4]e' ze zq [E4 C5]q | zq [A3 F4]e' ze zq [Ab3 F4]q | zq [B3 F4]e' ze zq [D4 F4]q' |
+p: p | ze ( A3e C#4e E4e ) zq [C#4 E4]q | ze ( A3e D4e F#4e ) zq [F4 A4]q' | ze ( G#3e D4e E4e ) zq [D4 G#4]q' | ze ( A4e C#5e F#5e A5q' ) zq | zq [D4 F#4]q' zq [D4 G#4]q' |
+p: p | zq [C#4 E4]q' zq [C#4 E4]q' | zq [A3 C4]q' zh | Z | pp ~[A3 C#4 E4]w |
+p2: pp | A2h zh | A1h E2q zq | D2h A2q zq | E2h B2q zq | A2h zh | F2h C3q zq | D2h zh | E2h E3q zq |
+p2: mp | [A1 E2]q'> zh. | p C2q G2e E3e zq C3q | F2q C3q F2q C3q' | G2q D3q B2q' zq |
+p2: p | A2h E3q zq | D2h D3q zq | E2h B2q zq | F#2h C#3q zq | B2h E2q G#2q |
+p2: p | A2q' zq E2q' zq | A2q' zq E2q' zq | A2h E3h | [A1 E2]w |

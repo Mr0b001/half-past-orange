@@ -1,0 +1,25 @@
+# idea: a broom rocks like an oar and he dances with it; when he finds the paper crown the boat song becomes a royal waltz, and he bows before anybody wakes
+# plan: 0 one note, its echo; 4 barcarolle over a standing E; 17 the flute holds a lamp, the left hand sweeps the tune; 24 the crown: G major; 40.4 one turn too far, E flat; 46.4 back on the kerb; 54 the note and its echo
+# tune: long–short, long–short up a sixth, then a sway back to where the oar went in
+key E dorian
+transpose -1
+meter 6/8
+tempo 120
+start 0.5
+hit 8.9 = 7.1
+hit 23.9 = 17.1
+hit 40.4 = 28.1
+hit 46.4 = 32.1
+ped half
+chords: | N | N | Em | A/E | Em | Em | Am/E | D/E | A/E | Em | C | D | Em | A/E | C | B7 | G | C/G | G | G7/F | C/E | D | A7/C# | D7 | G | C | Am7 D7 | Eb | Cm | Fm | B7 | Em | A/E | Em | Am/E | D/E | Em | N |
+f: mf | B4q.> zq. | E5q.> zq. | ( B4q E5e G5q F#5e ) | ( E5q. C#5q D5e ) | ( B4q. A4e G4e A4e ) | B4q. zq. | ( B4q E5e A5q G5e ) | ( F#5q. D5q E5e ) | ( C#5q E5e D5q C#5e ) | B4q. zq. | ( G5q. E5q G5e ) | ( A5q. F#5q A5e ) |
+f: pp | B5h._ | B5h. | C6h. | ( A5q. F#5q D#5e ) |
+f: f | ( D5q G5e B5q A5e ) | ( G5q. E5q F#5e ) | ( D5q. C5e B4e C5e ) | D5q. zq. | ( E5q G5e C6q B5e ) | ( A5q. F#5q G5e ) | ( E5q. A5q G5e ) | F#5q. zq. | mp ( G5q. D5q. ) | ( E5q. G5q. ) | ( C5q. F#5q. ) |
+f: mf | ( Bb4q Eb5e G5q F5e ) | ( Eb5q. C5q D5e ) | ( F5q. Ab5q G5e ) | ( F#5q. D#5q. ) | mp ( B4q E5e G5q F#5e ) | ( E5q. C#5q D5e ) | ( B4q. A4e G4e A4e ) | ( B4q E5e A5q G5e ) | ( F#5q. E5e D5e C#5e ) | E5h. | B4q. zq. |
+p: p | zq. B3q. | zq. E4q. | zq. zq [G4 B4]e' | zq. zq [G4 C#5]e' | zq. ze ( E4e F#4e ) | ( G4q. F#4e E4e D4e ) | zq. zq [E4 C5]e' | zq. zq [F#4 A4]e' | zq [E4 G4]e' zq [E4 A4]e' | zq. ( G4e B4e D5e ) | ze [E4 G4 C5]q' zq. | ze [F#4 A4 D5]q' zq. |
+p: mf | ( B3q E4e G4q F#4e ) | ( E4q. C#4q D4e ) | ( E4q. G4q A4e ) | ( B4q. F#4q. ) |
+p: mf | [G4 B4 D5]q. zq [G4 B4]e' | [G4 C5 E5]q. zq [G4 C5]e' | [G4 B4 D5]q. ( D5e E5e F5e ) | ( G5q. F5e D5e B4e ) | [G4 C5]q. zq [G4 C5]e' | [F#4 A4 D5]q. zq [F#4 A4]e' | [G4 A4 C#5]q. zq [G4 C#5]e' | [F#4 C5]q. ( D5e E5e F#5e ) | ( D5q G5e B5q A5e ) | ( G5q. E5q F#5e ) | ( A5q. F#5e D5e C5e ) |
+p: p | [Eb4 G4 Bb4]q. zq [Eb4 G4]e' | [Eb4 G4 C5]q. zq [Eb4 G4]e' | [F4 Ab4 C5]q. zq [F4 Ab4]e' | ( B4q. A4e F#4e D#4e ) | zq. zq [E4 G4]e' | zq. zq [E4 A4]e' | zq [E4 G4]e' zq. | zq. zq [E4 C5]e' | zq. zq [F#4 A4]e' | ~[E4 G4 B4]h. | zq. B3q. |
+p2: p | Z2 | E2e B2e G3e B3q B2e | E2q A2e C#3q. | E2e B2e G3e B3q B2e | E2q. B2q. | E2q A2e C3q.  | E2q A2e D3q.  | E2q A2e C#3q. | E2q. G2q. | C2q G2e E3q. | D2q A2e F#3q. | E2q. B2q. | E2q. A2q. | C2q. G2q. | B1q. F#2q. |
+p2: mp | G2q. [D3 B3]q D3e | G2q. [E3 C4]q G3e | G2q. [D3 B3]q D3e | F2q. [D3 B3]q D3e | E2q. [C3 G3]q C3e | D2q. [A2 F#3]q A2e | C#2q. [A2 G3]q A2e | D2q. A2q. | G2q D3e B3q. | C2q G2e G3q. | A2q. D3q. |
+p2: p | Eb2q Bb2e G3q Eb3e | C2q G2e Eb3q G2e | F2q C3e Ab3q C3e | B1q. F#2q. | E2q B2e G3q. | E2q A2e C#3q. | E2q B2e G3q. | E2q A2e C3q.  | E2q A2e D3q.  | E2h. | Z |

@@ -1,0 +1,28 @@
+# idea: at every cadence the flute trembles like the drop and is too polite to fall into the music; so the music stops for it; it falls, and after that it is the last note the minuet always lacked
+# plan: 0 bassoon minuet, chubby, the flute only trembles; 12 flute has the tune, bassoon walks against it; 23.5 piano alone with a broad tenor tune in B major, the trembling grows; 35 everybody stops, one quivering note; 41 it falls down the chord, plop; minuet in canon, minor four, crisp
+# tune: a dotted flick up to a short note on two, then a drop of a fifth on three; the hat falls off at every bow
+key Eb major
+meter 3/4
+tempo 125
+start 0.4
+hit 35.0 = 25.1
+hit 41.0 = 29.1
+ped beat
+chords: | Eb | Bb7/D | Eb | Gm | Ab | Eb/G | F7 | Bb7 | Eb | Bb7/D | Eb | Gm/D | Cm | Eb/Bb | Fm7 Bb7 Bb7 | Eb Eb F#7/C# | B | F#7/A# | G#m | D#m/F# | E | B/D# | Cm7 F7 F7 | Bb7 | N | N | N | N |
+chords: | Eb | Eb | Bb7/D | Eb | Gm/D | Cm7 | Ab | Abm6 | Eb/Bb | Bb7 | Eb |
+r: mf | ( G3e. Ab3s ) Bb3q' Eb3q' | ( F3e. G3s ) Ab3q' D3q' | ( G3e. Ab3s ) Bb3q Eb4q | ( D4q. C4e ) Bb3q' | ( Ab3e. Bb3s ) C4q' F3q' | ( G3e. Ab3s ) Bb3q' Eb3q' | ( F3q A3q C4q | Bb3h ) zq |
+r: mp | Eb3q' zq G3q' | F3q' zq Bb2q' | ( Eb3q D3q C3q ) | Bb2h zq | ( C3q Eb3q G3q ) | Bb3q' G3q' Eb3q' | ( C4q Ab3q ) D3q' | Eb3q' zq zq |
+r: p | Z | zh ( C#3q | D#3h ) zq | zh ( A#2q | B2h ) zq | zh ( D#3q | Eb3h ) zq | D3q' zh | Z4 |
+r: mf | Z | zq f Eb2q'> zq | ( F3e. G3s ) Ab3q' D3q' | ( G3e. Ab3s ) Bb3q' Eb3q' | ( D4e. C4s ) Bb3q' D3q' | ( Eb3e. F3s ) G3q' C3q' | ( C4h Eb4q | Cb4h Ab3q ) | ( Bb3e. Ab3s ) G3q' Eb3q' | ( F3e. G3s ) Ab3q' D3q' | Eb3q'> zh |
+f: p | Z3 | zh Bb5s C6s Bb5s C6s | Bb5q' zh | Z2 | zq Bb5s C6s Bb5s C6s Bb5e' ze |
+f: mf | ( G5e. Ab5s ) Bb5q' Eb5q' | ( F5e. G5s ) Ab5q' D5q' | ( G5e. Ab5s ) Bb5q Eb6q | ( D6q. C6e ) Bb5q' | ( C6e. Bb5s ) G5q' C5q' | ( Bb5e. Ab5s ) G5q' Eb5q' | ( Ab5q F5q D5q | Eb5h ) zq |
+f: pp | Z3 | zh C#6s D#6s C#6s D#6s | Z | zq C#6s D#6s C#6s D#6s zq | zh C6s D6s C6s D6s | cresc zq C6s D6s C6s D6s C6s D6s C6s D6s | pp Z | zq Bb5s C6s Bb5s C6s zq | zq cresc Bb5s C6s Bb5s C6s Bb5s C6s Bb5s C6s | Bb5h. |
+f: mf | ( Bb5e G5e Eb5e Bb4e G4q' ) | ( G5e. Ab5s ) Bb5q' Eb5q' | ( F5e. G5s ) Ab5q' D5q' | ( G5e. Ab5s ) Bb5q Eb6q | ( D6q. C6e ) Bb5q' | ( G5h Bb5q | Ab5h C6q | B5h Ab5q ) | ( G5e. Ab5s ) Bb5q' Eb5q' | ( D5e. Eb5s ) F5q' Bb5q' | Eb5q'> zh |
+p: p | zq [G4 Bb4]q' zq | zq [F4 Ab4]q' zq | zq [G4 Bb4]q' zq | zq [G4 D5]q' zq | zq [C4 Ab4]q' zq | zq [Bb3 Eb4]q' [Bb3 Eb4]q' | zq [Eb4 A4]q' zq | [D4 Bb4]q' zh |
+p: p | ze Bb4e' zq [G4 Bb4]q' | ze Ab4e' zq [F4 Ab4]q' | zq [Eb4 G4]q' [Eb4 G4]q' | zq [D4 G4]q' zq | ze G4e' zq [Eb4 G4]q' | zq [G4 Bb4]q' zq | zq [F4 Ab4]q' zq | [Eb4 G4]q' zq mf C#4q |
+p: mf | ( D#4h F#4q | E4q. D#4e C#4q | B3h D#4q | A#4h F#4q ) | ( G#4q. F#4e E4q | F#4h D#4q ) | ( Eb4q. G4e F4q | cresc Ab4q G4q F4q ) | Z4 |
+p: p | Z | zq [G4 Bb4]q' zq | zq [F4 Bb4]q' zq | zq [Eb4 G4]q' zq | zq [D4 G4]q' [D4 G4]q' | ze Eb4e G4e Bb4e zq | zq ( Eb4q C5q ) | zq ( Eb4q Cb5q ) | zq [G4 Bb4]q' zq | zq [F4 Ab4]q' [D4 Ab4]q' | [Eb4 G4 Bb4]q'> zh |
+p2: p | Eb3q' zh | D3q' zq Bb2q' | Eb3q' zh | G2q' zq D3q' | Ab2q' zh | G2q' zq Bb2q' | F2q' zq A2q' | Bb2q' F2q' D2q' |
+p2: p | Eb2q' Bb2q' zq | D2q' Bb2q' zq | Eb2q' Bb2q' zq | D3q' Bb2q' zq | C3q' G2q' zq | Bb2q' Eb3q' zq | F2q' Bb2q' zq | Eb3q' zq C#3q |
+p2: p | B2q F#3h | A#2q F#3h | G#2q D#3q B2q | F#2q D#3h | E2q B2q G#2q | D#2q B2h | C3q F2h | Bb2q Bb1h | Z4 |
+p2: p | Z | Eb2q' zq Bb2q' | D3q' zq Bb2q' | Eb3q' zq Eb2q' | D3q' zq G2q' | C3h Bb2q | Ab2h Eb3q | Ab2h Cb3q | Bb2q' zq G2q' | Bb1q' zq Bb2q' | Eb2q'> zh |

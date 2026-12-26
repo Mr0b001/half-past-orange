@@ -1,0 +1,23 @@
+# idea: the sun sings a grand morning aria to a boy whose whole part is two notes: uh-uh; he wins without waking up
+# plan: 0 flute, a triplet with ambition; 11 uh-uh, low bassoon; 17.6 he turns over, a heavy C major chord; 20 the sun tries it sweetly and near, C major; 27 uh-uh; 32 up goes the blanket, the light goes minor and lower; 40.1 the alarm; a hand; nothing; 45 the sun gives up and lies down beside him; now uh-uh is in the right key
+# tune: a quick turn round the doorpost, a proud dotted turn on the top, and a bow; answer: uh-uh
+key E major
+meter 4/4
+tempo 96
+start 0.4
+hit 17.6 = 8.1
+hit 40.1 = 17.1
+chords: | E | E | A | F#m7 B7 | E | E/G# | A Am | C | C | F | Dm7 G7 | C | A | Am | Am6/C | B7 | E | N | E | A Am | E/B B7 | E | E |
+f: mf | zh zq ( B4e3 E5e3 D#5e3 ) | ( E5q. F#5e ) ( G#5q B4q' ) | ( C#5e. D#5s E5q ) ( A5q.> G#5e ) | ( F#5q. E5e ) ( D#5q B4q' ) | E5q' zh ( B4e3 E5e3 D#5e3 ) | ( E5q. F#5e ) ( G#5e A5e B5q ) | ( C#6q.> A5e ) ( B5e. G5s E5q' ) |
+f: p | zh ze F5e' E5e' ze | mp zq ( G4e3 C5e3 B4e3 ) ( C5q. D5e | E5q ) G4q' ( A4e. B4s C5q ) | ( F5q. D5e ) ( E5e C5e B4q' ) | C5q' zh. | ( C#5q. D#5e ) ( E5q A4q' ) | ( C5q. B4e ) ( A4q E4q' ) | Z | zh zq ( B4e3 E5e3 D#5e3 ) |
+f: mf | ( E5q.> F#5e ) G#5q' zq | Z | p zq ( B4e3 E5e3 D#5e3 ) ( E5q. F#5e | G#5q ) zq ( C5e. B4s A4q' ) | ( G#4q. F#4e ) ( A4e F#4e D#4q' ) | E4q' zh. | Z |
+r: mf | Z4 | zq ze ( G2e E2q' ) zq | Z | Z | ( G2q> E2q' ) zh | Z3 | mp zq ze ( Eb3e C3q' ) zq | Z | Z | p ( E3q. D#3e C3h ) | ( B2h. A2q' ) |
+r: f | zh zq ( G2e> E2e' ) | p zh ( B2q G#2q | E2q' ) zh. | Z | zq zh zq | zq ze ( G#2e E2q' ) zq | zq ze pp ( G#2e E2q ) zq |
+p: p | ze [G#3 B3]e' [B3 E4]q' ze [G#3 B3]e' zq | ze [G#3 B3]e' [B3 E4]q' zq [B3 E4]q' | ze [A3 C#4]e' [C#4 E4]q' ze [A3 C#4]e' [C#4 E4]q' | ze [A3 E4]e' [C#4 E4]q' ze [A3 D#4]e' zq | [G#3 E4]q' zh. | ze [B3 E4]e' [E4 G#4]q' ze [B3 E4]e' [E4 G#4]q' | cresc ze [C#4 E4]e' [E4 A4]q' ze [C4 E4]e' [E4 A4]q' |
+p: mf | [C3 G3 C4 E4]h> zh | p zh ( G4e E4e C4q' ) | ze ( C4e E4e G4e ) ( F4e A4e C5e A4e ) | ze ( F4e A4e C5e ) [F4 B4]q' zq | [E4 G4]q' zh. | ze ( E4e A4e C#5e ) zq [E4 A4]q' | ze ( E4e A4e C5e ) zh | ( A4q. G#4e A4q F#4q' ) | pp ze [A3 D#4]e' ze [A3 D#4]e' ze [A3 D#4]e' zq |
+p: mf | [G#4 B4 E5]q'> zh [G2 D3 G3]q'> | Z | p zh ( G#4e B4e E4q ) | ( E4e A4e C#5e E4e ) ( E4e A4e C5q' ) | ( E4e G#4e B4q ) ( D#4e F#4e A4q' ) | ( B3e3 E4e3 D#4e3 E4q ) zh | zh ~[G#4 B4 E5]h |
+p2: p | E2q' zq B2q' zq | E2q' zq B2q' G#2q' | A2q' zq E2q' zq | F#2q' zq B2q' B1q' | E2q' zh. | G#2q' zq E3q' zq | cresc A2q' E3q' A2q' zq |
+p2: mf | C2h> zh | p ( C3e G3e E3q' ) zh | C3q' zq F2q' C3q' | D3q' zq G2q' zq | C3q' zh. | A2q' E3q' C#3q' zq | A2q' E3q' C3q' zq | C2h zh | B1q' zq B1q' zq |
+p2: mp | E2q' zh. | Z | p ( E2q B2q' ) zh | A2q' zq A2q' zq | B2q' zq B1q' zq | ( E2q B2q ) zh | E2h. zq |
+g: mp | Z16 | E6s' B6s' E6s' B6s' zq E6s' B6s' E6s' B6s' zq | Z6 |
+# heard: a vain little sun sings its morning aria, a sleeper grunts twice, the alarm rings, a hand falls on it, and the sun lies down too

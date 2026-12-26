@@ -1,0 +1,23 @@
+# idea: every phrase begins with new eyes, in the major, and ends with yesterday's smile, in the minor; the paper man needs the whole piece to bring the two halves together
+# plan: 0 gavotte, flute with its two faces; 9.5 cello has it in E flat, flute cannot help commenting; 17.7 they quarrel over one note, E or E flat; 30.5 the woman in the dressing gown stops: A flat, piano sings low, everything twice as slow; 40.6 arm in arm, in sixths; 53.4 the smile is up: major
+# tune: two dry steps up on the half bar, a dotted sway and a landing; the answer is the same face with a flat
+key C major
+meter 4/4
+tempo 113
+start 0.5
+transpose -1
+hit 30.5 = 15.1
+hit 40.6 = 20.1
+chords: | C | C | G Cm | Fm | G | F | C Cm | Fm G7 | Cm Eb | Eb | Bb Ebm | Abm | Bb7 | G7 | Ab | Ab/C | Dbmaj7 | Db6 | G7 | C | G Cm | Fm | G7 | F | C/G G7 | C |
+f: mf | zh G4q' C5q' | ( E5q. F5e ) G5q' E5q' | D5q> zq Eb5q' C5q' | ( Ab4q. Bb4e ) C5q' Ab4q' | G4q> zq G4q' C5q' | ( A5q. G5e ) F5q' D5q' | E5q> zq Eb5q' D5q' | ( C5q. D5e B4q ) D5q' | C5h zh |
+f: p | zq Bb4e' Eb5e' G5q' zq | zh zq ( Bb5e Gb5e ) | Eb5q' zq zh | mf zq ( D5e Eb5e F5q ) Ab5q' | zq B4e' D5e' ( F5e E5e Eb5e D5e ) | p ( C5w | Eb5h. ) zq | zh ( F5e Eb5e Db5q | Ab4h. ) zq | mf zh G4q' C5q' |
+f: mf | ( E5q. F5e ) G5q' E5q' | D5q> zq Eb5q' C5q' | ( Ab5q. G5e ) F5q' D5q' | B4q> zq G4q' C5q' | ( A5q. G5e ) F5q' D5q' | ( E5q. C5e F5q ) D5q' | ( E5q. D5e ) C5q' zq |
+s: mp | C3h zh | zq G3h zq | zh ( G3h | F3h. ) zq | ( D3h B2h | F3h A3h | G3h. ) zq | ( Ab3h G3h | mf Eb3q ) zq Bb2q' Eb3q' |
+s: mf | ( G3q. Ab3e ) Bb3q' G3q' | F3q> zq Gb3q' Eb3q' | ( Cb4q. Bb3e ) Ab3q' F3q' | ( Bb3q. Ab3e F3q D3q | G3h ) zh | p zh ( Ab3h | Ab3h Eb3h ) | ( F3h. Ab3q | Bb3h. ) zq | mf zh B2q' D3q' |
+s: mf | G3q> zq ( E4q C4q | B3h ) C4q' Eb4q' | ( F4q. Eb4e ) D4q' B3q' | G3q> zq B3q' E4q' | ( C4q. B3e ) A3q' F3q' | ( G3q. E3e D3q ) B2q' | ( C3q. G3e ) E3q' zq |
+p: p | zq [E3 G3]q' zq [E3 G3]q' | zq [G3 C4]q' zq [G3 C4]q' | zq [G3 B3]q' zq [G3 C4]q' | zq [Ab3 C4]q' zh | zq [G3 B3]q' zh | zq [A3 C4]q' zq [A3 C4]q' | zq [G3 C4]q' zq [G3 C4]q' | zq [Ab3 C4]q' [G3 B3]q' zq | zq ( G4e C5e Eb5q' ) zq |
+p: p | zq [G4 Bb4]q' zq [G4 Bb4]q' | zq [F4 Bb4]q' zq [Gb4 Bb4]q' | zq [Eb4 Ab4]q' zq [Eb4 Ab4]q' | zq [D4 Ab4]q' zh | [D4 F4]q' zq zh | mp ( C4h. Eb4q | Ab4q. Bb4e C5h ) | ( Bb4h. Ab4q | F4q. Ab4e Db5h ) | [B3 F4]h zh |
+p: p | zq [E4 G4]q' zq [E4 G4]q' | zq [D4 G4]q' zq [Eb4 G4]q' | zq ( Ab4e C5e F5q' ) zq | zq [F4 B4]q' zh | zq ( A4e C5e F5q' ) zq | [G4 C5]q' zq [F4 B4]q' zq | [E4 G4 C5]q' zq [E4 C5 E5]q' zq |
+p2: p | C3q' zq G2q' zq | C3q' zq G2q' zq | G2q' zq C3q' zq | F2q' zq C3q' zq | G2q' zq B2q' zq | F2q' zq C3q' zq | C3q' zq C3q' Bb2q' | Ab2q' zq G2q' zq | C2q' zq zh |
+p2: p | Eb2q' zq Bb2q' zq | Bb2q' zq Eb3q' zq | Ab2q' zq Eb2q' zq | Bb2q' zq zq Bb2q' | B2q' zq G2q' zq | pp Ab2q ( Eb3q C4h ) | C3q ( Ab3q Eb4h ) | Db3q ( Ab3q F4h ) | Db3q ( F3q Bb3h ) | G2h zh |
+p2: p | C3q' zq G2q' zq | G2q' zq C3q' zq | F2q' zq Ab2q' zq | G2q' zq B2q' zq | F2q' zq A2q' zq | G2q' zq G2q' zq | C3q' zq C2q' zq |

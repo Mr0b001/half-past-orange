@@ -1,0 +1,33 @@
+# idea: five brushes, five notes and a hole, a very proper waltz; the sixth brush falls exactly into the hole
+# plan: 0 flute, five notes and a hole, five notes and a hole; 13.8 plink: a wrong note in the hole; everybody stares; 16.5 the waltz goes on, stiffly, and the plink again; 25 the new one bows, shy, C major, alone; the old soap (bassoon) asks him things; 37 the five on tiptoe, now they leave the hole open for him; 46.6 a drop runs down the glass; 49 all together, and his note is the right one
+# tune: high, low, high, a leap up and a curtsey, and one empty beat
+key E major
+meter 3/4
+tempo 132
+start 0.6
+hit 13.8 = 10.3
+hit 46.6 = 35.1
+chords: | E | C#m | F#m7 | B7 | E/G# | A | B7 | E | E | N | N | N | E | C#m | F#m7 | B7 | N | N | C | Am | Dm7 | G7 | C/E | Ab | Dm7 G7 G7 | C | B7 | E | C#m | F#m7 | B7 | E/G# | A | Am | N | B7 | E | C#m | B7 | E | E |
+f: mf | B4q' G#4q' B4q' | ( E5q C#5q' ) zq | ( A4q. F#4e ) A4q' | ( D#5q> B4q' ) zq | B4q' ( E5e F#5e ) G#5q' | ( C#6q A5q' ) zq | ( F#5q. D#5e ) B4q' | ( F#5q* E5q' ) zq | B4q' G#4q' B4q' | ( E5q C#5q' ) zq | Z | Z |
+f: mp | B4q' G#4q' B4q' | ( E5q C#5q' ) zq | ( A4q. F#4e ) A4q' | ( D#5q B4q' ) zq | Z4 |
+f: p | Z | zh ( G5e F5e ) | ( E5q C5q' ) zq | Z | Z | Z | zh ( D#5e E5e ) |
+f: p | Z4 | B4q' ( E5e F#5e ) G#5q' | ( C#6q A5q' ) zq | cresc ( C6q. B5e A5q | f F6s'> ) D6s' C6s' G#5s' F5s' D5s' C5q' ze | Z |
+f: mf | B4q' G#4q' B4q' | ( E5q C#5q' ) zq | ( F#5q. D#5e ) B4q' | ( G#5q E5q' ) zq | Z |
+v: mf | Z9 | zh F5q'> | Z | zh p F5q' | Z | zh mf A#4q'> | Z | zh F5q'> | Z2 |
+v: mp | C5q' G4q' C5q' | ( E5q C5q' ) zq | ( D5q. A4e ) D5q' | F5q' zh | G4q' ( C5e D5e ) E5q' | ( Eb5q C5q' ) zq | ( D5e E5e D5e B4e ) G4q' | C5q' zh | Z |
+v: mp | zh G#4q' | zh G#5q' | zh C#5q' | zh F#5q' | zh E5q' | zh E5q' | zh E5q' | Z2 |
+v: mf | zh G#4q' | zh G#5q' | zh A4q' | zh B4q' | zh p E5q' |
+r: mp | zh E3q' | Z | zh C#3q' | zh D#3e' B2e' | Z2 | zh A2q' | E3q' B2q' zq | Z | Z | zq E3e' D#3e' zq | Z | Z2 | zh C#3q' | B2q' zh | Z2 |
+r: mp | Z | ( E3q. F3e A3q' ) | Z | ( D3q. E3e F3q ) | G3q' zh | ( Ab3q. G3e Eb3q' ) | Z | ( G3q E3q' ) zq | ( F#3q. E3e D#3q' ) |
+r: p | Z4 | E3q' zh | C#3q' zh | ( E3q. D#3e C3q' ) | Z2 |
+r: mf | E3q' zh | C#3q' zq E3q' | ( F#3q. A3e D#3q' ) | E3q' zq B2q' | Z |
+p: p | zq [G#3 E4]q' [G#3 E4]q' | zq [G#3 E4]q' [B3 E4]q' | zq [A3 E4]q' zq | zq [A3 D#4]q' [A3 D#4]q' | zq [B3 E4]q' [B3 E4]q' | zq [C#4 E4]q' ( E4e F#4e ) | [A3 D#4]q' zq [A3 D#4]q' | ze ( G#4e B4e E5e G#5q' ) | zq [G#3 E4]q' [G#3 E4]q' | zq [G#3 E4]q' zq | Z | Z |
+p: p | zq [G#3 E4]q' [G#3 E4]q' | zq [G#3 E4]q' zq | zq [A3 E4]q' [A3 E4]q' | zq [A3 D#4]q' zq | Z2 |
+p: pp | zq ( G4e E4e ) zq | zq [C4 E4]q' [C4 E4]q' | ze ( A4e C5e A4e F4q' ) | zq [B3 F4]q' [B3 F4]q' | ze ( G4e C5e G4e E4q' ) | zq [C4 Eb4]q' [C4 Eb4]q' | ze ( F4e A4e C5e ) [B3 F4]q' | zq [C4 E4]q' zq | ze ( A4e B4e D#5e A5q' ) |
+p: p | B4q' G#4q' B4q' | ( E5q C#5q' ) zq | ( A4q. F#4e ) A4q' | ( D#5q B4q' ) zq | zq [B3 E4]q' [B3 E4]q' | zq [C#4 E4]q' [C#4 E4]q' | zq [C4 E4]q' [C4 E4]q' | Z | mp zq [A3 D#4]q' [A3 D#4]q' |
+p: mp | zq [G#3 E4]q' [G#4 E5]q' | zq [G#3 E4]q' zq | zq [A3 D#4]q' [A3 D#4]q' | zq [G#3 E4]q' zq | p ~[G#4 B4]q zh |
+p2: p | E2q' zh | C#3q' zh | F#2q' zq C#3q' | B2q' zh | G#2q' zh | A2q' zq E2q' | B2q' zq F#2q' | E2q' B2q' zq | E2q' zh | C#3q' zh | Z2 |
+p2: p | E2q' zh | C#3q' zh | F#2q' zh | B2q' zh | Z2 | C3q' zh | A2q' zh | D3q' zh | G2q' zq D3q' | E2q' zh | Ab2q' zq Eb3q' | D3q' zq G2q' | C3q' zh | B2q' zh |
+p2: p | E3q' zq B3q' | C#3q' zh | F#3q' zq C#3q' | B2q' zh | G#2q' zh | A2q' zq E3q' | A2q' zh | Z | mp B1q' zh |
+p2: mp | E2q' zq B2q' | C#3q' zq G#2q' | B2q' zq B1q' | E2q' B2q' zq | E2q zh |
+# heard: a proper little five-note waltz with an empty place; something plinks into it, bows, and at the end the place was his

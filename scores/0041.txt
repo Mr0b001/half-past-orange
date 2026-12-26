@@ -1,0 +1,31 @@
+# idea: the house lives at window speed, the snail at its own; at the end a child upstairs hums the snail's song, five times faster, and for four bars both are right
+# plan: 0 the first evening, piano, quick and far away; 2.6 the snail: bassoon, D; every line starts one step higher; 16.9 a peg falls past all the windows: thump, nobody; two careful horns; 23.6 the second evening, F major, they dance in threes; 38 the light goes out in mid-dance, the snail walks on in the dark; 44 the child, kalimba, sings his tune at house speed over his slow one; 54 one step more
+# tune: a long stretch up a fifth, then two short pulls, and settle; next brick, the same
+key D major
+transpose -1
+meter 5/4
+tempo 140
+start 0.5
+hit 17.7 = 9.1
+hit 23.6 = 12.1
+hit 38.0 = 19.1
+chords: | D | D | Bm7 | Em7 | A7 | D/F# | Bm7 | G | N | N | N | F | Dm7 | Gm7 | C7 | F/A | Am7 | A7 | N | Dm | Bb | D | Bm7 | Em7 | A7 | D | D |
+r: mf | Z | ( D3h A3q ) B3q' A3q' | ( F#3h G3e E3e ) D3q' zq | ( E3h B3q ) C#4q'* B3q' | ( G3h A3e F#3e ) E3q' zq | ( F#3h D4q ) E4q' D4q' | ( B3q. C#4e A3q ) F#3q' zq | ( G3h B3q' ) zh |
+r: p | Z | zh pp ( G#3e A3e' ) zh | zq p ( G#3e A3e' ) zq mp ( C4q B3q ) |
+r: mf | ( F3h C4q ) D4q' C4q' | ( A3h Bb3e G3e ) F3q' zq | ( G3h D4q ) Eb4q' D4q' | ( Bb3h C4e A3e ) G3q' zq | ( A3h F4q ) G4q' F4q' | ( E4q. D4e C4q ) A3q' zq | cresc ( G3q A3q B3q C#4h ) |
+r: mp | D4q' zq zh. | ( D3h A3q ) Bb3q' A3q' | ( F3h G3e E3e ) D3q' ( C3e' C#3e' ) | mf ( D3h A3q ) B3q' A3q' | ( F#3h G3e E3e ) D3q' zq | ( E3h B3q ) C#4q'* B3q' | ( G3h A3e F#3e ) E3q' zq | p ( F#3h D4q' ) zh | zq E4h.* zq |
+k: p | Z4 | Z | Z | Z | Z4 | zh. A4e' C5e' zq | zq. F4e' A4e' C5e' zq D5e' C5e' | Z | zq. Bb4e' C5e' E5e' zq C5q' | zq C5e' A4e' F4q' zq C5e' A4e' | ze E5e' C5e' A4e' zq C5e' E5e' zq | ze E5e' C#5e' A4e' G5e' E5e' C#5e' A4e' G4e' E4e' |
+k: mf | Z3 | ( D4e A4e ) B4e' A4e' F#4e G4s E4s D4q' zq | mp zh. ( D4e A4e ) B4e' A4e' | ( E4e B4e ) C#5e' B4e' G4e A4s F#4s E4q' zq | zq ( F#4e D5e ) E5e' D5e' ( B4e C#5e ) A4q' | p ze ( D4e A4e ) B4e' A4q' zh | Z |
+p: pp | F#5e' A5e' ze F#5e' D5e' ze A4e' D5e' zq | ze D5e' F#5e' A5e' zq zh | ze D5e' F#5s D5s B4e' zq A4e' ze F#5e' D5e' | zq ze B4e' E5e' G5e' zh | ze C#5e' E5s C#5s A4e' ze G5e' E5e' C#5e' zq | F#5e' A5e' ze F#5e' ze D5e' A4e' D5e' zq | ze B4e' D5e' F#5e' A5q' ze F#5s D5s B4q' | mf G5e' D5e' B4e' zq p ( G6s E6s D6s B5s cresc A5s G5s E5s D5s B4s G4s |
+p: mp | mf [Eb4 Bb4]e' ) zq. zh. | Z | Z |
+p: pp | zq A4e' C5e' ze F5e' zq A4e' C5e' | zq A4e' D5e' zq F5e' D5e' zq | zq Bb4e' D5e' ze G5e' zq Bb4e' D5e' | zq Bb4e' E5e' ze ( G5e E5e C5e ) zq | p zq A4e' C5e' ze ( C6e A5e F5e ) zq | zq G4e' C5e' zq A4e' C5e' zq | cresc ze G4e' C#5e' ze A4e' E5e' ze A4e' G5e' ze |
+p: pp | Z | zh. ze ( D5e F5e A5e | D6q' ) zh zh | F#5e' A5e' ze F#5e' D5e' zq. zq | ze D5e' F#5s D5s B4e' zh. | zh. ze G5e' E5e' ze | ze C#5e' E5s C#5s A4e' zh. | F#5e' A5e' ze D5e' zq zh | Z |
+p2: pp | [D3 F#3]q' zq [A3 D4]q' [A3 D4]q' zq | [D4 F#4]q' zq zq [D4 F#4]q' zq | [D4 F#4]q' zq zq [B3 F#4]q' zq | [D4 G4]q' zq zq [E4 G4]q' zq | [C#4 G4]q' zq zq [C#4 E4]q' zq | [A4 D5]q' zq zq [F#4 A4]q' zq | [D4 F#4]q' zq zh. | [D4 G4]q' zq zh. |
+p2: mf | [Eb2 Bb2]q' zq zh. | Z | Z |
+p2: pp | F3q' zq C3q' zq C3q' | D3q' zq A2q' zq A2q' | G2q' zq D3q' zq G2q' | C3q' zq G2q' zq C3q' | A2q' zq C3q' zq F3q' | A2q' zq E3q' zq E3q' | A2q' zq G2q' zq E2q' |
+p2: pp | Z | zq [A2 F3]q zh. | [Bb2 F3]q zq zh. | [D4 F#4]q' zq zh. | [D4 F#4]q' zq zh. | [D4 G4]q' zq zh. | [C#4 G4]q' zq zh. | [A3 D4]q' zq zh. | Z |
+b: mp | D2q' zh A2q' zq | D2q' zh F#2q' zq | B1q' zh F#2q' zq | E2q' zh G2q' zq | A1q' zh C#2q' zq | F#2q' zh A2q' zq | B1q' zh D2q' zq | G1q' zq zh. |
+b: f | Eb2q'> zh zh | Z | p zh. zq E2q' |
+b: mp | F2q' zh C2q' zq | D2q' zh A1q' zq | G1q' zh D2q' zq | C2q' zh E2q' zq | A1q' zh C2q' zq | A1q' zh E2q' zq | A1q' zq A2q' zq G2q' |
+b: p | F2q' zq D2q' zh | D2q' zh A1q' zq | Bb1q' zh A1q' zq | mp D2q' zh A2q' zq | B1q' zh F#2q' zq | E2q' zh G2q' zq | A1q' zh C#2q' zq | p D2q' zh A1q' zq | D2q' zq zh. |
+# heard: hurried little parties behind the windows, something falls, a snail waits, and climbs on in the dark, still singing one brick a line

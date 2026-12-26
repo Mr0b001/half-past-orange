@@ -1,0 +1,21 @@
+# idea: the bass of the groove is always the same four steps down; a speck of dust throws the needle into a room a third away, and the dancers never notice
+# plan: 2.3 after the bell the foxtrot, low in the piano; 11 flute has it; 24.8 the needle sticks on two notes, hopping in threes; 29.3 it jumps the groove: F major, the tune turned round, piano sings, flute answers; 38 home, tune over a new counter-line; 50.4 the last groove; the finger takes the needle off before the third bar
+# tune: long–short–looong: down a fourth, up a sixth; next bar the same one step lower
+key D mixolydian
+meter 4/4
+tempo 104
+start 2.3
+transpose -1
+swing .6
+hit 24.8 = 11.1
+hit 29.3 = 13.1
+hit 50.4 = 22.1
+chords: | D | C | G/B | Bb A7 | D | C | G/B | Bb A7 | D | C | G/B | G/B | F | Eb | Bb/D | Db7 C7 | D | C | G/B | Bb A7 | Em7 A7 | D | C | Bb6 D |
+f: mf | Z4 | ( D5q. A4e F#5h ) | ( E5q. C5e G5h ) | ( B5q. G5e D5h ) | ( F5q. D5e ) E5q' C#5q' | ( D5q. A4e A5h ) | ( G5q. E5e C5h ) | p B4e' D5e' ze B4e' D5e' ze B4e' D5e' | ze B4e' D5e' ze dim B4e' D5e' zq |
+f: p | Z | zh ( G5q. Eb5e | F5h. ) zq | zh ( E5q. G5e ) | mf ( D5q. A4e F#5h ) | ( E5q. C5e A5h ) | ( B5q. G5e D6h ) | ( D5q. F5e ) E5q' C#5q' | ( B4q. D5e C#5q. E5e ) | mp ( D5q. A4e F#5h ) | Z2 |
+p: mf | ( D4q. A3e F#4h ) | ( E4q. C4e G4h ) | ( D4q. B3e B4h ) | ( Bb4q. F4e ) G4q' C#4q' | p zq [F#4 A4]q' zq. [F#4 A4]e' | zq [E4 G4]q' zh | zq [D4 G4]q' zq [D4 G4]q' | zq [D4 F4]q' zq ( G4e A4e ) | mp zq [F#4 A4]q' ze ( D5e C5e A4e ) | zq [E4 G4]q' zh | pp zh. G3q' | zq G3q' zh |
+p: mf | ( A4h F4q. C5e | Bb4h G4q. Eb5e | D5h Bb4q. F5e | F5q Db5q C5h ) | p zq. ( A4e F#4q D4q ) | zq. ( G4e E4q C4q ) | zq. ( G4e B4q D5q ) | zq [D4 F4]q' [C#4 G4]q' zq | zq [G4 B4]q' zq [G4 C#5]q' | pp zq [F#4 A4]q' zq [F#4 A4]q' | mp ( E4q. C4e G4q' ) zq | zq [D4 G4]q'> [F#4 A4 D5]q'> zq |
+p2: p | zq [F#3 A3]q' zq [F#3 A3]q' | zq [E3 G3]q' zq [E3 G3]q' | zq [D3 G3]q' zq [D3 G3]q' | zq [D3 F3]q' [C#3 G3]q' zq | Z | zh ( G3e A3e Bb3e B3e ) | Z | zh. ( C#3q ) | Z4 |
+p2: p | F2e C3e A3e C4e A3h | Eb2e Bb2e G3e Bb3e G3h | D2e Bb2e F3e Bb3e F3h | Db2e Ab2e F3q C3e G3e E3q | Z | zh ( G3e A3e Bb3e B3e ) | Z | Z | zh. ( A3q ) | Z3 |
+b: mf | D2h A2q zq | C2h G2q zq | B1h G2q zq | Bb1q F2q A1q C#2q | D2h A2q D2q | C2h G2q C2q | B1h G2q D2q | Bb1q F2q A1q C#2q | D2h A2q D2q | C2h G2q C2q | B1q' zq zh | Z |
+b: p | F2h zh | Eb2h zh | D2h zh | Db2h C2q E2q | mf D2h A2q D2q | C2h G2q C2q | B1h G2q D2q | Bb1q F2q A1q G2q | E2q B2q A1q C#2q | mp D2h A2q zq | C2h G2q' zq | Bb1q'> zq D2q'> zq |

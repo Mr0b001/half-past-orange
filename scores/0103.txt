@@ -1,0 +1,26 @@
+# idea: she says the same note to everybody, and because the chord under it changes, each one hears a word meant for him alone
+# plan: 0 her one note, late, over a bass that walks down, B flat minor; then it opens into a sentence; 14.5 another lamp: the flute hears the same note an octave higher; 24 dead air, she drinks: only the bass goes on saying it; 33.4 she is back, nearer, D flat major, both lamps at once; 42.1 she laughs, a sixth up; 50 the lamps go out one by one, the bass says it last
+# tune: a rest, then one note three times, leaning over the beat; then a lift of a third and home
+key B minor
+transpose -1
+meter 3/4
+tempo 100
+start 0.4
+hit 24.0 = 14.1
+hit 33.4 = 19.1
+hit 42.1 = 24.1
+chords: | Bm | Bm/A | Gmaj7 | F#7 | Em9 | D/F# | C#m7b5 | F#7 | D | D/C | G/B | Gm6/Bb | F#7 | N | N | N | N | N | D | Bm7 | Gmaj7 | Gm6 | D/A A7 | D | Bm7 | Em7 | A7 | F#7/A# | Bm | Gmaj7 | D |
+p: mf | ze F#4e F#4e' F#4e_ F#4q | ze F#4e ( A4q F#4q' ) | ze F#4e F#4e' F#4e_ F#4q | ( F#4q E4e C#4q. ) | ze F#4e F#4e' F#4e_ F#4q | ze F#4e ( B4q A4q' ) | ( G4q. F#4e E4q ) | F#4h zq |
+p: p | zq [F#4 A4]q' zq | zq [F#4 A4]q' [F#4 A4]e' ze | zq [G4 B4]q' zq | zq [E4 G4]q' [D4 G4]e' ze | zq [E4 A#4]q' zq | Z4 | pp zh ze F#4e' |
+p: mf | ze F#4e F#4e' F#4e_ F#4q | ze F#4e ( A4q F#4q' ) | ze F#4e F#4e' ( G4e_ G4e B4e ) | ( Bb4q. A4e G4q' ) | ( F#4q. A4e G4e E4e' ) | zq [F#4 A4]e' ze [F#4 A4]e' ze | zq [D4 A4]e' ze zq | zq [E4 G4]e' ze [G4 B4]e' ze | zq [E4 G4]e' ze zq | dim zq [E4 A#4]q' zq |
+p: pp | ze F#4e F#4e' F#4e_ F#4q | Z | zq ~[F#4 A4]q zq |
+# the other end of the line
+f: mp | Z8 | ze F#5e F#5e' F#5e_ F#5q | ze F#5e ( A5q F#5q' ) | ze D5e D5e' ( G5e_ G5e F#5e ) | ( E5q. D5e Bb4q ) | ( C#5q E5q' ) zq | Z5 |
+f: p | Z | zq ( D5e F#5e B5q' ) | zh ( F#5e D5e | E5q. D5e Bb4q' ) | zh ( C#5e E5e ) |
+f: mf | ( F#5e D6q. B5e A5e' ) | ( F#5e D5e' ) ze F#5e ( A5e F#5e' ) | ( G5e B5q. A5e G5e' ) | ( E5q. C#5e A4q' ) | dim ( E5q. D5e C#5q' ) | Z | pp ze F#5e F#5e' F#5e_ F#5q | Z |
+p2: p | Z | [D4]q' zh | Z | [A#3]q' zh | Z | [D4]q' zh | zq [G3 B3]q' zq | zq [A#3 E4]q' [A#3 E4]e' ze | Z10 |
+p2: p | A2e D3e ( A3q D4q' ) | zq ( A3q D4q' ) | zq ( B3q D4q' ) | zq [Bb3 E4]q' zq | zq [A3 D4]q' [C#4]q' | Z5 | zq [B3 D4]q' zq | zq [B3 D4]q' zq | [A3 D4]q' zh |
+b: mp | B1q' F#2q' zq | A1q' F#2q' zq | G1q' D2q' zq | F#1q' C#2q' F#2q' | E2q' B1q' zq | F#2q' D2q' zq | C#2q' G2q' zq | F#2q' C#2q' A#1q' | D2q' A2q' zq | C2q' F#2q' zq | B1q' G2q' zq | Bb1q' G2q' zq | F#1q' C#2q' zq |
+b: mp | ze F#2e F#2e' F#2e_ F#2q | ze F#2e ( A2q F#2q' ) | p ze F#2e F#2e' F#2e_ F#2q | ( E2q. D2e C#2q' ) | F#2q' zh |
+b: mp | D2q' A2q' zq | B1q' F#2q' zq | G1q' D2q' zq | Bb1q' E2q' zq | A1q' zq C#2q' | D2q' A2q' F#2q' | B1q' F#2q' zq | E2q' B1q' G2q' | A1q' E2q' zq | A#1q' F#2q' zq | p B1q' zh | G1q' zh | ze F#2e' F#2e' D2e' zq |
+# heard: one friendly note, said again and again, means something else each time; a pause for a sip; a laugh; then good night to each of them

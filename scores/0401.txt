@@ -1,0 +1,19 @@
+# idea: whatever the fog rubs out of the song from below is not lost: the bass has picked it up
+# plan: 0 two chords, a door; 2.5 the song, kalimba, barcarolle; 18 the lowest notes are missing, the bass has them; 26.5 fog: a semitone higher, the song far down in the left hand, single stars above; 40.5 the lamp on the stern: the whole song again, in sixths; 50 one minor chord; 54.5 three small stars after the end
+# tune: an upbeat from below, a dotted rock on the first note, a swing up to a high star; the answer rocks down
+key G major
+meter 6/8
+tempo 90
+start 0.5
+transpose -1
+chords: | G D7 | G | D7/F# | Am7/C | G/B | Em | C | D7 | G | G | D7/F# | Am7/C | D7 Eb7 | Ab | Eb7/G | Db/F | Ab/Eb | Fm | Dbm6 | D7 | G | D7/F# | Am7/C | G/B | Cm6 | D7 | G | G |
+k: f | zq. zq D4e | G4e. A4s G4e B4q D5e | A4q. zq D4e | A4e. B4s A4e G4q E4e | D4q. zq D4e | G4e. A4s G4e B4q D5e | E5q D5e C5q G4e | A4e. B4s A4e F#4q D4e | G4q. zq. |
+k: f | ze zs A4s G4e B4q D5e | A4q. zq. | A4e. B4s A4e G4q ze | ze A4e C5e zq. | p zq. C5q Eb5e | Z | zq. zq Db5e | C5q. zq. | zq. C5q. | Z | zq. mp C5q D4e |
+k: f | G4e. A4s G4e B4q D5e | A4q. zq D4e | A4e. B4s A4e G4q E4e | D4q. zq G4e | Eb5q D5e C5q G4e | A4e. B4s A4e F#4q D4e | G4q. zq D5e' | B4e' zq G4e' zq |
+p: p | ~[G3 B3 D4]q. ~[F#3 C4 D4]q. | ze B3e D4e zq. | zq. ze C4e F#4e | ze C4e E4e zq. | zq. ( G4e. A4s G4e ) | ze B3e E4e zq. | zq. ze E4e G4e | [F#3 C4]q. zq [F#3 C4]e' | zq. ( B4e. A4s G4e ) |
+p: p | [B3 D4]q. zq [B3 D4]e' | zq. ( C5e. B4s A4e ) | [C4 E4]q. zq [A3 C4]e' | ( F#4q. G4q. ) | pp ( Eb5e C5e Ab4e C5e Ab4e C5e ) | ( Eb5e Db5e Bb4e Db5e Bb4e G4e ) | ( F5e Db5e Ab4e Db5q. ) | ( Eb5e C5e Ab4e C5e Ab4e Eb4e ) | ( F5e C5e Ab4e C5q. ) | ( Fb5e Db5e Bb4e Ab4e Bb4e Db5e ) | ( C5e A4e F#4e A4q. ) |
+p: p | B3e. C4s B3e D4q G4e | ( F#4q. C4q. ) | C4e. D4s C4e E4q C4e | ( B3e D4e G4e D4q. ) | [Eb4 G4]q. ze C4e Eb4e | [C4 F#4]q. zq [A3 C4]e' | ( B3e D4e G4e B4q. ) | zq [G3 B3 D4]e' zq. |
+p2: pp | Z13 | mf ( Ab2e. Bb2s Ab2e C3q Eb3e | Bb2q. ) zq Eb2e | ( Bb2e. C3s Bb2e Ab2q F2e | Eb2q. ) zq Eb2e | ( Ab2e. Bb2s Ab2e C3q F3e | Fb3q Eb3e Db3q Ab2e ) | ( A2q. F#2q ) ze | Z8 |
+b: p | G2q. D2q. | G2q D3e B2q. | F#2q D2e F#2q. | C3q G2e C2q. | B1q G2e D3q B2e | E2q B2e E2q. | C2q G2e E2q. | D2q A2e C3q. | G2q D3e G2q D2e |
+b: p | G2e zq B2q. | F#2q A2e zq D2e | C2q. zq E2e | D2q. Eb2q. | pp Ab1h. | G1h. | F1h. | Eb2h. | F2h. | Fb2h. | mp D2q. A2q. |
+b: p | G2q D3e B2q. | F#2q D2e A2q. | C3q G2e C2q. | B1q G2e B2q. | C2q G2e C3q. | D2q A2e D2q. | G2q D2e G1q. | zq. zq G1e' |

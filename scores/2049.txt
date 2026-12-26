@@ -1,0 +1,29 @@
+# idea: at red the tune has room, at green the bass drives through it; when a ticket lands in the web the traffic itself goes on tiptoe
+# plan: 0 tune at once, seven beats that limp on the last; 10 again with a second voice; 19 weaving, piano alone in the middle register; 28.1 the ticket: everything holds; 30 the bass inspects it, low and sly, C minor; 38 dew, B major light, slowly back; 48 home under a roof, the whole tune; 55 the bass rolls on for a bar
+# tune: two walking steps up and a quick turn; the fourth bar trips over its own accent
+key Eb major
+meter 7/8
+tempo 175
+start 0.4
+hit 28.1 = 24.1
+hit 48.0 = 41.1
+ped beat
+chords: | Eb | F7 | Eb | Bb | Ab | Bb7 | Cm Bb7 | Eb | Eb | F7 | Eb | Bb | Abm | Bb7 | Cm Bb7 | Eb | Cm | Cm | Ab | Ab | F7 | F7 | Bb7 | Bb7sus4 | N | Cm | Cm | Fm | Cm | Ab | G7 | Cm | B | B | Eb/Bb | Eb/Bb | B | C#m7 | Bb7 | Bb7 | Eb | F7 | Eb | Bb | Ab Bb7 | Eb | Eb |
+p: f | Bb4q' Eb5q' ( G5e F5e Eb5e ) | F5q' C5q' zq. | Bb4q' Eb5q' ( G5e Ab5e G5e ) | Bb5q.> Ab5e' G5e' F5e' ze | Ab5q' C5q' ( Eb5e D5e C5e ) | D5q' F5q' zq. | ( Eb5e D5e ) C5q' ( Bb4e C5e D5e ) | Eb5q'> zq zq. |
+p: f | Bb4q' Eb5q' ( G5e F5e Eb5e ) | F5q' C5q' ze ( C5e D5e ) | Eb5q' G5q' ( Bb5e C6e Bb5e ) | D6q.> C6e' Bb5e' F5e' ze | Ab5q' B4q' ( Eb5e D5e B4e ) | D5q' F5q' zq. | ( Eb5e D5e ) C5q' ( Bb4e C5e D5e ) | Eb5q'> zq zq. |
+p: mp | G4e C5e Eb5e C5e G4q' ze | ze C5e Eb5e G5e Eb5q' ze | Ab4e C5e Eb5e C5e Ab4q. | zq ( Eb5e C5e ) Ab5q'> ze | cresc A4e C5e Eb5e C5e F5q' ze | ze C5e Eb5e A5e C6q. | mf ( D6e C6e Bb5e Ab5e F5e D5e ) ze | f [Ab4 Bb4 Eb5]h.. | Z |
+p: p | zq zq Eb4e' ze G4e' | Z | zq zq F4e' ze Ab4e' | Z | zq zq Eb4e' ze Ab4e' | zq [F4 B4]q' zq. | zq zq ( G4e C5e Eb5e ) |
+p: mp | F#5q' D#5q' ( B5e A#5e F#5e ) | D#5q' F#5q' zq. | G5q' Eb5q' ( Bb5e Ab5e G5e ) | Eb5q' G5q' zq. | F#5q' D#5q' ( B5e A#5e F#5e ) | ( G#5e F#5e ) E5q' ( C#5e E5e G#5e ) | cresc Ab5q' F5q' ( D5e F5e Ab5e ) | Bb5q' zq ( D5e Eb5e F5e ) |
+p: f | Bb4q' Eb5q' ( G5e F5e Eb5e ) | F5q' C5q' ze ( C5e D5e ) | Bb4q' Eb5q' ( G5e Ab5e G5e ) | Bb5q.> Ab5e' G5e' F5e' ze | ( Eb5e D5e ) C5q' ( Bb4e C5e D5e ) | Eb5q'> zq zq. | Z |
+p2: pp | Z | zh Eb4q' ze | Z | [F3 D4]q.' zq zq | Z | zh D4q' ze | zq G3q' Ab3q' ze | zh ( Eb4e D4e C4e ) |
+p2: p | zq G3q' zq. | Z | zq Bb3q' zq. | [Bb3 F4]q.' zq zq | zq [Ab3 B3]q' zq. | Z | G3q' zq Ab3q' ze | zq [G3 Bb3]q' zq. |
+p2: p | C3q zq G3q. | Z | Ab2q zq Eb3q. | Z | F2q zq C3q. | Z | [Bb2 F3]h.. | [Bb1 Bb2]h.. | Z8 |
+p2: p | F#3q' zq [D#3 B3]q. | Z | G3q' zq [Eb3 Bb3]q. | Z | F#3q' zq [D#3 B3]q. | G#3q' zq [E3 B3]q. | [Bb2 Ab3]q' zq zq. | [Bb2 Ab3]q' zq zq. |
+p2: p | zq G3q' Bb3q' ze | Z | zq G3q' Bb3q' ze | [F3 D4]q.' zq zq | [Ab3 C4]q' zq [Ab3 D4]q' ze | [G3 Eb4]q'> zq zq. | Z |
+b: mp | Eb2q' zq Bb2q.' | F2q' zq C3q.' | Eb2q' zq Bb2q.' | Bb1q.'> zq Bb2q' | Ab2q' zq Eb2q.' | Bb2q' zq F2q.' | C2q' zq Bb1q.' | Eb2q' Bb2q' Eb2q.' |
+b: mp | Eb2q' Bb2q' Eb2e' ze Eb2e' | F2q' A2q' C3q. | Eb2q' Bb2q' Eb2q. | Bb1q.'> D2e' F2e' Bb2q' | Ab2q' Eb2q' Ab2q. | Bb2q' F2q' Bb1q. | C2q' zq Bb1q. | Eb2q' Bb2q' Eb2q.' |
+b: mp | Z | zq zq G2e' ze G2e' | Z | zq zq Eb2e' ze Eb2e' | Z | zq zq F2e' ze A2e' | Bb2q' F2q' D2q. | Bb1q'> zq zq. | Z |
+# the inspection
+b: mf | C2q' Eb2q' ( G2e F2e Eb2e ) | D2q' C2q' zq. | C2q' F2q' ( Ab2e G2e F2e ) | G2q.> Eb2e' C2e' G1e' ze | Ab1q' C2q' ( Eb2e D2e C2e ) | B1q' G1q' zq. | C2q' Eb2q' G2q.' |
+b: mp | B1q' zq F#2q. | zh B1q. | Bb1q' zq G2q. | Z | B1q' zq F#2q. | C#2q' zq G#2q. | Bb2q' F2q' D2q. | Bb1q' D2q' F2q. |
+b: mf | Eb2q' Bb2q' Eb2e' ze Eb2e' | F2q' C3q' F2q. | Eb2q' Bb2q' Eb2q. | Bb1q.'> D2e' F2e' Bb2q' | Ab2q' Eb2q' Bb2q. | Eb2q' Bb2q' Eb2e' ze Eb2e' | mp Eb2q' Bb1q' Eb2q'> ze |

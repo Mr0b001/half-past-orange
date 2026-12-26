@@ -1,0 +1,25 @@
+# idea: the cat upstairs hears two people hum through two walls every morning and mocks them both; when the lift stops between the floors he is silent for the first time, and afterwards he is the one who sings her half, because he always knew it was one tune
+# plan: 0 Kefir, two dry remarks; 5.4 flute (she), C; 15 bassoon (he), the answering half, in F; the cat imitates both; 25 the lift sticks: a crash, a rope creaks, A flat, slow, they hum in turns and closer; 40.3 a jolt: C, her half and his half fit together; 45 the cat takes over hers; 50 out, D flat, arm in arm; 55 the cat: told you so
+# tune: hers: three quick steps up and a long look back; his: silent where she speaks, two steps up into her rest; the cat: three small steps and a stop a half tone too high
+key C major
+transpose -1
+meter 4/4
+tempo 100
+start 0.5
+hit 25.0 = 11.1
+hit 40.3 = 17.1
+chords: | E7 | G7 | C | Am7 D7 | Dm7 | G7 | F | Dm7 G7 | Gm7 | C7 | N | Abmaj7 | Fm7 | Dbmaj7 | Dbm6 | G7sus4 G7 | C | Am7 D7 | Dm7 | G7 | Dbmaj7 | C/G G7 | C |
+v: mp | ze E4e' F4e' E4e' G#4q' zq | ze D4e' E4e' D4e' F4q' zq | Z | p zh. D4e' E4e' | F4q' zh. | zh. B4e' C5e' | mp zq A4e' C5e' F5q' zq | E5e' ze zq zh | zq G4e' Bb4e' D5q' zq | zh. ze E4e' | Z | Z4 | p zh. ze G4e' |
+v: p | ze C5e' zq zh | zq. E4e' zh | f ze A4e' D5e' ze F5q' E5e' ze | D5e' B4e' ze G5q' ze D5e' B4e' | mp C5q' zh. | zh. ze F4e' | E4q' E4e' F4e' E4e' ze G#4q' |
+f: mf | Z2 | ( G4e C5e E5q. D5e ) zq | ( C5e A4e D5h ) zq | ( A4e D5e F5q. E5e ) zq | ( D5e B4e G5h ) zq | Z | Z3 |
+f: p | Z | ( Eb5q. C5e Ab4h ) | zh ( C5e Db5e Eb5q | F5h. Ab5q | Ab5q. E5e Db5h | C5h B4q ) zq |
+f: mf | ( G4e C5e E5q. D5e ) zq | ( C5e A4e D5h ) zq | Z | zh zq ( G4e C5e | mp Db5q. F5e Eb5q Db5q ) | ( E5q. C5e D5q B4q ) | C5q' zh. |
+r: mf | Z2 | Z4 | F2q' zq zq ( A2e C3e | F3q. D3e B2q ) G2q' | zh. ( Bb2e D3e | G3q. E3e C3q Bb2q' ) |
+r: p | Z | zh zq ( Eb3e F3e | Ab3q. G3e F3q ) zq | zq ( F3q Ab3q Db4q | Bb3h. Ab3q | G3h. ) zq |
+r: mf | C3q' zh ( E3e G3e | C4q. A3e F#3q ) zq | p zh. ( F3e A3e | D4q. B3e G3q F3q ) | mp ( F3q. Ab3e Db4q Ab3q ) | ( G3q. E3e F3q G2q ) | C3q' zh. |
+p: p | zq [G#3 D4]q' zq [G#3 D4]q' | zq [F3 B3]q' zq [F3 B3]q' | zq [G3 E4]q' zq [G3 E4]e' ze | zq [G3 C4]q' zq [F#3 C4]q' | zq [A3 F4]q' zh | zq [B3 F4]q' zq [B3 F4]q' | zq [A3 C4]q' zh | [C4 F4]q' zq [B3 F4]e' ze zq | zq [Bb3 F4]q' zh | zq [Bb3 E4]q' zq [Bb3 E4]q' |
+p: ff | [Ab3 B3 F4]e'> ze pp zq ( F5q E5q ) | ze ( Eb4e G4e Eb4e C4h ) | ze ( Eb4e Ab4e Eb4e Ab3h ) | ze ( F4e Ab4e F4e Ab3h ) | ze ( E4e Ab4e E4e Bb3h ) | [C4 F4]h [B3 F4]q' zq |
+p: mp | zq [G3 E4]q' zq [C4 E4]q' | [C4 E4]q' zq [C4 F#4]q' zq | pp zq [A3 F4]q' zq [A3 C4]q' | [B3 F4]q' zq zq [B3 F4]q' | ~[Ab3 Db4 F4]h. zq | [G3 C4 E4]q' zq [F3 B3 D4]q' zq | [G3 E4]q' zh. |
+p2: p | E2q' zq B2q' zq | G2q' zq D2q' zq | C2q' zq G2q' zq | A2q' E2q' D2q' A2q' | D2q' zq A2q' zq | G2q' zq D3q' G2q' | A2q' zq F2q' zq | D2q' A2q' G2q' D2q' | G2q' zq D3q' zq | C2q' zq E2q' G2q' |
+p2: ff | [G1 G2]e'> ze zh. | pp ( Ab1q Eb2q C3h ) | ( F1q C2q Ab2h ) | ( Db2q Ab2q F3h ) | ( Db2q Ab2q E3h ) | G1h G1q' zq |
+p2: p | C2q' G2q' E2q' G2q' | A2q' E2q' D2q' F#2q' | D2q' A2q' F2q' A2q' | G2q' D2q' G1q' B1q' | ( Db2q Ab2q F3q ) Ab2q' | G2q' zq G1q' zq | C2q' zh. |

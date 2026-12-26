@@ -1,0 +1,26 @@
+# idea: thirty-four shutters fly open in a quick waltz; the fifth floor only yawns, always half a tone away from the key, and gets up the moment nobody asks
+# plan: 0 piano, B major; 2.6 flute flings the shutters open one by one, bassoon sighs after each; 22 a peep: bassoon alone, a yawn, slam; 27 G major, soft: the bird on the sill tries it sweetly; 36 second peep, they bargain in E flat, slam; 42 only knocks of the piano, no answer; 50 bassoon out of nowhere with the whole waltz; 54 one wrong note of a yawn, then the right one
+# tune: two dry knocks and a long leap, like a shutter flung against the wall
+key C major
+transpose -1
+meter 3/4
+tempo 168
+start 0.5
+hit 22 = 21.1
+hit 36 = 34.1
+hit 50 = 47.1
+chords: | C | C | C | C | Dm | Dm | Em | Am | Dm7 | G7 | Fm | Fm | G7 | C | F | Dm | G7 | C | C | G7 | G7 | G7 | C7 | Db | Db | Ab | Ab | Ab | Ab | Bbm7 | Db | Ab | Eb7 | E | E | E | A | Am | F7 | G | G | G | G | G | G7 | G7 | C | C | Dm | G7 | Db | C |
+f: mf | Z2 | C5e' C5e' ( G5h | E5h ) zq | D5e' D5e' ( A5h | F5h ) zq | E5e' E5e' ( B5h | A5q G5q E5q ) | ( F5h D5q | G4h ) zq | C5e' C5e' ( Ab5h | F5h ) zq | D5e' D5e' ( G5h | E5h C5q ) | ( A4q. C5e F5q | A5q F5q D5q ) | ( B4h D5q | C5q' ) zh | G4e' G4e' C5q' E5q' | D5e' D5e' ( B5h | G5q'> ) zh | Z |
+f: p | Z | Z | Z | zh ( C5e Eb5e | Ab5q Eb5q' ) zq | Ab4e' Ab4e' ( Eb5h | C5h ) zq | Bb4e' Bb4e' ( F5h | Db5h Ab4q ) | ( C5q. Eb5e Ab5q | G5h ) zq | Z | zq mf E5e' E5e' ( G#5q_ | G#5h ) zq | C#5e' C#5e' ( A5h | C5e' ) C5e' ( A5h | f F5q'> ) zh |
+f: p | Z7 | mf zq G4e' G4e' ( E5q_ | E5h ) zq | zq A4e' A4e' ( F5q_ | F5q. D5e B4q | Ab4h. | G4q' ) zh |
+r: mp | Z3 | zq ( E3q D#3q* ) | Z | zq ( F3q E3q ) | Z | zq ( G3q F#3q | F3h. ) | zq ( D3q B2q ) | Z | zq ( Ab3q G3q ) | F3q' zh | zq ( G3q E3q ) | C3q' zq A2q' | D3q' zq A2q' | G2q' zq B2q' | C3q' zh | Z | zq ( G2h | mf G2h. | F3h. | E3q Eb3q D3q | dim Db3h. ) | Z |
+r: p | Z3 | zq ( Eb3q D3q ) | Z | zq ( Ab2q G2q ) | Z | zh Bb2q' | mf B2e' B2e' ( G#3h | F#3q E3q D#3q | E3h ) zq | E3e' E3e' ( C#4h | C4q B3q A3q' ) | Z |
+r: f | Z7 | G3e' G3e' ( E4h | C4h ) zq | A3e' A3e' ( F4h | D4q B3q G3q ) | mp ( Db3h.* | C3q' ) zh |
+p: p | zq [E4 G4]q' [E4 G4]q' | zq [E4 G4]q' zq | Z | zq [E4 G4]q' [E4 G4]q' | Z | zq [F4 A4]q' [F4 A4]q' | Z | zq [E4 C5]q' [E4 C5]q' | zq [F4 C5]q' [F4 C5]q' | zq ( B4e D5e F5q' ) | Z | zq [F4 Ab4]q' [F4 Ab4]q' | zq [F4 B4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq [F4 A4]h | zq [F4 A4]h | [F4 B4]h [F4 B4]q_ | [E4 G4]q [E4 C5]h | zq [E4 G4]q' [E4 G4]q' | zq [F4 B4]q' zq | [F4 B4]q'> zh |
+p: pp | Z | zq [G3 Bb3]h | [F3 Ab3 Db4]h. | ff [Db4 F4 G4 B4]e'> ze zh | Z | p zq [C4 Eb4]q' [C4 Eb4]q' | zq [C4 Eb4]q' zq | zq [C4 Eb4]q' [C4 Eb4]q' | zq [Db4 F4]q' [Db4 F4]q' | zq [Db4 F4]q' zq | zq [C4 Eb4]q' [C4 Eb4]q' | zq ( Bb4e Db5e Eb5q ) | Z | zq B3q' B3q' | zq [B3 E4]q' [B3 E4]q' | zq [E4 A4]q' zq | zq [E4 A4]q' [E4 A4]q' |
+p: ff | [Eb4 F4 A4 B4]e'> ze zh | Z | pp G4e' G4e' zh | Z | A4e' A4e' zh | Z | B4e' B4e' zh | cresc D5e' D5e' F5q' zq |
+p: mf | zq [E4 G4]q' [E4 G4]q' | zq [E4 G4]q' [E4 G4]q' | zq [F4 A4]q' [F4 A4]q' | zq [F4 B4]q' zq | p [Db4 F4]h. | [E4 G4]q' zh |
+p2: p | C3q' zh | G2q' zh | C2q' G2q' E3q' | C3q' zh | D2q' A2q' F3q' | D3q' zh | E2q' B2q' G3q' | A2q' zh | D3q' zh | G2q' zh | F2q' C3q' Ab3q' | F2q' zh | G2q' D3q' zq | C3q' zh | F2q' zh | D2q' zh | G2q' zh | C3q' zq B2q' | A2q' zh | G2q' zh | G1q' zh |
+p2: pp | Z | C2h. | [Db2 Ab2]h. | ff [Db2 Ab2]e'> ze zh | Z | p Ab2q' zh | Eb2q' zh | Ab2q' zh | Bb2q' zh | Db3q' zh | Eb2q' Ab2q' zq | Eb2q' zh | E2h. | E2q' zh | G#2q' zh | A2q' zh | E2q' zh |
+p2: ff | [F2 C3]e'> ze zh | Z | Z | pp zh D3q' | Z | zh D3q' | Z | cresc G2q' zq G1q' |
+p2: mf | C2q' zh | E2q' zh | D2q' zh | G2q' zh | p [Db2 Ab2]h. | [C2 G2]q' zh |

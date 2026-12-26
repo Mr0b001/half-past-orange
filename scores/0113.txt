@@ -1,0 +1,27 @@
+# idea: the guest dances a soft-shoe and lifts his hat after every phrase; the cat in the portrait only counts: three small steps, and what comes on the fourth nobody has told the guest
+# plan: 0 flute, soft-shoe in C, the portrait counts from the wall, plucked; 16.7 deeper into the corridor, the piano dances, the flute whines in half steps; 25 three knocks; 29 the door: A flat, bows, hat in hand, up the spiral stair; 45.6 the slap instead of the last note; 49 outside, half a phrase; the cat gets his fourth step after all
+# tune: a long lean that dips half a step and swings back, a hop; hat up, hat down
+key C major
+transpose 1
+meter 4/4
+tempo 118
+start 0.5
+swing .64
+ped beat
+hit 25.0 = 13.1
+hit 45.6 = 23.1
+chords: | C6 | A7 | Dm7 | G7 | C6 | Fmaj7 Fm6 | Dm7 G7 | C6 | C7 | F6 F#dim7 | C/G A7 | D7 G7 | N | N | Ab | Fm7 | Bbm7 | Eb7 | Dm7b5 | Eb7 Ab | G7 | G7 | N | N | C6 | A7 | Dm7 G7 | C6 |
+f: mf | ( G5q. F#5e G5e ) E5e' zq | ( A5q. G5e E5q' ) zq | ( F5q. E5e F5e ) A5e' ze C6e' | ( B5e A5e F5e D5e ) G4q' zq | ( G5q. F#5e G5e ) C6e' zq | ( A5q. G5e Ab5q. F5e | D5e ) F5e' ze B4e' ( D5e F5e A5e G5e | E5q' ) C5q' zh |
+f: p | ( C6h. B5q | Bb5q* A5h Ab5q | G5q. Bb5e A5q. ) zs C#5s | ( D5e F#5e A5e C6e B5q' ) zq | mp G5q' zq G5q' zq | G5q' zh. |
+f: mp | ( C6q. Bb5e Ab5q Eb5q | F5h Ab5q' ) zq | ( Db6q. C6e Bb5q F5q | G5h Bb5q' ) zq | ( Ab5q. G5e F5q D5q | Eb5e G5e Bb5e Db6e C6q' ) zq | mf ( B5q. A5e G5q F5q | E5q D5q G5q. F#5e' ) |
+f: p | Z | Z | ( G5q. F#5e G5e ) E5e' zq | ( A5q. G5e E5q' ) zq | ( F5e E5e D5e B4e ) G4q' zq | E5q'> zh. |
+v: mp | Z | zh zq E4e' F4e' | E4e' ze ze A4e' zh | zh zq G4e' A4e' | G4e' ze Bb4q'> zh | Z | Z | zh G4e' A4e' G4e' ze | mf Bb4q'> zh. | zh zq C5e' A4e' | zh. E4e' G4e' | A4q' zh. | zq G4e' G4e' zq G4e' G4e' | zq C5e' D5e' C5e' ze Eb5q'> |
+v: mp | Z | zh ze C5e' Db5e' C5e' | E5q'> zh. | zh ze Bb4e' C5e' Bb4e' | D5q'> zh F4q' | Z | zh zq B4e' D5e' | mf zh C5e' D5e' C5e' ze |
+v: p | Z | zq C5e' D5e' C5e' ze zq | mp zh. G4e' C5e' | zh zq C#5e' E5e' | zh C5e' D5e' C5e' ze | mf Eb5e'*> E5e' zh. |
+p: p | zq [E4 A4]q' zq [E4 A4]q' | zq [C#4 G4]q' zh | zq [C4 F4]q' zq [C4 F4]q' | zh [B3 F4]q' zq | zq [E4 A4]q' zq [E4 A4]q' | zq [C4 E4]q' zq [D4 F4]q' | zq [C4 F4]e' ze zq [B3 F4]q' | zq [E4 G4]q' zq [E4 A4]q' |
+p: mf | ( G4q. F#4e G4e ) E4e' zq | ( A4q. G4e Eb4q' ) A4e' C5e' | ( E4q. D#4e E4e ) G4e' zq | ( C5e A4e F#4e D4e ) F4q' zq | Z | p zh. [G4 Bb4]q' |
+p: p | ze ( Ab4e C5e Eb5e C5q ) zq | zq ( Ab4e C5e Eb5q ) zq | ze ( F4e Bb4e Db5e Bb4q ) zq | zq [G4 Db5]q ze zq. | ze ( F4e Ab4e C5e D5q ) zq | [G4 Db5]q' zq [Ab4 C5]q' zq | zq [F4 B4]q' zq [F4 B4]q' | zq [F4 B4]q' zh |
+p: f | [Eb4 E4 A4]e'*> ze zh. | Z | pp zq [E4 A4]q' zh | zq [C#4 G4]q' zh | zq [C4 F4]q' [B3 F4]q' zq | mp [E4 A4 C5]q'> zh. |
+p2: p | C3q' zq G2q' zq | A2q' zq E2q' C#3q' | D3q' zq A2q' zq | G2q' B2q' G2q' zq | C3q' zq G2q' zq | F2q' zq F2q' zq | D3q' zq G2q' zq | C3q' G2q' C2q' zq | C3q' [G3 Bb3]q' G2q' [G3 Bb3]q' | F2q' [A3 D4]q' F#2q' [A3 C4]q' | G2q' [G3 C4]q' A2q' [G3 C#4]q' | D2q' [F#3 C4]q' G2q' zq | Z | C2q' zh. |
+p2: p | Ab2h Eb3h | F2h C3h | Bb2h F2h | Eb2h Bb2h | D2h Ab2h | Eb2q' zq Ab2q' zq | G2q' zq D3q' zq | G2q' B2q' G2q' zq |
+p2: f | [G1 C#2]e'> ze zh. | Z | pp C3q' zq G2q' zq | A2q' zq E2q' zq | D2q' zq G2q' zq | mp C2q'> zh. |

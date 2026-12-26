@@ -1,0 +1,31 @@
+# idea: the left post knows only one note, B flat, but it always fits what the goalkeeper says; at the very end it says a second one
+# plan: 0 keeper (bassoon) chatters in seven, the post (one plucked note) answers in the hole; 9.5 the match far away, piano; 15 he slaps the post, it trembles, G flat; 16 confession, slower notes, the post means it kindly; 27 E flat minor; 33 ball in sight, bounces nearer, the bass climbs, the talk stops; 44 caught: silence, post; 45 his tune at half speed, thank you; 53.6 throw; 56 the post says something new
+# tune: two hops and a lean, three little words turning round (2+2+3); after three bars a hole: tok
+key Eb major
+meter 7/8
+tempo 174
+start 0.5
+hit 15.0 = 13.1
+hit 44.0 = 37.1
+hit 53.6 = 45.1
+chords: | Eb | Cm | Fm7 | Eb | Gm | Ab | Bb7 | Gm | Cm | F7 | Bb7 | Eb | Gb | Gb | Gb | Cbmaj7 | Gb | Ebm7 | Cbmaj7 | Bb7 | Gb/Db |
+chords: | Gb | Cbmaj7 | Gb | Ebm7 | Abm9 | Bb7 | Ebm | Ebm | Cb7 | Cb7 | C7 | C7 | F7 | F7 | Bb7 | N | Eb | Cm7 | Abmaj7 | Bb7 | Gm7 | Abm6 | Bb7sus4 | Bb7 | Eb | Eb |
+r: mf | Eb3e' Bb3e' Ab3q ( G3e F3e G3e' ) | Bb3q' C4q' Bb3q' ze | ( Ab3e G3e ) F3q' ( G3e Ab3e F3e' ) | Eb3q' zq zq. | G3e' Bb3e' Eb4q ( D4e C4e Bb3e' ) | C4q' Ab3q' C4q' ze | ( Bb3e Ab3e ) F3q' ( E3e F3e Ab3e' ) | G3q' zq zq. |
+r: mp | Z | zq zq zq C3e' | D3q' zq zq. | zq zq ( G3e F3e Eb3e' ) | Z | mp ( Db4q. Cb4e ) Bb3q. | ( Gb3q Ab3q ) Bb3q. | ( Eb4q. Db4e ) ( Cb4e Bb3e Gb3e' ) | Db4q' zq zq. |
+r: mp | ( Bb3q. Cb4e ) Db4q. | ( F4q Eb4q ) ( Db4e Cb4e Bb3e' ) | ( Ab3q. Bb3e ) D3q. | Db3q' zq zq. | Z | Z | Z | zq zq ( Gb3e Bb3e Db4e' ) | ( Cb4q Ab3q ) Eb3q. | Z |
+r: mf | Eb3e' Bb3e' Ab3q ( Gb3e F3e Gb3e' ) | Z | Eb3e' Cb4e' A3q zq. | Z | C3e' Bb3e' zq zq. | Z | zq zq F3e' A3e' C4e' | Eb4q' zq zq. | Z |
+r: mp | Z | ( Eb3q Bb3q ) Ab3q. | ( G3q F3q ) G3q. | ( Bb3q C4q ) Eb4q. | D4q' zq zq. | ( Bb3q D4q ) F4q. | ( Eb4q. Cb4e ) Ab3q. | Bb3q' zq zq. | Z | mf Eb3e' Bb3e' Ab3q' zq. | Z |
+v: mf | Z3 | zq zq Bb4e'> zq | Z3 | zq Bb4e'> ze zq Bb4e' | Z | Z | Z | zq Bb4e'> ze zq. | f Bb4s'> Bb4s' Bb4s' Bb4s' mp Bb4s' Bb4s' Bb4s' Bb4s' p Bb4e' ze Bb4e' |
+v: p | Z | Z | zq zq Bb4q' ze | zq Bb4q' zq Bb4e' | Z | Z | zq zq zq Bb4e' | Z | zq Bb4e' ze zq. | Z | zq zq zq Bb4e' | Z | Z | mp zq zq Bb4e' ze Bb4e' |
+v: mp | Z | zq zq Bb4e' ze Bb4e' | Z | zq Bb4e' ze zq. | Z | zq Bb4e' ze zq Bb4e' | Z | Z | mf Bb4e' ze Bb4e' ze Bb4e' ze ze | zq zq mp Bb4e' zq |
+v: p | Z | zq zq zq Bb4e' | Z | zq Bb4e' ze zq. | Z | zq zq zq Bb4e' | zq zq Bb4q' ze | Z | zq zq p Bb4e' zq | mp Eb5q' zq zq. |
+p: p | zq [G4 Bb4]e' ze zq. | Z | zq [Eb4 Ab4]e' ze zq. | ( G5e Bb5e ) Eb6q' zq. | zq [D5 G5]e' ze zq. | Z | zq [D5 Ab5]e' ze zq. | zq zq ( D5e G5e ) ze |
+p: f | Eb5e' G5e' C6q ( Bb5e G5e Eb5e' ) | F5q' A5q' C6q' ze | ( Bb5e Ab5e ) F5q' ( D5e F5e Ab5e' ) | G5q' zq zq. | mf [Gb4 Db5]h zq. | Z | pp zq ( Bb5e Gb5e ) zq. | Z | zq ( Db6e Bb5e Gb5e ) zq |
+p: pp | Z | zq ( Bb5e Gb5e ) zq. | Z | mp zq ( Gb5e Ab5e Bb5e Db6e Eb6e | F6q. Eb6e ) Db6q. | ( Bb5q Eb6q ) ( Db6e Bb5e Gb5e' ) | ( Bb5q. Ab5e ) Gb5q. | ( F5q Gb5q ) Db5q. | ( Cb6q Bb5q ) ( Gb5e Eb5e Cb5e' ) | ( Ab5q. F5e ) D5q. |
+p: p | Gb4q' zq zq. | zq ( Bb6s Gb6s Eb6e' ) zq. | [A4 Eb5]q' zq zq. | mp ( A6s Gb6s Eb6e' ) zq zq. | Bb4q' zq [Bb4 E5]e' zq | mf ( Bb5s G5s E5e' ) zq ( E5s C5s ) Bb4e' ze | cresc [A4 Eb5]q' Eb5q' [A4 Eb5]e' zq | ( C6s A5s F5e' ) zq ( F5s Eb5s C5e' ) ze | f [Ab4 D5]q' zq D5e' D5e' [Ab4 D5]e' |
+p: ff | [G4 Bb4 Eb5]q'> zq zq. | p zq G5e' ze zq. | Z | zq ( C6e G5e ) zq. | zq ( Ab5e F5e D5e ) zq | Z | zq ( F5e Cb5e ) zq. | zq [Eb5 Ab5]q zq. | mf cresc Bb4s D5s F5s Ab5s Bb5s D6s F6s Ab6s Bb6e' zq | p zq zq [G4 Bb4]e' zq | pp ~[G4 Bb4 Eb5]h zq. |
+b: p | Eb2q' zq Eb2q' ze | C2q' G2q' zq. | F2q' zq F2e' zq | Eb2q' zq zq. | G2q' zq G2q' ze | Ab2q' Eb2q' zq. | Bb1q' F2q' Bb2e' zq | G2q' zq zq. | C2q' zq C3q' ze | F2q' C2q' zq. | Bb1q' zq D2q' ze | Eb2q' zq zq. |
+b: mf | Gb1h> zq. | p Gb2q' zq zq. | Gb2q' zq Db2q' ze | Cb2q' zq zq. | Gb2q' zq Db2q' ze | Eb2q' zq zq. | Cb2q' zq Gb2q' ze | Bb1q' zq zq. | Db2q' zq zq. | Gb1q' Db2q' zq. | Cb2q' Gb2q' zq. | Gb2q' zq Bb1q' ze | Eb2q' Bb2q' zq. | Ab1q' Eb2q' zq. | Bb1q' zq zq. |
+b: mp | Eb2q' zq Eb2q' ze | Eb2q' zq Eb2e' ze Eb2e' | Cb2q' zq zq. | Cb2q' zq Cb2e' ze Cb2e' | C2q' zq C2q' ze | C2q' zq zq. | mf F2q' zq F2q' ze | F2q' C2q' A1e' ze ze | f Bb1q' zq Bb1e' Bb1e' Bb1e' |
+b: ff | Eb2q'> zq zq. | p Eb2h zq. | C2h G2q. | Ab2h zq. | Bb1h F2q. | G2h zq. | Ab1h Eb2q. | Bb1h zq. | mf Bb1q' zq zq. | p Eb2q' Bb1q' zq. | Z |
+# heard: a chatterbox talks to somebody who has one single word, is caught out by a ball coming nearer, holds it, says thank you, and gets a second word

@@ -1,0 +1,24 @@
+# idea: the wave rehearses a great speech for three days, each verse higher; on the beach it opens its mouth and says one soft word; only a sandal has listened, and dances the speech in wet shoes
+# plan: 0 piano rolls, the flute has the travelling tune, A minor, small waves (plucked violin) copy its ends; 18 second verse, higher, with bass, B flat, the crest at 30; 33 instead of the crash: sh, pianissimo, F major; 40 the sandal turns: the same tune as a tiny jig in A major; 51 the sea takes one more breath
+# tune: an upbeat that lifts, a long note with two sinking steps, the same again a third higher
+# heard: a wave grows and grows, opens its mouth, whispers one word, and an old sandal spins
+key A minor
+meter 12/8
+tempo 99
+start 0.5
+transpose 1
+hit 33.0 = 10.1
+chords: | Am | Am | Em | F | E7 | Am | Dm | Bb | E7 | Fmaj7 | C | A | E7 | A F#m | Bb | A |
+f: mp | zh. zq. ( E4q A4e ) | ( C5q. B4q A4e ) E5q. ( D5q C5e ) | ( B4q. G4q. ) zq. ( E4q A4e ) | ( C5q. D5q C5e ) F5q. ( E5q C5e ) | ( D5q. B4q. ) zq. ( G#4q B4e ) |
+f: mf | ( E5q. D5q C5e ) A5q. ( G5q E5e ) | ( F5q. E5q D5e ) A5q. ( F5q D5e ) | cresc ( D5q. F5q Bb5e ) D6q. ( C6q Bb5e ) | ( B5q. G#5q. ) ( G#5e B5e D6e ) E6q.' |
+f: p | Z | Z | Z | zh. zq. ( E5q D5e | C#5q' ) ze zq. zh. | zq. ( F4q Bb4e ) ( D5q. C5q Bb4e | A4q.' ) zq. zh. |
+v: p | Z | Z | zh. zq B4e' G4e' zq | Z | zh. B4e' G#4e' E4e' zq. | Z | zq. zq A4e' zq. zq A4e' | Z | Z | Z | Z |
+v: mp | C#5q' B4e' A4e' zq E5q' D5e' C#5q' ze | B4q' G#4e' zq. E4e' G#4e' B4e' D5q' ze | C#5q' D5e' C#5e' A4e' ze ( A4s B4s A4s G#4s ) F#4e' zq. | p F4q' zq. ze zh. | zq. zq E4e' A4q' ze zq. |
+b: mp | Z4 | zh. zq. zq E2e' | A1q. zq. E2q. zq. | D2q. zq. A2q. D2e' zq | Bb1q. zq. F2q. Bb2q. | E2q. B1q. E2q. zq. | Z | zh. zq. zq E2e' |
+b: p | A1q' ze zq E2e' A2q' ze zq. | E2q' ze zq B1e' E2q' ze G#2q' ze | A2q' ze E2q' ze F#2q' ze zq C2e' | Bb1q. zq. zh. | A1q.' zq. zh. |
+p2: p | ( A2e E3e A3e C4e A3e E3e ) ( G2e E3e A3e ) C4q. | ( A2e E3e A3e C4q A3e ) ( G2e E3e C4e ) A3q. | ( E2e B2e G3e B3e G3e B2e ) E3q. zq. | ( F2e C3e A3e C4q A3e ) ( F2e C3e A3e ) C4q. |
+p2: p | ( E2e B2e G#3e D4e B3e G#3e ) E3q. zq. | mp ( A2e E3e C4e E3e A3e C4e ) ( G2e E3e C4e ) ( A3e E3e C3e ) | ( F2e D3e A3e D4e A3e D3e ) ( D2e A2e F3e ) ( A3e F3e D3e ) |
+p2: mp | cresc ( Bb1e F2e D3e F3e D3e F2e ) ( Bb1e F2e D3e ) ( F3e Bb3e D4e ) | mf ( E2e B2e G#3e D3e G#3e B3e ) ( E2e B2e D3e ) ( G#3e B3e D4e ) | Z | pp zq. ( C3e G3e B3e ) E4q. zq. |
+p2: p | zq. [E3 A3]e' zq zq. [E3 A3]e' zq | zq. [D3 G#3]e' zq zh. | zq. [E3 A3]e' zq zq. [C#3 A3]e' zq | pp ( Bb1e F2e D3e F3q. ) zh. | zq. zq. ~[A2 E3 C#4]h. |
+p: pp | Z | Z | zh. zq. ( G4e B4e E5e ) | Z | zh. ( E5e D5e B4e ) G#4q. | p zq. [E4 A4]q.' zq. [E4 C5]q.' | zq. [F4 A4]q.' zq. [D4 A4]q.' | mp cresc [D4 F4]q.' [D4 Bb4]q.' [F4 Bb4 D5]q.' [F4 Bb4 D5]q.' | mf ( E4e G#4e B4e ) ( D5e B4e G#4e ) ( B4e D5e E5e ) [G#4 D5]q.' |
+p: ppp | ( E6s C6s B5s A5s G5s E5s ) ( C5e B4e A4e ) G4q. zq. | zh. zq. ( D5e B4e G4e ) | Z | zh. zq. pp [G#4 B4]e' zq | Z | zh. zq. ( F5e D5e Bb4e ) | Z |

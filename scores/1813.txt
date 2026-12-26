@@ -1,0 +1,15 @@
+# idea: eight doors say no with two dry knocks; the ninth has the same tune, only there it is still August
+# plan: 0 the walk along the doors, B flat minor, flute whistles, bass knocks twice where the phrase should land; 24 the doors go by faster; 35.5 number nine: B flat major, bossa, piano laughs along, the knocks have become a rhythm; 50 one evening cloud, E flat minor; 55 two knocks: come in
+# tune: off the beat, a fourth up, a step, and a syncopated high note that hangs over the bar; in minor it sinks, in major it climbs
+key Bb minor
+meter 4/4
+tempo 98
+start 0.5
+hit 35.5 = 15.1
+chords: | Bbm | Bbm | Bbm | Ebm7 | Ebm7 | C7 | F7 | Gbmaj7 | Ebm7 | Ab7 | Dbmaj7 | Gbmaj7 | Cm7b5 | F7 | Bbmaj7 | Bbmaj7 | Cm9 | F13 | Dm7 | G7 | Ebm6 | F7sus4 F7 | Bb |
+f: mf | Z | ze F4e Bb4q' ( C5q. Db5e_ | Db5q C5e Bb4e ) zh | ze Bb4e Eb5q' ( F5q. Gb5e_ | Gb5q F5e Eb5e ) zh | ze E5e G5q' ( Bb5q. A5e_ | A5q F5q ) zh | ze Bb4e Db5q' ( F5q. Eb5e | Eb5q Db5e Bb4e Gb4h ) | ze C5e Eb5q' ( Gb5q. F5e | F5q Eb5e C5e Ab4h ) | ( Bb4q. Db5e F5q Bb5q | Gb5q. F5e Eb5h ) | C5q' zh. |
+f: f | ze F4e Bb4q' ( C5q. D5e_ | D5q F5e D5e ) Bb4q' zq | ze Bb4e Eb5q' ( F5q. G5e_ | G5q A5e G5e ) D5q' zq | ze D5e F5q' ( A5q. C6e_ | C6q B5e G5e F5h ) | mp ( Gb5q. F5e Eb5q C5q | Bb4h A4h ) | Bb4q' zh. |
+p: p | zh [Db4 F4]q' [Db4 F4]q' | zq [Db4 F4]q. ze zq | zh [Db4 F4]q' [Db4 F4]q' | zq [Db4 Gb4]q. ze zq | zh [Db4 Gb4]q' [Db4 Gb4]q' | zq [E4 Bb4]q. ze zq | zh [Eb4 A4]q' [Eb4 A4]q' | zq [Db4 F4]q' zh | zh [Db4 Gb4]q' zq | zq [C4 Gb4]q' zh | zh [C4 F4]q' zq | zq [Bb3 F4]q' zq [Bb3 F4]q' | zq [Bb3 Eb4]q' zq [Bb3 Eb4]q' | p zh [Eb4 A4]q' [Eb4 A4]q' |
+p: mp | [D4 A4]q' zq ze [D4 A4]q. | zq [D4 A4]e' ze zq ( F5e Bb5e ) | [Eb4 Bb4]q' zq ze [Eb4 Bb4]q. | zq [Eb4 A4]e' ze zq ( A5e C6e ) | [F4 C5]q' zq ze [F4 C5]q. | zq [F4 B4]e' ze ( D5q F5q ) | [Gb4 C5]q. [Gb4 C5]e zh | [Eb4 Bb4]q. [Eb4 Bb4]e [Eb4 A4]h | [D4 F4]q' [D4 F4 C5]q' [D4 F4 C5]q' zq |
+b: mf | Bb1q zq zh | Bb1q. F2e Bb2q zq | zh F2q' F2q' | Eb2q. Bb2e Eb2q zq | zh Bb2q' Bb2q' | C2q. G2e C2q zq | zh F2q' F2q' | Gb2q. Db2e Gb2q zq | Eb2q. Bb2e Eb2q zq | Ab1q. Eb2e Ab2q zq | Db2q. Ab2e Db2q zq | Gb2q zq Gb1q zq | C2q zq Gb2q zq | F2q zq F2q' F2q' |
+b: mf | Bb1q. F2e F2q. Bb1e | Bb1q. F2e D2q F2q | C2q. G2e G2q. C2e | F2q. C2e A2q F2q | D2q. A2e A2q. D2e | G2q. D2e B1q G1q | Eb2q. Bb2e Gb2q zq | F2q. C2e F2q F1q | Bb1q F2q' Bb1q' zq |

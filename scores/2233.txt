@@ -1,0 +1,27 @@
+# idea: the pole is one note, C, and the tune must pass below it, lower every time; the nose makes it, the tie does not
+# plan: 0 two chords, the door; 3 a sly swing walks down by semitones under a held C; 11 lower, 19 lower still, the flute almost on its back; 27 nose: only bass; 36.9 caught: everything stops on a wrong D flat; 40 pulling; 45 he falls into F major, laughing; 54 wrong note, right note
+# tune: three sly notes up to the pole, a duck below it, a long lean; each verse a step lower
+key F minor
+meter 4/4
+tempo 104
+start 0.3
+swing .63
+ped beat
+hit 36.9 = 17.1
+hit 45.0 = 20.3
+chords: | Gb7 C7 | Fm | Fm Fm/E | Fm/Eb Dm7b5 | Db7 C7 | Fm | Fm Fm/E | Fm/Eb Dm7b5 | Db7 C7 | Fm | Bbm Bbm/Ab | Gm7b5 C7 | Db7 | Gb7 | C7 | C7 | Gbmaj7 | N | C7 | C7 F | F A7/E | Dm Fm6 | F/C C7 | F Gb7 | F |
+f: mf | Z | zh ze ( Ab4e Bb4e B4e ) | C5q' ze ( Bb4e Ab4q E4q ) | F4h zq ( Ab4e B4e ) | C5e' ze ( F5e Db5e ) Bb4e' G4e' E4q' | ( F4q. ) ze ze ( G4e Ab4e Bb4e ) |
+f: mf | Ab4q' ze ( G4e F4q E4q ) | Eb4h zq ( F4e Ab4e ) | B4e' ze ( Db5e Ab4e ) G4e' E4e' ze Bb4e' | Ab4e' F4e' zq ze ( F4e Gb4e G4e ) | F4q' ze ( E4e F4e Db4e ) zq | p Db4h ( E4q G4q ) |
+f: p | ( F4q. Ab4e ) zh | ( Gb4q. Bb4e ) zq ( E4e G4e ) | ( Bb4q. G4e ) zq ( E4e G4e ) | cresc ( C5q. Bb4e ) ze ( G4e Bb4e C5e ) |
+f: f | Db5h.>* zq | Z | zh zq ( G4e C5e ) | ( E5e G5e ) Bb5q> ( A5q. F5e ) |
+f: f | C5e' ze ( A4e C5e ) E5e' C#5e' zq | ( D5e F5e ) A5q' ( Ab5e F5e ) D5q' | ( C5e. F5s ) A5e' G5e' ze ( E5e G5e Bb5e ) | A5q' zq p Gb5q>* zq | F5q' zh. |
+p: mf | [E4 Bb4 Db5]q'> zq [E4 Bb4]q'> zq | mp zq [Ab3 C4]q' zq [Ab3 C4]q' | zq [Ab3 C4]q' zq. [Ab3 C4]e' | zq [Ab3 C4]q' zq. [Ab3 C4]e' | zq [Ab3 B3]q' ze [Bb3 E4]e' zq | [Ab3 C4]q' zq C5e' ze C5e' ze |
+p: mp | zq [Ab3 C4]q' ze [Ab3 C4]e' zq | zq [Ab3 C4]q' ze [Ab3 C4]e' zq | zq [Ab3 B3]q' zq [Bb3 E4]q' | [Ab3 C4]q' zq C5e' ze C5e' ze | zq [F3 Db4]q' zq [F3 Db4]q' | zq [F3 Bb3]q' zq [E3 Bb3]q' |
+p: p | C5e' ze C5e' ze zh | Z | C5e' ze C5e' ze ze C5e' zq | mp C5e' C5e' ze C5e' zq C5q' |
+p: f | [Gb3 Bb3 Db4 F4]h.> zq | p zq C4e' Db4e' ze C4e' Db4q' | zq C4e' E4e' ze G4e' Bb4q' | mf [Bb3 E4 G4]q' zq [A3 C4 F4]q'> zq |
+p: mf | zq [A3 C4 F4]q' ze [G3 C#4 E4]e' zq | zq [A3 D4 F4]q' ze [Ab3 D4 F4]e' zq | zq [A3 C4 F4]q' ze [Bb3 E4]e' zq | [A3 C4 F4]q' zq p [Bb3 E4]q' zq | [A3 C4 F4]q'> zh. |
+p2: mf | Gb2q'> zq C2q'> zq | F2q' C3q' F2q' C2q' | F2q' C3q' E2q' C3q' | Eb2q' C3q' D2q' Ab2q' | Db2q' Ab2q' C2q' G2q' | F2q' C3q' Ab2q' C3q' |
+p2: mf | F2q' zq E2q' G2e' C3e' | Eb2h D2q' Ab2q' | Db2q' F2q' C2q' E2q' | F2q' C3e' Ab2e' zq Ab2q' | Bb2q' F2q' Ab2q' F2q' | G2q' Db3q' C3q' C2q' |
+p2: p | Db2q' Ab2e' ze Db3q' Ab2q' | Gb2q' Db3e' ze E3q' Db3q' | C2q' G2e' ze Bb2q' G2q' | C2q' E2q' G2q' Bb2q' |
+p2: f | Gb2h.> zq | p Z | C2q' zq zq C2q' | mf C2q' G2q' F2q' A2q' |
+p2: mf | F2q' A2q' E2q' A2q' | D2q' A2q' F2q' Ab2q' | C3q' A2q' C2q' E2q' | F2q' zq Gb2q' zq | F2q'> zh. |

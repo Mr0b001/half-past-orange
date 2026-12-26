@@ -1,0 +1,23 @@
+# idea: a chestnut practises its song inside the shell and each time gets one note further before the wall; the neighbours say hush; when it falls out it has the whole song and starts it half a beat before everyone else, ahead of the queue
+# plan: 0 knocks in the bass; 2.5 one note, three, five, in the low piano, neighbours hush over a pedal; 14 a crack, B flat, light; 25.4 plop: an octave, small bounces, first steps over a blue G7; 40.2 off: the song, accordion, bass strolls; 55 a wrong note, the right one
+# tune: too early by an eighth, three steps and a hop up to the sixth, a careless slide back and a dangling foot
+key D major
+meter 4/4
+tempo 116
+swing .64
+start 0.5
+hit 25.4 = 13.1
+hit 40.2 = 20.1
+chords: | D | D | G/D | D | A7/D | D | G/D | Bb/D | Gm/D | D | A7/D | A7/D | N | D6 | D6 | G7 | G7 | D | E7 A7 | D | G D | Em7 A7 | Em7 A7 | D F#7 | B7 | Em7 A7 | D |
+b: mf | D2e' D2e' zq zq D2q' | D2e' D2e' zq zh | Z | D2e' D2e' zq zq D2q' | Z | D2e' D2e' zq zh | zh zq D2q' | D2h zh | D2h zh | D2e' D2e' zq zq D2q' | A1q zq A2q zq | A1q' A1q' A1q' A1q' |
+b: mp | zh ze D2q.> | D2q. A2e zh | D2q. A2e B2q A2q | G2q. D2e zh | G2q. D2e F2q G2q | D2q. A2e F#2q D2q | E2q' G#2q' A2q' C#3q' |
+b: mf | D3q A2q F#2q D2q | G2q B2q A2q F#2q | E2q G2q A2q E2q | G2q E2q A2q C#3q | D3q A2q F#2q A#2q | B2q A2q F#2q D#2q | E2q B2q A2q A1q | D2q'> zq D2q' zq |
+# the chestnut
+p: mf | Z | ze A3e'> zq zh | Z | ze A3e ( B3e D4e'> ) zh | Z | ze A3e ( B3e D4e ) F#4q'> E4e' ze | zq. ze zh |
+p: f | zh ( D5e F5e ) Bb5q | ( A5q. G5e D5q ) Bb4q' | mf ze A4e ( B4e D5e ) F#5q'> E5e D5e | ( C#5q. E5e ) G5q'> zq | cresc ze A4e' C#5e' E5e' G5e' A5e' C#6q'> |
+p: f | D6q'> D5q'> D4e'> ze D4e' D4e' | mp Z | ze A4e' ( B4e D5e ) zh | ze [B3 F4]e' zq ze [B3 F4]e' zq | ze G4e' ( B4e D5e ) F5q'> D5e' B4e' | ze A4e' ( B4e D5e ) F#5q'> zq | [G#4 D5]q' zq [G4 C#5]q' zq |
+p: p | zq [F#4 A4]q' zq. [F#4 A4]e' | zq [G4 B4]q' zq [F#4 A4]q' | zq [D4 G4]q' zq. [C#4 G4]e' | zq [D4 G4]q' zq [C#4 G4]q' | zq [F#4 A4]q' zq [E4 A#4]q' | mf ( D#5e3 F#5e3 A5e3 ) B5q' zq A5q' | p zq [D4 G4]q' zq [C#4 G4]q' | zq mf [F#4 B4]q' zh |
+# the neighbours: hush
+a: p | Z | zh zq. [F#4 A4]e' | [G4 B4]q.' [G4 B4]e' zh | zh zq. [F#4 A4]e' | [G4 C#5]q.' [G4 C#5]e' zh | zh zq. [F#4 A4]e' | [G4 B4]q.' ( D5e B4e G4e ) zq | [F4 Bb4]q.' [F4 Bb4]e' zh | [G4 Bb4]q.' [G4 Bb4]e' zq [G4 D5]q' | zh zq. [F#4 A4]e' | zh ze E4e' [E4 G4]q' | [E4 G4]q' zq zh |
+a: mp | Z | zq ( F#4e A4e ) B4q' A4q' | zh ze F#4e' ( A4e F#4e ) | ( D5e3 B4e3 G4e3 ) F4q' zh | zh zq. A4e' | ( F#4e3 A4e3 B4e3 ) A4q' zh | zh zq. A4e |
+a: f | A4e ( B4e D5e F#5e_ ) F#5q'> E5e D5e | ( B4q. D5e ) A4q' ze G4e | G4e ( B4e D5e E5e_ ) E5q'> D5e C#5e | ( B4q. D5e ) C#5q' ze A4e | A4e ( B4e D5e F#5e_ ) F#5q'> A5e F#5e | ( D#5q. E5e F#5q' ) B4q' | ( G5e F#5e E5e ) B4e' ( C#5e E5e ) G5q'> | F#5e' ze D#5e*' D5e'> zh |

@@ -1,0 +1,26 @@
+# idea: his gavotte is filled to the brim: every line leaps and then must balance on the bar line; only when the cup stands does it dare to flow, and she has known the second voice for fifty-one years
+# plan: 0 slippers, A major, accordion on tiptoe over plucked bass; 9 the board: a crooked chord, the foot stays up, a cup trembles; 14.7 forgiven, on again; 28.5 the cup is down: F major, the piano sings the leap slowly; 35.7 the curtain: D flat, the accordion; 48.1 she smiles: the gavotte in two voices; three small sounds of china
+# tune: one short step and a leap of a sixth that hangs over the bar line, then it trickles down two small steps and tests the floor
+key A major
+meter 4/4
+tempo 132
+start 0.5
+hit 9.0 = 5.3
+hit 14.7 = 8.3
+hit 28.5 = 16.1
+hit 48.1 = 27.1
+chords: | A | A E7 | E7 D | Bm7 F#m | D D#dim7 | N | N | E7 | A E7 | A/C# E7 | D A/E | Bm7 E7 | A C#7 | F#m Bm7 | E7 | F | F | C7/G | Gm7 | F/A | Dbmaj7 | Gbmaj7 | F#m | Bm7 | D/E | E7 | A E7 | E7 D | Bm7 A/E | A | A |
+a: mp | zh E4q' ( C#5q_ | C#5q B4e A4e ) G#4q' ( B4q_ | B4q A4e G#4e ) F#4q' ( D5q_ | cresc D5q C#5e B4e ) A4q' ( F#5q_ | mf F#5q E5e D5e ) [C5 F#5]q'> zq | Z | Z | p zh E4q' ( C#5q_ |
+a: mf | C#5q B4e A4e ) G#4q' ( E5q_ | E5q D5e C#5e ) B4q' ( F#5q_ | F#5q E5e D5e ) C#5q' A4q' | ( B4q. C#5e D5q ) B4q' | ( C#5h G#4q' ) E4q' | dim ( F#4q A4e G#4e F#4q' ) ( D5q_ | p D5q C#5e B4e ) G#4q' zq | pp ( A4h. ) zq |
+a: p | Z4 | ( Ab4q F5q_ F5q Eb5e Db5e | Bb4q Db5h ) zq | ( C#5q A4q_ A4q G#4e F#4e | F#4h. ) zq | Z | zh E4q' ( C#5q_ |
+a: mp | C#5q B4e A4e ) G#4q' ( B4q_ | B4q A4e G#4e ) F#4q' ( D5q_ | D5q C#5e B4e ) ( A4q G#4q | dim A4h. ) zq | Z |
+a2: mp | Z4 | Z4 | Z4 | Z4 | Z4 | Z4 | Z | zh zq ( E4q_ | E4q D4e C#4e ) B3q' ( D4q_ | D4q C#4e B3e ) A3q' ( F#4q_ | F#4q E4e D4e ) ( C#4q D4q | dim C#4h. ) zq | Z |
+b: mp | A2q' zq E2q' zq | A2q' zq B2q' zq | E2q' zq D2q' zq | B1q' zq F#2q' zq | D2q' zq D#2q'> zq | Z | zq E2q' zh | zq p E2q' G#2q' zq |
+b: mp | A2q' zq E2q' G#2q' | C#3q' zq E2q' zq | D2q' zq E2q' zq | B1q' D2q' E2q' G#2q' | A2q' zq G#2q' zq | F#2q' zq B1q' zq | p E2q' zq E2q' zq | F1h. zq |
+b: p | F2h C2h | G2h C2h | G1h D2h | A1h C2h | Db2h Ab2h | Gb2h Db2h | F#2h C#2h | B1h F#2h | E2h B1h | E2q' zq zh |
+b: mp | A2q' zq B2q' zq | E2q' zq D2q' zq | B1q' zq E2q' zq | p A2q' E2q' A1q' zq | Z |
+p: p | zq [A3 C#4]q' zq [A3 C#4]q' | zq [A3 E4]q' zq [B3 D4]q' | zq [B3 D4]q' zq [A3 D4]q' | zq [B3 D4]q' zq [A3 C#4]q' | zq [A3 D4]q' [A3 C4 F#4]q'> zq | pp ze ( E6s D#6s E6s D#6s ) ze zh | zh zq ( E6s D#6s ) ze | zh [G#3 D4]q' zq |
+p: p | zq [A3 E4]q' zq [B3 D4]q' | zq [A3 E4]q' ze ( G#3e B3e D4e | F#4q' ) [F#3 A3]q' zq [A3 C#4]q' | ze ( F#4e D4e B3e ) zq [D4 G#4]q' | zq [C#4 E4]q' [C#4 E4]q' [B3 F4]q' | zq [A3 C#4]q' zh | pp zq [G#3 D4]q' zq [G#3 D4]q' | ~[C4 F4]h. zq |
+p: mp | ( C4q A4q_ A4q G4e F4e ) | ( E4q G4q_ G4q F4e E4e ) | ( D4q Bb4q_ Bb4q A4e G4e | A4q C5h. ) | p ze ( Ab4e C5e F5e ) zh | ze ( Bb4e Db5e F5e Bb5q ) zq | ze ( A4e C#5e F#5e ) zh | mp ( D5q B5q_ B5q A5e G#5e | F#5q A5q_ A5q G#5e F#5e | dim E5h ) zh |
+p: p | zq [A3 E4]q' zq [G#3 D4]q' | zq [G#3 D4]q' zq [A3 D4]q' | zq [B3 D4]q' zq [A3 C#4]q' | zq [C#4 E4]q' zh | pp E6e' C#6e' A5q' zh |
+p2: p | Z4 | Z4 | Z4 | Z3 | zh zq ( C3q | F2e C3e A3q ) zh | ( G2e E3e Bb3q ) zh | ( G2e D3e Bb3q ) zh | ( A2e F3e C4q ) zh | ( Db3e Ab3e ) zq zq ( Ab3q | Gb2e Db3e ) zq zh | ( F#2e C#3e ) zq zh | ( B2e F#3e D4q ) zh | ( E2e D3e A3q ) zh | ( E2e D3e G#3q ) zh | Z | Z | Z | Z | Z |

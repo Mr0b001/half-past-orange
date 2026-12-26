@@ -1,0 +1,33 @@
+# idea: whenever the tune is put together, one note is missing in the third bar and lies on the table afterwards; at the second attempt that note is in its place, but now the last two are left over, and they are the end
+# plan: 0 pizzicato assembles it, C minor, a hole in bar three, the glockenspiel lays the A flat on the table; 9 the piano tries, somebody tries a wrong part; 17 the old man hums, A flat, accordion; 27.4 it runs; 34.5 left over; 35.7 he holds the note against the light, three chords; 41.5 open again: E major, the note fits, G sharp; 49.8 together; 54 silence, and two notes from the table
+# tune: two quick steps to a stamp, a hop, a late step back; bar three the same, and where the top should be there is nothing
+key C minor
+meter 4/4
+tempo 116
+start 0.4
+hit 27.4 = 14.1
+hit 41.5 = 21.1
+ped beat
+chords: | Cm | G7/B | Cm Fm | G7 Cm | Cm | G7/B | Cm Fm | G7 Cm | Ab | Fm7 Bb7 | Eb | Dm7b5 | G7 | Cm | G7/B | Cm Fm | G7 Cm | Fm | D7b5 | Bdim7 | E | F#m7 B7 | E C#m | B7 G7 | Cm Fm | G7 | Cm |
+v: mf | C5e' D5e' Eb5q'> G5q' ze Eb5e' | F5e' Eb5e' D5q'> B4q' ze G4e' | C5e' D5e' Eb5q'> zq G5q' | ( F5e Eb5e ) D5e' B4e' C5q' zq |
+v: p | Z | zh ze D5e' zq | zh F#5q'* zq | Z | zh ze Ab5e' G5e' Eb5e' | Z | ze G5e' F5e' Eb5e' D5q' zq | Z | cresc zh G4e' A4e' B4e' D5e' |
+v: mf | C5e' D5e' Eb5q'> G5q' ze Eb5e' | F5e' Eb5e' D5q'> B4q' ze G4e' | C5e' D5e' Eb5q'> zq G5q' | ( F5e Eb5e ) D5e' B4e' C5q' zq |
+v: pp | C5e' zq. C5e' zq. | C5e' zq. C5e' zq. | B4e' zq. zh | Z4 |
+v: mf | C5e' D5e' zq ( Ab5q> G5q' ) | dim ( F5e D5e ) B4q' zq G4q' | Z |
+a: p | Z4 | Z4 | mp ( C5q. Bb4e Ab4q Eb4q | F4q Ab4q D5q. C5e | Bb4h. ) ze ( G4e | Ab4q. C5e F5q D5q | B4h ) zh |
+a: p | ( G4h Eb4h | F4h D4h | Eb4h ) zq C4q | ( D4h Eb4q' ) zq | ppp Ab4w_ | Ab4w_ | Ab4h. zq |
+a: pp | ( G#3h B3h | A3h A3h | G#3h E4h | D#4h D4h ) | p ( Eb4h F4h | D4h ) zh | Z |
+g: p | Z | Z | Z | zh. Ab6q | Z | Z | Z | zh. Ab6q | Z4 | Z | Z | Z | Z | zh. Ab6q | Z4 | Z4 | Z | zq Eb6q C6h |
+p: p | Z | zh zq [D4 F4]q' | Z | zq [D4 F4]q' [Eb4 G4]q' zq |
+p: mp | [Eb4 C5]e' [F4 D5]e' [G4 Eb5]q'> [Eb5 G5]q' ze [G4 Eb5]e' | [Ab4 F5]e' [G4 Eb5]e' [F4 D5]q'> [D4 B4]q' ze [B3 G4]e' | [Eb4 C5]e' [F4 D5]e' [G4 Eb5]q'> zq [Eb5 G5]q' | [Ab4 F5]e' [G4 Eb5]e' [F4 D5]e' [D4 B4]e' [Eb4 C5]q' zq |
+p: p | zq [C4 Eb4]e' [C4 Eb4]e' zq [C4 Eb4]q' | zq [C4 F4]e' ze zq [Bb3 F4]q' | zq [Bb3 Eb4]e' [Bb3 Eb4]e' zh | zq [C4 F4]e' ze zq [Ab3 F4]q' | zq [B3 F4]e' [B3 F4]e' zh |
+p: p | ze [Eb4 G4]e' ze [Eb4 G4]e' zq [Eb4 G4]e' ze | ze [D4 F4]e' ze [D4 F4]e' zq [D4 F4]e' ze | ze [Eb4 G4]e' ze [Eb4 G4]e' zq [C4 F4]e' ze | ze [D4 F4]e' zq [Eb4 G4]q' zq |
+p: mp | ( F4q C5q Eb5h ) | ( F#4q C5q D5h ) | ( F4q B4q D5h ) |
+p: mp | ( E4e F#4e G#4q B4q. G#4e | A4e G#4e F#4q D#4q. B3e ) | ( E4e F#4e G#4q C#5q B4q | A4e G#4e F#4e D#4e ) ze [F4 B4]e' ze [F4 B4]e' |
+p: p | zq [Eb4 G4]q' zq [C4 F4]q' | [D4 F4]q' zq zh | zh pp [Eb4 G4]h |
+p2: mp | C3q' zq G2q' zq | B2q' zq G2q' zq | C3q' zq Ab2q' zq | G2q' zq C2q' zq |
+p2: mp | C3q' G2q' Eb2q' G2q' | B1q' D2q' G2q' B2q' | C3q' zq Ab2q' F2q' | G2q' G1q' C2q' zq |
+p2: p | Ab2q' zq Eb2q' zq | F2q' zq Bb2q' zq | Eb2q' zq G2q' Eb2q' | D2q' zq Ab2q' zq | G2q' zq G1q' zq |
+p2: mp | C2e' C3e' G2q' C2e' C3e' G2q' | B1e' B2e' G2q' B1e' B2e' G2q' | C2e' C3e' G2q' zq Ab2q' | G2q' G1q' C2q' zq |
+p2: pp | F2w | D2w | B1w | ( E2q B2q G#3h ) | ( F#2q C#3q B1q F#2q ) | ( E2q B2q ) ( C#2q G#2q ) | B1h G1q' zq |
+p2: p | C2q' zq F2q' zq | G2q' zq G1q' zq | zh pp [C2 G2]h |

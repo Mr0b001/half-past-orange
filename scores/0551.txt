@@ -1,0 +1,27 @@
+# idea: every bar counts six and then five, for the price cannot decide; after the fog has let one drop run, there are only fives left, and the violin who still offers a sixth gets no answer
+# plan: 0 bass, six and five; 2.9 accordion, a limping chanson in G sharp minor; 14.6 the thumb: pizzicato rubs the last word off; 19.3 bass and piano haggle; 24 the accordion insists, higher; 29 fog: A major, then C, nothing but even eighths; 39.4 one drop runs down; 40.5 the same song, but all in fives; 49.5 six? five. 54 five
+# tune: long-short, long-short, with a leap of a fifth at once, and a last step that comes too early because one eighth has been rubbed out
+key A minor
+transpose -1
+meter 11/8
+tempo 140
+start 0.5
+hit 14.6 = 7.1
+hit 28.9 = 13.1
+hit 39.4 = 17.7
+chords: | Am | Am | E7/G# | C | Dm | E7 Am | Am | E7 | C | F | Am/C | E7 | Bbmaj7 | Gm7 | Dbmaj7 | Dbmaj7/Ab | E7 | Am | E7 Am | C | E7 | Am | E7 | A |
+a: mf | Z | ( A4q E5e D5q C5e ) ( B4q C5e A4q ) | ( B4q D5e C5q B4e ) E4q. zq | ( C5q G5e F5q E5e ) ( D5q E5e C5q ) | ( F5q. E5q D5e ) ( C5q B4e A4q ) | dim ( B4q C5e A4q G#4e ) A4q. zq |
+a: p | Z | zh. ( E4q D4e B3q ) | ( C4h. ) zq. zq | Z |
+a: mf | ( E5q A5e G5q F5e ) ( E5q D5e C5q ) | dim ( D5q F5e E5q D5e ) ( C5q. B4q ) |
+a: p | ( D5h. ) ( C5q. A4q ) | ( Bb4h. F4q. ) zq | ( F5h. ) ( Eb5q. C5q ) | dim ( Ab4h. ) zq. zq | ( G#4h. ) zq. zq |
+a: mf | ( A4q E5e D5q ) ( C5q B4e C5q ) ( B4e_ | B4e D5e C5q ) ( A4q G#4e A4q ) zq | ( C5q G5e F5q ) ( E5q D5e C5q ) ( B4e_ | dim B4e D5e C5q ) ( B4q C5e G#4q ) zq | Z | p ( B4q C5e A4q ) zq. zq. | [E4 A4]q. zq. zq. zq |
+v: mf | Z4 | Z2 | A4q' E5e' D5q' C5e' B4q' ze zq | p B4q' D5e' C5q' ze zq. zq | zh. C5q' ze B4q' | zq. zq A4e' zq. zq | mp zq. ze D5e' F5e' zq. A4e' C5e' | zq. ze B4e' G#4e' zq. zq |
+v: pp | Z | zh. zq. F5e' ze | Z | zh. ze C5e' Ab4e' zq | Z | p zq. zq E5e' zq C5e' zq | zq. ze E5e' zq C5e' zq. | zq E5e' zq C5e' zq A4e' zq | zq B4e' zq. zq zq. | mp A4q' E5e' D5q' C5e' zq. zq | Z | p zq. zq. zq. zq |
+p: p | Z | zq [C4 E4]e' zq [C4 E4]e' zq [C4 E4]e' zq | zq [B3 D4]e' zq [B3 D4]e' ze ( G#4e B4e D5q' ) | zq [E4 G4]e' zq [E4 G4]e' zq [E4 G4]e' zq | zq [D4 F4]e' zq. zq [D4 F4]e' zq | zq [B3 D4]e' zq [B3 D4]e' [C4 E4]q' ze zq |
+p: pp | zh. ( E4s F4s E4s D#4s E4s F4s E4s D#4s E4e' ) | zh. ( D4s E4s D4s C#4s D4s E4s D4s C#4s B3e' ) | mp zh. ( G5q E5e C5q ) | zh. ( A4q C5e F5q ) | p zq [C4 E4]e' zq [C4 E4]e' zq [C4 E4]e' zq | zq [D4 G#4]e' zq [D4 G#4]e' [D4 G#4]q. zq |
+p: pp | ( Bb3e D4e F4e A4e F4e D4e Bb3e D4e F4q. ) | ze ( Bb3e D4e F4e D4e Bb3e G3e Bb3e D4q. ) | ze ( C4e Db4e F4e Db4e C4e Ab3e C4e F4e Ab4e ) ze | ( Ab3e Db4e F4e C5e F4e Db4e ) Ab3q. zq | zh. mf ( E6s D6s B5s G#5s F5s E5s D5s B4s G#4s E4s ) |
+p: p | zq [C4 E4]e' zq zq [C4 E4]e' zq. | zq [B3 D4]q' zq [C4 E4]e' zq zq | zq [E4 G4]e' zq zq [F4 A4]e' zq. | zq [B3 D4]q' zq [B3 D4]e' zq zq | Z | zq [B3 D4]e' zq. zq. zq | ~[A3 C#4 E4]h. zq. zq |
+b: mp | A2q' E2e A2q' E2e A2q' G2e E2q' | A2q' E2e C3q' E2e A2q' G2e E2q' | G#2q' B2e E2q' B2e E2q. zq | C2q' G2e C3q' G2e C2q' D2e E2q' | D2q' A2e F2q' A2e D3q' B2e A2q' | E2q' G#2e B2q' E2e A2q. zq |
+b: p | A2q. zq. zq. zq | G#2q. zq. zq. zq | mp ( C3q' G2e A2q' F2e ) G2q. zq | ( F2q' C3e D3q' B2e ) A2q. F2q | mp C3q' A2e E2q' A2e C3q' A2e E2q' | E2q' B2e G#2q' B2e E2q. E2q' |
+b: pp | Bb1h. F2q. zq | G1h. D2q. zq | Db2h. Ab2q. zq | Ab1h. Eb2q. zq | E2h. zq. zq |
+b: mp | A2q' E2e A2q' C3q' G2e E2q' E2e' | ze G#2e B2q' A2q' E2e A2q' zq | C3q' G2e C3q' F2q' A2e D2q' E2e' | ze B2e E2q' E2q' G#2e E2q' zq | zh. p A2q' G2e E2q' | E2q' G#2e E2q' zq. zq. | A1q. zq. zq. zq |

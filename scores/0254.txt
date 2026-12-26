@@ -1,0 +1,23 @@
+# idea: one leash, two ends: when the flute pulls, the tune goes up, when the bassoon pulls, it goes down; turns get shorter until nobody moves; and the dog was never on it
+# plan: 0 the rope: a rhythm; 4 flute pulls four bars, 11 bassoon four, two, two, one, one; 32 both at once, a chord like a stretched rope; 38 slack; 45.5 the dog runs through everything, the pull is a dance now; 54 one low, one high
+# tune: a dotted tug and a lean on the long note, up a third; from the other end the same downwards
+key D mixolydian
+meter 2/4
+tempo 68
+start 0.4
+transpose -1
+hit 45.5 = 27.1
+ped half
+chords: | D5 | D5 | D | C7 | D | C7 | D | C7 | D | C7 | D | C7 | D | C7 | D | C7 | D | C7 | D | C7 | Bb7b5 | Bb7b5 | D | C7 | D | C7 | D | C7 | D | C7 | D |
+f: mf | Z2 | ( F#5e. G5s A5q ) | ( E5e. F#5s* G5q ) | ( F#5e. A5s D6e A5e | C6q G5q' ) | Z3 | zq ( G5e E5e ) | ( F#5e. G5s A5e D5e ) | ( Bb5e. G5s E5q' ) | Z | zq ze G5e | ( A5e. B5s D6q' ) | Z | ( F#5e. G5s A5q' ) | Z |
+f: f | A5e.' A5s' D6q'> | C6e.' C6s' Bb5q'> | ( E5h_ | E5q. ) ze | Z | p zq ( G5e. E5s | F#5q. A4e | D5q' ) zq |
+f: f | F#5e.' G5s' A5e' F#5e' | E5s' F#5s' G5e' C6q'> | A5s' G5s' F#5e' D6e' A5e' | Bb5e.' G5s' E5q' | mp zq D5q' |
+r: mf | Z6 | ( F#3e. E3s D3q ) | ( E3e. D3s C3q ) | ( F#3e. D3s A2e D3e | Bb2q E3q' ) | Z2 | ( A3e. F#3s D3q' ) | ( G3e. E3s C3e ) Bb2e' | Z | ( E3e. D3s C3q' ) | Z | ( Bb3e. G3s E3q' ) |
+r: f | F#3e.' F#3s' D3q'> | E3e.' E3s' C3q'> | ( Bb2h_ | Bb2q. ) ze | p ( F#3e. E3s D3q_ | D3h ) | Z | mf zq E3s' F#3s' G3s' A3s' |
+r: f | D4e' A3s' F#3s' D3e' A3e' | G3s' E3s' C3e' Bb3e' G3e' | F#3e' A3s' B3s' D4e' A3e' | E3e.' G3s' C4q' | mp D3q' zq |
+p: p | D3e. A3s D4e A3e | D3e. A3s D4e A3e | D3e. A3s [D4 F#4]e' A3e' | C3e. G3s [Bb3 E4]e' G3e' | D3e. A3s [D4 F#4]e' [D4 F#4]e' | C3e. G3s [Bb3 E4]q' | ze [F#4 A4]e' ze [F#4 A4]e' | ze [G4 Bb4]e' zq | ze [F#4 A4]e' ze [F#4 A4]e' | ze [E4 G4]e' ze [E4 G4]e' |
+p: p | D3e. A3s [D4 F#4]e' A3e' | C3e. G3s [Bb3 E4]q' | ze [F#4 A4]e' ze [F#4 A4]e' | ze [G4 Bb4]e' [E4 G4]q' | D3e. A3s [D4 F#4]q' | ze [E4 Bb4]e' [E4 Bb4]q' | D3e. A3s [D4 F#4]q' | cresc ze [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]e' |
+p: mf | [D4 F#4 A4]e.' [D4 F#4 A4]s' [D4 F#4 A4]q' | [Bb3 E4 G4]e.' [Bb3 E4 G4]s' [Bb3 E4 G4]q' | [Bb3 D4 E4]h | Z | pp zq ( A4e. F#4s | E4q. G4e | D4q ) zq | C3e. G3s [Bb3 E4]q' |
+p: mp | ze [D4 F#4]e' ze [D4 F#4]e' | ze [Bb3 E4]e' ze [Bb3 E4]e' | [D4 F#4 A4]q' ze [D4 F#4]e' | ze [Bb3 E4]e' [Bb3 E4 G4]q' | Z |
+p2: p | Z6 | D2e. A2s D3e A2e | C2e. G2s C3e G2e | D2e. A2s D3e A2e | C2e. G2s C3q' | Z2 | D2e. A2s D3e A2e | C2e. G2s C3q' | Z | C2e. G2s C3q' | Z | C2e. G2s C3e G2e |
+p2: mf | D2e. A2s D3e A2e | C2e. G2s C3e G2e | [Bb1 Bb2]h | Z | pp D2h | C2h | D2h | Z | mp D2e. A2s D3e A2e | C2e. G2s C3e G2e | D2e. A2s D3e A2e | C2e. G2s C3e A2e | D2q' zq |

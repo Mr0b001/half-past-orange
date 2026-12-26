@@ -1,0 +1,21 @@
+# idea: up on the board his courage is a quick little fanfare; under water the same fanfare is slow, round and very puzzled, and its last note floats somewhere behind it
+# plan: 0.5 under water, D, flute: the girl's lazy swimming waltz; 7 from above, dry and brave, the bassoon's fanfare; 11 steps on the board; 14 he is in: one deep thud, bubbles race up and get slower; 16 the fanfare at the bottom in slow motion, B flat, B, C, C sharp: every time half a step nearer to the air; 28 the girl giggles; 34 daylight, D: waltz and fanfare together; 42 something is missing; 45 the fanfare without its last note; 47 the note comes sinking down, unhurried; 52 he puts it on
+# tune: a long push and a short glide, and a turn; the fanfare is three notes up a chord
+key D major
+meter 3/4
+tempo 80
+start 0.5
+hit 14.0 = 7.1
+hit 34.0 = 16.1
+hit 45.0 = 21.1
+chords: | D | A7/C# | Bm7 | G | Em7 | A7 | Bb | Bb | Gm7 | B | B | C | C | C# | A7 | D | A7/C# | Bm7 | G | Gm6 | D/A | D/A | G | A7 | D |
+f: mp | ( F#5q. E5e A4q | C#5q. ) B4e' ( C#5e E5e ) | ( D5q. F#5e A5q | G5q. ) F#5e' ( E5e D5e ) | ( B4q. D5e G4q ) | A4q' zh | Z | Z | p zh ( D5e F5e | F#5q. D#5e B4q' ) | zh ( F#5e D#5e | E5q. G5e C6q' ) |
+f: mf | zq C6e' B5e' G5e' E5e' | ( F5q. G#5e C#6q ) | ( B5q. A5e G5e E5e ) | mf ( F#5q. E5e A4q | C#5e E5e G5q. ) F#5e' | ( F#5e D5e F#5e A5e D6q ) | ( B5q. A5e G5e D5e ) | ( E5q. D5e Bb4q ) | Z | p zq ( D6q. A5e | mp B5q. G5e D5q | E5q. C#5e A4e F#4e' ) | pp zq A5e' F#5e' zq |
+r: mf | Z | Z | Z | zq A2s' D3s' F#3q' ze | zq A2s' D3s' F#3e' zq | A2e' ze B2e' ze C#3e' D3e' | Z | zq ( F2q. Bb2e | D3h ) zq | ( F#2q. B2e D#3q_ | D#3q F#3q. ) zs F#3s' | ( G2q. C3e E3q | G3h ) zq | ( G#2h C#3e F3e | E3q C#3q A2q ) |
+r: mf | mp ( A2q. D3e F#3q | A3h E3q ) | ( B2q. D3e F#3q | B3q. A3e G3q ) | mp ( D3q. G3e Bb3q' ) | ( A2q. D3e ) zq | Z | p zq ( B2q. D3e | A2q ) zq A2s' C#3s' ze | mp ( A2e D3e F#3h ) |
+p: p | zq [F#4 A4]e' ze D4e' ze | zq [E4 G4]e' ze ze G4e' | zq [D4 F#4]e' ze A4e' ze | zq [D4 B4]q zq | zq [G3 E4]e' ze ze D4e' | zq G4e' ze zq | ff ze ( D4t F4t Bb4t D5t F5t Bb5t D6t F6t ) mf ( D5s F5s Bb5s D6s ) ze | mp ( F4e Bb4e D5e F5e ) Bb5e' ze | p ( D5q F5q ) Bb5e' ze | ze ( D#4e F#4e B4q. ) | zq [D#4 F#4]q ze B4e' | ze ( E4e G4e C5q. ) |
+p: p | zq [E4 G4]q zq | ze ( F4e G#4e C#5q. ) | zq [E4 G4]q ( A4e C#5e ) | ( D4e F#4e A4e D5e ) zq | zq [E4 G4]e' ze A4e' ze | zq [D4 F#4]q ze D5e' | ( D4e G4e B4e D5e ) zq | zq [D4 G4]q zq | pp zh [D4 F#4]e' ze | ze ( A4e D5e F#5e ) zq | zq [D4 G4]q zq | zq [E4 G4]q zq | ~[F#4 D5]h zq |
+p2: p | D2q A2h | C#2q A2h | B1q F#2h | G1q D2q G2q' | E2q B2h | A1q' zh | ff [D1 D2]h> zq | pp Bb1q F2h | G1q D2q Bb2q | B1q F#2h | B1q F#2q D#3q | C2q G2h |
+p2: p | C2q G2q E3q | C#2q G#2h | A1q E2q C#3q | mp D2q A2q F#3q | C#2q A2h | B1q F#2q D3q | G1q D2q B2q | G1q D2h | p A1q E2q' zq | A2q zq D3q' | G1q D2h | A1q E2h | pp [D2 A2]h zq |
+g: pp | Z4 | Z2 | Z | zq ze D6e' ze F6e' | ze Bb5e' zh | Z | zh D#6e' ze | Z2 | zq ze G#5e' zq | Z3 | Z | Z | Z | Z4 | Z |
+# heard: somebody swims about, a brave toot from above, a tremendous plop with bubbles, and then the same toot, bewildered, floating slowly upwards and looking for its last note

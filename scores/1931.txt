@@ -1,0 +1,25 @@
+# idea: upstairs a polite waltz; downstairs a nose that follows its own tune from shoe to shoe, and a slipper that cannot keep still
+# plan: 0 the slipper taps; the nose, bassoon, B flat; 13 a shoe comes off, G minor, the lady's tune in the piano; 20.5 hop!; 26 up there they lean over the edge, G flat, A flat; 31 it falls: one low pluck, a chord that hangs in the air, two sniffs, the slipper dares again; 40 a small hand with bread: the tune in the kalimba, the nose close beneath it; 50 D major, nobody expected that; 54.5 home, tap-tap
+# tune: sniff, sniff, a long smell, and it goes down to look; the third time it climbs over the top
+key Bb major
+meter 3/4
+tempo 126
+start 0.5
+hit 31.0 = 22.1
+hit 40.0 = 28.1
+hit 54.3 = 38.1
+chords: | F7 | Bb | Bb | Gm | Cm7 | Cm | F7 | F7 | Bb | Gm | Gm | Cm | F7 | F7 | Bb7 | Bb7 | Eb | F7 | Gbmaj7 | Ab7 | F7 | F#dim7 | F#dim7 | N | F7 | F7 | F7 | Bb | Bb | Eb | Cm7 | Cm | F7 | F7 | D | Gm | F7 | Bb | Bb |
+r: mf | zh ( F3e A3e | Bb3h A3e G3e | F3q' ) D3q' zq | zh ( G3e Bb3e | C4h Bb3e A3e | G3q' ) Eb3q' zq | zq ( A3e C4e Eb4q_ | Eb4q D4q C4q | Bb3q' ) zh |
+r: mp | Z | Z | zh ( D3e Eb3e | F3q' ) zh | Z | zh Ab3e' Ab3e' | D4q'> zh | Z | zh ( F3e A3e | Bb3h Ab3e Gb3e | cresc C4q. Bb3e Ab3q' ) | ( C4q A3q F3q' ) |
+r: p | Z | zq ( F3e A3e ) zq | Z | zq ( F3e A3e C4q_ | C4q' ) zh | mp ( F3e A3e C4e Eb4e' ) zq |
+r: p | zq D3q' F3q' | ( D3q Bb2q' ) zq | zh ( Eb3e G3e | A3h G3e F3e | Eb3q' ) C3q' zq | zq ( F3e A3e C4q_ | C4q Bb3q A3q | p F#3h ) zq | p ( G3q. A3e Bb3q | A3q C4q Eb4q | dim D4q' ) zh | Z |
+k: f | Z9 | Z12 | Z5 | zh F4e A4e | Bb4h A4e G4e | F4q' D4q' zq | zh G4e Bb4e | C5h Bb4e A4e | G4q' Eb4q' zq | zq A4e C5e Eb5q_ | Eb5q D5q C5q | p D5h zq | f Bb4e D5e G5q F5q' | Eb5q C5q A4q | dim Bb4q' zh | Z |
+p: p | Z | zq [D5 F5]e' ze [D5 F5]e' ze | zq [D5 F5]e' ze zq | zq [D5 G5]e' ze zq | zq [Eb5 G5]e' ze [Eb5 G5]e' ze | zq [Eb5 G5]e' ze zq | zq [Eb5 A5]e' ze zq | zq [Eb5 A5]e' ze [Eb5 A5]e' ze | [D5 F5]q' zq mf ( D5e F#5e |
+p: mf | G5h F5e Eb5e | D5q' ) Bb4q' zq | zh ( C5e Eb5e | F5h Eb5e D5e | C5q' ) A4q' zq | zq ( D5e F5e Ab5q_ | Ab5q G5q F5q | Eb5q' ) zq ( G5e Bb5e | p A5q' ) [Eb5 A5]e' ze zq | zq [Db5 F5]e' ze [Db5 F5]e' ze | cresc zq [Eb5 Gb5]e' ze [Eb5 Gb5]e' ze | mf [Eb5 A5]q' zq [Eb5 A5]q' |
+p: pp | ~[C4 F#4 A4]h._ | [C4 F#4 A4]h. | Z | Z | Z | Z | p zq [D4 F4]e' ze [D4 F4]e' ze | zq [D4 F4]e' ze zq | zq [Eb4 G4]e' ze zq | zq [C4 G4]e' ze [C4 G4]e' ze | zq [C4 G4]e' ze zq | zq [Eb4 A4]e' ze zq | zq [Eb4 A4]e' ze [Eb4 A4]e' ze | ~[F#4 A4 D5]h. | zq [D4 G4]e' ze [D4 G4]e' ze | zq [C4 Eb4]e' ze zq | ~[D4 F4 Bb4]h. | Z |
+p2: p | Z9 | [G2 D3]q' zh | zq [Bb3 D4]e' ze zq | [C3 G3]q' zh | zq [A3 Eb4]e' ze [A3 Eb4]e' ze | zq [A3 Eb4]e' ze zq | zq [D3 Bb3]e' ze zq | zq [F3 Ab3]e' ze zq | [Eb3 Bb3]q' zh | Z4 | Z6 | Z12 |
+b: mp | zq F2e' F2e' zq | Bb1q' zq F2q' | Bb1q' F2e' F2e' zq | G2q' zq D2q' | C2q' zq G2q' | C2q' G2e' G2e' zq | F2q' zq C2q' | F1q' zq F2q' | Bb1q' F2e' F2e' zq |
+b: mp | G2q' zq D2q' | G1q' D2e' D2e' zq | C2q' zh | F2q' zq C2q' | F2q' C2e' C2e' zq | Bb1q' zq F2q' | Bb1q' zh | Eb2q' Bb1e' Bb1e' zq | F2q' zq C2q' | Gb2q' zq Db2q' | Ab2q' zq Eb2q' | F2q' zq F2q' |
+b: mf | F#1q'> zh | Z | p zq F2e' F2e' zq | Z | zq F2e' F2e' zq | zh F2q' |
+b: mp | Bb1q' zq F2q' | Bb1q' F2e' F2e' zq | Eb2q' zh | C2q' zq G2q' | C2q' G2e' G2e' zq | F2q' zq C2q' | F1q' zq F2q' | D2q' zh | G2q' zq D2q' | F2q' zq F1q' | Bb1q' zh | p zq F2e' Bb1e' zq |
+# heard: a nose goes round under a waltz, something falls, nobody breathes, and then a child's hand comes down with the same tune

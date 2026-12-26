@@ -1,0 +1,27 @@
+# idea: the watch goes on ticking politely while a whole storm with a fish in it swings about inside; for six seconds the storm wins and the tick is lost
+# plan: beat 1 and 3 are real seconds; 1 tick, tick, and a curl; 5 fog, a thumb wipes; 11 the fish has the tune, ahead of the ticks; 27 the water starts to lean; 30 the wrist turns: storm, no ticks; 36 level; one tick; 37 the tune in the piano, C major, the fish rides behind it; 49 both; 53 and 54.5 two small splashes
+# tune: tick, tick, then a wet curl that swims past the beat
+# heard: a neat little clock with something alive in it, a storm that breaks out inside, and the clock that finds its place again
+key A dorian
+meter 4/4
+tempo 120
+start 1.0
+strict
+ped half
+chords: | Am | Am | Bb7b5 | A#dim7 | E7 | Am | Am7 | D | Em | Am | G | F E7 | Am | Dm | Dm6 Fm | Fm Db7 | Gm7b5 Bdim7 | E7 N | C | C G/B | F | G7 | C/E F | Dm7 E7 | Am | F E7 | Am | Am |
+g: p | E6q' zq E6q' zq | E6q' zq zh | Z | Z | zh E6q' zq | E6q' zq zh | Z | F#6q' zq zh | zh E6q' zq | E6q' zq zh | zh D6q' zq | C6q' zq zh | A5q' zq A5q' zq | Z |
+g: pp | Z | Z | Z | zh p E6q' zq | Z | zh D6q' zq | C6q' zq zh | zh D6q' zq | Z | zh E6q' zq | E6q' zq E6q' zq | zh E6q' zq | Z | Z |
+f: mp | Z | Z | Z | Z | zh ze ( D5s E5s G#5s B5s D6e' ) |
+f: mf | E5q' E5q' ( A5e. G5s E5e F#5e | G5q. E5e ) D5q' zq | C5q' D5q' ( F#5e. E5s D5e E5e | B4q. ) E5e' zh | E5q' E5q' ( A5e. B5s C6e A5e | D6q. C6e ) B5q' G5q' | ( A5q. G5e E5e D5e ) C5e' B4e' | A4q' zh ( E5e A5e ) |
+f: mp | ( F5e. E5s D5e E5e F5q ) A5q' | cresc ( B5e. A5s F5e D5e ) ff ( C6s Ab5s F5s Ab5s C6e ) F5e' | zs ( Ab5s C6s Eb6s ) Db6e' ze ( B5s Ab5s F5s Ab5s B5e' ) ze | ze ( Bb5s Db6s Eb6e ) Bb5e' dim ( B5s Ab5s F5s D5s B4e' ) ze | p ( G#4e B4e D5e ) ze zh |
+f: p | ze G5e' ze G5e' zh | ze ( C6e. B5s G5e A5q ) zq | ze A5e' ze A5e' zh | ze ( D6e. C6s B5e G5q ) zq | mp ze ( G5e C6q. A5e F5e ) ze | ( F5e. E5s D5e F5e ) ( E5q G#4e' ) ze |
+f: mf | E5q' E5q' ( A5e. B5s C6e A5e ) | ( F5q. E5e ) D5q' B4q' | p A4e' ze zq ( E5s A5s C6e' ) ze ze | zq ( A5s E5s ) ze zh |
+b: mp | A2q' zq E2q' zq | A2q' zq E2q' zq | Z | Z | zh E2q' G#2q' | A2q' zq E2q' zq | A2q' G2q' E2q' zq | D2q' zq F#2q' A2q' | E2q' zq B2q' zq | A2q' zq C3q' A2q' | G2q' zq B2q' G2q' | F2q' C3q' E2q' G#2q' | A2q' E2q' G2q' A2q' | D2q' zq A2q' D2q' |
+b: mp | D2q' A2q' F2e' ze zq | F2e' ze C2e' ze Db2e' ze Ab2e' ze | G2e' ze Db2e' ze B1e' ze F2e' ze | E2e' ze zq zh | p C2q' zq G2q' zq | C2q' zq B1q' zq | F2q' zq A2q' zq | G2q' zq B2q' G2q' | E2q' zq F2q' zq | D2q' A2q' E2q' G#2q' | mp A2q' zq C3q' A2q' | F2q' C3q' E2q' zq | A2q' E2q' A1q' zq | Z |
+p: p | C5q' C5q' ( E5e. D5s C5e D5e ) | E5q' zq zh | pp ( D4s E4s Ab4s Bb4s D5s Bb4s Ab4s E4s ) ( D4s E4s Ab4s D5s ) zq | ( E4s G4s A#4s C#5s E5s C#5s A#4s G4s ) ( E4s G4s C#5s E5s G5e ) ze | p [G#4 D5]e' ze zq zh |
+p: p | ze [C4 E4]e' ze [C4 E4]e' zh | ze [C4 G4]e' zq zq ze [C4 E4]e' | zq [A4 D5]e' ze zh | ze [B3 G4]e' ze [B3 G4]e' ( G4s F#4s E4s D4s B3e' ) ze | ze [C4 E4]e' ze [C4 E4]e' zh | zq [D4 G4]e' ze ze [D4 G4]e' zq | ze [A4 C5]e' zq ze [G#4 D5]e' zq | zq ( C5s B4s A4s E4s ) C4e' ze zq |
+p: mp | ( D4s F4s A4s D5s ) A4e' ze zq A4e' ze | cresc ( D4s F4s B4s D5s F5s D5s B4s F4s ) mf ( F4s Ab4s C5s F5s ) Ab4e' ze | [Ab4 C5]e' ze zq ( Cb5s Ab4s F4s Db4s ) F4e' ze | ze ( G4s Bb4s Db5e' ) ze dim ( F5s D5s B4s Ab4s ) F4e' ze | p [G#3 D4]e' ze zq zh |
+p: mf | G4q' G4q' ( C5e. B4s G4e A4e | G4q. E4e ) D4q' zq | A4q' A4q' ( F5e. E5s C5e D5e | B4q. ) D5e' G4q' zq | ( G4e. A4s C5e E5e ) A4q' C5q' | ( D5e. C5s A4e F4e ) [G#4 D5]q' zq |
+p: p | ze [C5 E5]e' ze [C5 E5]e' zh | ze [A4 C5]e' zq ze [G#4 D5]e' zq | zq [C4 E4]e' ze zh | zq ze pp ( E5s C5s A4q ) zq |
+p2: p | A3q' zq E3q' zq | A3q' zq zh | pp Bb2w | A#2h. zq | E2q' zq zh | Z | Z | Z | Z | Z | Z | Z | Z | p D3q A3q zh |
+p2: mp | zh ( F2e C3e Ab3e ) ze | ( F2e C3e Ab3e ) ze ( Db2e Ab2e F3e ) ze | ( G2e Db3e Bb3e ) ze ( B1e F2e D3e ) ze | p E2q' zq zh | C3q' E3q' zq G3q' | C3q' zq B2q' D3q' | F2q' C3q' zq A3q' | G2q' zq F3q' zq | E3q' zq F3q' zq | D3q' zq E3q' zq | A2q' zq zh | F2q' zq E2q' zq | A2q' zq zh | Z |

@@ -1,0 +1,27 @@
+# idea: a tune in five: three beats belong to one player, the last two are a handshake, and somebody else has to give it
+# plan: 0 the flute offers its hand at once, piano and bass shake it; 11.6 the man tries: the bass has the tune, B minor, too big, the flute shakes politely; 22 no, a grip that fails; 27.8 the girl: A major, high and light, stride; 38 people pass, nobody answers (the two beats stay empty); 46 he runs back; 50.2 both hands: tune and handshake together; a wink
+# tune: a dotted step up to a leap, then two short equal notes that are never played by the one who sang
+key D major
+meter 5/4
+tempo 116
+start 0.5
+hit 11.6 = 5.1
+hit 27.8 = 11.1
+hit 50.2 = 20.1
+ped beat
+chords: | D | G6 | Em7 | A7 | Bm | F#7/A# | G | Em7 | A7 | N | A | D/A | C/A | A7 | A | D | Bb | Gm6 | A7 | D | G Gm6 | D |
+f: mf | ( F#5q. G5e A5q' ) zh | ( B5q. A5e F#5q' ) zh | ( G5q. F#5e E5q' ) zh | ( D5e E5e G5q A4q' ) zh |
+f: p | zh. D5q' D5q' | zh. C#5q' C#5q' | zh. B4q' B4q' | zh. E5q' E5q' | zq ( G5q. F#5e E5q C#5q ) | zh. C#5q' zq |
+f: mf | ( C#6q. B5e A5q' ) zh | ( D6q. C#6e A5q' ) zh | ( G5q. A5e E5q' ) zh | ( C#5e D5e E5q G5q' ) zh | ( E5q. F#5e A5q' ) zh | ( F#5q. E5e D5q' ) zh |
+f: mp | ( F5q. G5e D5q' ) zh | ( E5q. F5e Bb4q' ) zh | cresc ( C#5e E5e G5e A5e C#6q' ) zh |
+f: f | ( F#5q. G5e A5q ) D6q' D6q' | ( B5q. A5e G5q ) Bb5q' Bb5q' | ( A5e F#5e ) zq zh. |
+p: mp | zq [F#4 A4]q' zq [F#4 A4 D5]q' [F#4 A4 D5]q' | zq [G4 B4]q' zq [E4 G4 B4]q' [E4 G4 B4]q' | zq [G4 B4]q' zq [G4 B4 D5]q' [G4 B4 D5]q' | zq [E4 G4]q' zq [E4 G4 C#5]q' [E4 G4 C#5]q' |
+p: mp | zq [D4 F#4]q' [D4 F#4]q' zh | zq [C#4 E4]q' [C#4 E4]q' zh | zq [D4 G4]q' [D4 G4]q' zh | zq [D4 G4]q' [D4 G4]q' zh | [C#4 G4]q' zh zh | f [D#4 A4 C#5]q'>* zq zq p ( E5e G#5e C#6q ) |
+p: p | zq [C#5 E5]q' zq [E5 A5]q' [E5 A5]q' | zq [D5 F#5]q' zq [F#5 A5]q' [F#5 A5]q' | zq [C5 E5]q' zq [E5 G5]q' [E5 G5]q' | zq [C#5 E5]q' zq [C#5 E5 G5]q' [C#5 E5 G5]q' | zq [C#5 E5]q' zq [C#5 E5]q' zq | zq [A4 D5]q' zh. |
+p: pp | zq [D4 F4]q' zh. | zq [D4 E4]q' zh. | zq [C#4 G4]q' zq mf [E4 G4 C#5]q' [E4 G4 C#5]q' |
+p: mf | zq [F#4 A4]q' zq [F#4 A4 D5]q' [F#4 A4 D5]q' | zq [G4 B4]q' zq [E4 G4 D5]q' [E4 G4 D5]q' | zq A5e' A5e' D5q' zh |
+b: mf | D2q' zq A2q' D2q' D2q' | G2q' zq D2q' G2q' G2q' | E2q' zq B2q' E2q' E2q' | A2q' zq E2q' A1q' A1q' |
+b: f | ( B1q. C#2e F#2q'> ) zh | ( A#1q. C#2e F#2q'> ) zh | ( G2q. F#2e D2q'> ) zh | ( E2e F#2e G2q B2q'> ) zh | mf A2q' zq E2q' zq C#2q' | A1q'> zq zh. |
+b: mp | A1q' zq E2q' A2q' A2q' | A1q' zq F#2q' A2q' A2q' | A1q' zq G2q' A2q' A2q' | A1q' zq E2q' A2q' A2q' | A1q' zq E2q' A2q' zq | D2q' zq A2q' zh |
+b: mp | Bb1q' zq F2q' zh | G1q' zq D2q' zh | A1q' zq E2q' A1q' A1q' |
+b: mf | D2q' zq A2q' D2q' D2q' | G2q' zq D2q' G2q' G2q' | D2q' zq zh. |

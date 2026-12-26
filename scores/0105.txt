@@ -1,0 +1,26 @@
+# idea: with metal under his feet he dances for the whole yard; in socks the very same steps are softer, warmer and closer, and only then is it a dance
+# plan: 0 soft shoe in F minor, the piano dances, the bass is the heels in every hole; 17.6 showing off, A flat; 26.8 one shoe, two shoes: the steps at half speed, the heels forget to stop; 34.4 in socks: the steps in A flat, an octave lower and softer, the flute dances along, the heels go on; 47 a turn too far, minor four; 55.8 the bow, two dull taps
+# tune: a slide, a hop, a hole, and three small steps that push over the edge; the heels answer
+key E minor
+transpose 1
+meter 4/4
+tempo 112
+start 0.5
+swing .62
+hit 26.8 = 13.1
+hit 34.4 = 16.1
+hit 55.6 = 26.1
+chords: | Em | Em/D | Am6/C | B7 | C | Am7 | F#m7b5 B7 | Em | G | G/B | C | B7 | Em | Cmaj7 | D7 | G | Bm7 | Cmaj7 | D7 | Em | A7 | Cm6 | G/D D7 | Eb | D7 | G |
+p: mf | ( B4q G4e ) E4e' ze G4e' ( A4e B4e' ) | ze G4e' E4q' zh | ( C5q A4e ) F#4e' ze A4e' ( B4e C5e' ) | ze B4e' D#4q' zh | ( E5q D5e ) C5e' ze G4e' ( A4e C5e' ) | ( E5q. D5e C5q' ) A4q' | ( C5q B4e ) A4e' ze F#4e' ( G4e A4e' ) | ze F#4e' E4q' zh |
+p: f | ( D5q B4e ) G4e' ze B4e' ( C5e D5e' ) | ze ( G5e B5e' ) G5e' D5q' zq | ( E5q C5e ) G4e' ze C5e' ( D5e E5e' ) | ( F#5q. D#5e B4q' ) zq |
+p: p | ( B4h G4q ) E4q' | zq ( G4q B4q E5q | D5q. C5e A4q' ) zq |
+p: mp | ( D4q B3e ) G3e' ze B3e' ( C4e D4e' ) | ze D4e' B3q' zh | ( E4q C4e ) G3e' ze C4e' ( D4e E4e' ) | ze D4e' A3q' zh | ( G4q E4e ) B3e' ze D4e' ( E4e G4e' ) | ( A4q G4e ) E4e' ze C#4e' ( D4e E4e' ) | ( Eb4q C4e ) A3e' ze C4e' ( D4e Eb4e' ) | ( D4q. B3e C4q' ) A3q' | p zq [G3 Bb3]q' ze [G3 Bb3]e' zq | ( C4q A3e ) F#3e' zh | zq ~[B3 D4]q zh |
+p2: p | zq [G3 B3]q' zq [G3 B3]q' | zq [G3 B3]q' zh | zq [E3 A3]q' zq [E3 A3]q' | zq [F#3 A3]q' zh | zq [E3 G3]q' zq [E3 G3]q' | zq [E3 G3]q' zq [E3 G3]q' | zq [E3 A3]q' zq [D#3 A3]q' | zq [G3 B3]q' zh | zq [G3 D4]q' ze [G3 D4]e' zq | zq [G3 D4]q' zh | zq [E3 C4]q' ze [E3 C4]e' zq | zq [A3 D#4]q' zh | pp zq [G3 B3]q zh | [E3 B3]h zh | [F#3 C4]h zh |
+p2: p | G2q' zq D3q' zq | B2q' zq F#3q' zq | C3q' zq G2q' zq | D3q' zq A2q' zq | E3q' zq B2q' zq | A2q' zq E3q' zq | C3q' zq G2q' zq | D3q' zq D2q' zq | Eb2q' zq zh | D2q' zq zh | G2q' zq zh |
+# what the door hears
+f: p | Z13 | Z | zh zq mp ( B4e C5e | D5h' ) zh | zq ( F#5e E5e ) D5q' ( B4e D5e | E5q. G5e ) E5q' zq | zq ( A5e F#5e ) D5q' ( D5e F#5e ) | mf ( G5q. B5e ) G5q' E5q' | ( C#5q. E5e G5q' ) zq | ( G5q. Eb5e ) C5q' ( A4e C5e ) | dim ( B4q. D5e C5q' ) F#4q' | p ( G4q. Bb4e Eb5q' ) zq | ( D5q. C5e A4q' F#4q' ) | G4h zh |
+# heels
+b: mf | E2q' zq zh | zh B1e' B1e' E2q' | C2q' zq zh | zh F#2e' F#2e' B1q' | C2q' zq G1q' zq | A1q' zq E2q' A1q' | F#1q' zq B1q' zq | zh B1e' B1e' E2q' | G2q' zq D2q' zq | zh D2e' D2e' G2q' | C2q' zq G2q' zq | zq B1e' B1e' D#2q' B1q' |
+b: p | E2q' zq zh | zh zq G1e' G1e' | C2q' zq D2e' D2e' zq |
+b: mp | G1q' zq zh | zh F#2e' F#2e' B1q' | C2q' zq zh | zh A1e' A1e' D2q' | E2q' zq zh | A1q' zq E2e' E2e' A1q' | C2q' zq zh | D2q' zq D2e' D2e' zq | Eb2q' zq zh | zh p D2e' D2e' zq | G1q' zq zh |
+# heard: a tap dancer shows off, takes off his shoes, and dances the same dance again so softly that only one person can hear it

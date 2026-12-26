@@ -1,0 +1,35 @@
+# idea: the tune of a swallow is a fall: a long glide, a dive to the shoelaces, two ticks there, and up; the second swallow makes the same dive while the first is still climbing
+# plan: 0 whirling waltz, C major, two flutes, plucked bass has the shoes; 17 A minor among the laces, both flutes low, the bass walks the tune; 31 A flat, one long glide over the people; 39 down again, they hold their breath; 45 the dive goes upwards for the first time, both in thirds; 54 one high, one low
+# tune: a held note, five quick steps down, a tick on the ground, four hops up
+key C major
+meter 3/4
+tempo 168
+start 0.3
+hit 45.0 = 43.1
+ped half
+chords: | C | C | C | F | Dm7 | G7 | G7 | C | C | C7 | F | Fm | C/E | Am | Dm7 G7 G7 | C | Am | Am | Dm | Dm | E7 | E7 | Am | A7 | F | F | Bb | E7 | Ab | Ab | Eb/G | Eb/G | Fm | Fm | Db | Db | D7 | D7 | G7 | G7 | G7 | G7 | C | Am | Em | F | Fm | C/G | G7 | C | C | C |
+f: mf | ( G5h_ G5e E5e | C5e A4e G4q' ) E4q' | zq E4e' G4e' C5e' E5e' | A5h. | ( F5h_ F5e D5e | B4e G4e F4q' ) D4q' | zq D4e' G4e' B4e' D5e' | G5h zq |
+f: mf | ( C6h_ C6e G5e | E5e C5e Bb4q' ) G4q' | zq F4e' A4e' C5e' F5e' | ( Ab5q. G5e F5e D5e ) | ( E5q G5q' ) E5q' | ( C5q. B4e A4q' ) | ( F5q D5q B4q | C5q' ) zh |
+f: mp | A4e' C5e' ( B4e A4e ) E4q' | zh E4e' E4e' | ( F4e A4e D5e C5e ) A4q' | Z | G#4e' B4e' ( D5e B4e ) G#4q' | Z | A4e' C5e' E5e' C5e' A5q' | ze ( G5e E5e C#5e ) A4q' |
+f: mf | ( A5h_ A5e F5e | C5e A4e F4q' ) C5q' | ( Bb5h_ Bb5e F5e | D5q B4q G#4q' ) | p ( Eb5h. | C5q. Db5e Eb5q ) | ( G5h Eb5q | Bb4h. ) | ( C5q. Db5e Eb5q | Ab5h F5q ) | ( F5q. Eb5e Db5q | Ab4h ) zq |
+f: mp | zq D4e' F#4e' A4e' C5e' | Z | zq D4e' D4e' zq | Z | cresc ze ( G4e B4e D5e F5e G5e | B5q' ) zh |
+f: f | ( G5h_ G5e A5e | C6e D6e E6q' ) C6q' | ( B5h_ B5e G5e | A5e B5e C6q' ) A5q' | ( C6h Ab5q ) | ( G5q. A5e C6q ) | dim ( B5q. A5e G5q | E5h. ) | p zq G5e' C6e' zq | E6e' ze zh |
+f2: mp | Z | zh ( E5e D5e | C5e A4e G4q' ) zq | zq F4e' A4e' C5e' F5e' | Z | zh ( D5e C5e | B4e G4e F4q' ) zq | zq G4e' C5e' E5e' C5e' |
+f2: mp | Z | zh ( E5e D5e | C5e A4e F4q' ) zq | Z | Z3 | zq E4e' G4e' C5e' E5e' |
+f2: mp | Z | ( C5e A4e ) E4e' zq. | Z | ( F5e D5e ) A4e' ze F4e' F4e' | Z | ( E5e D5e ) B4e' zq. | Z | Z |
+f2: mp | Z | zq F4e' A4e' C5e' F5e' | Z | Z | Z8 |
+f2: mp | Z | zq D4e' F#4e' A4e' C5e' | Z | zq F4e' F4e' zq | Z | Z |
+f2: mf | ( E5h_ E5e F5e | A5e B5e C6q' ) A5q' | ( G5h_ G5e E5e | F5e G5e A5q' ) F5q' | ( Ab5h F5q ) | ( E5q. F5e E5q ) | ( D5q. C5e B4q | C5h. ) | Z2 |
+p: p | zq [E4 G4]q' zq | zq [E4 G4]q' zq | Z | zq [F4 A4]q' zq | zq [F4 A4]q' zq | Z | Z | zq [E4 G4]q' zq |
+p: p | zq [E4 G4]q' zq | Z | zq [F4 A4]q' zq | zq [F4 Ab4]q' zq | zq [G4 C5]q' zq | Z | zq [F4 A4]q' [F4 B4]q' | Z |
+p: p | Z | zq [C4 E4]q' zq | Z | zq zq [D4 F4]q' | Z | zq [B3 D4]q' zq | Z | zq zq [C#4 G4]q' |
+p: p | zq [F4 A4]q' zq | Z | zq [F4 Bb4]q' zq | zq zq [E4 B4]q' | pp ( Ab3e Eb4e Ab4e C5e ) zq | zq ( Ab4e Eb4e ) zq | ( G3e Eb4e Bb4e Eb4e ) zq | zq ( G4e Bb4e ) zq | ( Ab3e F4e Ab4e C5e ) zq | zq ( Ab4e F4e ) zq | ( Ab3e F4e Ab4e Db5e ) zq | zq ( F4e Ab4e ) zq |
+p: pp | Z | Z | zq zq [F4 B4]q' | Z | cresc [F4 B4]q' zh | [F4 B4]q' zh |
+p: mp | ( C4e G4e C5e G4e ) zq | zq ( A4e E4e C4q' ) | ( B3e G4e B4e G4e ) zq | zq ( A4e F4e C4q' ) | ( Ab3e F4e Ab4e C5e ) zq | p ( G3e E4e G4e C5e ) zq | ( G3e F4e G4e B4e ) zq | [G3 E4]h zq | Z | pp ~[C4 G4]h zq |
+b: mf | C2q' zq G2q' | C3q' zh | C2q' zh | F2q' zq C2q' | D2q' zq A2q' | G2q' zh | G1q' zh | C2q' zq G2q' |
+b: mf | C3q' zq G2q' | Bb2q' zh | A2q' zq F2q' | Ab2q' zh | E2q' zq G2q' | A2q' zh | D2q' zq G2q' | C2q' zq E2q' |
+b: mf | A1q' zq E2q' | A2q' E2q' zq | D2q' zq A2q' | D3q' A2q' zq | E2q' zq B2q' | E3q' B2q' zq | A2q' zq E2q' | A1q' C#2q' zq |
+b: mf | F2q' zq C3q' | F2q' zh | Bb1q' zq F2q' | E2q' zh | p Ab1h zq | Ab2h zq | G2h zq | Eb2h zq | F2h zq | Ab2h zq | Db2h zq | Db2q Ab1q zq |
+b: mp | D2q' zh | D2q' zh | G2q' zh | zq zq G1q' | G1q' zh | Z |
+b: mf | C2q' zq G2q' | A2q' zh | E2q' zq B2q' | F2q' zh | Ab2q' zq F2q' | p G2q' zh | G1q' zh | C2q' zq G2q' | Z | zq C2q' zq |
+# heard: two swallows chase each other between walking shoes, glide, nearly touch the ground, and are gone upwards

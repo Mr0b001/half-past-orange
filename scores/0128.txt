@@ -1,0 +1,29 @@
+# idea: she hums an aria to the vacuum cleaner, too low and in short pieces; the house lights itself, and the same hum is the great aria this hall was built for
+# plan: 0 she pushes and hums (flute low, the vacuum answers like a dog, bassoon); 16.4 she pulls the plug: the machine sinks through all half steps; 21 the aria, an octave higher, over wide water in the piano; G minor under the high note; 38 the climb; 44.3 the last note lands and nine hundred seats clap in plucked strings; the vacuum sings along; 51 she hums again and goes
+# tune: hold, three small steps down, a leap of a sixth and a slow sinking
+key D major
+transpose -1
+meter 6/8
+tempo 86
+start 0.5
+hit 21.0 = 11.1
+hit 44.3 = 22.1
+chords: | D | D | Bm | Em | A7 | D | Bm | A7 | A7 | N | D | Bm | Em | A7/C# | D/F# | Gm | D/A | B7 | Em | A7sus4 | A7 | D | G | A7 | D | Bm A7 | D |
+# she
+f: mp | zq. zq A4e' | ( F#4q. F#4e E4e D4e | B4q A4e F#4q' ) ze | ( G4q. G4e F#4e E4e | A4q G4e E4q' ) ze | ( F#4q. A4q D5e | B4q' ) ze ( B4e A4e F#4e | E4q. ) zq. | Z | zq. zq p A4e |
+f: mf | ( F#5q. F#5e E5e D5e | B5q A5e F#5q' ) ze | ( G5q. G5e F#5e E5e | A5q G5e E5q' ) A4e | ( F#5q. A5q D6e | Bb5q.> A5q G5e | F#5q. ) ( F#5e E5e D5e | A5q F#5e D#5q' ) ze | cresc ( G5q. B5q E6e | D6q.> B5e A5e G5e | dim F#5e E5q ) zq C#5e |
+f: mp | D5q. zq. | Z | Z | p zq. zq A4e' | ( F#4q. E4e D4e C#4e* | D4q. ) zq. |
+# the vacuum cleaner
+r: mp | ( D3e F#3e A3e D3q' ) ze | Z | zq. ze ( B2e D3e | F#3q' ) ze zq. | zq. ze ( C#3e E3e | A3q' ) ze zq. | zq. ze ( D3e F#3e | A3q ) ( C#3e E3q ) ( G3e | dim G3e F#3e F3e E3e Eb3e D3e | Db3q' ) ze zq. |
+r: mf | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | zq. zq A3e' | ( B3q. B3e A3e G3e | E4q C#4e A3q' ) ze | p F#3q' ze zq. | Z | pp zq. ( D3e F#3e A3e' ) |
+# the hall
+p: p | Z | ze [A3 D4]e' ze zq. | zq. [B3 D4]q' ze | ze [B3 E4]e' ze zq. | zq. [C#4 G4]q' ze | ze [A3 D4]e' ze zq. | zq. [B3 D4]q' ze | ze [C#4 G4]e' ze zq. | Z | Z |
+p: pp | ze ( D5e A5e ) zq. | zq. ze ( F#5e D5e ) | ze ( B4e E5e ) zq. | zq. ze ( C#6e A5e ) | ze ( A4e D5e ) zq. | zq. ze ( D5e Bb4e ) | ze ( A4e D5e ) zq. | zq. ze ( B4e A4e ) | ze ( E5e G5e ) zq. | mp [E4 A4]e ( D5e E5e ) zq. | ~[C#4 G4 A4]q. zq. |
+p: mp | ~[F#4 A4 D5]q. ze ( A5e F#5e ) | ~[G4 B4 D5]q' ze zq. | ze ( C#5e E5e G5q' ) ze | p ~[F#4 A4]q. zq. | [D4 F#4]q' ze [C#4 G4]q' ze | pp zq. ~[F#4 A4 D5]q. |
+p2: p | D2q. A2q' ze | D2q. zq. | B1q. F#2q' ze | E2q. zq. | A1q. E2q' ze | D2q. zq. | B1q. F#2q' ze | A1q. zq. | A1q. zq. | Z |
+p2: p | D2e A2e F#3e A3e F#3e A2e | B1e F#2e D3e F#3q' ze | E2e B2e G3e B3e G3e B2e | C#2e A2e E3e G3q' A2e | F#2e D3e A3e D4e A3e D3e | G2e D3e Bb3e D4q' D3e | A2e F#3e A3e D4e A3e F#3e | B1e F#2e D#3e A3q' F#2e | E2e B2e G3e B3e E4e B3e | A1e E2e D3e G3q. | A1e G2e C#3e E3q' ze |
+p2: mp | D2q. A2q. | G1q. D2q' ze | A1q. E2q' ze | p D2q. zq. | B1q' ze A1q' ze | pp [D2 A2]h. |
+# nine hundred seats
+v: pp | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | zq. A4e' ze B4e' | Z | Z | Z | Z | Z | Z | Z | Z |
+v: mp | ze A4e' F#5e' D5s' A4s' ze F#5e' | D5s' B4s' G5e' ze B4e' D5s' G5s' B4e' | ze E5e' C#5s' A4s' G5e' ze E5e' | p ze D5e' ze ze A4e' ze | zq. ze E5e' ze | zq. pp A4e' ze ze |
+# heard: a woman hums over a rumbling machine, switches it off, sings the hum as a great aria, the seats applaud, and she goes on working

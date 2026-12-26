@@ -1,0 +1,25 @@
+# idea: up on the pavement every pair of shoes walks the same tune in its own gait; the cobbler in the cellar answers each with its last two notes, that is its name
+# plan: 0 brisk heels, flute, B flat; 9.7 heavy boots, the bassoon has the tune and the flute says the name; 14 slippers; 19 stilettos on tiptoe; 27.7 a child hangs head down in the window: the kalimba has the tune upside down, B flat minor, and under it, alone at his last, the cobbler sings to himself; 42 the red shoe goes up into the light; 54 one more name
+# tune: a skip from below, three light steps, and one to look round; then a run downstairs and two notes: hello
+# heard: people walk past in different shoes and are greeted by a deep friendly voice; a small visitor turns everything over, and it is suddenly quiet down there
+key Bb major
+meter 4/4
+tempo 104
+start 0.5
+hit 27.7 = 13.1
+hit 42.0 = 19.1
+ped half
+chords: | Bb | Eb Bb/D | Cm | F7 | Bb | Eb Gm | Ebmaj7 | Bb/D G7 | Cm7 F7 | Cm7 | Cm7 F7 | Bb | Bbm | Gb | Bbm/F | Gb | Db/Ab | F7 | Bb | Eb Bb/D | Cm | F7 Db7 | Cm7 F7 | Bb |
+f: mf | ze F5e' ( Bb5e A5e Bb5q' ) D6q' | ( C6e Bb5e G5e F5e ) D5q' zq | ze G5e' ( C6e B5e C6q' ) Eb6q' | ( D6e C6e A5e G5e ) F5q' zq | Z | zh ze D5e' Bb4q' | mp ( Eb5e. F5s G5q. ) Bb5e' G5q' | ( F5q. D5e ) B4q' zq | mf Eb5s' G5s' ze C6e' ze A5e' ze F5e' ze | ( Bb5e A5e G5e Bb5e ) Eb5q' zq | ( C5e D5e Eb5e G5e Bb5q.* ) A5e' | Bb5q' zh. |
+f: p | Z4 | Z | cresc zh ( C5e Eb5e F5e A5e ) |
+f: f | ze F5e' ( Bb5e A5e Bb5q' ) D6q' | ( C6e Bb5e G5e F5e ) D5q' zq | ze G5e' ( C6e B5e C6q' ) Eb6q' | ( D6q.* C6e ) ( Ab5q F5q' ) | mf ( C5e D5e Eb5e G5e Bb5q.* ) A5e' | Bb5q' zh. |
+r: mp | Z | zh ze D3e' Bb2q' | Z | zh ze A3e' F3q' | mf ze F3e' ( Bb3e A3e Bb3q'> ) D4q'> | ( C4e Bb3e G3e F3e ) D3q' zq | Z | zh ze D3e' B2q' | Z | zh ze G3e' Eb3q' | zh ( D3e Eb3e F3e' ) ze | zq D3e' Bb2e' zh |
+r: p | Z | Z | mp ze F3e' ( Bb3e A3e Bb3q ) Db4q | ( C4e Bb3e Gb3e F3e ) Db3q' zq | Z | ze ( F3e A3e C4e Eb4q' ) zq |
+r: mf | Z | zh ze D3e' Bb2q' | ( Eb3q. D3e C3q' ) zq | zh ze Ab3e' F3q' | zq ( G3q F3q Eb3q ) | D3q' zq mp ze D3e' Bb2q' |
+k: mp | Z12 | ze F4e' ( C4e Db4e Bb3q' ) F3q' | ( Bb3e Db4e Eb4e Gb4e ) Bb4q' zq | Z | zh ze Db4e' Gb4q' | ze F4e' ( Ab4e F4e Db4q' ) Ab3q' | Z | Z5 | Z |
+p2: mp | Bb2q' zq F2q' zq | Eb2q' G2q' D2q' zq | C3q' zq G2q' Eb2q' | F2q' zq C2q' zq | Bb1q'> zq F2q'> zq | Eb2q'> zq G2q'> zq | Eb2q' Bb2q' zq G2q' | D2q' F2q' G2q' zq | C3q' zq F2q' zq | C3q' zq C2q' zq | C2q' G2q' F2q' A2q' | Bb2q' zq zh |
+p2: p | Z | Z | F2q' zh. | Gb2q' zh. | Ab2q' zh Db2q' | F2q' zq zq F2q' |
+p2: mf | Bb2q' F2q' D2q' F2q' | Eb2q' G2q' D2q' Bb2q' | C3q' G2q' Eb2q' zq | F2q' zq Db3q' Ab2q' | C2q' G2q' F2q' A2q' | Bb2q' zq Bb1q' zq |
+p: p | zq [D4 F4]e' ze zq [D4 F4]e' ze | zq [Eb4 G4]e' ze ze [D4 F4]e' zq | zq [Eb4 G4]e' ze zq [Eb4 G4]e' ze | zq [Eb4 A4]e' ze ze [Eb4 A4]e' zq | zq [D4 F4]q' zq [D4 F4]q' | zq [Eb4 G4]q' zh | [G4 Bb4]q. D4e' zq [G4 Bb4]q' | zq [D4 F4]q' [D4 G4]q' zq | Z | zq [Eb4 G4]e' ze zh | zq [Eb4 G4]q' zq [Eb4 F4]q' | [D4 F4]q' zh. |
+p: pp | zq Db5q' zq F5q' | zq Db5q' zq zq | [Db4 F4]q' zq [Db4 F4]q' zq | [Bb3 Db4]q' zh. | zq [Ab4 Db5]q' zh | zq [F4 A4]q' zh |
+p: mp | ze [D4 F4]e' zq ze [D4 F4]e' zq | zq [Eb4 G4]e' ze ze [D4 F4]e' zq | zq [Eb4 G4]e' ze zq [Eb4 G4]e' ze | ze [Eb4 A4]e' zq zq [F4 Cb5]q' | zq [Eb4 G4]q' zq [Eb4 A4]q' | [D4 F4 Bb4]q' zh. |

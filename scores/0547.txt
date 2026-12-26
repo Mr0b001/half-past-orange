@@ -1,0 +1,20 @@
+# idea: eight row, the ninth only shouts; when they stop for a swan he has nothing to say, and starts to sing himself
+# plan: 0 the shout: three notes; 3 bassoon rows, one bar is one stroke; the shout falls into every glide; 26 easy: the swan, minor four, the shout becomes a tune, piano; 38 a whisper; 42 all together, faster heart; 54 the shout, a wink
+# tune: a big swing of a tenth, off-beat, then a glide with a hook at its end; the shout is a repeated note and a fourth up
+key C major
+meter 12/8
+tempo 124
+start 0.3
+transpose -1
+hit 42.0 = 15.1
+chords: | N | C | G/B | Am | Em/G | F | C/E | D7/F# | G7 | Fm6/Ab | Fm6/Ab | C/G | Dbmaj7 | G7sus4 | C | G/B | Am Fm6/Ab | C/G G7 | C |
+r: mf | zh. zh G2e' G2e' | ( C3q G3e E4q. ) ( D4q C4e G3q' ) ze | ( B2q G3e D4q. ) ( C4q B3e G3q' ) ze | ( A2q E3e C4q. ) ( B3q A3e E3q' ) ze | ( G2q E3e B3q. ) ( A3q G3e E3q' ) ze | ( F2q C3e A3q. ) ( C4q D4e C4q' ) A3e | ( E3q G3e C4q. ) ( E4q D4e C4q' ) G3e | ( F#3q A3e D4q. ) ( C4q A3e F#3q' ) D3e | ( G3q B3e D4q. ) ( F4q D4e B3q' ) ze |
+r: p | ( Ab3h.+q. ) F3q. | ( D3h. F3h. ) | ( E3q. G3q. C4q. ) G3q. | ( F3h. Ab3q. C4q. ) | ( D4q. C4q. ) G3q' ze ze G2e' G2e' |
+r: f | ( C3q G3e E4q. ) ( D4q C4e G3q' ) ze | ( B2q G3e D4q. ) ( F4q E4e D4q' ) ze | ( A2q E3e C4q. ) ( Ab3q C4e F4q' ) D4e | ( E4q C4e G3q. ) ( D4q C4e B3q' ) D4e | C4q'> zq zh zh |
+p: mp | G5e' G5e' C6q'> zh. zq | zh. zq. G5e' G5e' C6e' | zh. zq. G5e' G5e' D6e' | zh. zq. E5e' E5e' A5e' | zh. zq. E5e' E5e' B5e' | zh. zq. A5e' A5e' C6e' | zh. zq. G5e' G5e' C6e' | zq. ( F#4e A4e C5e D5q. ) A5e' A5e' C6e' | zq. ( F4e B4e D5e G5q. ) F5e' F5e' B5e' |
+p: mp | ( G5e G5e C6h ) ( B5q. Ab5q. ) | ( G5e F5e D5h ) zq. zq G5e | ( G5e G5e C6h ) ( D6q C6e G5q. ) | ( Ab5e Ab5e F5h ) ( Eb5q. C5q. ) | pp ( D5q. F5q. ) G5e' G5e' C6e' zq. |
+p: mf | [E5 G5]q' ze [G4 C5]q' ze zq. G5e' G5e' C6e' | [D5 G5]q' ze [G4 B4]q' ze zq. G5e' G5e' D6e' | [C5 E5]q' ze [A4 C5]q' ze [C5 F5]q' ze Ab5e' Ab5e' D6e' | [C5 G5]q' ze [G4 E5]q' ze [B4 F5]q. G5e' G5e' B5e' | C6q'> zq G5e' G5e' zq C6q'> zq |
+p2: p | Z | zq [G3 C4]e' zq [G3 C4]e' zh. | zq [G3 D4]e' zq [G3 D4]e' zh. | zq [E3 C4]e' zq [E3 C4]e' zh. | zq [G3 B3]e' zq [G3 B3]e' zh. | zq [A3 C4]e' zq [A3 C4]e' zh. | zq [G3 C4]e' zq [G3 C4]e' zh. | Z2 | pp zq. ( D3e F3e C4e ) zq. ( D3e F3e C4e ) | zq. ( D3e F3e Ab3e ) zh. | zq. ( G3e C4e E4e ) zq. ( G3e C4e E4e ) | zq. ( F3e Ab3e C4e ) zq. ( F3e Ab3e C4e ) | [C4 F4]h. zh. |
+p2: mp | Z | Z | zh. zq [F3 C4]e' zq. | zh. zq [F3 G3]e' zq. | [E3 G3]q'> zq zh zh |
+b: mp | Z | C2h. G1q. C2q. | B1h. D2q. G1q. | A1h. E2q. A1q. | G1h. B1q. E2q. | F1h. C2q. F2q. | E2h. C2q. E2q. | F#2h. D2q. F#2q. | G2q. D2q. G1h. | p Ab1h. zh. | Ab1h. zh. | G1h. zh. | Db2h. zh. | G1h. zh. |
+b: mf | C2q. C2q. G1q. C2q. | B1q. B1q. G1q. B1q. | A1q. E2q. Ab1q. Ab2q. | G2q. E2q. G1q. G1q. | C2q'> zq zh zh |

@@ -1,0 +1,23 @@
+# idea: for each line of his musette he knocks and listens; the melon's answer is the sixth she hums in the cello, and she has known it for fifty-one years
+# plan: 0 accordion, two dry knocks in every hole; 9 once, unnoticed, the cello hums a sixth; 17.4 she has paid: B flat, the sixth becomes a song, he plays along in the rests; 35.2 D major, they dance it together, his turn over her long notes; 51 he knocks once more, only for form; she has the last word
+# tune: a dotted turn round the high D and a fall to a long A; next line from below; hers: one short step, a sixth, stay
+key D major
+meter 3/4
+tempo 148
+start 0.5
+hit 17.4 = 15.1
+hit 35.2 = 29.1
+chords: | D | D | G | A7 | A7 | Em7 | A7 | D | D | D/F# | G | E7/G# | A7 | A7 | Bb | Bb | F/A | F7 | Gm | Eb | Cm7 | F7 | Bb | D7/A | Gm | C7/E | Em7b5 | A7 | D | D | G | G | A7 | Em7 | A7 | D | G | Gm | D/A | B7 | Em7 | A7 | Bb | A7 | D |
+a: mf | ( D5q. C#5e D5q | A4h ) zq | ( B4q. A4e B4q | G4h ) zq | ( E4q G4e B4e C#5q | E5h D5q ) | ( C#5q A4q G4q ) | F#4q' zh | ( D5q. C#5e D5q | F#5h ) zq | ( G5q. F#5e E5q | D5h ) zq | ( C#5q E5e D5e B4q* ) | C#5q' zh |
+a: p | Z3 | ( F4q. G4e A4q ) | Z2 | zq zq ( Eb5e D5e | C5h ) zq | Z | Z | zq ( D5q Bb4q ) | Z | Z | cresc ( G4q C#5q E5q ) |
+a: f | ( D5q. C#5e D5q | A4h ) zq | ( B4q. A4e B4q | D5h ) zq | ( E5q. D5e C#5q | B4h E5q ) | ( C#5q A4q G4q ) | ( F#4q A4q D5q ) | ( G5q. F#5e D5q | Bb4h G4q ) | ( A4q F#5h ) | ( D#5q. F#5e B4q ) | ( E5q. D5e B4q ) | ( C#5q E5q G4q ) | D5q'> zh | Z2 |
+s: mp | Z7 | ( A3q F#4h | D4h ) zq | Z4 | zh mf ( F3q |
+s: mf | D4h. ) | ( C4q. Bb3e F3q ) | ( F3q C4h | A3h. ) | ( G3q D4h ) | ( Eb4q. D4e Bb3q ) | ( C4q. Bb3e G3q | A3h ) zq | ( F3q D4h ) | ( F#4q. D4e C4q ) | ( Bb3q G4h ) | ( E4q. C4e Bb3q ) | ( G3h Bb3q | A3h. ) |
+s: mf | ( A3q F#4h | E4q. D4e A3q ) | ( B3h. | G3q D4h ) | ( C#4h. | G3h B3q ) | ( E4h C#4q | D4h C4q* ) | ( B3h D4q | Bb3h. ) | ( F#3q D4h ) | ( D#4h A3q ) | ( G3h B3q ) | ( E4h C#4q ) | Bb3q' zh | zh p ( A3q | F#4h. ) |
+# his knuckles
+p: mp | zh F#4q' | zh [A3 D4]e' [A3 D4]e' | zq [G3 D4]q' zq | zh [C#4 E4]e' [C#4 E4]e' | zq G3q' zq | zq [G3 B3]q' [G3 B3]q' | zq [G3 C#4]q' zq | zh [A3 D4]e' [A3 D4]e' | zq [A3 D4]q' zq | zh [A3 D4]e' [A3 D4]e' | zq [B3 D4]q' zq | zh [G#3 D4]e' [G#3 D4]e' | zq [G3 C#4]q' zq | zh [G3 C#4]e' [G3 C#4]e' |
+p: pp | ze F4e Bb4e D5e Bb4q | ze F4e Bb4e D5q. | ze F4e A4e C5e A4q | Z | ze G4e Bb4e D5e Bb4q | ze G4e Bb4e Eb5q. | ze Eb4e G4e C5e G4q | ze Eb4e A4e C5q. | ze F4e Bb4e D5e Bb4q | ze F#4e A4e D5q. | [Bb4 D5]q zh | ze G4e Bb4e C5q. | ~[G4 Bb4 D5]h. | [G4 C#5]q' zh |
+p: p | zq [A3 F#4]q' [A3 F#4]q' | zq [A3 F#4]q' zq | zq [G3 D4]q' [G3 D4]q' | zq [B3 D4]q' ( B4e A4e ) | zq [G4 A4]q' zq | zq [G3 B3]q' [G3 B3]q' | zq [G3 C#4]q' zq | zq F#4q' zq | zq [B3 D4]q' [B3 D4]q' | zq [Bb3 D4]q' zq | ze D4e F#4e A4q. | zq [A3 D#4]q' zq | zq [G3 B3]q' [G3 B3]q' | zq G3q' zq | zh mf [Bb3 F4]e' [Bb3 F4]e' | Z | pp ~[A3 D4]h. |
+p2: p | D2q' zh | A2q' zh | G2q' zh | A1q' zh | C#2q' zh | E2q' zq B1q' | A1q' zh | D2q' zh | D2q' zh | F#2q' zh | G2q' zh | G#2q' zh | A2q' zq E2q' | A1q' zh |
+p2: p | Bb1q F2h | Bb2h. | A2q F2h | F2h C2q | G2q D3h | Eb2q Bb2h | C2q G2h | F2h C2q | Bb1q F2h | A2h F#2q | G2q D3h | E2q C3h | E2h. | A1h. |
+p2: p | D2q' zh | F#2q' zq A2q' | G2q' zh | G2q' zq F#2q' | E2q' zh | E2q' zq B1q' | A1q' zh | D2q' zq F#2q' | G2q' zh | Bb2q' zq G2q' | A2h. | B1q' zq F#2q' | E2q' zh | A1q' zq A2q' | [Bb1 Bb2]q'> zh | Z | D2h. |

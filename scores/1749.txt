@@ -1,0 +1,23 @@
+# idea: five cows and a calf walk five beats to the bar, small and high; when their shadows fall on the town the same tune comes back huge, twice as slow and three octaves down, and the little herd up there notices nothing
+# plan: 0 flute, small steps, the calf trips in at the end of the bar; 15.3 the shadow: C minor, octaves in the deep, a gasp; 21 the flute walks on in small steps over the giant; 33 it stands over the roofs, A flat, D flat; 39 only the calf; 45 its shadow comes, pigeons burst up; 48 an empty wall; 51 big and small tune together, very soft; the calf arrives late
+# tune: a leaning step and a leap of a fourth, a stop, two easy steps down; every bar has five paces and a stumble
+key C major
+meter 5/4
+tempo 101
+start 0.5
+hit 15.3 = 6.1
+hit 45.0 = 16.1
+ped half
+chords: | C | Am | F | G7 | C | Cm | Cm/Eb | Ab | Ab | Db | Fm Fm Fm Eb/G Eb/G | G7 | G7 | C | F6 | G7 | G7 | C | C |
+f: mf | ( G4q. C5e ) C5q' ( E5q D5q' ) | ( C5q. A4e ) A4q' zh | ( A4q. D5e ) D5q' ( F5q E5q' ) | ( D5q. B4e ) G4q' zh | ( G4q. C5e ) E5q' ( G5q. E5e' ) | p zh zq ( G5s Ab5s G5e' ) zq | Z | mp ( Ab4q. C5e ) C5q' ( Eb5q D5q' ) | ( C5q. Ab4e ) Ab4q' zh |
+f: p | zh zq ( F5q Eb5q' ) | ( C5q. Ab5e ) G5q' zh | ( G4q. B4e ) D5q' ( F5q Eb5e D5e' ) | ( B4q. G4e' ) zh zq | Z | zh ( A4e C5e ) ( F5q. E5e' ) |
+f: f | ( D5s F5s G5s B5s ) D6e' ze B5s' G5s' ze p F5s' D5s' ze zq | Z | mp ( G4q. C5e ) C5q' ( E5q D5q' ) | p C5h. zh |
+r: mp | Z | zh zq ( C3q. E3e' ) | Z | zh zq ( B2e D3e G3q' ) | E3q' zq C3q' zh | Z4 |
+r: mp | ( Ab3h. Db4h ) | ( C4h. Bb3h ) | ( B3h. G3q F3q ) | dim ( D3h. B2q' ) zq | Z | Z | Z | zh zq p ( D3e B2e G2q' ) | Z | zq ( E3q. D3e C3q' ) zq |
+p: p | zq [E4 G4]e' ze zq [E4 G4]e' ze [F4 B4]e' ze | zq [E4 A4]e' ze zq mp ze C6s' B5s' ( A5e E5e' ) | p zq [F4 A4]e' ze zq [F4 A4]e' ze zq | zq [F4 B4]e' ze zq mp ze D6s' C6s' ( B5e G5e' ) | p zq [E4 G4]e' ze zh [G4 C5]e' ze |
+p: pp | Z | zq [Eb4 G4]q' [Eb4 G4]q' zq [F4 B4]q' | zq [Eb4 Ab4]q' zq [Eb4 Ab4]q' zq | zh [Eb4 Ab4]q' [Eb4 C5]q' zq | zq [F4 Ab4]q' [F4 Ab4]q' zh | zq [F4 Ab4]q' zq [G4 Bb4]q' zq | Z | zh pp [F4 B4]q' zh |
+p: mp | ze C6s' B5s' ( G5e E5e' ) zq ze G5s' A5s' ( C6e G5e' ) | ze F5s' A5s' C6e' ze zh. | f [F4 B4 D5]e'> ze zq ze p ( D6s B5s G5s F5s D5s B4s ) zq | pp zh [F4 B4]q' zh | zq [E4 G4]e' ze zh. | zh ze C6s' B5s' ( G5q C5q' ) |
+p2: p | C3q' G2q' zq C3q' G2q' | A2q' E2q' zq A2q' zq | F2q' C3q' zq F2q' C3q' | G2q' D3q' zq G2q' zq | C3q' G2q' zq C3q' zq |
+p2: f | [G1 G2]h. [C2 C3]h | [C2 C3]h. [Eb2 Eb3]h | mf [D2 D3]h. [C2 C3]h | [Ab1 Ab2]w zq | f [Ab1 Ab2]h. [Db2 Db3]h | [F2 F3]h. [Eb2 Eb3]h | [D2 D3]h. [B1 B2]h | dim [G1 G2]w zq |
+p2: p | C3q' zq zq C3q' zq | mp zh zq ( F2s A2s C3e ) F2q' | f [G1 G2]e'> ze zq zq zh | pp G1w zq | p [G1 G2]h [C2 C3]q [E2 E3]q [D2 D3]q | pp [C2 G2]w zq |
+# heard: a small herd walks by, and something enormous walks with it along the walls; only the pigeons are frightened, by the smallest one

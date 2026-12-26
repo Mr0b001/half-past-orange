@@ -1,0 +1,40 @@
+# idea: down in the queue the bassoon grumbles the four notes of a rag; the spring shoots them upstairs and the flute is a star with them for half a minute; when she rolls back into the queue, tired and slow, the next in line has been practising all the time
+# plan: 0 queue, F minor, bassoon and low piano; the lamp calls at 3; 6 the spring is pulled in semitones; 8.4 shot; 9.4 the flute rag in F, bells are the bumpers; 18.6 A flat, B; 25.8 she floats, D flat, slow motion; 33 round the rim of the hole; 39.5 through; 42.4 queue: the rag at half speed, the bassoon at full; 50.4 click, spring, and the bassoon is the star
+# tune: a stumble over the beat, short-long-short, two hops and a stamp
+key F minor
+meter 2/4
+tempo 132
+start 0.5
+hit 8.4 = 10.1
+hit 50.4 = 56.1
+chords: | Fm | Fm | Db7 | Db7 | Bbm | Fm/C | C7 | C7 | N | C7 | F | F | F | C7 | C7 | C7 | A7 | Dm | G7 | C7 |
+chords: | Ab | Ab | Eb7 | Eb7 | B | B7 | E | C7 | Db | Db/F | Gb | Ebm7b5 | Db/Ab | Bb7/D | C7 | C7 | F | Fm | Db7 | C7 | C7 | C7 | C7 | N |
+chords: | Fm | N | Fm | Fm | Fm | Db7 | Db7 | Db7 | C7 | C7 | N | C7 | C7 | C7 | F | F | F |
+r: mf | ( F2s Ab2e F2s ) C3e' Bb2e' | Ab2q'> zq | ( F2s Ab2e F2s ) Db3e' C3e' | B2q'> zq | ( Bb1s Db2e Bb1s ) F2e' Eb2e' | Db2e' C2e' zq | p cresc ( C2e Db2e D2e Eb2e ) | ( E2e F2e F#2e G2e ) | f Bb2e' zq. | Z |
+r: mp | F2e' ze C3e' ze | Z | F2e' ze A2e' ze | Z | zq E3e' C3e' | Z | A2e' ze C#3e' ze | Z | zq ( D3s F3e D3s ) | C3e' G2e' C2e' ze |
+r: mp | Ab2e' ze Eb3e' ze | zq ( Eb3s Ab3e Eb3s ) | G2e' ze Bb2e' ze | zq ( Eb3s G3e Eb3s ) | B2e' ze F#3e' ze | Z | zq ( B2s E3e B2s ) | C3e' ze zq |
+r: p | zq ( F3q | Ab3q. F3e ) | zq ( Db3q | A3q. Gb3e ) | zq ( Ab3q | F3q D3q ) | C3e' ze zq | Z |
+r: mp | F2e' ze C3e' ze | F2e' ze C3e' ze | F2e' ze B2e' ze | Z | Z4 |
+r: f | F2q'> zq | Z | p ( F2s Ab2e F2s ) C3e' Bb2e' | Ab2q'> zq | Z | mp ( F2s Ab2e F2s ) Db3e' C3e' | B2q'> zq | Z | mf ( Bb1s Db2e Bb1s ) F2e' E2e' | Db2e' C2e' zq | Z |
+r: p | cresc ( C2e Db2e D2e Eb2e ) | ( E2e F2e F#2e G2e ) | Z | f ( C3s F3e C3s ) A3e' G3e' | F3q'> zq | F2e'> zq. |
+f: f | Z4 | Z4 | Z2 | C6q'> zq | ( C5s F5e C5s ) A5e' G5e' | F5q'> ze C5e' | ( C5s G5e C5s ) Bb5e' A5e' | G5q'> ze ( G5s A5s | Bb5s A5s G5s F#5s G5e' ) E5e' | ( C#5s E5e A4s ) G5e' E5e' | ( D5s F5e D5s ) A5e' F5e' | dim ( E5q D5e' ) ze | C5e' zq ( C5s D5s ) |
+f: mf | ( Eb5s Ab5e Eb5s ) C6e' Bb5e' | Ab5q'> zq | ( Eb5s Bb5e Eb5s ) Db6e' C6e' | Bb5q'> zq | cresc ( F#5s B5e F#5s ) D#6e' C#6e' | B5e' ( A5s F#5s ) D#5e' ze | ( G#5s B5e G#5s ) E5e' B4e' | dim C5e' E5e' G5e' Bb5e' |
+f: p | ( F5q. Ab5e | Db6q C6q | Bb5q. Gb5e | A5h ) | ( F5q. Ab5e | cresc Bb5q Ab5e F5e | E5e G5e Bb5e Db6e | C6h ) |
+f: f | ( C5s F5e C5s ) A5e' G5e' | ( F5s Ab5e F5s ) C6e' Bb5e' | ( F5s Ab5e F5s ) B5e' Ab5e' | ( E5s G5e E5s ) Bb5e' G5e' | dim ( E5s F5s G5s F5s ) E5e' ze | ze ( F5s G5s F5s ) zs E5e' | p ( F5e E5q. ) | Z |
+f: p | Z3 | ( C5e F5q C5e | Eb5q C5q ) | Z | ( Ab4e Db5q Ab4e | B4q Ab4q | G4h_ | G4q. ) ze | Z4 | Z | mp zq ( C5s F5e C5s ) | A4e' zq. |
+g: mp | Z3 | zq ze C6e' | Z4 | Z4 | zq C6s' A5s' C6e' | Z | zq E6s' C6s' E6e' | Z | Z | zq A5s' F5s' A5e' | Z | Z |
+g: mp | Z | zq Eb6s' C6s' Eb6e' | Z | zq Db6s' Bb5s' Eb6e' | Z | zq ze D#6e' | Z | Z | Z4 | Z4 | Z4 | Z4 | Z4 | Z4 | Z3 | p ze C6e' zq | Z4 | Z |
+p: p | ze [Ab3 C4]e' zq | ze [Ab3 C4]e' ze [Ab3 C4]e' | ze [Ab3 Cb4]e' zq | Z | ze [F3 Db4]e' zq | ze [Ab3 C4]e' ze C4e' | cresc [Bb3 E4]q zq | [Bb3 E4]q [C4 Eb4]q | Z | f C4s E4s G4s Bb4s C5s E5s G5s Bb5s |
+p: mp | zq ze [A3 F4]e' | ze [A3 C4]e' zq | ze [A3 C4]e' zq | ze [Bb3 E4]e' ze [Bb3 E4]e' | zq [C4 G4]e' ze | zq ze [Bb3 E4]e' | ze [G3 C#4]e' zq | ze [A3 D4]e' zq | ze [B3 F4]e' ze [B3 F4]e' | [Bb3 E4]e' ze zq |
+p: mp | zq ze [C4 Eb4]e' | zq ( Ab4s C5e Ab4s ) | ze [Db4 G4]e' zq | zq ( G4s Bb4e G4s ) | ze [D#4 F#4]e' ze [D#4 F#4]e' | ze [D#4 A4]e' zq | zq ze [E4 G#4]e' | [Bb3 E4]e' ze zq |
+p: pp | ze [F4 Ab4]e zq | ze [F4 Ab4]e ze [Ab4 C5]e | ze [Gb4 Bb4]e zq | ze [Gb4 A4]e ze [Eb4 Gb4]e | ze [F4 Ab4]e zq | ze [F4 Bb4]e ze [D4 F4]e | cresc ze [E4 Bb4]e' ze [E4 Bb4]e' | [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]e' |
+p: mf | ze [A3 C4]e' zq | ze [Ab3 C4]e' ze [C4 F4]e' | zq ze [Cb4 F4]e' | ze [Bb3 E4]e' zq | p [Bb3 E4]e' zq [Bb3 E4]e' | zq [Bb3 E4]e' ze | Z | f C5s A4s F#4s D#4s C4s A3s F#3s D#3s |
+p: pp | Z2 | ze [Ab3 C4]e' zq | Z | ze [Ab3 C4]e' ze [Ab3 C4]e' | ze [Ab3 Cb4]e' zq | Z | ze [Ab3 F4]e' zq | [Bb3 E4]q zq | ze [Bb3 E4]e' zq | Z |
+p: p | cresc [Bb3 E4]q zq | [Bb3 E4]q [C4 Eb4]q | f C4s E4s G4s Bb4s C5s E5s G5s Bb5s | [A4 C5 F5]e' ze ze [A4 C5]e' | ze [C5 F5]e' [A4 C5]e' ze | [A4 C5 F5]e'> zq. |
+p2: p | F2q' C2q' | F2q' C2q' | Db2q' zq | Db2q' zq | Bb1q' F2q' | C2q' zq | C3q B2q | cresc Bb2q A2q | Ab2e' zq. | [C2 G2]q'> zq |
+p2: mp | Z | A2q' zq | Z | G2q' C3q' | Z | C3q' zq | Z | D2q' A2q' | Z | C3e' G2e' C2e' ze |
+p2: mp | Z | C3q' Ab2q' | Z | Bb2q' G2q' | Z | B2q' zq | Z | C2e' ze zq |
+p2: pp | Db2e Ab2e F3q | F2e Db3e Ab3q | Gb2e Db3e Bb3q | Eb2e Bb2e Gb3q | Ab2e F3e Ab3q | D2e Bb2e Ab3q | C2q' C3q' | cresc C2e' C3e' C2e' C3e' |
+p2: mf | Z | zq Ab2q' | Z | C2q' G2q' | p C2e' zq G2e' | zq C2e' ze | Z | Z |
+p2: pp | [F1 C2]q'> zq | Z | F2q' C2q' | F2q' zq | F2q' C2q' | Db2q' Ab2q' | Db2q' zq | Db2q' Ab2q' | C2q' zq | C2q' zq | Z |
+p2: p | cresc C3q B2q | Bb2q A2q | f [C2 G2]q'> zq | F2e' ze C3e' ze | F2e' ze C2e' ze | [F1 C2]e'> zq. |

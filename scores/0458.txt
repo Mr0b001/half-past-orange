@@ -1,0 +1,29 @@
+# idea: the whole song is made of the two notes of the tram bell; the tram stops politely for nobody, and when somebody does get on it is a fox, with the only tune that was not in the timetable
+# plan: 0 off at once: flute, F major, jig, the bassoon is the motor; 11 stop, bell, nobody; 12.5 second verse, piano, D minor; 24 brakes; 28.5 the fox: A flat, soft, bassoon sings, the bell hums along; 42 on: flute and bassoon together, and then the fox rings the bell herself; 51 brakes; 55 the bell the other way up
+# tune: ding-dong, ding-dong, a skip up and round the corner, like a bell that has learned to dance
+key F major
+transpose -1
+meter 6/8
+tempo 122
+start 0.5
+hit 28.5 = 20.1
+hit 42.0 = 29.1
+hit 55.0 = 38.1
+chords: | F | F/A | Bb | C7 | F | D7/F# | Gm C7 | F | Dm | A7 | Gm | A7 | Bb | F/A | Gm7 | C7 | F Fm6 | C7 | N | Ab | Ab/C | Db | Eb7 | Fm | Dbmaj7 | Bbm7 | Eb7 | C7 | F | F/A | Bb | C7 | F | D7/F# | Gm C7 | F | Db7 C7 | F |
+f: mf | F5q' C5e' F5q' C5e' | ( A5q G5e F5q. ) | D5q' F5e' ( Bb5q A5e | G5q. E5q. ) | F5q' C5e' F5q' C5e' | ( F#5e G5e A5e C6q ) A5e' | ( Bb5q G5e E5q D5e ) | F5e' zq zq. |
+f: pp | Z | zq. ze G5e' E5e' | Z | mp ( C#5e E5e G5e A5q. ) | mf ( D5q F5e Bb5q D6e | C6q A5e F5q. ) | ( Bb5q G5e D5q F5e | E5q. G5q. ) | dim F5q' C5e' F5q' C5e' | p E5q. C5q. | Z |
+f: pp | zq. Eb5q' Ab4e' | Z | zq. F5q' Ab4e' | ( G4q. Bb4q. ) | zq. Ab5q' C5e' | ( F5h. ) | zq. F5q' Db5e' | ( Bb4q. G4q. ) | p cresc ( G4e Bb4e C5e E5e G5e Bb5e ) |
+f: f | F5q' C5e' F5q' C5e' | ( A5q G5e F5q. ) | D5q' F5e' ( Bb5q D6e | C6q. Bb5q G5e | C6h. | A5e ) ( G5e A5e D6q ) C6e' | ( Bb5q G5e E5q D5e ) | dim F5q' C5e' zq. | p ( Cb5q. Bb4q. | A4q. ) zq. |
+r: p | F2e' zq C3e' zq | A2e' zq C3e' zq | Bb2e' zq F2e' zq | C3e' zq ( Bb2e A2e G2e ) | F2e' zq C3e' zq | F#2e' zq D3e' zq | G2e' zq C3e' zq | F2e' zq zq. |
+r: pp | D3e' zq A2e' zq | C#3e' zq A2e' zq | Bb2e' zq D3e' zq | A2e' zq ( C#3e E3e G3e ) | ( F3q. D3q. | C3q. A2q. ) | ( D3q. Bb2q. | C3q. E3q. ) | F2e' zq F2e' zq | C3e' zq zq. | zq. pp zq Eb3e |
+r: mf | ( Ab3q. C4q Bb3e | Ab3q G3e Eb3q. ) | ( F3e Ab3e Db4e F4q Eb4e | Db4q Bb3e G3q ) Eb3e | ( C4q. Bb3q Ab3e | F3q Ab3e C4q. ) | ( Db4q Bb3e F3q Ab3e | G3q. Bb3q. ) | dim ( E3q. C3q. ) |
+r: mp | ( A3q. C4q Bb3e | A3q C4e F3q. ) | ( F3e Bb3e D4e F4q D4e | E4q. C4q Bb3e ) | F3q' C3e' F3q' C3e' | ( A3q G3e F#3q. ) | ( D3e G3e Bb3e C4q Bb3e ) | dim A3q' A3e' zq. | p ( Ab3q. G3q. | F3q. ) zq. |
+p: p | ze [A4 C5]e' ze zq. | zq. ze [A4 C5]e' ze | ze [F4 Bb4]e' ze zq. | zq. ze [E4 Bb4]e' ze | ze [A4 C5]e' ze zq. | zq. ze [F#4 C5]e' ze | ze [G4 Bb4]e' ze zq. | [A4 C5]e' zq zq. |
+p: f | D5q' A4e' D5q' F5e' | ( E5q C#5e A4q. ) | Bb4q' D5e' ( G5q F5e | E5q. C#5q ) ze | p ze [F4 Bb4]e' ze ze [F4 Bb4]e' ze | ze [F4 A4]e' ze zq. | ze [F4 Bb4]e' ze ze [F4 Bb4]e' ze | ze [E4 Bb4]e' [E4 Bb4]e' zq. | ze [F4 A4]e' ze ze [F4 Ab4]e' ze | [E4 Bb4]q. zq. | Z |
+p: pp | ze ( C4e Eb4e Ab4q. ) | ze ( C4e Eb4e G4q. ) | ze ( Db4e F4e Ab4q. ) | ze ( Db4e G4e Bb4q. ) | ze ( C4e F4e Ab4q. ) | ze ( Db4e F4e C5q. ) | ze ( Db4e F4e Ab4q. ) | ze ( Db4e G4e Bb4q. ) | [E4 G4]q. zq. |
+p: p | ze [A4 C5]e' ze zq. | zq. ze [A4 C5]e' [A4 C5]e' | ze [F4 Bb4]e' ze zq. | zq. ze [E4 Bb4]e' ze | ze [A4 C5]e' ze zq. | zq. ze [F#4 C5]e' [F#4 C5]e' | ze [G4 Bb4]e' ze ze [E4 Bb4]e' ze | [A4 C5]q' [A4 C5]e' zq. | [F4 Ab4]q. [E4 G4]q. | ~[F4 A4 C5]q. zq. |
+b: mp | F2q. C2q. | A2q. F2q C2e | Bb1q. F2q. | C2q. G2q E2e | F2q. C2q. | F#2q. A2q D2e | G2q. C2q. | F2e' zq zq. |
+b: p | D2q. A2q. | A1q. E2q. | G2q. D2q. | A2q. G2q E2e | mp Bb1q F2e Bb2q. | A2q F2e C2q. | G2q D2e Bb1q. | C2q G2e E2q. | dim F2q. Ab1q. | C2q. zq. | Z |
+b: p | Ab1q. Eb2q. | C2q. Eb2q. | Db2q. Ab2q. | Eb2q. Bb2q G2e | F2q. C2q. | Db2q. Ab2q. | Bb1q. F2q. | Eb2q. Bb1q. | C2q. zq. |
+b: mp | F2q. C2q. | A2q. F2q C2e | Bb1q. F2q. | C2q. G2q E2e | F2q. C2q. | F#2q. A2q D2e | G2q. C2q. | F2q' F2e' zq. | p Db2q. C2q. | F1q. zq. |
+g: p | Z7 | zq. F6e' C6e' ze | Z8 | Z | zq. zq. | F6q C6e zq. | Z9 | Z7 | zq. p F6e' C6e' ze | Z | zq. pp C6e F6q |

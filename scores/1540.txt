@@ -1,0 +1,29 @@
+# idea: a man walks home with a small tune; the rainbow has the same tune, only wide and slow and in seven colours; whenever he steps aside it follows, a bar late; in the end he takes off his hat and sings it with the rainbow
+# plan: 0 bassoon walks in F, and behind him in the piano something grows, one colour more in each bar; 14.6 it lands on him: A major, the whole arch, he stops in the middle of a word; 17 who, me?; 22 he sneaks to the right in D minor, the rainbow after him; 29.2 he runs to the left, G minor, the rainbow after him; 37 a third time, half a step; 41 he gives in; 45.2 F major together; 54 seven colours, softly
+# tune: three steps up to a dotted sway, and a polite step down
+key F major
+meter 4/4
+tempo 102
+start 0.5
+hit 14.6 = 7.1
+hit 22.0 = 10.1
+hit 29.2 = 13.1
+hit 45.2 = 20.1
+chords: | F | Dm | Bb | C7 | F | Gm7 C7 | A | A | F#m E | Dm | A7/C# | A7 | Gm | Gm | D7/F# | Bb | Bbm6 | C7 | C7 | F | F/A Bb | Gm7 C7 | F Bbm6 | F |
+r: mf | C3q' F3e' G3e' ( A3q. G3e ) | ( F3q. E3e ) D3q' zq | D3q' F3e' G3e' ( Bb3q. A3e ) | ( G3q. F3e ) E3q' zq | C3q' F3e' G3e' ( A3q. C4e ) | ( Bb3q. A3e ) G3e' E3e' zq | Z | p zh ze C#3e' ze C#3e' | zq A2e' ze zh |
+r: mp | D3e' ze F3e' G3e' A3q' zq | Z | zh. A2e' C#3e' | mf D3e' G3e' G3e' A3e' ( Bb3e A3e ) G3e' D3e' | Z | zh zq D3e' F#3e' | mp F3e' ze Bb3e' zq. zq | Z | mp zh ( E3q. F3e | G3h ) zq C3q' |
+r: mp | C3q' F3e' G3e' ( A3q. C4e ) | ( F4q. E4e ) D4q' Bb3q' | ( Bb3q. A3e ) G3e' E3e' C3q' | dim ( F3q. G3e ) F3q' zq | pp zh F2h |
+p: pp | zh ( F4e A4e C5q' ) | zh ( F4e A4e D5e F5e' ) | zq ze ( F4e Bb4e D5e F5q' ) | mp zq ( G4e Bb4e C5e E5e G5q' ) | cresc zq ( F4s A4s C5s F5s A5q. G5e | F5e' ) ze ( G4s Bb4s D5s F5s ) ( E5s G5s Bb5s C6s ) D6e' ze |
+p: f | ( A4s C#5s E5s A5s C#6q> ) ( B5e A5e E5q ) | mp ( C#5e E5e A5q. G#5e ) E5q' | p ze ( C#5e F#5q ) ( B4e E5e ) zq |
+p: p | Z | mp ( E4e A4e C#5e E5e G5q. E5e | C#5q' ) zq zh | Z | mp ( G4s Bb4s D5s G5s Bb5q. A5e G5q | F#5e D5e C5e A4e ) F#4q' zq |
+p: p | zh ze ( D5e F5e Bb5e | Db6q. Bb5e G5e F5e Db5q' ) | ( C5q. D5e ) E5q' zq | pp zh ( Bb4e C5e E5e G5e ) |
+p: p | ( A5q. G5e ) ( F5s C5s A4s F4s ) C5q' | zq ( C5s F5s A5s C6s ) ( Bb5q. F5e ) | ( D5e Bb4e G4q' ) zh | pp zq ( F4e A4e ) p ( Db5q. Bb4e ) | pp ( F4e G4e A4e C5e D5e F5e A5q ) |
+p2: p | F2q' zq C3q' zq | D2q' zq A2q' zq | Bb1q' zq F2q' zq | C2q' zq G2q' zq | F2q' zq C3q' A2q' | G2q' zq C3q' zq |
+p2: mf | [A1 E2]q ( A2e E3e A3e C#4e ) zq | p ( A2e E3e C#4q ) zq E3q' | F#2q' zq E2q' zq |
+p2: p | D2q' A2q' D3q' A2q' | C#2q ( G2e E3e ) zh | A1q' zq A2q' zq | G2q' D2q' Bb2q' D3q' | G1q ( D3e Bb3e ) zh | F#2q' zq D2q' zq |
+p2: p | Bb1q ( F2e D3e ) F3q' zq | Bb1q ( G2e Db3e ) F3q' zq | C2q ( G2e E3e ) zh | [C2 G2]h zh |
+p2: p | ( F2e C3e A3e C3e ) F2q' zq | ( A2e C3e F3q' ) Bb2q' zq | ( G2e D3e Bb3q' ) C2q' zq | F2e C3e A3q' [Bb2 G3]q' zq | [F2 C3]h zh |
+f: mp | Z4 | Z | Z | zh E5h | zq E5e' zq. A5q | zh. G#5q' |
+f: mp | Z | zh zq A4e' C#5e' | ( E5q. C#5e ) A4q' zq | Z | zq D5e' G5e' ( A5q. G5e | F#5q. D5e ) zh | p Z | zh ( F5q. Db5e ) | ( E5q. F5e G5q' ) zq | Z |
+f: f | zh zq F5e' G5e' | ( A5q. G5e ) F5q' D5q' | ( F5q. D5e ) E5q' zq | dim A5q. G5e F5q' zq | Z |
+# heard: somebody trots along with a little tune until a great light opens over him, follows him left and right, and at last he tips his hat and sings with it

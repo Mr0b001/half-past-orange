@@ -1,0 +1,22 @@
+# idea: her song always stops at the same word; the two empty beats are where she left the lunch, and when she finds it the missing word is a charleston
+# plan: 0 swing on a walking bass (she counts the racks), flute; every fourth bar a hole, the bass counts through it; 15 the piano looks for the word; 26.5 buttons: bass climbs in half steps, chords off the beat, flute holds one note after another; 37.1 found: charleston, everybody; 48 minor four, the last run; the flute stops in the middle, the piano says the word
+# tune: a rest, two quick steps up, a held sixth; fourth bar: one note, stop – and nothing
+key D major
+meter 4/4
+tempo 132
+start 0.4
+transpose -1
+swing .62
+hit 26.5 = 15.1
+hit 37.1 = 21.1
+chords: | D | D6 | Em7 | A7 | D | B7/D# | Em7 | A7 | F#m7 | B7 | Em7 | A7 | D | D7 | G | G#dim7 | A7 | A#dim7 | Bm7 | E7 A7 | D | F#7 | B7 | E7 | A7 | D Gm6 | D/A B7 | E7 A7 | D | D |
+f: mf | zq ( D5e F#5e A5q. F#5e | B5q. A5e F#5h ) | zq ( E5e G5e B5q. G5e | C#5q' ) zh. | zq ( D5e F#5e A5q. F#5e | B5q. A5e D#5h ) | zq ( E5e G5e D6q. B5e | C#5q' ) zh. |
+f: p | zh ( C#5q E5q | D#5h. ) zq | zh ( B4q D5q | C#5q' ) zh. | mf zq ( D5e F#5e A5q. F#5e | C5h. ) zq | p ( B4h. D5q | F5h. ) zq | ( E5h. G5q | C#5h E5h ) | ( D5h F#5h | mp cresc G#5h G5q ) ze E5e |
+f: f | A5q. F#5e' B5e' A5e' F#5q' | A#5q. F#5e' C#6e' A#5e' F#5q' | A5q. F#5e' B5e' A5e' D#5q' | G#5q. E5e' B5e' G#5e' E5q' | G5q. E5e' A5e' G5e' C#5q' | F#5q' zq ( Bb5q. G5e | F#5q. A5e D6q B5q | G#5q. B5e A5q C#5q ) | mp zq ( D5e F#5e A5q' ) zq | Z |
+p: p | zh ze [F#4 B4]e' zq | zq [F#4 B4]q' zh | zh ze [G4 B4]e' zq | zq [G4 C#5]q' zh | zh ze [F#4 A4]e' zq | zq [A4 B4]q' zh | zh ze [G4 B4]e' zq | zq [G4 C#5]q' zh |
+p: mf | zq ( F#4e A4e C#5q. A4e | F#5q. E5e D#5h ) | zq ( E4e G4e B4q. G4e | A4q' ) zh. | p zh ze [F#4 A4]e' zq | zq [F#4 C5]q' zq [F#4 C5]q' | ze [G4 B4]e' zq ze [G4 B4]e' ze [G4 B4]e' | zq ze [F4 B4]e' ze [F4 B4]e' zq | ze [G4 C#5]e' zq ze [G4 C#5]e' ze [G4 C#5]e' | zq ze [G4 C#5]e' ze [G4 C#5]e' zq | ze [F#4 A4]e' ze [F#4 A4]e' zq [F#4 A4]q' | mp [D4 G#4]q' [D4 G#4]q' [C#4 G4]q' zq |
+p: mf | [F#4 A4]q' ze [F#4 A4]e' zh | [E4 A#4]q' ze [E4 A#4]e' zh | [D#4 A4]q' ze [D#4 A4]e' zq ( B4e D#5e ) | [D4 G#4]q' ze [D4 G#4]e' zh | [C#4 G4]q' ze [C#4 G4]e' zq ( A4e C#5e ) | [D4 F#4]q' zq [D4 G4 Bb4]h | [D4 F#4]q' ze [D4 F#4]e' [D#4 A4]h | [D4 G#4]q' ze [D4 G#4]e' [C#4 G4]q' zq | zh. ze F#4e' | A4q. F#4e' B4e' A4e' [F#4 D5]q'> |
+p2: p | [F#3 B3]q. [F#3 B3]e' zh | Z | [G3 D4]q. [G3 D4]e' zh | Z | [F#3 A3]q. [F#3 A3]e' zh | Z | [G3 D4]q. [G3 D4]e' zh | Z | [A3 E4]q. [A3 E4]e' zh | [A3 D#4]q. [A3 D#4]e' zh | [G3 D4]q. [G3 D4]e' zh | Z | [F#3 A3]q. [F#3 A3]e' zh | Z | Z6 | Z8 | Z | Z |
+b: mf | D2q F#2q A2q B2q | D3q B2q A2q F#2q | E2q G2q B2q D3q | A2q' C#3q' E3q' C#3q' | D3q A2q F#2q D2q | D#2q F#2q B2q A2q | G2q E2q D2q B1q | A1q' C#2q' E2q' G2q' | F#2q A2q C#3q A2q | B2q A2q F#2q D#2q | E2q G2q B2q G2q | A2q' G2q' E2q' C#2q' | D2q F#2q A2q F#2q | D2q C2q A1q F#1q |
+b: mp | G1h zq G1q' | G#1h zq G#1q' | A1h zq A1q' | A#1h zq A#1q' | B1h zq B1q' | E2q' B1q' A1q' zq |
+b: mf | D2q' A2q' D2q' A2q' | C#2q' F#2q' C#2q' F#2q' | B1q' F#2q' B1q' A1q' | E2q' B2q' E2q' G#1q' | A1q' E2q' A1q' C#2q' | D2q' A2q' G2q' Bb1q' | A1q' A2q' B1q' D#2q' | E2q' B1q' A1q' A1q' | D2q' zq zh | zh zq D2q'> |

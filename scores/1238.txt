@@ -1,0 +1,30 @@
+# idea: every phrase is shaken, tossed and slapped back into the pan; the third one stays up, and from then on the tune has a hole where the slap should be, except at the neighbour's upstairs, whose pancake lands at once
+# plan: 0 piano, E minor, shake, shake, toss, slap; 10.2 too high: the flute has it, nobody breathes; 14 bassoon, the customers, the tune without its last note, from the hole the flute reports: still up; 22 up there it is pleasant, C major, the shake at half the speed; 30 upstairs, A flat, tiny, and a perfect slap; 38 the kitchen is offended, all; 46 stop; 48 it sails down, in no hurry; 52.7 slap, one beat late, E major
+# tune: shake, shake, a leap and a hang, a quick way down, slap
+key E minor
+meter 4/4
+tempo 120
+start 0.5
+hit 10.2 = 6.1
+hit 30.2 = 16.1
+hit 48.3 = 25.1
+chords: | Em | Em Am6 | Em Am | Am D7 | G B7 | N | N | Em | Em Am6 | Em Am | Am B7 | Cmaj7 | Am7 | D7 | G B7 | Ab | Db Eb7 | Ab | B7 | Em | Em Am6 | Em Am | C D7 | B7 | Em | Am6 | E | E |
+p: mf | ( G4e A4e ) B4q' ( G4e A4e ) B4q' | E5q.> ( D5e C5e A4e ) F#4q' | E4q'> zq ( A4e B4e ) C5q' | ( A4e B4e ) C5q' F#5q.> ( E5e | D5e B4e ) G4q'> cresc ( F#4e B4e D#5e F#5e ) | Z | Z |
+p: p | zq [E4 G4]e' ze zq [E4 G4]e' ze | [E4 G4]e' zq [E4 G4]e' zq [F#4 A4]q' | zh zq [E4 A4]e' ze | zq [E4 A4]e' ze [F#4 A4]q' [D#4 A4]q' |
+p: p | ( E4e G4e B4e ) zq G4e' B4q' | ( E4e G4e C5e ) zq G4e' E4q' | ( F#4e A4e C5e ) zq A4e' ( F#4e E4e ) | ( D4e G4e B4q' ) zq [D#4 A4]q' |
+p: pp | ( C6e Db6e ) Eb6q' ( C6e Db6e ) Eb6q' | Ab6q.> ( G6e F6e Db6e ) Bb5q' | [C5 Eb5 Ab5]q'> zh. | Z |
+p: mf | ( G4e A4e ) B4q' ( G4e A4e ) B4q' | E5q.> ( D5e C5e A4e ) F#4q' | zh ( A4e B4e ) C5q' | cresc ( C5e D5e ) E5q' ( D5e E5e ) F#5q' | f [D#5 A5]q'> zh. | Z | Z | mp zq [E4 G#4 B4]q'> zh | p zq ( G#4e A4e ) B4q' [E4 G#4]e' ze |
+p2: p | zq [G3 B3]q' zq [G3 B3]q' | [G3 B3]q' zq [F#3 C4]q' zq | [G3 B3]q'> zq zq [E3 A3]q' | zq [E3 A3]q' [F#3 C4]q' zq | [G3 B3]q' zq zh | Z2 |
+p2: p | Z4 | [C3 G3]h zh | [A2 E3]h zh | [D3 A3]h zh | [G2 D3]q zq [B2 F#3]q' zq |
+p2: pp | zq [Ab4 C5]e' ze zq [Ab4 C5]e' ze | [Ab4 Db5]q' zq [G4 Db5]q' zq | mp [Ab1 Ab2]q'> zh. | Z |
+p2: mp | zq [G3 B3]q' ze [G3 B3]e' zq | [G3 B3]q' zq [F#3 C4]q' zq | zh zq [E3 A3]q' | [E3 G3]q' zq [F#3 C4]q' zq | [B2 A3]q'> zh. | Z | p zh [F#3 C4]h | zq [E2 B2]q'> zh | Z |
+b: mp | E2q' zq B1q' zq | E2q' B1q' A1q' zq | E1q'> zq A1q' E2q' | A1q' zq D2q' A1q' | G1q'> D2q' B1q' zq | Z | zh p E2q' zq |
+b: mp | E2q' zq B2q' G2q' | E2q' B1q' A1q' C2q' | zh A1q' E2q' | A2q' G2q' F#2q' B1q' | p C2q. G2e zq E2q' | A1q. E2e zq G2q' | D2q. A2e zq C3q' | G2q' D2q' B1q' D#2q' |
+b: p | Z3 | zh zq B1q' | mf E2q' E2e' G2e' B2q' G2q' | E2q' B1q' A1q' zq | zh A1q' E2q' | C2q' E2q' D2q' F#2q' | B1q'> zh. | Z2 | mp zq E1q'> zh | p zh. E2e' ze |
+r: mf | Z4 | zh zq B2q' | Z | Z | ( G3e A3e ) B3q' ( G3e A3e ) B3q' | E4q.> ( D4e C4e A3e ) F#3q' | zh ( A3e B3e ) C4q' | ( A3e C4e ) E4q' ( D#4q. B3e ) |
+r: p | G3q' zq zh | zh zq ( E3e G3e ) | F#3q' zq zh | zh ( B3e A3e F#3q' ) | Z2 | Z | mp zq ze ( D#3e F#3q' ) zq |
+r: mf | zq ( E3e F#3e ) G3q' E3q' | zq G3q' ( E3e F#3e ) A3q' | zh zq ( E3e A3e ) | G3q' ( G3e B3e ) A3q' ( A3e C4e ) | f B3q'> zh. | Z2 | p zq G#3q' zh | Z |
+f: mf | Z4 | Z | ( B5h. A5q | B5q' ) zh. | Z2 | p B5e' B5e' zq zh | Z |
+f: mp | ( G5q A5q B5h ) | ( E6q. D6e C6q A5q ) | ( F#5h. ) zq | ( G5q A5q B5q. A5e ) | Z4 |
+f: p | zh. ze B5e' | zq E5q' zh | B5e' B5e' zq zh | ( E5q G5q A5q C6q ) | f B5q'> zh. | p ( B5q. A5e G5q. E5e ) | ( D5q. C5e A4q F#4q' ) | Z | Z |
+# heard: a cook shakes, tosses and catches, tosses too high, and everybody waits for a last note which only the neighbour gets in time

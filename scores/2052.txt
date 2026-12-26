@@ -1,0 +1,25 @@
+# idea: single pictures, too far apart to be music; the train comes faster and they turn into a rag; when it is gone the pictures stand still again and two children do the dance themselves
+# plan: 0 separate chords and taps, holes between; 10.2 the film runs: ragtime, piano; 21 the great leap, through chords a tritone apart; 32 the rag again, kalimba inside; 41.2 it brakes, frames; 49.7 the kalimba has the tune, small; 55 top and bottom
+# tune: it starts behind the beat, hooks up three times and lands with both feet
+key G minor
+meter 2/4
+tempo 85
+start 0.5
+hit 10.2 = 8.1
+hit 41.2 = 30.1
+hit 49.7 = 36.1
+ped beat
+chords: | Gm | Gm | Gm | D7 | D7 | Gm | D7 | Gm | Gm | D7 | D7 | Bb | Bb | Cm D7 | Gm | Bb | E7 | A7 | Eb7 | D7 | Ab7 | Gm | D7 | Gm | Gm | D7 | D7 | Bb | Cm D7 | Gm | Eb7 | Eb7 | D7 | D7 | N | Gm | Gm | D7 | D7 | Gm |
+p: mp | [Bb4 D5]e' zq. | ze [D5 G5]e' zq | zq. [D5 Bb5]e' | [C5 A5]e' zq. | ze [C5 F#5]e' zq | [D5 G5]e' zq [D5 Bb5]e' | ze [C5 A5]e' ze [F#5 C6]e' |
+p: mf | ze ( D5s G5e ) Bb5s A5e' | ( G5s Bb5e G5s ) D5q' | ze ( D5s F#5e ) A5s G5e' | ( F#5s A5e F#5s ) D5q' | ze ( F5s Bb5e ) D6s C6e' | ( Bb5s D6e Bb5s ) F5q' | ( Eb5s G5s C6e ) A5s F#5e D5s | G5q'> zq |
+p: f | F5s Bb5e D6s F6q'> | ( E6s D6e B5s ) G#5q' | ze ( A5s C#6e ) E6s C#6e' | ( Eb6s Db6e Bb5s ) G5q' | ze ( F#5s A5e ) C6s A5e' | ( C6s Ab5e Gb5s ) Eb5q' | D5s G5e Bb5s D6e' Bb5e' | ( A5s G5s F#5e ) D5q' |
+p: f | ze ( D5s G5e ) Bb5s A5e' | ( G5s Bb5e G5s ) D5q' | ze ( F#5s A5e ) C6s Bb5e' | ( A5s C6e A5s ) F#5q' | ze ( F5s Bb5e ) D6s F6e' | ( Eb6s C6s G5e ) A5s F#5e D5s | mp [Bb4 G5]q'> zq | ze [G4 Db5]e' zq | zq [Bb4 Eb5]e' ze | p [A4 C5]e' zq. | zq. [F#4 C5]e' | Z |
+p: pp | ze [Bb4 D5]e' zq | zq. [Bb4 D5]e' | ze [C5 D5]e' zq | zq. [F#4 C5]e' | Z |
+p2: mp | zq. G2e' | D2e' zq. | zq G2e' ze | ze F#2e' zq | D2e' zq. | zq G2e' ze | D2e' ze D3e' ze |
+p2: p | G2e' [Bb3 D4]e' D2e' [Bb3 D4]e' | Bb2e' [Bb3 D4]e' zq | A2e' [C4 F#4]e' D2e' [C4 F#4]e' | F#2e' [C4 D4]e' zq | Bb2e' [D4 F4]e' F2e' [D4 F4]e' | D3e' [Bb3 F4]e' zq | C3e' [Eb4 G4]e' D3e' [C4 F#4]e' | G2e' D2e' G1e' ze |
+p2: mp | Bb2e' [Bb3 F4]e' ze [Bb3 F4]e' | E2e' [G#3 D4]e' zq | A2e' [G3 C#4]e' ze [G3 C#4]e' | Eb2e' [G3 Db4]e' zq | D2e' [F#3 C4]e' ze [F#3 C4]e' | Ab2e' [Gb3 C4]e' zq | G2e' [Bb3 D4]e' D3e' [Bb3 D4]e' | D2e' ze ( F#2e A2e ) |
+p2: mp | [G1 G2]e' [Bb3 D4]e' D2e' [Bb3 D4]e' | Bb2e' [Bb3 D4]e' G2e' Bb2e' | A2e' [C4 F#4]e' D2e' [C4 F#4]e' | D3e' C3e' Bb2e' A2e' | Bb2e' [Bb3 D4]e' F2e' [Bb3 D4]e' | C3e' [Eb4 G4]e' D3e' ze | G2q'> zq | zq. Eb2e' | ze Bb2e' zq | zq D2e' ze | ze A2e' zq | Z |
+p2: p | G2e' ze D3e' ze | G2e' ze Bb2e' ze | A2e' ze D3e' ze | D2e' ze zq | mp G1e'> zq. |
+k: mp | zq G4s' G4s' D4e' | zq. D4e' | G4e' zq. | zq F#4s' F#4s' D4e' | zq. A4e' | ze G4e' zq | zq F#4e' ze | Z | zq ze D4s' G4s' | A4e' zq. | zq ze F#4s' A4s' | Bb4e' zq. | zq D4s' F4e' Bb4s' | Z | zq Bb4s' C5s' D5e' |
+k: mp | F5e' zq. | Z | Z | zq G4s' Bb4e' Db5s' | C5e' zq. | Z | zq D4s' G4e' Bb4s' | A4e' zq. | mf ze D4s' G4e' Bb4s' A4e' | G4s' Bb4e' G4s' D4q' | ze D4s' F#4e' A4s' G4e' | F#4s' A4e' F#4s' D4q' | ze F4s' Bb4e' D5s' C5e' | C5e' A4e' zq |
+k: mp | Z | zq. Db5e' | G4e' zq. | zq F#4s' F#4s' D4e' | Z | zq D4e' F#4e' | mf ze D4s' G4e' Bb4s' A4e' | G4s' Bb4e' G4s' D4q' | ze F#4s' A4e' C5s' Bb4e' | A4s' C5e' A4s' F#4e' ze | G5e'> zq. |

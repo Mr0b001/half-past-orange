@@ -1,0 +1,34 @@
+export default {
+  uk: 'Він виходить біля моря. Квитка не питайте',
+  en: 'He gets off at the sea. Don’t ask for a ticket',
+  draw(g, t, k) { // Bruno rides tram 14 alone; the city scrolls behind him
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, d = k.spline(t, [[0, 0], [10, 3600], [20, 7400], [27, 9000], [31, 9400], [40, 12600], [50, 16800], [57, 19000], [60, 19500]]), sway = 4 * k.osc(t, 1.9), H = 60, wall = k.mix(bg2, pale, .5);
+    const strip = (sp, w, f) => { const o = d * sp, a = k.floor(((k.tall ? -760 : k.L) + o) / w) - 1, b = k.floor(((k.tall ? 700 : k.R) + o) / w) + 1; for (let i = a; i <= b; i++) f(i * w - o, k.rand(i * 1.9 + sp * 500), i); };
+    k.bg(k.mix(bg2, pale, .7), bg2); const KL = k.tall ? -760 : k.L, KR = k.tall ? 700 : k.R, KW = KR - KL, KT = k.tall ? -1420 : k.T, KB = k.tall ? 1420 : k.B, KH = KB - KT; k.at(k.tall ? 78 : 0, 0, 0, k.tall ? .8 : 1, () => { const seaX = 9600 - d * .55, sea = k.mix('#79C2BC', bg2, .15);
+    strip(.06, 420, (x, r) => k.blob([[x - 80, H + 40, 1], [x + 100, H - 80 - 90 * r], [x + 330, H - 40], [x + 520, H + 40, 1]], k.mix(bg, mid, .2)));
+    strip(.55, 330, (x, r, i) => { const wx = x + d * .55; if (wx < 9100) { const h = 250 + 300 * r, c = k.mix(k.pick([bg, '#E7A98C', soft, k.mix(pop, bg, .5), '#EBC27A'], i + 50), mid, .1); k.box(x, 240 - h, 322, h, c); k.box(x, 240 - h, 322, h, k.grain(k.a(mid, .5), x + 120, 240 - h, x + 380, 260)); for (let q = 0; q < 6; q++) k.box(x + 40 + (q % 3) * 90, 240 - h + 44 + (q > 2 ? 130 : 0), 52, 84, k.mix(pop, deep, .1 + .1 * (q % 2)), 4); if (r > .5) k.poly([[x - 8, 240 - h], [x + 160, 160 - h], [x + 330, 240 - h]], '#B5603F'); } });
+    if (seaX < KR) { k.box(seaX, -90, KW * 2 + 900, 500, sea); k.box(seaX, -90, KW * 2 + 900, 40, k.mix(sea, pale, .45)); k.range(24, i => { const x = seaX + 80 + i * 150 + 20 * k.osc(t, 4, i * .3); k.line([[x, -50 + (i * 53) % 230], [x + 70, -50 + (i * 53) % 230]], k.a(pale, .8), 6); }); k.range(3, i => { const x = seaX + 700 + i * 640 + t * 5; k.poly([[x, -94], [x + 90, -94], [x + 70, -72], [x + 18, -72]], deep); k.poly([[x + 44, -200], [x + 44, -100], [x + 104, -100]], i % 2 ? '#D9586A' : pale); }); k.blob([[seaX - 120, 410, 1], [seaX - 30, 180], [seaX + 200, 150], [seaX + 3600, 160, 1], [seaX + 3600, 520, 1], [seaX - 120, 520, 1]], k.mix(bg, soft, .5)); strip(.8, 260, (x, r, i) => { if (x + d * .8 > 14300) { k.line([[x, 200], [x + 8, 60]], pale, 7); k.poly([[x - 84, 66], [x + 100, 66], [x + 8, 4]], i % 2 ? '#D9586A' : '#F0C419'); } }); }
+    strip(1.5, 2100, x => { k.box(x, KT, 34, KH, k.mix(deep, pop, .3)); }); strip(1.25, 1500, (x, r) => { if (x + d * 1.25 < 11000) { k.box(x - 14, 0, 28, 400, '#8A6248'); k.range(4, i => k.circle(x + (i - 1.5) * 74, -50 - (i % 2) * 54, 96, k.mix('#7E9F5C', bg, .12))); } });
+    // the carriage: wall with one big window cut out
+    k.at(0, sway * .5, 0, 1, () => {
+      const w = [-440, -290, 860, 470]; g.beginPath(); g.rect(KL - 20, KT - 20, KW + 40, KH + 40); g.roundRect(w[0], w[1], w[2], w[3], 46); g.fillStyle = wall; g.fill('evenodd'); g.fillStyle = k.grain(k.a(mid, .45), 0, 0, 0, 620); g.fill('evenodd'); for (const s of [-1, 1]) { g.beginPath(); }
+      k.box(w[0], w[1], w[2], w[3], null, 46, k.mix(mid, deep, .15), 18); k.box(w[0] + 8, w[1] + 128, w[2] - 16, 13, k.mix(mid, deep, .15)); k.box(KL, 190, KW, 20, pop); k.box(KL, -392, KW, 14, k.mix(mid, glow, .5));
+      for (const s of [-1, 1]) for (const q of [0, 1]) k.box(s > 0 ? 500 + q * 420 : -520 - q * 420 - 330, -290, 330, 470, k.mix(pop, bg2, .62), 40);
+      const dx = k.tall ? -60 : 0; k.box(200 + dx, -482, 330, 78, deep, 12); k.digits(365 + dx, -443, 48, '#FFD36B'); if (k.tall) { k.box(KL, KT - 20, KW, 250, k.mix(wall, mid, .16)); k.box(KL, KT + 226, KW, 14, k.mix(mid, glow, .5)); k.range(3, i => { const x = -620 + i * 420; k.box(x, -790, 280, 74, k.mix(pale, glow, .5), 34, k.mix(mid, glow, .35), 8); k.glow(x + 140, -750, 240, glow, .45); k.range(6, j => k.line([[x + 20 + j * 24, -640], [x + 20 + j * 24, -590]], k.a(mid, .5), 8)); }); }
+      k.range(8, i => k.at(-700 + i * 200, -386, .09 * k.sin(t * 3.3 + i * .35) + .05, 1, () => { k.line([[0, 0], [0, 78]], '#8A6248', 9); g.beginPath(); g.moveTo(-24, 118); g.lineTo(24, 118); g.lineTo(0, 76); g.closePath(); g.strokeStyle = deep; g.lineWidth = 10; g.stroke(); }));
+      k.box(KL, 400, KW, KB, k.mix(mid, deep, .25)); k.range(14, i => k.line([[-1100 + i * 170, 400], [-1300 + i * 200, KB]], k.a(deep, .3), 4));
+      // light runs across the car
+      k.range(3, i => { const x = ((i * 700 - d * .8) % 2100 + 2100) % 2100 - 1050; k.beam([[x, -290], [x + 180, -290], [x - 60, 480], [x - 340, 480]], glow, .22); });
+      if (k.tall) k.range(2, i => k.poly([[-330 + i * 330, 560], [-60 + i * 330, 560], [-190 + i * 330, 930], [-520 + i * 330, 930]], k.a(glow, .16)));
+      const seat = (x, c) => { k.box(x, 240, 330, 62, c, 20); k.box(x, 240, 330, 62, k.grain(k.a(deep, .5), 0, 240, 0, 320), 20); k.box(x - 14, 60, 48, 230, c, 20); k.box(x + 10, 300, 24, 110, deep); k.box(x + 280, 300, 24, 110, deep); };
+      seat(-650, k.mix(pop, deep, .1)); seat(-150, k.mix(pop, deep, .1));
+      // an inspector who has decided to be asleep
+      const nd = .1 * k.osc(t, 3.8), pk = k.pulse(t, 20, 26, .6); k.person(-480, 408, 560, { look: { skin: '#C98B6B', hair: '#8E8C90', style: 'short', stache: 1, hat: 'cap', hatC: '#3E4A6B', topC: '#3E4A6B', botC: '#2B3350', bulk: 1.2 }, pose: 'sit', seat: .3, tilt: .32 + nd - .3 * pk, eyes: pk > .5 ? .7 : 0, gaze: [.8, .2], brow: pk, hands: [[.06, -.36], [.1, -.38]], mouth: pk > .4 ? .2 : -.1 }); k.at(-404, 212, .1, 1, () => { k.box(-26, -20, 60, 40, '#8A4B33', 6); k.box(-18, -34, 40, 18, pale, 2); });
+      const st = k.seg(t, 38, 40), wantOut = k.keys(t, [[9, 0], [11, -.2], [15, -.2], [17, 0], [20, .18], [26, .18], [28, 0], [40, 0], [41, -.28], [52, -.28], [54, 0]]);
+      const s = 262; k.at(60 + 14 * st, 246 - k.abs(k.sin(t * 5)) * 10 * k.pulse(t, 39, 46, .5), .02 * k.sin(t * 3.3) - .05 * st, 1, () => { k.beast(0, 0, s, { look: k.cast.bruno, pose: 'sit', face: k.turn(t, [[19.2, -1], [26, 1]], 1, .5), tilt: wantOut, tongue: t > 30, wag: k.lerp(k.sin(t * 6), k.sin(t * 15), st) * (.25 + .3 * st), eyes: t > 39 && t < 43 ? 1 : k.blink(t, 3) }); });
+      k.box(430, -310, 20, 740, k.mix(glow, mid, .35), 8); k.box(414, 40, 52, 86, '#D9586A', 8); const bell = k.seg(t, 53.6, 54.2); k.circle(440, 76, 15, bell > 0 && t < 58 ? glow : pale); if (bell > 0 && t < 58) k.glow(440, 76, 90, glow, .8);
+      const bp = k.seg(t, 53, 54) * (1 - k.seg(t, 55, 56)); if (bp > 0) k.tube([[112, 60], [k.lerp(104, 280, bp), 90], [k.lerp(100, 430, bp), 84]], [46, 38, 34], '#8A6248'); if (bp > 0) { const X = k.lerp(100, 430, bp); k.oval(X, 84, 26, 22, 0, '#8A6248'); k.range(3, i => k.line([[X + 10, 74 + i * 9], [X + 24, 74 + i * 9]], k.a(deep, .5), 3)); }
+    });
+    });
+  },
+};

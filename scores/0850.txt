@@ -1,0 +1,29 @@
+# A canon: the man whistles (flute), his shadow plays the same tune late (bassoon): two bars, half a bar, one beat, then together
+key F major
+meter 4/4
+tempo 98
+start 0.6
+transpose -1
+chords: | F | Bb C7 | F | Bb C7 | F F7 | Bb F/A | Gm7 C7 | F Bb | N Eb7 | Ab | Db Eb7 | Ab Fm7 | Bbm7 Eb7 | Fm | Dbmaj7 C7 | F/A C7 | N | N | C7 | C7 F | Dbmaj7 C7 | F Dm | Bb6 C7 F F |
+f: mf | C5e' F5e' A5q' ( G5e F5e ) D5q' | ( D5e F5e ) Bb5q' ( A5e G5e ) E5q' | F5e' A5e' C6q' ( Bb5e A5e ) F5q' | ( G5e Bb5e ) D6q' ( C6e Bb5e ) G5q' |
+f: | A5q. F5e ( G5e A5e Bb5e B5e ) | C6q> ( D6e C6e ) ( Bb5e A5e ) G5q' | ( Bb5e A5e ) G5q' ( F5e G5e ) E5q' | F5e' A5e' C6q' ( Bb5e A5e ) zq | Z |
+# a third higher and in more of a hurry
+f: mf | Eb5q. Ab5e C6e' Bb5e' ( Ab5e F5e ) | ( F5e Ab5e ) Db6q' ( C6e Bb5e ) G5q' | ( Ab5e C6e ) Eb6q' ( Db6e C6e ) Ab5q' | ( Bb5e Db6e ) F6q' ( Eb6e Db6e ) G5q' |
+f: f | ( Ab5q. C6e F6q Eb6e Db6e ) | ( C6e Bb5e ) Ab5q' ( G5e Bb5e ) E5q' | mf F5q' ( G5e A5e ) C5q' zq |
+f: mp | Z | zq ( G5s A5s G5s F5s ) G5q' zq | ( C6q. Bb5e A5q G5q ) | ( E5e G5e Bb5e C6e ) A5h | mf Ab5q> zq zq C5e' F5e' | f A5q' ( G5e F5e ) D5q' C5e' D5e' | F5e' G5e' E5q' F5q'> zq |
+r: p | Z | ( C3h. Bb2e A2e ) | mf C3e' F3e' A3q' ( G3e F3e ) D3q' | ( D3e F3e ) Bb3q' ( A3e G3e ) E3q' | F3e' A3e' C4q' ( Bb3e A3e ) F3q' |
+r: f | ( G3e Bb3e ) D4e> ( C4s B3s Bb3s A3s Ab3s G3s F#3s E3s ) ze | F2q'> zq zh | p cresc ( F2q A2q C3q D3q ) | Z |
+r: mf | zh Eb3q. Ab3e | C4e' Bb3e' ( Ab3e F3e ) ( F3e Ab3e ) Db4q' | ( C4e Bb3e ) G3q' ( Ab3e C4e ) Eb4q' | ( Db4e C4e ) Ab3q' ( Bb3e Db4e ) F4q' |
+r: f | zq ( Ab3q. C4e F4q ) | ( Eb4e Db4e C4e Bb3e ) Ab3q' ( G3e Bb3e ) | mf E3q' F3q' ( G3e A3e ) C3q'> |
+r: mp | C3e' C3e' zq C3e' C3e' zq | p C3e' zq. Bb2e' zq. | ( G2h. ) zq | mp ( C3e E3e G3e Bb3e ) A3h | mf Ab3q> zq zq C3e' F3e' | f A3q' ( G3e F3e ) D3q' C3e' D3e' | F3e' G3e' E3q' F3q'> zq |
+# every plucked bass note is one step of the man
+b: mf | F2q A2q C3q A2q | Bb1q D2q C2q E2q | F2q C2q F2q A2q | Bb2q G2q C3q C2q | F2q C3q Eb3q A2q | Bb2q G2q A2q F2q | G2q D2q C2q E2q | F2q A2q Bb2q zq | Z |
+b: | Ab1q C2q Eb2q C2q | Db2q F2q Eb2q G2q | Ab2q Eb2q F2q C2q | Bb1q Db2q Eb2q G2q | F2q C2q Ab2q C3q | Db3q Ab2q C2q E2q | A2q G2q C2q zq |
+b: p | Z2 | zh zq C2q | zh F2h | Db2q> zq zq C2q | mf F2q A2q D3q C3q | Bb2q C3q F2q> zq |
+p: p | zq [A3 C4 F4]q' zq [A3 C4 F4]q' | zq [Bb3 D4 F4]q' zq [Bb3 C4 E4]q' | zq [A3 C4 F4]q' zq zq | zq [Bb3 D4 F4]q' zq [Bb3 C4 E4]q' | zq [C4 F4 A4]q' zq [C4 Eb4 A4]q' | zq [D4 F4 Bb4]q' zq [C4 F4 A4]q' | zq [Bb3 D4 F4]q' zq [Bb3 C4 E4]q' | zq [A3 C4 F4]q' zq zq |
+# he looks back: nobody
+p: pp | zq ~[F4 Ab4 C5]h [G4 Bb4 Db5]q' | p zq [Ab3 C4 Eb4]q' zq [Ab3 C4 Eb4]q' | zq [Ab3 Db4 F4]q' zq [G3 Db4 Eb4]q' | zq [Ab3 C4 Eb4]q' zq [Ab3 C4 F4]q' | zq [Bb3 Db4 F4]q' zq [Bb3 Db4 G4]q' | mp zq [Ab3 C4 F4]q' [Ab3 C4 F4]q' zq | zq [Ab3 Db4 F4]q' zq [G3 Bb3 E4]q' | zq [A3 C4 F4]q' zh |
+p: p | zq ( E5s F5s ) A5e' zh | Z | [Bb3 E4 G4]w | [Bb3 E4 G4]h [A3 C4 F4]h | mf [Ab3 C4 F4]q> zq zq [Bb3 E4 G4]q' | mp zq [A3 C4 F4]q' zq [A3 D4 F4]q' | [Bb3 D4 G4]q' [Bb3 C4 E4]q' [A3 C4 F4]q'> zq |
+v: mp | Z21 | A4q' G4e' F4e' D4q' C4e' D4e' | F4e' G4e' E4q' F4q'> zq |
+s: p | Z19 | zh F3h_ | F3h. zq | mf ( C4h D4h ) | ( D4q E4q ) F4q zq |
+g: pp | Z6 | zq F6e3 A6e3 C7e3 F6e3 A6e3 C7e3 zq | Z12 | zh A6q zq | Z3 |

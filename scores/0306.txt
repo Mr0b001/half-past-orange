@@ -1,0 +1,19 @@
+# idea: the square is a lake if one sits still enough: so the cobbles rock in six-eight, and only the rubbish bin knows how dry it is
+# plan: 0 the boat rocks; 5.6 first cast, flute, and the line sinks; 16 piano casts from the next pier; 24 the third cast, the widest; 32 waiting, only the boat; 37.3 a bite! B flat, a wild tug across the bar; 44 nothing but a bin: a dry knock; 46 the same cast in a friendlier light; 55 the boat bumps the shore
+# tune: two quick notes that throw the line over a seventh, a long flight, and it reels in by steps
+key A phrygian
+meter 6/8
+tempo 108
+start 0.6
+transpose -1
+hit 37.3 = 23.1
+chords: | Am | Bb/A | Am | Am | F | Gm | Dm | Bb | Gm | F | Am | C7 | C7 | F | F/A | Bb | Bb/D | Gm | C7/E | Am | Bb/A | Am | Bb | Ebm/Gb | F/A | Bb | N | A7 | A7/C# | Dm | Dm/F | Bb | Am | Am |
+f: mf | Z3 | ( A4e E5e G5q. F5e | E5q C5e A4q. ) | ( G4e D5e F5q. E5e | D5h. ) | ( Bb4e D5e F5q. E5e | D5q Bb4e G4q. ) | ( A4q Bb4e C5q D5e | E5q. ) zq. |
+f: mp | Z | zq. ( E5q D5e | C5q. ) zq. | zq. zq ( A4e | Bb4e F5e A5q. G5e | F5q D5e Bb4q. ) | ( G4e D5e Bb5q. A5e | G5q. E5q. ) | A4q. zq. | Z2 |
+f: f | ( D5e F5e Bb5e A5q F5e ) | ( Eb5e Gb5e Bb5e C6q Bb5e ) | A5q' F5q' C5q' | D5q> ze zq. | Z | mp ( A4e E5e G5q. F5e | E5q C#5e A4q. ) | ( A4e D5e F5q. E5e | D5h. ) | ( F5q D5e Bb4q. | A4q. ) zq. | Z |
+p: p | Z | zq. zq [D4 F4]e' | zq [C4 E4]e' zq. | zq [C4 E4]e' zq. | zq. [C4 F4]q. | zq [Bb3 D4]e' zq [Bb3 D4]e' | zq [D4 F4]e ( A4q F4e ) | zq [D4 F4]e' zq. | zq [Bb3 D4]e' zq [Bb3 D4]e' | [A3 F4]q. zq. | zq. ( G4q Bb4e ) |
+p: mf | ( C5e G5e Bb5q. A5e | G5q E5e C5q. ) | ( A4e E5e G5q. F5e | C5q A4e F4q. ) | p zq [D4 F4]e' zq. | zq [D4 F4]e' zq [F4 Bb4]e' | zq [Bb3 D4]e' zq [D4 G4]e' | [Bb3 C4]q. zq. | zq [C4 E4]e' zq. | zq. zq [D4 F4]e' | zq [C4 E4]e' zq. |
+p: mf | [F4 Bb4]q' [F4 Bb4]q' [D4 F4]q' | [Eb4 Bb4]q' [Eb4 Bb4]q' [Gb4 Bb4]q' | [C4 F4]q' [C4 F4]q' [A3 C4]q' | [Bb3 D4 F4]q> ze zq. | Z | p zq [C#4 G4]e' zq. | zq [C#4 E4]e' zq [E4 G4]e' | zq [D4 F4]e zq. | zq [D4 F4]e ( A4q F4e ) | [D4 F4]q. zq. | zq [C4 E4]e' zq [C4 E4]e' | [A3 C4 E4]e' ze ze zq. |
+p2: p | A2q E3e A3q E3e | A2q F3e Bb3q. | A2q E3e A3q E3e | A2q E3e A3q. | F2q C3e A3q C3e | G2q D3e Bb3q. | D2q A2e F3q A2e | Bb2q F3e Bb3q. | G2q D3e Bb3q D3e | F2q C3e A3q. | A2q E3e C4q. |
+p2: p | C3q G3e E4q G3e | C3q G3e Bb3q. | F2q C3e A3q C3e | A2q F3e C4q. | Bb2q F3e Bb3q F3e | D3q F3e Bb3q. | G2q D3e G3q D3e | E2q C3e G3q. | A2q E3e A3q E3e | A2q F3e Bb3q. | A2q. zq. |
+p2: mf | Bb1q F2q Bb2q | Gb2q Eb2q Bb2q | A2q F2q C3q | Bb1q> ze zq. | E2e' E2e' ze E2q' ze | p A2q E3e A3q E3e | C#3q G3e A3q. | D3q A3e D4q A3e | F2q D3e A3q. | Bb1q F2e D3q. | A2q E3e A3q E3e | A2e' ze ze A1e' zq |

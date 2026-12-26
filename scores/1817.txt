@@ -1,0 +1,17 @@
+# idea: stairs in the bass, one step a bar; the bassoon starts every flight bravely and hangs a little lower than before when it arrives
+# plan: 0 two bags: bass and low piano, step, step; 5.5 bassoon, G minor, up three stairs and a sag; 13 first landing, he puffs in the piano; 18 second flight, half a step dearer, A flat, B flat; 28 a handle slips: stop, a scramble; 33 the last stairs, short of breath; 42.3 bags down: G major, the same tune without weight; 54 one step too many
+# tune: an upbeat, three short stairs up, and a long sigh that drops a fifth
+key G minor
+meter 4/4
+tempo 96
+start 0.5
+hit 28.0 = 12.1
+hit 42.3 = 18.1
+chords: | Gm | Gm | Gm | Cm6 | D7 | Gm | D7 | Abm | Abm | Bbm | F7 | N | N | Gm | Cm6 | A7 | D7 | G | C6 | Am7 D7 | Cm6 | G | G |
+r: mf | Z | zh zq. D3e | G3q' A3q' Bb3q' ( D4q | C4q. Bb3e G3h ) | F#3q' G3q' A3q' ( C4q | Bb3q. A3e D3h ) | zh zq. Eb3e | Ab3q' Bb3q' B3q' ( Eb4q | D#4q. B3e G#3q ) ze F3e | Bb3q' C4q' Db4q' ( F4q | Eb4q. C4e A3h ) |
+r: mf | F#4q> zh. | Z | mp zh. ( D3q | Eb3q ) zq F3q' ( F#3q | G3q ) zq zq A3q' | C4q' ( Bb3q A3q ) ze D3e | mp ( G3q A3q B3q D4q | E4q. D4e B3h ) | ( C4q. B3e A3q F#3q | G3q. A3e Eb4h ) | ( D4q. C4e B3q A3q | G3q> ) zh. |
+p: p | zq [D3 G3]q' zq [D3 G3]q' | zq [D3 G3]q' zq [D3 G3]q' | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [Bb3 Eb4]q' zh | zq [A3 C4]q' zq [A3 C4]q' | zq [Bb3 D4]q' zh | mp ( F#5q. Eb5e C5q A4q ) | p zq [Cb4 Eb4]q' zq [Cb4 Eb4]q' | zq [Cb4 Eb4]q' zh | zq [Db4 F4]q' zq [Db4 F4]q' | zq [A3 Eb4]q' [A3 Eb4]q' zq |
+p: mf | zq ( C6e3 A5e3 F#5e3 D#5e3 C5e3 A4e3 ) zq | ( F#4e3 D#4e3 C4e3 A3q ) zh | p zq [Bb3 D4]q' zh | zq [A3 Eb4]q' zh | zq [G3 C#4]q' zq [G3 C#4]q' | zq [F#3 C4]q' zh |
+p: p | ze B4e D5e G5e ze D5e B4q | ze C5e E5e G5e ze E5e C5q | ze C5e E5e A5e ze D5e F#5q | ze C5e Eb5e A5e ze G5e Eb5q | p ( B5q. A5e G5q F#5q | G5q ) zq D5q' G5q' |
+b: mf | G1q' zq G1q' zq | A1q' zq Bb1q' zq | G2q' zq D2q' zq | Eb2q' zq C2q' zq | D2q' zq D2q' zq | G2q' F2q' D2q' G1q' | zh. Eb2q' | Ab1q' zq Eb2q' zq | Ab2q' zq F2q' zq | Bb1q' zq F2q' zq | A1q' zq C2q' A1q' |
+b: mf | D2q> zh. | zh D2q' zq | p G1q' zq Bb1q' zq | C2q' zq Eb2q' zq | E2q' zq C#2q' zq | D2q' zq D2q' zq | G2q zq D2q zq | C2q zq G2q zq | A2q zq D2q zq | C2q zq Eb2q zq | D2q zq D2q F#2q | G2q> zq G1q' zq |

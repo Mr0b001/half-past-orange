@@ -1,0 +1,29 @@
+# idea: The seventh swimmer is the only one who can hear the water breathe.
+# plan: At 17 the team counts twice. From 21 a low flute floats across their beats. At 37 the coach leans in. The splash at 46.4 belongs to seven, the after-ripple to one.
+# tune: A clipped pair, a hole, then a rising fourth held over the turn.
+key Eb major
+meter 3/4
+tempo 103
+start 0.5
+hit 17 = 11.1
+hit 21 = 13.1
+hit 37 = 22.1
+hit 46.4 = 27.1
+ped beat
+chords: | Eb | Ab | Bb7 | Eb | Cm | Fm | Bb7 | Eb | G7 | Cm | Cm | G7 | Cm | Eb/Bb | Ab | Eb/G | Fm7 | Bb7 | Gm | C7 | Fm | Bb7 | Eb | Ab | Am7b5 | Bb7 | Cb | Abm | Eb/G | Fm | Bb7 | Eb |
+f: | mf G5e' Bb5e' ze ( Eb6q. | C6q Ab5h ) | F5e' Ab5e' ze ( D6q. | Bb5q G5q Eb5q ) | Eb5e' G5e' ze ( C6q. | Ab5q F5h ) | D5q F5e Ab5e Bb5q | G5h Eb5q |
+f: | mp B4e' D5e' ze G5q. | C5h zq | Z | zh G4q | p ( C5h G4q | Bb4q. G4e Eb4q | Ab4h C5q | Bb4q G4h ) |
+f: | mp ( F4q. Ab4e C5q | D5h Bb4q | G4e Bb4q. D5q | E5q. D5e C5q ) | F5h C5q | Z | mf Bb4e' G5e' ze Eb5q. | C5q Eb5e Ab5e C6q |
+f: | mp A5h G5q | F5q D5q Bb4q | Gb5q'> zh | p ze Eb5e Cb5q Ab4q | G4e' Bb4e' ze Eb5q. | Ab5q F5h | D5e F5e Ab5q D5q | Eb5h. |
+v: | Z | mp ze C5e' Eb5e' ze Ab5q | Z | ze G4e' Bb4e' ze Eb5q | Z | ze Ab4e' C5e' ze F5q | Z | zq. Eb5e' Bb4q |
+v: | Z | zq G4e' ze C5q | mp ze C5q' ze G4q' | ze B4q' ze D5q' | p zq. Eb5e' G4q | Z | zq C5e' ze Ab4q' | Z |
+v: | C5q' ze Ab4e' F4q | Z | zq. Bb4e' D5q | Z | C5e' F5e' ze Ab5q. | Z | ze G4e' Bb4e' ze Eb5q | Z |
+v: | ze C5e' Eb5e' ze G5q | F5q D5e' ze Bb4q | ze Gb4e'> zh | Z | zq. G4e' Bb4q | ze Ab4e' C5e' ze F5q | Bb4q' ze D5e F5q | ze Eb5e' zh |
+p: | p zq [G3 Bb3]q' [Eb4 G4]q' | zq. C4q Eb4e | ze [D4 F4]e' ze [Bb3 D5]q ze | [G3 Bb3]h. | zq [Eb4 G4]q' [C4 Eb5]q' | zq. Ab3q C4e | [D4 Ab4]h F4q | Eb4q G4q Bb4q |
+p: | [B3 D4]h. | G4q Eb4q C4q | ze Eb4q' ze G4q' | ze D4q' ze F4q' | pp G3h Eb4q | G4q. F4e Eb4q | C4h Eb4q | Bb3q Eb4q G4q |
+p: | Ab3q C4h | Bb3q D4q F4q | D4q G4h | C4q E4e G4e Bb4q | Ab4q C5q F4q | mp Bb3e D4e ze F4q. | zq [G3 Bb3]q' [Eb4 G4]q' | [C4 Eb4]h. |
+p: | [C4 Eb4]h G4q | D4q F4q Ab4q | [Gb4 Cb5 Eb5]q'> zh | p Eb4h Cb4q | Bb3q Eb4h | C4q F4q Ab4q | [D4 Ab4]h F4q | [G3 Bb3 Eb4]h. |
+p2: | p Eb2h Bb2q | Ab2q Eb2q C3q | Bb1h F2q | Eb2q G2e Bb2q. | C2h G2q | F2q C3q Ab2q | Bb1h F2q | Eb2h. |
+p2: | G2q B2q D3q | C3h G2q | C3q' zq G2q' | G2q' zq D3q' | pp C3h G2q | Bb2h Eb3q | Ab2h Eb3q | G2h Bb2q |
+p2: | F2q. C3e Ab2q | Bb2h F3q | G2q D3q Bb2q | C3h G2q | F2q C3q Ab2q | Bb2q' zh | p Eb2h Bb2q | Ab2q Eb3q C3q |
+p2: | A2h Eb3q | Bb2h F3q | Cb3q'> zh | Ab2h Eb3q | G2q Bb2q Eb3q | F2h C3q | Bb2q F2q D2q | Eb2h. |

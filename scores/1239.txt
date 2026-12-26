@@ -1,0 +1,22 @@
+# idea: E major is only the lining of the ear; what he dreams is a sentence of four notes, but the last one is always where the fly is standing; when the ear flips back it is minor, and he has the note
+# plan: 0 sun: E major, a slow swinging purr in the left hand; 2 violin asleep, three notes and a gap; the fly, flute, runs and stops; 9.6 a twitch; 19 C major, the piano dreams the sentence to its end, the fly walks through; 30.5 E, cat and fly nearly in time; 41 bigger twitch; 47.6 flip: one snap, silence, E minor, the fourth note; 53 asleep again, on the other side
+# tune: long, short, long, and the note that should follow is missing; the answer drops lazily down a third
+key E major
+meter 12/8
+tempo 96
+start 0.5
+hit 47.6 = 13.7
+ped beat
+chords: | E6 | E6 | A7 | E6 G7 | F#m7 B7 | Cmaj7 | C6 Fmaj7 | Dm7 G7 | E6 | E7 | A7 Am6 | C#7 F#7 | B7 N | Em C7#5 | Em |
+v: mf | zh. zq. E4q' F4e' | E4q' ze zq. zq. B4q' G#4e' | A4q' Bb4e' ze ze C#6e'> zq. G4q' E4e' | zq. E5q' F5e' E5q' ze zq D5e' | C#5q' A4e' F#4q' ze zq. A4q' B4e' |
+v: mp | ze ze B5e'> zq. zh. | zh. zq. C5q' D5e' | C5q' ze zh. zq G4e' | mf E4q' F4e' E4q' ze zq A#5e'> zq B4e' |
+v: mf | E5q' F5e' E5q' ze zq. D5q' B4e' | C#5q' D5e' C#5q' ze ze ze A4e' D6e'> zq | zq. E#5q' F#5e' E#5q' ze zq C#5e' | D#5q' ze F#5e'> zq f [E4 B4 G5]e'> zq zq. | mf E5q' F5e' E5q' ze ze ze G#5q'> G5e' E5e' | p B4q' G4e' zq. pp E4q' F4e' E4q' ze |
+f: p | Z | zq. ( B5s A#5s B5s C6s ) B5e' zq. ( G#5s A5s G#5e' ) ze | zq ( E5s F5s ) G5e' zq zq. zq. | zq. zq. ( G5s F#5s G5s A5s ) B5e' ze ( F5s G5s F5e' ) | zq. ( F#5s G5s A5s A#5s ) B5e' zq. zq. |
+f: pp | zh. zq. zq ( B5e | C6q. ) ( A5s G#5s A5s B5s ) C6e' ( A5q. G5q. ) | ze ( A5s G#5s A5e' ) ( A5q. ) ( B5s A5s G5s F5s ) D5e' zq. | p zq. zq ( G#5s A5s ) B5e' zq zq. |
+f: p | zq. zq. ( B5s C6s B5s A#5s ) B5e' ( D5s E5s D5e' ) ze | zq. zq. ( E5s F5s F#5s G5s ) A5e' zq. | ( G#5q B5e A5q. ) zq. ( A#5s B5s C6s C#6s ) E6e' | mf ( D#6s E6s D#6s C6s B5s A#5s ) ze B5s' C6s' D#6e' zh. | Z2 |
+p: p | zq [C#4 G#4]e' zq. zq [C#4 G#4]e' zq. | zq [C#4 G#4]e' zq. zq [C#4 G#4]e' zq. | zq [C#4 G4]e' zq. zh. | zq [C#4 G#4]e' zq. zq [B3 F4]e' zq. | zq [A3 E4]e' zq. zq [A3 D#4]e' zq. |
+p: mp | zq. ( E5q F5e E5q. B5q. | A5q G5e E5q. ) ( A4q B4e C5q E5e | F5q. D5q A4e B4q. ) p [F4 B4]q ze | zq [C#4 G#4]e' zq. zq. zq [C#4 G#4]e' |
+p: p | zq. zq [D4 G#4]e' zq. zq [D4 G#4]e' | zq [C#4 G4]e' zq [C#4 G4]e' zq [C4 F#4]e' zq. | zq [B3 E#4]e' zq. zq [A#3 E4]e' zq [A#3 E4]e' | ~[A3 D#4 F#4]q' ze zq. zh. | pp ~[G3 B3 E4]h. ~[Bb3 E4 G#4]h. | [G3 B3]q. zq. zh. |
+p2: p | E2q B2e E3q. C#3q B2e G#2q. | E2q B2e E3q. C#3q B2e G#2q. | A2q E3e A3q. zq. E3q C#3e | E2q B2e E3q. G2q D3e F3q. | F#2q C#3e E3q. B2q F#3e A3q. |
+p2: pp | C2e G2e E3e G3q. E3q. B2q. | C2e G2e E3e G3q. F2e C3e A3e C4q. | D2e A2e F3e A3q. G2q D3e F3q. | p E2q B2e E3q. C#3q B2e G#2q. |
+p2: p | E2q. G#2q. B2q. D3q. | C#3q A2e E2q. C3q A2e E2q. | C#2q G#2e E#3q. F#2q C#3e E3q. | B1q' ze zq. zh. | E2h. C2h. | E2q. zq. zh. |

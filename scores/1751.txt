@@ -1,0 +1,27 @@
+# idea: the boy (flute) swings, his father (cello) puts every foot down one beat after him; after the fall they need the same beat, and at the end the son has to slow down for nobody
+# plan: 0 swing, boy ahead, father late; 17 the fall: all on the floor, A flat, two people laughing in short notes; 29 up again, holding hands, the bass climbs; 45.3 they glide: C major in sixths, one long line; 54 the father stops, the boy rolls one step further
+# tune: a pick-up of a fourth, a long swung note, a quick turn, and a foot that slides off to the sixth
+key C major
+meter 4/4
+tempo 112
+start 0.5
+swing .62
+hit 17.0 = 9.1
+hit 45.3 = 22.1
+chords: | C | C6 | Am7 | Dm7 | G7 | Em7 A7 | Dm7 | G7 | Ab7 | Db | Ab/C | Bbm7 | Eb7 | Ab | G7 | C/E | F | F#dim7 | C/G | A7 | Dm7 G7 | C | Am7 | Fmaj7 Fm6 | C/G G7 | C6 |
+f: mf | zh zq G4e C5e | ( E5q. D5e C5e D5e ) A5q' | zh zq A4e C5e | ( F5q. E5e D5e E5e ) C5q' | zh zq B4e D5e | ( G5q. F#5e G5e E5e ) C#5q' | zh zq D5e F5e | ( B5q. A5e G5e F5e ) D5q' |
+f: mp | Gb5q'> zh. | zh ze Ab5e' F5e' Db5e' | zh ze Ab5e' Eb5e' C5e' | ( Db5q. F5e Ab5q F5q ) | ( G5q. F5e Eb5q ) zq | zq Eb5e' C5e' ( Eb5q Ab5q | F5h ) zq G4e B4e |
+f: mf | ( C5q. D5e E5e G5e ) E5q' | zh zq A4e C5e | ( Eb5q. D5e C5e Eb5e ) A5q' | ( G5h. ) E5e G5e | ( C#6q. Bb5e A5e G5e ) E5q' | ( F5q. A5e ) ( B5e A5e F5e D5e ) |
+f: f | ( E5q. D5e C5e D5e A5q_ | A5q. G5e E5e G5e C5q ) | ( E5q. C5e ) ( F5e Ab5e C6q ) | ( G5q. E5e D5e C5e ) B4q' | C5q' zq mp G4e C5e E5q' |
+s: mf | Z | zq C3e E3e ( G3q. F#3e | G3e E3e ) C3q' zh | zq D3e F3e ( A3q. G3e | F3e D3e ) G3q' zh | zq E3e G3e ( Bb3q. A3e | A3e F3e ) D3q' zh | zq G3e B3e ( D4q F4q ) |
+s: mf | C3q'> zh. | Z | zq Eb3e' C3e' Ab2q' zq | zq ( F3q Bb3q. Ab3e | G3h Bb3h ) | ( C4h Ab3q ) zq | zq ( D3q F3h ) |
+s: mf | zq C3e E3e ( G3h | A3h ) zq F3q | zq ( F#3e A3e C4h | C4q ) G3e C4e ( E4h_ | E4q C#4q A3h ) | ( A3q. C4e ) ( B3q G3q ) |
+s: f | ( G3q. F3e E3e F3e C4q_ | C4q. B3e G3e B3e A3q ) | ( A3q. E3e ) ( Ab3e C4e D4q ) | ( E4q. C4e B3e A3e ) F3q' | E3q' C3q' zh |
+p: p | zq [E4 G4]e' ze zq [E4 G4]e' ze | zq [E4 A4]e' ze zh | zq [G4 C5]e' ze zq G4e' ze | zq [F4 A4]e' ze zh | zq [F4 B4]e' ze zq F4e' ze | zq [G4 B4]e' ze zq [G4 C#5]e' ze | zq [F4 A4]e' ze zq A4e' ze | zq [F4 B4]e' ze zh |
+p: p | mf [Gb4 C5]q'> zh. | p ze Ab4e' F4e' Db4e' zh | ze [Eb4 Ab4]e' zh. | ( Ab4q. F4e Db4q ) zq | ( Bb4q. G4e Db4q ) zq | ( C4e Eb4e Ab4q ) zh | zq [F4 B4]e' ze zh |
+p: p | zq [E4 G4]e' ze zh | zq [F4 A4]e' ze zq [F4 A4]e' ze | zq [Eb4 A4]e' ze zh | zq [E4 G4]e' ze zq C5e' ze | zq [G4 C#5]e' ze zh | cresc zq [F4 A4]e' ze zq [F4 B4]e' ze |
+p: mp | ze G4e C5e ze zq [E4 G4]q | ze G4e C5e ze zq [E4 G4]q | ze A4e C5e ze zq [F4 Ab4]q | zq [E4 G4]q zq [F4 G4]q | [E4 G4]q' zh. |
+p2: p | C3q' zq G2q' zq | C3q' zq A2q' B2q' | A2q' zq E2q' zq | D3q' zq A2q' zq | G2q' zq D3q' zq | E3q' zq A2q' zq | D3q' zq C3q' A2q' | G2q' zq G2q' A2q' |
+p2: p | mf [Ab1 Ab2]q'> zh. | p Db3h zh | C3h zh | Bb2q F3q zh | Eb2q Bb2q zh | Ab2q Eb3q zh | G2h G2q F2q |
+p2: p | E2q' zq G2q' zq | F2q' zq C3q' zq | F#2q' zq A2q' zq | G2q' zq C3q' zq | A2q' zq C#3q' zq | cresc D3q' zq G2q' B2q' |
+p2: mp | C3q E3q G2q G2q | A2q E3q G2q E2q | F2q C3q F2q Ab2q | G2q E3q G2q G2q | C3q' C2q' zh |

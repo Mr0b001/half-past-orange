@@ -1,0 +1,23 @@
+# idea: lights fall and the ugly one below sings the same tune upwards, to them; then something passes that is so large that its tune takes the whole sky away
+# plan: 0 piano high, the tune falls like snow, A flat; 5 bassoon turns it upside down, short sighs, they talk; 20 his lamp goes out: now one sees all of them, three voices fall, D flat; 28 the whale: E major, the tune at half speed in the lowest octaves, sparse drops far above, two whispers; 46 the first light is back; 50.6 lamp on, A flat, they sing it together, he goes up, they come down
+# tune: a long note, three quick ones that drift down, sideways and down, a small lift, and settle
+key Ab major
+meter 3/4
+tempo 78
+start 0.5
+hit 28.0 = 13.1
+hit 50.6 = 23.1
+chords: | Ab | Eb/G | Fm | Db | Db | Ab/C | Bbm7 | Eb7 | Fm | Db | Gbmaj7 | B7 | E | E | A | E/G# | C#m | A | F#m7 | B7 | E | Eb7 | Ab | Dbm6 | Ab |
+p: mp | ( Eb6q C6e3 Db6e3 Ab5e3 ) Bb5q | ( G5q. Ab5e ) Eb5q' | zq pp C6e' ze zq | zq. Ab5e' zq | mp ( Db6q Ab5e3 Bb5e3 F5e3 ) Ab5q | ( Eb5q. F5e ) C5q' | zq ( F5e3 Db5e3 F5e3 ) zq | zq ( G5e3 Eb5e3 G5e3 ) Bb5q' | ( Ab5e C6e ) ze F5e' zq |
+p: mp | ( F6q Db6e3 Eb6e3 Bb5e3 ) C6q | ( Bb5q F5e3 Gb5e3 Db5e3 ) F5q | dim ( Eb5e F#5e A5q' ) zq |
+p: pp | zh B5e' ze | zq. G#6e' zq | Z | zq E6e' ze B5e' ze | Z | zq. ( C#6e A5e' ) ze | zh E6q' | zq. D#5e' ( A5e F#5e ) | p ( E6q C#6e3 D#6e3 B5e3 ) zq | ( Db6q Bb5e3 C6e3 G5e3 ) Bb5q |
+p: mp | ( Eb6q C6e3 Db6e3 Ab5e3 ) Bb5q | p ( Ab5q Fb5e3 Gb5e3 Db5e3 ) Fb5q | ~[C5 Eb5]h. |
+p2: p | Ab2e Eb3e C4e Eb3e zq | G2e Eb3e Bb3e Eb3e G3q | F2e C3e Ab3q zq | Db2e Ab2e F3q zq | Db3e Ab3e F4e Ab3e zq | C3e Ab3e Eb4q zq | Bb2e F3e Db4e Ab3e zq | Eb2e Bb2e G3q Db4q | F2e C3e Ab3e C4e zq |
+p2: p | Db3e Ab3e F4e ( Bb4e Ab4e F4e ) | Gb2e Db3e Bb3e ( F4e Db4e Bb3e ) | B2e F#3e D#4q zq |
+p2: p | [E1 E2]h ( [C#2 C#3]e [D#2 D#3]e | [B1 B2]q ) zq [G#1 G#2]q | ( [A1 A2]h [C#2 C#3]q | [B1 B2]h ) [G#1 G#2]q |
+p2: mp | [C#2 C#3]h ( [A1 A2]e [B1 B2]e | [E2 E3]q ) zq [C#2 C#3]q | ( [A1 A2]h [F#1 F#2]q | dim [B1 B2]h ) [F#1 F#2]q | pp [E1 E2]h zq | Eb2e Bb2e G3q zq |
+p2: p | Ab2e Eb3e C4e Eb3e zq | Db3e Ab3e Bb3q zq | [Ab1 Eb2]h. |
+r: mp | Z | zh ( G3e Bb3e | C4q F3e3 Ab3e3 C4e3 ) F4q> | ( Eb4q. C4e ) Db4q' | zh ( Ab3e F3e | Ab3q C4e3 Bb3e3 Eb4e3 ) C4q' | ( Db4q. Bb3e ) F3q' | zq ( G3e. Bb3s Eb4q> | Ab3q' ) zq pp ( C4q | Ab3q' ) zh | zh ( F3e Db3e | D#3q' ) zh |
+r: pp | Z | Z | zh ( C#4e3 B3e3 E4e3 | B3q' ) zh | Z | Z | zq ( E3e3 C#3e3 F#3e3 A3q' ) | Z | zh ( E3e G#3e | Bb3q' ) zq ( G3e Bb3e |
+r: mp | C4q Ab3e3 Bb3e3 Eb4e3 ) F4q> | p ( Fb4q. Db4e ) Ab3q' | ( Ab3e Eb3e ) C3q' zq |
+# heard: small lights sink through black water, somebody homely sings up to them, and an enormous slow thing passes overhead

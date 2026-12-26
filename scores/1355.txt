@@ -1,0 +1,21 @@
+# idea: a motor that is wet: the tune is there all the time, only the wings are missing, and they come back one breath at a time
+# plan: 0 the buzz goes in circles, cut off again and again; 6 pizzicato: the finger dips; 13 lifted: the motor stops, plucked tune on tiptoe over one sus chord; 27 and 33 somebody breathes (flute); test hums; 40 it runs: tune over full sixteenths; 53 it breaks off, the flute has already flown out with the end
+# tune: four quick steps to a fourth above, a wait; the answer slides past the flat seventh back home
+key C mixolydian
+meter 4/4
+tempo 115
+start 0.5
+hit 13.2 = 7.1
+hit 40.3 = 20.1
+chords: | C | C | C7sus4 | C | Bb/C | C7sus4 | C | C7sus4 | Gm7 | C7sus4 | F/C | Bb | C7sus4 | C7sus4 | Gm7/C | Bb/C | Ab/C | C7sus4 | G7sus4 | C | Bb/C | F/C | C7sus4 | Am7 | Bb | C7sus4 | C |
+v: mp | Z2 | zq G4e' ze zh | Z | mf G4e' C5e' D5e' C5e' F5q' zq | E5e' D5e' zq Bb4e' zq. |
+v: mp | G4e' C5e' D5e' C5e' F5q' zq | zq E5e' D5e' C5e' Bb4e' zq | G4e' Bb4e' D5e' Bb4e' F5q' zq | E5e' D5e' Bb4e' G4e' C5q' zq | A4e' C5e' F5e' C5e' A5q' zq | zq G5e' F5e' D5e' Bb4e' zq | C5q' zq zh | p zq G4e' ze zq F4e' ze |
+v: p | zq D5e' Bb4e' zh | F5q' zq D5e' Bb4e' zq | Z | cresc G4e' C5e' D5e' C5e' F5q' zq | G4e' C5e' D5e' F5e' G5q' zq |
+v: mf | G4e' C5e' D5e' C5e' F5q' E5q' | zq D5e' Bb4e' C5q' zq | A4e' C5e' F5e' C5e' A5q' G5q' | F5e' D5e' zq E5e' C5e' zq | C5e' E5e' A5e' E5e' G5q' zq | F5e' D5e' Bb4e' D5e' F5q' zq | dim G4e' C5e' D5e' C5e' zh | Z |
+p: mf | ( C5s Db5s C5s B4s C5s Db5s C5s B4s ) C5e' ze ( C5s Db5s C5s B4s ) | C5e' ze ( D5s Eb5s D5s C#5s D5s Eb5s D5s C#5s ) D5e' ze | ( C5s Db5s C5s B4s C5s Db5s C5s B4s C5q ) zq | dim zq ( Bb4s B4s Bb4s A4s ) Bb4e' ze ( Bb4s B4s Bb4s A4s ) | p Bb4e' ze zq zh | zq ( A4s Bb4s A4s G#4s ) A4e' ze zq |
+p: pp | ~[C3 G3 C4 E4]w | [C3 F3 Bb3]h zh | [G2 D3 Bb3]w | [C3 F3 Bb3]h zh | [C3 A3 F4]w | [Bb2 F3 D4]h zh | ~[C3 F3 Bb3]w | ( C5s Db5s C5s B4s ) C5e' ze zh |
+p: pp | [C3 G3 Bb3 D4]w | zh ( C5s Db5s C5s B4s ) C5e' ze | ~[C3 Ab3 Eb4]w | p ( C5s Db5s C5s B4s ) C5e' ze ( C5s Db5s C5s B4s C5s Db5s C5s B4s ) | cresc ( D5s Eb5s D5s C#5s D5s Eb5s D5s C#5s ) D5e' ze ( B4s D5s G5s B5s ) |
+# wings: circles round a note, not chords
+p: p | ( C6s D6s C6s B5s C6s G5s A5s G5s ) ( C6s D6s E6s D6s ) C6e' ze | ( Bb5s C6s Bb5s A5s Bb5s F5s G5s F5s ) Bb5q zq | zq ( A5s Bb5s A5s G#5s A5s C6s Bb5s A5s ) ( F6s E6s D6s C6s ) | ( Bb5s C6s Bb5s A5s Bb5s G5s ) ze ze ( G5s A5s Bb5q ) | ( E6s F6s E6s D#6s E6s C6s B5s C6s ) ( A5s B5s C6s E6s ) A5e' ze | zq ( D6s Eb6s D6s C#6s D6s Bb5s C6s D6s ) ( F6s D6s Bb5s F5s ) | dim ( G5s A5s Bb5s A5s G5s F5s ) ze ( G5s A5s ) ze zq | Z |
+p2: p | Z19 | [C3 G3]q' zq zq G2q' | [C3 F3]q' zq zh | [C3 F3]q' zq zq C3q' | [C3 G3]q' zq zh | A2q' zq zq E3q' | Bb2q' zq zq F2q' | C3q' zq zh | pp C2w |
+f: p | Z12 | zh ( G5h_ | G5h F5q ) zq | Z | zh ( A5h | Ab5h. G5q ) | Z8 | mp zh ( E5e F5e G5q | A5q Bb5e D6e C6h ) |

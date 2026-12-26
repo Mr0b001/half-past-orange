@@ -1,0 +1,20 @@
+# idea: an invention in a lift: the subject gets in on the ground floor and every entry is a floor higher, the bass sinks away all the time
+# plan: 0 two bars of the bass going down; 5 subject in the bassoon, 10 in the piano, 15 in the flute, the gull; 20 episodes: they fly side by side, contrary; 33 the gull drops out, roofs far below, A minor pedal; 40 climb by half steps; 48 the sun: C sharp major, all in unison octaves, coffee
+# tune: subject: a pushed syncopation on the fifth, a turn, a leap of a sixth that hangs over the bar and slides home
+key C# minor
+meter 4/4
+tempo 96
+start 0.4
+hit 48.0 = 20.1
+ped beat
+chords: | C#m C#m/B | A G#7 | C#m | A F#m | G#7 C#m | F#m B7 | E | A F#7/A# | B7 E | A F#m | G#7 | C#m | F#m B7 | E A | D#m7b5 | G#7 | Am | Am/G | F#m7b5 G#7 | C# | F#m6 | C# G#7 | C# |
+r: mf | Z2 | G#3e' G#3q> A3e ( G#3e E3e ) C#3q' | ( E3q C#4q._ C#4e A3e F#3e ) | ( B#2e D#3e F#3q ) E3q' G#3e' C#4e' | ( A3q. C#4e B3q ) A3q' | mp G#3q' B3q' ( E4q. D#4e | C#4q ) E3q' ( F#3e A#3e C#4q ) |
+r: mp | B2q' F#3q' G#3q' zq | ( A3q. C#4e F#3q ) A3q' | B#3q' G#3q' F#3e' E3e' D#3q' | zq E3e' G#3e' ( C#4h | A3q ) F#3q' D#3q' B2q' | mf B3e' B3q> C#4e ( A3e C#4e ) E3q' | F#3e' F#3q> A3e ( C#4e A3e ) D#3q' | ( G#3q B#3q._ B#3e F#3e D#3e ) |
+r: p | A2h E3h | G2h C3h | cresc C3q' E3q' D#3q' G#2q' | mf G#3e' G#3q> A3e ( G#3e E#3e ) C#3q' | ( F#3q D4q._ D4e C#4e A3e ) | G#3e' E#3e' C#3q' B#2q' G#2q' | C#3q'> zh. |
+p: mf | Z4 | Z | zh zq B4e' C#5e' | B4e' B4q> C#5e ( B4e G#4e ) E4q' | ( G#4q E5q._ E5e C#5e A#4e ) | ( D#4e F#4e A4q ) G#4q' B4e' E5e' | mp ( C#5q. E5e A4q ) C#5q' | [B#4 D#5]q' zq [B#4 F#5]q' zq | zq [E4 G#4 C#5]q' zq [E4 G#4]q' |
+p: mp | zq [F#4 A4 C#5]q' zq [D#4 F#4 A4]q' | zq [E4 G#4 B4]q' zq [E4 A4 C#5]q' | zq [A4 C#5 F#5]q' zq [F#4 A4 C#5]q' | zq [F#4 B#4 D#5]q' zq [F#4 G#4 B#4]q' | pp A4e C5e E5e A5e E5e C5e A4e C5e | G4e C5e E5e A5e E5e C5e A4e ze | cresc F#4e A4e C5e E5e ( F#5e D#5e B#4e G#4e ) |
+p: f | G#5e' G#5q> A5e ( G#5e E#5e ) C#5q' | ( F#5q D6q._ D6e C#6e A5e ) | ( G#5e E#5e C#5q ) ( F#5e D#5e B#4q ) | [E#4 G#4 C#5]q'> zh. |
+p2: mf | C#3q' C#3e' G#2e' B2q' G#2q' | A2q' E2q' G#2q' D#2q' | mp C#3q' zq G#2q' zq | A2q' zq F#2q' zq | G#2q' zq C#3q' zq | F#2q' zq B2q' zq | E3q' zq G#2q' zq | A2q' zq A#2q' zq | B2q' zq E2q' zq | A2q' E3q' F#2q' C#3q' | G#2q' D#3q' G#3q' F#3q' | C#3q' zq G#2q' zq |
+p2: mp | F#2q' zq B2q' zq | E2q' B2q' A2q' E3q' | D#3q' zq A2q' zq | G#2q' zq D#2q' zq | p [A1 A2]w | [G1 G2]w | F#2h G#2h | f [C#2 C#3]h G#2h | [F#2 A2]h D3h | C#3h G#2h | [C#2 C#3]q'> zh. |
+f: mf | Z8 | zh zq F#5e' G#5e' | E5e' E5q> F#5e ( E5e C#5e ) A4q' | ( D#5q B5q._ B5e G#5e F#5e ) | ( E5q. D#5e E5q G#5q ) | ( C#6q. A5e F#5q D#5q ) | ( G#5q. B5e E6q C#6q ) |
+f: mf | C#6e' C#6q> D#6e ( C#6e A5e ) F#5q' | ( D#5q B#5q._ B#5e G#5e F#5e ) | p ( E5h._ E5e C5e | E5h ) zh | cresc ( A5q. C6e B#5q D#6q ) | f G#5e' G#5q> A5e ( G#5e E#5e ) C#5q' | ( F#5q D6q._ D6e C#6e A5e ) | ( G#5q. B#5e D#6q B#5q ) | C#6q'> zh. |

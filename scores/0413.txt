@@ -1,0 +1,26 @@
+# idea: the coin has bought a sea with a great ship in it, and the piano sings that dearly paid panorama; but the gull has a habanera about itself, and in the very second of the climax it sits down on the lens
+# plan: 0.5 two coins; 2.3 the gull struts, G major, bass and piano sly; 17 the ship: E flat, the piano has the strut in long notes as an aria, waves, the gull passes three times, nearer; 35.3 on the highest chord: cut, the gull alone with the bass, very small; 43 the piano looks past its shoulder; 47 the gull explains itself over the aria; 53 time is up
+# tune: three pecks on one note, a hop, a drop; then a long haughty note that looks down its beak
+key G major
+transpose -1
+meter 2/4
+tempo 66
+start 0.5
+hit 35.3 = 20.1
+chords: | N | G | G | D7 | D7 | G | E7/G# | Am7 D7 | G | Eb | Eb/G | Bb7/F | Ab | Bb7/D | Eb | C7/E | Fm | D7/F# | D7/A | G | G | D7 | D7 | Eb | Eb/G | A7/G | D7 | G | E7/G# | Am7 D7 | G |
+f: mp | Z | D5e. D5s' E5e' B4e' | ( D5q. C#5e ) | C5e. C5s' D5e' A4e' | ( C5q. ) ze | B4e. B4s' C5e' G4e' | ( E5q. D#5e ) | ( E5e D5e ) B4e' A4e' | G4q' zq |
+f: p | Z | zq ze Eb5s' Eb5s' | F5e' ze zq | Z | zq Bb5s' Bb5s' ( C6s F5s ) | G5q' zq | Z | zq ze mp C6s' C6s' | D6e' A5e' zq | Z |
+f: mp | D5e. D5s' E5e' B4e' | ( D5q. C#5e ) | C5e. C5s' D5e' A4e' | C5q' ze B4s' A4s' | Bb4q' zq | Z | mf E5e. E5s' F#5e' C#5e' | ( E5q* D5e ) ze |
+f: mf | D5e. D5s' E5e' B4e' | ( G#5q. F#5e ) | dim ( E5e. D5s ) B4e' A4e' | p ze D5s' D5s' G4e' ze |
+p: p | ze D6s' ze. A5e' | Z | ze [G4 B4]e' ze [G4 B4]e' | zq ze [F#4 A4]e' | ze [F#4 A4]e' ( F#5s E5s D5e' ) | ze [D4 G4]e' zq | ze [D4 G#4]e' ze [D4 G#4]e' | [C4 G4]e' ze [C4 F#4]e' ze | [B3 G4]q' zq |
+p: mp | ( Bb4q. Bb4e | C5q G4q | Bb4q. A4e | Ab4q. ) Ab4e | ( Bb4q F4q | G4q. ) G4e | cresc ( G4q C5q | Eb5q. Db5e | mf [C5 C6]q [D5 D6]q | f [F#5 F#6]q. [D5 D6]e ) |
+p: p | Z | Z | Z | Z | ( Bb4q. Bb4e | C5q G4q ) | ze [G4 C#5]e' ze [G4 C#5]e' | ze [F#4 C5]e' zq |
+p: mp | ( [B3 G4]q. B4e | [D4 B4]q G#4q | [C4 G4]q [C4 F#4]q | p [B3 G4]e' ) ze D4e' G3e' |
+p2: p | Z | Z | Z | zq [D3 A3]e' ze | Z | zq [B2 G3]e' ze | Z | zq [D3 A3]e' ze | zq [B2 G3]e' ze |
+p2: p | Eb2s Bb2s G3s Bb3s Eb4s Bb3s G3s Bb2s | G2s Eb3s Bb3s Eb4s G3s Eb3s Bb2e' | F2s D3s Ab3s D4s Bb3s Ab3s F3s D3s | Ab2s Eb3s C4s Eb4s ( C4e Ab3e' ) | D2s Bb2s F3s Ab3s D4q | Eb2s Bb2s G3s Bb3s ( Eb4e G3e' ) | cresc E2s C3s G3s Bb3s E4s Bb3s G3s C3s | F2s C3s Ab3s C4s ( F4e Ab3e ) | mf F#2s D3s A3s C4s F#4s C4s A3s D3s | f A2s F#3s C4s F#4s A4s F#4s C4s A3s |
+p2: p | Z | Z | Z | Z | Eb2s Bb2s G3s Bb3s Eb4s Bb3s G3s Bb2s | G2s Eb3s Bb3s Eb4s Bb3s G3s Eb3e' | Z | Z |
+p2: p | G2s D3s B3s D3s zq | G#2s E3s B3s E3s zq | A2s E3s C4s E3s D2s C3s A3s C3s | G2e' ze zq |
+b: mp | Z | G1e. D2s G2e' D2e' | G1e. D2s B1e' D2e' | D2e. A2s C3e' A2e' | F#2e. A1s D2e' F#2e' | G2e. D2s G1e' G2e' | G#2e. E2s B1e' E2e' | A1e. E2s D2e' F#2e' | G2e' D2e' G1e' ze |
+b: p | Eb2h | G2h | F2h | Ab1h | D2h | Eb2q Bb1q | E2h | F2h | F#2h | A2q.> ze |
+b: mp | G1e. D2s G2e' D2e' | G1e' ze zq | D2e. A1s F#1e' A1e' | D2e. A2s D2e' ze | p Eb2h | G2h | mp G2e. C#2s A1e' C#2e' | D2e' A1e' F#1e' D2e' |
+b: mp | G1e. D2s G2e' B1e' | G#1e. E2s B1e' G#1e' | A1e. E2s D2e' D2e' | p G1e' ze zq |

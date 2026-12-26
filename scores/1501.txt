@@ -1,0 +1,26 @@
+# idea: the harder they pull, the tighter the same four notes turn; the teeth unpick them, interval by interval, until they are a wide open tune; the other shoe has the same four notes
+# plan: 0 bassoon picks, G major, flute picks from the other side; 13 both pull, in contrary motion, faster; 18.5 stuck; 20.5 a hole and a low remark; 23 the fork, G minor, all in the cellar; 33.8 teeth: the turn slower and wider each time; 43.4 open, a strut without any stop; 52 the other shoe
+# tune: a dotted twist round one note, stuck; then a hopeful leap that slides back
+key G major
+meter 4/4
+tempo 108
+start 0.5
+hit 20.5 = 10.1
+hit 23.0 = 11.1
+hit 33.8 = 16.1
+hit 43.4 = 20.1
+ped half
+chords: | G | C G | Am7 | D7 | G | A7 | D7 Am7 | D7/F# | D7 | N | Gm | Cm6 | Cm | Fm6 | D7 | D7b9 | Bb/D | G/D | D7 | G | C G | G | C G | N | G |
+r: mf | ( D3e. Eb3s C#3e. D3s ) zq B3q> | ( A3e. G3s E3q ) D3q' zq | Z | zh zq ( C4e A3e ) | ( D3e. Eb3s C#3e. D3s ) zq B3q> | ( C#4e. B3s G3q ) E3q' zq | cresc ( D3e Eb3e C#3e D3e ) ( E3e F3e D#3e E3e ) | ( F#3e G3e E#3e F#3e ) ( F#3s G3s E#3s F#3s ) F#3e' ze |
+r: f | ( F#3s G3s E#3s F#3s ) ( F#3s G3s E#3s F#3s ) F#3q'> zq | mp ( D2q. C#2e D2q' ) zq | Z | mf ( A2e. G2s Eb2q ) D2q' zq | Z | ( D3e. C3s Ab2q ) G2q' zq | zh ze F#2e' G2q' |
+r: mf | ( D4q. Eb4e C#4e. D4s ) zq | Z | ( D4q. F#4e B3e. D4s ) zq | zh C4q' A3q' | G3q' zq B2q' D3q' | E3q' C3q' G3q' zq | f ( D3e. Eb3s C#3e. D3s B3q.> C4e | A3e. G3s E3q ) D3q' zq | Z | p ( C#3e. D3s B2q' ) zh |
+f: mf | Z | zh zq ( C5e D5e | E5e. F5s D#5e. E5s ) zq C6q> | ( B5e. A5s F#5q ) D5q' zq | Z | zh zq ( E5e C#5e ) | cresc ( D5e C#5e Eb5e D5e ) ( C5e B4e Db5e C5e ) | ( C5e B4e Db5e C5e ) ( C5s B4s Db5s C5s ) C5e' ze |
+f: f | ( C5s B4s Db5s C5s ) ( C5s B4s Db5s C5s ) C5q'> zq | Z7 | mf ( D5q. F5e C5e. D5s ) zq | zh zq ( B4e D5e ) | cresc ( G5q. A5e F#5e A5e C6e A5e |
+f: f | D5e. Eb5s C#5e. D5s B5q.> A5e | A5e. G5s E5q ) D5q' ( B4e C5e ) | D5q' zq ( G5q. E5e | C5q E5q ) B4q' zq | Z | Z |
+p: p | zq [D4 G4]q' ze [D4 G4]e' zq | zq [E4 G4]q' zq [D4 G4]q' | zq [C4 G4]q' ze [C4 E4]e' zq | zq [C4 F#4]q' zh | ze [D4 G4]e' zq zq [D4 G4]q' | zq [C#4 G4]q' ze [E4 G4]e' zq | zq [F#4 A4]q' zq [E4 A4]q' | zq [F#4 A4]q' [F#4 A4]e' [F#4 A4]e' zq | mf [F#4 A4]q' [F#4 A4]q' [F#4 A4]q'> zq | pp zh zq A5e' ze |
+p: p | zh zq [Bb3 D4]q' | zq [Eb4 A4]q' zh | zh zq [Eb4 G4]q' | zq [F4 Ab4]q' zh | mp ( D5s F#5s A5s C6s D6e' ) ze zh |
+p: p | zq [F#4 C5]q' zq ze [F#4 C5]e' | zq [F4 Bb4]q' zh | zq [G4 B4]q' ze [G4 B4]e' zq | cresc zq [F#4 C5]q' zq [F#4 C5]q' | mf zq [D4 G4]q' zq [D4 G4]q' | zq [E4 G4]q' ze [D4 G4]e' zq | zq [D4 G4]q' ze [D4 G4]e' zq | zq [E4 G4]q' [D4 G4]q' zq | Z | p zq ~[D4 G4]h. |
+p2: mp | G2q' zq D2q' zq | C2q' zq G2q' zq | A2q' zq E2q' zq | D2q' zq A2q' F#2q' | G2q' zq F#2q' zq | A1q' zq C#2q' zq | D2q' zq A1q' zq | F#2q' zq D2q' zq | mf D2q' D2q' D2q'> zq | Z |
+p2: mf | ( D2e. Eb2s C#2e. D2s ) zq Bb2q> | C2q' zq zh | ( G2e. Ab2s F#2e. G2s ) zq Eb3q> | F2q' zq zh | D2q' zq zh |
+p2: p | D2q' zq D3q' zq | D2q' zq zq D3e' D2e' | D2q' zq D3q' zq | cresc D2q' A2q' D3q' F#2q' | mf G2q' zq D2q' zq | C2q' zq G2q' zq | G2q' D2q' B1q' zq | C2q' C3q' G2q' zq | mp ( D2e. Eb2s C#2e. D2s ) zh | p zq [G2 D3]h. |
+# heard: two people pull the same tight little turn, a rude low voice tries with a fork, then it opens; and there is a second shoe

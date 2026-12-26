@@ -1,0 +1,22 @@
+# idea: he snores in perfect swing, two bars in, two bars out, and the cat at the wheel may only steer in the holes; at the second stop he holds his breath and the whole street has to wait for the snort
+# plan: 0 bassoon snores, G, walking left hand; 17 first stop: whispers of the cat; 22.5 E flat: the cat hums the snore herself, on tiptoe, he dreams in long notes; 35 minor corner, piano; 40 home, higher; 44.5 breath held, two questions of the cat; 49 the snort; 55 last toot
+# tune: two steps up into a long inhaled note, a half step before the turn, then it falls out of bed in three
+key G major
+transpose -1
+meter 4/4
+tempo 109
+swing .62
+start 0.5
+chords: | G | Em7 | Am7 | D7 | G | B7/F# | Em7 A7 | D7 | N | D7sus4 | Ebmaj7 | Cm7 | Fm7 | Bb7 | Eb | Abm6 | Gm/D | Am7 D7 | Gmaj7 | E7 | Am7 | N | D7 | Em7 Am7 | Cm6 D7 | G |
+r: mf | ( D3e G3e B3q_ B3q. A#3e | B3q G3e E3e_ E3q ) zq | ( C3e E3e A3q_ A3q. G#3e | A3q F#3e D3e_ D3q ) zq | ( D3e G3e B3q_ B3q. C#4e | D#4q B3e F#3e_ F#3q ) zq | ( G3q. E3e C#3q. E3e | dim D3h. ) zq | Z2 |
+r: p | ( G3h. F3q | Eb3h C3h | Ab3h. G3q | F3h D3h ) | mf ( Bb2e Eb3e G3q_ G3q. F#3e | Ab3q F3e Cb3e_ Cb3h ) | ( D3h. G3q | A3q. C4e F#3q D3q ) |
+r: f | ( D3e G3e B3e D4e_ D4q. C#4e | D4q B3e G#3e_ G#3q E3q ) | dim ( C3e E3e A3q_ A3h_ | pp A3h. ) zq | f zh D2e> ( G#2s A2s ) D3q'> | mf ( B3e G3e E3q_ E3q. D#3e | Eb3q. C3e D3q F#2q ) | G2q' zh. |
+v: mp | Z | zh. ze B4e' | G4q' zh. | zh. F#4e' A4e' | B4e' D5e' zq zh | zh. ze A4e' | G4e' ze zq zh | zh. A4e' Bb4e' | p A4e' ze A4e' Bb4e' A4e' ze zq | ze A4e' Bb4e' A4e' C5q' zq |
+v: mf | Bb4e' Eb5e' G5q' ze G5e' F#5e' F5e' | G5e' Eb5e' zq C5e' ze zq | C5e' F5e' Ab5q' ze Ab5e' G5e' Gb5e' | F5e' D5e' zq Bb4e' ze zq | p zh. ze Bb4e' | Cb5e' Bb4e' Ab4e' ze zh | Z | zh ze F#4e' A4e' C5e' |
+v: mp | B4q' zh. | zh. B4e' D5e' | C5q' zh. | p zq E4e' F4e' E4q' zq | E4e' F4e' E4e' ze zh | mp zh. ze G4e' | zh F#4e' A4e' ze C5e' | zq F#4e' G4e' zh |
+p: p | [B3 D4 F#4]q.' [B3 D4 F#4]e' zh | zq [G3 B3 D4]e' ze [G3 B3 D4]q' zq | [G3 C4 E4]q.' [G3 C4 E4]e' zh | zq [F#3 C4 E4]e' ze [F#3 C4 D4]q' zq | zq. [B3 D4]e' zq [B3 D4]q' | [A3 D#4]q.' [A3 D#4]e' zh | zq [G3 D4]q' zq [G3 C#4]q' | ~[F#3 C4 E4]h zh | Z | pp [G3 C4 D4]h. zq |
+p: p | zq [G3 D4]e' ze zq [G3 D4]e' ze | zq [G3 Bb3]e' ze zh | zq [Ab3 Eb4]e' ze zq [Ab3 Eb4]e' ze | zq [Ab3 D4]e' ze zq ( Bb4e Ab4e | G4q' ) zq [G3 Bb3]q' zq | ~[Ab3 Cb4 F4]h zh | mp ( Bb4q. A4e G4q D4q | E4q C4q ) [F#3 C4]q' zq |
+p: mp | [B3 D4 F#4]q.' [B3 D4 F#4]e' zq ( B4e D5e | E5q. D5e B4q G#4q ) | p [G3 C4 E4]q.' [G3 C4 E4]e' zh | Z | zh. mf [F#3 C4]q'> | p [G3 D4]q' zq [G3 C4 E4]q' zq | [A3 C4 Eb4]q.' [A3 Eb4]e' zq [A3 C4 F#4]q' | zq zq [B3 E4 A4]q' zq |
+p2: p | G2q D3q G2q B2q | E2q B2q E2q G2q | A2q E3q A2q E2q | D2q A2q D3q A2q | G2q D3q G2q D2q | F#2q B2q D#3q B2q | E2q B2q A2q G2q | F#2q D2q zh | pp zq. D2e' zh | D2h. D2q |
+p2: p | Eb2q' zq Bb2q' zq | C2q' zq G2q' zq | F2q' zq C3q' zq | Bb1q' zq F2q' zq | Eb2q Bb2q Eb3q Bb2q | Ab2q Eb2q Cb3q Ab2q | D2q Bb2q G3q D3q | C3q A2q D2q F#2q |
+p2: p | G2q B2q D3q B2q | E2q G#2q B2q D3q | A2q E2q A1q' zq | Z | zh. mf D2q'> | p E2q B2q A2q G2q | Eb2q C2q D2q A1q | G1q' zq G2q' zq |

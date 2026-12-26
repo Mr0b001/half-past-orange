@@ -1,0 +1,23 @@
+# idea: whoever holds the other end of a sheet makes every movement upside down: the flute throws the figure up, the cello throws the same figure down; only when it lies without a crease do they move the same way
+# plan: 0 flute up, cello down, slow swing, G minor; 9.5 three shakes, both at once; 14 it floats, the lines sink and rise towards each other; 19.4 it lies: G flat, half as fast, the piano pats it; 31 lamps shine through: the figure in G major on tiptoe; 44.5 something is caught: both pull at one semitone, a tram bell; let go; 47 the figure in sixths, same direction at last; 54.4 chin on hand
+# tune: two quick notes into a long throw, then two short tugs at the hem
+key G minor
+meter 4/4
+tempo 97
+start 0.5
+swing .62
+hit 19.4 = 9.1
+hit 44.5 = 19.1
+chords: | Gm | D7 | Cm9 | D7 | Gm Gm/F | Eb7 D7 | Cm7 F7 | Bbmaj7 A7b5 | Gb | Gbmaj7/F | Ebm7 | Abm7 | Db7 | N | G | Em7 | Am7 | D7 | Eb7/D | D7 | Gm7 C9 | Am7b5 D7 | G |
+f: mf | ( D5e G5e Bb5q. ) A5e' G5q' | zh zq p ( D5q | mf Eb5e G5e D6q. ) C6e' Bb5q' | ( A5q. F#5e D5q' ) zq | cresc ( D5e G5e ) Bb5q'> ( D5e Bb5e ) D6q'> | f ( Eb5e Bb5e ) Db6q'> zh | dim ( Eb6h. C6q | A5q Bb5h A5e Eb5e |
+f: pp | Db5h. ) zq | zh. ( Bb4e Db5e | Gb5h F5q Db5q | Eb5h. ) zq | ( Db5e Gb5e Ab5h ) zq | Z | p zh ( D5e G5e B5q | B5e ) A5e' G5q' zh | mp ( E5e A5e C6q. ) B5e' A5q' | ( F#5q. A5e C6q' ) zq |
+f: f | G5q'> F#5e G5e zq G5q'> | F#5q'> zh p ( D5e G5e | mf Bb5q. ) A5e' G5q' ( E5e G5e | D6q. C6e Bb5q A5q' | p B5q. ) A5e' G5q' zq |
+s: mf | zh. ( F#3q | D4e A3e F#3q. ) G3e' A3q' | zh zq ( C4q | C4e A3e Eb3q. ) F#3e' A3q' | cresc ( Bb3e G3e ) D3q'> ( Bb3e F3e ) D3q'> | f ( G3e Eb3e ) Bb2q'> zh | dim ( G2h. A2q | D3q F3h Eb3e G3e |
+s: p | Bb3h. ) zq | zh ( Gb3q Db3q | Bb2h. ) ( Bb2e Eb3e | Ab3h Gb3q Eb3q | F3h Cb4h ) | Z | p ( D4e B3e G3q. ) A3e' B3q' | zh ( G3e E3e B2q | C3h. ) E3q' | mp ( D4e A3e F#3q. ) G3e' A3q' |
+s: f | F#3q'> G3e F#3e zq F#3q'> | A3q'> zh p ( Bb3e D4e | mf G4q. ) F4e' D4q' ( C4e E4e | Eb4q. A3e D4q C4q' | p B3q. ) C4e' D4q' zq |
+p: p | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [C4 F#4]q' zq. [C4 F#4]e' | zq [Eb4 G4]q' zq [D4 G4]q' | zq. [C4 F#4]e' zq ( F#4e A4e ) | mp [G4 Bb4]e' ze [G4 Bb4 D5]q'> [F4 Bb4]e' ze [F4 Bb4 D5]q'> | [G4 Bb4 Db5]q'> zq p zq [F#4 C5]q' | ( Bb4q G4q Eb4q C4q ) | ( D4q F4q ) ( Eb4q C#4q ) |
+p: pp | zq [Bb3 Db4]e' ze zq [Bb3 Db4]e' ze | [Bb3 Db4]e' ze zq zq. [Bb3 F4]e' | zq [Gb3 Db4]e' ze zq [Gb3 Db4]e' ze | zq [Cb4 Eb4]e' ze zh | p ( Ab4q. F4e Cb4q ) zq | mp ( D5e G5e B5q. ) A5e' G5q' | p zh. [B3 D4]q' | zq [B3 G4]q' zq [D4 G4]e' ze | zq [C4 G4]q' zq. [C4 E4]e' | zq [C4 F#4]q' ( A4e C5e Eb5q' ) |
+p: f | zq A5q'> E5q'> zq | [C4 F#4]q'> zh. | p zq [Bb3 F4]q' zq [Bb3 E4]q' | zq. [C4 G4]e' zq [C4 F#4]q' | zq. [B3 D4]e' zq [G4 B4 D5]q' |
+p2: p | G2q. D3e' G2q D2q' | D2q. A2e' D2q F#2q' | C2q. G2e' C3q G2q' | D2q. A2e' D3q C3q' | mp G2q' G2q' F2q' F2q' | Eb2q' zq D2q' zq | p C2h F2h | Bb1h A1h |
+p2: pp | Gb1q. Db2e Gb2h | F2q. Db2e Bb1h | Eb2q. Bb2e Eb2h | Ab1q. Eb2e Ab2h | Db2q. Ab2e Db2h | Z | p G2q. D3e' G2q D2q' | E2q. B2e' E2q D2q' | A1q. E2e' A2q E2q' | D2q. A2e' D2q C2q' |
+p2: f | [D2 Eb2]q'> zq zq [D2 Eb2]q'> | D2q'> zh. | p G2q D2q C2q G2q | A1q Eb2q D2q F#2q | G2q. D2e' zq G1q' |

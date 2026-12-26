@@ -1,0 +1,19 @@
+# idea: in the light the great beast waltzes like a lord; in the dark his waltz shrinks to a tiptoe; a lamp no bigger than an egg shows him that his tune also exists in small
+# plan: 0 heavy waltz, the bassoon plants one foot and swings the other; 12.2 lights off: the same steps with holes, scared, over running quavers; 25 he tells the guard about it: high, tender, E flat minor to D flat; 40.5 the small moon: his waltz as a music box, he hums into it; 50 A major by mistake; 54 two feet, crisp
+# tune: one short step low, a fifth up held on the second beat, then a curl of two quavers and two steps down
+key Bb minor
+meter 3/4
+tempo 108
+start 0.5
+hit 12.2 = 8.1
+hit 40.5 = 25.1
+chords: | Bbm | Bbm | Ebm | Ebm | F7 | F7 | Bbm | Gb | Gb | Cm7b5 | F7 | Bbm | Bbm/Ab | Gb | F7 | Ebm | Ab7 | Db | Gb | Cm7b5 | F7 | Bbm | Gb | Ab7 | Db | Db | Gb | Gbm6 | Db/Ab | Ab7 | A | Ab7 | Db |
+r: f | Bb2q' ( F3h> ) | ( Gb3e F3e Eb3q ) Db3q' | Eb3q' ( Bb3h> ) | ( C4e Bb3e Ab3q ) Gb3q' | F3q' ( C4h> ) | ( Db4e C4e Bb3q ) A3q' | Bb3q' F3q' Bb2q' | p Z | Bb2q' ze Gb3e' zq | ( Gb3e Eb3e ) zq C3q' | A2q' ze Eb3e' zq | ( F3e Db3e ) zq Bb2q' | Db3q' ze Ab3e' zq | ( Bb3e Ab3e Gb3q ) Db3q' | cresc ( F3q. Gb3e A3q ) |
+r: mf | Bb3q ( Gb4h | F4e Eb4e C4q ) Ab3q | Ab3q ( F4h | Eb4e Db4e Bb3h ) | ( Eb4q. Db4e C4q | A3q. C4e Eb4q ) | ( Db4h Bb3q ) | ( Gb3q. Ab3e Bb3q | Eb3h ) zq |
+r: p | Z | zh Db3e' Db3e' | Z | zh Ab2e' Ab2e' | mp Db3q' ( Ab3h ) | ( Bb3e Ab3e Gb3q ) Eb3q' | ( E3h C#3q ) | ( Eb3q. Gb3e C3q ) | Db3q' zq Db2q' |
+p: p | zq [Db4 F4]q' [Db4 F4]q' | zh ( F5e Db5e ) | zq [Gb4 Bb4]q' [Gb4 Bb4]q' | zh ( Bb5e Gb5e ) | zq [Eb4 A4]q' [Eb4 A4]q' | zh ( Eb5e C5e ) | ( Db5e Bb4e F4q ) zq | pp zh ( F5e Gb5e | Db5h ) zq | zh ( Bb5e C6e | Gb5q Eb5q ) zq | zh ( E5e F5e | Db5h ) zq | zh ( Db5e Bb4e ) | ( A4q C5q Eb5q ) |
+p: p | [Gb4 Bb4]q' zh | zh ( C5e Eb5e ) | [F4 Ab4]q' zh | zq zq ( Db5e F5e ) | ( Gb5q. Eb5e C5q ) | Z | zq ( F5q. Db5e | Bb4h Db5q ) | ( C5q Eb5q Gb5q ) |
+p: mp | Db5q ( Ab5h ) | ( Bb5e Ab5e Gb5q ) F5q' | Gb5q ( Db6h ) | ( Eb6e Db6e Bb5q ) A5q' | Ab5q' zq ( F5e Ab5e ) | ( C6e Bb5e Gb5q ) Eb5q' | C#5q ( A5h ) | ( Bb5e Ab5e Gb5q ) C5q' | Db5q' zq [F4 Ab4]q' |
+p2: mp | [Bb1 F2]q' zh | zq F2q' Bb1q' | [Eb2 Bb2]q' zh | zq Bb2q' Eb2q' | [F2 C3]q' zh | zq C3q' F2q' | Bb1q' zh | pp Gb2e Db3e Bb3e Db3e Gb2q' | Gb2e Db3e Bb3e Gb3e Db3q' | C3e Gb3e Bb3e Gb3e Eb3q' | F2e C3e A3e Eb3e C3q' | Bb2e F3e Db4e F3e Db3q' | Ab2e F3e Db4e F3e Ab2q' | Gb2e Db3e Bb3e Gb3e Db3q' | F2q' zq A2q' |
+p2: p | Eb2e Bb2e Gb3e Bb3e Gb3e Bb2e | Ab2e Eb3e C4e Gb3e Eb3q | Db2e Ab2e F3e Ab3e F3e Ab2e | Gb2e Db3e Bb3e Gb3e Db3q | C3e Gb3e Bb3e Gb3e Eb3e C3e | F2e C3e A3e Eb3e C3q | Bb2e F3e Db4e F3e Db3e F3e | Gb2e Db3e Bb3e Gb3e Db3q | Ab2q' zq Eb3q' |
+p2: pp | zq [F3 Ab3]q' [F3 Ab3]q' | zq [F3 Ab3]q' zq | zq [Gb3 Bb3]q' [Gb3 Bb3]q' | zq [Gb3 Eb4]q' zq | Ab2q [F3 Db4]q' zq | Ab2q zq [Gb3 C4]q' | A2q [E3 C#4]q' [E3 C#4]q' | Ab2q zq [Gb3 C4]q' | [Db3 Ab3]q' zq Db2q' |

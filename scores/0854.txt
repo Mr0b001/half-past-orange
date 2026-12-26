@@ -1,0 +1,25 @@
+# idea: eight steps, one shoe: the octopus joins the traffic, and from then on every second bar of the sea has one heavy foot
+# plan: 0 three lanes, E major: the piano glides, the pizzicato signals, the octopus mumbles below; 21.3 splash, a shoe sinks through three keys, bubbles go up; 29.3 it is tried on, E minor, bassoon with the fish tune; 36.5 it fits: one loud step, seven bare ones; 43 traffic again with the shoe in it; 55.5 far away a second one lands
+# tune: a dotted flick of the fin, a glide down, and a small turn to let somebody pass
+key E major
+meter 12/8
+tempo 108
+start 0.5
+hit 21.3 = 7.1
+hit 29.3 = 9.1
+hit 36.5 = 11.1
+ped half
+chords: | E C#m | F#m7 B7 | E C#m | A Am6 | G#m C#7 | F#m7 B7 | Cmaj7 Bm7 | Bbmaj7 B7 | Em C | Am6 B7 | E A6 | A B7 | E C#m | F#m7 Am6 | E/B B7 | E |
+p: mf | ( G#5e. A5s G#5e E5q B4e ) ( C#5q E5e B4q' ) ze | ( F#5e. G#5s F#5e C#5q A4e ) ( B4q D#5e F#5q' ) ze | ( G#5e. A5s G#5e B5q E5e ) ( F#5q E5e C#5q. ) | ( E5q C#5e A4q C#5e ) ( C5q. B4q' ) ze |
+p: p | ze ( B4e D#5e ) ze ( B4e G#4e ) ze ( E#4e G#4e C#5q' ) ze | ze ( A4e C#5e E5q' ) ze mp ( D#5s E5s F#5s A5s B5s C#6s D#6q' ) ze | mf ( C6s G5s E5s B4s G4s E4s C4q' ) ze pp ( F#4q. D4q. ) | ( A4q. F4q. ) ( E4q. D#4q' ) ze |
+p: pp | ze [G4 B4]e' ze zq. ze [E4 G4]e' [E4 G4]e' zq. | ze [E4 A4]e' ze zq. zq. ( D#5e F#5e A5e ) | p zq. [G#4 B4]e' zq zq. ze [E4 A4]e' [E4 A4]e' | zq. [E4 A4]e' zq ( F#5s D#5s B4s A4s F#4s D#4s ) zq. |
+p: mf | ( G#5e. A5s G#5e E5q B4e ) ( C#5q E5e G#5q' ) ze | ( F#5e. G#5s F#5e C#5q E5e ) ( C5q. A4q' ) ze | dim ( G#4q B4e E5q. ) ( D#5q F#5e A5q. ) | p ( G#5q' ) ze ( E5e. F#5s E5e B4q. ) zq. |
+p2: p | E2e B2e G#3e B3q. C#2e G#2e E3e G#3q. | F#2e C#3e A3e C#4q. B1e F#2e D#3e A3q. | E2q. B2e G#3e B3e C#2q. G#2e E3e C#3e | A1e E2e C#3e A3q. A1e E2e C3e F#3q. |
+p2: p | G#1q. G#2e D#3e B3e C#2q. G#2e E#3e B3e | F#2e C#3e E3e A3q. B1q. B2q' ze | mp C2h. pp B1h. | Bb1h. B1h. | E2q' ze B2q' ze C3q' ze G2q' ze | A2q' ze E2q' ze B2q' ze F#2q' ze |
+p2: mf | [E1 E2]q'> ze pp B2q' ze C#3q' ze E2q' ze | A2q' ze E2q' ze B2q' ze F#2q' ze | mf [E1 E2]q'> ze pp G#2e B2e E3e C#3q' ze G#2q' ze | F#2e C#3e E3e A2q' ze A2e C3e F#3e E2q' ze | mf [B1 B2]q'> ze pp E3q' ze B2q' ze F#2q' ze | E2q. B2q. zq. p [E1 E2]q' ze |
+v: p | zh. zq. ze G#4e' G#4e' | zh. zq. ze A4e' B4e' | zh. zq. ze G#4e' E4e' | zq. ze E4e' A4e' zq. ze F#4e' F#4e' | mf G#4e' A4e' G#4e' B4q' D#5e' C#5q' E5e' C#5q' ze | F#4e' A4e' C#5e' E5q' C#5e' D#5q' B4e' zq. |
+v: p | zh. zq. F#4e' B4e' D5e' | zq. F4e' A4e' C5e' zh. | Z | zh. zq. zq B4e' | zh. zq. zq C#5e' | Z | mp zh. G#4e' A4e' G#4e' E4q' ze | zh. F#4e' G#4e' F#4e' C4q' ze | zq. ze G#4e' B4e' zq. ze D#5e' B4e' | Z |
+r: mp | Z | zh. zq. ( F#3e D#3e B2e' ) | Z | zh. ( F#3q E3e D#3q' ) ze | Z | zh. ( B2q D#3e F#3q' ) ze | Z | zh. zq. zq B2e' |
+r: mf | ( G3e. A3s G3e E3q B2e ) ( C3q E3e G3q' ) ze | ( F#3e. G3s F#3e C3q A2e ) ( B2q D#3e F#3q' ) ze | ( E3q G#3e B3q. ) ( C#4e. D#4s C#4e B3q' ) ze | ( A3q C#4e E4q. ) ( D#4e. C#4s B3e F#3q' ) ze |
+r: mp | zq. ( G#3q E3e C#3q. ) zq. | zq. ( A3q F#3e E3q. ) zq. | ( B2q. G#3q. ) F#3q' ze zq. | pp zq. zq. ( G#3e. A3s G#3e B3q' ) ze |
+# heard: gliding, polite traffic, a splash, something heavy sinks, somebody puts it on and joins in with one clumping foot

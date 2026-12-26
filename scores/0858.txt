@@ -1,0 +1,26 @@
+# idea: the chain tune has no end of its own: it always springs off in a rising triplet that comes too early; when both hands hold it, the same triplet is what makes it run
+# plan: 0 piano turns the pedal, cello has the tune, plucked teeth click; 10.1 it springs off, 15 again; 18 cello and violin look for the loose end in C major, the piano's thumb helps; 34.2 it catches: E major, tune in piano octaves and cello, triplets everywhere; 43 she wipes her brow, A minor in a major street; 50 first bars slower, all three; 55 three black fingers
+# tune: a dotted push on the fifth, a swing down, a leap of a sixth held over; then the triplet
+key E major
+meter 3/4
+tempo 112
+start 0.5
+hit 10.1 = 7.1
+hit 34.2 = 22.1
+chords: | E | E/D# | A/C# | B7 | E | A | F7 | E/G# | A | F7 | B7 | C | G/B | Am7 | F | C/E | Dm7 | G7 | Am | F#m7b5 | B7 | E | E/D# | A/C# | B7 | G#7/B# | C#m | A Am | E/B B7 | C | Am6 | B7 | E | E |
+s: mf | ( B3q. C#4e B3e G#3e | E4h ) ( B3q | C#4q. D#4e C#4e A3e | F#4h ) ( D#4q | E4q. C#4e B3e G#3e | A3h ) ( C#4e3 E4e3 A4e3 ) | Z | ( B3q. C#4e B3e G#3e | A3h ) ( C#4e3 E4e3 A4e3 ) | Z | p ( F#3h A3q |
+s: mp | G3h ) ( E3q | D3q. E3e G3q ) | ( C4q. B3e A3e E3e | F3h ) zq | Z | ( A3q. G3e F3e D3e | B3h G3q ) | ( C4q. D4e C4e A3e | A3h C4q ) | cresc ( B3q. D#4e F#4q ) |
+s: f | ( B3q. C#4e B3e G#3e | E4h ) ( G#4q | A4q. G#4e E4e C#4e | F#4h ) ( D#4q | F#4q. D#4e C4e G#3e | E4h ) ( C#4q | E4q. C#4e C4e A3e | G#3q B3q D#4q ) |
+s: p | ( E4q. D4e C4e G3e | F#3h E3q | D#3q F#3q A3q ) | ( B3q. C#4e B3e G#3e | E3q'> ) zh |
+v: mp | zq zq G#4e' B4e' | zq G#4e' zq E5e' | zq zq E5q' | zq D#5e' zq A4e' | zq zq G#4e' B4e' | zq zq E5q' | f ( F4e3 A4e3 C5e3 ) Eb5q'> zq | p zq zq G#4e' B4e' | zq zq E5q' | f ( A4e3 C5e3 Eb5e3 ) F5q'> zq | p zq D#5e' B4e' zq |
+v: p | zq zq C5q' | zq G4e' B4e' zq | Z | zq zq F5q' | zq ( G4e C5e ) E5q' | zq zq F5q' | zq zq B4q' | Z | zq zq E5q' | mf ( F#4e3 A4e3 B4e3 ) D#5q' A5q' |
+v: mf | G#5q' zq B4e' E5e' | zq B4e' zq G#5e' | zq zq A5q' | zq D#5e' zq F#5e' | zq zq F#5q' | zq C#5e' zq E5e' | zq E5q' zq | zq E5e' ze D#5q' |
+v: p | zq zq G4e' C5e' | Z | zq A4e' zq D#5e' | zq zq G#4e' B4e' | G#4q'> zh |
+p: p | ze G#4e B4e E5e zq | ze G#4e B4e E5e zq | ze A4e C#5q zq | ze A4e B4e D#5e zq | ze G#4e B4q zq | [E4 A4]q' zh | f zq zq [A4 Eb5]q'> | p ze G#4e B4e E5e B4q | [E4 A4]q' zh | f zq zq [C5 Eb5 F5]q'> | p ze ( B4e A4e F#4e D#4q ) |
+p: mf | ( E4q. F4e E4e C4e | G4h ) ( D4q | E4q. F4e E4e C4e | A4h ) ( F4q | G4q. A4e G4e E4e | F4h ) ( D4q | F4q. G4e F4e D4e | E4h ) ( C4q | E4q. F#4e E4e C4e | D#4q ) ( F#4e3 A4e3 B4e3 D#5e3 F#5e3 A5e3 ) |
+p: f | ( B5q. C#6e B5e G#5e | E6h ) ( B5q | C#6q. D#6e C#6e A5e | F#6h ) ( D#6q | B#5q. D#6e C#6e G#5e | E6h ) ( C#6q | C#6q A5q C6q | dim B5q G#5q F#5q ) |
+p: pp | ~[E4 G4 C5]h. | ~[E4 F#4 C5]h. | ~[D#4 A4]h. | p ( G#4e E4e G#4e B4e E4q ) | [G#3 E4]q'> zh |
+p2: p | E2q B2h | D#2q B2h | C#2q A2q E3q | B1q F#2q A2q | E2q B2h | A1q E2q zq | F1q'> zh | G#2q B2q E3q | A1h zq | F1q'> zh | B1h zq |
+p2: p | C2h G2q | B1h G2q | A1q E2q C3q | F2h C3q | E2h G2q | D2q A2q C3q | G2h D2q | A2q G2q E2q | F#2h C3q | B1h. |
+p2: mf | E2q B2e3 G#3e3 B3e3 G#3q | D#2q B2e3 G#3e3 B3e3 B2q | C#2q A2e3 E3e3 A3e3 E3q | B1q F#2e3 D#3e3 A3e3 F#2q | B#1q G#2e3 D#3e3 F#3e3 D#3q | C#2q E3q G#2q | A1q E2q A2q | B1h B1q |
+p2: pp | C2h. | A1h. | B1h. | p E2q B2q G#2q | E1q'> zh |

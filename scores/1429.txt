@@ -1,0 +1,15 @@
+# idea: the cook sings on deck, the diver hums the same shanty two bars later at the bottom of the plucked bass; lunch on a string is the only thing that ever brings them together
+# plan: 0–4 one note, its echo far below; 5 accordion, two bars behind it the bass: a canon; 27 the lunch goes down: the first line in the piano, then lower, then lower still; 43 he takes it: F major, long notes; 47 they sing it together for once; 54 cadence
+# tune: a knocking fifth with a hop to the third, a dotted step home; the answer climbs back and hangs
+key A minor
+meter 4/4
+tempo 104
+start 0.4
+hit 42.6 = 19.1
+chords: | N | N | Am | Am | Am | Am | Am7 | Am | Am | Am | C/G | Am | Am | Am | Em/A | Em/A | G#dim7/A | N | F | Bbmaj7 | Am | F | E7 | Am |
+a: mf | A4q' zq zh | Z | E5q' E5e' C5e D5q C5q | ( C5q. B4e A4h ) | ( A4q C5q E5q. F5e | E5h ) zh | G5q' G5e' E5e F5q D5q | ( E5q. D5e C5h ) | ( C5q B4q A4q. G#4e | A4h ) zq E5q' | zh zq E5e' E5e' | zq C5e' B4e' A4q' zq |
+a: mf | Z2 | mp B4q' B4e' G4e A4q G4q | ( G4q. F#4e E4h ) | Z2 | ( A4q. C5e F5q. E5e | D5h ) zq ( E5e F5e | mf E5q' ) E5e' C5e D5q C5q | ( C5q. B4e A4h ) | ( G#4q B4q D5q. E5e | A4h ) zh |
+b: mf | Z | A1q' zq zh | A1q. E2q. zq | A1q. E2q. zq | mf E3q' E3e' C3e D3q C3q | C3q. B2e A2h | A2q C3q E3q. F3e | E3h zh | G3q' G3e' E3e F3q D3q | E3q. D3e C3h | C3q B2q A2q. G#2e | A2h zh |
+b: mp | A1q. E2q. zq | A1q. E2q. zq | A1q. E2q. zq | A1q. E2q. zq | mf E2q' E2e' C2e D2q B1q | B1h zh | mf F2q. C3q. A2q | Bb2q. F2q. Bb1q | E3q' E3e' C3e D3q C3q | F2q. E2e D2h | E2q G#2q B2q. E2e | A1h zh |
+p: p | Z4 | ze [E4 A4]q. ze [E4 A4]q. | zq. [E4 A4]e' zh | ze [E4 G4]q. ze [D4 A4]q. | zq. [E4 A4]e' zh | ze [E4 A4]q. ze [D4 A4]q. | zq. [E4 A4]e' zh | [E4 G4]q. [E4 G4]q. zq | zq. [C4 E4]h+e |
+p: mf | E6q' E6e' C6e D6q C6q | ( C6q. B5e A5h ) | p ze [E5 G5]q. ze [E5 G5]q. | zq. [B4 E5]h+e | ze [D4 G#4]q. ze [D4 F4]q. | Z | p F3e A3e C4e F4e A4h | Bb3e D4e F4e A4e D5h | ze [E4 A4]q. ze [E4 A4]q. | ze [F4 A4]q. zh | [D4 G#4]q. [D4 G#4]q. zq | [C4 E4]h zh |

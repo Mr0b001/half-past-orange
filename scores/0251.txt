@@ -1,0 +1,31 @@
+# idea: he mows in rows, and every row is the last one walked backwards; but with every mown strip a piece of the floor is gone, until there is nothing under the tune but stars
+# plan: 0 row to the right, row back in the mirror, flute over steady steps; 10 second row, piano, E minor, every other step missing; 19 third row a semitone too high, the last step into nothing; 26 the hedgehog looks down: E flat, plucked bass has the row at half speed, stars below, flute floats; 36 on he mows, the steps are back but in other places; 51.5 a last peninsula, half a row; a wrong step; the right one
+# tune: dotted swing down, two little steps, two slow ones; then the same with its head down
+# heard: somebody mows neat rows back and forth, and suddenly there is no ground
+key G major
+transpose -1
+meter 4/4
+tempo 104
+start 0.5
+ped beat
+hit 26.0 = 12.1
+hit 36.0 = 16.1
+hit 51.5 = 23.1
+chords: | G | C G/B | G/D Em | D7 G | Em | C Em | C Am | D7 | Ab | Fm Ab | D7b5 | Eb | Cm | Abmaj7 | D7 | G | C G/B | G/D Em | D7 G | Em B7 | C Cm | D7 | G Ab | G |
+f: mf | ( D5e. B4s ) G4e' A4e' ( B4q D5q' ) | ( E5e. D5s ) B4e' C5e' D5h | ( G4e. B4s ) D5e' C5e' ( B4q G4q' ) | ( F#4e. G4s ) B4e' A4e' G4q' zq |
+f: p | Z | zh ( E5q. F#5e | G5e. E5s C5q' ) zh | zh ( F#5e. E5s D5q' ) |
+f: mf | ( Eb5e. C5s ) Ab4e' Bb4e' ( C5q Eb5q' ) | ( F5e. Eb5s ) C5e' D5e' Eb5q' ze Eb5e | D5q'> zh. |
+f: p | Z | zh ( G5q. F5e | Eb5q G5q C5q Bb4q | D5h ) zq mp ( D5e. E5s |
+f: mf | D5e. B4s ) G4e' A4e' ( B4q D5q' ) | ( E5e. D5s ) B4e' C5e' D5q' zq | mp zh ( G5q. E5e | D5q C5q' ) zq B4e. C#5s | mf ( B4e. G4s ) E4e' F#4e' ( A4q D#5q' ) | ( E5e. D5s ) C5e' E5e' ( Eb5q. C5e ) | ( D5e. B4s ) A4e' F#4e' ( A4q C5q' ) | mp ( D5e. B4s ) G4e' A4e' zh | Z |
+p: p | zq [B3 D4]e' ze zq [B3 D4]e' ze | zq [C4 E4]e' ze zh | zq [B3 D4]e' ze zq [B3 E4]e' ze | zq [A3 C4]e' ze zq ( B4s D5s G5e' ) |
+p: mf | ( B4e. G4s ) E4e' F#4e' ( G4q B4q' ) | ( C5e. B4s ) G4e' A4e' B4h | ( E4e. G4s ) B4e' A4e' ( G4q C5q' ) | ( D5e. C5s ) A4e' F#4e' D4q' zq |
+p: p | zq [C4 Eb4]e' ze zh | zq [Ab3 C4]e' ze zq ( Ab5s C6s Eb6e' ) | Z |
+p: pp | zq ( G4e Bb4e D5e G5q. ) | zq ( Eb5e C5e G4q. ) ze | zh ( C5e Eb5e G5q ) | ze ( F#4e C5e D5e F#5q' ) zq |
+p: p | zq [B3 D4]e' ze [B3 D4]e' ze zq | zq [C4 E4]e' ze zq ( G5s B5s D6e' ) | mf ( G4e. B4s ) D5e' C5e' ( B4q G4q' ) | ( F#4e. G4s ) B4e' A4e' G4q' zq | p zq [G3 B3]e' ze zq [A3 D#4]e' ze | zq [G3 C4]e' ze zq [G3 C4]e' ze | zq [F#3 C4]e' ze zq ( F#5s A5s C6e' ) | zh pp ~[Ab3 C4 Eb4]h | zq ~[B3 D4 G4]h. |
+p2: p | Z | zq G3e' ze zq [G2 D3]e' ze | Z | zq F#3e' ze zh | [E2 B2]h zh | C3h E2h | C3h A2h | D3h zh | Ab2h zh | F2h Ab2h | Z |
+p2: pp | [Eb1 Eb2]w | C2h zh | Ab1h zh | D2h zh |
+p2: p | Z | Z | G2q zq E2q zq | D2q zq G2q zq | E2h B2h | C3h C2h | D2h zh | G2h Ab2h | [G1 D2]h. zq |
+b: mp | G2q' D2q' G2q' D2q' | C2q' G2q' B1q' D2q' | D2q' B2q' E2q' B1q' | D2q' A1q' G1q' zq | p E2q' zq B1q' zq | C2q' zq E2q' zq | C2q' zq A1q' zq | D2q' zh. | Ab1q' zh. | zh Ab1q' zq | Z |
+b: mf | ( Bb2q. G2e ) Eb2q' F2q' | ( G2q Bb2q' ) zh | ( C3q. Bb2e ) G2q' Ab2q' | A2q' F#2q' zh |
+b: mp | G2q' zq D2q' G2q' | C2q' G2q' zq D2q' | D2q' zq E2q' B1q' | D2q' A1q' zq G2q' | E2q' zq B1q' F#2q' | C2q' E2q' C2q' zq | D2q' zq D2q' F#2q' | G2q' zh. | Z |
+g: pp | Z4 | Z4 | Z3 | zh. D6e' G6e' | zh ze C6e' zq | Z | zh. A6e' F#6e' | Z4 | Z4 | Z |

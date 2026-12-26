@@ -1,0 +1,25 @@
+# idea: a little waltz in a glove: each phrase puts out one note, the flat seventh, and looks what the air does to it; the day comes when all the notes are outside at once
+# plan: 0.4 kalimba tune at once, the seventh out in the cold; 12 a shiver; 15.4 the piano has the tune higher, B flat, the kalimba peeps; 29 fog, A minor, nobody; 33.7 everybody out: F major, both sing in thirds; 45.4 back in one by one; 50 one last look; 55 three short notes
+# tune: short, long, short; long, short and a note held out over the edge
+key C mixolydian
+meter 3/4
+tempo 108
+start 0.4
+transpose -1
+chords: | C | C7 | F/A | Fm/Ab | C/G | C7 | F | Db7 | C | Bb | Bb | Eb | Gm | C7 | F | Gm7 | C7sus4 | Am | Am/G | E7 | F | F7 | Bb | Bdim7 | F/C | D7 | Gm7 C7 | C | C7 | Fm | C | C7 | C | C |
+k: mf | E4q' ( G4q. E4e ) | ( G4q. A4e Bb4q ) | ( A4q. G4e F4q ) | Ab4q' G4q' zq | E4q' ( G4q. E4e ) | ( G4q. A4e Bb4q ) | A4q' ( C5q. A4e ) | ze G#4e' A4e' G#4e' ze G#4e' | G4q' zh |
+k: p | zq Bb3q' D4q' | zh F4q' | zq Bb3q' Eb4q' | zq G4q' zq | zq G4e' E4e' C4q' | zq A4q' F4q' | mp zq D4e' F4e' Bb4q' | G4q' zh | Z | p zq C4q' E4q' | zh E4q' |
+k: f | A4q' ( C5q. A4e ) | ( C5q. D5e Eb5q ) | ( D5q. C5e Bb4q ) | Ab4q' F4q' zq | A4q' ( C5q. A4e ) | ( F#4q. A4e C5q ) | mf ( Bb4q. A4e G4e E4e ) |
+k: mp | E4q' ( G4q. E4e ) | G4q' zq Bb4q | Ab4q' F4q' zq | E4q' G4q' zq | ( G4q. A4e Bb4q_ | Bb4h ) zq | p Bb4q' A4q' G4q' |
+p: p | Z | zq ( E5q G5q ) | Z | zq ( F5q C5q ) | zq [G4 C5]q' [G4 C5]q' | zq ( E5q G5q ) | zq [A4 F5]q' zq | ze [F4 B4]e' ze [F4 B4]e' zq | [E4 C5]q' zq mf D5e' Eb5e' |
+p: mf | D5q' ( F5q. D5e ) | ( F5q. G5e Ab5q ) | ( G5q. F5e Eb5q ) | D5q' Bb4q' zq | ( E5q. G5e Bb5q ) | ( A5q. G5e F5q ) | ( D5q. F5e Bb5q | A5q G5q F5q ) | pp ( E5h C5q | B4h. ) | ( G#4h B4q ) |
+p: mf | ( F5q' ) ( A5q. F5e ) | ( A5q. Bb5e C6q ) | ( Bb5q. A5e G5q ) | F5q' D5q' zq | F5q' ( A5q. F5e ) | ( D5q. F#5e A5q ) | mp ( G5q. F5e E5q ) |
+p: p | zq [G4 C5]q' zq | zq ( E5q G5q ) | zq [Ab4 C5]q' zq | zq [G4 C5]q' zq | Z | zq ( G5q E5q ) | [E4 G4]q' zh |
+p2: p | ze [E3 G3]e' zq [E3 G3]q' | ze [E3 Bb3]e' zh | ze [F3 C4]e' zq [F3 C4]q' | ze [F3 C4]e' zh | ze [E3 C4]e' zh | ze [E3 Bb3]e' zh | ze [F3 C4]e' zq [F3 C4]q' | [F3 B3]q' zh | [E3 C4]q' zh |
+p2: p | Bb2e F3e D4q F3q | Bb2e F3e D4h | Eb3e Bb3e G4q Bb3q | G2e D3e Bb3h | C3e G3e E4q G3q | F2e C3e A3h | G2e D3e Bb3q D3q | [C3 F3 Bb3]h. | pp [A2 E3]h. | [G2 E3]h. | [E2 B2]h. |
+p2: p | F2e C3e A3q C3q | F2e C3e A3h | Bb2e F3e D4q F3q | B2e F3e D4h | C3e F3e A3q F3q | D3e A3e C4h | G2e D3e Bb3q C3q |
+p2: p | ze [E3 G3]e' zq [E3 G3]q' | ze [E3 Bb3]e' zh | ze [F3 C4]e' zh | ze [E3 G3]e' zh | [E3 Bb3]h. | Z | [E3 C4]q' zh |
+b: mp | C2h zq | C2q' zq E2q' | A2h zq | Ab2q' zq F2q' | G2h zq | C2q' zq E2q' | F2h C2q' | Db2q' zh | C2q' zh |
+b: p | Bb1h zq | Bb1q' zq D2q' | Eb2h zq | G2q' zq D2q' | C2h zq | F2q' zq C2q' | G2h zq | C2q' zq G1q' | A1h. | G1h. | E2q' zh |
+b: mp | F2q' A2q' C3q' | Eb3q' zq C3q' | D3q' Bb2q' F2q' | B1q' zq D2q' | C2q' F2q' A2q' | D2q' zq F#2q' | G2q' zq C2q' |
+b: mp | C2h zq | C2q' zq Bb1q' | F1h zq | C2h zq | C2h. | Z | C2q' zh |

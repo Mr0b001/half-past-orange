@@ -1,0 +1,25 @@
+# idea: his tune walks in, and lies down in the middle of the hall; everybody else plays it standing up, on tiptoe, round about him, until a rope makes a masterpiece of it
+# plan: 0 bassoon, G major, lazy swing, bass and piano; 7 the tune sinks a step too far and stays there; 11 visitors: the flute has it in polite dotted steps, he breathes in its holes; 22 his tail: one phrase; 24.5 the guard, step by step in the bass; 30.5 the rope: E flat, the piano alone with crystal and cold stone; 39 the label is straight: the odd note moves up a semitone and it is G again; 42.5 he sings in his best register, the flute above; 51 they go, he breathes
+# tune: a fifth up, a lazy hang, a step back and down; the same, a sixth; then down, down, and lie
+key G major
+meter 4/4
+tempo 80
+swing .64
+start 0.5
+hit 30.5 = 11.1
+hit 42.4 = 15.1
+chords: | G6 | Em7 | C | D7 G | G D/F# | Em Bm7 | C A7 | D7 | G Em | Am7 Bb7 | Eb | Cm7 | Abmaj7 | Fm7 D7 | G D/F# | Em B7 | C Cm6 | G D7 | G |
+r: mf | ( D3q A3q. G3e ) E3q' | ( D3q B3q. A3e ) G3q' | ( E3e G3e ) C4q. B3e ( A3e E3e ) | dim ( F#3q. D3e ) G2q zq |
+r: p | Z | zq ( D3e G2e ) zh | Z | mp ( D3q A3q. F#3e ) D3q' | p Z | zh ze ( F3e D3q' ) | Z | pp zh zq ( C3e G2e ) | Z | Z |
+r: mf | ( G3q D4q. C4e ) A3q' | ( G3q E4q. D4e ) B3q' | ( E3e G3e ) C4q. B3e ( A3e Eb3e ) | dim ( D3q. F#3e ) G2q zq | pp zq ( D3e G2e ) zh |
+f: p | Z | zh zq ( D5e E5e ) | G5q' zh. | Z | mp ( D5e. E5s ) D5q' ( A4e. B4s ) A4q' | ( G4e. B4s ) E5q' ( D5e. C#5s ) B4q' | ( E5e. F#5s G5e ) E5e' ( C#5e. D5s E5q' ) | Z | ( D5e. E5s ) D5q' ( B4e. C5s ) B4q' | ( A4e. C5s E5q' ) ( D5e. C5s Bb4q' ) | Z | zh zq ( G4e C5e ) | Eb5q' zh. | Z |
+f: p | zh ( D5e. E5s D5e ) A4e' | Z | ( G4e B4e ) E5q. D5e ( C5e Eb5e ) | ( D5e. C5s B4q' ) ( A4e. B4s ) F#4q' | zh ( G4e. B4s ) D5q' |
+p: p | zq [B3 E4]e' ze zq ze [B3 E4]e' | zq [B3 D4]q' zq [B3 D4]e' ze | zq [C4 E4]e' ze zq [C4 E4]q' | zq [C4 F#4]q' [B3 D4]h |
+p: pp | zq [B3 D4]e' ze zq [A3 D4]e' ze | zq [B3 E4]e' ze zq [B3 D4]e' ze | zq [C4 E4]e' ze zq [A3 C#4]e' ze | zq [A3 C4]q' zh | zq [B3 D4]e' ze zq [B3 E4]e' ze | zq [C4 E4]e' ze zq [Ab3 D4]q' |
+p: mp | ( Bb5q F6q. Eb6e ) C6q' | ( Bb5q G6q. F6e ) Eb6q' | p ( C6e Eb6e ) Ab5q. G5e ( F5e C5e ) | ( Ab4e F4e ) C5q' ( A4e F#4e ) C5q' |
+p: p | zq [B3 D4]e' ze zq [A3 D4]e' ze | zq [B3 E4]e' ze zq [A3 D#4]q' | zq [C4 E4]e' ze zq [C4 Eb4]q' | pp zq [B3 D4]q' zq [A3 C4]q' | ~[B3 D4]h zh |
+p2: p | Z4 | Z4 | Z2 | Eb2q ( Bb2e G3e ) Bb3q G3q' | C2q ( G2e Eb3e ) Bb3q Eb3q' | Ab1q ( Eb2e C3e ) G3h | F2q C3q D2q A2q | Z4 | G1h zh |
+b: mp | G1q B1q D2q E2q | E2q D2q B1q G1q | C2q E2q G2q A1q | D2q' A1q' G1q zq |
+b: p | G1q' zq F#1q' zq | E1q' zq B1q' zq | C2q' zq A1q' C#2q' | D2q' zq zq A1q' | mp G1q' D2q' E2q' B1q' | A1q' C2q' Bb1q' D2q' | p Eb2q' zh. | Z | Ab1q' zh. | F1q' zq D2q' zq |
+b: mp | G1q B1q F#2q D2q | E2q G2q B1q D#2q | C2q E2q Eb2q C2q | p D2q' zq D2q' zq | Z |
+# heard: somebody big strolls in, sighs and lies down; polite feet go round him, a cool rope is drawn, and he sings in his sleep

@@ -1,0 +1,25 @@
+# idea: seven peas are seven notes; the first pod drops all seven into the pot, the second only six, and the last note bounces off the table into D major; the palm sings the first six once more and holds still until it jumps in
+# plan: 0 kalimba shells to a lazy song, seven eighths to the bar, B flat; 7.3 seven quarters straight across the bars, plop; 12.3 the song goes on, piano has it, then both; 25.3 the same seven, but the last flies up to F sharp; 30.3 it bounces to rest, all alone; 35 it sings the song in D, it has read about the sea; 43 to the edge of the table; 48.7 the palm asks, six notes; 53.2 the seventh
+# tune: long, two short steps, and a lazy leap that hangs three eighths; then the seven notes of the pod, zigzag down to the tonic
+key Bb major
+meter 7/8
+tempo 84
+start 0.5
+hit 7.3 = 4.1
+hit 12.3 = 6.1
+hit 25.3 = 11.1
+hit 30.3 = 13.1
+hit 53.2 = 22.1
+chords: | Bb | Gm7 | Eb | N | N | Gm | Dm/F | Ebmaj7 | Gm7 | F7 | N | N | N | D | D/F# | Bm7 | G | A7 | Gm6 | N | N | Bb | Bb |
+k: f | F4q ( G4e A4e ) D5q. | ( C5q A4e F4e ) G4q. | ( Eb4q F4e G4e ) C5q.> | F5q' D5q' Eb5q' C5e_ | C5e D5q' A4q' Bb4q' |
+k: mf | Z | zh ( A4e C5e A4e ) | f G4q ( A4e Bb4e ) Eb5q. | ( D5q Bb4e G4e ) A4q. | ( F4q G4e A4e ) Eb5q.> | F5q' D5q' Eb5q' C5e_ | cresc C5e D5q' A4q' F#5q'> |
+k: mf | F#5q' F#5e.' dim F#5e' F#5e' F#5s' F#5s' F#5s' | pp zq. zh | mf A4q ( B4e C#5e ) F#5q. | ( E5q C#5e A4e ) B4q. | ( G4q A4e B4e ) E5q. | ( C#5e D5e C#5e ) ( B4e A4e ) G4e' E4e' | p zq F#4q' zq F#4e' | Z | Z |
+k: mf | Bb4q'> zq p ( F4e G4e A4e | D5q. ) zh |
+p: pp | zq [Bb3 D4]e' ze ze [Bb3 D4]e' ze | zq [Bb3 F4]e' ze ze [Bb3 D4]e' ze | zq [G3 Bb3]e' ze ze [A3 Eb4]e' ze | [D4 F4]q' [Bb3 D4]q' [G3 Eb4]q' [A3 C4]e_ | [A3 C4]e [Bb3 D4]q' [C4 Eb4]q' [D4 F4]q' |
+p: mf | G4q ( A4e Bb4e ) D5q. | ( C5q Bb4e A4e ) F4q. | pp zq [G3 D4]e' ze ( Bb4e G4e Eb4e ) | zq [Bb3 F4]e' ze ( C5e D5e F5e ) | zq [A3 Eb4]e' ze [A3 Eb4]q' ze | [D4 F4]q' [Bb3 D4]q' [G3 Eb4]q' [A3 C4]e_ | [A3 C4]e [Bb3 D4]q' [C4 Eb4]q' zq |
+p: pp | Z | ze ( A3e D4e F#4e A4q. ) | ze ( A3e D4e F#4e ) ( A4e F#4e D4e ) | ze ( B3e D4e F#4e ) ( A4e F#4e D4e ) | ze ( B3e D4e G4e ) ( B4e G4e D4e ) | ze ( G3e C#4e E4e ) G4q. | ~[Bb3 E4 G4]h zq. |
+p: mp | zq ( F4q D4q Eb4e_ | Eb4e C4q D4q A3q ) | [D4 F4]q' zq [Bb3 Eb4]q' ze | pp ze ~[F4 Bb4]q zh |
+p2: pp | Z4 | Z | mp G2e D3e Bb3e D3e G2q. | F2e D3e F3e D3e zq. | pp Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z |
+p2: p | zq zh ze | [F2 C3]h_ [F2 C3]q. | [Bb1 F2]h_ [Bb1 F2]q. | Z |
+b: mp | Bb1q F2q Bb1q. | G1q D2q F2q. | Eb2q Bb1q F2q. | Bb1q' zq G2q' F2e_ | F2e Bb1q' F1q' Bb1q' | Z | zh D2q' ze | Eb2q Bb1q Eb2q. | G2q D2q G1q. | F2q C2q F1q. | Bb1q' zq G2q' F2e_ | F2e Bb1q' F1q' zq |
+b: p | Z | D2h_ D2q. | F#2q A2q D2q. | B1q F#2q B1q. | G1q D2q G2q. | A1q E2q A1q. | G1q' zq zq. | Z | Z | Bb1q' zq F1q' ze | Bb1q' zh ze |

@@ -1,0 +1,19 @@
+# idea: she turns the radio off in the middle of the tune; he goes on humming it from exactly that note, to prove that he was not asleep
+# plan: 0 left hand and a small snore; 6 the radio: flute with a village tune, echo an octave below; 21 A flat, the radio gets sentimental; 26.5 click: nothing; 27.5 accordion goes on where the flute stopped, a bit flat, then proud; 38 click: the radio again, together, she joins in thirds; 55 a chord that is not quite the news
+# tune: five notes only; a leaned long note, dry steps, a dotted slip; the second line climbs back and sits
+key C minor
+meter 4/4
+tempo 82
+start 0.4
+hit 26.5 = 10.1
+hit 38.0 = 14.1
+ped beat
+chords: | Cm | Cm | Cm | Eb Cm | Cm | Bb Cm | Cm Ab | Eb Fm | Fm Bb | N | Cm Ab | Eb Fm | Bb G7 | Cm | Bb Cm | Cm Ab | Eb Fm | Bb | Cm | Bb/C |
+f: mf | Z2 | ( C5q. Bb4e ) G4q' F4e' G4e' | ( Bb4e. G4s ) F4q. Eb4e C4q' | ( Eb4q. F4e ) G4q' C5e' Bb4e' | ( F4e. G4s ) G4h ( Bb4e C5e ) | ( Eb5q. C5e ) C5q' Bb4e' C5e' | ( G5e. Eb5s ) C5q. ( Bb4e Ab4q ) | ( F5q. Eb5e ) D5q' Bb4e' C5e' | Z |
+f: mf | Z | p zh ze ( C6e Ab5q ) | zh ( B5q G5q ) | mf ( C5q. Bb4e ) G4q' F4e' G4e' | ( Bb4e. G4s ) F4q. Eb4e C5q' | ( Eb5q. C5e ) C5q' Bb4e' C5e' | ( G5e. Eb5s ) C5q. ( Bb4e Ab4q ) | ( F5q. D5e ) Bb4e' C5e' D5e' F5e' | ( G5e. F5s ) C5h zq | p D5h. zq |
+a: p | zh ( G3q. F3e | G3q ) zh. | zh. ( G3e F3e ) | G3q zh. | zh. ( G3e F3e ) | F3q zh. | zh. ( Ab3e F3e ) | Eb3q zh. | Z | mp zq. Cb5e* ( Bb4e Ab4e G4e F4e ) |
+a: f | ( Eb4q. C4e ) C4q' Bb3e' C4e' | ( G4e. Eb4s ) C5q. ( Bb4e Ab4q ) | ( F4q. D4e ) B4e' G4e' D5e' G4e' | mp ( Eb4q. D4e ) C4q' zq | zq ( D4e F4e ) Eb4q' G4q' | ( G4q. Eb4e ) Ab4q' G4e' Ab4e' | ( Bb4e. G4s ) Ab4q. ( G4e F4q ) | ( D4q. F4e ) D4e' Eb4e' F4e' Ab4e' | ( Bb4e. Ab4s ) G4h zq | p F4h. zq |
+p: p | Z2 | zq [Eb4 G4]q' zq [Eb4 G4]q' | zq [Eb4 G4]q' zq ( C5e G4e ) | zq [Eb4 G4]q' zq [Eb4 G4]q' | zq [D4 F4]q' [Eb4 G4]q' zq | ze [Eb4 G4]e' ze [Eb4 G4]e' ze [C4 Eb4]e' zq | ze [Eb4 Bb4]e' zq ze [F4 Ab4]e' zq | ze [Ab4 C5]e' zq ze [F4 Bb4]e' zq | Z |
+p: p | zq [Eb4 G4]q' zq [C4 Ab4]q' | zq [Eb4 G4]q' zq [F4 C5]q' | zq [F4 Bb4]q' zq [F4 G4]q' | zq [Eb4 G4]q' zq ( G5e F5e ) | zq [D4 F4]q' [Eb4 G4]q' ( Eb5e C5e ) | ze [Eb4 G4]e' ze [Eb4 G4]e' ze [C4 Eb4]e' zq | ze [Eb4 Bb4]e' zq ze [F4 Ab4]e' zq | ze [F4 Bb4]e' ze [F4 Bb4]e' [F4 Ab4]q' zq | ze [Eb4 G4]e' ze [Eb4 G4]e' C5q' zq | ~[Bb3 D4 F4 A4]h. zq |
+p2: p | C3q' G3e' G3e' C3q' zq | C3q' G3e' G3e' C3q' Bb2q' | C3q' zq G2q' zq | Eb3q' zq C3q' zq | C3q' zq G2q' zq | Bb2q' zq C3q' G2q' | C3q' zq Ab2q' zq | Eb3q' zq F2q' zq | F2q' zq Bb2q' zq | Z |
+p2: p | C3q' zq Ab2q' zq | Eb3q' zq F2q' zq | Bb2q' zq G2q' zq | C3q' G2q' Eb2q' G2q' | Bb2q' zq C3q' G2q' | C3q' Bb2q' Ab2q' zq | Eb3q' Bb2q' F2q' zq | Bb2q' zq F2q' Bb2q' | C3q' G2q' C3q' zq | [C2 C3]h. zq |

@@ -1,0 +1,18 @@
+# idea: every time they sit down again the soup is a semitone colder, and so is the tune
+# plan: 0 a slow blues in C minor, spoons ready; 13 the bell bursts in one note before the end; 16 slide down the pole; 18 empty room: the bass is the dog, on tiptoe; 29 he dreams of soup, A flat; 39 conscience; 42 they are back, B minor; 50 the bell; 53 B flat minor, one wrong note, the right one
+# tune: two quick notes jump onto the fifth and lean on the blue note beside it; the last note never comes
+key C minor
+meter 4/4
+tempo 92
+swing .62
+start 0.5
+hit 13.4 = 6.1
+hit 42.3 = 17.1
+chords: | Cm | Cm | F7 | Cm | G7 | G7 | N | Cm | Cm | Ab7 | F#dim7 | Ab | Eb/G | Dbmaj7 | G7 | N | Bm | Bm | F#7 | F#7 | Bbm | N |
+p: mf | zq ( C5e Eb5e ) G5q. F#5e | ( G5q. Eb5e C5h ) | zq ( C5e Eb5e ) A5q. G5e | ( G5q. Eb5e C5h ) | ( D5q. F5e B4q' ) zq | f [B4 F5]e'> [B4 F5]e' ze [B4 F5]e' [B4 F5]q'> zq | mf ( G6s F6s Eb6s D6s C6s Bb5s Ab5s G5s ) ( F5e D5e B4e G4e ) | Z | zh p [Eb4 G4]q' zq | Z | zh [Eb4 F#4 A4]q' zq |
+p: p | ( Eb5h C5q. Ab4e | G5h. Bb4q ) | ( F5q. Eb5e C5h | B4h D5q F5q ) | mp [F4 B4]q' zh. | mp zq ( B4e D5e ) F#5q. F5e | ( F#5q. D5e B4h ) | ( C#5q. E5e A#4q' ) zq | f [A#4 E5]e'> [A#4 E5]e' ze [A#4 E5]e' [A#4 E5]q'> zq | p zq ( Bb4e Db5e ) F5q. E5e | C5q' Bb4q zh |
+p2: p | [C3 G3]q' zq. [C3 G3]e' zq | zq [Eb3 G3]q' zq. [Eb3 G3]e' | [F2 Eb3]h zq. [A2 Eb3]e' | zq [Eb3 G3]q' zq. [Eb3 G3]e' | [F3 B3]h zh | Z6 |
+p2: pp | zq Ab3e Eb4e C4e Ab3e zq | zq G3e Eb4e Bb3e G3e zq | zq F3e C4e Ab3e F3e zq | zq G3e B3e F3e D3e zq | Z | p [B2 F#3]q' zq. [B2 F#3]e' zq | zq [D3 F#3]q' zq. [D3 F#3]e' | [E3 A#3]h zh | Z | pp [Bb2 F3]q' zq. [Bb2 F3]e' zq | Z |
+# plucked bass: the table, the pole, the dog
+b: mf | C2q. G1e C2q Bb1q | C2q. G1e Eb2q E2q | F2q. C2e A1q B1q | C2q. G1e C2q G2q | G1q. D2e G1q' zq | G2e'> G2e' ze G2e' G2q'> zq | zh zq G1q'> | mf zq ( C2e Eb2e ) G2q. F#2e | G2q' zq zh | zq ( C2e Eb2e ) Ab2q. G2e | A2q' zq zh |
+b: p | Ab1h Eb2q. Ab1e | G1h Eb2h | Db2h Ab1q. Db2e | G1h zq G1q | zq G1e' G1e' zh | mp B1q. F#1e B1q A1q | B1q. F#1e D2q B1q | F#1q. C#2e F#1q' zq | F#2e'> F#2e' ze F#2e' F#2q'> zq | p Bb1q. F1e Bb1q F1q | zq Bb1q' zh |

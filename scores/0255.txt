@@ -1,0 +1,30 @@
+# idea: an orange rolls along the roofs, and a cat who happens to walk the same way, purely on business of his own, stops whenever it stops
+# plan: 0 the orange rolls by (piano triplets, E minor); 2.8 the strut in pizzicato; 9 a bird in the flute laughs at him; 13.6 he runs; 21 it hops the gap, he wiggles; 23.4 first jump: G major, the bird sings his tune at half speed, he looks at the moon; 32.5 the orange flies; 37 the great jump: a run up, nothing but one flute note in the air, a soft thump below; 41.5 strut again, now in step with the orange; 53 he sits: three steps, and the last one late
+# tune: three small steps and a stop, the last foot on the wrong tile
+# heard: somebody on soft feet follows something round across a gap, leaps, hangs in the air, lands, and pretends it was nothing
+key E minor
+transpose -1
+meter 4/4
+tempo 105
+start 0.5
+swing .62
+hit 23.4 = 11.1
+hit 37.0 = 17.1
+ped beat
+chords: | Em | Em | Em/D | C | B7 | Em | Em/D | C#m7b5 | C7 B7 | B7 | G | G | C7 | G/B | Eb | D7 | B7 | Em | Em | Em/D | C | B7 | Am B7 | Em | Em |
+v: mf | Z | B4e' C5e' B4e' ze D#5q'>* zq | E5e' F#5e' E5e' ze G5q'> ze F#5e' | G5e' F#5e' E5e' C5e' zq A4e' B4e' | C5q'* B4q' zh |
+v: mf | B4e' C5e' B4e' ze D#5q'>* ze E5e' | G5e' A5e' G5e' ze B5q'> ze A5e' | B5e' A5e' G5e' E5e' C#5e' E5e' G4q' | p G4e' Bb4e' zq A4e' F#4e' zq | pp zh ze F#4e' G4e' F#4e' |
+v: mf | ( G4s B4s D5s G5s B5q'> ) zq D5e' ze | p zh. B4e' D5e' | zh. E4e' G4e' | Z | Bb4e' C5e' Bb4e' C5e' zh | pp zh. ze F#4e' |
+v: mf | ( F#4s B4s D#5s F#5s A5q'> ) zh | p zh. ze B4e' | mf B4e' C5e' B4e' ze D#5q'>* ze D#5e' | E5e' F#5e' E5e' ze G5q'> F#5e' E5e' | G5e' E5e' C5e' A4e' zq G4e' A4e' | C5q'* B4q' zq D#5e' F#5e' | A5e' G5e' E5e' C5e' mp B4q' A4e' F#4e' |
+v: p | B4e' C5e' B4e' ze zh | ze E5e' zh. |
+f: p | Z4 | zh ( B5e C6e B5e' ) ze | zh. ( G5e E5e' ) | Z2 | ( G5q. E5e F#5h ) | Z |
+f: p | Z | mp ( D5q E5q D5q' ) zq | ( Bb5h. A5e G5e ) | ( B5q. A5e G5q D5q' ) | ( Eb5h G5h ) | ( F#5q. E5e D5q' ) zq |
+f: p | zq B5h zq | zq ( A5e3 B5e3 C6e3 B5e' ) ze zq | Z2 | Z3 | Z2 |
+p: mp | zq ( E4e3 G4e3 B4e3 E5e3 D5e3 B4e3 ) zq | p zq [G3 B3]q' zq ( G4e3 B4e3 E5e3 ) | zq [G3 B3]q' zh | zq [G3 C4]q' zq [G3 C4]e' ze | zq [A3 D#4]q' ( F#4e3 A4e3 B4e3 D#5e3 B4e3 A4e3 ) |
+p: p | zq [G3 B3]q' zq [G3 B3]q' | zq [G3 B3]q' zq ( E5e3 D5e3 B4e3 ) | ze [G3 E4]e' ze [G3 E4]e' zq [G3 C#4]q' | zq [G3 Bb3 E4]q' zq [A3 D#4]q' | mp ( F#4e3 A4e3 B4e3 D#5e3 F#5e3 A5e3 ) B3q' zq |
+p: p | zh ~[B3 D4 G4]q zq | ze ( B3e D4e G4e D4q ) zq | ze ( Bb3e E4e G4e E4q ) ze Bb3e | ze ( B3e D4e G4e B4q ) zq | mp zq ( Bb4e3 Eb5e3 G5e3 Bb5e3 Eb6e3 D6e3 Bb5e3 G5e3 Eb5e3 | dim C5e3 A4e3 F#4e3 D4q' ) zh |
+p: p | Z | zq ( E4e3 G4e3 B4e3 E5e3 B4e3 G4e3 ) zq | mp G4e' A4e' G4e' ze B4q' zq | G4e' A4e' G4e' ze B4q' ( E4e3 G4e3 B4e3 ) | p zq [G3 C4]q' zq ( C4e3 E4e3 A4e3 ) | zq [A3 D#4]q' ( F#4e3 A4e3 B4e3 ) zq | zq [A3 C4]q' zq [A3 D#4]q' | pp zh ( B3e3 E4e3 G4e3 F#4q ) | [B3 G4]h zh |
+p2: p | E2q' zq B2q' zq | E2q' zq B1q' zq | D2q' zq B2q' zq | C2q' zq G2q' A2q' | B2q' F#2q' B1q' zq |
+p2: p | E2q' zq B2q' zq | D2q' B2q' D3q' zq | C#2q' zq G2q' E2q' | C2q' zq B1q' zq | B1q' zh. |
+p2: p | zh G2q D3q | G2q. D3e B2q zq | C2q. G2e Bb2q zq | B1q. G2e D3q zq | Eb2q zh. | zh D2q' zq |
+p2: p | zh ze B1e'> zq | E2q' zh. | E2q' B2q' E3q' B2q' | D2q' B2q' zq B2q' | C2q' G2q' C3q' A2q' | B2q' F#2q' B1q' zq | A1q' E2q' B1q' D#2q' | E2q' zq B1q' zq | pp [E1 E2]h zh |

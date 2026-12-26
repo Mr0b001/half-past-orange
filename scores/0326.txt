@@ -1,0 +1,25 @@
+# idea: the ice waltz glides so well that he sits down on the very note where the tune wants to land; the machine smooths everything, but the tune will always leave that one beat empty
+# plan: 0 two pushes of the piano; 2.9 flute glides; 17.6 he falls: a low thud, the dust, a small giggle; 22.5 the machine: A flat, cello long and low, flute traces; 34.9 clean ice, flute and cello one bar apart; 52 the empty beat, then the cadence
+# tune: one push and a glide of a whole bar, twice; the third time the push carries over the top
+key C major
+meter 3/4
+tempo 147
+start 0.5
+transpose -1
+hit 17.6 = 15.1
+hit 34.9 = 29.1
+chords: | C | C | C | C | F | F/A | G7 | G7/B | C | C | C7/Bb | A7 | Dm7 | G7 | N | N | N | Eb7 | Ab | Ab | Db | Db/F | Eb7 | Eb7/G | Ab | Fm | Dm7b5 | G7 | C | C | F | F/A | G7 | G7/B | C | C7/E | F | Fm6 | C/G | A7 | Dm7 | G7 | C | Fm6/C | C |
+f: mf | Z2 | ( G4h C5q | E5h. ) | ( F5h E5q | A4h. ) | ( D5h E5q | F5h D5q | G5h. | E5h ) zq | ( C5h E5q | G5q. A5e G5q ) | ( F5h D5q | B4q D5q G5q> ) | Z | zq p F5e' Eb5e' D5q' | zq D5e' C5e' B4q' | Z |
+f: p | Z | zq ( Eb5h | F5h Ab5q | Ab5h. ) | zq ( Bb4e Db5e G5q | F5h Eb5q | C5h. | Ab5h. ) | zq ( F5q Ab4q | G4h. ) |
+f: mf | ( G4h C5q | E5h. ) | ( F5h E5q | A5h. ) | ( B4h D5q | G5h F5q | E5h. | Bb5h. ) | ( A5h G5q | F5h D5q | E5h C5q | G5h. | F5h D5q | B4q D5q G5q ) | zq E5q' C5q' | ( D5h F5q | E5q' ) zh |
+s: mp | Z4 | A3h. | C4h. | ( B3h. | D4h B3q | C4h G3q | G3h. ) | ( E3h G3q | C#4h. | A3h. | G3h. ) | Z4 |
+s: mf | ( Eb3h Ab3q | C4h. ) | ( Db4h C4q | F3h. ) | ( G3h Bb3q | Db4h Bb3q | Eb4h. ) | ( C4h Ab3q | F3h Ab3q | B3h. ) |
+s: mp | Z | ( G3h C4q | C4h. ) | ( F4h E4q | F4h. ) | ( B3h D4q | G4h E4q | Bb3h. ) | ( C4h A3q | Ab3h. | G3h E4q | C#4h. ) | ( A3h C4q | B3h. ) | zq G3q' E3q' | ( Ab3h. | G3q' ) zh |
+p: p | zq [E4 G4]h | zq [E4 G4]q [E4 G4]q | Z | zq ( G4e C5e G4q ) | zq [A3 C4]h | zq [C4 F4]q [C4 F4]q | zq [F4 B4]h | zq [D4 F4]q zq | zq [E4 G4]q [E4 G4]q | zq ( G4e C5e E5q ) | zq [E4 G4]h | zq [E4 G4]q [C#4 G4]q | zq [F4 A4]h | [F4 B4]q' zh |
+p: pp | Z | zq. ( C6e Bb5e Ab5e | G5q ) zh | zq ( G4e Bb4e Db5e G4e ) |
+p: pp | C5e Ab4e Eb4e Ab4e zq | C5e Ab4e Eb4e Ab4e C5q | Db5e Ab4e F4e Ab4e zq | Db5e Ab4e F4e Ab4e Db5q | Db5e Bb4e G4e Bb4e zq | Db5e Bb4e G4e Bb4e zq | C5e Ab4e Eb4e Ab4e C5q | C5e Ab4e F4e Ab4e zq | [D4 F4 C5]h. | [D4 F4]h. |
+p: p | zq [E4 G4]q' [E4 G4]q' | zq [G4 C5]h | zq [A4 C5]q' [A4 C5]q' | Z | zq [F4 G4]q' [F4 G4]q' | zq [D4 B4]h | zq [G4 C5]q' [G4 C5]q' | zq ( E4e G4e C5q ) | zq [C5 F5]q' [C5 F5]q' | zq [Ab4 D5]h | zq [G4 C5]q' [G4 C5]q' | zq [G4 C#5]h | zq [F4 A4]q' [F4 A4]q' | [F4 B4]q zh | zq [E4 G4]q' [E4 G4]q' | [F4 Ab4]h. | [E4 G4 C5]q' zh |
+p2: p | C3h. | C3h G2q | C3h. | C3h G2q | F2q C3h | A2h. | G2q D3h | B2h. | C3h. | C3h B2q | Bb2h. | A2h. | D3h A2q | G2q' zh |
+p2: mf | [C2 Db2]h.> | Z | Z | p Eb2h. |
+p2: p | Ab2q Eb3h | Ab2h. | Db3q Ab3h | F2h. | Eb2q Bb2h | G2h. | Ab2q Eb3h | F2h. | D2h. | G2h. |
+p2: p | C3h. | C3h G2q | F2h. | A2q F3h | G2h. | B2q G3h | C3h. | E2q C3h | F2h. | F2q C3h | G2h. | A2q E3h | D3h. | G2q zh | zq C3q' C3q' | C2h. | C2q' zh |

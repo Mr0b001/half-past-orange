@@ -1,0 +1,20 @@
+# idea: in front of the mirror the piano cannot get past the second note; the flute, in the glass, finishes every sentence for it; when the paper is torn they need no more turns
+# plan: 0 one note, one echo; 4 halves of a tune, piano begins, flute ends; 22 torn: silence, C minor sixth, a shrug; 28 bossa with everything: flute tune, piano answers underneath; 40 the minor four; 48 they change glasses: the piano has the flute's half; 56 a dry cadence
+# tune: late by a beat, a long note above, a tail that slips off over the bar; its answer is short and sure
+key G lydian
+transpose -1
+meter 4/4
+tempo 123
+start 0.5
+hit 22.0 = 12.1
+hit 48.0 = 25.1
+ped half
+chords: | Gmaj7 | Gmaj7 | Gmaj7 | A/G | Gmaj7 | A/G | F#m7 | B7 | Em7 | A7 | D7 | N | Cm6 | D7sus4 | Gmaj7 | A/G | Gmaj7 | A/G | F#m7 | B7 | Em7 | A7 | Cm6 | D7 | Gmaj7 | A/G | Am7 D7 | G |
+p: mp | zq B4e' zq. zq | zq B4e' D5e' zh | zq B4e' D5q. C#5e' ze | zq [E4 A4]e' zq [E4 A4]e' zq | zq A4e' C#5q. B4e' ze | zq [E4 A4]e' zq [E4 A4]e' zq | zq A4e' C#5q. E5e' ze | zq [D#4 A4]e' zq [D#4 A4]e' zq | zq G4e' B4q. D5e' ze | zq [E4 G4]e' zq C#5e' E5e' ze | [F#4 C5]q' zh. |
+p: mp | f G5s Eb5s C5s A4s G4e' ze zh | p zq [Eb4 G4 A4]e' zq [Eb4 G4 A4]e' zq | [D4 G4 C5]q' zh. | [F#4 B4]e' zq [F#4 B4]e' zq [F#4 B4]q' | zq [E4 A4]e' zq [E4 A4]e' ( B4e C#5e | D5q' ) zq [F#4 B4]e' zq [F#4 B4]e' | zq [E4 A4]e' zq [E4 A4]e' zq | [E4 A4]e' zq [E4 A4]e' zq ( A4e B4e | D#5q' ) zq [D#4 A4]e' zq ze | [D4 G4]e' zq [D4 G4]e' zq [D4 G4]q' | zq [E4 G4]e' zq [E4 G4]e' zq | ~[Eb4 G4 A4]h. zq | [F#4 C5]e' zq [F#4 C5]e' zh |
+p: f | zq B5e' D6q. C#6e A5e_ | A5q. B5e' zq F#5q' | zq [E4 G4 C5]e' zq [F#4 C5]e' zq | [D4 G4 B4]q' zq [D4 G4 B4]q'> zq |
+f: mp | zh zq B5e' ze | zh zq B5e' D6e' | Z | A5q. B5e' zq F#5q' | Z | G5q. A5e' zq E5q' | Z | F#5q. B5e' zq A5q' | Z | G5q. A5e' zh | zq D6q'> zh | Z3 |
+f: f | zq B5e' D6q. C#6e A5e_ | A5q. B5e' zq F#5q' | zq A5e' C#6q. B5e G5e_ | G5q. A5e' zq E5q' | zq A5e' C#6q. E6e C#6e_ | C#6q. B5e' zq A5q' | zq G5e' B5q. D6e B5e_ | B5q. A5e' zq C#6q' | ( Eb6h C6q A5q ) | zq F#5e' A5q. C6e' ze |
+f: mp | Z | zh zq A4e' B4e' | p ( C5e E5e ) G5q' F#5e' E5e' D5q' | G5q' zq G5q'> zq |
+b: mp | G2q. D2e D2q. G2e | G2q. D2e zh | G2q. D3e D3q. G2e | G2q. E2e E2q. G2e | G2q. D3e D3q. G2e | G2q. E2e E2h | F#2q. C#3e C#3q. F#2e | B2q. F#2e F#2q. B1e | E2q. B2e B2q. E2e | A2q. E2e E2q. A2e | D2q' zh. |
+b: mf | G2q'> zh. | C2q. G2e Eb2h | D2q' zq A2q' D2q' | G2q. D3e D3q. G2e | G2q. E2e E2q. A2e | G2q. D3e B2q. G2e | G2q. E2e E2q. G2e | F#2q. C#3e C#3q. F#2e | B2q. F#2e F#2q. D#2e | E2q. B2e B2q. E2e | A2q. E2e C#3q. A2e | C2q. G2e Eb3h | D2q. A2e D2q' zq | p G2q. D3e D3q. G2e | G2q. E2e E2q. G2e | A2q. E2e D3q' D2q' | G2q' D2q' G1q'> zq |

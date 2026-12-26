@@ -1,0 +1,18 @@
+# idea: every phrase is three bars long, because the street is: a mat, a mat, a stretch of nothing; and each mat gets the greeting it deserves
+# plan: 0 in the middle of a ride; 4 first door: tango in three-bar steps, throw, throw, ride on; 16 the violin throws; 28 the rich side of the street, D flat; 34 the empty house, F minor, soft; 40 home, piano and violin on both pavements; 46 he rides out of the picture; 55 a question on the fifth
+# tune: a little turn, a leap to a slapped note; the same one step lower; then a sly stroll down with a hole on the beat
+key F major
+meter 4/4
+tempo 120
+start 0.1
+transpose -1
+ped half
+chords: | C7/F | F | F | C7/F | F | Bb/F | Gm7/F | F | F | C7/F | F | D7 | Gm | C7 | Db | Ab7/Db | Db | Fm | Bbm6 | C7 | F | C7/F | F | Bb/F | Bbm6/F | F | N | C7sus4 |
+p: mf | ( Bb4e. A4s Bb4e E5e ) G5q'> zq | ze F5e' E5e' D5e' ( C5e Bb4e ) A4q' | ( C5e. B4s C5e F5e ) A5q'> zq | ( Bb4e. A4s Bb4e E5e ) G5q'> zq | ze F5e' E5e' D5e' ( C5e Bb4e ) A4q' | ( D5e. C#5s D5e F5e ) Bb5q'> zq | ( G4e. F#4s G4e Bb4e ) F5q'> zq | ze E5e' F5e' G5e' ( A5e G5e ) F5q' |
+p: p | [A3 C4 F4]q' [A3 C4 F4]q' [A3 C4 F4]q' ze [A3 C4]e' | [Bb3 C4 E4]q' [Bb3 C4 E4]q' [Bb3 C4 E4]q' zq | [A3 C4 F4]q' zq mp ( C5e D5e ) F5q' | p [A3 C4 F#4]q' [A3 C4 F#4]q' [A3 C4 F#4]q' ze [A3 C4]e' | [Bb3 D4 G4]q' [Bb3 D4 G4]q' [Bb3 D4 G4]q' zq | [Bb3 E4 G4]q' zq mp ze ( E5e F5e G5e ) |
+p: f | ( Ab4e. G4s Ab4e Db5e ) F5q'> [Ab5 F5]q' | ( Gb4e. F4s Gb4e C5e ) Eb5q'> [Gb5 Eb5]q' | ze Db5e' C5e' Bb4e' ( Ab4e Gb4e ) F4q' | pp ( C5e. B4s C5e F5e ) Ab5q' zq | ( Bb4e. A4s Bb4e Db5e ) G5q' zq | ze zq E5e' ( F5e G5e ) Bb5q' |
+p: mf | ( C5e. B4s C5e F5e ) A5q'> zq | ( Bb4e. A4s Bb4e E5e ) G5q'> zq | ze F5e' E5e' D5e' ( C5e Bb4e ) A4q' | mp ( D5e. C#5s D5e F5e ) Bb5q'> zq | dim ( Db5e. C5s Db5e F5e ) Bb5q'> zq | ze F5e' zq ( C5e Bb4e ) A4q' | p ze zq F4e' zh | mp ~[F4 Bb4 C5]q'> zh. |
+v: mp | Z | zh zq C5q' | zh zq C5e' A4e' | zh zq C5e' G4e' | A4q' zh. | zh zq D5e' Bb4e' | zh zq Bb4e' G4e' | C5q' zh. | mf ( C5e. B4s C5e F5e ) A5q'> zq | ( Bb4e. A4s Bb4e E5e ) G5q'> zq | ze F5e' E5e' D5e' ( C5e Bb4e ) A4q' | ( D5e. C#5s D5e F#5e ) A5q'> zq | ( D5e. C#5s D5e G5e ) Bb5q'> zq | ze A5e' G5e' F5e' ( E5e D5e ) C5q' |
+v: mp | zh zq F4e' Ab4e' | zh zq C5e' Gb4e' | Ab4q' zq zh | pp zh zq C5q' | zh zq Db5q' | C5q' zh. | mp ze A4e' C5e' A4e' zq C5e' F5e' | ze G4e' Bb4e' G4e' zq C5e' E5e' | A4q' zq zh | p ze Bb4e' D5e' Bb4e' zq D5e' F5e' | ze Bb4e' Db5e' Bb4e' zh | A4q' zh. | zh C5e. B4s C5q' | Z |
+b: mp | F2q' zq C2q' zq | F2q' C2q' F2q' zq | F2q> F2q' C2q'  E2s E2s ze | F2q> F2q' C2q' zq | F2q' A2q' C3q' zq | F2q> F2q' Bb2q'  A2s A2s ze | F2q> F2q' G2q' zq | F2q' E2q' F2q' zq | F2q> F2q' C2q'  E2s E2s ze | F2q> F2q' C2q' zq | F2q' A2q' C3q' C#3q' | D3q> D3q' A2q'  F#2s F#2s ze | G2q> G2q' D2q' zq | C2q' E2q' G2q' C3q' |
+b: mf | Db3q> Db3q' Ab2q'  C3s C3s ze | Db3q> Db3q' Ab2q' zq | Db3q' Ab2q' F2q' zq | p F2q' zq C2q' zq | Bb1q' zq Db2q' zq | C2q' zh E2q' | mp F2q> F2q' C2q'  E2s E2s ze | F2q> F2q' C2q' zq | F2q' A2q' C3q' zq | mp F2q> F2q' Bb2q' zq | F2q' zq Bb1q' zq | F2q' zq C2q' zq | F2q' zh. | C2q'> zh. |

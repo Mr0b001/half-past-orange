@@ -1,0 +1,22 @@
+# idea: stripes are an oom-pah, low and white, low and white: any chameleon can wear that; tartan is a reel with lines across lines, and he puts on everything he owns, dots, zigzag, pinstripe, even hearts, before he goes home to the oom-pah; and the fly has been watching too long
+# plan: 0 bassoon saunters over the stripes, C, the fly is a flute; 27 the blanket: flute reel with a Scotch snap in A, three-three-two across four; 37 he tries it, two wrong notes; 42 a new costume every bar: dots, zigzag, pinstripe, hearts in D flat; 51.6 stripes, what a relief; 55.5 the tongue; gulp
+# tune: one long step, a short one back, a hole, two little steps up and the long one again: a chameleon who is not sure of the branch
+key C major
+meter 4/4
+tempo 100
+start 0.6
+hit 42.0 = 18.1
+hit 51.6 = 22.1
+chords: | C | C | F | F G7 | C | A7 | D7 G7 | C | F | C/E | D7 G7 | A | G | A | D A | A7 | E7 | C | F#dim7 | Bb7 | Db | C | G7 | C |
+r: mf | G3q. E3e' zq E3e' F3e' | G3q. E3e' zh | A3q. F3e' zq F3e' G3e' | ( C4q A3e F3e ) D3q' zq | G3q. E3e' zq E3e' F3e' | G3q. C#3e' zh | ( F#3q. A3e ) ( G3e F3e ) D3e' B2e' | C3q' G2q' C3q' zq |
+r: mp | Z | zh ze C3e' E3e' G3e' | ( F#3q. D3e' ) zh | Z | Z | zh. ze A2e' | Z | mf G3q. E3e' zq E3e' F#3e' | E3s G#3e.' F3s A3e.' ze E3e' zq |
+r: mf | G3e' ze ze E3e' ze ze F3e' ze | ( A3e3 Eb3e3 C4e3 F#3e3 Eb4e3 A3e3 ) ( C4e3 F#3e3 A3e3 ) Eb3q' | Bb2s' D3s' Bb2s' D3s' F3e' ze Ab3s' F3s' Ab3s' F3s' D3e' ze | p ( Ab3q. F3e Gb3e Ab3e F4q ) | f G3q. E3e' zq E3e' F3e' | mf G3q. F3e' D3e' zq. | p C3g C2q' zh. |
+f: mp | Z | zh ( B5s C6s B5s A5s ) G5e' ze | Z | zh. ze ( F5s G5s | E5e' ) zq. zh | zh ( A5s Bb5s A5s G#5s ) A5e' E5e' | Z | zh. ( G4e C5e | mf A5q. F5e' ) zq ( F5e G5e | A5e G5e E5e C5e ) E5q' zq | ( D5q. C5e B4q' ) zq |
+f: mf | A5s E5e.' C#5q' C#5s E5e.' A5q' | B5s G5e.' D5q' ( D5e. G5s B5e ) A5e' | C#6s A5e.' E5q' ( F#5e. G#5s A5e ) E5e' | ( F#5e. E5s D5e F#5e ) E5s C#5e.' A4q' | p A5s E5e.' C#5q' zh | Z |
+f: mp | zq C5e' ze ze G5e' zq | Z | zh F5s' D5s' F5s' D5s' Bb4e' ze | p ( F5q. Db5e Eb5e F5e Ab5q ) | mp zh ( B5s C6s B5s A5s ) G5e' ze | zq ( F5s G5s F5s E5s F5s G5s ) ze zq | Z |
+p: p | zq [E4 G4]q' zq [E4 G4]q' | zq [E4 C5]q' zh | zq [F4 A4]q' zq [F4 A4]q' | zq [F4 C5]q' zq [F4 B4]q' | zq [E4 G4]q' zq [G4 C5]e' [G4 C5]e' | zq [E4 G4]q' zq [C#4 G4]q' | zq [F#4 C5]q' zq [F4 B4]q' | [E4 G4]q' [E4 C5]q' [E4 G4]q' zq |
+p: p | ( C4e F4e A4e F4e ) zq [C4 F4]q' | ( C4e E4e G4e E4e ) zq [C4 G4]q' | zq [D4 F#4]q' zq [D4 F4]q' | mp [C#4 E4]q. [C#4 E4]q. [C#4 E4]q' | [B3 D4]q. [B3 D4]q. zq | ze [C#4 E4]q. ze C#4e' E4q' | [D4 F#4]q. [D4 F#4]e' [C#4 E4]q. [C#4 E4]e' | p [C#4 E4]q. [C#4 E4]e' zh | [D4 G#4]q' zq B4q' zq |
+p: mp | ze C6e' zq G5e' ze ze E5e' | zh. ( A4e3 Eb5e3 C5e3 ) | F4s' F4s' ze zq Ab4s' Ab4s' ze zq | pp ( F4e Ab4e Db5e Ab4e F4e Ab4e ) ~[F4 Ab4 Db5]q | p zq [E4 G4]q' zq [E4 C5]q' | zh ze mf ( G4t B4t D5t G5t ) C6s' zs ze | pp [E3 G3 C4]w |
+p2: mp | C2q' zq G2q' zq | C3q' zq G2q' A2q' | F2q' zq C3q' zq | A2q' zq G2q' B2q' | C3q' zq G2q' zq | C#3q' zq A2q' G2q' | F#2q' zq G2q' zq | C2q' G2q' C2q' zq | p F2q' zq A2q' zq | E2q' zq G2q' zq | D2q' zq G2q' G#2q' |
+p2: mp | A2q' E3q' A2q' E3q' | G2q' D3q' G2q' zq | A2q' E3q' C#3q' zq | D3q' A2q' A2q' E2q' | A2q' E3q' G2q' zq | E2q' zq B2q' zq | p C3e' ze zq zq G2e' ze | F#2q' zh. | Bb2q' zq F2q' zq | pp Db2e Ab2e Db3e Ab2e F2e Ab2e Db3q | mp C2q' zq G2q' zq | G2q' D3q' zh | pp [C2 G2]w |
+# heard: somebody slow tries on four wrong dresses in four bars, goes back to the old one, and swallows a fly

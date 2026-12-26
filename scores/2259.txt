@@ -1,0 +1,21 @@
+# idea: every verse of this song has fewer places in it, as the board has; what is left at the end is its last bar, and that was the only one that mattered: home
+# plan: 0 accordion, whole verse of eight bars, F minor, a slow siciliana; 16.5 piano, verse of five, the accordion only says "home"; 26.8 he sleeps: D flat, piano dreams the tune in long notes, the bass breathes; 44.2 a tap: one bar is left, "home", now it ends in major; 50 one more from the wrong track, D flat, and the bass has got there
+# tune: a rocking dotted step, a fourth up, a look round; and the refrain: three steps down, a dip, home
+key F minor
+meter 6/8
+tempo 90
+start 0.5
+hit 44.2 = 22.1
+chords: | Fm | Fm | Bbm | C7 | Fm/Ab | Db | Bbm C7 | Fm | Fm | Fm/Eb | Db | Bbm C7 | Fm Ab7 | Db | Db/F | Gb | Db/Ab | Bbm | Ebm7 | Gm7b5 | C7 | Bbm C7 | F | Gm7 C7 | Dbmaj7 | F/C C7 | F |
+a: mf | ( C4e. Db4s C4e F4q G4e ) | ( Ab4q G4e F4q' ) ze | ( Db5q.> C5e Bb4e Ab4e ) | ( G4q. C4q' ) ze | ( C4e. Db4s C4e Ab4q Bb4e ) | cresc ( C5q. F5q> Eb5e ) | dim ( Db5e C5e Bb4e G4q Ab4e | F4q. ) zq. |
+a: p | Z | zq. ze ( C4e Eb4e | F4q. Ab4q. ) | mf ( Db5e C5e Bb4e G4q Ab4e | F4q. ) zq. | Z | zq. pp ( F4e Gb4e Ab4e | Bb4q' ) ze zq. | zq. ( Db4e Eb4e F4e | Db4q' ) ze zq. | Z | zq. ( Bb3q Db4e | C4h. ) |
+a: p | ( Db5e C5e Bb4e G4q A4e | F4q. ) zq. | Z | zq. pp ( C5e Bb4e Ab4e | A4q. G4q. | F4h. ) |
+p: p | zq. ze ( Ab4e C5e' ) | zq. ze ( C5e Ab4e' ) | ze [Db4 F4]e' [Db4 F4]e' zq. | zq. ( E5s F5s E5e C5e' ) | zq. ze ( C5e Ab4e' ) | ze [F4 Ab4]e' [F4 Ab4]e' ze [F4 Ab4]e' ze | ze [Db4 F4]e' ze ze [Bb3 E4]e' ze | pp zq. ( Bb4e G4e Ab4e ) |
+p: mf | ( C5e. Db5s C5e F5q G5e ) | ( Ab5q G5e F5q' ) ze | ( F5q. C6q> Bb5e | Ab5q' ) ze ze p [E4 Bb4]e' ze | zq. ( C5e Bb4e Gb4e ) | mp ( Ab4q. Db5q Eb5e | F5q. ) zq. | ( Bb4q. Eb5q Db5e | Ab4q. ) zq. | ( F4q. Bb4q C5e ) | ( Db5q. Gb5q F5e | Db5q. Bb4q G4e | dim C5h. ) |
+p: pp | ze [F4 Bb4]e' ze ze [E4 Bb4]e' ze | zq. ( C5e A4e F4e' ) | mp ( D5e C5e Bb4e G4q A4e | F4q. ) zq. | pp [F4 C5]q. [E4 Bb4]q. | ~[A3 C4 F4]h. |
+p2: p | ( F2q C3e F3q C3e ) | ( F2q C3e Ab3q. ) | ( Bb1q F2e Db3q F2e ) | ( C2q G2e E3q. ) | ( Ab1q F2e C3q F2e ) | ( Db2q Ab2e F3q Ab2e ) | ( Bb1q F2e ) ( C2q G2e ) | ( F2q C3e Ab3q. ) |
+p2: p | F2e' [C3 Ab3]e' [C3 Ab3]e' F2e' zq | Eb2e' [C3 Ab3]e' [C3 Ab3]e' Eb2e' zq | Db2e' [Ab2 F3]e' [Ab2 F3]e' Db2e' zq | Bb1e' [F2 Db3]e' ze C2e' [G2 E3]e' ze | F2q. Ab1q. | pp ( Db2e Ab2e F3e Ab3e F3e Ab2e ) | ( F2e Db3e Ab3e ) zq. | ( Gb2e Db3e Gb3e Bb3e Gb3e Db3e ) | ( Ab2e F3e Ab3e ) zq. | ( Bb1e F2e Db3e F3e Db3e F2e ) | ( Eb2e Bb2e Gb3e Bb3e Gb3e Bb2e ) | ( G2e Db3e F3q. ) ze | ( C2e G2e E3e Bb3q. ) |
+p2: pp | Bb1q. C2q. | ( F2q C3e A3q. ) | G2q. C2q. | ( Db2e Ab2e F3e Ab3q. ) | ( C2q A2e ) ( C2q Bb2e ) | F2h. |
+b: mp | zq. zq C2e' | F2q' ze zq. | zq. zq F2e' | C2q' ze zq. | zq. zq F2e' | Db2q' Ab2e' Db2q' ze | Bb1q' ze C2q' ze | F1q' ze zq. |
+b: mf | F2q' C2e' F2q' G2e' | Ab2q' F2e' Eb2q' C2e' | Db2q' Ab1e' Db2q' F2e' | Bb1q' ze C2q' ze | F2q' ze Ab1q. | pp Db2h. | Z | Gb2h. | Z | Bb1h. | Eb2q. Bb1q. | G1h. | C2q. zq. |
+b: p | Bb1q' ze C2q' ze | F2q' C2e' F1q' ze | G1q' ze C2q' ze | Db2q. zq. | C2q' ze C2q' ze | zq C2e' F1q. |

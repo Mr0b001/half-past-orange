@@ -1,0 +1,20 @@
+# idea: every phrase of the crowd stops one step before home, like the crowd before the door; the only one who knows the last step is a sleeping cat, and he drops it one beat too late
+# plan: 0 the pacing tango, C sharp minor; 2 flute (the pigeon court) and a stamp on the leading note, the cat supplies the missing note in his sleep; 17 he dreams the wrong one, so we are in A, the piano tries; 25 pushing, short breath; 35.5 D major: he dreams, half speed; 47.9 all stamp, hole, and no answer: one eye is open; 50 the cat plays the tango himself; 56.2 C sharp major, for once all together
+# tune: two quick steps and a long lean, a turn, two dry heels; the last heel hangs in the air
+key C# minor
+meter 4/4
+tempo 116
+start 0.5
+hit 47.9 = 24.1
+chords: | C#m | C#m | G#7/D# | G#7 | C#m | C#m/B F#m/A | F#m | D#m7b5 G#7 | A | A | Bm7 | E7 | A F#m | B7 | E C#m | A#dim7 | G#7 | D | D/F# | G | Em7 | Gm6 | G#7 | G#7 | C#m | G#7/D# | D G#7 | C# |
+f: mf | zh. ze ( G#4s B#4s | E5q.> D#5e C#5q' ) G#4q' | ( F#5q.> E5e D#5q' ) B#4q' | ( A5q.* G#5e F#5e D#5e ) B#4q'> | zh. ze ( C#5s D#5s | E5q.> C#5e A5q' ) F#5q' | ( C#6q.> A5e G#5q' ) F#5q' | ( F#5e A5e C#5q ) D#5e' B#4e'> zq |
+f: p | Z | zh zq B5s' B5s' ze | zq D5s' D5s' ze zh | zh zq D6s' D6s' ze | mf ze ( C#5s E5s A5q.> G#5e F#5q' ) | ze ( B4s D#5s A5q. G#5e F#5e D#5e | G#5q' ) zq zq ze ( G#5s B5s | cresc C#6q. A#5e G5q' ) E5q' | f [B#4]q'> zq zh |
+f: pp | Z | zq ( F#5e. E5s F#5h ) | ( G5e. F#5s G5h ) zq | Z | ( G5e. F#5s G5q ) ( E5q D5q | cresc C5h ) ze ( D#5s F#5s B#5q ) | ff D#5e'> ze zq zh | Z | zh. p ze ( D#5s F#5s | mf A5q. F#5e F#5e D#5e B#4q' ) | f C#5q'> zh. |
+v: p | zh G#4e' ze zq | Z3 | zq C#4e' E4e' G#4e' zq. | Z2 | Z | zq C#5e' A4e' zq E4e' ze | Z | zh zq F#4e' B4e' | Z | zq A4e' C#5e' zh | zh zq B4e' ze | zq E4e' G#4e' B4e' zq. | Z | zh ze A4s' G#4s' zq |
+v: mp | zq F#4e' G4e' F#4q' A4q' | D5q' ze A4e' F#4q' zq | zq B4e' C5e' B4q' D5q' | G5q' ze E5e' B4q' zq | zq Bb4e' A4e' G4e' E4e' zq | zq G#3e' A3e' zq zq | mf zh ze. G#4s' A4s' G#4s' B#4e' | E5e'> zq D#5e' C#5q' G#4q' | F#5e'> zq E5e' D#5q' ze B#4e' | D5e' A4e' F#4e' zq F#5e' D#5e' ze | f C#5q'> zh. |
+p: p | zq [E4 G#4]q' [E4 G#4]q' zq | zq [E4 G#4]q' ze [E4 G#4]e' zq | zq [F#4 G#4]q' [F#4 G#4]q' zq | zq [D#4 F#4]q' [D#4 F#4]e' ze [D#4 F#4 B#4]q'> | Z | zq [E4 G#4]q' ze [F#4 A4]e' zq | zq [F#4 A4]q' [F#4 A4]e' ze [C#4 A4]q' | zq [F#4 A4]q' [F#4 B#4]e' [F#4 B#4]e'> zq | zh. mf ze ( E4s G#4s |
+p: mf | A4q.> G#4e F#4q' ) E4q' | ( B4q.> A4e F#4q' ) D4q' | ( D5q. C#5e B4e G#4e ) [E4 G#4]q'> | p zq [E4 A4]q' ze [F#4 A4]e' zq | zq [D#4 A4]q' [D#4 A4]q' ze mf ( D#4s F#4s | B4q.> A4e G#4q' ) p [E4 G#4]q' | cresc zq [E4 G4 C#5]q' ze [E4 G4 C#5]e' [E4 G4 C#5]q' | f [D#4 F#4 B#4]q'> zq zh |
+p: pp | zq ( F#4e3 A4e3 D5e3 A4h ) | zh [F#4 A4]h | zq ( G4e3 B4e3 D5e3 B4h ) | zh [E4 G4]h | zq [Bb3 D4]h zq | cresc zh [D#4 F#4]q' [D#4 F#4 B#4]q' | ff [D#4 F#4 B#4]e'> ze zq zh | p zq [E4 G#4]e' ze zq [E4 G#4]e' ze | zq [F#4 G#4]e' ze [F#4 G#4]e' ze zq | mf [D4 F#4 A4]q' zq [D#4 F#4 B#4]q' [D#4 F#4]q' | f [E#4 G#4 C#5]q'> zh. |
+p2: mp | C#2q> C#3q' G#2q' ( B#2s C#3s ) ze | C#2q> zq G#2q' zq | D#2q> B#2q' G#2q' ( G2s G#2s ) ze | G#1q> G#2q' D#2q' G#1q'> | C#2q> C#3q' zq ( D#3s C#3s ) ze | B1q G#2q' A1q> F#2q' | F#1q> F#2q' C#3q' zq | D#2q A2q' G#1e' G#1e'> zq | A1q> A2q' E2q' ( G#2s A2s ) ze |
+p2: mp | A1q> A2q' E2q' zq | B1q> zq B2q' ( A2s B2s ) ze | E2q> B2q' E2q' E1q'> | A1q E2q' F#1q' F#2q' | B1q> A2q' F#2q' zq | E2q B2q' C#2q G#2q' | cresc A#1q> A#1q' G2q' A#1q' | f G#1q'> zq zh |
+p2: pp | D2h A2h | F#2h D2h | G2h D3h | E2h B2h | G2h Bb2h | cresc G#2q' A2e' G#2e' F#2e' D#2e' G#1q' | ff [G#1 G#2]e'> ze zq zh | p C#2q C#3q' G#2q' ( B#2s C#3s ) ze | D#2q B#2q' G#2q' zq | mf D2q A2q' G#1q' G#2q' | f [C#2 C#3]q'> zh. |

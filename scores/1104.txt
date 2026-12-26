@@ -1,0 +1,19 @@
+# idea: the wigs are still playing their old parts: each one lands on a stranger and bows like a count; the wind is only the director
+# plan: 0 the final cadence first; 5 flute struts over a heartbeat; 21 cellos, a poodle becomes a marquis, D with a flat seventh; 38 the last wig hangs in the air: B flat, no pulse; 49 the empty shelf: the march goes on without wigs; 55 the bass has the last word
+# tune: a long note, a curl of two quick ones, a short drop: every time from another height
+key B minor
+meter 4/4
+tempo 116
+start 0.6
+hit 40.4 = 20.1
+hit 49.1 = 24.1
+chords: | F#7 | Bm | Bm | Bm | Em | A | D | Bm | F#7 | Bm | D | D | C/D | D | G/B | Am/C | C#dim | F#7 | Gmaj7 | Bb | Bb | F#7 | N | Bm | Em/G | F#7 | Bm |
+f: mf | ( C#5q. D5e E5q A#4q | B4h. ) zq | ( F#5h E5e D5e ) C#5q' | ( D5q B4q ) F#4q' zq | ( G5h F#5e E5e ) D5q' | E5h. zq | ( A5h G5e F#5e ) E5q' | ( F#5q D5q ) B4q' zq | ( C#5q. D5e E5q A#4q | B4h. ) zq |
+f: p | Z2 | zh zq E5q | ( F#5h. D5q ) | mf ( B5h A5e G5e ) D5q' | ( C6h B5e A5e ) E5q' | ( G5h A5q B5q | A#5h. ) zq | p zh ( B5q C6q | D6w_ | D6h ( Bb5q F5q ) | E5h. ) zq | Z | mf ( F#5h E5e D5e ) C#5q' | ( B5h A5e G5e ) E5q' | ( C#5q. D5e E5q A#4q ) | B4h' zh |
+s: p | Z4 | zh ( B3h | C#4h A3h | F#3h. ) zq | Z | ( E3h C#3h | D3h. ) zq | mf ( A3h G3e F#3e ) E3q' | ( F#3q D3q ) A2q' zq | ( C4h B3e A3e ) G3q' | A3h. zq | mp ( G3h B3h | A3h C4h ) | ( E4h C#4h | F#3h. ) zq |
+s: p | ( B3w | Bb3w_ | Bb3h. ) zq | ( A#3h C#4h ) | Z | mp ( D4h F#3h | G3h B3h | A#3h F#3h ) | F#3q' zh. |
+p: p | [E4 A#4]h. zq | zq [D4 F#4]q' zh | Z | zh zq [D4 F#4]q' | zq [E4 B4]q' zh | zq [E4 A4]q' zq [C#4 E4]q' | zq [D4 A4]q' zh | zh [D4 F#4]q' zq | [A#3 E4]h. zq | zq [D4 F#4]q' [D4 F#4]q' zq |
+p: p | zq [F#4 A4]e' [F#4 A4]e' zh | zh zq ( A4e D5e ) | zq [E4 G4]e' [E4 G4]e' zh | zq ( F#4e A4e D5q ) zq | ze D4e G4e D5e B4h | zq [E4 A4]q' zq [E4 A4]q' | [E4 G4]q' zq [E4 G4]q' zq | [E4 A#4]h. zq |
+p: pp | ze D4e F#4e B4e D5h | ze F4e Bb4e D5e F5h | Z | zq ( C#4q E4q ) zq | Z | p ze D4e F#4e B4e D5q zq | zq [E4 G4]q ( B4e E5e ) zq | [E4 A#4]h. zq | [D4 F#4]q' zh. |
+p2: p | F#2h. zq | B2e' B2q. zh | B2e' B2q. zh | B2e' B2q. zh | E3e' E3q. zh | A2e' A2q. zh | D3e' D3q. zq C#3q | B2e' B2q. zh | F#2h C#3h | B2e' B2q. zq C#3q |
+p2: p | D2e' D2q. zh | D2e' D2q. zq A2q | D2e' D2q. zh | D2e' D2q. zh | B2e' B2q. zq D3q | C3e' C3q. zq E3q | C#3h E3h | F#2h. zq | G2w | [Bb1 F2]w | Z | F#2h. zq | Z | B2e' B2q. zh | G2e' G2q. zq E2q | F#2h C#3h | mp F#2q' B1q> zh |

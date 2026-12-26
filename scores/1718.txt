@@ -1,0 +1,20 @@
+# idea: in the jam everything is short and repeats; the photo falls and the same four notes become long waves, and the piano always hears them one breath later, because it was last year
+# plan: 0 two horns, still a joke; 3 the flute whistles against the brake lights, D minor, stop and go; 15.8 the visor opens: F, waves of triplets, the piano answers the flute late and lower; 30 far out, D flat; 41.3 the picture gets its seat: stop and go again, but the horn is now the first note of the sea; 54 top and bottom
+# tune: two steps, a leap to A that hangs, and three notes home; in the jam it is chopped into sixteenths, at sea it is as long as a breath
+key D minor
+meter 4/4
+tempo 94
+start 0.5
+hit 15.8 = 7.1
+hit 41.3 = 17.1
+ped half
+chords: | N | Dm | Dm/C | Bm7b5 | Bbmaj7 | A7 | F | F/E | Dm7 | Bb | Gm7 | Db | Db/C | Bbm7 | Gb | C7 | Dm | Dm/C | Bm7b5 | Bbmaj7 | A7 | Dm |
+f: mf | Z | D5s E5s A5e' ze G5e' F5e' D5e' zq | D5s E5s A5e' ze G5e' F5e' C5e' zq | D5s F5s B5e' ze A5e' F5s G5s A5e' D5q' | D5s F5s Bb5e' ze A5e' F5e' D5s F5s D6q'> | mp C#6e' A5e' ze G5e' E5q' ( G4e A4e |
+f: f | C5q. D5e A5h ) | ( G5q. F5e C5q ) zq | ( D5q. E5e C6h | Bb5q. A5e F5q ) zq | ( D5e F5e Bb5h A5e G5e | Ab5h. ) ( Ab4e C5e | mf Db5q. Eb5e Ab5h ) | ( F5q. Db5e Bb4q ) zq | p ( Bb4q. Db5e Gb5h | E5h ) zq A4e' ze |
+f: mf | D5s E5s A5e' zq ( G5q. F5e ) | D5s E5s A5e' zq ( G5q. E5e ) | D5s F5s B5e' ze A5e' ( F5q D5q ) | zq D5s F5s A5e' ( Bb5q. A5e ) | ( G5q. E5e ) C#5e' A4e' zq | zq ze D5s E5s A5q' zq |
+p: mf | [E4 A4]e' zq [E4 A4]s' [E4 A4]s' [F4 Bb4]q' zq | p zq [A3 D4 F4]e' ze zq [A3 D4]e' [A3 D4]e' | [A3 D4 F4]e' ze zq zq [G3 D4]e' ze | zq [A3 D4 F4]e' [A3 D4]e' zq [A3 D4]e' ze | [A3 D4 F4]e' ze [Bb3 D4]e' ze zq [A3 D4]e' ze | [G3 C#4]e' ze [G3 C#4 E4]e' ze [A3 C#4 G4]q' zq |
+p: mp | A3e3 C4e3 F4e3 A3e3 C4e3 F4e3 zq C4e. D4s | ( A4h G4e. F4s C4q ) | F3e3 A3e3 C4e3 F3e3 A3e3 D4e3 zq D4e. E4s | ( D5h Bb4e. A4s F4q ) | G3e3 Bb3e3 D4e3 F4e3 D4e3 Bb3e3 ( F4q D4q ) | Ab3e3 Db4e3 F4e3 Ab3e3 Db4e3 F4e3 ( Ab4q. F4e ) | Ab3e3 Db4e3 F4e3 Ab3e3 Db4e3 F4e3 zq Db4e. Eb4s | ( Ab4h F4e. Db4s Bb3q ) | Gb3e3 Bb3e3 Db4e3 F4e3 Db4e3 Bb3e3 ( Gb4q. F4e ) | [Bb3 E4]q ( C4e3 E4e3 G4e3 ) [Bb3 E4]q' zq |
+p: p | zq [A3 D4 F4]e' ze ( A4q. G4e ) | F4e' ze [A3 D4 F4]e' ze ( G4q. E4e ) | zq [A3 D4 F4]e' ze zq ( A4e F4e ) | [A3 D4 F4]e' ze zq ( D5q. C5e ) | ( Bb4q. G4e ) [G3 C#4 E4]e' ze zq | [F3 A3 D4]q' zq zh |
+p2: p | Z | D2e' ze D2e' ze A2e' zq. | C3e' ze C3e' ze G2e' zq. | B2e' ze B2e' ze F2e' zq. | Bb2e' ze F2e' ze Bb1e' zq A1e' | A1e' ze E2e' ze A2q' zq |
+p2: p | F2q C3q F3h | E2q C3q ( A3e3 G3e3 C3e3 ) C3q | D2q A2q D3h | Bb1q F2q ( Bb3e3 F3e3 D3e3 ) D3q | G2q D3q G3h | Db2q Ab2q Db3h | C2q Ab2q Db3h | Bb1q F2q ( Db3e3 Ab3e3 F3e3 ) F2q | Gb2q Db3q Gb3h | C2q G2q C3q' zq |
+p2: p | D2e' ze D2e' ze A2q D3q | C3e' ze C3e' ze G2q C2q | B2e' ze B2e' ze F2q B2q | Bb1e' ze Bb1e' ze F2q Bb2q | A1q E2q A2e' ze zq | D2q' zq D1q' zq |

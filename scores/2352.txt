@@ -1,0 +1,20 @@
+# idea: one orbit: the same evening song in A flat, in E and in C, each a third further round, and the next step is home again
+# plan: 0 piano tries the quick turn alone; 4 flute, A flat, evening; 17.8 E major, the piano sings, flute floats behind; 31.7 C major: the sun, both, highest note; 45.5 home without a seam, flute and piano on one line
+# tune: three quick notes leap onto a long one, then lean and rest; the same one step lower; the third time a sixth higher
+key Ab major
+meter 3/4
+tempo 104
+start 0.5
+chords: | Ab | Eb7 | Ab | Cm7 | Bbm7 | Eb7 | Ab/C | Dbmaj7 | B7 | B7 | E | G#m7 | F#m7 | B7 | E/G# | Amaj7 | G7 | G7 | C | Em7 | Dm7 | G7 | C/E | Fmaj7 | Fm6 | Eb7 | Ab | Cm7 | Dbmaj7 | Dbm6 | Ab |
+f: mf | Z2 | ( C5e3 Db5e3 Eb5e3 Ab5h | G5q Eb5h ) | ( Bb4e3 C5e3 Db5e3 F5h | Eb5q G4h ) | ( C5e3 Db5e3 Eb5e3 C6h | Bb5q. Ab5e F5q ) | ( F#5q D#5q A5q | D#5h. ) |
+f: p | zq ( B4h | D#5q F#5h ) | ( A5h E5q | D#5h. ) | zq ( E5q B5q | G#5h C#5q ) | zq ( D5q F5q | cresc B5h G5q ) |
+f: f | ( E5e3 F5e3 G5e3 C6h | B5q G5h ) | ( D5e3 E5e3 F5e3 A5h | G5q B4h ) | ( E5e3 F5e3 G5e3 E6h | D6q. C6e A5q ) | dim ( Ab5q F5q D5q | Db5h Eb5q ) |
+f: mp | ( C5e3 Db5e3 Eb5e3 Ab5h | G5q Eb5h ) | ( Ab4e3 Bb4e3 C5e3 F5h | dim Fb5q. Db5e Bb4q ) | Ab4h. |
+p: mp | ( C4e3 Db4e3 Eb4e3 Ab4h | G4q Db4h ) | p zq [C4 Eb4]q [C4 Eb4]q | zq [Bb3 Eb4]q ( G4e Bb4e ) | zq [Ab3 Db4]q [Ab3 Db4]q | zq [G3 Db4]q ( Bb4e Db5e ) | zq [Ab3 Eb4]q [C4 Eb4]q | zq [Ab3 C4]q ( F4e Ab4e ) | zq [A3 D#4]q [A3 D#4]q | zq ( D#4e F#4e A4e B4e ) |
+p: mf | ( G#4e3 A4e3 B4e3 E5h | D#5q B4h ) | ( F#4e3 G#4e3 A4e3 C#5h | B4q D#4h ) | ( G#4e3 A4e3 B4e3 G#5h | F#5q. E5e C#5q ) | ( D5q B4q F4q | G4q ) ( B4e D5e F5e G5e ) |
+p: mp | zq [E4 G4 C5]q [E4 G4]q | zq ( D5e B4e G4q ) | zq [F4 A4]q [D4 A4]q | zq ( F5e D5e B4q ) | zq [G4 C5]q [E4 G4]q | zq ( C5e A4e E4q ) | zq [D4 Ab4]q [D4 F4]q | p zq [Db4 G4]q zq |
+p: p | ( C4e3 Db4e3 Eb4e3 Ab4h | G4q Eb4h ) | ( Ab3e3 Bb3e3 C4e3 F4h | Fb4q. Db4e Bb3q ) | ~[C4 Eb4 Ab4]h. |
+p2: p | [Ab2 Eb3]h. | [Eb2 Bb2]h. | Ab1q Eb2h | C2q G2h | Bb1q F2h | Eb2q Bb2h | C2q Ab2h | Db2q Ab2h | B1q F#2h | B1q F#2q A2q |
+p2: p | E2q ( B2e G#3e ) B3q | G#2q ( D#3e B3e ) zq | F#2q ( C#3e A3e ) C#4q | B1q ( F#2e D#3e ) A3q | G#2q ( E3e B3e ) E3q | A2q ( E3e C#4e ) zq | G2q ( D3e B3e ) D3q | G1q D2q F2q |
+p2: mp | C2q ( G2e E3e ) G3q | E2q ( B2e G3e ) zq | D2q ( A2e F3e ) A3q | G1q ( D2e B2e ) F3q | E2q ( C3e G3e ) C3q | F2q ( C3e A3e ) zq | F2q ( C3e Ab3e ) C3q | Eb2q Bb2h |
+p2: p | Ab1q Eb2h | C2q G2h | Db2q Ab2h | Db2q Ab2h | [Ab1 Ab2]h. |

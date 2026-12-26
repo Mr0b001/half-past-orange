@@ -1,0 +1,21 @@
+# idea: the sleeper sings, and it is the bass: a siciliana out of his dream; the workers in the piano tiptoe round every note of it; what grows over him at the end is his own song in major, high up as a daisy
+# plan: 0 one note, its echo; 4 the bass sings in B minor, tiptoes in his gaps; 19 whispering and carrying, G and C, the bass only snores; 30 he turns over and sings on in D, half a tune; 41 the last strip lies: B major, piano has the song, he hums the answers; 53 together
+# tune: a siciliana sway up to the fifth, dropped like an arm; the same again and a step further; a skip that is too big for a sleeping man
+key B minor
+meter 6/8
+tempo 96
+start 0.5
+hit 41.0 = 23.1
+chords: | N | N | Bm | F#7 | Bm | F#7 | D | A7 | C | F#7 Bm | G | D/F# | C | C | Em | F#7 | D | A7 | C | F#7 | F#7 | F#7 | B | F#7 | B | E | C#7 | F#7 | B | B |
+b: mf | F#2h. | Z | ( B2e. C#3s D3e ) F#3q' B2e | ( C#3e. B2s A#2e F#2q ) F#2e | ( B2e. C#3s D3e ) G3q' F#3e | ( E3e. D3s C#3e A#2q ) A2e | ( D3e. E3s F#3e ) A3q' F#3e | ( G3e. F#3s E3e C#3q ) A2e | ( E3e. D3s C3e G2q ) C3e | ( C#3e. B2s A#2e B2q. ) |
+b: p | zq. G1q. | F#2q. zq. | zq. C2q. | G1q. zq. | zq. E2q. | F#1q. zq F#2e |
+b: mf | ( D3e. E3s F#3e ) A3q' F#3e | ( G3e. F#3s E3e C#3q ) A2e | ( E3e. D3s C3e ) G3q' E3e | ( C#3e. D3s E3e F#3q ) C#3e | ( A#2q. F#2q. | F#1q. ) zq. |
+b: mp | B1q. zq F#2e | ( A#2e. B2s C#3e F#2q. ) | B1q. zq B2e | ( G#2e. F#2s E2e B1q. ) | C#2q. zq G#2e | F#2q. ( E2e D#2e C#2e ) | mf ( B2e. C#3s D#3e ) F#3q' C#3e | B2q.> B1q. |
+p: p | Z | F#4h. | zq. ze D5e' F#5e' | zq. zq C#5e' | zq. ze D5e' B4e' | zq. zq E5e' | zq. ze F#5e' A5e' | zq. zq G5e' | zq. ze E5e' G5e' | zq. zq mp F#5e' |
+p: mp | B5e' ze B5e' ( A5e G5e ) ze | A5e' ze F#5e' D5q' G5e' | G5e' ze G5e' ( E5e C5e ) ze | E5e' ze G5e' C6q' B5e' | B5e' ze G5e' ( E5e G5e ) ze | A#5e' ze C#6e' F#5q' ze |
+p: p | zq. ze F#5e' D5e' | zq. zq E5e' | zq. ze C5e' E5e' | zq. zq A#5e' | ze C#5e' E5e' ze F#5e' A#5e' | cresc ( C#6e A#5e F#5e C#6q ) A#5e |
+p: mf | ( B5e. C#6s D#6e ) F#6q' B5e | ( C#6e. B5s A#5e F#5q ) F#5e | ( B5e. C#6s D#6e ) G#6q' F#6e | ( E6q. B5q ) G#5e | ( E#5e. F#5s G#5e C#6q. ) | ( A#5e. B5s C#6e E6q ) A#5e | ( B5e. C#6s D#6e ) F#6q' C#6e | B5q.> zq. |
+p2: pp | Z2 | ze [D3 F#3]e' zq. ze | ze [A#2 E3]e' zq. ze | ze [D3 F#3]e' zq. ze | ze [A#2 E3]e' zq. ze | ze [F#3 A3]e' zq. ze | ze [C#3 G3]e' zq. ze | ze [E3 G3]e' zq. ze | ze [A#2 E3]e' zq [D3 F#3]e' ze |
+p2: p | ze [B3 D4]e' zq [B3 D4]e' ze | ze [A3 D4]e' zq zq | ze [C4 E4]e' zq [C4 E4]e' ze | ze [G3 E4]e' zq zq | ze [B3 E4]e' zq [B3 E4]e' ze | ze [A#3 E4]e' zq zq |
+p2: pp | ze [F#3 A3]e' zq. ze | ze [C#3 G3]e' zq. ze | ze [E3 G3]e' zq. ze | ze [A#2 E3]e' zq. ze | Z | ( F#3e C#4e E4e F#4q. ) |
+p2: p | ze F#3e D#4e F#4e D#4e F#3e | ze F#3e E4e F#4e E4e ze | ze F#3e D#4e F#4e D#4e B3e | ze G#3e E4e G#4e E4e ze | ze G#3e E#4e G#4e E#4e B3e | ze F#3e E4e F#4q ze | ze F#3e D#4e F#4e D#4e ze | [D#4 F#4]q.> zq. |

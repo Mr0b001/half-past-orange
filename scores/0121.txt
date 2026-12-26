@@ -1,0 +1,32 @@
+# idea: every elbow of the plumbing bends one note a little flat, so an operetta goes in at the shower and comes out in the kitchen as a blues; the singer learns his own song from the pipes
+# plan: 0 the tenor in the shower, bassoon, very grand, straight eighths, D flat; the pipes, high piano, repeat his line ends, each time bluer; 23 he has soap in his ear; the neighbour, accordion, hums what arrived: slow blues; 29.2 he taps it on the pipe; 37.3 the blues climbs back up the pipes alone, the singer listens, tries the blue note, holds it; 47 both sing the wrong version, together; 55.8 a last blue drop
+# tune: a long note, two quick ones, a leap of a sixth, and a bow downwards; in blue the leap goes to the seventh
+key Db major
+meter 4/4
+tempo 136
+start 0.3
+hit 23.0 = 14.1
+hit 29.2 = 17.1
+hit 37.3 = 21.1
+hit 47.0 = 26.1
+ped beat
+chords: | Db | Db | Ebm7 | Ab7 | Db | Db7 Gb | Ab7 | Db | Db | Db7 | Gb | Gb7 | Ab7 | Db7 | Gb7 | Db7 | Gb7 | Gb7 | Db7 | Ab7 | Db7 | Gb7 | Gb7 | Db7 | N | Db7 | Gb7 | Db7 | Ab7 | Db | Db9 |
+r: f | Ab3q.> ( F3s Ab3s ) F4q' Db4q' | ( F4q. Eb4e ) Db4q' zq | Bb3q.> ( Gb3s Bb3s ) Gb4q' Eb4q' | ( Gb4q. F4e ) Eb4q' zq | mf Ab3e' ( F3s Ab3s F4e ) Ab3e' ( F3s Ab3s F4e ) Db4q' | ( F4q.> Eb4e ) ( Db4e Bb3e ) zq | ( Eb4e F4e Eb4e C4e ) ( Bb3e Ab3e Gb3e Eb3e ) | F3q' Db3q'> zh |
+r: f | Ab3q.> ( F3s Ab3s ) F4q' Db4q' | ( F4q. Eb4e ) Db4q' zq | ( Gb4q.> F4e ) Eb4q' Db4q' | ( Eb4e Db4e Bb3e Gb3e ) Bb3q' zq | cresc ( C4e Eb4e Gb4q'> ) zh |
+r: mp | Z4 | Z4 | zh. ( E3e F3e ) | Z | zh ( E3q3 F3e3 ) Ab3q' | zq Cb4h> ( Bb3e Cb4e ) |
+r: f | Ab3q ( F3q3 Ab3e3 ) Cb4q'> Ab3q' | ( Fb4q3 Eb4e3 Db4q' ) zq ( Ab3q3 Bb3e3 ) | ( Cb4q3 Bb3e3 Ab3q' ) ( E3q3 F3e3 ) Ab3q' | ( Eb4q3 Fb4e3 Eb4q ) C4q' Ab3q' | mp Db4q'> zh. | Z |
+p: p | Z | zh. ( F5e Eb5e | Db5q' ) zh. | zh zq ( Ab5e Gb5e | Fb5q' ) zh. | zh zq ( F5e Fb5e | Eb5q' ) zh. | mp zq Ab5e' ( F5s Ab5s ) Cb6q' ( Ab5e Gb5e |
+p: mp | Fb5q' ) zh. | zq zh ( Fb6e Eb6e | Db6q' ) zh. | zh zq ( Fb6e Eb6e | C6q' ) zq ( Eb6q3 Cb6e3 Ab5q' ) |
+p: p | zq [F4 Cb5]e' ze zh | zh zq [Fb4 Bb4]q' | zq [F4 Cb5]e' ze zh | zh [Fb4 Bb4]e' ze zq | zh ( Bb5q3 Ab5e3 Fb5q' ) | zq [F4 Cb5]e' ze zh | zq [Gb4 C5]q' zh |
+p: mp | Ab5q ( F5q3 Ab5e3 ) Cb6q'> Ab5q' | ( Fb6q3 Eb6e3 Db6q' ) zh | Bb5q ( Ab5q3 Bb5e3 ) Db6q' ( Fb6q3 Eb6e3 ) | ( Cb6q3 Bb5e3 Ab5q' ) zh | Z |
+p: mf | zq [F4 Cb5]q' zh | zq [Fb4 Bb4]q' ( Cb6q3 Bb5e3 Ab5q' ) | zq [F4 Cb5]q' zh | zq [Gb4 C5]q' zh | zq p ( Fb6q3 Eb6e3 Db6q3 Ab5e3 ) Cb6q' | pp ~[F4 Cb5 Eb5]w |
+p2: p | Db2q' [F3 Ab3]q' Ab1q' zq | Db2q' [F3 Ab3]q' F2q' zq | Eb2q' [Gb3 Db4]q' Bb1q' zq | Ab1q' [Gb3 C4]q' Eb2q' zq | Db2q' zq F2q' [Db3 Ab3]q' | Cb2q' [F3 Ab3]q' Bb1q' [Gb3 Db4]q' | Ab1q' [Gb3 C4]q' C2q' Eb2q' | Db2q' [F3 Ab3]q' [Db2 Ab2]q' zq |
+p2: p | Db2q' [F3 Ab3]q' Ab1q' zq | Cb2q' [F3 Ab3]q' Db2q' zq | Bb1q' [Gb3 Db4]q' Db2q' zq | Gb1q' [E3 Bb3]q' Bb1q' zq | Ab1q' [Gb3 C4]q' zh |
+p2: mp | Db2q ( F2q3 Ab2e3 ) Cb3q' Ab2q' | Gb2q Bb2q Db3q' Bb2q' | Db2q F2q ( Ab2q3 G2e3 ) F2q' | Gb1q' Db2q' Gb2q' zq | Bb2q' zq Fb2q' Eb2q' | Db2q' F2q' zq Db2q' | Ab1q' C2q' ( Eb2q3 D2e3 ) C2q' |
+p2: pp | [Db2 Ab2]h. zq | [Gb2 Db3]h. zq | [Gb2 Fb3]h zh | [Db2 Cb3]h zh | Z |
+p2: mf | Db2q' F2q' Ab2q' Cb3q' | Gb2q' Bb2q' Db3q' ( Bb2q3 Gb2e3 ) | Db2q' F2q' Ab2q' F2q' | Ab1q' C2q' Eb2q' Gb2q' | Db2q' Ab1q' Db2q' zq | pp [Db2 Ab2]w |
+a: mp | Z4 | Z4 | Z4 | Z | Ab4q ( F4q3 Ab4e3 ) Cb5q' Ab4q' | ( Fb5q3 Eb5e3 Db5q' ) zq ( Ab4q3 Bb4e3 ) | ( Cb5q3 Bb4e3 Ab4q' ) ( E4q3 F4e3 ) Ab4q' |
+a: mf | ( Bb4q3 Ab4e3 Bb4q ) Db5q'> Bb4q' | ( Fb5q3 Eb5e3 Db5q' ) zh | ( Ab4q3 Cb5e3 Ab4q' ) ( E4q3 F4e3 ) Db4q' | ( Eb4q3 Gb4e3 Bb4q ) C5q'> zq | Z4 | Z |
+a: mf | zh zq ( Ab4q3 Cb5e3 ) | Db5q'> ( Cb5q3 Bb4e3 ) Gb4q' zq | ( Ab4q3 Bb4e3 Cb5q' ) zq ( F5q3 Eb5e3 ) | ( Gb5q3 Ab5e3 Gb5q ) Eb5q' C5q' | Db5q' zh. | Z |
+g: pp | Z4 | Z4 | Z4 | Z4 | Db6q' zh Db6q' | Db6q' zh. | Ab5q' zq Db6q' Db6q' | C6q' zh. | Z4 | Z4 | Z3 |
+# heard: a grand tenor in the shower, the pipes bend his song into a blues, the neighbour hums it back, and in the end both sing it wrong together

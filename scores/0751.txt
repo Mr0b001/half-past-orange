@@ -1,0 +1,23 @@
+# idea: grandmother plays her mazurka and leaves a hole on the third beat; into the hole somebody puts a punk riff, hair by hair; when it stands she takes it over herself, with a daisy on it
+# plan: 0 accordion mazurka, C sharp minor, two stamps of the bassoon in every hole; 21.4 the riff has eaten the dance, bassoon and piano in bare fifths; 34.5 all stop, she looks; 37 A major, slow, tender, like brushing hair; 44.1 the pin: C sharp major, accordion has the riff, bassoon has the mazurka; 54 two stamps
+# tune: a dotted step and two proud beats, a bow, a hole; the riff: tap tap STAMP, half a tone up, and down again
+key D minor
+transpose -1
+meter 3/4
+tempo 138
+start 0.5
+hit 44.1 = 35.1
+chords: | Dm | A7 | F | Gm | Gm | F/A | A7 | Dm | F | C7 | F | A7 | Dm | Bb | A7 | Dm | D5 | A5 | D5 | F5 | G5 | D5 | Bb5 | A7 | A7 | N | D5 | N | Bbmaj7 | Gm7 | Ebmaj7 | Cm7 | A7sus4 | A7 | D | A7 | D/F# | G | Gm6 | D/A A7 | Bb | Eb7 | D |
+a: mf | ( D4e. F4s A4q> A4q ) | ( G4e. F4s E4q> ) zq | ( F4e. A4s D5q> C5q ) | ( Bb4e. A4s G4q ) zq | ( G4e. Bb4s D5q> D5q ) | ( C5e. Bb4s A4q ) zq | ( A4e. G4s F4q E4q | D4q' ) zh |
+a: mf | ( A4e. C5s F5q> E5q ) | ( D5e. C5s Bb4q ) zq | ( A4e. Bb4s C5q> F4q ) | ( G4e. A4s C#5q ) zq | cresc ( D5e. C#5s D5q> A4q ) | ( Bb4e. A4s F4q ) zq | ( E4e. F4s G4q> C#4q | D4q' ) zh |
+a: mp | Z | zq ( A4q> G4q ) | Z | zq ( C5q> A4q ) | Z | zq ( A4q> F4q ) | Z | zq ( G4q> E4q ) | Z4 | p ( D4h F4q | A4h. ) | ( G4h Bb4q | D5q. Eb5e C5q ) | ( A4h. | G4h ) zq |
+a: mf | D5e' D5e' E5q> D5q' | A4q' zq C#5e' C#5e' | D5e' D5e' E5q> F#5q' | ( A5q G5q ) D5e' D5e' | ( E5e. D5s Bb4q> G4q ) | ( F#4e. A4s D5q> C#5q | p D5q' ) zh | zq Bb4e' Bb4e' zq | A4q' zh |
+r: mf | Z | zh D3e' D3e' | F3q'> zh | zh D3e' D3e' | Eb3q'> D3q' zq | zh C3e' C3e' | E3q'> C#3q' zq | zq D3e' D3e' Eb3q'> | C3q' zh | zh E3e' E3e' | F3q'> C3q' zq | zq C#3e' C#3e' E3q'> | D3q' zh | zq D3e' D3e' Eb3q'> | C#3q' C#3e' C#3e' E3q'> | D3q' D3e' D3e' Eb3q'> |
+r: f | D3e' D3e' Eb3q'> D3q' | A2q' zq C3e' C3e' | D3e' D3e' Eb3q'> D3q' | F3q' zq G3e' G3e' | G3e' G3e' Ab3q'> G3q' | D3q' zq F3e' F3e' | Bb3e' Bb3e' B3q'> Bb3q' | A3e' A3e' Bb3q'> A3q' | C#4e' C#4e' D4q'> E4q' | ( F4h. | D4q' ) zh | Z |
+r: pp | Z | zq ( D4q Bb3q ) | Z | zq ( Eb4q C4q ) | ( D4h. | C#4h ) zq | mp ( D3e. F#3s A3q> A3q ) | ( G3e. F#3s E3q ) zq | ( F#3e. A3s D4q> C#4q ) | ( B3e. A3s G3q ) zq | zh Bb2e' Bb2e' | A2q' zh | zq D3e' D3e' Eb3q'> | Z | zq mf D3e' D3e' D2q'> |
+p: p | zq [A3 D4]q' [A3 D4]q' | zq C#4q' zq | zq [A3 C4]q' A3q' | zq Bb3q' zq | zh [Bb3 D4]q' | zq A3q' zq | zq [G3 C#4]q' G3q' | ze ( F5s E5s D5q' ) zq | zq [A3 C4]q' A3q' | zq E4q' zq | zh A3q' | zq C#4q' zq | zq [A3 D4]q' A3q' | zq D4q' zq | zq C#4q' zq | ze ( F5s E5s D5q' ) zq |
+p: mf | Z | Z | zq Eb5q'> D5q' | Z | zq Ab5q'> G5q' | Z | zq B4q'> Bb4q' | zh [G4 C#5]q' | f [G4 C#5 E5]q' zh | [Ab4 B4 D5 F5]h.> | [A4 D5]q' zh | Z |
+p: pp | ze ( F5e A5e D6q. ) | Z | ze ( G5e Bb5e D6q. ) | ze ( Eb5e G5e C6e ) zq | ze ( E5e A5e D6q. ) | Z | mp zq [F#4 A4]q' F#4q' | zq G4q' zq | zq A4q' zq | zq [G4 B4]q' G4q' | zq Bb4q' zq | zq [F#4 A4]q' G4q' | p [F4 Bb4]q' zh | pp ~[G4 Db5 Eb5]h. | mf zq [F#4 A4 D5]q' zq |
+p2: p | D2q' zh | A2q' zh | F2q' zh | G2q' zq D2q' | G2q' zh | A2q' zh | A1q' zq E2q' | D2q' zh | F2q' zq C3q' | C2q' zh | F2q' zh | A1q' zh | D2q' zq A2q' | Bb1q' zh | A1q' zh | D2q' zh |
+p2: mf | [D2 A2]q' zq [D2 A2]q' | [A1 E2]q' zq C2q' | [D2 A2]q' [Eb2 Bb2]q'> D2q' | F2q' zq G2q' | [G2 D3]q' [Ab2 Eb3]q'> G2q' | [D2 A2]q' zq F2q' | [Bb1 F2]q' [B1 F#2]q'> Bb1q' | [A1 E2]q' zq A1q' | f [A1 E2]q' A1e' A1e' [A1 E2]q' | [Ab1 D2]h.> | [D2 A2]q' zh | Z |
+p2: pp | Bb1h. | G1h. | Eb2h. | C2h. | [A1 E2]h. | A1h zq | mp D2q' zq A2q' | A1q' zh | F#2q' zh | G2q' zq D2q' | G1q' zh | A1q' zq A1q' | Bb1q' zh | pp [Eb2 Bb2]h. | mf zq D2q' zq |

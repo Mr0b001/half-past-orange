@@ -1,0 +1,21 @@
+# idea: the piece begins with its own ending, somebody has blown it out; but the last chord goes on smoking, and along the smoke the end climbs down again and is the beginning
+# plan: 0 a closing cadence, F minor; 2.9 a thin sarabande in the flute goes up like smoke, the cello answers once below; 23.6 a spark runs down the thread, 24.4 F major: the cello sings the whole tune, piano flickers, flute above it; 43.5 the hands: flute comes down, cello goes up, D flat; 53 the same cadence, and this time nobody blows
+# tune: one step, then a leap of a fifth to a long leaning note on the second beat; a slow fall
+key F minor
+meter 3/4
+tempo 75
+start 0.5
+hit 24.4 = 11.1
+chords: | C7 Fm Fm | Fm | C7/E | Fm/Eb | Db | Bbm | Gb | C7 | C7b9 | C7 | F | C7/E | F7/Eb | Bb/D | Bbm6/Db | F/C | G7/B | C7 | Dbmaj7 | Bbm6 | F/C | C7 | C7 F F |
+f: p | Z | ( F4q C5q.> Db5e ) | ( Bb4h Ab4e G4e ) | ( Ab4q Eb5q.> F5e ) | ( Db5h C5e Bb4e | Ab4q' ) zh | zh ( Bb4e Db5e ) | pp ( G4q E5q.> F5e ) | ( Db5q G5h_ | G5q ) zh |
+f: p | Z | zh ( C5e D5e | Eb5q' ) zh | zh ( F5e A5e | G5h Bb4q ) | mp ( F5q A5q.> G5e | F5h B4e D5e | dim E5h. ) |
+f: p | ( F5q C5q.> Bb4e ) | ( Db5h C5e Bb4e | A4q' ) zh | zh G4q | pp zq A4h |
+s: p | Z | Z4 | mp ( F3q Bb3q.> C4e | Db4h Bb3e Gb3e | E3q' ) zh | Z2 |
+s: mf | ( F3q C4q.> D4e ) | ( Bb3h A3e G3e ) | ( A3q Eb4q.> F4e ) | ( D4h C4e Bb3e ) | cresc ( Db4q G4q.> F4e ) | ( F4q C4h ) | dim ( D4q F4q. D4e | C4h. ) |
+s: p | Z | zq ( Db3q F3q ) | ( F3q C4q.> D4e ) | dim ( Bb3h A3e G3e ) | pp zq F3h |
+p: mp | [E4 Bb4]q [Ab3 C4 F4]h | Z | pp zq ( E4e G4e ) zq | Z | zq ( F4e Ab4e ) zq | zq ze ( Db5e F5e Bb5e ) | zq ( Gb5e Db5e Bb4q' ) | Z | zh ( Bb4e E4e ) | zh p ( G6t E6t C6t Bb5t G5t E5t C5t Bb4t ) |
+p: p | ( A4e C5e F5e C5e A4e C5e ) | ( G4e Bb4e E5e C5e ) zq | ( A4e C5e Eb5e C5e A4e F4e ) | ze ( F4e Bb4e D5e ) zq | ( G4e Bb4e Db5e Bb4e G4e Bb4e ) | ze ( A4e C5e F5e C5q' ) | ( B4e D5e G4e B4e ) zq | ze ( G4e Bb4e C5e E5e G5e ) |
+p: pp | zq ( Ab4e F4e C4q' ) | ze ( G4e Bb4e F4e Db4q' ) | ze ( A4e C5e A4e F4q' ) | ze ( E4e G4e Bb4e ) zq | mp [E4 Bb4]q pp ~[A3 C4 F4]h |
+p2: p | C2q F1h | F2q [C3 Ab3]h | E2q [C3 G3]h | Eb2q [C3 Ab3]h | Db2q [Ab2 F3]h | Bb1q ( F2e Bb2e Db3q ) | Gb2q ( Db3e Gb3e Bb3q ) | C2q [Bb2 E3]h | pp C2q [Bb2 Db3]h | C2h. |
+p2: p | F2q C3q A3q | E2q C3q G3q | Eb2q C3q F3q | D2q Bb2q F3q | Db2q Bb2q G3q | C2q A2q F3q | B1q G2q F3q | C2q G2q E3q |
+p2: pp | Db2q [Ab2 F3]h | Bb1q F2h | C2q [A2 F3]h | C2q G2h | p C2q pp [F1 F2]h |

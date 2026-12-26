@@ -1,0 +1,17 @@
+# idea: the crew works in the rhythm of a song that nobody admits to singing; one weld is crooked and they do it again
+# plan: 0 bass hums the work, two bars; 6 the whistled tune, flute, the hammer always on the late beat; 27.4 real hammering: the bass climbs in half steps, tune broken in halves; 42.3 tea: C major, all sit down; 48 tune again, lower; 52 the crooked note, the hammer, the right one
+# tune: dotted step down to the fifth, a rest where the hammer falls, a shuffle back up over the dorian sixth
+key E dorian
+meter 4/4
+tempo 84
+start 0.5
+transpose -1
+swing .62
+hit 27.4 = 10.3
+hit 42.3 = 15.3
+chords: | Em | Em | Em | A | Em | Bm | Em | A | G | A Em | D/F# G | G#dim7 A | A#dim7 Bm | Bm B7 | B7 C | Cmaj7 | Am7 | Em Bm | A B7 | Em |
+f: mf | Z | zh zq ( B4e D5e | E5q. D5e B4h ) | zq ( B4e C#5e E5q. C#5e | B4h ) zq ( B4e D5e | F#5q. E5e D5q B4q ) | ( E5q. D5e B4h ) | zq ( B4e C#5e E5q. G5e | D5h ) zq ( B4e A4e | C#5q. A4e B4h ) |
+f: mf | zq ( D5e E5e G5h ) | zq ( D5e F5e E5h ) | zq ( E5e G5e F#5h ) | f ( F#5q. E5e D#5q F#5q | A5q. F#5e ) mp ( E5h | B4q. D5e E5q B4q ) | ( C5q. B4e G4h ) | mp zq ( B4e D5e F#5q. D5e ) | ( E5q. C#5e A#4h* ) | p B4w |
+p: mp | zq [G3 D4]q' zq. [G3 D4]e' | zq [G3 D4]q' zh | zq [G3 D4]q' zq [G3 B3]q | [G3 C#4]q' zq zq [G3 C#4]q' | zq [G3 D4]q' zq. [G3 D4]e' | [F#3 D4]q' zq zq [F#3 D4]q' | zq [G3 D4]q' zq [G3 B3]q | [G3 C#4]q' zq zq [A3 C#4]q' | zq [G3 B3]q' zq. [G3 B3]e' | [G3 C#4]q' zq [G3 B3]q> zq |
+p: mf | [A3 D4]q> zq [B3 D4]q> zq | [B3 D4]q> zq [A3 C#4]q> zq | [C#4 E4]q> zq [B3 D4]q> zq | [B3 D4]q> [B3 D4]e' [B3 D4]e' [A3 D#4]q> zq | [A3 D#4]q> zq p ~[E3 G3 C4]h | zq ( E4q G4q E4q ) | zq ( [E3 C4]q [G3 E4]h ) | [G3 D4]q. [G3 D4]e [F#3 D4]h | [G3 C#4]h zh | ze [G3 B3 E4]e' zq p [G3 B3 E4]h |
+b: mp | E2q. B1e E2q G2q | E2q. B1e D2h | E2q. B1e E2h | A2q. E2e C#2h | E2q. G2e B2h | B2q. F#2e D2q F#2q | E2q. B1e E2h | A2q. E2e A1h | G1q. D2e G2q G#2q | A2q E2q mf E2h | F#2h G2h | G#2h A2h | A#2h B2h | B2q F#2q B1q D#2q | B1h p C2h_ | C2q G2q C2h | A1q. E2e A2q G2q | mp E2q. G2e B2q F#2q | A2q E2q B1h | E2h zh |

@@ -1,0 +1,23 @@
+# idea: a lady of eighty leaves in a bossa that is pushed from behind: every long note comes an eighth too early; when the wheels leave the ground, only the bass notices
+# plan: 0.5 accordion sings, bass falls G F# F E; 17 the boy (kalimba) whistles in E minor; 33.4 they fly: B major, no bass, the song slow and wide, he answers in the air; 45 brake: the wheels again, he begins her song and she takes it out of his mouth; 53 the last note is already home, the car park is not
+# tune: two quick steps up to a long third that sighs down too early, and waits there
+key G major
+meter 4/4
+tempo 117
+start 0.5
+hit 33.4 = 17.1
+hit 45.0 = 23.1
+chords: | G | G | Gmaj7/F# | G7/F | E7 | Am7 | Cm6 | G/D | A7 D7 | Em | B7/D# | G/D | A7/C# | Cmaj7 | C#m7b5 | F#7 | B | B | G#m7 | E | C#m7 | C D7 | G | G7/F | C/E Cm6/Eb | G/D D7 | Abmaj7 | G |
+a: mf | zh zq ( D4e G4e | B4q. A4e_ A4q ) G4e' A4e' | ( B4e D5e ) ze B4e_ B4q ( D4e G4e | B4q. A4e_ A4q ) F4e' A4e' | ( G#4q. B4e_ B4h ) | zq ( E4e A4e C5q. B4e | mf Eb5q.> D5e_ D5q ) C5e' A4e' | ( B4q. G4e_ G4q ) E4e' G4e' | ( C#5q B4e A4e ) C5e' A4e' F#4q' |
+a: p | G4q' zq zh | zh zq ( B4e A4e | G4q. ) ze zh | zh ( E5q. C#5e | B4q. ) ze zh | zh ( G4q B4q | cresc A#4q. C#5e_ C#5q ) zq |
+a: mp | ( D#5h. C#5q_ | C#5q B4q D#5q F#5q | F#5h. D#5q | E5h ) zq ( G#4e B4e | E5h. D#5q | mf E5e D5e C5e G4e ) F#4e' A4e' C5e' D5e' | B4q'> zq zh | zh ze B4e_ ( B4e D5e | E5q. D5e Eb5q. C5e | dim B4q. G4e E4q F#4q | p G4w_ | G4h ) zh |
+k: mp | Z | Z | Z | Z | zh zq B3e' E4e' | Z | Z | zh. D4e' B3e' | Z |
+k: mf | zq E4e' G4e' B4q' A4e' G4e' | F#4q. D#4e zq B3e' D#4e' | G4q' B4e' D5e_ D5q' B4q' | A4q. G4e E4q' zq | zq E4e' G4e' C5q' B4e' G4e' | E5q. B4e G4q' E4q' | cresc F#4e' A#4e' C#5e' E5e' F#5q'> zq |
+k: p | zh zq F#4e' B4e' | D#5q' zh. | zh ze B4e' D#5e' B4e' | G#4q' E4q' zh | zq G#4e' C#5e' E5q' zq | Z | mf B4q.> A4e_ A4q G4e' A4e' | B4e' D5e' zq zh | Z | Z | p zh ze C5e' Eb4e' ze | zh ze D4e' B3q' |
+p: p | ze [B3 D4]e' zq ze [B3 D4]e' zq | zq [B3 D4]e' ze zh | ze [B3 D4]e' zq zh | zq [B3 D4]e' ze ze [B3 D4]e' zq | zq [D4 E4]e' ze [G#3 D4]e' zq. | ze [G3 C4]e' zq zq [G3 C4]e' ze | zq [Eb4 A4]e' ze ze [Eb4 A4]e' zq | ze [B3 D4]e' zq zh | zq [C#4 G4]e' ze zq [C4 F#4]e' ze |
+p: p | [G3 B3]e' zq [G3 B3]e' zh | ze [A3 B3]e' zq ze ( F#5e D#5e B4e ) | zq [B3 D4]e' ze ze [B3 D4]e' zq | zq [C#4 G4]e' ze zh | [B3 E4]e' zq [B3 E4]e' zh | ze [G3 B3]e' zq ze [B3 E4]e' zq | cresc [A#3 E4]q' [A#3 E4]q' [C#4 E4]q' [E4 A#4]q' |
+p: pp | ze ( F#4e B4e D#5e F#5h ) | ze ( F#4e B4e D#5e F#5q ) zq | ze ( G#4e B4e D#5e F#5h ) | ze ( G#4e B4e E5e G#5q ) zq | ze ( G#4e C#5e E5e G#5h ) | mp [E4 G4]q' zq zh | p ze [B3 D4]e' zq ze [B3 D4]e' zq | zq [B3 D4]e' ze ze [B3 F4]e' zq | zq [C4 G4]e' ze zq [C4 G4]e' ze | ze [B3 D4]e' zq zq [C4 D4]e' ze | pp ~[Eb4 Ab4 C5]h.* zq | ~[B3 E4 A4]h. zq |
+p2: pp | Z16 | B2h F#3h | B2h zh | G#2h D#3h | E2h B2h | C#3h G#2h | Z7 |
+b: mp | G2q. D3e_ D3q G2q | G2q. D3e_ D3q G2q | F#2q. D3e_ D3q F#2q | F2q. D3e_ D3q F2q | E2q. B2e_ B2q G#2q | A2q. E3e_ E3q A2q | C3q. G2e_ G2q Eb2q | D2q. B2e_ B2q D2q | A1q. E2e D2q F#2q |
+b: mp | E2q. B2e_ B2q E2q | D#2q. B2e_ B2q D#2q | D2q. B2e G2q D2q | C#2q. A2e_ A2q E2q | C2q. G2e_ G2q C2q | C#2q. G2e_ G2q B2q | cresc F#2q' F#2q' A#2q' C#3q' |
+b: mf | Z5 | C2q' zq D2e' D2e' D2q' | G2q.> D3e_ D3q G2q | F2q. D3e_ D3q F2q | E2q G2q Eb2q G2q | D2q. B2e D2q A1q | p Ab1q. Eb2e_ Eb2h | G1h. zq |

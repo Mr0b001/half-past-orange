@@ -1,0 +1,26 @@
+# idea: a stranger hums the sway of the tram; a small voice jumps for the top note and slips off it; one jolt, and it hangs on the stranger's own tune
+# plan: 0 bassoon hums at once, B minor, a slow swaying three over bass and piano; 5 and 12 the small one, kalimba, looks up; 13 the others look out of the window: G and D, piano; 17 and 19 two jumps, too short; 26 the hum again, a third jump into it; 32.8 the brake: one chord, the tram stands, two notes in the quiet; 39.3 on it goes in B major, the kalimba has the tune and the stranger hums under it; 52 the jump, and this time it holds
+# tune: a dotted sway down from the top, a small climb back; the jump: three notes up, and one missing
+key B minor
+meter 3/4
+tempo 112
+start 0.4
+hit 32.8 = 21.1
+hit 39.3 = 25.1
+chords: | Bm | G | F#7 | Bm | G | Em | F#7 | Bm | G | D/F# | Em7 A7 | D | G | C#m7b5 | F#7 | F#7 | Bm | G | Em | F#7 | N | N | Gmaj7 | F#7 | B | E | F#7 | B | G#m | E | C#m7 F#7 | B | Em | B | B |
+r: mf | D4q. C#4e ( B3e F#3e ) | ( G3q. A3e ) B3q' | E4q. D4e ( C#4e A#3e ) | B3q' zh | D4q. C#4e ( B3e G3e ) | ( E3q. F#3e ) G3q' | ( C#4e B3e ) A#3q F#3q' | B3q' zh |
+r: p | Z | zq ( A3e F#3e ) D3q' | Z | zq zq ( F#3e A3e ) | B3q' zh | Z | zq ( C#3e E3e ) F#3q' | Z | mf D4q. C#4e ( B3e F#3e ) | ( G3q. A3e ) B3q' | cresc ( E4q. D4e ) ( B3e G3e ) | ( A#3e C#4e ) E4q'> zq |
+r: f | D#3q'> zh | Z | p zq zq F#3q' | E3q' zh |
+r: pp | B3q. A#3e ( G#3e D#3e ) | ( E3q. F#3e ) G#3q' | zq ( A#3e B3e C#4q' ) | ( D#4q. C#4e ) B3q' | zq ( B3e G#3e ) D#3q' | ( C#4q. B3e ) G#3q' | ( E3e G#3e ) A#3q' zq | B3q' zh | zq ( G3e F#3e ) E3q' | Z | zq zq B2q' |
+k: p | Z | Z | Z | ze ( F#4e A4e ) C#5e' zq | Z | Z | Z | mp ze ( F#4e A4e C#5q' ) F#4e' |
+k: mp | Z | Z | ze ( E4e A4e C#5q' ) A4e' | ze ( F#4e A4e C#5q' ) D4e' | Z | Z | Z | p zq C#4e' C#4e' zq | mp ze ( F#4e A4e C#5e' ) zq | Z | Z | cresc ( F#4e A#4e C#5e E5q' ) ze |
+k: p | Z | zq zq F#4q' | D5q' zq C#5q' | zq A#4q' zq |
+k: f | D#5q. C#5e ( B4e F#4e ) | ( G#4q. A#4e ) B4q' | E5q. D#5e ( C#5e A#4e ) | B4q' zh | D#5q. C#5e ( B4e G#4e ) | ( E4q. F#4e ) G#4q' | ( C#5e B4e ) A#4q F#4q' | B4q' zh | p ze ( G4e B4e E5q' ) ze | ze ( F#4e B4e ) D#5q. | Z |
+p: p | zq [D4 F#4]q' zq | zq [B3 D4]q' [B3 D4]q' | zq zq [E4 A#4]q' | zq [D4 F#4]q' zq | zq [D4 G4]q' zq | zq ( B3e E4e G4q' ) | zq [E4 A#4]q' zq | zq [D4 F#4]q' zq |
+p: mp | B4q. A4e ( G4e D4e ) | ( F#4q. G4e ) A4q' | ( G4q. E4e ) C#4q' | D4q' zh | B4q. A4e ( G4e D4e ) | ( E4q. G4e ) B4q' | ( A#4q. G4e ) E4q' | p zq [E4 A#4]q' zq | zq [D4 F#4]q' zq | zq [D4 G4]q' [D4 G4]q' | zq [E4 G4]q' [E4 G4]q' | cresc zq [E4 A#4]q' [E4 A#4]q' |
+p: f | [A3 C4 F#4]q'> zh | Z | pp ~[D4 F#4 B4]h zq | zq [E4 A#4]h |
+p: pp | ze ( D#4e F#4e ) B3e' zq | zq ( B3e E4e G#4q' ) | zq [E4 F#4]q' zq | zq ( D#4e F#4e B4q' ) | zq [D#4 G#4]q' zq | ze ( B3e E4e B3e ) zq | zq [E4 G#4]q' [C#4 E4]q' | zq ( B3e D#4e F#4q' ) | zq [B3 E4]q' zq | Z | pp ~[B3 D#4 F#4]h zq |
+p2: p | Z8 | G2q D3q B3q | F#2q D3q A3q | E2q B2q A2q | D2q A2q F#3q | G2q D3h | C#2q G2q E3q | F#2q C#3h | F#2q zh | Z4 | f [A1 A2]q'> zh | Z | pp G2h. | F#2h. | Z8 | Z3 |
+b: mp | B1q' zh | G2q' zq D2q' | F#2q' zq C#2q' | B1q' zq F#2q' | G2q' zq D2q' | E2q' zh | F#2q' zq A#1q' | B1q' zh | Z4 | Z3 | F#1q' zq A#1q' | B1q' zq F#2q' | G2q' zq D2q' | E2q' zq G2q' | cresc F#2q' C#2q' F#1q' | f A1q'> zh | Z | Z | Z |
+b: pp | B1q' zq F#2q' | E2q' zh | F#2q' zq C#2q' | B1q' zq D#2q' | G#2q' zq D#2q' | E2q' zh | C#2q' zq F#2q' | B1q' zq F#2q' | E2q' zh | B1q' zh | Z |
+# heard: a man hums in a swaying tram, something small keeps jumping and missing, the brakes, a breath, and from then on the two hum together

@@ -1,0 +1,24 @@
+# idea: the marble keeps a noble sarabande on its face; its shadow has waited two thousand years to be silly, always one beat late, and at the end the marble has the giggles too
+# plan: 0 sarabande, flute and piano, very straight; the bassoon is late with every phrase end; 14 it snaps: G minor, the same tune in giggling triplets; 22 a bird: G flat, flute, the bassoon hunts it, closer each bar; 34.6 the sneeze, silence; 39 the sarabande again, but the flute cannot keep its mouth shut; 54 one straight-faced chord from the wrong house
+# tune: one step, then a long lean on the second beat, and down; the shadow has the last three notes, too late
+key Bb major
+meter 3/4
+tempo 84
+start 0.5
+hit 14.0 = 7.1
+hit 21.9 = 11.1
+hit 34.6 = 17.1
+chords: | Bb | F/A | Gm | Dm/F | Eb | F7 | Gm | D7/F# | Gm/F | C7/E | Gb | Db7/Ab | Gb/Bb | Cb | Ebm | Ab7 F7 | Edim7 | N | Bb | F/A | Gm | D7/F# | Eb | Ebm6 F7 | Bb | Gb/Bb |
+f: mf | D5q ( D5q. Eb5e | C5q ) ( C5q. D5e | Bb4q ) ( G5q. F5e | D5h ) zq | Eb5q ( G5q. F5e | Eb5q C5h ) | D5q' zh | zq ( A4e C5e Eb5q ) | D5q' zh | zh ( Bb4e Db5e |
+f: mf | Gb5q. ) F5e' Eb5e' Db5e' | ( F5q. Eb5e ) Db5q' | ze Bb4e' ( Db5e Gb5q. ) | ( Ab5q. Gb5e ) Eb5q' | Gb5e' F5e' Gb5e' Bb5e' zq | ( Ab5e Gb5e ) Eb5q' zq | Bb5q'> zh | Z |
+f: mf | D5q ( D5q. Eb5e | C5e3' C5e3' C5e3' C5q. ) D5e | Bb4q ( G5q. F5e | D5e3' D5e3' D5e3' ) D5q' zq | Eb5q ( G5q. F5e | Eb5q ) Gb5e3' Eb5e3' Gb5e3' F5e3' Eb5e3' C5e3' | D5e3' F5e3' D5e3' Bb5q'> zq | p Bb4h. |
+# the shadow, late by nature
+r: mp | Z | zq zq ( D3e Eb3e | C3q ) zq ze D3e | ( G3q. F3e D3q ) | zq zq ( F3e Eb3e | C3q ) zq F2q | f G2s'> ze. mf G3e3' G3e3' G3e3' ( G3q | A3q F#3q. ) D3e' | G3e3' G3e3' G3e3' ( Bb3q. A3e | G3q E3q ) zq |
+r: mp | zq zq Bb2e' Db3e' | Ab2q' zq Db3e' F3e' | Bb2q' ze Db3e' Gb3e' Bb3e' | B2q' Eb3e' Gb3e' B3e' Eb4e' | cresc Eb4e' D4e' Eb4e' Gb4e' zq | ( Gb4e Eb4e C4e Ab3e ) A3q'> | f E2q'> zh | p zq ( F2q A2q ) |
+r: p | zq zq ( C4e C4e | C4q ) zq ze D4e' | Bb3e3' Bb3e3' Bb3e3' ( Bb3q. A3e | F#3q ) D3e3' D3e3' D3e3' D3q' | zq ( Bb3q. G3e | Gb3q C4q ) A3q | Bb3e3' D4e3' Bb3e3' D3q'> zq | p Gb3h. |
+p: p | [F4 Bb4]q zq [F4 Bb4]q | [F4 A4]q zq [F4 A4]q | [D4 G4]q ( Bb4e A4e G4q ) | [F4 A4]q ( A4e G4e F4q ) | [G4 Bb4]q zq [G4 Bb4]q | [F4 A4]q ( Eb4e F4e A4q ) | mp [G4 Bb4]q' zq [G4 Bb4]e' [G4 Bb4]e' | zq [F#4 C5]q' [F#4 C5]q' | [G4 Bb4]q' zq [G4 Bb4]e' [G4 Bb4]e' | zq [G4 Bb4]q' [E4 Bb4]q' |
+p: p | zq [Gb4 Bb4]q' [Gb4 Bb4]q' | zq [F4 B4]q' [F4 B4]q' | zq [Gb4 Bb4]q' zq | zq [Gb4 B4]q' [Gb4 B4]q' | [Gb4 Bb4]q' [Gb4 Bb4]q' [Bb4 Eb5]q' | mp [Gb4 C5]q' zq [Eb4 A4]q' | f [G4 Bb4 C#5 E5]q'> zh | Z |
+p: p | [F4 Bb4]q ( F4e G4e F4q ) | [F4 A4]q zq [F4 A4]q | [D4 G4]q ( Bb4e A4e G4q ) | [F#4 A4]q zq [F#4 C5]q' | [G4 Bb4]q ( Bb4e Ab4e G4q ) | [Gb4 C5]q zq [Eb4 A4]q | [F4 Bb4]q' zq [F4 Bb4]q' | p ~[Bb3 Db4 Gb4]h. |
+p2: mp | Bb1q F2q D3q | A1q F2q C3q | G1q D2q ( Bb2e A2e | F2q ) D2q A2q | Eb2q Bb2h | F1q ( A2e G2e F2e Eb2e ) | G1q' D2q' D3q' | F#1q' D2q' C3q' | F1q' D2q' Bb2q' | E1q' C2q' Bb2q' |
+p2: p | Gb1q' Db2q' Bb2q' | Ab1q' F2q' zq | Bb1q' Gb2q' Db3q' | B1q' Gb2q' zq | Eb2q' Bb2q' Gb3q' | Ab1q' Eb2q' F1q'> | f [E1 E2]q'> zh | Z |
+p2: p | Bb1q F2q D3q | A1q F2q C3q | G1q D2q Bb2q | F#1q D2q C3q | Eb2q Bb2q G3q | Eb2q Bb2q F1q | Bb1q' F2q' Bb2q' | p Bb1h. |

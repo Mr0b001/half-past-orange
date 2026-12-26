@@ -1,0 +1,15 @@
+# idea: he obeys the rules in two chords all day; the shadow has the same two chords and swims in them, and once a good deal deeper (D flat)
+# plan: 0 upbeat, flute on duty over a milonga bass; 21 the bass takes him home alone; 31.3 the shadow runs; 35.9 it dives: one note, then nothing; 38 long strokes, breath every bar and a half; bass has the last word
+# tune: a leap of a fifth to A, then G E D like steps down a ladder; in the water the same notes, each three times as long
+key A minor
+meter 4/4
+tempo 95
+start 0.5
+hit 31.3 = 13.1
+hit 35.9 = 15.1
+chords: | N | Am7 | Am7 | Fmaj7 | Fmaj7 | Am7 | Am7 | Fmaj7 | Am7 | Am7 | Fmaj7 | Am7 | Am7 | Fmaj7 | N | Fmaj7 | Fmaj7 | Am7 | Am7 | Dbmaj7 | Am7 | Am |
+f: mf | zh. D5e' E5e' | ( A5q. G5e E5q ) D5q' | ( E5q. C5e A4q ) zq | ze C5e' ( D5e E5e ) A5q' G5q' | ( E5h. ) D5e' E5e' | ( A5q. G5e E5q ) C6q' | ( B5q. G5e E5q C5q ) | zq ( A5q. G5e E5e C5e | A4h ) zh | Z2 | zh. p ( B4e C5e |
+f: mf | E5e ) A5e' zq ( G5e A5e ) C6q' | cresc ( B5e C6e ) A5e' ze ( C6e E6e ) ze D5e | f F6q.> ze zh |
+f: mp | zh ( A5h_ | A5h G5q. E5e ) | zq ( E5q. D5e C5q | E5h. ) zq | ( C6h. Ab5q | dim G5q. E5e D5h ) | zq p C5h. |
+b: mp | A1q. E2q. zq | A1q. E2q. A2q | G2q. E2q. C2q | F1q. C2q. F2q | E2q. C2q. A1q | A1q. E2e zq A2q | G2q. E2q. zq | F2q. C2e zq E2q | A1q. A2q. G2q | mf E2q A2q. G2e E2q | F2q. E2e C2q F1q | A1q zq zq E2q |
+b: mf | A1q. E2q. A2q | F2q. C2q. F1q | Z | p F2q. zq C2q. | F1q. C2q. E2q | A1q. zq E2q. | G2q. E2q. A1q | Db2q. Ab2q. Db2q | A1q. zq E2q. | mf zq C3e' B2e' A2q' A1q> |

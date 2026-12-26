@@ -1,0 +1,22 @@
+# idea: one note does not belong here, an E flat that falls into a D minor tango; one of them proves nothing, two are a coincidence, nine are the rhythm, and under the napkin the wrong note has the best dance of all
+# plan: 0.5 accordion and bass, tango of the soup; 3.5 plick, E flat; 5 again from the start, up to the finger and the accusation, the neighbour (high piano) knows nothing; 24 plick, everybody stops; 26 wiping the lens, the tune goes soft and far away, into E flat; 35.5 plick, and then sooner and sooner while the bass climbs from A; 51.4 napkin on: D major, the drops play along; 55 the drop falls once more and slides to D
+# tune: a long D, a quick curl under it, three short steps from the top: stamped, not sung
+key D minor
+meter 4/4
+tempo 104
+start 0.5
+hit 24.0 = 11.1
+hit 51.4 = 23.1
+chords: | Dm | Dm | Dm | Gm | A7 | Dm | F | C7 | Gm6 | A7 | N | Eb | Ab | Eb7 | Bbm6 A7 | Dm/A | Dm/A | A7 | Bb7 | B7b5 | C7 | A7/C# | D | Eb D | D |
+a: mf | D5q. ( C#5s D5s ) F5e' E5e' D5q' | A4q' zh. | D5q. ( C#5s D5s ) F5e' E5e' D5q' | Bb4q. ( A4s Bb4s ) D5e' C5e' Bb4q' | ( A4e C#5e ) E5q. ( G5e F5e E5e ) | D5q' zh. | zq F4e' A4e' C5s' C5s' C5e' ( D5e C5e ) | Z | zq ( G4e Bb4e ) E5e' E5e' ( F5e E5e ) | cresc C#5e' C#5e' ( E5e G5e ) A5q'> zq | Z |
+a: p | Eb5q. ( D5s Eb5s ) G5e' F5e' Eb5q' | ( C5q. Bb4e ) Ab4q' zq | Z | zh ( G4e A4e C#5q ) | zh ( A4e D5e ) F5q' | ( E5e D5e ) A4q' zh | zh ( C#5e D5e ) E5q' | zq ( D5e F5e ) Ab5q' zq | mp ( F5e D#5e ) B4q' zq D#5q' | ( E5e G5e ) E5q' zh | cresc A4e' ze ze E5e' ( G5e E5e C#5e A4e ) |
+a: f | D5q. ( C#5s D5s ) F#5e' E5e' D5q' | ( Bb4e Eb5e ) G5e' Eb5e' ( F#5e. E5s ) D5q' | p [F#4 A4]h zh |
+v: mp | Z | zq Eb5q' zh | Z | Z | Z | Z | Z | Z | Z | Z | Eb5q' zh. | Z | Z | zh. Eb5e'* ze | Z | Eb5q'* zh. | Z | zq Eb5q'* zh | zh zq Eb5q'* | zh. ze Eb5e' | zq Eb5e' ze zq Eb5q' | Eb5e'* ze ze Eb5e' zq Eb5s' Eb5s' ze |
+v: mf | zq ze Eb5e' zq Eb5e' ze | zq. Eb5e' zq zs Eb5s' ze | pp ze Eb5e' D5q' zh |
+p: p | zq [F4 A4]e' ze [F4 A4]q' zq | Z | zq [F4 A4]e' ze [F4 A4]e' [F4 A4]e' zq | zq [D4 G4]e' ze [D4 G4]q' zq | zq [C#4 G4]e' ze zq [C#4 G4]q' | [D4 F4]q' mp ( A5e C6e ) A5q' F5q' | p zq [A3 C4]q' zq [A3 C4]q' | mp ( G5e A5e ) Bb5q' ( A5e G5e ) E5q' | p zq [Bb3 E4]q' zq [Bb3 E4]q' | [C#4 G4]q' zq [C#4 G4]q' zq | Z |
+p: p | zq [G4 Bb4]q zq [G4 Bb4]q | zq [C4 Eb4]q ( C5e Eb5e ) Ab5q | mp ( G5q. F5s G5s ) Bb5e' Ab5e' G5q' | ( F5e Db5e ) Bb4q' zh | p zq [F4 A4]q' zh | zq [D4 F4]q' zq [D4 F4]e' [D4 F4]e' | zq [C#4 G4]q' zh | [D4 Ab4]e' ze [D4 Ab4]q' zq [D4 Ab4]q' | zq [D#4 A4]e' [D#4 A4]e' zq [D#4 A4]q' | [E4 Bb4]e' ze zq [E4 Bb4]e' [E4 Bb4]e' zq | zq [G4 C#5]q' zq [G4 C#5]e' ze |
+p: mp | zq [F#4 A4]e' ze [F#4 A4]q' [F#4 A4]e' ze | zq [G4 Bb4]e' ze [F#4 A4]q' zq | pp ~[D4 F#4 A4 D5]h zh |
+b: mp | D2q. A2e D3q' A2q' | D2q' zh. | D2q. A2e D3q' F2q' | G2q. D2e Bb2q' G2q' | A2q. E2e C#2q' A1q' | D2q' A2q' D2q' zq | F2q. C2e A2q' F2q' | C2q' zq E2q' G2q' | G2q. D2e E2q' G2q' | A2q' G2q' E2q' zq | Z |
+b: p | Eb2q. Bb2e Eb3q' Bb2q' | Ab2q. Eb2e C3q' Ab2q' | G2q. Eb2e Bb2q' G2q' | F2q' zq E2q' zq | mp A1q' zq A2q' zq | A1q' zh A1e' A1e' | A1q' zq A1q' zq | Bb1q' zq F2q' Bb1q' | B1q. F2e A2q' B1q' | C2q. G2e Bb2q' C2q' | cresc C#2q' E2q' A2q' C#2q' |
+b: mf | D2q. A2e D3q' A2q' | Eb2q. Bb2e D2q' A1q' | p D2q zh. |
+# heard: a wrong drop falls into a proud tango, again, again, sooner and sooner, until they dance together under a roof

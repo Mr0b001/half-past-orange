@@ -1,0 +1,27 @@
+# idea: two halves of one dance hang on opposite walls: the kalimba has only the question, the piano only the answer; from above it is obvious
+# plan: 0 a note, its echo, the bass already dances; 5 question left, answer right, never together; 18 closer: they interrupt each other; 34 the push: floor gone, only two notes across the hall; 42.6 both at once, it fits; 53 three winks
+# tune: starts after the beat, up a broken chord, stamps on the sixth; the answer leans down from a flat second
+key F minor
+meter 4/4
+tempo 109
+start 0.3
+ped half
+hit 34.0 = 16.1
+hit 42.6 = 20.1
+chords: | Fm | Fm | Fm | Gb | Fm | Gb | Bbm | Fm/C | Db | C7 | Fm | Gb | Ab | Gb | Fm | Gbmaj7 | Gbmaj7 | Dbm6 | C7 | Fm | Gb | Bbm | Fm/C | Gb C7 | Fm |
+k: mf | C4e' C4q> zq C4e' zq | Z | ze ( C4e F4e ) Ab4q> G4e' F4q' | Z | ze ( C4e F4e ) C5q> Bb4e' Ab4q' | Z | ze ( Db4e F4e ) Bb4q> Ab4e' F4q' | Z |
+k: f | ze ( F4e Ab4e ) Db5q> C5e' Ab4q' | ( Bb4e G4e ) E4q' zh | ze ( C4e F4e ) Ab4q> G4e' F4q' | zh ze ( Db4e F4e Gb4e ) | Ab4q> Eb4e' C4q' ze zq | zh ze ( Bb3e Db4e Gb4e ) | F4q> C4e' Ab3q' ze zq |
+k: p | zq C4q zh | zh C4q zq | Z | cresc zh ze ( G3e Bb3e C4e ) |
+k: f | ze ( C4e F4e ) Ab4q> G4e' F4q' | ze ( Db4e Gb4e ) Bb4q> Ab4e' Gb4q' | ze ( Db4e F4e ) Bb4q> Ab4e' F4q' | ze ( F4e Ab4e ) C5q> Bb4e' Ab4q' | ( Gb4e Bb4e ) Db5q' ( Bb4e G4e ) E4q' | F4q' zq p C4e' C4e' F4q' |
+p: mp | zh C5e' C5q> ze | zq C5e' C5q> ze zq | zh zq [Ab4 C5]q' | mf ze ( Gb5e F5e ) Db5q> C5e' Bb4q' | p zh zq [C5 Eb5]q' | mf ze ( Bb5e Ab5e ) Gb5q> F5e' Db5q' | p zh zq [Db5 F5]q' | mf ze ( Ab5e G5e ) F5q> C5e' Ab4q' |
+p: mp | p zh zq [Ab4 F5]q' | mp zh ze ( E5e G5e Bb5e ) | Ab5q> F5e' C5q' ze zq | ( Gb5e F5e ) Db5q' zh | zh ze ( C5e Eb5e Ab5e ) | Gb5q> Db5e' Bb4q' ze zq | zh ze ( C5e Eb5e F5e ) |
+p: p | F5h zh | zh F5h | ( E5h. Db5q ) | ( C5h Bb4q ) zq |
+p: mf | ze ( Ab5e G5e ) F5q> E5e' C5q' | ze ( Gb5e F5e ) Db5q> C5e' Bb4q' | ze ( F5e Eb5e ) Db5q> C5e' Bb4q' | ze ( Ab5e G5e ) F5q> C5e' Ab4q' | ( Bb5e Gb5e ) F5q' ( E5e C5e ) Bb4q' | Ab4q' zq p [Ab4 C5]e' [Ab4 C5]e' [Ab4 C5 F5]q' |
+p2: p | Z2 | zq. [Ab3 C4]e' zq zq | zq. [Bb3 Db4]e' zq [Bb3 Db4]q' | zq. [Ab3 C4]e' zq zq | zq. [Bb3 Db4]e' zq [Bb3 Db4]q' | zq. [F3 Db4]e' zq [F3 Db4]q' | zq. [Ab3 C4]e' zq [Ab3 C4]q' |
+p2: p | zq. [F3 Ab3]e' zq [F3 Ab3]q' | zq. [G3 Bb3]e' zh | zq [Ab3 C4]q' zq. [Ab3 C4]e' | zq. [Bb3 Db4]e' zq [Bb3 Db4]q' | zq [Ab3 C4]q' zq. [Ab3 C4]e' | zq. [Gb3 Bb3]e' zq [Gb3 Bb3]q' | zq [F3 Ab3]q' zh |
+p2: pp | ~[Gb2 Db3 Bb3]w | Z | ~[E3 Ab3 Bb3]w | ~[E3 G3 Bb3]h zh |
+p2: mp | zq. [Ab3 C4]e' zq [Ab3 C4]q' | zq. [Bb3 Db4]e' zq [Bb3 Db4]q' | zq. [F3 Db4]e' ze [F3 Db4]e' zq | zq. [Ab3 C4]e' zq [Ab3 C4]q' | [Bb3 Db4]q' zq [G3 Bb3]q' zq | [F3 Ab3]q' zh. |
+b: mf | F1q. C2e zq F2q | F1q. C2e zq C2q | F1q. C2e zq F2q | Gb1q. Db2e zq Gb2q | F2q. C2e zq Ab1q | Gb1q. Db2e zq Gb2q | Bb1q. F2e zq Db2q | C2q. F2e zq C2q |
+b: mf | Db2q. Ab2e zq F2q | C2q. G2e zq E2q | F2q. C3e zq Ab2q | Gb2q. Db2e zq Bb1q | Ab1q. Eb2e zq Ab2q | Gb2q. Db3e zq Gb2q | F2q. C2e zq F1q |
+b: p | Gb1w | Z | zq ( E2q Db2h ) | C2q. G2e ze C2e E2q |
+b: mf | F2q. C2e zq F1q | Gb1q. Db2e zq Gb2q | Bb1q. F2e zq Bb2q | C2q. F2e zq C3q | Gb2q. Db2e C2q G1q | F1q> zh F2q' |

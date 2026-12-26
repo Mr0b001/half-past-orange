@@ -1,0 +1,24 @@
+# idea: the first beat of every bar belongs to the snorer, so the ship's dance has learnt to go round it; when he stops there is a hole in every bar and all of them fall into it
+# plan: 0 the breath in, the honk; the piano dances on two and three; 10.4 the flute whistles at him, louder; 20 a stick, a pull: he slips a semitone; 33.4 nothing on one: the dance limps, the flute tries to snore for him, too high; 49.6 the honk: E flat, bliss; 54.6 all on one, once
+# tune: starts on two: long-short, long-short up a sixth, then a slow roll back
+key Eb major
+meter 9/8
+tempo 108
+start 0.4
+hit 33.4 = 14.1
+hit 49.6 = 20.1
+chords: | Eb | Eb | Fm7 | Bb7 | Eb | Eb7 | Ab | Abm6 | E | E | Bb7 | Eb/G Gbdim7 Fm7 | Bb7 | Cm | Abm6 | Gb | B | Bb7sus4 | Bb7 | Eb | Fm7 Bb7 Bb7 | Eb |
+r: f | Eb2q.> zq. ( G2e A2e Bb2e | Eb2q.> ) zq. ( C3e D3e Eb3e | F2q.> ) zq. ( Ab2e A2e Bb2e | Bb1q.> ) zq. ( Bb2q D3e | Eb2q.> ) zq. ( Bb2e C3e Db3e | G2q.> ) zq. ( G2e Ab2e Bb2e | Ab2q.> ) zq. ze ( Bb2q | B1q.> ) zq. ( B2e C#3e D#3e |
+r: f | E2q.> ) zq. ( G#2e A2e B2e | E2q.> ) zq. zq. | ff Bb1q.> ( D3e F3e Ab3e ) ( F3e D3e Bb2e | G2q.> F#2q. F2q. ) | Bb1q.> zq. ( F2e Ab2e A2e |
+r: p | Bb2q' ) ze zh. | Z4 | zh. ( G2e Ab2e A2e | f Eb2q.> ) zq. ( Ab2e A2e Bb2e | F2q.> ) ( Bb2e C3e D3e ) ( Eb3e D3e Bb2e | Eb2q.'> ) zh. |
+p: mf | zq. ( G4q Bb4e Eb5q D5e ) | zq. ( C5q Bb4e G4q. ) | zq. ( Ab4q C5e F5q Eb5e ) | zq. ( D5q C5e Bb4q. ) | mp zq. [G4 Bb4]e' ze [G4 Bb4]e' zq. | zq. [G4 Db5]e' ze [G4 Db5]e' zq. | zq. [Ab4 C5]e' ze [Ab4 C5]e' zq. | zq. [Ab4 Cb5]e' ze [Ab4 Cb5]e' zq. |
+p: mf | zq. ( G#4q B4e E5q D#5e ) | zq. ( C#5q B4e G#4q. ) | zq. [Ab4 D5]e' ze [Ab4 D5]e' zq. | ( Eb5q Bb4e C5q A4e C5q Ab4e ) | f zq. [Ab4 D5 Ab5]e'> ze [Ab4 D5 Ab5]e'> zq. |
+p: p | zq. ( G4q C5e Eb5q ) ze | zq. ( F5q Eb5e Cb5q. ) | zq. zq ( Bb4e Gb5q F5e ) | zq. ( D#5q C#5e B4q. ) | zq. ze Eb5e' ze ze Eb5e' ze | cresc zq. ( F4e Ab4e Bb4e D5e F5e Ab5e ) |
+p: f | zq. ( G4q Bb4e Eb5q D5e ) | mf ( C5q Ab4e Bb4q D4e F4q Ab4e ) | [G4 Bb4 Eb5]q.'> zh. |
+p2: p | zq. [Bb2 G3]q. [Bb2 G3]q. | zq. [Bb2 G3]q. zq. | zq. [C3 Ab3]q. [C3 Ab3]q. | zq. [F3 Ab3]q. zq. | zq. ( Bb2e Eb3e G3e Bb3e G3e Eb3e ) | zq. ( Db3e Eb3e G3e Bb3q. ) | zq. ( Eb3e Ab3e C4e Eb4e C4e Ab3e ) | zq. ( F3e Ab3e Cb4e Eb4q. ) |
+p2: p | zq. [B2 G#3]q. [B2 G#3]q. | zq. [B2 G#3]q. zq. | zq. [F3 Ab3]q' ze zq. | G2q. Gb2q. F2q. | zq. [Bb2 F3]q' ze [Bb2 F3]q' ze |
+p2: pp | zq. [G2 Eb3]q. [G2 Eb3]q. | zq. [F2 Cb3]q. zq. | zq. [Gb2 Db3]q. [Gb2 Db3]q. | zq. [F#2 D#3]q. zq. | zq. [Bb2 F3]q' ze zq. | zq. [Bb2 F3]q. [Ab2 F3]q. |
+p2: mp | zq. ( Bb2e Eb3e G3e Bb3e G3e Eb3e ) | F2q. Bb2q. Bb1q. | [Eb2 Bb2]q.'> zh. |
+f: p | Z | zq. zq. zq G5e' | Ab5q' ze zh. | zq. zq. zq ( F5e |
+f: f | Bb5e ) ze ze ( G5q Bb5e Eb6q D6e ) | zq. ( C6q Bb5e G5q Bb5e ) | zq. ( Ab5q C6e Eb6q C6e ) | zq. ( Cb6q Ab5e F5q. ) | mf zh. zq. | zq. zq. ( B5e G#5e E5e ) | zq. ( F5q Ab5e D6q. ) | ( Bb5q. A5q. Ab5q ) ze | zh. zq. |
+f: mf | Z | zq. zq. ( Eb5e F5e Gb5e | Bb4q.> ) zh. | zq. zq. ( B4e C#5e D#5e | E4q.*> ) zh. | Z | f zq. ( Bb5q G5e Bb5q G5e ) | ( Ab5q C6e D6q Bb5e Ab5q F5e ) | G5q.'> zh. |

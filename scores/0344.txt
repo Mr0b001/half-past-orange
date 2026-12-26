@@ -1,0 +1,31 @@
+# idea: a waltz has room for three corners and every phrase has four; the fourth bar belongs to the sheet, until the sheet sits on his head as a laurel wreath and thinks the matter over
+# plan: 0 bassoon waltz, C major, the flute snaps away in every fourth bar; 10 the piano tries in A minor, later and slyer, the tune slips by half steps; 20 both pull in opposite directions, bass creeps up; 31.4 snap, nothing; 35 C minor, rolled into a ball, motif chases motif; 43 Rome: the tune with its fourth corner at last, broad and soft; 52 ping
+# tune: long, short, stop, down a chord; again; up; ping
+key C major
+transpose -1
+meter 3/4
+tempo 151
+start 0.5
+hit 31.4 = 27.1
+hit 43.0 = 37.1
+chords: | C | Dm | G7 | G7 | C/E | F | C/G | C | Am | Bm7b5 | E7 | E7 | Am/C | D7/F# | Fm6 | C/E | C/E | F | D7/F# | G | E7/G# | Am | D7/A | Fm/Ab | G7sus4 | G7 | N | N | Cm | Cm | Cm/Eb | Dm7b5 | G7b9 | G7 | Abmaj7 | G7 | C | F/C | G7/B | C | A7/C# | Dm7 | C/G | G7 | N | C | C |
+r: mf | ( G3q. E3e ) C3q' | ( A3q. F3e ) D3q' | ( B3q. C4e ) D4q'> | Z | ( E4q. D4e C4q | A3h ) F3q' | ( E3q G3q ) B2q' | C3q' zh |
+r: p | zh E3q' | zh D3q' | zq E3q' E2q' | Z | A2q' zh | ( C3q. Bb2e A2q ) | ( D3q. C3e Ab2q ) | G2q' zq C3q' |
+r: mp | Z | ( A3q. G3e ) F3q' | Z | ( B3q. A3e ) G3q' | zh cresc E3q' | ( C4q. B3e ) A3q' | ( A3q. F#3e ) D3q' | ( Ab3q. F3e ) C3q' | mf ( G3q. F3e ) D3q' | ( B2q. A2e ) G2q'> |
+r: p | Z | Z | pp ( Eb3q. D3e ) C3q' | mp ( G3q. Eb3e ) C3q' | zh G2q' | ( Ab3q. F3e ) D3q' | zh D3q' | cresc ( B2q. C3e ) D3q' | dim C3h. | B2q' zh |
+r: mf | ( G3q. E3e C3q ) | ( A3q. F3e D3q ) | ( B3q. C4e D4q | E4h. ) | ( E4q. D4e C#4q | A3h ) F3q' | p ( E3q G3q C4q | B3h. ) | Z | zq C3q' zq | Z |
+f: mf | Z | Z | Z | zq ( G5s B5s D6e' ) zq | Z | Z | Z | zq E5e' D5e' C5q' |
+f: p | Z | Z | Z | zh ( G#5s B5s D6e' ) | zh. | Z | zq ze Ab5e' G5e' F5e' | E5q' zh |
+f: mp | ( G4q. A4e ) C5q' | Z | ( A4q. B4e ) D5q' | Z | cresc ( B4q. C5e ) E5q' | ( E5h A5q | F#5h. ) | ( Ab5h C6q | mf B5h C6q | D6h. ) |
+f: f | ( D6s B5s G5s F5s D5s B4s ) G4e' zq | Z | Z | Z | mp ( G5q. Eb5e ) C5q' | zh ze G5e' | ( Ab5q. F5e ) D5q' | cresc ( B4q. C5e ) D5q' | dim ( G5q Eb5q C5q | D5h. ) |
+f: p | ( E5h G5q | F5h A5q | G5h. | G5q E5q G5q | A5h. ) | ( C5h D5q | E5h. | D5h. ) | pp zh ( G5s B5s D6e' ) | Z | Z |
+p: p | zq [E4 G4]q' [E4 G4]q' | zq [F4 A4]q' zq | zq [F4 G4]q' [F4 G4]q' | Z | zq [G4 C5]q' [G4 C5]q' | zq [A4 C5]q' zq | zq [G4 C5]q' [F4 G4]q' | [E4 G4]q' zh |
+p: mp | ( E5q. C5e ) A4q' | ( F5q. D5e ) B4q' | ( G#4q. A4e ) B4q'> | Z | ( C5q. B4e A4q ) | ( A4q. G4e F#4q ) | ( Ab4q. G4e F4q ) | ( G4q E4q ) zq |
+p: p | zq [C4 E4]q' zq | zq [C4 F4]q' [C4 F4]q' | zq [C4 F#4]q' zq | zq [D4 G4]q' [D4 G4]q' | cresc zq [D4 G#4]q' zq | zq [E4 A4]q' [E4 A4]q' | zq [D4 F#4]q' zq | zh [C4 F4]q' | mf [C4 F4]q' zq [C4 G4]q' | [B3 F4]q' [B3 F4]q' [B3 F4 G4]q' |
+p: p | Z | Z | Z | ze ( Eb4e G4e Eb4e C4q' ) | ze ( Eb4e G4e C5e G4e Eb4e ) | zq [F4 Ab4]q' zq | ze ( D4e F4e Ab4e F4e D4e ) | ( B3e D4e F4e B4e ) D5q' | ( C5q Ab4q Eb4q ) | dim ( F4q D4q B3q ) |
+p: p | ~[E4 G4 C5]h zq | ~[F4 A4 C5]h ( C5e A4e ) | ~[D4 F4 G4]h ( G4e B4e | C5e G4e E4q' ) zq | ~[E4 G4 A4]h zq | ( F4e A4e C5e A4e F4q ) | [E4 G4]q zh | [D4 F4]h. | Z | pp zq [E4 G4 C5]q' zq | [E3 G3 C4]h. |
+p2: p | C2h G2q' | D2h A2q' | G1h D2q' | G2q' zh | E2h G2q' | F2h C2q' | G2q zq G1q' | C2q' zh |
+p2: p | A2q' [C3 E3]q' zq | B2q' [D3 F3]q' zq | E2q' [B2 D3]q' zq | Z | C2q' [A2 E3]q' zq | F#2q' zh | F2q' zh | E2q' [G2 C3]q' zq |
+p2: p | E2q' zh | F2h. | F#2h. | G2h. | cresc G#2h. | A2h. | A1h. | Ab1h. | mf G1h. | G1h. |
+p2: f | G1q'> zh | Z | Z | p C2h. | Eb2h G2q | F2h Ab2q | G2h. | G1h. | Ab1h Eb2q | G1h. |
+p2: mp | C2h G2q | C2h A2q | B1h G2q | C2q G2q C3q | C#2h A2q | D2h A2q | G1h C2q | G1h. | Z | pp C2q' zh | [C1 C2]h. |

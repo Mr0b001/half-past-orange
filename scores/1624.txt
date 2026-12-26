@@ -1,0 +1,16 @@
+# idea: nothing under her feet is ever resolved: suspended chords, and she skates because she does not ask
+# plan: 0–4 two chords, a door; 5 skating tune, two kicks and a glide, heartbeat bass; 20.6 a drop: rings go out, cellos take the glide lower down; 33 both; 44.4 second drop, next to her: all stop; 47 tune again, short; 54 wrong note, right note
+# tune: two quick steps, a long glide up a fourth, a dip, and a rest of two limping beats
+key D minor
+meter 5/4
+tempo 134
+start 0.4
+hit 20.6 = 10.1
+hit 44.4 = 21.1
+chords: | Dsus2 | Dsus2 | Dsus2 | Am7 | Em7 | Am7 | Csus2 | Csus2 | Bbmaj9 | A7sus4 | Dsus2 | Gsus4 | Csus2 | Fmaj9 | Bbmaj9 | Ebmaj7 | A7sus4 | Dsus2 | Gsus4 | Bbmaj9 | Ebmaj7 | Ebmaj7 | Dsus2 | Am7 | A7sus4 | D |
+p: mp | [D4 E4 A4]h. [C4 D4 G4]h | [D4 E4 A4]h. zh | mf ( D5e E5e A5q. G5e ) E5h | ( G5e E5e C5q. A4e ) zh | ( D5e E5e B5q. A5e ) G5h | ( E5q. D5e C5q ) zh | ( C5e D5e G5q. F5e ) D5h | ( C5q. D5e G4q ) zh | ( Bb4e C5e F5q. E5e ) C5h |
+p: p | ~[A3 E4 A4 D5]h. A5h | ( A5e E5e D5e A4e E4e D4e ) zh | ze ( G5e D5e C5e G4q ) zh | zh. ( D5e G5e C6q ) | ( G5e E5e C5e A4e F4q ) zh | ze ( F5e D5e C5e F4q ) zh | zh. ( G5e Bb5e D6q ) |
+p: mf | ( D5e E5e A5q. G5e ) E5h | ( E5q. D5e A4q ) zh | ( C5e D5e G5q. A5e ) D5h | cresc ( Bb4e D5e F5q. A5e ) C6h | p [G4 Bb4 D5 G5]q> zh zh | Z | mf ( D5e E5e A5q. G5e ) E5h | ( G5e E5e C5q. A4e ) zh | dim ( E5q. D5e A4q ) zh | mp Eb5q> D5h. zq |
+b: mp | Z2 | D2e' D2q. zh. | A1e' A1q. zh A2q' | E2e' E2q. zh. | A1e' A1q. zh. | C2e' C2q. zh G2q' | C2e' C2q. zh. | Bb1e' Bb1q. zh. | A1h. zh | D2e' D2q. zh. | G2e' G2q. zh D2q' | C2e' C2q. zh. | F2e' F2q. zh C2q' | Bb1e' Bb1q. zh. | Eb2e' Eb2q. zh. | A1e' A1q. zh E2q' | D2e' D2q. zh. | G2e' G2q. zh. | Bb1e' Bb1q. zh F2q' | Eb2q zh zh | Z | D2e' D2q. zh. | A1e' A1q. zh. | A1h. zh | zq D2h. zq |
+s: p | Z9 | zh. ( D4e E4e A4q | mp A4h. ) ( E4h | D4h. C4h ) | ( G3e A3e D4h_ D4h ) | ( C4h. A3h ) | ( Bb3e C4e F4h E4h ) | ( D4h. Bb3h ) | p ( A3h. E3h ) | A3h. zh | ( G3h. C4h ) | ( D4h. F4h ) | pp ( Eb4h._ Eb4h_ | dim Eb4h. ) zh | Z2 | [A3 D4]h. zh | [D3 F#3]h. zh |
+g: pp | Z9 | A6q zh zh | Z10 | zq G6q zh. | Z5 |

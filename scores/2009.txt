@@ -1,0 +1,28 @@
+# idea: the day is stuck to him in C minor; every time the water comes in the middle of his story, and a piece of the story runs down the drain; what is left in the tub is the same dog in C major
+# plan: 0 Bruno tells it, low and muddy; 9.9 first jug, in the middle of the sentence; 15.5 he tells it more nobly, E flat; second jug at 21; 25 he tries only the beginning, third jug; 30 the shake; 34 drops; 35.6 clean: C major, Solia has the tune, he hums underneath; 43 he sings it himself with a beard of foam; 52 a last grain of mud
+# tune: long-short, long-short, a fifth up and rubbing its way back; then three quick rubs and a stop
+key C minor
+meter 6/8
+tempo 96
+start 0.5
+hit 30.0 = 17.1
+ped beat
+chords: | Cm | G7/B | Fm/Ab | G7 | Cm | Fm | Ab7 | G7 | Eb | Bb7/D | Ab/C | Bb7 | Bb7 | Cm | D7/F# | G7 | Bdim7 | Bdim7 | G7 | C | G7/B | F/A | G7 | C | F | D7/F# G7 | C | Fm6 | C | C |
+# Bruno
+r: mf | ( C3q G3e F3q ) Eb3e' | ( D3e Eb3e F3e G3q' ) ze | ( C3q Ab3e G3q ) F3e' | ( Eb3e D3e C3e B2q' ) ze | ( C3q G3e F3q ) Eb3e' | cresc ( F3e G3e Ab3e C4q'> ) ze | p Z | zq. zq ( Bb2e |
+r: mf | Eb3q Bb3e Ab3q ) G3e' | ( F3e G3e Ab3e Bb3q. ) | ( Eb3q C4e Bb3q ) Ab3e' | ( G3e F3e D3e' ) zq. | Z | mp ( C3q G3e F#3q. ) | ( A3q F#3e D3e' ) ze ze | p zq. cresc G2e' G2e' B2e' |
+r: f | ( B2s D3s B2s D3s B2s D3s F3s D3s F3s D3s F3s D3s | Ab3s F3s Ab3e' ) ze ( D3s B2s G2e' ) ze | Z | p Z | zq. zq ( G3e | A3q F3e C3q' ) ze | zq. ( G2e A2e B2e |
+r: mf | C3q G3e F3q ) E3e' | ( F3e G3e A3e C4q A3e ) | ( F#3q A3e G3q ) F3e' | dim ( E3e D3e B2e C3q' ) ze | Z | p zq. ( Eb3g D3q.* | C3q' ) ze zq. |
+# Solia
+k: p | Z | zq. zq G4e' | Z | zq. zq ( G4e | Eb4q' ) ze zq. | Z | zq. zq D4e' | F4e' ze D4e' G4q' ze | Z | zq. zq D4e' | Eb4q' ze zq. | Z | zq. F4e' G4e' Ab4e' | G4q' ze zq. | Z | Z | Z | Z | zq. G4e' ze G3e' |
+k: mp | C4q G4e' F4q E4e' | D4e' E4e' F4e' G4q' ze | C4q A4e' G4q F4e' | E4e' D4e' B3e' D4q' ze | p zq. zq G4e' | A4q' ze zq. | zq. zq B4e' | C5q' ze E4q' ze | mp C4q F4e' Ab4q' ze | p zq. zq E4e' | zq. C4q' ze |
+# the jug
+p: p | zq [G4 C5]e' zq. | zq [F4 B4]e' zq. | zq [Ab4 C5]e' zq [Ab4 C5]e' | zq [F4 B4]e' zq. | ze [G4 C5]e' ze zq [G4 C5]e' | zq [Ab4 C5]e' zq. | mf ( C6s Ab5s Gb5s Eb5s C5s Ab4s Gb5s Eb5s C5s Ab4s Gb4s Eb4s | dim F4e D4e B3e' ) zq. |
+p: p | ze ( G4e Bb4e Eb5q' ) ze | ze ( F4e Ab4e D5q' ) ze | ze ( Ab4e C5e Eb5q' ) ze | zq. mf ( D6s Bb5s Ab5s F5s D5s Bb4s | dim F5s D5s Bb4s Ab4s F4s D4s ) zq. | p zq [Eb4 G4]e' zq. | zq. mf ( C6s A5s F#5s D5s C5s A4s | B5s G5s F5s D5s B4s G4s F4e' ) ze ze |
+p: f | [D5 F5 Ab5 B5]q'> ze zq ( G#5s F5s | D5e' ) ze ( D6s B5s ) zq. | p zq D6e' zq. |
+p: p | zq [E4 G4]e' zq. | zq [F4 B4]e' zq [F4 B4]e' | zq [F4 C5]e' zq. | zq [F4 B4]e' ( D5e E5e F5e | G5q C5e ) [E4 C5]q' ze | ze ( A4e C5e F5q' ) ze | zq [C5 D5]e' zq [B4 D5]e' | zq [G4 C5]e' ( G5q E5e | F5q. ) ( Ab5q D5e | pp E5q' ) ze zq. | zq. zq ~[E4 G4 C5]e_ |
+p2: p | C2q' ze G2q' ze | B1q' ze G2q' ze | Ab1q' ze F2q' ze | G1q' ze G2q' D2e' | C2q' ze G2q' ze | F1q' ze C2q' ze | mf [Ab1 Ab2]q'> ze zq. | p zq. G2q' ze |
+p2: p | ( Eb2q Bb2e ) Eb3q' ze | ( D2q Bb2e ) F3q' ze | ( C2q Ab2e ) Eb3q' ze | Bb1q' ze mf [Bb1 Bb2]q'> ze | Z | p C2q' ze zq. | F#2q' ze mf [F#1 F#2]q'> ze | G1q' ze G1e' G1e' G1e' |
+p2: f | [B1 B2]q'> ze zq. | [G1 G2]q'> ze zq. | Z |
+p2: p | ( C2q G2e E3q' ) ze | ( B1q G2e ) D3q' ze | ( A1q F2e C3q' ) ze | G1q' ze G2q' ze | ( C2q G2e ) E3q' G2e' | F2q' C3e' F2q' ze | F#2q' ze G2q' ze | C2q' G2e' C3q' ze | ( Ab2q D3e F3q' ) ze | C2q' ze zq. | zq. zq ~[C2 G2]e_ |
+# heard: a proud growler is drenched three times in the middle of his story, shakes himself like a wet mat, and turns out to be sweet

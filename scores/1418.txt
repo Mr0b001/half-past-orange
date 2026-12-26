@@ -1,0 +1,20 @@
+# idea: the bouncing ball gets quicker as it gets lower, the same rhythm goes round the rim and forgets to come down
+# plan: 0–2 the bass bounces; 2 piano, easy and a little proud; 18 the throw; 21 the rim: no floor, a turning figure of three in a bar of four, the chords slip half a step at a time; 35 wind in C minor, the bounce far away; 46 it drops; 48 the song in the hands again; 55 everybody on C
+# tune: three light steps after the beat up to a long dotted note, and a soft landing a third below
+key C major
+meter 4/4
+tempo 108
+swing .6
+start 0.4
+hit 20.8 = 10.1
+hit 48.5 = 22.1
+chords: | C5 | C | Am7 | F6 | Dm7 | C/E | F | Dm7 G7 | G7 | Ebmaj7 | Ebmaj7 | D | D | Dbmaj7 | C | Cm7 | F7 | Cm7 | F7 | Ab | G7 | C | F Fm6 | C/G G7 | C5 |
+b: mf | C2q' zq C2q' C2e' C2e' | C2q' zq G2q' zq | A1q' zq E2q' zq | F2q' zq C2q' C2e' C2e' | D2q' zq A2q' zq | E2q' zq G2q' zq | F2q' zq C2q' zq | D2q' zq G2q' G1e' G1e' | G1q' zq zh | Z5 | Z |
+b: pp | C2q' zq zh | F2q' zq. C2e' zq | p C2q' zq zh | F2q' zq C2q' C2e' C2e' | Ab1q' zq Eb2q' zq | G1q' zq G2q' G2e' G2e' | mf C2q' zq G2q' zq | F2q' zq C2q' zq | G2q' zq G1q' G1e' G1e' | C2q> zq zh |
+p: mf | Z | ze E4e G4e A4e ( C5q. A4e | G4h ) zh | ze F4e A4e C5e ( D5q. C5e | A4h ) zh | ze G4e C5e D5e ( E5q. D5e | C5q A4q F4h ) | ( A4q. C5e B4q D5q | G4h ) G4e B4e D5e F5e |
+p: mp | G5e Bb5e F5e G5e Bb5e F5e G5q | ze Bb5e F5e G5e Bb5e F5e G5q | F#5e A5e E5e F#5e A5e E5e F#5q | ze A5e E5e F#5e A5e E5e F#5q | F5e Ab5e Eb5e F5e Ab5e Eb5e F5q | ( E5q. D5e C5h ) |
+p: mp | ze Eb4e G4e Bb4e ( C5q. Bb4e | A4h ) zh | ze Eb4e G4e Bb4e ( Eb5q. D5e | C5q A4h ) zq | ( C5q. Bb4e Ab4q Eb4q ) | mf G5q' D5q' B4e' G4e' F4q' |
+p: mf | ze E4e G4e A4e ( C5q. A4e | D5q. C5e Ab4q D5q | E5q. D5e C5q B4q | C5q> ) zq zh |
+p2: p | Z | zq [E3 G3]q' zq [E3 G3]q' | zq [E3 G3 C4]q' zh | zq [A3 C4]q' zq [A3 C4]q' | zq. [F3 C4]e' zh | zq [G3 C4]q' zq [G3 C4]q' | zq [A3 C4]q' ze [A3 C4]q. | zq [F3 C4]q' zq [F3 B3]q' | [F3 B3]h zh |
+p2: p | [Eb3 Bb3 D4]w | Z | [D3 A3]w | Z | [Db3 Ab3 C4]w | [C3 G3]w | pp ~[C3 G3 Bb3]w | [F3 A3]w | ~[C3 G3 Bb3]w | [F3 A3 Eb4]h zh | [Ab2 Eb3]w | [G2 F3]h zh |
+p2: p | zq [E3 G3]q' zq [E3 G3]q' | zq [A3 C4]q' zq [Ab3 C4]q' | zq [G3 C4]q' zq [F3 D4]q' | [C3 G3]q> zq zh |

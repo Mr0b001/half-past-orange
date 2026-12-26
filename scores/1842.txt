@@ -1,0 +1,27 @@
+# idea: a saw is one tune cut in two: the bassoon pulls it there, the flute pulls it back, and neither half is worth anything alone
+# plan: 0 both pull at once and stick, stop, stick; 9 they argue; 13.9 she has counted: C minor tarantella, one bar his, one bar hers; 24 it sings by itself, A flat, both on long lines, the piano saws; 34 closer and closer; 40.5 the slice drops and spins out; 46 breath in C major; 50.5 a tit tries the table; one last stroke
+# tune: three quick steps up and a long pull; the answer starts with the long pull and curls back
+key C minor
+meter 6/8
+tempo 136
+start 0.5
+hit 13.9 = 11.1
+hit 40.5 = 31.1
+hit 50.5 = 39.1
+chords: | Cm | G7 | Cm | G7/B | Ab | D7/F# | G7 | G7 | G7 | N | Cm | G7/B | Fm/Ab | Cm/G | G7/F | G7 | Cm/Eb G7 | Cm | Ab | Eb/G | Fm | Cm/Eb | Db | Ab/C | Bb7 | Eb | C7/E | Fm | F#dim7 | G7 | Cm | Cm | B | G7 | C | G7/B | F | C/E | G7 | G7 | G7/F | Fm6 G7 | C |
+r: mf | ( G3e C4e D4e ) Eb4e'> ze ze | Z | ( G3e C4e D4e ) Eb4e'> ze ze | zq. D4e' ze ze | ( Ab3e C4e Eb4e ) zq. | ( A3e C4e F#4e ) zq. | G3e' ze B3e' zq. | D4e' ze B3e' zq. | F4e' D4e' B3e' G3e' ze ze | Z |
+r: mf | ( G3e C4e D4e Eb4q. ) | D3q' ze zq. | ( Ab3e C4e D4e F4q. ) | G3q' ze zq. | ( G3e B3e D4e G4q. ) | D4q' ze zq. | ( G3q C4e B3q G3e | C3q' ) ze zq. |
+r: mp | Z | zq. ( Bb3q G3e ) | Ab3q. zq. | zq. ( C4q Bb3e | Ab3q. F3q. ) | zq. ( Ab3q C4e | D4q. Bb3q. ) | ( Eb3e G3e Bb3e Eb4q. ) | mf ( G3e C4e E4e ) zq. | ( Ab3e C4e F4e ) zq. | ( A3e C4e F#4e ) zq. | ( B3e D4e G4e ) ze zq |
+r: p | C3q'> ze zq. | Z3 | ( G3e C4e D4e E4q. ) | D3q' ze zq. | ( A3e C4e E4e F4q. ) | C4q' ze zq. | Z | zq. zq G3e' | mf ( G3e B3e D4e G4q. ) | ( Ab3q. B3q D3e | C3q'> ) ze zq. |
+f: mf | ( D5q. ) zq. | zq. ( D5q'> ) ze | zq. ze D5e'> ze | ( D5q. ) zq. | zq. ( C5e Eb5e Ab5e ) | zq. ( D5e F#5e C6e ) | zq. B5e' ze G5e' | zq. Ab5e' ze F5e' | D5e' F5e' Ab5e' B5q'> ze | Z |
+f: mf | G4q' ze zq. | ( D5q. B4e C5e D5e ) | Ab4q' ze zq. | ( Eb5q. C5e D5e Eb5e ) | B4q' ze zq. | ( F5q. D5e Eb5e F5e | G5q Eb5e D5q B4e | C5q' ) ze zq. |
+f: mp | ( Ab5q. G5q Eb5e | G5q. Eb5q. ) | ( F5q. Eb5q C5e | Eb5q. G4q. ) | ( F5q Gb5e Ab5q. | Eb5h. ) | ( D5q Eb5e F5q Ab5e | G5q. ) zq. | mf cresc zq. ( C5e E5e G5e ) | zq. ( C5e F5e Ab5e ) | zq. ( C5e F#5e A5e ) | zq. ( D5e G5e B5e ) |
+f: p | C6q'> ze zq. | Z3 | G4q' ze zq. | ( D5q. B4e C5e D5e ) | A4q' ze zq. | ( E5q. ) zq. | mp ( G5s A5s G5e' ) ze D5e' ze G5e' | ( G5s A5s G5e' ) ze B5q' ze | mf B4q' ze zq. | ( D5q. F5q D5e | E5q'> ) ze zq. |
+p: p | zq. ze [G4 C5]e' ze | Z | zq. ze [G4 C5]e' ze | Z | [Ab4 C5]q' ze zq. | [F#4 C5]q' ze zq. | [F4 B4]q' ze zq. | [F4 B4]q' ze zq. | Z | G4q' ze zq. |
+p: p | zq. ze [Eb4 G4]e' ze | zq. ze F4e' ze | zq. ze [C4 F4]e' ze | zq. ze Eb4e' ze | zq. ze [D4 F4]e' ze | Z | [Eb4 G4]q' ze [D4 F4]q' ze | ze ( G4e C5e Eb5q ) ze |
+p: p | C4e Eb4e Ab4e Eb4q. | ze Eb4e G4e Eb4q. | C4e F4e Ab4e F4q. | ze Eb4e G4e Eb4q. | Db4e F4e Ab4e F4q. | ze Eb4e Ab4e Eb4q. | D4e F4e Bb4e Ab4q. | ze ( G4e Bb4e Eb5q ) ze | Z4 |
+p: mp | [G4 C5]e'> G5e Eb5e G5e Eb5e G5e | Eb5e G5e Eb5e dim G5q Eb5e | F#5q D#5e F#5q. | p ( G5q. F5q. ) | zq. [E4 G4]q. | zq. [D4 F4]q. | zq. [C4 A4]q. | zq. [G4 C5]q. | Z | zq. zq [F4 B4]e' | zq. [D4 F4]q' ze | [C4 F4]q. [D4 F4]q. | [E4 G4]q'> ze zq. |
+p2: mp | C2q' ze zq. | zq. G2q' ze | C2q' ze zq. | B1q' ze zq. | Ab1q' ze zq. | F#2q' ze zq. | G2q' ze zq. | G2q' ze zq. | G1q' ze zq. | Z |
+p2: p | C2q' ze G2q' ze | B1q' ze G2q' ze | Ab1q' ze F2q' ze | G1q' ze C2q' ze | F2q' ze D2q' ze | G2q' ze B1q' ze | Eb2q' ze G1q' ze | C2q' ze Bb1q' ze |
+p2: p | Ab1q. Eb2q Ab2e | G2h. | F2q. C2q F2e | Eb2h. | Db2q. Ab2q Db3e | C3h. | Bb2q. F2q Bb1e | Eb2h. | E2q' ze C2q' ze | F2q' ze C2q' ze | F#2q' ze D#2q' ze | G2q' ze G1q' ze |
+p2: p | [C2 G2]h. | Z | [B1 F#2]h. | G2q. G1q. | C2q. G2q. | B1q. G2q. | F2q. C3q. | E2q. C3q. | Z | Z | mp F2q' ze D2q' ze | F2q' ze G2q' ze | C2q'> ze zq. |

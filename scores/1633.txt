@@ -1,0 +1,37 @@
+# idea: one hello, rehearsed on five floors, and every floor is half a tone higher; the braver the key, the smaller the man; when the door opens she says it first, and he has only the two notes of the lift bell left
+# plan: 0 ground floor, F major, bassoon, hearty; the lift bell (flute, two notes) after each try; 17.1 shy, G flat, whispered; 24.1 the opera, G major, everybody; 30.4 the careless one, A flat, piano whistles; 37 the nerve goes: the hello loses a note each bar; 45.3 the doors: the flute has the whole tune, he answers with the bell; 54.8 hello
+# tune: three hurried steps up to a long note, and a little bow; the bell: a third down
+# heard: a nervous man practises one phrase in five costumes, each a step higher, loses it, and somebody else says it perfectly
+key F major
+meter 4/4
+tempo 126
+start 0.5
+hit 17.1 = 10.1
+hit 24.1 = 14.1
+hit 30.4 = 17.1
+hit 45.3 = 25.1
+ped half
+chords: | F | Bb F | Gm7 | C7 | F7 | Bb | Bbm6 | F/C C7 | F Db7 | Gb | Ebm7 | Abm7 | Db7 D7 | G | C Am7 | D7 Eb7 | Ab | Db Ab | Bbm7 | Eb7 | F/A | Bbm6 | Bdim7 | C7 | F | Bb F | Gm7 | C7 | F/C C7 | F |
+r: mf | ze ( C3e F3e G3e A3q.> ) F3e' | ( D4q. C4e ) A3q' zq | ze ( D3e G3e A3e Bb3q.> ) G3e' | ( E4q. D4e ) C4q' zq | ze ( F3e A3e C4e Eb4q.> ) C4e' | ( D4q. C4e ) Bb3q' F3q' | ( Db4q. Bb3e ) G3q' ze E3e' | ( A3q. G3e ) E3q' C3q' | F3q' zh. |
+r: p | ze ( Db3e Gb3e Ab3e Bb3q' ) zq | zq ( Eb4q. Db4e Bb3q' ) | ze Ab3e' ze Ab3e' ze ( Cb4e Ab3q' ) | ( Cb4q Ab3e F3e' ) zh |
+r: f | ( D3e G3e B3q G4q.> ) D4e' | ( E4q. D4e ) C4q' A3q' | ( C4q A3e F#3e' ) zh |
+r: mp | Z | zh ze C4e' Ab3e' ze | Z | zh ze Bb3e' G3e' ze |
+r: mp | ze ( C3e F3e G3e A3q' ) zq | p ze ( C3e F3e G3e' ) zh | ze ( D3e F3e' ) ze zh | pp ze C3e' zq zh |
+r: mp | Z | zh ze mf C4e' A3e' ze | Z | zh ze Bb3e' G3e' ze | ( C4q. Bb3e G3q E3q | F3q' ) zq mp C4e' A3q. |
+f: mp | Z | zh ze C6e' A5q' | Z | zh ze Bb5e' G5q' | Z | zh. ( D5e F5e | G5q' ) zq zq ( Db5e G5e | F5q' ) zh. | zh ze Cb6e' Ab5q' |
+f: p | Z | Z | zq ( Eb5e Gb5e ) Cb6q' zq | zh ze ( C6e A5q' ) |
+f: mf | zq ( B4e D5e G5q. ) B5e' | ( C6q. B5e ) A5q' E5q' | ( A5q F#5e D5e' ) zq ( Db5e Eb5e ) |
+f: mp | Z4 | Z3 | zh p ze Bb5e' G5q' |
+f: mf | ze ( C5e F5e G5e A5q. ) F5e' | ( D6q. C6e ) A5q' zq | ze ( D5e G5e A5e Bb5q. ) G5e' | ( E6q. D6e ) C6q' zq | ( A5q. G5e ) E5q' C5q' | F5q' zh. |
+p: p | ze [A3 C4]e' zq ze C4e' zq | zq [F4 Bb4]q' zq [F4 C5]q' | ze D4e' zq ze [D4 F4]e' zq | zq [E4 Bb4]q' zh | ze [Eb4 A4]e' zq ze A4e' zq | zq [D4 F4]q' ze [D4 F4]e' zq | zq [Db4 G4]q' zh | ze [F4 A4]e' zq [E4 Bb4]q' zq | zq [F4 A4]q' [F4 Ab4]q' zq |
+p: pp | zq [Gb4 Bb4]q' zh | zq [Gb4 Bb4]q' zh | zq [Eb4 Gb4]q' zh | zq [F4 Cb5]q' [F#4 C5]q' zq |
+p: mp | G3e3 B3e3 D4e3 G4e3 D4e3 B3e3 G3q' zq | G3e3 C4e3 E4e3 G4q' ze [E4 G4]e' zq | [F#4 C5]q' zq [G4 Db5]q' zq |
+p: mf | ze ( Eb5e Ab5e Bb5e ) C6q' ze Ab5e' | ( F6e Eb6e ) ze C6e' zh | ze ( F5e Bb5e C6e ) Db6q' ze Bb5e' | ( G6e F6e ) ze Eb6e' zh |
+p: p | zq [F4 C5]q' zh | zq [F4 G4]q' zh | zh [F4 Ab4]q' zq | zh. [E4 Bb4]q' |
+p: mp | ( F4e A4e C5e A4e F4q' ) zq | zq [F4 Bb4]q' zq [F4 C5]q' | ( F4e Bb4e D5e Bb4e F4q' ) zq | zq [E4 Bb4]q' zh | zq [F4 A4]q' [E4 Bb4]q' zq | zq p [A4 C5]q' zh |
+p2: mp | F2q. C3e zh | Bb2q' zq A2q' zq | G2q. D3e zh | C3q' G2q' E2q' C2q' | F2q. C3e zh | Bb2q' F2q' D2q' zq | Bb1q. G2e zh | C2q' zq C3q' zq | F2q' zq Db2q' zq |
+p2: p | Gb2q. Db3e zh | Eb2q. Bb2e zh | Ab2q. Eb3e zh | Db2q' zq D2q' zq |
+p2: mf | G1h D2q' zq | C2q' G2q' A2q' E2q' | D2q' zq Eb2q' zq |
+p2: p | Ab2q' zq Eb3q' zq | Db3q' zq C3q' zq | Bb2q' zq F2q' zq | Eb2q' G2q' Bb2q' zq |
+p2: p | A2q' zh. | Bb2q' zh. | B2q' zh. | C3q' zh. |
+p2: mp | F2q. C3e zh | Bb2q' zq A2q' zq | G2q. D3e zh | C3q' G2q' E2q' zq | C2q' zq C3q' zq | F2q' zq [F1 C2]q' zq |

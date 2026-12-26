@@ -1,0 +1,29 @@
+# idea: the photographer steps back for a better frame, and each time the wedding march is a step lower and farther away, until the puddle takes him; then all are equally wet and the march can finally be danced
+# plan: 0 flute, bassoon and bass, a proud little march, C major; 14.1 the groom pours out his shoe; 18.5 the bassoon marches in F; 25 back, back: E flat, softer; 29.4 back, back: D flat, softer still; 34 four hasty steps; 36.3 splash, a hole; 39 one giggles, another, all; 45 C major, everybody dances it; 55.6 the shutter
+# tune: a long proud note with a curl at its end, two short steps and a stand; then for the photographer: back, back
+key C major
+meter 4/4
+tempo 112
+start 0.5
+hit 14.1 = 7.1
+hit 36.3 = 17.1
+ped half
+chords: | C | F C | C Am | G7 | F C | Dm7 G7 | C7 | C7 | F | Bb F | F Bb | F Eb7 | Eb | Ab Db7 | Db | Gb Gdim7 | D7 | N | A | D/A E7 | C | F C/E | C Am | Dm7 G7 | C Fm6 | C |
+f: mf | ( E5q. F5s E5s ) D5e'* G5e' E5q' | ( A5q. G5s F5s ) E5e' C5e' D5q'* | ( E5q. F5s G5s ) A5e' B5e' C6q' | B5e. A5s G5q' zh | ( C6q. B5s A5s ) G5e' E5e' A5q'* | F5e. E5s D5q' G5q' zq |
+f: mp | Z | zh ze C6e' ze G5e' | Z | zh zq ( C6s A5s F5e' ) | Z | zq ( C6s A5s F5e' ) zh | p ( G5q. Ab5s G5s ) F5e'* Bb5e' G5q' | C6e' ze zh. | Z2 |
+f: p | Z | zh E5e3' E5e3' E5e3' C5e' ze | zq mp A5e3' A5e3' A5e3' E5e' ze C#5e' E5e' | F#5e3' A5e3' F#5e3' D5q' cresc E5e3' G#5e3' B5e3' D6q' |
+f: f | ( E6q. D6s C6s ) B5e' G5e' C6q' | ( A5q. B5s C6s ) G5e' E5e' C5q' | mf ( E5q. F5s G5s ) A5e' B5e' C6e' E6e' | ( D6e. C6s A5q' ) ( B5e. A5s F5q' ) | ( E5q. F5s E5s ) D5q'* zq | Z |
+r: mp | C3e' ze G3e' ze B2e' ze C3e' ze | F3e' ze A3e' ze G3e' ze B3e'* ze | C4e' G3e' E3e' ze C3e' ze A2e' ze | D3e' ze G3e' ze mf F3e'> ze D3e'> ze | mp A3e' ze C4e' ze E3e' ze C3e' ze | ( D3e. E3s F3q' ) B2q' zq |
+r: mf | zh ze ( E3s C3s ) G2e' ze | ( Bb2s C3s ) G2e' zq zh | ( A3q. Bb3s A3s ) G3e'* C4e' A3q' | ( D4q. C4s Bb3s ) A3e' F3e' G3q'* | ( A3q. Bb3s C4s ) D4e' E4e'* F4q' | C4e' ze zq Eb3e'> ze Db3e'> ze |
+r: p | Eb3e' ze zq zh | zh Db3e' ze B2e'* ze | Z | zh Bb2e' A2e'* G2e' E2e' | ff D2q'> zh. | mp zq G3e' ze zh | A2e3' A2e3' A2e3' C#3e' ze zq A3e3' E3e3' C#3e3' | D3e' ze F#3e' A3e' cresc G#3e3' E3e3' D3e3' B2q' |
+r: f | C3e' G3e' ze G3e' ze E3e' C3q' | F3e' A3e' ze C4e' ze G3e' E3q' | mf ( C4q. B3s A3s ) ze A3e' E3e' C3e' | F3e' ze D3e' ze G3e' ze B2e' ze | p zh ( Ab3q. G3s F3s | E3e' ) ze C3e' ze zh |
+b: mp | C2q' zq G1q' C2q' | F2q' zq E2q' G2q' | C2q' zq A2q' E2q' | G2q' zq F2q'> D2q'> | F2q' zq C2q' G2q' | D2q' zq G2q' G1q' |
+b: p | C2q' zh. | Z | mp F2q' C2q' E2q' F2q' | Bb1q' D2q' F2q' C2q' | F2q' A2q' Bb2q' G2q'* | F2q' zq Eb2q'> Db2q'> | p Eb2q' Bb1q' D2q'* Eb2q' | Ab2q' zq Db2q'> B1q'>* | pp Db2q' zq Ab1q' zq | Gb1q' zq mp G2e' E2e' Db2e' Bb1e' |
+b: ff | D2q'> zh. | Z | p A2q' zq E2q' zq | A2q' F#2q' E2q' G#2q' | mf C2q' zq G1q' C2q' | F2q' zq E2q' G2q' | C2q' E2q' A2q' zq | D2q' zq G2q' G1q' | p C2q' G2q' F2q' zq | C2q' zq zh |
+p: p | zq [E4 G4]e' ze zq [E4 G4]e' ze | zq [F4 A4]e' ze ze [E4 G4]e' zq | zq [E4 G4]e' [E4 G4]e' zq [E4 A4]e' ze | zq [F4 B4]e' ze zh | ze [F4 A4]e' ze [F4 A4]e' zq [E4 G4]e' ze | zq [F4 A4]e' ze [F4 B4]q' zq |
+p: mp | ( E6s C6s Bb5s G5s E5s C5s Bb4s G4s E4s C4s Bb3s G3s ) zq | zq Bb5e' zq. E5e' ze | p ze [A4 C5]e' zq ze [A4 C5]e' zq | zq [Bb4 D5]e' ze ze [A4 C5]e' ze [Bb4 C5]e'* | ze [A4 C5]e' zq [Bb4 D5]e' ze zq | zq [A4 C5]e' ze zh |
+p: pp | zq [G4 Bb4]e' ze ze [G4 Bb4]e' zq | zq [Ab4 C5]e' ze zh | ( F5q. Gb5s F5s ) Eb5e'* Ab5e' F5q' | Bb5e' ze zq zh |
+p: ff | ( C7t A6t F#6t D6t C6t A5t F#5t D5t C5t A4t F#4t D4t C4t A3t F#3t D3t ) zh | Z | p ze [C#5 E5]e' zq ze [C#5 E5]e' zq | ze [D5 F#5]e' ze [D5 F#5]e' [E4 G#4 D5]e' ze zq |
+p: mf | ze [E4 G4 C5]e' zq ze [E4 G4 C5]e' ze [E4 G4]e' | zq [F4 A4 C5]e' ze ze [E4 G4]e' zq | ( E6e3 C6e3 G5e3 ) [E4 G4]e' ze ( C6e3 A5e3 E5e3 ) [E4 A4]e' ze | zq [F4 A4]e' ze zq [F4 B4]e' ze | p zq [E4 G4]e' ze zq [F4 Ab4 D5]e' ze | mp E5s' G5s' ze zq p ~[E4 G4 C5]h |
+p2: ff | Z16 | zh [D1 D2]q'> zq | Z8 | p zh [C2 G2]h |
+# heard: a photographer steps back, back, back, and is gone; then the whole wedding laughs and dances wet

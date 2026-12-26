@@ -1,0 +1,20 @@
+# idea: a habanera on tiptoe with a hole in the floor: at the end of every step the second beat is left out, because she knows what is lying there
+# plan: 0 bass, one squeak; 4 flute, the falling third in the light; 15.5 she stands; 17.4 the hop: an octave over nothing; 19 F major, the piano takes the tune, the flute answers; 35 D again, the tune now opens upwards; 45 minor four; 51.5 somebody else finds the tile; she hops once more
+# tune: Nina's third swings down twice in a dotted step, then stops short in front of the hole
+key D major
+meter 2/4
+tempo 66
+start 0.5
+transpose -1
+hit 17.4 = 10.1
+hit 51.5 = 29.1
+chords: | D | D | D | Em7 | A7 | D | Bm7 | E7 | A7 | N | F | F | Gm7 | C7 | F | Dm7 | Bb | Bbm6 | A7 | D | Em7 | A7 | D | Bm7 | G | Gm6 | D/A | A7 | N | A7 | D |
+f: mf | Z2 | ( A5e. F#5s A5e F#5e | G5q E5e' ) ze | ( G5e. E5s G5e E5e | F#5q D5e' ) ze | ( F#5e. D5s F#5e B5e | A5q G#5e ) E5e' | ( G5e F#5s E5s C#5q' ) | A4e' ze A5q'> |
+f: p | Z | zq ( F5e A5e | G5q' ) zq | zq ( E5e G5e | F5q' ) zq | zq ( A5e C6e | Bb5q. F5e | G5q. Db5e | E5q ) ze A5e' |
+f: mf | ( A5e. F#5s A5e D6e | B5q G5e' ) ze | ( G5e. E5s G5e C#6e | A5q F#5e' ) ze | ( F#5e. D5s F#5e B5e | D6q. ) B5e' | ( Bb5e. G5s E5e G5e | F#5q. ) D5e' | ( E5e F#5s E5s C#5q' ) | Z | A4e' ze A5e' ze | D5q' zq |
+p: p | Z | zq D#6g E6e' ze | ze [F#4 A4]e' zq | zq [G4 B4]e' ze | ze [E4 G4]e' zq | zq [D4 F#4]e' ze | ze [D4 F#4]e' ze [D4 F#4]e' | ze [D4 G#4]e' ze [D4 G#4]e' | [C#4 G4]e' ze zq | Z |
+p: f | ( C5e. A4s C5e A4e | C5q A4e' ) C4e' | ( Bb4e. G4s Bb4e D5e | C5q. ) Bb4e' | ( A4e. F4s A4e C5e | F5q. ) E5e' | ( D5e. Bb4s D5e F5e | Db5q. Bb4e ) | ( G4e C#5e E5e' ) ze |
+p: p | [F#4 A4]e' ze ze [F#4 A4]e' | ze ( G4e B4e D5e ) | [E4 G4]e' ze ze [E4 G4]e' | ze ( F#4e A4e D5e ) | [D4 F#4]e' ze ze [D4 A4]e' | ze [G4 B4]q. | ze [E4 Bb4]q. | [F#4 A4]q. ze | [E4 G4]q' zq | mp zq D#6g E6e' ze | p zq [G4 C#5]e' ze | [F#4 A4]q' zq |
+b: mp | D2e. A2s D3e A2e | D2e. A2s D3e' ze | D2e. A2s D3e A2e | E2e. B2s E3e' ze | A1e. E2s A2e E2e | D2e. A2s D3e' ze | B1e. F#2s B2e F#2e | E2e. B2s E3e G#2e | A2q' zq | Z |
+b: p | F2e. C3s F3e C3e | F2e. C3s A2e F2e | G2e. D3s F3e D3e | C2e. G2s Bb2e G2e | F2e. C3s F3e C3e | D2e. A2s D3e A2e | Bb1q F2q | Bb1e. F2s Db3e Bb2e | A1q' zq |
+b: mp | D2q D3e' ze | E2q B2e' ze | A1q E2e' ze | D2q F#2e A2e | B1e. F#2s B2e A2e | G2e. D3s G3e D3e | G2e. Bb2s E3e Bb2e | A2q D3q | A1q A2e' ze | Z | A1q' zq | D2q' zq |

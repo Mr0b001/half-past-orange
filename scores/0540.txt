@@ -1,0 +1,24 @@
+# idea: the duke in the next frame says "hm-hm" after every line of the sunrise; when the light reaches him too, his two grumbling notes turn into the first two notes of the tune
+# plan: 0 sarabande in B major, accordion hums it by heart; the duke (low piano) disapproves at 7 and 16; 17 the piano takes it into the minor; 25.4 cap off: E flat, one held chord, the flute carries the light out of the frame, the accordion hums below; 38 the minor four; 44 home, all three; 54 the duke, a sixth up
+# tune: one short step and a leap of a sixth that stays, then a dotted way down; every line leaps a little higher, the third one to the note everybody waits for
+key C major
+transpose -1
+meter 3/4
+tempo 88
+start 0.5
+hit 25.4 = 13.1
+hit 54.0 = 28.1
+chords: | C | G/B | F/A | C/G | F | C/E | G7 | Ab | Am | Em/G | Dm/F | B7/D# | E | B7/D# | A/C# | G#7/C | C#m | A | Am6 | Em/G | Fmaj7 | G7 | C | G/B | F/A | C/G | G7 | C |
+a: mp | ( G4q E5h | D5q. C5e G4q ) | ( A4q F5h | E5q. D5e C5q ) | mf ( C5q A5h | G5q. E5e C5q ) | dim ( D5q. E5e B4q | C5h ) zq |
+a: p | Z | zq ( G4q. E4e | F4h ) zq | ( A4h.  | G#4h ) zq | Z | Z | zh ( D#4q | E4q G#4h | C#5q. B4e A4q ) | ( E4q F#4h | G4q. A4e B4q | C5h A4q | B4q. A4e F4q ) |
+a: mp | ( G4q E5h | D5q. C5e G4q ) | cresc ( C5q A5h | dim G5q. E5e C5q ) | p ( D5q. E5e B4q | C5h. ) |
+f: pp | Z4 | Z3 | zq ( C5q Eb5q | E5h. ) | Z3 |
+f: mp | ( B4q G#5h | F#5q. E5e B4q ) | ( C#5q A5h | G#5q. F#5e D#5q ) | cresc ( E5q C#6h | mf B5q. A5e E5q ) | ( A5q C6h | dim B5q. G5e E5q ) | p ( F5q. E5e C5q | D5h. ) |
+f: p | Z | zh ( G5q | F5h. | E5h ) zq | pp zq ( F5h | E5h. ) |
+p: p | zq ~[E4 G4]h | zq [D4 G4]q ( F4e D4e ) | zq [C4 F4]h | zq [C4 E4]q zq | ze ( F4e A4e C5e A4e F4e ) | ze ( E4e G4e C5e G4q ) | zq [F4 B4]q [F4 G4]q | ~[Eb4 Ab4]h zq |
+p: mf | ( E5q C6h | B5q. A5e E5q ) | ( F5q D6h | C6q. A5e F#5q ) |
+p: p | ~[E4 G#4 B4]h. | ze ( F#4e A4e B4e A4e F#4e ) | ze ( E4e A4e C#5e A4e E4e ) | ze ( F#4e G#4e C5e D#5e C5e ) | ze ( E4e G#4e C#5e E5e G#4e ) | ze ( E4e A4e C#5e ) zq | ze ( F#4e A4e C5e E5e C5e ) | ze ( E4e G4e B4e ) zq | ( E4e A4e C5e E5e C5e A4e ) | ( F4e G4e B4e D5e ) zq |
+p: mp | ~[E4 G4 C5]h ( C5e B4e | [D4 G4]q ) zq zq | ze ( F4e A4e C5e F5e C5e | E5q C5q G4q ) | pp zq [F4 B4]q [F4 G4]q | ~[E4 G4]h. |
+p2: p | [C2 G2]h. | B1h D3q | A1q F2q C3q | G2q zq mp Ab2e' G2e' | p F2q C3h | E2q C3h | G2q D3h | [Ab1 Eb2]q zq mp Ab2e' G2e' |
+p2: p | A2e E3e C4e E3e A3q | G2e E3e B3e E3e G3q | F2e D3e A3e D3e F3q | D#2h F#2q | pp [E2 B2]h. | D#2h B2q | C#2q A2h | C2q G#2h | C#2q G#2q E3q | A1q E2q C#3q | A1q E2h | G1q E2q G2q | F2q C3h | G1h G2q |
+p2: p | [C2 G2]h. | B1q zq mp Ab2e' G2e' | p A1q F2q C3q | G1q G2h | G1q D2h | mp G2q E3h |

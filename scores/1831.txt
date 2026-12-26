@@ -1,0 +1,27 @@
+# idea: four men carry a habanera; the mattress dreams it, and when the lady sits down it is suddenly the same tune, lying down
+# plan: 0 heave: C minor, bassoon with the triplet in his back; 19.6 put down, he breathes out; 23.4 the lady, flute: the tune in D flat, soft as a bed; 30.7 up again with her on top: flute has the tune, bassoon the weight; E flat bends to a false door, A flat; 49.9 she hops off: C major, bassoon light-footed; crisp
+# tune: one long heave with a small shake at its end, a lazy triplet, and down
+key C minor
+meter 2/4
+tempo 64
+start 0.6
+hit 19.6 = 11.1
+hit 30.7 = 17.1
+hit 49.9 = 27.1
+chords: | Cm | Cm | Cm | Cm/Bb | Fm/Ab | G7 | Cm/Eb | Fm7 | G7 | Cm | F#dim7 | Ab7 | Db | Db/F | Gb | G7 | Cm | Cm/Bb | Fm/Ab | G7 | C7/E | Fm | Db/F | G7 | Ab | Fm6 | C | C/E | Fm6 G7 | C |
+r: mf | Z | zq ze ( C3s Eb3s ) | ( G3q. Ab3s G3s | F3e3 G3e3 F3e3 Eb3q ) | ( F3q. G3s F3s | Eb3e3 F3e3 Eb3e3 D3q ) | ( Eb3e. G3s C4q_ | C4e Bb3e Ab3e F3e ) | ( G3e3 Ab3e3 G3e3 B2q | C3q. ) ze |
+r: p | ( Eb3e. D3s C3q | Gb3q. Eb3e ) | Ab2q' zq | ze ( F3e Ab3q ) | ze ( Gb3e Bb3q ) | mp ( B3e. G3s ) F3e' D3e' |
+r: mp | C3q'> ( D3s Eb3e. ) | C3q' Bb2q' | Ab2q'> ( G2s Ab2e. ) | G2e' B2e' D3e' G3e' | ( Bb3q. G3e | Ab3q ) F3e' C3e' | ( Db3q. F3e | D3q ) G2q' | ( Ab2e. C3s Eb3e C4e | Ab3q. F3e ) |
+r: mf | ( G3q. A3s G3s | F3e3 G3e3 F3e3 E3q ) | ( Ab3e. F3s D3e B2e ) | C3e' ze C2q'> |
+f: p | Z5 | zq ( G5s Ab5s G5e | Eb5q' ) zq | zq ( Ab5e. F5s | D5q' ) zq | zq ( G5s Eb5s C5e | A4q ) zq | zq ( C5e Eb5e |
+f: mp | F5q. Gb5s F5s | Eb5e3 F5e3 Eb5e3 Db5q ) | ( Bb4e. Db5s Gb5e Bb5e | B5q. ) ze |
+f: mf | ( G5q. Ab5s G5s | F5e3 G5e3 F5e3 Eb5q ) | ( F5q. G5s F5s | Eb5e3 F5e3 Eb5e3 D5q ) | ( E5e. G5s C6q_ | C6e Bb5e Ab5e F5e ) | ( F5q. Ab5s F5s | G5e3 Ab5e3 G5e3 B4q ) | ( C5e. Eb5s Ab5q_ | Ab5e F5e D5q ) |
+f: p | Z | zq ( G5s A5s G5e ) | ( F5q D5q | E5e' ) ze E5q'> |
+p: p | ze. G3s' [G3 Eb4]e' ze | ze. G3s' [G3 Eb4]e' [G3 Eb4]e' | ze. G3s' [G3 Eb4]e' ze | zq [G3 C4]e' [G3 Eb4]e' | ze. Ab3s' [Ab3 F4]e' ze | zq [F3 B3]e' ze | ze. G3s' [G3 Eb4]e' ze | zq [Ab3 Eb4]q | ze. F3s' [F3 D4]e' ze | Z |
+p: pp | [C4 Eb4 F#4]h | [C4 Eb4 Gb4]h | ze ( Ab3e3 Db4e3 F4e3 Ab4e ) | ze ( Ab3e3 Db4e3 F4e3 Ab4e ) | ze ( Bb3e3 Db4e3 Gb4e3 Bb4e ) | [F4 B4 D5]q zq |
+p: p | ze [Eb4 G4]e' ( C5s Eb5s C5e ) | zq [Eb4 G4]q' | zq ( Ab4s C5s Ab4e ) | ze [B3 F4]e' [B3 F4]e' ze | ze [Bb3 E4]e' ( G4s Bb4s E5e ) | ze [Ab3 C4]e' zq | zq ( Ab4s Db5s Ab4e ) | ze [B3 F4]e' [B3 D4]e' ze | mp ~[C4 Eb4 Ab4]q. ze | ~[C4 D4 Ab4]q. ze |
+p: p | ze. G3s' [G3 E4]e' [G3 E4]e' | zq [C4 E4]e' ze | [Ab3 D4]q' [F3 B3]q' | [E3 C4]e' ze [E4 G4 C5]q'> |
+p2: p | C2e. G2s C3e G2e | C2e. G2s C3q | C2e. G2s C3e G2e | Bb1e. G2s C3q | Ab1e. F2s C3e F2e | G1e. D2s G2q | Eb2e. G2s C3e G2e | F2e. C3s Eb3q | G2e. D2s B1e G1e | C2e. G2s C3q |
+p2: pp | C2h | Ab1q Eb2q | Db2q Ab2q | F2q Ab2q | Gb2q Db3q | G2q G1q |
+p2: p | C2e. G2s C3e Eb3e | Bb1e. G2s C3q | Ab1e. F2s C3e F2e | G1e. D2s G2q | E2e. C3s E3e C3e | F2e. C3s Ab2q | F2e. Ab2s Db3e Ab2e | G2e. D2s G1q | Ab1e. Eb2s C3q | F1e. C2s Ab2q |
+p2: p | C2e. G2s C3e G2e | E2e. G2s C3q | F2q' G2q' | C2e' ze [C2 G2]q'> |

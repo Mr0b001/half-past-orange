@@ -1,0 +1,32 @@
+# idea: the wave is only a third down and back; the child had it in his walking tune before anybody waved, so he is the only one who understands the arm
+# plan: 0 kalimba, the child strolls, piano and bass dress the dolls, a waltz in one; 15 she puts the arm down, everything hushes; 19.2 the arm waves by itself: flute, a third down and back; the light changes to F; 23 the kalimba waves, first half a wave, then a whole one; 30 both together in C; 32 the arm is taken away in the middle of a wave; 34 back to work; 46 does it fit?; 48.2 arms up; 54 one more wave, and an answer
+# tune: long–short–long, down a third and back up, then one step further out
+key A major
+meter 6/8
+tempo 100
+start 0.5
+hit 19.2 = 11.1
+hit 48.2 = 27.1
+ped bar
+chords: | A | F#m7 | Bm7 | E7 | A/C# | D | Bm7 E7 | A | D | E7 | A | F | F | Dm7 | G7 | C | Am | E7 | A | F#m7 | Bm7 | C#7 | F#m | D Dm | A/E | E7 | A | D | Bm7 E7 | A | A |
+k: mf | E4q' C#4e' E4q' A4e' | G#4q' E4e' C#4q. | D4q' B3e' D4q' F#4e' | E4q. zq. | E4q' C#4e' E4q' C#5e' | B4q' A4e' F#4q' D4e' | C#4e' D4e' F#4e' E4q' G#3e' | A3q' ze zq. | Z | Z |
+k: mp | Z | Z | zq. E4q C4e' | zq. zq A3e' | F4q D4e F4q. | C5q G4e C5q. | C5q A4e E4q. | Z |
+k: mp | zq. zq C#4e' | zq C#4e' E4q' ze | mf D4q' B3e' D4q' F#4e' | E#4q. zq G#4e' | A4q' F#4e' A4q' C#5e' | B4q' A4e' F4q' D4e' | C#4e' E4e' A4e' C#5q' A4e' | G#4q' ze zq. |
+k: mf | C#5q' A4e' C#5q' E5e' | F#4q' D4e' A4q. | zq. zq B3e' | A3q' ze zq. | p zq E4e' C#4q. |
+f: p | Z4 | zq. zq E5e' | ( D5q. A4q. ) | Z | ze E5e' C#5e' A4q' ze | Z | Z |
+f: mp | ( E5q C#5e E5q. ) | ( E5q C5e E5q. ) | Z | ( F5q D5e F5q ) A5e' | zq. ( B4e D5e F5e | E5q C5e E5q. ) | ( E5q. A5q G5e | E5q D5e' ) zq. |
+f: mp | Z | Z | zq. zq ( B4e | C#5q. B4q. ) | mf ( F#5q C#5e F#5q A5e | F#5q. F5q. | E5q. ) zq. | Z |
+f: mf | ( A5q E5e A5q C#6e | B5q A5e F#5q. ) | ( C#5e D5e F#5e E5q ) G#4e' | p A4q' ze ( E5q C#5e | E5q. ) zq. |
+p: p | ze C#5e' [C#5 E5]e' zq. | zq. ze [C#5 E5]e' ze | ze B4e' [B4 D5]e' ze A4e' ze | ( G#4e B4e D5e G#5q ) ze | ze [A4 E5]e' ze ze A4e' E5e' | zq. [F#4 D5]e' ze [A4 D5]e' | ze [A4 D5]e' ze ze [G#4 D5]e' ze | [A4 C#5]q' ze ( E5e F#5e E5e ) | ( D5e A4e F#4e D4q. ) | pp ~[D4 G#4 B4]h. |
+p: pp | ~[A3 C#4 E4 A4]h. | ~[A3 C4 F4 A4]h. | ze ( C5e A4e C5q. ) | ze ( A4e C5e D5q ) ze | ( B4e G4e D4e B3q. ) | ze ( E4e G4e ) ze ( E4e G4e ) | ze ( E4e A4e ) zq. | mp ( B4s D5s E5s G#5s B5e' ) [G#4 D5]e' ze [G#4 D5]e' |
+p: mf | ( E5q C#5e E5q A5e ) | ( G#5q E5e C#5q. ) | p ze [A4 D5]e' ze zq [A4 D5]e' | ze B4e' [B4 F5]e' zq. | zq [C#5 F#5]e' ze [C#5 F#5]e' ze | ze [F#4 D5]e' ze ze [F4 D5]e' ze | zq [C#5 E5]e' zq. | mp cresc ( B4e D5e E5e G#5q' ) ze |
+p: mf | ~[C#5 E5 A5]q' ze ze [C#5 E5]e' [C#5 E5]e' | ze [A4 D5]e' ze zq [A4 D5]e' | ze [A4 D5]e' ze ze [G#4 D5]e' ze | p [C#4 E4 A4]h. | Z |
+p2: p | Z4 | Z4 | F#2q. A2q. | E2h. |
+p2: pp | A2h. | F2h. | F2q. C3q. | D2q. A2q. | G2q. D3q. | C3e G3e ze C3q. | A2q. E3q. | E2q' ze E2e' ze B2e' |
+p2: p | A2q. E3q. | F#2q. C#3q. | Z | Z | F#2q. C#3q A2e' | D3q. D2q. | Z | Z |
+p2: mp | A1q. E2q A2e | Z | Z | p [A1 E2]h. | Z |
+b: p | A1q' ze zq E2e' | F#2q' ze zq C#2e' | B1q' ze zq B1e' | E2q' ze zq. | zq. C#2q' ze | D2q' ze zq. | B1q' ze E2q' ze | A1q' ze zq. | Z | Z |
+b: p | zq. A2e' zq | Z | zq. zq C2e' | D2q' ze zq. | zq. G2e' zq | C2q' ze G2q' ze | A1q' ze zq. | Z |
+b: p | Z | Z | B1q' ze F#2q' ze | C#2q' ze zq G#1e' | F#1q' ze C#2q' ze | D2q' ze D2q' ze | E2q' ze zq E2e' | E2q' ze zq. |
+b: mp | A1q' ze E2q' ze | D2q' ze zq F#2e' | B1q' ze E2q' ze | A1q' ze zq. | Z |
+# heard: in the middle of a busy little waltz everything goes quiet, somebody waves, and after a moment a child waves back

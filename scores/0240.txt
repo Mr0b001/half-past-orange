@@ -1,0 +1,18 @@
+# idea: one note has rolled out of the scale: everybody climbs E F sharp G A and falls into the hole where the B should be; it turns up in the very last bar
+# plan: 0 the flute climbs and there is a hole; 5 tune over a music box with a gap; 23 the search underneath: the tune in the bass, C major and F minor; 31.6 it jumps over the hole and tumbles; 38 the piano tries, the flute helps; 52 C, no, B
+# tune: four quick steps up, a hole on the strong beat, two short notes after it as if nothing had happened
+key E minor
+meter 4/4
+tempo 106
+start 0.4
+transpose -1
+hit 31.6 = 15.1
+ped half
+chords: | N | Em | Em | Am7 | D7 | C6 | C | F#m7b5 | D#dim7 | Em | C | Fm | C/G | Ebdim7 | Dm7 | F#m7b5 | N | Em | Am7 | D7 | C6 | C | D#dim7 | Am6 | Em |
+f: mf | ( E5e F#5e G5e. A5s ) zh | Z | ( E5e F#5e G5e. A5s ) zq G5e' F#5e' | ( E5q. C5e A4q' ) zq | ( D5e E5e F#5e. G5s ) zq F#5e' E5e' | ( D5q. A4e G4q' ) zq | ( C5e D5e E5e. F#5s ) zq G5e' E5e' | ( A5q. F#5e E5q' ) C5q' | ( F#5e A5e C6e. A5s ) zq F#5e' D#5e' | E5q' zh. |
+f: mp | zh ze ( G5e A5e G5e ) | F5q' zq ze ( Ab5e C6e Ab5e ) | G5q' zh. | zh ze ( F#5e A5e C6e' ) | f ( E5e F#5e G5e. A5s ) C6q'> zq | dim ( A5e3 F#5e3 E5e3 C5q' ) zh | Z2 | p zh ( C5e E5e G5q' ) | Z | mp zh zq G5e' E5e' | mf ( C5e D5e E5e. F#5s ) zq G5e' E5e' | ( F#5e A5e C6e. A5s ) zq F#5e' D#5e' | ( E5e F#5e G5e. A5s ) C6q'>* zq | mp B5h. zq |
+p: p | Z | E4e G4e E4e A4e G4e E4e F#4e ze | E4e G4e E4e A4e ze E4e F#4e G4e | C4e E4e A4e G4e E4e ze C4e E4e | D4e F#4e C5e A4e ze F#4e D4e F#4e | E4e G4e D4e E4e ze G4e E4q' | E4e G4e C5e G4e ze E4e C4e E4e | A4q' zq [C4 E4]q' zq | [C4 F#4 A4]q' zq [C4 F#4]q' zq | E4e G4e E4e A4e G4e E4e F#4e ze |
+p: p | [E4 G4]q' zq [E4 G4]q' zq | zq [F4 Ab4]q' zq [F4 Ab4]q' | [E4 G4]q' zq zq [E4 G4]q' | [F#4 A4]q' [F#4 A4]q' [A4 C5]q' zq | mf [F4 A4 C5]q' zq [F4 A4 D5]q'> zq | Z | pp E4e G4e E4e A4e zh |
+p: mf | E4e' F#4e' G4e. A4s zq G4e' F#4e' | ( E4q. C4e A3q' ) zq | D4e' E4e' F#4e. G4s zq F#4e' E4e' | ( D4q. A3e G3q' ) zq | p E4e G4e C5e G4e ze E4e C4e E4e | [C4 F#4 A4]q' zq [C4 F#4]q' zq | [C4 E4 F#4]q' zq [C4 E4 A4]q' zq | pp E4e G4e E4e A4e G4e E4e F#4e ze |
+b: mp | Z | E2q' zq G2q' zq | E2q' zq G2q' A2q' | A2q' zq E2q' zq | D2q' zq A2q' C3q' | C3q' zq G2q' zq | C2q' zq E2q' G2q' | F#2q' zq A2q' zq | D#2q' zq F#2q' A2q' | E2q' zq zh |
+b: mf | C2e' D2e' E2e. F2s zq E2e' D2e' | C2q. Ab1e F2q' zq | G1e' A1e' C2e. D2s zq C2e' A1e' | Eb2q' F#2q' A2q' C3q' | D3q'> zq D2q'> zq | Z2 | p E2q' zq G2q' zq | A2q' zq E2q' zq | D2q' zq A2q' C3q' | C3q' zq G2q' A2q' | mp C2q' zq E2q' G2q' | D#2q' zq F#2q' A2q' | A2q' zq F#2q'> zq | E2q' zh. |

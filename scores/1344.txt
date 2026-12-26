@@ -1,0 +1,22 @@
+# idea: a voice made for three in the morning tries itself in daylight on one listener, and gets applause with a tail
+# plan: 0 bass heart alone; 4 one note repeated while the chords under it change, a tiny march; 25 she asks: silence, bass waits; 33 the fish thinks (kalimba bubbles); 39.4 again, richer; 49.7 the fish flips, she laughs; 54 the first line, slower, one finger
+# tune: D five times like an announcement, then a sixth up and a smile downwards
+key G major
+meter 4/4
+tempo 117
+start 0.5
+hit 25.0 = 13.1
+hit 39.4 = 20.1
+hit 49.8 = 25.1
+chords: | G | G | G | G#dim7 | Am7 | D7 | Bm7 | Bbdim7 | Am7 | Cm6/Eb | G/D | A7 D7 | Em | N | C#dim7 | N | Am7 | D7sus4 | D7 | G | G#dim7 | Am7 F7 | G/D E7 | A7 D7 | Eb | D7 | N |
+p: mf | Z2 | D5e' D5e' D5q' D5e' D5e' zq | D5q' D5q' ( B5q. A5e ) | ( G5e E5e C5q ) zh | D5e' D5e' D5q' D5e' D5e' zq | D5q' D5q' ( A5q. F#5e ) | ( G5e E5e C#5q ) zh | E5e' E5e' E5q' ( G5q E5q ) | Eb5e' Eb5e' Eb5q' ( C6q. A5e ) | ( B5q. G5e D5q ) zq | ( C#5e E5e G5q ) ( F#5e E5e C5q ) |
+p: p | B4e' B4e' ( B4q E5h ) | Z | mp ( G5q. E5e Bb5h ) | Z4 |
+p: mf | D5e' D5e' D5q' D5e' D5e' zq | D5q' D5q' ( B5q. D6e ) | ( C6e A5e E5q ) ( Eb5e F5e A5q ) | D5e' D5e' ( D6q B5q G#5q ) | ( A5e G5e E5q ) ( F#5e E5e D5q ) | f ze ( G5s Bb5s Eb6e ) Bb5e' ( G6e Eb6e ) Bb5q' | mf ( C6e' A5e' ) F#5e' D5e' ( C5e A4e ) zq | p ( D5q D5q ) D5h |
+p2: p | Z2 | zq [B3 G4]q' zq [B3 G4]q' | zq [B3 F4]q' zq [B3 F4]q' | [C4 G4]q' zq [A3 G4]q' zq | zq [C4 F#4]q' zq [C4 F#4]q' | zq [A3 F#4]q' zq [A3 F#4]q' | [Bb3 E4]q' zq zh | zq [C4 G4]q' zq [C4 G4]q' | zq [C4 G4]q' zh | [B3 G4]q' zq [B3 G4]q' zq | [C#4 G4]q' zq [C4 F#4]q' zq |
+p2: pp | [G3 E4]h zh | Z | [E3 Bb3 C#4]h. zq | Z3 | zh ze ( F#3e A3e C4e ) |
+p2: p | zq [B3 G4]q' [D3 B3]q' [B3 G4]q' | zq [B3 F4]q' zq [B3 F4]q' | [C4 G4]q' zq [A3 Eb4]q' zq | zq [B3 G4]q' zq [B3 D4]q' | [C#4 G4]q' zq [C4 F#4]q' zq | [G3 Bb3 Eb4]q'> zq [G3 Bb3 Eb4]q' zq | [F#3 C4]q' zq zh | Z |
+b: mp | G1e' G1q. zq G1e' G1e' | zq. G1e D2q zq | G1e' G1q. zh | G#1e' G#1q. zh | A1e' A1q. zq E2q | D2e' D2q. zh | B1e' B1q. zh | Bb1e' Bb1q. zh | A1e' A1q. zq A1q | Eb2e' Eb2q. zh | D2q zq B1q zq | A1q zq D2q zq |
+b: p | E2e' E2q. zh | E2e' E2q. zh | C#2e' C#2q. zh | Z | A1e' A1q. zh | Z | D2e' D2q. zh |
+b: mp | G1e' G1q. zq D2q | G#1e' G#1q. zh | A1e' A1q. F2q zq | D2q zq E2q zq | A1q zq D2q zq | Eb2q zq Bb1q zq | D2q zq zh | Z |
+# the fish
+k: p | Z15 | zq. D4e G4q' zq | Z | zh D4e G4e C5q' | zq D4q' zh | Z4 | Z | mf ze G4e Bb4e Eb5e G5q' ze D5e | ze C5e' zq p A4e' zq. | Z |

@@ -1,0 +1,25 @@
+# idea: a sock goes to sea and gets a proper shanty; whatever the sea does, the laboratory has only two notes to say about it: nor-mal
+# plan: 0 upbeat, shanty of the flute over piano waves, the kalimba already says its two notes; 14 up the pipe; 18.5 landing: the sock itself sings, low; 27 a small foot kicks: B major, open sea; 35.3 the lab bends over it, stop; one wrong result, then the right one; 44 shanty again with everybody, E flat turns minor; the two notes have the last word
+# tune: upbeat, a broken chord with a swing on the fifth, a dotted turn down; the second line hangs on a note that no longer fits
+key Bb major
+meter 6/8
+tempo 126
+start 0.6
+hit 18.5 = 13.1
+hit 27.0 = 19.1
+hit 35.3 = 25.1
+chords: | Bb | Bb | F7 | Bb | B/Bb | Eb | Bb/D | F7 | Bb | Gm | C7 | F7 | Bb | Bb | F7 | Bb | B/Bb | Cm7 | B | B | G#m | E | C#m7 | F7 |
+chords: | F7 | N | N | N | F7 | F7 | Bb | F7 | Bb | B/Bb | Eb Ebm6 | Bb/F F7 | Bb | Bb |
+f: mf | zq. zq F4e | Bb4q D5e F5q D5e | ( Eb5e. D5s C5e ) A4q F4e | Bb4q D5e F5q G5e | F5q.>* zq F5e | ( G5e. F5s Eb5e ) Bb4q G4e | ( F5e. Eb5s D5e ) Bb4q F4e | C5q Eb5e A4q C5e | Bb4q.' zq. | ( D5e G5e Bb5e ) A5q G5e | ( E5e G5e Bb5e ) C6q Bb5e | ( A5q F5e C5q A4e ) |
+f: mf | Z4 | p zq. ( F5q. | G5q. Eb5q. ) | Z | f ( F#5q. B5q A#5e ) | ( B5q G#5e D#5q. ) | ( E5q. G#5q B5e ) | ( C#6q B5e G#5q E5e ) | cresc ( Eb5e F5e A5e ) C6q. |
+f: mf | Z5 | p zq. zq F4e | mf Bb4q D5e F5q D5e | ( Eb5e. D5s C5e ) A4q F4e | Bb4q D5e F5q Bb5e | B5q.> zq B5e | ( Bb5e. G5s Eb5e ) ( Gb5e. Eb5s C5e ) | ( D5e. Eb5s F5e ) A4q C5e | Bb4q.' zq. | Z |
+k: mp | Z | Z3 | zq. D4e F4q' | Z3 | zq. D4e F4q' | Z | zq. zq E4e' | Z |
+k: mf | D4e F4q'> zq F3e | Bb3q D4e F4q D4e | ( Eb4e. D4s C4e ) A3q F3e | Bb3q D4e F4q G4e | F4q. zq F4e | ( G4e. F4s Eb4e ) C4q.' | f D#4e F#4e B4e D#5q.> | Z | zq. B3e D#4q' | Z3 |
+k: mp | Z | zq. D4e F4q' | Z | zq. C#4e E4q'>* | Z | mf D4e F4q' zq. | Z | mp zq. zq C4e' | zq. zq D4e' | zq. D4e F4q' | Z | Z | zq. D4e F4q' | D4e F4q'> zq. |
+p: p | zq [Bb3 D4]e' zq [Bb3 D4]e' | zq [Bb3 D4]e' zq F3e' | zq [A3 Eb4]e' zq [A3 Eb4]e' | ze F3e Bb3e D4q. | ze F#3e B3e D#4q. | zq [G3 Bb3 Eb4]e' zq [G3 Bb3]e' | ze F3e Bb3e D4q. | ze Eb3e A3e C4q Eb4e | D4q.' zq. | ze G3e Bb3e D4q Bb3e | ze Bb3e C4e E4q C4e | ze A3e C4e [Eb4 F4]q. |
+p: p | [Bb3 D4]q.' zq. | zq [F4 Bb4]e' zq [F4 Bb4]e' | zq [F4 A4]e' zq. | zq [F4 Bb4]e' zq. | ze ( F#4e B4e D#5q. ) | ze G4e Bb4e Eb5q.' |
+p: mp | [F#3 B3 D#4]q.> ( D#5e B4e F#4e ) | ( D#4e F#4e B4e D#5e B4e F#4e ) | ( D#4e G#4e B4e ) D#5q B4e | zq [E4 G#4 B4]e' zq [E4 G#4 B4]e' | ( E4e G#4e C#5e ) E5q C#5e | cresc ( Eb4e F4e A4e ) [Eb4 A4 C5]q. |
+p: p | f [A3 Eb4 F4]q.'> zq. | Z | zq. p ( A4e. Bb4s A4e ) | Z | mp ~[A3 Eb4 G4]q. zq. | Z | ze F3e Bb3e D4q F4e | zq [A3 Eb4]e' zq [A3 Eb4]e' | ze F3e Bb3e D4q. | [F#3 B3 D#4]q.> ze F#4e B4e | ze Bb3e Eb4e Gb4q C4e | ze F4e Bb4e [Eb4 A4]q. | [D4 F4 Bb4]q.' zq. | zq. [Bb3 D4 F4]q.' |
+b: mp | Bb1q. F2q. | Bb1q. F2q' ze | F2q. C2q' ze | Bb1q. D2q' ze | Bb1q.> zq. | Eb2q. G2q' ze | D2q. Bb1q' ze | F2q. F1q G1e | Bb1q.' zq. | G2q. D2q. | C2q. G2q. | F2q. C2q. |
+b: mp | Bb1q.' zq. | Bb1q. F2q' ze | F2q. C2q. | Bb1q. D2q. | Bb1q. zq. | C2q. F2q.' | mf B1q.> F#2q. | B2q F#2e D#2q. | G#2q. D#2q. | E2q. B1q. | C#2q. G#2q. | F2q. F1q. |
+b: mp | f F2q.'> zq. | p F2e' ze ze zq F2e' | F2e' zq zq. | F#2e' ze ze zq F#2e'* | F2q. zq. | zq. F2q G2e | mf Bb1q. F2q' ze | F2q. C2q' ze | Bb1q. D2q' ze | Bb1q.> zq. | Eb2q. C2q. | F2q. F1q. | Bb1q.' zq. | zq. Bb1q.' |

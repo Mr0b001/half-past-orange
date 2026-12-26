@@ -1,0 +1,22 @@
+# idea: an old mill has five floors, a tune of five notes and a limp in five; when the flour runs, the same limp turns out to be a dance
+# plan: 0 the bass limps alone; 5 accordion grumbles the tune low, piano repeats the end of every sentence; 16 the miller runs up and down; 26.5 the stones bite: F sharp major, an octave higher; 45 a step into D, where nobody has been; 52 the rope: stop; three short notes
+# tune: two knocks, a leap of a fifth that stumbles, two steps down
+key F# minor
+meter 5/4
+tempo 127
+start 0.5
+hit 26.5 = 12.1
+hit 52.2 = 23.1
+ped beat
+chords: | N | F#m | F#m | F#m D | Bm | C#7 | F#m | D | Bm | G#m7b5 | C#7 | F# | F# | B | C#7 | F# | D#m | B Bm6 | C#7 | D | Bm/D | C#7 | F# | F# |
+a: mf | Z | zh. mp ( C#4e B3e A3e G#3e ) | mf F#3e' F#3e' ( C#4q. B3e ) ( A3q G#3q ) | ( A3q. G#3e ) F#3q' zh | F#3e' F#3e' ( B3q. C#4e ) ( D4q B3q ) | ( G#3q. A3e ) G#3q' zh | F#3e' F#3e' ( C#4q. B3e ) ( A3q B3q ) | C#4q'> zq zh. |
+a: mp | zh. ( B3e C#4e D4q ) | ( D4q. C#4e B3q ) zh | cresc zq C#4e' C#4e' ( E#4q. F#4e G#4q ) |
+a: f | F#4e' F#4e' ( C#5q. B4e ) ( A#4q G#4q ) | ( A#4q. G#4e ) F#4q' zh | F#4e' F#4e' ( B4q. C#5e ) ( D#5q B4q ) | ( G#4q. A#4e ) G#4q' zq ( E#4e G#4e ) | F#4e' F#4e' ( C#5q. B4e ) ( A#4q C#5q ) | ( D#5q. C#5e ) A#4q' zq F#4q' | ( G#4e A#4e B4q. ) D5e ( D5q B4q ) | ( G#4q. B4e ) E#4q' zh |
+a: mp | D4e' D4e' ( A4q. G4e ) ( F#4q E4q ) | ( F#4q. E4e ) D4q' zq B3q' | cresc C#4e' C#4e' ( G#4q. A#4e ) ( B4q E#5q ) | f F#5q'> zq zh. | p F#3e' F#3e' C#4q' zh. |
+b: mf | F#2q zh C#2q zq | F#2q zh C#2q E#2q | F#2q zh C#2q zq | F#2q zh D2q zq | B1q zh F#2q zq | C#2q zh G#2q E#2q | F#2q zh C#2q zq | D2q F#2q A2q D3q A2q | B2q F#2q D2q B1q zq | G#1q B1q D2q F#2q zq | C#2q zq G#2q C#2q' C#2q' |
+b: mf | F#2q zq C#2q F#2q C#2q' | F#2q zq C#2q A#1q zq | B1q zq F#2q B2q F#2q' | C#2q zq G#2q C#2q zq | F#2q zq C#2q F#2q C#2q' | D#2q zq A#2q D#2q zq | B1q zq B1q D2q D2q' | C#2q G#2q zq C#2q zq |
+b: mp | D2q zh A2q zq | D2q zh B1q zq | C#2q zh C#2q E#2q | f F#2q'> zq zh. | p zq F#1q zh. |
+p: p | Z | zh [A3 C#4]q' zq [A3 C#4]q' | zh [A3 C#4]q' zq [A3 C#4]q' | zh [A3 C#4]q' mp ( C#5e B4e A4q' ) | p zh [B3 D4]q' zq [B3 D4]q' | zh [B3 E#4]q' mp ( G#4e A4e G#4q' ) | p zh [A3 C#4]q' zq [A3 C#4]q' |
+p: f | ( A4e F#4e D5q' ) ( A4e F#4e ) E5q' D5q' | ( D5e B4e F#5q' ) ( D5e B4e ) zh | ( D5e B4e G#5q' ) ( F#5e D5e ) zq B4q' | [B4 E#5]q' zh [G#4 B4]q' [G#4 B4]q' |
+p: p | zq [A#3 C#4]q' [A#3 C#4]q' zq [A#3 C#4]q' | zq [A#3 C#4]q' zq mp ( C#5e B4e A#4q' ) | p zq [B3 D#4]q' [B3 D#4]q' zq [B3 D#4]q' | zq [B3 E#4]q' zq mp ( E#5e F#5e G#5q' ) | p zq [A#3 C#4]q' [A#3 C#4]q' zq [A#3 C#4]q' | zq [A#3 D#4]q' zq mp ( F#5e D#5e A#4q' ) | p zq [B3 D#4]q' zq [B3 D4]q' [B3 D4]q' | zq [B3 E#4]q' zq mf ( B5e G#5e E#5q' ) |
+p: p | zh [D5 F#5]q' zq [D5 F#5]q' | zh [D5 F#5]q' zq [B4 D5]q' | cresc zh [B4 E#5]q' [B4 E#5]q' [B4 E#5]q' | mf [A#4 C#5]q'> zq zh. | Z |

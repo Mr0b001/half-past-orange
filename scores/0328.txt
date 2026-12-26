@@ -1,0 +1,26 @@
+# idea: the school song always breaks off on the same note, one step above home; the prompter in the wings knows it, plucks it, and the tree never hears him
+# plan: 0 the drawer; 2.8 bassoon, the tree, proud in G, soft shoe; 12 stuck, stuck; the prompter; 14 he blushes: warm chords slide down; 21.2 the clerk climbs the ladder for a worse one: E minor, plucked, step by step; 29.2 applause: B flat, the piano plays it as it was never played; 37.5 D flat, the tree joins in, 43.7 and sticks again, higher; 45.8 silence, the clerk climbs down; 50 the song once more, half asleep; the last note comes from the prompter
+# tune: a broad step up, two taps, a proud top; a dotted bow; then tap, tap on the wrong note, and nothing
+key G major
+transpose -1
+meter 4/4
+tempo 104
+start 0.5
+swing .6
+hit 21.2 = 10.1
+hit 29.2 = 14.1
+hit 45.8 = 22.1
+chords: | G | G | D7 G | G Em | G D7 | D7 | Eb7 | Am7 D7 | B7 | Em | Am Em | Am | B7 F7 | Bb | F7 Bb | Bb Gm | C7 F7 | Db | Ab7 Db | Db Bbm | Db Ab7 | N | G | D7 G | G D7 | N |
+r: mf | Z | G3q. A3e B3e' B3e' D4q'> | ( C4e. B3s ) A3e' F#3e' G3q' zq | G3q. A3e B3e' B3e' E4q'> | ( D4e. C4s ) B3e' G3e' A3q' A3q' | zq p A3q' zh | Z3 | Z4 |
+r: p | Z4 | mf Db3q. Eb3e F3e' F3e' Ab3q'> | ( Gb3e. F3s ) Eb3e' C3e' Db3q' zq | Db3q. Eb3e F3e' F3e' Bb3q'> | f ( Ab3e. Gb3s ) F3e' Db3e' Eb3q' Eb3q' | Z | p G3q. A3e B3e' B3e' D4q' | ( C4e. B3s ) A3e' F#3e' G3q' zq | ( D4e. C4s ) B3e' G3e' A3q' A3q' | Z |
+v: p | zq G4e' B4e' D5q' zq | zh zq G4e' ze | zh zq B4e' D5e' | zh zq G4e' ze | Z | zh zq mp G4q' | G4q' zh. | Z | zh zq B3e' D#4e' |
+v: mf | E4e' G4e' zq B4e' A#4e' B4q' | ( C5e B4e' ) zq G4e' F#4e' E4q' | A4e' C5e' zq E5e' D#5e' E5q' | F#5e' D#5e' B4q' zq A4e' Eb5e' |
+v: p | zq F4e' F4e' zq F4q' | zq Eb4e' Eb4e' zh | zq F4e' F4e' zq G4q' | zq E4e' ze Eb4e' Eb4e' zq | zq Ab4e' Ab4e' zq Ab4q' | zq Gb4e' Gb4e' zh | zq Ab4e' Ab4e' zq F4q' | zq F4q' Eb4q' Eb4q' | zh B4e' G4e' zq | E4e' zq. zh | Z | Z | pp zq zq G4q' zq |
+p: p | zh zq [B3 D4]q' | zq [B3 D4]e' ze zq [B3 F#4]q' | zq [C4 F#4]e' ze [B3 D4]q' zq | zq [B3 D4]e' ze zq [B3 G4]q' | zq [B3 D4]e' ze zq [C4 F#4]q' | zh. ( D5e C#5e | mp ( C#5q. ) Bb4e G4q ( Db5e C5e ) | ( C5q. A4e F#4q ) ( B4e A4e | F#4q' ) zh. |
+p: p | zq [G4 B4]e' ze zq [E4 G4]q' | zq [E4 A4]e' ze zq [B3 G4]q' | zq [E4 A4]e' ze zq [C4 A4]q' | zq [A4 D#5]e' ze ( C5e D5e Eb5e A5e ) |
+p: f | Bb5q. C6e D6e' D6e' F6q'> | ( Eb6e. D6s ) C6e' A5e' Bb5q' ( F5e A5e ) | mf Bb5q. C6e D6e' D6e' G6q'> | ( F6e. Eb6s ) D6e' Bb5e' ( C6e Bb5e A5e Gb5e ) | Db5q. Eb5e F5e' F5e' Ab5q'> | ( Gb5e. F5s ) Eb5e' C5e' Db5q' ( Ab4e C5e ) | Db5q. Eb5e F5e' F5e' Bb5q'> | f ( Ab5e. Gb5s ) F5e' Db5e' [Eb5 Gb5]q' [Eb5 Gb5]q' |
+p: p | Z | zq [B3 D4]e' ze zh | zq [C4 F#4]e' ze zh | pp zq [B3 D4]q' [C4 F#4]h | Z |
+p2: p | G1q'> zq zh | G2q' zq D2q' zq | D2q' zq G2q' zq | G2q' zq E2q' zq | D2q' zq D2q' zq | Z | [Eb2 Bb2]h. zq | A2q. E3e D2q A2q | B2q' zh. |
+p2: mp | E2q' zq B2q' zq | A2q' zq E2q' zq | A2q' B2q' C3q' A2q' | B2q' zq F2q' C3q' | Bb1q' F3q' D3q' F3q' | F2q' C3q' Bb2q' D3q' | Bb2q' F3q' G2q' D3q' | C3q' G3q' F2q' C3q' | Db2q' Ab2q' F3q' Ab2q' | Ab1q' Eb2q' Db2q' zq | Db2q' Ab2q' Bb1q' F2q' | Ab1q' zq zh |
+p2: p | zh zq D3e' C#3e' | G2q' zq D2q' zq | D2q' zq G2q' zq | D2q' zq D2h | Z |
+# heard: a proud school song sticks one note before the end, someone whispers the note; upstairs they fetch it out again and clap, and it sticks again, higher

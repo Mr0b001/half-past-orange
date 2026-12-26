@@ -1,0 +1,23 @@
+# idea: the bass thinks it is walking; its shadow, a flute, first copies every step one step late, then leads, and the bass copies the shadow
+# plan: 0 plucked bass has the tune, a rolling walk in B flat, the piano only lights the lamps; 20.5 a tired standstill; 23 the shadow gets legs: flute, one step behind the bass; 33 G flat: flute first, bass behind; 43 both leap; 46.2 he stops and looks round: nothing, only the shadow makes one step too many; 48.8 the bass walks on, 53.9 home, and the step is taken back
+# tune: a long step, two short ones up, a roll over the top and down again
+key Bb mixolydian
+meter 12/8
+tempo 144
+start 0.5
+hit 23.0 = 10.1
+hit 46.2 = 19.1
+chords: | Bb7 | Eb Bb/D | Eb7 | F7 | Bb | Eb Edim7 | Bb/F G7 | Cm7 F7 | Bb | Bb7 | Eb Bb/D | Eb7 | F7 | Gb7 | Cb Ebm/Gb | Ebm7 | Cm7b5 | F7 | N | Bb7 | Eb F7 | Bb |
+b: mf | Bb1q. ( F2q G2e ) Bb2q. ( Ab2q F2e ) | G2q. ( Eb2q F2e ) D2q.> zq Bb1e' | Eb2q. ( Bb2q C3e ) Eb3q. ( Db3q Bb2e ) | C3q. ( A2q G2e ) F2q' ze zq F1e' | Bb1q. ( F2q G2e ) Bb2q. ( D3q C3e ) | Eb2q. ( G2q Bb2e ) E2q. ( G2q Bb2e ) | F2q. ( D3q C3e ) B2q. ( G2q B2e ) | C3q. ( G2q Eb2e ) F2q. ( A2q C3e ) | Bb2q' ze zq. zq F2e' Bb1q' ze |
+b: mf | Bb1q. ( F2q G2e ) Bb2q. ( Ab2q F2e ) | G2q. ( Eb2q F2e ) D2q. zq Bb1e' | Eb2q. ( Bb2q C3e ) Eb3q. ( Db3q Bb2e ) | C3q. ( A2q G2e ) F2q. zq. |
+b: mp | Gb1q. zq. Gb1q. ( Db2q Eb2e ) | Gb2q. ( Fb2q Db2e ) Eb2q. ( Bb1q Cb2e ) | Eb2q. zq. Eb2q. ( Gb2q Ab2e ) | cresc C3q. ( Bb2q Gb2e ) C2q. ( Eb2q Gb2e ) | f F2q. ( A2q C3e ) Eb3q'> ze zq. |
+b: mf | Z | mp Bb1q. ( F2q G2e ) Bb2q. ( Ab2q F2e ) | G2q. ( Eb2q G2e ) A2q. ( F2q A2e ) | Bb2q. zq. zq F2e' Bb1q. |
+f: pp | Z5 | zh. zq. ( G4q Bb4e ) | Z | zh. zq. ( A4q C5e ) | Z |
+f: mf | zq. Bb4q. ( F5q G5e Bb5q. ) | ( Ab5q* F5e ) G5q. ( Eb5q* F5e D5q. ) | zq. Eb5q. ( Bb5q C6e Bb5q. ) | ( G5q* Bb5e ) A5q. ( F5q G5e A5q' ) ze |
+f: mf | Gb4q. ( Db5q Eb5e ) Gb5q. ( Fb5q Db5e ) | Eb5q. ( Cb5q Db5e ) Bb4q' ze zq. | Eb5q. ( Gb5q Ab5e ) Bb5q. ( Ab5q Gb5e ) | cresc ( Gb5q. Eb5q Gb5e ) C5q. ( Eb5q Gb5e ) | f F5q. ( A5q C6e ) Eb6q'> ze zq. |
+f: p | zq. zq F5e' Bb5q' ze zq. | Z | Z | zh. zq. zq pp D5e' |
+p: pp | zh. zq [Ab4 D5]e' zq. | zh. zq. ( F5e Bb5e D6e ) | zq. zq [G4 Db5]e' zh. | zq. zq [Eb4 A4]e' ze ( A5e G5e Eb5e C5e ) ze | zq. zq [D4 F4]e' zh. | zq. [G4 Bb4]q' ze zq [G4 C#5]e' zq. | zq. zq [F4 Bb4]e' zq. [F4 B4]q' ze | zq [Eb4 Bb4]e' zq. zq [Eb4 A4]e' zq. | p zq. ( F5q G5e ) ( Bb5q. F5q ) ze |
+p: pp | zq [D4 Ab4]e' zq. zq [D4 Ab4]e' zq. | zq. [Bb3 G4]q' ze zq. ( F4q Bb4e ) | zq [G4 Db5]e' zq. zq [G4 Db5]e' zq. | zq. [Eb4 A4]q' ze [Eb4 A4]q' ze zq. |
+p: pp | zq. ( Db4e Gb4e Bb4e ) zq. ( Bb4e Gb4e Db4e ) | zq. ( Eb4e Gb4e Cb5e ) zq. ( Gb4e Bb4e Eb5e ) | zq. ( Db4e Gb4e Bb4e ) zq. ( Db5e Bb4e Gb4e ) | cresc zq [Eb4 Bb4]e' zq [Eb4 Bb4]e' zq [Eb4 Gb4]e' zq [Eb4 Gb4]e' | mp [Eb4 A4]q' ze zq. [Eb4 A4 C5]q'> ze zq. |
+p: pp | Z | zq. zq [Ab4 D5]e' zh. | zq. [G4 Bb4]q' ze zq. [Eb4 A4]q' ze | ~[F4 Bb4]h. zh. |
+# heard: somebody plucked walks home, a light double joins one step late, takes the lead, and is nearly caught

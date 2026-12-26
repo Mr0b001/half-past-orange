@@ -1,0 +1,22 @@
+# idea: the stripe has three beats and the wall has four: every round starts one beat further on, and so a well-behaved march winds itself up the tower
+# plan: 0 bassoon marches, the pattern slips over the bar line; 8 flute, a gull, has it over a bass that stays; 15 canon one beat apart, one tone higher; 22 piano alone winds down again; 33 customers for the barber: C major, straight as a stripe should be; 44 last rounds, both; 51 one voice, slower, ends beside the step
+# tune: two quick steps up, a jump, one step back; three beats long in a bar of four, every time from a higher floor
+key E minor
+meter 4/4
+tempo 132
+start 0.5
+hit 33.0 = 19.1
+rit 2
+chords: | Em | D | Em/G | B7 | Cmaj7 | Bm7 | Em | B7/D# | F#m | E | F#m/A | C#7 | F#7/A# | Bm | G | C | F#m7b5 | B7 | C | C/E | Dm/F | G7 | Am | B7 | Em | D | Cmaj7 | B7 | N | Em |
+r: mf | E3e' G3e' ( B3q A3q ) E3e' G3e' | ( B3q A3q ) F#3e' A3e' ( C#4q | B3q ) G3e' B3e' ( E4q D4q ) | B3q' zq ( F#3e A3e B3q' ) | mp ( G3q. F#3e E3h | D3q. E3e F#3h | G3h ) zq B3q' | ( A3q. F#3e D#3q' ) zq |
+r: mf | F#3e' A3e' ( C#4q B3q ) F#3e' A3e' | ( C#4q B3q ) G#3e' B3e' ( D#4q | C#4q ) A3e' C#4e' ( F#4q E4q | C#4q' ) zq zh | Z3 | zh zq G3q' | mp ( C4q. B3e A3q E3q | D#3h ) zh |
+r: mp | C3q' zh. | zq ( E3e F3e G3q' ) zq | F3q' zh. | zq ( G3e A3e B3q' ) G3q' | mf A3e' C4e' ( E4q D4q ) A3e' C4e' | ( D#4q C4q ) B3q' zq | E3e' G3e' ( B3q A3q ) E3e' G3e' | ( B3q A3q ) F#3e' A3e' ( C#4q | B3q ) G3e' B3e' ( E4q D4q | B3q' ) zq zh | mp E3e' G3e' ( B3q A3q ) zq | p E3e' G3e' ( B3q F#3q' ) zq |
+f: mf | Z4 | E5e' G5e' ( B5q A5q ) E5e' G5e' | ( B5q A5q ) F#5e' A5e' ( C#6q | B5q ) G5e' B5e' ( E6q D6q ) | ( B5q. A5e F#5q ) zq |
+f: mf | zq F#5e' A5e' ( C#6q B5q ) | F#5e' A5e' ( C#6q B5q ) G#5e' B5e' | ( D#6q C#6q ) A5e' C#6e' ( F#6q | E6q C#6e' ) ze zh | Z | zh mp ( F#5q. A5e | D6h. B5q | C6q. B5e G5h ) | Z2 |
+f: mf | ( G5e E5e ) C5q' G5q' A5e' B5e' | ( C6q. B5e ) G5q' zq | ( A5e F5e ) D5q' A5q' B5e' C6e' | ( D6q. C6e ) B5q' zq | Z | zh ( B4e D#5e F#5e A5e | G5q ) zq E5e' G5e' ( B5q | A5q ) zq ( A5q C#6q ) | ( E6q. D6e B5q G5q | A5q. F#5e D#5q' ) zq | Z2 |
+p: p | zh. [G4 B4]q' | zq [F#4 A4]q' zh | zh. [G4 B4]q' | ze [A4 D#5]e' [A4 D#5]q' zh | ze G4e zq zq B4q' | ze F#4e zq zq A4q' | ze G4e zq ze G4e B4q' | zq [F#4 A4]q' [F#4 A4]q' zq |
+p: p | [A4 C#5]q' zh. | zq [G#4 B4]q' zh | zh. [A4 C#5]q' | zq ze [F4 B4]e' [F4 B4]q' zq | mf E5e' C#5e' ( A#4q B4q ) E5e' C#5e' | ( F#4q B4q ) D5e' B4e' ( F#4q | G4q ) B4e' G4e' ( D4q E4q ) | C5e' G4e' ( E4q G4q ) E5e' C5e' | ( A4q B4q ) C5e' A4e' ( E4q | D#4q ) zq [D#4 A4]q' [D#4 A4]q' |
+p: p | zq [E4 G4]q' zh | zq [E4 G4]q' ( G4e A4e ) G4q' | zh. [F4 A4]q' | zh ( D5e C5e ) B4q' | zq [E4 A4]q' [E4 A4]q' zq | zq [D#4 A4]q' zh | zq [G4 B4]q' zh | zh [F#4 A4]q' zq | zq [E4 G4]q' zh | [D#4 A4]q' zq zh | Z | zh. pp ~[E3 G3 C#4]q |
+p2: p | E2q' zq B2q' zq | D3q' zh. | G2q' zh. | B1q' zh A2q' | C3q> zh. | B2q> zq D3q' zq | E2q> zq B2q' zq | D#3q' zh. |
+p2: p | F#2q' zq C#3q' zq | E2q' zq B2q' zq | A2q' zq F#2q' zq | C#3q' G#2q' C#2q' zq | mp A#2q F#2q A#2q C#3q | B2q F#2q D3q B2q | G2q B2q D3q G2q | C3q G2q E2q C2q | F#2q A2q C3q A2q | B1q zq B2q' B2q' |
+p2: p | C3q' zh. | E2q' zq C3q' zq | F2q' zh. | G2q' zq zq F2q' | A2q' E3q' C3q' zq | B2q' F#2q' B1q' zq | E2q' zq B2q' zq | D3q' zh. | C3q' zq C2q' zq | B1q' zq zh | Z | zh. E2q' |

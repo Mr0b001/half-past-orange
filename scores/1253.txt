@@ -1,0 +1,12 @@
+# idea: he agrees with everything in the same two notes; the only time he really answers he repeats the question word for word, in the wrong key, and they are satisfied
+# plan: 0 one note, one echo; 5 the speaker's milonga, the nod falls into its rests; 28 the nod sinks and stays down, the bass tiptoes out; 34.8 alarm: A flat instead of C; 39.5 the bassoon sings; 47 the milonga again, the nod is back; 54 one more question
+# tune: a third up, off the beat, held as if it were important, and stepping back down
+key C major
+meter 4/4
+tempo 103
+start 0.4
+hit 34.8 = 16.1
+chords: | N | N | C | Dm7 | G7 | Am | C/E | Dm | G7 | Am | F | Dm7 | G7 | N | G7 | Ab | Ab | Ab | Bbm | G7 | C | Am | Dm7 G7 | C |
+f: mf | G5q. zq zq. | zh ze ( D5e E5e G5e ) | ( E5q. G5e_ G5q E5q ) | ( D5q. F5e_ F5h ) | ( D5q. F5e_ F5q D5q ) | ( C5q. E5e_ E5h ) | ( E5q. G5e_ G5q B5q ) | ( A5q. F5e_ F5h ) | ( D5q. G5e_ G5q F5q ) | E5h. zq | mp ( C5q. F5e_ F5q A5q ) | ( D5q. F5e_ F5h ) | Z2 | cresc zq ( D5e G5e B5e D5e G5e B5e ) | f ( C6h. Ab5q ) | Z2 | p zh zq ( F5e Db5e ) | Z | mf zh ( G5q. E5e ) | ( C5q. E5e_ E5q C5q ) | ( D5q. F5e_ F5q B4q ) | mp ( E5q. G5e_ G5h ) |
+r: mp | zh. G3q | zq G3q. zq. | zh E3q. C3e | zh. zq | zh F3q. D3e | zh. zq | zh E3q. C3e | zh F3q. D3e | Z | zh E3q. C3e | p zh. F3q | ( D3q. C3e_ C3h ) | ( B2q. G2e_ G2h_ | G2h. ) zq | Z | mf Ab3q'> zq Ab2e' Eb3e' Ab3e' C4e' | ( Eb4h. ) zq | ( C4q. Eb4e_ Eb4q C4q ) | ( Bb3q. Db4e_ Db4h ) | ( B3q. D4e_ D4q F4q ) | ( E4h C4q ) zq | mp zh E3q. C3e | zh F3q. D3e | zq G3q' C3q' zq |
+b: mp | Z2 | C3q. G2e_ G2q C2q | D2q. A2e_ A2q D3q | G2q. D3e_ D3q G2q | A2q. E2e_ E2q A2q | E2q. G2e_ G2q C3q | D3q. A2e_ A2q D2q | G2q. D2e_ D2q B2q | A2q. E2e_ E2q G2q | F2q. C3e_ C3q F2q | D2q. A2e' zh | Z3 | Ab2q'> zq zh | Z | Ab2q. Eb3e_ Eb3q Ab2q | Bb2q. F2e_ F2q Bb2q | G2q. D3e_ D3q B2q | C3q. G2e_ G2q C2q | A2q. E2e_ E2q A2q | D3q. A2e G2q D2q | C2q. zq zq. |

@@ -1,0 +1,34 @@
+# idea: the rag knows its last note, but somebody is parked on it; five neighbours in slippers have to be asked, and the driver who finally gets it comes back, because he forgot the first two
+# plan: 0 bassoon on tiptoe, slow rag in F minor, stops one step before the end; 10.5 a yawn of the plucked cat; 12 the old lady (piano) tries in A flat; 19 bassoon in D flat, the cat one beat behind; 24.8 pushing by half steps; 33 the scooter: A major, two bars; 38.3 out: F major, the last note at last; 50.2 back, two notes, a wrong wall, home
+# tune: a stumble onto the off-beat, two dry steps, then a long lean and a sigh; each time a step higher
+key F minor
+meter 2/4
+tempo 84
+start 0.5
+hit 38.3 = 27.1
+hit 50.2 = 35.1
+chords: | Fm | Dbmaj7 | Gm7b5 | C7 | Ab/C | Db | C7 | N | Ab | Fm7 | Bbm7 | Eb7 | N | Db | Gb | Ab7 | Ab7 | Bbm | Bdim7 | C7 | N | Db7 | C7 | A | E7 | C7 | F | Dm7 | Gm7 | C7 | F/A | Bb Bdim7 | C7 | F | N | N | C7 Db | F |
+r: mp | F3s' Ab3e> F3s' C4e' Ab3e' | ( Db4e.> C4s Ab3q ) | G3s' Bb3e> G3s' Db4e' Bb3e' | ( C4e.> Bb3s G3q ) | mf Ab3s' C4e> Ab3s' Eb4e' C4e' | ( F4e.> Eb4s ) C4e' Db4e' | dim ( C4e Bb3e ) ( G3e E3e' ) | Z |
+r: p | zq ( Eb3q | C3q. ) ze | zq ( F3q | Eb3q. ) ze | Z |
+r: p | Db3s' F3e> Db3s' Ab3e' F3e' | ( Bb3e.> Ab3s Gb3q ) | C3s' Eb3e> C3s' Gb3e' Eb3e' | ( F3e Eb3e ) C3e' ze |
+r: cresc | ( Bb2e. Db3s F3q> ) | ( B2e. D3s F3q> ) | ( C3e. E3s ) G3e' Bb3e' | Z | mp ( Db3e. F3s Ab3e ) Cb4e' | ( C4e. Bb3s G3e ) E3e' | Z | Z | mf ( G3e Bb3e ) ( C4e E4e |
+r: f | F3s' ) A3e> F3s' C4e' A3e' | ( D4e.> C4s A3q ) | G3s' Bb3e> G3s' D4e' Bb3e' | ( C4e.> Bb3s ) G3e' C3e' | A3s' C4e> A3s' F4e' C4e' | ( G4e.> F4s ) D4e' B3e' | ( C4e Bb3e ) ( G3e E3e | F3q'> ) zq |
+r: p | F3s' Ab3e' zs zq | Z | ( G3e E3e F3q_ | F3h ) |
+v: p | Z | zq ze F5e' | Z | zq G5e' E5e' | Z | Z | Z | mp C5s' Db5s' C5e' ze E5e'> |
+v: p | Z | Z | Z | Z | mp D5s' Eb5s' D5e' zq |
+v: p | zq F4s' Ab4e> F4s' | Db5e' Bb4e' zq | zq Gb4s' C5e> Gb4s' | Eb5e' C5e' ze. B4s' |
+v: p | zq ze F5e' | ze D5e' zq | zq ze E5e' | zq ze B4e'> | Z | Z | mp E5s' C#5s' A4s' C#5s' E5e' A5e' | G#5s' E5s' B4s' E5s' D5e' ze | Z |
+v: mp | Z | zq A4s' C5e> A4s' | Z | zq E5s' G5e> E5s' | Z | zq D5s' F5e> D5s' | Z | F5e' ze C5e' A4e' |
+v: p | Z | C5s' Db5s' C5e' ze E5e' | Z | Z |
+p: p | ze [Ab4 C5]e' ze [Ab4 C5]e' | ze [Ab4 C5]e' zq | ze [Bb4 Db5]e' ze [Bb4 Db5]e' | ze [Bb4 E5]e' zq | ze [Ab4 Eb5]e' ze [Ab4 C5]e' | ze [Ab4 F5]e' ze [F4 Db5]e' | [E4 Bb4]e' ze [E4 Bb4]e' ze | Z |
+p: mp | Ab4s' C5e> Ab4s' Eb5e' C5e' | ( F5e.> Eb5s C5q ) | Bb4s' Db5e> Bb4s' F5e' Db5e' | ( Eb5e Db5e ) ( Bb4e G4e' ) | Z |
+p: pp | ze [Ab3 Db4]e' zq | ze [Bb3 Db4]e' zq | ze [C4 Gb4]e' zq | Z |
+p: p | ze [Db4 F4]e' zq | ze [D4 Ab4]e' zq | ze [E4 Bb4]e' zq | Z | ze [F4 Cb5]e' ze [F4 Cb5]e' | ze [E4 Bb4]e' zq | pp ze [C#4 E4]e' ze [C#4 E4]e' | ze [D4 E4]e' zq | cresc ( G4e Bb4e ) ( C5e E5e |
+p: mf | F5e' ) [A4 C5]e' ze [A4 C5]e' | ze [A4 C5 F5]e' zq | ze [Bb4 D5]e' ze [Bb4 D5]e' | ze [Bb4 E5]e' zq | ze [A4 C5 F5]e' ze [A4 C5]e' | ze [Bb4 D5]e' ze [Ab4 D5]e' | [G4 C5 E5]e' ze [E4 Bb4]e' ze | [F4 A4 C5]e' ze zq |
+p: pp | Z | Z | zq [F4 Ab4 Db5]q | [F4 A4 C5]h |
+p2: p | F2e' ze C3e' ze | Db2e' ze zq | G2e' ze Db3e' ze | C2e' ze G2e' Bb2e' | C3e' ze Ab2e' ze | Db3e' ze Bb2e' ze | C2e' ze C3e' ze | Z |
+p2: p | Ab2e' ze Eb3e' ze | F2e' ze C3e' ze | Bb2e' ze F2e' ze | Eb2e' ze Eb3e' Db3e' | zq ze C3e' |
+p2: pp | Db2e' ze Ab2e' ze | Gb2e' ze Db2e' ze | Ab2e' ze Eb2e' ze | Ab2e' ze zq |
+p2: p | Bb1e' ze F2e' ze | B1e' ze F2e' ze | C2e' ze G2e' ze | Z | Db2e' ze Ab2e' ze | C2e' ze G2e' ze | pp A2e' ze E2e' ze | E2e' ze G#2e' ze | C2q' C2e' E2e' |
+p2: mf | F2e' ze C3e' ze | D2e' ze A2e' ze | G2e' ze D3e' ze | C2e' ze G2e' E2e' | A2e' ze F2e' ze | Bb2e' ze B2e' ze | C3e' ze C2e' ze | F2e' C2e' F1q' |
+p2: pp | Z | Z | zq [Db2 Ab2]q | [F1 C2]h |

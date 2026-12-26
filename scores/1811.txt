@@ -1,0 +1,33 @@
+# idea: two polite people always start at the same moment, stop at the same moment, and say: after you; only the hedgehog has never noticed that there are rules
+# plan: 0 both start, both stop, the piano bows; 5.5 bassoon walks across; 16 flute in F, the bassoon lets her pass; 27.8 he becomes a ball: D flat, the walk goes on inside the piano over a bass that sinks by semitones; 38 noses out, one by one; 45 the palm; 47 all walk at once and nobody bumps into anybody
+# tune: one step, two tiny ones, two steps, then a dotted sniff that sits down
+key Bb major
+meter 2/4
+tempo 92
+start 0.4
+hit 47.0 = 37.1
+chords: | Bb | F7 | Eb | F7 | Bb | C7/E | F7/Eb | Bb/D | Bb | Gm | F7 | Bb | F | G7 | C7/Bb | F/A | F | Dm | Bbm | Ab7 | Ab7 | Db | Eb7/Db | Ab7/C | Db/Cb | Gb/Bb | F#m/A | A7/G | A7 | Dm | Eb | F | Gm | C7 | F7 | F7 | Bb | C7/E | F7/Eb | Bb/D | Ebm | F7 | Bb |
+r: mf | F3e' ( F3s G3s ) A3e' ze | Z | Eb3e' ( Eb3s F3s ) G3e' ze | Z |
+r: mf | F3e' ( F3s G3s ) A3e' Bb3e' | ( C4e. Bb3s ) G3q' | Eb3e' ( Eb3s F3s ) G3e' A3e' | ( Bb3e. A3s ) F3q' | F3e' ( F3s G3s ) A3e' Bb3e' | ( D4e. C4s ) Bb3e' G3e' | ( F3e A3e C4e ) Eb3e' | D3q' zq |
+r: p | A2q' zq | zq ( G3e. F3s | E3q' ) zq | zq ( A3e. G3s | F3e' ) ze A3e' ze | ( F3e D3e ) F3q' | ( Db4q Bb3q | Ab3h ) | Z |
+r: p | Z6 | zq ( A2e C#3e | E3e G3e ) zq |
+r: mp | D3e' ( D3s E3s ) F3e' ze | Z | F3e' ( F3s G3s ) A3e' ze | zq zs ( D3s G3e | C4e. Bb3s A3e ) G3e' | zq ze ( C3e | cresc F3h ) |
+r: f | F3e' ( F3s G3s ) A3e' Bb3e' | ( C4e. Bb3s ) G3q' | Eb3e' ( Eb3s F3s ) G3e' A3e' | ( Bb3e. A3s ) F3q' | ( Eb4e. Db4s ) Bb3e' Gb3e' | ( F3e A3e C4e ) Eb3e' | Bb2q' zq |
+f: mf | F5e' ( F5s G5s ) A5e' ze | Z | G5e' ( G5s A5s ) Bb5e' ze | Z |
+f: p | Z | zq ze ( G5e | F5q' ) zq | zq ( F5s G5s ) F5e' | Z | zq ze ( D5e | C5q. Eb5e | D5q' ) zq |
+f: mf | C5e' ( C5s D5s ) E5e' F5e' | ( G5e. F5s ) D5q' | Bb4e' ( Bb4s C5s ) D5e' E5e' | ( F5e. E5s ) C5q' | C5e' ( C5s D5s ) E5e' F5e' | ( A5e. G5s ) F5e' D5e' | ( Bb5e. Ab5s ) F5e' Db5e' | dim ( C5q Eb5q | Gb5h ) |
+f: pp | ( F5q' ) zq | Z3 | ( Db5h | C#5q. A4e | G4q' ) zq | Z |
+f: mp | Z | Eb5e' ( Eb5s F5s ) G5e' ze | Z | G5e' ( G5s A5s ) Bb5e' ze | zq ze ( E5e | Eb5e. D5s C5e ) A4e' | cresc ( F5h ) |
+f: mf | ( D5q. F5e | E5q ) G5e' Bb5e' | ( A5q. Eb5e | D5e' ) ( F5s G5s ) F5q' | ( Gb5q Bb5e ) Eb5e' | ( F5e Eb5e C5e ) A4e' | Bb4q' zq |
+p: p | Z | zq [Eb4 A4]q' | Z | zq [C4 F4]q' |
+p: p | Z | ze [Bb3 E4]e' zq | zq ze [C4 F4]e' | zq ( Bb4s C5s Bb4e ) | Z | zq ze [D4 G4]e' | [A3 Eb4]q' zq | Z |
+p: p | zq ze [A3 C4]e' | ze [B3 F4]e' zq | ze [Bb3 G4]e' zq | zq ze C4e' | Z | [A3 F4]q' zq | ze [Db4 F4]e' zq | zq [C4 Gb4]q | ( Eb4e Gb4e C5e Eb5e ) |
+p: mp | Ab4e' ( Ab4s Bb4s ) C5e' Db5e' | ( Eb5e. Db5s ) Bb4q | Gb4e' ( Gb4s Ab4s ) Bb4e' C5e' | ( Db5e. Cb5s ) Ab4q | ( Gb4e. F4s Gb4e Bb4e | A4e. G#4s A4e C#5e | E5q. C#5e | A4q ) zq |
+p: p | ze [F4 A4]e' zq | Z | ze [A4 C5]e' zq | Z | ze [Bb3 E4]e' zq | [A3 G4]q' zq | [A3 Eb4]h |
+p: mp | Z | ze [Bb3 G4]e' zq | zq ze [A3 C4]e' | ze [Bb3 F4]e' zq | ze Gb4e' zq | [A3 F4]q' zq | [Bb3 D4]q' zq |
+p2: p | Bb2q' zq | zq F2q' | Eb2q' zq | zq F2q' |
+p2: p | Bb2q' F2q' | E2q' zq | Eb2q' F2q' | D2q' zq | Bb1e' ze D2e' F2e' | G2q' D3q' | F2q' C3e' A2e' | Bb1q' zq |
+p2: p | F2q' C3q' | G2q' zq | Bb2q' G2q' | A2q' zq | F2q' C3q' | D3q' ze A2e' | Bb2q' Db3q' | Ab2h | Ab2q' zq |
+p2: pp | Db3q. Ab2e | Db3q. Bb2e | C3q. Ab2e | Cb3q. Ab2e | Bb2q. Gb2e | A2q. F#2e | G2q. E2e | A1h |
+p2: p | D2q' A2q' | Eb2q' zq | F2q' C3q' | G2q' zq | C3e' ze G2e' E2e' | F2q' C3q' | F2h |
+p2: mf | Bb2q' F2q' | E2q' G2e' C3e' | Eb2q' F2q' | D2e' ze F2e' Bb2e' | Gb2q' Eb2q' | F2e' C3e' F2q' | Bb1q'> zq |

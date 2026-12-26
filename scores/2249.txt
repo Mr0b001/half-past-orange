@@ -1,0 +1,23 @@
+# idea: a broad lazy swing tune has to go through the neck of a jar: in the middle its big leaps are squeezed into semitones, one voice wide, and on the other side it unfolds again, eight arms at once
+# plan: 0 a question of the bassoon alone; 4 piano charleston under glass, D flat with a raised fourth; 26.6 the lid turns, clicks; 33 the neck: everything within three semitones, no bass; 41.4 out: A major, big leaps, stride; 47.4 home to D flat, he strolls away; 54 one wrong note, the right one
+# tune: a lazy pick-up, an octave leap that lands on the raised fourth, a shrug down in triplets
+key Db major
+meter 4/4
+tempo 116
+start 0.3
+swing .66
+ped beat
+hit 33.0 = 17.1
+hit 41.4 = 21.1
+chords: | N | Db6 | Eb7/Db | Db6 | Eb7/Db | Bbm7 | Eb7 | Ab7sus4 | Ab7 | Db6 | Eb7/Db | Db6 | N | Bb7 | E7 | A7 | N | N | N | E7 | A | B7/A | A | Ab7 | Db6 | Eb7 Ab7 | Db6 |
+r: mf | ze ( Ab2e Db3e F3e ) Ab3q' G3q | F3h. zq | zq ze ( Eb3e G3q. ) F3e' | ( Db3h. ) ze ( Ab2e | Db3e F3e ) G3q> ( F3e3 Eb3e3 Db3e3 ) Bb2q' | Db3q' zq zh | zq ze ( Bb2e Db3e G3e ) Bb3q' | ( Ab3q. Gb3e Eb3h ) | zh ze ( Ab2e Db3e F3e |
+r: mf | Ab3q ) Bb3e' Ab3e' F3q' zq | ze ( Ab2e Eb3e G3e ) Bb3q ( Ab3e3 G3e3 Eb3e3 ) | F3q' Db3q' zh | p ze Ab2e' A2e' ze Ab2e' A2e' zq | Z | ze D3e' Eb3e' ze D3e' E3e' zq | zh ze ( C#3e E3e G3e ) |
+r: p | ( G3e G#3e A3e ) ze ( G#3e G3e ) zq | ze ( G3e G#3e A3e ) ze ( Bb3e A3e G#3e ) | ( G3e3 G#3e3 A3e3 Bb3q ) ( A3e3 Bb3e3 B3e3 C4q ) | cresc ( B3h D4q ) ( G#3e B3e ) |
+r: f | ( E4h> ) C#4e' A3e' E3q' | ze ( E3e A3e C#4e ) D#4q ( C#4e3 B3e3 A3e3 ) | A3q' E3q' zq ( C#3e E3e | F#3q. Eb3e C3q Ab2q ) | mf ( Db3e F3e ) Ab3q ( G3e3 F3e3 Db3e3 ) Bb2q' | ze ( Db3e Eb3e G3e ) Gb3q' C3q' | D3q'>* zq Db3q' zq |
+p: mp | Z | [F3 Bb3 Db4]q. [F3 Bb3 Db4]e' zh | [G3 Bb3 Eb4]q. [G3 Bb3 Eb4]e' zh | zq [F3 Bb3 Db4]q' ze [F3 Ab3 Db4]e' zq | [G3 Bb3 Eb4]q. [G3 Bb3 Eb4]e' zh | zq ze ( F5e Ab5e Db6e ) Bb5q' | [G3 Db4]q. [G3 Db4]e' zh | zq ( Db5e Eb5e ) Gb5q' ( F5e3 Eb5e3 Db5e3 ) | [Gb3 C4]q. [Gb3 C4]e' zh |
+p: mp | zq [F3 Bb3 Db4]q' ze [F3 Bb3 Db4]e' zq | [G3 Bb3 Eb4]q. [G3 Bb3 Eb4]e' zh | zq ( Ab5e F5e ) Db5q' ( Eb5e3 Db5e3 Bb4e3 ) | zh. D5e' D5e' | [D4 Ab4]q. [D4 Ab4]e' zh | zh. G#5e' G#5e' | [C#4 G4]q. [C#4 G4]e' zh |
+p: pp | C#5e' ze ze C#5e' ze ze D5e' ze | C#5e' ze ze C5e' ze ze C#5e' ze | ( D5e C#5e C5e C#5e ) D5e' ze Eb5e' ze | [D4 G#4]e' ze E5e' ze F5e' ze G#5e' ze |
+p: mf | zq [C#4 E4 A4]q' zq [C#4 E4 A4]q' | zq [D#4 F#4 A4]q' ze [D#4 F#4 A4]e' zq | zq [C#4 E4 A4]q' ( C#6e A5e ) E5q' | zq [C4 Gb4]q' zq [C4 Gb4]q' | mp [F3 Bb3 Db4]q. [F3 Bb3 Db4]e' zh | zq [G3 Db4]q' ze [Gb3 C4]e' zq | zq [F3 Bb3]q' [F3 Ab3 Db4]q' zq |
+p2: p | Z | Db2q' zq zq Ab2q' | Db2q' zq zq Bb2q' | Db2q' zq Ab2q' F2q' | Db2q' zq zq G2q' | Bb1q' zq F2q' Bb2q' | Eb2q' zq zq Bb2q' | Ab2q' zq Eb2q' zq | Ab1q' zq zq Eb2q' |
+p2: p | Db2q' zq zq Ab2q' | Db2q' zq zq Bb2q' | Db2q' zq Ab2q' Db2q' | Z | Bb1q' zq zq F2q' | Z | A1q' zq zq E2q' | Z2 | zh. A2q' | E2q' zq G#2q' B2q' |
+p2: mf | A2q' [E3 C#4]q' E2q' [E3 C#4]q' | A2q' [D#3 B3]q' F#2q' zq | A2q' [E3 C#4]q' zq E2q' | Ab2q' Eb2q' C2q' zq | p Db2q' zq zq Ab2q' | Eb2q' zq Ab2q' zq | Ab2q' zq Db2q' zq |

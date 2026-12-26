@@ -1,0 +1,33 @@
+# idea: one pin is missing, so the waltz has a hole where its highest note should be; the old man hums wrong notes into it until he remembers the right one, and in the end the box forgets and he does not
+# plan: 0 the box (kalimba), E flat waltz, the top note is a hole and the left hand steps into it; 12 accordion tries: too low, too high; 20.5 he has it and holds it while the harmony turns under him; 24 she dances, tune whole; 35.5 B major, his own waltz of long ago; 47 the spring runs down, the hole is back; 55 he sings the last note himself
+# tune: long, short, long upwards, then nothing where the top should be, and two quick steps and a hop down as if nobody had noticed
+key Eb major
+meter 3/4
+tempo 124
+start 0.5
+hit 24.0 = 17.1
+ped beat
+rit 3
+chords: | Eb | Eb | Fm7 | Bb7 | Eb | Cm | F7 Bb7 | Eb | Eb | Ddim7 | Eb | C7 | Eb7 | N | B | Bb7sus4 | Eb | Eb/G | Fm7 | Bb7 | Eb7 | Ab6 | Bb7 | Eb | B | B/D# | E | C#m7 | B/F# | G#m7 | F7 | Bb7 | Eb | Eb | Fm7 | Abm | N | Eb |
+# the box
+k: mf | ( G4q. Ab4e Bb4q ) | zq ( G4e F4e ) Eb4q' | ( F4q. G4e Ab4q ) | D5q' C5e' Ab4e' F4q' | ( G4q. Ab4e Bb4q ) | zq ( G4e F4e ) C4q' | ( D4q. F4e Bb4e Ab4e ) | G4q' zh |
+k: mp | ( G4q. Ab4e Bb4q ) | Z | ( G4q. Ab4e Bb4q ) | Z | p ( G4e Ab4e ) Bb4q' zq | Z3 |
+k: mf | ( G4q. Ab4e Bb4q ) | Eb5q'> ( G4e F4e ) Eb4q' | ( F4q. G4e Ab4q ) | D5q' C5e' Ab4e' F4q' | ( G4q. Ab4e Bb4q ) | Eb5q'> ( C5e Bb4e ) Ab4q' | ( D4q. F4e Bb4e Ab4e ) | G4q' Eb4q' zq |
+k: mp | Z | zq F#4e' B4e' D#5q' | Z | zq E4e' G#4e' C#5q' | zq D#4q' F#4q' | Z | zq A4e' C5e' Eb5q' | D5q' Ab4e' F4e' zq |
+k: p | ( G4q. Ab4e Bb4q ) | zq ( G4e F4e ) Eb4q' | pp ( F4q. G4e Ab4q ) | zh. | zq G4e Ab4e Bb4q | Z |
+# Lev
+a: p | Z | zq ( C4q Bb3q ) | Z | Z | Z | zq ( Eb4q D4q ) | Z | zq ( Bb3e C4e Db4q ) |
+a: mp | Z | ( D5h Cb5q ) | Z | ( E5q. F5e E5q ) | zh ( C5e Db5e | D5q ) zh | p cresc Eb5h._ | Eb5h._ |
+a: mf | Eb5q ( D5q C5q | Bb4h G4q ) | ( C5q. Bb4e Ab4q | F4h ) zq | ( Db5q. C5e Bb4q | C5h Eb4q ) | ( F4q Ab4q. F4e ) | Eb4q' ze f ( F#4e G#4e A#4e |
+a: f | B4q. C#5e D#5q | F#5h ) ( D#5e E5e | G#5q. F#5e E5q | C#5h ) zq | ( D#5e E5e D#5e C#5e B4q | F#4h ) ( G#4e B4e | dim Eb5q. Db5e C5q | mp Bb4h Ab4q | G4q' ) zh |
+a: p | Eb5q zh | Z | zq ( Cb5q Ab4q ) | Z | mp Eb5h. |
+p: p | zq [G3 Bb3]q' [G3 Bb3]q' | zh [G3 Bb3]q' | zq [Ab3 C4]q' [Ab3 C4]q' | zq [Ab3 D4]q' zq | zq [G3 Bb3]q' [G3 Bb3]q' | zh [G3 C4]q' | zq [A3 Eb4]q' [Ab3 D4]q' | zq ( Bb5e G5e ) Eb5q' |
+p: p | zq [G3 Bb3]q' [G3 Bb3]q' | zq [F3 Ab3]q' zq | zq [G3 Bb3]q' [G3 Bb3]q' | zq [Bb3 E4]q' zq | zh [G3 Db4]q' | Z | pp ( F#3e B3e D#4e F#4e D#4e B3e ) | ( F3e Bb3e Eb4e Ab4e D4e Ab3e ) |
+p: mp | zq [G3 Eb4]q' [G3 Eb4]q' | ze ( Bb5e G5e Eb5e ) zq | zq [Ab3 Eb4]q' [Ab3 Eb4]q' | ze ( D6e C6e Ab5e ) F5q' | zq [G3 Db4]q' [G3 Db4]q' | zq [Ab3 C4]q' [Ab3 C4]q' | zq [Ab3 D4]q' [Ab3 D4]q' | [G3 Eb4]q' zh |
+p: mp | zq [D#4 F#4]q' [D#4 F#4]q' | ze ( B5e A#5e F#5e ) D#5q' | zq [G#3 E4]q' [B3 E4]q' | ze ( E5e G#5e B5e ) G#5q' | zq [D#4 F#4]q' [D#4 F#4]q' | zq ( D#5e F#5e B5q ) | zq [A3 Eb4]q' [A3 Eb4]q' | zq [Ab3 D4]q' zq |
+p: pp | zq [G3 Bb3]q' zq | zh [G3 Bb3]q' | zq [Ab3 C4]q' zq | ~[Ab3 Cb4 Eb4]q zh | Z | ~[G3 Bb3 Eb4]h. |
+p2: p | Eb2q' zh | zh G2q' | F2q' zh | Bb1q' zq F2q' | Eb2q' zh | zh C2q' | F2q' zq Bb1q' | Eb2q' zq Bb1q' |
+p2: p | Eb2q' zh | F2h zq | Eb2q' zh | C2h zq | zh Bb1q' | Z | pp B1h. | Bb1h. |
+p2: mp | Eb2q Bb2q' zq | G2q Bb2q' G2q' | F2q C3q' zq | Bb1q F2q' Ab2q' | Eb2q Bb2q' zq | Ab2q Eb2q' C2q' | Bb1q F2q' zq | Eb2q' Bb1q' zq |
+p2: mp | B1q F#2q' B2q' | D#2q B2q' F#2q' | E2q B2q' zq | C#2q G#2q' E2q' | F#2q B2q' zq | G#1q D#2q' F#2q' | F2q C3q' zq | Bb1q F2q' zq |
+p2: pp | Eb2q' zh | zh G2q' | F2q' zh | Ab1q zh | Z | Eb2h. |

@@ -1,0 +1,25 @@
+# idea: a tango against an onion: whoever has goggles on dances it straight, whoever has none sinks by half steps
+# plan: 0 accordion, D minor, the knife in the piano; 13.2 he walks in with the bassoon, F major, what is for dinner; 19.6 two breaths, and his tune melts down by half steps; 26 the mask fogs: the tango high, half as fast, groping; 28.4 he runs; 34 the knife loses count; 37 the mask is lifted, nothing; 39 she sobs, by half steps; 44.3 he is back, in goggles: tango, both, not one tear; 54 almost
+# tune: a stab, a quick bite from below, three short steps; then a long proud note that looks down
+key D minor
+meter 4/4
+tempo 112
+start 0.4
+hit 13.2 = 7.1
+hit 39.0 = 19.1
+chords: | Dm | Gm6 | A7 | Dm | Dm | Eb A7 | F | C7 | F/A | Bbm6 | F/C D7 | Gm7 C7 | Bb | Bbm6 | F/A | Eb/G | A7 | A7 | Dm | Gm6 | A7 | Dm | Gm6 | Dm/A A7 | Dm | Dm |
+a: mf | A4q'> ze ( G#4s A4s ) D5e' ze C#5e' D5e' | ( E5q.> D5e Bb4q' ) zq | A4q'> ze ( G#4s A4s ) C#5e' ze Bb4e' A4e' | ( F4q. E4e D4q' ) zq | ( D5e F5e ) A5q'> G5e' F5e' ze E5e' | ( Eb5e. F5s G5e Eb5e ) C#5q' zq |
+a: p | Z | zh zq ( Bb4e G4e | A4q' ) zq zh | Z | zq A4e' ze zq ( F#4s G4s A4e' ) | zh zq C5e' ze |
+a: pp | ( F5h E5q F5q | Db5q ) zq zq ( E5e F5e | A5q. G5e F5q ) zq | ( G5h F5e Eb5e ) zq | ( C#5q E5q ) zh | Z |
+a: mp | ( F5e E5e ) ze A4e ( E5e Eb5e ) zq | ( D5e C#5e ) zq ( C#5e C5e Bb4q ) | ( Bb4e A4e' ) zq zh | mf zh ze ( A4e D5e E5e | G5q.> E5e Bb4q' ) zq | ( F5e. E5s D5e F5e ) E5e' C#5e' ze ( G#4s A4s | D5q' ) zq zh | zq pp ( Bb4q A4h ) |
+r: mf | Z6 | C3q'> ze ( B2s C3s ) F3e' ze E3e' F3e' | ( G3q.> F3e D3q' ) zq | ( A3e C4e ) D4q'> ( C4e A3e ) F3q' | mp ( G3q Gb3e' ) ze ( F3q E3e' ) ze | ( Eb3e. D3s Db3e' ) ze ( F3e C3e ) zq | ( D3q. Bb2e G2q' ) zq |
+r: p | Z | ( F3s Db3s Bb2s Db3s F3e' ) ze ( G3s E3s C3s E3s Bb3e' ) ze | Z4 | Z | Z | zh mf A2q'> ze ( G#2s A2s | D3e' ) ze C#3e' D3e' ( F3q. E3e | ( D3e. E3s Bb2e' ) ze G2e' Bb2e' D3e' ze | A2q'> ze ( G#2s A2s ) C#3e' E3e' G3e' ze | F3e' D3e' ze A2e' D2q' zq | Z |
+p: p | ze D4s' D4s' [D4 F4]e' ze zq D4e' ze | ze [D4 G4]e' ze D4s' D4s' [Bb3 E4]e' ze zq | ze E4s' E4s' [C#4 G4]e' ze zq E4e' E4e' | zq D4s' D4s' D4e' ze [A3 D4]e' ze A3e' | ze [D4 F4]e' ze D4s' D4s' [D4 A4]e' ze zq | [Eb4 G4]e' ze ze Eb4e' [C#4 G4]e' E4s' E4s' ze E4e' |
+p: p | ze [A4 C5]e' zq ze [A4 C5]e' A4s' A4s' ze | ze [G4 Bb4]e' zq [E4 Bb4]e' ze zq | zq [F4 C5]e' ze A4s' A4s' ze [F4 C5]e' ze | ze [Db4 Bb4]e' zq ze [Db4 G4]e' zq | ze [C4 A4]e' ze C4s' C4s' [C4 F#4]e' ze zq | ze [D4 Bb4]e' zq [Bb3 E4]e' E4s' E4s' ze E4e' |
+p: pp | zq [D4 Bb4]e' ze zq D4e' ze | ze Db4e' zq zq [Db4 G4]e' ze | zq [C4 F4]e' ze ze C4e' zq | zq Bb3e' ze zh | E4e' ze zq ze E4e' zq | ~[A3 C#4 G4]h zh |
+p: pp | zh zq [A3 D4]q' | zh [Bb3 E4]q' zq | zh p E4e' E4s' E4s' ze E4e' | ze [D4 F4]e' zq D4s' D4s' ze [D4 F4]e' ze | ze [D4 G4]e' zq [Bb3 E4]e' ze zq | ze [D4 F4]e' zq [C#4 G4]e' ze zq | [A3 D4 F4]q' zq zh | zh [F3 D4]h |
+p2: mp | D2q' ze A2e' D3q' A2q' | G2q' zq Bb2q' D3q' | A2q' ze E2e' A1q' C#2q' | D2q' A2q' D2q' zq | D2q' ze A2e' F2q' D2q' | Eb2q' Bb2q' A1q' zq |
+p2: p | F2q' zq C2q' F2q' | C2q' ze G2e' C2q' zq | A1q' zq C2q' F2q' | Bb1q' zq zh | C2q' zq D2q' zq | G2q' zq C2q' zq |
+p2: pp | [Bb1 F2]h. zq | [Bb1 F2]h zh | [A1 F2]h. zq | [G1 Eb2]h zh | A1q zq zh | Z |
+p2: p | D2h zh | G1h zh | A1q' zq zh | D2q' ze A2e' D2q' zq | G2q' zq zq G1q' | A1q' zq A1q' A1q' | D2q' zq zh | zh pp D2h |
+# heard: a proud tango with a knife; somebody strolls in and melts into tears, the proud one breaks down too, and then both dance it dry-eyed, except for one sniff at the end

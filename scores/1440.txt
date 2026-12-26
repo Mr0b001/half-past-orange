@@ -1,0 +1,29 @@
+# idea: the waiter's tune is short and sure of itself, only the plates panic round it; the last guest does not run, and the very same tune turns out to be a hymn
+# plan: 0 plates rattle, no tune; 4 the waiter, accordion, one hop and two stamps; 12 piano takes the tray, cadence slips to A flat; 20 E minor, the bass carries it, all others flutter; 27 A flat, long line across the bar; 39.3 the tower sways in twos; one bar of nothing; 45.5 the hymn; 54 the hop again, crisp
+# tune: a hop up the chord, two stamps on top, one still higher, then quickly down the kitchen stairs
+key C major
+meter 3/4
+tempo 185
+start 0.4
+hit 39.3 = 41.1
+hit 45.5 = 48.1
+ped beat
+chords: | C | C | G7 | G7 | C | F | G7 | Am | Dm | C/E | D7/F# | G | C | F | G7 | Ab | Ab | Db | G7 | C | Em | Em | Am | B7 | Em | C | F#m7b5 | B7 | Ab | Ab/C | Db | Bbm7 | Eb7 | Eb7 | Ab | Fm | Dm7b5 | G7 | G7/B | G7 | C/G | Ab/G | F#dim7 | F#dim7 | G7 | G7 | N | C | C/E | F | G7/B | Am | Dm | C/G | G7 | C | C | C |
+a: mf | Z4 | ( C5e E5e ) G5q' G5q' | A5q'> zq G5q' | ( F5e E5e ) D5q' B4q' | C5q'> zh | ( D5e F5e ) A5q' A5q' | G5q'> zq E5q' | ( F#5e E5e ) D5q' A4q' | B4q' zh |
+a: p | zq [E4 G4]q' zq | zq [F4 A4]q' [F4 A4]q' | zq [F4 B4]q' zq | [Eb4 Ab4]q'> zq Eb5q' | ( C5h Ab4q ) | ( F5h Db5q ) | ( B4e D5e ) F5q' D5q' | E5q' zq B4e' B4e' |
+a: p | zh G4e' B4e' | E5q' zh | zh A4e' C5e' | D#5q' zq F#4q' | zq G4e' B4e' zq | E5q' zq C5q' | zq A4e' C5e' E5q' | D#5q' zq Eb5q |
+a: mf | ( Eb5h._ | Eb5q C5q Ab4q ) | ( F5h. | Db5q Bb4q ) F4q | ( G4h Bb4q | Db5h Eb5q ) | ( C5h.) | Ab4q ( C5q F5q ) | cresc ( Ab5h F5q ) | G5q' ( F5e D5e ) B4q' | ( D5h F5q ) | G5q' zq B4q' |
+a: f | ( C5e E5e ) G5q' ( C5e E5e | G5q' ) ( C5e Eb5e ) Ab5q' | ( C5e Eb5e ) A5q' ( C5e Eb5e | A5q' ) zq [Eb4 A4]q' | [D4 F4 B4]q'> zq [D4 F4 B4]q'> | zq [F4 G4 D5]q'> zq | Z |
+a: mf | ( C5h E5q ) | G5h. | ( [C5 A5]h G5q ) | ( F5q. E5e D5q ) | E5h. | ( D5q F5q A5q ) | ( [C5 G5]h E5q ) | ( D5q. C5e B4q ) | C5h. | Z2 |
+p: mf | G5e' G5e' zq C6q' | zq G5e' G5e' zq | F5e' F5e' zq B5q' | zq D5e' F5e' G5q' | p zq [E4 G4]q' [E4 G4]q' | zq [F4 A4]q' zq | zq [D4 F4]q' [D4 F4]q' | [C4 E4]q' ( E5e D5e C5q' ) | zq [D4 F4]q' [D4 F4]q' | zq [E4 G4]q' zq | zq [C4 F#4]q' [C4 F#4]q' | mf ( G5e A5e B5e D6e ) G5q' |
+p: f | ( C5e E5e ) G5q' G5q' | A5q'> zq G5q' | ( F5e E5e ) D5q' B4q' | C5q'> ( Eb5e Ab5e C6e Eb6e | C6q' ) zh | zq ( Ab5e F5e ) Db5q' | mf zq [F4 B4]q' [F4 B4]q' | [E4 G4 C5]q' zh |
+p: p | zq [G3 E4]q' [G3 E4]q' | Z | zq [A3 E4]q' [A3 E4]q' | zq [A3 D#4]q' zq | zq [G3 E4]q' zq | zq [G3 E4]q' zq | zq [A3 E4]q' zq | [A3 D#4]q' zh |
+p: p | ( Ab3q Eb4q Ab4q' ) | zq ( Eb4q Ab4q' ) | ( Db4q Ab4e F4e ) Db4q' | zq ( F4q Ab4q' ) | ( Bb3q Eb4e Db4e ) G4q' | zq [Db4 G4]q' [Db4 G4]q' | ( Ab3q Eb4q Ab4q' ) | zq ( C4q F4q' ) | cresc zq [C4 F4]q' [C4 F4]q' | zq [B3 F4]q' zq | zq [D4 F4]q' [D4 F4]q' | [B3 F4]q' zh |
+p: f | [E4 G4]q'> zq [E4 G4]q'> | zq [Eb4 Ab4]q'> zq | [Eb4 A4]q'> zq [Eb4 A4]q'> | zq [Eb4 A4]q'> zq | ( G5e F5e D5e B4e ) G5q' | ( F5e D5e B4e G4e ) F4q' | Z |
+p: p | zq ( E4q G4q ) | zq ( G4q E4q ) | zq ( F4e A4e C5q ) | zq ( F4q G4q ) | zq ( E4q A4q ) | zq ( F4e A4e D5q ) | zq ( E4q G4q ) | zq ( F4e G4e B4q ) | zq ( E4q G4q ) | mf ( C5e E5e ) G5q' G5q' | [E4 G4 C5]q' zh |
+b: mp | Z2 | zh G2q' | zh B2q' | C3q' zh | F2q' zq A2q' | G2q' zh | A2q' zq E2q' | D2q' zh | E2q' zq G2q' | F#2q' zh | G2q' D2q' G1q' |
+b: mp | C3q' zh | F2q' zq A2q' | G2q' zh | Ab2q'> zh | Ab2q' zq Eb2q' | Db2q' zh | G2q' zq B1q' | C2q' zh |
+b: f | ( E2e G2e ) B2q' B2q' | C3q'> zq B2q' | ( A2e G2e ) E2q' C2q' | B1q'> zh | ( E2e G2e ) B2q' B2q' | C3q'> zq G2q' | ( A2e G2e ) F#2q' E2q' | B2q' zh |
+b: p | Ab2h. | C3h Ab2q | Db2h. | Bb1h Db2q | Eb2h. | Eb2q G2q Bb2q | Ab2h. | F2h. | D2h. | G2q' zq D2q' | B1h. | G1q' zh |
+b: f | G1q'> zq G2q' | zq G2q' zq | F#2q'> zq C3q' | zq F#2q' zq | G2q'> zq G2q' | zq G1q' zq | Z |
+b: mp | C2h. | E2h. | F2h A2q | B1h D2q | A1h. | D2h. | G2h C2q | G1h. | C2h. | Z | C2q' zh |

@@ -1,0 +1,20 @@
+# idea: the tune is a lively siciliana, but in every third bar it has to yawn, and the yawn is what the others catch
+# plan: 0 the street rocks; 4.8 flute: two bars of dance, a seventh wide open, a slide down; again, wider; 20 the piano has caught it; 24 flute; 36.9 a passer-by, awake, D major; 45.5 he too: both yawn at once, from the middle outwards; 54 all asleep, the piano rocks on for a bar
+# tune: the dotted hop of a siciliana up a fourth, twice; then a seventh that takes a whole bar to open
+key B dorian
+meter 6/8
+tempo 84
+start 0.5
+transpose -1
+hit 36.9 = 18.1
+hit 45.5 = 22.1
+chords: | Bm | E/B | Bm | E/B | Bm/A | G#m7b5 | G | E | F#m7 | F#7 | Bm | E/G# | Bm | E/B | G | F#7 | Bm | D | A/C# | D/F# | F#7 | Bm/F# | Em7 | F#7 | Bm | Bm |
+f: mf | Z2 | ( F#4e. G#4s A4e B4q ) F#4e' | ( B4e. C#5s D5e E5q ) B4e' | ( F#4q. E5q._ | E5e D5e C#5e B4q. ) | ( D5e. C#5s B4e D5q ) G4e' | ( G#4q. F#5q._ | F#5e E5e D5e C#5q A4e | A#4h. ) |
+f: mp | Z | zq. zq E5e' | mf ( F#4e. G#4s A4e B4q ) F#4e' | ( B4e. C#5s D5e E5q ) B4e' | ( G4q. G5q._ | G5e F#5e E5e C#5q A#4e | B4q. ) zq A4e' | ( A4e. B4s A4e D5q ) A4e' | ( E5e. F#5s E5e A5q ) E5e' | ( F#5e. G5s F#5e D5q ) B4e' | ( C#5q. A#4q ) ze |
+f: mf | ( B4q. A5q._ | A5e G5e F#5e E5q D5e | dim C#5q. A#4q. | p B4h. ) | Z |
+p: p | zq [D4 F#4]e' zq [D4 F#4]e' | zq [E4 G#4]e' zq. | zq [B3 D4]e' zq [B3 D4]e' | zq [E4 G#4]e' zq [E4 G#4]e' | zq [B3 D4]e' zq. | ze [B3 D4 F#4]q zq. | zq [B3 D4]e' zq [B3 D4]e' | zq [B3 E4]e' zq. | zq [A3 C#4 E4]e' zq. | zq [C#4 E4]e' ( C#4q. |
+p: mf | B4q._ B4e A4e G#4e | F#4e E4e D4e E4q. ) | p zq [B3 D4]e' zq [B3 D4]e' | zq [E4 G#4]e' zq [E4 G#4]e' | zq [B3 D4]e' zq. | zq [C#4 E4]e' zq. | [B3 D4]q. zq. | [F#4 A4]e' ze [F#4 A4]e' zq [F#4 A4]e' | [E4 A4]e' ze [E4 A4]e' zq [C#4 E4 A4]e' | [D4 A4]e' ze [F#4 A4]e' zq [F#4 B4]e' | [E4 A#4]q. zq. |
+p: p | ( D4q. C4q._* | C4e B3e A3e G3q. ) | ( E4q. C#4q. ) | [B3 D4]q. zq [D4 F#4]e' | pp zq [D4 F#4]e' [B3 D4]q. |
+p2: p | B1q. F#2q B2e | B1q. G#2q B2e | B1q. F#2q B2e | B1q. G#2q B2e | A1q. F#2q. | G#1q. D3q. | G1q. D2q G2e | E2q. B2q. | F#2q. C#3q. | F#2h. |
+p2: p | B1e F#2e D3e F#3q. | G#1e E2e B2e G#2q. | B1q. F#2q B2e | B1q. G#2q B2e | G1e D2e B2e D3q. | F#1e C#2e A#2e E3q. | B1q. F#2q. | D2e' ze A2e' D3q A2e' | C#2e' ze A2e' C#3q A2e' | F#2e' ze D3e' F#2q B2e' | F#1q. F#2q. |
+p2: p | F#1e F#2e B2e D3q. | E1e B1e G2e B2q. | F#1q. C#2q F#2e | B1q. F#2q B2e | pp B1q. F#2q. |

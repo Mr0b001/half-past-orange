@@ -1,0 +1,24 @@
+# idea: the same riff on both sides of the table, one of them always a semitone higher; the kettle has been climbing in half steps behind their backs and gets there first
+# plan: 0 walking left hand, the kettle hums; 4 the left arm, bassoon, C; 12 the right arm, cello, D flat; 20 they push each other upwards; 27.5 a slow customer: piano alone, A flat; 35 arm against arm, semitone on semitone; 44.6 the whistle, hands open; 48.5 the riff together in sixths
+# tune: a rest, two quick steps, a stamp on three, and two steps that fall back
+key C major
+meter 4/4
+tempo 124
+start 0.5
+swing .62
+hit 44.6 = 24.1
+chords: | C7 | C7 | C7 | F7 | C7 | G7 | Db7 | Gb7 | Db7 | Ab7 | C7 | Db7 | D7 | Eb7 | Ab | Fm7 | Db7 | G7 | C7 Db7 | C7 Db7 | D7 Eb7 | E7 F7 | F#dim7 | N | N | C7 | F7 | C/G G7 | C |
+r: mf | Z2 | zq G3e' A3e' C4q> Bb3e' G3e' | ( A3q Eb3e F3e ) zh | zq G3e' A3e' C4q> E4e' C4e' | ( D4h B3q ) zq | Z | zh zq Db3q' | Z | zh Eb3e' C3e' Ab2q' | zq G3e' A3e' C4q> G3q' | zh zq Ab2q' | zq A3e' B3e' D4q> A3q' | zh zq Bb2q' |
+r: mf | Z4 | zq G3e' A3e' C4h*> | zq G3e' A3e' C4h*> | zq A3e' B3e' D4h*> | cresc zq B3e' C#4e' E4h*> | f ( Eb4h. C4q ) | Z | Z |
+r: mf | zq G3e' A3e' C4q> Bb3e' G3e' | ( A3q C4e D4e Eb4q ) C4q' | ( E3q G3q ) ( B3e D4e ) B3q' | C4q'> zq C3q'> zq |
+s: mf | Z3 | zh zq ( Eb3e C3e ) | Z | zh zq ( F3e G3e ) | zq Ab3e' Bb3e' Db4q> Cb4e' Ab3e' | ( Bb3q E3e Gb3e ) zh | zq Ab3e' Bb3e' Db4q> F4e' Db4e' | ( Eb4h C4q ) zq | Z | zq Ab3e' Bb3e' Db4q> Ab3q' | Z | zq Bb3e' C4e' Eb4q> Bb3q' |
+s: mf | Z4 | Db3q' zq zq Db4q'> | Z | zh zq Eb4q'> | zh zq F4q'> | f ( F#4h. A3q ) | Z | Z |
+s: mf | zq E4e' F4e' A4q> G4e' E4e' | ( F4q A4e Bb4e A4q ) F4q' | ( G4q E4q ) ( F4e G4e ) D4q' | E4q'> zq C3q'> zq |
+f: p | zh zq G5q | Z | Z | zh zq A5e' A5e' | Z | zh zq B5q | Z | zh zq Bb5e' Bb5e' | Z | zh zq C6q | Z | Z | Z | zh zq G5e' G5e' |
+f: p | Z2 | zh zq Ab5q | zh G5e' G5e' G5q | Z | zh zq Ab5e' Ab5e' | zh zq Bb5e' Bb5e' | mp zh zq A5e' A5e' | cresc ( C6w | f A5w_ | A5q dim G5q E5q D5q ) | Z | mp zh zq C6e' A5e' | Z | G5q'> zh. |
+p: p | zq [E4 Bb4]q'> zh | zq [E4 Bb4]q'> zq [E4 A4]e' ze | [E4 Bb4]q' zh. | zh [A4 Eb5]q'> zq | [E4 Bb4]q' zh. | zh [F4 B4]q'> zq | [F4 Cb5]q' zh. | zh [E4 Bb4]q'> zq | [F4 Cb5]q' zh. | zh [Gb4 C5]q'> zq | [E4 Bb4]q' zh [E4 Bb4]q' | [F4 Cb5]q' zh [F4 Cb5]q' | [F#4 C5]q' zh [F#4 C5]q' | [G4 Db5]q' zh [G4 Db5]q' |
+p: mp | ( C5q. Eb5e_ Eb5e ) Db5e C5e Bb4e | ( Ab4q. C5e_ C5h ) | ( F5q. Eb5e_ Eb5e ) Db5e Cb5e Ab4e | ( B4q D5e F5e G5q' ) zq |
+p: mp | [E4 Bb4]q' zq zq [F4 Cb5]q' | [E4 Bb4]q' zq zq [F4 Cb5]q' | [F#4 C5]q' zq zq [G4 Db5]q' | [G#4 D5]q' zq zq [A4 Eb5]q' | f [A4 C5 Eb5]q'> zh. | Z2 | mf [E4 Bb4]q' zh [E4 Bb4]q' | [Eb4 A4]q' zh [Eb4 A4]q' | [E4 C5]q' zq [F4 B4]q' zq | [E4 G4 C5]q'> zh. |
+p2: mp | C2q E2q G2q A2q | Bb2q. G2e E2q zq | C2q E2q G2q E2q | F2q A2q C3h | C3q Bb2q G2q E2q | G2q. B2e D3q Ab2q | Db2q F2q Ab2q F2q | Gb2q zq Db3q Bb2q | Db3q Cb3q Ab2q F2q | Ab2q. Gb2e Eb2q zq | C2q E2q G2q C#2q | Db2q zq Ab2q Eb2q | D2q F#2q A2q D2q | Eb2q zq Bb2h |
+p2: p | Ab2q ( Eb3h C3q ) | F2q ( C3h Eb3q ) | Db2q ( Ab2h F3q ) | G2q ( D3q F3q ) B2q |
+p2: mp | C2q' zq Db2q' zq | C2q' zq Db2q' zq | D2q' zq Eb2q' zq | E2q' zq F2q' zq | f [F#1 F#2]q'> zh. | Z2 | mf C2q E2q G2q A2q | F2q A2q C3q A2q | G2q E2q G2q B2q | C3q'> zq C2q'> zq |

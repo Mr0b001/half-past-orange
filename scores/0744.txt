@@ -1,0 +1,21 @@
+# idea: a rag that walks in circles: every strain ends where it began, and he signs it like a painter; the scooter wipes it off in four bars, half a step too high; he shrugs and draws the first line again
+# plan: 0 the signature first; 3.4 bass draws, flute rags in A, wider with every bar; 17 the piano takes the broom: F sharp minor, tune in the left hand, sparrows answer; 31 second circle, signed, a long look; 35.5 last curl; 44 scooter: B flat, flute runs, all in shreds; 49 nothing; 51.5 the first bar as if nothing had happened, the bass goes on alone
+# tune: a syncopated rock in thirds, short-long-short, each time one step wider; then it tumbles back to the middle
+key A major
+meter 2/4
+tempo 84
+start 0.5
+hit 44.0 = 31.1
+hit 51.5 = 36.1
+chords: | E7 | A | A | A | D | D | B7 | E7 | A F#7 | B7 E7 | A | C#7 | F#m | F#m | Bm | C#7 | F#m | D | G#m7b5 | C#7 | A | A/C# | D | D#dim7 | A/E F#7 | B7 E7 | A | N | F7 | E7 | Bb | Eb | Bb | F7 | N | A | A | A |
+f: mf | ( B5s A5s G#5s F#5s ) E5e' G#4e' | A4e' ze zq | A5s' C#6e B5s_ B5s A5s E5e' | ze ( C#5s D5s E5q ) | A5s' D6e B5s_ B5s A5s F#5e' | ze ( D5s E5s F#5q ) | ( D#5s F#5e A5s_ A5s G#5s F#5e ) | ( E5s G#5e B5s_ B5e ) D5e' | ( C#5s E5e A5s G5s F#5s E5e ) | ( D#5s F#5s B5e ) ( G#5s E5s D5e ) | C#5e' A4e' zq |
+f: mp | Z | zq ze C#6e | F#5e' ze zq | zq ze D6e | G#5e' ze zq | Z | ze ( A5s F#5s D5q ) | ze ( B5s G#5s D5q ) | ( F5s G#5s C#5e_ C#5s D5s D#5e' ) |
+f: f | ( E5s A5e C#6s_ C#6s B5s A5e' ) | ( A5s E5e C#5s_ C#5s E5s A5e' ) | ( F#5s A5e D6s_ D6s C#6s A5e' ) | ( F#5s A5e C6s_ C6s A5s F#5e' ) | ( E5s A5s C#6s B5s A#5s G5s E5e ) | ( D#5s F#5s A5e ) ( G#5s B5s D5e ) | A5e'> ze zq | Z | p ( C5s Eb5e A5s_ A5q ) | ( B4s D5e G#5s_ G#5e' ) ze |
+f: f | ( F5s Bb5e D6s_ D6s C6s Bb5e' ) | ze ( G5s Bb5s Eb6e D6e ) | ze ( D6s Bb5s F5e' ) D5e' | dim ( Eb5s F5s A5q Eb5e' ) | Z | mp A5s' C#6e B5s_ B5s A5s E5e' | ze ( C#5s D5s E5e' ) ze | Z |
+p: mf | [G#4 D5]e' ze zq | [C#4 E4 A4]e' ze zq | p ze [C#4 E4]e' ze E4e' | ze [C#4 E4]e' A4e' ze | ze [D4 F#4]e' ze F#4e' | ze [D4 F#4]e' A4e' ze | ze [D#4 A4]e' ze [D#4 A4]e' | ze [D4 G#4]e' zq | ze [C#4 E4]e' ze [C#4 A#4]e' | ze [D#4 A4]e' ze [D4 G#4]e' | [C#4 E4]e' ze ( C#5s B4s A4s G#4s ) | ( F4e' ) ze zq |
+p: mf | F#4s' A4e G#4s_ G#4s F#4s C#4e' | ze ( A3s B3s C#4q ) | F#4s' B4e A4s_ A4s F#4s D4e' | ze ( F4s G#4s C#5q ) | A4s' C#5e B4s_ B4s A4s F#4e' | ( D4s F#4s A4e_ A4e ) D4e' | ( D4s F#4s B4e_ B4e ) D4e' | [B3 F4]e' ze zq |
+p: p | ze [E4 A4]e' ze A4e' | ze [E4 A4]e' zq | ze [F#4 A4]e' ze A4e' | ze [F#4 A4]e' zq | [E4 A4]q [E4 A#4]q | [D#4 A4]q [D4 G#4]q | [C#4 E4 A4]e'> ze zq | Z | pp zq [Eb4 A4]q | zq [D4 G#4]q |
+p: mf | [D4 F4]e' ze [D4 F4]e' ze | [Eb4 G4]e' ze [Eb4 G4]e' ze | [D4 F4]e' ze zq | [Eb4 A4]e' ze zq | Z | p Z | zq [C#4 E4]e' ze | Z |
+b: mp | E2e' ze E2e' ze | A1e' ze zq | A2q' E2q' | A2q' C#3q' | D3q' A2q' | D2q' F#2q' | B2q' F#2q' | E2q' G#2q' | A2q' F#2q' | B2q' E2q' | A2q' E2q' | C#3q' G#2q' |
+b: mp | F#2q' C#3q' | F#2q' E2q' | D2q' F#2q' | C#2q' G#2q' | F#2q' A2q' | D3q' C3q' | B2q' G#2q' | C#3q' B2q' | A2q' E2q' | C#3q' A2q' | D3q' A2q' | D#3q' F#2q' | E2q' F#2q' | B2q' E2q' | A2e'> ze zq | zq A2e' ze | F2h | E2q E2e' ze |
+b: mf | Bb2e' F2e' D2e' F2e' | Eb2e' Bb2e' G2e' Bb2e' | Bb1e' D2e' F2e' Bb2e' | F2e' C2e' A1e' F1e' | Z | p A2q' E2q' | A2q' C#3q' | A2q' ( E2s F#2s G#2s A2s' ) |

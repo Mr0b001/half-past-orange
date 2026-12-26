@@ -1,0 +1,37 @@
+# idea: every phrase brakes for its last note like a tram for its stop, and never takes it: the wheels run through into another key, and the people call after it, half a step too low
+# plan: 0 galop in C with a flat seventh, piano over a plucked bass, bell; 7 through the stop into A flat, bassoon; 14 E, piano; 20.5 C minor: the people at the kerb have the tune, twice as slow, bassoon, then the piano, wheels whispering; 34 the bass climbs by half steps, everybody holds up a hand; 43 the hill, the tune panting in wide chords; 50 downhill, light; 54 the last note is not there, and somebody at the kerb adds it
+# tune: a tap, two quick wheels, a tap, a push to the top that hangs, and two taps down; at the end four steps to the door, and no door
+key C mixolydian
+meter 4/4
+tempo 142
+start 0.5
+hit 43.0 = 26.1
+hit 50.0 = 30.1
+chords: | C7 | Bb/D | C/E F | G7 | Ab7 | Gb/Bb | Ab/C Db | Eb7 | E7 | D/F# | Am F | G7 | Cm | Cm/Bb | Bb/D | Bb7 Fm | Cm/Eb | Fm | Cm/G | G7 | Ab | F7/A | Gm/Bb | G7/B | N | C | C7/Bb | F/A Dm | G7sus4 G7 | C7 | F/A | G7 | C |
+p: mf | G5e' E5s F5s G5e' C6e>_ C6e Bb5e' G5q' | F5e' D5s E5s F5e' Bb5e>_ Bb5e A5e' F5q' | E5e' C5s D5s E5q' F5e' D5s E5s F5e' A5e' | cresc G5e' F5e' E5e' D5e' zh |
+p: p | zq [C5 Gb5]e' ze zh | zq Db5e' ze ze Gb5e' zq | zq Eb5e' ze zq F5e' ze | zq [Db5 G5]e' ze zh |
+p: mf | B4e' G#4s A4s B4e' E5e>_ E5e D5e' B4q' | A4e' F#4s G4s A4e' D5e>_ D5e C5e' A4q' | C5e' A4s B4s C5q' F5e' C5s D5s F5e' A5e' | cresc G5e' F5e' D5e' B4e' zh |
+p: pp | ze C5s G4s Eb4e' ze zh | ze C5s G4s Eb4e' ze ze G4e' zq | ze D5s Bb4s F4e' ze zh | ze D5s Bb4s F4e' ze zq p ( C5e F5e |
+p: mp | G5q' ) ( Eb5e F5e G5q C6q_ | C6q ) Ab5q' F5q' C5q' | Eb5q' ( C5e D5e Eb5q G5q | F5q. ) D5e' B4q' zq |
+p: mp cresc | Ab4e' Ab4s Bb4s C5e' Eb5e>_ Eb5q' zq | A4e' A4s Bb4s C5e' F5e>_ F5q' zq | Bb4e' Bb4s C5s D5e' G5e>_ G5q' ze D5e' | B4e' D5s F5s G5e' B5e>_ B5q' zq | f C6e' ze zq zh |
+p: f | [E5 G5]q> E5e F5e G5q [E5 C6]q>_ | [E5 C6]q Bb5q' G5q' E5q' | mf [C5 F5]q> C5e E5e F5q' [F5 A5]q' | cresc G5q' F5q' E5q' D5q' |
+p: mp | G5e' E5s F5s G5e' C6e>_ C6e Bb5e' G5q' | F5e' D5s E5s F5e' A5e>_ A5q' p E5s F5s A5e' | G5e' F5e' E5e' D5e' zh | pp zh ~[E4 Bb4]h |
+p2: p | zq E4e' ze zq Bb3e' ze | zq Bb3e' ze ze D4e' zq | zq C4e' ze zh | [B3 F4]e' ze [B3 F4]e' ze zh |
+p2: p | Z4 | Z | Z | zq E4e' ze zq A3e' ze | [G3 F4]e' ze zq zh |
+p2: p | Z4 | ze C4s G3s Eb3e' ze zh | ze C4s Ab3s F3e' ze zh | ze C4s G3s Eb3e' ze zh | ze [F3 B3]e' zq zh |
+p2: p | zq Eb4e' ze zh | zq Eb4e' ze zh | zq [Bb3 G4]e' ze ze G4e' zq | zq [B3 F4]e' ze [B3 F4]e' ze zq | Z |
+p2: mf | ze [G3 E4]e' zq C3e' G3e' zq | ze [G3 E4]e' zq Bb2e' G3e' zq | ze [F3 C4]e' zq D3e' A3e' zq | G2e' [C4 D4]e' zq G2e' [B3 F4]e' zq |
+p2: p | Z | zq C4e' ze zh | [B3 F4]e' ze [B3 F4]e' ze zh | Z |
+b: mf | C2q' zq G2q' zq | D2q' zq Bb1q' D2q' | E2q' zq F2q' A2q' | G2q' F2e' D2e' G1q' zq |
+b: mp | Ab1q' zq Eb2q' zq | Bb1q' zq Gb2q' Db2q' | C2q' zq Db2q' F2q' | Eb2q' G2e' Eb2e' Bb1q' zq |
+b: mf | E2q' zq B1q' zq | F#2q' zq D2q' F#2q' | A2q' zq F2q' A2q' | G2q' ze D2e' G1q' zq |
+b: p | C2q' zq G2q' zq | Bb1q' zq G2q' zq | D2q' zq F2q' zq | Bb1q' zq Ab1q' C2q' | Eb2q' zq C2q' zq | F2q' zq C2q' zq | G2q' zq Eb2q' zq | G1q' zq B1q' D2q' |
+b: mp cresc | Ab1q' zq C2q' Eb2q' | A1q' zq C2q' F2q' | Bb1q' zq D2q' G2q' | B1q' B1q' D2q' G2q' | p zh G1e' ze G1e' ze |
+b: mf | C2q> zq G1q' zq | Bb1q> zq G1q' zq | A1q> zq D2q' zq | G1q> zq G1q' B1q' |
+b: mp | C2q' zq G2q' zq | A1q' zq F2q' A2q' | G2q' F2e' D2e' zh | p zq C2h. |
+r: mf | Z3 | zh ( D4e.> C4s' ) zq | Eb3e' C3s Db3s Eb3e' Ab3e>_ Ab3e Gb3e' Eb3q' | Db3e' Bb2s C3s Db3e' Gb3e>_ Gb3e F3e' Db3q' | C3e' Ab2s Bb2s C3q' F3e' Db3s Eb3s F3e' Ab3e' | G3e' F3e' Eb3e' Db3e' zh | Z3 | zh zq ( D3e F3e |
+r: mf | G3q' ) ( Eb3e F3e G3q C4q_ | C4q ) Bb3q' G3q' Eb3q' | F3q' ( D3e Eb3e F3q Bb3q_ | Bb3q ) Ab3q' F3q' zq | Z3 | zh ( Eb4e.> D4s' ) zq |
+r: mp | Z4 | zq ( Db4e.> C4s' ) zh | Z | zh. ( E3e G3e | C4q' ) A3q' zh | zh ( D4q. B3e' ) |
+r: p | Z2 | zh ( Db4e.> C4s' ) zq | Z |
+g: p | Z3 | zh zq A6e' E6e' | Z20 | p A6e' E6e' zq A6e' E6e' zq | Z6 | pp zh zq Ab6e' Eb6e' | Z |
+# heard: a tram that hurries towards every stop, rings, and is already in the next street while somebody calls after it

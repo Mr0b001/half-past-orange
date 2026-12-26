@@ -1,0 +1,24 @@
+# idea: on the pavement the waltz is in minor and short of breath; in every window the same waltz has already bought the coat, but the street always walks on before the last word; only when she stands still does it get its last note
+# plan: 0 piano steps, D minor, three bars at a time; 4.3 window, accordion, D major; 12.9 F; 22.2 B flat, in sixths; 31.4 G flat, far away; 36.5 slower and slower, the window tune has got into her shoes; 45.4 she stands: D major, the whole of it, and the word; 54.4 leeks
+# tune: long-short-long up a chord, long-short-long down, each time a third lower: a coat swung round the shoulders
+key D minor
+meter 3/4
+tempo 138
+start 0.5
+hit 4.3 = 4.1
+hit 12.9 = 11.1
+hit 22.2 = 18.1
+hit 31.4 = 25.1
+hit 45.4 = 36.1
+hit 54.4 = 43.1
+chords: | Dm | Gm6 | A7 | D | Bm7 | Em7 | A7 | Dm | Gm6 | A7 | F | Dm7 | Gm7 | C7 | Dm | E7 | A7 | Bb | Ebmaj7 | Cm7 | F7 | Dm | Bdim7 | A7 | Gb | Ebm7 | Abm7 | Db7 | Dm | Gm | Em7b5 | A7 | Bb | Gm6 | A7 | D | B7 | Em7 | Gm6 | D/A | A7 | D | Dm | A7 |
+a: mf | Z3 | ( A4q. D5e F#5q ) | ( E5q. D5e B4q ) | ( G4q. B4e D5q ) | C#5q' zh | Z3 | ( C5q. F5e A5q ) | ( G5q. F5e D5q ) | ( Bb4q. D5e F5q ) | E5q' zh | Z3 |
+a: mf | ( F4q. Bb4e D5q ) | ( G5q. F5e D5q ) | ( Eb5q. C5e G4q ) | A4q' zh | Z3 | mp ( Bb4q. Db5e Gb5q ) | ( F5q. Eb5e Db5q ) | ( B4q. Ab4e Gb4q ) | F4h zq | Z4 | pp ( D4h. | E4h. | C#4h ) zq |
+a: f | ( A4q. D5e F#5q ) | ( A5q. F#5e D#5q ) | ( G5q. F#5e E5q ) | dim ( Bb4q. D5e G5q ) | ( F#5h E5e D5e ) | ( E5q. C#5e A4q ) | p D5h._ | D5q' zh | zq pp ( C#5e. D5s A4q ) |
+a2: mp | Z17 | ( D4q. F4e Bb4q ) | ( Bb4q. Bb4e G4q ) | ( G4q. Eb4e Eb4q ) | Eb4q' zh | Z14 | ( F#4q. A4e D5q ) | ( D#5q. B4e A4q ) | ( B4q. B4e G4q ) | ( G4q. Bb4e Bb4q ) | ( A4h G4e F#4e ) | ( G4q. G4e E4q ) | F#4h._ | F#4q' zh | Z |
+p: mf | A4q' ( D5e. E5s F5q' ) | ( E5e. D5s Bb4q' ) zq | A4q' C#5q' zq | p zq [F#4 A4]q' [F#4 A4]q' | zq [F#4 A4]q' zq | zq [G4 B4]q' [G4 B4]q' | zq mf ( E5e. C#5s A4q' ) | A4q' ( D5e. E5s F5q' ) | ( G5e. F5s E5q' ) zq | C#5q' A4q' zq | p zq [A4 C5]q' [A4 C5]q' | zq [A4 C5]q' zq | zq [F4 Bb4]q' [F4 Bb4]q' | zq mf ( G5e. E5s C5q' ) |
+p: mf | F5q' ( D5e. F5s A5q' ) | ( G#5e. F5s D5q' ) B4q' | C#5q' zq zq | p ze ( F4e Bb4e D5e F5q ) | ze ( G4e Bb4e D5e Bb4q ) | ze ( G4e Bb4e C5e Eb5q ) | zq mf ( Eb5e. C5s A4q' ) | D5q' ( A4e. B4s D5q' ) | ( F5e. D5s B4q' ) zq | A4q' C#5q' zq | pp ( Db6q Bb5q Gb5q ) | ( Db6q Bb5q Gb5q ) | ( B5q Ab5q Gb5q ) | ( B5q Ab5q F5q ) |
+p: mp | ( A4q. D5e F5q ) | ( D5q. Bb4e G4q' ) | ( G4q. Bb4e D5q ) | C#5q' zh | dim ( F4q. Bb4e D5q' ) | zq Bb4q' zq | A4q' zh | mp ze ( D5e F#5e A5e D6q ) | ze ( D#5e F#5e A5e B5q ) | ze ( B4e E5e G5e B5q ) | ze ( Bb4e E5e G5e Bb5q ) | ze ( F#4e A4e D5e A5q ) | zq [G4 C#5]q' [G4 C#5]q' | ze ( A4e D5e F#5e A5q ) | p A4q' ( D5e. E5s F5q' ) | zq pp [E4 G4]q zq |
+b: mp | D2q' zq A2q' | G2q' zq D2q' | A1q' C#2q' zq | D2q A2q zq | B1q F#2q zq | E2q B2q zq | A1q E2q zq | D2q' zq A2q' | Bb2q' zq G2q' | A2q' A1q' zq | F2q C3q zq | D2q A2q zq | G2q D3q zq | C2q G2q zq | D2q' zq F2q' | E2q' zq G#2q' | A2q' G2q' F2q' |
+b: mp | Bb1h F2q | Eb2h Bb2q | C2h G2q | F2q C2q zq | D2q' zq F2q' | B1q' zq D2q' | A1q' E2q' zq | p Gb1h. | Eb2h Bb2q | Ab1h Eb2q | Db2h Ab1q | D2q' zq zq | G2q' zq D2q' | Bb1q' zq zq | A1q' zq A2q' | Bb1q' zh | G1q' zh | A1q' zh |
+b: mf | D2q A2q D3q | B1q F#2q A2q | E2q B2q E3q | G2q D3q zq | A1q F#2q A2q | A1q E2q G2q | p D2h. | D2q' zq A2q' | A1h. |

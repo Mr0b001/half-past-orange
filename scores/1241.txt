@@ -1,0 +1,23 @@
+# idea: behind the dial left is right and low is high: the bass sings the waltz and the melody instrument ticks above it, always with one tick missing; only for a moment, out in the square, one hears it the way everybody else does
+# plan: 0 behind the glass, A minor, the plucked bass sings, the piano ticks with a hole; 18 the same waltz from the front, accordion on top; 28 egg and salt: F sharp minor, the piano alone in the tenor, the ticks wander; 38 the watch: tick, tick, nothing; 41 back and front at once, bass and accordion against each other; 54 one tick, a hole, the last one
+# tune: a step, a leap of a fifth that leans and falls, a long note; again, a sixth high; then three stairs and home
+key A minor
+meter 3/4
+tempo 147
+start 0.4
+ped beat
+chords: | Am | Am | Dm | Dm | G7 | E7 | Am | Am | C | C | F | F | Bm7b5 | E7 | Am | Am | Dm | Dm/F | G7 | E7/G# | Am | A7 |
+chords: | F#m | C#7/E# | F#m/E | D | Bm | C#7 | F#m | E7 | N | Bb | N | E7 | Am | Am/G | Dm/F | Dm | G7 | E7 | F | F | Bm7b5 E7 E7 | Am | N | Am |
+b: mf | A2q ( E3q. D3e | C3h B2q ) | A2q ( F3q. E3e | D3h C3q ) | B2q' D3q' F3q' | ( E3h G#2q ) | A2h. | Z | C3q ( G3q. F3e | E3h D3q ) | C3q ( A3q. G3e | F3h E3q ) | D3q' B2q' F2q' | ( E2h G#2q ) |
+b: p | A2q' zh | A2q' zq E2q' | D3q' zh | F2q' zq A2q' | G2q' zh | G#2q' zq B2q' | A2q' zh | A2q' zq C#3q' |
+b: p | F#2q' zh | Z | E2q' zh | D2q' zq A2q' | B2q' zh | C#3q' zq C#2q' | F#2q' zh | E2q' zq G#2q' | Z | Bb2q zh | Z | mp E2q' F#2q' G#2q' |
+b: mf | A2q ( E3q. D3e | C3h B2q ) | A2q ( F3q. E3e | D3h C3q ) | B2q' D3q' F3q' | ( E3h G#2q ) | A2q ( F3q. E3e | C3h A2q ) | D3q' E3q' E2q' | A2h zq | Z | A1q' zh |
+p: p | [C5 E5]q' [C5 E5]q' zq | [C5 E5]q' zq [C5 E5]q' | [D5 F5]q' [D5 F5]q' zq | [D5 F5]q' zq [D5 F5]q' | zq [B4 F5]q' [B4 F5]q' | [B4 D5]q' zq [B4 D5]q' | [C5 E5]q' [C5 E5]q' zq | [C5 E5]q' zq E5q' | [C5 G5]q' [C5 G5]q' zq | [C5 G5]q' zq [C5 G5]q' | [C5 F5]q' [C5 F5]q' zq | [A4 F5]q' zq [A4 F5]q' | zq [A4 D5]q' [A4 D5]q' | [G#4 D5]q' zq zq |
+p: p | zq [C4 E4]q' [C4 E4]q' | zq [C4 E4]q' zq | zq [D4 F4]q' [D4 F4]q' | zq [D4 A4]q' zq | zq [B3 F4]q' [B3 F4]q' | zq [B3 E4]q' zq | zq [C4 E4]q' [C4 E4]q' | zq [C#4 G4]q' zq |
+p: mp | ( A4q. G#4e F#4q | E#4h G#4q ) | ( C#5q. B4e A4q | F#4h A4q ) | ( D5q. C#5e B4q ) | ( G#4q B4q E#4q | F#4h ) zq | p ( G#4q D4q ) zq | [E5 A5]q' [E5 A5]q' zq | pp ( D5h F5q ) | [E5 A5]q' zh | mp ( B4q D5q ) zq |
+p: p | [C5 E5]q' [C5 E5]q' zq | [C5 E5]q' zq zq | [A4 D5]q' [A4 D5]q' zq | [A4 D5]q' zq zq | zq [F4 B4]q' [F4 B4]q' | [G#4 D5]q' zq zq | [A4 C5]q' [A4 C5]q' zq | [A4 C5]q' zq zq | zq [G#4 D5]q' [G#4 D5]q' | [A4 C5]q' zh | E5q' E5q' zq | [C5 E5 A5]q' zh |
+p2: p | Z22 | F#2q ( C#3q A3q ) | E#2q ( C#3q B3q ) | E2q ( C#3q A3q ) | D2q ( A2q F#3q ) | B2q ( F#3q D3q ) | C#3q G#3q zq | F#2q ( C#3q A2q ) | E2q zh | Z | [Bb2 F3]h. | Z | Z | Z12 |
+a: p | zh E4q' | zq E4q' zq | zh F4q' | zq F4q' zq | Z | zq G#4q' zq | ( A4h. | E4h ) zq | zh E4q' | zq G4q' zq | zh A4q' | zq A4q' zq | Z | mf zq zq G#4q' |
+a: mf | A4q ( E5q. D5e | C5h B4q ) | A4q ( F5q. E5e | D5h C5q ) | B4q' D5q' F5q' | ( E5h G#4q ) | A4h. | dim ( G4h. |
+a: p | F#4h ) zq | Z | Z | zq ( D4q F#4q ) | Z | Z | zq ( C#4q F#4q | E4h ) zq | Z4 |
+a: mf | ( E5h C5q ) | E5q ( A5q. G5e | F5h D5q ) | F5q ( A5q. G5e | F5q D5q B4q | G#4h B4q ) | ( C5h A4q | F5h C5q ) | ( D5q B4q G#4q | A4h ) zq | Z | [E4 A4]q' zh |

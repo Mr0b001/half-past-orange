@@ -1,0 +1,26 @@
+# idea: a procession cannot pass a man who ties his shoe: the march stops one note before its end, and nobody may have that note until the bow is tied
+# plan: 0 steps in the piano; 3.7 flute, a small march of silhouettes, D minor, the bass goes down the hill; 16.7 bassoon takes it over, F major; 24.9 he stops on the leading note; 26.4 the same note under G flat: weightless, the march at half speed, two loops in the piano; 39.4 the pull; 41 off again, one after the other, a beat apart; 54 all gone, only the cat, who has no laces, sits down on the last note
+# tune: a dotted step uphill to a short high one, a dotted bow back down
+key D minor
+meter 2/4
+tempo 74
+start 0.5
+hit 41.0 = 26.1
+chords: | Dm | Dm | Dm | C | Bb | A7 | Dm/F | Gm6 | A7 | Dm | F | C/E | Bb | F/A | Gm7 | A7 | Gb | Gb/Bb | Cbmaj7 | Gb/Db | Ebm | Abm7 | Db7 | Gb | N | Dm | Dm | C | Bb | A7 | Dm/F | Gm6 | A7 | Bb | D |
+f: mp | Z2 | D5e. E5s F5e A5e' | ( G5e. F5s E5q ) | D5e. E5s F5e Bb5e' | ( A5e. G5s E5q ) | F5e. G5s A5e D5e' | ( E5e. D5s Bb4q ) | ( C#5e D5e E5e G5e | F5e. E5s D5q' ) | Z4 | zq ( Bb4e D5e | C#5q. ) ze |
+f: pp | Z | ( Gb4q. Ab4e | Bb4q Eb5q | Db5q. Cb5e | Bb4h ) | ( Cb5q. Bb4e | Ab4q F4q | Gb4q. ) ze | Z |
+f: mf | zq D5e. E5s | F5e' A5e' A5q | ( G5e. F5s E5q ) | D5e. E5s F5e Bb5e' | ( A5e. G5s E5q ) | p F5e. G5s A5e D5e' | ( E5e. D5s Bb4q | C#5q. ) ze | Z | Z |
+r: mf | Z4 | Z | zq p E3e' C#3e' | D3e' ze zq | Z | ( A2q C#3q | D3e. C3s Bb2e A2e | mf F3e. ) G3s A3e C4e' | ( Bb3e. A3s G3q ) | D3e. E3s F3e Bb3e' | ( C4e. Bb3s A3q ) | ( Bb3e G3e D4e C4e | Bb3e. G3s C#3q_ |
+r: p | C#3h ) | Z | Z | zq ze ( Db3s Eb3s | Db3s Cb3s Bb2e_ Bb2q ) | Z | zq ( Db3s Eb3s Db3s Cb3s | Bb2q. ) ze | mf C#3e'> zq. |
+r: mf | D3e. E3s F3e A3e' | ( D4q. A3e ) | ( E3e. D3s C3q ) | ( F3q D3q | C#3q E3q ) | p A3e' ze F3e' ze | ( G3q E3q | A2q. ) ze | Z | Z |
+v: p | Z6 | zq A4e' F4e' | Z | zq G4e' E4e' | Z | zq F4e' A4e' | Z | ze D5e' ze Bb4e' | Z | Z | Z |
+v: p | Z9 |
+v: p | Z | zq D4e' F4e' | ze G4e' ze C5e' | Z | ze G4e' zq | zq A4e' F4e' | Z | zq G4e' E4e' | A4e' Bb4e' A4e' C#5e' | ze D5q'> ze |
+p: p | ze [A3 F4]e' ze [A3 F4]e' | ze [A3 F4]e' zq | ze [A3 F4]e' ze [A3 F4]e' | ze [G3 E4]e' zq | ze [F3 D4]e' ze [F3 D4]e' | ze [G3 C#4]e' zq | ze [A3 D4]e' ze [A3 D4]e' | ze [Bb3 E4]e' zq | [G3 E4]e' ze [G3 E4]e' ze | [F3 D4]e' ze zq |
+p: pp | ze [C4 A4]e' ze [C4 A4]e' | ze [C4 G4]e' zq | ze [D4 F4]e' ze [D4 F4]e' | ze [C4 F4]e' ( F4s G4s A4e' ) | ze [Bb3 F4]e' ze [Bb3 F4]e' | [G3 E4]e' ze zq |
+p: pp | ~[Gb4 Bb4 Db5]h | zq ze ( Db5s Eb5s | Gb5s Eb5s Db5e Bb4q ) | Z | zq ze ( Gb5s Ab5s | Bb5s Ab5s Gb5e Eb5q ) | ~[F4 Cb5]h | ~[Gb4 Bb4]h | Z |
+p: mf | zq ze [A3 F4]e' | D4e. E4s F4e A4e' | [G4 C5]e' ze zq | ze [F4 Bb4]e' ze [F4 Bb4]e' | ze [E4 G4]e' zq | p ze [D4 A4]e' ze [D4 A4]e' | ze [Bb3 G4]e' zq | [G3 E4]e' ze zq | pp ~[F4 Bb4 D5]h | ~[F#4 A4 D5]h |
+p2: p | D2e' ze A2e' ze | D2e' ze A2e' ze | D2e' ze A2e' ze | C2e' ze G2e' ze | Bb1e' ze F2e' ze | A1e' ze E2e' ze | F2e' ze D2e' ze | G2e' ze Bb1e' ze | A1e' ze C#2e' ze | D2e' ze ( E2s F2s G2s A2s ) |
+p2: p | F2e' ze C3e' ze | E2e' ze C2e' ze | Bb1e' ze F2e' ze | A1e' ze C2e' ze | G2e' ze D2e' ze | A1e' ze zq |
+p2: pp | [Gb2 Db3]h | [Bb2 Db3]h | [Cb2 Gb2]h | [Db2 Bb2]h | [Eb2 Bb2]h | [Ab1 Gb2]h | [Db2 Ab2]h | [Gb1 Db2]h | Z |
+p2: mf | D2e' ze zq | D2e' ze A2e' ze | C2e' ze G2e' ze | Bb1e' ze F2e' ze | A1e' ze E2e' ze | p F2e' ze D2e' ze | G2e' ze Bb1e' ze | A1e' ze A1e' ze | pp [Bb1 F2]h | [D2 A2]h |

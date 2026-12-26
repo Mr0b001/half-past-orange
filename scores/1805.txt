@@ -1,0 +1,28 @@
+# idea: the mat knows only one dance, wipe, wipe, stamp; everybody who comes home leaves out another part of it, and the dog does all of it at once
+# plan: 0 father, bassoon: wipes long, stamps; 14.3 the boy, flute: only the stamps, no wiping at all; 23 mother: only the wiping, C minor, one foot free in E major, the piano has her tune in the tenor; 40.6 the dog digs: whole tune, flute throws the dust; 53.8 somebody puts the mat straight in C, wink
+# tune: a rocking long-short, long-short, then one dry stamp and an upbeat; a step lower; then it climbs over the top
+key Eb major
+meter 6/8
+tempo 96
+start 0.5
+hit 14.3 = 8.1
+hit 23.0 = 13.1
+hit 40.6 = 22.1
+hit 53.8 = 29.1
+chords: | Eb | Eb | Bb7/D | Bb7 | Eb/G | Fm6/Ab | Bb7 | Ab | Fm | Bb7 | Eb/G | G7 | Cm | Cm/Bb | Ab | E/G# | E | A/C# | Bb7 | Eb/Bb | Bb7 | Eb | Cm | Bb7/D | G7/B | Eb/Bb | Fm6/Ab | Bb7 | C7 | Eb |
+r: mf | ( Bb3q C4e Bb3q G3e ) | Eb3q'> ze zq Bb2e' | ( Ab3q Bb3e Ab3q F3e ) | D3q'> ze zq Bb2e' | ( G3q Ab3e Bb3q C4e | D4q. C4q Ab3e | G3q F3e ) D3q' F3e' |
+r: mp | Eb3q'> ze zq. | zq. zq C3e' | D3q'> ze zq. | zq. zq Eb3e' | ( D3q. F3q. ) |
+r: p | ( Eb3q. ) zq. | Z3 | zq. ( G#3q B3e | C#4q. B3q A3e | Ab3h. ) | ( G3q Ab3e Bb3q. | Ab3q. F3q ) ze |
+r: f | ( Bb3q C4e Bb3q G3e ) | Eb3e'> Eb3e' Eb3e' C3e' ze Bb2e' | ( Ab3q Bb3e Ab3q F3e ) | D3e'> D3e' D3e' B2e' ze D3e' | mf ( G3q Ab3e Bb3q C4e | D4q. C4q Ab3e | G3q F3e ) D3q' F3e' | E3q' ze zq. | p Eb2q'> ze zq. |
+f: p | Z | zq. ( Bb4e Eb5e G5e | F5q' ) ze zq. | zq. ( Ab4e D5e F5e | Eb5q. ) zq. | Z | zq. zq Bb4e' |
+f: mf | C6q'> ze zq Eb5e' | Ab5q'> ze zq C5e' | ( F5e G5e Ab5e Bb5q ) D5e' | ( G5e F5e G5e Bb5q. ) | dim ( B5q. G5q D5e ) |
+f: mp | ( G5q Ab5e G5q Eb5e | C5q. ) zq D5e | ( Eb5q F5e Eb5q C5e | B4h. ) | Z | zq. zq ( E5e | D5h. ) | p zq. ( Bb5q. | Ab5q F5e D5q ) ze |
+f: mp | Eb5q' ze zq. | zq. ( Bb5s C6s Bb5e G5e ) | ( F5q. ) zq. | zq. ( G5s Ab5s G5e F5e ) | mf ( Eb5q. G5q. | F5q. Ab5q. | Bb5q Ab5e F5q D5e ) | E5q' ze zq. | Z |
+p: p | zq. ze [G4 Bb4]e' ze | ze [G4 Bb4]e' [G4 Bb4]e' zq. | zq. ze [F4 Ab4]e' ze | ze [F4 Ab4]e' [F4 Ab4]e' zq. | zq. ze [Eb4 G4]e' ze | [Ab4 C5]q. [F4 D5]q. | [F4 Ab4 D5]q' ze zq. |
+p: mp | zq. ( Eb4q F4e ) | zq. ( Ab4q G4e ) | zq. [D4 Ab4]q. | ze Bb4e' Eb5e' zq. | ze ( D5e F5e B4q. ) |
+p: pp | ze ( Eb4e G4e C5q. ) | ze ( G4e C5e Eb5q. ) | ze ( C4e Eb4e Ab4q. ) | ze ( E4e G#4e ) zq B3e | mp ( G#4q A4e G#4q E4e | C#4q. ) zq E4e | ( F4q G4e F4q D4e | Bb3q. ) ( Eb4q G4e | F4q D4e Ab4q. ) |
+p: mp | ze [G4 Bb4 Eb5]e' [G4 Bb4 Eb5]e' ze [G4 Bb4]e' ze | ze [G4 C5]e' ze zq. | ze [F4 Bb4 D5]e' [F4 Bb4 D5]e' ze [F4 Bb4]e' ze | ze [F4 B4]e' ze zq. | [G4 Bb4]q. [Eb4 Bb4]q. | [F4 C5]q. [D4 Ab4]q. | ze [Ab4 D5]e' [Ab4 D5]e' [F4 Ab4]q' ze | p ( Bb4q C5e Bb4q G4e ) | Eb4q'> ze zq. |
+p2: p | Eb2q. Bb2q. | Eb2q Bb2e G3q' ze | D2q. Bb2q. | Bb1q F2e D3q' ze | G2q. Eb3q. | Ab2q. F2q. | Bb2q. Bb1q' ze |
+p2: p | Ab2q' ze Eb3q' ze | F2q' ze C3q' ze | Bb2q' ze F2q' ze | G2q' ze Bb2q' ze | G2q. B2q. |
+p2: pp | C3q. G2q. | Bb2h. | Ab2q. Eb2q. | G#2q. B2q. | E2e B2e E3e B3q. | C#3e E3e A3e E3q. | Bb2h. | Bb2q. G2q. | Bb2q. Bb1q. |
+p2: mf | Eb2q'> Bb2e' Eb3q' Bb2e' | C2q'> G2e' C3q' ze | D2q'> Bb2e' F3q' Bb2e' | B1q'> G2e' D3q' ze | Bb1q. Bb2q. | Ab2q. F2q. | Bb2q Ab2e F2q D2e | p C2q. G2q. | Eb2q'> ze zq. |

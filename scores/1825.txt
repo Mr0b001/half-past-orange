@@ -1,0 +1,27 @@
+# idea: the lift is a wheel that never stops; she reads aloud on one note and forgets to get out; each floor the same note is one step higher, and only over the attic does the wheel hold its breath
+# plan: 0 the wheel, C minor, left hand; 4.4 flute, one note, too late to be in time; 12 a floor higher; 20 floor three, the bassoon calls, she goes past, he calls again, lower and farther; 35.6 the attic: E major, no wheel, dust and pigeons; 43 down the other shaft, her line turned over; he sees her behind him; 49.6 out: C major, both together; 54 the wheel goes on alone
+# tune: three knocks on one note that begin after the beat, a leap up, a dotted slip back
+key C minor
+meter 4/4
+tempo 122
+start 0.5
+hit 36.0 = 19.1
+hit 49.6 = 26.1
+ped half
+chords: | Cm | Cm | Cm | Ab/C | Fm/C | Cm | Dm7b5 | Gm/D | Cm/Eb | F7/Eb | Bb/D | Eb | Cm | D7 | Gm | Eb | Am7b5 | B7 | E | C#m7 | A | B7sus4 | G7 | Cm | Fm6 | C/G | G7 | C | C |
+f: mp | Z2 | ze G4e' G4e' G4e' ( C5q. Bb4e ) | ( Ab4e G4e ) Ab4e' ze zh | ze Ab4e' Ab4e' Ab4e' ( C5q. Bb4e ) | ( Ab4e F4e ) G4e' ze zh | ze Ab4e' Ab4e' Ab4e' ( D5q. C5e_ | C5e Bb4e A4e Bb4e ) G4q' zq | zq C5e' C5e' ( Eb5e F5e Eb5e D5e ) | ( C5q. A4e ) C5e' ze zq |
+f: mf | ze D5e' D5e' D5e' ( F5q. Eb5e ) | ( D5e C5e ) Eb5e' ze zh | ze Eb5e' Eb5e' ze ( G5e Ab5e G5e F5e ) | ( Eb5e C5e ) F#5q'> zh | ze G5e' G5e' ze ( Bb5q. A5e | G5q' ) zq zh | p ze A5e' A5e' ze ( C6q. A5e | F#5q' ) zq zh |
+f: p | zq B5q ( B5q. G#5e | E5h ) zh | zq C#5q ( E5q. A5e | F#5h ) zh |
+f: mf | ze ( B5e G5e F5e ) D5e' D5e' D5e' ze | ( Eb5q. D5e ) C5e' ze zq | ze ( C5e Ab4e F4e ) D5e' D5e' ze D5e' | ze E5e' E5e' E5e' ( G5q. F5e ) | ( E5e D5e ) F5e' ze ( D5e B4e ) D5e' ze | C5q' zq zh | Z |
+r: mf | Z10 | zh zq ( F3e D4e' ) | zh ( G3e Eb4e' ) zq | Z | zq ( A3e F#4e' ) zq ( A3e D4e' ) | zq ( G3q. Bb3e D3q' ) | zh ( G3q. Eb3e | C3q' ) zq zh | Z |
+r: p | Z | Z | Z | zh zq ( F#3e B3e ) |
+r: mf | zq ( G3e F4e' ) zh | zh ze G3e' G3e' G3e' | ( C4q. Bb3e ) Ab3e' ze zq | ze G3e' G3e' G3e' ( E4q. D4e ) | ( C4e B3e ) D4e' ze ( B3e G3e ) F3e' ze | E3q' zq zh | Z |
+p2: p | C3e G3e ze C3e Eb3e G3e ze G2e | C3e G3e ze C3e ( Eb3e D3e ) G2q | C3e G3e ze C3e Eb3e ze G2q | C3e Ab3e ze C3e Eb3e Ab3e zq | C3e F3e ze C3e Ab3e ze F2q | C3e G3e ze Eb3e C3q G2q |
+p2: p | D3e Ab3e ze F3e D3q C3q | D3e G3e ze Bb3e D3e ze zq | Eb3e G3e ze C4e G3e ze Eb3q | Eb3e A3e ze C4e F3q zq | D3e F3e ze Bb3e F3e ze D3q | Eb3e Bb3e ze Eb3e G3q Eb3q |
+p2: mp | C3e G3e ze Eb3e C3e ze G2q | D3e A3e ze D3e F#3q D2q | G2e D3e ze Bb3e G3q zq | Eb3q ze Bb2e G3q zq | p A2q ze Eb3e zq A2q | cresc B2q F#3q ( A3e F#3e D#3e B2e ) |
+p2: pp | [E2 B2]h. zq | C#3q G#3h zq | A2h. zq | B2q F#3q A2q zq |
+p2: mp | G2q ze D3e ( B3e F3e D3e B2e ) | C3e ze ( Eb3e C3e ) G2q zq | F2e ze C3e D3e Ab3q F3q | mf G2e E3e ze C3e G3e ze C3q | G2e D3e ze B2e F3q G2q | p C3e G3e ze C3e E3e G3e ze G2e | pp C3e G3e ze C3e zh |
+p: p | Z | Z | Z | zh ze [Ab4 C5]e' zq | Z | zh [Eb4 C5]e' ze ( Eb5e C5e ) | Z | zh ze [D4 G4]e' [D4 G4]e' ze | Z | zh ze ( F4e A4e Eb5e ) | zq [F4 Bb4]e' ze zh | zq ze Bb5e' G5e' ze zq | zq [G4 C5]e' ze zh | Z | zq [D4 Bb4]e' ze zh | zq [G4 Bb4]e' zq [G4 Bb4]e' zq | zq [Eb4 G4]e' ze zh | ( B4e D#5e A5e D#6e' ) zh |
+p: pp | ~[G#4 B4 E5]h zq ( G#6e E6e' ) | ~[E4 G#4 B4]h zq ( G#6e C#6e' ) | ~[E4 A4]h zh | zh ( B5e E5e F#5q' ) |
+p: p | zq [F4 B4]e' ze zh | zh [Eb4 G4]e' ze zq | zq [D4 Ab4]e' ze zh | [G4 C5]q'> zq [G4 C5]e' ze zq | zq [F4 B4]e' ze zh | zq [E4 G4]e' ze zh | zh p ~[G4 C5 E5]h |
+# heard: a wheel turns, somebody rides past her floor while a man calls after her, over the top it is suddenly holy, and she steps out behind his back

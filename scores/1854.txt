@@ -1,0 +1,24 @@
+# idea: ten fingers write a dry little tango to the office, with typing errors; a small voice says one sentence until his fingers have learned it by heart
+# plan: 0 piano types with the right hand over a left hand sinking by semitones, stops, deletes; the kalimba asks from bar 4; 12 C minor, longer sentences; 21 he thinks; 25.6 she walks into his line, E flat; 34 a hand on the hand: G major, her whole tune, slow tenor in the piano; 45.6 the fork: he plays her sentence; F seven, wrong door; send
+# tune: his: three knocks on one key and a slip; hers: wait, two short, and one long, up high
+key G minor
+meter 2/4
+tempo 92
+start 0.5
+hit 25.6 = 20.1
+hit 34.0 = 26.1
+hit 45.6 = 35.1
+chords: | Gm | Gm/F# | Gm/F | C7/E | Cm/Eb | D7 | D7 | Gm | Cm | G7/B | Cm/Bb | F7/A | Ab | D7/A | Eb/G | F#dim7 | Gm | A7 | D7 | Eb | Eb/G | Cm7 | Bb | F7/A | D7 | G | G/B | C | G/D | Am7 | D7 | Em | Eb | D7 | G | G/B | C | G/D | Am7 | F7 | D7 | G | G |
+p: mf | G4s' G4s' G4s' A4s' Bb4e' ze | G4s' G4s' A4s' G4s' F#4e' ze | F4s' G4s' F4s' D4s' G4q' | zs Bb4s' A4s' G4s' E4e' ze | Eb4s' G4s' Bb4s' D5s' C5e' ze | C5s' Bb4s' A4s' G4s' F#4e' ze | F#4s' F#4s' G4s' A4s' D4e' D4e' | G4q' zq |
+p: mf | C5s' C5s' C5s' D5s' Eb5e' C5e' | zs D5s' D5s' C5s' B4e' ze | C5s' Bb4s' C5s' G4s' Bb4e' G4e' | A4s' C5s' Eb5e' ze C5s' A4s' | ( Ab4e C5q ) Eb5e' | F#5s' Eb5s' C5s' A4s' F#4e' ze | G4s' G4s' Bb4s' Eb5s' D5e' ze | C5s' C5s' A4s' F#4s' Eb4q' | p D4q' zq | C#4s' C#4s' zq. | ze C5s' A4s' F#4e' ze |
+p: p | [G3 Bb3 Eb4]e' zq. | zq Bb4s' Bb4s' G4e' | ze [G3 Eb4]e' zq | zq F4s' G4s' Bb4e' | ze [A3 Eb4]e' zq | ( F#4s G4s A4e C5e ) ze |
+p: p | [B3 D4]h | zq ( D4e B3e ) | [G3 E4]q. ( G4e | F#4e G4e B4q ) | [G3 C4 E4]h | zq ( A4e C5e ) | [G3 B3]q ( B4e G4e | Bb4q. ) Eb4e | ( F#4e A4e C5e ) ze |
+p: mf | ze D5e ( B4e D5e | G5q. ) F#5e' | ( E5e D5e C5q | D5q' ) zq | ze C5e ( A4e C5e | F5q. ) Eb5e' | ( D5e C5e A4e F#4e ) | G4q' zq | D5s' D5s' G5e'> zq |
+p2: p | G2q. D2e | F#2q. D2e | F2q. D2e | E2q' C2q' | Eb2q. G2e | D2q' A1q' | D2q. F#2e | G2q' D2q' | C2q. G2e | B1q. G2e | Bb1q. G2e | A1q' F2q' | Ab1q. Eb2e | A1q' D2q' | G1q. Eb2e | F#1q' A1q' | G1q' zq | A1q' zq | D2q' zq |
+p2: p | Eb2q. Bb1e | G2q' Eb2q' | C2q. G2e | Bb1q' D2q' | A1q' F2q' | D2q' zq |
+p2: p | G2q D3q | B2q G2q | C3q G2q | D3q B2q | A2q E2q | D2q A2q | E2q B2q | Eb2q Bb2q | D2q' zq |
+p2: p | G2e' ze [B3 D4]e' ze | B2e' ze [B3 D4]e' ze | C3e' ze [G3 E4]e' ze | D3e' ze [G3 B3]e' ze | A2e' ze [G3 C4]e' ze | A2e' ze [A3 Eb4]e' ze | [C3 F#3]q' zq | [B2 G3]q' zq | ze [G2 B2 F3]e'> zq |
+k: p | Z3 | ze D4e' ( Bb3e D4e | G4q' ) zq | Z | ze D4e' ( Bb3e D4e | G4q. ) ze | Z | zq ze D4e' | ( Bb3e D4e G4q' ) | Z | ze C4e' ( Ab3e C4e | F#4q' ) zq | Z | ze D4e' ( Bb3e D4e | G4q. ) ze | Z | zq ze D4e' |
+k: mf | ( Bb3e D4e G4q_ | G4e ) F4e' ( Eb4e D4e | C4q ) ze Bb3e' | ( D4e F4e Bb4q ) | ( A4e G4e F4q ) | zq ze C4e' |
+k: mf | ze D4e ( B3e D4e | G4q. ) F#4e' | ( E4e D4e C4q | D4q. ) ze | ze C4e ( A3e C4e | F#4q. ) E4e' | ( D4e C4e B3q | G3q. ) ze | Z |
+k: mp | Z | zq ze D4e' | G4q' zq | ze D4e' ( B3e D4e | G4q' ) zq | Z | zq ze C4e' | ( B3e D4e G4q'> ) | Z |

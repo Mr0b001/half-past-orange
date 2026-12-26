@@ -1,0 +1,24 @@
+# idea: nobody ever listened to the drummer of this bolero; when he stops in the middle of a bar, the tune stands on nothing, and everybody tries to remember how the rhythm went
+# plan: 0 bolero in A minor, the cicada is a grating E and F in the piano, the bassoon sings the heat; 11.9 flute; 19 the cicada stops: the bassoon hangs on one bare note; he tries the rhythm himself, too low and too slow; the flute looks left, looks right; a needle falls, piano, two octaves in seventeen seconds, F, F minor, E flat; 39 one beat of cicada, 41.6 two; 45.4 she is back: A major, flute has the tune; the bassoon falls asleep on his; 55 the rhythm breaks off again, on purpose
+# tune: a long note that turns round itself, sinks a fourth, and pulls itself up again; under it tack, taka-tack
+key A minor
+meter 3/4
+tempo 78
+start 0.5
+hit 19.0 = 9.1
+hit 39.0 = 18.1
+hit 41.6 = 19.1
+hit 45.4 = 20.3
+chords: | Am | Am | G/A | Bb/A | Am | F | E7 | Am | N | N | Fmaj7 | Fm | C/E | Ebmaj7 | D7 | Dm6 | E7 | N | N | E7 | A | D/A | Dm6/A | A | A |
+r: mf | zh zq | ( E4q. D4s E4s F4e E4e ) | ( D4e. C4s B3q ) C4e' D4e' | ( Bb3q. A3s Bb3s D4q ) | ( C4e. B3s A3q ) ze ( E3e | F3e A3e C4q. B3s A3s ) | ( B3e. C4s B3q ) ( G#3e B3e ) | ( A3q. C4e E4q_ |
+r: mf | dim E4h. ) | p E3e' E3s3' F3s3' E3s3' E3q' zq | zq ze E3e' F3e' ze | ( Ab3q. G3e F3q ) | E3e' E3s3' F3s3' E3s3' G3q' zq | zq ze ( G3e Bb3q ) | ( A3q. G3e F#3q ) | zq D3e' D3s3' E3s3' D3s3' F3q' | ( G#3h B3q ) |
+r: p | zh ze B3e' | zq ze ( D4e B3e G#3e | mp E3q. ) ze zq | mf ( C#4q. B3s C#4s A3q ) | ( F#3q. A3e D4q ) | dim ( D4q. B3e F3q ) | p ( E3h. | pp A2h ) zq |
+f: mp | Z2 | zh ze ( G5e | F5q. D5e Bb4q ) | ( E5q. C5e ) zq | mf ( A5q. G5s A5s C6e A5e ) | ( G#5e. F5s E5q D5e B4e ) | ( C5q. B4e A4q ) |
+f: mp | Z | zq ( B5e A5q. ) | zq ( E5e G5q. ) | zq ( C6e Ab5q. ) | zq ( E5e G5q. ) | zq ( D6e Bb5q. ) | zq ( F#5e A5q. ) | zq ( B5e A5e F5q ) | ( E5h. ) |
+f: p | Z | zq ze ( G#5e B5e D6e | mf B5e ) ze zq ( E5s F#5s G#5e | f A5q. G#5s A5s B5e C#6e ) | ( B5e. A5s F#5q ) ( A5e B5e ) | dim ( A5q. G#5s A5s F5e D5e ) | ( C#5e. D5s E5q. C#5e ) | pp A4h zq |
+p: p | E5e' ( E5s3 F5s3 E5s3 ) E5e' E5e' E5e' E5e' | E5e' ( E5s3 F5s3 E5s3 ) E5e' E5e' E5e' ze | E5e' ( E5s3 F5s3 E5s3 ) E5e' E5e' ( E5s3 F5s3 E5s3 ) E5e' | F5e' ( F5s3 G5s3 F5s3 ) F5e' F5e' F5e' ze | E5e' ( E5s3 F5s3 E5s3 ) E5e' E5e' ze E5e' | E5e' ( E5s3 F5s3 E5s3 ) E5e' E5e' E5e' ze | E5e' ( E5s3 F5s3 E5s3 ) E5e' E5e' ( E5s3 F5s3 E5s3 ) E5e' | mp E5e' ( E5s3 F5s3 E5s3 ) E5e' ( E5s3 F5s3 E5s3 ) E5e' E5e' |
+p: ppp | Z | ze ( C6e B5q C6e B5e | A5q G5e A5q C5e ) | ( Ab5q G5e F5q C5e ) | ( G5q E5e G5e E5e C5e ) | ( D5q Eb5e D5e Bb4e G4e ) | ( C5q D5e C5q A4e ) | ( B4q A4e B4q F4e ) | ( G#4q B4e D4q. ) |
+p: mf | E5e' ( E5s3 F5s3 E5s3 ) zh | E5e' ( E5s3 F5s3 E5s3 ) E5e' ze zq | zh p E5e' ( E5s3 F5s3 E5s3 ) | mf E5e' ( E5s3 F#5s3 E5s3 ) E5e' ( E5s3 F#5s3 E5s3 ) E5e' E5e' | E5e' ( E5s3 F#5s3 E5s3 ) E5e' E5e' E5e' ze | mp E5e' ( E5s3 F5s3 E5s3 ) E5e' E5e' ( E5s3 F5s3 E5s3 ) E5e' | p E5e' ( E5s3 F#5s3 E5s3 ) E5e' E5e' zq | pp E5e' ( E5s3 F#5s3 E5s3 ) zh |
+p2: p | A2q' E3q' A2q' | A2q' E3q' C3q' | A2q' [B2 G3]q' zq | A2q' [Bb2 D3]q' A2q' | A2q' E3q' A2q' | F2q' C3q' A2q' | E2q' B2q' G#2q' | A2q' E3q' zq |
+p2: pp | Z2 | F2q C3h | F2q C3h | E2q C3h | Eb2q Bb2h | D2q A2h | D2q A2h | E2h. |
+p2: p | Z2 | zh E2q' | A2q' E3q' C#3q' | A2q' D3q' F#3q' | A2q' [B2 F3]q' zq | A2q' E3q' zq | [A1 E2]q zq zq |

@@ -1,0 +1,35 @@
+# idea: the walk is at full trot from the first bar, only it is in his head; when the foot goes under the blanket the walk has no legs; when he ties the leash to the toe the tune comes back and pulls, and nothing moves
+# plan: 0 bassoon trots in A over the piano, a bird (flute) beside him; 10 the bird takes the tune, D; 19 faster and higher; 26 the foot is gone: F major, half the steps, far away the bird goes on without him; 37 an idea: the tune on tiptoe, one paw after the other; 45.5 tied: the tune, and after each phrase a tug; 54 he sits down
+# tune: a jump of a fifth, a skip up and back, a skip and a proud long note; three quick steps down and sit
+# heard: a dog out for a joyful trot, sudden disappointment, a cunning plan, and three hard tugs at something that does not get up
+key A major
+meter 12/8
+tempo 150
+start 0.5
+hit 26.0 = 12.1
+hit 37.0 = 16.1
+hit 45.5 = 20.1
+chords: | A | D E7 | A | E7 A | D | G A7 | Bm7 E7 | E7 | A | F#m D | E7 | F | Dm | Bbmaj7 | Bdim7 E7 | N | N | F#7/A# | E7 | A | D | A/C# | D E7 | A |
+r: mf | A2q' E3e' ( F#3q E3e ) C#3q' E3e' A3q.> | ( G#3e F#3e E3e ) F#3q' D3e' E3q.' zq. | A2q' E3e' ( F#3q E3e ) C#3q' E3e' C#4q.> | ( B3e A3e F#3e ) G#3q' B3e' A3q.' zq. |
+r: mp | D3q' ze A3q' ze D3q' ze F#3e' F#3e' F#3e' | G3q' ze zq. ( A3e B3e C#4e ) D4q' ze | ( D3q F#3e G#3q ) ze ( B3q. A3q ) ze | G#3e' zq G#3e' zq G#3e' A3e' B3e' zq. |
+r: f | A2q' E3e' ( F#3q E3e ) C#3q' E3e' C#4q.> | ( C#4e B3e A3e ) F#3q' A3e' ( D4e C#4e B3e ) A3q' ze | cresc E3e' F#3e' G#3e' B3e' C#4e' D4e' E4q.> zq. |
+r: p | zq. ( C4q. A3q. F3q ) ze | Z | zq. zq. ( D3q F3e E3q ) ze | ( F3h. E3h. ) |
+r: pp | A2q' E3e' zq. C#3q' E3e' zq. | zq. zq. zq B2e' E3q' ze | mp cresc A#2q' E3e' ( F#3q E3e ) C#3q' F#3e' A#3q' ze | B3e' zq B3e' zq B3e' C#4e' D4e' zq. |
+r: f | A2q' E3e' ( F#3q E3e ) C#3q' E3e' A3q.> | zq. ( B3q. A3q. ) A3q' ze | A2q' E3e' ( F#3q E3e ) C#3q' E3e' C#4q.> | ( D4q. C#4q. ) ( B3q. G#3q ) ze | mp A3q' E3e' A2q' ze zh. |
+f: mf | Z | zq. zq. zq ( E5e A5q' ) ze | Z | zq. zq. ( C#5e D5e E5e A5q' ) ze |
+f: mf | D5q' A5e' ( B5q A5e ) F#5q' A5e' D6q.> | ( C#6e B5e A5e ) B5q' G5e' A5q.' zq. | ( F#5q A5e B5q ) F#5e' ( G#5q. E5q ) ze | zq. zq B5e' zq. zq ( B5e |
+f: mf | C#6q' ) ze zq. zq. ( E5e F#5e A5e' ) | ( A5q. C#6q ) ze ( F#5q. D5q ) ze | cresc zq. zq. ( B5e C#6e D6e ) E6q' ze |
+f: pp | Z | Z | zq. zq F4e' C5q' D5e ( C5q A4e' ) | Z | Z4 |
+f: mf | zq. zq. zq. ( E5e F#5e A5e' ) | Z | zq. zq. zq. ( E5e A5e C#6e' ) | Z | p zq. zq. zq ( E5e A4q' ) ze |
+p: p | zq [A4 C#5]e' zq [A4 C#5]e' zq. zq. | zq [F#4 A4]e' zq. zq [G#4 D5]e' zq. | zq [A4 C#5]e' zq. zq. zq [G4 C#5]e' | zq [G#4 D5]e' zq. zq [A4 C#5]e' zq. |
+p: p | zq [F#4 A4]e' zq. zq [F#4 A4]e' zq. | zq. zq [D4 G4]e' zq. zq [E4 G4]e' | zq [D4 F#4]e' zq. zq [D4 G#4]e' zq. | [D4 E4 G#4]e' zq zq. [D4 E4 G#4]e' zq zq. |
+p: mp | zq [A4 C#5]e' zq. zq [A4 E5]e' [A4 E5]e' ze [A4 E5]e' | zq [A4 C#5]e' zq. zq [A4 D5]e' zq. | cresc zq [G#4 D5]e' zq [G#4 D5]e' [G#4 D5]e' ze [G#4 E5]e' [B4 E5]q' ze |
+p: pp | zq. [F4 A4]q. zq. [F4 A4]q. | zq. ( A4q F4e D4q. ) zq. | zq. [F4 A4]q. zh. | zq. [F4 G#4]q. ze ( D5e B4e G#4q ) ze |
+p: pp | zq. ( F#4e' ze E4e' ) zq. A4q' ze | A4q' E5e' ( F#5q E5e' ) zq. zq. | p zq [C#5 E5]e' zq. zq [C#5 E5]e' zq. | mp zq [G#4 D5]e' zq [G#4 D5]e' [G#4 D5]e' ze [G#4 D5]e' [B4 E5]q' ze |
+p: mf | zq [A4 C#5]e' zq [A4 C#5]e' zq [A4 C#5]e' zq. | [F#4 A4 D5]q.> zq. zq. zq. | zq [A4 C#5]e' zq [A4 C#5]e' zq [A4 E5]e' zq. | [F#4 A4 D5]q.> zq. [G#4 D5 E5]q.> zq. | p zq [C#4 E4]e' zq. zh. |
+p2: mp | A2q' ze E2q' ze A2q' ze C#3q' ze | D2q' ze A2q' ze E2q' ze B2q' ze | A2q' ze C#3q' ze E2q' ze A2q' ze | E2q' ze B2q' ze A2q' ze E2q' ze |
+p2: mp | D2q' ze A2q' ze F#2q' ze D2q' ze | G2q' ze D2q' ze A2q' ze C#3q' ze | B1q' ze F#2q' ze E2q' ze B2q' ze | E2q' ze zq. E2q' ze zq. |
+p2: mf | A2q' ze E2q' ze C#2q' ze A1q' ze | F#2q' ze C#2q' ze D2q' ze F#2q' ze | E2q' ze G#2q' ze B2q' ze E3q' ze |
+p2: p | F2h. C3h. | D2h. A2h. | Bb1h. F2h. | B1q. zq. E2q. zq. |
+p2: pp | Z | Z | p A#2q' ze zq. F#2q' ze zq. | mp E2q' ze zq. E2q' ze B2q' ze |
+p2: mf | A2q' ze E2q' ze A2q' ze C#3q' ze | [D2 D3]q.> zq. A2q' ze D2q' ze | C#2q' ze E2q' ze A2q' ze E2q' ze | [D2 D3]q.> zq. [E2 E3]q.> zq. | p A2q' ze zq. zq. pp [A1 E2]q. |

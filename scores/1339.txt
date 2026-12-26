@@ -1,0 +1,21 @@
+# idea: the feet have a tune because they must not stop, the body has a tune because it does not want to begin; both are the lizard's, and they fit, which neither of them likes
+# plan: 0 the feet, plucked violin, five beats, A minor; 8.5 the body, cello, a slow stretch above the shifts; 18.5 breakfast buzzes in the piano, near, far, near, the feet freeze in the middle of a step; 29 no breath; 30.3 the tongue; 32.5 double shift, half a step hotter, both tunes at once; 45.2 a parasol, A major, the feet stand, the body has it all alone; 53 one foot asks
+# tune: hop up the chord, a hole, a wrong step, right step, down; against it three long notes leaning up a sixth
+key A minor
+meter 5/4
+tempo 150
+start 0.5
+hit 30.3 = 16.1
+hit 45.2 = 23.1
+chords: | Am | Am/G | Dm/F | E7 | Am | Am/G | Dm/F | E7 | Am | F | F | F#dim7 | C/G | E7/G# | E7 | N | Bbm | Bbm/Ab | Ebm/Gb | F7 | Bbm | E7 | A | E7/G# | D/F# | E7 | A | A |
+v: mf | A4q' C5e' E5q'> ze D#5e' E5e' C5q' | A4q' C5e' E5q'> ze D#5e' E5e' A5q' | F5q' E5e' D5q'> ze C#5e' D5e' B4q' | G#4q' B4e' E4q' ze zh |
+v: p | A4q' C5e' E5q' ze zh | zh. D#5e' E5e' C5q' | A4q' D5e' F5q' ze zh | zh. G#4e' B4e' D5q' | C5q' ze A4q' ze zh | Z | zh. B4e' C5e' A4q' | Z | zq G4q' zq B4e' C5e' G4q' | Z | zh D5q' zh | mf ze E5e' ze zq. zh |
+v: mf | Bb4q' Db5e' F5q'> ze E5e' F5e' Db5q' | Bb4q' Db5e' F5q'> ze E5e' F5e' Bb5q' | Gb5q' F5e' Eb5q'> ze D5e' Eb5e' C5q' | A4q' C5e' Eb5q'> ze D5e' Eb5e' C5q' | dim Bb4q' Db5e' F5q' ze zh | p B4q' zq. ze zh | Z | Z | zh. zh | zh. zq G#4q' | mp A4q' C#5e' E5q' ze D#5e' E5e' C#5q' | p A4q' zq. ze zh |
+s: mp | Z4 | ( E3q A3h C4h | B3h. E3h ) | ( F3q A3h D4h | C4q B3h ) zh | ( A3h. E3h ) | p ( C4h. A3h | F3h. ) zh | ( F#3h. A3h | G3h. ) zh | ( B3h. G#3h | E3q' ) zh. zq | f ( E4e> C4e A3e E3e ) A2q' zh |
+s: mf | ( F3q Bb3h Db4h | C4h. F3h ) | ( Gb3q Bb3h Eb4h | Eb4q C4h ) zh | dim ( Db4h. Bb3h | G#3h. B3h ) | mp ( E3q A3h C#4h | B3h. E3h ) | ( F#3q D4h F#4h | E4q D4h. B3q | p C#4h. ) zh | zh. A3e' ze zq |
+p: p | zq [C4 E4]q' ze [C4 E4]e' zh | zq [C4 E4]q' zh. | zq [A3 D4]q' ze [A3 D4]e' zh | zq [G#3 D4]q' zh ( E5e D5e ) | C5q' [C4 E4]q' zh. | zq [C4 E4]q' ze [C4 E4]e' zh | zq [A3 D4]q' zh. | zq [G#3 D4]q' ze [G#3 D4]e' zh | zq [C4 E4]q' zh. |
+p: pp | ( C5s B4s C5s B4s C5q ) zh. | Z | zh. ( A5s G#5s A5s G#5s A5q ) | ( F#5s F5s F#5s F5s G5q' ) zh. | zh ( B4s A#4s B4s A#4s B4q. ) ze | mp ( D5s C#5s D5s C#5s E5q' ) zh. | f [E4 A4 E5]q'> zq zh. |
+p: mp | zq [Db4 F4]q' ze [Db4 F4]e' zh | zq [Db4 F4]q' zq [Db4 F4]q' zq | zq [Bb3 Eb4]q' ze [Bb3 Eb4]e' zh | zq [A3 Eb4]q' zq [A3 Eb4]q' zq | dim zq [Db4 F4]q' zh. | p zq [G#3 D4]q' zh. | pp ~[C#4 E4 A4]h. zh | ~[D4 E4 G#4]h. zh | ~[D4 A4]h. zh | ~[D4 E4]h. zh | zq [C#4 E4]q' zh. | ~[C#4 E4 A4]h. zh |
+p2: p | A2q' ze E2q' ze A2q' zq | G2q' ze E2q' ze G2q' zq | F2q' ze D2q' ze F2q' zq | E2q' ze B1q' ze E2q' zq | A2q' ze E2q' ze A2q' zq | G2q' zq. ze E2q' G2q' | F2q' ze D2q' ze F2q' zq | E2q' zq. ze B1q' E2q' | A2q' zq. ze zh |
+p2: pp | [F2 C3]h. zh | F2q' zq. ze zh | [F#2 C3]h. zh | G2q' zq zq E2q' G2q' | [G#2 D3]h. zh | E2q' zh. zq | f [A1 A2]q'> zq zh. |
+p2: mp | Bb2q' ze F2q' ze Bb2q' zq | Ab2q' ze F2q' ze Ab2q' Bb2q' | Gb2q' ze Eb2q' ze Gb2q' zq | F2q' ze C2q' ze F2q' A2q' | dim Bb2q' ze F2q' ze zh | p E2q' zh. zq | pp [A1 E2]h. zh | G#1h. zh | F#1h. zh | [E1 E2]h. zh | A1q' ze E2q' ze zh | [A1 E2]h. zh |

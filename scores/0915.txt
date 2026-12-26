@@ -1,0 +1,23 @@
+# idea: the iron cranes work at a galop; the real one, on holiday, sings the same galop several times slower and does not see why anybody should hurry
+# plan: 0 the final bow comes first; 3 galop in the piano; 16 the guest: flute, the same tune in long notes, C sharp major, the galop goes on under it on tiptoe; 30 E, A, the iron necks begin to look round; 35 galop, and the flute lazily on top; 47 leaves and bows, half as fast; 55.7 a question on G sharp
+# tune: a note stamped three times, a third, a leap to the fifth; slow, the stamping becomes one long breath
+key C# minor
+meter 4/4
+tempo 138
+start 0.3
+hit 16.0 = 10.1
+hit 35.0 = 21.1
+hit 47.0 = 28.1
+ped beat
+chords: | C# F#m6 | C# | C#m | F#m | E | G#7 C#m | C#m | F#m | A G#7 | C# | C# | D#m7 | D#m7 | F# | F#m6 | C# | G#7 | E | A | G#7 | C#m | F#m | E | G#7 C#m | A | D | G#7 | C# | F#m6 | C# | D#m7 G#7 | F#m6 | G#7 |
+f: mf | Z8 | zh zq ( D#5e E5e | E#5h_ E#5q. G#5e | C#6h. ) ( B5e A#5e ) | ( F#5h_ F#5q. A#5e | D#6h. ) zq | ( C#6h_ C#6q. A#5e | F#5h ) zq ( G#5e A5e | G#5h_ G#5q. E#5e | D#5h ) zq ( D#5e F#5e |
+f: mf | G#5h_ G#5q. B5e | E6h ) C#6q zq | ( B#5h. A5e F#5e ) | f ( E5h_ E5q. G#5e | C#6h. ) A5q' | ( B5h_ B5q. G#5e | F#5h E5q ) zq | ( E5h A5q. C#6e | D6h. A5q ) | ( C6h_ C6e D#6e ) zq |
+f: mp | zh ( E#5e. G#5s ) C#6q | ( D6q. C#6e A5q ) zq | zh ( E#5e. G#5s ) C#6q | ( A#5q. F#5e D#5q ) zq | ( D5e. F#5s A5h. ) | G#5h> zh |
+p: mf | [E#4 G#4 C#5]q'> zq [D4 F#4 A4]q'> zq | [E#4 G#4 C#5]q'> zh. | C#5e' C#5s' C#5s' E5e' C#5e' G#5q'> E5q' | F#5e' F#5s' F#5s' A5e' F#5e' C#5q'> zq | E5e' E5s' E5s' G#5e' E5e' B5q'> G#5e' E5e' | D#5e' F#5e' B#4e' D#5e' E5q' C#5q'> | C#5e' C#5s' C#5s' E5e' C#5e' G#5q'> C#6e' B5e' | A5e' A5s' A5s' F#5e' A5e' C#6q'> A5q' | ( G#5e E5e ) C#5e' E5e' D#5q'> zq |
+p: p | zq [G#3 C#4 E#4]q' zq [G#3 C#4 E#4]q' | zq [G#3 C#4 E#4]q' ze ( G#4s A#4s ) G#4e' E#4e' | zq [A#3 C#4 F#4]q' zq [A#3 C#4 F#4]q' | zq [A#3 C#4 F#4]q' ze ( A#4s B4s ) A#4e' F#4e' | zq [A#3 C#4 F#4]q' zq [A#3 C#4]q' | zq [A3 D#4 F#4]q' ze ( D#5s E5s ) D#5e' A4e' | zq [G#3 C#4 E#4]q' zq [G#3 C#4 E#4]q' | [B#3 D#4 G#4]q' zq [B#3 F#4]q' zq | mp E4e' E4s' E4s' G#4e' E4e' B4q'> zq | C#5e' C#5s' C#5s' A4e' C#5e' E5q'> zq | cresc D#4e' F#4e' B#4e' D#5e' F#5e' D#5e' B#4e' G#4e' |
+p: f | C#5e' C#5s' C#5s' E5e' C#5e' G#5q'> E5q' | F#5e' F#5s' F#5s' A5e' F#5e' C#5q'> zq | E5e' E5s' E5s' G#5e' E5e' B5q'> G#5e' E5e' | D#5e' F#5e' B#4e' D#5e' E5q' C#5q'> | mf A4e' A4s' A4s' C#5e' A4e' E5q'> C#5q' | D5e' D5s' D5s' F#5e' D5e' A5q'> F#5q' | [B#4 D#5 F#5]q'> zh. |
+p: mp | [E#4 G#4 C#5]q' [E#4 G#4 C#5]q' zh | [D4 F#4 A4]q' [D4 F#4 A4]q' zh | [E#4 G#4 C#5]q' [E#4 G#4 C#5]q' zh | [C#4 F#4 A#4]q' zq [B#3 F#4]q' zq | [D4 F#4 A4]q' zh. | [B#3 D#4 G#4]h> zh |
+p2: mf | C#3q'> zq F#2q'> zq | C#2q'> zh. | mp C#3q' [E3 G#3]q' G#2q' [E3 G#3]q' | F#2q' [F#3 A3]q' C#3q' [F#3 A3]q' | E3q' [G#3 B3]q' B2q' [G#3 B3]q' | G#2q' [F#3 B#3]q' C#3q' G#2q' | C#3q' [E3 G#3]q' G#2q' [E3 G#3]q' | F#2q' [F#3 A3]q' C#3q' [F#3 A3]q' | A2q' [E3 A3]q' G#2q'> zq |
+p2: p | C#2q' zq G#2q' zq | C#2q' zq G#2q' zq | D#2q' zq A#2q' zq | D#2q' zq A#2q' zq | F#2q' zq C#3q' zq | F#2q' zq C#3q' zq | G#2q' zq C#2q' zq | G#2q' zq D#3q' zq | E2q' [G#3 B3]q' B2q' [G#3 B3]q' | A2q' [E3 A3]q' E2q' [E3 A3]q' | G#2q' [F#3 B#3]q' D#2q' [F#3 B#3]q' |
+p2: mp | C#3q' [E3 G#3]q' G#2q' zq | F#2q' [F#3 A3]q' C#3q' zq | E3q' [G#3 B3]q' B2q' zq | G#2q' [F#3 B#3]q' C#3q' G#2q' | A2q' [E3 A3]q' E2q' zq | D2q' [F#3 A3]q' A2q' zq | G#2q'> zh. |
+p2: p | C#2q' zq zh | F#2q' zq zh | C#2q' zq zh | D#2q' zq G#2q' zq | F#2q' zh. | G#2h zh |

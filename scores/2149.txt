@@ -1,0 +1,22 @@
+# idea: the wing tip winks twice, always on the same B flat; below it the whole city may tilt into another key, the wink stays where it is
+# plan: 0 flute floats in E flat, plucked bass, the wink in the piano; 5.7 the wing dips: B major under the same tune, everything slides; 10 level again, the tune climbs; 18.7 a finger on the glass: G, piano alone up high with the bass far below, from lit kitchen to lit kitchen, each one a third away, the flute finds the last one; 44 the hand is gone: tune once more, the dip comes as an old friend; 54 two winks
+# tune: a long look, two small steps down and a lazy hook, over and over like a stitch
+key Eb major
+meter 3/4
+tempo 106
+start 0.5
+hit 18.7 = 12.1
+hit 44.0 = 27.1
+chords: | Ebmaj7 | Cm7 | Abmaj7 | Bb7 | Bmaj7 | Abm7 | Emaj7 | Bb7 | Eb | F7 | Bb7 | Gmaj7 | Em7 | Cmaj7 | D7 | Ebmaj7 | Cm7 | Abmaj7 | Abm6 | Eb/G | Gb7 | B | E | Fm7 | Fm7 | Bb7 | Ebmaj7 | Cm7 | Bmaj7 | Abm7 | Bb7 | Eb | Eb |
+f: mf | G5h ( F5e Eb5e | D5q. Eb5e Bb4q' ) | C5h ( Bb4e Ab4e | F5q. G5e D5q' ) | mp F#5h ( E5e D#5e | Db5q. Eb5e Cb5q' ) | B4h ( A#4e G#4e | cresc F5q. Ab5e D5q' ) | mf G5h ( Bb5e G5e | C6q. A5e F5q | dim Bb5q' ) zh |
+f: p | Z7 | zh ( Eb5e F5e | G5h ) ( F5e Eb5e | Db5q. Eb5e Bb4q' ) | zh ( D#5e E5e | cresc F#5h ) ( E5e D#5e | mf Ab5q. G5e F5q | C6q. Bb5e Ab5q | dim F5q. G5e D5q' ) |
+f: mf | G5h ( F5e Eb5e | D5q. Eb5e Bb4q' ) | mp F#5h ( E5e D#5e | Db5q. Eb5e Cb5q' ) | ( F5q. G5e D5q | p Eb5h ) zq | Z |
+p: p | zq [G3 D4]q' zq | zq [G3 Eb4]q' ( Bb5s' Bb5s' ) ze | zq [G3 C4]q' zq | zq [Ab3 D4]q' ( Bb5s' Bb5s' ) ze | zq [A#3 D#4]q' [A#3 D#4]q' | zq [Gb3 Cb4]q' ( Bb5s' Bb5s' ) ze | zq [G#3 D#4]q' [G#3 D#4]q' | zq [Ab3 D4]q' ( Bb5s' Bb5s' ) ze | zq [G3 Eb4]q' [Bb3 Eb4]q' | zq [A3 Eb4]q' zq | zq [Ab3 D4]q' ( Bb5s' Bb5s' ) ze |
+p: mp | B5h ( A5e G5e | F#5q. G5e D5q' ) | E6h ( D6e B5e | A5q. C6e F#5q' ) | G5h ( F5e D5e | Eb5q. G5e Bb5q' ) | C6h ( Bb5e G5e | F5q. Ab5e B5q' ) |
+p: p | zq [Bb3 Eb4]q' ( Bb5s' Bb5s' ) ze | zq [Bb3 E4]q' zq | B5q. ( A#5e F#5q' ) | zq [G#3 B3]q' [G#3 E4]q' | zq [Ab3 C4]q' ( Bb5s' Bb5s' ) ze | zq [Ab3 Eb4]q' [C4 Eb4]q' | zq [Ab3 D4]q' ( Bb5s' Bb5s' ) ze |
+p: p | zq [G3 D4]q' zq | zq [G3 Eb4]q' ( Bb5s' Bb5s' ) ze | zq [A#3 D#4]q' zq | zq [Gb3 Cb4]q' ( Bb5s' Bb5s' ) ze | zq [Ab3 D4]q' zq | zq [G3 Eb4]q' zq | pp zq Bb5s' Bb5s' ze zq |
+p2: pp | Z11 | ( G3e D4e F#4q' ) zq | ( E3e B3e G4q' ) zq | ( C3e G3e E4q' ) zq | ( D3e A3e F#4q' ) zq | ( Eb3e Bb3e D4q' ) zq | ( C3e G3e Eb4q' ) zq | ( Ab2e Eb3e C4q' ) zq | ( Ab2e F3e B3q' ) zq | Z14 |
+b: mp | Eb2q. Bb2e G2q' | C2q. G2e Eb2q' | Ab1q. Eb2e C2q' | Bb1q. F2e D2q' | B1q. F#2e D#2q' | Ab1q. Eb2e B1q' | E2q. B2e G#2q' | Bb1q. F2e Ab2q' | Eb2q. Bb2e G2q' | F2q. C3e A2q' | Bb1q' F2q' zq |
+b: p | G1h. | E2h. | C2h. | D2h. | Eb2h. | C2h. | Ab1h. | Ab1h B1q' |
+b: mp | G2q. Eb2e Bb1q' | Gb2q. Db2e Bb1q' | B1q. F#2e D#2q' | E2q. B2e G#2q' | F2q. C3e Ab2q' | F2q. C3e Ab2q' | Bb1q. F2e D2q' | Eb2q. Bb2e G2q' | C2q. G2e Eb2q' | B1q. F#2e D#2q' | Ab1q. Eb2e B1q' | Bb1q. F2e D2q' | Eb2h. | zh p Eb2q' |
+# heard: something floats very high, tilts and rights itself, looks at small lights one by one, and winks

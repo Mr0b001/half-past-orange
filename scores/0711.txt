@@ -1,0 +1,23 @@
+# idea: she has eighty years of arguments and dances them as a mazurka; the sea knows one chord, and it is B flat
+# plan: 0 upbeat, cello mazurka in A; 6.5 the toe: B flat, silence; 9 again, from the beginning, prouder; 15 the gull answers and then simply walks in; 28 both feet: B flat for longer; 35.8 she goes, big line in D, bass wading deeper; 46 she swims: cello and flute together; 54 three small steps out of the water
+# tune: mazurka: a quick dotted step onto a heavy second beat; twice up, then two long notes home
+key A major
+meter 3/4
+tempo 133
+start 0.6
+hit 6.5 = 5.1
+hit 28.0 = 22.1
+hit 35.8 = 28.1
+chords: | N | A | E7 | A | Bb | N | N | A | F#m | Bm | E7 | A | D | E7 | A | C#7 | F#m | B7 | E | E7 | E7 | Bb | Bb/D | Gm6 | A7sus4 | A7 | A7 | D | D/F# | G | Gm6 | A/E | F#7 | Bm7 | E7 | A | E7 | A/C# | D | E7 | A | A |
+s: mf | zh E3q | ( C#4e. D4s E4h> ) | ( D4q B3h ) | ( C#4e. B3s A3h ) | ( D4e. F4s D4h> ) | Z | zh E3q | ( C#4e. D4s E4h> ) | ( C#4e. B3s A3h ) | ( D4e. E4s F#4h> ) | ( D4q B3h ) | p A3h. | F#3h. | mf ( G#3e. A3s B3h> ) | C#4h. | p ( B3h. | A3h. ) | mf ( D#4e. C#4s B3h ) | G#3h. | Z2 |
+s: mf | ( D4e. C4s Bb3h> ) | F4h. | ( E4e. D4s Bb3h ) | p D4h. | C#4h. | zh cresc E3q |
+s: f | ( F#4e. G4s A4h> ) | ( F#4q D4h ) | ( G4e. F#4s D4h ) | E4h. | mf ( C#4e. D4s E4h> ) | ( C#4q E4h ) | ( D4e. E4s F#4h> ) | ( G#4h B3q ) |
+s: mf | ( C#4e. D4s E4h> ) | ( D4q B3h ) | ( C#4e. D4s E4h> ) | F#4h. | ( E4e. D4s B3h ) | A3h._ | A3h. |
+f: mf | Z11 | ( C#5e. D5s E5h> ) | ( F#5q A5h ) | Z2 | ( E#5e. F#5s G#5h> ) | ( A5h F#5q ) | Z2 | ( D6q B5h ) | G#5h. |
+f: p | Z6 | Z4 | mp ( A5h C#5q ) | ( E5h. ) | ( F#5h A5q ) | ( B5h. ) | mf ( E5e. F#5s A5h> ) | ( G#5q E5h ) | ( A5e. B5s C#6h> ) | ( A5h F#5q ) | G#5h. | A5h._ | A5h. |
+p: p | Z | zq [A3 C#4 E4]h | zq [G#3 D4]q' zq | zq [A3 C#4]h | mf ~[Bb3 D4 F4]h. | Z2 | p zq [A3 C#4 E4]h | zh [F#3 A3 C#4]q | zq [B3 D4 F#4]h | zq [G#3 D4]q' zq | [A3 E4]h. | Z | zq [B3 D4]h | A3h. |
+p: p | [B3 E#4]h. | zq [A3 F#4]h | zq [A3 D#4]h | [G#3 B3 E4]h. | Z2 | mf ~[Bb3 D4 F4]h. | Z | mp ~[Bb3 E4 G4]h. | p [A3 D4]h. | [G3 C#4]h. | Z |
+p: mp | ( A3q D4q F#4q ) | zq [A3 D4]h | ( B3q D4q G4q ) | ( Bb3q E4h ) | ( A3q C#4q E4q ) | zq [A#3 E4]h | ( B3q D4q A4q ) | [B3 D4]h. |
+p: p | zq [A3 C#4 E4]h | zq [G#3 D4]q' zq | zq [A3 E4]h | zq [A3 D4]h | zq [G#3 D4]h | ~[A3 C#4 E4]h. | p A4q' E4q' A3q' |
+p2: p | Z | A2h. | E2h zq | A2h. | Bb2h. | Z2 | A2h. | F#2h. | B2h. | E2h zq | A2h. | D3h. | E2h. | A2h. | C#3h. | F#2h. | B2h. | E2h. | Z2 | Bb2h. | Z | G2h. | A2h. | A2h. | Z |
+p2: mp | D2h. | F#2h. | G2h. | G2h ( Bb2q ) | E2h. | F#2h ( E2q ) | B1h. | E2h. | p A2h. | E2h. | C#3h. | D3h. | E2h. | A1h. | Z |

@@ -1,0 +1,32 @@
+# idea: the same strolling tune is carried three times, and each time there is more hanging on it: the bass alone, then the bassoon on its back, then the whole left hand of the piano; behind the stage door it weighs nothing
+# plan: 0 double bass alone with the tune, piano winks; 8.4 piano has it, the bass walks; 16.7 C minor, bassoon climbs on, slower, lower; 25 it sinks to the floor; 33 knock knock! hush; 39.5 heave, sinks back, heave, sinks back, heave; 46.3 up! E flat, everything floats; 54 the last word is the bass's
+# tune: rests a beat, three skipping steps up a chord, a lazy turn, and sits down on the wrong side of the beat
+key Eb major
+meter 4/4
+tempo 120
+swing .62
+start 0.4
+hit 33.0 = 17.1
+hit 39.6 = 20.1
+hit 46.3 = 23.1
+ped beat
+chords: | Eb6 | F7 | Bb7 | Eb6 | Eb6 | F7 | Bb7 | Eb6 G7 | Cm | D7 | G7 | Cm | Ab7 | Fm | Dm7b5 | G7 | N | N | Fm7 Bb7 | Bb7 | B7 | C7 Bb7 | Eb6 | F7 | Bb7 | Abm6 Bb7 | Eb6 |
+b: mf | zq Bb2e' Eb3e ze G3e' ( F3e Eb3e ) | ( C3q. A2e_ ) A2q' zq | zq F2e' Bb2e ze D3e' ( C3e Bb2e ) | ( G2q. F#2e ) G2e' Bb2e' Eb2q' |
+b: mp | Eb2q' G2q' Bb2q' C3e' Bb2e' | A2q' C3q' F2q' A2q' | Bb2q' F2q' D2q' F2e' Ab2e' | G2q' Eb2q' G2q' B2q' |
+b: f | zq G2e' C3e ze Eb3e' ( D3e C3e ) | ( A2q. F#2e_ ) F#2q' zq | zq D2e' G2e ze B2e' ( A2e G2e ) | ( Eb2q. D2e ) C2q' zq | zq Eb2e' Ab2e ze C3e' ( Bb2e Ab2e ) | ( F2q. E2e_ ) F2q' C2q' | ( D2h Ab1h ) | G1h> zh |
+b: p | Z | zq Bb2e' Eb3e' zh | F2q' zq Bb2q' zq | f ze Bb1e ( D2e F2e Ab2q.> ) F2e | ze B1e ( D#2e F#2e A2q.> ) F#2e | ze C2e ( E2e G2e Bb2q> ) zq |
+b: mp | Eb2q' G2q' Bb2q' G2q' | A2q' C3q' Eb3q' C3q' | Bb2q' D3e' F3e' D3q' Bb2q' | Cb3q' Ab2q' Bb2q' F2q' | Eb2q' zq ze Bb2e' Eb2q' |
+r: p | Z | zh zq ze F3e' | D3q' zq zh | zh zq ze Bb2e' | Z | zh ze Eb3e' C3q' | Z | zh ze D3e' B2q' |
+r: mf | zq G3e' C4e ze Eb4e' ( D4e C4e ) | ( A3q. F#3e_ ) F#3q' zq | zq D3e' G3e ze B3e' ( A3e G3e ) | ( Eb3q. D3e ) C3q' zq | zq Eb3e' Ab3e ze C4e' ( Bb3e Ab3e ) | ( F3q. E3e_ ) F3q' C3q' | ( D3q. F3e Ab2q. ) C3e' | G2q'> zq zh |
+r: p | Z | Z | zh ze D3e' Bb2q' | mf ze Bb2e ( D3e F3e Ab3q.> ) F3e | ze B2e ( D#3e F#3e A3q.> ) F#3e | ze C3e ( E3e G3e Bb3q> ) zq |
+r: p | zq ze G3e' ze G3e' zq | zh ze A3e' ( C4e A3e ) | F3q' zq ze Ab3e' zq | ( Cb4q. Ab3e ) F3q' zq | G3e' ze zq zh |
+p: p | Z | zq ze [Eb5 A5]e' zq [Eb5 A5]e' ze | Z | zh ze [Db5 G5]e' zq |
+p: mf | zq Bb4e' Eb5e ze G5e' ( F5e Eb5e ) | ( C5q. A4e_ ) A4e' C5e' Eb5q' | zq F4e' Bb4e ze D5e' ( C5e Bb4e ) | ( G4q. F#4e ) G4e' zq B4e' |
+p: p | zq [Eb4 G4]q' zq [Eb4 G4]q' | zq [C4 F#4]e' ze zq ( A4e C5e | B4q' ) [B3 F4]q' zq [B3 F4]q' | zq [Eb4 G4]e' ze ( G4e C5e Eb5e' ) ze | zq [C4 Gb4]q' zq [C4 Gb4]q' | zq [C4 Ab4]e' ze zq ( Ab4e F4e ) | zq [C4 F4]q' zq [C4 Ab4]q' | zq [B3 F4]q' zh |
+p: mf | [G5 Ab5]e' zq [G5 Ab5]e' zh | Z | p zq C5e' F5e' ze Ab5e' ( G5e F5e ) | p D5q' zq zq [Ab4 D5]e' ze | D#5q' zq zq [A4 D#5]e' ze | cresc E5q' zq ze [Ab4 D5]e' [Ab4 D5]e' ze |
+p: f | zq Bb5e' Eb6e ze G6e' ( F6e Eb6e ) | ( C6q. A5e_ ) A5e' C6e' ( A5e F5e ) | zq F5e' Bb5e ze D6e' ( C6e Bb5e ) | ( Ab5q. F5e ) D5e' F5e' Bb4q' | p [G4 C5 Eb5]e' ze zq zh |
+p2: p | Z | Z | zh ze [Ab3 D4]e' zq | Z | zq [G3 C4]e' ze zq [G3 C4]e' ze | zq [A3 Eb4]e' ze zh | zq [Ab3 D4]e' ze zq [Ab3 D4]e' ze | zh zq [F3 B3]e' ze |
+p2: mp | [C2 C3]q' zq zq [G1 G2]q' | [D2 D3]q' zq zh | [G1 G2]q' zq zq [D2 D3]q' | [C2 C3]q' zq zh | mf [Ab1 Ab2]q' zq zq [Eb2 Eb3]q' | [F1 F2]q' zq zq [C2 C3]q' | [D1 D2]h [Ab1 Ab2]h | [G1 G2]h> zh |
+p2: f | Z | Z | p zq [Ab3 Eb4]e' ze zq [Ab3 D4]e' ze | f [Bb1 Bb2]q.> ze zq [Bb1 Bb2]q' | [B1 B2]q.> ze zq [B1 B2]q' | [C2 C3]q.> ze [Bb1 Bb2]q' zq |
+p2: p | zq [Bb3 G4]e' ze zq [C4 G4]e' ze | zq [Eb4 A4]e' ze ze [Eb4 A4]e' zq | zq [Ab3 D4]e' ze zq [Ab3 F4]e' ze | zq [Ab3 F4]e' ze zq [Ab3 D4]e' ze | Z |
+# heard: a bass strolls, gets heavier with every round, somebody knocks, three heaves, and it floats out of the door

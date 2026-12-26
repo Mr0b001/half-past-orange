@@ -1,0 +1,18 @@
+# idea: the first leap of the tune is the child's height: a sixth; on tiptoe an octave, and that does not count; after the pencil it is a seventh
+# plan: 0 barcarolle at once, kalimba; 10.6 tiptoe: the leap cheats; 16.6 heels down; 22.6 the book on the head: the kalimba holds still, the piano sings low, D major; 34.6 she looks: E major, the leap is one step wider; 42 C major; one last leap, an octave, honest
+# tune: always the same low E, a leap to a long note, three short steps down, a wait
+key E major
+meter 6/8
+tempo 90
+start 0.6
+ped half
+chords: | C#m | C#m | F#m7 | A | B7sus4 B7 | A | F#m | G#7 | C#m | C#m/B | A | G#7sus4 | D | D/C | Bm | G | G#7 | E | A | E/G# | F#m7 | C | G | B7 | E | F#m7 B7 | E | E |
+k: mf | zq. zq E4e' | C#5q. ( B4e G#4e E4e ) | ( F#4q A4e ) zq E4e' | C#5q. ( B4e A4e E4e ) | ( F#4q B4e ) zq E4e' | E5q.> ( C#5e B4e A4e ) | ( C#5e A4e F#4e ) zq. | ( B#4q G#4e ) zq. | E4e' ze ze zq E4e' | C#5q. ( B4e G#4e E4e ) | ( A4q C#5e ) zq. | G#4q' ze zq. |
+k: pp | D4e' zq D4e' zq | zq. D4e' zq | D4e' zq zq. | zq. D4e' zq | mp ( D#4e F#4e G#4e ) zq E4e' |
+k: f | D#5q.> ( C#5e B4e G#4e ) | ( A4q C#5e ) zq E4e' | D#5q. ( E5e D#5e B4e ) | ( C#5q A4e ) zq E4e' | E5q. ( D5e C5e G4e ) | ( B4q D5e ) zq D4e' | ( F#4e A4e B4e ) D#5q E4e' | D#5q.> ( E5e C#5e B4e ) | ( A4q F#4e ) ( D#4q F#4e ) | G#4q ze zq E4e' | E5q.> zq. |
+p: p | Z | zq. zq [G#4 C#5]e' | zq. ( C#5e E5e C#5e ) | zq. zq [E4 A4]e' | zq. ( D#5e F#5e D#5e ) | zq. zq [E4 A4]e' | zq. ( F#5e E5e C#5e ) | zq. mp ( G#3e F#3e D#3e ) | p zq. ( G#4e C#5e G#4e ) | zq. zq [E4 G#4]e' | zq. ( E5e C#5e A4e ) | [C#4 F#4]q. [B#3 F#4]q. |
+p: mf | ( A4q. F#4q E4e ) | ( D4q. A4q. ) | ( B4q. F#4q E4e ) | ( D4q. B4q A4e ) | dim ( G#4q. F#4q. ) |
+p: mp | zq. zq [G#4 B4]e' | zq. ( E5e C#5e A4e ) | zq. zq [B4 E5]e' | zq. ( A4e C#5e E5e ) | zq. zq [E4 G4]e' | zq. ( G5e D5e B4e ) | zq. zq [A3 D#4]e' | zq. zq [G#3 B3]e' | zq. [A3 D#4]q. | zq. ( B3e E4e ) ze | [G#3 B3 E4]q.> zq. |
+p2: p | C#2e G#2e E3e G#3q G#2e | C#2e G#2e E3e G#3q ze | F#2e C#3e E3e A3q C#3e | A2e E3e A3e C#4q ze | B1e F#2e B2e D#3q F#2e | A2e E3e A3e C#4q E3e | F#2e C#3e A3e zq. | G#2q. zq. | C#2e G#2e E3e G#3q G#2e | B1e G#2e E3e G#3q ze | A1e E2e C#3e E3q A2e | G#1q. G#2q. |
+p2: p | D2e A2e F#3e A2q ze | C2e A2e F#3e A2q ze | B1e F#2e D3e F#2q ze | G1e D2e B2e D3q ze | G#1q. B#2q D#3e |
+p2: mp | E2e B2e G#3e B3q B2e | A1e E2e C#3e E3q ze | G#1e E2e B2e G#3q E2e | F#1e C#2e A2e E3q ze | C2e G2e E3e G3q G2e | G1e D2e B2e G3q ze | B1e F#2e D#3e A3q F#2e | E2e B2e G#3e B3q ze | F#2q C#3e B1q F#2e | E2e B2e G#3e zq. | [E1 E2]q.> zq. |

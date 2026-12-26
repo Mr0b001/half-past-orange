@@ -1,0 +1,24 @@
+# idea: he whistles a habanera so innocently that everybody must look up; and under the whistle the bass climbs the drainpipe, one half step at a time, all the way from B flat to B flat
+# plan: 0 bass takes hold; 2.4 flute whistles, B flat minor; the cat on the ledge (plucked violin) finishes his sentences a half step too high; 24.8 a lamp: he hangs on his highest note; the neighbour drinks a glass of water, D major; 30 on, in a whisper; 41 he is in: B flat major; 43.6 the shoe; silence; 46 he whistles it once more to himself; 53 the cat signs the statement
+# tune: a long note with a flick at its end, then a dotted slide home; the cat: three quick steps and one paw too far
+key B minor
+transpose -1
+meter 2/4
+tempo 63
+start 0.5
+hit 24.8 = 14.1
+hit 41.0 = 22.1
+hit 52.8 = 29.1
+chords: | Bm | Bm | Bm | C#m7b5 | F#7/C# | G/D | A7/E | A7/E | Bm/F# | Em/G | G#dim7 | F#7/A# | Bm | Eb | Bb7/D | Eb | Bm | Bm | Em | F#7 | F#7 | B | B | N | B | G#m7 | C#m7 | F#7 | B | B |
+f: mf | Z | ( F#5q. G5s F#5s | D5e. C#5s B4q' ) | ze ( B4e C#5e G5e | F#5q. ) ze | ( G5q. A5s G5s | E5e. D5s C#5q' ) | ze ( C#5e E5e A5e | F#5q. ) ze | ( B5q. C6s B5s | G#5e. F5s D5q' ) | ze ( E5e F#5e3 A#5e3 C#6e3 | D6q. ) ze | Z3 |
+f: p | ze ( F#5e G5e F#5e | D5e. C#5s B4q' ) | ze ( B4e E5e G5e | F#5q. E5s C#5s | cresc A#4e C#5e F#5e A#5e | f B5q. C#6s B5s | F#5e' ) ze zq | Z |
+f: mp | zq ( F#5e. G#5s | F#5s D#5s C#5e B4q' ) | ze ( C#5e E5e3 G#5e3 B5e3 | A#5e. F#5s E5e C#5e | D#5q. ) ze | Z |
+v: mf | Z3 | Z | zq B4s' C5s' B4s' D5s'> | Z | zq ze C#5s' E5s' | Z | zq B4s' C#5s' B4s' D#5s'> | Z | zq D5s' Eb5s' D5s' F5s'> | Z | Z | Z |
+v: p | Z | zq Bb4s' C5s' Bb4s' D5s' | zq ze D5s' B4s' | Z | zq ze B4s' E5s' | ze C#5s' D5s' C#5e' ze | Z | mp ze D#5e' ze F#5e' | Z | p zq ze B4s' C5s' |
+v: mp | B4e' ze ze D#5e' | zq ze B4s' D#5s' | Z | zq ze C#5s' E5s' | ze B4e' zq | mf B4s' C5s' B4e' D#5q'> |
+p: p | Z | zq [D4 F#4]e' ze | zq ( F#4e3 D4e3 B3e3 ) | zq [E4 G4]e' ze | ze [C#4 E4]e' zq | zq [D4 G4]e' ze | ( G4e3 E4e3 C#4e3 ) zq | ze [C#4 G4]e' zq | ( F#4e3 D4e3 B3e3 ) zq | ze [E4 G4]e' ze [E4 G4]e' | ( F4e3 D4e3 B3e3 ) zq | mp ze [E4 A#4]e' ze [E4 A#4]e' | [D4 F#4 B4]q' zq |
+p: pp | ( G4e. Ab4s Bb4q | C5e Bb4e Ab4e F4e | G4q' ) zq | Z | zq F#4e' ze | zq [E4 G4]e' ze | zq [E4 A#4]e' ze | cresc ze [E4 A#4]e' ze [E4 A#4]e' | mf ( D#5s F#4s B4s F#4s D#5s F#4s B4s F#4s | [D#4 F#4]e' ) ze zq | Z |
+p: p | zq [D#4 F#4]e' ze | zq ( F#4e3 D#4e3 B3e3 ) | ze [E4 G#4]e' ze [E4 B4]e' | zq [E4 A#4]e' ze | zq ( F#4e3 D#4e3 B3e3 ) | zq ~[D#4 F#4 B4]q |
+p2: p | B1e. F#2s B2e F#2e | B1e. F#2s D3e ze | B1e. F#2s D3e F#2e | C#2e. G2s B2e G2e | C#2e. F#2s A#2e ze | D2e. G2s B2e G2e | E2e. A2s C#3e ze | E2e. A2s C#3e A2e | F#2e. B2s D3e ze | G2e. B2s E3e B2e | G#2e. B2s D3e ze | mp A#2e. C#3s F#3e C#3e | B2e. F#3s B3e' ze |
+p2: pp | [Eb2 Bb2]h | [D2 Bb2]h | [Eb2 Bb2]q' zq | B1e' ze zq | B1e. F#2s B2e ze | E2e. B2s E3e ze | F#2e. C#3s F#3e ze | cresc F#2e. C#3s F#3e C#3e | mf B1e. F#2s D#3e F#2e | B1e' ze ff [B0 B1]q'> | Z |
+p2: p | B1e. F#2s D#3e F#2e | G#1e. D#2s B2e ze | C#2e. G#2s E3e G#2e | F#2e. C#3s A#3e ze | B1e. F#2s D#3e ze | [B1 F#2]q' zq |

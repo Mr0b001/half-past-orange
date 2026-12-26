@@ -1,0 +1,41 @@
+# idea: one washing line, two streets: every phrase that goes up for the people upstairs comes down for the people downstairs, and only the lost sock cannot decide
+# plan: 0 upstairs, piano and flute, a sunny dance in seven, B flat; 11.3 downstairs, bassoon and bass, the same upside down; 22 the line begins to run, D flat, they take turns bar by bar; 33 G minor, both at once, mirror against mirror; 40 the sock falls, falls, 44 hangs in the middle, 45.4 falls up; 47 laughter; 49 both streets together; 55 one bass note goes on alone
+# tune: three quick hops up and two long steps across; downstairs three hops down
+key Bb major
+meter 7/8
+tempo 156
+start 0.6
+hit 44.0 = 33.1
+hit 49.0 = 37.1
+ped half
+chords: | Bb | Eb | F7 | Bb | Gm | Cm | F7 | Bb | Bb | Eb | F7 | Bb | Gm | Eb | C7 | F7 | Db | Gb | Ab7 | Db | Bbm | Ebm | Ab7 | D7 | Gm | Cm | D7 | Gm | Eb | A7b5 | D7 | D7 | N | F7 | F7 | F7 | Bb | Eb | F7 | Bb | Bb |
+p: mf | F5e' Bb5e' C6e' D6q' Bb5q' | ( Eb6q D6e ) C6q' G5q' | A5e' C6e' D6e' Eb6q' C6q' | ( D6q. Bb5q' ) zq | D5e' G5e' A5e' Bb5q' D6q' | ( C6q Bb5e ) G5q' Eb5q' | F5e' G5e' A5e' ( C6q A5q ) | Bb5q' ze zh |
+p: p | zq. [D5 F5]e' ze [D5 F5]e' ze | zq. [Eb5 G5]q' zq | ze [Eb5 A5]e' ze zq [C5 F5]e' ze | zq. ( D6e C6e Bb5e' ) ze | zq. [D5 G5]e' ze [D5 G5]e' ze | zq [Eb5 G5]e' zh | ze [E5 Bb5]e' ze [E5 G5]q' zq | zq. ( Eb5e F5e A5e C6e ) |
+p: mf | ( Db6e Ab5e F5e ) Ab5q' zq | zq. ( Bb5e Gb5e Db5e' ) ze | ( C6e Ab5e Gb5e ) Eb5q' zq | zq. F5e' Ab5e' Db6e' ze | ( Db6e Bb5e F5e ) Bb5q' zq | zq. ( Gb5e Bb5e Eb6e' ) ze | ( Eb6e C6e Ab5e ) Gb5q' zq | cresc F#5e' A5e' C6e' ( Eb6q* D6q ) |
+p: ff | D5e' G5e' A5e' ( Bb5q D6q ) | Eb6e' D6e' C6e' G5q' zq | F#5e' A5e' C6e' ( D6q C6q ) | Bb5q' ze ( G5e A5e Bb5e' ) ze | G5e' Bb5e' C6e' Eb6q' zq | ( Eb6e C#6e A5e G5e' ) ze zq | mp ( D6e A5e F#5e ) D5e' ze zq | dim ( C5e A4e F#4e ) D4e' ze zq |
+p: pp | Z | cresc ( A3e C4e Eb4e F4e A4e C5e Eb5e | F5e' ) ze zq. zq | mf zq. ( D6e3 C6e3 A5e3 F5e' ) ze |
+p: f | [D5 F5]e' [F5 Bb5]e' [A5 C6]e' [Bb5 D6]q' [F5 Bb5]q' | ( [G5 Eb6]q D6e ) C6q' G5q' | A5e' C6e' D6e' ( Eb6q C6q ) | Bb5q'> ze F5e' ze zq | Z |
+p2: p | Bb3q.' F3q' D4q' | Eb3q.' zq G3q' | F3q.' C4q' zq | Bb3q.' F3q' zq | G3q.' zq Bb3q' | C3q.' G3q' Eb4q' | F3q.' zq Eb3q' | D3q' ze F4e' D4e' Bb3e' ze |
+p2: p | Z8 |
+p2: p | Db4q.' Ab3q' zq | Z | Ab3q.' zq Gb3q' | Z | Bb3q.' F4q' zq | Z | Ab3q.' Gb3q' Eb3q' | D3q.' A3q' C4q' |
+p2: p | Z8 |
+p2: p | Z4 | Z | Z | Z | Z | Z |
+f: mp | Z3 | zq. zq ( F5e G5e | D5q' ) ze zh | Z | zq. ( A5q F5q | D5q' ) ze zh |
+f: p | Z3 | zq. ( F5e A5e Bb5e' ) ze | Z3 | cresc zq. ( A5e C6e Eb6e C6e |
+f: mf | F5q' ) ze zq Db5e' Eb5e' | Gb5e' Ab5e' Bb5e' Db6q' zq | Z | Ab5e' Db6e' Eb6e' F6q' zq | Z | Gb5e' Bb5e' C6e' Eb6q' zq | Z | zq. ( C6q A5q ) |
+f: mp | Bb5q' ze zh | Z | Z | Z | Z | Z | Z2 |
+f: p | ( G5q._ G5h | mf A5e' ) ze ze zh | A5e3' A5e3' A5e3' F5e' A5e3' A5e3' A5e3' C6e' ze | F6e3' F6e3' F6e3' C6e' ze ze ( A5s C6s Eb6e' ) |
+f: mp | D6q.' F6q' zq | zq. ( Eb6q Bb5q' ) | ( C6q. A5q ) F5q' | D6q'> ze D5e' ze zq | Z |
+r: mf | Z7 | zh ( F3e G3e A3e ) |
+r: mf | D4e' Bb3e' A3e' F3q' Bb3q' | ( G3q A3e ) Bb3q' Eb4q' | C4e' A3e' G3e' F3q' A3q' | ( Bb3q. D3q' ) zq | Bb3e' G3e' F#3e' D3q' G3q' | ( Eb3q F3e ) G3q' Bb3q' | C4e' Bb3e' G3e' ( E3q G3q ) | A3e' G3e' Eb3e' C3e' ze zq |
+r: mf | zq. zq F3e' Eb3e' | Db3e' ze ze Bb3e' Gb3e' Db3e' ze | zq. zq C3e' Eb3e' | F3e' ze ze Ab3e' F3e' Db3e' ze | zq. zq Db3e' F3e' | Eb3e' ze ze Gb3e' Eb3e' Bb2e' ze | zq. ( C3q Eb3q | F#3q. A3q F#3q ) |
+r: mp | Bb3e' G3e' F#3e' ( D3q Bb2q ) | C3e' D3e' Eb3e' G3q' zq | C4e' A3e' F#3e' ( D3q F#3q ) | G3q' ze ( D3e C3e Bb2e' ) ze | Bb3e' G3e' F3e' Eb3q' zq | ( C#3e Eb3e G3e A3e' ) ze zq | Z2 |
+r: mf | Z | Z | zq. F3e3' F3e3' F3e3' C3e' ze | A3e3' A3e3' A3e3' F3e' Eb3e3' Eb3e3' Eb3e3' C3e' ze |
+r: mp | Bb3e' F3e' Eb3e' D3q' F3q' | ( G3q A3e ) Bb3q' Eb3q' | C4e' A3e' G3e' ( F3q A2q ) | Bb2q'> ze F3e' ze zq | Z |
+b: mp | Z7 | zq. Bb1q' F2q' |
+b: mf | Bb1q.' F2q' Bb2q' | Eb2q.' Bb2q' G2q' | F2q.' C2q' F2q' | Bb1q.' D2q' F2q' | G2q.' D2q' G2q' | Eb2q.' G2q' Bb2q' | C2q.' G2q' Bb2q' | F2e' G2e' A2e' C3q' F2q' |
+b: mf | zq. zq Ab2e' F2e' | Gb2q.' Db2q' Bb2q' | zq. zq Ab2q' | Db2q.' Ab2q' F2q' | zq. zq F2q' | Eb2q.' Bb2q' Gb2q' | zq. Ab2q' Gb2q' | D2q.' A2q' D2q' |
+b: mp | G2q.' D2q' Bb1q' | C2q.' G2q' Eb2q' | D2q.' A2q' C3q' | G2q.' zq F2q' | Eb2q.' Bb1q' G2q' | A2q.' Eb2q' zq | mp D2q.' zh | p zq. zq D2q' |
+b: mf | Z | Z | F2q.' zq C2q' | F2e' G2e' A2e' C3q' F2q' |
+b: mp | Bb1q.' F2q' Bb2q' | Eb2q.' zq G2q' | F2q.' C2q' F2q' | Bb1q'> ze F2e' ze zq | p D2e' F2e' G2e' Bb1q' zq |
+# heard: two streets dance on one washing line, one the right way up, a sock falls, stops, and falls upwards

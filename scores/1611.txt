@@ -1,0 +1,26 @@
+# idea: the street slides round the brass and comes out bent by half a tone; a hand takes the street away before its tune is finished, and gives the last note back when somebody is home
+# plan: 0 flute, D minor waltz, wet and leaning, bass and piano pass by like trams; 21.5 the palm covers the knob: the last note is missing, D flat, bassoon under the hand; 25.6 the door opens: F major, the same tune straight, warm; 34.9 shut; the bassoon goes on in the wet street, the flute answers; 47 the missing note at last, over a chord from the hall; 55 one bent note, then home
+# tune: slow, slow, quick over the edge, a long note, and it slips half a step down
+# heard: a rainy street waltzes round a doorknob, a hand shuts it off in the middle of a word, a warm hall opens and closes, and the street goes on, a little warmer
+key D minor
+meter 3/4
+tempo 132
+start 0.5
+hit 21.5 = 17.1
+hit 25.6 = 20.1
+hit 34.9 = 27.1
+ped half
+chords: | Dm | E7/D | Dm | A7/C# | A7 | D7/C | A7/C# | Dm | Dm/F | Gm/D | C7/E | F | Gm | Bb | Em7b5 | A7 | Dbmaj7 | Dbmaj7 | C7 | F | F/A | Bb | C7 | Gm7 | C7 | F | F | Dm | E7/D | Dm/F | A7/E | C7/E | F | Gm7 | A7 | Bbmaj7 | F/A | G7/B | F/C | C7 | C7#5 | F |
+f: mf | ( D5q. E5e F5q | A5h G#5q ) | A5q' F5q' D5q' | ( E5h E5e' ) ze | ( C#5q. D5e E5q | G5h F#5q ) | G5q' E5q' C#5q' | ( D5h D5e' ) ze | mf ( D5q. E5e F5q | A5h Bb5q ) | ( C6q. Bb5e ) G5q' | ( A5h F5e' ) ze | ( Bb5q. A5e G5q | F5h ) D5q' | ( E5q. F5e G5q ) | ( E5q. D5e C#5q' ) |
+f: mf | Z3 | ( F5q. G5e A5q | C6h ) A5q' | ( D6q. C6e ) A5q' | ( G5h ) A5q' | ( Bb5q. A5e G5q ) | ( E5q. F5e G5q | A5q' ) zh | Z |
+f: mp | Z3 | zq ( A5e G5e E5q' ) | mf ( C6q. Bb5e G5q | A5h ) F5q' | ( Bb5q. A5e G5q ) | ( E5q. D5e C#5q' ) | mp ( D5h D5e' ) ze | cresc ( F5q. G5e A5q | mf C6h B5q ) | C6q' A5q' F5q' | dim ( G5h G5e' ) ze | p ( E5q. F5e G#5q | A5h. ) |
+r: p | Z16 | mp ( F3q. Gb3e Ab3q | C4h B3q | C4q' ) zq C3q' |
+r: mp | A3q' zh | zh ( C4e A3e ) | Bb3q' zh | zq ( E3e F3e G3q' ) | Z | zq ( Bb3e A3e G3q' ) | F3q' zh | mf F3q'> zh |
+r: mf | ( D3q. E3e F3q | A3h G#3q ) | A3q' F3q' D3q' | ( E3q. D3e ) C#3q' | Z | zq ( A3e C4e A3q' ) | Z | Z | p ( A3q. F3e D3q' ) | Z | zq ( D3e F3e G3q' ) | Z | zq ( E3e G3e Bb3q' ) | Z | zq A3q' zq |
+p: p | zq [F4 A4]q' zq | zq [E4 G#4]q' ze [E4 G#4]e' | zq [F4 A4]q' zq | zq ( G4e C#5e E5q' ) | zq [G4 A4]q' zq | zq [F#4 A4]q' zq | zq A4q' ze G4e' | ze ( A4e F4e A4e D5q' ) | zq [F4 A4]q' [F4 A4]q' | zq [G4 Bb4]q' zq | zq [E4 Bb4]q' zq | zq ( C5e A5e F5q' ) | zq [D4 G4]q' [D4 G4]e' ze | zq [D4 F4]q' zq | zq [D4 Bb4]q' zq | zq G4q' zq |
+p: pp | zq [F4 Ab4]q' zq | Z | zq [E4 Bb4]q' mp ( C5s E5s G5s Bb5s ) |
+p: mp | ze ( C4e F4e A4e C5q' ) | ze ( C4e F4e A4e F4q' ) | ze ( D4e F4e Bb4e D5q' ) | ze ( E4e G4e Bb4e G4q' ) | ze ( D4e F4e Bb4e F4q' ) | zq [E4 Bb4]q' zq | p ze ( C5e F5e A5e C6q' ) | Z |
+p: p | zq [F4 A4]q' zq | zq [E4 D5]q' zq | zq [F4 A4]q' ze [F4 A4]e' | zq [G4 C#5]q' zq | zq [E4 Bb4]q' zq | zq [F4 C5]q' zq | zq [D4 F4]q' zq | zq G4q' zq | ze ( D4e F4e A4e D5q' ) | zq [F4 C5]q' zq | zq [F4 G4]q' ze [F4 G4]e' | ze ( C5e A4e C5e F4q' ) | zq [E4 Bb4]q' zq | Z | ~[A3 C4 F4]h. |
+b: mp | D2q' zh | D2q' zq A2q' | D3q' zq A2q' | C#3q' zq A2e' G2e' | A2q' zh | C3q' zq D2q' | C#3q' A2q' E2q' | D2q' zh | F2q' zq A2q' | D3q' zh | E2q' zq G2q' | F2q' C2q' F2q' | G2q' zq D3q' | Bb2q' zq A2q' | G2q' zq E2q' | A2q' zh |
+b: p | Db2h Ab2q' | Db2h Ab1q' | C2h C2q' | mp F2h C3q' | A2h C3q' | Bb2h F2q' | C3h G2q' | G2h D3q' | C3h E2q' | F2q' zh | mf F2q'> zh |
+b: mp | D2q' zq A2q' | D2q' zh | F2q' zq A2q' | E2q' zq C#2q' | E2q' zq C2q' | F2q' A2q' F2q' | G2q' zq D2q' | A2q' G2q' E2q' | Bb1h F2q' | A1q' zq F2q' | B1q' zq G2q' | C2q' F2q' A2q' | C3q' zq G2q' | p C2q' zq E2q' | F2h. |

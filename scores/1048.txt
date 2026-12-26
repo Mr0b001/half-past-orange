@@ -1,0 +1,18 @@
+# idea: the orange counts in three, the people chasing it in four; they meet every third bar and every time it has just left
+# plan: 0 the joke: five notes up and gone; 2.5 pizzicato pattern in three over a walk in four; 10.8 accordion tune; 18.4 it hits a crate, tune goes on a beat late; 28 violin breathless in E minor; 36 all three, higher; 47.4 out of breath: the pattern falls apart; 53.8 three notes, the last one caught: the boy has it
+# tune: a cry of a fifth and a run downstairs, Bm A G F sharp, each time started a beat later than the feet expect
+key B minor
+meter 4/4
+tempo 114
+start 0.4
+hit 18.4 = 9.4
+hit 47.4 = 23.2
+hit 53.8 = 26.2
+chords: | N | Bm | A | G | F#7 | Bm | A | G | F#7 | Bm | D/A | G | F#7 | Em | Em | A | F#7/A# | Bm | A | G | F#7 | G F#7 | N | Bm | F#7 | Bm |
+v: mf | F#4e' B4e' D5e' E5e' F#5q'> zq | p F#4e' B4e' D5q' zq F#4e' B4e' | C#5q' zq E4e' A4e' C#5q' | zq G4e' B4e' D5q' zq | F#4e' A#4e' C#5q' zq E5q' | p zh zq F#5e' D5e' | zq. E5e' C#5q' zq | zh D5e' B4e' G4q' | zq A#4e' C#5e' zh |
+v: p | F#4e' B4e' D5q' zq F#5e' D5e' | F#5q' zq A4e' D5e' F#5q' | zq B4e' D5e' G5q' zq | E5e' C#5e' A#4q' zq zq | mp ze B4e' ( E5q F#5e ) G5e' E5q' | ze B4e' G5q' ( F#5e E5e ) zq | ze A4e' ( E5q G5e ) E5e' C#5q' | F#5e' E5e' C#5q' zq. A#4e' |
+v: mp | B4e' D5e' F#5q' zq B4e' D5e' | E5q' zq A4e' C#5e' E5q' | zq G4e' B4e' D5q' zq | F#4e' A#4e' E5q' zq C#5e' A#4e' | B4q' D5q' C#5q' A#4q' | Z | p F#4e' B4e' D5q' zh | zh F#4e' A#4e' zq | mp zq F#4e' B4e' D5q'> zq |
+b: mf | Z | B1q F#2q B2q F#2q | A1q E2q A2q C#3q | G2q D2q G1q B1q | F#1q C#2q F#2q A#2q | B2q F#2q D2q B1q | A1q C#2q E2q A2q | G2q B2q D3q B2q | F#2q zq zq F#2q> | B1q F#2q D2q F#2q | A2q F#2q D2q A1q | G1q zq B1q D2q | F#2q E2q C#2q A#1q |
+b: mf | E2q G2q B2q G2q | E2q zq B1q zq | A1q C#2q E2q G2q | A#2q F#2q C#2q A#1q | B1q D2q F#2q B2q | C#3q A2q E2q C#2q | D2q G2q B2q D3q | C#3q A#2q F#2q E2q | G2q G2q F#2q F#2q | zq B1q'> zh | p B1h zh | F#1q zq zh | zq B1q'> zh |
+a: mf | Z5 | zq B3q ( F#4q. E4e | D4e C#4e E4q ) zq A3e B3e | ( D4q. C#4e B3e A3e G3q | A#3q ) zq zq [E4 A#4]q'> | zh B3q' ( F#4q_ | F#4q E4e D4e F#4q ) zq | ( G4q. F#4e E4e D4e B3q | C#4h A#3q ) zq |
+a: p | [G3 B3 E4]h zh | zh [G3 B3 E4]h | [G3 C#4]h zh | mf zq C#4q' ( E4q F#4q ) | f ( B4q. C#5e D5q ) F#4q' | ( A4e B4e C#5q ) zq E4e' F#4e' | ( D5q. C#5e B4e A4e G4q ) | ( A#4q C#5q. B4e A#4e F#4e ) | [G4 B4 D5]q [G4 B4]q [E4 A#4 C#5]q [E4 A#4]q | [D4 B4]q'> zq zh | p zh zq B3q | ( F#4h E4h ) | zq [D4 F#4]q' zh |

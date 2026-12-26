@@ -1,0 +1,30 @@
+# idea: everything she sweeps flies away except one long B flat in the cello; it lets the broom pass and is back on the next beat; when nobody pushes any more it gets up by itself and was a song all the time
+# plan: 0 kalimba sweeps, D minor; 5 the long note is there; 10 piano, G minor, longer strokes; 20 in earnest, up by half steps; 30.2 she drops the broom: only the note; 34 one tired stroke; 37.2 the note goes: G flat major, cello, slowly down the steps; 45.2 D major, the clean step, an ant on tiptoe with her tune; 54 the B flat looks in once more
+# tune: one long push, two little ones, and the light way back; three strokes to a sentence
+key D minor
+meter 2/4
+tempo 100
+start 0.5
+hit 30.2 = 26.1
+hit 37.2 = 32.1
+hit 45.2 = 39.1
+chords: | Dm | Dm | C | F | Gm | Dm | A7 | Bbmaj7 | Gm | Gm | F | Bb | Cm7 | Gm | D7 | Gm | Dm | Dm | Eb | Eb | Em7b5 | Em7b5 | Gm | A7 | A7 | N | N | Dm | Bbmaj7 | N | N | Gb | Db/F | Bbm | Gb | Ebm7 | Bbm | A7 | D | D | Em7 | D/F# | G | D | A7 | Gm6/D | D | D |
+k: mf | ( D4e. E4s F4e ) A3e' | ( D4e. E4s F4q' ) | ( G4e. F4s E4e ) C4e' | A4q> zq | ( Bb4e. A4s G4e ) E4e' | ( A4e. G4s F4e ) D4e' | ( E4e F4e ) G4e' E4e' | D4q' zq |
+k: mp | Z | zq ze D4e' | Z | zq ze F4e' | Z | zq ze G4e' | zq ze A4e' | zq ze A3e' |
+k: f | ( D4e. E4s F4e ) A3e' | Z | ( Eb4e. F4s G4e ) Bb3e' | Z | ( E4e. F4s G4e ) Bb4e' | Z | ( G4e. A4s Bb4e ) D5e' | ( C#5e. Bb4s A4e ) G4e' | E4q'> zq |
+k: p | Z2 | ( D4e. E4s F4q ) | Z | Z2 |
+k: p | Z7 | Z2 | ( G4e. F#4s E4e ) C#4e' | A4q zq | Z2 | ( E4e F#4e ) G4e' E4e' | D4q' zq | Z2 |
+s: pp | Z3 | zq Bb3q_ | Bb3h_ | cresc Bb3h_ | Bb3q zq | zq mp Bb3q_ | dim Bb3h_ | p Bb3h | Z | zq Bb3q_ | cresc Bb3h_ | Bb3h_ | mp Bb3q zq | zq Bb3q_ | dim Bb3h | zq p Bb3q_ | cresc Bb3h | zq Bb3q_ | Bb3h | zq Bb3q_ | cresc Bb3h_ | Bb3h_ | mp dim Bb3h_ | p Bb3h_ | Bb3h_ | Bb3h_ | Bb3h_ | pp Bb3h_ | Bb3h |
+s: mf | ( Bb3q. C4e | Db4q Ab3q ) | ( F4q. Eb4e | Db4q Bb3q ) | dim ( Gb3q. Ab3e | F3h ) | p E3h | Z3 | Z4 | pp Bb3h_ | ( Bb3e A3q._ | A3h ) |
+p: p | zq zs ( A5s F5s D5s ) | Z | zq zs ( G5s E5s C5s ) | zq ze [A4 C5]e' | Z | zq zs ( A5s F5s D5s ) | zq ze [C#4 G4]e' | ze ( F4e A4e D5e ) |
+p: mf | ( G4e. A4s Bb4e ) D4e' | ( G4e. A4s Bb4q' ) | ( C5e. Bb4s A4e ) F4e' | D5q> zq | ( Eb5e. D5s C5e ) A4e' | ( D5e. C5s Bb4e ) G4e' | ( A4e Bb4e ) C5e' A4e' | G4q' zq |
+p: f | zq ze [F4 A4]e' | ( D5e. E5s F5e ) A4e' | zq ze [G4 Bb4]e' | ( Eb5e. F5s G5e ) Bb4e' | zq ze [G4 D5]e' | ( E5e. F5s G5e ) Bb5e' | ( G5e. A5s Bb5e ) D6e' | ( C#6e. Bb5s A5e ) G5e' | [E4 G4 C#5]q'> zq |
+p: pp | Z2 | zq ze ( A4e | F4h ) | Z2 |
+p: pp | ze ( Db5e Gb4e Db5e ) | ze ( F5e Ab4e F5e ) | ze ( Db5e F4e Db5e ) | ze ( Bb4e Gb4e Bb4e ) | ze ( Db5e Gb4e Bb4e ) | ze ( Db5e F4e Bb4e ) | [C#4 G4]q zq |
+p: p | ( D5e. E5s F#5e' ) A4e' | ( D5e. E5s F#5q' ) | zq ze [G4 B4]e' | zq ze ( F#5e | B4e. A4s G4e' ) E4e' | ( A4e. G4s F#4e' ) D4e' | zq ze [C#4 G4]e' | Z | pp zq ~[D4 F#4]q_ | [D4 F#4]h |
+p2: p | D2e ( A2e F3e' ) ze | D2e A2e' zq | C2e ( G2e E3e' ) ze | F2e C3e' zq | G2e ( D3e G3e' ) ze | F2e ( D3e A3e' ) ze | A1e E2e' A2e' ze | Bb1e F2e D3q |
+p2: p | G2e ( D3e G3e' ) ze | G2e D3e' zq | F2e ( C3e A3e' ) ze | Bb2e F3e' D3e' ze | C2e ( G2e Eb3e' ) ze | G2e ( D3e G3e' ) ze | D2e A2e' C3e' ze | G2e D3e' G2e' ze |
+p2: mp | D2e' ze A2q' | D3q' zq | Eb2e' ze Bb2q' | Eb3q' zq | E2e' Bb2e' ze E2e' | E3q' Bb2e' ze | cresc G2e' D3e' G3e' D3e' | A2e' E3e' A2e' E2e' | f [A1 E2]q'> zq |
+p2: pp | Z2 | D2h | Bb1h | Z2 |
+p2: pp | [Gb2 Db3]h | [F2 Db3]h | [Bb1 F2]h | [Gb2 Db3]h | [Eb2 Bb2]h | [Bb1 F2]h | A1q zq |
+p2: pp | D3e' ze A2e' ze | D3e' ze zq | E2e' ze B2e' ze | F#2e' ze zq | G2e' ze D3e' ze | D2e' ze A2e' ze | A1e' ze E2e' ze | Z | zq [D2 A2]q_ | [D2 A2]h |

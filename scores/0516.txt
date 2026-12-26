@@ -1,0 +1,25 @@
+# idea: up on the fourth floor there is a wedding in seven; every floor hears the same tune through the laundry chute, the sleepless ones as two lines that cannot meet, the basement as a bear
+# plan: 0.4 the feet; 1.9 accordion, the wedding tune, bass and piano dance; 14 the sixth floor: E minor, piano, two hands two octaves apart, one a bar late, the party only a murmur; 26 the door opens again: second strain, piano answers; 38 the basement: E flat, the tune lies at the very bottom, sheets fall above it; 48.5 upstairs nobody has noticed, all together; 54.5 the piano keeps the first notes and leaves them on the fifth
+# tune: a step, two quick ones, a long one; three heavy steps down; it could be sung with a glass in the hand
+key G major
+meter 7/8
+tempo 140
+start 0.4
+transpose -1
+ped beat
+chords: | G | G | G | Am7 | D7 | C | G/B | Am7 | G | Em | Em | Am6 | B7 | C | Em | B7 | Em | C | G/B | Am | Em | F | C/E | D7sus4 | D7 | Eb | Eb | Fm7 | Bb7 | Cm | Ab | D7 | G | G | C | D7 | G | G |
+a: mf | Z | B4q D5e E5e D5q. | B4q' A4q' G4q. | C5q B4e C5e A4q. | D5h zq. | E5q G5e F#5e E5q. | D5q' B4q' G4q. | A4q B4e C5e ( A4q B4e ) | G4q' zq zq. |
+a: pp | Z | zq zq ( E5e D5e B4e ) | Z | zq zq ( F#5e D#5e B4e ) | Z | zq zq ( G5e E5e B4e ) | Z | zq zq cresc ( G4e B4e D5e ) |
+a: mf | ( G5e E5e ) C5q' ( E5q D5e ) | ( D5e B4e ) G4q' zq. | ( C5e E5e ) A5q' ( G5q E5e ) | ( G5e F#5e ) E5q' zq. | ( F5e E5e ) C5q' ( F5q A5e ) | ( G5e E5e ) C5q' zq. | D5q' C5q' ( A4e B4e C5e ) | D5q' zq zq. | Z6 | zq zq ( F#4e G4e A4e ) |
+a: f | B4q D5e E5e D5q. | B4q' A4q' G4q. | E5q G5e F#5e E5q. | D5q' C5q' ( A4q B4e ) | G4q' zq zq. | Z |
+p: p | ze [B3 D4]e' ze [B3 D4]e' zq. | ze [B3 D4]e' ze [B3 D4]e' zq. | ze [B3 D4]e' zq zq [B3 D4]e' | ze [C4 E4]e' ze [C4 E4]e' zq. | zq mp ( F#4e A4e C5q. ) | p ze [G4 C5]e' ze [G4 C5]e' zq. | ze [G4 B4]e' zq zq [G4 B4]e' | ze [G4 C5]e' ze [F#4 C5]e' zq. | [B3 D4 G4]q' zq zq. |
+p: mp | G4q B4e C5e B4q. | G4q F#4q E4q. | A4q G4e A4e F#4q. | B4h zq. | C5q E5e D5e C5q. | B4q G4q E4q. | F#4q G4e A4e F#4q. | E4h zq. |
+p: p | ze [G4 C5]e' zq zq [G4 C5]e' | zq zq mp ( G5e D5e B4e ) | p ze [A4 C5]e' zq zq [A4 C5]e' | zq zq mp ( B5e G5e E5e ) | p ze [A4 C5]e' zq zq [A4 C5]e' | zq zq mp ( C6e G5e E5e ) | p ze [G4 C5]e' ze [G4 C5]e' zq. | mp ze [F#4 C5]e' zq zq. |
+p: pp | ze ( Bb5e G5e Eb5e_ Eb5q. ) | Z | ze ( C6e Ab5e F5e_ F5q. ) | Z | ze ( G5e Eb5e C5e_ C5q. ) | Z | zq [F#4 C5]q' zq. |
+p: mp | ze [B3 D4 G4]e' ze [B3 D4 G4]e' zq. | zq ( B4e D5e G5q. ) | ze [C4 E4 G4]e' ze [C4 E4 G4]e' zq. | [C4 F#4]q' [C4 F#4]q' zq. | [B3 D4 G4]q' zq ( B4e D5e E5e ) | D5h zq. |
+p2: mp | Z9 | Z | G2q B2e C3e B2q. | G2q F#2q E2q. | A2q G2e A2e F#2q. | C3h G2q. | E3q B2q G2q. | B2q. D#3e B2q. | E2h zq. | Z8 |
+p2: mf | G2q Bb2e C3e Bb2q. | G2q' F2q' Eb2q. | Ab2q G2e Ab2e F2q. | Bb2h zq. | C3q Eb3e D3e C3q. | Ab2q' Eb2q' C3q. | D3q' A2q' D2q.' | Z6 |
+b: mp | G2q' D2q' G2q.' | G2q' D2q' G2q.' | G2q' D2q' B1q.' | A1q' E2q' A2q.' | D2q' A2q' F#2q.' | C2q' G2q' C3q.' | B2q' G2q' D2q.' | A2q' A2q' D2q.' | G2q' D2q' G1q.' |
+b: pp | E2h zq. | Z | Z | B1h zq. | Z | Z | B1h zq. | E2q' zq mp E2e' F#2e' G2e' |
+b: mp | C2q' G2q' C3q.' | B2q' G2q' D2q.' | A2q' E2q' A1q.' | E2q' B2q' E2q.' | F2q' C3q' F2q.' | E2q' G2q' C2q.' | D2q' D2q' D2q.' | D2q' zq zq. | p Eb2h zq. | Z | F1h zq. | Bb1h zq. | C2h zq. | Ab1h zq. | D2q' zq zq. |
+b: mf | G2q' D2q' G2q.' | G2q' D2q' B1q.' | C2q' G2q' C3q.' | D2q' D2q' F#2q.' | G2q' zq zq. | G1h zq. |

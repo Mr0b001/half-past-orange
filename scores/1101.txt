@@ -1,0 +1,16 @@
+# idea: the swallow wants to leave: every phrase takes a run upwards and is held down by the needle one beat too early; only the muscle can throw it into the air
+# plan: 0 two bars of the arm: plucked bass; 5 accordion, sailor's song, a dive and a run that is cut; 21 piano: colour and sore skin, B minor; 32 it hurts, B flat; 38 stop; 40.5 he flexes: it flies, the run goes to the top; 49 back on the arm; 55 one wrong note, then the right one
+# tune: a dotted dive of a sixth, a hole; then a tied run upwards that stops in the air
+key D major
+meter 4/4
+tempo 113
+start 0.4
+hit 40.5 = 20.1
+chords: | D | D | D | D/F# | A7/G | A7 | D/F# | G G#dim7 | D/A A7 | D | Bm | F#m/A | G | E7/G# | Bb | Gm/Bb | A7 | A7 | N | D | D7/F# | G | Gm6/Bb | D/A | A7 | Eb A7 | D |
+b: mf | D2q. A2e D3q zq | D2q. A2e F#2q A2q | D2q. A2e D3q zq | F#2q. A2e D3q F#2q | G2q. A2e C#3q zq | A2q. E2e A2q C#3q | F#2q. A2e D3q zq | G2q. D3e G#2q B2q | A2q. D3e A2q A1q | D2q A2q D2q zq | mp B2q. F#2e B2q zq | A2q. F#2e C#3q zq |
+b: mp | G2q. D2e G2q zq | G#2q. E2e B2q G#2q | Bb2q. F2e Bb2q zq | Bb2q. D3e G2q Bb2q | A2q zq A2q zq | A2q zh. | Z | mf D2h A2h | F#2h D3h | G2h D3h | Bb2h G2h | A2q. D3e A2q F#2q | A2q. E2e A1q zq | Eb2q zq A1q zq | D2q zh. |
+a: mf | Z2 | ( F#5q. D5e B4e A4e ) zq | ( B4e D5e E5q_ E5e F#5e' ) zq | ( G5q. E5e C#5e A4e ) zq | ( B4e C#5e D5q_ D5e E5e' ) zq | ( F#5q. D5e B4e A4e ) ze A4e | ( B4e D5e G5q_ G5e F5e D5q ) | ( D5q. F#5e E5q C#5q ) | D5q'> zq zh |
+a: p | zh ze ( F#4e B4e D5e | C#5q' ) zq zh | zh ze ( G4e B4e D5e | E5q' ) zq zh | Z4 | Z | f ( D5e F#5e A5h. | A5q. F#5e D5e C5e A4q ) | ( B4e D5e G5h. | G5q. E5e Bb4e D5e E5q ) | mf ( F#5q. D5e B4e A4e ) zq | ( B4e C#5e D5q_ D5e E5e' ) zq | Eb5q'> zq C#5q' zq | D5q'> zh. |
+p: p | Z | ze [F#3 A3 D4]e' ze [F#3 A3 D4]e' zq [F#3 A3 D4]q' | ze [F#3 A3 D4]e' zq zq F#4e' A4e' | ze [A3 D4]e' ze [A3 D4]e' zh | ze [A3 C#4]e' zq zq G4e' A4e' | ze [G3 C#4]e' ze [G3 C#4]e' zh | ze [A3 D4]e' zq zq F#4e' A4e' | ze [B3 D4]e' zq ze [B3 D4 F4]e' zq | ze [F#3 A3 D4]e' zq ze [G3 C#4]e' zq | mf zh ze ( A4e D5e F#5e |
+p: mf | B5q. A5e F#5e D5e ) zq | ( E5e F#5e A5q_ A5e G#5e F#5q ) | ( G5q. F#5e D5e B4e ) zq | ( D5e E5e G#5q_ G#5e B5e G#5q ) | ( D6q. Bb5e F5e D5e ) zq | ( Eb5e D5e Bb5q_ Bb5e A5e G5q ) | ( E5q. C#5e ) p [G4 C#5]q' [G4 C#5]q' | [G4 C#5]q' zh. | Z |
+p: p | ze A3e D4e F#4e ze A3e D4e F#4e | ze A3e C4e F#4e zq [C4 F#4]q | ze B3e D4e G4e ze B3e D4e G4e | ze Bb3e E4e G4e zq [Bb3 E4]q | ze [A3 D4]e' zq zq F#4e' A4e' | ze [G3 C#4]e' ze [G3 C#4]e' zh | [G3 Bb3 Eb4]q' zq [G3 C#4]q' zq | [F#3 A3 D4]q' zh. |

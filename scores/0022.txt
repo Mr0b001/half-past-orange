@@ -1,0 +1,25 @@
+# idea: his tune is hers upside down; said one after the other it is a quarrel, said at the same time it is harmony. The tap has been offering the missing word all evening, on the third beat
+# plan: 0 she, flute, A minor, a sigh that ends too high; drop; 5.6 he, bassoon, the same upside down, a growl; 13 quarrel in half sentences; 20 piano alone, C major, thinks of better days; drop; 27 face to face, both tunes at once; 38 closer; 41.5 they say the word together with the drop, and hold it; 44 A major, side by side; 56 the last drop is the last chord
+# tune: waits one beat, leans on the second, sinks in a dotted step, asks a fifth higher and stays open; then the tap
+key A minor
+transpose 1
+meter 3/4
+tempo 98.6
+start 0.13
+chords: | Am | Am/G | B7/F# | F/A | Am | Gm/Bb | E7 | Am | D7/F# | Dm/F | E7 | C | G/B | Bbmaj7 | E7 | Dm7/F | Dm | C7/E | F | Bbmaj7 | F/A | G#dim7 | E7 | N | A | F#m7 | Dm6/F | A/E | Fmaj7 | E7 | N | A |
+f: mp | zq ( E5q. D5e | C5e. B4s A4q E5q | D#5h ) zq | Z | Z | zq ze p ( G5e F5e D5e | E5q ) zh |
+f: mf | ( E5q. D5e ) C5q' | Z | ( F5q. E5e ) D5q' | dim ( C5q B4q ) zq | Z4 |
+f: mp | zq ( A5q. G5e | F5e. E5s D5q A5q | G5q. F5e E5q | F5h ) zq | p ( D5q. E5e F5q | cresc A5q. G5e F5q | dim F5q. E5e D5q ) | zh p E5q_ | E5h. |
+f: mp | zq ( C#5q. D5e | E5e. F#5s A5q E5q | F5h ) zq | zq ( E5q. D5e | C#5e.* B4s A4q C5q | p B4h ) zq | zh pp C#5q_ | C#5h. |
+r: mp | Z3 | zq ( A2q. B2e | C3e. D3s E3q A2q | Bb2q. D3e G3q | G#3h ) zq |
+r: mf | zh E3q' | ( C4q. A3e ) F#3q' | zh ( A3q | dim G#3q. E3e ) zq | Z4 |
+r: mp | zq ( D3q. E3e | F3e. G3s A3q D3q | E3q. F3e G3q | A3h ) zq | p ( Bb3q. A3e F3q | cresc C4q. Bb3e A3q | dim B3q. A3e G#3q ) | zh p E3q_ | E3h. |
+r: mp | zq ( A3q. B3e | C#4e. D4s F#4q C#4q | D4h ) zq | zq ( C#4q. B3e | A3e. G3s F3q A3q | p G#3h ) zq | zq pp ( E3q A2q_ | A2h. ) |
+p: p | zq [C4 E4]h | zq [C4 E4]h | zq [A3 D#4]q E6q | zq [A4 C5 F5]h | zq [C4 E4]h | zq [Bb3 D4]q ze ( D5e | B4q ) zq E6q |
+p: p | zq [C4 E4]q' zq | zq [C4 F#4]q' zq | zq [D4 F4]q' zq | zq [D4 G#4]q' E6q | mp ( G4q. A4e G4q | D5q. C5e B4q | cresc A4q Bb4q F5q | dim E5q G#4q ) p E6q |
+p: p | zq ( A4e C5e F4e A4e ) | zq ( A4e D5e F4e A4e ) | zq ( Bb4e C5e G4e Bb4e ) | zq ( A4e C5e ) E6q | ze ( D4e F4e ) zq. | ze ( F4e C5e ) zq. | ze ( D4e F4e B4e ) zq | zq [D4 G#4]q pp E6q | Z |
+p: p | ze ( E4e A4e C#5e A4e E4e ) | ze ( E4e A4e C#5e A4e E4e ) | ze ( F4e A4e B4e ) E6q | ze ( E4e A4e C#5e A4e E4e ) | ze ( F4e A4e E5e C5e A4e ) | ze ( D4e G#4e D5e B4e G#4e ) | pp zh ~[E4 A4 E6]q_ | [E4 A4 E6]h. |
+p2: p | A2h. | G2h. | F#2h zq | A2h. | A2h zq | Bb2h. | E2q B2q zq |
+p2: p | A2q' zh | F#2q' zh | F2q' zh | E2q' B2q' zq | C3e G3e E4q G3q | B2e G3e D4q G3q | Bb2e F3e D4q F3q | E2e B2e D3q zq |
+p2: p | F2q C3h | D2q A2h | E2q C3h | F2q C3q zq | Bb1q F2h | A1q F2h | G#1q F2h | E2h zq | Z |
+p2: p | A1q E2q A2q | F#2q C#3q F#2q | F2q D3q zq | E2q A2q E2q | F2q C3q F2q | E2q B2q E2q | zh pp [A1 E2]q_ | [A1 E2]h. |

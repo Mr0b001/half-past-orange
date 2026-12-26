@@ -1,0 +1,36 @@
+export default {
+  uk: 'Світ у розмірі мінус шість',
+  en: 'The world in size minus six',
+  draw(g, t, k) { // point of view: no glasses, then glasses
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P;
+    const on = k.seg(t, 40, 43, 'soft'), blur = 1 - on;
+    const room = (dx, dy, q) => k.at(dx, dy, 0, 1, () => { // q: draw details?
+      k.box(-420, -430, 330, 440, glow, 6); k.box(-420, -430, 330, 440, k.lin(0, -430, 0, 0, k.mix(pop, pale, .72), glow), 6); if (q) { k.range(6, i => { const h = 90 + 70 * k.rand(i); k.box(-420 + i * 55, -h, 53, h, k.mix(bg, mid, .3)); k.range(3, j => k.box(-410 + i * 55, 16 - h + j * 26, 9, 13, k.a(glow, .8))); }); k.box(-262, -430, 14, 440, pale); k.box(-420, -230, 330, 12, pale); k.box(-440, 0, 370, 20, pale, 4); }
+      const c = 12 * k.osc(t, 5); k.blob([[-480, -470, 1], [-380, -470, 1], [-404 + c, -200], [-370 + c * 2, 60, 1], [-480, 60, 1]], k.mix(soft, '#D8456A', .35)); k.blob([[-30, -470, 1], [-130, -470, 1], [-104 + c, -200], [-140 + c * 2, 60, 1], [-30, 60, 1]], k.mix(soft, '#D8456A', .35));
+      // the monster at the door: a coat, a hat, a bag
+      k.box(130, -400, 250, 760, k.mix(mid, bg, .45), 6); k.line([[255, -330], [255, 350]], deep, 14); k.line([[210, 356], [300, 356]], deep, 14); k.blob([[250, -250], [330, -210], [356, 60], [370, 250, 1], [150, 250, 1], [166, 60], [180, -210]], '#3D4A6B'); k.blob([[250, -250], [330, -210], [356, 60], [370, 250, 1], [150, 250, 1], [166, 60], [180, -210]], k.grain(deep, 250, -100, 400, 260)); k.blob([[186, -290], [204, -360], [300, -362], [322, -290]], '#2B2430'); k.oval(254, -286, 104, 18, 0, '#2B2430'); k.circle(224, -188, 15, glow); k.circle(286, -188, 15, glow); if (q) { k.line([[254, -240], [254, 240]], k.a(deep, .8), 5); k.range(4, i => k.circle(266, -120 + i * 70, 7, glow)); k.line([[330, -190], [352, 60]], '#8A5A3E', 9); k.box(300, 60, 96, 84, '#8A5A3E', 12); }
+      k.clock(20, -330, 58, { face: pale, rim: deep });
+    });
+    k.bg(bg, k.mix(bg, mid, .25)); k.range(11, i => k.box(-1200 + i * 230, k.T, 110, k.H, k.a(pale, .16)));
+    if (blur > .03) { const n = 7, R = 46 * blur; room(0, 0, false); for (let i = 1; i < n; i++) { const a = i * 2.4 + t * .15, r = R * k.min(1, .35 + i * .12); k.alpha(1 / (i * .72 + 1), () => room(k.cos(a) * r + 6 * k.wob(t, 3, .4), k.sin(a) * r, false)); } if (blur < 1) k.alpha(on * on, () => room(0, 0, true)); } else room(0, 0, true);
+    // in the fog the monster seems to breathe and wave
+    if (blur > .2) k.at(255, 0, 0, 1, () => { const w = k.pulse(t, 20, 30, 1); k.alpha(.17 * blur, () => { for (let i = 0; i < 4; i++) k.tube([[70, -190], [130 + i * 8, -170 - 60 * w], [150 + 30 * k.sin(t * 3) * w, -120 - 190 * w + i * 8]], [70, 60, 44], '#3D4A6B'); }); });
+    // your blanket hill, your knees, the nightstand
+    const kn = 14 * k.osc(t, 5); const hill = [[k.L - 50, 330], [-430, 300 - kn * .4], [-190, 210 - kn], [20, 290], [210, 205 - kn * .7], [470, 310], [k.R + 50, 340], [k.R + 50, k.B + 80], [k.L - 50, k.B + 80]]; k.blob(hill, k.mix(pop, pale, .35)); k.clip(hill, () => { k.range(18, i => k.line([[-1150 + i * 135, 190], [-1190 + i * 142, 700], [-1290 + i * 153, 1200]], k.a(pale, .5), 20)); }, true); k.blob(hill, k.grain(k.a(deep, .6), 0, 260, 120, 620));
+    // glasses on the nightstand edge, hand that searches by touch
+    const got = t > 33.6, lift = k.seg(t, 34.4, 40, 'soft'); const H = k.spline(t, [[5, [760, 720]], [8, [330, 380]], [11, [70, 400]], [14, [210, 330]], [17, [430, 410]], [20, [560, 330]], [23, [330, 420]], [25, [250, 410]], [29, [120, 350]], [33, [-150, 420]], [34.4, [-150, 420]], [40, [-190, 140]], [46, [-420, 900]]]);
+    k.box(k.tall ? -500 : -620, 420, k.tall ? 1000 : 1240, k.B, k.mix(mid, deep, .15), 18); k.box(k.tall ? -500 : -620, 420, k.tall ? 1000 : 1240, k.B, k.grain(k.a(deep, .5), 0, 430, 0, 700), 18);
+    if (k.tall) { k.box(-400, 620, 800, 300, k.mix(mid, deep, .02), 18); k.box(-400, 620, 800, 300, k.grain(k.a(deep, .6), 0, 700, 0, 960), 18); k.shadow(0, 786, 50, 8); k.circle(0, 756, 30, glow); }
+    // the cup it nearly knocks over
+    const cup = k.pulse(t, 14, 15.6, .3) * .3 * k.sin((t - 14) * 9) + k.pulse(t, 23, 24.5, .3) * .25 * k.sin((t - 23) * 9); k.at(300, 446, cup, 1, () => { k.box(-48, -110, 96, 110, '#D8456A', [6, 6, 26, 26]); k.box(-48, -110, 96, 110, k.grain('#8C2A46', 0, -80, 60, 0), [6, 6, 26, 26]); k.line([[48, -86], [82, -72], [48, -32]], '#D8456A', 13); });
+    const spec = (x, y, s, r) => k.at(x, y, r, s, () => { for (const q of [-1, 1]) { k.circle(q * 86, 0, 68, k.a('#FFFFFF', .22)); k.circle(q * 86, 0, 68, null, deep, 13); k.line([[q * 86 - 30, 26], [q * 86 + 24, -34]], k.a('#FFFFFF', .7), 9); } k.line([[-20, -8], [0, -20], [20, -8]], deep, 12); for (const q of [-1, 1]) k.line([[q * 154, -8], [q * 186, 6]], deep, 12); });
+    // they come onto your nose: the frames grow past the edges of the view
+    const wear = k.seg(t, 38.6, 41.6, 'in2'); const gx = k.lerp(k.lerp(-250, -190, lift), 0, wear), gy = k.lerp(k.lerp(436, 40, lift), 0, wear), gs = k.lerp(k.lerp(.8, 1.05, lift), k.tall ? 9 : 7, wear), hid = k.seg(t, 40.6, 41.6);
+    const pinchAt = (x, y, s, o) => { const q = k.hand(9e4, 9e4, s, o); return [x - q.pinch[0] + 9e4, y - q.pinch[1] + 9e4]; };
+    if (!got) k.alpha(.5 + .5 * k.seg(t, 26, 33), () => spec(gx, gy, .8, .06)); const grab = k.seg(t, 32.4, 33.6), hs = 270 * k.lerp(1, 2.2, wear), o1 = { rot: -2.5, flip: true, skin: '#D9A27C', sleeve: '#E3A0A8', amb: 0, pose: 'pinch' }, hand = () => { if (t > 32.4) { const [px, py] = pinchAt(gx + 132 * gs, gy + 50 * gs, hs, o1), op = 1 - k.seg(t, 33.1, 33.5); H[0] = k.lerp(H[0], px - 40, grab); H[1] = k.lerp(H[1], py - 40, grab); return k.hand(H[0] + 40, H[1] + 40, hs, { ...o1, pose: ['open', 'pinch', 1 - op] }); } const m = k.seg(t, 31.8, 32.4); return k.hand(H[0] + 40, H[1] + 40, 270, { rot: -2.5 + .18 * k.sin(t * 2.1) * (1 - m), flip: true, skin: '#D9A27C', sleeve: '#E3A0A8', amb: 0, spread: k.lerp(.35, 1, m), curl: k.lerp([.1 + .1 * k.sin(t * 5), .22 + .2 * k.sin(t * 6), .22 + .2 * k.sin(t * 6 + .8), .25 + .2 * k.sin(t * 6 + 1.6), .3], [0, .03, .02, .05, .09], m) }); }, ext = () => { const an = -2.5 + .18 * k.sin(t * 2.1) * (1 - k.seg(t, 31.8, 32.4)) + k.PI, m = t > 32.4 ? hs / 270 : 1; k.tube([[H[0] + 40 + 520 * m * k.cos(an), H[1] + 40 + 520 * m * k.sin(an)], [H[0] + 40 + 1500 * m * k.cos(an), H[1] + 40 + 1500 * m * k.sin(an)]], 146 * m, '#E3A0A8', true); k.tube([[H[0] + 40 + 520 * m * k.cos(an), H[1] + 40 + 520 * m * k.sin(an)], [H[0] + 40 + 1500 * m * k.cos(an), H[1] + 40 + 1500 * m * k.sin(an)]], 146 * m, k.grain(k.a(k.dark('#E3A0A8', .34), .8), H[0] + 40, H[1] + 40, H[0] + 40 - 86 * m * k.sin(an), H[1] + 40 + 86 * m * k.cos(an)), true); };
+    if (t > 5 && t < 42) { if (got && hid < 1) k.alpha(1 - hid, () => spec(gx, gy, gs, .06 * (1 - lift))); hand(); ext(); }
+    // the coat waves back when you look at it clearly? only the cat behind it
+    const cat = k.lerp(k.R + 150, 140, k.keys(t, [[46.6, 0], [54, .97, 'lin'], [55, 1, 'out']])); if (t > 46.6) k.beast(cat, 366, 86, { look: { kind: 'cat', color: '#C98A4E' }, pose: 'walk', to: 'sit', u: k.seg(t, 54.7, 55.4), dist: -cat, face: -1 });
+    k.vignette(deep, .35 * on + .15);
+  },
+};

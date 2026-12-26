@@ -1,0 +1,22 @@
+# idea: a spider tries to dance a tarantella with eight legs, so the tune has eight notes; before each guest she stops and feels the string with one of them
+# plan: 0 the bass tiptoes in; 3 tarantella, piano over bass, the drops echo its last note; 12.5 a star runs through the beads, the kalimba dances; 22 the light in the drops: D flat, a long line over rolling triplets; 34 stop, one leg taps the string, nobody answers; 41.6 she puts the star on: F major; 52 the tune alone, slower to believe it; 55 crisp
+# tune: up a fourth, a semitone nibble, a long and a leap; then three notes back down: eight in all
+key F minor
+meter 6/8
+tempo 150
+start 0.5
+hit 34.0 = 29.1
+hit 41.6 = 35.1
+chords: | Fm | C7 | Fm | C7 | Bbm | Fm | Ab | Eb7 | Db | C7 | Fm | C7 | Bbm | Fm | Ab | Eb7 | Db | C7b9 | Db | Db | Ab/C | Ab/C | Bbm7 | Bbm7 | Gb | Gb | C7 | C7 | N | N | N | N | C7 | C7 | F | C7 | Bb | F | Ab | Eb7 | F/C | C7 | N | N | C7 | F |
+p: f | Z2 | C5e' F5e' E5e' F5q' Ab5e' | G5q' E5e' C5q' ze | C5e' F5e' E5e' F5q' Bb5e' | Ab5q' F5e' C5q' ze | Eb5e' Ab5e' G5e' Ab5q' C6e' | Bb5q' G5e' Eb5q' ze | Db5e' F5e' E5e' F5q' Ab5e' | G5q' E5e' C5q' ze |
+p: p | zq. zq [Ab4 C5]e' | zq [Bb4 E5]e' zq. | zq. zq [Bb4 Db5]e' | zq [Ab4 C5]e' zq [Ab4 C5]e' | zq. zq [C5 Eb5]e' | zq [Db5 G5]e' zq. | zq. zq [Ab4 F5]e' | mp ( G5e E5e Db5e Bb4e G4e E4e ) |
+p: mf | F5h. | ( Ab5q. F5q Eb5e ) | Eb5h. | ( C5q. Eb5q. ) | ( Db5q. F5q Bb5e ) | ( Ab5q. F5q. ) | Bb5h. | ( Gb5q. Db5q. ) | ( C5e E5e G5e Bb5q G5e ) | E5q' ze zq. | Z4 | p zq. zq [E4 Bb4]e' | zq. ( C4e E4e G4e ) |
+p: f | C5e' F5e' E5e' F5q' A5e' | G5q' E5e' C5q' ze | C5e' F5e' E5e' F5q' Bb5e' | A5q' F5e' C5q' ze | Eb5e' Ab5e' G5e' Ab5q' C6e' | Bb5q' G5e' Eb5q' ze | A5e' C6e' B5e' C6q' A5e' | G5q' E5e' C5q' ze | Z2 | mf [E3 Bb3]q' ze zq. | [A3 C4 F4]q' ze zq. |
+p2: p | Z18 | Db3e Ab3e F4e Ab3q. | Db3e Ab3e F4e Db4q Ab3e | C3e Ab3e Eb4e Ab3q. | C3e Ab3e Eb4e C4q Ab3e | Bb2e F3e Db4e F3q. | Bb2e F3e Db4e Ab3q F3e | Gb2e Db3e Bb3e Db3q. | Gb2e Db3e Bb3e Gb3q Db3e | C3e G3e E4e Bb3q. | C3q' ze zq. | Z18 |
+# drops on the web
+k: p | Z3 | zq. zq C4e | Z | zq. zq F4e | Z | zq. zq Eb4e | Z | zq. zq C4e |
+k: f | C4e F4e E4e F4q Ab4e | G4q E4e C4q ze | C4e F4e E4e F4q Bb4e | Ab4q F4e C4q ze | Eb4e Ab4e G4e Ab4q C5e | Bb4q G4e Eb4q ze | Db4e F4e E4e F4q Ab4e | G4q ze zq. |
+k: p | Z3 | zq. ( C5e Ab4e Eb4e ) | Z3 | zq. ( Db5e Bb4e Gb4e ) | Z3 | Z | zq. zq C4e' | Z3 | pp zq A4e' zq C5e' | zq Bb4e' zq. | zq Bb4e' zq Db5e' | zq C5e' zq. | zq Eb4e' zq Ab4e' | zq G4e' zq. | zq C5e' zq A4e' | zq Bb4e' zq. | mp C4e F4e E4e F4q A4e | G4q E4e C4q ze | Z2 |
+b: mf | F2q' C2e' F2q' ze | C2q' ze zq C2e' | p F2q. C2q. | C2q. G2q. | Bb1q. F2q. | F2q. C2q. | Ab1q. Eb2q. | Eb2q. Bb1q. | Db2q. Ab1q. | C2q. E2q. | F2q. zq C2e | C2q. zq G1e | Bb1q. zq F2e | F2q. C2q. | Ab1q. zq Eb2e | Eb2q. Bb1q. | Db2q. zq Ab1e | C2q. zq. |
+b: p | Db2h. | Z | C2h. | Z | Bb1h. | Z | Gb1h. | Z | C2q. G2q. | C2q' ze zq. | mf F2e' F2e' ze zq. | Z | zq. F2e' F2e' ze | Z | C2q' ze zq. | C2e' C2e' C2e' zq. |
+b: mp | F2q. C2q. | C2q. G1q. | Bb1q. F2q. | F2q. A2q. | Ab1q. Eb2q. | Eb2q. Bb1q. | C2q. F2q. | C2q. zq. | Z2 | C2q' ze zq. | F1q' ze zq. |

@@ -1,0 +1,28 @@
+# idea: the dog's jig is forbidden, and whenever the door opens a very innocent nursery tune is playing instead; at the third check both tunes go on at once, and nobody minds
+# plan: 0 bassoon on tiptoe, F minor, piano off the beat; 9.3 door: kalimba, F major, butter would not melt; 12.6 the jig again, higher, the jump; 23.3 door; 26.8 under the blanket: D flat, bassoon sings low and warm; 39.3 third door: jig and nursery tune together in F major; 51 minor four; the bass lies down
+# tune: long–short up a fifth, one step back and stop; a dotted slip home; stop. Every bar has a hole where somebody could be listening
+key F minor
+meter 6/8
+tempo 102
+start 0.5
+hit 9.3 = 6.1
+hit 23.3 = 14.1
+hit 39.3 = 23.1
+ped beat
+chords: | Fm | Fm/Ab | Bbm | C7 | Fm C7 | F | F | C7 | Fm | Ab | Ebm7 | Bbm | C7 | F | F C7 | Db | Gb | Ebm7 | Db/F | Fm/Ab | Gdim | C7 | F | F/A | Bb | F C7 | Bb | C7/G | Bbm6 | F/C | C7 | F |
+r: mf | F3q C4e Bb3q'* ze | ( Ab3e. G3s F3e ) C3q' ze | F3q Db4e C4q'* ze | ( Bb3e. Ab3s G3e ) E3q' C3e | F3q' Ab3e' G3e' ze C3e' | Z | Z | mp zq. zq C3e |
+r: mf | F3q C4e Bb3q'* ze | ( Ab3e. Bb3s C4e ) Eb4q' ze | ( Db4e. C4s Bb3e ) Gb3q' ze | ( Bb3e. C4s Db4e ) F4q' ze | E4e' C4e' G3e' E3e' ze C3e' | Z | Z |
+r: p | ( Ab2q. Db3q F3e | Bb3q. Ab3q Gb3e ) | ( Gb3q. Eb3q Gb3e | Ab3q F3e Db3q. ) | ( F3q. Ab3q C4e | Bb3q G3e Db3q. ) | C3q.' zq C3e |
+r: mf | F3q C4e Bb3q'* ze | ( A3e. G3s F3e ) C3q' ze | F3q D4e C4q' ze | ( A3e. G3s F3e ) E3q' C3e | ( D3q F3e Bb3q D4e ) | ( C4e. Bb3s G3e ) E3q' ze | p ( Db4q. Bb3q G3e | A3q F3e C3q. ) | mp ( Bb3e. A3s G3e ) E3q' C3e | F2q.'> zq. |
+k: mp | Z | Z | zq. zq F4e' | Z | Z | C4q F4e C4q G4e | ( A4e. G4s F4e ) C4q' ze | Z |
+k: p | zq. zq C4e' | zq. zq Ab4e' | Z | zq. zq Bb4e' | Z | mp C4q F4e C4q G4e | A4q' F4e' G4q' ze |
+k: pp | Z | zq. zq ( Db4e | Eb4q Gb4e ) Bb4q' ze | zq. zq ( Ab4e | C5q Ab4e ) F4q' ze | Z | zq ( G4e E4q ) C4e' |
+k: mp | C4q F4e C4q G4e | ( A4e. G4s F4e ) C4q' ze | D4q F4e D4q A4e | ( C5e. Bb4s A4e ) G4q' ze | Bb4q F4e D4q F4e | E4q' G4e' Bb4q' ze | Z | zq. zq ( C4e | D4q E4e ) G4q' Bb4e | A4q.' zq. |
+p: p | zq [Ab3 C4]e' zq [Ab3 C4]e' | zq [C4 F4]e' ze [C4 F4]e' ze | zq [Bb3 F4]e' zq [Bb3 Db4]e' | zq [Bb3 E4]e' ze [Bb3 E4]e' ze | zq [Ab3 C4]e' zq [Bb3 E4]e' | ~[A3 C4 F4]q.' zq. | zq. [A3 C4]q.' | ( G4e E4e C4e ) Bb3q' ze |
+p: p | zq [Ab3 C4]e' zq [Ab3 C4]e' | zq [C4 Eb4]e' ze [C4 Eb4]e' ze | zq [Bb3 Gb4]e' zq [Bb3 Db4]e' | zq [Db4 F4]e' ze [Db4 F4]e' ze | mp [Bb3 E4]q' zs G4s Bb4s C5s E5s G5s Bb5e' | p ~[A3 C4 F4]q.' zq. | zq. [Bb3 E4]q.' |
+p: pp | ze Ab4e F4e Db5q F4e | ze Bb4e Gb4e Db5q Gb4e | ze Bb4e Gb4e Eb5q Db5e | ze F4e Ab4e Db5q Ab4e | ze C5e Ab4e F5q Eb5e | ( Db5q Bb4e G4q E4e ) | zq [Bb3 E4]e' zq. |
+p: p | zq [A3 C4 F4]e' zq [A3 C4]e' | zq [C4 F4]e' zq. | zq [Bb3 F4]e' zq [Bb3 D4]e' | zq [A3 C4]e' zq [Bb3 E4]e' | zq [Bb3 D4]e' zq [Bb3 D4]e' | zq [Bb3 E4]e' ze [Bb3 E4]e' ze | ze G4e Bb4e ( Db5q Bb4e | A4q. ) [A3 F4]q. | zq [Bb3 E4]e' zq. | [A3 C4 F4]q.'> zq. |
+p2: p | F2q' ze C3q' ze | Ab2q' ze F2q' ze | Bb2q' ze F2q' ze | C3q' ze G2q' ze | F2q' ze C3q' ze | [F2 C3]q.' zq. | F2q.' zq. | C3q.' zq. |
+p2: p | F2q' ze C3q' ze | Ab2q' ze Eb3q' ze | Gb2q' ze Eb3q' ze | Bb2q' ze F2q' ze | C3q' ze zq. | [F2 C3]q.' zq. | F2q.' C2q.' |
+p2: pp | Db2e Ab2e F3e zq. | Gb2e Db3e Bb3e zq. | Eb2e Bb2e Gb3e zq. | F2e Db3e Ab3e zq. | Ab2e F3e C4e zq. | G2e Db3e Bb3e zq. | C2q.' zq. |
+p2: p | F2q' ze C3q' ze | A2q' ze F2q' ze | Bb2q' ze D3q' ze | F2q' ze C3q' ze | Bb2q F3e D3q' ze | G2q' ze C3q' ze | Db3q. Bb2q. | C3q. A2q. | C2q' ze C3q' ze | mp F1q.'> zq. |

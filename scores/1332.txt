@@ -1,0 +1,22 @@
+# idea: every bow goes a little lower than politeness requires; the short fat one says the same two words to every harmony, "not me", and he is the only one who gets a hat
+# plan: 0 D major, sarabande of the heat; 2.8 flute bows a fifth, a fifth, a seventh, the bassoon keeps saying D; 20.8 when nobody looks he hums the tune himself, B flat; 30 the glass shimmers: both sway in tenths, F major; 39 home, the tune low in the piano; 45.6 the tall one gives way, two octaves down, and stays there; 52.8 a drop, and the fat one, with his hat on
+# tune: one step up, a long lean on the second beat, and a bow down; next time a deeper one
+key D major
+meter 3/4
+tempo 80
+start 0.6
+hit 30.0 = 14.1
+hit 52.8 = 24.1
+chords: | D | D | Bm7 | Em7 | Gmaj7 | D/F# | Bm7 | E7/G# | A7sus4 | Bb | Eb/Bb | Gm7 | C7 | F | F#dim7 | Gm | A7 | D | Bm7 | G | Gm6 | D/A | A7 | N | D |
+f: mp | Z | D5q ( F#5q. E5e | E5q A4h ) | E5q ( G5q. F#5e | F#5q B4h ) | mf F#5q ( B5q. A5e | A5q B4h ) | mp B4q ( E5q. D5e | dim D5q A4q. ) ze |
+f: p | Z | zq ( G5q. Eb5e | D5q Bb4h ) | zq ( Bb5q. G5e ) | mp A4q ( C5q. Bb4e | cresc A4q Eb5q. D5e ) | mf D5q ( G5q. F5e | dim E5q C#5h ) |
+f: p | A5h._ | A5q. zq. | mp D5q ( G5q. B5e | mf Bb5h G5q ) | dim ( F#5q. D5e A4q ) | p ( G4q E4h ) | Z | pp D4h. |
+r: p | Z2 | zq. D3e' D3q' | Z | zq. D3e' D3q' | Z | zq. D3e' D3q' | Z | zq. D3e' D3q' |
+r: mp | D3q ( F3q. Eb3e | Eb3q Bb2h ) | G3q ( Bb3h | G3q ) ( E3q. C3e ) | F3q ( A3q. G3e | cresc F#3q C4q. A3e ) | mf Bb3q ( D4q. C4e | dim C#4q A3h ) |
+r: p | zh D3q' | zq. D3e' D3q' | ( B2q D3h ) | ( Bb2q E3h ) | ( D3h F#3q ) | zh. | mp zq. D3e' D3q' | p D2h. |
+p: pp | zq ( [F#4 A4]q. D5e ) | zq [F#4 A4]h | zq ( [D4 F#4]q. A4e ) | zq [G4 B4]h | zq ( F#5s G5s F#5s E5s F#5e' ) ze | p zq [D5 F#5]q. ze | zq ( [D4 F#4]q. A4e ) | zq [G#4 B4]q. ze | pp zq ( A5s Bb5s A5s G#5s A5e' ) ze |
+p: pp | ze ( D5e F5e D5e Bb4q ) | ze ( G4e Bb4e Eb5e Bb4q ) | ze ( Bb4e D5e F5e D5q ) | zq ( C6s Db6s C6s B5s C6e' ) ze | p ze ( A4e C5e F5e C5e G4e ) | ze ( A4e C5e Eb5e C5e A4e ) | cresc ze ( Bb4e D5e G5e D5e Bb4e ) | dim ze ( A4e E5e C#5e G4q ) |
+p: mp | D4q ( F#4q. E4e | E4q A3h ) | pp zq ( D6s Eb6s D6s C#6s D6e' ) ze | p zq [Bb4 E5]q. ze | zq [F#4 A4]h | Z | mp A5e' ze zh | pp ~[F#4 A4 D5]h. |
+p2: p | D2q ( A2q. F#3e ) | D2q ( A2q. F#3e ) | B1q ( F#2q. D3e ) | E2q ( B2q. G3e ) | G2q D3h | F#2q ( D3q. A3e ) | B2q ( F#2q D3q ) | G#2q ( E3q. B3e ) | A2q E3h |
+p2: pp | ( Bb1q F2q Bb2q ) | ( Bb1q Eb2q G2q ) | G2q ( D3q. F3e ) | C2q G2h | F2q C3h | F#2q ( C3q. Eb3e ) | G2q ( D3q. Bb3e ) | A2q ( E3q. G3e ) |
+p2: p | D2q ( A2q F#3q ) | B1q ( F#2q D3q ) | G1q ( D2q. B2e ) | G1q ( E2q. Bb2e ) | A1q ( F#2h ) | A1h. | Z | pp [D2 A2]h. |

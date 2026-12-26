@@ -1,0 +1,25 @@
+# idea: the porter's song is weighed twice; the second time it is one bar heavier, and that bar is the pie
+# plan: 0 the scale sways; 2 he steps on: a siciliana for the cello, the needle (flute) trembles after every line; 18.4 the pie: F major, the piano takes small dry bites, minor four on the tongue; 32.8 crumbs: flute, A flat; 39.9 on the scale again: cello and flute at once, one bar more; a crisp C
+# tune: a heavy step, a hop, a dotted tumble; then two feet side by side; each line stands one step lower
+key C major
+meter 6/8
+tempo 99
+start 0.5
+transpose -1
+hit 18.4 = 11.1
+hit 39.9 = 23.1
+chords: | C | C | Dm | G7/B | C | Am | Dm7 | G7 | C | C7/E | F | C/E | Dm7 | Bbm6/Db | C | A7 | D7 | G7 | Abmaj7 | Db | G7/D | G7 | C | Dm | G7/B | C/E | A7/C# | Dm7 | Fm6 | G7 | C |
+s: mf | Z | ( C4q G3e E4e. D4s C4e ) | ( A3q. D4q. ) | ( B3q F3e D4e. C4s B3e ) | ( G3q. C4q. ) | ( A3q E4e C4e. B3s A3e ) | ( F3q A3e D4q C4e ) | ( B3q D4e F4q D4e ) | C4q. zq. | Z |
+s: p | zq. ( C4q A3e | G3q. ) zq. | zq. ( A3q F3e ) | ( Db3q. F3q. ) | ( E3q. G3q. ) | ( A3q C#4e E4q. ) | ( D4q. F#3q. ) | ( G3q. F3q. ) | Eb3q. zq. | Z | Z | zq. zq G3e |
+s: f | ( C4q G3e E4e. D4s C4e ) | ( A3q. D4q. ) | ( B3q F3e D4e. C4s B3e ) | ( G3q. C4q. ) | ( A3q E4e C#4e. B3s A3e ) | ( F3q A3e D4q C4e ) | ( Ab3q C4e F4q. ) | ( D4q C4e B3q G3e ) | C4e' G3e' C3e'> zq. |
+f: mp | Z2 | zq. ( F5s G5s F5e D5e ) | Z | zq. ( E5s F5s E5e C5e ) | Z | zq. zq ( A5e | G5q F5e D5q B4e ) | ( C5e E5e G5e C6q. ) | zq. zq C5e | Z |
+f: p | zq. zq G5e' | Z | zq. zq F5e' | ( G5q. E5q. ) | Z | zq. zq A5e' | ( D5q F5e B5q. ) | mf ( C5q G4e Eb5e. Db5s C5e ) | ( Ab4q. Db5q. ) | ( B4q F4e D5e. C5s B4e ) | ( F5q D5e B5q G5e ) |
+f: mf | ( G5q. E5q. ) | ( F5q A5e D5q. ) | ( G5q. D5q F5e ) | ( E5q G5e C6q. ) | ( A5q. E5q G5e ) | ( F5q D5e A5q. ) | ( F5q Ab5e D6q. ) | ( B5q A5e G5q F5e ) | E5e' G5e' C6e'> zq. |
+p: p | ze [E4 G4]e' ze zq [E4 G4]e' | ze [E4 G4]e' ze zq. | ze [F4 A4]e' ze zq. | ze [D4 F4]e' ze zq. | ze [E4 G4]e' ze zq. | zq. ( E4e A4e C5e ) | ze [D4 F4]e' ze zq. | ze [D4 F4]e' ze zq [D4 F4]e' | ( E4e G4e C5e E5q. ) | ( G4e C5e E5e Bb5q. ) |
+p: mf | A4e' C5e' F5e' ( A5q G5e ) | ( G5q E5e C5q. ) | F4e' A4e' D5e' ( F5q E5e ) | ( Db5q. Bb4q. ) | E4e' G4e' C5e' ( E5q D5e ) | ( C#5q E5e G5q. ) | ( F#5e. E5s D5e C5q A4e ) | ( B4q. D5q. ) |
+p: pp | zq [C5 Eb5]e' zq. | zq [Ab4 F5]e' zq. | zq [F4 B4]e' zq [F4 B4]e' | [F4 B4]q. zq. |
+p: p | zq. ( G4e C5e E5e ) | Z | zq. ( G4e B4e D5e ) | Z | zq. ( A4e C#5e E5e ) | Z | zq. [Ab4 D5]q. | [F4 B4]q. [F4 B4]q. | [E4 G4]e' zq [E4 G4 C5]e'> zq |
+p2: p | C2q. G2q. | C2e G2e E3e G3q E3e | D2q. A2q. | B1e G2e D3e F3q D3e | C2q. G2q. | A1e E2e C3e E3q C3e | D2e A2e F3e A3q. | G1e D2e B2e F3q B2e | C2e G2e E3e G3q. | E2q. C2q. |
+p2: p | F2q [C3 A3]e' zq [C3 A3]e' | E2q [C3 G3]e' zq. | D2q [A2 F3]e' zq [C3 F3]e' | Db2q [Bb2 G3]e' zq. | C2q [G2 E3]e' zq [G2 E3]e' | A1q [G2 C#3]e' zq. | D2q [C3 F#3]e' zq [C3 F#3]e' | G2q. ( F2q D2e ) |
+p2: pp | Ab1e Eb2e C3e G3q. | Db2e Ab2e F3e Ab3q. | D2q. G2q. | G1q. ( G2q F2e ) |
+p2: mp | C2e G2e E3e G3q. | D2q. A2q. | B1q. G2q. | E2q. C3q. | C#2e A2e E3e G3q. | D2q. A2q. | F1q. ( F2e C3e Ab3e ) | G1q. G2q. | C2q' ze C2e'> zq |

@@ -1,0 +1,15 @@
+# idea: single drops, far apart, slowly become a rhythm: she sings a twelve-bar blues with her mouth open to the sky, and from line to line the rain learns to accompany; when it can really swing, it is over
+# plan: 0 two drops; 4 kalimba, first line, two drops too late; 20 second line, the drops begin to answer, the bass walks; 33 the drops are a shuffle; 36 E flat, the best one hangs in the air; 40 it falls; 48 the dog gets his share; 53 one wrong note, then the right one
+# tune: the upbeat leans on the seventh and falls to the root; then the blue fifth slides home
+key D minor
+meter 12/8
+tempo 89
+start 0.5
+ped beat
+chords: | N | Dm7 | Gm7 | Dm7 | Dm7 | Gm7 | Gm7 | Dm7 | Dm7 | Eb | A7 | Dm7 | Bb7 A7 | N |
+k: mf | Z | zq A4e C5q A4e F4q. D4q. | zh. zq. zq F4e' | Ab4q G4e F4q D4e C4q D4e' zq. | Z | zq A4e C5q A4e Bb4q. G4q. | zh. zq. zq F4e' | Ab4q G4e F4q D4e F4q. zq. | zq A4e' C5q' A4e' D5q. C5q A4e' |
+k: f | zq G4e Bb4q G4e Eb5h. | C#5q A4e G4q E4e C#4q. zq. | mf D4q' ze zq. zq. zq D4e | F4q D4e F4q D4e E4q. zq. | mp Eb4q.* D4q. zh. |
+p: p | zq A5e' zq. zq F5e' zq. | zh. zq. zq F5e' | zq Bb5e' zq. zq G5e' zq. | zh. zq. zq F5e' | zq A5e' zq F5e' zq. zq D5e' | zh. zq Bb5e' zq G5e' | zq Bb5e' D5e' ze G5e' zq F5e' zq D5e' | zh. zq A5e' D5e' ze F5e' |
+p: mp | zq [F4 C5]e' zq [F4 C5]e' zq [F4 A4]e' zq [F4 C5]e' | zq [G4 Bb4]e' zq. ( G5q Bb5e Eb6q. ) | zq [G4 C#5]e' zq [G4 C#5]e' ( A5q G5e E5q C#5e ) | zq [F4 C5]e' D5e' ze A5e' G5q' F5e' D5q' C5e' | zq [Ab4 D5]e' zq [Ab4 D5]e' zq [G4 C#5]e' zq. | zq. [F4 A4]h.+q. |
+p2: p | Z | D2q. zq A2e' D3h. | G2q. zq D3e' F3h. | D2q. zq A2e' D3q. A2q. | D2q. F2q. A2q. C3q. | G2q. Bb2q. D3q. Bb2q. | G2q. D3q. F3q. E3q. | D3q. C3q. A2q. F2q. |
+p2: mp | D2q C3e' D3q C3e' A2q. F#2q. | Eb2q. Bb2q. Eb3h. | A2q. G2q. E2q. C#2q. | D2q. F2q. A2q. D3q. | Bb2q. F2q. A2q. A1q. | zq. [D2 A2]h.+q. |

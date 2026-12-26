@@ -1,0 +1,17 @@
+# idea: a minuet of folding umbrellas; its wrong step, one semitone too high, turns out to be the note on which somebody is asleep
+# plan: 0 flute, minuet with a stumble on the second beat; 13 the next row, piano in G minor stumbles too; 26 flute once more, thinner; 39 he stops; 43.2 the last umbrella stays: the same tune at half speed in the piano, very low light, flute only breathes; 54 the wrong note rings in the last chord
+# tune: long, a step up, a drop; then the stumble: short–long, one semitone up, and a landing as if nothing had happened
+key Eb major
+meter 3/4
+tempo 112
+start 0.5
+hit 43.2 = 27.1
+chords: | Eb | Bb7/D | Edim7 | Fm7 | Bb7 | Cm | Bb7 | Eb | Gm | D7/F# | G7 | Cm | F7 | Bb | Gm7b5 | C7 | Fm | Bb7/D | Edim7 | Fm7 | Abm6 | Eb/Bb | Bb7sus4 | Bb7 | N | N | Eb | Eb | Ab/Eb | Ab/Eb | F/Eb | F/Eb | Eb | F/Eb | F/Eb |
+f: mf | ( G5h Ab5q | F5q Bb4h ) | ( Eb5q E5h ) | F5h zq | ( Ab5h Bb5q | G5q C5h ) | ( F5q D5q Bb4q ) | Eb5h zq | Z7 | zh. |
+f: mp | ( C5h Ab5q | F5q Bb4h ) | ( Eb5q E5h ) | F5h zq | ( Cb6h Ab5q | G5q Eb5h ) | ( Eb5q F5q Ab5q | D5h ) zq | Z | Z | pp Z | G5h.* | Z | Ab5h. | Z | ( A5h. | G5h. ) | Z | Z |
+p: p | zq [G4 Bb4]q' zq | Z | zh [Bb4 Db5]q' | zq [Ab4 C5]q' [Ab4 C5]q' | zq [D4 Ab4]q' zq | zq [Eb4 G4]q' zq | zh [D4 Ab4]q' | zq [G4 Bb4]q' ( Bb4q |
+p: mf | Bb4h C5q | A4q D5h ) | ( F5q F#5h* | G5h ) zq | ( Eb5h F5q | D5q F5h ) | ( Db5q C5q Bb4q | G4h ) zq |
+p: p | zq [Ab4 C5]q' zq | zh [Ab4 D5]q' | zq [Bb4 Db5]q' zq | Z | zq [Cb5 F5]q' zq | zh [G4 Bb4]q' | Z | zq [Ab4 Bb4]q' zq | Z | zh mp ( Ab4q |
+p: mp | G4h. | Ab4h. | F4h. | Eb4h. ) | ( Eb4h. | A4h. ) | ( Bb4h G4q ) | pp ~[A4 C5 F5]h. | Z |
+p2: p | Eb2q' zh | D2q' zh | E2q' zh | F2q' C3q' zq | Bb1q' zh | C2q' G2q' zq | Bb1q' zq D2q' | Eb2h zq | G2q ( D3q G3q ) | F#2q ( D3q A3q ) | G2q ( D3q B3q ) | C3q ( G3q Eb4q ) | F2q ( Eb3q A3q ) | Bb2q ( F3q Bb3q ) | G2q ( Db3q Bb3q ) | C3q ( E3q Bb3q ) |
+p2: p | F2q' zh | D2q' zq Bb2q' | E2q' zh | F2h zq | Ab2h zq | Bb2q' zh | Bb1h. | Bb2h zq | Z2 | pp [Eb2 Bb2]h. | zh Bb2q | [Eb2 C3]h. | Z | [Eb2 C3]h. | Z | [Eb2 Bb2]h. | [Eb2 C3]h. | Z |

@@ -1,0 +1,29 @@
+# idea: rain is a tune that falls and taps twice on the glass; under the red umbrella the same tune is turned inside out and climbs
+# plan: 0 flute: the drop falls, tip-tip; piano keeps a wet, easy three; 15 the piano has it, plucked taps answer, E minor; 30 a leaf slides down the glass, E flat; 33.5 the red umbrella: B major, the tune upside down, flute and plucked violin side by side; 43.4 rain holds, a sparrow hops; 47 falling flute and climbing piano together; the sparrow has the last two taps
+# tune: a long note drops through the chord and goes tip-tip; a curl back up, as if to look again
+# heard: rain falls on something clear above my face, a leaf slides, somebody leans over, a sparrow hops on top
+key G major
+meter 3/4
+tempo 100
+start 0.5
+hit 30.0 = 17.1
+hit 33.5 = 19.1
+hit 43.4 = 25.1
+ped half
+chords: | G | Em7 | Am | D7 | G/B | C | D7 | G | Em | Bm | C | G/B | Am | Em/G | F | D7 | Eb | F#7 | B | B/D# | E | F#7 | G/D | D7 | N | N | G | C | Cm6 | G/D D7 | G |
+f: mf | ( D6q. B5e ) G5e' G5e' | ze ( A5e B5q. G5e ) | ( C6q. A5e ) E5e' E5e' | ze ( F#5e A5q. ) ze | ( B5q. G5e ) D5e' D5e' | ze ( E5e G5e C6e ) E6q' | ( D6q. B5e ) A5e' F#5e' | G5q' zh |
+f: p | Z | zh F#5e' F#5e' | Z | zq ze ( B4e D5e G5e | mp A5q. E5e ) C5e' C5e' | ze ( D5e G5q. E5e ) | ( F5q. A5e ) C6e' C6e' | ( D6q. C6e A5e F#5e ) | mf ( Eb6q. D6e Bb5e G5e ) | dim ( A#5e G#5e F#5e E5e C#5e A#4e ) |
+f: p | ( B4q. D#5e ) F#5e' F#5e' | ze ( E5e D#5q. F#5e ) | mp ( E5q. G#5e ) C#6e' B5e' | ze ( A#5e F#5q. ) ze | cresc ( G5q. B5e ) D6e' D6e' | dim ( C6q. A5e ) F#5q' |
+f: mp | Z | zh ( G5e A5e | mf D6q. B5e ) G5e' G5e' | ze ( A5e C6e E6e ) G5q' | p ( Eb6q. C6e ) A5e' A5e' | ( B5q. G5e ) A5e' F#5e' | G5q' zh |
+v: p | Z8 | Z | Z | zh E5e' C5e' | zq ze D5e' G5q' | Z | zh B4e' B4e' | zq A4e' C5e' zq | Z | Z | Z |
+v: mp | D#4q' ze F#4e' B4e' B4e' | zq F#4e' B4e' zq | G#4q' ze B4e' E5e' E5e' | zq C#5e' A#4e' ze F#4e' | B4q' ze D5e' zq | Z |
+v: mp | D5e' D5e' ze G5e' ze E5e' | ze D5s' D5s' B4e' ze zq | Z | zh ze C5e' | Z | Z | pp zh D5e' G5e' |
+p: p | ze D4e' zq B4e' ze | zq [G4 B4]e' ze ze D4e' | ze E4e' zq C5e' ze | zq [F#4 C5]e' ze zq | ze D4e' G4e' ze B4e' ze | zq [E4 G4]q zq | ze [F#4 C5]e' zq [F#4 C5]e' ze | ( B4e A4e G4e D4e ) ze B3e |
+p: mf | ( B4q. G4e ) E4e' E4e' | ze ( F#4e B4q. D5e ) | ( C5q. E5e ) G4e' G4e' | ze ( A4e B4e D5e ) G5q' | p ze [C4 E4]e' zq [A4 C5]e' ze | zq [B3 E4]q ze G4e' | ze [C4 F4]e' zq A4e' ze | zq [F#4 C5]e' ze [F#4 A4]e' ze |
+p: p | [G4 Bb4]e' ze zq ze [G4 Bb4]e' | zq [E4 A#4]q zq |
+p: pp | zq ze B5e' zq | zh D#6e' ze | zq ze G#5e' ze E5e' | zq A#5e' ze zq | zq ze B5e' ze G5e' | ze A5e' zq [C5 F#5]e' ze |
+p: p | Z | Z | mp ( B3q. D4e ) G4e' G4e' | ze ( E4e G4q. C5e ) | p ( Eb4q. G4e ) C5e' C5e' | ( D4q. G4e ) [F#4 C5]q' | ~[B3 D4 B4]h. |
+p2: p | G2q D3e' B3e' zq | E2q ze B2e' G3q' | A2q E3e' C4e' zq | D2q ze A2e' F#3q' | B2q G3e' ze D3q' | C3q ze G3e' E3q' | D2q A2e' F#3e' D3q' | G2q zq ze D2e' |
+p2: p | E2q B2e' G3e' zq | B1q ze F#2e' D3q' | C2q G2e' E3e' zq | B1q ze D3e' G2q' | A2q E3q' zq | G2q ze B2e' E3q' | F2q C3e' A3e' zq | D3q ze A2e' D2q' | Eb2q ( Bb2e G3e ) Eb3q | F#2q C#3h |
+p2: pp | B1q ( F#2e D#3e ) F#3q' | D#2q ze B2e' F#3q' | E2q ( B2e G#3e ) zq | F#2q ze C#3e' A#3q' | D2q ( B2e G3e ) D3q' | D2q ze A2e' zq |
+p2: p | Z | Z | G2q D3e' ze zq | C2q ze G2e' E3q' | C2q G2e' A2e' zq | D2q B2e' ze D2q' | G1h. |

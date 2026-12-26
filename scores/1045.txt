@@ -1,0 +1,31 @@
+# idea: a rumour runs as a galop on the waves; one storey down it is only half as fast, on the bottom the whale has forgotten everything but two notes, and the crab puts it together again
+# plan: 0 a tap and its echo; 3.7 flute gallops, E minor, G major, the bassoon grumbles the same; 20.5 below: C major, half as fast, bassoon sings; 27 the whale, A flat, two long notes; 30.5 the hat sinks through the flute; 36.8 it lands: the crab has the galop, deep; 47.4 second yawn, F; 50 all together; 55 three knocks
+# tune: a tap, a sixteenth turn from the fifth down the ladder, then two stamps, the second far below
+key E minor
+meter 2/4
+tempo 144
+start 0.4
+hit 20.5 = 25.1
+hit 36.8 = 45.1
+hit 47.4 = 58.1
+ped half
+chords: | N | N | Em | B7 | Em | Em/G | Am | B7 | Em | C | B7 | Em | G | G/B | D7 | G | Em | Em/D | F#7/C# | B7 | Em | C7 | Am | B7 | C | C | F/A | G7 | C | A7/C# | Dm | G7 | Ab | Ab | Ab | Eb7 | Ab | Fm | Db | Db | Dm7b5 | Dm7b5 | B7 | B7 | Em | Em/G | Am | B7 | Em | C | B7 | Em | C | C#dim7 | D7 | D#dim7 | B7 | F | F | F | Em | Em/G | Am | F7 | Em/B | B7 | Em |
+f: mf | E5q'> zq | Z | Z | zq ( B4e D#5e | E5e' ) B5s A5s G5e' F#5e' | G5q' B4q'> | C5e' A5s G5s F#5q' | F#5q' B4q'> | E5e' B5s A5s G5e' B5e' | E6q'> C6e' G5e' | A5s G5s F#5e' D#5q' | E5q' zq |
+f: mf | D5e' B5s A5s G5e' D5e' | D5q' G5q'> | A5s B5s C6e' A5q' | B5q' D5q' | p ( B5h | G5h | F#5h | D#5h ) | cresc E5e' B5s A5s G5q' | Bb5q' E5q' | ( C5e A4e ) E5q' | dim ( D#5q B4q ) |
+f: p | Z3 | Z | Z3 | ( F5q D5q ) | pp ( Eb5h_ | Eb5h ) | Z | Z | mp ( C6e. Bb5s Ab5q | F5q Ab5q ) | ( F5e. Eb5s Db5q | Ab4q Db5q ) | ( D5e. C5s Ab4q | F4q Ab4q ) | ( F#4h | A4q ) zq |
+f: mp | E5e' zq. | Z | Z | zq B5e' F#5e' | Z | Z | Z | zq ( B4e D5e | mf E5e' ) C6s B5s G5q' | E5e' C#6s Bb5s G5q' | F#5e' D6s C6s A5q' | cresc F#5e' D#6s C6s A5q' | B5q'> zq | pp ( A5h_ | A5h_ | A5h ) |
+f: f | E5e' B5s A5s G5e' F#5e' | G5q' B5q'> | C6e' A5s G5s F#5q' | A5q' C6q'> | B5e' B5s A5s G5e' E5e' | F#5s E5s D#5e' B4q' | E5e' E5e' E5e' ze |
+r: mf | Z | E3q'> zq | Z | zq ( B2e D#3e | E3q' ) zq | zq G3q' | Z | zq B2q' | Z | zq C3q' | zq A2q' | zq E3q' |
+r: mf | Z | zq G3q' | F#3q' zq | zq D3q' | E3e' B3s A3s G3e' F#3e' | G3q' B2q'> | C#3e' A#3s G#3s F#3q' | F#3q' B2q'> | Z | zq E3q' | ( A2q C3q | B2q ) zq |
+r: mp | ( G3q E4e D4e | C4q B3q ) | ( A3q C4q | G3h ) | ( G3q E4e D4e | C#4q A3q ) | ( F3q A3q | B3h ) | p ( Ab2h_ | Ab2h | Ab3h_ | dim Ab3q G3q | Ab2h ) | Z | Z3 | Z | ( D#3h | F#3q ) B2q' |
+r: mf | E3e' B3s A3s G3e' F#3e' | G3q' B2q'> | C3e' A3s G3s F#3q' | F#3q' B2q'> | E3e' B3s A3s G3e' B3e' | E4q'> C4e' G3e' | A3s G3s F#3e' D#3q' | E3q' zq | Z4 | B2q'> zq | p ( F2h_ | cresc F2h | F3h ) |
+r: f | mf E3q' B2q' | zq B2q' | C3q' A2q' | F2q' C3q' | B2q' zq | B2q' F#3q' | E3e' B2e' E2e' ze |
+p: p | Z2 | ze B4e' zq | ze [A4 D#5]e' zq | Z | Z | ze C5e' zq | Z | Z | ze C5e' zq | ze A4e' zq | Z |
+p: p | ze [B3 D4]e' zq | Z | ze F#4e' zq | ze D4e' zq | ze B4e' zq | Z | ze A#4e' zq | Z | Z3 | D#4q zq |
+p: p | Z | zq E4q | Z | zq D4q | Z | zq E4q | F4q zq | Z | pp ( Eb4q C5e Bb4e | Ab4q G4q ) | ( F4q Ab4q | Db4h ) | zq C4q | zq C4q | zq Ab3q | zq Ab3q | Ab3h | Z | A3h | Z |
+p: p | Z8 | Z4 | [A4 D#5]q'> zq | ~[A3 C4 F4]h | Z2 |
+p: mf | ze B3e' zq | Z | ze C4e' zq | ze [A3 Eb4]e' zq | Z | [A3 D#4]q' zq | G3e' G3e' G3e' ze |
+p2: p | Z2 | E2q' zq | F#2q' B1q' | E2q' zq | G2q' zq | A2q' zq | B1q' zq | E2q' zq | C3q' zq | B2q' zq | E2q' zq | G2q' zq | B2q' zq | D3q' A2q' | G2q' zq | E2q' zq | D2q' zq | C#2q' zq | B1q' zq | E2q' zq | C2q' zq | A1q' zq | B1h |
+p2: p | ( C3q E3q ) | C3h | ( A2q C3q ) | G2h | ( C3q E3q ) | C#3h | D3h | G2h | Ab1h_ | Ab1h | Ab2h | Eb2h | Ab2h | F2h | Db2h_ | Db2h | D2h | F2h | B1h_ | B1q zq |
+p2: p | E2q' zq | G2q' zq | A2q' zq | B2q' zq | E2q' zq | C2q' zq | B1q' zq | E2q' zq | C2q' zq | C#2q' zq | D2q' zq | D#2q' A2q' | B1q'> zq | F1h_ | F1h_ | F1h |
+p2: mf | E2q' zq | Z | A2q' zq | Z | Z | B1q' zq | E2e' E2e' E2e' ze |

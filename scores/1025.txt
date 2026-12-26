@@ -1,0 +1,27 @@
+# idea: the wind is one breath a minute long: the line never stops, it only changes its body, bassoon for the weight, flute for the hair; it lies down because the tune at last stays on its ground note
+# plan: 0 the giant's stride, bassoon in B minor, the flute streams behind; 14.7 the big step; 16.7 he bends down, step by step; 18.5 he draws a chimney in, the piano is sucked upwards; 25 puff: G major, everything flies; 28.8 one shirt on one finger: the flute dances over the bassoon; 42 he sits, B minor to B major; 47 only breath, all lean and come back; 54 the last leaf
+# tune: a long reach up a fifth, a sway round the top, and three heavy steps down
+key B minor
+meter 9/8
+tempo 108
+start 0.5
+hit 25.5 = 11.1
+hit 42.3 = 18.1
+ped half
+chords: | Bm | G | Em7 | F#7 | Bm | D/A | G#m7b5 | Gmaj7 | F#7 | F#7 | G | Am7/G | D/F# | Em7 | G | C#m7b5 | F#7 | Bm | Bm/A | G#m7b5 Gm6 | B/F# | B | B |
+r: mf | ( B2q. F#3q G3e F#3e E3e D3e ) | ( B2q D3e G3q. ) ( F#3e E3e D3e ) | ( E3q B3e B3q A3e G3q F#3e ) | ( A#3q. F#3q E3e C#3q. ) | ( B2q. F#3q G3e A3e B3e C#4e ) | ( D4q. A3q F#3e E3q. ) |
+r: mf | ( D3q F#3e B3q. ) ( A3e F#3e D3e ) | dim ( G3q F#3e D3q. B2q. ) | p ( C#3q A#2e F#2q. ) zq. | cresc zq. ( F#2q A#2e C#3q E3e ) |
+r: f | ( G3q. D4q E4e D4e B3e G3e | mp A3q. ) ( C4q B3e A3q' ) ze | ( F#3q. A3q. ) ( D3e E3e F#3e | G3q. ) zq. ( B3q A3e | G3q D3e B2q. ) zq. | ( E3q G3e B3q. ) ( A3e G3e E3e | F#3q. A#3q. C#4q. ) |
+r: mf | ( B3q. F#3q G3e F#3e E3e D3e ) | ( C#3q D3e F#3q. ) E3q' ze | mp ( D3q. B2q. ) ( Bb2q. | F#2h. ) zq. | p zq. ( B2q. F#3q. | B2h. ) zq. |
+f: p | Z | zh. ( G5s F#5s E5s D5s B4e' | G4q' ) ze zq. zq. | zq. ( C#5s E5s F#5s G5s A#5e' ) ( G5e E5e C#5e' ) | mp ( D5q. C#5e D5e E5e D5q. ) | ( F#5e E5e D5e F#5q A5e G5e F#5e E5e ) |
+f: mp | ( F#5q D5e B4q. ) zq. | ( D5e B4e A4e F#4q. ) zq. | Z | Z |
+f: f | zq. ( B5s A5s G5s E5s D5e B4q ) ( D5e | mf E5q D5e' ) G5q' E5e' ( D5e C5e ) A4e' | ze ( D5e F#5e A5q ) F#5e' ( G5e F#5e ) D5e' | ( B4q E5e G5q. ) zq ( F#5e | B5q A5e' ) G5q' D5e' ( E5e D5e ) B4e' | ze ( G4e B4e E5q ) G5e' ( F#5e E5e ) C#5e' | ( A#4e C#5e E5e G5q F#5e E5q. ) |
+f: mp | ( D5q. C#5q. B4q. ) | Z | p zh. ( D5q C#5e | D#5q. B4q. ) zq. | pp zh. ( F#5q G5e | F#5q' ) ze zh. |
+p: p | ze ( F#4e B4e ) zq. zq [D4 F#4]e' | ze ( G4e B4e ) zq. zq. | zq [G4 B4]e' zq. ze ( D5e B4e ) | ze ( E4e A#4e ) zq. zq. | zq. zq [D4 F#4]e' zq [F#4 B4]e' | ze ( F#4e A4e ) zq. zq. |
+p: p | zq. [D4 F#4]q' ze ( B4e D4e B3e ) | zq. [B3 F#4]q' ze zq. | pp ze A#3e C#4e zq E4e ze F#4e A#4e | cresc ( C#4e E4e F#4e A#4e C#5e E5e F#5e A#5e C#6e ) |
+p: mf | ( D6s B5s G5s D5s B4s G4s ) ( D5s B4s G4s D4s B3e ) ze [D4 G4]e' ze | p ze [E4 A4]e' ze zq [E4 G4]e' zq. | ze [D4 A4]e' ze zq. zq [D4 F#4]e' | ze [D4 G4]e' ze ze [D4 B4]e' ze zq. | ze [D4 G4]e' ze zq. zq [B3 D4]e' | ze [E4 G4]e' ze zq. ze [E4 B4]e' ze | zq [E4 A#4]e' zq. zq [E4 A#4]e' |
+p: p | ze ( F#4e B4e ) ze ( D4e F#4e ) zq. | zq. ze ( C#5e A4e F#4q. ) | ze ( D4e F#4e B4q. ) [Bb3 E4]q. | ze ( D#4e F#4e B4q. ) zq. | pp zq. [D#4 F#4]h. | zq. ~[D#4 F#4 B4]h. |
+p2: p | B1q. F#2q. zq. | G1q. D2q. B2q. | E2q. zq. B2q. | F#2q. C#3q. zq. | B1q. F#2q. zq. | A1q. F#2q. D3q. | mp G#1q. D2q. B2q. | G1q. D2q. zq. | p F#1h. zq. | pp F#1h.+q. |
+p2: mf | [G1 D2]q. B2q. zq. | p G2q. zq. E2q' ze | F#2q. zq. A2q' ze | E2q. B2q. zq. | G2q. zq. D2q' ze | C#2q. zq. G2q' ze | F#2q. C#2q. A#1q. |
+p2: p | B1q. F#2q. zq. | A1q. zq. C#3q. | G#1q. D2q. G1q. | F#1q. F#2q. zq. | pp [B1 F#2]h.+q. | [B1 F#2]h.+q. |
+# heard: something huge strides along, bends down, breathes in and blows, plays with a shirt on one finger, and settles with a long sigh

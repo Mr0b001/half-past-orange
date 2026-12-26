@@ -1,0 +1,29 @@
+# idea: every breath of the belly lifts the orange for one bar over the wall, and every time the sea is another colour; after the great snore it nearly gets there for good, and prefers the breath
+# plan: phrases of four bars = one breath of 5.2 s, the third bar is the view; 0 flute, G major, sea in C; 5.4 again, sea in E flat; 10.7 the belly hums it, bassoon, sea in A; 15.9 E minor; 20 a fly, plucked violin, round the tune; 32.8 the snore: bassoon, slower and slower upwards; 36.7 it rolls; 39.3 at the edge, silence; 41 tiptoe back; 44.5 G major, all breathe together; 54.9 last little view
+# tune: two steps to take a run, a lean, a leap to the long high note, and out it goes in three soft steps
+key G major
+meter 3/4
+tempo 138.5
+start 0.3
+hit 36.6 = 29.1
+hit 44.6 = 35.1
+chords: | G | D7/F# | Cmaj7 | G/B | G | D7/F# | Ebmaj7 | D7 | G | E7/G# | Amaj7 | D7 | Em | B7/D# | Cmaj7 | Am7 | Em | F#m7b5 | Fmaj7 | B7 | Em | Em7/D | C#m7b5 | Cm6 | D7 | Eb7 | Eb7 | Eb7 | D7 | N | N | Am7 | Am7 | D7 | G | D7/F# | Cmaj7 | Cm6 | G/D | Am7 D7 | Eb6 | D7 | G | N |
+f: mf | zq ( D5e E5e G5q' ) | ( F#5q. E5e D5q ) | ( B5h. | A5e G5e E5q' ) zq | zq ( D5e E5e G5q' ) | ( F#5q. G5e A5q ) | ( D6h. | C6e A5e F#5q' ) zq | Z | Z | p zq ( C#5e E5e G#5q | F#5q' ) zh |
+f: mp | zq ( B4e D5e G5q' ) | ( F#5q. E5e D#5q ) | ( B5h. | G5e E5e C5q' ) zq | zq ( B4e D5e G5q' ) | ( E5q. D5e C5q ) | ( A5h. | F#5e D#5e B4q' ) zq | Z | Z | zq ( E5e G5e B5q | A5q. G5e Eb5q' ) |
+f: p | Z | Z | cresc zh ( Bb5e C6e | Db6h. ) | mf ( C6e A5e F#5e D5e ) zq | Z | pp zh E6q' | Z | Z | p zh ( A4e C5e ) |
+f: mf | zq ( D5e E5e G5q' ) | ( F#5q. E5e D5q ) | ( B5h. | A5e G5e Eb5q' ) zq | zq ( D5e E5e G5q' ) | ( E5q. F#5e A5q ) | p ( D6h C6q | A5e F#5e D5q' ) zq | zq ( B4q D5q | G5q' ) zh |
+r: p | G2q' zh | Z | zq ( G3q E3q' ) | Z | G2q' zh | Z | zq ( G3q Bb3q' ) | Z | mf zq ( D3e E3e G3q' ) | ( G#3q. F#3e E3q ) | ( C#4h. | B3e A3e F#3q' ) zq |
+r: p | Z | zh B2q' | ( E3q G3q ) zq | Z | Z | Z | ( A3q C4q ) zq | zq B2q' zq | Z | Z | Z | Z |
+r: mp | D3q' zh | mf Eb2e' G2e' Bb2e' ze zq | cresc Eb2e' G2e' Bb2e' Eb3e' zq | G2e' Bb2e' Eb3e' G3e' Bb3q | f D2q' zh | Z | Z | Z | pp zq A2e' ze C3e' ze | D3q' zh |
+r: mp | G2q' zh | zq ( A3q C4q' ) | ( G3q. A3e B3q' ) | ( C4q. A3e Eb3q' ) | D3q' zh | Z | zq ( Bb3q G3q' ) | Z | p zq ( D3e E3e G3q' ) | Z |
+v: mp | Z12 | Z | Z | Z | Z | Z | ze E5e' F5e' E5e' zq | Z | D#5e' ze zh | mp ze F#5s' G5s' F#5e' ze zq | E5q' zh | ze G5s' G#5s' G5e' ze zq | zh F5e' E5e' |
+v: p | Eb5q' zh | Z | zq Db5e' ze zq | Z | Z | Z | Z | p zq C5e' ze A4e' ze | E4e' zq G4e' A4e' ze | C5q' zh | Z | Z | Z | Z | Z | Z | zq Eb5e' G5e' zq | Z | Z | Z |
+p: p | ze ( D4e G4h ) | ze ( A4e C5h ) | mp ze ( E4e G4e B4e E5e G5e | D5q' ) zh | p ze ( D4e G4h ) | zq ( A4e C5e ) F#4q' | mp ze ( G4e Bb4e D5e G5e Bb5e | F#5q' ) zh |
+p: p | zq [G4 B4]e' ze zq | zq [G#4 D5]e' ze zq | mp ze ( E4e G#4e C#5e E5e G#5e | F#5q' ) zh | p zq [G4 B4]e' ze zq | zq [F#4 A4]e' ze zq | mp ze ( E4e G4e B4e E5q | C5q' ) zh |
+p: p | ze ( E4e G4h ) | Z | mp ze ( C4e E4e A4e C5e E5e | D#5q' ) zh | p zq [G4 B4]e' ze zq | zq [G4 B4]e' ze [E4 B4]e' ze | mp ze ( E4e G4e B4q. ) | ze ( Eb4e G4e C5q. ) |
+p: p | [F#4 C5]q' zh | Z | zq [G4 Db5]e' ze zq | zq [G4 Db5]e' ze [G4 Db5]e' ze | mf ze ( C5e A4e F#4e D4q' ) | ze ( A4e F#4e D4e C4q' ) | Z | Z | p zq [C4 E4]e' ze zq | zq [C4 F#4]e' ze zq |
+p: p | ze ( D4e G4h ) | ze ( A4e C5h ) | mp ze ( E4e G4e B4e E5e G5e | Eb5q' ) zh | p ze ( D4e G4h ) | zq [E4 G4]e' ze [F#4 C5]e' ze | ze ( Eb4e G4e C5e Eb5q | C5q' ) zh | zq [G4 B4]q' zq | pp zq ~[B4 D5 G5]h |
+p2: p | G2h. | F#2h A2q' | C2q G2q E3q' | B1q' zh | G2h. | F#2h A2q' | Eb2q Bb2q G3q' | D2q' zh | G2q' zh | G#2q' zh | A1q E2q C#3q' | D2q' zh | E2h B2q' | D#2h B2q' | C2q G2q E3q' | A1q' zh |
+p2: p | E2h. | F#2q' zh | F2q C3q A3q' | B1q' zh | E2h B2q' | D2h B2q' | C#2q B2q G3q' | C2q' zh | D2q' zh | Eb2q' zh | Eb2q' zh | Eb2q' zh | D2q' zq A2e F#2e | D2q' zh | Z | A1q' zh | A1q' zh | D2q' zh |
+p2: p | G2h. | F#2h A2q' | C2q G2q E3q' | C2q' zh | D2h. | A1q' zq D2q' | Eb2q Bb2q G3q' | D2q' zh | G1q' zh | pp G2h. |
+# heard: slow breathing with a view at the top of every breath, an enormous snore, something round rolls, stops at the edge, and tiptoes home

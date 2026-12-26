@@ -1,0 +1,27 @@
+# idea: every half bar is a stroke of the bat: what one says is sent back upside down; the ball flies off in the middle of a sentence, and a moth finishes the match at half the speed, because it cannot fly straight
+# plan: 0 serve; pizzicato left, flute right, G minor, bass bounces; 12.5 lobs, E flat; 23 quick exchange, harmony turns every half bar; 32.8 the ball leaves: a run upwards and nothing; 34 rustling; 37 the bass on tiptoe, a flutter in the flute; 45.2 G major: the moth is served, one stroke a bar; 54.6 it wins, it sits down
+# tune: stroke, and two bounces up; stroke, and two bounces down
+key G minor
+meter 4/4
+tempo 153.85
+start 0
+chords: | Gm | Gm | Cm7 | D7 | Gm | Gm/F | Eb7 | D7 | Ebmaj7 | Bb/D | Cm7 | F7 | Bbmaj7 | Ebmaj7 | Am7b5 | D7 | Gm C7 | F Bb | Eb Am7b5 | D7 Gm | Eb7 D7 | N | N | N | Gm | Gm | Ebm | Ebm | D7sus4 | G | Em7 | C | Cm6 | G/B Bbdim7 | Am7 D7 | G6 | G |
+v: mp | G4q'> Bb4e' D5e' zh | G4q'> Bb4e' D5e' zh | G4q'> Bb4e' ze zh | F#4q'> A4e' D5e' zh | D5q'> Bb4e' G4e' zh | D5q'> G4e' Bb4e' zh | Db5q'> zq zh | C5q'> A4e' F#4e' zh |
+v: p | G4q'> zh. | F4q'> zh ze D5e' | Eb5q'> C5e' G4e' zh | C5q'> A4e' F4e' zh | D5q'> zh. | Bb4q'> zh ze G4e' | C5q'> A4e' Eb4e' zh | D5q'> A4e' F#4e' zh |
+v: mp | G4q'> D5e' ze E4q'> G4e' ze | A4q'> C5e' ze Bb4q'> D5e' ze | G4q'> Bb4e' ze Eb4q'> A4e' ze | cresc F#4q'> C5e' ze G4q'> D5e' ze | mf Db5e' Bb4e' G4e' ze C5e' A4e' F#4e' ze | G4q'> zh. | Z7 |
+v: mp | D5q'> ze B4e' zh | G4q'> ze B4e' zh | E5q'> ze C5e' zh | Eb5q'> ze C5e' zh | D5q'> ze G4e' zh | C5q'> ze A4e' zq F#4q' | G4q' zh. | p zq B4e' D5e' zh |
+f: f | zh D6q> Bb5e G5e' | zh D6q'> zq | zh Eb6q'> C6e' G5e' | zh zq ze C6e'> | ( A5e F#5e' ) zq G5q'> ( Bb5e D6e' ) | zh F5q'> Bb5e' D6e' | zh G5q'> Bb5e' Db6e' | zh F#5q'> A5e' ( C6e |
+f: mf | Bb5h. G5q | F5h ) zq ze ( F5e | G5h Eb5q C5q | Eb5h. ) ( F5e A5e | A5h. F5q | D5h ) zq ze ( D5e | C5h Eb5q G5q | F#5h ) zq A5q' |
+f: f | ze ze Bb5e' G5e' ze ze Bb5e' E5e' | ze ze A5e' F5e' ze ze F5e' D5e' | ze ze G5e' Eb5e' ze ze C6e' A5e' | cresc ze ze A5e' C6e' ze ze Bb5e' D6e' | f zq ze Eb6e' zq ze D6e' | ( G5e3 Bb5e3 D6e3 Eb6e3 F#6e3 G6e3 ) ze ze zq | Z2 |
+f: mp | zq ( D5e3 Eb5e3 D5e3 C#5q ) zq | zh ( G5e3 Ab5e3 G5e3 F#5q ) | zq ( Bb4e3 Cb5e3 Bb4e3 Eb5q. ) ze | ( Gb5e3 Ab5e3 Gb5e3 F5e3 Gb5e3 Eb5e3 Bb4h ) | zh. ( A4e C5e |
+f: mp | B4q. D5e ) zq ( G5e3 A5e3 G5e3 | F#5q. E5e ) zq ( D5e3 E5e3 D5e3 | C5q. E5e ) zq ( G5e3 A5e3 G5e3 | F#5q G5e Eb5e ) zq ( D5e C5e | B4q. D5e ) ( Db5q. E5e | G5e3 A5e3 G5e3 E5q F#5h | dim E5h. D5q | p G5h. ) zq |
+b: mp | G1q' zq D2q' zq | G1q' zq D2q' Bb1q' | C2q' zq G2q' zq | D2q' zq A1q' F#1q' | G1q' zq D2q' zq | F2q' zq D2q' zq | Eb2q' zq Bb1q' zq | D2q' zq A1q' D2q' |
+b: mp | Eb2q Bb2q G2h | D2q F2q Bb2q F2q | C2q Eb2q G2h | F2q C2q A1q F1q | Bb1q D2q F2h | Eb2q G2q Bb2q G2q | A1q C2q Eb2h | D2q C2q A1q F#1q |
+b: mf | G1h C2h | F2q A1q Bb1h | Eb2h A2q Eb2q | D2q F#2q G2q Bb1q | Eb2q' Bb1q' D2q' D2q' | G1q'> zh. |
+b: pp | Z | zh. D2q' | G2e' D2e' zq zh | zq Bb1e' D2e' G2q' zq | Gb2e' Eb2e' zq zh | zq Bb1e' Eb2e' Gb2q' zq | D2q' zq A1q' zq |
+b: mp | G1h. D2q | E2h. B1q | C2h. G2q | Eb2h. C2q | B1h Bb1h | A1h D2h | G1h D2h | p G1q' zh. |
+p: p | Z2 | ze [Eb4 Bb4]e' zq zh | zh ze [C4 F#4]e' zq | ze [Bb3 D4]e' zq zh | ze [Bb3 D4]e' zq zh | zh ze [Db4 G4]e' zq | zh. [C4 F#4]q' |
+p: p | [G3 D4]q. D4e' zh | [F3 D4]q. D4e' zh | [G3 Bb3]q. Eb4e' zh | [A3 Eb4]h zh | [A3 D4]q. D4e' zh | [G3 D4]q. D4e' zh | [G3 C4]q. C4e' zh | [F#3 C4]h zh |
+p: mp | Z | zq [C4 F4]q' zh | zq [Bb3 G4]q' zh | zq [C4 F#4]q' zq [Bb3 G4]q' | mf [Db4 G4]q' zq [C4 F#4]q' zq | Z |
+p: pp | ze ( Eb2s F2s Eb2s F2s Eb2s F2s ) zh | ze ( D2s Eb2s D2s Eb2s ) ze zh | zh. [Bb3 D4]e' ze | Z | zh. [Gb3 Bb3]e' ze | Z | zq [G3 C4]q' zh |
+p: p | zq [B3 D4]q zq [B3 D4]q' | zq [B3 G4]q zq [D4 G4]q' | zq [C4 G4]q zq [C4 E4]q' | zq [C4 Eb4]q zq [A3 Eb4]q' | zq [B3 G4]q zq [C#4 G4]q' | zq [C4 G4]q [C4 F#4]q' zq | zq [B3 E4]q' zh | zq ~[B3 D4 G4]h. |

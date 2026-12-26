@@ -1,0 +1,21 @@
+# idea: there is a hole in the march of the whole station, always on the third beat, and every foot avoids it; the note that is missing there is a D, and nobody may play it before the boy finds it
+# plan: 0 piano march in D minor, bass round the hole; 8.5 B flat, more people; 16.5 the circle: the same tune at a quarter of the speed, everybody holds his breath; 32.5 the boy, kalimba, tries the hole: C sharp, no; E flat, no; nothing; 42.4 D! D major, now the tune goes over the hole; the last foot still steps around it
+# tune: two quick steps up a chord, a stamp, a hole; two quick ones down, a dotted turn, home
+key D minor
+meter 4/4
+tempo 120
+start 0.5
+hit 42.4 = 22.1
+chords: | Dm | Dm/F | Gm | A7 | Dm | Dm/C | Gm6/Bb | A7 | Bbmaj7 | Gm | Ebmaj7 | A7 | Bbmaj7 | Gm7 | Ebmaj7 | A7 | N | N | N | N | N | D | D | D/F# | G | Gm6 | D/A A7 | D |
+p: mf | ( D4e F4e ) A4q'> zq ( G4e Bb4e | A4q. F4e D4q' ) zq | ( D4e G4e ) Bb4q'> zq ( A4e G4e | F4q. E4e C#4q' ) zq | ( D4e F4e ) A4q'> zq ( Bb4e C5e | A4q. F4e D4q' ) ze E4e' | cresc ( E4e G4e ) Bb4q'> zq ( A4e Bb4e | dim G4q. E4e C#4q' ) zq |
+p: p | ( D4h F4h | A4h. ) zq | ( G4h. Bb4q | A4h E4h ) | ( D4h F4h | Bb4h. ) zq | pp ( G4h. F4q | E4h C#4q ) zq | Z | zh. A4e' G#4e' | zh. A4e' Bb4e' | Z | Z |
+p: mf | ~[F#4 A4 D5]h> zh | p zq [F#4 A4]q' zq [F#4 A4]q' | zq [A3 D4]q' zq [A3 D4]q' | ( D5e C#5e B4q. ) G4e' B4e' D5e' | zq [Bb3 E4]q' zq [Bb3 E4]q' | p ( D5q. A4e ) [G4 C#5]q' zq | [F#4 D5]h. zq |
+p2: p | zq [D3 A3]q' zq [D3 A3]q' | zq [D3 A3]q' zh | zq [D3 Bb3]q' zq [D3 Bb3]q' | zq [E3 G3]q' zh | zq [D3 A3]q' zq [D3 A3]q' | zq [D3 A3]q' zh | zq [E3 G3]q' zq [E3 G3]q' | zq [E3 G3]q' zh |
+p2: pp | ( Bb2e F3e A3e F3e ) ze ( A3e F3q ) | ( G2e D3e Bb3e D3e ) ze ( Bb3e D3q ) | ( Eb3e G3e Bb3e G3e ) ze ( Bb3e G3q ) | ( A2e E3e G3e E3e ) ze ( G3e E3q ) | ( Bb2e F3e A3e F3e ) ze ( A3e F3q ) | ( G2e D3e F3e D3e ) ze ( F3e D3q ) | ( Eb3e G3q Bb2e ) zh | ( A2h E3q ) zq | Z5 |
+p2: mp | [D2 A2]h> zh | p zq D3q' zq A2q' | F#2q' zq zq A2q' | G2q' zq zq D3q' | G2q' zq zq E3q' | p A2h A2q' zq | [D2 A2]h. zq |
+b: mp | D2q' A1q' zq D2q' | F2q' D2q' zq F2q' | G2q' D2q' zq Bb1q' | A1q' E2q' zq A1q' | D2q' F2q' zq D2q' | C2q' A1q' zq C2q' | Bb1q' D2q' zq G2q' | A1q' E2q' zq A1e' A1e' |
+b: p | Bb1q' zh. | zh. G1q' | Z | A1q' zh. | zh. F2q' | Z | Eb2q' zh. | Z | pp D2q' zh D2q' | D2q' zh D2q' | D2q' zh D2q' | D2q' zh. | Z |
+b: mp | D2q' A2q' D3q' A2q' | D2q' F#2q' A2q' D3q' | F#2q' D2q' F#2q' A2q' | G2q' B2q' D3q' B2q' | G2q' E2q' Bb1q' C#2q' | p A1q' zh. | D2q' A1q' zq D2q' |
+k: p | Z | zh zq A4e' ze | Z | zh zq A4e' G4e' | Z | zh zq A4e' ze | Z | Z | Z4 | Z4 |
+k: mp | ( D4e F4e ) A4q' zh | ( D4e F4e ) A4q' C#5q'* zq | ( D4e F4e ) A4q' Eb5q* zq | ( D4e F4e ) A4q' zh | Z |
+k: f | D5q> ( B4e G4e A4q. F#4e | D4q' ) zq zh | ( D4e F#4e ) A4q' D5q> ( B4e G4e | B4q. A4e G4q' ) ze B3e' | ( D4e G4e ) Bb4q' D5q> ( Bb4e G4e | dim F#4q. A4e E4q' ) ze C#4e' | p D4h. zq |

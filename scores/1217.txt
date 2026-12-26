@@ -1,0 +1,28 @@
+# idea: a sewing machine with a folk song in its head: the right hand is sky, the bass is sea, both have the same five notes, one from above, one from below, and the stitches hold them together
+# plan: 0 three stitches and a slip, the joke; 3.5 the song in the sky; 11 the song upside down in the sea; 19.7 the boat: the needle lifts, B flat, slow rocking, no stitches; 28 sewn together: both at once, echo on echo; 41 the bass climbs, the thread gets short; 55 snip: the bass has the last word
+# tune: long, short, a lift of a third, back home by a leap (D E F# A B, nothing else)
+key D major
+meter 3/4
+tempo 112
+start 0.5
+hit 19.7 = 13.1
+hit 28.2 = 18.1
+hit 55.0 = 34.1
+ped beat
+chords: | D | D | D | Bm | D/F# | A | D | D | Bm | A | G | A7 | Bb | Gm7 | Eb | Bb/D | A7sus4 | D | Bm | D/F# | A | D/F# | G | G#dim7 | D/A | Bm | Em7 | F#7/A# | Bm | G | Gm6 | D/A | A7 | D |
+p: mf | A5e' A5e' zs A5s' A5e' zq | A5e' A5e' zs A5s' A5e' F#5q'> | A5q. B5e ( A5e F#5e ) | D5q'> F#5q' zq | A5q. B5e ( D6e B5e ) | ( A5h E5q ) |
+p: p | F#5e' F#5e' zs F#5s' F#5e' zq | zq A5e' F#5e' zq | F#5e' F#5e' zs F#5s' F#5e' zq | zq E5e' A5e' zq | mp D6q. B5e ( A5e B5e ) | cresc ( E5q A5q ) C#6q'> |
+# the paper boat
+p: mf | ( D6q. C6e Bb5q | F5h D5q ) | ( G5q. Bb5e Eb5q | F5h Bb5q ) | dim ( A5q. G5e E5q ) |
+p: f | A5q. B5e ( A5e F#5e ) | D5q'> F#5q' ( B5e D6e ) | A5q. B5e ( D6e B5e ) | ( A5h E5q ) | F#5q. A5e ( B5e A5e ) | B5q'> D6q' zq | ( B5q. D6e ) F5q'* | ( A5h F#5q ) |
+p: mf | B5q. D6e ( B5e A5e ) | G5q'> B5q' zq | F#5q. A5e ( B5e C#6e ) | D6q'> B5q' zq | mp A5q. B5e ( A5e F#5e ) | E5q'> D5q' zq | p A5q. B5e ( A5e F#5e ) | ( E5q C#5q ) zq | mf D5q'> zh |
+p2: p | Z | zh D4q' | D4e' A4e' zq D4e' A4e' | B3e' F#4e' zh | D4e' A4e' zq D4e' A4e' | C#4e' A4e' zq C#4e' zs A4s' |
+p2: pp | zq zq [D4 A4]q' | [D4 A4]q' zh | zq zq [D4 F#4]q' | [C#4 A4]q' zh | D4e' G4e' zq D4e' G4e' | C#4e' G4e' zq C#4e' G4e' |
+p2: p | Bb2e F3e D4e F3e Bb3q | G2e D3e Bb3e F3e D4q | Eb2e Bb2e G3e Bb3e Eb3q | D3e F3e Bb3e F3e D4q | A2e E3e G3e D4e A3q |
+p2: p | D4e' A4e' zs D4s' A4e' zq | B3e' F#4e' zh | D4e' A4e' zs D4s' A4e' zq | C#4e' A4e' zq E4e' zs A4s' | D4e' A4e' zh | D4e' G4e' zs D4s' G4e' zq | D4e' F4e' zq B3e' F4e' | D4e' F#4e' zh |
+p2: p | D4e' F#4e' zs D4s' F#4e' zq | D4e' G4e' zh | C#4e' E4e' zq C#4e' zs F#4s' | D4e' F#4e' zh | zq zq [B3 G4]q' | zq zq [Bb3 E4]q' | zq zq [D4 F#4]q' | zq zq G4e' G4e' | [D4 F#4]q'> zh |
+b: mp | Z | zh A1q' | D2q' zq A2q' | B1q' zq F#2q' | F#2q' zq D2q' | A2q' E2q' A1q' |
+b: f | D2q. B1e ( D2e F#2e ) | A2q'> F#2q' zq | B2q. A2e ( F#2e D2e ) | ( E2h A2q ) | G2q. F#2e ( D2e B1e ) | A1q'> A1q' zq |
+b: p | Bb1h F2q | G1h D2q | Eb2h Bb1q | D2h F2q | A1h A1q' |
+b: f | zq D2q. B1e | ( D2e F#2e ) B1q'> F#2q' | F#2q. A2e ( F#2e D2e ) | E2q' C#2q' A1q' | F#2q' A2q' D2q' | G2q' B1q' G2q' | G#2q' B2q' G#2q' | A2q' D2q' A1q' |
+b: mf | B1q' D2q' B1q' | E2q' G2q' E2q' | A#1q' C#2q' F#2q' | B1q' F#2q' A2q' | G2q' zq D2q' | G2q' zq E2q' | A2q. B2e ( A2e F#2e ) | E2q'> A1q' zq | zq A1q'> D2q'> |

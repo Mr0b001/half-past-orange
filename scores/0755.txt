@@ -1,0 +1,20 @@
+# idea: third breakfast, the first proper one: the cat begins the gavotte twice and breaks off after a bite, the third time he sits through it with perfect manners; only the last note of every bow is half a step wrong, that is the street
+# plan: 0 bite, 4 second bite, clock below; 8 the lady's flute, gavotte in B major, Kefir bows in the holes; 25 he eats: G major, piano sings low, the violin laps; 27.6 and 36 she sighs; 43.5 the gavotte as a canon, he half a bar late; 51 out of the window: the street, twice as fast; 55 she begins again alone, his one note from the next yard
+# tune: two walking steps, a dotted swing up to the fifth and a curtsey down a seventh
+key C major
+transpose -1
+meter 4/4
+tempo 126
+start 0.5
+hit 51.0 = 27.1
+chords: | C | C | C | C Am | G7 | C Am7 | G7 | E7 | Em Am7 | D7 | D7 G7 | C F | Dm7 G7 | Ab | Fm | Bbm7 | Eb7 | Ab | Fm7 | Db | Dm7b5 | G7 | C Am7 | G7 | C7/E | Em | Am | G7 | C |
+v: mf | zh C5q' D5q' | E5q' zq zh | zh C5q' D5q' | E5q. F5e G5q' zq | Z2 | zh. ze D#5e'* | mp E5e' F5e' E5e' G#5e' zh | Z | zh. ze C#5e'* | D5e' Eb5e'* D5e' F#5e' zh | Z | zh. ze F#4e'* |
+v: mp | C5e' Db5e' C5e' zq C5e' zq | zq F5e' zq F5e' E5e' F5e' | Db5e' D5e' Db5e' zq F5e' zq | zq G4e' Bb4e' Db5e' zq. | zh Eb5e' E5e' Eb5e' ze | zq Ab5e' zq Ab5e' zq | F5e' Gb5e' F5e' zq Ab5e' zq | zh F5e' D5e' Ab4e' ze | Z |
+v: mf | zh E5q. F5e | G5q' A4q' zh | zh C5e' Db5e' C5e' ze | zq. B4e' D#5e'* B4e' ze D5e' | f E5e' F5e' E5e' G#5e' A5q'> E5e' C5e' | D5e' Eb5e' D5e' F#5e' G5q'> ze B4e' | zh. mp E5q' |
+f: mf | Z4 | zh C5q' D5q' | ( E5q. F5e ) G5q' A4q' | ( B4q. C5e D5q' ) zq | zh G#5q' F#5q' | ( G5q. A5e ) B5q' C5q' | ( D5q. E5e F#5q' ) zq | zh G5q' F5q' | ( E5q. D5e ) C5q' A5q' | ( F5q. D5e B4q' ) zq |
+f: p | Z | zq ( C6q Ab5h ) | Z3 | zq ( C6q Ab5q Eb5q ) | Z2 | zh mp C5q' D5q' | mf ( E5q. F5e ) G5q' A4q' | ( B4q. C5e D5q' ) zq | zh G5q' F5q' | ( G5q. A5e B5h ) | Z2 | p C5q' D5q' zh |
+p: p | Z | zq [E4 G4]q' zh | Z | zh zq ( A3e C4e ) | zq [F4 B4]q' zh | zq [E4 G4]q' zq [E4 G4]q' | zq [D4 F4]q' zq ( F4e B4e ) | [D4 G#4]q' zq [D4 G#4]q' zq | zq [E4 G4]q' zq [E4 G4]q' | zq [C4 F#4]q' zq ( A4e D5e ) | zh [B3 F4]q' zq | zq [E4 G4]q' zq [F4 C5]q' | [F4 A4]q' zq [F4 G4]q' zq |
+p: mp | ( C4h. Eb4q | Ab4h. F4q | Db4h. F4q | Bb4h ) zh | ( C5h. Ab4q | F4h Eb4h | F4h. Ab4q | C5q B4q Ab4q F4q | D4h ) zh |
+p: p | zq [E4 G4]q' zq [E4 G4]q' | zq [D4 F4]q' zh | zq [G4 Bb4]q' zq [G4 Bb4]q' | zq [E4 G4]q' zh | mp ze [C4 E4]e' ze [C4 E4]e' ze [C4 E4]e' ze [C4 E4]e' | ze [B3 F4]e' ze [B3 F4]e' ze [B3 F4]e' zq | Z |
+p2: pp | C3q' zq G2q' zq | C3q' zh. | C3q' zq G2q' zq | C3q' zq A2q' zq | p G2q' zq G1q' B1q' | C2h A2h | G2h D2h | E2h B2q' E2q' | E2h A2h | D2h A2q F#2q | D2h G2h | C3h F2h | D2h G2q' G1q' |
+p2: pp | Ab1e Eb2e C3h. | F2e C3e Ab3h. | Bb1e F2e Db3h. | Eb2e Bb2e G3h. | Ab1e Eb2e C3h Eb3q | F2e C3e Ab3h. | Db2e Ab2e F3h. | D2h Ab2h | cresc G2h G2q' B2q' | mp C3h A2h | G2h D2h | E2h G2q C3q | E2h zh | A1q' E2q' A1q' E2q' | G1q' D2q' G1q' zq | p zh. [C2 G2]q' |

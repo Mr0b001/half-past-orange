@@ -1,0 +1,29 @@
+# idea: the driver has a tune that glides without moving; far away the stop practises its entrance, three notes of a brass band; it comes nearer and nearer, and when it is there it has taken her tune for its own parade
+# plan: 0 B major, flute glides on a light rail beat; 5 three proud notes from far, bassoon, then louder and longer; 20 brakes, the flute gets shorter, harmonies sink; 33 G major: the stop has arrived, bassoon struts with the whole tune, flute bows politely; 44 holding the door; 47 B major, flute off; the three notes fall behind; 55 still practising
+# tune: a pick-up of three, a leap of a fourth before the beat, and a slow lean back; against it: long, short, up a fourth
+key C major
+transpose -1
+meter 4/4
+tempo 112
+start 0.5
+hit 20.0 = 10.1
+hit 33.0 = 16.1
+hit 47.0 = 23.1
+chords: | C | Am7 | C/G | Dm7 | G7 | Am7 | Fmaj7 | Dm7 | G7 | F | Fm6 | C/E | A7 | Dm7 | Eb7 | Ab | Ab/C | Bbm7 | Eb7 | Fm7 | G7 | G7 | C | Am7 | Dm7 | Fm6 | C |
+f: mp | zh ze ( G4e C5e D5e | E5q. A5e_ A5q G5q' ) | zq ( E5e D5e C5q. ) D5e' | ( F5q. E5e_ E5q D5q' ) | zq ( B4e C5e D5q. ) G4e' | mf ( E5q. A5e_ A5q B5q' ) | zq ( C6e B5e A5q. ) E5e' | ( F5e A5e C6q. A5e F5q' ) | ( D5q. E5e D5q' ) zq |
+f: mf | zq ( C6e A5e F5q. ) C5e' | ( Ab5q. F5e D5q' ) zq | mp zq ( G5e E5e C5q. ) G4e' | ( G5q. E5e C#5q' ) zq | dim ( F5q. D5e A4q' ) zq | ( Db5q. Bb4e G4q' ) zq |
+f: p | Z | zh zq C5e' Eb5e' | Z | zh zq Eb5e' G5e' | Z | zh zq B4e' D5e' | mp zh ze ( G4e C5e D5e |
+f: mf | E5q. A5e_ A5q G5q' ) | zq ( E5e D5e C5q. ) D5e' | mp ( F5q. E5e_ E5q D5q' ) | dim zq ( C5e Ab4e F4q' ) zq | Z |
+r: pp | Z | Z | zh G2e.' G2s' C3q' | Z | p zh A2e.' A2s' D3q' | Z | mp C3e.' C3s' F3q' zh | zh A2e.' A2s' D3q' | zh G2e.' G2s' ( D3e B2e' ) |
+r: mp | ( A2q. C3e F3q' ) zq | zh F2e.' F2s' D3q' | ( G2q. C3e E3q' ) zq | zh A2e.' A2s' E3q' | mf zq A2e.' A2s' D3q' F3q' | cresc Eb2e.' Eb2s' Bb2q' ze ( Eb3e Ab3e Bb3e |
+r: f | C4q.> F4e_ F4q Eb4q' ) | zq ( C4e Bb3e Ab3q. ) Bb3e' | ( Db4q. C4e_ C4q Bb3q' ) | zq ( G3e Ab3e Bb3q. ) Eb3e' | mf ( C4q. Ab3e F3q' ) zq | G2e.' G2s' D3q' B2q' zq | mp G2e.' G2s' G2q' zh |
+r: p | Z | zh A2e.' A2s' E3q' | Z | pp F2e.' F2s' C3q' zh | zq G2e.' G2s' C3q' zq |
+p: p | [E4 G4]e' ze ze [E4 G4]e' zq [E4 G4]e' ze | ze [C4 G4]e' zq [C4 G4]e' ze zq | [C4 E4]e' ze ze [C4 E4]e' zh | ze [F4 A4]e' zq [F4 A4]e' ze ze [F4 A4]e' | zq [B3 F4]e' ze zh | ze [E4 G4]e' zq [E4 G4]e' ze ze [E4 G4]e' | zq [E4 A4]e' ze zq [E4 A4]e' ze | ze [F4 A4]e' zq [F4 C5]e' ze zq | [F4 B4]e' ze ze [F4 B4]e' zh |
+p: p | ze ( F4e A4e C5e ) zq [F4 A4]e' ze | zq [D4 Ab4]e' ze zh | ze ( E4e G4e C5e ) zq [E4 G4]e' ze | zq [E4 G4]e' ze zh | ze ( D4e F4e A4e ) zh | [Db4 G4]q' zh. |
+p: mp | zq [Eb5 Ab5]e' ze zq [Eb5 Ab5]e' [Eb5 Ab5]e' | zq [Eb5 Ab5]e' ze zh | zq [Db5 F5]e' ze ze [Db5 F5]e' [Db5 F5]e' ze | zq [Db5 G5]e' ze zh | zq [Eb5 Ab5]e' ze [Eb5 Ab5]e' ze zq | zq [D5 F5]e' ze zh | p zh [B4 F5]q' zq |
+p: p | [E4 G4]e' ze ze [E4 G4]e' zq [E4 G4]e' ze | ze [C4 G4]e' zq [C4 G4]e' ze zq | pp ze [F4 A4]e' zq zq [F4 A4]e' ze | [D4 Ab4]q' zh. | ~[E4 G4 C5]h. zq |
+b: mp | C2q. G2e_ G2q' zq | A1q. E2e_ E2q' C2q' | G1q. E2e' zh | D2q. A2e_ A2q' zq | G1q. D2e' zq G1q' | A1q. E2e_ E2q' G2q' | F2q. C2e' zh | D2q. A2e_ A2q' F2q' | G2q. D2e' G1q' zq |
+b: p | F2q' zq C2q' zq | F2q' zh. | E2q' zq G1q' zq | A1q' zh. | D2q' zh. | Eb2q' zh. |
+b: mf | Ab1q' zq Eb2q' zq | C2q' zq Ab1q' zq | Bb1q' zq F2q' zq | Eb2q' zq Bb1q' G1q' | F1q' zq C2q' zq | G1q' zq D2q' zq | p G1q' zh. |
+b: mp | C2q. G2e_ G2q' zq | A1q. E2e' zq C2q' | p D2q. A2e_ A2q' zq | F1q' zh. | C2h. zq |
+# heard: something glides, and a small proud fanfare comes nearer until it steals the tune and parades with it; then it is left behind and goes on practising

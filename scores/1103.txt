@@ -1,0 +1,16 @@
+# idea: the tractor turns round at the end of every ridge, so each line of the tune is played once there and once back, note for note; rain falls only one way
+# plan: 0 motor, left hand, one beat always missing; 5 there and back, A; 15 there and back, higher; 25 there and back, the third ridge, the motor climbs; 35 it coughs; 37.9 thrown into the air: B flat, soft rain high up, the tune under it; 48 one last ridge there; 54 the left hand drives it home
+# tune: a dotted start, a hop of a third and a fourth down, a lydian G sharp in the turn; then everything backwards
+key D lydian
+meter 4/4
+tempo 96
+start 0.5
+solo
+hit 37.9 = 16.1
+chords: | D | D | D | E/D | E/D | D | Bm | A/C# | A/C# | Bm | E | D/F# | D/F# | E/G# | A | Bb | Bb/D | Gm | Eb/G A7 | D | E/D | D | D |
+p: mp | Z | zh zq F#4e' G#4e' | ( A4q. B4e C#5e A4e F#4q ) | ( G#4q E4q F#4h* ) | ( F#4h* E4q G#4q ) | ( F#4q A4e C#5e B4e A4q. ) | mf ( D5q. E5e F#5e D5e B4q ) | ( C#5q A4q B4h* ) | ( B4h* A4q C#5q ) | ( B4q D5e F#5e E5e D5q. ) |
+p: mf | ( E5q. F#5e G#5e E5e B4q ) | ( F#5q D5q E5h* ) | ( E5h* D5q F#5q ) | ( B4q E5e G#5e F#5e E5q. ) | A5e' A5e' zq A5e' zq. | p ze D5e F5e Bb5e D6e Bb5e F5e ze | ze D5e F5e Bb5e D6e F6e D6e ze | ze D5e G5e Bb5e D6e Bb5e G5e ze | ze Eb5e G5e Bb5e ze C#5e E5e G5e |
+p: mp | ( A4q. B4e C#5e A4e F#4q ) | ( G#4q E4q F#4q ) zq | ( A4q. B4e C#5e A4e ) zq | zq ~[A3 D4 F#4]h zq |
+p2: p | D2q' A2e' A2e' zq A2q' | D2q' A2e' A2e' zq A2q' | D2q' A2e' A2e' zq [F#3 A3]q' | D2q' B2e' B2e' zq [E3 B3]q' | zq B2e' B2e' [E3 B3]q' D2q' | D2q' A2e' A2e' zq C#3q | B2q' F#3e' F#3e' zq [F#3 D4]q' | C#3q' A2e' A2e' zq [E3 A3]q' | zq A2e' A2e' [E3 A3]q' C#3q' | B2q' F#3e' F#3e' zq [F#3 D4]q' |
+p2: mp | E2q' B2e' B2e' zq [G#3 B3]q' | F#2q' A2e' A2e' [D3 A3]q' zq | F#2q' A2e' A2e' [D3 A3]q' zq | G#2q' B2e' B2e' [E3 B3]q' B2q' | A2e' A2e' zq A2e' zq. | mf Bb1q ( F3q. G3e A3e F3e | D3q ) ( G3q F3h ) | G2q ( D3q. F3e G3e D3e | Bb2q ) G2q A2h |
+p2: p | D2q' A2e' A2e' zq [F#3 A3]q' | D2q' B2e' B2e' zq [E3 B3]q' | D2q' A2e' A2e' zq mf F#3q | ( E3e G#3e ) D2q' zh |

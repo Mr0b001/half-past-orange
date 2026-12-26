@@ -1,0 +1,23 @@
+# idea: the hands go on washing after the day has stopped; when the tap is closed and the song is over, the left hand starts the movement once more, all by itself
+# plan: 0 the song in the middle of a phrase, cellos over a rubbing three-three-two; 18 piano takes the tune in E flat, brighter; 27.5 rinsing: A flat minor, the pattern gets holes; 41.4 tap closed, silence; 43.7 the left hand goes on alone, nobody told it; she notices, the first line again, shorter; suddenly major
+# tune: Nina's falling third, twice, each time with two quick steps back up; then one reach to the high C
+key C minor
+meter 4/4
+tempo 106
+start 0.5
+hit 27.5 = 13.1
+hit 41.4 = 19.1
+ped half
+chords: | Cm | Gm | Ab | Bb | Cm | Gm | Ab Fm | G7 | Eb | Bb/D | Cm | D7 G7 | Abm | Eb/G | Fm7b5 | Db | G7 | G7 | N | Cm | Cm | Ab Fm | G7sus4 | C |
+s: mf | G4q. Eb4e zq ( F4e G4e ) | F4q. D4e zq ( Eb4e F4e ) | ( Eb4e G4e ) C5q.> Bb4e G4q' | ( F4q. G4e D4q ) zq | G4q. Eb4e zq ( F4e G4e ) | Bb4q. G4e zq ( F4e G4e ) | ( C5q. Ab4e F4q. Eb4e | D4q' ) B3q' zq ( C4e D4e ) |
+s: p | ( Eb4h. G4q | F4q. Eb4e D4q ) zq | zq ( Eb4e F4e G4q. Eb4e | F#4q A4q G4q F4q ) |
+s: mf | ( Eb4q. Cb4e ) zq ( Db4e Eb4e ) | ( Eb4q. Bb3e ) zq ( C4e D4e ) | ( Eb4e F4e ) B4q.> Ab4e F4q' | ( Db4q. Eb4e F4h ) | dim ( D4q. B3e ) zq ( C4e D4e ) | p B3q' zq zh | Z |
+s: p | Z | G4q. Eb4e zq ( F4e G4e ) | ( Ab4q. F4e ) zq ( Eb4e F4e ) | ( G4q. F4e D4q' ) zq | ( E4q. G4e C5h ) |
+p: p | ze [Eb4 G4]e' zq [Eb4 G4]e' zq [C4 Eb4]e' | ze [D4 G4]e' zq [D4 G4]e' zq [Bb3 D4]e' | ze [C4 Eb4]e' zq [C4 Eb4]e' zq [C4 Eb4]e' | ze [D4 F4]e' zq ( F5e D5e Bb4e F4e ) | ze [Eb4 G4]e' zq [Eb4 G4]e' zq [C4 Eb4]e' | ze [D4 G4]e' zq ( D5e Bb4e G4q' ) | ze [C4 Eb4]e' zq [C4 F4]e' zq [Ab3 C4]e' | ze [B3 F4]e' zq mf zq ( Ab5e Bb5e ) |
+p: mf | Bb5q. G5e zq ( Ab5e Bb5e ) | Ab5q. F5e zq ( G5e Ab5e ) | ( G5e Bb5e ) Eb6q.> D6e Bb5q' | ( C6q. A5e ) ( B5q. G5e ) |
+p: mp | zq ( Ab5e Eb5e B4q' ) zq | zq ( G5e Eb5e Bb4q' ) zq | zq [Ab4 B4]e' zq ze ( F5e Eb5e ) | zq ( Ab5e F5e Db5q' ) zq | p zq ( F5e D5e ) zq [F4 B4]q' | zq. F5e' zq D5q' | Z |
+p: p | Z2 | zq ( C5e Ab4e ) zq Ab4q' | zq [C4 F4]q' zq [B3 F4]q' | zq [E4 G4]q' zq ~[C4 E4 G4]q |
+p2: p | C3e G3e ze G3e C3e G3e C3q' | Bb2e G3e ze G3e D3e G3e Bb2q' | Ab2e Eb3e ze Eb3e Ab2e Eb3e Ab2q' | Bb2e F3e ze F3e D3q' zq | C3e G3e ze G3e C3e G3e C3q' | G2e D3e ze D3e Bb2q' G2q' | Ab2e Eb3e ze Eb3e F2e C3e F2q' | G2e D3e ze D3e G2q' zq |
+p2: p | Eb3e Bb3e G3e Bb3e ze Bb3e G3e Bb3e | D3e Bb3e F3e Bb3e ze Bb3e D3q' | C3e G3e Eb3e G3e ze G3e C3q' | D3e A3e F#3e ze G2e F3e B3q' |
+p2: pp | Ab2e Eb3e ze Eb3e Ab2q' zq | G2e Eb3e ze Eb3e Bb2q' zq | F2e Eb3e ze zq B2e F2q' | Db3e Ab3e ze ze Db3q' zq | G2e D3e zq zq G2q' | G2q' zq zh | Z |
+p2: p | C3e G3e ze G3e C3e G3e C3q' | C3e G3e ze G3e C3e G3e C3q' | Ab2e Eb3e ze zq F2q' ze | G2q' zq G2q' zq | C3q' zq ~[C2 G2]h |

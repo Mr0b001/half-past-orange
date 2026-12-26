@@ -1,0 +1,33 @@
+# idea: the alarm is only two and a half notes; whoever answers it makes them into his own song, and in the last flat nobody answers, so the neighbour's broom learns to dance with it
+# plan: 0 the ring; 2.6 the winner sings on it at once, flute, B major, the dog yaps in the hole; 12.7 the kiss: G major, half as fast, two voices in tenths; 19 the ring grows, flute and piano; 22.7 the pillow hits: silence, then it still rings next door; 26 the dog's flat: bassoon, E major; 34 nobody home: G sharp minor, the ring asks the piano, the broom thumps; 43 the whole house; 53 the ring, the broom
+# tune: ta-ta, a hole, and a jump up a fifth; the answer falls back into bed
+key B major
+meter 4/4
+tempo 112
+start 0.5
+hit 12.7 = 7.1
+hit 22.7 = 11.3
+hit 26.2 = 13.1
+ped half
+chords: | B | B | G#m | C#m7 F#7 | B | D7 | G | Em | Am7 | D7 | F#7 | N | E | C#m7 | B7 | C#m D#7 | G#m | D#m/F# | E | C#m7 F#7 | B | G#m | G | F#7 | B | B |
+f: mf | Z | F#5e' F#5e' ze G#5e ( D#6q. B5e | C#6e B5e G#5e ) B5e' zh | F#5e' F#5e' ze G#5e ( C#6q. A#5e | B5e G#5e F#5e ) D#5e' zh | zq ze F#5e' ( A5q F#5e C5e ) |
+f: p | ( D5q. E5e B5q. A5e | G5q. E5e B4q ) zq | ( C5q. D5e A5q. G5e | F#5q E5e C5e ) D5e' D5e' ze D5e' | Z | Z |
+f: p | zh zq B5e' B5e' | Z | zh zq D#6e' B5e' | Z | Z | zh zq ( F#5e A#5e | G#5e' ) ze zq zh | zh ( E5e F#5e G#5e A#5e ) |
+f: f | F#5e' F#5e' ze G#5e ( D#6q. B5e | C#6e B5e G#5e ) B5e' zq ze F#5e' | G5e' G5e' ze A5e ( D6q. B5e | mf C#6q. A#5e F#5e ) G#5e' ze A#5e' | B5q' zq zh | Z |
+r: mf | Z | Z | zh ze B2e' F#3e'> ze | Z | zh B2e' B2e' F#3e'> ze | ( D3q. F#3e A3q ) zq |
+r: p | zh ( G3q. A3e | B3q. G3e E3q ) zq | zh ( E3q. F#3e | A3q. F#3e D3q ) zq | cresc zq ( C#3e E3e ) F#3e'> ze zq | Z |
+r: mf | B2e' B2e' ze C#3e ( G#3q. E3e | F#3e E3e C#3e ) E3e' zh | B2e' B2e' ze C#3e ( A3q. F#3e | G#3e E3e C#3e ) F##3e' zh |
+r: mp | zh zq G#2e' ze | zh G#2e' ze G#2e' ze | ze G#2e' ze G#2e' B2e' ze zq | C#3e' C#3e' ze G#2e' ( A#2e C#3e ) F#3e' ze |
+r: mf | zq B2e' B2e' zh | zq G#2e' G#2e' ze ( D#3e F#3e G#3e | B3q' ) G2e' G2e' zh | zq F#3e' F#3e' ze E3e' ze C#3e' | B2q' zq zh | p zh zq B1e' B1e' |
+g: pp | F#6e' F#6e' ze F#6e' zh | Z4 | zh F#6e' F#6e' zq | Z | Z | Z | Z | Z | pp zh F#6e' F#6e' zq | Z4 | D#6e' D#6e' zq zh | Z | Z | Z | zh zq F#6e' F#6e' | Z | Z | Z | zh F#6e' F#6e' zq | F#6e' F#6e' zq zh |
+p: p | F#5e' F#5e' ze F#5e' ze F#4e' F#4e' ze | zq [D#4 F#4]e' ze zh | zq [D#4 G#4]e' ze zq [B3 D#4]e' ze | zq [E4 G#4]e' ze ze [E4 A#4]e' ze [E4 A#4]e' | zq [D#4 F#4]e' ze ze ( D#4e F#4e B4e | C5e' ) ze [C4 F#4]e' ze zq [C4 F#4]q' |
+p: pp | ze ( D4e G4e B4e ) D5q zq | ze ( E4e G4e B4e ) E5q zq | ze ( C4e E4e G4e ) C5q zq | cresc ze ( C4e F#4e A4e ) [F#4 D5]e' [F#4 D5]e' ze [F#4 D5]e' | mf [A#4 E5]e' [A#4 E5]e' [A#4 E5]e' [A#4 F#5]e' ff [F#3 G3 C#4 E4]q'> zq | Z |
+p: p | zq [G#4 B4]e' ze zq [G#4 B4]e' ze | zh ze ( B4e G#4e E4e' ) | zq [A4 B4]e' ze zq [F#4 A4]e' [F#4 A4]e' | zq [E4 G#4]e' ze ze F##4e' A#4e' C#5e' |
+p: mp | D#5e' D#5e' ze E5e ( B5q. G#5e | A#5e F#5e D#5e ) F#5e' zh | D#5e' D#5e' ze E5e ( B5q. G#5e ) | ( G#5q. E5e ) ( C#5e A#4e ) F#5e' F#5e' |
+p: mp | zh zq [D#4 F#4]e' ze | zq [D#4 G#4]e' ze zh | zq ze [D4 G4]e' zq [G4 B4]e' ze | ze [E4 A#4]e' zh F#4e' ze | p F#5e' F#5e' ze G#5e ( D#6q. B5e ) | Z |
+p2: p | Z | B2e' ze zq F#2e' ze zq | G#2e' ze zq D#3e' ze zq | C#3e' ze zq F#2e' ze zq | B2e' ze zq F#2q B2q | D3e' ze zq A2e' ze D2e' ze |
+p2: pp | G2h D3q zq | E2h B2q zq | A2h E3q zq | D2h A2e' ze C2e' ze | F#2e' ze F#2e' F#2e' ff [F#1 F#2]q'> zq | Z |
+p2: p | E2e' ze zq B2e' ze zq | C#3e' ze zq zh | B2e' ze zq F#2e' ze zq | C#3e' ze zq D#2e' ze zq |
+p2: p | zq G#1e' ze zh | zq ze F#1e' zh | zq E2e' ze zq B2e' ze | C#2e' ze zq F#2e' ze zq |
+p2: mp | B1e' ze zq F#2e' ze zq | G#1e' ze zq D#2e' ze zq | G1e' ze zq D2e' ze zq | F#1e' ze zq C#2e' ze F#2e' ze | p B1e' ze zq zh | Z |
+# heard: a house with one alarm: somebody sings, somebody kisses, a pillow smashes it, a dog gets up, and somewhere it rings on while a broom knocks back

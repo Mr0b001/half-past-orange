@@ -1,0 +1,33 @@
+# idea: he is a gentleman out for a stroll, and the shower that he gives everybody is part of his manners: after it he goes on in the middle of the same bar, drier, lighter, a key higher
+# plan: 0 bassoon strolls, D minor, dry bass and piano; the wet dog drips; 16 he plants his feet; 18.5 the shake, piano, a few late drops, two small cries of the flute; 23 F major, fluffy, he struts, the flute complains in his gaps; 36 a leaf comes down, flute, over his walking; 43 it sits on his nose, he holds his breath; 46.2 shake number two, shorter, other way round; 50.5 the bow; 55 he sits down
+# tune: a fifth up and one step back, short, short; then a swaggering dotted turn, and he sits on the wrong beat
+key D minor
+meter 4/4
+tempo 108
+start 0.5
+hit 18.5 = 9.1
+hit 46.2 = 21.1
+ped half
+chords: | Dm | Gm A7 | Dm | Bb A7 | Dm D7 | Gm | Em7b5 A7 | A7 | A7 | N | F | Bb C7 | F D7 | Gm C7 | F | Db7 | C7 F | Bb | Gm7 C7 | C7 | C7 | N | F D7 | Gm7 C7 | F |
+r: mf | D3e' A3q'> G3e' ze F3e' ( E3e. F3s | G3e' ) D3e' ze Bb3e' ( A3e. G3s E3e' ) ze | D3e' A3q'> G3e' ze A3e' ( C4e. A3s | Bb3e' ) G3e' ze F3e' E3q' zq | mp D3e' A3q'> G3e' ze C4e' ( A3e. F#3s | G3e' ) Bb3e' D4q'> ( C4e. Bb3s G3e' ) ze | ze Bb3e' G3e' E3e' ze ( C#3e. D3s E3e' ) | cresc A2e' ze A2e' ze ( A2s Bb2s A2e' ) ze ( A2s Bb2s ) |
+r: ff | ( A2s C#3s E3s G3s Bb3s G3s E3s C#3s ) ( E3s Bb3s ) E4e'> zq | Z |
+r: mf | F3e' C4q'> Bb3e' ze A3e' ( G3e. A3s | Bb3e' ) F3e' ze D4e' ( C4e. Bb3s G3e' ) ze | F3e' C4q'> Bb3e' ze C4e' ( F#4e. D4s | Bb3e' ) D4e' ze Bb3e' ( G3e. A3s Bb3e' ) ze | A3e' F3e' ze C3e' F3q' zq |
+r: p | zq Ab3e' ze F3e' ze zq | G3e' ze E3e' ze F3e' C3e' ze A2e' | D3e' ze F3e' ze zh | zq ( Bb2s C3s Bb2e' ) zh | zq. ( Bb2s B2s C3e' ) ze zq |
+r: ff | ( C4s Bb3s G3s E3s G3s E3s C3s Bb2s ) ( C3s E3s ) C4e'> zq | Z |
+r: mf | mp F3e' C4q'> Bb3e' ze A3e' ( F#3e. A3s | Bb3e' ) G3e' ze D3e' E3e' C3e' ze ( E3e | F3e' ) C3e' F2q' zh |
+f: mp | Z8 | zh. zq | ze D6e'> ze ( C6s A5s ) G5e' ze zq |
+f: p | zh. zq | zh. zq | zh. ze ( A5s C6s | D6e' ) ze zq zh |
+f: mp | zh ( C6e. A5s F5q | Ab5q. Gb5e ) ( F5e. Ab5s B5q | Bb5q. G5e ) ( A5e. C6s F6q | D6q. Bb5e ) ( F5e. G5s Bb5q | A5q. F5e ) ( E5e. F5s G5q | dim E5q ) C5e' ze zh |
+f: mp | zh. zq | ze E6e'> ze ( D6s Bb5s ) G5e' ze zq | Z | zh. ( G5e Bb5e | A5e' ) ze ze C6e' zh |
+p: p | zq [F4 A4]e' ze zq [F4 A4]e' ze | zq [G4 Bb4]e' ze ze [G4 C#5]e' zq | zq [F4 A4]e' ze ze [F4 A4]e' ze ( D5s F5s | A5e' ) ze [F4 Bb4]e' ze zq [G4 C#5]e' ze | ze [F4 A4]e' ze [F4 A4]e' zq [F#4 C5]e' ze | zq [G4 Bb4]e' ze ( D5e G5e Bb5e' ) ze | [G4 Bb4 D5]e' ze zq [G4 C#5]e' ze zq | cresc zq [G4 C#5]e' ze [G4 C#5]e' [G4 C#5]e' [G4 C#5]e' ze |
+p: ff | ( A3t C#4t E4t G4t Bb4t C#5t E5t G5t ) ( A5t Bb5t C#6t E6t G6t E6t C#6t Bb5t ) ( G6t E6t C#6t A5t G5t E5t C#5t Bb4t ) [G4 C#5 E5]e'> ze | mp zq ( Bb6s G6s ) ze zq E6e' ze |
+p: p | ( C5e F5e A5e' ) ze zq ( F5e A5e | Bb5e' ) ze [F4 Bb4]e' ze ze ( G4e Bb4e E5e' ) | ( C5e F5e A5e' ) ze ( F#4e A4e C5e' ) ze | zq [G4 Bb4]e' ze ze [E4 Bb4]e' zq | [F4 A4]e' ( C5s D5s F5e' ) ze zh |
+p: pp | zq [F4 B4]e' ze ze [F4 B4]e' zq | zq [E4 Bb4]e' ze ze [F4 A4]e' zq | zq [D4 F4]e' ze ze [D4 F4]e' ze [D4 F4]e' | zq [F4 Bb4]e' ze ze [E4 Bb4]e' zq | cresc zh [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]e' ze |
+p: ff | ( C7t Bb6t G6t E6t C6t Bb5t G5t E5t ) ( G5t Bb5t C6t E6t G6t E6t C6t Bb5t ) ( G5t E5t C5t Bb4t G4t E4t C4t Bb3t ) [Bb3 E4 G4]e'> ze | mp ze ( G6s E6s ) zq C6e' ze zq |
+p: p | ( C5e F5e A5e' ) ze ( F#4e A4e C5e' ) ze | zq [F4 Bb4]e' ze ze [E4 Bb4]e' zq | ze ze ~[F4 A4 C5]q zh |
+b: mp | D2q' zq A2q' zq | G2q' zq A2q' E2q' | D2q' F2e' A2e' zq C3q' | Bb2q' zq A2q' G2e' E2e' | D2q' zq F#2q' zq | G2q' Bb2q' zq D2q' | E2q' zq A2q' zq | A1q' A1q' A1e' A1e' A1e' ze |
+b: f | A1e'> ze zq zh | Z |
+b: mp | F2q' zq C3q' A2q' | Bb2q' F2q' C2q' E2q' | F2q' zq D2q' F#2q' | G2q' D3q' C3q' zq | F2q' C2e' D2e' F2q' zq |
+b: p | Db2q' Ab2q' B2q' Ab2q' | C2q' G2q' F2q' A2q' | Bb2q' F2q' D2q' F2q' | G2q' D2q' C2q' G2q' | C2q' zq C2e' C2e' C2e' ze |
+b: f | C2e'> ze zq zh | Z | mp F2q' A2q' D2q' F#2q' | G2q' zq C2q' zq | F2q' zq p zq F1q' |
+# heard: a wet dog strolls up politely, showers everybody, struts on; a leaf lands on his nose, and he does it again

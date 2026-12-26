@@ -1,0 +1,19 @@
+# idea: a burglar's blues, but he is breaking out: the riff climbs down one floor each time; the only person awake knows the tune from long ago and sings it as a waltz-soft song
+# plan: 0 the riff in the plucked bass, on socks; 4 flute, fifth floor; 7.5 fourth; 14 third; 22 a clamp complains; 25.3 granny's window: one held note; 28.5 B flat, she sings, the flute listens; 38 last floors, quick; 45.5 the yard, stop-time; 53 he is gone in mid-word, the piano says it
+# tune: Marko's octave jump off the beat, a stop, then a lazy slide down through the blue third
+key D mixolydian
+meter 4/4
+tempo 132
+start 0.5
+transpose -1
+swing .64
+hit 25.3 = 15.1
+hit 45.5 = 26.1
+chords: | D7 | D7 | D7 | D7 | G7 | G7 | D7 | D7 | A7 | G7 | D7 | A7 | Gm6 | A7 | N | N | Bb | Gm | Eb | F7 | Em7b5 A7 | D7 | G7 | D7 | A7 | D7 | D7 | G7 | A7 | D7 | D7 |
+f: mf | Z2 | D5q' ze D6e' zq C6q' | ze ( A5e G5q F5q* D5q' ) | G4q' ze G5e' zq F5q' | ze ( D5e C5q B4q G4q' ) | ze ( F5e* F#5e A5e C6q. A5e | G5e F5e* D5q' ) zh | ( C#5q. E5e G5q ) E5q' | ( F5q. D5e B4q ) G4q' | ( D5e F5e* D5q' ) zh | ze ( E5e G5e F5e E5q C#5q' ) | zq Bb4e' D5e' ( G5q. E5e | C#5q' ) zq zh |
+f: p | A5w_ | A5h. zq | Z | zh ( Bb4q D5q | G5h. ) zq | zh ( A4q C5q | E5h ) C#5q' zq |
+f: mf | A4q' ze A5e' zq G5q' | ze ( F5e* D5q B4q G4q' ) | ( F#4e A4e C5e D5e ) F5q'* D5q' | ze ( C#5e E5e G5e E5q C#5q' ) | D5q' zq zh | ze D5e' D6e' C6e' A5q' zq | G4q' zq zh | ze G5e' E5e' F5e' E5q' zq | D5q' ze D6e' zq C6q'> | Z |
+p: p | Z2 | zq [F#4 C5]q' zh | zq [F#4 C5]e' [F#4 C5]e' zh | zq [F4 B4]q' zh | zq [F4 B4]e' [F4 B4]e' zq [F4 B4]q' | [F#4 C5]q' zq zq. [F#4 C5]e' | zh ze ( F4e* F#4e A4e ) | zq [E4 G4]q' ze [E4 G4]q. | zq [D4 F4]q' ze [D4 F4]q. | zh ze ( A4e C5e D5e ) | [E4 G4]q' zq zq [C#4 G4]q' | [D4 E4 Bb4]h zh | [C#4 G4]q' mf [G4 A4 C#5]e' [G4 A4 C#5]e' zh | Z | pp zq ( Bb4q D5q F5q ) |
+p: mf | ( F5q. D5e Bb4q D5q | G5q. F5e D5h ) | ( Eb5q. G5e Bb5q G5q | F5h. ) Eb5q | ( D5q. E5e C#5h ) | p zq [F#4 C5]q' zq [F#4 C5]q' | zq [F4 B4]e' [F4 B4]e' zq [F4 B4]q' | zq [F#4 C5]q' zq [F#4 C5]q' | [E4 G4]q' zq [E4 G4]q' zq | [F#4 C5]q' zq zh | [F#4 C5]q' zq zh | [F4 B4]q' ( D5e F5e D5e B4e G4q' ) | [E4 G4]q' zq zh | [F#4 C5]q' zq zh | mp ze ( A4e G4q F4q* [F#3 C4 D4]q' ) |
+b: mf | D2q' ze D3e' zq C3q' | ze A2e' G2q' F2q'* D2q' | mp D2q' F#2q' A2q' C3q' | D3q' A2q' F#2q' D2q' | G2q' B2q' D3q' F3q' | G2q' F2q' D2q' G1q' | D2q' F#2q' A2q' B2q' | D3q' zq C3q' A2q' | A2q' G2q' E2q' C#2q' | G2q' D2q' B1q' G1q' | D2q' ze D3e' zq C3q' | A2q' E2q' C#2q' A1q' | G2q' zq Bb1q' zq | A1q' zq zh | Z2 |
+b: p | Bb1q F2q D3h | G2q D3q Bb2h | Eb2q Bb2q G2h | F2q C3q A2h | E2h A2h | mp D2q' F#2q' A2q' C3q' | G2q' B2q' D3q' B2q' | D3q' A2q' F#2q' D2q' | A1q' C#2q' E2q' G2q' | D2q' zq zh | D2q' zq zh | G2q' zq zh | A2q' zq G2e' E2e' C#2q' | D2q' ze D3e' zq C3q' | ze A2e' G2q' F2q'* D2q' |

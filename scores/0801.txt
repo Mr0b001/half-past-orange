@@ -1,0 +1,31 @@
+# idea: a rag that cannot find its own full stop: every verse breaks off on the dominant until the machine bangs two notes under it; for the leaf it has to think, and then stamps in a key nobody asked for
+# plan: 0 rag, E major, piano, tram in the bass; 6.2 ker-chunk; 14 C sharp minor strain; 19.2 ker-chunk; 20.4 A major, the leaf blows along in the flute; 32.5 the machine thinks; 34.9 ker-chunk, softly, C major: the leaf travels, the rag tune at half speed; 45 E major together; 48.7 ker-chunk; 54.5 the same two notes, already round the corner
+# tune: two quick notes hop onto a third, a hole, a syncopated slide down; the answer sits on the offbeat
+key E major
+meter 2/4
+tempo 102
+start 0.3
+hit 6.2 = 6.1
+hit 19.2 = 17.1
+hit 34.9 = 30.1
+hit 48.7 = 42.1
+ped beat
+chords: | E | E | E/G# | B7 | B7 | E | E | E | E G#7 | C#m | A | C#m | A | G#m | F#m7 | B7 | E | A | A | E/G# | E7 | A | D | Bm7 | E7 | E | B7 | N | N | C | C | Am | F | F | Am | Dm7 | G#dim7 | B7 | E | E | B7 | E | E | E | B7 | B7 | E | E |
+p: mf | ( D#5s E5s G#5e' ) zs E5e' C#5s | B4s G#4e' B4s_ B4q' | ( D#5s E5s G#5e' ) zs B5e' G#5s | F#5s D#5e' F#5s_ F#5q' | ( F#5s G#5s A5e' ) zs F#5e' D#5s' | zs f [A3 D#4]s' [G#3 E4]e'> zq |
+p: mf | ( D#5s E5s G#5e' ) zs E5e' C#5s | B4s G#4e' B4s_ B4q' | ( D#5s E5s G#5e' ) zs E5e' B#4s | C#5s G#4e' C#5s_ C#5q' | A5e' zs F#5s ( E5s C#5s A4e' ) | G#4s C#5e' G#4s_ G#4q' | A5e' zs F#5s ( E5s C#5s A4e' ) | B4s D#5e' B4s_ B4q' | cresc ( A4s C#5s E5e' ) zs C#5e' A4s | ( F#5s D#5s B4e' ) zs F#5e' A5s' | zs f [A3 D#4]s' [G#3 E4]e'> zq |
+p: p | zs [C#4 E4]e' E4s' zq | zs E4e' E4s' ze [C#4 E4]e' | zs [B3 E4]e' [B3 E4]s' zq | zs D4e' D4s' zs ( G#4s B4s D5s | C#5e' ) ze ze [C#4 E4]e' | zs F#4e' F#4s' zq | zs F#4e' F#4s' zq | zs [D4 G#4]e' G#4s' zq | mf ( D#5s E5s G#5e' ) zs E5e' C#5s | dim F#5s D#5e' F#5s_ F#5q' | pp zq [A3 D#4]e' ze | Z | p zs [B3 F4]s' [C4 E4]e' zq |
+p: pp | ( C4e E4e G4e E4e ) | ( C5e E4e A4e E4e ) | ( A3s C4s F4s C4s A4e C4e ) | ( A3e F4e A4e C5e ) | ( C4e E4e A4e E4e ) | ( D4s F4s A4s F4s C5e A4e ) | ( B3e D4e G#4e D4e ) | cresc ( A3s D#4s F#4s A4s B4e' ) [A4 D#5]e' |
+p: mf | ( D#5s E5s G#5e' ) zs E5e' C#5s | B4s G#4e' B4s_ B4q' | ( F#5s G#5s A5e' ) zs F#5e' D#5s' | zs f [A3 D#4]s' [G#3 E4]e'> zq | mf ( D#5s E5s G#5e' ) zs E5e' C#5s | B4s G#4e' B4s_ B4q' | dim ( F#5s G#5s A5e' ) zs F#5e' D#5s_ | D#5h | p zs [A3 D#4]s' [G#3 E4]e' zq | pp ~[G#3 E4 B4]h |
+p2: p | ze B3e' zq | ze [G#3 B3]e' zq | ze B3e' zq | ze [A3 D#4]e' ( D#3s E3s F#3e' ) | ze D#4e' zq | zs f [B1 B2]s' [E1 E2]e'> zq |
+p2: p | ze [G#3 B3]e' zq | ze [G#3 B3]e' ( B2s C#3s D#3e' ) | Z | ze [E3 G#3]e' zq | ze [C#4 E4]e' zq | ze [E3 G#3]e' ( G#2s A2s B2e' ) | Z | ze [D#3 G#3]e' zq | Z | ze [D#3 A3]e' zq | zs f [B1 B2]s' [E1 E2]e'> zq |
+p2: pp | Z4 | Z4 | p ze [G#3 B3]e' ze [G#3 B3]e' | ze [A3 D#4]e' zq | Z | Z | p zs [G2 D3]s' [C2 C3]e' zq | C3h | A2h | F2h | F2q A2q | A2h | D2q F2q | G#2h | cresc B1q B2e' B2e' |
+p2: p | ze [G#3 B3]e' zq | ze [G#3 B3]e' ( B2s C#3s D#3e' ) | ze [A3 D#4]e' zq | zs f [B1 B2]s' [E1 E2]e'> zq | p ze [G#3 B3]e' zq | ze [G#3 B3]e' zq | dim ze [A3 D#4]e' zq | Z | p zs [B1 B2]s' [E1 E2]e' zq | pp [E2 B2]h |
+b: mp | E2e' ze B1e' ze | E2e' ze B1e' E2e' | G#2e' ze E2e' ze | B1e' ze zq | B1e' ze F#2e' ze | zs f B2s' E2e'> zq |
+b: mp | E2e' ze B1e' ze | E2e' ze zq | E2e' ze G#1e' ze | C#2e' ze G#1e' C#2e' | A1e' ze E2e' ze | C#2e' ze zq | A1e' ze E2e' ze | G#1e' ze B1e' G#1e' | F#1e' ze C#2e' ze | B1e' ze D#2e' ze | zs f B2s' E2e'> zq |
+b: mp | A1e. E2s A2e' E2e' | A1e. E2s zq | G#1e. E2s B2e' E2e' | E2e. B1s zq | A1e. E2s A2e' E2e' | D2e. A1s zq | B1e. F#2s D3e' B2e' | E2e. B1s E1q | E2e' ze B1e' ze | dim B1e' ze F#2q' | p zq B1e' ze | zq ze B1e' | mp zs G2s' C2e' zq |
+b: p | C2q. G2e | A1q. E2e | F1q. C2e | F2q C2q | A1q. E2e | D2q. A2e | G#1q. D2e | cresc B1q' B1e' D#2e' |
+b: mp | E2e' ze B1e' ze | E2e' ze G#2e' E2e' | B1e' ze F#2e' ze | zs f B2s' E2e'> zq | mp E2e' ze B1e' ze | E2e' ze zq | dim B1e' ze F#2e' ze | B1e' ze zq | p zs B2s' E2e' zq | Z |
+f: p | Z | zq zs ( E5s G#5s B5s' ) | Z | zq zs ( B5s A5s F#5s' ) | Z | Z | Z | zq zs ( E5s G#5s B5s' ) | Z | zq zs ( C#6s B#5s G#5s' ) | Z | Z4 | cresc zq ( B4e D#5e | mp E5q. ) ze |
+f: mf | ( E5e A5q C#6e | B5q. A5e | G#5e B5q E5e | D5h ) | ( C#5e E5q A5e | F#5q. D5e | B4e D5q F#5e | E5q. ) ze | zq zs ( B5s C#6s B5s' | A5h_ | dim A5h_ | A5q ) zq | Z |
+f: mp | ( D#5e E5e G5q_ | G5e E5e C5e A4e ) | ( C5q. A4e | C5e F5e A5q ) | ( D#5e E5e A5q_ | A5e F5e D5e B4e ) | ( G#4e B4e D5e F5e | cresc F#5e A5e B5q ) |
+f: mf | ( G#5s A5s B5e' ) zs G#5e' E5s | G#5s E5e' G#5s_ G#5q' | ( D#5s E5s F#5e' ) zs A5e' F#5s' | Z | Z | zq zs ( E5s G#5s B5s' ) | Z | mp F#5h | p G#5e' ze zq | pp ( B5q. G#5e ) |

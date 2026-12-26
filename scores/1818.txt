@@ -1,0 +1,26 @@
+# idea: every fourth bar the tea hiccups on the wrong beat, and the two at the table go on waltzing as if it had been written so; when they wait for it, it does not come
+# plan: 0 accordion waltz over plucked bass, hiccups of the piano in bars 4 and 8; 13 the other one tells her story: C minor, piano sings, accordion agrees; 26 they listen, thin; 36.9 the long train, late: D flat, everything on the shelf dances; 42 a held breath; 43.5 the waltz with the hiccup inside the tune; last word to the spoon
+# tune: two quick notes up, a step, a leap of a fourth, and one long lean; again a step higher
+key Eb major
+meter 3/4
+tempo 113
+start 0.5
+hit 36.9 = 24.1
+chords: | Eb | G7/D | Ab | Ab D7 | Eb/G | F7 | Bb7 | Eb A7 | Cm | C7/E | Bbm/Db | F7/C | Ab | Cm/G | D7/F# | G7 | Cm | G7/B | Ab | C7/G | Fm | Bb7 | Bb7 | Db | Db/F | Ab7/Gb | Bb7/F | Eb | G7/D | Ab | Abm | Eb/Bb | F7/A Bb7 | Eb | Eb |
+a: mf | ( G4e Ab4e Bb4q Eb5q | D5h ) Bb4q' | ( Ab4e Bb4e C5q F5q | Eb5q' ) zh | ( G4e Ab4e Bb4q G5q | F5q. Eb5e C5q | Bb4q Ab4q D4q | Eb4q' ) zh |
+a: p | Z | zq ( G4e Bb4e E4q ) | Z | zq ( A4e C5e Eb4q ) | zh ( Eb4q | G4h C4q | C5h A4q | B4q F4q ) zq |
+a: mp | ( Eb4e F4e G4q C5q | B4h. ) | ( C4e D4e Eb4q Ab4q | G4h ) zq | Z | zh ( D4q | F4q. ) ze zq |
+a: f | [F4 Db5]q'> zq [F4 Db5]e' [F4 Db5]e' | ( F4e Gb4e Ab4q Db5q | C5q. Bb4e Ab4q ) | F4q' zh |
+a: mf | ( G4e Ab4e Bb4q Eb5q | D5h ) B4q' | ( Ab4e Bb4e C5q F5q | Eb5q. Cb5e Ab4q ) | ( Bb4e C5e Eb5q G5q | F5q Eb5q D5q | Eb5q' ) zh | Z |
+p: p | zq [Eb4 G4]q' [Eb4 G4]q' | zq [F4 B4]q' zq | zq [Eb4 Ab4]q' [Eb4 Ab4]q' | zq mf D6s' C6s' ze [F#4 C5]q'> | p zq [Eb4 Bb4]q' [Eb4 Bb4]q' | zq [Eb4 A4]q' zq | zq [Ab3 D4]q' [Ab3 D4]q' | zq mf Bb5s' A5s' ze [G4 C#5]q'> |
+p: mf | ( C5q. D5e Eb5q | G4h ) zq | ( Bb4q. C5e Db5q | F4h ) zq | ( Ab4q. Bb4e C5q | Eb5h D5e C5e | F#5q. Eb5e D5e C5e | B4q ) zq [F4 B4]q' |
+p: p | zq [Eb4 G4]q' zq | zq [F4 G4]q' [F4 G4]q' | zq [Eb4 Ab4]q' zq | zq [Bb4 E5]q' zq | mp ( F4e G4e Ab4q D5q* | C5q. Bb4e ) zq | Z |
+p: f | [Ab4 Db5 F5]q'> Ab4e F4e Db4e Ab3e | Db4e F4e Ab4e Db5e Ab4e F4e | Gb4e C5e Eb5e C5e Gb4e Eb4e | dim [D4 Ab4]q' zh |
+p: p | zq [G4 Bb4]q' [G4 Bb4]q' | zq [F4 B4]q' ( D5e G5e | F5q' ) [Eb4 Ab4]q' [Eb4 Ab4]q' | zq [Eb4 Ab4]q' [Cb4 Eb4]q' | zq [G4 Bb4]q' [G4 Bb4]q' | [A3 Eb4]q [Bb3 Ab4]h | zq mf D5s' Eb5s' ze [G4 Bb4]q' | zq Db6s' C6s' ze [G4 Eb5]q'> |
+p2: pp | Z8 | C3q ( G3q Eb3q ) | E3q ( Bb3q G3q ) | Db3q ( Bb3q F3q ) | C3q ( A3q Eb3q ) | Ab2q ( Eb3q C3q ) | G2q ( Eb3q G3q ) | F#2q ( D3q A3q ) | G2q D3q' zq | Z7 |
+p2: mf | [Db2 Ab2]h.> | F2q' Db3q' Ab2q' | Gb2q' Eb3q' C3q' | F2q' zh | Z8 |
+b: mp | Eb2q' zq Bb2q' | D2q' zq G2q' | Ab2q' zq Eb2q' | Ab2q' zq D2q'> | G2q' zq Eb2q' | A2q' zq F2q' | Bb2q' F2q' D2q' | Eb2q' zq A1q'> |
+b: p | C2h. | E2h. | Db2h. | C2h. | Ab1h Eb2q | G2h. | F#2h. | G2q' F2q' D2q' |
+b: mp | C2q' zh | B1q' zq D2q' | Ab1q' zh | G1q' zq C2q' | F2q' zh | Bb1q' zh | p Bb1q' Bb1q' Bb1q' |
+b: mf | Db2q'> zq Ab1q' | F2q' zq Db2q' | Gb2q' zq Ab1q' | p F2q' zh |
+b: mp | Eb2q' Bb2q' G2q' | D2q' zq B1q' | Ab1q' C2q' Eb2q' | Cb2q' zq Ab1q' | Bb1q' G2q' Eb2q' | A1q' Bb1q' F2q' | Eb2q' zh | zh Eb2q'> |

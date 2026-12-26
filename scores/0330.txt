@@ -1,0 +1,31 @@
+# idea: the dough hangs on the end of every push and never lets the man finish in four; when it has stretched and snapped, he stops counting and dances in threes with it
+# plan: 0 Omar shoves, a stubborn stamping tune in G flat with a flat seventh, the dough (bassoon) sticks to the end of every push; 20.9 he pulls: the tune is drawn out like a rope, up and up by semitones, thinner; 32.9 it snaps, slam, flour comes down; 35 quicker, now in threes across the bar, both have the tune; 46 a round ball, legato; 52.5 the towel, he smiles: the dough still has the last word
+# tune: push, push, fold, fold, SHOVE; and something sticky hangs on it
+key Gb mixolydian
+meter 4/4
+tempo 117
+start 0.35
+hit 32.95 = 17.1
+hit 35.0 = 18.1
+hit 46.2 = 24.1
+hit 52.5 = 27.1
+ped beat
+chords: | Gb | Gb | Fb | Cb Gb | Gb | Gb | Fb | Cb Gb | Abm7 | Bbm Cb | Gb | Gdim7 | Abm7 | Adim7 | Bb7 | Bb7 | N | Gb | Gb Fb | Cb | Gb | Fb | Cb Db7 | Gb | Ebm7 Cb | Fb Db7 | Gb | Gb |
+p: mf | Gb4e' Bb4e' ( Ab4e Gb4e ) Db5q'> zq | Gb4e' Bb4e' ( Ab4e Gb4e ) Fb5q'> zq | ( Eb5e Db5e ) Cb5e' Ab4e' Cb5q'> zq | ( Bb4e Ab4e Gb4e Eb4e ) Gb4q'> zq |
+p: p | zq [Bb4 Db5]q' zh | zq [Bb4 Db5]q' zh | zq [Ab4 Cb5]q' zh | zq [Cb4 Eb4]q' [Bb3 Db4]q' zq |
+p: mf | Cb5e' Eb5e' ( Db5e Cb5e ) Gb5q'> zq | ( F5e Eb5e ) Db5e' Bb4e' Eb5q'> zq |
+p: p | zq ( Db5e Gb5e Bb5q' ) zq | ze ( Db5e E5e G5e ) Bb5q' zq | ze ( Eb5e Gb5e Ab5e ) Cb6q' zq | ze ( Eb5e Gb5e A5e C6q ) zq | cresc ( D5e F5e Ab5e Bb5e ) D6q' zq | ze ( F5e Bb5e D6e ) F6q' zq |
+p: ff | [Gb2 Db3 Gb3]q'> zq pp ( Db6s Bb5s Gb5s Fb5s Db5e ) Bb4e' |
+p: f | Gb4e' Bb4e' ( Ab4e Gb4e ) Db5q'> Gb4e' Bb4e' | ( Ab4e Gb4e ) Fb5q'> ( Eb5e Db5e Cb5e Ab4e ) | Eb5q'> ( Db5e Cb5e Bb4e Ab4e ) Cb5q' |
+p: mp | [Bb4 Db5]q' zh [Bb4 Db5]q' | zh [Ab4 Cb5]q' zq | mf ( Eb5e Db5e Cb5e Ab4e ) ( C5e Db5e ) F5q'> |
+p: mp | ( Gb4q. Bb4e Ab4e Gb4e Db5q_ | Db5q Cb5e Bb4e ) ( Eb5q. Cb5e ) | ( Ab4q. Cb5e Bb4e Ab4e F4q ) | p Gb4e' Bb4e' ( Ab4e Gb4e ) Db5q' zq | pp ~[Bb3 Db4 Gb4]h zh |
+p2: mp | [Gb1 Gb2]q'> zq Db2q' zq | [Gb1 Gb2]q'> zq Bb1q' Db2q' | [Fb1 Fb2]q'> zq Cb2q' zq | Cb2q' Eb2q' Gb1q'> zq | [Gb1 Gb2]q'> zq Db2q' Eb2q' | Gb2q' Db2q' [Gb1 Gb2]q'> zq | [Fb1 Fb2]q'> zq Cb2q' Eb2q' | Cb2q' Eb2q' Gb1q'> zq | Ab1q'> zq Eb2q' zq | Bb1q'> zq Cb2q' Db2q' |
+p2: p | Gb2q' zh. | G2q' zh Db3q' | Ab2q' zq Eb3q' zq | A2q' zh. | Bb2q' zq D3q' zq | Z | f [Gb1 Db2]q'> zh. |
+p2: mf | [Gb1 Gb2]q'> Db2q' Bb1q' [Gb1 Gb2]q'> | Db2q' Bb1q' [Fb1 Fb2]q'> Cb2q' | [Cb2 Cb3]q'> Gb2q' Eb2q' Cb2q'> | Gb2q' Db2q' [Gb1 Gb2]q'> Db2q' | [Fb1 Fb2]q'> Cb2q' Fb2q' Ab2q' | Cb2q'> Eb2q' Ab1q' Db2q'> |
+p2: p | Gb2e Db3e Bb3e Db3e Gb2q zq | Eb2e Bb2e Gb3q Cb2e Gb2e Eb3q | Fb2e Cb3e Ab3q Db2e Ab2e F3q | Gb2q' zq Db2q' zq | [Gb1 Db2]h zh |
+r: mf | zh ze ( Db3e Fb3q_ | Fb3e Eb3e Db3q' ) ze ( Db3e Fb3q_ | Fb3e Gb3e Fb3q' ) zq ( Eb3e Fb3e | Eb3e Db3e Bb2q' ) zh |
+r: mf | Gb3e' Bb3e' ( Ab3e Gb3e ) Db4q'> zq | Gb3e' Bb3e' ( Ab3e Gb3e ) Fb4q'> ( Eb4e Db4e | Cb4e Db4e Cb4e Ab3e ) Cb4q'> zq | ( Bb3e Ab3e Gb3e Eb3e ) Gb3q'> zq | p zh ze ( Eb3e Gb3q_ | Gb3e F3e Db3q' ) zh |
+r: mf | ( Db3e Gb3e ) Bb3h Gb3q' | ( Db3e G3e ) Bb3q. ( A3e Bb3e ) ze | ( Eb3e Ab3e ) Cb4h Ab3q' | ( Gb3e C4e ) Eb4q. ( D4e Eb4e ) ze | cresc ( Ab3e D4e ) F4q. ( E4e F4e ) ze | f ( F4e. F#4s G4q_ G4h ) | Z |
+r: mf | zq ( Db3e Fb3e Eb3e Db3e ) zq | zq ( Db3e Fb3e ) zq ( Ab3e Fb3e ) | zq ( Gb3e Eb3e ) zh | f Gb3e' Bb3e' ( Ab3e Gb3e ) Db4q'> Gb3e' Bb3e' | ( Ab3e Gb3e ) Fb4q'> ( Eb4e Db4e Cb4e Ab3e ) | Eb4q'> zh. |
+r: mp | zh ze ( Db3e Fb3e Eb3e | Db3q' ) zq zh | zh. ( Eb3e F3e | Gb3q' ) zq ze ( Db3e Fb3q_ | Fb3e Eb3e Db3q' ) zh |
+# heard: a man stamps on something sticky, it stretches like a rope and snaps; then they find a common step, and even under the towel it moves

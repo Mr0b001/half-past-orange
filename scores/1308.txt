@@ -1,0 +1,23 @@
+# idea: every phrase of the tune floats one step further out: a, b, c; when it touches the d, the rope is at its end and everything sits down on G
+# plan: 0 piano sings, the boat drifts; 13 the d, the pull; 15 the gull has sat down and sings the boat's tune now, out through E flat and D flat, as if there were no rope; 33.3 the second pull, she flutters; 37 once more, sleepier; 48 it does not dare to touch the d; 53 the piano lays it down, the rope says good
+# tune: two easy steps up and a glide to a far note, then rocking back; every time the far note lies one step further
+key G major
+meter 6/8
+tempo 99
+start 0.5
+hit 15.0 = 9.1
+hit 33.3 = 19.1
+ped half
+chords: | G | C/G | G/B | D | Am | Em | Cm | G | G | G | C | Eb | Fm | Db | Gb | Ebm | B | D7 | G | D7 | G | C/G | G/B | D | Am | Em | Cm | Cm6 | G/D | D7 | G |
+f: p | Z6 | zq. zq D6e' | mp ( D6e B5e A5e ) G5q' ze | D5e' D5e' ze zq. |
+f: mf | ( B4q D5e A5q.* | G5e. F#5s E5e D5q'* ) ze | ze ( Bb4e D5e Bb5q G5e | Ab5q F5e C5q' ) ze | ( C5e. Db5s F5e C6q.* | Bb5e Ab5e Gb5e Db5q' ) ze | zq ( Gb5e Db6q* Bb5e | B5q. F#5e' ) D#5e' ze | cresc ( F#5q A5e D6q.> ) | G5e' ze ze mp ( E6s D6s B5e' ) ze | p zq ( C6e A5q' ) ze |
+f: mp | ( B4q D5e A5q.* | G5e. F#5s E5e D5q' ) ze | zq ( D5e B5q G5e | A5e G5e F#5e E5q'* ) ze | p ( C5e. D5s E5e C6q. | B5q. G5e' ) E5e' ze | dim ( Eb5q G5e C6q. ) | Z | Z | Z | Z |
+p: mf | ( B4q D5e A5q.* | G5e. F#5s E5e D5q' ) ze | ( B4e. C5s D5e B5q G5e | A5q F#5e E5q'* ) ze | ze ( C5e E5e C6q. | B5e A5e G5e E5q' ) ze | cresc ( Eb5q G5e D6q.> ) | mf G4q'> ze zq. |
+p: p | zq. zq ( B4e | D5e G5e D5e ) zq. | zq. ze ( G4e C5e ) | zq. ( G4e Bb4e Eb5e | C5q' ) ze zq. | zq. ( F4e Ab4e Db5e | Bb4q' ) ze zq ( Gb4e | Bb4e Eb5e Bb4e ) zq. | zq. ( F#4e B4e D#5e ) | zq. ze ( C5e A4e ) | mf [B3 D4 G4]q'> ze zq. | p zq. zq [C4 F#4]e' |
+p: p | zq. ( D5e G5e B5e ) | zq. zq G4e' | zq. ( G5e D5e B4e ) | zq. zq F#4e' | zq. ( A5e E5e C5e ) | zq. zq G4e' | zq. ( G5e Eb5e C5e | A4q' ) ze zq. | pp zq ( B4e D5q G5e | D6q. C6q A5e | G5q. ) zq. |
+p2: p | G2e D3e B3e D3q. | G2e E3e C4e G3q. | B2e G3e D4e G3q. | D3e A3e F#4e A3q. | A2e E3e C4e E3q. | E2e B2e G3e B3q. | C3e G3e Eb4e G3q. | mf [G2 D3]q'> ze zq. |
+p2: p | G2q. D3q B3e | G2e D3e B3e D3q. | C3e G3e E4e G3q. | Eb2e Bb2e G3e Bb3q. | F2e C3e Ab3e C4q. | Db3e Ab3e F4e Ab3q. | Gb2e Db3e Bb3e Db3q. | Eb2e Bb2e Gb3e Bb3q. | B2e F#3e D#4e F#3q. | D3e A3e C4e D3q. | mf [G2 D3]q'> ze zq. | p D3q. zq A3e |
+p2: p | G2e D3e B3e D3q. | G2e E3e C4e G3q. | B2e G3e D4e G3q. | D3e A3e F#4e A3q. | A2e E3e C4e E3q. | E2e B2e G3e B3q. | C3e G3e Eb4e G3q. | pp C3e A3e Eb4e zq. | D3e B3e G3e zq. | D3q. zq C4e | [G2 D3 B3]q. zq. |
+b: mp | G1q. zq. | Z | B1q. zq. | D2q. zq. | A1q. zq. | E2q. zq. | C2q. zq D2e | f G1q.> zq. | p zq. zq D2e' | G1q. zq. | C2q. zq. | Eb2q. zq. | F2q. zq. | Db2q. zq. | Gb1q. zq. | Eb2q. zq. | B1q. zq. | mf D2q. zq D2e | f G1q.> zq. | p Z |
+b: p | G1q. zq. | Z | B1q. zq. | D2q. zq. | A1q. zq. | E2q. zq. | C2q. zq. | Z | Z | zq. zq mp D2e | G1q. zq. |
+# heard: a boat slides out a little further with every breath, a rope pulls it home, a bird takes a seat and is shaken off, and they doze on

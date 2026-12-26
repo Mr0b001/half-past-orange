@@ -1,0 +1,20 @@
+# idea: every layer of paint has the same tune under it; without the nose the circus march turns out to be a love song
+# plan: 0 the circus march, too tired to be funny, bassoon with drum and pump; 19 the piano parades it once more, it droops; 26.2 the nose comes off: honk, nothing; 28 the same march in A major, slow breath, no pump; 38 back by the back door; 42.2 the wig: stop; 46 he says it simply; 54 the old fanfare, tiny
+# tune: a dotted climb through the chord and a stop, then chromatic slips that fall off the chair
+key Db major
+meter 4/4
+tempo 102
+start 0.5
+swing .58
+hit 26.2 = 12.1
+hit 42.2 = 19.1
+chords: | Db | Db | Ebm7 | Ebm | Ab7 | Db | Ebm7 Bb7b9 | Ab7 Db | Db | Ab7 | N | N | A | A | Bm7 | E7 | Gbm6 | Ab7 | N | Db | Gb Gbm | Db/Ab Ab7 | Db | Db |
+r: mf | Db3q. F3e Ab3q'> zq | ( G3e Ab3e E3e F3e ) Db3q' zq | Eb3q. Gb3e Bb3q'> zq | ( A3e Bb3e F3e Gb3e ) Eb3q' zq | Ab3q. C4e Eb4q'> Db4e' C4e' | ( B3e Bb3e A3e Ab3e ) F3q' zq | Bb3q' Gb3e' Eb3e' B2q' D3q' | Eb3q' C3e' Eb3e' Db3q'> zq |
+r: p | zh zq Ab2q' | zq Eb3e' Gb3e' C3q' zq | Z | f Bb1q'> zh. |
+r: mp | A3q. C#4e E4q. D4e | ( D#4e E4e B3e C#4e A3h ) | B3q. D4e F#4q. E4e | ( E4e D4e C#4e D4e G#3h ) | A3q. Db4e Eb4q. Db4e | ( C4q. Bb3e Ab3q ) Gb3q' | Z |
+r: mp | Db3q. F3e Ab3q. Gb3e | ( F3e Gb3e Bb3q ) A3q. Db4e | ( Ab3q F3e Db3e ) Eb3q C3q | Db3h zh | zh Ab2e' Ab2e' Db3q' |
+p: p | zq [F3 Ab3]q' zq [F3 Ab3]q' | zq [F3 Ab3]q' zq [F3 Ab3]q' | zq [Gb3 Db4]q' zq [Gb3 Db4]q' | zq [Gb3 Bb3]q' zh | zq [Gb3 C4]q' zq [Gb3 C4]q' | zq [F3 Ab3]q' ze [Ab4 Db5]e' [Ab4 F5]q' | zq [Gb3 Db4]q' zq [Ab3 D4]q' | zq [Gb3 C4]q' [F3 Ab3]q' zq |
+p: mp | Db5q. F5e Ab5q'> zq | ( G5e Ab5e E5e Eb5e ) C5q' zq | dim ( A4e Bb4e F4e Gb4e ) E4q' Eb4q' | Z |
+p: pp | zq ( E4q C#5q A4q ) | zq ( E4e A4e C#5h ) | zq ( F#4q D5q B4q ) | zq ( G#4e B4e D5h ) | zq ( Eb4q A4q Eb4q ) | zq ( Gb4e C5e Eb5h ) | Z | zq ( F4e Ab4e Db5h ) | zq [Bb3 Db4]q zq [A3 Eb4]q | zq [Ab3 F4]q [Gb3 C4]h | zq ( Ab4e Db5e F5q ) zq | zh [F4 Ab4]e' [F4 Ab4]e' [F4 Db5]q' |
+b: mp | Db2q' zq Ab1q' zq | Db2q' zq Ab1q' zq | Eb2q' zq Bb1q' zq | Eb2q' zq F2q' Gb2q' | Ab2q' zq Eb2q' zq | Db2q' zq Ab1q' zq | Eb2q' zq Bb1q' zq | Ab1q' zq Db2q' zq | Db2q' zq Ab1q' zq | Ab1q' zq zq Ab1q' | Z | Z |
+b: p | A1h E2h | A2h E2q C#2q | B1h F#2h | E2h B2q E2q | Gb2h Db2h | Ab1h Eb2h | Z | pp Db2h Ab2h | Gb2h Gb1h | Ab1h Ab2q Ab1q | Db2q' zq zh | zh zq Db2q'> |

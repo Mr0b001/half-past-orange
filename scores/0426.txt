@@ -1,0 +1,32 @@
+# idea: every slap of the dough is the first note of the same round tune, and each time the tune gets up again a little fuller; at the window the dough has gone out of his hands but the hands go on turning, slowly, and draw a smile
+# plan: 0 kneading, G flat, bassoon; 5, 7.4, 9.8 three slaps, a cloud of flour (flute); 13 flute kneads along; 24 four slaps, each higher, 32.8 the cloud hangs, a hole; 35.2 the window: D major, the tune at half speed in the piano, the flute draws the mouth; 49.9 back, one slap, once round; 55 it is put to bed
+# tune: a slap, a turn round it, and a lazy long-short back to the board
+# heard: somebody slaps and turns dough in good spirits, flour settles, he looks out, smiles, and comes back for one last pat
+key G major
+transpose -1
+meter 12/8
+tempo 150
+start 0.2
+hit 13.0 = 6.1
+hit 24.0 = 11.1
+hit 35.2 = 16.1
+hit 49.9 = 22.1
+ped beat
+chords: | G | G | Em | Am7 | D7 | G | C | C#dim7 | G/D | Am7 D7 | G | B7 | C | C#dim7 | D7 | Eb | Ab/C | Bb7 | Eb Cm7 | Fm7 | Abm6 D7 | G | Am7 D7 | G |
+r: mf | zh. zq. ( D3q E3e | G3e> B3e A3e G3q.' ) ( D4q B3e G3q.' ) | ( E3e> G3e F#3e E3q.' ) ( B3q G3e E3q' ) ze | ( A2e> C3e B2e A2q.' ) ( E3q C3e A2q' ) B2e' | ( C3q'> D3e F#3q A3e C4q.' ) zq. |
+r: mp | ( G3e> B3e A3e G3q.' ) zq. ( D3q E3e | C3q.'> ) zq. ( G3q E3e C3q.' ) | zq. ( Bb3q G3e E3q.' ) zq. | ( D3q G3e B3q.' ) zq. ( B3q G3e | E3q' C4e B3q A3e F#3q.' ) ( D3q E3e |
+r: f | G3e> B3e A3e G3q.' ) ( D4q B3e G3q.' ) | ( A3e> C4e B3e A3q.' ) ( D#4q B3e F#3q.' ) | ( C4e> E4e D4e C4q.' ) ( G3q E3e C3q.' ) | ( C#4e> E4e D4e C#4q.' ) ( Bb3q G3e E3q.' ) | D3q.'> zq. zh. |
+r: p | Z | zq. zq. ( Eb3q C3e Ab2q.' ) | Z | zh. zq. ( C3q D3e | Ab2q.' ) zq. zh. | zh. zq. ( D3q E3e |
+r: mf | G3e> B3e A3e G3q.' ) ( D4q B3e G3q.' ) | ( E3q C4e B3q A3e F#3q.' ) mp ( D3q F#3e | G3q.' ) zq. p ze ze D3e' G2q.' |
+f: p | Z | Z | Z | Z | zh. zq. ( A5e F#5e D5e |
+f: mf | B4q. ) ( D5e E5e D5e ) ( B5q A5e G5q.' ) | ( E5e G5e F#5e E5q.' ) ( C6q G5e E5q.' ) | ( G5q. E5q C#5e Bb4q.' ) zq. | ( B4q D5e G5q. F#5q E5e D5q.' ) | ( C5e E5e D5e C5q.' ) ( A5q F#5e D5q.' ) |
+f: mp | zq. ( B5e G5e D5e ) zh. | Z | zq. ( G5e E5e C5e ) zq. zq.  | zq. ( Bb5e G5e E5e ) zq. ( C#5q E5e | A5q. C6q A5e F#5q. ) zq. |
+f: p | Z | zh. zq. ( Eb5q C5e | D5h. F5q. Ab5q. | G5q. ) zq. zh. | ( Ab5q. G5q F5e C5h. ) | ( Cb5h. C5q.' ) zq. |
+f: mp | zq. ( B5e G5e D5e ) zh. | ( E5q A5e G5q. F#5q.' ) zq. | p zq. ( B4e D5e G5e B5q.' ) zq. |
+p: p | zq. [B3 D4 G4]q.' zq. [B3 D4]q.' | zq. zq. [B3 D4]e' ze ze zq. | zq. zq. [B3 E4]e' ze ze zq. | zq. zq. [C4 E4]e' ze ze zq. | [C4 F#4]q.' zq. zh. | zq. zq. [B3 D4]e' ze ze zq. | zq. [C4 E4]e' ze ze zh. | zq. [Bb3 E4]q.' zq. [Bb3 E4]e' ze ze | zq. [B3 D4]e' ze ze zh. | zq. [C4 E4]e' ze ze zq. [C4 F#4]e' ze ze |
+p: mp | [B3 D4 G4]q.'> zq. zq. [B3 D4]e' ze ze | [B3 D#4 A4]q.'> zq. zq. [B3 D#4]e' ze ze | [C4 E4 G4]q.'> zq. zq. [C4 E4]e' ze ze | [C#4 E4 Bb4]q.'> zq. zh. | [C4 F#4 A4]q.'> zq. zh. |
+p: mf | ( G4q. Bb4q Ab4e G4h. ) | ( Eb5q. C5q Bb4e Ab4q. ) zq. | ( F4q. Ab4q G4e F4h. ) | ( Bb4q. G4q F4e Eb4q. G4q Bb4e | C5h. Ab4q F4e C5q. ) | dim ( Eb5q. Cb5q Ab4e F#4q.' ) zq. |
+p: p | [B3 D4 G4]q.'> zq. zq. [B3 D4]e' ze ze | zq. [C4 E4]e' ze ze zq. [C4 F#4]e' ze ze | zh. zq. ~[B3 D4 G4]q. |
+p2: pp | Z15 | Eb2e Bb2e G3e Bb3q. zq. G3q.' | C3e Eb3e Ab3e Eb3q. zh. | Bb1e F2e D3e Ab3q. zq. F3q.' | Eb2e Bb2e G3e Bb2q. C3e G3e Eb3e zq. | F2e C3e Ab3e C3q. zq. Ab3q.' | Ab2e Eb3e Cb4e zq. D2e A2e C3e zq. | Z | Z | zh. zq. [G2 D3]q. |
+b: mp | G2q.' zq. D2q.' zq. | G1q.'> zq. D2q.' zq. | E2q.'> zq. zh. | A1q.'> zq. E2q.' zq. | D2q.'> zq. zq. A1q.' | G1q.'> zq. D2q.' B1q.' | C2q.'> zq. G2q.' zq. | C#2q.' zq. G2q.' zq. | D2q.' zq. B1q.' zq. | A1q.' zq. D2q.' F#1q.' |
+b: mf | G1q.'> zq. D2q.' zq. | B1q.'> zq. F#2q.' B1q.' | C2q.'> zq. G2q.' zq. | C#2q.'> zq. G2q.' zq. | D2q.'> zq. zh. | Z | Z | Z | Z | Z | Z | G1q.'> zq. D2q.' zq. | A1q.' zq. D2q.' zq. | p zq. zq. zq. G1q.' |

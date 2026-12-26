@@ -1,0 +1,19 @@
+# idea: the flute is the sun, one single long note, and the child presses it down, a semitone or two for every line of her song; it slips out once; when it is gone she needs no permission for the last word
+# plan: 0 a high C over F major, barcarolle; 3 kalimba, the song; the light note sinks C, B flat, A, G; 22.6 it jumps back up, she starts again in D flat; F, E, E flat, D, D flat, C; 44 only her thumb; 47.4 the lamp: the same high C, now in the piano; 50 the song for good night, one shadow in it; 55.7 F, at last
+# tune: a small upbeat, a rocking climb to the fifth, a slow look down and an open mouth
+key F major
+meter 6/8
+tempo 65
+start 0.5
+hit 47.4 = 18.1
+chords: | F | F | Am7 | Bb | C7 | F7/Eb | D7/F# | Eb | C7 | Db | Gbmaj7 | Bbm | C7 | F7/Eb | D7 | Dbmaj7 | C7 | F | F/A | Bbm6 | F |
+f: p | C6h._ | C6q. zq. | pp C6h. | ( Bb5h._ | Bb5q. ) zq. | A5h._ | A5q. zq. | G5q. zq. | p Bb5q' ze C6q.> | pp ( Ab5h. | Gb5q. ) zq. | ( F5h. | E5q. ) zq. | ( Eb5h. | D5q. ) zq. | ( Db5h. | C5h. ) | Z4 |
+k: f | zq. zq C4e' | ( F4q G4e A4q F4e | C5q A4e G4q. ) | ( Bb4q A4e F4q D4e | E4q. C4q ) C4e' | ( F4q G4e A4q F4e | C5q A4e F#4q. ) | ( Bb4q G4e Eb4q G4e | D4q. C4q' ) ze |
+k: f | ( Ab4q Bb4e C5q Ab4e | Db5q Bb4e F4q. ) | cresc ( Db5q C5e Bb4q F4e | E4q. G4q ) C4e' | ( F4q G4e A4q F4e | C5q A4e F#4q. ) | mp ( Ab4q F4e Db4q. ) | C4q' ze zq. |
+k: mf | zq. zq C4e' | ( F4q G4e A4q F4e | G4q F4e Db4q. ) | pp F4q. zq. |
+p: pp | zq. ze ( A4e C5e ) | zq. ze ( C5e A4e ) | zq. zq E5e' | zq. ze ( D5e F5e ) | ze ( G4e Bb4e E5q. ) | zq. ze ( C5e Eb5e ) | zq. ze ( D5e C5e ) | zq. ze ( Eb5e Bb4e ) | ze ( G4e Bb4e E5q. ) |
+p: pp | zq. ( C5e F5e Ab5e ) | zq. ( Bb4e Db5e F5e ) | zq. ( Db5e F5e Bb5e ) | ze ( G4e Bb4e Bb5q. ) | pp zq. ze ( C5e Eb5e ) | zq. ze ( D5e F#5e ) | zq. ze ( F5e Ab4e ) | [E4 Bb4]q. zq. |
+p: mp | ~[A4 F5 C6]h. | p zq. ze ( C5e A4e ) | zq. ( Bb4e G4e Db4e ) | ~[A3 C4 A4]h. |
+p2: pp | F2e C3e A3e C4q. | F2e C3e A3e F3q C3e | A2e E3e C4e G3q. | Bb1e F2e D3e Bb3e F3e D3e | C2e G2e E3e Bb3q. | Eb2e C3e A3e F3q C3e | F#2e D3e A3e C4q. | Eb2e Bb2e G3e Bb3e G3e Bb2e | C2e G2e E3e Bb3q. |
+p2: pp | Db2e Ab2e F3e C4e Ab3e F3e | Gb2e Db3e Bb3e F3e Db3e Bb2e | Bb1e F2e Db3e Bb3e F3e Db3e | C2e G2e E3e Bb3q. | Eb2e C3e A3e F3q. | D2e A2e F#3e C4q. | pp Db2e Ab2e F3e Ab3q. | C2q. zq. |
+p2: p | F2e C3e A3e C4e A3e C3e | A2e F3e C4e F3q. | Bb1e F2e Db3e G3q. | pp [F1 C2]h. |

@@ -1,0 +1,21 @@
+# idea: every line she writes is one note longer than the last, and she takes it back by the same stairs; only when she is asleep does the whole sentence stay
+# plan: 0 habanera on two strings; 3 the thumbs of the kalimba: typed, deleted; again, longer; again, up to the top; 24 what she really means: the piano, B minor and G; 37 eyelids; 43.6 the screen goes dark: the piano says the whole sentence; 55 an answer in three notes
+# tune: a step after the beat, a third up and one more, then a dotted lean; deleted: the same notes backwards in sixteenths
+key D major
+meter 2/4
+tempo 72
+start 0.5
+transpose -1
+hit 43.6 = 27.1
+chords: | D | D | D | D | D | Bm7 | G | D | D | Bm7 | E7 | A7 | A7 | D | G | G | Em7 | Em7 | F#7 | F#7 | Bm | Bm | Gm | Bb | A7 | A7 | D | Bm7 | E7 | Gm6 | D/A | A7 | D | D |
+k: f | Z2 | ze F#4e A4e B4e | A4q' A4s' B4s' A4s' F#4s' | ze F#4e A4e B4e | D5q. C#5e | B4q' B4s' C#5s' D5s' B4s' | A4s' F#4s' ze zq | ze F#4e A4e B4e | D5q. C#5e | E5q. B4e | G4q' A4q' | A4s' G4s' B4s' E5s' C#5s' D5s' B4s' A4s' | F#4e' ze zq |
+k: p | Z | zq ze D4e' | Z | zq ze G4e' | zq ze E4e' | zq E4e' ze | Z | zq B3e' D4e' | Z2 | zq C#4e' E4e' | Z |
+k: p | Z | zq ze A3e' | zq B3e' D4e' | ze Bb3e' D4e' ze | zq ze D4e' | zq G3e' A3e' | mf Z | F#4e' A4e' D5q' |
+p: p | Z | ze [F#3 A3]e' zq | Z | ze [F#3 A3]e' zq | ze [F#3 A3]e' ze [F#3 A3]e' | ze [F#3 A3]q. | ze [G3 B3]e' ze [G3 B3]e' | zq [F#3 A3]e' ze | ze [F#3 A3]e' ze [F#3 A3]e' | ze [F#3 A3]q. | ze [G#3 D4]e' ze [G#3 D4]e' | ze [G3 C#4]q. | [G3 C#4]e' ze zq | zq ze ( A4e |
+p: mf | B4q. D5e | G5e. F#5s D5q ) | ( G4q. B4e | E5e. D5s B4q ) | ( C#5q. E5e | A#4q F#4e' ) F#4e' | ( D5q. C#5e | B4q F#4q ) | dim ( Bb4q D5q | D5q. F5e | E5h ) | Z |
+p: mf | ze ( F#4e A4e B4e | D5q. C#5e | E5q. B4e | G5q F#5e E5e | F#5q. E5e | C#5q. B4e | p A4q' ) zq | zq [F#4 A4]e' ze |
+p2: pp | Z14 | ze ( D3e B3e D4e ) | Z | ze ( D3e B3e D4e ) | Z | ze ( E3e A#3e C#4e ) | Z | ze ( D3e F#3e B3e ) | Z | [G2 D3]h | [Bb2 F3]h | [A2 G3]h | Z |
+p2: p | ze [F#3 A3]e' ze [F#3 A3]e' | ze [F#3 A3]q. | ze [G#3 D4]e' ze [G#3 D4]e' | ze [G3 Bb3]q. | ze [F#3 A3]e' ze [F#3 A3]e' | ze [G3 C#4]q. | [F#3 A3]e' ze zq | Z |
+b: p | D2e. A2s D3e A2e | D2e. A2s D3e' ze | D2e. A2s D3e A2e | D2e. A2s F#2e' ze | D2e. A2s D3e A2e | B1e. F#2s B2e F#2e | G2e. D3s B2e G2e | D2q A2e' ze | D2e. A2s D3e A2e | B1e. F#2s B2e F#2e | E2e. B2s E3e D3e | A2e. E2s A2e E2e | A1q' zq | D2q D3e' ze |
+b: mp | G2q. D2e | B1q D2q | E2q. B2e | G2q E2q | F#2q. C#3e | F#2q E2q | B1q. F#2e | B2q A2q | G2q. D2e | Bb1q. F2e | A1h | A1q' zq |
+b: mp | D2e. A2s D3e A2e | B1e. F#2s B2e F#2e | E2e. B2s G#2e E2e | Bb2e. G2s Bb2e D3e | A2e. F#2s D3e A2e | A1e. E2s A2e E2e | D2q' zq | D2q' zq |

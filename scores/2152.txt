@@ -1,0 +1,27 @@
+# idea: a tango that slides down by half steps and lets the last note of every phrase wait a beat longer than the one before; only the hat, a flute, is impatient and dances in the waiting
+# plan: 0 accordion, F minor, bass and piano very dry, the hat's first flick; 21 piano leads, accordion sighs; 30 the fast turn: F major, the hat flies, the others clap; 38 it waits in the middle, G minor, slow; 43.6 tango again, accordion and flute together; 50.4 the hat is home, stop; chan – chan
+# tune: comes in after the beat, one long note that slides down two half steps and lies down; no hurry
+key F minor
+meter 4/4
+tempo 105
+start 0.4
+hit 30.0 = 14.1
+hit 50.4 = 23.1
+ped beat
+chords: | Fm | Fm/Eb | Bbm/Db | C7 | Fm | Db7 | Gm7b5 | C7 | Bbm | Eb7 | Ab | G7 | C7 | F | D7 | Gm | C7 | Gm7b5 | C7 | Fm | Fm/Eb | Db7 C7 | N | Gm7b5 C7 | Fm |
+a: mf | zq ( F5q. E5e Eb5q | C5h. ) zq | zq ( Db5q. C5e Bb4q | G4h. ) zq | zq ( Ab5q. G5e F5q | Cb5h. ) zq | zq ( Bb4q. Db5e F5q | E5w ) |
+a: pp | Z | zh ( Db5q. Bb4e | C5h ) zh | ( B4q. D5e F5h | E5q' ) zq zh |
+a: mf | zq [A4 C5]q' zq [A4 C5]q' | zq [A4 C5]e' [A4 C5]e' zh | zq [Bb4 D5]q' zq [Bb4 D5]q' | [Bb4 E5]q' zh. | p ( Bb4h Db5q. F5e | E5q. Db5e C5q Bb4q ) |
+a: mf | zq ( F5q. E5e Eb5q | C5h. ) zq | ( Ab5q. F5e E5q ) Bb4q' | Z | zq ( Db5q. Bb4e ) E4q' | f zq [Ab4 F5]q'> zh |
+f: mp | Z | zh ze ( C5s F5s Ab5e' ) ze | Z | zq ze ( Bb4s C5s E5e' G5e' ) zq | Z | zh ( Ab5s F5s Db5s Cb5s ) Ab4q' | Z | zq ( G5s E5s C5s Bb4s ) ze ( C5s E5s ) Bb5q' |
+f: p | Z | zh zq ( G5e. Bb5s | Ab5q' ) zq ze ( Eb5s Ab5s ) C6e' ze | Z | zh ( C5s E5s G5s Bb5s ) C6q' |
+f: f | A5q'> ( F5s G5s A5e' ) C6q.> A5e | ( F#5s G5s A5e' ) D6q'> ( C6s A5s F#5e' ) D5q' | ( Bb5q. A5e G5e D5e ) Bb4q' | zq ( C5s E5s G5e' ) Bb5q'> zq | p ( Db6q. Bb5e G5h_ | G5h ) zh |
+f: mf | zh zq ( C5s F5s Ab5e' ) | Ab5q. G5e ( F5q Eb5q ) | ( F5q. Ab5e G5q ) E5q' | ( C6s Ab5s F5s E5s ) F5q'> zh | zh ( Bb5s G5s E5e' ) C5q' | f zq F5q'> zh |
+p: p | [Ab3 C4]q' zq zq [Ab3 C4]q' | [Ab3 C4]q' zq [Ab3 F4]q' zq | [Bb3 F4]q' zq zq [Bb3 Db4]q' | [Bb3 E4]q' [Bb3 E4]q' zh | [C4 F4]q' zq zq [C4 F4]q' | [Cb4 F4]q' zq zh | [Bb3 F4]q' zq zq [Bb3 Db4]q' | [Bb3 E4]q' zq zh |
+p: f | zq ( F5q. E5e Db5q | Bb4h ) zh | zq ( Eb5q. D5e C5q | Ab4q. G4e F4h ) | ( E4q G4q ) Bb4q'> zq |
+p: mp | [A3 F4]q' [A3 F4]e' [C4 F4]e' zq [C4 F4]q' | [C4 F#4]q' [C4 F#4]e' [C4 A4]e' zh | [Bb3 G4]q' zq [Bb3 D4]q' zq | [Bb3 E4]q' zq zh | pp ze Bb3e Db4e F4e Bb4h | ze Bb3e E4e G4e zh |
+p: p | [Ab3 C4]q' zq zq [Ab3 C4]q' | [Ab3 F4]q' zq [Ab3 C4]q' zq | [Cb4 F4]q' zq [Bb3 E4]q' zq | Z | [Bb3 F4]q' zq [Bb3 E4]q' zq | f zq [Ab3 C4 F4]q'> zh |
+b: mp | F2q. C3e zq F2q' | Eb2q. C3e Ab2q' zq | Db2q. Bb2e zq Db3q' | C3q' G2q' ( E2e F2e ) G2q' | F2q. C3e zq Ab2q' | Db3q. Ab2e F2q' zq | G2q. Db3e zq Bb2q' | C3q' zq ze G2e C2q' |
+b: p | Bb1q. F2e Bb2q' zq | Eb2q. Bb2e G2q' zq | Ab2q. Eb2e C2q' zq | G2q. D2e B1q' zq | C2q' E2q' G2q'> zq |
+b: mf | F2q' C2e' F2e' A2q' C3q' | D3q' A2e' F#2e' D2q' zq | G2q' D2q' G1q' Bb1q' | C2q' zq zh | p G2h Db2h | C2h zh |
+b: mp | F2q. C3e zq F2q' | Eb2q. C3e Ab2q' zq | Db2q. Ab2e C2q' zq | Z | G2q' zq C2q' zq | f zq F1q'> zh |

@@ -1,0 +1,36 @@
+export default {
+  uk: 'Соль просить натиснути когось іншого',
+  en: 'G would like you to press somebody else',
+  draw(g, t, k) { // section through an upright piano: a sleeper in every hammer
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P; const N = 7, W = 120, X = i => -360 + i * W, S = 3, hits = [5, 9, 12.5, 15.5, 18, 20, 21.6, 23, 24.2, 25.2, 26.1, 27, 27.8, 28.6], run = [[41, 0], [41.7, 1], [42.4, 2], [43.1, 3], [43.8, 4], [44.5, 5], [45.2, 6], [46.4, 6], [47, 4], [47.6, 2], [48.6, 0], [48.6, 2], [48.6, 4], [48.6, 6]], all = [...hits.map(h => [h, S]), ...run];
+    const press = i => k.max(0, ...all.filter(a => a[1] === i).map(([h]) => k.pulse(t, h - .16, h + (h > 48 ? 1.6 : .42), .16))), ring = i => k.max(0, ...all.filter(a => a[1] === i).map(([h]) => (t > h ? Math.exp(-(t - h) * 1.7) : 0))), wood = '#B9743F';
+    k.bg(k.mix(bg, soft, .4)); k.range(12, i => k.range(8, j => k.blob([[-1150 + i * 210 + (j % 2) * 105, -470 + j * 130], [-1130 + i * 210 + (j % 2) * 105, -440 + j * 130], [-1150 + i * 210 + (j % 2) * 105, -410 + j * 130], [-1170 + i * 210 + (j % 2) * 105, -440 + j * 130]], k.a(k.mix(pop, pale, .5), .6))));
+    k.at(0, -40, 0, 1.22, () => {
+    // piano body, cut open
+    { const PH = k.tall ? 1500 : 950; k.box(-520, -430, 1040, PH, wood, 16); } k.box(-520, -430, 1040, k.tall ? 1500 : 950, k.grain('#7A4520', -100, -200, 620, k.tall ? 1100 : 620), 16); k.box(-556, -462, 1112, 46, k.mix(wood, pale, .15), 10); k.box(-456, -384, 912, 560, k.mix(pale, glow, .22), 8); k.box(-456, -384, 912, 560, k.grain(k.a(wood, .5), 0, -100, 0, -470), 8); k.box(-456, -352, 912, 26, '#D9A22F'); k.box(-456, 40, 912, 14, k.mix(wood, deep, .2));
+    if (k.tall) { k.box(-380, 560, 760, 210, k.mix(wood, deep, .22), 12); k.box(-362, 578, 724, 174, k.mix(wood, pale, .08), 8); k.box(-362, 578, 724, 174, k.grain('#7A4520', -60, 600, 380, 800), 8); k.box(-150, 806, 300, 50, k.mix(wood, deep, .45), 8); for (const s of [-1, 1]) { k.tube([[s * 64, 824], [s * 66, 870]], [20, 30], '#D9A93F'); k.oval(s * 67, 884, 34, 18, 0, '#E9C05A'); }
+      // metronome on the lid
+      const m = .42 * k.sin(t * k.PI); k.poly([[-262, -462], [-226, -680], [-154, -680], [-118, -462]], k.mix(wood, deep, .25)); k.poly([[-240, -484], [-212, -664], [-168, -664], [-140, -484]], k.mix(pale, glow, .3)); k.at(-190, -494, m, 1, () => { k.line([[0, 0], [0, -196]], deep, 6); k.box(-15, -146, 30, 26, pop, 4); }); k.box(-272, -484, 164, 24, k.mix(wood, deep, .4), 5);
+      k.box(110, -500, 230, 38, mid, 5); k.box(130, -536, 200, 36, '#4FA07F', 5); k.box(118, -566, 214, 30, '#E9B62F', 5); k.box(120, -494, 206, 26, pale, 2); }
+    k.range(N, i => { const x = X(i), r = ring(i), p = press(i), c = [mid, '#4FA07F', '#8C5AA8', pop, '#E9B62F', '#E98FA0', k.mix(mid, deep, .35)][i];
+      // string
+      const pts = []; for (let j = 0; j <= 20; j++) pts.push([x + 34 + 9 * r * k.sin(t * 70) * k.sin(j / 20 * k.PI), -330 + j * 18.5]); k.line(pts, '#B9831F', 5 - i * .4); k.circle(x + 34, -339, 9, deep);
+      // hammer arm: bed pivoting on the rail, sleeper inside the felt
+      const a = -.62 * p, px = x - 34, py = 120; k.line([[x, 176], [x - 2, 130 - 46 * p]], wood, 9);
+      k.at(px, py, 0, 1, () => { k.line([[0, 0], [-6 + 40 * p, -150]], k.mix(wood, pale, .25), 13); k.circle(0, 0, 11, deep);
+        k.at(-6 + 40 * p, -186, .08 * p + .12 * k.seg(t, 49, 51) * k.sin(t * 3.4 + i * .9), 1, () => { k.box(-44, -46, 76, 98, '#F6F0E2', 22); k.box(-44, -46, 76, 98, k.grain(k.a(mid, .4), -10, -10, -60, 60), 22);
+          const awake = i === S ? k.keys(t, [[4.9, 0], [5.1, 1], [7, 1], [8.2, 0], [8.9, 0], [9.1, 1], [11, 1], [12, .1], [12.5, 1], [32, 1], [36, 1]]) : k.seg(t, 40.95 + .7 * i, 41.2 + .7 * i), anger = i === S ? k.seg(t, 15, 26) * (1 - k.seg(t, 36, 38)) : 0; const look = { skin: ['#E0A57F', '#8A5A3E', '#F0C3A3', '#E8B48E', '#6F4631', '#E8C39E', '#C98B6B'][i], hair: ['#3A2622', '#17121A', '#B5482A', '#7A3E22', '#17121A', '#C9CED6', '#2A1D1A'][i], style: ['short', 'curly', 'bun', 'mop', 'bob', 'ring', 'long'][i], hat: i % 2 ? 'beanie' : 0, hatC: c };
+          k.face(-6, -14 + 2.5 * k.sin(t * 1.6 + i) * (1 - awake), 25, { view: 'front', look, bust: false, eyes: k.lerp(.04, 1.1 - .1 * anger, awake), brow: awake * (1 - 2.4 * anger), mouth: i !== S ? [.1, 'open', awake] : awake < 1 ? [.1, 'o', awake] : ['o', 'open', k.seg(anger, .3, .5)], tilt: k.lerp(.22, .2 * k.seg(t, 48, 50) * k.sin(t * 3.4 + i * .9), awake) }); k.blob([[-46, 12 + 8 * awake], [-6, 4 + 9 * awake], [33, 12 + 8 * awake], [32, 44], [18, 54], [-32, 54], [-44, 42]], c); k.line([[-42, 20 + 8 * awake], [-6, 12 + 9 * awake], [30, 20 + 8 * awake]], pale, 5); if (awake < .4) k.range(2, j => { const u = k.loop(t, 3.4, j / 2 + i * .17); k.text('z', 10 + 26 * u, -44 - 60 * u, 16 + 16 * u, k.a(mid, (1 - u) * (1 - awake / .4)), { font: 'serif' }); });
+        }); });
+      if (i === S && r > .02) k.range(5, j => k.line([[x + 52, -160 - 40 + j * 20], [x + 52 + (26 + 14 * r) * r, -160 - 48 + j * 24]], pop, 5)); });
+    // keys seen from the front edge
+    k.box(-520, 176, 1040, 40, k.mix(wood, pale, .1)); k.box(-456, 206, 912, 190, deep); k.range(N, i => { const p = press(i); k.at(0, 24 * p, 0, 1, () => { k.box(X(i) - 57, 206, 114, 176, '#FFFFFF', [2, 2, 12, 12]); k.box(X(i) - 57, 206, 114, 176, k.grain(k.a(mid, .4), X(i), 260, X(i) + 40, 440), [2, 2, 12, 12]); }); }); k.range(N, i => { if (i === 2 || i === 6) return; k.box(X(i) + 24, 206, 70, 96, deep, [2, 2, 8, 8]); k.box(X(i) + 34, 206, 46, 80, k.mix(deep, mid, .35), 6); }); k.box(-520, 384, 1040, 200, wood); k.box(-520, 384, 1040, 200, k.grain('#7A4520', 0, 390, 100, 640));
+    // one small finger, then two hands
+    const f1 = k.keys(t, [[2, 0], [4, 1], [29.5, 1], [31, .72], [37.5, .72], [39, 0]]), nr = k.max(...hits.map(h => k.pulse(t, h - .16, h + .3, .16))); if (f1 > 0) k.hand(X(S) - 26 + 60 * (1 - f1), k.lerp(780, 498, f1) + 34 * nr * 1 - 20, 190, { pose: 'point', skin: '#F0C3A3', sleeve: '#E9B62F', rot: -1.45 });
+    // the sign: G puts up a flag of surrender
+    const wf = k.pulse(t, 31, 40, 1); if (wf > 0) { const x = X(S) - 34, y = -90; k.at(x + 6, y - 30, .22 * k.sin(t * 5), 1, () => { k.line([[0, 20], [0, -120 * wf]], wood, 7); k.blob([[0, -120 * wf, 1], [36, -128 * wf + 5 * k.sin(t * 8)], [78, -116 * wf, 1], [76, -66 * wf, 1], [36, -76 * wf + 5 * k.sin(t * 8)], [0, -66 * wf, 1]], '#FFFFFF', k.a(mid, .4), 3); }); }
+    const f2 = k.seg(t, 39, 40.8) * (1 - k.seg(t, 53, 56)), at = [...run].reverse().find(r => t > r[0] - .35) || run[0], rx = k.keys(t, run.slice(0, 11).map(r => [r[0], X(r[1])])); if (f2 > 0) { const n2 = k.max(...run.map(h => k.pulse(t, h[0] - .16, h[0] + .3, .16))), sp = k.seg(t, 47.6, 48.5); for (const s of [-1, 1]) k.at(k.lerp(rx, s * 210 - 0, sp) + (s > 0 ? 1200 * (1 - k.seg(t, 47, 48.4)) : 0), k.lerp(900, 462, f2) + 26 * n2, 0, [s, 1], () => k.hand(0, 0, 210, { pose: 'open', curl: [.4, .35, .4, .4, .45], skin: '#8A5A3E', sleeve: mid, rot: -1.5 })); }
+    k.range(9, i => { const u = (t - 48.6 - i * .35) / 5; if (u > 0 && u < 1) { const x = -380 + i * 95 + 20 * k.sin(u * 6 + i), y = -300 - 160 * u; k.oval(x, y, 16, 12, -.3, k.a(deep, 1 - u)); k.line([[x + 14, y - 4], [x + 14, y - 56]], k.a(deep, 1 - u), 5); } });
+    });
+  },
+};

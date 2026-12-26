@@ -1,0 +1,20 @@
+# idea: a waltz whose top note is one sharp needle's eye: the tune runs up to it and lands beside it, below, above, below again; when it goes through, the whole length of the tune follows
+# plan: 0 bass and piano; 3 accordion, three tries, three wrong top notes; 21 the glasses: G major, the piano hums; 33 breath held; 36 through! B major, and it runs; 48 a minor four, a knot; 55 crisp
+# tune: a dotted run of three up and a long top note, then a tumble down
+key B minor
+meter 3/4
+tempo 138
+start 0.5
+transpose -1
+hit 36.0 = 28.1
+chords: | Bm | Bm | Bm | F#7 | F#7 | F#7 | Bm | Em | C#m7b5 | F#7 | Bm | C#7 | F#7 | Bm | F#7 | Bm | G | G | D7 | D7 | Em | A7 | D | F#7 | C#m7b5 | F#7 | N | B | B | E | F#7 | C#m | C#m | F#7 | B | E | Em | B/F# | F#7 | B | B | F#7 | B |
+a: mf | Z | zh F#4q' | ( B4q. C#5e D5q | E5h. ) | ( D5e C#5e B4q A#4q | C#5h ) F#4q' | ( B4q. C#5e D5q | G5h.> ) | ( E5e D5e C#5q B4q | A#4h ) F#4q' | ( B4q. C#5e D5q | F5h.>* ) | ( E5q. D5e C#5q | D5q B4q ) F#4q' | ( C#5q. B4e A#4q | B4h ) zq |
+a: p | Z | zq ( G5q F#5q | E5h. ) | zq ( F#5q E5q | G5h. | E5q. C#5e A4q | F#4h. ) | Z3 | zh mf F#4q' |
+a: mf | ( B4q. C#5e D#5q | F#5h.> ) | ( G#5q. F#5e D#5q | C#5h ) F#4q' | ( C#5q. D#5e E5q | G#5h. ) | ( F#5q. E5e C#5q | D#5h ) B4q' | ( E5e D#5e E5q G#5q | G5h E5q ) | ( D#5q. F#5e B4q | C#5q. D#5e C#5q | B4h ) F#4q' | ( B4q. C#5e D#5q ) | F#5q' zh | B4q' zh |
+p: p | zq [D4 F#4]q' [D4 F#4]q' | zq [D4 F#4]q' zq | zq [B3 D4]q' [B3 D4]q' | zq [A#3 E4]q' [A#3 E4]q' | Z | zq [A#3 E4]q' [A#3 E4]q' | zq [B3 D4]q' [B3 D4]q' | zq [B3 E4]q' [B3 E4]q' | zq [B3 E4]q' zq | zq [A#3 E4]q' [A#3 E4]q' | zq [B3 D4]q' [B3 D4]q' | zq [B3 F4]q' [B3 F4]q' | [A#3 E4]q' zh | zq [B3 D4]q' zq | zq [A#3 E4]q' [A#3 E4]q' | zq [B3 D4]q' zq |
+p: mf | ( D5q. E5e D5q | B4h ) G4q | ( C5q. D5e C5q | A4h ) F#4q | ( G4q. A4e B4q | C#5h E4q | F#4q. A4e D5q | C#5h A#4q ) | ( E5q. D5e B4q ) | [A#4 E5]q' zh | Z |
+p: p | zq [D#4 F#4]q' [D#4 F#4]q' | ze D#5e' F#5e' B5e' zq | zq [E4 B4]q' [E4 B4]q' | zq ze ( A#4e C#5e E5e ) | zq [E4 G#4]q' [E4 G#4]q' | ze E5e' G#5e' C#6e' zq | zq [E4 A#4]q' zq | zq ( B4e D#5e F#5q' ) | zq [E4 G#4]q' [E4 G#4]q' | zq [E4 G4]h | zq [D#4 F#4]q' [D#4 F#4]q' | zq [E4 A#4]q' [E4 A#4]q' | ze D#5e' F#5e' B5e' zq | zq [D#4 F#4]q' zq | [E4 A#4]q' zh | [D#4 F#4]q' zh |
+p2: p | Z16 | zq [B2 D3]q' [B2 D3]q' | zq [B2 D3]q' zq | zq [C3 F#3]q' [C3 F#3]q' | zq [C3 F#3]q' zq | zq [B2 E3]q' [B2 E3]q' | zq [C#3 G3]q' zq | zq [A2 F#3]q' [A2 F#3]q' | zq [C#3 E3]q' zq | [G2 E3]h. | [F#2 C#3]q' zh | Z17 |
+b: mp | B1q' zh | F#2q' zh | B1h F#2q' | F#2h zq | C#2q' zq E2q' | F#2h zq | B1h D2q' | E2h B1q' | C#2q' zq G2q' | F#2h zq | B1h D2q' | C#2h G#2q' | F#2q' zh | B1h zq | F#2h C#2q' | B1q F#2q A2q |
+b: mp | G2h D2q' | G2h zq | D2h A2q' | D2h zq | E2h B1q' | A1h zq | D2h zq | F#2h E2q | C#2h. | F#2q' zh | Z |
+b: mp | B1q F#2q B2q | B1h zq | E2q B2q G#2q | F#2h E2q | C#2q G#2q C#3q | C#2h zq | F#2q C#2q F#2q | B1h D#2q | E2h B1q | E2h G2q | F#2h B1q | F#2h F#1q | B1q F#2q D#2q | B1h zq | F#2q' zh | B1q' zh |

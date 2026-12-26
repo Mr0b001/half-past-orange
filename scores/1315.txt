@@ -1,0 +1,25 @@
+# idea: a stowaway travels best when he hums as if he owned the tram; the only danger opens one eye, decides that it is asleep, and for that the sea is let in
+# plan: 0.6 wheels and Bruno's travelling song, E minor; 15 through the town, D; 20 the inspector (accordion) wakes with a question, Bruno looks at the ceiling; 27 a stop, nobody breathes, one snore; 30 off again, low, then the accordion hums the song in its sleep, C and D; 44 hush; 47.7 the houses end: the song at half speed in E major over the whole keyboard; 53.6 the bell, a fourth, and he gets off
+# tune: a short low step, a jump of a fifth that comes too early and hangs over the beat, then a stroll home
+key E minor
+meter 12/8
+tempo 122
+start 0.6
+hit 27.1 = 10.1
+hit 47.7 = 17.1
+hit 53.6 = 19.1
+chords: | Em | G | Em | Am B7 Em Em | D | C D | Em Em Em G7 | G7 | F | F | Am | F#m7b5 B7 | C | D | B7 | B7sus4 | E | A B7 | E |
+r: mf | E3q' B3e_ B3q A3e ( G3q F#3e ) E3q' ze | ( G3q A3e ) D4q. B3q' ze zq. | E3q' B3e_ B3q A3e ( G3q A3e ) B3q' ze | ( C4q B3e ) ( A3q F#3e ) E3q' ze zq. | ( D4q. B3q A3e ) ( F#3q A3e ) D3q' ze | ( E3q G3e ) C4q. ( A3q F#3e ) D3q' ze | E3q' B3e_ B3q A3e G3e' zq zq. |
+r: p | zq. ( B3e A3e G3e ) F3q' ze zq. | zq. ( C4e B3e Bb3e ) A3e' ze A3e' zq. | zq. zq. zq. zq E2e' | mp A2q' E3e_ E3q D3e ( C3q B2e ) A2q' ze | ( C3q E3e ) A3q. ( F#3q D#3e ) B2q' ze |
+r: mp | zq. ( E3q D3e ) C3q' ze ( G3q F3e ) | F#3q' ze zq. ( A3q F#3e ) D3q' ze | mf ( D#3q F#3e ) A3q. ( B3q A3e ) F#3q' ze | dim ( E3q. F#3q' ) ze zq. zq. | f ( E3q. B3h. A3q. ) | ( G#3q A3e C#4q. ) ( B3q A3e ) F#3q' ze | p zq. ( B3q A3e ) G#3q. zq. |
+a: mp | Z6 | zq. zq. zq. ( B4q D5e | F5q' ) ze zq. ( G4q B4e ) F5q' ze | Z | p ( [A3 C4]q. [G#3 B3]q' ) ze zq. zq. | Z | zq. zq. zq. ( B3q B3e |
+a: mp | C4q' ) G4e_ G4q F4e ( E4q D4e ) C4q' ze | D4q' A4e_ A4q G4e ( F#4q E4e ) A4q' ze | ( B4q A4e ) F#4q. ( D#4q F#4e ) B4q' ze | p zq. zq. ( A4q. F#4q' ) ze | Z | mp zq. ( E4q A4e ) ( D#5q. B4q' ) ze | Z |
+p: p | ze [G4 B4]e' [G4 B4]e' zq. ze [G4 B4]e' ze zq. | zq. ze [G4 B4]e' [G4 B4]e' ( D5e B4e G4e ) D4q' ze | ze [G4 B4]e' [G4 B4]e' zq. ze [G4 E5]e' ze zq. | zq. ze [F#4 A4]e' ze ( E4e G4e B4e E5e B4e G4e ) |
+p: p | ( D5e A4e F#4e ) zq. ( A4e D5e F#5e ) A5q' ze | ( G5e E5e C5e ) G4q' ze ( F#4e A4e D5e ) F#5q' ze | ze [G4 B4]e' [G4 B4]e' zq. ze [G4 B4]e' ze zq. | p zq. ze [B3 D4]e' ze zq. ze [B3 D4]e' ze | ze [C4 F4]e' ze zq. zq. ze [C4 F4]e' ze | Z |
+p: p | zq. ze [C4 E4]e' [C4 E4]e' zq. ze [C4 E4]e' [C4 E4]e' | ze [A3 E4]e' ze zq. ze [A3 D#4]e' [A3 D#4]e' zq. | pp zq. ( C5e E5e G5e ) zq. ( E5e C5e G4e ) | zq. ( D5e F#5e A5e ) zq. ( F#5e D5e A4e ) | cresc ze [D#4 A4]e' [D#4 A4]e' zq. ze [F#4 A4]e' ze zq. | pp [E4 B4]q' ze zq. zq. zq. |
+p: mf | ( B3e E4e G#4e B4e E5e G#5e ) ( B5q. G#5e E5e B4e ) | ( C#4e E4e A4e C#5e E5e A5e ) ( F#5q. D#5e B4e A4e ) | p zq. zq. ~[B3 E4 G#4]h. |
+p2: mp | E2q' B2e' zq. E2q' B2e' zq. | G2q' D3e' zq. G2q' B2e' zq. | E2q' B2e' zq. E2q' D2e' zq. | A2q' ze B2q' ze E2q' B2e' zq. | D2q' A2e' zq. D2q' F#2e' zq. | C2q' G2e' zq. D2q' A2e' zq. | E2q' B2e' zq. E2q' ze G2q' ze |
+p2: p | G2q' ze zq. G2q' ze zq. | F2q' C3e' zq. F2q' ze zq. | F2q. zq. zq. zq. | mp A2q' E2e' zq. A2q' E2e' zq. | F#2q' C3e' zq. B2q' F#2e' zq. | C3q' G2e' zq. C2q' G2e' zq. | D2q' A2e' zq. D3q' A2e' zq. | B1q' F#2e' zq. B1q' F#2e' B2q' ze | p B1q. zq. zq. zq. |
+p2: mf | E2e B2e E3e zq. E2q. B2q. | A1e E2e A2e zq. B1q. F#2q. | p E2h. zh. |
+g: p | Z9 | zq. zq. zq. A5q E5e | Z8 | mp A5q E5e zq. zq. zq. |
+# heard: a tram ride with somebody who has no ticket, one suspicious eye, and then the whole window full of sea

@@ -1,0 +1,21 @@
+# idea: whoever opens a phrase on the stairs hears the bass coming, swallows the rest and goes backwards; only the bass finishes its sentences
+# plan: 0 the bass, two bars, a walk with a hiccup; 4 accordion starts, retreats; 11 piano starts, retreats; 18 first landing: B major, he hums, they may sing; 32 on again, both retreat; 46.2 stuck: one chord a tritone away, silence; 50 round the corner; 53 the first bar, slower, bass alone
+# tune: root, a skip up over the hole, three swinging steps, always from below
+key G# minor
+meter 4/4
+tempo 134
+swing .64
+start 0.5
+hit 46.4 = 26.1
+rit 2
+ped beat
+chords: | G#m | G#m | G#m | G#m | C#m | C#m | G#m | E7 | A7 | D#7 | B | B7 | E | Em6 | B/F# | G#7 | C#7 | F#7 | G#m | G#m | C#m | C#m | G#m/D# | E7 | A7 D#7 | A7 | N | G#m | A7 D#7 | G#m | G#m |
+b: mf | G#1q D#2e' G#2q. F#2e D#2e | B2q G#2e' F#2q. D#2q | G#1q D#2e' G#2q. F#2e D#2e | B2q G#2e' F#2q. G2q | C#2q G#2e' C#3q. B2e G#2e | E3q C#3e' B2q. A2q | G#2q D#2e' B1q. D#2e F#2e | E2q G#2e' B2q. D3q | C#3q A2e' G2q. E2q | D#2q F#2e' A#2q. C#3q |
+b: mp | B2q F#2q D#2q F#2q | B1q D#2q F#2q A2q | G#2q E2q G#2q B2q | G2q E2q G2q C#3q | F#2q B2q D#3q B2q | G#2q C3q D#3q F#2q | F2q G#2q B2q C#3q | F#2q E2q C#2q A#1q |
+b: mf | G#1q D#2e' G#2q. F#2e D#2e | B2q G#2e' F#2q. G2q | C#2q G#2e' C#3q. B2e G#2e | E3q C#3e' B2q. G#2q | D#2q G#2e' B2q. D#3q | E3q D3e' B2q. G#2q | A2q> E2q D#2q> A#2q | A1q'> zh. | zh zq D#2e' D#2e' | f G#1q D#2e' G#2q. F#2e D#2e | A2q E2q D#2q A#1q | mp G#1q D#2e' G#2q. F#2e D#2e | G#1q' zh. |
+a: mf | Z2 | zq D#5e' E5e' D#5e' B4e' zq | p A4e' G#4e' G4e' F#4e' zh | Z | mf zq zq ( G#4e C#5e E5q ) | p ( D#5e B4e ) G#4q' zh | Z | mf zq C#5e' E5e' G5q'> zq | p F#5e' D#5e' C#5e' A#4e' zh |
+a: mf | ze ( F#4e B4e C#5e D#5q. F#5e ) | ( D#5q. C#5e A4q ) zq | ze ( G#4e B4e C#5e E5q. G#5e ) | ( G5q. E5e C#5q ) zq | ( D#5q. F#5e D#5q B4q ) | ( C5q. D#5e G#4q ) zq | ze ( C#5e F5e G#5e A5q.* G#5e ) | ( F#5q. E5e C#5q ) zq |
+a: mf | Z | zq D#5e' E5e' D#5q' zq | p B4e' A4e' G#4e' E4e' zh | Z | mf zq zq ( D#5e E5e G#5q ) | p ( G#5e E5e ) D5q' zh | Z | mf [C#5 G5]q'> zh. | Z | p zh zq D#5e' E5e' | C#5e' A4e' G4q' zh | Z2 |
+p: p | Z4 | zh zq [E4 G#4]q' | Z | mf zh ( D#5e G#5e B5e G#5e ) | p E5e' D5e' C#5e' B4e' zh | Z | zh [G3 C#4]q' zq |
+p: p | [D#4 F#4]q. [D#4 F#4]e' zh | zh ze [D#4 A4]e' zq | [B3 E4 G#4]q. [B3 E4 G#4]e' zh | zh ze [C#4 E4 G4]e' zq | [D#4 F#4]q. [D#4 F#4]e' zh | zh ze [C4 F#4]e' zq | [B3 F4]q. [B3 F4]e' zh | zh ze [A#3 E4]e' ( C#5e E5e ) |
+p: p | D#5q' zh. | zh zq [B3 D#4]q' | mf ze ( G#4e C#5e E5e ) G#5q' zq | p E5e' D#5e' C#5e' B4e' zh | Z | zh [G#3 D4]q' zq | [G3 C#4]q'> zq [G3 C#4]q'> zq | mf [G3 C#4 E4]q'> zh. | Z | mp zq [B3 D#4]q' zq [B3 D#4]q' | [G3 C#4]q' zq [G3 C#4]q' zq | Z2 |

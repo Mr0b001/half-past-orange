@@ -1,0 +1,27 @@
+# idea: they want the same note and neither lets go of it; when it breaks at last, it breaks exactly in the middle, and half a tune is enough for each
+# plan: 0 a habanera with tight lips, kalimba, the flute hangs above; 13 the bun is behind his back: the gull croons in F major, only looking at the clouds; 26 the stare: both play the tune against each other, nearer and nearer, the bass goes down by half steps; 41.5 both on one A, nothing else; 44 D major, he offers; 49.4 snap; then one bar for you, one for me
+# tune: a dotted sway round one note, a drop, a short stop; the end is always held back
+key D minor
+meter 2/4
+tempo 62
+start 0.4
+ped beat
+hit 26.0 = 14.1
+hit 49.4 = 26.1
+chords: | Dm | Dm | Dm/F | A7/E | A7 | Dm | Gm | F | F | C7/E | F/Eb | Bb/D | Bbm/Db A7 | Dm | Dm/Db | Dm/C | G7/B | Bbmaj7 | A7 | Dm/A | A7 | N | N | D | Gm6 | D | A7 | D | D |
+k: mf | zq. ( G4s A4s | A4e. Bb4s A4e D4e | F4q' ) ze ( E4s F4s | G4e. A4s G4e C#4e | E4q' ) ze ( G4s A4s | A4e. Bb4s A4e D5e | mf C5e Bb4q ) G4e' |
+k: p | F4q' zq | zq. A3e' | Z | zq A3e' C4e' | D4q' zq | zq. ( G4s A4s |
+k: mf | A4e. Bb4s A4e D4e | F4q' ) ze ( E4s F4s | F4e. G4s F4e A3e | D4q' ) ze ( F4s G4s | G4e. A4s G4e Bb3e | E4q' ) ze ( G4s A4s | dim A4q ) A4e' ze | A4q A4e' ze | pp A4h |
+k: p | zq. mf ( G4s A4s | A4e. B4s A4e D4e | G4e Bb4q ) A4e' | Z | ( E4e. F#4s G4e C#4e ) | F#4q' zq | zq. p D4e' |
+f: pp | ( A5h_ | A5q. ) ze | zq ze ( G5s A5s | G5h_ | G5q. ) ze | zq ( A5e. F5s | G5q. ) ( Bb5e |
+f: mp | A5e. Bb5s A5e F5e | C5q. ) ( C5e | E5e. F5s G5e Bb5e | A5q. ) ( G5s F5s | F5e. G5s F5e D5e | dim Db5q C#5e ) ze |
+f: p | zq ( D5e. E5s | F5e. E5s D5e F5e | A5q ) zq | ( D5e. C5s B4e D5e | F5q ) zq | ( C#5e. B4s A4e C#5e | dim D5q ) A4e' ze | zq A4e' ze | pp A4h |
+f: p | Z | zq. ( F#5s A5s | Bb5q. A5s G5s ) | mf F#5s' A5s' D6e'> zq | Z | p ( A5e. B5s A5e F#5e | D5q. ) ze |
+p: pp | ze [D4 F4]e' zq | ze [D4 F4]e' zq | ze [D4 A4]e' ze [D4 A4]e' | ze [C#4 G4]e' zq | ze [C#4 G4]e' ( C#5e. A4s ) | ze [D4 F4]e' zq | ze [D4 G4]e' zq |
+p: p | ( F4s A4s C5e_ C5q ) | ( E4s A4s C5e_ C5q ) | ( G4s Bb4s C5e ) zq | ( A4s C5s Eb5e ) zq | ( F4s Bb4s D5e_ D5q ) | pp [F4 Bb4]e' ze [E4 G4]e' ze |
+p: p | ze [D4 F4]e' ze [D4 F4]e' | ze [F4 A4]e' zq | ze [D4 F4]e' ze [D4 A4]e' | ze [D4 F4]e' zq | ze [D4 F4]e' ze [D4 F4]e' | ze [C#4 E4]e' zq | pp ze [D4 F4]e' zq | ze [C#4 G4]e' zq | Z |
+p: pp | Z | p ( F#4s A4s D5e_ D5q ) | ( G4s Bb4s E5e ) zq | mf [F#4 A4 D5]e'> ze zq | p ze [C#4 G4]e' zq | ze [D4 F#4]e' zq | ~[F#4 A4]q. ze |
+p2: p | D2e. A2s D3e A2e | D2e. A2s D3e ze | F2e. A2s D3e A2e | E2e. A2s C#3e A2e | A1e. E2s A2e G2e | D2e. A2s D3e A2e | G2e. D3s Bb2e G2e |
+p2: pp | [F2 C3]h | F2e C3e A3q | [E2 C3]h | Eb2e C3e A3q | [D2 Bb2]h | Db2q A1q |
+p2: p | D2e. A2s D3e A2e | Db2e. A2s D3e ze | C2e. A2s D3e A2e | B1e. G2s D3e ze | Bb1e. F2s D3e F2e | A1e. E2s C#3e ze | dim A1e. A2s zq | A1e. A2s zq | Z |
+p2: pp | A1e. A2s zq | p D2e. A2s F#3e A2e | Bb1e. G2s E3e G2e | mf D2e'> ze zq | p A1e. E2s G2e E2e | D2e. A2s F#3e A2e | D2q. ze |

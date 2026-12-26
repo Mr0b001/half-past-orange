@@ -1,0 +1,18 @@
+# idea: every tray gets the same little tango, and every tray has something taken off it; the bassoon is the diet
+# plan: 0 the belt; a tray lands every six seconds: 2.4 the tune complete; 8.4 in G minor; 14.4 without salt, the bassoon has it; 20.4 F major without news; 26.4 and 32.4 wide, E flat; 38.4 the finger: stop; 44.4 only bones of the tune; 50.4 a flower: D major, everything, and one note more
+# tune: a stamp, a quick curl down; the second bar leans on one salty wrong note before it sits
+key D minor
+meter 4/4
+tempo 120
+start 0.4
+transpose -1
+chords: | Dm | Dm | Dm A7 | Dm | Gm | Gm A7 | Dm | Dm | Dm A7 | Dm | F | C7 | F | Bb | F/A | Gm6 | Eb | Eb/G | A7 | N | N | A7 | Dm | A7 | Dm | D | A7 | D |
+p: mf | Z | D5q'> ( F5e E5e ) D5q' A4q' | ( Bb4q. A4e ) G#4q> A4q' | zh ( D5e C5e A4q' ) | G5q'> ( Bb5e A5e ) G5q' D5q' | ( Eb5q. D5e ) C#5q> D5q' | zh ( F5e E5e D5q' ) | D5q'> ( F5e E5e ) D5q' A4q' | ( Bb4q. A4e ) zq A4q' | zh ( D5e C5e A4q' ) | F5q'> ( A5e G5e ) F5q' C5q' | Z | zq ( F5q A5q C6q ) |
+p: mf | ( D6q. C6e Bb5q F5q ) | ( A5q. G5e F5q C5q ) | ( Bb5q G5e E5e Bb4q D5q ) | cresc ( G5q. F5e Eb5q Bb4q ) | ( Bb5q. G5e Eb5q G5q ) | f ( A5q G5e E5e C#5q ) A4q' | [A4 C#5 Bb5]q'> zh. | Z | p zh zq A4q' | mf D5q'> zq D5q' zq | ( Bb4q. A4e ) zh | zq ( F5e E5e ) zh |
+p: f | D5q'> ( F#5e E5e ) D5q' A4q' | ( B4q. A4e ) G#4q> ( A4e C#5e ) | D5q' A5q' D5q'> zq |
+p2: p | Z | zq [F3 A3]q' ze [F3 A3]e' zq | zq [F3 A3]q' zq [G3 C#4]q' | zq [F3 A3]q' zh | zq [G3 Bb3]q' ze [G3 Bb3]e' zq | zq [G3 Bb3]q' zq [G3 A3 C#4]q' | zq [F3 A3]q' zh | zq [F3 A3]q' ze [F3 A3]e' zq | zq [F3 A3]q' zq [G3 C#4]q' | zq [F3 A3]q' zh | zq [A3 C4]q' ze [A3 C4]e' zq | zq [G3 Bb3 E4]q' zq [G3 Bb3 E4]q' | zq [A3 C4]q' zh |
+p2: p | ze ( F3e Bb3e D4e F4q D4q ) | ze ( F3e A3e C4e F4q C4q ) | ze ( E3e G3e Bb3e D4q Bb3q ) | ze ( Eb3e G3e Bb3e Eb4q Bb3q ) | ze ( G3e Bb3e Eb4e G4q Eb4q ) | [G3 C#4]h [G3 C#4]q' zq | Z2 | Z | zq [F3 A3]q' zh | zq [G3 C#4]q' zh | Z | mp zq [F#3 A3]q' ze [F#3 A3]e' [F#3 A3]q' | zq [G3 C#4]q' zq [G3 C#4]q' | [F#3 A3]q' [F#3 A3]q' [F#3 A3]q'> zq |
+b: mp | D2q. D2e A1q zq | D2q. D2e A1q zq | D2q zq A1q zq | D2q. A1e D2q F2q | G2q. G2e D2q zq | G2q zq A1q zq | D2q. A1e D2q C#2q | D2q. D2e A1q zq | D2q zq A1q zq | D2q. A1e D2q E2q | F2q. F2e C2q zq | C2q. C2e G1q zq | F1q A1q C2q F2q |
+b: mp | Bb1q. F2e Bb2q F2q | A1q. F2e A2q F2q | G1q. D2e G2q D2q | Eb2q. Bb1e Eb2q Bb1q | G1q. Bb1e Eb2q G2q | A2q zq A1q' zq | Z2 | p A1q' zq A1q' zq | pp D2q. D2e A1q zq | A1q. A1e E2q zq | D2q A1q D2q' zq | mf D2q. D2e A1q zq | E2q zq A1q zq | D2q' A1q' D2q'> zq |
+r: mp | Z3 | zh D3e' ze A2q' | Z2 | zh D3e' ze D2q' | Z | zh G#3q'> zq | mf G#3e' A3e' zq D3q' A2q' | Z | ( C4q. Bb3e ) G#3q> A3q' | F3q' zq zh | Z | p ( C4h A3h ) | ( Bb3h E3h ) | ( Bb3h G3h ) | ( Eb4h Bb3h ) | ( A3h E3q ) zq | zq mf A2q' zq A2q' | zq ( Bb2q. A2e G#2q> | A2q' ) zh. |
+r: p | zq ( F3e E3e ) zq A2q' | zh G#3q'> A3q' | mp D3q' zq D3q' A2q' | mf F#3q' zq F#3q' D3q' | ( G3q. F#3e ) E3q ( G3e E3e ) | F#3q' A2q' D3q'> zq |

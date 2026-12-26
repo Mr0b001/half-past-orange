@@ -1,0 +1,30 @@
+# idea: the bowler's tune never gets its last note, because that is always the moment in which the pins fall; he plays both sides himself, until somebody comes to play the other one
+# plan: 0 violin struts in G, the ball starts to roll under it, 8.0 thump and pins; second player, the same cat, low in E minor; 15.6 pins; 17.5 the lodger's broom, bassoon grumbles the tune; 25 he gives in and keeps the score, E flat, the ball very slow; 35 strike; both together, G; 48.7 a soft one; 50.5 two violins; 54.4 the last note, at last
+# tune: a sneaking upbeat, two steps, a hop up to the fifth and back; two dry steps; the same a step higher; and a slide to the pins
+key G major
+meter 4/4
+tempo 126
+transpose -1
+start 0.5
+swing .6
+hit 8.0 = 5.1
+hit 15.6 = 9.1
+hit 35.0 = 19.1
+hit 48.7 = 26.1
+ped beat
+chords: | G | Am | D7 | D7 | G | Em | Am | B7 | Em | Em | Am | B7 | Em Bb7 | Eb | Ab | Bb7 | Eb | D7 | G | G | Am | D7 | G7 | C Cm6 | D7 | G | Am | D7 | G |
+v: mf | ze D4e' G4q' B4e D5q'> B4e' | C5q' A4q' zh | ze F#4e' A4q' C5e E5q'> C5e' | D5e' C5e' A4e' F#4e' zh | Z | mp ze B3e' E4q' G4e B4q'> G4e' | A4q' E4q' zh | ze D#4e' F#4q' A4e C5q'>* A4e' | Z |
+v: p | Z3 | zh Bb4q' Bb4q' | Z | zh ze Eb5e' C5e' Ab4e' | Z | zh ze G4e' Bb4e' Eb5e' | mp D5e' C5e' A4e' F#4e' zh | Z |
+v: mf | ze D4e' G4q' B4e D5q'> B4e' | C5q' A4q' zq E4e' G4e' | ze F#4e' A4q' C5e E5q'> C5e' | D5q' F5e' D5e' ze B4e' G4q' | E5q' C5q' Eb5q'> C5q' | dim D5e' C5e' A4e' F#4e' zh | Z | p ze E4e' A4q' C5e E5q' C5e' | D5e' C5e' A4e' F#4e' zq D4q' | G4q' zh. |
+v2: p | Z26 | ze C4e' E4q' A4e C5q' A4e' | zh ze A3e' zq | B3q' zh. |
+r: mf | Z9 | ze B2e' E3q'> G3e B3q'> G3e' | C4q'> C4q'> zq A3e' B3e' | C4e' B3e' A3e' F#3e' D#3q' zq | E3q'> E3q'> zh | mp ( Bb2e Eb3q G3e Bb3q. G3e ) | ( C4q Ab3q' ) zq ( Eb3e F3e ) | ( F3e Ab3q Bb3e D4q. C4e ) | ( Bb3q G3e F3e Eb3q' ) zq | Z | zh zq B2e' C3e' |
+r: mf | D3q' G3q' ze B3q' G3e' | A3q' E3q' zh | ze D3e' F#3q' A3e C4q'> A3e' | B3q' G3q' zq F3e' D3e' | ( G3q E3q ) ( G3q Eb3q' ) | Z | Z | p zh zq E3e' G3e' | F#3q' zh. | zq D3e' G2e' zh |
+p: p | zq [G4 B4]e' ze zh | zq [E4 A4]e' ze ze [E4 A4]e' zq | zq [F#4 C5]e' ze zh | Z | mf B6e3' G6e3' D6e3' B5e3' D6e3' G5e3' B5e' ze zq | p zq [G4 B4]e' ze zh | Z | zh zq [A4 D#5]e' ze | mf G6e3' E6e3' B5e3' G5e' ze zq ze E5e' |
+p: p | zq [G4 B4]e' ze zh | zq [A4 C5]e' ze ze [A4 E5]e' zq | zq [A4 D#5]e' ze zq [F#4 A4]e' ze | [G4 B4]e' ze zq zh | zq [G4 Bb4]q' zq [G4 Bb4]e' ze | ze [Ab4 C5]e' zq [Ab4 C5]e' ze zq | zq [Ab4 D5]q' zq [Ab4 D5]e' ze | ze [G4 Bb4]e' zq zh | Z |
+p: f | D7e3' B6e3' G6e3' D6e3' B5e3' G5e3' D6e' G5e' zq | p zq [G4 B4]e' ze zh | zq [A4 C5]e' ze zh | zq [A4 C5]e' ze zh | ze [F4 B4]e' zq zh | zq [G4 C5]e' ze zh | Z | mp zq B5e3' G5e3' D5e3' zh | p zq [A4 C5]e' ze zh | zq [F#4 C5]e' ze zh | ~[G4 B4 D5]h. zq |
+p2: p | Z2 | cresc D2h A2q D2q | D2e A2e D2e A2e D2e3 A2e3 C3e3 D2e3 A2e3 C3e3 | mf [G1 G2]q'> zh. | Z |
+p2: p | cresc A1h E2q C2q | B1q F#2e B1e D#2e F#2e B1e3 F#2e3 A2e3 | mf [E1 E2]q'> zh. | Z4 |
+p2: pp | Eb2q Bb2e G2q. zq | Ab1q Eb2e C3q Eb2e zq | Bb1q F2e D3q. F2q' | Eb2q Bb2e G2q. zq | p cresc D2q A2e D2e A2e D2e A2e3 C3e3 D2e3 | f [G1 G2]q'> zh. | Z5 | p D2q A2q D2e A2e C3e D2e | mp [G1 G2]q' zh. | Z2 | p [G1 D2]h. zq |
+b: mp | G2q' zq D2q' zq | A2q' zq E2q' G#2q' | Z2 | zq D2q' G1q' zq | E2q' zq B1q' zq | Z2 | zq B1q' E2q' zq | E2q' zh B1q' | A1q' zq C2q' A1q' | B1q' zq D#2q' B1q' | E2q'> E2q'> zh | Z5 | mp zq D2q' G1q' zq |
+b: mp | G2q' zq B1q' D2q' | A1q' zq E2q' G#2q' | A2q' zq D2q' A1q' | G1q' B1q' D2q' G2q' | C2q' E2q' A2q' Eb2q' | Z | zq D2q' G1q' zq | p A1q' zq E2q' zq | D2q' zq A1q' zq | G1q' zh. |
+# heard: upstairs somebody struts, rolls and strikes, again and again; downstairs a broom grumbles, then keeps the score; at the end there are two up there

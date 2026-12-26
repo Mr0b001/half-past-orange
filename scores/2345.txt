@@ -1,0 +1,26 @@
+# idea: seven windows call the cat with one and the same two notes, each a little higher; he has a blues of his own, and it only finds its last note on the warm bonnet
+# plan: 0 Kefir's blues, plucked violin over a slow bass, F minor; 6 the calls (flute) fall into every pause, longer, higher; 18.2 the taxi rolls in and shudders, D flat, the calls all at once; 25 engine off: it ticks, high, slower and slower, the cat asks; 34.4 the leap, F major, the piano takes his blues as a hammock, he puts in lazy words; 45 a last call, nobody comes; 52 he is asleep before the last note
+# tune: three sly steps and a stop a semitone too high, a lazy fall down the chord; the call: a third down, again and again
+key F minor
+meter 12/8
+tempo 103
+start 0.5
+hit 18.2 = 6.1
+hit 34.4 = 11.1
+ped beat
+chords: | Fm7 | Fm7 | Bbm7 | Fm7 | Gm7b5 C7 | Dbmaj7 | Gb | C7 | Fm6 | Dbmaj7 C7 | F6 | Bb7 | F/C D7 | Gm7 C7 | F6 Dbmaj7 | F6 |
+v: mf | zq. C5e' Db5e' C5e' E5q'>* C5e' Ab4q. | zq F4e' Ab4q' Bb4e' C5q. zq. | zq. Db5e' Eb5e' Db5e' F5q'> Db5e' Bb4q. | zq Ab4e' C5q' B4e' Bb4e' Ab4e' F4e' zq. | zq. Db5q' Bb4e' G4q' E4e' zq. |
+v: mp | Z | zh. zq. Bb4e' Db5e' F5e' | E5q' ze zq. zh. | p zq. C5e' Db5e' C5e' E5q'* ze zq. | zq. C5e' Db5e' C5e' E5q' ze zq G4e' |
+v: mf | A4q'> ze zq. zh. | p zq. zq. zq F5e' D5q' ze | Z | zq. D5e' E5e' D5e' zq. zq. | zq. C5e' D5e' C5e' zh. | pp zq. C5e' D5e' C5e' zh. |
+f: p | Z | zh. zq. ( C6q Ab5e | F5q' ) ze zq. zh. | zh. zq. ( Db6q Bb5e | mp G5q. ) zq. zq. ( E5q G5e |
+f: mp | ( Ab5q F5e Db5q. ) ( C6q Ab5e F5q. ) | ( Db6q Bb5e Gb5q. ) ( Gb5q F5e Bb5q Db6e | dim C6q. Bb5q G5e E5q' ) ze zq. | Z | p zh. zq. ( Bb5q G5e |
+f: p | F5q. ) zq. zh. | zh. zq. ( D5q F5e | A5q. F5q. ) zh. | zh. ( Bb5q G5e E5q. ) | pp zh. zq. ( Ab5q F5e | C5h. ) zh. |
+b: mp | F2q' ze C2q' ze Ab1q' C2e' F2q' ze | F2q' ze Ab2q' ze C3q' Ab2e' F2q' ze | Bb2q' ze F2q' ze Db2q' F2e' Bb2q' ze | F2q' ze C2q' ze Ab1q' ze A1q' ze | G1q' ze Bb1q' ze C2q' G1e' C2q' ze |
+b: mp | Db2q' Db2e' ze Ab1q' Db2q' Db2e' ze Ab1q' | Gb2q' Gb2e' ze Db2q' Gb2q' Gb2e' ze Db2q' | C2q'> ze zq. zh. | Z | Db2q' ze zq. C2q' ze zq. |
+b: p | F2q. C2q. F2q. A2q. | Bb2q. F2q. D2q. F2q. | C2q. F2q. D2q. A2q. | G2q. D2q. C2q. E2q. | F2q. C2q. Db2q. Ab1q. | F1h. zh. |
+p: p | zq [Eb4 Ab4]e' zq. zq. zq [Eb4 Ab4]e' | zq. zq [Eb4 Ab4]e' zq [Eb4 Ab4]e' zq. | zq [Db4 Ab4]e' zq. zq. zq [Db4 F4]e' | zq [C4 Eb4]e' zq. zq. ( Ab4e C5e Eb5e | Db5q' ) ze zq [F4 Bb4]e' zq [E4 Bb4]e' zq. |
+p: mp | ze [Ab3 F4]e' [Ab3 F4]e' zq. ze [Ab3 F4]e' [Ab3 F4]e' zq. | ze [Bb3 F4]e' [Bb3 F4]e' zq. ze [Bb3 Gb4]e' [Bb3 Gb4]e' ze [Bb3 Gb4]e' ze | [Bb3 E4 G4]q.> zq. p C7e' ze G6e' zq E6e' | C7e' zq zq. zq. zq Ab6e' | pp zh. G6e' zq zq. |
+p: mp | ( C5e D5e C5e F5q C5e A4h. ) | ( D5e Eb5e D5e F5q D5e Bb4q. ) zq. | ( C5e D5e C5e A5q F5e C5q. ) ( A4q C5e | Bb4e C5e Bb4e F5q D5e Bb4q. ) ze ( G4e Bb4e | p A4h. ) ( Ab4q C5e F5q. ) | pp zh. zq. ~[D4 A4 C5]q. |
+p2: p | Z4 | Z | Z | Z | Z | p [C3 D4]h. zh. | [Db3 Ab3]q. zq. [C3 Bb3]q. zq. |
+p2: p | ze C3e A3e ze C3e A3e ze C3e A3e ze ze ze | ze D3e Ab3e ze D3e Ab3e ze D3e Ab3e zq. | ze C3e A3e ze C3e A3e ze D3e F#3e zq. | ze D3e Bb3e ze D3e F3e ze E3e Bb3e zq. | ze C3e A3e zq. ze Ab3e C4e zq. | [F3 C4]h. zh. |
+# heard: a cat sings its own blues through all the calling, an engine ticks itself cold, a leap, and sleep

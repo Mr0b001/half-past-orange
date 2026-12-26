@@ -1,0 +1,27 @@
+# idea: the sea sings a siciliana whose last note it has lost in the sand; the detector knows only one note, and it is that one
+# plan: 0 flute over rocking water, G sharp minor, the line breaks off before the key note; 12.6 the detector has the missing note, slow, then quicker, the bassoon tries wrong ones beside it; 18.6 digging downwards; one breath; 24.5 there it is: E major, the same tune, now it can finish; 34.7 he shows it to the sea, bassoon, A and D; 41 the first tune, and he puts in the last note himself; 51 the sea asks again; 54 one beep
+# tune: a dotted roll up to a fourth and a slow fall back, like a small wave; the last roll stops with one foot in the air
+key G# minor
+meter 6/8
+tempo 90
+start 0.5
+hit 12.6 = 7.1
+hit 24.5 = 13.1
+hit 41.0 = 21.1
+rit 2
+chords: | G#m | G#m | F# | E | C#m7 | D#7 | N | N | N | C#m | A | D#7 | E | E | F#m7 | C#m7 | B7 E | A | D | D#7 | G#m | F# | E | D#7 G#m | E | D#7 | G# |
+f: mf | zq. zq D#5e | ( G#5e. A#5s B5e D#6q ) B5e | ( C#6e. B5s A#5e F#5q ) D#5e | ( G#5e. A#5s B5e E6q ) D#6e | ( C#6e. B5s G#5e B5q ) G#5e | dim ( A#5e. G#5s F##5e' ) zq. | Z6 |
+f: mf | ( G#5q._ G#5q ) B4e | ( E5e. F#5s G#5e B5q ) G#5e | ( A5e. G#5s F#5e C#5q ) B4e | ( E5e. F#5s G#5e C#6q ) B5e | ( A5e. G#5s F#5e G#5q. ) | p zq. ( A5e. B5s C#6e | D6q. ) zq. | zq. zq D#5e |
+f: mf | ( G#5e. A#5s B5e D#6q ) B5e | ( C#6e. B5s A#5e F#5q ) D#5e | ( G#5e. A#5s B5e E6q ) D#6e | dim ( A#5e. G#5s F##5e' ) zq. | Z | pp ( A#5e. G#5s F##5e' ) zq. | Z |
+r: p | Z | Z | zq. zq ( F#3e | E3q. G#3q ) ze | zq. ( E3q G#3e | D#3q' ) ze zq. | mp zq. ( A#3e. G#3s F##3e' ) | zq ze zq ( B3e | A#3e A3e' ) ze zq. | mf ( G#3e. F#3s E3e' ) ( E3e. D#3s C#3e' ) | ( E3e. D3s C#3e' ) ( C#3e. B2s A2e' ) | D#3e' ze A#2e' D#2e'> zq |
+r: p | Z | zq. ( E3q G#3e | A3q. ) zq. | zq. ( E3q G#3e | B3q D#4e E4q ) C#4e | mf ( A3e. B3s C#4e E4q ) C#4e | ( D4e. C#4s A3e F#3q ) A3e | ( C#4e. B3s A#3e F##3q ) ze |
+r: p | zq. ( D#3q G#3e | F#3q. ) zq ( F#3e | E3q. B3q ) ze | mf zq. G#3q. | p ( E3e. F#3s G#3e B3q ) G#3e' | Z | Z |
+p: pp | ze ( D#4e G#4e B4q G#4e ) | ze ( D#4e G#4e B4q ) ze | ze ( C#4e F#4e A#4q ) ze | ze ( E4e G#4e B4q ) ze | ze ( E4e G#4e ) zq [E4 G#4]e' | ze ( F##4e A#4e C#5e A#4e F##4e ) |
+p: mp | G#5e' zq zq. | G#5e' zq G#5e' zq | G#5e' ze G#5e' ze G#5e' ze | mf zq. ( G#4s E4s C#4e' ) ze | zq. ( E4s C#4s A3e' ) ze | [F##3 C#4]e' ze [F##3 C#4]e' [A#3 C#4]e' zq |
+p: mp | ( G#4s B4s E5s G#5s B5s E6s G#6e E6e B5e ) | p ze ( G#4e B4e E5q B4e ) | ze ( A4e C#5e E5e C#5e A4e ) | ze ( G#4e C#5e E5q C#5e ) | ze ( F#4e A4e [G#4 B4]q ) ze | ( A4e C#5e E5e ) zq [C#5 E5]e' | ( D5e F#5e A5e F#5e D5e A4e ) | ze ( F##4e A#4e C#5q ) ze |
+p: p | ze ( D#4e G#4e B4e G#4e D#4e ) | ze ( C#4e F#4e A#4q ) ze | ze ( E4e G#4e B4e E5e B4e ) | ze ( F##4e C#5e [D#4 B4]q ) ze | ( G#4e B4e E5e ) zq. | Z | pp ~[B#4 D#5]q. G#5q. |
+p2: p | G#2q. D#3q. | G#2q. D#3q' ze | F#2q. C#3q' ze | E2q. B2q. | C#2q. G#2q' ze | D#2q. zq. | G#2q' ze zq. | zq. D#2q' ze | F##2e' zq G#2e' zq | mp C#2q' ze G#2q' ze | A1q' ze E2q' ze | D#2q' ze zq. |
+p2: mp | E2q. B2q. | p E2q. B2q E3e | F#2q. C#3q. | C#2q. G#2q. | B1q. E2q. | A1q. E2q A2e | D2q. A2q. | D#2q. A#2q' ze |
+p2: p | G#2q. D#3q. | F#2q. C#3q' ze | E2q. B2q. | D#2q. G#2q. | E2q. B2q' ze | D#2q' ze zq. | pp [G#1 D#2]h. |
+g: p | Z12 | G#6e' zq zq. | Z14 |
+# heard: a wave of a tune loses its last note, a detector beeps on it, somebody digs, finds it, sings it to the sea, and it is lost once more

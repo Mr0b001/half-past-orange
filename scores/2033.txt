@@ -1,0 +1,26 @@
+# idea: when the dancer stands on his hands the whole band does it too: the bass has the tune and the oom-pah hangs from the ceiling
+# plan: 0 door, bass groove in five; 5.2 kalimba dances, E flat with a sharp fourth; 14.5 he spins: the piano turns with him, B major; 23.9 handstand: tune in the bass, its old bass line high in the piano, kalimba only claps; 36 split: one chord, breath; 41 the bow, the tune as a small minuet; 46 a coin; 48 green, once more, already leaving; 55 one long E flat
+# tune: two steps up to a leaning sharp note that slides home late, two steps back; a stamp, a hole, two claps
+key Eb lydian
+meter 5/4
+tempo 126
+start 0.5
+hit 23.9 = 11.1
+hit 36.0 = 16.1
+hit 41.0 = 18.1
+hit 48.0 = 21.1
+chords: | Eb | Eb | Eb | F/Eb | Eb | Cm7 F7 | B | B/D# | E | F#7 Bb7 | Eb | F/Eb | Eb | Cm7 F7 | Bb7 | Ebmaj7 | N | Ab | Fm7 Bb7 | Eb | Eb | F/Eb | Cm7 B | Eb |
+k: mf | Z | zh. zq Bb3e' Bb3e' | Eb4e' G4e' A4q.> Bb4e_ Bb4q G4e' F4e' | ( A4e G4e ) F4q' zq C4e' F4e' zq | Eb4e' G4e' A4q.> C5e_ C5q Bb4e' A4e' | G4q.> F4e_ F4q Eb4q' zq |
+k: mp | zh zq F#4e' F#4e' zq | D#4e' F#4e' G#4q. A#4e_ A#4q F#4e' D#4e' | zh zq B4e' G#4e' zq | cresc C#4e' E4e' F#4q' ze Ab4e' Bb4q' D5q'> |
+k: p | zq ze G4e' ze G4e' zh | zq ze A4e' zq A4e' A4e' zq | zq ze G4e' ze G4e' zh | zq ze G4e' zq A4e' A4e' zq | zh. Bb4e' Bb4e' zq | mf G4q'> zh zh | Z |
+k: mp | zh. ( C5q. Bb4e | Ab4q ) zh zh | zq Bb4e' Eb5q.> zh | mf Eb4e' G4e' A4q.> Bb4e_ Bb4q G4e' F4e' | ( A4e G4e ) F4q' zq C4e' F4e' zq | mp G4q.> F4e_ F4q D#4q' zq | Eb4h. zh |
+p: mp | [G3 A3 Eb4]q'> zq [G3 A3 Eb4]q'> zh | Z | ze [G3 Bb3]e' zh ze [G3 Bb3]e' zq | ze [A3 C4]e' zq [A3 C4]q' zh | ze [G3 Bb3]e' zh ze [G3 Bb3]e' zq | ze [Bb3 Eb4]e' zh [A3 Eb4]q' zq |
+p: mf | ( B4s C#5s D#5s F#5s D#5s C#5s B4s F#4s B4q' ) zh | p zq [F#4 B4]q' zq [F#4 B4]q' zq | mf ( B4s C#5s E5s G#5s E5s C#5s B4s G#4s B4q' ) zh | cresc ( A#4s C#5s E5s F#5s E5s C#5s A#4e' ) ( Bb4s D5s F5s Ab5s F5s D5s Bb4e' ) zq |
+p: p | Eb5q. Eb5e' Bb5q' Db6q' Bb5q' | Eb5q. Eb5e' A5q' C6q' A5q' | Eb5q. Eb5e' Bb5q' Db6q' Bb5q' | Eb5q. G5e' C6q' ( A5q Eb5q ) | cresc D5q' F5q' Ab5q' ( F5e Ab5e ) D6q' | f [Eb4 G4 D5]q.> zq. zh | p zh. ( D5e' Eb5e' ) zq |
+p: mp | ( C5q Eb5q Ab5q. G5e Eb5q ) | ( Ab4q C5q F5q. ) D5e' Bb4q' | p ( G5h. F5q Eb5q ) | mf ze [G3 Bb3]e' zh ze [G3 Bb3]e' zq | ze [A3 C4]e' zq [A3 C4]q' zh | mp ze [G3 Eb4]e' zh [F#3 B3]q' zq | p ~[G3 Bb3 Eb4]h. zh |
+p2: p | [Eb2 Bb2]q'> zq [Eb2 Bb2]q'> zh | Z | Z | Z | Z | Z | [B2 F#3]q' zq [B2 F#3]q' zh | Z | [E3 B3]q' zq [E3 B3]q' zh | [F#2 E3]q' zq [Bb2 Ab3]q' zh |
+p2: pp | Z | Z | Z | Z | Z | mp [Eb2 Bb2]q.> zq. zh | Z | p [Ab2 Eb3]h. [C3 Eb3]h | [F2 C3]h. [Bb2 Ab3]h | [Eb3 Bb3]h. zh | Z | Z | Z | p [Eb2 Bb2]h. zh |
+b: mf | zh. zq Eb2e' Eb2e' | Eb2q. Eb2e' Bb2q' Db3q' Bb2q' | Eb2q. Eb2e' Bb2q' Db3q' Bb2q' | Eb2q. Eb2e' A2q' C3q' A2q' | Eb2q. Eb2e' Bb2q' Db3q' Bb1q' | C2q. C2e' G2q' F2q' A1q' |
+b: mf | B1q. B1e' F#2q' A2q' F#2q' | D#2q. D#2e' F#2q' B2q' F#2q' | E2q. E2e' B1q' G#2q' E2q' | F#2q. C#2e' Bb1q' D2q' F2q' |
+b: f | Eb2e' G2e' A2q.> Bb2e_ Bb2q G2e' F2e' | ( A2e G2e ) F2q' zq C2e' F2e' zq | Eb2e' G2e' A2q.> C3e_ C3q Bb2e' A2e' | G2q.> Eb2e_ Eb2q F2q' zq | F2e' Ab2e' Bb2q.> D3e_ D3q Bb2e' Ab2e' | Eb2q.> zq. zh | Z |
+b: p | Ab1h. Eb2h | F1h. Bb1h | Eb2h. zq Eb2e' Eb2e' | mf Eb2q. Eb2e' Bb2q' Db3q' Bb2q' | Eb2q. Eb2e' A2q' C3q' A2q' | mp C2q. C2e' G2q' B1q' F#2q' | p Eb2h. zh |

@@ -1,0 +1,21 @@
+# idea: her song has one loose note, always the same high D, always a little off the beat; when the door opens the wrong way it drops out by itself, and from then on the song has a gap, and the wind whistles through it
+# plan: 0.5 kalimba sings, F, the loose D wobbles; 15 waiting: piano takes over in D minor, the kalimba only wobbles; 21 a careful pull; 27–35 eight steps in the corridor, bass, quicker and quicker, F minor, the song in crumbs; 36.5 eyes shut, breath held; 40 the door: D major, and at 41 the D falls down the stairs; 47 the song with a hole, a flute in the hole; 55.7 there it hangs
+# tune: two short steps up, one long, and the loose one on the wrong half of the beat
+key F major
+meter 3/4
+tempo 100
+start 0.5
+chords: | F | F/A | Gm7 | C7 | F7/A | Bb | C7 | F | Dm | Dm/F | Gm | Gm6 | A7 | Dm | Fm | Fm | Db7 | Gb | C7 | C7 | C7sus4 | N | D | D | Gm7 | C7 | F | F/A | Gm7 | C7 | F | F |
+k: mf | ( F4e G4e ) A4q. D5e | C5q A4q' zq | ( F4e G4e ) Bb4q. D5e | C5q ( G4e E4e ) zq | ( A4e Bb4e ) C5q. D5e | ( D5q. C5e ) Bb4e' G4e' | ( A4q. F4e ) G4e' E4e' | F4q' zq ze D5e |
+k: p | zq ze D5e ( C#5e D5e ) | Z | zq ze D5e ( C5e D5e ) | zh. | mp ( D5e C#5e D5e C#5e ) E5q' | D5q' zh | p ( F4e G4e ) Ab4q' zq | F4e' G4e' ze zs Ab4s' zq | ( Ab4e Bb4e ) ze zs B4s' Db5e' ze | zq ( Db5e Bb4e ) zq | C5e' zq zs Bb4s' C5e' ze | E4e' G4e' zq Bb4e' ze |
+k: pp | ( D5e C5e D5e C5e ) D5q_ | D5h. | f zq ze ( D5s A4s F#4s D4s ) A3e' | p ze D4s' A3s' ze D4e' zq | Z | p zq ze ( G4e E4e ) ze | mf ( F4e G4e ) A4q' zq | C5q ( A4e C5e ) zq | ( F4e G4e ) Bb4q' zq | C5q ( G4e E4e ) zq | ( F4e G4e ) A4q' zq | Z |
+f: p | Z24 | Z | zh ( E5e G5e | A5q' ) ze ( D6e C6q' ) | zh ( A5e F5e | G5q' ) ze ( D6e Bb5q' ) | zh ( E5e G5e | F5e' ) ze zq D5q | Z |
+p: pp | zq [A3 C4]q' [A3 C4]q' | zq [A3 F4]q' zq | zq [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 C4]q' zq | zq [A3 Eb4]q' [A3 Eb4]q' | zq [Bb3 D4]q' zq | zq [Bb3 C4]q' [Bb3 C4]q' | [A3 C4]q' ( C5e A4e F4q' ) |
+p: mp | ( A4q. G4e F4q ) | ( E4q. F4e D4q' ) | ( Bb4q. A4e G4q ) | ( Bb3e D4e E4e G4e Bb4q ) | pp [G3 E4]h. | p ( F4q. E4e D4q' ) |
+p: pp | [Ab3 C4]q' zh | [Ab3 C4]q' zh | [Ab3 F4]q' zh | zq [Gb3 Bb3]q' zq | [G3 E4]q' zh | [G3 Bb3]q' zh | [F3 Bb3]h. | Z | mp ~[D3 F#3 A3 D4 F#4]h. | Z | p zq [Bb3 F4]q' zq | [Bb3 E4]q' zh |
+p: pp | zq [A3 C4]q' [A3 C4]q' | zq [C4 F4]q' [A3 C4]q' | zq [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 C4]q' zq | pp [A3 C4]h. | Z |
+p2: p | Z8 | D3q' zq A2q' | F2q' zq A2q' | G2q' zq D3q' | E2h. | [A1 A2]h. | D2q A2q zq | Z | Z | Z | Z | Z | Z | [C2 C3]h. | Z | [D2 A2]h. | Z8 | Z |
+b: mp | F2q' zq C2q' | A1q' zq C2q' | G1q' zq D2q' | C2q' zq E2q' | A2q' zq F2q' | Bb2q' G2q' D2q' | C2q' zq C2q' | F2q' C2q' zq | Z | Z | Z | Z | Z | Z |
+b: mf cresc | zh F1q'> | zq ze F1e'> zq | zq F1q'> zq | Gb1q'> zq Gb1q'> | zq G1q'> ze G1e'> | f zq C2q'> zq | Z | Z | p Z | Z | zh G1q' | C2q' zh |
+b: mp | F2q' zq C2q' | A1q' zq F1q' | G1q' zq D2q' | C2q' G1q' zq | F1q' zh | Z |
+# heard: a wobbling note in a small song, somebody comes nearer and nearer, the note falls out, and the song goes on with a gap and a whistle

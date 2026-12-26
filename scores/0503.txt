@@ -1,0 +1,28 @@
+# idea: the press sings like a newsboy, the same cry on every sheet; the printer reads it back to himself, and his thumb leaves a smudge in the tune that stays in print
+# plan: 0 press, C major; 2.3 flute, the cry; 23.3 he pulls a sheet out: the last note is torn off, A flat, bassoon reads the same cry aloud, the press runs on under him; 36 he wipes his nose: two smears, F, F sharp, G; 41.5 the cry again, now with the smear in it, both; 50.5 the sheet is folded: four notes, two notes, one
+# tune: a short call, a long note a third higher, back; the answer hangs on a syncopation; higher the second time
+key C major
+transpose -1
+meter 4/4
+tempo 132
+start 0.5
+hit 23.3 = 13.1
+hit 36.0 = 20.1
+hit 50.5 = 28.1
+chords: | C | C | Am7 | Dm7 | G7 | C/E | F | Am7 D7 | G7 | C | C7/Bb | F/A Fm/Ab | Ab | Fm7 | Bbm7 | Eb7 | Ab/C | Db | G7 | G7 | G7 | G7 | C | Am7 | Dm7 | G7 | F Fm | C/G | G7 | C |
+f: mf | zh zq ( G4e B4e | C5q' ) ( E5q. D5e ) C5q' | A4q' C5q> zq ( C5e D5e | F5q. E5e ) D5q' F5q' | ( E5e D5e ) B4q> zq ( D5e E5e | G5q' ) ( A5q. G5e ) E5q' | ( F5e E5e ) C5q> zq. A4e | ( C5e B4e A4e C5e F#5q. E5e | D5q' ) zq zh |
+f: mf | C5q' ( E5q. D5e ) C5q' | ( Bb4e C5e ) G5q> zq ( E5e F5e | cresc A5q. G5e Ab5q F5q ) |
+f: p | Z | zh ( Eb5e3 F5e3 Eb5e3 ) C5q' | Z | zh. ( Eb5e3 F5e3 G5e3 ) | Z | zh ( Ab5e3 Bb5e3 Ab5e3 ) F5q' | Z | Z | zh mp ( F5e F#5e ) G5q'> | zh zq mf ( G4e B4e |
+f: mf | C5q' ) ( E5q. D5e ) C5q' | A4q' C5q> zq ( C5e D5e | F5q. E5e ) D5q' F5q' | ( E5e Eb5e ) D5q'> zq ( D5e E5e | f A5q. G5e Ab5q F5q ) | mf ( G5e E5e D5e C5e ) zh | mp ( G5e C5e ) zq zh | C5q' zh. |
+r: mp | Z | Z | zh ( E3e G3e ) A3q' | Z | zh ( G3e A3e ) B3q' | Z | zh ( F3e A3e ) C4q' | Z | zq ( G3q. F3e ) D3q' | Z | zh ( E3e G3e ) Bb3q' | Z |
+r: mf | Ab3q' ( C4q. Bb3e ) Ab3q' | F3q' Ab3q zq ( Ab3e Bb3e | Db4q. C4e ) Bb3q' Db4q' | ( C4e Bb3e ) G3q zq ( Bb3e C4e | Eb4q' ) ( F4q. Eb4e ) C4q' | ( Db4e C4e ) Ab3q' zq. F3e | dim ( Ab3e G3e F3e D3e ) B2q' zq |
+r: mp | zh ( F3e F#3e ) G3q'> | Z | zq ( F3e F#3e ) G3q'> zq |
+r: mf | zh ( E3e G3e ) C4q' | zh ( A3e G3e ) E3q' | zq ( A3q. G3e ) F3q' | zh ( F3e F#3e ) G3q' | ( C4q. A3e B3q Ab3q ) | zh ( G3e E3e D3e C3e ) | mp zh ( G3e C3e ) zq | C3q' zh. |
+p: mp | ze [E4 G4]e' zq ze G4e' ( G4s A4s G4s E4s ) | p ze G4e' zq zh | ze [E4 G4]e' ze G4e' zh | ze A4e' zq ze A4e' zq | ze [D4 F4]e' ze F4e' zh | ze C5e' zq zh | ze [F4 A4]e' ze A4e' zh | ze G4e' zq [D4 F#4]e' ze zq | mp ( G5s A5s G5s F5s ) D5e' B4e' ( F5s G5s F5s D5s ) B4e' G4e' |
+p: p | ze G4e' zq ze G4e' zq | ze [E4 Bb4]e' ze Bb4e' zh | cresc ze C5e' zq ze C5e' [F4 C5]e' ze |
+p: pp | ~[C5 Eb5 Ab5]e'> ze zq ze C5e' Eb5e' ze | ze Ab4e' C5e' ze zh | ze Bb4e' Db5e' ze ze Bb4e' F5e' ze | ze Bb4e' Db5e' ze zh | ze C5e' Eb5e' ze ze C5e' Ab5e' ze | ze Ab4e' Db5e' ze zh | ze B4e' D5e' ze ze B4e' F5e' ze | ze B4e' D5e' ze zh | p ze F4e' zq zq. F4e' | ze [B3 F4]e' zq ze F4e' ( G4s A4s B4s D5s ) |
+p: mp | E5e' G4e' zq zh | ze [E4 G4]e' ze G4e' ( G4s A4s G4s E4s ) zq | ze [F4 A4]e' zq ze A4e' zq | ze B4e' ze B4e' zh | [F4 A4]e' ze ze A4e' [F4 Ab4]e' ze zq | p ze G4e' zq zq. G4e' | zq [F4 B4]q' zq [F4 B4]q' | [E4 G4]q' zh. |
+b: mp | C2q. G2e zq G1q' | C2q. G2e zq zq | A1q. E2e zq A1q' | D2q. A2e zq zq | G1q. D2e zq G2q' | E2q. G2e zq zq | F2q. C2e zq A1q' | A1q. E2e D2q F#2q' | G2q' D2q' B1q' G1q' | C2q. G2e zq zq | Bb1q. G2e zq Bb1q' | A1q. F2e Ab1q C2q' |
+b: p | Ab1q. Eb2e zq zq | F2q. C2e zq F1q' | Bb1q. F2e zq zq | Eb2q. Bb2e zq G2q' | C2q. Eb2e zq zq | Db2q. Ab2e zq F2q' | G2q. D2e zq zq | G1q. G1e zh | G1q. G1e zh | G1q. D2e G2q' B1q' |
+b: mp | C2q. G2e zq C2q' | A1q. E2e zq zq | D2q. A2e zq F2q' | G1q. D2e zq zq | F2q. C2e F1q Ab1q' | G1q' zq zq G1q' | G1q' zh. | C2q' zq C2q' zq |
+# heard: a machine cries the news, a man reads it slowly under his breath, sniffs, and the paper gets smaller and smaller

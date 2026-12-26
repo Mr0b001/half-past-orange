@@ -1,0 +1,27 @@
+# idea: every phrase of the violin has a hole in its second bar, because the box has no floor; the post is the note that fills the hole, and from then on somebody always answers from below
+# plan: 0 plucked violin over high piano, D major, nothing below D4, two holes; 9 the cello, crooked, turns by semitones: the post comes in; 19 it stands: first bass note, the same tune with a floor; 28, 29, 30 three knocks from outside, three small notes answer; 32 B flat, the tune inside the wood, cello, curtain of piano; 44 an eye at the hole, all hold still; 50, 51 two knocks; 52 the tune, and the bass has the last note
+# tune: long-short up the chord like a swing, a little turn, a hole
+key D major
+meter 6/8
+tempo 90
+start 0.5
+hit 19.0 = 10.1
+hit 28.0 = 15.1
+hit 50.0 = 26.1
+chords: | D | D | Em | A7 | D | Em D | N | N | N | D | Bm D | Em | A7 | D | D | D | Bb | Bb | Cm7 | F7 | Gm | A7 | Gm/D | D | A7sus4 | D | D | D |
+v: mf | A4q D5e F#5q E5e | D5e A4e B4e A4e' zq | G4q B4e E5q D5e | C#5q' ze zq A4e' | A4q D5e F#5q A5e | G5e E5e C#5e D5q' ze | p zq. zq F5e' | E5e' ze C#5e' zq. | A4e' ze ze zq. |
+v: f | A4q D5e F#5q E5e | D5e A4e B4e A4e' zq | G4q B4e E5q D5e | C#5q' ze zq A4e' | A4q D5e F#5q A5e' | Z | zq. A5e' F#5e' D5e' |
+v: p | zq. zq D5e' | ze F5e' D5e' zq. | zq. zq Eb5e' | ze C5e' Eb5e' C5e' A4e' ze | Bb4e' ze D5e' zq. | zq C#5e' E5e' C#5e' A4e' |
+v: pp | Z | zq. ze A4e' B4e' | A4e' ze ze zq. | mp zq. zq A4e' | mf A4q D5e F#5q E5e | p D5e A4e B4e A4e' zq |
+s: p | Z5 | zq. ( Bb3q A3e | G#3q B3e F4q ) ze | ( E4q Eb4e D4q C#4e | C4q Bb3e A3q' ) ze |
+s: mp | Z | zq. zq ( F#4e | G4q. E4q D4e | E4q' ) ze zq. | zq ( F#4e A4q F#4e' ) | Z | Z |
+s: mf | ( F3q Bb3e D4q C4e | Bb3e F3e G3e F3q' ) ze | ( Eb3q G3e C4q Bb3e | A3q' ) ze zq ( F3e | Bb3q D4e G4q F4e | E4e C#4e A3e G3q' ) ze |
+s: pp | Z4 | mp ( F#3q A3e D4q C#4e | D4q.' ) zq. |
+p: p | [D4 A4]q' ze zq [A4 D5]e' | [F#4 A4]q' ze zq. | [E4 B4]q' ze zq [G4 B4]e' | [E4 A4]q' ze zq. | [D4 A4]q' ze ze [F#4 D5]e' [F#4 D5]e' | [G4 B4]q' ze [F#4 A4]q' ze | pp ( G#4e B4e D5e F5q' ) ze | ( G4e Bb4e C#5e E5q' ) ze | Z |
+p: p | [D4 F#4 A4]q'> ze ( D6e A5e F#5e ) | zq [D4 F#4]e' zq [D4 F#4]e' | pp ze [E4 G4]e' [E4 G4]e' ( B5e G5e E5e ) | zq [C#4 G4]e' zq [C#4 G4]e' | ze [D4 F#4]e' [D4 F#4]e' zq. | [D3 A3 D4]e'> zq [D3 A3 D4]e'> zq | [D3 A3 D4]e'> zq zq. |
+p: pp | ( D5e F5e Bb5e A5e F5e D5e ) | ( D5e F5e Bb5q' ) F5e' ze | ( Eb5e G5e Bb5e C6e Bb5e G5e ) | ( Eb5e A5e C6q' ) A5e' ze | ( D5e G5e Bb5e D6e Bb5e G5e ) | ( C#5e E5e A5e G5q' ) ze |
+p: pp | ~[G4 Bb4 D5]q. zq. | ~[F#4 A4 D5]q. zq. | zq. [E4 A4 D5]q' ze | p [D3 A3 D4]e' zq [D3 A3 D4]e' zq | ze [D4 F#4]e' [D4 F#4]e' ( D6e A5e F#5e ) | zq [D4 F#4]e' zq. |
+b: mp | Z9 | D2q.> D2q' A2e' | B1q' ze D2q.> | E2q' ze E2q' B2e' | A2q' ze A1q.> | D2q' A2e' F#2q' ze | mf D2e'> zq D2e'> zq | D2e'> zq zq. |
+b: mp | Bb1q. F2q' D2e' | Bb1q' ze F2q. | C2q. G2q' Eb2e' | F2q' ze A1q. | G1q. D2q' G2e' | A1q. A2q' ze |
+b: p | Z3 | mp D2e' zq D2e' zq | D2q' A2e' F#2q' A2e' | zq. p D2q. |
+# heard: a violin with a hollow place in it; something is turned into position; with one low note the whole box has a voice, and it answers when you knock

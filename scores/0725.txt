@@ -1,0 +1,35 @@
+# idea: nine people wait in nine-time; hope is nine quick notes, a head after another, and disappointment the same nine, slowly down
+# plan: 0 plucked violin, a dry limping dance over a walking bass, F sharp minor; 7.3 nine heads turn; 9 the tram, bassoon, D major, rolls in, passes, sinks by a semitone; 15 nine heads sink; 17 the dance half asleep in the piano; 25.6 heads up; 27.7 a service car in work boots, F, passes, sinks; 36 heads down; 38 violin alone, almost gives up; 42.4 heads up once more; 44.4 it stops: A major, violin and bassoon arm in arm; 50.7 brakes, two notes of the bell; one head is still turned
+# tune: tap-tap, long, long, and a quick three: two and two and two and three
+# heard: a queue shifts from foot to foot, looks up, something big rolls past and goes flat, twice; the third one stops
+key F# minor
+meter 9/8
+tempo 129
+start 0.5
+hit 25.6 = 13.1
+hit 42.4 = 21.1
+ped beat
+chords: | F#m | D | C#7 | F#m | D | G | Db | Gb | F#m | Bm | D#dim7 | C#7 | C#7 | F | Bb | E | A | A#dim7 | F#m | C#7 | E7 | A | D | E7 | A | A |
+v: mf | C#5e' C#5e' B4q' A4q' ( B4e C#5e ) F#4e' | D5e' D5e' C#5q' A4q' ( B4e A4e ) F#4e' | G#4e' G#4e' B4q'> A4e' G#4e' ( F4e G#4e ) C#4e' | F#4q' zq zq zq. |
+v: f | F#5e' F#5e' E5q' D5q' ( E5e F#5e ) A4e' | G5e' G5e' F#5q' D5q' ( E5e D5e ) B4e' | mp zq G#4q' zq F4q' ze | Z |
+v: p | zq zq F#5e' F#5e' zq. | zq zq zq zq F#5e' | zq A4e' A4e' zq zq. | G#4q' zq B4e' B4e' zq. | Z |
+v: mf | ze A4e' zq C5q' zq A4e' | ze Bb4e' zq D5q' zq Bb4e' | mp ze G#4e' zq B4q' zq. | Z | Z |
+v: p | C#5e' C#5e' B4q' A4q' zq. | G#4e' G#4e' zq zq zq. | Z |
+v: f | E5e' E5e' D5q' C#5q' ( D5e E5e ) A4e' | F#5e' F#5e' E5q' D5q' ( E5e F#5e ) A5e' | G#5e' G#5e' E5q' D5q' ( C#5e D5e ) B4e' | mp A4q' zq zq zq. | zq zq p C#5e' C#5e' zq. |
+b: mp | F#2q' C#3q' F#2q' C#2q.' | D2q' A2q' D2q' A2q' F#2e' | C#2q' G#2q' C#2q' E#2q.' | F#2q' zq C#2q' F#2q.' | D2q' A2q' D2q' F#2q.' | G2q' D3q' G2q' B2q' A2e' | C#2q' G#2q' C#2q' zq. | F#1q' zq zq zq. |
+b: p | F#2q' zq C#2q' F#2q.' | B1q' zq F#2q' B2q.' | D#2q' zq A2q' zq. | C#2q' zq G#1q' zq. | C#2q' zq zq zq. |
+b: mf | F1q'> C2q' F1q' C2q.' | Bb1q'> F2q' Bb1q' D2q' C2e' | dim E2q' B1q' E1q' zq. | p A1q' zq E2q' zq. | A#1q' zq zq zq. |
+b: pp | F#2q' zq zq C#2q.' | C#2q' zq zq zq. | E2q' zq E2q' E2q' E2e' |
+b: mf | A2q' E2q' A2q' C#3q.' | D3q' A2q' F#2q' D2q.' | E2q' B2q' E2q' G#2q.' | mp A2q' E2q' C#2q' zq. | p A1q' zq zq zq. |
+r: mf | Z4 | f ( D3q F#3q A3q ) F#3e' D3e' A2e' | ( G3q A3q B3q ) G3e' D3e' B2e' | mp dim ( C#3q F3q G#3q ) F3e' C#3e' G#2e' | p ( F#3q C#3q A#2q ) zq. | Z5 |
+r: f | F2e' F2e' ( A2q C3q ) ( D3e C3e ) A2e' | Bb2e' Bb2e' ( D3q F3q ) ( G3e F3e ) D3e' | mp dim E2e' E2e' ( G#2q B2q ) ( C#3e B2e ) G#2e' | p ( A2q E2q' ) zq zq. | Z4 |
+r: mf | C#4e' C#4e' ( B3q A3q ) ( B3e C#4e ) E3e' | D4e' D4e' ( C#4q A3q ) ( C#4e D4e ) F#4e' | E4e' E4e' ( B3q G#3q ) ( A3e B3e ) G#3e' | mp A3q' zq zq zq. | Z |
+p: p | zq [F#4 A4]e' ze zq zq [F#4 A4]e' | zq [F#4 A4]e' ze zq zq. | zq [F4 B4]e' ze zq zq. | zq mp ( F#4s A4s C#5s E5s F#5s G#5s A5s B5s C#6s' ) zs zq |
+p: p | zq [A4 D5]e' ze zq zq. | zq [B4 D5]e' ze zq zq [B4 D5]e' | zq [G#4 C#5]e' ze zq zq. | mp dim ( C#6e A#5e G#5e F#5e E#5e D#5e C#5e A#4e G#4e ) |
+p: mp | C#5e' C#5e' ( B4q A4q ) ( B4e C#5e ) F#4e' | D5e' D5e' ( C#5q B4q ) ( C#5e B4e ) F#4e' | zq C5q ( A4q F#4e ) A4e' ze | zq [F4 B4]q' zq zq. | zq ( G#4s B4s C#5s D5s F5s G#5s B5s C#6s D6s' ) zs zq |
+p: p | Z | Z | Z | zq zq zq zq. | mp dim ( E6e C#6e A#5e G5e E5e C#5e A#4e G4e E4e ) |
+p: pp | Z | zq zq zq zq. | mp cresc zq ( G#4s B4s D5s E5s G#5s B5s D6s E6s F#6s' ) zs zq |
+p: p | zq [E4 A4]e' ze zq zq. | zq [F#4 A4]e' ze zq zq. | zq [G#4 B4]e' ze zq zq. | ( E5e C#5e A4e E4q' ) zh | zq zq zq pp ~[E4 A4]q. |
+g: p | Z4 | zq zq zq ( A5q. | D5q. ) zq zq. ze | Z18 | zq zq zq ( A5q. | E5q. ) zq zq. ze |
+p2: p | Z8 | F#2q C#3q A3q C#3q. | B1q F#2q D3q F#2q. | D#2q A2q F#3q zq. | C#2q G#2q zq zq. | Z4 |
+p2: p | A1q E2q A2q zq. | A#1h. zq. | Z7 | zq zq zq [A2 E3]q. |

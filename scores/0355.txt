@@ -1,0 +1,25 @@
+# idea: a soft-shoe number with holes for a partner; Kefir dances politely round the holes until somebody in the corner fills them, first with a tap, then with a hat
+# plan: 0 pizzicato, E minor, stop-time, holes; 5 the bass looks up; 11 a breath of flute in the hole; 17.6 the tune again, every hole answered; 26.2 somebody steps out: C major, flute sings, piano in soft shoes; 34.8 both together, he leads, the other one is quicker; 47.6 everything stops: the hat; 52 he greets the empty corner once more
+# tune: how-DO, how-do-you-DO: two short steps up, a hole, three more, and a bow; then two beats of waiting
+key E minor
+transpose -1
+meter 4/4
+tempo 112
+swing .62
+start 0.5
+hit 34.8 = 17.1
+hit 47.6 = 23.1
+ped beat
+chords: | Em | Em | B7/D# | Em | Am | F#m7b5 | B7 | Em | Em | Em/D | B7/D# | C Am | Cmaj7 | Am7 | D7 | Gmaj7 B7 | Em | C#m7b5 | Cmaj7 | F#m7b5 B7 | Em Em/D | Am B7 | N | Am6 | B7 | E |
+v: mf | ze B4e' E5q' ze F#5e' G5q' | F#5q'> zh. | ze A4e' D#5q' ze E5e' F#5q' | E5q'> zh. | ze E5e' G5q' ze B5e' A5q' | ( G5e E5e ) C5q' zh | ze F#5e' E5e' D#5e' C5q' A4q' | B4q'> zh. |
+v: mp | ze B4e' E5q' ze F#5e' G5q' | F#5q'> zh. | ze A4e' D#5q' ze F#5e' A5q' | G5q'> zq zh | Z | zh zq ze E5e' | A4q' zh. | zh ze D#5e' F#5q' |
+v: mf | ze B4e' E5q' ze F#5e' G5q' | F#5e' zq E5e' zh | ze B4e' E5q' ze G5e' B5q' | A5q'> ze F#5e' D#5q' zq | ze G5e' E5q' ze F#5e' D5q' | C5e' ze E5e' ze ( D#5e C5e ) B4q' | Z | p zh zq ze C5e' | B4q' zq zh | mp ze B4e' E5q' ze G#5q.' |
+f: pp | Z | Z | Z | Z | Z | zh ze A4e C5q' | Z | zh ze B4e E5q' |
+f: p | Z | zq ze B4e' ( D5q E5q ) | Z | zq ze B4e' ( E5q. D5e | mp E5h. ) ( D5e C5e | B4q. C5e E5q A5q | F#5h. ) ( E5e D5e | B4q. D5e F#5q ) zq |
+f: mp | zh ze G4e' B4q' | ze A4e' C#5q' ze E5e' G5q' | zh ze B4e' D5q' | ( E5q. D5e C5q ) B4q' | zh ze A5e' F#5q' | zh ( F#5e E5e ) D#5q' | p ( B5q. A5e G5q E5q | dim F#5q. E5e C5q ) zq | Z | Z |
+p: p | [G3 B3]e' zq. zh | Z | [A3 B3]e' zq. zh | zh [B3 E4]e' ze [B3 E4]q' | [C4 E4]e' zq. zq [C4 E4]q' | [C4 E4]e' zq. zh | [A3 D#4]e' zq. zq [A3 D#4]q' | [G3 B3]e' zq. zh |
+p: p | zq [B3 E4]e' ze zq [B3 E4]e' ze | zq [B3 D4]q' zh | zq [A3 D#4]e' ze zq [A3 D#4]e' ze | zq [C4 G4]q' zq [C4 E4]q' | ze [B3 E4]e zq ze [B3 E4]e zq | ze [C4 G4]e zq ze [C4 E4]e [C4 E4]q' | ze [C4 F#4]e zq ze [C4 F#4]e zq | ze [D4 F#4]e zq ze [A3 D#4]e zq |
+p: p | zq [B3 E4]q' zq [B3 E4]q' | zq [B3 E4]q' [B3 E4]q' zq | zq [E4 G4]q' zq [E4 G4]q' | zq [C4 E4]q' zq [A3 D#4]q' | zq [B3 G4]q' zq [B3 G4]q' | zq [C4 E4]q' [B3 D#4]q' zq | Z | pp zh ( E4q C4q | [A3 D#4]h ) zh | zh. zq |
+p2: mp | E2q' zh. | zh zq B1q' | D#2q' zh. | E2q' zq zh | A1q' zh. | zh F#2q' C2q' | B1q' zh. | E2q' zq B1q' zq |
+p2: p | E2q' zq B2q' zq | D2q' zq B1q' zq | D#2q' zq B1q' zq | C2q' G2q' A2q' E2q' | C2q G2q E3q G2q | A1q. E2e C3h | D2q A2q zq A2q | G2h B1q F#2q |
+p2: mp | E2q' G2q' B2q' G2q' | C#2q' E2q' G2q' E2q' | C2q' E2q' G2q' B2q' | F#2q' C2q' B1q' D#2q' | E2q' B2q' D2q' B2q' | A2q' E2q' B1q' F#2q' | E2q' zh. | p A1h. zq | B1h zh | zh. [E2 B2]q |

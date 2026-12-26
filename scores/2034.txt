@@ -1,0 +1,23 @@
+# idea: whenever the tune leaps open it flinches and closes again by one step; only in the dark, when nobody is waiting any more, does the top note stay open
+# plan: 0 piano, a siciliana in nine, three leaps, three flinches, the flute breathes in the holes; 18.6 the petals pull: A flat minor, the flute tries, higher, the harmony slides to D7 and stops; 30.6 open: G major, very soft, one note that stays; 42.6 the guest: tune low in the piano, leaps no longer flinch, the flute drinks in sips down a long straw; 54.6 the open note
+# tune: a dotted sway, a leap, and a small step back as if somebody had looked
+key Eb major
+meter 9/8
+tempo 90
+start 0.6
+ped beat
+hit 30.6 = 11.1
+hit 42.6 = 15.1
+chords: | Eb | Bb7/D | Cm7 | Ab | Eb/G | Fm7 Bb7 Bb7 | Abm | Db7 | Gb | D7 | G | Em7 | C | Cm6 Cm6 Bb7 | Eb | Bb7/D | Cm7 | Abm6 | Eb |
+p: mp | ( G4e. Ab4s G4e Bb4q. Eb5q> D5e ) | ( D5e. C5s Bb4e F4q. ) zq. | ( G4e. Ab4s G4e C5q. F5q> Eb5e ) | ( Eb5e. D5s C5e Ab4q. ) zq. | mf ( G4e. Ab4s G4e Eb5q. G5q> F5e ) | dim ( F5e. Eb5s C5e D5q Eb5e D5q ) ze |
+p: p | ze ( Cb4e Eb4e Ab4e Eb4e Cb4e ) Eb4q' ze | ze ( Cb4e F4e Ab4e F4e Cb4e ) F4q' ze | ze ( Bb3e Db4e Gb4e Db4e Bb3e Ab4e Gb4e Db4e ) | cresc ze ( C4e F#4e A4e F#4e C4e' ) zq. |
+p: pp | ~[D4 G4 B4]h. ( D5e B4e G4e ) | ze ( E4e G4e B4e G4e E4e ) G4q' ze | ze ( E4e G4e C5e G4e E4e G4e E4e C4e ) | ze ( Eb4e G4e A4e G4e Eb4e F4e D4e Ab3e ) |
+p: mp | ( G3e. Ab3s G3e Bb3q. Eb4q. ) | ( D4e. C4s Bb3e F3q. ) ze [D4 Ab4]e' ze | ( G3e. Ab3s G3e C4q. G4q. ) | dim ( F4e. Eb4s Cb4e Ab3q. F3q. ) | pp ( G3q. Bb3q. Eb4q. ) |
+p2: p | ( Eb2q. Bb2q Eb3e G3q ) ze | ( D2q. Bb2q F3e Ab3q ) ze | ( C2q. G2q Eb3e Bb3q ) ze | ( Ab1q. Eb2q C3e Eb3q ) ze | ( G2q. Eb3q Bb3e G3q ) ze | ( F2q Ab2e Eb3q. ) Bb2q ze |
+p2: pp | ( Ab1h. Eb2q. ) | ( Db2h. Ab2q. ) | ( Gb2h. Db2q. ) | ( D2q. A2q. ) zq. |
+p2: pp | [G1 D2]h.+q. | ( E2q. B2q. E3q. ) | ( C2q. G2q. C3q. ) | ( C2q. G2q. ) Bb1q. |
+p2: p | Eb2q' Bb2e' Eb2q ze zq. | D2q' Bb2e' D2q ze zq. | C2q' G2e' C2q ze zq. | Ab1q' Eb2e' Cb3q ze Bb1q ze | [Eb2 Bb2]h.+q. |
+f: p | Z | zh. ( F5e. Eb5s D5e | Eb5q ) ze zh. | zh. ( C5e. D5s Eb5e | Bb4q ) ze zh. | zh. zq ( Bb4e |
+f: mp | Cb5e. Db5s Cb5e Eb5q. Ab5q> Gb5e ) | ( F5e. Eb5s Db5e Cb5q. ) zq ( Ab4e | cresc Bb4e. Cb5s Bb4e Db5q. Bb5q> Ab5e ) | mf ( F#5e. G5s A5e C6q ) ze zq. |
+f: pp | B5h.+q. | p ( A5e. G5s E5e B4q. ) zq ( D5e | E5e. F5s E5e G5q. C6q. ) | ( A5e. G5s Eb5e D5q. ) zq. |
+f: p | zh. ( Bb5e G5e Eb5e' ) | ze Bb4e' Bb4e' ze D5e' ze zq. | zh. ( C6e G5e Eb5e' ) | ze C5e' C5e' ze Eb5e' ze ( D5e. Eb5s F5e | pp G5h.+q. ) |

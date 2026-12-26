@@ -1,0 +1,29 @@
+# idea: in fog a tune arrives from the wrong end: first he hears only its last two notes, then its last bar, then two bars, and when the tram stands before him he can sing it from the beginning
+# plan: 0 the rails, three-three-two, far off, and a bell; 5 the accordion hums the bell; 9 it tries the bar before it; 13.8 two bars; 20 again, warmer, F; 26.7 out of the fog: the whole tune, everybody; 35.6 the doors: A flat, no rhythm, piano and accordion say good morning in half sentences; 44.5 off it rolls: the tune goes away as it came, from the front, until only the bell is left
+# tune: three quick steps up into a long syncopated note, two dry steps back, a sigh, and ding-dong, a fourth
+key C major
+transpose -1
+meter 4/4
+tempo 109
+start 0.5
+hit 26.7 = 13.1
+hit 35.6 = 17.1
+ped half
+chords: | C6 | C6 | Am7 | C6 | Am7 | G7 C6 | Am7 | Dm7 G7 | C6 A7 | F | F#dim7 | G7 | C | Am7 | Dm7 | G7 | Ab | Fm7 | Bbm7 | G7 | C | Am7 | Dm7 G7 | Fm6 | C6 |
+g: pp | Z | zh. A6e' E6e' | Z | p zh. A6e' E6e' | Z | zh A6e' E6e' zq | Z | Z | mp A6e' E6e' zh. | Z | Z | Z | Z | Z | Z | mf zh. A6e' E6e' | Z | Z | pp zh. Ab6e' Eb6e' | Z | Z | Z | Z | p zh. A6e' E6e' | pp zh A6q' E6q' |
+a: mp | Z | Z | ( A4q. E4e ) zh | zq ( A4q. E4e ) C5e' D5e' | ( E5q. C5e A4q' ) zq | ze B4e' D5e' ( G4e_ G4q ) zq | ( E5q. C5e A4q' ) E5e' D5e' | mf ( F5q. D5e B4q' ) zq | zq ze ( G4e C#5q. E5e | D5q. C5e A4q' ) F5e' E5e' | cresc ( Eb5q. C5e A4q ) C5e' D5e' | ( F5q. D5e B4q' ) zq |
+a: f | ( G4e C5e D5e E5e_ E5q ) D5e' C5e' | ( E5q. C5e A4q' ) zq | ( A4e D5e E5e F5e_ F5q ) E5e' D5e' | ( F5q. D5e B4q' ) zq | Z | p zh ( Ab4q. C5e | Db5q. Bb4e F4h ) | ( D5q. B4e G4q' ) zq |
+a: mp | Z | zh zq E5e' D5e' | ( F5q. D5e B4q' ) zq | Z | [E4 G4]q' zh. |
+p: p | zh. ( G4e A4e | C5q' ) zh. | zh zq ( C5e B4e | G4q' ) zq. A4e' zq | zq. [G4 C5]e' zq G4e' ze | zq F4e' ze ze [G4 C5]e' zq | zq. [G4 C5]e' zh | zq. [F4 A4]e' zq [F4 B4]e' ze |
+p: mp | ze E4e' G4e' C5e' zq [C#4 G4]e' ze | zq. [F4 A4]e' zq [F4 C5]e' ze | cresc zq. [Eb4 A4]e' zq [F#4 C5]e' ze | ( G4e B4e D5e F5e ) G5e' D5e' B4e' G4e' |
+p: mf | [E4 G4]e' zq [E4 G4]e' zq [C5 E5]e' ze | zq. [E4 G4]e' ( C5e E5e G5e ) ze | zq. [F4 A4]e' zq [A4 D5]e' ze | zq. [D4 F4]e' ( G5e F5e D5e B4e ) |
+p: p | ( Eb5h C5q. Ab4e | C5q. Bb4e Ab4q ) zq | zh ( Db5e Eb5e F5e Ab5e | G5h ) zq [F4 B4]q' |
+p: mp | ( G4e C5e D5e E5e_ E5q ) D5e' C5e' | ( E5q. C5e A4q' ) zq | zq. [F4 A4]e' zq [F4 B4]e' ze | pp zq. [F4 Ab4]e' zq D5e' ze | zq. G4e' zh |
+p2: pp | Z4 | Z4 | Z4 |
+p2: mp | C3e' zq G3e' zq E3e' ze | A2e' zq E3e' zq C3e' ze | D3e' zq A3e' zq F3e' ze | G2e' zq D3e' zq B2e' ze |
+p2: p | ~[Ab2 Eb3 C4]w | ~[F2 C3 Ab3]w | ~[Bb2 F3 Db4]h zh | [G2 F3]h G2q' zq |
+p2: p | C3e' zq G3e' zh | A2e' zq E3e' zh | Z | Z | Z |
+b: pp | C2q. G1e_ G1q C2q | C2q. G1e_ G1q C2q | A1q. E2e_ E2q A1q | C2q. G1e_ G1q C2q | p A1q. E2e_ E2q A1q | G1q. D2e C2q G1q | A1q. E2e_ E2q C2q | D2q. A1e G1q B1q |
+b: mp | C2q. G2e A1q C#2q | F2q. C2e_ C2q F2q | F#2q. C2e_ C2q A1q | cresc G1q. D2e_ D2q G2q |
+b: mf | C2q. G2e_ G2q E2q | A1q. E2e_ E2q C2q | D2q. A2e_ A2q F2q | G1q. D2e G2q' zq | p Ab1q' zh. | Z | Z | zh G1q' G1q' |
+b: mp | C2q. G1e_ G1q C2q | A1q. E2e_ E2q A1q | D2q. A1e G1q B1q | pp F2q. C2e_ C2q Ab1q | C2q. G1e C2q' zq |

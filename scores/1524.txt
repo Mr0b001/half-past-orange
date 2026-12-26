@@ -1,0 +1,17 @@
+# idea: the rib can climb seven steps and the eighth is always missing; the flute is two patient fingers and never raises her voice; the third time the last half step simply clicks
+# plan: 0 two chords, open and shut; 3 flute writes a kind letter; 15 bassoon stretches to the B, 21.5 slips down; 24 again, better, and down again at 31; 33 A flat, nobody says anything unkind; 39 third try, from one step higher; 45 C, both together in tenths; 54 the next toe is already loose
+# tune: the flute speaks in dotted sighs; the bassoon jumps a fifth and creeps up to a note that is not the last one
+key C lydian
+meter 4/4
+tempo 80
+start 0.5
+hit 21.5 = 8.1
+hit 45.0 = 16.1
+chords: | C D/C | C | D/C G/B | Am | Bm7 G | Am | G7sus4 | N | C | Am7 D7 | Em7 N | Ab | Fm | Dm7 | G7sus4 G7 | C | D/C G/B | Am7 D7 | C N |
+f: mp | Z | ( E5q. D5e E5q G5q | F#5h D5h ) | ( C5q. B4e C5q E5q | D5h. ) zq | Z | Z | zq ( G5q. F#5e E5q | E5h. ) zq | Z | zh zq ( D5q | Eb5q. D5e Eb5q G5q | F5h C5h ) | Z | zh zq ( D5q |
+f: mf | E5q. D5e E5q G5q | F#5h D5h ) | ( C5q. B4e A4q F#5q | dim E5h. ) zq |
+r: mp | Z5 | ( C3q G3h A3q | cresc B3h. ) zq | ( G3e E3e C3q' ) zh | p zh ( E3q G3q | C3q G3h A3q | cresc B3h ) ( A3e E3e C3q' ) | Z2 | mf ( D3q A3h B3q | cresc A3q B3h. |
+r: mf | C4h. ) ( B3q | A3h G3h ) | ( E3q. D3e C3q A3q | dim G3h. ) zq |
+p: p | ~[G3 C4 E4]h ~[A3 D4 F#4]h | ze G3e C4e E4e zh | ze A3e D4e F#4e zq [B3 D4]q | ze A3e C4e E4e zh | zq [A3 D4]q zq [B3 D4]q | zq [C4 E4]h. | ~[C4 F4]w | Z | ze G3e C4e E4e zh | zq [C4 E4]q zq [C4 F#4]q |
+p: pp | [B3 D4 G4]h zh | ~[C4 Eb4 Ab4]w | zq [Ab3 C4 F4]h. | zq [F4 A4]h. | [F4 A4]h F4h | p ze C4e E4e G4e C5h | ze D4e F#4e A4e zq [D4 G4]q | zq [C4 E4]q zq [C4 F#4]q | zh ~[D4 F#4 A4]h* |
+p2: p | C3w | C3w | C3h B2h | A2w | B2h G2h | A2w | G2w | Z | C3w | A2h D3h | E3h zh | Ab2w | F2w | D2w | G2w | C2h G2h | C3h B2h | A2h D3h | C2w |

@@ -1,0 +1,17 @@
+# idea: the lift goes up and its counterweight goes down: every phrase of this gavotte starts one floor higher in the right hand and one floor lower in the bass, until the two are so far apart that the driver understands where he is
+# plan: 0 the barrier beeps twice; 2 floor one, flute; 7 floor two, piano; 12 floor three, flute; 17 floor four, piano; 22 floor five, both, out of breath; 27.6 the plate stops; 32.6 A flat becomes F flat: light from below, flute (the pigeon) rides on the bonnet; 42 down again through all floors in one breath; 53 beep, beep
+# tune: gavotte: two dry upbeats, a sigh from high up, two steps, a turn and a stop
+key G mixolydian
+meter 4/4
+tempo 96.9
+start 0.4
+transpose 1
+hit 32.6 = 14.1
+chords: | N | G | D7/F# | A/E | E7/D | Bm/D | F#7/C# | C | G/B | D/A | A7 | Eb/G | D7/F# | Eb | Eb | Cm7 | F7 | G | F/A | C | G/D D7 | G |
+f: mf | zh D5q' D5q' | ( B5q. A5e ) G5q' E5q' | ( F#5e G5e A5e F#5e ) D5q' zq | zq ( E5h. | D5q B4q ) F#5q' F#5q' | ( D6q. C#6e ) B5q' G5q' | ( A#5e B5e C#6e A#5e ) F#5q' zq | zq ( E5h G5q | D5h ) A5q' A5q' | ( F#5q. E5e ) D5q' B5q' | ( C#5e D5e E5e G5e ) A5q' zq | cresc Bb5q' G5q' Eb5q' Bb4q' | ( A4h C5q ) zq |
+f: mp | zh zq ( Bb4e Eb5e | G5q. F5e Eb5q Bb5q | Ab5e G5e F5e Eb5e C5h ) | ( A4e C5e Eb5e G5e ) f D5q' D5q' | ( B5q. A5e ) G5q' E5q' | ( F5e G5e A5e F5e ) C5q' C5q' | ( G5q. E5e ) D5q' C5q' | ( B4e C5e D5e B4e ) A4q' D5q' | G5q' zq D5q' D5q' |
+p: mp | [D5 F5]q' [D5 F5]q' zh | p zq [B3 D4 G4]q' zq [B3 G4]q' | zq [C4 F#4]q' mf E4q' E4q' | ( C#5q. B4e ) A4q' F#4q' | ( G#4e A4e B4e G#4e ) E4q' zq | p zq [D4 F#4]q' zq [D4 F#4]q' | zq [E4 A#4]q' mf G4q' G4q' | ( E5q. D5e ) C5q' A4q' | ( B4e C5e D5e B4e ) G4q' zq | zq [F#4 A4]q' zq [F#4 A4]q' | zq [G4 C#5]q' A5q' A5q' | [Bb4 Eb5 G5]q' zq [G4 Bb4 Eb5]q' zq | [C4 F#4]h zh |
+p: p | ( G4e Bb4e Eb5e Bb4e G4e Bb4e Eb5q ) | ( G4e Bb4e Eb5e Bb4e G4q ) zq | ( G4e Bb4e Eb5e Bb4e G4h ) | [A3 Eb4 G4]h zh | mp zq [B3 D4 G4]q' zq [B3 D4 G4]q' | zq [C4 F4]q' ( A4e G4e F4e E4e ) | zq [E4 G4]q' zq [E4 G4]q' | [D4 G4]q' zq [C4 F#4]q' zq | [B3 D4 G4]q' zq [D5 F5]q' [D5 F5]q' |
+# the counterweight
+b: mf | Z | G2q' D3q' B2q' G2q' | F#2q' A2q' D3q' F#2q' | E2q' A2q' C#3q' E2q' | D2q' G#2q' B2q' E2q' | D2q' F#2q' B2q' D2q' | C#2q' F#2q' A#2q' C#2q' | C2q' E2q' G2q' C2q' | B1q' D2q' G2q' B1q' | A1q' D2q' F#2q' A1q' | A1q' C#2q' E2q' A1q' | G1q' Bb1q' Eb2q' G1q' | F#1h zh |
+b: mp | Eb2q. Bb2e Eb3h | Eb2q. Bb2e G2h | C2q. G2e Bb2h | F2h zh | mf G2q' D3q' B2q' G2q' | A2q' F2q' C3q' A2q' | C3q' G2q' E2q' C2q' | D2q' D3q' D2q' F#2q' | G2q' G1q' zh |

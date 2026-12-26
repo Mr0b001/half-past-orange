@@ -1,0 +1,26 @@
+# idea: every verse runs up to the bell, and the bell is not rung: there is a hole where the highest note should be; he waits until the smallest one brings it
+# plan: 0 he pedals, A major, bassoon, the hole at 9; 10.7 the family, flute, same verse, same hole; 20.4 a finger over the bell: nothing, F major seven; 23 mother looks round, tender; 25.5 C major, they all pass in little steps; 35.5 the seventh, plucked violin, twice as fast, alone; 40.8 it tumbles, D minor, everybody holds the breath; 46 it runs; 48.5 A major, bassoon and flute together; 54 the hole once more, and into it the missing note, tiny
+# tune: two steps of a duck, a lazy dotted waddle down; then up the stairs, and the top stair is missing
+key A major
+meter 4/4
+tempo 96
+swing .6
+start 0.5
+hit 20.4 = 9.1
+hit 40.8 = 17.1
+chords: | A | A | D | E7 | A | A/C# | D | E7 | Fmaj7 | C/E | C | Am7 | F | G7 | C | Am7 G7 | Dm6 | Bm7b5 | E7 | A | A/C# | D E7 | A |
+r: mf | E3q' A3q' ( C#4q. B3e | A3q' ) F#3q' E3q' zq | D3q' F#3q' ( A3q. F#3e ) | E3q' F#3q' G#3q' zq | p zq C#3q' zq E3q' | zh ( E3q C#3q ) | zq D3q' zq F#3q' | ( D3q C#3q ) B2q' zq |
+r: p | Z | Z | zq E3q' zq G3q' | zq E3q' ( C3q A2q' ) | zq C3q' zq A2q' | zq D3q' ( B2q G2q' ) | Z | Z | p zh. ( A2e B2e | D3h ) zh | zq G#2q' zq B2q' |
+r: mf | ( C#3q E3q ) A3q. G#3e | F#3q' D3q' C#3q' zq | ( D3q. F#3e ) G#3q' zq | Z |
+f: p | Z | zh ( E5e C#5e A4q' ) | Z | Z | mf E5q' A5q' ( C#6q. B5e | A5q' ) F#5q' E5q' zq | D5q' F#5q' ( A5q. F#5e ) | E5q' F#5q' G#5q' zq |
+f: p | Z | zq ( E5q. D5e C5q' ) | mf G4q' C5q' ( E5q. D5e | C5q' ) A4q' G4q' zq | F4q' A4q' ( C5q. A4e ) | G4q' A4q' B4q' zq | Z | Z | Z | p ( F5q. E5e D5q' ) zq | zh ( E5e D5e B4q' ) |
+f: mf | E5q' A5q' ( C#6q. B5e | A5q' ) F#5q' E5q' zq | ( D5q. F#5e ) G#5q' zq | Z |
+v: p | Z4 | Z4 | Z | Z | zq E4e' E4e' zq G4e' G4e' | zq C5e' A4e' zh | zq A4e' A4e' zq C5e' A4e' | zq D5e' B4e' zh |
+v: mf | G4e' C5e' E5e' D5e' C5e' A4e' G4q' | A4e' C5e' E5e' C5e' B4e' D5e' ze G5e' | F5s' D5s' B4s' A4s' F4q' zh | Z | mp E4e' G#4e' B4e' D5e' ze E5e' zq | Z | zq E5e' C#5e' zh | Z | mp ze A5e' zq zh |
+p: p | zq [C#4 A4]e' ze zq [C#4 A4]e' ze | ze [C#4 E4]e' zq zh | zq [D4 A4]e' ze zq [D4 A4]e' ze | zq [D4 B4]e' ze [D4 B4]q' zq | zq [C#4 E4]e' ze ze [E4 A4]e' zq | zq [C#4 E4]e' [C#4 E4]e' zh | zq [D4 A4]e' ze ze [D4 F#4]e' zq | zq [D4 G#4]e' ze [D4 G#4]q' zq |
+p: pp | ~[C4 E4 A4]h. zq | zh. ( G4e E4e ) | p zq [E4 G4]e' ze zh | zq [E4 G4]e' ze zh | zq [F4 A4]e' ze zh | zq [F4 B4]e' ze [F4 B4]q' zq | [E4 G4]e' ze zh. | [E4 G4]e' ze zq [F4 B4]e' ze zq | Z | pp ze ( D4e F4e A4e ) zh | zq [D4 G#4]e' ze zq [D4 G#4]e' ze |
+p: mp | zq [E4 A4]e' ze zq [C#4 E4]e' ze | zq [E4 A4]e' ze zh | zq [F#4 A4]e' ze [D4 B4]q' zq | zq ~[C#4 E4 A4]h. |
+p2: p | A2q' E2q' A2q' C#3q' | A2q' E2q' C#3q' A2q' | D2q' A2q' D3q' A2q' | E2q' B2q' E2q' zq | A2q' E2q' A2q' E2q' | C#2q' A2q' E2q' A2q' | D2q' A2q' F#2q' A2q' | E2q' B2q' E2q' zq |
+p2: pp | F2h. zq | E2q C3q G2q' zq | p C2q' G2q' C3q' G2q' | A1q' E2q' A2q' zq | F2q' C3q' F2q' C2q' | G2q' D2q' G1q' zq | C2q' zq G2q' zq | A1q' zq G1q' zq | D2q' zh. | B1h zh | E2q' B2q' E2q' G#2q' |
+p2: mp | A2q' E2q' A2q' C#3q' | C#2q' A2q' E2q' A2q' | D2q' A2q' E2q' zq | zq p [A1 E2]h. |
+# heard: somebody waddles up to a bell and does not ring it, a family crosses, the last one stumbles and catches up, and it is the last one who rings

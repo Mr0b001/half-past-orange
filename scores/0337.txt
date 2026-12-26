@@ -1,0 +1,20 @@
+# idea: the bass climbs a whole octave, the chords change, everybody moves on, only one note is glued to the middle: B; in the end the chord grows round it, and it belongs to the cup
+# plan: 0 kalimba: a little siciliana that sticks to B, bass goes up step by step; 17.6 the piano dreams in A minor while the finger holds still; 34.4 let go: it does not let go: F, D minor six, diminished, always with the B; 43 the tune, piano in tenths; 49.5 one bar without it, C minor six; 55.8 C, with a finger in it
+# tune: a dotted rock on one note, a leap up, and back to the same note; next time the leap is wider
+key E minor
+transpose -1
+meter 6/8
+tempo 84
+start 0.5
+hit 34.4 = 17.1
+ped half
+chords: | Em | D6/F# | G | B7/A | Em/B | Cmaj7 | B7/D# | Em | Am9 | D9 | Gmaj7 | Cmaj7 | F#m7b5 | B7 | Em7 | E7 | Fmaj7 | Dm6 | G#dim7 | G7 | Cmaj7 | D6 | G | Cm6 | G/D | Am7 D7 | Cmaj7 |
+k: mf | B3e. C4s B3e E4q B3e | D4e. C4s A3e B3q. | B3e. C4s B3e G4q B3e | F#4e. E4s D#4e B3q. | B3e. C4s B3e B4q B3e | A4e. G4s E4e B3q. | F#4e. E4s D#4e A4q F#4e | E4q. B3q' ze |
+k: p | zq. zq B3e' | B3q' ze zq. | zq. zq B3e' | B3e' ze B3e' zq. | zq. B3e. C4s B3e | zq. B3q. | zq. zq B3e' | Z |
+k: mf | B3e. C4s B3e F4q B3e | B3e. C4s B3e A4q B3e | B3e' D4e' B3e' F4e' B3e' F4e' | B3q.> zq. | B3e. C4s B3e E4q B3e | D4e. C4s A3e B3q. | B3e. C4s B3e G4q B3e | G4e. Eb4s C4e A3q. | B3e. C4s B3e D4q G4e | E4e. D4s C4e F#4q A4e | mp B3q.> zq. |
+p: p | zq. ze [G4 B4]e' ze | zq. ze [F#4 A4]e' [F#4 A4]e' | zq. ze [G4 D5]e' ze | zq. ( D#5e F#5e A5e ) | zq. ze [G4 E5]e' ze | zq. ( G5e E5e G4e ) | zq. ze [A4 D#5]e' [A4 D#5]e' | ( G4e B4e E5e G5q ) ze |
+p: mp | ( C5e. D5s E5e A5q G5e ) | ( F#5q E5e D5q. ) | ( B4e. C5s D5e G5q F#5e ) | ( E5q D5e C5q. ) | ( A4e. B4s C5e E5q D5e ) | ( D#5q C5e A4q. ) | ( G4e. A4s B4e D5q E5e ) | ( D5q B4e G#4q. ) |
+p: p | [A4 E5]q.> zq. | [A4 F5]q.> zq. | [G#4 F5]q' ze [B4 F5]q' ze | zq. ( D5e F5e G5e ) | ( G4q E5e G5q E5e ) | ( F#5q D5e D5q. ) | ( D5q G4e B5q G5e ) | ( C5e. Eb5s G5e Eb5q. ) | ( D5q G4e B4q D5e ) | [E4 A4 C5]q. [F#4 C5 E5]q. | ~[G3 E4 G4]h. |
+p2: p | Z8 | A2e E3e C4e zq. | Z | G2e D3e B3e zq. | Z | F#2e C3e A3e zq. | Z | E2e B2e G3e zq. | Z | F2q. C3q. | D2q. A2q. | G#2q' ze G#2q' ze | G2q. zq. | C2e G2e E3e G2q E3e | D2e A2e F#3e A2q. | G2e D3e B3e D3q G2e | Eb2e C3e G3e C3q. | D2e B2e G3e B2q D2e | A1q. D2q. | [C2 G2]h. |
+b: mp | E2q B2e E2q. | F#2q D3e F#2q. | G2q D3e G2q. | A2q F#2e A2q. | B2q G2e B2q. | C3q G2e C3q. | D#3q B2e D#3q. | E3q B2e E2q' ze | Z | D3q A2e D2q. | Z | C3q G2e C2q. | Z | B2q F#2e B1q. | Z | E2q G#2e B2q G#2e |
+b: mp | F1q. zq F2e' | D2q. zq A1e' | B1q' ze D2q' ze | G1q. zq B1e | C2q G2e C2q. | D2q A2e D2q. | G2q D3e B2q G2e | Eb2q C2e Eb2q. | D2q G2e B2q. | A1q E2e D2q A1e | C2q.> zq. |

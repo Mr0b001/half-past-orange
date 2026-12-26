@@ -1,0 +1,31 @@
+# idea: the machine is a figure that runs and never moves from E flat; Hanna's waltz needs only four long steps to be round the corner
+# plan: 0 the belt, piano, and somebody panting; 4.8 Hanna, accordion, strolls over it; 22 the bassoon runs on the spot in C minor, the harmony climbs, his feet do not; 36.2 she stops and looks: G flat, no machine; 40.5 he gets off and tries her steps; 48.5 side by side; the belt goes on alone for one bar
+# tune: long short, long short, then short and very long: a step that leans on its trolley
+key Eb major
+meter 3/4
+tempo 168
+start 0.5
+hit 36.2 = 34.1
+hit 40.5 = 38.1
+hit 48.5 = 46.1
+chords: | Eb | Eb | Eb | Eb | Eb | Eb | Eb/G | Cm | Ab | Ab | F7/A | Bb7 | Eb/G | G7/B | Cm | Eb/Bb | Ab | Bb7 | Eb | G7 | Cm | Cm/Eb | Fm | Cm/G | Fm/Ab | F7/A | Bb7 | G7/B | Cm | Db | Db7 | Db7 | Db7 | Gb | Gb | Ebm | Bb7 | Eb | Eb | Eb/G | Cm | Ab | Ab | F7/A | Bb7 | Eb/G | G7/B | Cm | Abm/Cb | Eb/Bb | Bb7 | Eb |
+a: mf | Z4 | ( Bb4h G4q | Bb4h C5q | D5q Eb5h_ | Eb5h ) zq | ( C5h Ab4q | C5h D5q | Eb5q F5h_ | F5h ) zq | ( G5q F5q Eb5q | D5q B4h | Eb5q D5q C5q | Bb4q G4h ) | ( Ab4q C5h | F5q. Eb5e D5q | Eb5h. ) | Z |
+a: p | Z2 | zq ( Ab4e C5e F5q | Eb5h. ) | Z2 | zq ( Bb4e D5e Ab5q | G5h. ) | Z | zq ( F5e Db5e Ab4q ) | Z | mp cresc ( Cb5h Ab4q | B4q Db5h ) |
+a: mp | ( Db5h Bb4q | Db5h Eb5q | F5q Gb5h_ | dim Gb5q F5h ) |
+a: p | Z2 | zh ( Bb4q | G4h C5q ) | Z2 | zh ( C5q | D5h F5q ) |
+a: f | ( G5q F5q Eb5q | D5q B4h | Eb5q D5q C5q | Cb5h Ab4q | Bb4q G5h | F5q Eb5q D5q ) | Eb5q'> zh |
+r: mp | Z | zq G2e' G2e' zq | Z | zq G2e' G2e' Bb2q' | Z2 | zq Eb3e' Eb3e' zq | Z3 | zq Eb3e' Eb3e' zq | zq D3e' D3e' Bb2q' | Z3 | Z3 | zh ( Bb2q | B2q ) D3q' G3q' |
+r: mf | ( C3e D3e Eb3e D3e ) C3q' | ( C3e D3e Eb3e D3e ) G3q' | ( C3e D3e Eb3e D3e ) Ab3q' | ( G3q Eb3q C3q ) | ( C3e D3e Eb3e D3e ) C3q' | ( C3e D3e Eb3e D3e ) A3q' | ( D3e Eb3e F3e Eb3e ) Bb3q' | ( B3q G3q F3q ) | ( Eb3e F3e G3e F3e ) C4q'> | zh Db3e' Db3e' | ( F3e Gb3e Ab3e Gb3e ) Db4q'> | Z | zq Db3e' Db3e' zq |
+r: p | Z2 | zh ( Gb3q | Ab3h Bb3q ) |
+r: mf | ( Bb3h G3q | Bb3h C4q | D4q Eb4h_ | Eb4h ) zq | ( C4h Ab3q | C4h D4q | Eb4q F4h_ | F4h ) zq |
+r: mf | ( Bb3h G3q | F3q G3h | C4q Bb3q Ab3q | Eb3h Cb3q | Bb2q Eb3h | D3q Bb2h ) | Eb2q'> zh |
+p: p | G4e' Bb4e' G4e' ze Bb4q' | G4e' Bb4e' G4e' ze zq | G4e' Bb4e' G4e' ze Bb4q' | zq G4e' Bb4e' G4q' | zq [G3 Eb4]q' zq | zq [G3 Eb4]q' zq | zq [Bb3 Eb4]q' zq | Z | zq [C4 Eb4]q' zq | zq [C4 Eb4]q' [C4 Ab4]q' | zq [C4 Eb4]q' zq | Z | zq [Bb3 Eb4]q' zq | zq [B3 F4]q' zq | Z | zq Bb3e' Eb4e' G4q' | zq [C4 Eb4]q' zq | Z | zq G4e' Bb4e' Eb5q' | Z |
+p: p | zq [Eb4 G4]q' zq | Z | zq [F4 Ab4]q' zq | zq C5e' G4e' zq | zq [F4 Ab4]q' zq | Z | zq [F4 Bb4]q' zq | zq D5e' B4e' zq | zq [G4 C5]q' zq | zq [F4 Ab4]q' zq | zq [Gb4 Cb5]q' zq | zq Cb5e' Ab4e' F4q' | Z |
+p: pp | ~[Gb3 Bb3 Db4]h. | Z | ~[Gb3 Bb3 Eb4]h. | [Ab3 D4]h zq |
+p: p | zq [G4 Bb4]q' zq | zq [G4 Eb5]q' zq | zq [G4 Bb4]q' [Bb4 Eb5]q' | Z | zq [Ab4 Eb5]q' zq | zq [Ab4 C5]q' zq | zq [A4 Eb5]q' zq | zq F4e' Ab4e' D5q' |
+p: mp | zq [Bb3 Eb4]q' zq | zq [B3 F4]q' zq | zq [Eb4 G4]q' zq | Z | zq [G4 Eb5]q' zq | zq [Ab4 D5]q' zq | G4e' Bb4e' G4e' ze Eb5q' |
+p2: p | Eb2q' zh | Eb2q' zq Eb2q' | Eb2q' zh | Eb2q' zq Bb1q' | Eb2h. | Eb2h Bb2q | G2h. | C2h G2q | Ab2h. | Ab2h. | A2h. | Bb2h Ab2q | G2h. | B2h G2q | C3h. | Bb2h Eb2q | Ab2h. | Bb1h F2q | Eb2h Bb2q | G2q' zh |
+p2: p | C2q' zh | Eb2q' zh | F2q' zh | G2q' zq C2q' | Ab2q' zh | A2q' zh | Bb2q' zh | B2q' zq G2q' | C3q' zh | Db3q' zh | Cb3q' zh | Ab2q' zh | F2q' zh |
+p2: pp | Gb2h. | Z | Eb2h. | Bb1h. |
+p2: p | Eb2h. | Eb2h Bb2q | G2h. | C2h G2q | Ab2h. | Ab2h. | A2h. | Bb2h Bb1q |
+p2: mp | G2h. | B2h G2q | C3h. | Cb3h Ab2q | Bb2h. | Bb1h. | [Eb2 Bb2]q' zh |

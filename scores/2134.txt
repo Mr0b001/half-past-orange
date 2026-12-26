@@ -1,0 +1,30 @@
+# idea: the moon limps because the roofs are not equally high: three, two, two; at the red light it hops politely on the spot, and at the door it still limps, but only on the inside of her eyelids
+# plan: 0 the limp alone in the piano; 1.5 flute hops along; 13 piano has the tune, kalimba (the girl) counts roofs; 19.5 red light: B major, the indicator, the girl talks to the moon; 28.4 off again, flute higher, kalimba against it; 45.5 asleep: A flat, tune in halves; a far A major under the last note
+# tune: a fourth up, long–short, then two even hops, the second one lower; seven eighths, nobody falls
+key Eb mixolydian
+meter 7/8
+tempo 143
+start 0.5
+hit 19.5 = 14.1
+hit 28.4 = 20.1
+hit 45.5 = 32.1
+ped half
+chords: | Eb | Eb | Db/Eb | Eb | Ab | Db | Bbm7 | Eb | Eb | Db | Gb | Ab | Bb7 | B | B | F#/A# | B | G#m7 | Bb7 | Eb | Db/Eb | Eb | Ab | Fm7 | Db | Gb | Bbm7 | Eb | Ab | Abm6 | Bb7 | Ab | Eb/G | Fm7 | Db | Eb | A | Eb |
+f: mf | Z | ( Bb4q Eb5e ) G5q' F5q' | ( Ab4q Db5e ) F5q' Eb5q' | ( Bb4q Eb5e ) ( G5q Bb5q ) | ( Ab5q. Eb5h ) | ( Ab4q Db5e ) F5q' Eb5q' | ( Db5q Bb4e ) Ab4q' F4q' | ( G4q. Bb4q Eb5q ) | Eb5q.' zh |
+f: p | Z2 | zq. ( Eb5q C5q ) | ( D5q F5e ) Ab5q' Bb5q' | Z | ze F#5e' ze D#5q' zq | ze F#5e' ze C#5q' zq | ze D#5e' ze F#5q' zq | ze G#5e' ze D#5q' zq | cresc ( D5q F5e ) ( Ab5q Bb5q ) |
+f: f | ( Eb5q G5e ) Bb5q' Ab5q' | ( Db5q F5e ) Ab5q' G5q' | ( Eb5q G5e ) ( Bb5q Db6q ) | ( C6q. Ab5h ) | mf ( Ab5q G5e ) F5q' C5q' | ( Ab5q F5e ) Db5q' Ab4q' | ( Gb5q. Bb5h ) | ( Ab5q F5e ) Db5q' Bb4q' | ( Bb4q Eb5e ) G5q' F5q' | ( Eb5q C5e ) Ab5h | dim ( B5q. Ab5q F5q ) | ( F5q D5e ) Bb4h |
+f: p | ( C5q. Eb5h ) | ( Bb4q. G4h ) | Z | ( Ab4q. Db5q F5q ) | ( Eb5h.._ | Eb5h.. ) | Z |
+k: mp | Z | Z | Z | zq. zq ze ( G4e | C5q ) Ab4e' Eb4q' zq | Z | zq. ze F4e' Ab4q' | Z | zq. ( Bb3q Db4q ) |
+k: mp | F4q' Ab3e' Db4q' zq | zq. Bb3e' Db4e' Gb4q' | Eb4q' C4e' Ab3q' zq | Z | Z |
+k: mf | ( F#4q D#4e ) B3q' C#4q' | ( D#4q. A#3q ) zq | ( D#4q F#4e ) B4q' A#4q' | ( G#4q. F#4q ) D#4q' | ( F4q. D4q ) Bb3q' |
+k: mp | Z | zq. F4e' Ab4q' ze | Z | zq. ( C4e Eb4e Ab4q' ) | Z | F4q' Ab4e' Db4q' zq | zq. ( Db4e Gb4e Bb4q' ) | Z | zq. ( Bb3e Eb4e G4q' ) | Z | zq. Fb4e' Ab4e' Cb5q' | Z |
+k: p | Z | zq. zq Bb4q' | ( C5q Ab4e ) F4h | Z | ( Bb3q Eb4e ) G4q' F4q' | Z | zq. ( Eb4h ) |
+p: p | ze [G4 Bb4]q' ze G4e' F4q' | ze [G4 Bb4]q' zh | ze [F4 Ab4]q' zh | ze [G4 Bb4]q' zh | ze [Eb4 C5]q' ze Ab4e' zq | ze [F4 Ab4]q' zh | zq. [Db4 F4]q' zq | ze [Eb4 G4]q' zh | ( Bb4q Eb5e ) ( G5q F5q ) |
+p: mf | ( Ab4q Db5e ) F5q' Eb5q' | ( Db5q Gb5e ) ( Bb5q Ab5q ) | ( Ab5q. Eb5q C5q ) | p ze [D4 Ab4]q' [D4 Ab4]q' [D4 F4]q' |
+p: pp | D#4e' ze F#3e' ze D#4e' zq | zq. D#4e' ze F#3e' ze | C#4e' ze F#3e' ze C#4e' zq | zq. D#4e' ze F#3e' ze | D#4e' ze G#3e' zh | [Ab3 D4]e' zq zh |
+p: p | ze [Eb4 Bb4]q' ze G4e' Bb4q' | ze [Db4 Ab4]q' zh | ze [Eb4 Bb4]q' [G4 Db5]q' zq | ze [Eb4 Ab4]q' zh | ze [C4 Ab4]q' F4q' zq | ze [Db4 F4]q' zh | zq ( Gb4e Bb4q Gb4q ) | zq ( F4e Ab4q ) zq | ze [Eb4 G4]q' zh | ze [C4 Eb4]q' zh | [Ab3 Cb4 Eb4]h.. | zq. [Ab3 D4]h |
+p: pp | ze Ab3e C4e Eb4q C4q | ze Bb3e Eb4q. G4q | ze Ab3e C4e Eb4h | ze Ab3e Db4e F4h | ze G3e Bb3e Eb4q Bb3q | ~[C#4 E4]h.. | ~[G3 Bb3 Eb4]h.. |
+p2: p | Eb2q. Bb2h | Eb2q. Bb2h | Eb2q. Db3q Ab2q | Eb2q. Bb2q G2q | Ab2q. Eb3h | Db3q. Ab2q F2q | Bb2q. F2h | Eb2q. zh | Eb2q. Eb3h |
+p2: p | Db3q. Ab2h | Gb2q. Db3q Bb2q | Ab2q. Eb3h | Bb2q. F2q D2q | B1h.. | B1q. F#2h | A#1h.. | B1q. F#2h | G#1q. D#2h | Bb1q. F2q Bb2q |
+p2: p | Eb2q. Bb2q Eb3q | Eb2q. Ab2h | Eb2q. Bb2q G2q | Ab2q. Eb3h | F2q. C3h | Db2q. Ab2h | Gb2q. Db3h | Bb2q. F2q Db2q | Eb2q. Bb2h | Ab2h.. | Ab2h.. | Bb2q. F2q Bb1q |
+p2: pp | Ab1q. Eb2h | G1q. Eb2h | F1h.. | Db2q. Ab2h | Eb2q. Bb2h | [A1 E2]h.. | [Eb2 Bb2]h.. |

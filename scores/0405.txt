@@ -1,0 +1,26 @@
+# idea: she has warmed the metal, and what she hears through it is warmer than anything she sang herself: her tired minor song fits over that heart without one change of rhythm, only it is in major now
+# plan: 0 Nina's song in the flute, D minor, cold drops high in the piano; 5 and 12 she breathes on the disc: warm rolled chords, the drops sink and thaw; 18 the hand goes down, the song lies down with it; 24 breath held; 26.5 the heart: plucked bass, two soft beats and a hole, D major; 28 the song over it; 35 the patient wakes, the heart forgets one beat; 45 she leans back, minor again, the heart stays with her; 53 a last falling third
+# tune: a falling third and a long low note, twice, tired; then three quick steps up to the note she has been leaning on
+# heard: someone tired hums, warms something in her hand, holds her breath, hears a heart, and hums the same song happily
+key D minor
+transpose -1
+meter 6/8
+tempo 83
+start 0.5
+hit 26.5 = 13.1
+hit 44.9 = 22.1
+chords: | Dm | A7/C# | Bb | A7 | Dm | C7 | Bb | C7 | Gm | C7 | F | A7 | D | D | Bm7 | G | Gm6 | D/F# | Em7 | A7 | D | Bb | Gm6 | A7 | D | D | D |
+f: mp | ( F5q D5e A4q. ) | ( E5q C#5e A4q' ) ze | ( D5e E5e F5e A5q G5e | F5q. E5q ) ze | ( F5q D5e A4q. ) | ( E5q C5e G4q' ) ze | ( D5e E5e F5e Bb5q A5e | G5q E5e F5q ) ze |
+f: p | zq. ( D5q Bb4e | C5q ) ze ( Bb4q G4e | A4q. ) zq. | Z | Z |
+f: mp | ( F#5q D5e A4q. ) | ( F#5q D5e B4q' ) ze | ( D5e E5e F#5e B5q A5e | G5q. ) zq. | ( F#5q A5e D6q. ) | ( B5q G5e E5q' ) ze | ( A5e G5e E5e C#5q A4e | D5q. ) zq. |
+f: p | ( F5q D5e Bb4q. ) | ( E5q Bb4e G4q' ) ze | ( A4e C#5e E5e G5q. ) | Z | pp zq. ( F#5q D5e | A4q. ) zq. |
+p: p | ze [D4 F4]e ze zq. | zq. ze A5e' C#6e' | ze [D4 F4]e ze zq. | zq. ze G5e' C#6e' | ze [D4 F4]e ze zq ( D5e | C5e ) [E4 Bb4]e ze ze G5e' E5e' | ~[Bb3 D4 F4]q. ze ( D4e F4e ) | ~[Bb3 E4 G4]q. zq. |
+p: p | ( G4e D4e Bb3e D4q ) ze | zq ( E4e C4q ) ze | ( F4e C4e A3e C4q ) ze | pp ~[C#4 G4]q. zq. | Z |
+p: pp | ze ( D4e F#4e ) zq. | ze ( D4e F#4e A4q ) ze | zq. ( D4e G4e B4e ) | ~[Bb3 E4]q. zq. | p ze ( D4e F#4e A4q D5e ) | ze ( G4e B4e ) zq ( D5e | C#5e' ) [G4 C#5]e' ze zq. | ze ( F#4e A4e D5q ) ze |
+p: pp | ze ( D4e F4e ) zq. | ze ( D4e E4e Bb4q ) ze | ~[G3 C#4]q. zq. | ze ( D4e F#4e A4q D5e | F#5q. ) zq. | ~[D4 F#4]q. zq. |
+p2: p | D2q. A2q. | C#2q. A2q ze | Bb1q F2e Bb2q. | A1q. E2q ze | D2q. A2q. | C2q G2e C3q ze | Bb1q F2e Bb2q. | C2q. G2q ze |
+p2: p | G2q. D3q. | C2q. G2q. | F2q C3e F3q. | pp A2h. | Z | D2h. | B1h. | G2h. | G2q. zq. | F#2h. | E2q. B2q. | A2q. zq. | D2q. A2q. |
+p2: pp | Bb1h. | G2h. | A2q. E2q. | D2h. | Z | D2h. |
+b: p | Z4 | Z4 | Z4 | mp D2e' A2e' ze D2e' A2e' ze | p D2e' A2e' ze D2e' A2e' ze | B1e' F#2e' ze B1e' F#2e' ze | G1e' D2e' ze G1e' D2e' ze | G1e' D2e' ze zq. |
+b: p | F#2e' A2e' ze F#2e' A2e' ze | E2e' B2e' ze E2e' G2e' ze | A1e' E2e' ze A2e' G2e' ze | D2e' A2e' ze D2e' F#2e' ze |
+b: pp | Bb1e' F2e' ze Bb1e' F2e' ze | G1e' D2e' ze zq. | A1e' E2e' ze A1e' E2e' ze | D2e' A2e' ze zq. | D2e' A2e' ze zq. | Z |

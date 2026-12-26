@@ -1,0 +1,27 @@
+# idea: a soloist cannot get past his second bar because the hall coughs; a latecomer in enormous shoes finds his seat; the last note comes from the cheapest place
+# plan: 0 the hall mumbles (low piano); 2.3 the cricket (pizzicato) begins, cough; begins again, two coughs; 9.5 at last with a walking bass, and before the final note 16.6 the shoe: bass and piano in octaves, F minor, sorry, sorry; he tries twice; 27.5 the seat creaks; one last cough in the silence; 35 the whole number; he holds the last note back, 45.2 it comes out of the crack: C major, two violins; the coughs now keep time
+# tune: two chirps, a hole, a high squeal that slides down two half steps and drops on the two chirps
+key C minor
+meter 4/4
+tempo 132
+swing .63
+start 0.5
+hit 16.6 = 10.1
+hit 35.0 = 20.1
+hit 45.2 = 26.1
+ped beat
+chords: | Cm | Cm | N | Cm | N | Cm | Am7b5 | Fm7 | G7 | Fm | Fm C7 | Db | Db C7 | Gb | C7 | Db | N | N | N | Cm | Am7b5 | Fm7 | G7 | Ebm7 | G7b9 | C | A7 | Dm7 Fm6 | Em7 A7 | Dm7 G7 | C |
+v: mf | Z | C5e' C5e' zq G5q'> F#5e' F5e' | Eb5e' C5e' zq zh | C5e' C5e' zq Ab5q'> G5e' F#5e' | F5e' zq. zh | C5e' C5e' zq G5q'> F#5e' F5e' | Eb5e' C5e' zq ze A4e' C5e' Eb5e' | Ab5q'> G5e' F5e' zq ze D5e' | B4e' D5e' F5e' G5e' B5e'> zq. |
+v: p | Z2 | zh ze C5e' C5e' ze | Z | mp zh C5e' C5e' zq | Z | Z2 | pp zh zq C5e' C5e' | Z |
+v: mf | C5e' C5e' zq G5q'> F#5e' F5e' | Eb5e' C5e' zq ze Eb5e' G5e' A5e' | C6q'> Bb5e' Ab5e' zq F5e' D5e' | B4e' G4e' zq D5q'> C#5e' C5e' | Bb4e' Bb4e' zq F5q'> E5e' Eb5e' | cresc Db5e' B4e' ze Ab4e' B4e' D5e' F5e' Ab5e' |
+v: mp | Z | mf C#5e' C#5e' zq G5q'> F#5e' F5e' | E5q' D5e' C5e' zq ze B4e' | G4e' B4e' D5e' G5e' ze E5e' C#5q' | ze F5e' D5e' A4e' B4e' D5e' G5q'> | C5e' C5e' zq E5q'> zq |
+v2: mf | Z4 | Z4 | Z4 | Z4 | Z4 | Z4 | Z | C5e' C5e' zq G5q'> F#5e' F5e' | E5e' C5e' zq zh | zh A4e' C5e' Ab4e' C5e' | mp B4q' zq E4e' G4e' A4q' | zq F4e' A4e' G4e' B4e' D5q'> | E4e' E4e' zq G4q'> zq |
+p: mp | ze ( G3e F#3e G3e ) ze ( Eb3e F3e D3e ) | [Eb3 G3]e' zq. zh | zh ze [F#3 G3 C#4]e'> [E3 F3 B3]q' | Z | zq [F#3 G3 C#4]e'> [E3 F3 B3]e' zq [D3 Eb3 A3]e'> [C#3 D3 G#3]e' | p zq ze [Eb4 G4]e' zh | zq [Eb4 G4]q' zh | zq ze [Eb4 Ab4]e' zq [Eb4 Ab4]q' | zh zq ze [F4 B4]e' |
+p: p | [Ab3 C4]q'> zq [Ab3 C4]q' zq | zh zq [Bb3 E4]q' | [F3 Ab3 Db4]q'> zq [F3 Ab3]q' zq | zh zq [G3 C4]q' | [Gb3 Bb3 Db4]q'> zq [Gb3 Bb3]q' zq | zh [Bb3 E4]q' [Bb3 E4]q' | f [F3 Ab3 Db4]h.> zq | p zh ze ( D4e Db4q | C4q' ) zq zh | pp zq [F#3 G3 C#4]e' [E3 F3 B3]e' zh |
+p: p | zq ze [Eb4 G4]e' zh | zq [Eb4 G4]q' zh | zq ze [Eb4 Ab4]e' zq [D4 Ab4]q' | ze ( B5e Ab5e F5e ) zh | zq ze [Db4 Gb4]e' zq [Db4 Gb4]q' | zq [F4 Ab4]q' zh |
+p: mp | zh ze [E4 G4]e' zq | zq [G4 C#5]e'> [G4 C#5]e' zh | [F4 A4]q' zq [F4 Ab4]q' zq | ze ( B5e G5e E5e ) zq [G4 C#5]e' [G4 C#5]e' | [F4 A4]q' zq [F4 B4]q' zq | zq [F#3 G3 C#4]e'> [E3 G3 C4]e' [E4 G4 C5]q'> zq |
+p2: mp | C2q' zq zh | Z | Z3 | Z4 | mp F1q'> zq C2q'> zq | F1q'> zq zh | Db2q'> zq Ab1q'> zq | Db2q'> zq zh | Gb1q'> zq Db2q'> zq | C2q'> zq zh | f [Db1 Db2]h.> zq | Z3 | Z4 | Z2 | Z4 | Z2 |
+b: mf | Z | Z4 | C2q Eb2q G2q Bb2q | A2q G2q Eb2q C2q | F2q Ab2q C3q Ab2q | G2q F2q D2q G1q |
+b: f | F2q'> zq C2q'> zq | F2q. Ab2e G2q' C2q' | Db2q'> zq Ab1q'> zq | Db2q. F2e E2q' C2q' | Gb2q'> zq Db2q'> zq | G2q. Bb2e A2q' E2q' | f Db2h.> zq | Z | Z2 |
+b: mf | C2q Eb2q G2q C3q | A2q G2q Eb2q C2q | F2q C3q Ab2q F2q | G2q D2q B1q G1q | Eb2q Gb2q Bb2q Eb2q | G2q F2q D2q' zq |
+b: mf | C2q E2q G2q B2q | A2q G2q E2q C#2q | D2q A2q F2q Ab2q | E2q G2q A2q C#2q | D2q F2q G2q G1q | C2q' zq C2q'> zq |

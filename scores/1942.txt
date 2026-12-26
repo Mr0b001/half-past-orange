@@ -1,0 +1,25 @@
+# idea: every good-night cadence of the piano is spoilt by three notes of the flute, the last of them wrong; the lamp cuts them off before the third; long after the end it comes, and it is right
+# plan: 0 parrot, flute, a saucy habanera in D minor; 10 the word; 11 the cloth: piano lullaby in F, the word through the cloth; 15.8 a corner is lifted, habanera again; 20.4 three words, cut; 23 cloth, D flat, he hums the habanera sweetly under it; 38 the cadence, two notes of the word, 40.4 the lamp: dark; 42.7 lullaby in D major, two knocks; 54.6 the last word
+# tune: a skip and two hops up, a trill and a tumble; the word: two quick notes and a tritone down
+key D minor
+meter 2/4
+tempo 104
+start 0.5
+hit 15.8 = 14.1
+hit 40.4 = 35.1
+chords: | Dm | Dm | Dm | A7/C# | A7 | Dm | Gm | A7 | Dm | F | F | C7 | F | Dm | Dm | C#dim7 | A7 | Dm | Dm | N | Db | Db | Ab7 | Db | Db | Db | Ebm7 | Db | Bbm | Ebm | A7 | A7 | A7 | Dm | N | N | D | D | A7 | G | Gm6 | D/A | A7 | D | D | N | N |
+f: mf | zq ze A4e' | ( D5e. E5s ) F5e' A5e' | ( Bb5s A5s G#5s A5s ) F5e' D5e' | ( E5e. F5s ) G5e' Bb5e' | ( A5e E5e ) C#5e' A4e' | ( D5e. E5s ) F5e' A5e' | Bb5e' D6e' ( Bb5s A5s G5e' ) | ( F5e. E5s ) C#5e' E5e' | D5e' ze A5s' A5s' Eb5e'>* |
+f: pp | Z3 | zq A4s' A4s' Eb4e'* |
+f: mf | ( D5e. E5s ) F5e' A5e' | ( Bb5s A5s G#5s A5s ) D6e' A5e' | G5e' Bb5e' ( G5s F5s E5e' ) | ( A4e C#5e ) E5e' G5e' | F5e' ze A5s' A5s' Eb5e'>* | mp ze A5s' A5s' Eb5e'* ze | p A5s' ze. zq | Z4 |
+f: p | ( Db5e. Eb5s ) F5e Ab5e' | ( Gb5e. F5s Db5q ) | ( Eb5e. F5s ) Gb5e Bb5e' | ( Ab5e F5e Db5q' ) | ( Db5e. Eb5s ) F5e Bb5e' | ( Bb5s Ab5s Gb5s Ab5s ) Gb5e Eb5e' | ( E5e. F#5s ) G5e' E5e' | ( C#5e E5e A5e' ) ze | Z | zq mp A5s' A5s' ze |
+f: pp | Z10 | Z | Z | ppp zq A4s' A4s' D5e' |
+p: p | ze [F4 A4]e' zq | zq [F4 A4]e' ze | ze [F4 A4]e' zq | zq [E4 G4]e' ze | ze [G4 C#5]e' ze [G4 C#5]e' | zq [F4 A4]e' ze | ze [G4 Bb4]e' ze [G4 D5]e' | [G4 A4]e' ze [E4 G4]e' ze | [D4 F4]e' ze zq |
+p: pp | ( F4q. G4e | A4q C5q ) | ( Bb4q. G4e | F4h ) |
+p: p | zq [F4 A4]e' ze | ze [F4 A4]e' zq | zq [E4 G4]e' [E4 Bb4]e' | [E4 G4]e' ze [E4 G4]e' ze | mp [D4 F4]q' zq | [D4 F4]e' ze zq | Z |
+p: pp | ( F4q. Gb4e | Ab4q Db5q ) | ( C5q. Ab4e | Db4h ) | ze ( F4e Ab4e F4e ) | ze ( Ab4e Db5q ) | ze ( Gb4e Bb4e Gb4e ) | ze ( F4e Ab4q ) | ze ( F4e Bb4e F4e ) | ze ( Gb4e Bb4q ) | zq [C#4 G4]q | Z | p ( [E4 G4]q. [C#4 E4]e ) | [D4 F4]q' zq |
+p: pp | Z2 | ( F#4q. G4e | A4q D5q ) | ( C#5q. A4e | B4q. ) D5e | ( Bb4q. G4e | F#4q A4q ) | ( G4q. E4e | D4h_ | D4h ) | Z | Z |
+p2: pp | Z9 | F2q C3q | F2q A2q | C3q E3q | F2q' zq | Z7 | Db2q Ab2q | F2q Db3q | Ab2q Eb3q | Db2q zq | Z8 | A2h | D2q' zq | Z2 | D2q A2q | F#2q D3q | G2h | G2q D3q | Eb2h | A1q F#2q | A1q G2q | D2h_ | D2h | Z | Z |
+b: mp | D2e. A2s D3e' A2e' | D2e. A2s D3e' ze | D2e. A2s F2e' D2e' | C#2e. A2s E2e' ze | A1e. E2s A2e' G2e' | F2e. A2s D3e' A2e' | G2e. D2s Bb1e' D2e' | A1e' ze A2e' ze | D2e' ze zq |
+b: p | Z4 | D2e. A2s D3e' A2e' | F2e. D2s A1e' D2e' | C#2e. E2s G2e' E2e' | A1e' E2e' A2e' G2e' | mp D2e' ze zq | D2e' ze zq | Z5 |
+b: pp | Db2e. Ab2s Db3e' Ab2e' | Db2q' zq | Eb2e. Bb2s Eb2e' Bb1e' | Db2q' zq | Bb1e. F2s Bb2e' F2e' | Eb2q' zq | A1e. E2s A2e' G2e' | A1q' zq | Z | Z | Z7 | pp ze A2s' A2s' D2e' ze | Z | zq A2s' A2s' D2e' | Z3 |
+# heard: a cheeky bird is put to bed twice, the light goes out in the middle of its word, and it finishes the word in the dark

@@ -1,0 +1,31 @@
+# idea: she writes her fines in dry strokes; the wind lifts the same strokes off the pad, turns them into a tune, and lays them down one by one, each on the right car
+# plan: 0.5 her steps, bass; 2.3 pizzicato writes the tune, note by note, tears it off; 7.8 a puff; 9.8 the gust: the flute has all her notes in one breath, D major, swing; 17 slips land, one string each; 24 she runs after them, E minor and up; 33.5 out of breath, B flat: the piano has the tune at half speed, she sits, small puffs; 44.5 all together; 53.2 a bow, and one last slip
+# tune: written: short, short, short, stop, two more; blown: the same up the chord with a long lean on the sixth
+key D major
+meter 4/4
+tempo 132
+start 0.5
+swing .62
+hit 9.8 = 6.1
+hit 33.5 = 19.1
+hit 53.2 = 30.1
+ped half
+chords: | D | D | G | Em7 | A7 | D | G | Em7 | A7 | Bm7 | F#7 | Bm7 | E7 | Em7 | F#7 | G | G#dim7 | A7 | Bb | Bb/D | Eb | Cm7 | F7 | A7 | D | G | Em7 | A7 F#7 | G A7 | Gm6 | D |
+v: mf | Z | D4e' F#4e' A4q' ze B4e' A4q' | G4e' B4e' D5q' zh | E4e' G4e' B4q' ze C#5e' B4q' | A4e' G4e' E4q' C#4q'> zq | Z | zh. D5q'> | Z | zh G4q' E4q' |
+v: mf | F#4q'> zh. | zh. C#5q'> | Z | zh zq. G#4e'> | E4e' G4e' B4q' zh | F#4e' A#4e' C#5q' zh | G4e' B4e' D5q' ze E5e' D5q' | G#4e' B4e' D5q' zh | A4e' G4e' E4e' C#4e' A3q'> zq |
+v: p | Z | zh. F4q' | Z | zh Eb4q' zq | zh. A4q' | zh E4e' G4e' A4q' |
+v: mf | D4e' F#4e' A4q' zh | zh ze D5e' B4q' | E4e' G4e' B4q' zh | zh ze A#4e' C#5q' | B4e' D5e' B4q' G4e' E4e' C#4q' | p Z | zh. mp D4q' |
+f: mp | Z4 | zh ( A4e3 B4e3 C#5e3 E5e3 F#5e3 G5e3 ) | f ( D5e F#5e A5q. B5e A5q ) | mf ( G5e B5e D6h ) zq | ( E5e G5e B5q. C#6e B5q ) | ( A5e G5e E5q C#5q' ) zq |
+f: mf | ( F#5e A5e B5q. ) A5e ( F#5e D5e | E5q. C#5e A#4q' ) zq | ( D5e F#5e A5q. B5e A5q ) | ( G#5e F#5e D5q B4q' ) zq | zh ( G5e F#5e E5q' ) | zh ( A#5e G5e F#5q' ) | zh zq. ( B5e | D6q. B5e G#5e F5e D5q' ) | zh ( E5e3 F#5e3 G5e3 ) A5q'> |
+f: p | Z | zh ( F5e Bb5e D6q' ) | Z | zh. ( G5e Bb5e | C6q' ) zh. | zh ( C#5e3 E5e3 G5e3 A5e3 B5e3 C#6e3 ) |
+f: f | ( D6q. A5e F#5e A5e B5q ) | ( B5q. G5e D5q' ) zq | mf ( E5e G5e B5q. C#6e B5q ) | ( A5e G5e E5e C#5e F#5q' ) zq | ( D5e G5e B5q. ) A5e ( G5e E5e ) | p zq ( Bb5q. G5e E5q | D5q' ) zh. |
+p: p | Z4 | zh. [G3 C#4]e' ze | mp [F#4 A4]q. [F#4 A4]e' zq [F#4 A4]q' | zq. [G4 B4]e' zh | [E4 G4]q. [D4 G4]e' zq [E4 G4]e' ze | zq [C#4 G4]e' zq. [C#4 G4]q' | zq. [D4 F#4 A4]e' zh | [E4 A#4]q. [E4 A#4]e' zq [E4 A#4]e' ze | zq. [D4 F#4 A4]e' zq [D4 F#4]q' | [D4 G#4]q. [D4 G#4]e' zh |
+p: mp | zq. [D4 G4]e' [D4 G4]e' ze zq | zq. [E4 A#4]e' [E4 A#4]e' ze zq | zq [D4 G4]e' ze zq [D4 G4]q' | zq. [D4 F4 B4]e' zq [D4 F4]e' ze | [E4 G4 C#5]q'> zh. |
+p: mp | ( D4q F4q Bb4h ) | ( C5q. Bb4e F4q ) zq | ( Eb4q G4q Bb4q. C5e | Bb4q G4q Eb4q ) zq | ( F4q A4q C5q. Eb5e ) | ( C#5q. A4e G4q ) zq |
+p: mp | [F#4 A4]q. [F#4 A4]e' zq [F#4 A4]e' ze | zq. [D4 G4]e' [D4 G4]q' zq | [E4 G4]q. [D4 G4]e' zq [E4 G4]q' | zq [C#4 G4]e' ze [C#4 F#4]e' ze zq | zq [D4 G4]e' ze [C#4 G4]q' zq | p ~[E4 G4 Bb4]h zh | zq ~[D4 F#4 A4]h zq |
+p2: p | Z18 | ( Bb2e F3e Bb3q ) F3q' zq | ( D3e F3e Bb3q ) F3q' zq | ( Eb3e Bb3e G3q ) Bb2q' zq | ( C3e G3e Bb3q ) G3q' zq | ( F2e C3e A3q ) Eb3q' zq | ( A2e E3e G3q ) C#3q' zq | Z5 | G2h Bb2h | D2w |
+b: mp | D2q' zq A1q' zq | D2q' zq A1q' zq | G1q' zq D2q' zq | E2q' zq B1q' ze D2e' | C#2q' zq A1q' zq | mf D2q F#2q A2q F#2q | G2q D2q B1q D2q | E2q G2q B2q G2q | A2q E2q C#2q A1q |
+b: mf | B1q D2q F#2q A2q | F#2q C#2q A#1q C#2q | B1q F#2q A2q F#2q | E2q B1q G#1q' ze D2e' | E2q G2q B2q E2q | F#2q A#2q C#3q F#2q | G2q B2q D3q B2q | G#2q B2q D3q F2q | A2q G2q E2q' C#2q' |
+b: p | Bb1q' zh. | D2q' zh F2q' | Eb2q' zh. | C2q' zh G1q' | F1q' zh C2q' | A1q' zq C#2q' E2q' |
+b: mf | D2q F#2q A2q C3q | B2q G2q D2q B1q | E2q G2q B2q G2q | A2q E2q F#2q A#1q | G1q B1q A1q C#2q | p G1q' zh. | D2q' zq A1q' D2q' |
+# heard: somebody writes dry little notes, a wind snatches them, makes a melody of them and drops them neatly one by one

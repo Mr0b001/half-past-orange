@@ -1,0 +1,27 @@
+# idea: while the bow is being snowed on, an ant walks by humming; when the cello plays at last, it is her tune, eight sizes larger, and she is only the accompaniment
+# plan: 0 the ant (plucked violin), B flat, flakes in the piano's right hand; 11.4 the piano has her tune, the cello under the bow hums one bar of it; 17 snowed in: D flat, thick soft snow, she tries the first three notes, the cello learns them in its sleep; 27.8 shakes herself, climbs; 33 one last flurry, then nearly nothing; 39 the cello, her tune wide and warm, the snow flies up; 53 three small steps out of the picture
+# tune: a quick little turn, a hole for the sixth leg, a hop; then three steps down
+key Bb major
+meter 2/4
+tempo 88
+start 0.5
+hit 39.0 = 29.1
+chords: | Bb | Bb/D | F7 | C7/E | Bb/F | F7 | F7 | Bb | Gm | Gm/F | Eb | C7 | Db | Db | Gbmaj7 | Gbmaj7 | Bbm | Ab7 | Db | Db | D7 | D7/F# | Gm | C7/G | F7 | N | N | N | Bb | Bb/D | F/A | Gm | Cm7 | F7 | Dm7 | G7 | Eb | Ebm6 | Bb/F F7 | Bb | Bb |
+v: mp | F4s' G4s' F4e' ze Bb4e'> | A4e' F4e' D4q' | F4s' G4s' F4e' ze C5e'> | Bb4e' G4e' E4q' | mf D5s' Eb5s' D5e' ze F5e'> | Eb5e' C5e' A4q' | dim C5s' D5s' C5e' ze A4e' | Bb4q' zq |
+v: p | Z | ze D5e' Bb4e' ze | Z | ze C5e' G4e' ze | Ab4s' Bb4s' Ab4e' zq | Z | Z | Bb4s' Cb5s' Bb4e' zq | Z | Z | ze Ab4s' Bb4s' Ab4e' ze | Z |
+v: p | cresc A4s' Bb4s' A4e' ze D5e' | C5e' A4e' F#4q' | Bb4s' C5s' Bb4e' ze G5e'> | E5e' C5e' Bb4q' | mf A4s' Bb4s' A4e' Eb5e' ze | Z | p zq ze F4e' | Z |
+v: p | Z | ze F5e' D5e' ze | Z | ze D5e' Bb4e' ze | Z | ze Eb5e' C5e' ze | Z | ze F5e' D5e' ze | Z | ze Gb5e' Eb5e' ze | Z | F4s' G4s' F4e' ze Bb4e' | A4e' F4e' D4q' |
+s: pp | Z | Z | Z | Z | Z | Z | Z | Z | Z | p ( Bb2e C3e Bb2q | G2h ) | Z |
+s: p | ( Ab2e Bb2e Ab2q | Db3h ) | ( Db3e Eb3e Db3q | F3h ) | ( F3e Gb3e F3q | Eb3q C3q ) | dim Db3h_ | Db3h |
+s: pp | Z | Z | Z | Z | Z | Z | zq p F2q_ | F2q ( F3e G3e |
+s: mf | F3q Bb3q_ | Bb3q. A3e | F3q D3q ) | zq ( G3e A3e | cresc G3q C4q_ | C4q. Bb3e | A3q F3q ) | f ( D4e Eb4e D4e F4e_ | F4q. Eb4e | dim C4q Gb3q | F3q. A3e | p Bb3h_ | Bb3h ) |
+p: pp | zq ze D6e | ( Bb5e' ) zq. | zq ( C6e A5e' ) | zq. E5e | ze ( Bb5e F5e' ) ze | zq. C6e | ( A5e Eb5e' ) zq | ze ( D5e Bb4e F4e' ) |
+p: mp | D5s' Eb5s' D5e' ze G5e'> | F5e' D5e' Bb4q' | G4s' A4s' G4e' ze Eb5e'> | D5e' Bb4e' E4q' |
+p: pp | ( F5s Db5s Ab5s F5s Db5s Ab4s F5s Db5s ) | ( Ab4s F4s Db5s Ab4s F4q' ) | ( Bb5s Gb5s Db5s Bb4s F5s Db5s Bb4s Gb4s ) | ( Db5s Bb4s F4e' ) zq | ( Db6s Bb5s F5s Db5s Bb5s F5s Db5s Bb4s ) | ( Gb5s Eb5s C5s Ab4s Gb4q' ) | ( Ab5s F5s Db5s Ab4s F5s Db5s Ab4s F4s ) | ( Db5s Ab4s F4e' ) zq |
+p: p | ze [F#4 C5]e' zq | ze [A4 D5]e' zq | ze [D4 Bb4]e' zq | cresc ze [E4 Bb4]e' ze [E4 C5]e' | mf ( C6s A5s F5s Eb5s C6s A5s F5s Eb5s | dim C5s A4s F4s Eb4s ) zq | pp zq ze ( F5e | C5q' ) zq |
+p: p | ( F4s Bb4s D5s F5s Bb5e' ) ze | ( D4e F4e Bb4e' ) ze | ( F4s A4s C5s F5s A5e' ) ze | ( D4e G4e Bb4e' ) ze | cresc ( G4s Bb4s C5s Eb5s G5e' ) ze | ( Eb4e A4e C5e' ) ze | ( F4s A4s C5s D5s F5e' ) ze | mf ( F4e B4e D5e' ) ze | ( G4s Bb4s Eb5s G5s Bb5e' ) ze | dim ( Gb4e C5e Eb5e' ) ze | ( F4e Bb4e ) ( Eb4e A4e' ) | pp Z | ze [D4 Bb4]q. |
+p2: p | Bb2e' ze F2e' ze | D2e' ze Bb2q' | A2e' ze F2e' ze | E2e' ze C2q' | F2e' ze Bb2e' ze | C3e' ze A2e' ze | F2e' ze F2e' A2e' | Bb2e' F2e' Bb1q' |
+p2: p | G2e' ze D3e' ze | F2e' ze D3e' ze | Eb2e' ze Bb2e' ze | C2e' ze G2e' ze |
+p2: pp | [Db2 Ab2]h_ | [Db2 Ab2]h | [Gb1 Db2]h_ | [Gb1 Db2]h | [Bb1 F2]h | [Ab1 Eb2]h | ( Db2q Ab2q | F2h ) |
+p2: p | D2e' ze A2e' ze | F#2e' ze D2e' ze | G2e' ze D3e' ze | G2e' ze C3e' ze | mf F2q' zq | Z | pp Z | Z |
+p2: p | ( Bb1e F2e D3q ) | ( D2e Bb2e F3q ) | ( A1e F2e C3q ) | G1q. D2e | cresc ( C2e G2e Eb3q ) | F2q. C3e | ( D2e A2e F3q ) | mf ( G2e B2e F3q ) | ( Eb2e Bb2e G3q ) | dim ( Eb2e C3e Gb3q ) | ( F2q F1q ) | pp [Bb1 F2]h | Bb1h |

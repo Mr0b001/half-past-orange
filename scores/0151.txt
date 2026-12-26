@@ -1,0 +1,29 @@
+# idea: the light changes, he does not: on red the whole band stands at the line and only he turns; on green everybody drives off, and he still dances the same slow waltz with the lamp; when it is red again they all brake, and he goes on alone
+# plan: 0 radio in the taxi; 2.9 accordion, musette in B minor, standing chords; 12.8 the piano leads and he follows in thirds; 22.8 whirl; 30.2 green, D major: bass and piano drive two in a bar, his tune twice as slow above, a cat crosses, plucked; 43.4 brakes, red; the tune alone; 52 the door, one last look
+# tune: five quick steps up like getting out of a car, a long lean on the lamp-post, a sigh; the second time the lamp-post is higher
+key B minor
+transpose -1
+meter 3/4
+tempo 145
+start 0.5
+hit 30.2 = 25.1
+hit 43.4 = 36.1
+ped beat
+chords: | Bm | Bm | Bm | Bm/D | F#7 | Bm | Bm | D | Em | F#7 | Em | G | C#7 | F#7 | Bm/F# | F#7 | Bm | B7 | Em | A7 | D | G | C#m7b5 | F#7 | D | A7/E | D/F# | G | Em7 | A7 | F#7/A# | Bm | G | Gm6 | A7 | N | N | N | N | Em6 | F#7 | Bm | G | Bm |
+a: mf | Z2 | ze ( F#4e B4e C#5e D5e C#5e | F#5h> D5q | C#5q. B4e A#4q | B4h ) zq | ze ( B4e D5e E5e F#5e E5e | A5h> F#5q | G5q. F#5e E5q | C#5h ) zq |
+a: mp | ( G4h B4q | D5h B4q | F4q. G#4e B4q | A#4h ) zq | ( F#4q B4q D5q | C#5q. A#4e F#4q | B4h ) zq |
+a: mf | ze ( B4e D#5e F#5e A5e F#5e | G5h> B4q | E5q. C#5e A4q | F#5h ) A4q | cresc ( G4e B4e D5e G5e F#5e E5e | G5h E5q | C#5h A#4q ) |
+a: mf | zq ( A4q D5q | E5q F#5q E5q | A5h.> | G5h. ) | zq ( B4q E5q | F#5q G5q F#5q | E5h C#5q | D5h ) zq | zq ( D5q G5q | cresc E5q Bb4q G5q | f A5h> ) zq |
+a: p | Z | ze ( F#4e B4e C#5e D5e C#5e | F#5h_ F#5e D5e | C#5q. B4e G4q ) | ( B4e C#5e E5e G5e F#5e E5e | C#5h A#4q ) | B4h. | zq zq ( B4e C#5e | D5h. ) |
+v: p | Z4 | Z4 | Z2 | Z | zq B4e' D5e' G5q' | Z | zq A#4e' C#5e' E5q' | Z4 | Z4 | Z2 | mp zq D5e' A4e' F#5q' | ze G5e' ze E5e' C#5q' | zq F#4e' A4e' D5q' | ze G5e' ze D5e' B4q' | zq G4e' B4e' E5q' | zq zq C#5q' | E5q' ze C#5e' A#4q' | D5q' zh | Z | Z | Z |
+v: p | Z4 | Z2 | Z | zq zq G5e' F#5e' | Z |
+p: p | zq [F#4 B4]q' [F#4 B4]q' | zq [F#4 B4]q' [F#4 B4]q' | [D4 F#4]q' zh | zh. | [E4 A#4]q' zh | zq [D4 F#4]q' [D4 F#4]q' | [D4 F#4]q' zh | [D4 A4]q' zh | [G4 B4]q' zh | zq [E4 A#4]q' [E4 A#4]q' |
+p: mf | ze ( G5e B5e A5e G5e F#5e | B5h> G5q | F5q. E#5e C#5q | A#4q C#5q E5q ) | ze ( F#5e B5e C#6e D6e C#6e | E5q. C#5e A#4q | D5q ) p [D4 F#4]q' [D4 F#4]q' |
+p: p | [A4 D#5]q' zh | zq [E4 G4]q' [E4 G4]q' | [C#4 G4]q' zh | zq [D4 F#4]q' [D4 A4]q' | cresc [B3 D4 G4]q' zq [B3 D4]q' | [C#4 E4 G4]q' zq [C#4 E4]q' | [C#4 E4 A#4]q' [C#4 E4]q' [C#4 E4]q' |
+p: mp | ze [D4 F#4]e' ze ze [D4 F#4]e' ze | ze [C#4 G4]e' ze ze [C#4 G4]e' ze | ze [D4 F#4]e' ze ze [F#4 A4]e' ze | ze [D4 G4]e' ze zq. | ze [D4 G4]e' ze ze [D4 G4]e' ze | ze [C#4 G4]e' ze ze [C#4 E4]e' ze | ze [C#4 E4]e' ze ze [C#4 E4]e' ze | ze [D4 F#4]e' ze zq. | ze [D4 G4]e' ze ze [D4 G4]e' ze | cresc ze [Bb3 E4]e' ze ze [Bb3 E4]e' ze | f [C#4 E4 G4]h> zq |
+p: pp | Z4 | [E4 G4]h. | [E4 A#4]h. | zq [D4 F#4]q' [D4 F#4]q' | [D4 G4]h. | [D4 F#4]h. |
+p2: p | B1q' zh | B1q' zh | B1q' zh | D2q' zh | F#1q' zh | B1q' zh | B2q' zh | D2q' zh | E2q' zh | F#2q' zq F#1q' |
+p2: p | E2h B2q | G2h D3q | C#2h G#2q | F#2h C#3q | F#2h D3q | F#2h F#1q | B1q' zh |
+p2: p | B2h F#2q | E2h B2q | A2h E2q | D2h A2q | cresc G2h D2q | E2h G2q | F#2q' E2q' C#2q' |
+p2: mp | D2q. A2q' D2e' | E2q. A2q' E2e' | F#2q. D3q' A2e' | G2q' B2e' G2e' D2q' | E2q. B2q' E2e' | A2q. E2q' A1e' | A#1q. F#2q' A#1e' | B1q' F#2q' zq | G2q. D2q' G2e' | cresc G2q. Bb2q' G2e' | f A1h> zq |
+p2: pp | Z4 | E2h. | F#2h. | B1q' zh | G1h. | [B1 F#2]h. |

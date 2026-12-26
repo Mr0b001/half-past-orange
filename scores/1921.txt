@@ -1,0 +1,26 @@
+# idea: a polka that loses its players: every six bars a window calls, a falling third, and somebody goes home to supper; the ball goes on; then the last voice from the window comes down in slippers and turns out to be the best of them all
+# plan: 0 a call before anything; 2.5 kalimba tune, everybody in; 8.5 call, the piano has the ball; 14.5 call, E flat; 20.5 call, G minor, low; 26.5 call, only kalimba and bass; 32.5 call, bass alone with the ball, G flat; 42 the last one; 44.5 accordion with the whole tune, B flat; 54.5 a chord that rings
+# tune: a small kick and a hop, the same one step higher, two short passes, a hole where the ball is, and in
+key Bb major
+meter 2/4
+tempo 120
+start 0.5
+hit 44.5 = 45.1
+ped beat
+chords: | N | F7 | Bb | Cm7 | F7 | Bb | G7 | C7 F7 | Bb | Cm7 | F7 | Bb | G7 | C7 F7 | Eb | Ab | Bb7 | Eb | C7 | F7 Bb7 | Gm | Cm | D7 | Gm | Eb | D7 | Bb | Cm7 | F7 | Bb | G7 | C7 F7 | Bb | Bb | N | N | Gb | Gb | Gb | F7 | F7 | F7 | N | F7 | Bb | Cm7 | F7 | Bb | G7 | C7 F7 | D7 | Gm | C7 F7 | Bb | Gbmaj7 |
+k: mf | Z2 | ( F4s G4s F4e ) Bb4q' | ( G4s A4s G4e ) C5q' | D5e' C5e' ze A4e' | ( Bb4e G4e ) F4q' | G4e' zq E4e' | ( G4e F4e ) Eb4e' ze | D4q' zq | Z5 |
+k: mf | ( Bb4s C5s Bb4e ) Eb5q' | ( C5s D5s C5e ) F5q' | G5e' F5e' ze D5e' | ( Eb5e C5e ) Bb4q' | Z2 | Z6 |
+k: mf | ( F4s G4s F4e ) Bb4q' | ( G4s A4s G4e ) C5q' | D5e' C5e' ze A4e' | ( Bb4e G4e ) F4q' | G4e' zq E4e' | A4e' zq C4e' | Bb3q' zq | Z3 | p ( Gb4s Ab4s Gb4e ) zq | Z | zq ( Gb4s Ab4s Gb4e ) | Z | zq F4e' Eb4e' | Z | Z2 |
+k: mp | Z | zq G4e' Eb4e' | Z | zq Bb4e' F4e' | Z2 | F#4e' A4e' zq | Z | zq A4e' C4e' | Bb3e' zq. | Z |
+# the windows; at 42 the last one comes down himself
+a: mp | ( D5e Bb4q. ) | zq ze Eb5e' | Z6 | ( D5e Bb4q. ) | Z5 | ( G5e Eb5q. ) | Z5 | ( D5e Bb4q. ) | Z5 | ( D5e Bb4q. ) | Z5 | mf ( D5e Bb4q. ) | ( D5e Bb4q ) ze | Z5 | Z2 | mf ( Eb5e C5q. ) | Z | zq p F4e' F4e' |
+a: f | ( F4s G4s F4e ) Bb4q' | ( G4s A4s G4e ) C5q' | D5e' C5e' ze A4e' | ( Bb4e G4e ) F4q' | ( G5e F5e ) D5e' B4e' | ( C5e E5e ) Eb5e' A4e' | ( A4s Bb4s A4e ) D5q'> | ( Bb4s C5s Bb4e ) G5q' | E5e' C5e' ze Eb5e' | ( D5e C5e ) Bb4e'> ze | mf [D5 F5]h |
+p: p | Z2 | zq [D4 F4]q' | ze [Eb4 G4]e' ze [Eb4 G4]e' | zq [Eb4 A4]q' | ze [D4 F4]e' zq | ze [B3 F4]e' ze [B3 F4]e' | [Bb3 E4]e' ze [A3 Eb4]e' ze |
+p: mf | ( F5s G5s F5e ) Bb5q' | ( G5s A5s G5e ) C6q' | D6e' C6e' ze A5e' | ( Bb5e G5e ) F5q' | G5e' ze D5e' B4e' | ( E5e G5e ) F5e' ze | p zq [Bb3 Eb4]q' | ze [C4 Eb4]e' ze [C4 Eb4]e' | zq [Ab3 D4]q' | ze [Bb3 Eb4]e' zq | mf G5e' zq E5e' | ( G5e F5e ) D5e' Ab4e' |
+p: mf | ( D4s Eb4s D4e ) G4q' | ( Eb4s F4s Eb4e ) G4q' | A4e' F#4e' ze D4e' | ( Bb4e A4e ) G4q' | G4e' zq Eb4e' | ( C4e A3e ) F#3e' ze | Z6 | Z6 | Z6 |
+p: p | ze [D4 F4]e' zq | ze [Eb4 G4]e' ze [Eb4 G4]e' | zq [Eb4 A4]q' | ze [D4 F4]e' ze [D4 F4]e' | ze [B3 F4]e' ze [B3 F4]e' | [Bb3 E4]e' ze [A3 Eb4]e' ze | zq [C4 F#4]q' | ze [Bb3 D4]e' ze [Bb3 D4]e' | [Bb3 E4]e' ze [A3 Eb4]e' ze | [D4 F4]e' zq [D4 F4]e'> | mf ~[Gb3 Bb3 F4 Bb4]h |
+b: mp | Z | F2q' F1q' | Bb1q' F2q' | C2q' G2q' | F2q' C2q' | Bb1q' D2q' | G2q' D2q' | C2q' F2q' |
+b: mp | Bb1q' zq | C2q' G2q' | F2q' zq | Bb1q' D2q' | G2q' B1q' | C2q' F2q' | Eb2q' Bb1q' | Ab1q' Eb2q' | Bb1q' F2q' | Eb2q' zq | C2q' E2q' | F2q' Bb1q' |
+b: mf | G2q' zq | C2q' G2q' | D2q' A1q' | G1q' zq | Eb2q' G2q' | D2q' ( F#2e A2e ) | Bb2q' F2q' | C2q' Eb2q' | F2q' A1q' | Bb1q' zq | G2q' B1q' | C2q' F2q' |
+b: f | Bb1q' zq | ( F2s G2s F2e ) Bb2q' | ( G2s A2s G2e ) C3q' | mf D3e' C3e' ze A2e' | ( Bb2e Ab2e ) Gb2q' | dim Gb2q' Db2q' | Gb1q' zq | mp F2q' zq | C2q' F2q' | Z | F1q' zq | F1e' F1e' A1e' C2e' |
+b: mf | Bb1q' F2q' | C2q' G2q' | F2q' C2q' | Bb1q' D2q' | G2q' D2q' | C2q' F2q' | D2q' A1q' | G1q' Bb1q' | C2q' F2q' | Bb1q' F1e' Bb1e'> | Gb1h |

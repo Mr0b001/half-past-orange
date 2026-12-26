@@ -1,0 +1,22 @@
+# idea: his speech in five has one last note that he cannot get out; the letterbox answers with its lid; she has been standing behind him, knows the speech by heart too, and says only that one note
+# plan: 0 the speech, F major, bassoon, stops before the last note; 12.4 clack; 14.8 a comb; 17.2 again, higher, stops; 24.7 she: flute, D flat, the same speech, quite calm; 34.8 he, very grand, stops; 42.3 he turns round: silence, and the flute says the last note; 46 the lid; 47.3 both, and they stop before the last note, too, and then say it together; 52.3 six pigeons clap
+# tune: two quick notes to a high long one, two steps down, a dotted afterthought; and three notes that lead home and do not arrive
+key F major
+meter 5/4
+tempo 126
+start 0.5
+hit 24.7 = 11.1
+hit 42.3 = 18.1
+hit 52.3 = 22.1
+chords: | F | Dm | Bb | Gm7 | C7 | C7 | C7 | Dm | Gm7 | C7 | Db | Bbm | Gb | Ab7 | F/A | Bb | C7 | N | F | Bb | C7 | F | F |
+r: mf | ( C3e D3e A3h> ) G3q' F3q' | ( D3q. E3e F3h ) zq | ( C3e D3e C4h> ) Bb3q' A3q' | ( G3q. A3e Bb3h ) zq | ( A3q G3q E3q'> ) zh | Z | p zh. ( E3e F3e E3q' ) | mf ( D3e E3e D4h> ) C4q' Bb3q' | cresc ( A3q Bb3q. A3e G3q ) zq | ( A3q G3q ) E3e' E3e' zh |
+r: pp | Z | zh. Ab2e' Bb2e' zq | Z | zh. Ab2e' Bb2e' zq |
+r: f | ( C3e D3e C4h> ) D4q' C4q' | ( Bb3q. C4e D4h ) ( C4e Bb3e ) | ( A3q G3q E3q'> ) zh | Z | p zq ( E3q F3h ) zq | mp ( Bb2q. C3e D3h E3q | F3q Bb2q C3q' ) zh | F3h zh. | pp zq ( E3q F3h. ) |
+f: p | Z10 | ( Ab4e Bb4e F5h ) Eb5q' Db5q' | ( Bb4q. C5e Db5h ) zq | ( Ab4e Bb4e Ab5h ) Gb5q' F5q' | ( Eb5q. F5e Gb5h ) zq |
+f: mp | Z | zq ( D5q F5h D5q | E5h. ) zh | p zh. F5h_ | F5h. zh | mf ( D5q. E5e F5h G5q | A5q G5q E5q' ) zh | F5h. zh | Z |
+p: p | zh [C4 F4]q' zq [C4 F4]q' | [D4 F4]q' zh [D4 A4]q' zq | zh [D4 F4]q' zq [D4 F4]q' | [D4 F4]q' zh ( D5e Bb4e G4q' ) | zq [C4 E4]q' zh. | mf zh [E5 Bb5]e' [E4 Bb4]e' zh | p ( C5s D5s E5s F5s G5e E5e ) C5q' ( Bb4s C5s D5s E5s F5e D5e ) | zh [D4 F4]q' zq [D4 F4]q' | [D4 F4]q' zh [D4 F4]q' zq | zq [C4 E4]q' zq mp [E5 Bb5]e' [E4 Bb4]e' zq |
+p: pp | ze ( Db4e F4e Ab4e F4e Db4e ) zh | ze ( Db4e F4e Bb4e F4e Db4e ) zh | ze ( Db4e Gb4e Bb4e Gb4e Db4e ) zh | ze ( C4e Gb4e Ab4e Gb4e C4e ) zh |
+p: mf | [A4 F5]q' zq [A4 F5]q' zq [A4 F5]q' | [Bb4 F5]q' zq [Bb4 F5]q' zq [Bb4 D5]q' | ~[Bb4 E5]h zh. | Z | p zh. [E5 Bb5]e' [E4 Bb4]e' zq | zq [D4 F4]q' zq [D4 F4]q' zq | zq [Bb3 E4]q' zh. | p ze ( F5s A5s C6e' ) ze ( A5s C6s F6e' ) ze ( C5s F5s A5e' ) ze | pp zh ~[A3 C4 F4]h. |
+p2: p | F2h. C3h | D2h. A2h | Bb2q' zq D3q' F2q' zq | G2q' zq Bb2q' D3q' zq | C3h. zh | Z | C2h. G2h | D2q' zq F2q' A2q' zq | G2q' zq Bb2q' D2q' zq | C2h. zh |
+p2: pp | Db2h. Ab2h | Bb1h. F2h | Gb2h. Db3h | Ab1h. Eb2h |
+p2: mf | A2q' C3q' F3q' zq C3q' | Bb2q' D3q' F3q' zq D3q' | [C2 G2]h zh. | Z | p F2h. zh | Bb1h. G2h | C2h. zh | F2h. C3h | pp zh [F1 C2]h. |

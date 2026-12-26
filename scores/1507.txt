@@ -1,0 +1,18 @@
+# idea: the tug is a bassoon who believes in his little tune; the ship is a cello who answers one bar late, then a half step late, and in the end sings the whole tune as if it had been hers
+# plan: 0 the engine, a rhythm without a tune; 4 bassoon, stubborn upbeat; 14 the rope is tight: diminished chords, nobody moves; 24 F major, the cello begins to follow; 40 slack, only tugs; 45 D major, the ship moves and sings; 55 three short notes of the tug
+# tune: an eighth too late, a fourth up, a lean on the half step, a third up and stay
+key D minor
+meter 4/4
+tempo 123
+start 0.4
+hit 14.1 = 8.1
+hit 45.2 = 24.1
+chords: | Dm | Dm | Dm | Dm | Dm | F/A | E7/G# | C#dim7 | C#dim7 | Dm | D#dim7 | A7/E | F | F | Gm7 | A7/C# | F#dim7 | Gm | G#dim7 | A7 | N | N | N | D | D/F# | G | Em7 A7 | D Gm6 | D |
+r: mf | Z2 | ze A2e' ( D3q. C#3e D3q | F3h. ) zq | ze A2e' ( D3q. E3e F3q | A3h. ) zq | zq ( A3q G#3q B3q |
+r: f | Bb3w_ | dim Bb3h ) zq E3e' G3e' | mf ( A3h. F3q ) | ze F#3e' ( C4h.* | B3h* A3q ) zq | ze C3e' ( F3q. E3e F3q | A3h. ) zq | ze D3e' ( G3q. A3e Bb3q | C#4h. ) zq |
+r: mf | ( C4h A3h | Bb3h. ) zq | cresc ( D4h B3h | C#4q ) A3e' A3e' zq A3e' ze | p zq A2e' A2e' zh | ze A2e' zh A2e' ze | Z | p zh zq A2e' ze | zq. A2e' D3q' zq | Z | zq. C#3e' E3e' zq. | Z | zq mf A2e' C#3e' D3q' zq |
+s: p | Z7 | mf C#3w_ | C#3w | ( D3w | cresc F#3w | G3w ) | p Z | zq ( C4h A3q | Bb3h. ) zq | zq ( E4h G3q | mp Eb3w | D3w | cresc F3w | E3h. ) zq | Z3 |
+s: f | zq A3q ( D4q. C#4e | D4q F#4h. ) | ( G4q. F#4e E4q B3q | dim D4h C#4h | p D4h Bb3h | A3h. ) zq |
+b: mp | D2q. A1e A2q. A1e | D2q. A1e zq. A1e | D2q. A1e A2q. A1e | D2q. F2e A2q. F2e | D2q. A1e A2q. D2e | A1q. C2e F2q. A2e | G#1q. B1e E2q zq | C#2h zh | zh. C#2q | D2q. D2e A2q. D2e | D#2h. zq | E2q. E2e A2q zq |
+b: mp | F2q. C2e C3q. C2e | F2q zq. C2e F2q | G2q. D2e G2q. Bb1e | C#2q. E2e A2q zq | F#2h zh | G2q. D2e G2q zq | G#2h zh | A2q zq A1q zq | Z3 |
+b: mp | D2q. A1e A2q. A1e | F#2q. D2e A2q zq | G1q. D2e G2q. D2e | E2q. E2e A1q zq | D2h zh | D2q zh. |

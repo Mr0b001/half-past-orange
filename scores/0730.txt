@@ -1,0 +1,27 @@
+# idea: a push and a long coasting: whoever sits down on the iron arrow turns the tune another way round; only a real wind can make it go straight on, and when that is over it needs two tries to find south
+# plan: 0 flute, C sharp minor, the arrow is pushed and coasts; 8.5 first pigeon: the piano turns the tune upside down; 14.7 second one: A major, two turn in tenths; 24.3 the fat one sits down: tune in the plucked bass, D major, the axle creaks above; 37.4 wind: no turning any more, one long flight; 52.6 still, one push, a wrong step, the right one
+# tune: a long note, a kick upwards, three notes that coast down; then a short swing and a stop
+key C# minor
+meter 3/4
+tempo 112
+start 0.5
+hit 8.5 = 6.1
+hit 14.7 = 10.1
+hit 24.3 = 16.1
+hit 37.4 = 24.1
+hit 52.6 = 34.1
+ped half
+chords: | C#m | B | E | A | G#7 | E/G# | B7 | A | G#m | A | F#m | D | B7 | E | G#7 | D | A/C# | G/B | D/A | Bb | F/A | Gm6 | G#7 | E | G#m/D# | C#m | A | C | G/B | A | Am6 | E/B | B7 | C#m | G#7 | C# |
+f: mf | ( C#5q.> G#5e F#5e E5e ) | ( F#5q. D#5e ) B4q' | ( E5q.> B5e A5e G#5e ) | ( A5q. E5e ) C#5q' | ( F#5e E5e D#5e C5e ) G#4q' | mp zq zq C6s' B5s' ze | Z | zq A5s' G#5s' ze C#6q' | zq zq ( B4e B#4e ) |
+f: mf | ( C#5q.> A5e G#5e F#5e ) | ( E5q. C#5e ) A4q' | ( F#5e A5e D6q.> B5e ) | ( A5q. F#5e ) D#5q' | ( G#5q. E5e F#5e G#5e ) | ( D#5e C5e ) zq zq | Z | pp zq zq ( E5e C#5e ) | Z | zq ( A5e F#5e ) D5q' | mp ( D5q.> Bb5e A5e G5e ) | ( A5q. F5e ) C5q' | cresc ( Bb4e D5e E5q ) zq | Z |
+f: f | ( B4e E5e G#5q. B5e | D#6q. C#6e B5e G#5e ) | ( C#6q. G#5e E5q' ) | ( E5e A5e C#6q. E6e | dim D6q C6e G5e E5q' ) | mf ( D5e G5e B5q. D6e | C#6h B5e A5e | C6q. B5e A5e F#5e ) | dim ( G#5q. F#5e E5q ) | ( D#5q. C#5e ) B4q' | p ( C#5q. G#5e F#5e E5e ) | zq D5e' ze ( D#5e B#4e ) | C#5h zq |
+p: p | zq [E4 G#4]q' [E4 G#4]q' | zq [D#4 F#4]q' zq | zq [E4 G#4]q' [E4 B4]q' | zq zq [E4 A4]q' | zq [C4 F#4]q' zq |
+p: mf | B5g ( G#5q.> C#5e D#5e E5e ) | ( D#5q. F#5e ) B5q' | ( E5q.> A4e B4e C#5e ) | ( B4q. D#5e ) G#4q' | mp ( A4q. C#5e B4e A4e ) | zq [F#4 A4]q' [E4 A4]q' | ( D5q. F#5e E5e D5e ) | zq [D#4 A4]q' zq | ze [G#4 B4]e' zq [E4 B4]q' | zq zq ( F#4e G#4e ) |
+p: p | zq A5s' G#5s' ze zq | zq zq A5s' G#5s' ze | ze D6s' C#6s' ze zq B5e' | Z | zq [D4 F4]q' [D4 F4]q' | zq [C4 F4]q' zq | ze [Bb3 E4]e' zq [Bb3 E4]q' | ( F#4e D#4e C4e ) zq ze |
+p: mp | ( G#4e3 B4e3 E5e3 G#5e3 E5e3 B4e3 ) zq | ( G#4e3 B4e3 D#5e3 ) zq ( G#5e3 D#5e3 B4e3 ) | zq ( E5e3 C#5e3 G#4e3 C#5e3 E5e3 G#5e3 ) | ( A4e3 C#5e3 E5e3 A5e3 E5e3 C#5e3 ) zq | ( G4e3 C5e3 E5e3 ) ( G5e3 E5e3 C5e3 ) zq | zq ( G4e3 B4e3 D5e3 ) G5q' | ( E4e3 A4e3 C#5e3 E5e3 C#5e3 A4e3 ) zq | ( F#4e3 A4e3 C5e3 ) zq [A4 C5]q' | p zq [G#4 B4]q' zq | zq [A3 D#4]q' zq | Z | pp zq zq [F#3 C4]q' | [G#3 F4]h. |
+p2: p | C#3h zq | B2h zq | E3h zq | A2h ( C#3e E3e ) | G#2q' zq zq | mp G#2q' [E3 B3]q' [E3 B3]q' | B2q' [A3 D#4]q' zq | A2q' [E3 C#4]q' [E3 C#4]q' | G#2q' zq [D#3 B3]q' | A2q' [E3 C#4]q' zq | F#2q' zq [C#3 A3]q' | D3q' [A3 F#4]q' [A3 F#4]q' | B2q' zq [F#3 A3]q' | E2q' [B2 G#3]q' [B2 G#3]q' | G#2q' zq zq |
+p2: pp | zq [F#3 A3]q' zq | zq zq [E3 A3]q' | zq [D3 G3]q' [D3 B3]q' | zq zq [F#3 A3]q' | mp Bb2h zq | A2h ( C3e F3e ) | G2h zq | G#2q' zq zq |
+p2: mf | ( E2q B2q E3q ) | D#2q' ( B2q D#3q ) | C#2q' ( G#2q E3q ) | ( A1q E2q C#3q ) | C2q' ( G2q E3q ) | B1q' ( G2q D3q ) | ( A1q E2q G2q ) | dim A1q' ( E2q C3q ) | p B1h zq | B1q' zq zq | Z | G#2q' zq zq | pp [C#2 G#2]h. |
+b: mp | C#2q' zq zq | Z | E2q' zq B1q' | A1q' zq zq | G#1q' zq G#1q' | Z | B1q' zq zq | A1q' zq E2q' | G#1q' zq zq | A1q' zq E2q' | F#1q' zq zq | D2q' zq A1q' | B1q' zq zq | E2q' zq B1q' | G#1q' A1q' C2e' C#2e' |
+b: f | D2q. A2e G2e F#2e | E2q. C#2e' A1q' | ze G2e B2e D3q> B2e | A2q. F#2e' D2q' | mp Bb1q' zq F2q' | A1q' zq C2q' | G1q' zq zq | G#1q' zq zq | mf E1q' zq B1q' | D#2q' zq zq | C#2q' zq G#1q' | A1q' zq zq | C2q' zq G1q' | B1q' zq zq | A1q' zq E2q' | A1q' zq zq | mp B1q' zq zq | B1q' zq F#1q' | Z | Z | p zq C#2q' zq |
+# heard: a merry-go-round of iron that turns differently for every pigeon, groans under the fat one, flies straight in the wind and then stands still

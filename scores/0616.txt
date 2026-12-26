@@ -1,0 +1,17 @@
+# idea: the sun needs air and patience: the flute can only sing while the pump is pushing, and each time a little of it leaks away
+# plan: 0 the pump alone, habanera; 5 first breath, two bars of tune, leak; 15 second breath, a third higher; 24 the hand slips, silence; 26 third breath, the longest; 38.4 the sun is tight and lifts off: C major, no pump, flute floats; 43 caught by the ankles, two hops down; 47 the pump again; question on F#
+# tune: a triplet that starts too early, a long note, a sigh; the triplet is Ruta, the sigh is the valve
+key B mixolydian
+meter 2/4
+tempo 62
+start 0.6
+hit 38.4 = 20.1
+chords: | B7 | B7 | B7 | E | E | G#m7b5 | C#7 | F#m7 | F#m7 | B7 | E | E | N | D | Dm6 | A/C# | F#7 | B7sus4 | B7sus4 | C | Cadd9 | F#m7b5 | B7 | E/B | E/B | A/B | B7 | B | B |
+f: mp | Z2 | zq ( B4e3 D#5e3 F#5e3 | G#5q. F#5e | E5q ) zq | zq ( B4e3 D5e3 F#5e3 | G#5q. E#5e | C#5q ) ( C#5e3 E5e3 G#5e3 ) | ( A5q. G#5e | F#5e D#5e ) zq | ( B5q. A5e | G#5e E5e ) zq | Z | ze ( D5e3 F#5e3 A5e3 D6e_ | D6q. B5e ) |
+f: mp | ( A5e E5e ) zq | ( A#4e C#5e E5e A#5e ) | cresc ( B5q. A5e | F#5e ) ze ( F#5e3 A5e3 B5e3 | mf E6h_ | E6q D6e C6e | A5q. ) ze | ( D#5e B4e ) zq | Z | p zq ( E5e3 G#5e3 B5e3 | C#6q. B5e | A5e F#5e ) zq | F#5h | Z |
+# the pump: down, up; the hand slips
+p2: mp | B1e. F#2s B2e F#2e | B1e. F#2s B2e ze | B1e. F#2s B2e F#2e | E2e. B2s G#3e B2e | E2e. B2s E3e ze | G#1e. D2s B2e F#2e | C#2e. G#2s B2e ze | F#1e. C#2s A2e C#2e | F#1e' ze C#3e A2e | B1e. F#2s D#3e ze | E2e. B2s G#2e B2e | E2e' ze zq | ze E2s' E2s' ze E2e' |
+p2: p | D2e. A2s F#3e A2e | D2e. A2s F3e ze | C#2e. A2s E3e A2e | F#1e. C#2s A#2e ze | B1e. F#2s E3e F#2e | B1e B1e B1e B1e | Z | Z | A1q> zq | B1q> zq | p B1e. F#2s B2e F#2e | B1e. F#2s G#2e ze | B1e. F#2s B2e F#2e | B1e' ze zq | B1e. F#2s B2e ze | Z |
+# the hose: small chords, only from the second breath on
+p: pp | Z7 | ze [A3 C#4 E4]e' zq | zq [A3 C#4 E4]q | ze [A3 D#4]e' zq | zq [G#3 B3 E4]q | ze [G#3 B3 E4]e' zq | Z | zq [D4 F#4 A4]q | zq [D4 F4 B4]q | [C#4 E4 A4]q' zq | zq [A#3 E4]q | ze [A3 E4]q. | [B3 E4 A4]e' [B3 E4 A4]e' [B3 E4 A4]q |
+p: p | ~[C3 G3 E4 C5]h | ~[C4 G4 D5]h | [C4 E4 A4]e'> ze zq | [A3 D#4 F#4]e'> ze zq | Z | Z | zq [A3 C#4 E4]q | Z | pp zq [A3 D#4]q | Z |

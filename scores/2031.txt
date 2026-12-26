@@ -1,0 +1,27 @@
+# idea: as long as three people hold his rods the horse may not sing higher than E flat; every time he leans towards the F they pull him back; after the edge of the screen he takes all the notes that lie above it
+# plan: 0 three rods: bass, pizzicato, piano, each pulls its own part of 3+3+2; 5 flute, a milonga in C minor with a flat second, tied to a fifth; 14 he leans, they tug; 23.2 the puppeteers whisper, A flat, pizzicato has the tune; 32.3 again, stronger; 41.4 tug of war on one note; 46 the rods fall silent: C major, a long line over deep slow waves; 55 grass
+# tune: a hoof held over the beat, a half step up, back, a small bow; twice the same, once the bow goes up
+key C phrygian
+meter 4/4
+tempo 107
+start 0.5
+hit 46.0 = 21.1
+chords: | Cm | Cm | Cm | Bbm/Db | Cm | Db | Cm | Bbm7 | Ab | G7 | Ab | Ab/Gb | Db/F | Eb7 | Cm | Bbm/Db | Ab | Db | G7 | G7 | C | Fmaj7/C | Am7 | D7/F# G7 | C |
+f: mf | Z2 | C5q.> Db5e_ Db5q C5e' Bb4e' | ( Ab4e Bb4e Db5q ) F4h | C5q.> Db5e_ Db5q Eb5e' Db5e' | ( C5e Bb4e Ab4e Bb4e ) C5q' zq |
+f: mf | G4q.> C5e_ C5q Db5e' Eb5e' | ( F5e'> ze ) ( Db5e C5e ) Bb4q' zq | Ab4q.> C5e_ C5q Db5e' Eb5e' | ( F5e'> ze ) ( D5e B4e ) G4q' zq |
+f: p | Z | zh. ( Bb4e C5e | Db5h. Ab4q | G4h ) zh |
+f: mf | C5q.> Db5e_ Db5q C5e' Bb4e' | ( Ab4e Bb4e Db5q ) F4h | cresc C5q.> Eb5e_ Eb5q Db5e' C5e' | Db5q.> Eb5e_ Eb5q F5e'> ze | f D5e' Eb5e' F5e'> ze D5e' Eb5e' F5e'> ze | F5e' F5e' ze F5e' F5e' ( F5e F#5e G5e_ |
+f: f | G5q. A5e_ A5q G5e E5e | C6h. ) ( A5e G5e | dim E5q. G5e_ G5q E5e D5e | C5h B4h | p G5h. ) zq |
+v: p | zq ze Eb4e' ze Eb4e' zq | zq ze Eb4e' ze Eb4e' G4e' ze | zq ze Eb4e' ze G4e' zq | zq ze F4e' ze F4e' zq | zq ze Eb4e' ze G4e' zq | zq ze F4e' ze Ab4e' zq | zq ze Eb4e' zh | zq ze Db4e'> ze F4e' zq | zq ze Eb4e' zh | zq ze D4e'> ze F4e' zq |
+v: mf | Ab4q.> C5e' ze C5e' Bb4e' Ab4e' | Gb4e' Ab4e' C5q' Eb4q' zq | Ab4q.> Db5e' ze Db5e' C5e' Ab4e' | G4e' Ab4e' Bb4e' G4e' Eb4q' zq |
+v: p | zq ze Eb4e' ze G4e' zq | zq ze F4e' ze Db5e' zq | cresc zq ze Eb4e' ze Ab4e' zq | zq ze F4e' ze Ab4e' zq | mf G4e'> zq G4e'> zq G4q'> | G4e'> zq G4e'> zh | Z4 | Z |
+p: p | zh. [C4 Eb4]q' | zh. [C4 Eb4]q' | ze [C4 Eb4]e' zq zq [C4 Eb4]q' | ze [Db4 F4]e' zq zq [Db4 F4]q' | ze [C4 Eb4]e' zq zq [C4 Eb4]q' | ze [Db4 F4]e' zq zq [Db4 F4]q' | ze [Eb4 G4]e' zq zq [Eb4 G4]q' | [F4 Bb4]e'> zq [F4 Bb4]e' zq [Db4 F4]q' | ze [C4 Eb4]e' zq zq [C4 Eb4]q' | [F4 B4]e'> zq [F4 B4]e' zq [B3 F4]q' |
+p: pp | zh. ( C5e Eb5e | C5q' ) zh. | zh. ( Ab4e Db5e | Bb4q' ) zq [G4 Db5]q' zq |
+p: mp | ze [Eb4 G4]e' zq zq [Eb4 G4]q' | ze [Db4 F4]e' zq zq [Db4 F4]q' | cresc ze [Eb4 Ab4]e' zq ze [Eb4 Ab4]e' [Eb4 Ab4]q' | ze [F4 Ab4]e' zq ze [F4 Ab4]e' [F4 Ab4]q' | f [D4 F4 B4]e'> zq [D4 F4 B4]e'> zq [D4 F4 B4]q'> | [D4 F4 B4]e'> zq [D4 F4 B4]e'> zh |
+p: mp | zq ( E4e G4e C5h ) | zq ( E4e A4e C5e E5q. ) | dim zq ( E4e G4e C5h ) | ( D4e F#4e A4q ) ( D4e F4e G4q ) | pp ( E4e G4e C5h. ) |
+p2: p | Z | Z | C3q. zq. zq | Db3q. zq. zq | C3q. zq. zq | Db3q. zq. zq | C3q. zq. zq | Bb2q. zq. F3q' | Ab2q. zq. Eb3q' | G2q. zq. F3q' | [Ab2 Eb3]h zh | [Gb2 Eb3]h zh | [F2 Db3]h zh | [Eb2 Bb2]h zh |
+p2: p | C3q. zq. zq | Db3q. zq. zq | Ab2q. zq. Eb3q' | Db3q. zq. Ab3q' | G2q. zq. F3q' | G2q'> zh. |
+p2: mp | C2e G2e E3q G3h | C2e A2e F3q A3h | A1e E2e C3q G3h | F#2e D3e A3q G2e D3e B3q | pp C2e G2e E3h. |
+b: mf | C2q.> zq. G1q' | C2q.> zq. G1q' | C2q. G1e_ G1q C2q' | Db2q. Bb1e_ Bb1q F1q' | C2q. G1e_ G1q C2q' | Db2q. Ab1e_ Ab1q Db2q' | C2q. G1e_ G1q C2q' | Bb1q.> F1e_ F1q Bb1q' | Ab1q. Eb2e_ Eb2q Ab1q' | G1q.> D2e_ D2q G1q' |
+b: mp | Ab1h. Eb2q' | Gb1h. zq | F1h. Db2q' | Eb2q. Bb1e_ Bb1q G1q' |
+b: mf | C2q. G1e_ G1q C2q' | Db2q. Bb1e_ Bb1q F1q' | cresc Ab1q. Eb2e_ Eb2q Ab1q' | Db2q. Ab1e_ Ab1q Db2q' | f G1q.> G1q.> G1q'> | G1q.> G1e'> zh | Z4 | Z |

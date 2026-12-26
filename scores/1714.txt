@@ -1,0 +1,21 @@
+# idea: every room practises the same song and in every room it breaks off before its last word; for six seconds they have it at the same time, and then, alone again, nobody can remember how it ended, except the teacher, who is asleep
+# plan: 0 somebody counts; 2 a boy with a trumpet too big, bassoon, C; 8 the drummer has only its rhythm, in the cellar, G; 14 pizzicato in E minor, and a dog who sings along; 20 the teacher dreams it, A flat, triplets; 26 three children, F; 32 a mop, and all of them at once; 38 the miracle, C, four octaves, with the last word; 46 each alone, softly: what was it?; 54 oh, that
+# tune: long-short-long and a hop up, over the top and down again the same way; the third line stops with one foot in the air
+key C major
+meter 4/4
+tempo 120
+start 0
+swing .6
+chords: | C | C | Am7 | Dm7 G7 | G | Em7 | Am7 D7 | Em | C | Am7 B7 | Ab | Fm7 | Bbm7 Eb7 | F | Dm7 | Gm7 C7 | Am7 | Dm7 | G7 | C | Am7 | Dm7 G7 | C | Dm7 | Dm7 G7 | G7 | N | C |
+r: mf | Z | ( C3q. D3e E3q ) G3q' | ( A3q. G3e E3q ) C3q' | ( F3q. E3e D3q' ) zq | Z | Z | zh zq ze ( D3e | mp E3e F#3e G3h. | A3q. B3e C4h_ | dim C4q A3q D#3q' ) zq | Z | Z | Z |
+r: p | Z | Z | zh ( E3q C3q' ) | ( C3q. D3e E3q ) G3q' | ( A3q. G3e F3q ) A3q' | cresc B2q' D3q' F3q' G3q' | f ( C3q. D3e E3q ) G3q' | ( A3q. G3e E3q ) C3q' | ( F3q. E3e D3q ) B2q' | dim ( C3w ) | p ( F3q. E3e D3q' ) zq | Z | Z | Z | pp zh C3h |
+v: mp | Z | Z | zh. zq | zh zq G4e' ze | Z | zh zq ze B4e' | Z | mf E4e' F#4e' G4e' B4e' ze B4e' G4e' E4e' | C5e' ze B4e' G4e' E4q' zq | A4e' G4e' ze F#4e' D#4q' zq | Z | Z | Z |
+v: p | zh ze A4e' C5q' | zh ze A4e' F4q' | Z | E4q' zq zh | mp zh A4e' G4e' F4e' ze | cresc G4e' ze B4e' ze D5e' ze F5q' | f ( C5q. D5e E5q' ) G5q' | ( A5q. G5e E5q' ) C5q' | ( F5q. E5e D5q' ) B4q' | dim C5q' zq zh | Z | p F4e' ze ze E4e' D4q' zq | Z | Z | Z |
+k: mp | Z4 | Z4 | Z4 | Z |
+k: f | F4q. G4e A4q C5q' | D5q. C5e A4q F4q' | Bb4q. A4e G4q' zq | p zh C4e' ze G4q' | mp zh D4e' F4e' A4q' | cresc zq D4q' G4e' B4e' D5q' | f C4q. D4e E4q G4q' | A4q. G4e E4q C4q' | F4q. E4e D4q B3q' | dim [E4 G4]h zh | Z | p A4q. G4e F4q' zq | Z | Z | Z |
+p: p | zq [E4 G4]q' zq [E4 G4]q' | zq [E4 G4]q' zq [E4 G4]q' | zq [E4 G4]q' zq [C4 G4]q' | zq [C4 F4]q' zq [B3 F4]q' | zq [G4 B4]e' ze ze [G4 B4]e' zq | zq [G4 B4]e' ze ze [G4 D5]e' zq | zq [G4 C5]q' zq [F#4 C5]q' | zq [G3 B3]q' zq [G3 B3]q' | zq [G3 C4]q' zq [G3 C4]q' | zq [G3 C4]q' [A3 D#4]q' zq |
+p: mp | ( Ab4q. Bb4e C5e3 Eb5e3 C5e3 Eb5q | F5q. Eb5e C5e3 Ab4e3 C5e3 Ab4q | Db5q. C5e Bb4e3 Db5e3 Bb4e3 G4q ) | pp zq [A3 C4]q' zq [A3 C4]q' | zq [A3 D4]q' zq [A3 C4]q' | zq [Bb3 D4]q' zq [Bb3 E4]q' | Z | zh ze ( F5e E5e C5e | cresc D5q' ) zq [F4 B4 D5]q' zq |
+p: f | [E4 C5]q. [F4 D5]e [G4 E5]q [B4 G5]q' | [C5 A5]q. [B4 G5]e [G4 E5]q [E4 C5]q' | [A4 F5]q. [G4 E5]e [F4 D5]q [D4 B4]q' | dim [E4 G4 C5]w | p Z | zq [C4 F4]q' zq [B3 F4]q' | pp zq [B3 F4]q' zh | p zh ( D4q B3q | C4w ) |
+p2: p | C2q' zq G2q' zq | C2q' zq G2q' zq | A1q' zq E2q' zq | D2q' zq G1q' zq | mf G2q. A2e B2q D3q' | E3q. D3e B2q G2q' | C3q. B2e A2q' zq | p E2q' zq B2q' zq | C2q' zq G2q' zq | A1q' zq B1q' zq |
+p2: pp | Ab1q Eb2e3 Ab2e3 C3e3 Eb3h | F2q C3e3 Eb3e3 Ab3e3 C4h | Bb1e3 F2e3 Db3e3 F3q Eb2e3 Bb2e3 G3e3 Db3q | p F2q' zq C3q' zq | D2q' zq A2q' zq | G2q' zq C2q' zq | A1q' E2q' A2q' G2q' | D2q' A2q' D3q' C3q' | cresc G1q' D2q' G2q' zq |
+p2: f | C2q' G2q' C3q' G2q' | A1q' E2q' A2q' E2q' | D2q' A2q' G1q' G2q' | dim [C2 G2]w | p D2q' zq A2q' zq | D2q' zq G1q' zq | pp G2q' zq zh | Z | zq ~[C2 G2 E3]h. |

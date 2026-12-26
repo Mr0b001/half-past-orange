@@ -1,0 +1,31 @@
+const R = (n, f) => Array.from({ length: n }, (_, i) => f(i));
+export default {
+  uk: 'Суп глибокий, але весла видали',
+  en: 'The soup is deep, but they did issue oars',
+  draw(g, t, k) { // top-down: two people cross a bowl
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, sw = k.osc(t, 7);
+    k.bg(k.mix(bg, bg2, .6)); for (let i = -14; i < 15; i++) { k.box(i * 88 - 22, k.T, 44, k.H, k.a(mid, .24)); k.box(k.L, i * 88 - 22, k.W, 44, k.a(mid, .24)); } k.box(k.L, k.T, k.W, k.H, k.grain(k.a(deep, .8), -100, -100, 800, 700));
+    // napkin and fork for scale
+    k.at(-700, 60, -.08, 1, () => { k.box(-120, -270, 250, 540, k.mix(pale, bg2, .35), 8); k.box(-120, -270, 250, 540, k.grain(k.a(mid, .7), 0, -100, 140, 280), 8); for (const [ox, oy, c] of [[9, 11, k.a(deep, .45)], [0, 0, k.mix(mid, deep, .25)], [-3, -2, k.mix(soft, pale, .3)]]) k.at(ox, oy, 0, 1, () => { k.tube([[0, -30], [0, 120], [0, 222]], [15, 13, 26], c); k.blob([[-37, -100, 1], [-36, -52], [-14, -18], [14, -18], [36, -52], [37, -100, 1]], c); R(4, i => k.tube([[-31 + i * 20.6, -96], [-31 + i * 20.6, -212]], [12, 8], c)); }); });
+    const Rb = 440; k.circle(26, 34, Rb + 22, k.a(deep, .5)); k.circle(0, 0, Rb + 26, k.mix(pale, bg2, .16)); k.circle(0, 0, Rb + 26, k.grain(k.a(mid, .8), -120, -160, 420, 460)); R(24, i => { const a = i / 24 * k.TAU; k.at(k.cos(a) * (Rb + 2), k.sin(a) * (Rb + 2), a, 1, () => k.oval(0, 0, 9, 20, 0, k.a(pop, .8))); }); k.circle(0, 0, Rb - 24, k.mix(soft, mid, .5));
+    const soup = k.mix('#C98A3E', bg2, .3); k.circle(0, 0, Rb - 30, soup);
+    // boat path
+    const an = k.spline(t, [[0, 2.5], [10, 1.5], [20, .4], [30, -.7], [38, -1.5], [44, -1.95], [48, -2.08], [60, -2.1]]), rr = k.spline(t, [[0, 230], [10, 215], [20, 190], [30, 205], [38, 220], [44, 236], [48, 244], [60, 244]]), bx = k.cos(an) * rr, by = k.sin(an) * rr, A2 = k.spline(t + .4 > 60 ? 60 : t + .4, [[0, 2.5], [10, 1.5], [20, .4], [30, -.7], [38, -1.5], [44, -1.95], [48, -2.08], [60, -2.1]]), hd = an - k.PI / 2, T = 1.9, ph = k.loop(t, T), row = 1 - k.seg(t, 45, 47.5), dip = k.sin(ph * k.TAU);
+    k.clip(c => c.arc(0, 0, Rb - 30, 0, k.TAU), () => {
+      k.circle(0, 0, Rb - 30, k.rad(-120, -140, 40, 560, k.a('#F2C88A', .5), k.a(soup, 0))); k.circle(0, 0, Rb, k.grain(k.a('#6E3A3A', .8), 60, 80, 400, 420)); R(26, i => { const a = i * 2.4 + t * .02 * (i % 2 ? 1 : -1), r = 60 + (i * 71) % 330; k.circle(k.cos(a) * r, k.sin(a) * r, 12 + 26 * k.rand(i), null, k.a('#FFE2A8', .36), 4); });
+      // time, in noodles
+      k.at(18 + 10 * sw, 10 + 8 * k.osc(t, 5), -.1 + .05 * sw, 1, () => { k.digits(7, 9, 128, k.a('#6E3A3A', .5), { blink: false }); k.digits(0, 0, 128, '#F4DFB0', { blink: false }); });
+      // carrots, dill, a pea convoy
+      R(7, i => { const a = i * .92 + .4 + t * .012, r = 330 - (i % 3) * 34, x = k.cos(a) * r, y = k.sin(a) * r, d2 = k.hypot(x - bx, y - by), pu = k.max(0, 1 - d2 / 150) * 60, q = [x + (x - bx) / (d2 + 1) * pu, y + (y - by) / (d2 + 1) * pu]; k.circle(q[0] + 5, q[1] + 7, 36, k.a('#6E3A3A', .4)); k.circle(q[0], q[1], 36, '#C8624A'); k.circle(q[0], q[1], 24, '#D98062'); R(6, j => k.line([[q[0], q[1]], [q[0] + k.cos(j * 1.05 + i) * 20, q[1] + k.sin(j * 1.05 + i) * 20]], k.a('#F0B090', .6), 3)); });
+      R(9, i => { const x = -300 + i * 21 + 4 * k.osc(t, 3, i * .1), y = 60 + 90 * k.sin(i * .35) + 40; k.circle(x + 4, y + 5, 13, k.a('#6E3A3A', .4)); k.circle(x, y, 13, '#6E9A5A'); k.circle(x - 4, y - 4, 4, '#A8C88A'); }); R(9, i => { const a = i * 1.7 + 1, r = 120 + (i * 53) % 230, x = k.cos(a) * r, y = k.sin(a) * r; k.at(x, y, a + .1 * k.osc(t, 5, i * .2), 1, () => { k.line([[-22, 0], [22, 0]], '#4E7F4A', 4); R(5, j => k.line([[-16 + j * 8, 0], [-10 + j * 8, (j % 2 ? 1 : -1) * 13]], '#4E7F4A', 3)); }); });
+      // wake
+      R(5, i => { const u = k.frac(t / T + i / 5) * 5, tt = u * .55; k.at(bx - k.sin(hd + k.PI / 2) * 0 - k.cos(hd) * (130 + tt * 62), by - k.sin(hd) * (130 + tt * 62), hd, 1, () => { for (const s of [-1, 1]) k.line([[0, s * (18 + tt * 24)], [-24, s * (32 + tt * 28)]], k.a('#FFE2A8', .55 * row * (1 - u / 5)), 6); }); });
+    });
+    // bread arrives as a pier
+    const br = k.seg(t, 33, 42), px = k.lerp(-700, -286, br), py = k.lerp(-760, -388, br), pr = .72; k.at(px, py, pr, 1, () => { k.hand(-250, -10, 230, { skin: '#C98B6B', sleeve: '#8C6BD1', rot: 0, curl: [.3, .5, .55, .55, .5], amb: .2, hold: () => { const B = [[90, -120], [250, -140], [380, -96], [400, 10], [372, 110], [240, 140], [96, 116], [70, 0]]; k.blob(B.map(([x, y]) => [x + 14, y + 16]), k.a(deep, .3)); k.blob(B, '#A8623E'); k.blob(B.map(([x, y]) => [230 + (x - 230) * .87, y * .85]), '#E9CDA0'); R(13, i => k.oval(130 + (i * 61) % 220, -80 + (i * 47) % 165, 6 + 8 * k.rand(i), 5, i, k.a('#B98A5E', .6))); } }); });
+    // spoon boat with two rowers seen from above
+    k.at(bx, by, hd + k.PI + k.PI, 1.8, () => { k.oval(8, 10, 112, 46, 0, k.a('#6E3A3A', .45)); k.tube([[-96, 0], [-190, 0], [-250, 0]], [22, 14, 26], k.mix(soft, pale, .2)); k.oval(0, 0, 112, 45, 0, k.mix(soft, pale, .35)); k.oval(0, 0, 96, 34, 0, k.mix(mid, soft, .3)); k.oval(0, 0, 96, 34, 0, k.grain(k.a(deep, .8), 0, -8, 20, 40));
+      const arm = .5 * dip * row; [[-28, '#D9586A', '#3A2622'], [36, '#3E7FA0', '#D9C08A']].forEach(([x, c, h], i) => { const ln = 7 * dip * row, eat = (1 - row) * (.5 + .5 * k.osc(t, 2.4, i * .4)); k.oval(x - 26, 7, 17, 7, 0, deep); k.oval(x - 26, -7, 17, 7, 0, deep); for (const s of [-1, 1]) { const hx = x - 26 - 14 * dip * row, hy = s * 15; if (row > .02) { const oa = s * (1.57 + arm), e = [x - 16 + k.cos(oa) * 118, s * 34 + k.sin(oa) * 118 * .8]; k.line([[hx, hy * .7], [x - 16, s * 38], e], '#B98A62', 6, { smooth: false }); k.at(e[0], e[1], oa, 1, () => k.oval(8, 0, 24, 10, 0, '#D9B088')); } k.tube([[x + ln, s * 19], [x - 8 + ln, s * 27], [hx + eat * 26, hy * (1 - .6 * eat)]], [13, 11, 9], k.dark(c, .1)); } k.oval(x + ln, 0, 15, 25, 0, c); k.oval(x + ln, 0, 15, 25, 0, k.grain(k.a(k.dark(c, .5), .8), x, 0, x + 18, 20)); k.circle(x - 3 + ln, 0, 13, h); if (i) { k.circle(x - 3 + ln, 0, 19, '#E9CDA0'); k.circle(x - 3 + ln, 0, 11, '#C8A070'); } }); });
+    R(3, i => k.steam(-160 + i * 170, 120 - i * 60, { h: 330, w: 60, alpha: .16, n: 2, seed: i, speed: .7 })); k.vignette(deep, .6);
+  },
+};

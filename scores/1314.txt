@@ -1,0 +1,17 @@
+# idea: when the shade moves, the whole queue steps aside by a semitone in the middle of its tune; the only one who wants the tram is the dog at the end
+# plan: 0 the queue, flute on tiptoe, B minor; 8 a step aside: B flat minor; 13.8 Bruno, a fifth up and one back; 21.5 he copies the queue one beat late; again a step aside, A minor; 29 his question; 33 the tram has the queue's tune in iron shoes, F, D flat; 42.4 shade for all, D major; the door, two notes of its bell, nobody moves; 46.2 Bruno walks past everybody with their own tune and hops in; 52 the queue goes on queuing; 55.7 from inside
+# tune: two small steps on the spot, a hole, a lean to the neighbour a semitone away, and back in line
+key B minor
+meter 4/4
+tempo 126
+start 0.5
+ped beat
+chords: | Bm | Em | G | F#7 | Bm | Bbm | Gb | F7 | Bbm | Ebm | F7 | Bbm | Am | Dm | E7 | Am | E7 | F | F | Db | Db | A7 | D | N | D | G A7 | D | Bm | F#7 | D |
+f: mf | F#5e' F#5e' ze ( G5e F#5q ) D5q' | E5e' E5e' ze ( F#5e E5q ) B4q' | D5e' E5e' F#5e' ( B5e_ B5q A5q' ) | ( G5e F#5e E5e C#5e ) A#4q' zq | F#5e' F#5e' ze ( G5e F#5q F5q ) | F5e' F5e' ze ( Gb5e F5q ) Db5q' | Bb4e' Db5e' F5e' ( Gb5e_ Gb5q Db5q' ) | dim ( Eb5e Db5e C5e A4e ) F4q' zq | Z | p zq Gb5e' Gb5e' zq Eb5q' | zh ( F5q. Eb5e | mf Db5e' ) F5e' ze ( Gb5e F5q E5q ) | E5e' E5e' ze ( F5e E5q ) C5q' | D5e' E5e' F5e' ( A5e_ A5q ) F5q' | ( E5e D5e B4e G#4e ) zh |
+f: mp | Z | zh zq pp ( E5q | F5h. ) ( C5q | A5h. F5q | p cresc Ab5h. ) ( F5q | Ab5q. Bb5e Db6h | f C#6q. A5e G5h | F#5h. E5q | D5q' ) zq zh | p zh zq F#5e' F#5e' | zh zq G5q' | Z | mf F#5e' F#5e' ze ( G5e F#5q ) D5q' | E5e' E5e' ze ( F#5e E5q C#5q | D5q' ) zh. |
+r: mp | Z6 | zh zq F2q' | F2q' zq F2q' A2q' | mf ( Bb2e F3q. Eb3q'* ) Db3e' C3e' | ( Eb3e Bb3q. Ab3q'* ) Gb3e' F3e' | ( Eb3q. C3e ) A2q' zq | zq F3e' F3e' ze ( Gb3e F3q | E3q' ) E3e' E3e' ze ( F3e E3q | D3q' ) D3e' E3e' F3e' ( A3e_ A3q | G#3q' ) E3q' ( B2e D3e E3e G#3e ) |
+r: mf | p ( A3e E4q. ) D4q'* zq | ( B3q. G#3e E3h ) | Z2 | p cresc ( F3h. Ab3q | Db4h. F4q | f E4h C#4h | D4h. A3q | F#3q' ) zq zh | A3e' A3e' ze ( B3e A3q ) F#3q' | G3e' A3e' B3e' ( D4e_ D4q* C#4q' ) | ( D3e D4q.> ) A3e' F#3e' D3q' | Z2 | mp D3e' D3e' A2e' ze zh |
+p: p | zq [B3 D4]q' zq [B3 D4]q' | zq [B3 E4]q' zq [B3 E4]q' | zq [B3 D4]q' zh | zh zq [A#3 E4]q' | zq [B3 D4]q' zq [B3 D4]q' | zq [Bb3 Db4]q' zq [Bb3 Db4]q' | zq [Bb3 Db4]q' zh | zh zq [A3 Eb4]q' | zq [Db4 F4]q' zq [Db4 F4]q' | zq [Eb4 Gb4]q' zh | zq [C4 Eb4]q' zq [A3 C4]e' [A3 C4]e' | zq [Bb3 Db4]q' zh | zq [C4 E4]q' zq [C4 E4]q' | zq [A3 F4]q' zh | zh zq [D4 G#4]q' |
+p: pp | zq ( C5e E5e A5h ) | ~[B4 D5 G#5]h zh | pp zh zq [F3 C4]q' | zh zq [C4 F4]q' | zh zq [Ab3 F4]q' | zh zq [Db4 Ab4]q' | mf ( A4e C#5e E5e A5e_ A5q ) G5q' | ~[F#4 A4 D5]h. zq | mp zq A5e' E5e' zh | p zq [F#4 A4]q' zq [F#4 A4]q' | zq [G4 B4]q' zq [G4 C#5]q' | zq [F#4 A4]q' zh | zq [B3 D4]q' zq [B3 D4]q' | zq [A#3 E4]q' zq [A#3 E4]q' | [A3 D4 F#4]q' zh. |
+p2: p | B1q' zq F#2q' zq | E2q' zq B2q' zq | G2q' zq D2q' zq | F#2q' zq C#2q' zq | B1q' zq F#2q' zq | Bb1q' zq F2q' zq | Gb2q' zq Db2q' zq | F2q' zq zh | Bb1q' zq F2q' zq | Eb2q' zq Bb1q' zq | F2q' zq C2q' zq | Bb1q' zq F2q' zq | A1q' zq E2q' zq | D2q' zq A2q' zq | E2q' zq zh |
+p2: pp | [A2 E3]w | [E2 B2]h zh | f [F1 F2]e'> F2e' ze ( G2e F2q ) C2q' | [F1 F2]e'> F2e' ze ( G2e F2q ) A1q' | Db2e' Db2e' ze ( Eb2e Db2q ) Ab1q' | [Db2 Ab2]e' [Db2 Ab2]e' ze Eb2e> Db2q F2q' | A1e' A1e' ze ( B1e A1q ) E2q' | [D2 A2]h. zq | Z | p D2q' zq A2q' zq | G2q' zq A2q' zq | D2q' zq zh | B1q' zq F#2q' zq | F#2q' zq C#2q' zq | D2q'> zh. |

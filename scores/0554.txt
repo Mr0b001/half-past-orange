@@ -1,0 +1,30 @@
+# idea: the straw hat is the tune, and the horse eats it: after the tug there are holes in the flute's rag, and what is missing is being chewed below by the bassoon
+# plan: 0.5 market rag, C major, flute whole and shining over a clip-clop bass; 9 the bassoon sniffs at the ends of her lines; 19.6 the tug: she stops in the middle of a word; 21.3 on she goes and does not notice, one bite missing in every bar, he chews that very bite; 31.7 she turns round: A flat, he whistles her tune as if butter would not melt in his mouth, she asks twice; 47.3 new flower, C major, the tune whole again, louder; 54 he takes the last note
+# tune: a skipping rag figure that falls and jumps back, two dry steps; the last note rings on top
+key C major
+transpose -1
+meter 4/4
+tempo 138
+start 0.5
+hit 19.6 = 12.1
+hit 31.7 = 19.1
+hit 47.3 = 28.1
+chords: | C | C | F C | D7 | G7 | C | F C | D7 G7 | C | F F#dim7 | C/G A7 | N | C | F C | D7 | G7 | C/E F | G7 | Ab | Db Ab | Bb7 | Eb7 | Ab | Db Dbm | G7 | G7 | G7 | C | F C | D7 G7 | F F#dim7 | C/G G7 | C |
+f: mf | zh zq ( D5e D#5e | E5e' ) ( G5q E5e ) C5q' ( D5e E5e | F5e' ) ( A5q F5e ) G5q' E5q' | ( D5e F#5e A5e C6e_ C6q ) A5q' | B5q'> G5q' zq ( D5e D#5e | E5e' ) ( G5q E5e ) C5q' ( D5e E5e | F5e' ) ( A5q F5e ) G5q' E5q' | ( A5e F#5e D5e ) G5e' ( F5e D5e ) B4q' | C5q'> zq zq ( G5e G#5e |
+f: mf | A5e' ) ( C6q A5e ) ( F#5e A5e ) C6q' | ( G5e E5e ) C5e' E5e' ( G5e A5e C#6e E6e'> ) | Z |
+f: mp | E5e' ze zq C5q' ( D5e E5e | F5e' ) ze zq G5q' E5q' | ( D5e F#5e ) zq zq A5q' | B5q'> zh ( D5e D#5e | E5e' ) ze zq ( F5e A5e ) zq | ( G5e F5e ) D5q' zh |
+f: p | Z | Z | zh. ( Bb5e B5e ) | zh C6q' zq | Z | zh ( Ab5e Fb5e ) Db5q' | mp zh ( D5e D#5e ) F5q' | zh. ( D5e D#5e ) | cresc F5q' ( D5e D#5e ) F5q' ( D5e D#5e |
+f: f | E5e' ) ( G5q E5e ) C5q' ( D5e E5e | F5e' ) ( A5q F5e ) G5q' E5q' | ( A5e F#5e D5e ) G5e' ( B5e G5e ) D5q' | A5e' ( C6q A5e ) ( F#5e A5e ) C6q' | mp ( G5e E5e ) C5e' E5e' ( D5e B4e ) zq | Z |
+r: mp | Z4 | zh ( G2e B2e ) D3q' | Z3 | zq ( E3e D#3e E3q' ) zq | Z | Z | f ze G3q> E3e' C3q' zq |
+r: mf | ze ( G3q E3e ) zh | ze ( A3q F3e ) zh | zq ( A3e C4e_ C4q' ) zq | zq ( B3e G3e ) D3q' zq | ze ( G3q E3e ) zq ( C4e A3e ) | zh ( D3e F3e ) B2q' |
+r: p | C4e' ( Eb4q C4e ) Ab3q' ( Bb3e C4e | Db4e' ) ( F4q Db4e ) Eb4q' C4q' | ( D4e Bb3e F3e Ab3e_ Ab3q' ) zq | ( G3e Bb3e Db4q' ) zh | C4e' ( Eb4q C4e ) Ab3q' ( Bb3e C4e | Db4e' ) ( F4q Db4e ) zh | B3q' zh. | zq ( B2e D3e ) F3q' zq | Z |
+r: mf | zh ( E3e G3e ) C4q' | zh ( E3e D3e ) C3q' | zh ( G3e F3e ) D3q' | ( A3q F3q ) ( Eb3e C3e ) A2q' | G2q' zq G2q' ( B2e D3e | C3q'> ) zq zh |
+p: p | ze [E4 G4]e' ze G4e' ze [E4 G4]e' zq | ze G4e' zq zh | ze A4e' zq ze [E4 G4]e' zq | ze A4e' zq ze [F#4 A4]e' ( C5e A4e ) | ze B4e' ze [F4 B4]e' ( G4e A4e ) B4q' | ze G4e' zq zh | ze A4e' zq ze [E4 G4]e' zq | ze A4e' zq [F4 B4]q' zq | ze [E4 G4]e' ze G4e' ( G4e E4e ) zq | ze [F4 A4]e' zq zh | ze [E4 G4]e' zq ze G4e' zq | Z |
+p: p | zq [E4 G4]q' zq [E4 G4]e' ze | zq [F4 A4]q' zq G4e' ze | zq [F#4 A4]q' zq [F#4 A4]e' ze | zq [F4 B4]q' ( G4e A4e ) B4q' | zq [E4 G4]q' zq A4e' ze | zq [F4 B4]q' zh |
+p: pp | ( Eb5e C5e ) zq zq Eb5e' C5e' | zq Ab4e' Db5e' zq Ab4e' C5e' | ( F5e D5e ) zq zq D5e' F5e' | zq Bb4e' G4e' zh | ( Eb5e C5e ) zq zq Eb5e' C5e' | zq Ab4e' Db5e' zh | p zq [D4 F4]q' zq [F4 B4]q' | zq [D4 F4]q' zq [F4 B4]q' | cresc zq [F4 B4]q' zq [F4 B4]q' |
+p: mp | ze [E4 G4]e' zq zh | ze [F4 A4]e' zq ze G4e' zq | ze [F#4 A4]e' zq [F4 B4]q' zq | ze A4e' zq zh | p ze G4e' zq [F4 B4]q' zq | p zq ~[E4 G4 C5]q' zh |
+b: mp | C2q' zq G1q' zq | C2q' zq G2q' zq | F2q' zq C2q' E2q' | D2q' zq A1q' zq | G1q' zq G2q' F2q' | C2q' zq G2q' zq | F2q' zq C2q' E2q' | D2q' zq G2q' zq | C2q' zq C2q' E2q' | F2q' zq F#2q' zq | G2q' zq A2q' zq | Z |
+b: p | C2q' zq G1q' zq | F2q' zq C2q' zq | D2q' zq A1q' zq | G1q' zq G2q' F2q' | E2q' zq F2q' zq | G2q' D2q' G1q' zq |
+b: p | Ab1q' zq Eb2q' zq | Db2q' zq Ab1q' zq | Bb1q' zq F2q' zq | Eb2q' zq Bb1q' zq | Ab1q' zq Eb2q' zq | Db2q' zq Db2q' zq | G1q' zq G2q' zq | G1q' zq G2q' zq | cresc G1q' zq G2q' B1q' |
+b: mf | C2q' zq G2q' zq | F2q' zq C2q' E2q' | D2q' zq G2q' zq | F2q' zq F#2q' zq | G2q' zq G1q' zq | zh p C2q' zq |
+# heard: a bright tune at the market, something bites a piece out of it, and the culprit whistles; then a new hat, and his mouth is open again

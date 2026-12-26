@@ -1,0 +1,24 @@
+# idea: she counts her boats in a tune whose last word is always missing; the dog has that word, and says it when the late boat is in
+# plan: 0 barcarolle, B flat, flute counts one, two, three, and a hole; 15 the piano counts again, G minor; 21.4 hand over the eyes: the count at half speed, very wide, E flat; 28 once more under her breath, then nothing; 34.3 the dog gets up; 36 far out, tiny, G flat, the tune comes by itself; 45.6 it is here, B flat, the dog jumps in octaves and fills the hole; 53.7 last count, one more hole, and the dog's word
+# tune: two rocking steps up and a stand, the same with a leap, a sigh down, and a whole bar of water where the last word should be
+key Bb major
+meter 6/8
+tempo 112
+start 0.5
+hit 36.0 = 23.1
+hit 45.6 = 29.1
+chords: | Bb | Bb | Bb/D | F7 | F7 | Cm7 | Cm7/Eb | F7 | F7 | Gm | Gm/Bb | D7/A | D7 | Eb | Eb/G | Ab | Abm6 | Bb/F | F7 | N | N | N | Gb | Gb/Bb | Db7/Ab | Db7 | Cm7 | F7 | Bb | Bb/D | F7 | Bb | Bb/F | F7 | Bb |
+f: mf | Z | ( D5q Eb5e F5q. ) | ( D5q Eb5e F5q ) Bb5e' | ( A5q'> G5e Eb5q ) C5e' | Z | mp ( C5q D5e Eb5q. ) | ( C5q D5e Eb5q ) G5e' | mf ( F5q.> D5e C5e ) A4e' | Z |
+f: mp | Z | zq. zq G5e' | F#5e' zq zq. | zq. p ( D5e Eb5e F5e | G5q. G5q Ab5e | Bb5q. G5q Eb5e ) | mp ( C6q. Bb5q Ab5e | dim Cb6q. Ab5q F5e ) | pp D5e' ze Eb5e' F5q' ze | D5e' ze Eb5e' F5e' ze A5e' | Z3 |
+f: mp | Z3 | zq. zq Ab4e' | cresc ( C5q D5e Eb5q. ) | ( C5q D5e Eb5q ) A5e' | f ( D5q Eb5e F5q. ) | ( D5q Eb5e F5q ) Bb5e' | ( A5q'> G5e Eb5q ) C5e' | Z | p ( D5q Eb5e F5q. ) | A5e' zq zq. | Z |
+r: p | Z | Z | zq. Bb2e' ze D3e' | F3q' ze zq. | Z | Z | zq. Eb3e' ze G3e' | ( F3q. Eb3q ) C3e' | Z |
+r: mp | G2q' ze zq. | ( Bb3q. A3q G3e | F#3q. ) zq D3e' | Z | Z | p zq. ( Bb2q Eb3e | C3q. ) zq. | Z | Z4 | mp cresc ze F2e' Bb2e' D3q'> F3e' |
+r: p | Gb3e' zq zq. | zq. Db3e' ze Gb3e' | zq. Ab2e' Db3e' F3e' | mp Ab3e' ze F3e' Db3e' ze Ab2e' | cresc C3e' ze Eb3e' ( G3q Eb3e ) | F2e' ze F3e' A2e' ze Eb3e' | f Bb2e' Bb3e' ze ( F3q D3e ) | Bb2e' Bb3e' ze zq D3e' | C3e' C4e' ze ( A3q F3e ) | mf zq F3e' Bb3q.> | Z | zq. zq p F2e' | Bb2h. |
+b: mp | Bb1q' ze F2q' ze | Bb1q' ze F2q' C2e' | D2q' ze Bb1q' ze | F2q' ze C2q' ze | p F1q' ze zq. | mp C2q' ze G2q' ze | Eb2q' ze C2q' ze | F1q' ze C2q' Eb2e' | p F2q' ze zq. |
+b: mp | G1q' ze D2q' ze | Bb1q' ze G1q' ze | A1q' ze D2q' C2e' | p D2q' ze zq. | Eb2q. zq. | G1q. zq Bb1e | Ab1q. zq. | Ab1q. Eb2q. | pp F1q' ze zq. | F1q' ze zq. | F1q' ze zq. | Z | Z |
+b: pp | Gb1q' ze Db2q' ze | Bb1q' ze Gb1q' ze | p Ab1q' ze F2q' ze | Db2q' ze Ab1q' ze | mp cresc C2q' ze G1q' ze | F1q' ze F2q' A1e' | mf Bb1q' ze F2q' C2e' | D2q' ze Bb1q' ze | F2q' ze C2q' A1e' | Bb1q' ze zq. | p F1q' ze zq. | F1q' ze zq. | Z |
+p: p | ze [D4 F4]e' Bb3e' ze [D4 F4]q' | ze [D4 F4]e' zq D4e' Bb3e' | ze F4e' D4e' zq. | ze [Eb4 A4]e' C4e' ze [Eb4 A4]q' | pp zq. ( A4e C5e Eb5e | p D5e ) [Eb4 G4]e' C4e' ze Eb4q' | ze G4e' Eb4e' zq. | ze [Eb4 A4]e' C4e' ze [Eb4 A4]e' ze | zq. pp ( Eb5e C5e A4e ) |
+p: mf | ( Bb4q C5e D5q. ) | ( Bb4q C5e D5q ) G5e' | ( F#5q'> Eb5e C5q ) A4e' | Z | pp ( Eb4e G4e Bb4e Eb5e Bb4e G4e ) | ( Eb4e Bb4e Eb5e ) zq G4e | ( Ab4e C5e Eb5e C5e Ab4q ) | ze ( Cb5e Eb5e Ab4q. ) | ~[D4 F4 Bb4]q. zq. | [Eb4 A4]q' ze zq. | D4e' ze Eb4e' F4q. | Z | Z |
+p: pp | ( Bb5q Cb6e Db6q. ) | ( Bb5q Cb6e Db6q ) Gb6e' | p ( F6q' Eb6e Cb6q ) Ab5e' | cresc ( Ab4e Cb5e F5e Ab5e F5e Cb5e ) | mp ze [Eb4 G4]e' C4e' ze G4e' Bb4e' | [Eb4 A4]e' ze C4e' A4e' ze Eb4e' | mf ze [F4 Bb4]e' D4e' ze F4q' | ze [F4 Bb4]e' D4e' zq. | ze [Eb4 A4]e' C4e' ze Eb4q' | [D4 F4 Bb4]q' ze zq [D4 F4]e' | Z | pp ~[Eb4 A4 C5]q. zq. | ~[D4 F4 Bb4 D5]h. |
+p2: p | Z9 | ze D3e' Bb3e' zq. | ze D3e' Bb3e' ze D3q' | ze C4e' F#3e' zq. | Z | Z9 | pp ze ( Gb4e Bb4e Db5q. ) | ze ( Gb4e Bb4e Db5q ) ze | ze ( F4e Ab4e Cb5q. ) | Z | Z9 |
+# heard: a woman counts and is one short; far out the missing one sings the count itself, and the dog says the last number

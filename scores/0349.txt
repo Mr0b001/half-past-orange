@@ -1,0 +1,22 @@
+# idea: a minuet rowed with a broom: every third bar the oar catches and two bars turn into three long pulls; the last two notes of the bass come first
+# plan: 0 the bass's goodbye; 2 piano minuet with a wrong step; 13 the flute over F, the parquet makes waves; 24 something large takes the minuet along the bottom; 37 a sock with wings: G major; 47 the captain rows on; 55 the bass's goodbye
+# tune: a short pull, a long glide a sixth up, a crooked turn; then the oar sticks across the bar line
+key E phrygian
+transpose -1
+meter 3/4
+tempo 123
+start 0.5
+hit 24.0 = 17.1
+hit 37.0 = 26.1
+hit 47.2 = 33.1
+ped bar
+chords: | N | Em | B7 | Am | Em | Em | D | B7 | Em | F | F | Em | Am | F | Dm | B7 | Em | B7/D# | Am | Em/G | F | F | Gm | Dm/A | B7 | G | D | C | G | Am7 | B7 | B7 | Em | B7 | Am | Em | F B7 | Em |
+p: mf | Z | B4q' ( G5h | F#5e E5e D#5q' ) E5q' | ( C5h A5q_ | A5q G5h ) | B4q' ( G5h | F#5e E5e F#5q' ) G5q' | ( A5h F#5q_ | F#5q E5h ) |
+p: p | zq [A4 C5]q' [A4 C5]q' | [A4 C5]q' zq [A4 C5]q' | zq [G4 B4]q' [G4 B4]q' | [E4 A4]q' zq [E4 A4]q' | zq [A4 C5]q' [A4 C5]q' | [F4 A4]q' zq [F4 A4]q' | ( F#5e D#5e B4e A4e F#4e D#4e ) |
+p: p | [G4 B4]h [G4 B4]q_ | [G4 B4]q* [F#4 A4]h | [E4 A4]h [E4 A4]q_ | [E4 A4]q* [E4 G4]h | [A4 C5]h [A4 C5]q_ | [A4 C5]q [F4 A4]h | [D4 G4]h [D4 G4]q_ | [D4 G4]q* [D4 F4]h | [D#4 A4]h zq |
+p: p | zq [G4 B4]q' [G4 B4]q' | [F#4 A4]q' zq [F#4 A4]q' | zq [E4 G4]q' [E4 G4]q' | [D4 G4]q' zq [D4 G4]q' | zq [C4 E4]q' [C4 G4]q' | [D#4 A4]q' zq [D#4 A4]q' | ( D#5e B4e A4e F#4e ) zq | mf B4q' ( G5h | F#5e E5e D#5q' ) E5q' | ( C5h A5q_ | A5q G5h ) | ( F5q E5q D#5q ) | E5q' zh |
+p2: mp | zq B2q' E2q' | E2q [G3 B3]q' [G3 B3]q' | B1q zq [A3 B3]q' | A2q [E3 A3]q' zq | [E3 B3]h zq | E2q [G3 B3]q' [G3 B3]q' | D2q zq [F#3 A3]q' | B2q [F#3 A3]q' zq | [E3 B3]h zq |
+p2: p | F2q C3q A3q | F2q C3q zq | E2q B2q G3q | A2q E3q zq | F2q C3q A3q | D2q A2q zq | B1h. | mf B1q ( G2h | F#2e E2e D#2q ) E2q | ( C3h A2q_ | A2q G2h ) | C2q ( A2h | G2e F2e E2q ) F2q | ( G2h Bb2q_ | Bb2q A2h ) | B1h. |
+p2: p | G2q D3q B3q | D2q A2q zq | C2q G2q E3q | B1q G2q zq | A1q E2q C3q | B1q F#2q zq | B1h. | E2q [G3 B3]q' [G3 B3]q' | B1q zq [A3 B3]q' | A2q [E3 A3]q' zq | [E3 G3]h zq | F2h B1q | zq B2q' E2q' |
+f: mf | Z7 | zq ( B4q D#5q | E5q ) zh | C5q' ( A5h | G5e F5e E5q' ) F5q' | ( G5h B5q_ | B5q A5h ) | C6q' ( A5h | G5e F5e E5q' ) D5q' | D#5h. |
+f: p | ( B5h._ | B5h. ) | Z2 | ( A5h._ | A5h. ) | Z | zh ( D5q | mf F#5q. E5e D#5q ) | D5q' ( B5h | A5e G5e F#5q' ) G5q' | ( E5h C6q_ | C6q B5h ) | ( A5q. G5e E5q ) | ( F#5h B4q ) | D#5h zq | Z2 | mp zh ( C5q_ | C5q B4h ) | ( A4q G4q F#4q ) | G4q' zh |

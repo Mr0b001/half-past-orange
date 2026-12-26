@@ -1,0 +1,25 @@
+# idea: seven notes in every bar and one free eighth at the end; the goose lives in that eighth, and when at last he may have a whole line he turns out to be the tenor
+# plan: 0 kalimba hook with seven notes, honk in the hole; 7.7 piano takes it through the fifths; 22 suspicion, B flat; 27.7 counting aloud four times, each a semitone higher, honk on eight; 42.2 goose in F major, slurred and proud; 49.4 home, all eight together
+# tune: two knocks, a dip, a hop of a fourth, two steps home, and a hole
+key A major
+meter 4/4
+tempo 133
+start 0.5
+hit 27.7 = 16.1
+hit 42.2 = 24.1
+ped beat
+chords: | A | A | E7 | A | F#m | B7 | E7 | A | C#7 | F#m | B7 | E7 | Bb | Bb/D | E7 | A | A | Bb | Bb | B | B | C | C7 | F | Dm7 | Gm7 C7 | F | A/E | E7 | A |
+k: mf | E4e' E4e' C#4e' E4e' A4e'> ( F#4e E4e ) ze | ( C#4q. B3e A3q ) zq | D4e' D4e' B3e' D4e' G#4e'> ( E4e D4e ) ze | ( E4q. C#4e A3q ) zq | Z3 | zh zq ( E4e C#4e ) | Z3 | zh E4q' D4q' | p D4e' D4e' Bb3e' D4e' F4e'> ( D4e C4e ) ze | Z | zq ( B3e D4e G#4q ) zq |
+k: mp | Z2 | [D4 F4]q' [D4 F4]q' ( D4e F4e ) Bb4q' | [D4 F4]q' [D4 F4]q' zh | Z2 | mf [E4 G4]q' [E4 G4]q' ( E4e G4e ) C5q' | [E4 G4]q' [E4 Bb4]q' zh | p Z2 | zh zq ( E4e G4e ) | ( A4q. F4e C4q ) zq |
+k: f | E4e' E4e' C#4e' E4e' A4e'> ( F#4e E4e ) ze | D4e' D4e' B3e' D4e' G#4e'> ( E4e D4e ) ze | E4e' E4e' C#4e' E4e' A4e'> ( F#4e E4e ) A4e'> |
+r: mf | zh. ze D#3g E3e'> | Z | zh. ze D#3g E3e'> | zq A2q' C#3q' E3q' | F#2q' zq C#3q' zq | B2q' zq F#2q' zq | ( E3q. D3e B2q ) G#2q' | A2q' zq zq ze G#2g A2e'> | ( C#3q. D3e E#3q ) G#3q' | F#3q' zq C#3q' zq | ( D#3q. F#3e A3q ) F#3q' | E3q' zh ze D#3g E3e'> | p Z | zh. ze C#3g D3e'> | Z |
+r: f | Z | zh zq G#2g A2q'> | Z | zh zq A2g Bb2q'> | Z | zh zq A#2g B2q'> | Z | zh. zq |
+r: mf | ( C4q. C4e A3q C4q | F4h D4q C4q | Bb3q. A3e G3q E4q | C4h. ) zq | f C#3q' A2q' C#3q' zq | B2q' G#2q' B2q' zq | A2q' E3q' C#3q' ze A2e'> |
+p: p | zq [C#4 E4]q' zh | ze ( A4e C#5e E5e C#5q ) zq | zq [B3 D4]q' zq [B3 D4]q' | zq [C#4 E4]q' zq mf ( G#4e B4e ) | C#5e' C#5e' A4e' C#5e' F#5e'> ( D5e C#5e ) ze | ( B4q. A4e D#4q ) zq | B4e' B4e' G#4e' B4e' E5e'> ( C#5e B4e ) ze | ( A4q. E4e C#4q ) zq |
+p: mf | E#5e' E#5e' C#5e' E#5e' G#5e'> ( F#5e E#5e ) ze | ( A5q. F#5e C#5q ) zq | D#5e' D#5e' B4e' D#5e' A5e'> ( F#5e D#5e ) ze | ( G#5q. E5e B4q ) zq | pp zq [F4 Bb4]q' zh | zq [F4 Bb4]q' zq [F4 Bb4]q' | [G#4 D5]h zh |
+p: mf | [C#4 E4]q' [C#4 E4]q' ( C#4e E4e ) A4q' | [C#4 E4]q' [C#4 E4]q' zh | Z2 | mf [D#4 F#4]q' [D#4 F#4]q' ( D#4e F#4e ) B4q' | [D#4 F#4]q' [D#4 F#4]q' zh | [G4 C5]q' [G4 C5]q' ( G4e C5e ) E5q' | [G4 C5]q' [Bb4 C5 E5]q' zh |
+p: p | zq ( A4e C5e F5h ) | zq ( A4e D5e F5h ) | [G4 Bb4 D5]h [G4 Bb4]h | zq ( C5e A4e F4q ) zq | mf zq [C#5 E5]q' zq [C#5 E5]q' | zq [B4 D5]q' zq [B4 D5]q' | [C#5 E5]q' zq [C#5 E5]q' ze [C#5 E5 A5]e'> |
+p2: p | A2q' zq E2q' zq | A2q' zq C#3q' zq | G#2q' zq E2q' zq | A2q' zh. | F#2q' [C#3 A3]q' zq C#3q' | B2q' zq zq F#3q' | E2q' [B2 G#3]q' zq B2q' | A2q' zq E3q' zq |
+p2: p | C#2q' [G#2 E#3]q' zq G#2q' | F#2q' zq zq C#3q' | B1q' [F#2 D#3]q' zq F#2q' | E2q' [B2 G#3]q' zh | pp Bb2q zq F2q zq | D2q zq F2q zq | E2h zh |
+p2: mp | A2q' zq E2q' zq | A2q' zh. | Bb2q' zq F2q' zq | Bb2q' zh. | B2q' zq F#2q' zq | B2q' zh. | C3q' zq G2q' zq | C3q' zq zh |
+p2: p | F2q C3q A3h | D2q A2q F3h | G2q Bb3q C3q Bb3q | F2q C3q A3h | mf E2q' [A2 E3]q' zq [A2 E3]q' | E2q' [B2 D3]q' zq [B2 G#3]q' | A2q' E2q' A1q' ze [A1 A2]e'> |

@@ -1,0 +1,23 @@
+# idea: the sky sings a siciliana, and the bucket has to learn it on the way up: it starts four octaves lower and slips back once
+# plan: 0 flute, the sky; 4.8 the same tune at the bottom of the piano, the bass pulls the rope; 17 a face: E major; 30 D major, nearly; 38.8 the rope slips; 40.9 over the rim: C sharp major, both at one height, waves; three drops at the end
+# tune: siciliana: dotted, short, a leap of a fourth to a long note, and the sigh of a step below
+key C# minor
+meter 6/8
+tempo 85
+start 0.6
+hit 40.9 = 20.1
+ped half
+chords: | C#m | E | C#m | G#m | A | F#m | A | G#7 | E | E/D# | C#m | C#m/B | A | F#m | D | D | G#7 | G#7/F# | G#7 | C# | F#/C# | C#/E# | D#m7b5/F# | C#/G# | G#7 | C# | C# |
+f: mf | ( G#5e. A5s G#5e ) C#6q. | ( B5e. A5s F#5e ) G#5q. | Z | zh ze G#5e | ( C#5e. D#5s E5e ) A5q. | ( G#5e. F#5s E5e ) C#5q. | Z | zq. zq G#4e | ( B4e. C#5s B4e ) E5q. | ( G#5e. F#5s E5e ) D#5q. |
+f: mf | zq. zq C#5e | Z | ( E5e. F#5s E5e ) A5q. | ( C#6e. B5s A5e ) F#5q. | zq. zq A5e | ( D6e. C#6s A5e ) F#5q. | zq. zq D#5e | cresc ( G#5e. A5s B#5e ) D#6q. | D#6q' ze zq. |
+f: f | ( G#5e. A#5s G#5e ) C#6q. | ( D#6e. C#6s A#5e ) F#5q. | ( G#5e. F#5s E#5e ) C#5q. | ( A5e. G#5s F#5e ) D#5q. | ( E#5e. F#5s G#5e ) C#6q. | dim ( B#5e. A#5s G#5e ) D#5q. | mp C#5q. zq. | Z |
+# the bucket: from the bottom to the rim
+p: mp | zq. zq ze | Z | ( G#2e. A2s G#2e ) C#3q. | ( B2e. A#2s F#2e ) G#2q. | zq. zq C#3e' | Z | ( C#3e. D#3s E3e ) A3q. | ( G#3e. F#3s D#3e ) B#2q. | zq. zq G#3e' | zq. zq B3e' |
+p: mf | ( G#3e. A3s G#3e ) C#4q. | ( B3e. A3s F#3e ) G#3q. | zq. ( C#4e E4e C#4e ) | zq. ( A3e C#4e F#4e ) | ( F#4e. G4s F#4e ) A4q. | zq. ( D4e F#4e A4e ) | ( B#4e. C#5s D#5e ) F#5q. | zq. ( G#4e B#4e D#5e ) | ( F#5e D#5e B#4e F#4e D#4e B#3e ) |
+p: mp | ( E#5e. F#5s E#5e ) G#5q. | ( A#5e. G#5s F#5e ) C#5q. | ( E#5e. C#5s G#4e ) E#4q. | ( F#5e. E5s D#5e ) A4q. | ( G#4e. A#4s C#5e ) E#5q. | ( F#5e. E5s B#4e ) F#4q. | zq. ( G#4e C#5e E#5e ) | G#5e' E#5e' C#5e'> zq. |
+p2: p | Z4 | ze ( A3e C#4e ) zq. | ze ( F#3e A3e ) zq. | Z2 | ze ( G#3e B3e ) zq. | ze ( G#3e B3e ) zq. | Z2 | A2q ( E3e ) zq. | F#2q ( C#3e ) zq. | Z | D3q ( A3e ) zq. | Z | F#2q ( D#3e ) zq. | Z |
+p2: p | ( C#3e G#3e E#4e G#3e E#4e G#3e ) | ( C#3e A#3e F#4e A#3e ) zq | ( E#3e G#3e C#4e G#3e ) zq | ( F#3e A3e D#4e A3e ) zq | ( G#2e C#3e E#3e G#3e C#4e G#3e ) | ( G#2e D#3e F#3e B#3e ) zq | ( C#3e G#3e C#4e ) zq. | Z |
+# the rope: pull, and a breath
+b: mp | zq. zq C#2e' | C#2q. zq G#1e' | C#2q. ze zq | G#1q. zq G#1e' | A1q ze E2q' ze | F#1q ze C#2q' ze | A1q. zq E2e' | G#1q. zq B1e' | E2q ze B1q' ze | D#2q ze B1q' ze |
+b: mp | C#2q. zq G#1e' | B1q. zq G#1e' | A1q ze E2q' ze | F#1q ze C#2q' ze | D2q. zq A1e' | D2q ze A1q' ze | G#1q. zq D#2e' | F#1q ze D#2q' ze | G#1q'> ze zq. |
+b: mf | C#2q ze G#1q' C#2e' | C#2q ze F#1q' ze | E#2q ze C#2q' ze | F#2q ze D#2q' ze | G#1q ze C#2q' ze | G#1q ze B#1q' ze | C#2q ze G#1q' ze | C#2q'> ze zq. |

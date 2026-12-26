@@ -1,0 +1,19 @@
+# idea: the tune sits in the last tram and looks back: every phrase leaves its own end behind, higher and smaller, and at the last stop only the ends are left
+# plan: 0 rails in the left hand, tune in the middle of the piano; every second bar a little echo runs away upwards; 17.6 A major: the left hand sings, the right hand is the rails; 30.5 somebody waves, G flat turning minor; 39 tune again over wide waves; 47 the ends alone, higher and higher; a chord with a door in it
+# tune: long-short, a held top that sinks long-short; the next bar rests on two notes; then the same one step higher
+key Db major
+meter 9/8
+tempo 126
+start 0.5
+solo
+chords: | Db | Db | Ebm | Ebm | Db/F | Gb | Ab7 | Db | A | A | Bm | Bm | C#m | Ab7 | Gb | Gbm | Db/Ab | Ab7 | Db | Bbm | Ebm7 | Dbdim7 | Db/Ab Ab7 Ab7 | Db | Db | Eb/Db |
+p: mf | ( F4q Ab4e Db5q. C5q Bb4e | Ab4q. F4q. ) pp ( F5e Eb5e Db5e ) | mf ( Gb4q Bb4e Eb5q. Db5q C5e | Bb4q. Gb4q. ) pp zq. | mf ( Ab4q C5e F5q. Eb5q Db5e | Db5q Bb4e Gb4q. ) pp ( Bb5e Gb5e Db5e ) | mf ( Gb4q Ab4e C5q. Eb4q Gb4e | F4q. Db4q. ) zq. |
+p: pp | zq [C#4 E4]e' zq [C#4 E4]e' zq [C#4 E4]e' | zq [C#4 E4]e' zq. ( A5e G#5e E5e ) | zq [D4 F#4]e' zq [D4 F#4]e' zq [D4 F#4]e' | zq [D4 F#4]e' zq. ( B5e F#5e D5e ) | zq [E4 G#4]e' zq [E4 G#4]e' zq [E4 G#4]e' | zq [Gb4 C5]e' zq. ( Eb5e Gb5e C6e ) |
+p: mp | ( Bb5q. Ab5q Gb5e Db5q. | A5q. F#5q E5e C#5q. ) | ( F5q Ab5e Db6q. Ab5q F5e | Eb5q Gb5e C6q. Bb5q Gb5e ) |
+p: mf | ( F5q Ab5e Db6q. C6q Bb5e | Ab5q. F5q. ) zq Db5e | ( Eb5q Gb5e Bb5q. Ab5q Gb5e | E5q. G5q. Bb5q. ) | ( Ab5q F5e C5q. Eb5q Gb4e ) |
+p: p | ( F4q Ab4e Db5q. ) zq. | pp ( F5q Ab5e Db6q. ) zq. | ppp ~[G4 Bb4 F5]h. zq. |
+p2: p | Db2q Ab2e F3q Ab2e Db3q Ab2e | Db2q Ab2e F3q. zq. | Eb2q Bb2e Gb3q Bb2e Eb3q Bb2e | Eb2q Bb2e Gb3q Bb2e Eb2q. | F2q Db3e Ab3q Db3e F3q Db3e | Gb2q Db3e Bb3q. zq. | Ab1q Eb2e C3q Eb2e Gb3q. | Db2q Ab2e F3q Ab2e E2q. |
+p2: mf | A1g ( C#3q E3e A3q. G#3q F#3e | E3q. C#3q. ) zq. | B1g ( D3q F#3e B3q. A3q G#3e | F#3q. D3q. ) zq. | C#2g ( E3q G#3e C#4q. B3q A3e | Ab3q. Gb3q. Eb3q. ) |
+p2: p | Gb2q Db3e Gb3q. Bb3q. | F#2q C#3e E3q. A3q. | Ab2q Db3e F3q. Ab3q. | Ab2q Eb3e Gb3q. Ab1q. |
+p2: p | Db2e Ab2e Db3e F3q Db3e Ab2q. | Bb1e F2e Bb2e Db3q Bb2e F2q. | Eb2e Bb2e Db3e Gb3q Db3e Bb2q. | Db2e Bb2e E3e G3q E3e Bb2q. | Ab1q. [Eb3 Gb3]q. [C3 Gb3]q. |
+p2: p | Db2q Ab2e F3q. ( F3e Eb3e Db3e ) | Db2q. zq. zq. | pp [Db2 Ab2]h. zq. |

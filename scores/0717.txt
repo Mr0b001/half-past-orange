@@ -1,0 +1,30 @@
+# idea: the lorry is a polka, politeness is a sarabande; whoever says "after you" in the wrong dance walks home
+# plan: 0 engine; 2.7 flute, polka in F sharp minor, bassoon puffs into its holes; 11 A major, bassoon has it, flute already dreams in long notes; 18 a cat crosses, on tiptoe; 23 chase, two parts snapping at each other, B flat; 34 hush; 36.7 after you: F major, slow bows, each lets the other finish, and the engine ticks on in the bass; 47.8 slam, nothing; 50.5 the polka on tiptoe, in major
+# tune: a shout, a hole, two quick notes that stumble into two short steps and a stamp
+key F# minor
+meter 2/4
+tempo 108
+start 0.5
+hit 36.7 = 33.1
+hit 47.8 = 43.1
+chords: | F#m | F#m | F#m | F#m | Bm | C#7 | F#m | D | B7/D# | E7 | A | E7/G# | F#m | D | Bm | C#7 | F#m | F#m/E | G/D | C#7 | D | D/F# | G | G#dim7 | A | F7 | Bb | Bb/D | Gm6 | E7 | E7 | E7 | F | C7/E | F | Dm | Bb | Gm | Gm/Bb | C7 | F/A | C7/G | C#7b9 | N | F# | C#7 | D#m | G#m7 C#7 | F# | F# |
+f: mf | Z | zq ze ( E5s G#5s | F#5q' ) ze ( E5s D5s ) | C#5e' C#5e' A4q' | D5q' ze ( C#5s B4s ) | G#4e' G#4e' C#5q' | cresc A5q' ze ( G#5s F#5s ) | F#5e' D5e' A4q' | ( B4e. C#5s D#5e F#5e | E5q. ) ze |
+f: p | ( E5h_ | E5q. D5e | C#5q. B4e | A4q F#5q ) | ( F#5q D5q | C#5q. ) ze | zq A5s' G#5s' A5e' | Z | zq B5s' A#5s' B5e' | ze G#5e' F5e' C#5e' |
+f: mf | A5q' ze ( G5s F#5s ) | E5e' F#5e' D5q' | B5q' ze ( A5s G5s ) | F5e' G#5e' D5q' | cresc ( E5q. C#5e | Eb5q. C5e ) | f ( D5q. F5e | Bb5q. A5e | dim G5q E5q ) | mp ( D5q B4q | G#5e' E5e' B4e' D5e' ) | E5q' zq |
+f: p | Z | zq ( C5e. E5s | F5q A5q | F5q D5q ) | Z | zq ( G4e. Bb4s | D5q cresc G5q | E5q. ) ( C5e | mp A5q F5q | dim G5q Bb5q ) | ff B5e'> zq. | Z |
+f: p | Z | zq ze ( G#4s B4s | A#4q' ) ze ( G#4s F#4s ) | F#4e' G#4e' B4q' | A#4e' C#5e' F#5q' | ze C#5e' F#5e' ze |
+r: mp | F#2e' ze C#3e' F#2e' | F#2e' ze zq | zq ( A3e F#3e ) | zq F#3q' | zq ( D4e B3e ) | zq ( F3s G#3s C#4e' ) | zq ( C#4e A3e ) | zq F#3q' | ( A3q F#3q | G#3q ) mf ( D4e G#3e |
+r: mf | C#4q' ) ze ( D4s C#4s ) | B3e' B3e' G#3q' | C#4q' ze ( B3s A3s ) | A3e' F#3e' D3q' | ( D3e. E3s F#3e B3e | F3q. ) ze | p ( F#3e F3e E3q' ) | ( E3e D#3e D3q' ) | ( D3e C#3e B2q' ) | ( C#3q. ) ze |
+r: mf | zq F#3q' | A3q' ze ( G3s F#3s ) | E3e' F#3e' D3q' | B3q' ze ( A3s G#3s ) | cresc C#4e' A3e' E3q' | ( A3e C4e Eb4e C4e | f D4q. Bb3e | F3q D3q ) | dim ( E3q G3q | mp G#3q B3q ) | zq ( D4e B3e | G#3q' ) zq |
+r: mp | ( F3e. A3s C4q | Bb3q G3q ) | Z | zq ( D3e. F3s | Bb3q D4q | Bb3q G3q ) | Z | zq ( Bb3e. G3s | C4q A3q | E3q C3q ) | ff C#3e'> zq. | Z |
+r: p | Z | Z | zq ( F#3e D#3e ) | zq ( D#3e C#3e ) | F#3q' C#3e' A#2e' | F#2q' zq |
+p: p | ze [A3 C#4]e' zq | ze [A3 C#4]e' zq | ze C#4e' zq | ze C#4e' zq | ze F#4e' zq | Z | ze C#4e' zq | Z | ze F#4e' ze B3e' | ze G#4e' zq |
+p: p | Z | ze E4e' zq | ze F#4e' zq | Z | ze [D4 F#4]e' zq | ze F4e' ze ( G#4s B4s ) | pp A4e' ze zq | zq ( A4e G#4e ) | G4e' ze zq | zq ( F4e G#4e ) |
+p: p | ze A4e' zq | Z | ze B4e' zq | Z | mp ze A4e' zq | ze [Eb4 A4]e' zq | ze Bb4e' zq | ze F4e' ze D5e' | ze Bb4e' zq | p ze G#4e' zq | Z | zq E4q' |
+p: p | ~[A3 C4 F4]h | [Bb3 E4]h | ~[A3 C4]h | A3q ( D5e. C5s | Bb4q ) zq | [D4 G4]h | ( Bb4q A4e G4e | E4q ) zq | C4q ( C5e. D5s | E5q ) zq | ff [F4 G#4 D5]e'> zq. | Z |
+p: pp | ze C#4e' zq | ze B3e' zq | ze D#4e' zq | ze B3e' ze F4e' | ze C#4e' zq | ze [A#3 C#4 F#4]e' [A#3 C#4]e' ze |
+p2: p | Z | Z | F#2e' ze C#3e' ze | F#2e' ze zq | B1q' zq | C#2q' zq | F#2q' zq | D2q' zq | D#2q' B2q' | E2q' zq |
+p2: p | A1q' E2q' | G#1e' ze zq | F#1e' ze C#2e' ze | D2e' ze zq | B1q' zq | C#2q' zq | pp F#2q' zq | E2q' zq | D2q' zq | C#2q' zq |
+p2: p | D2e' ze A2e' ze | F#2e' ze zq | G2e' ze D3e' ze | G#2e' ze zq | mp A2q' zq | F2q' zq | Bb1q' zq | D2q' Bb2q' | Bb2q' zq | p E2q' zq | E2e' ze B2e' ze | E2q' zq |
+p2: pp | F2h | E2h | F2h | D2h | Bb1e' Bb1e' zq | G1e' G1e' zq | Bb1h | C2e' C2e' zq | A1e' A1e' zq | G1e' G1e' zq | ff [C#2 G#2]e'> zq. | Z |
+p2: pp | F#2e' ze C#3e' ze | C#2e' ze zq | D#2e' ze zq | G#1e' ze C#2e' ze | F#1e' ze C#2e' ze | F#2e' ze F#1e' ze |

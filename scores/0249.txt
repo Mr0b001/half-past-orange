@@ -1,0 +1,30 @@
+# idea: in nine beats the eight belong to her and the ninth to the sea; it answers a little bigger every time, waits when it is forbidden, comes with everything it has, and turns out to carry a triangle
+# plan: 0 swell; 3 kalimba, A minor, eight notes, the sea has the ninth; 14.7 the waves play, cello, C and F; 26 both at once, the ninth is growing; 34.5 stop! three taps; 37.3 the ninth wave: B flat, her tune in the cello over the whole piano; 46.3 ding; 49 A major together, now the ninth is the triangle; 55 one small wave to her feet
+# tune: a skipping fourth, up and down and up, three long-short steps, and a hole on the ninth
+key A minor
+transpose -1
+meter 9/8
+tempo 95
+start 0.5
+ped half
+hit 37.3 = 14.1
+hit 46.3 = 17.1
+chords: | Am | Am | F | Dm | E7 | F | C/E | Dm7 | E7 | Am | D7/F# | F | E7 | Bb | Ebmaj7 | E7 | N | A | D E7 | A |
+k: mf | Z | E4q' A4e' E4q' F#4e' A4q' ze | C5q' A4e' F4q' G4e' A4q' ze | ( F4q. A4e ) F4e' D4e' E4q' ze | ( E4q G#4e B4q. ) zq ze |
+k: mp | Z | zq. zq. ( G4q E4e | C4q. ) zq. zq. | zq. ( E4q G#4e B4q ) ze |
+k: mf | E4q' A4e' E4q' F#4e' A4q' ze | C5q' A4e' F#4q' G4e' A4q' ze | cresc C5q' A4e' C5q' D5e' C5q' ze | f E5q'> ze zq E4e' E4e' E4e' ze | Z3 |
+k: mf | zq. zq. zq E4e | E4q' A4e' E4q' F#4e' A4q' ze | ( D5q A4e ) F#4e' zq ( B4q G#4e' ) | mp ( C#4q B3e A3q. ) zq. |
+s: mf | Z | Z | Z | Z | zq. zq. ( E3q G3e | A3q C4e F4q E4e D4q. | E4q C4e G3q. ) zq. | ( F3q A3e D4q C4e A3q. | G#3q. B3q. ) zq. |
+s: p | ( A3q. C4q. E4q. ) | ( D4q. C4q. A3q. ) | cresc ( F3q. A3q. C4q. | mf B3q'> ) ze zq. zq. |
+s: f | ( F3q Bb3e F3q G3e D4q. | Eb4q Bb3e G4q F4e Eb4q. | E4q. D4q B3e G#3q' ) ze | Z | p ( C#3q. E3q. C#3q. | F#3q. A3q. G#3q. | A3h. ) zq. |
+p: p | zq. ze ( C4e E4e A4e E4e C4e ) | zq. [C4 E4]e' zq zq. | zq. [A3 C4]e' zq zq. | zq. [A3 D4]e' zq zq. | zq. ze ( E4e G#4e B4e G#4e D4e ) |
+p: pp | ze ( A4e C5e A4e C5e A4e ) zq. | ze ( G4e C5e G4e C5e E5e ) zq. | ze ( F4e A4e F4e A4e C5e ) zq. | zq [D4 G#4]e' zq. zq. |
+p: p | zq. [C4 E4]e' zq [C4 E4]e' zq | zq. [C4 F#4]e' zq [C4 F#4]e' zq | cresc zq [A3 F4]e' zq [A3 F4]e' zq [C4 F4]e' | f [B3 E4 G#4]q'> ze zq. zq. |
+p: mf | F4e Bb4e D5e F5e D5e Bb4e F4e Bb4e D5e | G4e Bb4e Eb5e G5e Eb5e Bb4e G4e Bb4e D5e | cresc G#4e B4e D5e E5e G#5e B5e D6e E6e' ze | Z |
+p: pp | zq. [C#4 E4]e' zq [C#4 E4]e' zq | zq. [A3 F#4]e' zq [G#3 D4]e' zq | pp ~[E4 A4]h. zq. |
+p2: p | A1e E2e A2e C3q. zq A1e | mp A2q. zq. zq A1e'> | F2q. zq. zq [F1 F2]e'> | D2q. zq. ze A1e [D1 D2]e'> | E2q. zq. zs E1s G#1s B1s [E1 E2]e'> |
+p2: p | F2e C3e A3e zq. zq F1e | E2e C3e G3e zq. zq C2e | D2e A2e F3e zq. zq D2e | E2q. zq. zq E1e'> |
+p2: p | A1q. E2q. zs A1s C2s E2s A2e'> | F#1q. D2q. zs F#1s A1s D2s F#2e'> | cresc F1q. C2q. F1s A1s C2s F2s A2e'> | f [E1 E2]q'> ze zq. zq p E1e |
+p2: f | Bb1e F2e Bb2e D3e Bb2e F2e Bb1e F2e Bb2e | Eb2e Bb2e Eb3e G3e Eb3e Bb2e Eb2e Bb2e C3e | cresc E2e B2e E3e G#3e E3e B2e E2e [E1 E2]e' ze | Z |
+p2: pp | A1q. E2q. A2q. | D2q. A1q. E2q. | zq. pp zq [A1 A2]h |
+g: mp | Z4 | Z4 | Z4 | Z4 | E6e' zq zq. zq. | p zq. zq. zq A5e' | zq. zq. zq B5e' | Z |

@@ -1,0 +1,25 @@
+# idea: she plays the staring game with the clock: every time her long note lasts one beat longer, and every time she is the one who has to look away
+# plan: 1 ticks and a sneaking jig in the bass; 3 owl, flute: a hop up and a stare; 8 a longer one; 13 the longest; 19 her head goes round to B flat; 27 the mouse rides the hand, pizzicato has the hop in G major and never stares at all; 41 both; 49 the last stare; 52 one tick is missing!; the mouse finishes her sentence
+# tune: three quick steps up into a note that stares, then a limp little retreat
+key E minor
+meter 12/8
+tempo 180
+start 1.0
+transpose 1
+strict
+chords: | Em | Em | Em | Am | Am6 | F#7 | B7 | B7 | Em | Bb7 | Bb7 | Eb | F#m7b5 B7 | G | D/F# | Em7 | C | G/B | C C#dim7 | G/D D7 | Em | Am6 | B7 | Em | C7 | B7 | N | E |
+p: p | E5q' ze zq. B4q' ze zq. | E5q' ze zq. B4q' ze zq. | E5q' ze zq. B4q' ze zq. | E5q' ze zq. C5q' ze zq. | E5q' ze zq. C5q' ze zq. | E5q' ze zq. C#5q' ze zq. | D#5q' ze zq. B4q' ze zq. | D#5q' ze zq. B4q' ze zq. | E5q' ze zq. B4q' ze zq. |
+p: pp | D5q' ze zq. Bb4q' ze zq. | D5q' ze zq. Bb4q' ze zq. | Eb5q' ze zq. Bb4q' ze zq. | E5q' ze zq. D#5q' ze zq. | p D5q' ze zq. B4q' ze zq. | D5q' ze zq. A4q' ze zq. | D5q' ze zq. B4q' ze zq. | E5q' ze zq. C5q' ze zq. | D5q' ze zq. B4q' ze zq. | E5q' ze zq. C#5q' ze zq. | D5q' ze zq. A4q' ze zq. |
+p: p | E5q' ze zq. B4q' ze zq. | E5q' ze zq. C5q' ze zq. | D#5q' ze zq. B4q' ze zq. | E5q' ze zq. B4q' ze zq. | E5q' ze zq. Bb4q' ze zq. | D#5q' ze zq. zh. | Z2 |
+f: mf | Z | zh. zq. ( B4e D#5e E5e | G5h. ) ( F#5q E5e B4q' ) ze | zh. zq. ( C5e E5e F#5e | A5h. A5q._ A5e G5e E5e | C#5q' ) ze zq. zq. ( C#5e E5e F#5e | B5h._ B5q._ B5e A5e F#5e | D#5q. B4q' ) ze zh. |
+f: p | Z | ( Bb4e D5e Eb5e F5h. ) zq. | ( Eb5q D5e Bb4q. ) zh. | ( Bb4e D5e Eb5e G5h. ) zq. | ( F#5q E5e C5q. ) ( D#5q. B4q' ) ze | Z | zq. ( D5e F#5e G5e A5h. ) | Z | zq. ( C5e D5e E5e G5h. ) | Z | zq. ( E5e F#5e G5e Bb5h. ) | ( A5q F#5e D5q. ) zq. mf ( B4e D#5e E5e |
+f: mf | G5h. ) zq. ( C5e E5e F#5e | A5h._ A5q. ) ( F#5e G5e A5e | cresc B5h._ B5h. ) | f ( G5q E5e B4q. ) zq. ( B4e D#5e E5e | Bb5h._ Bb5h. | A5h. ) zh. | Z | p zq. zq B4e' ( E5q. ) zq. |
+v: mp | Z3 | zq. E5e' F#5e' E5e' zh. | Z | zq. A#4e' C#5e' E5e' F#5q' ze zq. | Z | zh. zq. F#5e' G5e' F#5e' | zq. B4e' D#5e' E5e' G5q' E5e' B4q' ze | zh. zq. F5e' D5e' Bb4e' | Z | zq. zq. G5e' F5e' Eb5e' Bb4q' ze | zh. zq. A4e' B4e' D#5e' |
+v: mf | G5q' B5e' G5q' D5e' B4q' ze G4q' ze | F#5q' A5e' F#5q' D5e' zq. A4e' C#5e' D5e' | G5q' B5e' G5q' E5e' zq. D5q' ze | E5q' G5e' E5q' C5e' zq. G4e' B4e' C5e' | D5q' G5e' B5q' G5e' zq. G4q' ze | C5q' E5e' G5q' E5e' zq. G5e' E5e' C#5e' | B4q' D5e' G5q' ze A5q' F#5e' D5q' ze |
+v: mp | zq. B4e' E5e' G5e' E5q' ze zq. | zq. E5e' C5e' A4e' F#4q' ze zq. | zq. F#5e' D#5e' B4e' zq. A4e' B4e' D#5e' | E5q' ze zq. zh. | zq. G4e' Bb4e' C5e' zq. C5e' E5e' G5e' | zq. D#5e' F#5e' A5e' zh. | zh. f ( B4e' D#5e' E5e' ) G5q' F#5e' | mf G#5q' E5e' zq. B5q' ze zq. |
+p2: p | zq. zq [G3 B3]e' zh. | zq. zq [G3 B3]e' zh. | zq. zq [G3 E4]e' zq. [G3 B3]e' zq | zq. zq [C4 E4]e' zh. | zq. zq [C4 F#4]e' zh. | zq. zq [A#3 E4]e' zh. | zq. zq [A3 D#4]e' zh. | zq. [A3 D#4]e' zq zh. | zq. zq [G3 E4]e' zh. |
+p2: pp | zh. zq. [Ab3 D4]q' ze | zq. ( F3q Ab3e Bb3q. ) zq. | zh. zq. [G3 Eb4]q' ze | zq. [A3 E4]e' zq zq. [A3 D#4]e' zq | p zq. [B3 D4]e' zq zh. | zq. [A3 D4]e' zq zh. | zq. [G3 D4]e' zq zq. [G3 E4]e' zq | zq. [G3 E4]e' zq zh. | zq. [B3 D4]e' zq zh. | zq. [C4 G4]e' zq zq. [Bb3 G4]e' zq | zq. [B3 G4]e' zq zh. |
+p2: p | zq. zq [G3 B3]e' zh. | zq. zq [C4 F#4]e' zh. | zq. zq [A3 D#4]e' zh. | [G3 B3 E4]q' ze zq. zh. | mf [Bb3 E4 G4]q'> ze zq. zh. | [A3 D#4 F#4]q'> ze zq. zh. | Z | mp [G#3 E4]q' ze zq. [G#3 B3 E4]q' ze zq. |
+b: mp | E2q' E2e' zq. B2q' G2e' zq. | E2q' E2e' zq. B2q' G2e' F#2q' ze | E2q' E2e' zq. B2q' G2e' zq. | A1q' A1e' zq. E2q' C2e' zq. | A1q' A1e' zq. F#2q' E2e' C2q' ze | F#1q' F#1e' zq. C#2q' A#1e' zq. | B1q' B1e' zq. F#2q' D#2e' zq. | B1q' B1e' A2q' G2e' F#2q' D#2e' B1q' ze | E2q' ze zq. E2q' D2e' zq. |
+b: p | Bb1q. zq. F2q. zq. | Bb1q. D2q. F2q. zq. | Eb2q. zq. Bb2q. zq. | F#2q. zq. B1q. zq. | mp G2q' ze D2q' ze zq. B2q' ze | F#2q' ze D2q' ze A2q' ze zq. | E2q' ze B1q' ze zq. G2q' ze | C2q' ze G2q' ze E2q' ze zq. | B1q' ze D2q' ze zq. B2q' ze | C3q' ze G2q' ze C#3q' ze G2q' ze | D3q' ze B2q' ze D2q' ze F#2q' ze |
+b: mp | E2q' E2e' zq. B2q' G2e' zq. | A1q' A1e' zq. F#2q' E2e' zq. | B1q' B1e' zq. F#2q' D#2e' zq. | E2q' E2e' G2q' F#2e' E2q' D2e' C#2q' ze | C2q'> ze zq. G2q' E2e' C2q' ze | B1q'> ze zq. zh. | Z | E2q' ze zq. E1q' ze zq. |

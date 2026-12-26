@@ -1,0 +1,24 @@
+# idea: the caller goes round and round the same four notes; she says only "mm-hm", two low notes; and the same four notes, slowly, are a melody
+# plan: 0 accordion, a knot, breathless, B minor; 8 her first "mm-hm" in the bass; the knot higher, tighter; 17.5 it comes undone: D major, the four notes as a long line in the piano; 25 the caller tries the line; 32.2 the worst is said, F, softly, the knot once more, small; 44.4 tea, one bar with nothing but her two notes; 48 the line, both; 54 the caller says "mm-hm" too
+# tune: four little notes round one spot and two stammers; undone: long, short, short, short, and a leap that was hidden in it
+key D major
+meter 3/4
+tempo 94
+start 0.5
+hit 17.5 = 10.1
+hit 32.2 = 18.1
+hit 44.4 = 24.1
+hit 55.0 = 30.1
+ped half
+chords: | Bm | Bm | F#7 | F#7 | Em | F#7 | G#dim7 | F#7 | N | D | Bm7 | Em7 | A7 | D | Bm7 | G | A7 | F | F/A | Bb | Gm6 | D/A | E7/G# | N | D | Bm7 | Gm6 | A7 | D | D |
+a: mf | ( F#4s G4s F#4s E#4s ) F#4e'> F#4e' zq | zq ( F#4s G4s F#4s E#4s ) ( F#4e B4e | A#4e. ) G4s' F#4e' E4e' zq | Z | ( B4s C5s B4s A#4s ) B4e'> B4e' zq | ze B4e' ( C#5s D5s C#5s B#4s ) ( C#5e E5e | D5e. ) B4s' G#4e' F4e' ze F4e' | dim ( F#4s G4s F#4s E#4s ) F#4e' zq ze | Z |
+a: p | Z | Z | Z | zq ze ( C#4e E4e G4e ) | mp ( F#4q. G4e F#4e E4e ) | ( F#4q D5q. C#5e | B4e ) G4e' zq ( A4e B4e | C#5q. A4e ) zq |
+a: p | ( A4s Bb4s A4s G#4s ) A4e' zq ze | zq ( A4s Bb4s A4s G#4s ) A4e' ze | ( D5q. C5e Bb4e A4e | Bb4q G4q' ) zq | Z | zq ze ( B4e D5e ) B4e' | Z | Z | mp zq ( D4q F#4q | G4q. F4e D4q' ) | ( E4q G4e E4e C#4q' ) | zq p ( A4e D5e' ) zq | Z |
+p: p | zq [B3 D4]q' [B3 D4]q' | [B3 D4]q' zq zq | zq [A#3 E4]q' [A#3 C#4]q' | zq ( F#5e E5e C#5q' ) | zq [B3 E4]q' [B3 G4]q' | [A#3 E4]q' zq ze [A#3 E4]e' | zq [B3 D4]q' zq | zq zq [A#3 E4]q' | Z |
+p: mp | ( F#5q. G5e F#5e E5e | F#5q B5q. A5e | G5q. A5e G5e F#5e | E5q A4q' ) zq | p zq zq ( A5e F#5e | D5q' ) zq zq | zq ( D5e G5e F#5e D5e | E5q' ) zq zq |
+p: p | ze ( C5e A4e C5e F4q ) | ze ( C5e F5e C5e ) zq | zq ( F4e Bb4e ) zq | ze ( D5e Bb4e E4e ) zq | mp ( F#4q. G4e F#4e E4e | D4q G#4q' ) zq | Z | mp ( F#5q. G5e F#5e E5e | F#5q B5q. A5e | G5q. F5e D5q ) | ( E5q C#5e B4e A4q' ) | p D5q' zq zq | zq ~[F#4 A4 D5]h |
+p2: p | B2q' zq zq | F#2q' zq B2q' | F#2q' zq zq | A#2q' zq zq | E2q' zq zq | F#2q' zq zq | G#2q' zq D3q' | F#2q' zq zq | Z |
+p2: p | ( D2e A2e F#3e A3e D4q ) | ( B1e F#2e D3e A3e ) D4q' | ( E2e B2e G3e B3e D4e B3e ) | ( A2e E3e G3e C#4e ) zq | ( D3e A3e D4e A3e ) F#3q' | ( B2e F#3e A3q ) F#3q' | ( G2e D3e B3e D3e G3q ) | ( A2e E3e G3q ) zq |
+p2: pp | F2q ( C3e A3e ) zq | A2q ( C3e F3e ) zq | Bb1q ( F2e D3e F3e D3e ) | G2q ( D3e Bb3e ) zq | ( A2e D3e F#3e A3e ) zq | ( G#2e E3e B3q' ) zq | Z | p ( D2e A2e F#3e A3e ) zq | ( B1e F#2e D3q A3q ) | ( G2e D3e Bb3e D3e ) G2q' | ( A2e E3e G3q' ) zq | ( D2e A2e F#3q' ) zq | [D2 A2]h. |
+b: mp | Z | Z | Z | zq ( C#2e F#2q. ) | Z | Z | Z | Z | zq ( A1e D2q. ) | Z | Z | Z | zq zq ( E2e A2e' ) | Z | zq ( F#2e B2q. ) | Z | Z | Z | zq zq ( C2e F2e' ) | Z | zq ( D2e G2q. ) | Z | Z | ( A1e D2q. ) zq | Z | Z | Z | zq zq ( E2e A2e' ) | Z | p ( A1e D2q. ) zq |
+# heard: somebody talks in circles, somebody answers with two low notes, and the circle opens into a line

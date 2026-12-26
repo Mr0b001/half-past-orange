@@ -1,0 +1,27 @@
+# idea: every question of the bat gets its own answer back, and the shorter the wait, the nearer supper; at the place where question and answer fall together there is one bite and no more sound
+# plan: 0.8 call and echo, three beats and two; 9 the wings: plucked bass, the calls become a tune; 17 the piano draws the town with short strokes, G major; 27 a moth: echo after two beats, one beat, half a beat, a semitone up each time; 33 snap, a hole; 35 a small full-fed tune, low; 44 dawn, E major: outlines stay without being asked; 54 she calls once more, and the answer comes first
+# tune: two quick notes and a leap up a fifth to a dot of light; the echo is the same leap one step back in the dark
+key E minor
+transpose -1
+meter 5/4
+tempo 144
+start 0.8
+hit 33.0 = 16.4
+hit 44.0 = 22.1
+chords: | Em | Am6 | Em | B7 | Em | C | Am6 | B7 | G | D/F# | Em | C | Eb | Em | Fm | B7 | N | Em | Am6 | F#m7b5 | B7 | E | A | E/G# | F#m7 B7 | Am6 | E |
+f: mf | ( B4e E5e B5q' ) zq zh | ( C5e E5e A5q' ) zq zh | ( B4e E5e G5q. F#5e ) E5q' zq | ( F#5e D#5e B4q' ) zq zh | ( B4e E5e B5q. A5e ) ( G5e F#5e E5q' ) | ( C5e E5e G5q. F#5e ) E5q' zq | ( A4e C5e F#5q' ) ze ( E5e D5e C5e B4q' ) | ( D#5e F#5e A5q' ) zq F#5e' D#5e' B4q' |
+f: p | zh. ( B4e D5e G5q' ) | Z | zh. ( G4e B4e E5q' ) | ( G5e. E5s C5q' ) zq zh |
+f: mf | ( Bb4e Eb5e Bb5q' ) zq ( Bb4e Eb5e B5q'> ) | cresc ( B4e E5e B5e' ) ze ( B4e E5e B5e' ) ze zq | ( C5e F5e C6e' ) C5s' F5s' C6e' ze C5s' F5s' C6e' zq | f D#5s' F#5s' B5e' D#5s' F#5s' B5e' ze ze mf B5e'> ze zq | Z |
+f: p | ( E4e G4e B4q. A4e ) G4e' F#4e' E4q' | zh ( F#4e A4e C5q. B4e' ) | ( A4e. G4s E4q' ) zq zh | zq ( D#4e F#4e B4q' ) zh |
+f: mp | ( B4e E5e G#5q. F#5e ) E5q' zq | zh ( C#5e E5e A5q. G#5e' ) | ( G#5e F#5e E5q' ) zq B4e' E5e' zq | ( A4e C#5e F#5q' ) ze D#5e' ( C#5e B4e A4q' ) | Z | p zh. ( B4e E5e B5q' ) |
+p: p | zh. ( B4e E5e B5q' ) | zh. ( C5e E5e A5q' ) | zh. ( G4e F#4e E4q' ) | zh. ( F#4e D#4e B3q' ) | [G3 E4]q' zq [G3 E4]e' ze zh | [G3 E4]q' zq [G3 E4]e' ze ( G4e F#4e E4q' ) | [F#3 E4]q' zq zq [F#3 E4]q' zq | [A3 D#4]q' zq ( A4e F#4e D#4e' ) ze zq |
+p: mf | G4e' G4e' D5q' B4e' B4e' G4e' ze zq | F#4e' F#4e' D5q' A4q' ze F#4e' D4e' ze | G4e' B4e' E5q'> D5e' B4e' G4e' ze zq | zq E4e' G4e' C5q' ( B4e C5e E5q' ) |
+p: mp | zh ( Bb3e Eb4e Bb4q' ) zq | ze ze ( B3e E4e B4e' ) ze ( B3e E4e B4e' ) ze | cresc ze C4s' F4s' C5e' ze C4s' F4s' C5e' ze zq. | B3s' D#4s' A4e' B3s' D#4s' A4e' ze ze f [E4 B4 E5]e'> ze zq | Z |
+p: pp | zh ( G3e B3e E4e B3e G3q' ) | ( F#3e A3e E4e A3e F#3q' ) zh | zh. ( E4e C4e A3q' ) | zh. ( A3e D#4e F#4q' ) |
+p: p | zh ( G#3e B3e E4e B3e G#3q' ) | ( A3e C#4e E4e C#4e A3q' ) zh | zh ( B3e E4e G#4e E4e B3q' ) | zq ( F#3e A3e C#4q' ) [A3 D#4]q' zq | ( C5e E5e A5q' ) zq ( F#5e E5e C5q' ) | ( B3e E4e B4q ) zq zh |
+p2: p | E2h. zh | A2h. zh | E2h. zh | B1h. zh | Z4 | [G2 D3]q' zh. zq | [F#2 D3]q' zh. zq | [E2 B2]q' zh. zq | [C2 G2]q' zh. zq |
+p2: p | Z4 | Z | E2h. zh | A1h. zh | F#1h. zh | B1h. zh | E2h. zh | A1h. zh | G#1h. zh | F#1h. B1h | A1h. zh | [E2 B2]h. zh |
+b: mp | Z | Z | Z | zh. B1q' D#2q' | E2q. B2e E2q' G2q' B1q' | C2q. G2e C2q' zq G2q' | A1q. E2e A2q' E2q' F#2q' | B1q. F#2e A2q' zh |
+b: p | G1q' zq D2q. G2e B2q' | F#1q' zq D2q' zq A2q' | E2q' zq B1q. E2e G2q' | C2q' zq G2q' C2q' zq | mp Eb2q. Bb1e Eb2q' Bb2q' Eb2q' | E2q. B1e E2q' B2q' E2e' E2e' | cresc F2q. C2e F2q' C2e' C2e' F2e' F2e' | B1q' B1q' ze ze f E2e'> ze zq | Z |
+b: p | E2q' zq B1q' zq E2q' | A1q' zq E2q' zh | F#2q' zq C2q' zq A1q' | B1q' zh zh | E2q. B2e E2q' zq B1q' | A1q' zq E2q. A2e E2q' | G#1q' zq E2q' zq B2q' | F#2q' zq C#2q' B1q' zq | A1q' zh zh | E2q' zh zh |
+# heard: something calls in the dark, gets its echo faster and faster, bites, and later the light makes asking needless

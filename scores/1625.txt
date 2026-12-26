@@ -1,0 +1,24 @@
+# idea: the clock up there and the clock in the puddle play the same walk; the one in the water comes later every time; after the stone has stirred it, it is suddenly the first
+# plan: 0 a stroll in F, flute; the puddle (bassoon) one beat behind; 12.6 two beats behind; 24.8 a stone flies, 27.6 plop: D flat, rings run out from the middle of the piano, the walk stretched to long sighs; 41 the water calms down; 44.4 they walk on, and now the puddle leads and the flute is late; the little bells strike after everybody
+# tune: a rest, two steps up, and a long look; two steps down and stand
+key F major
+meter 4/4
+tempo 82
+start 0.5
+hit 27.6 = 10.1
+hit 44.4 = 16.1
+chords: | F | Bb F | Gm7 | C7 | F | Dm7 Bb | Gm7 | C7 | Dm7 C7 | Db | Db | Db | Bbm | Ebm7 | Gm7b5 C7 | F | Bb F | C7 | F |
+f: mf | zq ( C5e F5e ) ( A5q. G5e ) | F5q' D5q' C5h | zq ( D5e G5e ) ( Bb5q. A5e ) | ( G5q. E5e ) C5q' zq | zq ( C5e F5e ) ( C6q. Bb5e ) | A5q' F5q' D5h | zq ( D5e F5e ) ( A5q. G5e ) | ( F5e E5e ) D5q' C5q' zq | p zq cresc ( F5s G5s A5s C6s ) D6q ( C6s Bb5s G5s E5s ) |
+f: p | Z | ( Ab4q Db5q F5h_ | F5q. Eb5e Db5h ) | Z | zh ( Gb5q. F5e ) | ( Eb5q. Db5e ) ( Bb4e C5e E5q ) |
+f: mf | zh ( C5e F5e A5q_ | A5e G5e ) F5q' D5q' C5q | zh mp ( E5e G5e Bb5q_ | Bb5e G5e F5h ) zq |
+r: mp | zh ( C3e F3e A3q_ | A3e G3e ) F3q' D3q' C3q' | zh ( D3e G3e Bb3q_ | Bb3e A3e ) ( G3q. E3e ) C3q' | zh zq ( C3e F3e ) | ( C4q. Bb3e ) A3q' F3q' | D3q' zh ( D3e F3e ) | ( A3q. G3e ) ( F3e E3e ) D3q' | C3q' zh. |
+r: p | Z | zh. ( Ab2q | Db3q. ) ze zh | ( F3q Bb3q Db4h | C4q. Bb3e Gb3q ) zq | Z |
+r: mf | zq ( C3e F3e ) ( A3q. G3e ) | F3q' D3q' C3h | mp zq ( E3e G3e ) ( C4q. Bb3e ) | ( A3e G3e ) F3q' zh |
+p: p | [A3 F4]q' zq zq [A3 F4]q' | zq [D4 F4]q' zq [A3 F4]q' | zq [Bb3 F4]q' zq [Bb3 F4]q' | zq ( E4e G4e Bb4q' ) zq | [A3 F4]q' zq zq [A4 C5]q' | zq [F4 A4]q' zq [D4 F4]q' | zq ( F4e Bb4e D5q' ) zq | zq [E4 Bb4]q' zh | [F4 A4]q' zh [E4 Bb4]q' |
+p: pp | mp [Ab5 Db6]e'> ze pp ( F5e Ab5e Db6e F6e Ab6q ) | ze ( Db5e F5e Ab5e Db6q ) zq | zq ( Ab5e Db6e F6q ) zq | ze ( Db5e F5e Bb5q. ) zq | zq ( Gb5q Db6h ) | zq [Bb4 F5]q zq [Bb4 E5]q |
+p: p | [A4 C5]q' zq zq [A4 C5]q' | zq [D4 F4]q' zq [A3 F4]q' | zq [E4 Bb4]q' zh | pp zh zq ~[A4 C5 F5]q |
+p2: p | F2q' zq C3q' zq | Bb2q' zq A2q' zq | G2q' zq D2q' zq | C3q' zq zq C2q' | F2q' zq C3q' zq | D3q' zq Bb2q' zq | G2q' zq zq D2q' | C3q' zq G2q' zq | D3q' zh C3q' |
+p2: pp | Db2e'> ze ( Ab3e F3e Db3e Ab2e F2q ) | Db2h zh | ( Db3e Ab2e F2q ) zh | Bb1q zq F2h | Eb2q. Bb2e Gb3h | G2h C2h |
+p2: p | F2q' zq C3q' zq | Bb2q' zq A2q' zq | G2q' zq C2q' zq | pp zq F2q zq F2q |
+g: pp | Z | zh zq ze C6e' | Z | zh zq E6e' C6e' | Z | zh zq ze F6e' | Z | zh zq ze G6e' | Z | p F6q ze Ab6e' zh | Z | Z4 | Z | zh zq ze C6e' | Z | zh A6e' F6e' zq |
+# heard: two clocks stroll side by side, one always late; a stone drops into the water, rings spread, and afterwards the late one is in front

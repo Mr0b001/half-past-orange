@@ -1,0 +1,27 @@
+# idea: two strokes and a breath; at first the tram bell still rings in every breath, then the sea has it, and she stops counting
+# plan: 0 flute swims in nine, two strokes and a hole, the cello puts the bell (a falling fourth) into the hole; 15 C minor, the fish copy her a bar later in the piano; 28.2 on her back: B major, the cello sings the bell slowly, as a song, the flute only blinks; 43 strokes again, now the cello swims one stroke behind; 52 she stops in the middle, the fish finish the line
+# tune: long–short, long–short, breathe; each pair lifts out of the water and dips
+key Eb major
+meter 9/8
+tempo 150
+start 0.5
+hit 28.2 = 16.1
+hit 43.0 = 24.1
+ped beat
+chords: | Eb | Fm7 | Eb/G Bb7 | Eb | Eb | Ab6 | Bb7 | Eb | Cm | Cm/Bb | Fm/Ab | Fm | Eb/G | Am7b5 | Bb7 | B | B/D# | C#m7 | B | B | G | Cm | Bb7 | Eb | Fm7 | Eb/G Bb7 | Cb | Ab6 | Bb7 | Eb | Eb |
+f: mf | ( Bb4q Eb5e ) ( G5q F5e ) zq. | ( C5q F5e ) ( Ab5q G5e ) zq. | ( Bb4q G5e ) ( Bb5q. Ab5q F5e ) | ( G5q. Eb5q ) ze zq. | zq. ( Bb4q Eb5e ) ( G5q F5e ) | ( C5q Ab5e ) ( C6q Bb5e ) zq. | ( Ab5q F5e ) ( D5q. F5q Ab5e ) | ( G5q. Eb5q ) ze zq. |
+f: mf | ( G5q Eb5e ) ( C5q D5e ) zq. | ( Eb5q F5e ) G5q' ze zq. | ( Ab5q F5e ) ( C5q Eb5e ) zq. | ( F5q G5e ) Ab5q' ze zq. | cresc ( Bb5q G5e ) ( Eb5q F5e G5q Bb5e ) | f C6q.> ( A5q G5e ) zq. | dim ( Ab5q F5e D5q ) ze zq. |
+f: pp | Z | zq. zq. ( F#5q E5e | D#5q. ) zq. zq. | zq. ( F#5q. C#6q. | B5q. ) zh. | zq. zq. ( D5q G5e | Eb5q. ) zh. | mp cresc zq. zq. ( Bb4q D5e ) |
+f: f | ( Bb4q Eb5e ) ( G5q F5e ) zq. | ( C5q F5e ) ( Ab5q G5e ) zq. | ( Bb4q G5e ) ( Bb5q. Ab5q F5e ) | ( Gb5q Eb5e ) ( Bb5q.> Ab5q Gb5e ) | ( F5q C5e ) ( Ab5q G5e ) zq. | mp ( F5q D5e ) Ab5q' ze zq. | Z2 |
+s: mp | zq. zq. Eb4q'> Bb3e' | zq. zq. Eb4q' C4e' | zh. zq. | zq. zq. ( Eb4q Bb3e | G3h. ) zq. | zq. zq. ( C4q Eb4e | D4h. ) zq. | zq. ( Bb3q G3e ) Eb3q' ze |
+s: p | ( C3h.+q. | Eb3h. G3q. | F3h. C3q. | Ab3h. ) zq. | ( Bb3h. G3q. | A3h. Eb4q. | D4h. ) zq. |
+s: mp | ( F#4q. C#4h. | D#4q C#4e B3q. F#3q. | G#3q. E4h. | D#4h. ) zq. | mf ( F#4q. C#4q. D#4q E4e | D4h. B3q. | C4q. Eb4q. D4q C4e | dim Bb3h. ) zq. |
+s: mf | zq. ( Bb3q Eb4e ) ( G4q F4e ) | zq. ( C4q F4e ) ( Ab4q G4e ) | zq. zq. ( D4q Bb3e ) | ( Cb4q. Eb4q. Gb3q. ) | zq. ( C4q Eb4e ) ( F4q Eb4e ) | mp zq. zq. Eb4q'* Bb3e' | pp ( G3h.+q. | Bb3q' ) ze zh. |
+p: p | zq. ze Eb4e' Eb4e' zq. | zq. ze Eb4e' Eb4e' zq. | zq. zq Eb4e' zq D4e' | zq. ( Eb5e F5e G5e Bb5q' ) ze | zq. ze Eb4e' Eb4e' zq. | zq. ze F4e' F4e' zq. | zq. zq D4e' zq D4e' | [G3 Eb4]q' ze zh. |
+p: mp | zq. ze G4e' zq. ze | G4q' Eb4e' C4q' D4e' ze G4e' ze | F4q' Eb4e' G4q' ze zq. | Ab4q' F4e' C4q' Eb4e' ze C4e' ze | G4q' F4e' Bb4q' ze zq. | mf ( Eb5e C5e A4e ) zq A4e' zq. | p zq Ab4e' zq. F4q' Ab4e' |
+p: pp | ( D#4q F#4e B4q F#4e ) zq. | ( F#4q B4e D#5q B4e ) zq. | ( E4e G#4e C#5e G#4q. ) zq. | zq. ( F#4e B4e D#5e B4q. ) | ( D#4q F#4e B4q. ) zq. | ( D4q G4e B4q G4e ) zq. | ( Eb4q G4e C5q G4e ) zq. | cresc Ab4e' Ab4e' ze D4e' D4e' ze Ab4e' Ab4e' ze |
+p: mp | ze Eb4e' Eb4e' zq. zq. | ze Eb4e' Eb4e' zq. zq. | ze Eb4e' Eb4e' zq F4e' zq. | ze Gb4e' Gb4e' ze Gb4e' Gb4e' zq. | ze F4e' F4e' zq. zq. | p zq. zq. F5q' D5e' | Bb4q' Eb5e' G5q' F5e' zq. | pp D5e' Eb5q' zh. |
+p2: mp | Eb2q. zq Bb2e G2q. | F2q. zq C3e Ab2q. | G2q. Bb2q. Bb1q. | Eb2q. zq Bb2e G2q. | Eb2q. zq Bb2e G2q. | Ab1q. zq Eb2e F2q. | Bb1q. F2q. Bb2q. | Eb2q. Bb1q. zq. |
+p2: p | C2q. G2q' ze zq. | Bb1q. G2q' ze zq. | Ab1q. F2q' ze zq. | F2q. C2q' ze zq. | G2q. Bb2q' ze zq. | mp A1q. Eb2q. G2q. | Bb1q. F2q' ze zq. |
+p2: pp | B1h.+q. | D#2h. B2q. | C#2h. G#2q. | B1h. F#2q. | B1h. F#2q. | G1h. D2q. | C2h. G2q. | Bb1h. zq. |
+p2: mf | Eb2q. Bb2q. G2q. | F2q. C3q. Ab2q. | G2q. Bb2q. Bb1q. | Cb2q. Gb2q. Cb3q. | Ab1q. Eb2q. F2q. | p Bb1h. zq. | Eb2h. zq. | Eb2q' ze zh. |

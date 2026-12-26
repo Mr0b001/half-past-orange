@@ -1,0 +1,31 @@
+# idea: a banquet march on tiptoe; it never dares its own last note, because the floor might hear it; in the end the last note is a bite of toast
+# plan: 0 flute and kalimba carry it down the corridor in seven, D minor, the bass is four bare feet; 20.9 the tray tilts, everything leans in half steps; 27.3 a foot catches the toast, nobody breathes; 28.7 on again, one voice, G minor; 36 on the floor; 37 the open door: B flat, the march asleep, in long notes; 45.6 back again; 48.6 D major: they eat, both together, and there is the last note
+# tune: two quick steps, a long one, three little ones to catch up; after eight bars it stops with one foot in the air
+key D minor
+transpose -1
+meter 7/8
+tempo 144
+start 0.5
+hit 27.3 = 19.1
+hit 48.6 = 34.1
+chords: | Dm | Gm | Am/C | A7/C# | Bb/D | Gm | A7b9/E | A7 | Dm | Gm | Am/C | A7/C# | F | Bb | Bdim7 | Bbm6 | Am7 | Abdim7 | N | Gm | Gm/F | Eb | A7 | A7 | D5 | Bb | F7/A | Gm | Dm/F | Eb | A7 | Dm | A7 | D | G | A7 | A7 | D |
+f: mp | A4e' A4e' D5q' ( C5e Bb4e A4e ) | G4q' Bb4q' ( A4q. ) | A4e' A4e' E5q' ( D5e C5e B4e ) | A4q' C#5q' ( E5q. ) | F5e' F5e' D5q' ( Eb5e D5e C5e ) | Bb4q' D5q' ( G4q. ) | A4e' Bb4e' G4q' ( E4e F4e G4e ) | C#5q' E5q' zq. |
+f: p | zh ( F5q. | D5h ) zq. | zh ( E5q. | C#5h ) zq. | A4e' C5e' F5q' ( Eb5e D5e C5e ) | Bb4q' D5q' F5q' ze | ( G#5h.. | G5h_ G5q. | F#5h_ F#5e F5e E5e | Eb5q D5q C5e B4e Ab4e ) | Z |
+f: pp | Z | zh ( Bb5q. | G5h ) zq. | zh ( G5q. | E5h ) zq. | Z |
+f: p | ( D5h F5q. ) | ( Eb5q D5q C5q. ) | ( D5h Bb5q. ) | ( A5q G5q F5q. ) | ( G5h Eb5q. | D5h C#5q. ) | Z | A4e' Bb4e' G4q' zq. |
+f: f | A4e' A4e' D5q' ( C#5e B4e A4e ) | G4q' B4q' ( D5q. ) | A4e' B4e' G5q' ( E5e F#5e G5e ) | C#5q' E5q' zq. | D5e'> ze zh ze |
+k: mp | Z | zh ze D4e' F4e' | Z | zh ze C#4e' A4e' | zh zq. | zh ze Bb3e' D4e' | C#4e' C#4e' E4q' zq. | zh ze G4e' E4e' |
+k: mf | A4e' A4e' D5q' ( C5e Bb4e A4e ) | G4q' Bb4q' A4q. | A4e' A4e' E5q' ( D5e C5e B4e ) | A4q' C#5q' E5q. | zh ( A4e Bb4e C5e ) | ( D5q Bb4q ) F4q' ze | Z | Z | Z | Z | Z |
+k: mp | D4e' D4e' G4q' ( F4e Eb4e D4e ) | C4q' Eb4q' D4q. | G4e' G4e' Bb4q' ( Ab4e G4e F4e ) | E4q' G4q' zq. | ze C#4e' E4q' zq. | Z |
+k: pp | Z | Z4 | Z | A4e' A4e' D5q' ( C5e Bb4e A4e ) | zh p C#4e' E4e' ze |
+k: mf | F#4e' F#4e' A4q' ( A4e G4e F#4e ) | D4q' G4q' B4q. | C#4e' D4e' E4q' ( C#4e D4e E4e ) | mp A4q' G4q' zq. | F#4e'> ze zq D4q. |
+p: p | zq [D4 F4]e' ze zq. | Z | zq [C4 E4]e' ze zq. | zq [E4 G4]e' ze zq. | zq [D4 F4]e' ze zq. | zq [D4 G4]e' ze zq. | Z | zq [C#4 G4]e' ze zq. |
+p: p | zq A3e' ze [A3 D4]e' ze ze | zq D4e' ze zq. | zq C4e' ze [A3 C4]e' ze ze | zq C#4e' ze zq. | zq [A3 C4]e' ze zq. | zq [Bb3 D4]e' ze zq. | ze ( G#4e B4e D5e_ D5q. ) | ze ( G4e Bb4e Db5e_ Db5q. ) | ze ( G4e A4e C5e_ C5q. ) | cresc ( B4e Ab4e F4e D4e B3e Ab3e F3e ) | Z |
+p: pp | zq [Bb3 D4]e' ze zq. | Z | zq [Bb3 Eb4]e' ze zq. | Z | zq [C#4 G4]e' ze zq. | [A3 D4]h_ [A3 D4]q. |
+p: pp | ( Bb3e F4e ) Bb4q ( F4q. | Eb4h ) ( C4e F4q ) | ( D4e G4e ) Bb4q ( G4q. | F4h ) ( D4e A4q ) | ( Eb4e G4e ) Bb4q G4q. | ( E4h_ E4q. ) | Z | zq [C#4 G4]e' ze zq. |
+p: p | zq D4e' ze [A3 D4]e' ze ze | zq D4e' ze zq. | zq C#4e' ze [A3 C#4]e' ze ze | p zq [C#4 G4]e' ze zq. | zh ~[F#3 D4 A4]q. |
+b: mp | D2q' A2q' D2q' ze | G2q' D2q' G2q' ze | C2q' G2q' C2q' ze | C#2q' A2q' zq. | D2q' zq Bb1q' ze | G2q' D2q' Bb1q' ze | E2q' zq E2q' ze | A1q' A1q' zq. |
+b: mp | D2q' A2q' D2q' ze | G2q' D2q' G2q' ze | C2q' G2q' C2q' ze | C#2q' A2q' zq. | F2q' C2q' F2q' ze | Bb1q' D2q' Bb1q' ze | p B1h_ B1q. | Bb1h_ Bb1q. | A1h_ A1q. | Ab1h zq. | mp G1q'> zq zq. |
+b: p | G1q' D2q' zq. | F2q' D2q' zq. | Eb2q' Bb1q' zq. | A1q' E2q' zq. | A1q' zq zq. | D2h_ D2q. |
+b: pp | Bb1h_ Bb1q. | A1h_ A1q. | G1h_ G1q. | F2h_ F2q. | Eb2h_ Eb2q. | A1h_ A1q. | p D2q' A2q' D2q' ze | A1q' A1q' zq. |
+b: p | D2q' A2q' D2q' ze | G2q' D2q' B1q' ze | A1q' E2q' A1q' ze | A1q' A1q' zq. | zh D2q. |

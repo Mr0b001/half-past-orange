@@ -1,0 +1,20 @@
+# idea: every fourth bar somebody jumps the fence, each time wider; number four hundred and eight walks up, looks, and sits down, and the whole rag sits down with him
+# plan: 0 a rag in slippers, flute, bass on its toes; jumps of a sixth, a seventh, an octave at 6, 13, 20; 26 the run-up and no jump; 30 B flat, piano dozes with the tune in its left hand, flute yawns; 44 once more, thinner, in the lower fields; 55 the bass does a very small jump
+# tune: short, long, short, a trot of two, and a run-up; then the hop, a landing on soft knees
+key D major
+meter 2/4
+tempo 66
+start 0.5
+transpose -1
+chords: | D | D/F# | G | A7 | D | F#7 | Bm | E7 | G | G#dim7 | D/A B7 | Em7 A7 | D | D/F# | G A7 | N | Bb | Bb/D | Eb | F7 | Bb | Gm | Em7b5 | A7 | D | D/F# | G | Gm6 A7 | D | D |
+f: mf | ( F#4s A4e B4s ) A4e' F#4e' | ( A4s D5e E5s ) D5e' A4e' | ( B4s D5e E5s F#5s G5s ) B4e' | G5q'> ( E5e C#5e ) | ( D5s F#5e G5s ) F#5e' D5e' | ( C#5s E5e F#5s ) E5e' A#4e' | ( B4s D5e E5s F#5s G#5s ) B4e' | A5q.*> G#5e' | ( G5s B5e A5s ) G5e' D5e' | ( F5s G#5e A5s ) G#5e' D5e' | ( F#5s A5e F#5s ) D#5e' B4e' | ( E5s G5e E5s C#5s B4s ) A4e' |
+f: mf | A5q> ( F#5s E5s D5e ) | ( A4s D5e E5s ) D5e' A4e' | dim ( B4s D5e E5s F#5s G5s ) A4e' | Z | p zq. F5e_ | F5q. Eb5e | ( D5e G5q. | Eb5h ) | zq. ( D5e | Bb4q. A4e | G4h_ | G4e ) ze zq |
+f: mp | ( F#4s A4e B4s ) A4e' F#4e' | ( A4s D5e E5s ) D5e' A4e' | ( B4s D5e E5s ) D5e' B4e' | ( Bb4e. D5s C#5e ) A4e' | F#5q' ( E5s D5s A4e ) | D5e' ze zq |
+p: p | ze [F#3 A3]e' ze [F#3 A3]e' | ze [A3 D4]e' ze [A3 D4]e' | ze [G3 B3]e' ze [B3 D4]e' | ze [G3 C#4]e' [G3 C#4]e' ze | ze [A3 D4]e' ze [A3 D4]e' | ze [A#3 E4]e' ze [A#3 E4]e' | ze [B3 D4]e' ze [B3 F#4]e' | ze [G#3 D4]e' [B3 D4]e' ze | ze [B3 D4]e' ze [B3 D4]e' | ze [B3 F4]e' ze [B3 F4]e' | [A3 D4 F#4]e' ze [A3 D#4]e' ze | [G3 B3 D4]e' ze [G3 C#4]e' ze |
+p: p | ze ( A4s D5s F#5e ) ze | ze [A3 D4]e' ze [A3 D4]e' | [B3 D4]e' ze [G3 C#4]e' ze | Z | pp ze [D4 F4]q. | ze [F4 Bb4]q. | ze [Eb4 G4]q. | ze [Eb4 A4]q. | ze [D4 F4]q. | ze [D4 G4]q. | ze [Bb3 D4 G4]q. | ze ( C#4s E4s G4e A4e ) |
+p: p | ze [F#3 A3]e' ze [F#3 A3]e' | ze [A3 D4]e' zq | ze [G3 B3]e' ze [G3 B3]e' | [G3 Bb3 E4]e' ze [G3 C#4]e' ze | ze ( A4s D5s F#5e ) ze | [F#4 A4]e' ze zq |
+p2: p | Z4 | D3e' ze A2e' ze | Z | B2e' ze F#3e' ze | Z | G2e' ze D3e' ze | G#2e' ze D3e' ze | A2e' ze B2e' ze | E2e' ze A2e' ze | D3e' ze A2e' ze | Z | G2e' ze A2e' ze | Z |
+p2: mp | ( D3s F3e G3s F3q ) | ( F3s Bb3e C4s Bb3q ) | ( G3s Bb3e C4s D4s Eb4s ) G3e | ( F3q A3e C3e ) | ( D3s F3e G3s F3q ) | ( G3s Bb3e C4s Bb3q ) | ( Bb3s G3e E3s ) D3q | A2h | Z4 | D3e' ze A2e' ze | D3e' ze zq |
+b: mp | D2e' ze A1e' ze | F#1e' ze A1e' ze | G1e' ze B1e' D2e' | A1e' ze C#2e' E2e' | D2e' ze A1e' ze | F#1e' ze A#1e' C#2e' | B1e' ze F#1e' ze | E2e' ze B1e' D2e' | G1e' ze B1e' ze | G#1e' ze B1e' ze | A1e' ze B1e' ze | E2e' ze A1e' C#2e' |
+b: mp | D2e' ze A1e' ze | F#1e' ze A1e' ze | G1e' ze A1e' ze | pp zq A1e' ze | Bb1q. F1e | D2q. Bb1e | Eb2q. Bb1e | F1q. C2e | Bb1q. F1e | G1q. D2e | E2q. Bb1e | A1h |
+b: p | D2e' ze A1e' ze | F#1e' ze A1e' ze | G1e' ze D2e' ze | G1e' ze A1e' ze | D2e' ze A1e' ze | ze A1e' D2q' |

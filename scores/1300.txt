@@ -1,0 +1,24 @@
+# idea: Omar's going-home song wants only its last note, and that note is the shutter hitting the sill; a boy gets under it just in time, so the song has to wait three quarters of a minute for its G
+# plan: 0.8 bassoon whistles home, the shutter rattles down in the piano, lower every time; 9.2 the boy (kalimba), three quick steps and out of breath; 16.6 the shutter goes up again; 24.3 the loaf: the same song in E flat, warm, both together; 32.8 he runs with it, a pigeon (flute) gets the crumbs; 45.5 down it comes and there is the G; 48 Omar hums what was missing; a last crumb
+# tune: two steps up, a long note that leans, three down; at the end it always stands on D and waits
+key G major
+meter 4/4
+tempo 112
+start 0.8
+hit 9.2 = 5.1
+hit 45.5 = 22.1
+chords: | G | Em7 | C A7 | D7 | D7sus4 | D7sus4 | D7 | D7 | G | Em7 | Am7 Bb7 | Eb | Cm7 | Ab F7 | Bb7 D7 | G | C | A7 D7 | G/B | C Cm6 | D7 | D7 G | N | C A7 | D7 | G |
+r: mf | ( D3e G3e ) B3q. ( A3e G3e E3e ) | ( G3e E3e ) D3q' zq D3e' E3e' | G3e' G3e' ( A3q. B3e G3e E3e ) | ( A3q. F#3e ) D3q' zq | Z | zh zq ( C4e B3e ) | p A3q' zh. | mp ( C4q. B3e A3q' ) zq |
+r: mf | ( D3e G3e ) B3q. ( A3e G3e E3e ) | ( G3e E3e ) D3q' zh | zq ( E3e C3e ) D3q' zq | pp ( G3q Bb3q. C4e Ab3q ) | ( G3e Eb3e ) Eb3q' zq ( D3e Eb3e ) | C3e' C3e' ( Ab3q. G3e ) A3q | D3q' zq ( F#3q. A3e ) |
+r: mp | G3q' zh. | Z | zh zq ( D3e F#3e ) | G3q' zh. | Z | mf ( A3q. F#3e ) D3q' zq | Z | p zh zq D3e' E3e' | mf G3e' G3e' ( A3q. B3e G3e E3e ) | dim ( A3q. F#3e ) D3q' zq | p G2q' zh. |
+k: mf | Z4 | f D4s' E4s' G4e' zq D4s' E4s' B4e' zq | ( D4s E4s G4e ) ( A4e G4e ) E4q' zq | mp zq G4e' E4e' zq ( A4e G4e ) | Z | mf zh zq D4s' E4s' G4e' | zq B4e' G4e' A4q' zq | Z |
+k: mf | ( Bb3e Eb4e ) G4q. ( F4e Eb4e C4e ) | ( Eb4e C4e ) Bb3q' zq Bb3e' C4e' | Eb4e' Eb4e' ( F4q. G4e Eb4e C4e ) | ( F4q. D4e ) C4q' zq |
+k: f | ( D4s G4s ) B4e' G4e' B4e' ( A4s G4s ) E4e' D4q' | ( E4s G4s ) C5e' zq ( A4s G4s ) E4e' zq | C#4s' E4s' G4e' zq ( A4s F#4s ) D4e' zq | p zq D4s' E4s' G4e' zh | pp zh ( E4s D4s ) C4e' zq | Z | Z | Z | Z | Z | Z |
+f: mp | Z8 | Z8 | zh. G5e' E5s' E5s' | zq C#5e' E5e' zh | mf ( D5e G5e ) B5q. ( A5e G5e E5e ) | ( G5e E5e ) D5q' zq C5s' C5s' Eb5e' | mp D5q' zh. | Z | Z | Z | Z | p zq D5s' E5s' G5e' zh |
+p: p | zq [B3 D4]q' zq [B3 D4]q' | zq [B3 D4]q' ( E6s D6s B5s G5s ) zq | zq [C4 E4]q' zq ( C#6s A5s G5s E5s ) | zq [C4 F#4]q' ( C6s A5s F#5s D5s ) zq | zq ( A5s G5s D5s C5s ) zq ( G5s D5s C5s A4s ) | zq ( D5s C5s A4s G4s ) zh |
+p: pp | [C4 F#4]q' zh. | zh mp ( D4s F#4s A4s C5s D5s F#5s A5s C6s ) | p D6e' ze [B3 D4]q' zq [B3 D4]q' | zq [B3 E4]q' zq [B3 D4]q' | zq [C4 G4]q' zq [Ab3 D4]q' |
+p: pp | ~[Eb4 G4 Bb4]q zh. | zh ( G4e Bb4e ) C5q | zq [Ab3 C4]q' zq [A3 Eb4]q' | zq [Ab3 D4]q' [A3 C4]q' zq | mp zq [B3 D4]e' ze zq G4e' ze | zq [G3 E4]e' ze [C4 E4]e' ze zq |
+p: mp | zq [G3 C#4]e' ze zq [F#3 C4]e' ze | zq [B3 D4]q' zq [B3 D4]q' | p zq [C4 E4]q' zq [C4 Eb4]q' | zq [C4 F#4]q' zh | f ( D6s C6s A5s F#5s D5s C5s A4s F#4s D4s C4s A3s F#3s ) [G2 D3]q'> | Z | pp zq [C4 E4]q' zq C#4q' | zq [C4 F#4]q' zh | pp ~[G3 D4 B4]w |
+p2: mp | G2q' zq D3q' zq | E2q' zq B2q' zq | C3q' G2q' A2q' C#3q' | D3q' zq D2q' zq | p D2q' zq D2q' zq | D2q' zq D2q' zq | D2q' zh. | Z | mp G2q' zq D3q' B2q' | E2q' zq G2q' zq | A2q' E2q' Bb2q' Ab2q' |
+p2: p | Eb2q Bb2q G2q Bb2q | C3q G2q Eb2q G2q | Ab2q Eb2q F2q C3q | Bb2q F2q D2q' zq | mp G2q' D3q' B2q' zq | C3q' G2q' E2q' zq | A2q' zq D2q' zq | B2q' zq G2q' zq | p C3q' zq C2q' G2q' | D2q' zq D2q' zq | mf zh. [G1 G2]q'> | Z | p C3q' zq A2q' zq | D2q' zq D2q' zq | pp G2q zh. |
+# heard: a shutter comes down, somebody small slips in, and only when it slams at last does the tune get its final note

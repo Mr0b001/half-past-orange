@@ -1,0 +1,21 @@
+# idea: the book is a habanera she reads to the one who knocks; pain is the same melody bowed twice as slow in F minor, and afterwards she always finds the line where she stopped
+# plan: 0 two knocks, then she reads; 11 breaks off in the middle of a word; 13 the wave: cellos, F minor, the piano rolls under them; 28 a whole paragraph, with a full stop; 43 second wave, higher; 52 the first line again, and the knock that was the answer
+# tune: a leap of a sixth, a dotted turn, home; a seventh, a turn, a fall; it always needs the same small upbeat
+key F major
+meter 2/4
+tempo 65
+start 0.5
+hit 13.0 = 8.1
+hit 43.0 = 24.1
+chords: | F | F | F | C7 | C7 | F/A | Dm7 Gm7 | Fm | Fm/Eb | Db | Bbm | Gb | C7 | C7 | C7 | F | F/A | Bb | Bbm6 | F/C | D7 | Gm7 | C7 F | Fm | Db | Gb | C7 | F | F | F |
+k: mp | ze C4e' A4e' ze | Z | ze C4e' A4e' ze | Z | ze C4e' Bb4e' ze | Z | Z9 | Z | ze C5e' A4e' ze | Z | ze Db5e' Bb4e' ze | Z3 | zq zq | Z | Z4 | Z | zq C4e' A4e' |
+p: mf | zq. C4e | ( A4e. G4s F4e G4e ) | A4q ze C4e | ( Bb4e. A4s G4e A4e ) | D4q. C4e | ( C5e. A4s F4e E4e ) | ( D4e. F4s Bb4e ) ze |
+p: pp | ze ( Ab4e C5e Ab4e ) | ze ( G4e C5e Ab4e ) | ze ( F4e Ab4e F4e ) | ( Bb4e F4e Db4e ) ze | ze ( Gb4e Bb4e Db5e ) | zq ( Bb4e G4e ) | ze ( E4e G4e Bb4e ) | zq. mp C4e |
+p: mf | ( A4e. G4s F4e G4e ) | ( A4e. C5s F5q ) | ( F5e. E5s D5e C5e ) | Db5q. C5e | ( C5e. A4s F4e G4e ) | ( A4e. C5s F#5q ) | ( G5e. F5s D5e Bb4e ) | ( G4e. A4s ) F4q' |
+p: p | ze ( Ab4e C5e F5e ) | ze ( Ab4e Db5e F5e ) | ze ( Gb4e Bb4e Db5e ) | ze ( G4e Bb4e E5e ) | dim ( C5e. A4s ) F4e' C4e | mp ( A4e. G4s F4e G4e ) | A4q' zq |
+p2: p | F2e. C3s A3e C3e | F2e. C3s A3e C3e | F2e. C3s A3q' | C2e. G2s E3e G2e | E2e. C3s G3q' | A2e. F3s C4e F3e | D2e. A2s G2e ze |
+p2: p | F2e. C3s F3q | Eb2e. C3s F3q | Db2e. Ab2s F3e Ab2e | Bb1e. F2s Db3q | Gb2e. Db3s Bb3q | C2e. G2s E3q | C2e. G2s Bb2e G2e | C2q' zq |
+p2: p | F2e. C3s A3e C3e | A2e. F3s C4q' | Bb2e. F3s D4e F3e | Bb2e. G3s Db4q' | C3e. A3s F4e A3e | D2e. A2s F#3e C4e | G2e. D3s Bb3e D3e | C3e. E3s F2q' |
+p2: mp | F2e. C3s Ab3e C3e | Db2e. Ab2s F3e Ab2e | Gb2e. Db3s Bb3e Db3e | C2e. G2s E3e G2e | p F2e. C3s A3q | F2e. C3s A3e C3e | F2q' [C3 A3]q' |
+s: mp | Z6 | zq. C3e | ( Ab3q. G3e | F3q G3e. Ab3s | F4q. Db4e ) | ( Db4e C4q Bb3e | cresc Bb3q Db4e Gb4e | mf G4q E4q ) | dim ( E4e. Db4s C4e Bb3e | G3q ) zq | Z7 | zq. mf C4e |
+s: f | ( Ab4q. G4e | F4e. G4s Ab4e F4e ) | ( Bb4q. Ab4e | G4q E4e Bb3e ) | dim ( A3q. ) ze | Z2 |

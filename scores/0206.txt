@@ -1,0 +1,31 @@
+# idea: Bruno struts like an owner and the tram skips behind him like a puppy, always ringing too early; when he waits long enough, it learns his tune
+# plan: 0 a strut in G, bassoon, walking bass, the tram rings in his rests; 13.2 the lamp post: G minor, nose down, tiny sniffs, the piano reads the post slowly; 21 the leash pulls; 23.4 he shakes himself; 25.5 B flat, they trot together, 34 the tram sings his tune with him; 40.4 halt! 42.5 he sits; 44.5 the tail; 46.6 the reward, one tender bar in E flat; 48.7 home; 55 low G, and the tram behaves
+# tune: two short steps with a proud leap of a sixth, a stroll down, and a long lazy one
+key G major
+meter 4/4
+tempo 112
+swing .62
+start 0.5
+transpose -1
+hit 13.2 = 7.1
+hit 23.4 = 12.1
+hit 40.4 = 20.1
+hit 46.6 = 23.1
+chords: | G | Em | G/B | D7 | C | D7 G | Gm | Eb7 | Cm6 | Gm/D | D7 | D7 | Bb | Gm7 | Bb/D | F7 | Eb | Em7b5 A7 | D7 | D7 | G | A7 | Ebmaj7 | G | C Cm | G/D | G |
+# Bruno, with the leash in his teeth
+r: mf | D3q' B3q'> ( A3e G3e ) E3q' | ( G3q. E3e ) D3q' zq | D3q' B3q'> ( A3e G3e ) A3q' | ( C4q. A3e ) F#3q' ze D3e' | E3q' C4q'> ( B3e A3e ) G3q' | ze F#3e' ( A3e F#3e ) G3q' zq |
+r: p | zq ( F#3s G3s ) ze zq ( F#3s G3s ) ze | ( A3s Bb3s ) ze ( A3s Bb3s ) Db4e' zh | zq. ( B2s C3s ) zq ( F#3s G3s ) ze | zh zq. D3e' | D3e' Eb3e' zq cresc E3e' F3e' zq | f ( F#3s G3s F#3s G3s F#3s G3s F#3s G3s ) A3e' D3e' zq |
+r: mf | F3q' D4q'> ( C4e Bb3e ) G3q' | ( Bb3q. G3e ) F3q' zq | F3q' D4q'> ( C4e Bb3e ) C4e' D4e' | ( Eb4q. C4e ) A3q' ze F3e' | mp G3q' Eb4q'> ( D4e C4e ) Bb3e' G3e' | ( A3q. G3e ) E3q' ( C#3e E3e ) | cresc ( F#3q A3q ) ( C4q. A3e ) | F#3q'> zh. |
+r: p | zq ( D3e C3e ) G2q' zq | Z | mp ( Bb3e D4e Eb4q. D4e Bb3q ) | mf D3q' B3q'> ( A3e G3e ) E3q' | ( G3q. E3e ) C3q' Eb3q' | ( D3e E3e G3e A3e ) B3q' zq | mp zq G2q' zh |
+# the tram: bells, and a good memory
+p: p | zq [G4 B4]e' ze zq [G4 B4]e' ze | zq [G4 B4]e' ze zq mf A5e' D6e' | p zq [G4 B4]e' ze [G4 B4]e' ze zq | zq [F#4 C5]e' ze ze mf A5e' D6q' | p zq [G4 C5]e' ze zq [G4 C5]e' ze | zq [F#4 C5]e' ze ze mf A5e' D6e' G6e' |
+p: mp | zq ( D5q Bb5q. A5e | G5q. Eb5e Db5q ) zq | zq ( C5q A5q. G5e | F5e Eb5e D5q ) Bb4q' zq | ze ( C5e A5q' ) ze ( C5e F#5q' ) | zh. A5e' D6e' |
+p: p | zq [F4 Bb4]e' ze zq [F4 Bb4]e' ze | zq [F4 Bb4]e' ze mf F5q' D6e' C6e' | Bb5e' ze zq p zq [F4 Bb4]e' ze | zq [Eb4 A4]e' ze zq. f F5e' | G5q' Eb6q'> ( D6e C6e ) Bb5q' | ( A5q. G5e ) E5q' zq | cresc zq [F#4 C5]q' zq [A4 C5 F#5]q' | f [C5 F#5 A5]q'> zh. |
+p: pp | Z | ( G4s A4s G4s A4s ) C#5e' ze ( G4s A4s G4s A4s ) E5e' ze | mp ~[Bb4 D5 G5]h. zq | p zq [G4 B4]e' ze zq [G4 B4]e' ze | zq [G4 C5]e' ze zq [G4 C5]e' ze | zq [G4 B4]q' ze mp A5e' D6e' ze | p zh ~[D4 G4 B4]h |
+p2: pp | Z6 | zh. [Bb3 D4]q' | zh. [G3 Db4]q' | zh [G3 Eb4]q' zq | zq [Bb3 D4]q' zh | Z | Z | Z4 | p Eb3e Bb3e G4q' zh | zh [G3 C#4]q' zq | Z | [D3 A3]q'> zh. | Z2 | Eb3e Bb3e G3e Bb3e G3q zq | Z4 |
+# four paws
+b: mp | G1q D2q B1q D2q | E2q B1q E2q G2q | B1q D2q G2q B2q | A2q F#2q D2q F#2q | C2q E2q G2q E2q | D2q A1q G1q' zq |
+b: p | G1q' zq D2q' zq | Eb2q' zq Bb1q' zq | C2q' zq Eb2q' zq | D2q' zq Bb1q' G1q' | D2q' zq D2q' zq | mf D2q' zq F#2e' A2e' D2q' |
+b: mp | Bb1q F2q D2q F2q | G2q D2q Bb1q D2q | D2q F2q Bb2q F2q | A2q F2q C2q A1q | Eb2q G2q Bb2q G2q | E2q Bb2q A2q C#2q | D2q F#2q A2q C3q | D2q'> zh. |
+b: p | zh. G1q' | zq A1q' zh | Eb2h Bb1h | mp G1q D2q B1q D2q | C2q E2q C2q Eb2q | D2q B1q D2q' zq | p G1q' zh. |
+# heard: a proud dog walks somebody who skips and rings behind him; he sniffs a post, shakes himself, sits, gets his biscuit and walks on

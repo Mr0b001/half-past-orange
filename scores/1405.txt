@@ -1,0 +1,25 @@
+# idea: she skips her tune through the town, and somebody behind her has the same tune one beat later; whenever she stops, he makes one step too many
+# plan: 0.5 kalimba skips, F; 7.5 she stops, one step too many; 8.5 head under the car: D flat, two eyes blink in the violin, the bassoon strolls past with her tune, quite openly; 16.5 on, both, in canon; 24.5 head under the kiosk: A flat, everybody on tiptoe; 33.5 D minor, she is worried, and now nobody follows; 41.5 the bin rattles; 45.5 a cat shoots out; 47.5 she calls, two notes; 51.6 he sits behind her and sings it tenderly; 53.6 off; 55.6 she turns round
+# tune: a fourth up like a skip, a hole, the same fourth again, and two steps more
+key F major
+meter 4/4
+tempo 120
+start 0.5
+hit 24.5 = 13.1
+hit 33.5 = 17.1
+hit 45.5 = 23.1
+hit 53.6 = 27.1
+chords: | F | Bb C7 | F/A | G7 C7 | Db | Gb Ab7 | Db | C7 | F | Gm7 C7 | F/A | Bb C7 | Ab | Db | Ab/Eb | Eb7 | Dm | Gm | A7 | Dm | Bdim7 | Bdim7 | C7 | F | Dm | Bb | C7 | F |
+k: mf | C4e' F4e' ze C4e' ( F4e G4e ) A4q' | ze D4e' F4e' Bb4e' A4e' G4e' E4q' | C4e' F4e' ze C4e' ( A4e Bb4e ) C5q' | ze B4e' G4e' D4e' E4q' zq | Z | p zh zq C4e' ze | Z | zh ze C4e' E4e' G4e' |
+k: mf | F4e' A4e' ze F4e' ( A4e Bb4e ) C5q' | ze D5e' Bb4e' G4e' E4e' G4e' C4q' | F4e' A4e' ze C5e' ze A4e' F4q' | ze D4e' F4e' Bb4e' G4q' zq | p Z | Z | Z | mp zq G4e' Bb4e' Db5e' ze zq |
+k: mp | D4e' A4e' ze D4e' ( F4e G4e ) A4q' | ze Bb4e' G4e' D4e' E4q' G4q' | C#4e' G4e' ze C#4e' ( E4e F4e ) G4q' | ze F4e' D4e' A3e' D4q' zq | Z | zh ze F4e' ze D4e' | Z | f C5q. A4e_ A4q zq | mf D5q. A4e_ A4q zq | mp zh D5q. A4e | Z | mp C4e' F4e' zh. |
+r: mp | Z | Z | Z | zh zq C3e' F3e' | mf Ab2e' Db3e' ze Ab2e' ( Db3e Eb3e ) F3q' | ze Bb2e' Db3e' Gb3e' F3e' Eb3e' C3q' | Ab2e' Db3e' ze Ab2e' ( F3e Gb3e ) Ab3q' | ze G3e' E3e' C3e' E3q' zq |
+r: mp | zq F3e' A3e' ze F3e' ( A3e Bb3e ) | C4q' ze Bb3e' G3e' E3e' C3e' E3e' | F3q' F3e' A3e' ze C4e' ze A3e' | F3q' ze D3e' F3e' Bb3e' G3e' C3e' | p ( Ab2q C3q' ) zq Ab2e' ze | ( Db3q F3q' ) zh | ( C3q Eb3q' ) zq C3e' ze | Bb2q' zq zq Db3e' ze |
+r: mp | Z4 | Z | Z | Z | Z | p zh zq ( C3e E3e | mf F3q. A3e C4q Bb3e A3e | G3e' ) F3e' E3e' D3e' C3e' ze zq | p zq ze C3e' zh |
+v: p | Z4 | zh Ab4e' ze Ab4e' ze | Z | zq Ab4e' Ab4e' zh | zh G4e' ze zq | Z4 | zq Eb5e' C5e' Ab4q' zq | Z | zq Ab4e' C5e' Bb4q' zq | Z | Z4 | mp ze B4e' D5e' ze zh | ze Ab4e' B4e' ze F5e' ze zq | f ( C5s E5s G5s Bb5s ) C6q'> ze Bb5e' G5e' E5e' | mp C5e' A4e' ze F4e' zh | Z | Z | Z | Z |
+p: p | zq [F4 A4]e' ze zq C4e' ze | zh zq [E4 G4]e' ze | zq [C4 F4]e' ze ze F4e' ze F4e' | zq [D4 F4]e' ze zq [C4 E4]e' ze | pp zq [F4 Ab4]q zq [F4 Ab4]q | zq [Gb4 Bb4]q zq [Gb4 C5]q | zq [F4 Ab4]q zq F4q | zq [E4 Bb4]q zh |
+p: p | zq [C5 F5]e' ze zq C5e' ze | zq [Bb4 D5]e' ze zq [Bb4 E5]e' ze | zq [A4 F5]e' ze zq A4e' ze | zq [F4 Bb4]e' ze zq [E4 Bb4]e' ze | pp [C4 Eb4]q' zh Eb4q' | [Db4 F4]q' zq zh | [C4 Eb4]q' zh Ab4q' | [Db4 G4]q' zq zh |
+p: p | zq [F4 A4]e' ze zh | zq [D4 G4]e' ze zq D4e' ze | zq [E4 G4]e' ze zh | zq [D4 F4]q zh | pp ( F4s Ab4s F4s Ab4s ) F4e' ze zh | cresc ( F4s Ab4s F4s Ab4s ) B4e' ze ( Ab4s B4s Ab4s B4s ) D5e' ze | mf [E4 Bb4]q'> zq zh | p zq [F4 A4]q ze ( C5e F5q ) | zq [F4 A4]q ze ( D5e F5q ) | pp ~[D4 F4 Bb4]h. zq | zq [E4 G4]e' ze zh | pp ~[A4 C5]h. zq |
+p2: p | F2q' zq C3q' zq | Bb2q' zq C2q' zq | A2q' zq C3q' zq | G2q' zq C2q' zq | pp Db2h Ab2h | Gb2h Ab2h | Db2h Ab1h | C2h zh | p F2q' zq C3q' zq | G2q' zq C2q' zq | A2q' zq F2q' zq | Bb2q' zq C2q' zq | pp Ab1h. zq | Db2h. zq | Eb2h. zq | Eb2q' zq zh |
+p2: p | D2q' zq A2q' zq | G2q' zq Bb2q' zq | A1q' zq E2q' zq | D2q' A2q' D2q' zq | pp B1h zh | B1h zh | mf C2q'> zq zh | p F2q ( C3q A3h ) | D2q ( A2q F3h ) | Bb1h. zq | C2q' zq zh | F2q' zq zh |
+# heard: a child skips along with a clumsy echo at her heels, she stops, it stops one step too late, she calls, and it sits down right behind her

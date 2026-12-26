@@ -1,0 +1,22 @@
+# idea: one gavotte, torn in two: she has the question, he has the answer; only behind the door, where nobody hears it, both halves sound at once, and nobody says the last bar
+# plan: 0 a dance rhythm through a wall; 4 her triplet, always early, stops on the leading note; 7 his four steps down; 19.3 back to back: C major, both together, with the sad fourth chord; 38.5 she is off, C minor again; 47 only his steps; 53 the door shuts, and three short notes, hers
+# tune: a triplet up that jumps the queue, two short steps, a turn; the answer is a dotted walk down four notes
+key C minor
+meter 4/4
+tempo 104
+start 0.5
+hit 19.3 = 9.1
+hit 38.5 = 17.1
+ped half
+chords: | Cm | Cm | Cm G7 | Cm Cm Cm7/Bb Ab | G7 | Fm G | Fm Fm Cm/Eb Dm7b5 | G7 | C | C C C/B Am | F G7 | C C7/Bb | F/A Fm/Ab | C/G | D7 | G7 | Cm G7 | Cm Cm Cm7/Bb Ab | Fm G | G7 G7 G7/F Cm/Eb | Cm | Ab G7 | Fm/C | Cm |
+# Ruta
+p: mf | Z | zh zq ( G4e3 C5e3 Eb5e3 ) | G5q' Eb5q' ( D5e C5e ) B4q' | zh zq ze Eb5e' | D5q' zq ( B4e3 D5e3 G5e3 ) zq | ( C5e3 Eb5e3 F5e3 ) Ab5q' ( G5e Eb5e ) D5q' | zh ze F5e' zq | ( D5e F5e ) B4q' zh | Z |
+p: mf | ( G4e3 C5e3 E5e3 ) G5q. E5e C5q' | ( C5e A4e C5e F5e ) D5q' zq | ( C5e3 E5e3 G5e3 ) C6q. G5e Bb5q' | ( A5q. F5e Ab5q. F5e ) | ( E5q G5h ) zq | ( F#5e3 A5e3 C6e3 D6q. C6e ) A5q' | dim ( B5q F5q D5q ) ( G4e3 C5e3 Eb5e3 ) |
+p: mf | G5q' Eb5q' ( D5e C5e ) B4q' | zh zq ( C5e3 Eb5e3 G5e3 ) | mp Ab5q' F5q' ( Eb5e C5e ) D5q' | p zh zq ( G5e3 C6e3 Eb6e3 ) | pp G6q' Eb6q' zh | Z | Z | mp zh G4e3' C5e3' Eb5e3' zq |
+# the club behind the wall
+p2: pp | [Eb3 G3]q' [Eb3 G3]e' [Eb3 G3]e' [Eb3 G3]q' zq | [Eb3 G3]q' [Eb3 G3]e' [Eb3 G3]e' zh | p [Eb3 G3]q' [Eb3 G3]q' [F3 G3]q' [F3 G3]q' | zq [Eb3 G3 C4]q' zq [Eb3 Ab3 C4]q' | zq [F3 B3]q' [F3 B3]q' zq | [F3 Ab3]q' [F3 Ab3]q' [D3 G3 B3]q' zq | zq [F3 Ab3 C4]q' zq [F3 Ab3 C4]q' | zq [F3 B3]q' zh | pp zh [E3 G3]q' [E3 G3]e' [E3 G3]e' |
+p2: p | [E3 G3]h [E3 A3]h | [F3 A3]h [F3 B3]h | [E3 G3 C4]h [E3 G3 C4]h | [F3 C4]h [F3 C4]h | ( E3e G3e C4e E4e G3q ) zq | [F#3 C4]h [F#3 C4]q zq | [F3 B3]h. zq | [Eb3 G3]q' [Eb3 G3]q' [F3 G3]q' zq | zq [Eb3 G3 C4]q' zq [Eb3 Ab3 C4]q' | [F3 Ab3]q' [F3 Ab3]q' [D3 G3 B3]q' zq | zq [F3 B3]q' zq [Eb3 C4]q' | zq [Eb3 G3 C4]q' zh |
+p2: pp | zq [Eb3 C4]q' zq [F3 B3]q' | [F3 Ab3]q' [F3 Ab3]e' [F3 Ab3]e' [F3 Ab3]q' zq | [Eb3 G3]q' [Eb3 G3]e' [Eb3 G3]e' [Eb3 G3]q' zq |
+# Teo
+b: mf | Z3 | C3q. C3e Bb2q' Ab2q' | G2q. G2e F2q' G2q' | zh zq G2q' | F3q. F3e Eb3q' D3q' | G2q' zq zh | Z | C3q. C3e B2q' A2q' | F2q. F2e G2q' F2q' | E2q. E2e Bb2q' C3q' | A2q. A2e Ab2q' F2q' | G2q. G2e E2q' C2q' | D2q. D2e F#2q' A2q' | G2q. G2e F2q' D2q' | mp C2q' zq G2q' zq |
+b: mf | C3q. C3e Bb2q' Ab2q' | F2q' zq G2q' zq | G2q. G2e F2q' Eb2q' | C3q. C3e Bb2q' G2q' | Ab2q. Ab2e G2q' F2q' | mp C2q zq zh | C2q'> zq zh |

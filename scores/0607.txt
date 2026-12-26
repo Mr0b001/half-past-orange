@@ -1,0 +1,22 @@
+# idea: she is dead tired and makes a tango out of a bed motor, only because behind the sill is the sea
+# plan: 0 the motor clears its throat in the piano, stops, begins again; 7 tango: cello with Nina's falling thirds, which never leave it; 12 the button is let go: one held bar; 21 the sill is passed: F# major, accordion, waves, a minor fourth chord like a cloud; 37 a hand in a hand: cellos below accordion; 50 the falling thirds once more, slow, alone
+# tune: a third falls, then a third falls again one step lower, then a run-up to a longer note that sighs
+key F# minor
+meter 4/4
+tempo 118
+start 0.6
+hit 7.0 = 4.1
+hit 21.2 = 11.1
+hit 37.2 = 19.1
+chords: | N | N | C#7 | F#m | F#m | Bm | C#7 | F#m | D | G#m7b5 C#7 | F# | F#/A# | B | Bm6 | F#/C# | D#m | G#m7 | C#7 | B | Bm6 | F#/A# | D#7 | G#m7 C#7 | F# | N | N | N |
+s: mf | Z3 | ( C#4q. A3e ) zq ( B3e G#3e ) | ( A3h F#3q ) E#3e' F#3e' | ( D4q. B3e ) zq ( C#4e B3e ) | G#3h.> zq | ( C#4q. A3e ) zq ( B3e C#4e ) | ( F#4q. E4e D4q A3q ) | ( B3q G#3q B3q. A3e ) |
+s: p | ( A#3h. C#4e A#3e ) | zq ( F#4q. D#4e C#4q ) | ( D#4q. B3e F#3h ) | zq ( D4q. B3e G#3q ) | ( A#3q. C#4e F#4h ) | zq ( D#4q. C#4e A#3q ) | ( B3q. G#3e D#3h ) | zq ( E#3q G#3q. B3e ) | mp ( D#4q. B3e ) zq ( C#4e A#3e ) | ( D4q. B3e ) zq ( B3e G#3e ) | ( C#4q. A#3e ) F#3q' ( E#3e F#3e ) | ( G3q. A#3e ) zq ( D#4e C#4e ) | ( B3q. G#3e ) ( E#3e G#3e C#4q ) | p A#3h. zq | pp ( C#4q. A#3e ) zh | ( B3q. G#3e ) zh | F#3h. zq |
+# the sea, on the old side of the bed
+a: mf | Z10 | ( C#4q F#4q A#4h_ | A#4q G#4e A#4e C#5h ) | ( B4q. A#4e B4q D#5q ) | ( F#5h. D5q ) | ( C#5q. A#4e F#4q G#4q ) | ( A#4h. G#4e F#4e ) | ( B4q. A#4e G#4q D#5q ) | ( C#5h. ) zq |
+a: mp | ( D#5q. C#5e B4h ) | ( D5q. C#5e B4h ) | ( C#5q A#4h ) zq | ( F#4q G4q A#4q. C#5e ) | ( B4h ( E#4h ) ) | p F#4h. zq | Z3 |
+# motor: false start, then a tango
+p: mp | Z2 | zq [E#3 G#3 B3]q' [E#3 G#3 B3]q' [E#3 G#3 B3]q' | zq [F#3 A3 C#4]q' [F#3 A3 C#4]q' [F#3 A3 C#4]q' | zq [F#3 A3 C#4]q' zq [F#3 A3 C#4]q' | zq [F#3 B3 D4]q' [F#3 B3 D4]q' [F#3 B3 D4]q' | pp ~[E#3 B3 E#4]w | mp zq [F#3 A3 C#4]q' [F#3 A3 C#4]q' [F#3 A3 C#4]q' | zq [F#3 A3 D4]q' zq [F#3 A3 D4]q' | zq [G#3 B3 D4]q' [E#3 B3 C#4]q' [E#3 B3 C#4]q' |
+p: p | ze F#4e A#4e C#5e F#5e C#5e A#4e C#5e | ze F#4e A#4e C#5e F#5q zq | ze F#4e B4e D#5e F#5e D#5e B4e F#4e | ze F#4e B4e D5e G#5q zq | ze F#4e A#4e C#5e F#5e C#5e A#4q | ze D#4e F#4e A#4e D#5q A#4q | ze F#4e G#4e B4e D#5e B4e G#4q | [E#4 G#4 B4]h zh |
+p: pp | zq [D#4 F#4 B4]h. | zq [D4 G#4 B4]h. | zq [C#4 F#4]h. | [A#3 C#4 G4]h zh | zq [F#4 B4]q [E#4 B4]h | ze C#5e F#5e A#5e C#6q zq | Z3 |
+p2: mp | F#1e' F#1e' F#1e' zq. zq | zq F#1e' F#1e' G1q' zq | C#2q> C#3q' G#2q' ( B#2s C#3s ) ze | F#2q> F#3q' C#3q' ( E#3s F#3s ) ze | F#2q> C#3q' A2q' zq | B1q> B2q' F#2q' ( A#2s B2s ) ze | C#2w | F#1q> F#2q' C#3q' ( E#3s F#3s ) ze | D2q> A2q' D3q' zq | G#1q> G#2q' C#2q' C#2q' |
+p2: p | F#1h C#3h | A#1h F#2h | B1h F#2h | B1h F#2h | C#2h F#2h | D#2h A#2h | G#1h D#2h | C#2h zh | pp B1w | B1w | A#1w | D#2h zh | G#1h C#2h | F#1w | Z3 |

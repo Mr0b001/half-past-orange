@@ -1,0 +1,26 @@
+# idea: a rally is one sentence with two mouths, and the one who drops it hears the bass laugh; then a man with a suitcase arrives in a hurry, and he turns out to be the best player of the three
+# plan: 0 serve: flute and plucked violin, E flat, returns come quicker; 8 point; 9.6 second rally from the other side; 20 point, lamps; 22 third rally, high and nervous; 30.4 suitcase: plucked bass alone, B major, a march; 35 they hand him a racket, the shuttlecock hangs in the air; 38.4 three-handed rally, his march under their game; 53 fifteen
+# tune: a short stroke, then a long note that floats and tips over; the return is the same thing upside down
+key Eb major
+meter 4/4
+tempo 132
+start 0.5
+hit 30.4 = 17.1
+hit 38.4 = 21.1
+chords: | Eb | Eb | Fm7 | Bb7 | Eb | Cm | F7 Bb7 | Eb | G7 | Cm | Ab | F7 | Bb7 | Gb7 | F7 | Bb7 | B | B | E | F#7 | Eb | Eb | Fm7 | Bb7 | Eb7 | Ab | Abm | Eb/Bb F7 | Bb7 | Eb |
+f: mf | Bb4e' ( G5q. F5e Eb5e ) zq | zh Bb4e' ( Ab5q. | F5e ) zq. zh | D5e' ( Bb5q.> A5e Ab5e ) zq | G5e' ze zq Bb5e' ze zq | Eb5e' ze C6e' ze Eb5e' ze C6e' ze | cresc ( A5e C6e A5e ) ze ( Ab5e Bb5e Ab5e ) ze | f G5q'> zq zh |
+f: f | zh D5e' ( B5q. | G5e ) zq. zh | Eb5e' ( C6q.> B5e Bb5e ) zq | A5e' ze zq C6e' ze zq | f Bb5e' ze F5e' ze D5e' ze Bb5e' ze | Bb5e' Bb5e' ze Bb5e' zh | A5e' A5e' ze C6e' zh | ( Bb5h.* A5e Ab5e |
+f: p | F#5q' ) zq zh | Z | zh zq ( B4e D#5e | F#5h._ F#5e ) ze |
+f: f | Bb4e' ( G5q. F5e Eb5e ) zq | zh ( Eb5e C5e Bb4q' ) | C5e' ( Ab5q. G5e F5e ) zq | zh ( D5e F5e Ab5q' ) | Db5e' ( Bb5q. Ab5e G5e ) zq | f C6e' ze zq Ab5e' ze zq | Cb6e' ze Ab5e' ze F5e' ze Cb6e' ze | ( Bb5e G5e Eb5e ) ze ( A5e C6e Eb5e ) ze | f D5e' F5e' ze Ab5e' ze Bb5e' D5q' | Eb5q'> zq zh |
+v: mf | zh zq D5e' G4e' | ( Ab4e Bb4e ) C5q' zh | zq Eb5e' Ab4e' ( Bb4e C5e ) D5q' | zh zq Eb5e' Bb4e' | zq G4e' ze zq Bb4e' ze | ze G4e' ze G4e' ze G4e' ze G4e' | zq. Eb5e' zq. D5e' | zq f Eb5e' ze Bb4e' G4e' Eb4q' |
+v: mp | G5e' B4e' ( C5e D5e ) Eb5q' zq | zq D5e' G4e' ( Ab4e Bb4e ) C5q' | zh zq Ab5e' Eb5e' | zq A4e' ze zq C5e' ze | mp ze D5e' ze Ab4e' ze F4e' ze D5e' | ze Db5e' Db5e' ze Db5e' zq. | ze C5e' C5e' ze Eb5e' zq. | D5e' ze D5e' D5e' ze D5e' D5e' ze |
+v: p | Z | zq D#5e' ze zh | zq E5e' C#5e' zh | Z |
+v: mp | zh zq D5e' G4e' | ( Ab4e Bb4e ) G4q' zh | zh zq Eb5e' Ab4e' | ( Bb4e C5e ) D5q' zh | zh zq Eb5e' Db5e' | mp zq C5e' ze zq Eb5e' ze | ze Eb5e' ze Cb5e' ze Ab4e' ze Eb5e' | zq. G5e' zq. A4e' | mf F4e' Ab4e' ze D5e' ze D5e' F4q' | G4q'> zq mp ze Bb4e' Eb5e' ze |
+b: mp | Eb2q' zq Bb1q' zq | Eb2q' zq G2q' zq | F2q' zq C2q' zq | Bb1q' zq D2q' F2q' | Eb2q' zq Bb1q' zq | C2q' zq G2q' zq | F2q' A1q' Bb1q' D2q' | mf Eb2q' ( Bb2e A2e Ab2e G2e Eb2q' ) |
+b: mp | G2q' zq D2q' zq | C2q' zq Eb2q' zq | Ab2q' zq Eb2q' zq | F2q' zq A1q' zq | Bb1q' zq F2q' zq | Gb2q' zq Db2q' zq | F2q' zq C2q' zq | Bb1q' zq zq Bb2e' A2e' |
+b: f | B2q' F#2q' ( D#2e. E2s F#2q' ) | B1q' zq D#3q' B2q' | E2q' B2q' ( G#2e. A2s B2q' ) | F#2q' zq mp A#2q' C#3q' |
+b: mp | Eb3q' Bb2q' ( G2e. Ab2s Bb2q' ) | Eb2q' zq G2q' Eb2q' | Ab2q' F2q' ( C2e. Db2s F2q' ) | Bb1q' zq D2q' F2q' | Db3q' Bb2q' ( G2e. Ab2s Bb2q' ) | Ab2q' Eb2q' C2q' Ab1q' | Ab1q' Eb2q' ( F2e. Gb2s Ab2q' ) | Bb2q' G2q' A2q' F2q' | f Bb1q' D2e' F2e' zq Bb2q' | Eb2q'> zq ze Bb1e' Eb2e' ze |
+p: p | ze [G3 Eb4]e' zq zh | zq ze [G3 Eb4]e' zq [G3 Eb4]e' ze | ze [Ab3 Eb4]e' zq zh | zq ze [Ab3 D4]e' zh | ze [G3 Eb4]e' ze [G3 Eb4]e' zh | zq [G3 Eb4]e' ze zq [G3 Eb4]e' ze | [A3 Eb4]q' zq [Ab3 D4]q' zq | mf [Bb3 Eb4 G4]q'> zq zh |
+p: p | Z4 | ze [Ab3 D4]e' ze [Ab3 D4]e' zh | mp [Bb3 Fb4]e' [Bb3 Fb4]e' ze [Bb3 Fb4]e' zh | [A3 Eb4]e' [A3 Eb4]e' ze [A3 Eb4]e' zh | [Ab3 D4]e' ze [Ab3 D4]e' [Ab3 D4]e' ze [Ab3 D4]e' [Ab3 D4]e' ze |
+p: p | Z | zq [D#4 F#4]e' ze zh | Z | pp ~[E4 A#4]h. zq |
+p: p | ze [G3 Eb4]e' zq ze [G3 Eb4]e' zq | zq ze [G3 Eb4]e' zh | ze [Ab3 Eb4]e' zq ze [Ab3 Eb4]e' zq | zq ze [Ab3 D4]e' zh | ze [G3 Db4]e' zq ze [G3 Db4]e' zq | [C4 Eb4]q' zq zh | [Cb4 Eb4]q' zq zh | [Bb3 Eb4]q' zq [A3 Eb4]q' zq | mf [Ab3 D4]e' [Ab3 D4]e' ze [Ab3 D4]e' ze [Ab3 D4]e' [Ab3 D4]q' | [G3 Bb3 Eb4]q'> zq zh |

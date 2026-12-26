@@ -1,0 +1,27 @@
+# idea: boy = flute, shadow = bassoon: first the shadow copies him a beat late, then it hits together with him, then it is there before he moves; who is training whom?
+# plan: 0 rhythm of fists, no tune; 5 flute's one-two, the bassoon late; 16 exactly together; 21 the bassoon first, the flute runs after; 31 tired: a slow bow, both on one tune, B flat; 41 the cat; 49 the palm: smack, and both in unison
+# tune: jab, jab-cross up a fourth, a hole, and a duck underneath it down to D
+key G minor
+meter 2/4
+tempo 95
+start 0.5
+hit 30.9 = 25.1
+hit 48.9 = 39.1
+ped none
+chords: | N | N | N | N | Gm7 | C | Gm7 | C | Gm7 | C | Eb | D7 | Gm7 | C | Gm7 | C | Ebmaj7 | F | D7 | D7 | Gm7 | C | Ab7 | G | Bb | F/A | Gm | Eb | Bb/D | Cm7 | F7 | F7 | N | Gm | Gm | Eb7 | Eb7 | D7 | N | Gm7 | C | Eb7 D7 | Gm | Gm |
+f: mf | Z4 | D5e' D5s' G5s'> ze F5e' | E5s D5s Bb4s G4s D5e' ze | Z | D5e' D5s' G5s'> ze Bb5e' | A5s G5s F5s D5s E5e' ze | Z | Bb5e' G5s' Eb5s' ze Bb5e' | A5s F#5s D5e' ze D5e' |
+f: f | D5e' D5s' G5s'> ze F5e' | E5s D5s Bb4s G4s D5e' ze | D5e' D5s' G5s'> ze Bb5e' | A5s G5s F5s D5s E5e' ze | G5e' G5s' Bb5s'> ze A5e' | zs F5s A5s C6s A5e' ze | mp ze ( F#5e A5s F#5s D5e' ) | ze zs D5s' A4e' ze | ze D5e' D5s' G5s'> ze | zs E5s C5e' ze ze | zs Eb5s' C5s' Ab4s' ze ze | zq B4e' ze |
+f: mp | zq ( F4e Bb4e | A4q. G4s F4s ) | ( G4e. Bb4s D5q | C5e Bb4e G4q ) | ( Bb4e D5e. C5s Bb4e | G4q. ) ze | ( C5e F5e. Eb5s C5e | A4q ) zq | Z | Z3 | p ze G5s' ze G5s' ze | F#5e' ze zq |
+f: f | Z | D5e' D5s' G5s'> ze F5e' | E5s D5s Bb4s G4s C5e' ze | Bb5s G5s Eb5e' A5s F#5s D5e' | G5e' D5s' G5s'> zq | G4e' ze zq |
+r: mp | ze G2s' G2s' ze G2e' | ze G2s' G2s' zs D3s' ze | ze G2s' G2s' ze G2e' | zs D3s' D3e' zq | mf Z | ze D3e' D3s' G3s'> ze | F3e' E3s D3s Bb2s G2s D3e' | ze ze D3e' D3s' G3s'> | ze Bb3e' A3s G3s F3s D3s | E3e' ze zq | ze Bb3e' G3s' Eb3s' ze | Bb3e' A3s F#3s D3e' ze |
+r: f | D3e' D3s' G3s'> ze F3e' | E3s D3s Bb2s G2s D3e' ze | D3e' D3s' G3s'> ze Bb3e' | A3s G3s F3s D3s E3e' ze | Eb3e' Eb3s' G3s'> ze F3e' | A3s F3s C4e' zq | D3e' D3s' A3s'> ze C4e' | A3s F#3s D3e' zq | D3e' D3s' G3s'> ze F3e' | E3s G3s C4e' ze C3e' | Ab2e' Ab2s' Eb3s'> ze C3e' | B2e' G2e' zq |
+r: mp | ( D3q. C3e | F3h ) | ( Bb2e. D3s G3q | Eb3h ) | ( F3e D3e. Eb3s F3e | Eb3q. D3e ) | ( C3q A2q | F2q ) zq | Z | p G2e' ze Bb2e' ze | G2e' ze D3e' ze | Eb2e' ze G2e' ze | Eb2e' ze Bb2e' ze | D3e' ze zq |
+r: f | Z | D3e' D3s' G3s'> ze F3e' | E3s D3s Bb2s G2s C3e' ze | Bb3s G3s Eb3e' A3s F#3s D3e' | G3e' D3s' G3s'> zq | G2e' ze zq |
+p: p | Z4 | zq [F3 Bb3 D4]e' ze | ze [E3 G3 C4]e' zq | zq ze [F3 Bb3 D4]e' | ze [E3 G3 C4]e' ze [E3 G3]e' | zq [F3 Bb3 D4]e' ze | ze [E3 G3 C4]e' zq | ze [G3 Bb3 Eb4]e' ze [G3 Bb3]e' | [F#3 C4]e' ze [F#3 A3 C4]e' ze |
+p: mp | ze [F3 Bb3 D4]e' ze [F3 Bb3]e' | ze [E3 G3 C4]e' zq | ze [F3 Bb3 D4]e' ze [F3 Bb3]e' | ze [E3 G3 C4]e' ze [G3 C4]e' | ze [G3 Bb3 D4]e' zq | ze [A3 C4 F4]e' ze [A3 C4]e' | zq [F#3 C4]e' ze | ze [F#3 A3 C4]e' zq | p zq ze [F3 Bb3]e' | zq [E3 G3 C4]e' ze | zq ze [Gb3 C4 Eb4]e' | [G3 B3 D4]e' ze zq |
+p: p | ( D4e F4e Bb3e F4e ) | ( C4e F4e A3e F4e ) | ( D4e G4e Bb3e D4e ) | ( Eb4e G4e Bb3e G4e ) | ( D4e F4e Bb3e F4e ) | ( Eb4e G4e C4e Eb4e ) | ( Eb4e A3e C4e F4e ) | [A3 Eb4]q' zq | mf zq D6s' C#6s' D6e' | [Bb4 D5]e' ze D6s' C#6s' D6e' | ze [Bb4 D5]e' zq | [Bb4 Db5]e' ze Eb6s' D6s' Eb6e' | ze [Bb4 Db5]e' zq | [A4 C5]e' ze zq |
+p: f | [D4 G4 C5 D5]e'> ze zq | mp ze [F3 Bb3 D4]e' ze [F3 Bb3]e' | ze [E3 G3 C4]e' zq | [G3 Db4]q' [F#3 C4]q' | [G3 Bb3 D4]e' ze zq | G4e' ze zq |
+p2: p | Z4 | G2e' ze zq | C3e' ze G2e' ze | G2e' ze zq | C3e' ze zq | G2e' ze D2e' ze | C3e' ze zq | Eb2e' ze Bb2e' ze | D2e' ze zq |
+p2: mp | G2e' ze D2e' ze | C2e' ze G2e' ze | G2e' ze D2e' ze | C2e' ze E2e' ze | Eb2e' ze Bb2e' ze | F2e' ze A2e' ze | D2e' ze zq | D2e' ze A2e' ze | p G2e' ze zq | C2e' ze zq | Ab2e' ze zq | G2e' ze zq |
+p2: p | Bb2h | A2h | G2h | Eb2h | D2h | C2h | F2h | F2q' zq | Z6 |
+p2: f | G1e'> ze zq | mp G2e' ze D2e' ze | C2e' ze G2e' ze | Eb2q' D2q' | G2e' ze zq | G2e' ze zq |

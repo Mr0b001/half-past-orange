@@ -1,0 +1,21 @@
+# idea: a lazy bossa heard from under water: its sky has one note too bright, the raised fourth, and the fish leans on it so long that the men's world sounds wrong
+# plan: 0 flute and bass at once; 15 the fish turns round: E flat, piano has the tune in a low voice; 24 flute answers; 33 the lines cross: tugs instead of a tune; 41 all let go; 43 the pull: tune again, piano underneath in sixths; 54 the wrong note, then the right one
+# tune: starts behind the beat, climbs a chord and slides off the bright fourth just before the bar line
+key C lydian
+meter 4/4
+tempo 112
+ped beat
+start 0.5
+transpose -1
+hit 15.0 = 8.1
+hit 43.0 = 21.1
+chords: | Cmaj7 | D/C | Bm7 | E7 | Am7 | D7 | G6 | Ebmaj7 | Ebmaj7 | Abmaj7 | Abmaj7 | Fm7 | Bb7 | Am7 | D7 | G7sus4 | G7sus4 | Ab7 | G7 | N | Cmaj7 | D/C | Bm7 E7 | Am7 D7 | Cmaj7 | C |
+f: mf | ze ( C5e E5e G5e F#5q. E5e_ | E5h ) zh | ze ( B4e D5e F#5e E5q. D5e_ | D5h ) zh | ze ( C5e E5e G5e B5q. A5e_ | A5q. F#5e D5h ) | zq ( E5e F#5e D5h ) | pp G5h. zq | Z | p ze ( G5e Eb5e C5e_ C5h ) | Z |
+f: mf | ze ( Ab5e G5e F5e Eb5h ) | ( D5q. F5e Bb4h ) | ze ( C5e E5e G5e A5h ) | ( F#5q. A5e D5h ) | G5q'> zq. G5e' zq | ze C5e' zq F5q'> zq | cresc Gb5q'> zq. Eb5e' Gb5e' ze | ( F5q. D5e B4h ) | Z |
+f: mf | ze ( C5e E5e G5e F#5q. E5e_ | E5h ) zq. B4e | ze ( B4e D5e F#5e E5q. D5e_ | D5e E5e F#5e A5e D5h ) | mp ze ( C5e E5e G5e F#5h* ) | zq F#5e'* ze G5q' zq |
+b: mp | C2q. G2e_ G2q. C2e | C2q. A2e_ A2q. F#2e | B1q. F#2e_ F#2q. B1e | E2q. B2e_ B2q. G#2e | A2q. E2e_ E2q. A1e | D2q. A2e_ A2q. D2e | G2q. D2e_ D2h |
+b: p | Eb2q. Bb2e_ Bb2q. Eb2e | Eb2q. G2e_ G2q. Bb1e | Ab1q. Eb2e_ Eb2q. Ab1e | Ab1q. C2e_ C2q. Eb2e | mp F2q. C2e_ C2q. F2e | Bb1q. F2e_ F2q. Bb1e | A1q. E2e_ E2q. A2e | D2q. A2e_ A2h | G2q'> zq. G2e' zq | zq. D2e' G2q'> zq | Ab2q'> zq. Eb2e' zq | G2q. D2e G1q' zq | Z |
+b: mp | C2q. G2e_ G2q. C2e | D2q. A2e_ A2q. D2e | B1q. F#2e E2q. B1e | A1q. E2e D2q. G2e | C2q. G2e_ G2h | zh C2q' zq |
+p: p | Z | ze [D4 F#4]q' zq [D4 F#4]e' zq | Z | zq [D4 G#4]e' zq [D4 G#4]e zq | ze [E4 G4]q' zq [E4 G4]e' zq | zq [C4 F#4]e' zq [C4 F#4]e zq | zq. [B3 E4]e zh |
+p: f | ze ( G4e Bb4e D5e C5q. Bb4e_ | Bb4h ) zh | ze ( Ab4e C5e Eb5e D5q. C5e_ | C5q. Bb4e G4h ) | p ze [C4 Eb4]q' zq [C4 Eb4]e' zq | zq [D4 Ab4]e' zq [D4 Ab4]e zq | ze [E4 G4]q' zq [E4 G4]e' zq | zq [C4 F#4]e' zq. zq |
+p: mp | [C4 F4]q'> zq. [C4 F4]e' zq | zq. [C4 F4]e' [D4 F4]q'> zq | [C4 Gb4]q'> zq. [C4 Gb4]e' zq | [B3 F4]h zh | Z | ze ( E4e G4e B4e A4q. G4e_ | G4q ) [D4 F#4]e' zq [D4 F#4]e zq | ze ( D4e F#4e A4e G#4q. F#4e | E4q ) zq [C4 F#4]q' zq | zq [E4 B4]e' zq [E4 B4]e zq | zh [E4 G4 C5]q' zq |

@@ -1,0 +1,18 @@
+# idea: the bass sings a blues into a glass, and the glass answers with the last two words; under the finger it must be silent, and afterwards it sings and the bass is the echo
+# plan: 0 bass alone with its tune, the glass (piano) gives back the end of every line; 20 solo: walking, the rings run ahead; 33 the ice cracks; 40 a finger: the bass stops and waits for an answer that does not come; 45.5 the finger lifts: the glass sings everything, the bass echoes; 53 one long unison
+# tune: a heavy root, a climb over the blue note to the fifth, then two quick notes thrown away
+key G minor
+meter 4/4
+tempo 97
+start 0.5
+swing .62
+hit 40.0 = 17.1
+hit 45.5 = 19.1
+chords: | Gm | Gm | Gm | Gm | Cm | Cm | Gm | Gm | Eb7 | Eb7 | Ab7 | D7 | Gm | Edim7 | Cm | D7 | N | N | Gm | Gm | Eb7 D7 | Gm |
+b: mf | G2q.> Bb2e ( C3e Db3e ) D3q' | zq F3e' D3e' ze G1e' zq | G2q.> Bb2e ( C3e Db3e ) D3q' | C3e' Bb2e' G2q'> zh | C3q.> Eb3e ( F3e Gb3e ) G3q' | zq G3e' Eb3e' ze C2e' zq | G2q.> Bb2e ( C3e Db3e ) D3q' | F3e' D3e' Bb2q'> zq D2q |
+b: mf | Eb2q G2q Bb2q Db3q | C3q Bb2q G2e' Eb2e' zq | Ab1q C2q Eb2q Gb2q | F#2q' zq ( A2e C3e ) Eb3q'> | D3q. Bb2e ( G2e Bb2e ) D3q' | C#3q. Bb2e G2q' E2q' | f C3q.> Eb3e ( F3e Gb3e ) G3q' | F#3e' Eb3e' C3e' A2e' ( F#2q D2q ) |
+b: mf | G2q.> Bb2e ( C3e Db3e ) D3q' | zq F3e' D3e' zh | f G1h> D2q' zq | mp zh ze F3e' D3q' | Eb2q' zq D2q' F#2q' | mf G2e' D2e' G1h.> |
+p: p | Z | zh ze ( F5e D5q' ) | Z | zh ( C5e Bb4e ) G4q' | zq [Eb4 G4]q' zh | zh ze ( G5e Eb5q' ) | zq [D4 Bb4]q' zh | zh ( F5e D5e ) Bb4q' |
+p: mp | ze [G4 Db5]e' zq ze ( Bb4e Db5e Eb5e ) | F5q' zq zq ( C5e Bb4e ) | ze [Gb4 C5]e' zq ze ( Eb5e Gb5e Ab5e ) | A5q' [F#4 C5]q' zh | zq [G4 Bb4]q' zq ( F5e D5e ) | zh f ze [E5 G5 Db6]e'> zq | mp ze [Eb4 Bb4]e' zq [Eb4 Bb4]q' zq | [F#4 C5]q' zq ( Eb5e C5e A4q ) |
+p: f | Z2 | G4q.> Bb4e ( C5e Db5e ) D5q' | zq ( F5e D5e ) zq G4q' | ( C5e Db5e C5e Bb4e ) [F#4 C5]q' zq | p zq [G4 G5]h. |
+p2: mp | Z8 | Z8 | Z2 | f [G3 D4]q'> zq zq [G3 F4]q' | [G3 D4]q' zh. | [G3 Db4]q' zq [C3 A3]q' zq | p zq G3h. |

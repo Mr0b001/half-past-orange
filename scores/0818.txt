@@ -1,0 +1,30 @@
+# idea: the fog lives in A minor and the sun in A major; the same lazy tune, and each time the light comes round the corner the fog slips off into another minor
+# plan: 0 flute, half asleep, slow barcarolle; 8 light climbs in the piano: major; 13 the fog slips to the next yard, C minor; 22 light again; 26.4 behind the chimney: the piano has the tune now and searches in the wrong keys, the flute lets one tail end be seen; 39 cornered, A major; 45 the fog hangs itself on the line and keeps still; 47.4 the cat inspects, plucked; 52 the damp sheet: it slides, one drop; it tries the tune in major, the cat has the last note
+# tune: a yawn that dips a half step, comes back, and sinks through a third to lie down
+key A minor
+meter 6/8
+tempo 84
+start 0.4
+hit 13.0 = 7.1
+hit 26.4 = 13.1
+hit 47.4 = 23.1
+hit 52.0 = 25.1
+ped half
+chords: | Am | D7/A | C | F | E7 | A | Cm | F7/C | Eb | Ab | G7 | C | F | Bb7 | Db | Gb7 | C7 | E7 | A | D | F#m | E7 | A | A | F7 | A |
+f: mp | ( E5q D#5e E5q C5e | A4q. ) zq. | ( G5q F#5e G5q E5e | C5q. ) zq ( E5e | D5q B4e G#4q ) ze | zq. p zq ( A5e |
+f: mp | G5q F#5e G5q Eb5e | C5q. ) zq. | ( Bb5q A5e Bb5q G5e | Eb5q. ) zq ( G5e | F5q D5e B4q ) ze | zq. p zq C6e' |
+f: p | Z | zq. ( D5e Bb4q' ) | Z | zq. ( E5e C#5q' ) | mp ze ( G5e E5e ) C5q' ze | ze ( B5e G#5e ) D5q' ze |
+f: mp | zq. zq C#6e' | ze ( A5e F#5e ) D5q' ze | ze ( A5e F#5e ) C#5q' ( E5e | cresc G#4e B4e D5e G#5q ) ze | p E5q.' zq. | Z | mp ( E5e Eb5e C5e A4q' ) ze | p ( E5q D#5e E5q C#5e' ) |
+v: p | Z | zq. ze E5e' F#5e' | Z | zq. ze A4e' C5e' | Z | ze E5e' C#5e' zq. |
+v: p | Z | zq. ze C5e' Eb5e' | Z | zq. ze C5e' Eb5e' | Z | ze G4e' E5e' zq. |
+v: p | zq. zq C5e' | Z | zq. zq Ab4e' | Z | zq. zq Bb4e' | Z | Z | zq. zq A4e' | Z | Z |
+v: mf | E5e' F5e' E5e' G#5q'> ze | ze C#5e' D5e' E5q' C#5e' | Z | zq. ze pp A4e' ze |
+p: pp | zq. ( A3e C4e E4e ) | zq ( C4e F#4q. ) | zq. ( G3e C4e E4e ) | zq ( A3e F4q. ) | mp cresc ( E4e G#4e B4e D5e E5e G#5e ) | mf ( A5q E5e C#5q ) ze |
+p: pp | zq. ( C4e Eb4e G4e ) | zq ( A3e Eb4q. ) | zq. ( Bb3e Eb4e G4e ) | zq ( C4e Ab4q. ) | mp cresc ( D4e F4e G4e B4e D5e F5e ) | mf ( G5q E5e C5q ) ze |
+p: mp | ( C5q B4e C5q A4e | F4q. ) zq. | ( Ab4q G4e Ab4q F4e | Db4q. ) zq. | cresc ( Bb4e G4e E4e ) ( C5e Bb4e G4e ) | ( D5e B4e G#4e ) ( E5e D5e B4e ) |
+p: mf | ( E5q D#5e E5q C#5e | A4q. ) ( D4e F#4e A4e ) | ( A5q G#5e A5q F#5e | dim D5q B4e G#4q ) ze | pp zq. ze [C#4 E4]e' ze | zq [C#4 E4]e' zq [C#4 E4]e' | zq. zq. | zq. zq [C#4 E4]e |
+p2: pp | A2q. E3q. | A2q. D3q. | G2q. E3q. | F2q. C3q. | E2q. B2q. | mp ( A2e E3e A3e ) C#4q ze |
+p2: pp | C3q. G2q. | C3q. F2q. | Bb2q. G2q. | Ab2q. Eb3q. | G2q. D3q. | mp ( C3e G3e C4e ) E4q ze |
+p2: p | F2q. ( C3e A3q ) | Bb1q. ( Ab2e F3q ) | Db2q. ( Ab2e F3q ) | Gb2q. ( E3e Bb3q ) | C2q. C3q. | E2q. E3q. |
+p2: mp | ( A2e E3e C#4e ) A3q. | D2q. A2q. | F#2q. C#3q. | E2q. B2q. | p A2e' ze ze zq. | A2e' ze ze E2e' ze ze | F2q. zq. | A2q. zq. |
+# heard: something sleepy slinks from yard to yard, always a corner ahead of the light; caught, it holds its breath; a cat walks by; it drips

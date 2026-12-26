@@ -1,0 +1,41 @@
+# idea: the bees and the flower sing the same tune; the bees in one bar, the flower in five, and the door only opens at the flower's speed
+# plan: 0 the queue arrives, flute buzzes and hops over a waltzing bass, plucked violin behind it; 8.4 one bar too early: the last note is refused, F instead of A, three knocks, a polite no; 12 the flower opens in the piano, the same tune, one bar stretched to five, C major, the queue mutters in its gaps; 26 open, A major, the first bee goes in; 33 the next, violin, D; 40 the third comes out in boots: the bass has the tune, F; 47 all of them; 52 one still knocks, 54 it is let in
+# tune: a buzz of three quick notes, a hop up on two, back; a dotted step and a stop, waiting its turn
+key A major
+meter 3/4
+tempo 114
+start 0.5
+hit 8.4 = 6.1
+hit 26.0 = 16.1
+hit 33.0 = 20.1
+hit 40.0 = 24.1
+hit 47.0 = 28.1
+hit 54.0 = 32.1
+chords: | A | A | Bm | E7 | E7 | F | F | F | C | F | Am | Bm7b5 | Dm | E7 | E7 | A | A | Bm | E7 | D | D | Em7 | A7 | F | F | Bb | E7 | A | F#m | Bm7 | E7 | A |
+f: mf | ( E5e3 F#5e3 E5e3 ) A5q> E5q' | ( C#5e. D5s ) E5q'> zq | ( D5e3 E5e3 D5e3 ) F#5q> D5q' | ( B4e. C#5s ) D5q'> zq | cresc ( B4e3 C#5e3 D5e3 ) E5q'> G#5q' |
+f: p | Z | Z | Z | zh ( G4e3 A4e3 G4e3 | C5q' ) zh | Z | ( A4e3 B4e3 A4e3 ) D5q' zq | Z | zq ( G#4e3 A4e3 G#4e3 ) B4q' | Z |
+f: mf | ( E5e3 F#5e3 E5e3 ) A5q> E5q' | ( C#5e. D5s ) E5q'> ( A5e F#5e ) | ( D5e3 E5e3 D5e3 ) F#5q> D5q' | ( B4e. C#5s ) D5q'> zq |
+f: mp | zh ( F#5e E5e | D5q' ) zq ( F#5e A5e ) | ( B5q. A5e G5q ) | ( E5e. F#5s ) G5q' zq |
+f: p | zh ( C5e3 D5e3 C5e3 | F5q' ) zh | zq ( D5e3 Eb5e3 D5e3 ) F5q' | ( E5e. D5s ) B4q' ( D5e E5e ) |
+f: mf | ( E5e3 F#5e3 E5e3 ) C#6q> A5q' | ( F#5e. G#5s ) A5q'> ( C#5e E5e ) | ( D5e3 E5e3 D5e3 ) B5q> F#5q' | dim ( D5e. C#5s ) B4q' zq | p ( E5e3 F#5e3 E5e3 ) A5q' zq |
+v: p | zq zq [C#4 E4]q' | zh ( C#4e. D4s | F#4q' ) zq [D4 F#4]q' | zh ( G#4e. A4s | B4q' ) zq D4q' | Z | mp zq E5e' E5e' E5q' | Z |
+v: p | zq E4e' E4e' G4q' | zh ( C4e3 D4e3 C4e3 | A4q' ) zq E4e' E4e' | zq F4q' zq | zh ( A4e. Bb4s | B4q' ) zh | pp zq E4e' E4e' zq |
+v: p | zq [C#4 E4]q' zq | zq zq C#4q' | zq [D4 F#4]q' [D4 F#4]q' | zq G#4q' ( E4e. G#4s ) |
+v: mf | ( A4e3 B4e3 A4e3 ) D5q> A4q' | ( F#4e. G4s ) A4q'> zq | ( G4e3 A4e3 G4e3 ) B4q> G4q' | ( E4e. F#4s ) G4q'> C#5q' |
+v: p | zq [A4 C5]q' zq | zq C5q' A4q' | zq [Bb4 D5]q' zq | zq G#4q' zq |
+v: mp | zq [C#4 E4]q' [C#4 E4]q' | zq A4q' zq | zq [D4 F#4]q' [D4 A4]q' | mp zq E5e' E5e' E5q' | Z |
+p: p | zq [A3 C#4]q' zq | zq [A3 C#4]q' [A3 C#4]q' | zq [B3 D4]q' zq | zq [G#3 D4]q' [G#3 D4]q' | [G#3 D4]q' [G#3 D4]q' [B3 D4]q' |
+p: mp | ~[A3 C4 F4]h. | Z | p ( C5q. A4e F4q ) |
+p: mp | ( E5h. | A5h E5q ) | ( C5q. D5e E5q ) | ( D5h. | F5h D5q ) | ( B4q. C5e D5q ) | dim ( G#5h. ) |
+p: p | mf ~[C#4 E4 A4]q zh | p zq [E4 A4]q' [E4 A4]q' | zq [D4 F#4]q' zq | zq [D4 G#4]q' zq |
+p: p | zq [F#3 A3]q' zq | zq [F#3 D4]q' [F#3 D4]q' | zq [G3 D4]q' zq | [G3 C#4]q' zq [G3 C#4]q' |
+p: p | ( A5e F5e C5e A4e ) zq | zq ( C5e F5e ) A5q' | ( Bb5e F5e D5e Bb4e ) zq | zq [B3 D4]q' [B3 G#4]q' |
+p: mp | zq [E4 A4]q' [C#4 A4]q' | zq [C#4 F#4]q' zq | zq [D4 F#4]q' [A3 D4]q' | p [G#3 D4]q' zh | pp ~[C#4 E4 A4]h. |
+p2: pp | Z | Z | Z | Z | Z | F2h. | Z | [F2 C3]h zq |
+p2: pp | C2q ( G2e E3e C3q' ) | F2q ( C3e A3e ) zq | A2q. ( E3e C4q' ) | B1q ( F2e D3e A3q' ) | D2q. ( A2e F3q' ) | E2q ( B2e D3e ) zq | E2q zh |
+p2: p | [A2 E3]q zh | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | [A1 E2]h. |
+b: mp | A1q' zq E2q' | A1q' zh | B1q' zq F#2q' | E2q' zq B1q' | E2q' D2q' B1q' | Z | Z | Z | Z7 |
+b: mp | A1q' zq E2q' | A1q' C#2q' zq | B1q' zq F#2q' | E2q' zq E1q' | D2q' zq A1q' | D2q' zq F#2q' | E2q' zq B1q' | A1q' zq A1e' B1e' |
+b: mf | ( C3e3 D3e3 C3e3 ) F3q> C3q' | ( A2e. Bb2s ) C3q'> F2q' | ( Bb2e3 C3e3 Bb2e3 ) D3q> Bb2q' | ( G#2e. F#2s ) E2q'> zq |
+b: mp | A1q' zq E2q' | F#2q' zq C#2q' | B1q' zq D2q' | E2q' zh | p zh A1q' |
+# heard: an impatient little queue is politely shut out, the flower opens in its own good time, and one after another they go in and come out in boots

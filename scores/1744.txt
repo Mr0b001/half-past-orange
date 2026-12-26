@@ -1,0 +1,26 @@
+# idea: everybody shouts in whole sentences, the quiet one says one note, always the same, always politely after the others; when the wheel has stopped and it is still enough she says it again, it breaks in two, and that is the laugh, and the whole song breaks in two with it
+# plan: 0 dad pushes: push, push, go, bassoon, D dorian; 8.3 flute squeals the same a fourth higher; 16.2 faster, all; 24 dizzy, chords slide down, a shoe flies, he sits; 31 one note, again; 33.5 she giggles the song in D major, 41 all giggle; 45 leaning out over B flat; 52.7 stop; one note, politely
+# tune: push, push, go (three and three and two), a twirl, and a landing; between the sentences one small A
+key D dorian
+meter 4/4
+tempo 126
+start 0.5
+hit 24.0 = 13.1
+hit 33.5 = 18.1
+chords: | Dm | G | Dm | Em7 A7 | Dm | Am | G | Bb C | Dm | G | Dm | F A7 | Eb7 | D7 | Db7 | N | A7 | D | D | D/F# | A7 | D | Bm | Bb | C | Gm6 | A7 | D | D | D |
+r: mf | D3q.> A3q. C4q' | ( B3e A3e G3e B3e ) A3q' zq | D3q.> A3q. D4q' | ( C4e B3e A3e F3e ) E3q' zq | mp D3q.> A2q. D3q' | C3q.> E3q. C3q' | B2q.> D3q. G3q' | ( F3e D3e Bb2q ) C3q' zq | mf D3q.> F3q. A3q' | G3q.> D3q. B2q' | cresc A2q.> D3q. F3q' | ( A3e G3e F3e E3e ) A2q' zq |
+r: mf | dim ( Eb3q. Fb3e Eb3q Db3q | D3q. Eb3e D3q C3q ) | zq ( B2q Bb2q Ab2q ) | p ( G2q F#2q ) E2q'> zq | Z |
+r: p | D3q.' A2q.' zq | F#3q.' D3q.' zq | A2q.' F#2q.' zq | zh ( C#3e B2e ) A2q' | mp D3q.' A2q.' zq | B2q.' F#2q.' B2q' | mf Bb2e' Bb2e' ze F3e' F3e' ze Bb3q' | C3e' C3e' ze G3e' G3e' ze C4q' | mp ( Bb3h. D3q ) | dim ( C#3q. E3e G3q ) E3q' | p D3q' zh. | Z2 |
+f: mf | Z4 | A4q.> D5q. F5q' | ( E5e D5e C5e E5e ) D5q' zq | A4q.> D5q. G5q' | ( F5e E5e D5e Bb4e ) C5q' zq | f D5q.> A5q. C6q' | ( B5e A5e G5e B5e ) A5q' zq | cresc D5q.> A5q. D6q' | ( C6e Bb5e A5e F5e ) E5q' zq |
+f: mp | dim ( G5q. Ab5e G5q Db5q | F#5q. G5e F#5q C5q ) | ( F5q. Gb5e F5q ) zq | Z2 |
+f: mf | Z4 | D5e' D5e' ze A5e' A5e' ze B5e' B5e' | ( A5e F#5e E5e F#5e ) B4e' B4e' zq | f D5e' D5e' ze A5e' A5e' ze D6e' D6e' | ( C6e Bb5e G5e E5e ) G5e' G5e' zq | ( A5q. G5e E5q G5q ) | dim ( A4e C#5e E5e G5e ) E5q' zq | p D5q' zh. | Z2 |
+k: mp | Z | zh. A4q' | Z | zh. A4q' | Z | zh. A4q' | Z | zh. A4q' | Z | mf zh. A4q' | Z | zh. A4q' | Z2 | Z | p zh. A4q' | zq A4q' zq A4e' A4e' |
+k: mf | D4e' D4e' ze A4e' A4e' ze B4e' B4e' | ( A4e F#4e E4e F#4e ) A4e' A4e' zq | D4e' D4e' ze A4e' A4e' ze D5e' D5e' | ( C#5e B4e A4e F#4e ) G4e' G4e' zq | zh. A4e' A4e' | zh. A4e' A4e' | Z | zh. G4e' G4e' | Z | zh. A4e' A4e' | Z | p zq A4q' zh | Z |
+p: p | ze [F4 A4]e' [F4 A4]e' ze [F4 A4]e' [F4 A4]e' zq | ze [G4 B4]e' [G4 B4]e' ze [F4 B4]e' ze zq | ze [F4 A4]e' [F4 A4]e' ze [F4 A4]e' [F4 A4]e' zq | [E4 G4]q' zq [E4 G4]q' zq |
+p: p | ze [D4 F4]e' zq ze [D4 F4]e' zq | ze [C4 E4]e' [C4 E4]e' ze zh | ze [D4 G4]e' zq ze [D4 G4]e' zq | [D4 F4]q' zq [E4 G4]q' zq |
+p: mp | ze ( A4s D5s F5e' ) ze [F4 A4]e' ze [F4 A4]q' | ze ( G4s B4s D5e' ) ze [G4 B4]e' zq. | ze ( A4s D5s F5e' ) ze ( A4s D5s F5e' ) [F4 A4]q' | [F4 A4]q' [F4 C5]q' [G4 C#5]q'> zq |
+p: p | ( [G4 Db5]e3 Bb4e3 Eb4e3 [G4 Db5]e3 Bb4e3 Eb4e3 ) [G4 Db5]h | ( [F#4 C5]e3 A4e3 D4e3 [F#4 C5]e3 A4e3 D4e3 ) [F#4 C5]h | [F4 B4]h zh | Z | pp ~[C#4 G4]w |
+p: p | zq [F#4 A4]q' zh | zq [F#4 A4]q' zh | zq [F#4 A4]q' zh | zq [C#4 G4]q' zh | ze [F#4 A4]e' [F#4 A4]e' ze [F#4 A4]e' [F#4 A4]e' zq | ze [F#4 B4]e' [F#4 B4]e' ze [D4 F#4]e' ze zq | mp ( D5e Bb4e F4e Bb4e D4q' ) zq | ( E5e C5e G4e C5e E4q' ) zq | p [E4 G4 Bb4]h zh | dim [E4 G4]q' zq [E4 G4]q' zq | p [D4 F#4]q' zh. | pp zh ~[D4 F#4 A4]h_ | [D4 F#4 A4]h. zq |
+p2: p | D2q. A2q. D2q | G2q. D2q. zq | D2q. A2q. D2q | E2q. zq. A2q | D2q. A2q. D2q | A2q. E2q. zq | G1q. D2q. G2q | Bb1q. zq. C2q | D2q. A2q. D2q | G2q. D2q. B1q | F2q. D2q. A2q | F2q. zq. A1q |
+p2: p | [Eb2 Bb2]h. zq | [D2 A2]h. zq | [Db2 Ab2]h zh | zh mf [E1 E2]q'> zq | Z |
+p2: p | D2q. A2q. zq | D2q. F#2q. zq | F#2q. A2q. zq | A1q. E2q. zq | D2q. A2q. D2q | B1q. F#2q. zq | mf Bb1q. F2q. Bb2q | C2q. G2q. C3q | G1q. D2q. zq | A1q. E2q. zq | p D2q' zh. | pp zh [D2 A2]h_ | [D2 A2]h. zq |

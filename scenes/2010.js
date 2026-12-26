@@ -1,0 +1,33 @@
+export default {
+  uk: 'Простирадло зняли разом із поцілунком',
+  en: 'She took in the sheet, kiss and all',
+  draw(g, t, k) { // courtyard cinema on somebody's laundry
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, Y = 280, pull = k.keys(t, [[38, 0], [41, .34, 'io'], [43, .36], [46, .68, 'io'], [47.5, .7], [50, 1, 'io']]), film = 1 - k.seg(t, 50, 51);
+    k.bg(bg, bg2); const foc = k.seg(t, 49, 54, 'io'), Z = 1 + .42 * foc; k.at(-330 * Z * foc, 120 * Z * foc, 0, Z, () => { k.stars({ n: 60, y1: -150 }); k.moon(-60, k.T + 110, 36);
+    const house = (x, w, h, c, f) => { k.box(x, Y - h, w, h + 40, c); k.box(x, Y - h, w, h + 40, k.grain(k.a(deep, .7), x + (f > 0 ? 40 : w - 40), Y - h, x + (f > 0 ? w * 1.2 : -w * .2), Y)); k.box(x - 14, Y - h - 20, w + 28, 24, k.dark(c, .25)); };
+    house(-1180, 420, 860, k.mix(mid, bg2, .2), 1); house(-790, 390, 760, k.mix(mid, bg, .15), 1); house(790, 420, 900, k.mix(mid, bg2, .25), -1); house(400, 400, 720, k.mix(mid, bg, .3), -1);
+    k.box(-400, Y - 420, 800, 460, k.mix(mid, deep, .35)); k.box(-400, Y - 420, 800, 460, k.speck(k.a(bg2, .4), .25)); k.poly([[-430, Y - 415], [0, Y - 520], [430, Y - 415]], deep);
+    // balconies with audience
+    const seat = (x, y, w, i, lookR) => { k.box(x, y - 130, w, 130, k.mix(glow, bg2, .35), 6); k.glow(x + w / 2, y - 60, 140, glow, .4); const gasp = k.seg(t, 40, 40.4) * (1 - k.seg(t, 50, 50.7)), n = 2; k.range(n, j => k.person(x + 34 + j * (w - 70), y + 16, 172, { look: { topC: k.pick([pop, soft, '#D9A227', '#E8536B', pale], i * 3 + j), style: k.pick(['short', 'bun', 'curly', 'bob', 'long'], i + j * 5), hair: k.pick(['#2A1D1A', '#C9CED6', '#7A3E22', '#B5482A'], i + j) }, face: lookR, hands: [[k.lerp(.14, .12, gasp) + .12 * k.sin(gasp * k.PI), k.lerp(-.6, -1.02 - .02 * k.osc(t, .5, j * .3), gasp)], [k.lerp(.1, .02, gasp) + .12 * k.sin(gasp * k.PI), k.lerp(-.62, -1, gasp)]], mouth: [.5, 'open', gasp], brow: .2 + .8 * gasp })); k.box(x - 12, y - 50, w + 24, 12, deep, 4); k.range(k.floor(w / 18), j => k.box(x - 4 + j * 18, y - 44, 6, 60, deep)); k.box(x - 16, y + 12, w + 32, 16, k.mix(soft, mid, .4), 4); };
+    [[-640, -20], [-660, 200], [-600, -240]].forEach(([x, y], i) => seat(x, y, 170, i, 1)); [[470, -80], [460, 150], [480, -300]].forEach(([x, y], i) => i < 2 && seat(x, y, 180, i + 4, -1));
+    // clothes line on pulleys; the sheet slides to the right into her window
+    const ly = -215, sx = -300 + pull * 640, sag = X => ly + 22 * (1 - (X / 420) ** 2); k.line([[-420, ly], [-210, sag(-210)], [0, sag(0)], [210, sag(210)], [420, ly]], pale, 4); k.circle(-420, ly, 14, deep); k.circle(420, ly, 14, deep);
+    k.range(3, i => { const x = -392 + i * 32 + pull * 20; if (i < 2) { k.box(x - 12, sag(x), 24, 50 + i * 8, i ? pop : '#E8536B', 6); } });
+    // beam from the projector on a crate
+    const W = 560 * (1 - .82 * k.seg(t, 40, 50)), H = 380, bill = 14 * k.osc(t, 3.6) + 20 * k.sin(t * 5) * k.seg(t, 38, 38.6) * (1 - k.seg(t, 49.4, 50.6)), top = ly + 18;
+    if (film > 0) k.beam([[-14, 330], [14, 330], [330, -190], [-330, -190]], glow, .32 * film);
+    const cl = [[sx, top, 1], [sx + W / 2, top + 14], [sx + W, top, 1], [sx + W + bill * .4, top + H * .5], [sx + W + bill, top + H, 1], [sx + W * .5 + bill * .7, top + H + 12 - bill * .4], [sx + bill, top + H, 1], [sx + bill * .4, top + H * .5]];
+    k.blob(cl, k.mix(pale, soft, .15 + .3 * (1 - film))); k.clip(cl, () => { if (film > 0) k.alpha(film, () => { // the film stays in the beam, only where the cloth is
+      const kiss = k.seg(t, 24, 38), z = 1 + .5 * k.seg(t, 18, 34); k.box(-330, -240, 660, 480, k.lin(0, -240, 0, 220, k.mix(pale, glow, .35), k.mix(soft, bg2, .3))); k.circle(20, -60, 90, k.a(glow, .8)); k.at(-14, 20, 0, z * 1.35, () => { const d = 88 - 48 * kiss; k.face(-d, 10, 44, { look: { skin: mid, hair: deep, style: 'short', topC: deep }, amb: 0, tilt: .16 * kiss, eyes: 1 - kiss, mouth: .3 }); k.face(d + 4, 14, 41, { look: { skin: k.mix(mid, soft, .45), hair: deep, style: 'long', topC: pop }, amb: 0, face: -1, tilt: -.05 - .12 * kiss, eyes: 1 - kiss, mouth: .3 }); }); });
+      g.fillStyle = k.grain(k.a(mid, .55), sx + W * .5, 0, sx + W * 1.15, 40); g.fillRect(-500, -300, 1000, 600); k.range(5, i => k.line([[sx + W * (i + .5) / 5, top], [sx + W * (i + .5) / 5 + bill * .8, top + H]], k.a(mid, .16), 8)); }, true);
+    k.range(4, i => { const x = sx + 8 + i * (W - 16) / 3; k.box(x - 5, sag(x) - 10, 10, 30, pop, 3); });
+    // the last piece of film lands on the wall
+    if (pull > 0) k.alpha(k.seg(t, 41, 47) * film * .35, () => k.box(-330, -190, k.max(0, sx + 330), 380, glow));
+    // granny
+    k.box(330, -330, 130, 190, k.mix(glow, pale, .2), 8); k.glow(395, -240, 200, glow, .5); const gy = -110, on = k.seg(t, 33, 36), tug = k.max(0, k.sin(t * 2.4)) * k.seg(t, 38, 38.5) * (1 - k.seg(t, 49.6, 50.4)); if (on > 0) k.clip([[250, -330], [458, -330], [458, -128], [250, -128]], () => k.person(405 + 70 * (1 - on), gy + 50, 260, { look: { ...k.cast.hanna, topC: '#7FB7A6', hair: '#E3DCE6', glasses: 0 }, face: -1, open: [k.seg(t, 53.6, 54), 0], hands: [[k.lerp(k.lerp(.16, .3, tug) * on, .2 + .05 * k.sin(t * 8), k.seg(t, 53, 54)), k.lerp(-.72, -1.0, k.seg(t, 53, 54))], [k.lerp(k.lerp(.3, .16, tug) * on, .15, k.seg(t, 51, 52)), -.6]], mouth: k.lerp(.1, .8, k.seg(t, 51, 51.4)), tilt: .15 * k.seg(t, 52, 52.6) })); k.box(322, -140, 146, 14, deep, 4);
+    // ground audience from behind
+    k.box(k.L, Y, k.W, k.B, k.mix(mid, deep, .5)); k.box(k.L, Y, k.W, 8, k.a(soft, .3)); k.box(-60, 330, 120, 90, '#7A4630', 6); k.box(-46, 292, 92, 44, deep, 8); k.circle(-24, 284, 20, null, soft, 6); k.circle(26, 284, 20, null, soft, 6);
+    const up = k.seg(t, 41, 43) * (1 - k.seg(t, 53, 57)); const rows = k.tall ? 4 : 1; for (let r = 0; r < rows; r++) k.range(9, i => { const x = -760 + i * 190 + (r % 2) * 95, y = 470 + (i % 2) * 40 + r * 150; if (r === 0 && k.abs(x) < 90) return; const yb = y + 60; k.shadow(x, yb + 4, 80, 10); for (const s of [-1, 1]) k.line([[x + s * 44, yb - 84], [x + s * 50, yb]], '#5A3424', 9); const hop = up * (6 + 6 * k.abs(k.sin(t * 6 + i))); k.person(x, y + 60 - hop, 330, { view: 'back', pose: 'sit', look: { topC: k.pick([pop, bg2, soft, '#D9A227', mid], i + r * 2), style: ['short', 'bun', 'afro', 'pony', 'bob', 'braids', 'short', 'long', 'curly'][i], hair: k.pick(['#2A1D1A', '#5A3024', '#B5482A'], i), skin: k.pick(['#C98B6B', '#7A4A36', '#E8B48E'], i) }, hands: [[k.lerp(.1, .2, up), k.lerp(-.32, -.88, up) + .03 * up * k.sin(t * 9 + i)], [k.lerp(-.1, -.2, up), k.lerp(-.32, -.85, up) + .03 * up * k.sin(t * 9 + i + 2)]] }); k.box(x - 58, yb - 92, 116, 14, '#8A5238', 5); });
+    }); k.vignette(deep, .5);
+  },
+};

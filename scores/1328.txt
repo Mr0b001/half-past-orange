@@ -1,0 +1,18 @@
+# idea: the tune winds inwards like a corridor; somebody knocks at the same bend every time, and the householder simply continues, one room deeper
+# plan: 0.5 a question alone; 5.3 milonga; 14 knock, knock; 15 nobody is at home, the piano whispers so; 24 the tune resumes; 31.1 three knocks: into A flat, the innermost room, wide and unhurried; 43.7 back round the bend; 52.7 the door shuts; first bar, one voice
+# tune: a dotted hook round its own middle note, a hop to the third, and curling back
+key C major
+meter 4/4
+tempo 100
+start 0.5
+hit 31.1 = 13.4
+hit 52.7 = 22.4
+ped beat
+chords: | N | N | C | E7 Am | Dm | G7 | Am | Dm | E7 | Am | C | E7 Am | Dm G7 | Ab | Db | Bbm7 Eb7 | Ab | G7 | C | E7 Am | Dm Fm | C G7 | N |
+a: mf | ( G4e. C5s B4e C5e ) E5q' ( D5e C5e ) | ( B4e. D5s C5e B4e ) A4q. ze | ( G4e. C5s B4e C5e ) E5q' ( D5e C5e ) | ( B4e. D5s C5e B4e ) A4q' zq | ( A4e. D5s C#5e D5e ) F5q' ( E5e D5e ) | ( B4e. D5s C5e B4e ) G4q'> zq | Z3 | zh zq ( E4e F#4e ) | ( G4e. C5s B4e C5e ) E5q' ( D5e C5e ) | ( B4e. D5s C5e B4e ) A4q' zq | ( A4e. D5s C#5e D5e ) F5q'> zq |
+a: mp | ( Eb5q. C5e Ab4q. ) ze | ( F5q. Db5e Ab4q Db5q ) | ( Db5q. Bb4e G4q. ) ze | ( C5q Bb4e Ab4e Eb4q ) zq | zh. ( D4e F4e ) | mf ( G4e. C5s B4e C5e ) E5q' ( D5e C5e ) | ( B4e. D5s C5e B4e ) A4q' ( C5e E5e ) | ( F5e. A5s G#5e A5e ) F5q' ( Eb5e C5e ) | ( E5e. G5s F#5e G5e ) D5q' zq | p ( G4e. C5s B4e C5e ) E5q' zq |
+p: p | Z2 | zq. [G3 C4 E4]e' zq [G3 C4]q' | zq. [G#3 D4]e' zq [A3 C4 E4]q' | zq. [F3 A3 D4]e' zq [F3 A3]q' | zq. [F3 B3]e' zq mf [G3 G4]e' [G3 G4]e' | pp ( E5e. A5s G#5e A5e ) C6q' ze B5e' | ze A5e' F5e' D5e' zq ( E5e F5e ) | ( G#5e. B5s A5e G#5e ) E5q' zq | zq. [A3 C4 E4]e' mf [A3 A4]e' [A3 A4]e' zq |
+p: p | zq. [G3 C4 E4]e' zq [G3 C4]q' | zq. [G#3 D4]e' zq [A3 C4 E4]q' | zq. [F3 A3 D4]e' zq f [G3 F4 G4]e'> [G3 F4 G4]e' | p Ab3e Eb4e C4e Eb4e Ab4q zq | Ab3e Db4e F4e Db4e Ab4q zq | Bb3e Db4e F4e Db4e G3q zq | Ab3e C4e Eb4e C4e ze ( Eb5e C5e Ab4e ) | ( B4e. D5s C5e B4e ) F4q' zq |
+p: p | zq. [G3 C4 E4]e' zq. [G3 C4 E4]e' | zq. [G#3 D4]e' zq [A3 C4]q' | zq. [F3 A3 D4]e' zq [F3 Ab3 C4]q' | zq. [G3 C4]e' zq f [F3 B3 G4]q'> | Z |
+b: mp | Z2 | C3q. G2q. E2q | E2q. B2e A2q G2q | D2q. A2q. F2q | G2q. D3q. mf G2e' G2e' | p A2q' zh. | D2q' zh. | E2q' zh E2q' | A2q' zq mf A2e' A2e' zq |
+b: mp | C3q. G2q. E2q | E2q. B2e A2q E2q | D2q. A2e G2q f G2e' G2e' | p Ab2q. Eb3q. C3q | Db2q. Ab2q. Db3q | Bb2q. F2e Eb2q. Bb2e | Ab2q. Eb2e Ab1q zq | G2q. D3e G2q G2q | mp C3q. G2q. E2q | E2q. B2e A2q G2q | D2q. A2e F2q C3q | G2q. E2e G2q f G1q'> | Z |

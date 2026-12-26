@@ -1,0 +1,27 @@
+# idea: every time he plays he tries another key, and the steamer has only one note for all of them; it takes him a minute to find out that she was right from the beginning
+# plan: 0 water; 2 the tuba (bassoon) in C sharp, a bird takes off, the arch repeats him one bar late; 8.7 the steamer: one low note, it does not fit; 15.4 he tries F sharp; 22 G sharp minor; 27 her note again, now it glows; 32 two short tries, then his song, high and warm; 40 she answers; 43.7 she sings his own tune, slowly, in iron octaves; 50.4 both together in B major
+# tune: a proud long step and a short one up the chord, over the top, and down to sit
+# heard: a man plays tuba under an echoing bridge, a ship in the fog keeps answering with one note, and at last they play the same tune
+key C major
+transpose 1
+meter 3/4
+tempo 108
+start 0.4
+ped bar
+chords: | C | C | F | G7 | G7 | Bb | Bb | Bb | C7 | F | Bb | C7 | C7 | Gm | Eb | D7 | Eb | Eb | Bb | F7 | F7 | Bb | Eb | F7 | Bb | Bb | Bb | Eb | F7 | F7 | Bb | Eb | F7 | Bb |
+# the man with the tuba
+r: mf | Z | C3q.'> E3e' G3q' | ( C4q. B3e A3q ) | ( G3h F3q' ) | Z | Z | Z | zh G2q' | Bb2q' zh | F2q.'> A2e' C3q' | ( F3q. E3e D3q ) | ( C3h Bb2q' ) | Z | mp G2q.'> Bb2e' D3q' | ( G3q. F3e Eb3q ) | ( D3h C3q' ) | Z | Z | Z |
+r: mf | ( F3q. G3e A3q' ) | ( A3q. Bb3e C4q' ) | ( D4q. C4e Bb3q | Eb4q. D4e C4q | A3h F3q' ) | Z | p zh F2e' F2e' | Z | Z | Z | zh ( A3e C4e |
+r: mf | D4q. ) F3e' Bb3q' | ( Eb4q. D4e C4q ) | ( D4q. C4e A3q' ) | p Bb2h' zq |
+# the bird
+f: mp | Z | zq ( G5e3 C6e3 E6e3 G6q' ) | Z | Z | Z | Z | Z | Z | zq ( E5e G5e Bb5q' ) | Z4 | Z | Z | zq ( G5q. Bb5e | G5q. F5e Eb5q | D5h ) zq | zq ( F5e D5e Bb4q' ) |
+f: p | Z | zh ( F5e G5e | F5h ) zq | Z | zq ( Eb5q. C5e | D5h ) zq | zh ( D5e Eb5e | D5h ) zq | Z | Z | mp ( C5e Eb5e G5q. F5e | F5q. ) F5e' D5q' | ( G5q. F5e Eb5q ) | ( F5q. Eb5e C5q' ) | p ( Bb4q D5q' ) zq |
+# the arch, always late, and the water
+p: p | ( G4e C5e E5q' ) zq | zq [E4 G4]q' zq | zq [F4 A4]q' zq | pp ( C6q. B5e A5q ) | ( G5h F5q' ) | p ( F4e Bb4e D5q ) zq | ( F4e Bb4e D5e F5e D5q ) | ( D5e Bb4e F4q' ) zq | zq [E4 G4]q' zq | zq [F4 A4]q' zq | zq [F4 Bb4]q' zq | pp ( F5q. E5e D5q ) | ( C5h Bb4q' ) | p zq [Bb4 D5]q' zq | zq [G4 Bb4]q' zq | zq [F#4 A4]q' zq |
+p: p | ( G4e Bb4e Eb5q ) zq | ( G4e Bb4e Eb5e G5e Eb5q ) | ( D5e Bb4e F4q' ) zq | zq [Eb4 A4]q' zq | zh [Eb4 A4]q' | zq ( F4e Bb4e D5q' ) | zq ( G4e Bb4e Eb5q' ) | zq [Eb4 A4]q' zq | ~[D4 F4 Bb4]h zq | Z |
+p: p | zq ( D5e F5e Bb5q' ) | zq ( Eb5e G5e Bb5q' ) | zq ( Eb5e A5e C6q ) | zq ( A5e F5e Eb5q' ) | mp zq ( Bb4e D5e F5q' ) | zq ( Bb4e Eb5e G5q' ) | zq [Eb4 A4]q' zq | p ~[D4 F4 Bb4]h. |
+# the steamer
+p2: p | C3h' zq | Z | Z | Z | Z | mf [Bb1 F2 Bb2]h._ | [Bb1 F2 Bb2]h. | Z | Z | Z | Z | Z | Z | Z | Z | Z | mf [Bb1 Eb2 Bb2]h._ | [Bb1 Eb2 Bb2]h. | Z | Z | Z | Z | Z | Z | mf [Bb1 F2 Bb2]h zq | Z |
+p2: mf | [Bb1 Bb2]q.> [D2 D3]e [F2 F3]q | [Bb2 Bb3]q. [A2 A3]e [G2 G3]q | [F2 F3]h. | Z | [Bb1 Bb2]q. [D2 D3]e [F2 F3]q | [G2 G3]q. [F2 F3]e [Eb2 Eb3]q | [F2 F3]h [F1 F2]q | p [Bb1 F2]h. |
+b: mp | Z | C2q' zq G2q' | F2q' zq C2q' | G2q' zq D2q' | G1q' zh | Z | Z | Z | C2q' zq E2q' | F2q' zq C2q' | Bb1q' zq F2q' | C2q' zq G2q' | C2q' zh | G2q' zq D2q' | Eb2q' zq Bb1q' | D2q' zq F#2q' | Z | Z | Bb1q' zq D2q' |
+b: mp | F2q' zh | F1q' zq A1q' | Bb1q' zq F2q' | Eb2q' zq G2q' | F2q' zq C2q' | Z | Z | Z | Z | Z | Z | Bb1q' zq F2q' | Eb2q' zq G2q' | F2q' zq F1q' | p Bb1q' zh |

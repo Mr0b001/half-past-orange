@@ -1,0 +1,22 @@
+# idea: he has learned a dance that has a hole exactly where the board creaks; the cat steps into it, once by mistake, then for fun
+# plan: 0 slippers, a habanera on tiptoe; 4 accordion, D minor, a hole after every bow; 18.7 the wedding picture, F major, piano and accordion together, no holes; 33 back to the floor; 36.9 the cat, C sharp: everybody freezes; 41.6 on, half a step higher, and the cat fills every hole in time; the door: E flat major
+# tune: a soft triplet on the toes, a long bow, one step, and then the hole
+key D minor
+meter 2/4
+tempo 66
+start 0.5
+transpose -1
+hit 36.9 = 21.1
+hit 41.6 = 24.1
+chords: | Dm | Dm | Dm | Dm | Gm | Gm/Bb | A7 | A7/C# | Dm | Bb A7 | F | C7/E | Dm7 | Am/C | Bb | F/A | Gm7 | C7 | A7/C# | A7 | N | N | N | Ebm | Ebm | Abm | Abm/Cb | Bb7 | Bb7 | Eb | Eb |
+a: mf | Z2 | ( A4e3 D5e3 F5e3 E5q ) | D5e' ze zq | ( Bb4e3 D5e3 G5e3 F5q ) | D5e' ze zq | ( E5e3 G5e3 A5e3 G5q ) | E5e' ze zq | ( A5e3 F5e3 D5e3 A4e. D5s ) | ( F5e. D5s E5e' ) ze |
+a: mp | ( C5e. F5s A5q | G5e. F5s E5q ) | ( A5q. F5e | G5e. E5s C5q ) | ( D5e F5e Bb5q | A5e. G5s F5q ) | ( D5e3 F5e3 G5e3 Bb5q | A5e3 G5e3 E5e3 Bb4q ) | p ( A4e3 E5e3 G5e3 E5q ) | A4e' ze zq | Z2 | zq ze pp Bb4e' |
+a: mf | ( Bb4e3 Eb5e3 Gb5e3 F5q ) | Eb5e' ze zq | ( Cb5e3 Eb5e3 Ab5e3 Gb5q ) | Eb5e' ze zq | ( F5e3 Ab5e3 Bb5e3 Ab5q ) | ( F5e. D5s Bb4e' ) ze | ( Bb4e3 Eb5e3 G5e3 Bb5q ) | G5e' zq. |
+b: mp | D2e. A2s D3e A2e | D2e. A2s D3e ze | D2e. A2s D3e A2e | F2e. A2s D3e ze | G1e. D2s G2e D2e | Bb1e. D2s G2e ze | A1e. E2s A2e E2e | C#2e. E2s A2e ze | D2e. A2s D3e A2e | Bb1e. Bb1s A1e ze |
+b: mp | F2e. C2s F2e A2e | E2e. C2s G2e E2e | D2e. A1s D2e F2e | C2e. E2s A2e E2e | Bb1e. F2s Bb2e F2e | A1e. C2s F2e C2e | G1e. D2s G2e Bb2e | C2e. G2s C3e Bb2e | p C#2e. E2s A2e ze | A1e' ze A1e' ze | Z | pp zq A1q' | Z |
+b: mp | Eb2e. Bb2s Eb3e Bb2e | Gb2e. Bb2s Eb3e ze | Ab1e. Eb2s Ab2e Eb2e | Cb2e. Eb2s Ab2e ze | Bb1e. F2s Bb2e F2e | Bb1e. D2s F2e ze | Eb2e. Bb2s Eb3e Bb2e | Eb2e' ze Eb2e'> ze |
+p: p | Z | zq ze [F4 A4]e' | zq ze [F4 A4]e' | ze [F4 A4]e' zq | zq ze [G4 Bb4]e' | ze [G4 Bb4]e' zq | zq ze [G4 C#5]e' | ze [G4 A4]e' zq | zq ze [F4 A4]e' | ze [D4 F4]e' [E4 G4]e' ze |
+p: mp | ze ( F4e A4e C5e ) | ze ( G4e Bb4e E5e ) | ze ( F4e A4e C5e ) | [E4 A4]e' ze [E4 C5]q | ze ( F4e Bb4e D5e ) | ze ( F4e A4e C5e ) | ze ( G4e Bb4e D5e ) | [E4 Bb4]q [E4 Bb4]e' ze | p zq ze [G4 A4]e' | ze [E4 G4]e' zq | Z | Z2 |
+p: p | zq ze [Gb4 Bb4]e' | ze [Gb4 Bb4]e' zq | zq ze [Ab4 Cb5]e' | ze [Ab4 Cb5]e' zq | zq ze [F4 Ab4]e' | ze [F4 Ab4]e' [D4 F4]e' ze | ze ( G4e Bb4e Eb5e ) | [G4 Bb4]e' ze [G4 Bb4 Eb5]e'> ze |
+v: p | zq ze A4e' | Z | Z | zq ze A4e' | Z | zq ze D5e' | Z2 | Z2 | Z2 | Z2 | Z4 | Z | zq zs A4s' Bb4s' B4s' | C#5q.> ze |
+v: mp | Z | zq pp A4e' ze | Z | zq D5s' Eb5s' D5s' Bb4s' | Z | zq Ab4s' Bb4s' Cb5s' D5s' | Z | zq Ab5s' F5s' D5s' Bb4s' | Z | ze Bb4s' D5s' Eb5e'> ze |

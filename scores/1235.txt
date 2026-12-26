@@ -1,0 +1,28 @@
+# idea: the detective solemnly follows a mystery in G minor; the prints ahead of him know from the start that it is a nursery song in G major, and that it is his own
+# plan: 0 two prints (kalimba) and tiptoe in the bass; 3.9 the bassoon sings what they only drop, swing on soft soles; 20 the cat says the whole truth in B flat, the broom sweeps, he does not listen; 28 C minor, the song walks half a bar before him; 36 three questions, each higher, one blue drop; 43.7 aha: the child sings it in the major, he hums along in thirds; 54.5 two guilty steps
+# tune: one, two, three, back to one; a wide step up to the sixth, and home down the stairs
+key G minor
+meter 4/4
+tempo 122
+start 0.5
+swing .62
+hit 43.7 = 23.1
+ped beat
+chords: | Gm | Gm | Gm | Eb | Am7b5 D7 | Gm | Bb | Eb | Cm6 | D7 | Bb | Gm7 | Cm7 F7 | Bb G7 | Cm Ab | Fm | Dm7b5 G7 | Cm | Gm/F# | Eb7 | D7 | D7 | G | C/E | D7/F# | G | C D7 | G |
+k: mp | G4q' zq Bb4q' zq | Z | zh zq ( G4e Eb5e' ) | zh zq ( D5e C5e' ) | Z | zq ( G4e Bb4e' ) zh | Z | zh zq ( D5e C5e' ) | Z | zh zq A4q' |
+k: p | Z | Z | Z | mp zh ( C4q. D4e | Eb4q' ) C4q' ( Ab4q. G4e | F4q' ) zq ( F4q. Eb4e | D4q' ) B3q' zh | zh zq ( G4e A4e' ) |
+k: mp | zh zq ( Bb4e C5e' ) | zh zq ( C5e D5e' ) | cresc zh zq ( Eb5e F#5e' ) | zh. p D5q' |
+k: f | ( G4q.> A4e B4q' ) G4q' | ( E5h D5q' ) zq | ( C5q. B4e A4q' ) F#4q' | G4q' zq zh | ( E5q. D5e C5q' ) A4q' | G4q' zh. |
+r: mf | Z | zh zq D3q' | ( G3q.> A3e Bb3q' ) G3q' | ( Eb4h> D4q' ) zq | ( C4q. Bb3e A3q' ) F#3q' | G3q' zq zq D3q' | ( Bb3q.> C4e D4q' ) Bb3q' | ( G4h F4q' ) zq | dim ( Eb4q. D4e C4q' ) A3q' | ( F#3h. ) zq |
+r: p | Z | zh zq D3q' | Z | zh. G2q' | mp ( C3q.> D3e Eb3q' ) C3q' | ( Ab3h G3q' ) zq | ( F3q. Eb3e D3q' ) B2q' | C3q' zh. |
+r: mp | ( G3q.> A3e Bb3q' ) G3q' | cresc ( Bb3q.> C4e Db4q' ) Bb3q' | mf ( C4q.> D4e Eb4q' ) C4q' | dim ( F#4h. ) zq |
+r: pp | Z | Z | ( A3q. G3e F#3q' ) D3q' | G3q' zq ( D3e F#3e G3q' ) | ( C4q. B3e A3q' ) F#3q' | pp G3q' zq p D3q' G2q' |
+v: p | Z10 | mp Bb4q' ze C5e' D5q' Bb4q' | G5q'> zq F5q' zq | Eb5q' ze D5e' C5q' A4q' | Bb4q' zq ze A4e' Bb4e' B4e' | Z4 | Z4 | Z | p zh. G4e' ze | Z | zq D5e' E5e' D5e' G5e' zq | Z | Z |
+p: p | zq [Bb3 D4]q' zh | zq [Bb3 D4]q' zq [Bb3 D4]e' ze | zq [Bb3 D4]q' zh | zq [G3 Bb3]q' zq [G3 Bb3]e' ze | zq [G3 C4]q' zq [F#3 C4]q' | zq [Bb3 D4]q' zh | zq [D4 F4]q' zq [D4 F4]e' ze | zq [Bb3 Eb4]q' zh | zq [Eb4 A4]q' zq [Eb4 A4]q' | [C4 D4]q' zq ( A4e C5e D5q ) |
+p: pp | ( F4q. Bb4e D5h ) | ( D4q. G4e Bb4h ) | ( G4q. Bb4e A4q Eb4q ) | ( D4q F4q ) [B3 F4]q' zq | p zq [G3 Eb4]q' zq [Ab3 Eb4]q' | zq [Ab3 C4]q' zq [Ab3 C4]q' | zq [Ab3 C4]q' zq [G3 F4]q' | [G3 Eb4]q' zq ( G4e F#4e F4e Eb4e ) |
+p: p | zq [Bb3 D4]q' zq [Bb3 D4]e' ze | cresc zq [G3 Db4]q' zq [G3 Db4]e' ze | mp zq [A3 C4]q' [A3 C4]q' [A3 C4]q' | [A3 C4]q'> zq zh |
+p: pp | Z | zq [G3 C4]q' zq [G3 C4]q' | zq [C4 D4]q' zh | zq [B3 D4]q' zh | zq [G3 C4]q' [C4 D4]q' zq | zq [B3 D4]q' zh |
+p2: p | G2q' zq D2q' zq | G2q' zq D2q' F#2q' | G2q' zq D3q' zq | Eb2q' zq Bb2q' G2q' | A2q' zq D2q' zq | G2q' F2q' D2q' zq | Bb1q' zq F2q' zq | Eb2q' zq G2q' Bb2q' | C3q' zq A2q' zq | D2q' zq zh |
+p2: pp | Bb1h F2h | G2h D2h | C2h F2h | Bb1q F2q G2q' zq | p C2q' zq C3q' zq | F2q' zq C2q' zq | D2q' zq G2q' zq | C2q' zq zq G2q' |
+p2: p | F#2q' zq D2q' F#2q' | cresc Eb2q' zq Bb2q' Eb2q' | mp D2q' A2q' D3q' A2q' | D2q'> zq zh |
+p2: pp | G2q' zq D3q' zq | E2q' zq C3q' zq | F#2q' zq D2q' zq | G2q' zq B2q' zq | C3q' zq D2q' zq | G2q' zq zq G1q' |

@@ -1,0 +1,28 @@
+# idea: round is a triplet, square is four; the shadow of the round tune goes away to try on corners, a cat, an umbrella, and comes home square, and the orange, out of politeness, takes the corners too
+# plan: 0 flute rolls in triplets, G major, the bassoon is its shadow one beat late; 8.5 the orange stops, the shadow rolls on; 10.4 the parcel: same tune, all in fours, E flat; 18 the sleeping cat: E minor, slides and purrs; 26.4 the umbrella springs open, B major, spikes; 30.4 somebody walks through; 34 the orange alone, half speed; 43 together: triplets against fours; 49 they exchange; 55 four corners, one small roll
+# tune: a triplet rolls up the chord to a stop, a triplet rolls back
+key G major
+meter 4/4
+tempo 120
+start 0.4
+hit 43.0 = 22.1
+chords: | G | C D7 | G A7 | D7 G | G | Eb | Ab Bb7 | Eb | D7 | Em | Em/D | C#m7b5 | B7 | B | B | N | N | Gm | Eb | Cm | D7 | G | C D7 | G A7 | D7 G | G C | D7 | G |
+f: mf | ( G4e3 B4e3 D5e3 ) G5q' ( F#5q3 D5e3 ) B4q' | ( C5e3 E5e3 G5e3 ) ( E5q3 A4e3 ) D5q' zq | ( G4e3 B4e3 D5e3 ) G5q' ( A5q3 E5e3 ) C#5q' | ( D5e3 F#5e3 A5e3 ) ( G5q3 A4e3 ) G4q' zq | ( G4e3 B4e3 D5e3 ) G5q' zh |
+f: p | Z | zh zq ( F5e3 D5e3 Bb4e3 ) | Eb5q' zh. | zh ( D5e3 F#5e3 A5e3 ) C5q' | Z | zq ( G5e3 F#5e3 E5e3 ) B4q' zq | Z | zh zq ( A5e3 F#5e3 D#5e3 ) |
+f: mp | Z | zh ( B4e3 D#5e3 F#5e3 ) B5q' | Z2 | ( G4q Bb4q ) D5h' | ( G5q. F5e Eb5q Bb4q ) | ( C5e3 Eb5e3 G5e3 ) Eb5q' zh | ( D5e3 F#5e3 A5e3 ) C5q' zq ( A4e3 B4e3 C5e3 ) |
+f: mf | ( G4e3 B4e3 D5e3 ) G5q' ( F#5q3 D5e3 ) B4q' | ( C5e3 E5e3 G5e3 ) ( E5q3 A4e3 ) D5q' zq | ( G4e3 B4e3 D5e3 ) G5q' ( A5q3 E5e3 ) C#5q' | D5e' F#5e' A5e' F#5e' G5q' zq | G4e' B4e' D5e' G5e' E5e' E5e' C5q' | F#5e' F#5e' D5e' D5e' C5q' A4q' | p B4e' B4e' D5e' D5e' G4q' zq |
+r: mp | zq ( G2e3 B2e3 D3e3 ) G3q' zq | B2q' zh ( E3q3 A2e3 ) | D3q' ( G2e3 B2e3 D3e3 ) G3q' zq | C#3q' zq zq ( G3q3 A2e3 ) | zq ( G2e3 B2e3 D3e3 ) G3q'> ( F3q3 D3e3 ) |
+r: mf | Eb3e' Eb3e' G3e' G3e' Bb3q' Bb2q' | C4q' Ab3q' F3q' D3q' | Eb3q' Bb2q' G2q' Bb2q' | F#2q' A2q' D3q' zq |
+r: p | ( E3q. D#3e E3q ) ( G3e F#3e | D3h' ) zq ( E3e F#3e | G3q. F#3e E3q C#3q | B2h' ) zh |
+r: mf | B2e.' B2s' F#3q'> B2e.' B2s' D#4q'> | B2e.' D#3s' F#3q'> zh | Z | p zq ze F#3e' F#3q' zq |
+r: p | Z | zq zq ze G2e' G2q' | zh Eb3e' Eb3e' C3q' | mp zh F#3e' F#3e' D3q' |
+r: mf | G2q' B2q' D3q' B2q' | C3q' E3q' A2q' D3q' | G2q' B2q' C#3q' A2q' | D3q' F#2q' G2q' zq | ( G2e3 B2e3 D3e3 ) G3q' ( G3q3 E3e3 ) C3q' | ( A3e3 F#3e3 D3e3 ) ( F#3q3 C3e3 ) A2q' zq | p zh zq ( D3e3 B2e3 G2e3 ) |
+p: p | [B3 D4]q' zq [D4 G4]q' zq | zq [C4 E4]q' zq [C4 F#4]q' | [B3 D4]q' zq [C#4 G4]q' zq | zq [C4 F#4]q' zh | [B3 D4]q' zq zh |
+p: mp | [G4 Bb4]e' zq [G4 Bb4]e' [G4 Bb4]e' ze zq | [Ab4 C5]e' zq [Ab4 C5]e' [Ab4 D5]e' ze zq | [G4 Bb4]e' zq [G4 Bb4]e' zh | [F#4 C5]q' zq zh |
+p: pp | ze ( B4e E5h ) zq | ze ( B4e E5q. ) zq. | ze ( B4e E5h ) zq | ( A4q D#5q' ) zh |
+p: mf | ( B3s D#4s F#4s B4s D#5s F#5s B5s D#6s ) F#6q' zq | [D#5 F#5 B5]q'> zq zh | p Z | zh zq [D#5 F#5]q' |
+p: p | ze ( Bb4e G4e D4e ) zh | ze ( Bb4e G4e Eb4e ) zh | ze [Eb4 G4]e' zq zh | zq [C4 F#4]q' zq [C4 F#4]q' |
+p: p | [B3 D4]q' zq [D4 G4]q' zq | zq [C4 E4]q' zq [C4 F#4]q' | zh [C#4 G4]q' zq | [C4 F#4]q' zq [B3 D4]q' zq | zq [B3 D4]q' zq [C4 E4]q' | [C4 F#4]q' zq [C4 F#4]q' zq | [B3 D4]q' zq zh |
+p2: p | Z5 | Eb2q' zq Eb2q' zq | Ab1q' zq Bb1q' zq | Eb2q' zq Eb2q' zq | D2q' zh. | E2h B2h | D2h B2h | C#2h G2h | B1h' zh | [B1 B2]q'> zh. | [B1 F#2]q'> zh. |
+p2: mp | B1q' F#2q' C#2q' F#2q' | B1q' E2q' C#2q' F#2q' | p G2h D3h | Eb2h Bb2h | C2h G2h | D2q' zq D2q' zq | G2q' zq zh | C3q' zq D3q' zq | G2q' zq A2q' zq | D2q' zh. | G2q' zq C2q' zq | D2q' zq D2q' zq | G1q' zh. |
+# heard: something round rolls with its echo behind it; the echo leaves, turns square, turns cat, springs open, and comes back with corners

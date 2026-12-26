@@ -1,0 +1,19 @@
+# idea: a silent-film tango for a hero of seventy centimetres; every four bars somebody reaches for popcorn, exactly in the most exciting place
+# plan: 1.2 the hand in the bowl, then the hero alone; tango on C, B flat, A flat, G; 16 the villain, left hand low; 24 E flat, love scene; 35 the rabbit: everything stands still, one ticking note; 42 chase, the hero up a fourth; 53.7 the hand again; he stops in the middle of a word, the piano finishes it
+# tune: three quick knocks on one note, a jump, dry steps, a flourish; then a fall that limps and stops
+key C minor
+meter 4/4
+tempo 128
+start 1.2
+ped beat
+chords: | N | Cm | Bb | Ab | G7 | Cm | Bb | Ab | G7 | Cm | Db | G7 | G7 | Ebmaj7 | Bb7 | Ab | G7 | Cm | N | N | N | Fm | Eb | Db | C7 | Fm | Ab | G7 | G7 | Cm |
+k: mf | zh. G4s' G4s' G4e' | C5q'> B4e' C5e' ( Eb5e C5e ) G4q' | zq F4s' F4s' F4e' Bb4q' ( D5e Bb4e ) | C5q'> Bb4e' Ab4e' ( C5e Ab4e ) Eb4q' | B4e' G4q' D4e_ D4q zq | zh. ( Eb4e G4e ) | D4q' zh ( F4e Bb4e ) | Eb4q' zh Ab4q' | G4q'> zh. |
+k: mp | zq Eb4q' zq G4q' | zq F4q' zq Ab4q' | zq F4e' G4e' B4q' zq | zh. ( Bb4e C5e ) | mf ( D5q. C5e Bb4q G4q ) | ( F4e G4e ) Ab4q. F4e D4q' | ( C5q. Bb4e Ab4q Eb4q ) | D4e' F4q' B4e_ B4q' zq |
+k: p | C5e' zq. zh | Z | zh. G4s' G4s' G4e' | zh cresc G4s' G4s' G4e' C5s' C5s' C5e' | f F5q'> E5e' F5e' ( Ab4e F4e ) C5q' | zq Bb4s' Bb4s' Bb4e' Eb5q' ( G4e Eb4e ) | F5q'> Eb5e' Db5e' ( F5e Db5e ) Ab4q' | E5e' C5q' G4e_ G4q zq | C5q'> zq ( Ab4e F4e ) zq | Eb4q' zq Ab4q' C5q' | ( B4e D5e ) F5q'> D5q' B4q' | zh. G4s' G4s' G4e' | C5e' B4e' zq zh |
+p: mp | ( C5s D5s Eb5s ) zs F#5e' G5e' zh | p zq [Eb4 G4]q' zq [Eb4 G4]q' | zq [D4 F4]q' [D4 F4]q' zq | zq [C4 Eb4]q' zq [C4 Eb4]q' | mp ( B4s C5s D5s ) zs F5e' G5e' zq mf G5s' G5s' G5e' | C6q'> B5e' C6e' ( Eb6e C6e ) G5q' | zq F5s' F5s' F5e' Bb5q' ( D6e Bb5e ) | C6q'> Bb5e' Ab5e' Eb6q' C6q' | mp ( B4s C5s D5s ) zs F5e' B5e' [F5 G5]q' zq |
+p: p | zq [Eb5 G5]q' zh | zq [F5 Ab5]q' zh | zq [D5 F5]q' zh | mp ( B4s C5s D5s ) zs F5e' Ab5e' G5q' zq | p ze G4e Bb4e D5e zh | ze F4e Ab4e D5e zh | ze Eb4e Ab4e C5e zh | mp ( G4s B4s D5s ) zs F5e' G5e' zh |
+p: pp | zq G5e' ze G5e' ze G5e' ze | G5e' ze G5e' zq ze G5e' ze | Ab5e' ze G5e' ze mp ( B4s C5s D5s ) zs F5e' G5e' | Z |
+p: mp | ze [Ab4 C5]s' [Ab4 C5]s' [Ab4 C5]q' zq [Ab4 C5]q' | zq [G4 Bb4]q' [G4 Bb4]q' zq | ze [F4 Ab4]s' [F4 Ab4]s' [F4 Ab4]q' zq [F4 Ab4]q' | mf ( E5s F5s G5s ) zs Bb5e' C6e' zq C5s' C5s' C5e' | F5q'> E5e' F5e' ( Ab5e C6e ) F5q' | Eb5q' C5s' C5s' C5e' Ab5q' C6q' | F4q' zq F4q' zq | mf ( B4s C5s D5s ) zs F5e' G5e' zh | zq C5e'> ze zh |
+p2: p | Z | C3q> C3q' G2q' ( B2s C3s ) ze | Bb2q> Bb2q' F2q' ( A2s Bb2s ) ze | Ab2q> Ab2q' Eb2q' ( G2s Ab2s ) ze | G2q> D3q' G2q' zq | C3q> C3q' G2q' ( B2s C3s ) ze | Bb2q> Bb2q' F2q' ( A2s Bb2s ) ze | Ab2q> Ab2q' Eb2q' ( F#2s G2s ) ze | G2q' zh. |
+p2: mf | C3q'> B2e' C3e' ( Eb3e C3e ) G2q' | Db3q'> C3e' Db3e' ( F3e Db3e ) Ab2q' | B2q'> A2e' B2e' ( D3e F3e ) G2q' | G2q' zh. | p Eb2e Bb2e G3e Bb2e D3q' Bb2q' | Bb1e F2e D3e F2e Ab2q' F2q' | Ab1e Eb2e C3e Eb2e Ab2q' Eb2q' | G1q' zq G2q' zq | C2q' zh. | Z3 |
+p2: mp | F2q> F2q' C3q' ( E2s F2s ) ze | Eb2q> Eb2q' Bb2q' ( D2s Eb2s ) ze | Db3q> Db3q' Ab2q' ( C3s Db3s ) ze | C3q> G2q' C2q' zq | F2q> F2q' C3q' ( E2s F2s ) ze | Ab2q> Ab2q' Eb3q' ( F#2s G2s ) ze | G2q' D3q' G2q' F2q' | G2q' zh. | zq C2e'> ze zh |

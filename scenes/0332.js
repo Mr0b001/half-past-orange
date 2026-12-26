@@ -1,0 +1,27 @@
+export default {
+  uk: 'Майже наздогнав. Як і вчора',
+  en: 'Nearly caught it. Same as yesterday',
+  draw(g, t, k) { // a dog asleep on a woven field
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P; k.bg(k.mix('#6B4C3C', bg, .55)); for (let i = -11; i < 12; i++) { k.box(i * 104, k.T, 4, k.H, k.a(deep, .45)); k.range(5, j => k.box(i * 104, -1000 + j * 460 + (i & 1) * 210, 104, 4, k.a(deep, .45))); }
+    const run = k.seg(t, 8, 13) * (1 - k.seg(t, 45, 47)), D = k.spline(t, [[0, 0], [8, 0], [13, 500], [22, 2400], [32, 5000], [42, 7600], [46, 8300], [48, 8320], [60, 8320]]), dream = run, off = D % 640;
+    // rug: its field starts to move
+    const RW = 880, RH = 660, ry = -20; k.at(0, ry, 0, k.tall ? 1.04 : 1, () => {
+      k.box(-RW / 2 - 20 + 10, -RH / 2 + 16, RW + 40, RH, k.a(deep, .45), 12); for (const s of [-1, 1]) k.range(34, i => { const w = 5 * k.sin(t * 6 + i * .6) * run; k.line([[s * RW / 2, -RH / 2 + 10 + i * 19.4], [s * (RW / 2 + 34), -RH / 2 + 10 + i * 19.4 + w]], pale, 5); });
+      k.box(-RW / 2, -RH / 2, RW, RH, k.mix(pop, bg, .42), 6); k.box(-RW / 2 + 26, -RH / 2 + 26, RW - 52, RH - 52, k.mix(glow, bg2, .45), 4); const X0 = -RW / 2 + 40, Y0 = -RH / 2 + 40, X1 = -X0, Y1 = -Y0; k.box(X0, Y0, X1 - X0, Y1 - Y0, k.mix(bg2, mid, .4));
+      k.range(44, i => { const s = i < 22, x = s ? -RW / 2 + 40 + i * 37.8 : -RW / 2 + 40 + (i - 22) * 37.8; k.poly([[x, s ? -RH / 2 + 8 : RH / 2 - 8], [x + 9, s ? -RH / 2 + 17 : RH / 2 - 17], [x + 18, s ? -RH / 2 + 8 : RH / 2 - 8], [x + 9, s ? -RH / 2 : RH / 2]], k.mix(pale, glow, .4)); });
+      k.clip([[X0, Y0], [X1, Y0], [X1, Y1], [X0, Y1]], () => {
+        const st = 13, stitch = (rows, x, y, c, s = st) => rows.forEach((r, j) => [...r].forEach((ch, i) => { if (ch !== '.') k.box(x + i * s, y + j * s, s - 1.5, s - 1.5, ch === '#' ? c : ch === 'o' ? pale : deep, 2); }));
+        const tree = ['..#..', '.###.', '#####', '.###.', '#####', '..x..'], flw = ['.#.', '#o#', '.#.'], hill = 0; for (let n = -2; n < 5; n++) for (let j = 0; j < 7; j++) { const x = X0 + n * 320 + (j % 2) * 160 - (D * (.9 + 0 * j)) % 320, y = Y0 + 10 + j * 86; if (j % 3 === 0) stitch(tree, x + 40, y - 6, k.mix(mid, soft, .4)); else stitch(flw, x + 60 + 30 * k.rand(j), y + 20, j % 2 ? k.mix(pop, bg2, .1) : glow); stitch(['##'], x + 190, y + 50, k.mix(soft, mid, .5)); }
+        for (let i = 0; i < 9; i++) k.box(X0, Y0 + i * 74 + 70, X1 - X0, 3, k.a(deep, .16)); // speed threads
+        k.range(16, i => { const L = 60 + 120 * k.rand(i), x = X1 + 200 - ((D * 1.5 + k.rand(i + 9) * 1400) % 1400), y = Y0 + k.rand(i + 3) * (Y1 - Y0); k.box(x, y, L * run, 5, k.a(pale, .3 * run), 2); });
+        // the hare, twelve stitches long
+        const hx = k.spline(t, [[0, 250], [8, 250], [12, 215], [20, 262], [28, 200], [34, 236], [41, 158], [44, 146], [46.5, 330], [50, 560], [60, 700]]) , hop = run * k.abs(k.sin(D / 70)) * 34, A = ['.......##.', '......##..', '.....##...', '....####..', '..######x#', '.########.', 'o########.', '..##..##..', '..##..##..'], B = ['....#####..', '......####.', '..#######x#', 'o#########.', '.########..', '##......##.', '#........##'], C = ['.....##....', '....####.##', '..######x#.', 'o########..', '.########..', '...##.##...', '..##..#....']; const wa = 1 - k.seg(t, 9.2, 9.7), sB = k.sin(D / 70 * 2), wB = k.seg(k.max(sB, t > 46.6 ? k.sin(t * 9) : -1), -.55, .55), W3 = [[A, wa], [B, (1 - wa) * wB], [C, (1 - wa) * (1 - wB)]], weave = (x, y, c, s) => { for (let j = 0; j < 9; j++) for (let i = 0; i < 11; i++) { let v = 0, ch = '.', m = 0; for (const [F, w] of W3) { const h = (F[j] || '')[i] || '.'; if (h !== '.') { v += w; if (w > m) { m = w; ch = h; } } } if (v > .06) { const z = (s - 1.5) * k.min(1, v); k.box(x + (i + .5) * s - z / 2, y + (j + .5) * s - z / 2, z, z, ch === '#' ? c : ch === 'o' ? pale : deep, 2); } } }; weave(hx, -150 + (t > 46.5 && t < 56 ? -34 * k.abs(k.sin(t * 5)) : -hop) + 30 * k.sin(D / 900), k.mix(pale, '#C98F5A', .55), 14);
+      });
+    });
+    // the sleeper, on his side: only the paws know
+    const tw = k.pulse(t, 3, 8, .1) * .35 + run, wk = k.pulse(t, 46.5, 57, .12), dd = 40 + 16 * k.sin(t * 9) * tw * (1 - run) + D * .42, br = 1 + .012 * k.osc(t, 3.4), jolt = 6 * k.sin(t * 22) * run; k.at(-120 + 16 * run + jolt * .3, 175 + ry, -.05 + .02 * k.sin(D / 60) * run, 1, () => { k.oval(-10, -128, 250, 118, 0, k.a(deep, .32)); k.at(0, 8, 0, br, () => { const h = k.beast(0, 0, 236, { look: { kind: 'dog', color: '#C9A06E', patch: '#F1E4CC', collar: pop }, pose: 'run', dist: dd, amb: .2, eyes: k.seg(wk, .3, .8) * k.blink(t, 3), wag: tw > .3 ? .5 * k.sin(t * 13) : .1 * k.osc(t, 3), tilt: .08 * k.sin(t * 8) * run - .2 * wk, headY: .05, tongue: t > 25 && t < 45 || t > 50 }); if (wk < .3) { const m = k.max(0, k.sin(t * 6.3)) * run; if (m > .5) k.range(3, i => k.line([[h.head[0] + 92 + 24 * (m), h.head[1] - 20 + i * 24], [h.head[0] + 118 + 24 * m, h.head[1] - 28 + i * 32]], k.a(pale, m), 6)); } }); });
+    // moonlit window lies over everybody
+    k.blend('screen', () => { for (const [a, b] of [[0, 0], [1, 0], [0, 1], [1, 1]]) { const x = -560 + a * 210 + b * 60, y = -430 + b * 230; k.poly([[x, y], [x + 190, y], [x + 245, y + 210], [x + 55, y + 210]], k.a(soft, .16)); } });
+    k.at(k.tall ? 330 : 560, k.tall ? 470 : 330, .5, 1, () => { k.tube([[-60, 0], [60, 0]], 28, pale); for (const s of [-1, 1]) for (const q of [-13, 13]) k.circle(s * 66, q, 19, pale); }); k.vignette(deep, .55);
+  },
+};

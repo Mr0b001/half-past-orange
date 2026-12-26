@@ -1,0 +1,26 @@
+# idea: a canon with a pupil who cannot wait: he comes in two bars late, then one, then none, and gallops off alone; after he has been wound up properly he walks arm in arm with the old one
+# plan: 0 cello, the even pace, ticks in the piano; 4 flute two bars behind; 17 one behind; 25 level, and away; 28.5 he listens at the glass: G minor, a small quick heart; 37.5 wound up half a step higher, the piano has the tune; 45 both together; 54.4 one low, one high
+# tune: long-short, long-short, up a third and down a fifth; second bar hangs on; third bar has the only dot
+key G major
+meter 6/8
+tempo 96
+start 0.4
+transpose -1
+hit 28.5 = 16.1
+hit 37.5 = 21.1
+ped half
+chords: | G D7 | G D7 | Em Am7 | G D7 | G D7 | Em Am7 | G/B D7 | G D7 | G D7 | Em Am7 | G/B D7 | G D7 | G D7 | Em Am7 | D7 | Gm | Ebmaj7 | Cm | Fm | Eb7 | Ab Eb7 | Ab Eb7 | Ab Eb7 | Ab Eb7 | Ab Eb7 | Fm Bbm7 | Ab/C Eb7 | Fb Eb7 | Ab | Ab |
+s: mf | ( G3q B3e A3q D3e ) | ( B3q. C4q' ) A3e' | ( D4e. C4s B3e A3q' ) F#3e' | ( B3q G3e D3q' ) ze | mp ( G3q B3e A3q D3e ) | ( B3q. C4q' ) A3e' | ( D4e. C4s B3e A3q' ) F#3e' | ( B3q G3e D3q' ) ze | ( G3q B3e A3q D3e ) | ( B3q. C4q' ) A3e' | ( D4e. C4s B3e A3q' ) F#3e' | B3q' G3e' D3q' ze | cresc ( G3q B3e A3q D3e ) | ( B3q. C4q' ) A3e' | D4e' zq zq. |
+s: mp | ( Bb3q. G3q D3e | G3h. ) | ( Eb3q. G3q C4e | Ab3q. F3q. ) | cresc ( G3q Bb3e Db4q. ) | p Ab3e' zq zq Eb3e' | Ab3e' zq zq. | Z | cresc ( Ab3q Bb3e Db4q ) Eb3e' |
+s: mf | ( Ab3q C4e Bb3q Eb3e ) | ( C4q. Db4q' ) Bb3e' | ( Eb4e. Db4s C4e Bb3q' ) G3e' | ( B3q Ab3e Bb3q G3e ) | Ab3q.' zq. | Z |
+f: mf | Z2 | ( G5q B5e A5q D5e ) | ( B5q. C6q' ) A5e' | ( D6e. C6s B5e A5q' ) F#5e' | ( B5q G5e D5q' ) ze | ( G5q B5e A5q D5e ) | ( B5q. C6q' ) A5e' | ( D6e. C6s B5e A5q' ) F#5e' | ( G5q B5e A5q D5e ) | ( B5q. C6q' ) A5e' | ( D6e. C6s B5e A5q' ) F#5e' | cresc ( B5q G5e D5q' ) A5e' | ( B5q. C6q' ) A5e' | f ( D6s C6s B5s A5s ) F#5e' ( C6s B5s A5s F#5s ) D5e' |
+f: p | Z2 | zq. ( G4q C5e | F5q. C5q. ) | ( Bb4q G4e Db5q. ) | mp zq. Eb5s' F5s' Eb5s' F5s' Eb5e' | zq. Eb5e' F5e' Eb5e' | zq. zq Eb5e' | Z |
+f: mf | ( Ab5q C6e Bb5q Eb5e ) | ( C6q. Db6q' ) Bb5e' | ( Eb6e. Db6s C6e Bb5q' ) G5e' | ( B5q Ab5e Bb5q G5e ) | Eb5q.' zq. | Ab5q.' zq. |
+p: p | [G4 D5]e' zq [F#4 C5]e' zq | [G4 B4]e' zq [F#4 C5]e' zq | [G4 B4]e' zq [E4 C5]e' zq | [G4 B4]e' zq [F#4 C5]e' zq | ze [G4 B4]e' ze zq. | ze [G4 B4]e' zq [E4 C5]e' ze | ze [G4 B4]e' [G4 B4]e' zq. | ze [G4 B4]e' zq [F#4 C5]e' ze |
+p: p | zq B4e' C5e' ze F#4e' | zq B4e' zq. | zq B4e' zq. | zq B4e' zq. | cresc ze G4e' B4e' C5e' zq | ze G4e' B4e' C5e' A4e' E4e' | [F#4 A4 C5]e' zq zq. |
+p: pp | D5s' D5s' zq D5s' D5s' zq | D5s' D5s' zq D5s' D5s' zq | C5s' C5s' zq zq. | C5s' C5s' zq zq. | cresc zq. [G4 Db5]q. |
+p: mf | ( Ab4q C5e Bb4q Eb4e ) | ( C5q. Db5q' ) Bb4e' | ( Eb5e. Db5s C5e Bb4q' ) G4e' | ( C5q Ab4e Eb4q' ) ze |
+p: mp | ze [Ab4 C5]e' zq zq | ze [Ab4 C5]e' zq [Ab4 Db5]e' ze | ze [Ab4 C5]e' zq zq | zq. ze [G4 Db5]e' ze | [Ab4 C5]e' zq [Ab4 C5]e' zq | Z |
+p2: p | G2q.' D2q.' | G2q.' D2q.' | E2q.' A2q.' | G2q.' D2q.' | G2q ze D3q ze | E2q ze A2q ze | B2q ze D3q ze | G2q ze D2q ze | G2q.' D2q.' | E2q.' A2q E2e | B2q.' D3q A2e | G2q.' D2q' ze | cresc G2q D3e D2q A2e | E2q B2e A2q C3e | D3e' zq zq. |
+p2: pp | G2h. | ( Eb2q. Bb2q. ) | C2h. | ( F2q. C3q. ) | cresc Eb2h. | mp Ab2q ze Eb2q ze | Ab2q ze Eb2q ze | Ab2q ze Eb2q Bb2e | Ab2q Eb3e Eb3q' ze |
+p2: mp | Ab2q Eb3e Eb2q Bb2e | F2q C3e Bb2q F2e | C3q Ab2e Eb3q Bb2e | E2q B2e Eb2q' ze | Ab2q.' zq. | Ab1q.' zq. |

@@ -1,0 +1,20 @@
+# idea: upstairs the street cooks on one chord that will not resolve; downstairs is a club with twelve degrees, and every visitor brings an instrument
+# plan: 0 upbeat; Jozef's accordion and a walking bass, sus chords; 16 the first crunch: E minor at last; 17 a second tune, cooler, piano answers; 35 the tune higher, the piano answers in the holes; 45 the dog: bassoon walks down the stairs by itself; 47 last chorus; 53 all stop, the bass does not notice
+# tune: a swinging pick-up, a held blue note, then three lazy steps home
+key E minor
+meter 4/4
+tempo 122
+start 0.5
+swing .62
+hit 45.0 = 24.1
+chords: | N | A7sus4 | D7sus4 | A7sus4 | B7sus4 | A7sus4 | D7sus4 | B7sus4 | Em7 | A7 | Em7 | A7 F#7b5 | Cmaj7 | B7 | Em7 | G7 | Cmaj7 | F#m7b5 B7 | Em7 A7 | Am7 | D7 | Gmaj7 | F#m7b5 B7 | Em | Em | Am7 | B7 | Em9 | N |
+a: mf | zh zq ( D4e E4e ) | G4q. A4e zh | ( C5q. A4e ) G4e' E4e' zq | zh ( D4e E4e G4e A4e ) | F#4q. E4e zh | mf G4q. A4e zq D5q> | ( C5e A4e ) G4e' A4e' zh | F#4h zq ( D4e E4e ) |
+a: mf | G4q. B4e zq ( B4e D5e ) | ( E5q. C#5e ) A4q' zq | zq G4e' B4e' ( E5e D5e ) B4q' | ( C#5q. A4e C5q A#4e ) ze | p [G4 B4]h. zq | [F#4 A4]h zh | Z | zh mp ( D4e E4e F4e G4e ) |
+a: mf | ( B4q. G4e ) E4e' G4e' zq | ( A4e C5e ) E5q' ( D#5e B4e ) A4q' | G4q. B4e ( C#5e E5e G5q ) | f ( E5q. C5e ) A4e' C5e' zq | ( F#5e E5e D5e C5e ) A4q. B4e | ( D5q. B4e ) F#4q' ( G4e A4e ) | dim C5h ( B4q A4q ) | p [G4 B4]q' zq zh |
+a: mf | Z | zq ( E4e G4e ) ( C5q. A4e ) | ( F#4e A4e ) D#5q' ( C5e A4e ) B4q' | [D4 F#4 G4]q'> zq zh | Z |
+b: mf | Z | A1q E2q G2q E2q | D2q F#2q A2q G2q | A2q G2q E2q C2q | B1q F#2q E2q B1q | A1q C#2q E2q F2q | D2q A2q G2q F#2q | B1q D#2q F#2q B2q | E2q G2q B2q G2q | A2q E2q C#2q A1q | E2q F#2q G2q B2q | A2q C#3q C3q F#2q | mp C2q E2q G2q A2q | B2q A2q F#2q D#2q | E2q B2q D3q B2q | G2q F2q D2q G1q |
+b: mf | C2q G2q E2q C2q | F#2q A2q B2q D#2q | E2q D2q C#2q A1q | A1q C2q E2q G2q | D2q A2q F#2q D2q | G2q F#2q D2q B1q | F#2q C3q B2q F#2q | E2q' zq zh | p E2q' zq B1q' zq | mf A1q C2q E2q A2q | B2q A2q F#2q D#2q | E2q'> E2q G2q F#2q | p E2q B1q E2q' zq |
+p: p | Z2 | zh zq. [F#3 C4 G4]e' | Z | zq. [A3 E4]e' zh | zq [G3 D4]q' zh | zq. [F#3 C4 E4]e' zq zq | zq [A3 D#4]q' zh | zq. [G3 D4]e' zq [G3 D4]q' | zq [G3 C#4]q' zq. [G3 C#4]e' | zh zq. [G3 D4]e' | zq [G3 C#4]q' zq [E4 A#4]q' |
+p: f | zq ( B4e D5e ) G5q. E5e | ( D#5e F#5e ) A5q' zq ( F#5e E5e ) | ( D5e B4e ) G4q' zq. B4e | ( D5q. B4e F4q ) zq | p zq. [E4 G4 B4]e' zh | zq [E4 A4 C5]q' zq. [D#4 A4]e' | zq [D4 G4 B4]q' zq [G4 C#5]q' | zq. [G4 C5]e' zq [G4 C5]q' |
+p: p | zq [F#4 C5]q' zq ( A5e F#5e ) | zq B4e' D5e' zq. G5e' | zq [E4 A4 C5]q' zq [D#4 A4]q' | Z | pp zh ze [G4 B4]e' zq | p zq. [G3 C4 E4]e' zh | zq [A3 D#4]q' zq [A3 D#4 A4]q' | mf [G3 D4 F#4]q'> zq zh | Z |
+r: mf | Z23 | E3q' B3q' ( A3e G3e ) F#3q' | E3q' D3e' C#3e' B2q' zq | ( C3h E3h ) | ( D#3h F#3q A3q ) | E3q'> zq zh | Z |

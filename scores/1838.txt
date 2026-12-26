@@ -1,0 +1,24 @@
+# idea: she counts tiles to a swinging little song; every wave cuts it in two, and she goes on exactly from the tile where she stopped, until the last one is counted
+# plan: 1 flute and walking bass: tiles one to three; 7 first wave: the walk stops, wide triplets, G flat; 17 on from tile four; 23 second wave, short, with a kick; 27 where were we: piano, then flute; 33 the great wave; 47 tiles four to eight, at last to the end; two low steps
+# tune: an upbeat, a sixth up that sinks, two short tiles and a long one; it needs eight bars and gets them only once
+key Bb major
+meter 4/4
+tempo 120
+swing .62
+start 1.0
+chords: | Bb6 | Gm7 | Bb/D | Gbmaj7 | Gbmaj7 | Ebm7 | F7 | F7 | Ebmaj7 | Gm7 | C7 | Dbmaj7 | Gb7 | Bb6 | Gm7 | Bb/D | Gbmaj7 | Gbmaj7 | Ebm7 | Abm7 | Cbmaj7 | Cm7b5 | F7 | Ebmaj7 | Gm7 | C7 | F7 | Bb |
+f: mf | zq. F4e D5q> C5q' | Bb4e' C5e' ze D5e_ D5q zq | zq. F4e D5q> F5q' | cresc ( Db5q. F5e Bb5h_ | Bb5q Ab5q F5h ) | dim ( Gb5q. F5e Eb5h ) | ( C5q Eb5q A4h ) | Z |
+f: mf | G5e' F5e' ze D5e_ D5q zq | zq. D5e G5q> F5q' | ( E5e D5e ) C5q' zq ( G4e Bb4e ) | cresc ( C5q. Eb5e Ab5h ) | ( Ab5q Gb5q ) zq Bb5q'> | Z | mp Bb4e' C5e' ze D5e_ D5q zq | mf zq. F4e D5q> F5q' |
+f: f | ( Db5q. F5e Bb5h_ | Bb5q Ab5q F5q Db5q ) | ( Eb5q. Gb5e Bb5h_ | Bb5q Cb6q Ab5q Gb5q ) | ( Bb5h. Gb5q ) | dim ( Gb5q. Eb5e C5h ) | ( A4h C5q ) zq |
+f: mf | G5e' F5e' ze D5e_ D5q zq | zq. D5e G5q> F5q' | ( E5e D5e ) C5q' zq ( G4e Bb4e ) | A4e' C5e' ze Eb5e_ Eb5q D5q' | Bb4q'> zq zh |
+p: p | zq [F3 Bb3 D4]q' zq. [F3 Bb3 D4]e' | zq [F3 Bb3 D4]q' zh | zq [F3 Bb3 D4]q' zq. [F3 Bb3 D4]e' | mp zh ( F4e3 Bb4e3 Db5e3 F5q ) | zh ( Db5e3 Bb4e3 F4e3 Db4q ) | zh ( Gb4e3 Bb4e3 Eb5e3 Gb5q ) | zh ( A4e3 C5e3 Eb5e3 F5q ) | p zq C5e' Eb5e' zq. A4e' |
+p: p | zq [G3 Bb3 D4]q' zq. [G3 Bb3 D4]e' | zq [F3 Bb3 D4]q' zh | zq [E3 Bb3 D4]q' zq. [E3 Bb3 D4]e' | mp zh ( Ab4e3 C5e3 F5e3 Ab5q ) | zq ( Gb4e3 Bb4e3 Db5e3 ) Fb5q'> zq | mf zq. F4e D5q> C5q' | p zq [F3 Bb3 D4]q' zh | zq [F3 Bb3 D4]q' zq. [F3 Bb3 D4]e' |
+p: mf | zh ( F4e3 Bb4e3 Db5e3 F5e3 Db5e3 Bb4e3 ) | zh ( Db5e3 Bb4e3 F4e3 Db4q ) | zh ( Gb4e3 Bb4e3 Db5e3 Eb5e3 Db5e3 Bb4e3 ) | zh ( Ab4e3 Cb5e3 Eb5e3 Gb5e3 Eb5e3 Cb5e3 ) | zh ( Gb4e3 Bb4e3 Eb5e3 Gb5e3 Eb5e3 Bb4e3 ) | dim zh ( Gb4e3 Bb4e3 C5e3 Eb5q ) | zh ( Eb4e3 A4e3 C5e3 Eb5q ) |
+p: p | zq [G3 Bb3 D4]q' zq. [G3 Bb3 D4]e' | zq [F3 Bb3 D4]q' zh | zq [E3 Bb3 D4]q' zq. [E3 Bb3 D4]e' | zq [A3 Eb4]q' zq [A3 Eb4]q' | mf [F3 Bb3 D4]q'> zq zh |
+# the waves
+p2: mp | Z3 | ( Gb2e3 Db3e3 F3e3 Bb3q ) zh | ( Gb2e3 Db3e3 F3e3 Bb3q ) zh | ( Eb2e3 Bb2e3 Gb3e3 Db4q ) zh | dim ( F2e3 C3e3 Eb3e3 A3q ) zh | Z4 | ( Db2e3 Ab2e3 F3e3 C4q ) zh | [Gb2 Db3]q' zq zh | Z3 |
+p2: mf | ( Gb2e3 Db3e3 F3e3 Bb3q ) zh | ( Gb2e3 Db3e3 F3e3 Bb3q ) zh | ( Eb2e3 Bb2e3 Gb3e3 Db4q ) zh | ( Ab2e3 Eb3e3 Gb3e3 Cb4q ) zh | ( Cb3e3 Gb3e3 Bb3e3 Eb4q ) zh | dim ( C3e3 Gb3e3 Bb3e3 Eb4q ) zh | ( F2e3 C3e3 Eb3e3 A3q ) zh | Z5 |
+b: mp | Bb1q D2q F2q D2q | G2q F2q D2q Bb1q | D2q F2q Bb2q F2q | Gb1h. zq | Gb1h Db2h | Eb2h. zq | F2h. zq | F2q' zq C2q' zq |
+b: mp | Eb2q G2q Bb2q A2q | G2q D2q F2q D2q | C2q E2q G2q Bb2q | Db2h. zq | Gb1h zq F1q | Bb1q D2q F2q D2q | G2q A2q Bb2q D3q | D3q Bb2q F2q D2q |
+b: mf | Gb1h Db2h | Gb2h Db2h | Eb2h Bb1h | Ab1h Eb2h | Cb2h Gb2h | dim C2h. zq | F1h C2q zq |
+b: mp | Eb2q G2q Bb2q A2q | G2q Bb2q D3q F2q | C3q Bb2q G2q E2q | F2q A2q C3q F2q | mf Bb2q'> zq Bb1q'> zq |

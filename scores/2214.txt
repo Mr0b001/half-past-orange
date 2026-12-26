@@ -1,0 +1,24 @@
+# idea: a code has four digits and the machine has five beats: four notes and a beep; the lady whispers them, the man has them in his hips, the boy finds the major, the cat sits down on all four at once, and only then the machine is content
+# plan: 0 pizzicato whispers the code, the piano beeps; 5 her tune; 14 bassoon swings the same four notes; 24 his hips take him to C; 31.8 the boy: B flat major, everything quick; 43.6 the cat: a handful of keys, silence; 46 code and hips together; 53.5 beep, major
+# tune: a sixth up, one step back, one more: four notes, and a hole for the beep; every visitor has another rhythm for them
+key A minor
+meter 5/4
+tempo 124.2
+start 0.4
+swing .6
+ped half
+transpose 1
+hit 31.8 = 14.1
+hit 43.6 = 18.5
+chords: | Am | Am | D7 | Am | F7 | E7 | Am | Am | Dm | Am/C | F7 | Bm7b5 | E7 | A | D | A/C# | Bm7 | E7 | Am | Am | F7 | E7 | A |
+v: mp | E4q' C5q' B4e' A4e' zh | ze E4e' C5q' B4e' A4e' zh | zq D5e' F#5e' E5q' D5e' C5e' ze B4e' | C5q' A4q' E4e' ze zh | p zq Eb5e' C5e' A4q' zq C5e' ze | zq D5e' B4e' G#4q' zh | Z | zh. E5e' C5e' zq | Z | zh. C5e' E5e' zq | Z | zh. F5e' D5e' zq | zh G#4e' B4e' D5q' zq |
+v: mf | E5e' E5e' C#6q' B5e' A5e' ze E5e' zq | F#5e' F#5e' D6q' C#6e' B5e' ze A5e' zq | p zq E5e' A5e' ze C#5e' zh | zq F#5e' D5e' ze B4e' zh | zq G#5e' E5e' D5e' ze zh | Z | mp E4q' C5q' B4e' A4e' zh | ze Eb5e' C5q' A4e' F4e' zh | zq D5e' B4e' G#4q' zh | mp E4q' C#5q' B4e' A4e' zh |
+r: mf | Z6 | ( E3q. C4e B3e A3q. ) zq | ( E3q. C4e D#4e E4q. ) zq | ( F3q. D4e C4e A3q. ) zq | ( E4q. C4e B3e A3q. ) zq | ( A3q. Eb4e D4e C4q. ) zq | ( F3q A3e D4e_ D4q. ) B3e' zq | cresc ( G#3q B3e D4e_ D4q F4q ) zq |
+r: p | E4q' zh. zq | Z | ( E3q. C#4e B3e A3q. ) zq | ( F#3q. D4e C#4e B3q. ) zq | ( G#3q. B3e ) D4q' zh | Z | mf ( E3q. C4e B3e A3q. ) zq | ( A3q. Eb4e D4e C4q. ) zq | ( B3q. F4e E4e D4q. ) zq | C#4q' zh. A2q' |
+# the beep
+p: p | zh. zq mp [C5 E5]e' ze | p zq [C4 E4]q' zq. ze mp [C5 E5]e' ze | p zq [C4 F#4]q' zh mp [C5 F#5]e' ze | p zq [C4 E4]q' zq ( E4e G4e ) mp [C5 E5]e' ze | p zq [A3 Eb4]q' zh mp [A4 Eb5]e' ze | p zq [G#3 D4]q' zh mp [B4 E5]e' ze |
+p: p | zq [C4 E4]q' ze [C4 E4]e' zq [C5 E5]e' ze | zq [C4 E4]q' ze [C4 E4]e' zq [C5 E5]e' ze | zq [D4 F4]q' ze [D4 F4]e' zq [D5 F5]e' ze | zq [C4 E4]q' ze [C4 E4]e' zq [C5 E5]e' ze | zq [A3 Eb4]q' ze [A3 Eb4]e' zq [A4 Eb5]e' ze | zq [A3 D4]q' ze [A3 D4]e' zq [A4 D5]e' ze | zq [G#3 D4]q' zh [B4 E5]e' ze |
+p: p | zq [C#4 E4]q' zq [C#4 E4]q' [C#5 E5]e' ze | zq [D4 F#4]q' zq [D4 F#4]q' [D5 F#5]e' ze | mf A4e' A4e' E5q' D5e' C#5e' zq p [C#5 E5]e' ze | mf B4e' B4e' F#5q' E5e' D5e' zq p [B4 F#5]e' ze | p zq [G#3 D4]q' zh f [G#4 A4 Bb4 B4 D5]q'> | Z | p zq [C4 E4]q' ze [C4 E4]e' zq [C5 E5]e' ze | zq [A3 Eb4]q' ze [A3 Eb4]e' zq [A4 Eb5]e' ze | zq [G#3 D4]q' ze [G#3 D4]e' zq [B4 E5]e' ze | zq [C#4 E4]q' zh mp [A4 C#5 E5]e'> ze |
+p2: p | Z | A2q' zq E2q' zh | D2q' zq A2q' zq F#2q' | A2q' zq E2q' G2q' zq | F2q' zq C3q' zq A2q' | E2q' zq B2q' G#2q' zq |
+p2: mp | A2q E3q' A2q' E3q' zq | A2q E3q' A2q' G2q' F#2q' | D2q A2q' D3q' A2q' zq | C2q A2q' E3q' C3q' zq | F2q C3q' F2q' C3q' zq | B1q A2q' D3q' A2q' zq | E2q B2q' G#2q' E2q' zq |
+p2: mp | A2q' E3q' C#3q' E3q' zq | D2q' A2q' F#2q' A2q' zq | C#3q' A2q' E2q' A2q' zq | B1q' F#2q' B2q' F#2q' zq | E2q' B2q' zh. | zh p A1q' zq E2q' | mp A2q E3q' A2q' G2q' zq | F2q C3q' A2q' C3q' zq | E2q B2q' G#2q' E2q' zq | A1q' zh zq A1q' |

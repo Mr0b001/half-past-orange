@@ -1,0 +1,27 @@
+# idea: the swan's melody and the duck's are the same notes; the duck only leaves out the vanity
+# plan: 0 milk rocks in the piano, the flute draws a swan, and at the end of every fine line somebody quacks; 19.8 C sharp minor, the wings are improved, bassoon helps too much; 28.4 the pen slips: C major, soft and wide, the bassoon wades through the swan's tune; 39 hush, one last curl, stopped; 45 two quacks; 46.2 the same tune waddles, bassoon first, the flute gives in; 54.8 quack, quack
+# tune: a long note, a proud fourth and a third, a curl with a dot, down; as a duck three quick steps and the curl
+key E major
+meter 6/8
+tempo 84
+start 0.5
+hit 28.4 = 14.1
+hit 46.2 = 22.1
+chords: | E | E | F#m | A | B7 | E/G# | F#m7 | B7 | E | C#m | G#7 | A | F#m7 B7 | C | C | Am | F | Dm7 | B7 | E/B | B7 | E | A B7 | C#m E | F#m7 B7 | E |
+f: mf | Z | ( B4q. E5q G#5e | F#5e. G#5s F#5e C#5q.' ) | ( E5q. A5q C#6e | B5e. C#6s B5e F#5q.' ) | ( G#5q B5e E6q B5e | C#6e. B5s A5e F#5q.' ) | ( A5q F#5e D#5q C#5e | B4q.' ) zq. |
+f: mf | ( G#5q E5e C#5q.' ) | ( F#5e. G#5s F#5e ) ( D#5e F#5e G#5e ) | ( A5q E5e C#5q.' ) | ( C#5q E5e D#5q A4e ) |
+f: p | Z | zq. ze E5e' E5e' | Z | zq. ( A5e. G5s F5e ) | ( A4q. D5q F5e | D#5e. E5s D#5e B4q.' ) | Z | ( F#5q.' ) zq. |
+f: mf | Z | zq. zq ( D#5e | E5e' ) G#5e' C#6e' ( B5e. C#6s B5e ) | A5e' F#5e' E5e' D#5e' zq | Z |
+r: mp | Z | Z | zq. ze C#3e' C#3e' | Z | zq. B2e' ze B2e' | Z | zq. ( A3q F#3e | D#3q.' ) B2e' ze ze | zq. G#2e' ze E2e' |
+r: p | ( E3q. G#3q E3e | D#3q.' ) zq. | zq. ( C#3q E3e | F#3q.' ) ( B2q.' ) |
+r: mf | ( G2q. C3q E3e | D3e. E3s D3e G2q.' ) | ( C3q. E3q A3e | G3e. A3s G3e C3q.' ) | p ( D3q F3e ) A2q.' | Z | Z | mp zq. zq D#3e' |
+r: f | B2e' E3e' G#3e' ( F#3e. G#3s F#3e ) | C#3e' E3e' A3e' B3e' ze F#3e' | mf E3e' zq ze G#2e' G#2e' | zq F#3e' B2e' zq | mp E3e' E3e' ze zq. |
+p: p | zq. ( G#4e B4e E5e ) | zq [E4 G#4]e zq. | zq [C#4 F#4]e zq [C#4 F#4]e | zq [C#4 E4]e zq. | zq [D#4 A4]e zq [D#4 A4]e | zq [E4 G#4]e zq. | zq [E4 A4]e zq [C#4 E4]e | zq [D#4 A4]e zq. | zq. ( G#4e. A4s G#4e ) |
+p: pp | zq. ( E4e G#4e C#5e ) | zq [F#4 B#4]e' zq. | zq. ( E4e A4e C#5e ) | zq [C#4 E4]e zq [D#4 A4]e |
+p: mp | ~[C4 E4 G4]q. zq. | p zq [E4 G4]e' zq. | zq [E4 A4]e' zq [E4 A4]e' | zq [F4 A4]e' zq. | zq [F4 A4]e' zq [F4 A4]e' | [F#4 A4]q. zq. | pp ( B4e E5e G#5e B5q.' ) | zq. [A4 D#5]q.' |
+p: p | zq [G#4 B4]e' zq [G#4 B4]e' | [E4 A4]e' ze [E4 A4]e' [D#4 A4]e' zq | zq [E4 G#4]e' zq [E4 G#4]e' | [E4 A4]e' ze [E4 A4]e' [D#4 A4]e' zq | pp zq. ~[G#4 B4 E5]q. |
+p2: p | E2e B2e G#3e B2q. | E2e B2e G#3e B2e E2q | F#2e C#3e A3e C#3q. | A1e E2e C#3e E2e A2q | B1e F#2e A2e D#3q. | G#2q E3e B3q. | F#2e C#3e E3e C#3e A2q | B1q F#2e A2q. | E2e B2e E3e B2q. |
+p2: p | zq G#2e C#3q. | zq D#3e F#3q D#3e | zq E2e C#3q. | zq E3e B2q. | mp [C2 G2]q. zq. | Z | Z | Z | Z | p B1q. zq. | pp B1h. | B1q.' zq. | Z4 | [E2 B2]h. |
+b: p | Z9 | C#2q' ze G#1q' ze | G#1q' ze zq. | A1q' ze E2q' ze | F#1q' ze B1q' ze | Z | C2q' ze G1q' ze | A1q' ze E2q' ze | F2q' ze C2q' ze | D2q' ze A1q' ze | Z | Z | Z |
+b: mp | E2q' ze B1q' ze | A1q' ze B1q' ze | C#2q' ze E2q' D#2e' | F#2q' ze B1e' zq | p E2e' zq zq. |
+# heard: a vain white swan is drawn, the hand slips, and the same melody gets up and waddles off, content

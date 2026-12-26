@@ -1,0 +1,22 @@
+# idea: rewinding: we hear a summer song backwards, every phrase long note first, and like it already; only the last bars play it the right way round and we have known it all along
+# plan: 0 bossa with the tune running backwards, flute; 14 the knot: flute and piano pull the same three notes in threes against the four; 26 E flat, the ribbon hangs in the lamp light, piano sings backwards and slowly begins to find the other direction; 45.8 the lid: only the wheels tick; 51.4 play: the tune forwards, G major, both hands and flute
+# tune: forwards long–short–looong up a fourth; backwards looong–short–long, falling into its own beginning
+key G major
+meter 4/4
+tempo 120
+start 0.5
+transpose -1
+hit 14.0 = 8.1
+hit 26.0 = 14.1
+hit 45.8 = 24.1
+hit 51.4 = 27.1
+chords: | Gmaj7 | Em7 | C6 | Am7 | Bm7 | G/B | D7 | D7 | D#dim7 | D#dim7 | Em7 | F7 | F7 | Ebmaj7 | Cm7 | Abmaj7 | Bb7 | Gm7 | Cm7 | A7 | Am7 D7 | G/B | Cm6 | N | N | N | Gmaj7 | Em7 | G6 |
+f: mf | ( E5h A5e B5q. | G5h E5e D5q. ) | ( D5h G5e A5q. | E5h. ) zq | ( A5h E5e F#5q. | G5h D5e B4q. ) | ( A5q F#5q E5h ) |
+f: mp | ( D5e C5e A4e D5e C5e A4e ) zq | ze ( D#5e C5e A4e D#5e C5e A4e ) ze | zq ( F#5e D#5e C5e F#5e D#5e C5e ) | mf ( G5h B5e E5q. ) | ( A5e F5e Eb5e A5e F5e Eb5e ) zq | ( C5h. ) zq |
+f: p | Z | zh ( G5h | C6h G5h ) | F5h. zq | Z | zh ( Eb5h | E5h G5h ) | ( C5h F#5h ) | mp ( D5q. E5e G5h | A5q G5e Eb5e C5h ) | Z3 | mf ( D5q. E5e G5h | B5q. A5e E5h | D5h. ) zq |
+p: p | [F#4 B4]q. [F#4 B4]e' zq [F#4 B4]q' | zq [D4 G4]q' zq. [D4 G4]e' | [E4 G4]q. [E4 G4]e' zq [E4 G4]q' | zq [C4 G4]q' zq. [C4 G4]e' | [D4 F#4]q. [D4 F#4]e' zq [D4 F#4]q' | zq [D4 G4]q' zq. [D4 G4]e' | [C4 F#4]q. [C4 F#4]e' zh |
+p: mp | zq ( F#4e A4e C5e F#4e A4e C5e ) | ( F#4e A4e C5e F#4e A4e C5e ) zq | ze ( A4e C5e D#5e A4e C5e D#5e ) ze | zq [D4 G4]q' zq. [D4 G4]e' | zq ( Eb4e A4e C5e Eb4e A4e C5e ) | dim ( Eb4e A4e C5e Eb4e A4q ) zq |
+p: mf | ( Bb4h D5e G5q. | F5h Eb5e C5q. ) | ( G4h C5e Eb5q. | D5h Bb4e Ab4q. ) | ( D5h F5e Bb5q. | G5h Eb5e C5q. ) | ( C#5q. E5e A5h | G5q. E5e D5h ) | p zq [G4 B4]q' zq. [G4 B4]e' | [G4 A4]h zh | pp G4e' zq. zh | zq. G4e' zq. G4e' | zq. G4e' ze ( A4e B4e C5e ) | mf [D4 F#4 B4]q. [D4 F#4 B4]e' zq [D4 F#4 B4]q' | zq [D4 G4 B4]q' zq. [D4 G4 B4]e' | ze [E4 A4]e' zq ~[D4 G4 B4]h |
+p2: p | Z7 | Z6 | Eb2e Bb2e G3e Bb3e D4h | C2e G2e Eb3e Bb3e Eb3h | Ab2e Eb3e C4e Eb4e C4h | Bb1e F2e D3e Ab3e D3h | G2e D3e Bb3e D4e Bb3h | C2e G2e Eb3e G3e Bb3h | A1e E2e C#3e G3e C#3h | A1e E2e C3e E3e D2h | B1h D3h | C2h A2h | Z6 |
+b: mp | G2q. D2e_ D2q D2q' | E2q. B2e_ B2q E2q' | C2q. G2e_ G2q C2q' | A2q. E2e_ E2q A1q' | B1q. F#2e_ F#2q B1q' | G2q. D2e_ D2q B1q' | D2q. A2e_ A2q D2q' | D2h zq D2q' | D#2h zq D#2q' | zh D#2h | E2q. B2e_ B2q E2q' | F2h zq F2q' | F2q' zq zh |
+b: p | Z8 | B1q. D2e_ D2h | C2h zh | Z | Z | zh zq D2q' | mf G2q. D2e_ D2q D2q' | E2q. B1e_ B1q E2q' | A1e' D2e' zq G1h |

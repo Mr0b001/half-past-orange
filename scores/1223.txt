@@ -1,0 +1,29 @@
+# idea: work and lunch are the same tune; lunch is only half as fast and lies on its back
+# plan: 0 the bee, flute, a jig in G with a raised fourth, darting and standing still; 14.8 wings off; 16 in the cup: E flat, the cello sings the jig at half speed; 26.6 gold: B major, flute has it, cello underneath; 38 out again, slightly drunk: every jig bar is finished at lunch speed; 50 home with the full bags; the flower closes on the last slow bar
+# tune: a buzz round one note, a hop up, a fall of a sixth, and a stop on a note that is a little too bright
+key G lydian
+meter 6/8
+tempo 138
+start 0.5
+hit 16.2 = 13.1
+hit 50.0 = 39.1
+chords: | G | A/G G | G | D7 | Em7 | A7/C# | Am7 | D7 | G | A/G G | Em7 | Bb7 | Eb | Eb | F7 | Bb7 | Cm | Cm | Abm6 | Bb7 | B | B | C#7 | F# | E | E | C#m7 | F#7 | D7 | D7 | D7/C | G/B | G/B | A7/C# | D7 | Em | Cm6/Eb | D7 | G | A/G G | Cm6 | D7 | G |
+f: mf | ( G5s F#5s G5e A5e ) B5q' D5e' | E5q' C#5e' D5q' ze | ( G5s F#5s G5e A5e ) B5q' D6e' | ( C6q A5e ) F#5q' ze | ( E5s D#5s E5e F#5e ) G5q' B4e' | C#5q' A5e' G5q' ze | C5e' E5e' A5e' ( G5q E5e ) | F#5e' ze D5e' ( E5s D5s C5e A4e ) |
+f: mp | ( B4q. ) zq. | zq. zq ( D5e | G5s F#5s G5e A5e ) B5q' D5e' | dim ( D5q. Ab4q. ) | Z4 | Z | pp zq ( G4e Bb4e Eb5q | F5h D5q | Ab4h. ) |
+f: p | ( B4e A#4e B4q C#5q | D#5h F#4q ) | ( G#4h E#4q | F#4h. ) | mp ( E5e D#5e E5q F#5q | G#5h B4q ) | dim ( C#5h E5q | A#4h. ) | ( A4h. | mf C5s B4s C5e D5e ) zq. | ( C5s B4s C5e D5e ) F#5q' A5e' |
+f: mf | ( G5s F#5s G5e A5e ) zq. | Z | ( E5q' C#5e' ) zq. | Z | ( E5s D#5s E5e F#5e ) G5q' ze | Z | cresc ( D5s C#5s D5e E5e ) F#5e' A5e' C6e' |
+f: f | ( G5s F#5s G5e A5e ) B5q' D5e' | E5q' C#5e' D5q' G5e' | dim ( Eb5s D5s Eb5e G5e ) A5q' C6e' | p F#5q' ze zq. | Z |
+s: mp | Z2 | ( B3q. G3q. ) | ( F#3q. A3q. ) | ( G3h. ) | ( E3q. C#3q. ) | ( E3q. C4q. | A3q. ) zq. | Z | ( E3q. C#3q. ) | ( G3h. | F3q. D3q. ) |
+s: mf | ( Eb4e D4e Eb4q F4q | G4h Bb3q ) | ( C4h A3q | Bb3h. ) | ( C4e B3e C4q D4q | Eb4h G3q ) | ( F3e Ab3e Cb4h | Bb3h ) zq |
+s: p | ( D#3h F#3q | B3h. ) | ( B3h C#4q | A#3h F#3q ) | ( G#3h B3q | E4h. ) | ( C#4h G#3q | F#3h. | F#3h. ) | Z2 |
+s: mp | Z | ( B3h D3q ) | Z | ( A3h F#3q ) | Z | ( Eb3h C4q | A3h. ) |
+s: mf | G3q' B3e' D4q. | ( C#4q. B3q. ) | ( C4q. A3q G3e ) | ( F#3q. A3q ) ze | p ( G3e F#3e G3h ) |
+p: p | zq. B4q' ze | zq [A4 C#5]e' zq. | zq. B4q' ze | ze [F#4 C5]e' zq zq | zq. B4q' ze | zq E4e' zq G4e' | zq. ze C5e' ze | [F#4 C5]q' ze zq. |
+p: mf | ( G4s F#4s G4e A4e ) B4q' D4e' | E4q' C#4e' D4q' ze | p zq. [D4 G4]q' ze | ( F4e Ab4e D5e_ D5q. ) |
+p: pp | [G4 Bb4]h. | zq ( Bb4e G4q. ) | A4h. | zq ( Ab4e F4q. ) | G4h. | zq ( G4e Eb4q. ) | zq F4h | zq ( Ab4q F4q ) | ( D#5e F#5e B5h ) | zq F#5h | ( E#5e G#5e B5h ) | zq A#5h | ze ( B4e E5h ) | zq B4h | ( E4e G#4e B4h ) | ( E4q A#3q E4q ) | ( F#4q D4q C4q ) |
+p: p | zq. A4q' ze | zq. F#4q' ze | zq. ze D5e' B4e' | G4e' ze ze pp D4q. | zq. ze G4e' E4e' | pp F#4h. | p zq. ze B4e' G4e' | pp A4h. | p F#4e' zq C5e' zq |
+p: mp | zq B4e' zq B4e' | zq C#5e' zq B4e' | zq C5e' zq [Eb4 A4]e' | [D4 C5]q' ze pp ( A4e F#4e D4e ) | ~[B3 D4 G4]h. |
+p2: p | G2q. D3q. | G2q' ze zq. | G2h. | D3q' ze A2q' ze | E2h. | C#3q' ze zq. | A2q. E2q. | D2q' ze zq. | G2q. D3q. | G2q. zq. | E2q. B2q. | Bb1h. |
+p2: pp | Eb2q Bb2h | Eb2h. | F2q C3q Eb3q | Bb1h. | C2q G2q Eb3q | C2h. | Cb2q Ab2h | Bb1q F2q D3q | B1q F#2h | B2h. | C#2h. | F#2h. | E2q B2h | E2h. | C#2h. | F#2h. | D2q A2h |
+p2: p | D2q. A2q. | C3q' ze zq. | B2q' ze zq. | B1h. | C#3q' ze zq. | D2h. | E2q' ze zq. | Eb2h. | D2q. A2q' ze |
+p2: mp | G2q. D3q. | G2q. B2q. | C3q. G2q. | D2q. zq. | p [G1 D2]h. |

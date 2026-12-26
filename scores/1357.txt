@@ -1,0 +1,22 @@
+# idea: the man who has never knelt to anybody finds out that a shoe brush plays a waltz, and that it is better down there than up in his suit
+# plan: 0 he stands and hums, thin, no rhythm yet; 16.4 the brush: two quick strokes behind the beat, and the hum becomes a real vals; 31 E flat, piano alone: the sleeper's dream; 41 the last polish, big, up to an impossible D flat; 48.9 he has gone quiet, three small coins, G
+# tune: a skip up a chord, a long high note that leans down a semitone, and a bow
+key G major
+meter 3/4
+tempo 146
+start 0.5
+hit 16.4 = 14.1
+hit 48.9 = 40.1
+chords: | G | G | D/F# | D7 | Dm/F | E7 | Am | Am | Cm/Eb | G/D | A7 | D7 | D7 | G | G | D/F# | D7 | Dm/F | E7 | Am | Am/G | Cm/Eb | G/D | A7/C# | D7 | Eb | Eb/D | Cm | Cm/Bb | Ab | Fm7 | Bb7 | D7 | G/D | E7 | Am7 | Cm6 | D7 | Db7 | G | Cm/G | G | D7 | D7 | G |
+a: mp | zq D4e' G4e' B4q' | ( D5h C#5q ) | ( C5q. A4e F#4q ) | A4h zq | zq D4e' F4e' A4q' | ( E5h D5q ) | ( C5q. B4e A4q ) | E4h zq | zq ( G4e C5e Eb5q ) | ( D5h B4q ) | ( C#5q. B4e A4q ) | ( C5h F#4q ) | D4q' zh |
+a: mf | zq D4e' G4e' B4q' | ( D5q. E5e D5e C#5e ) | ( C5q. A4e F#4q ) | ( A4q. B4e C5q ) | zq D4e' F4e' A4q' | ( E5q. F5e E5e D5e ) | ( C5q. B4e A4q ) | ( E4q A4q C5q ) | zq ( G4e C5e Eb5q ) | ( G5h D5q ) | ( E5q. C#5e A4q ) | ( F#5q. E5e C5q ) |
+a: p | Bb4q' zh | Z3 | ( Eb4h. | F4h. ) | cresc ( Ab4h. | A4h. ) |
+a: f | ( G5h F#5e G5e ) | ( E5q. D5e B4q ) | ( A5h G5q ) | ( Eb5q. C5e A4q ) | ( C5q F#5q A5q ) | ( Ab5h F5q ) | p zq D4e' G4e' B4q' | ( C5h Eb5q ) | D5h. | Z | zh ( F#4q | G4q' ) zh |
+b: p | G2q zh | G2q zh | F#2q zh | D2q zq A2q | F2q zh | E2q zq G#2q | A2q zh | A2q zq E2q | Eb2q zh | D2q zh | A2q zq E2q | D2q zh | D2q' A2q' F#2q' |
+b: mp | G2q zq D2q | G2q zq D3q | F#2q zq A2q | D2q zq E2q | F2q zq A2q | E2q zq G#2q | A2q zq E2q | G2q zq A2q | Eb2q zq C3q | D3q zq B2q | C#3q zq A2q | D3q C3q A2q | Eb2q' zh | Z7 |
+b: mf | D2q zq G2q | E2q zq G#2q | A2q zq G2q | Eb2q zq A2q | D3q C3q A2q | Db3h Ab2q | p G2q zh | G2q zq D2q | G2q zh | D3q' zh | A2q' zh | G1q'> zh |
+p: p | Z2 | zq [A3 D4]q' zq | Z | zq [A3 D4]q' zq | Z | zq [C4 E4]q' zq | zq ( E5e D5e C5q ) | zq [C4 G4]q' zq | zq [B3 D4]q' zq | zq [C#4 G4]q' zq | zq [C4 F#4]q' zq | Z |
+p: p | ze [B3 D4]e' [B3 D4]e' ze zq | ze [B3 D4]e' [B3 D4]e' ze [B3 D4]q' | ze [A3 D4]e' [A3 D4]e' ze zq | ze [F#4 C5]e' [F#4 C5]e' ze zq | ze [A3 D4]e' [A3 D4]e' ze [A3 D4]q' | ze [G#3 D4]e' [G#3 D4]e' ze zq | ze [C4 E4]e' [C4 E4]e' ze zq | zq ( E5e D5e C5q ) | ze [C4 G4]e' [C4 G4]e' ze zq | ze [B3 D4]e' [B3 D4]e' ze [B3 D4]q' | ze [C#4 G4]e' [C#4 G4]e' ze zq | ze [C4 F#4]e' [C4 F#4]e' ze zq |
+p: mf | ( Bb4q. C5e Bb4q | G4q Eb5h ) | ( D5q. C5e G4q | C5h Eb5q ) | ( C5q. Db5e C5q | Ab4q F5h ) | ( D5q. C5e Bb4q | C5h F#4q ) |
+p: mp | ze [B3 D4]e' [B3 D4]e' ze [B3 D4]q' | ze [G#3 D4]e' [G#3 D4]e' ze zq | ze [C4 E4]e' [C4 E4]e' ze [C4 G4]q' | ze [C4 Eb4]e' [C4 Eb4]e' ze zq | [F#3 C4]q' [F#3 C4]q' [C4 F#4]q' | [Cb4 F4]h zq | p ze [B3 D4]e' [B3 D4]e' ze zq | ze [C4 G4]e' [C4 G4]e' ze zq | ze [B3 G4]e' [B3 G4]e' ze zq | zq [F#4 C5]q' zq | zq [F#4 A4]q' zq | [B3 D4 G4]q'> zh |
+p2: p | Z13 | Z12 | ( Eb2q Bb2e G3e Bb3q ) | ( D2q Bb2e G3e Bb2q ) | ( C2q G2e Eb3e G3q ) | ( Bb1q G2e Eb3e G2q ) | ( Ab1q Eb2e C3e Ab2q ) | ( F2q C3e Ab3e C3q ) | ( Bb1q F2e D3e Ab3q ) | ( D2q A2e F#3q. ) | Z12 |

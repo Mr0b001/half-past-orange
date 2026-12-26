@@ -1,0 +1,19 @@
+# idea: a white tune lies down on a wet semitone and gets up with stripes; it has noticed nothing and walks off just as elegantly
+# plan: 0 two chords, the lid and the card; 4 white tune, piano; 19 double bass alone, the cat's four paws, piano echoes; 26 asleep in B flat, very slow; 43 the tune again, every long note smeared with its neighbour; 54 a chord with paint on it
+# tune: a lazy third down, a dotted curl; the second time every downbeat has a green shadow a semitone above
+key A major
+meter 3/4
+tempo 97
+start 0.5
+hit 26.2 = 15.1
+hit 43.2 = 24.1
+chords: | A | Bb/A | A | E7/G# | D/F# | A/E | D | A/C# | E7 | A | N | N | N | N | Bbmaj7 | Bbmaj7 | Gm7/Bb | Gm7 | F/A | Bbmaj7 | Ebmaj7 | E7b9 | E7b9 | A | Bb/G# | D/F# | A/E | Bb/D | Bb E7 E7 | Bb/A |
+p: mp | ~[A3 E4 C#5]h. | ~[Bb3 F4 D5]h. | mf ( E5h C#5q | D5e. C#5s B4h ) | ( F#5h D5q | E5e. D5s C#5h ) | ( A5h F#5q | G#5q E5q C#5q ) | ( D5q B4q G#4q | A4h ) zq |
+p: p | Z | zq ( C#5q A4q ) | Z | zq ( D5q Bb4q ) | pp ( D5h. | A4h. ) | ( Bb4h D5q | F5h. ) | ( C5h A4q | D5h. ) | ( G4h Bb4q | G#4h. ) | Z |
+p: mf | F5g ( E5h C#5q | D5e. C#5s Bb4h ) | G5g ( F#5h D5q | E5e. D5s C#5h ) | Bb5g ( A5h F5q | F5e. E5s D5q G#4q ) | p ~[E4 Bb4 C#5 G#5]h. |
+p2: p | A2h. | A2h. | zq [E3 A3]h | zq [E3 B3]q zq | zq [F#3 A3]h | zq [E3 A3]q zq | zq [F#3 A3]h | zq [E3 A3]q zq | zq [G#3 D4]h | [E3 C#4]h zq |
+p2: pp | Z4 | zq [F3 A3]q [F3 A3]q | zq ( D4q C4q ) | zq [F3 Bb3]q [F3 Bb3]q | zq ( D4q Bb3q ) | zq [F3 C4]q [F3 C4]q | zq ( D4q F4q ) | zq [Eb3 D4]q [Eb3 D4]q | [E3 D4]h. | Z |
+p2: p | zq [E3 A3]h | zq [F3 Bb3]q zq | zq [F#3 A3]h | zq [E3 A3]q zq | zq [F3 Bb3]h | [F3 Bb3]q [E3 D4]q zq | [A2 F3]h. |
+b: mp | Z | Z | A2q zh | G#2q zq E2q | F#2q zh | E2q zq C#2q | D2q zh | C#2q zq A1q | E2q zh | A2q E2q A1q | A2q zq E2q | C#2h zq | Bb2q zq F2q | D2h zq |
+b: p | Bb1q. F2e Bb2q | F2q' zq D2q' | Bb1q. F2e Bb2q | G1q. D2e G2q | A1q. F2e A2q | Bb1q' zq F2q' | Eb2q. Bb1e Eb2q | E2q' zq B1q' | zh E2q |
+b: mp | A2q zq E2q | G#2h zq | F#2q zq D2q | E2q C#2q E2q | D2h zq | Bb1q E2q zq | A1h. |

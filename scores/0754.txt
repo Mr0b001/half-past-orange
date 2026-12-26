@@ -1,0 +1,21 @@
+# idea: a whole flock waltzes on beat one; somebody slips and lands on beat two; it is so elegant that in the end everybody does it
+# plan: 0 the last bars first; 4.5 fast waltz, heavy one, the flute draws necks; 25.4 slip: F major out of nowhere, a hole; 29 D minor, uncertain, accents on two; 37 the first tune with the new step; 49.4 all together, on two; 53 a chord with both legs in the air
+# tune: a long note, two quick ones down, a pose; after the slip exactly the other way round: two quick ones first, then the long note
+key A major
+meter 3/4
+tempo 180
+start 0.5
+hit 25.5 = 26.1
+hit 49.4 = 50.1
+ped bar
+chords: | E7 | E7 | A | A | A | A | F#7 | F#7 | Bm | Bm | E7 | E7 | A | A7 | D | Dm6 | A/E | F#7 | B7 | E7 | A | C#7 | F#m | D | E7 | F | F | F | Dm | Dm | G7 | G7 | C | C | E7 | E7 |
+chords: | A | A | F#7 | F#7 | Bm | Bm | E7 | E7 | D | D#dim7 | A/E | F#7 | B7 | E7 | A | A | Bb/A | Bb/A |
+f: mf | ( B5q. G#5e E5q ) | ( D5q F#5q G#5q ) | A5h zq | Z | ( C#6h B5e A5e ) | ( E5q. G#5e A5q ) | ( C#6h B5e A#5e ) | F#5h zq | ( D6h C#6e B5e ) | ( F#5q. G#5e B5q ) | ( D6h C#6e B5e ) | G#5h zq | ( E6h D6e C#6e ) | ( A5q. B5e G5q ) | ( F#5h E5e D5e ) | ( F5q. A5e B5q ) | ( C#6h B5e A5e ) | ( E5q F#5q A#5q ) | ( B5h A5e F#5e ) | G#5h zq | ( C#6h B5e A5e ) | ( G#5q F5q C#5q ) | ( A5h G#5e F#5e ) | ( D5q F#5q A5q ) | cresc ( B5q D6q E6q ) |
+f: p | Z | zq F5h'> | Z | ( D5e E5e F5h> ) | ( A5e G5e F5h> ) | ( G5e A5e B5h> ) | D5q' ( F5q G5q ) | ( G5e A5e C6h> ) | ( B5e A5e G5h> ) | mp ( B5e C6e D6h> ) | ( D6q B5q G#5q ) |
+f: f | ( A5e B5e C#6h> ) | ( E5e G#5e A5h> ) | ( A#5e B5e C#6h> ) | F#5q' F#5h> | ( B5e C#6e D6h> ) | ( F#5e G#5e B5h> ) | ( B5e C#6e D6h> ) | ( D6q B5q G#5q ) | ( F#5e A5e D6h> ) | ( F#5e A5e C6h> ) | ( A5e C#6e E6h> ) | ( C#6e B5e A#5h> ) | ( B5q D#6h> ) | zq D6q'> zq | zq C#6q'> zq | Z | p D5h._ | D5h. |
+p: p | zq [G#3 D4 E4]q' [G#3 D4 E4]q' | zq [G#3 D4 E4]q' zq | [A3 C#4 E4]q' [A3 C#4 E4]q' [A3 C#4 E4]q' | [A3 C#4 E4]q' zh | zq [A3 C#4]q' [A3 C#4]q' | zq [A3 C#4]q' zq | zq [A#3 E4]q' [A#3 E4]q' | zq zq ( C#5e E5e ) | zq [B3 D4]q' [B3 D4]q' | zq [B3 D4]q' zq | zq [B3 D4 G#4]q' [B3 D4]q' | zq zq ( B4e D5e ) | zq [C#4 E4]q' [C#4 E4]q' | zq [C#4 G4]q' zq | zq [D4 F#4]q' [D4 F#4]q' | zq [B3 F4]q' zq | zq [C#4 E4]q' [C#4 E4]q' | zq [A#3 E4]q' zq | zq [A3 D#4]q' [A3 D#4]q' | zq ( E5q D5q ) | zq [C#4 E4]q' [C#4 E4]q' | zq [B3 F4]q' zq | zq [A3 C#4]q' [A3 C#4]q' | zq [A3 D4 F#4]q' zq | [G#3 D4]q' [G#3 D4]q' [G#3 D4]q' |
+p: mf | ( C5q A4q F4q ) | Z | zq p [A3 C4]q'> zq | zq [A3 D4]q'> zq | zq [A3 F4]q'> zq | zq [B3 F4]q'> zq | zq ( F4e G4e B4q ) | zq [C4 E4]q'> zq | zq [C4 E4]q'> zq | zq [B3 D4]q'> zq | zq ( D4e E4e G#4q ) |
+p: mp | zq [A3 C#4 E4]q'> zq | zq [C#4 E4]q'> [A3 C#4]q' | zq [A#3 E4]q'> zq | zq ( C#5e E5e F#5q ) | zq [B3 D4]q'> zq | zq [B3 D4]q'> [B3 F#4]q' | zq [B3 D4]q'> zq | zq ( D5e E5e G#5q ) | zq [D4 F#4]q'> zq | zq [C4 F#4]q'> zq | zq [C#4 E4]q'> zq | zq [A#3 E4]q'> zq | zq [A3 D#4]q'> zq | mf zq [D4 G#4 D5]q'> zq | zq [E4 A4 C#5]q'> zq | zq mp E5q' C#5q' | p ~[D4 F4 Bb4]h._ | [D4 F4 Bb4]h. |
+p2: p | E2h zq | B1h zq | A2q' E2q' C#2q' | A1q' zh | A2h zq | E2h zq | F#2h zq | C#3q' zh | B2h zq | F#2h zq | E2h zq | B2q' zh | A2h zq | C#3h zq | D3h zq | D2h zq | E2h zq | F#2h zq | B2h zq | E2q' zh | A2h zq | C#3h zq | F#2h zq | D3h zq | E3q' D3q' B2q' |
+p2: mf | F2q'> zh | Z | p F2q' zh | D2q' zh | D3q' zh | G2q' zh | B2q' zh | C3q' zh | G2q' zh | E2q' zh | G#2q' zh |
+p2: mp | A2q' zh | E2q' zh | F#2q' zh | C#3q' zh | B2q' zh | F#2q' zh | E2q' zh | B2q' zh | D3q' zh | D#3q' zh | E3q' zh | F#2q' zh | B2q' zh | zq [E2 E3]q'> zq | zq [A1 A2]q'> zq | Z | p A1h._ | A1h. |

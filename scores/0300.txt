@@ -1,0 +1,24 @@
+# idea: the next card cannot wait: it trembles on one note at the end of every line, and each time it is not its turn; only the spider in the zero has all the time in the world
+# plan: 0 under the three strokes a dry bass, 3+3+2; 5.4 flute, a detective tune of 1974, E dorian; the violin is the card that trembles; 26 all press forward and stop dead; 33 the spider: C major, the same tune at half speed in the flute, a thread in the piano, the bass only pulses; 47 the groove again, on tiptoe, the card trembles longer and longer; a held breath; 54.3 it falls, five notes and a thump; and the next one trembles
+# tune: three dry steps up, a hole, a slide back down; then two late notes
+key E dorian
+transpose -1
+meter 4/4
+tempo 99
+start 0.5
+hit 33.0 = 14.1
+hit 47.0 = 20.1
+chords: | Em7 | Em7 | Em7 | Em7 | A7 | Em7 | Am7 | Em7 | C7 | B7 | Em7 | C7 F#m7b5 | B7 | Cmaj7 | Bm7 | Cmaj7 | Am7 | Fmaj7 | B7sus4 B7 | Em7 | C7 | B7 | Em |
+b: mf | E2q. E2e' zq B1e' D2e' | E2q. E2e' ze G2e' ( A2e B2e ) | E2q. E2e' zq B1e' D2e' | E2q. B2e' zq D3e' B2e' | A1q. A2e' zq G2e' E2e' | E2q. E2e' ze D2e' ( C#2e B1e ) | A1q. E2e' zq A2e' G2e' | E2q. B1e' zq D2e' E2e' | C2q. G2e' zq Bb2e' G2e' | B1q. F#2e' B2e' A2e' F#2e' D#2e' | mp E2e' E2e' zq zq E2e' E2e' | zq C2e' C2e' zq F#2e' F#2e' | B1e' B1e' B1e' B1e' B1q'> zq |
+b: p | C2q. zq zs zs zq | B1q. zq B2e' zq | C2q. zq G2e' zq | A1q. zq E2e' zq | F1q. zq C2e' zq | B1q. zq F#2e' zq |
+b: mp | E2q. E2e' zq B1e' D2e' | C2q. G2e' zq Bb2e' G2e' | B1q. F#2e' zh | E2q'> zq zh |
+f: mf | Z2 | E5e' G5e' A5e' zq ( Bb5s A5s G5e' ) E5e' | zq. D5e' E5q'> zq | E5e' G5e' B5e' zq ( A5s G5s A5e' ) F#5e' | zq. E5e' D5q'> zq | C5e' E5e' A5e' zq ( G5s F#5s E5e' ) C5e' | zq. B4e' E5q'> zq | ( Bb5e G5e ) E5e' zq ( G5s E5s C5e' ) E5e' | F#5q'> zq zh | f E5e' E5e' zq zq E5e' E5e' | zq G5e' G5e' zq A5e' A5e' | B5e' B5e' A5e' F#5e' B5q'> zq |
+f: mp | ( E5q. G5e A5h ) | ( Bb5e* A5e G5q E5q ) zq | ( E5q. G5e B5h ) | ( A5q. G5e E5q C5q' ) | ( A4q. C5e E5q. G5e | F#5h ) zh |
+f: p | E5e' G5e' A5e' zq ( Bb5s A5s G5e' ) E5e' | zq. D5e' E5q'> zq | Z | Z |
+v: p | Z | zh zq B4s' B4s' B4e' | Z | zh zq B4s' B4s' B4e' | Z | zh zq A4s' B4s' A4e' | zq. E4e' zh | zq zq zq B4s' B4s' B4e' | zq. E4e' zq G4e' E4e' | zq D#5s' D#5s' D#5e' zq D#5s' D#5s' D#5e' | zq B4e' B4e' zh | E4e' G4e' zq zh | F#4e' A4e' F#4e' A4e' D#5q'> zq |
+v: p | Z5 | Z | zh zq B4s' B4s' B4e' | zq zq zq E5s' E5s' E5e' | pp D#5s' D#5s' D#5e' D#5s' D#5s' D#5e' D#5s' D#5s' D#5e' zq | zq. zq B4s' B4s' B4e' ze |
+p: p | Z | zq. [G4 D5]e' zh | zq. [G3 D4]e' zq [G3 D4]q' | zq zq [B3 D4]e' ze zq | zq. [G3 C#4]e' zq [G3 C#4]e' ze | zq [B3 D4]e' ze zh | zq. [G3 C4]e' zq [G3 C4]q' | zq zq [G3 D4]e' ze zq | zq. [Bb3 E4]e' zq [Bb3 E4]e' ze | zq. [A3 D#4]e' zh | zq zq [G4 D5]e' [G4 D5]e' zq | [G4 Bb4 E5]e' ze zq [A4 C5 E5]e' ze zq | [A4 D#5]e' zq [A4 D#5]e' [A4 D#5 F#5]q'> zq |
+p: pp | ze ( B4s E5s G5e ) ze ze ( G4s B4s E5e ) ze | ze ( A4s D5s F#5e ) ze zh | ze ( B4s E5s G5e ) ze ze ( E5s G5s B5e ) ze | ze ( G4s C5s E5e ) ze zq ( E5s C5s G4e ) | ze ( A4s C5s E5e ) ze ze ( C5s E5s A5e ) ze | ze ( E4s A4s B4e ) ze ze ( D#4s F#4s A4e ) ze |
+p: p | zq. [G3 D4]e' zq [G3 D4]q' | zq. [Bb3 E4]e' zq [Bb3 E4]e' ze | zq [A3 D#4]e' ze zh | mf ( E6s B5s G5s E5s B4e' ) ze pp zh |
+p2: p | Z13 | [C3 G3]h zh | [B2 F#3]h zh | [C3 G3]h zq E3q | [A2 E3]h zh | [F2 C3]h zq A3q | [B2 F#3]h B2q zq | Z3 | mf [E2 B2]q'> zq zh |
+# heard: something is impatient and trembles, a cool groove presses on, a spider spins quite undisturbed, and then the card falls: clack

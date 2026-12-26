@@ -1,0 +1,29 @@
+# idea: the tray is a wheel of keys: every quarter turn carries the tune a minor third further, away from the one who was just reaching for the jam; four turns and it is home, but by then people have to go
+# plan: 0 flute asks, E major, breakfast trot; 9 whirl: G, the bassoon gets the tune; 16 whirl in the middle of his word: B flat, the kalimba; 22 whirl: D flat, everybody chews, half as fast, very soft; 30 the last quarter: E, all together; 37 the telephone, nobody breathes; then they leave in the middle of the tune, kalimba, bassoon, flute, piano; 51 it rings for the empty table; 55 the table: one low chord
+# tune: tap, tap, and a long arm that reaches over and slips back; the tray: a whirl with one step too far
+key E major
+meter 4/4
+tempo 118
+start 0.6
+hit 9.0 = 5.1
+hit 16.0 = 8.3
+hit 22.0 = 11.3
+hit 30.0 = 15.3
+hit 37.0 = 19.1
+hit 51.0 = 26.1
+ped beat
+chords: | E | C#m7 | A | B7 | G | Em7 | C | D7 Bb | Bb | Gm7 | Eb Db | Db | Bbm7 | Gb | Gbm6 E | E | C#m7 | A B7 | N | E | C#m7 | A | B7 | E | C#m7 A | B7 | N | E |
+f: mf | zq B4e' E5e' ( G#5q.> F#5e | E5e ) C#5e' ze E5e' B4q' zq | zq C#5e' E5e' ( A5q.> G#5e | F#5e ) D#5e' ze F#5e' B5q' zq | Z | Z | zh zq mp ( E5e G5e | A5q' ) zq zh | Z | Z | Z | Z | pp zh zq ( C5e Db5e | Bb5q. Ab5e Gb5q' ) zq | Z |
+f: f | zq B4e' E5e' ( G#5q.> F#5e | E5e ) C#5e' ze E5e' B4q' C#5e' E5e' | ( A5q. G#5e F#5e ) D#5e' F#5e' B5e'> | Z | mp zq B4e' E5e' ( G#5q. F#5e | E5e ) C#5e' ze E5e' B4q' zq | zq C#5e' E5e' ( A5q. G#5e | p F#5q' ) D#5q' zh | Z5 |
+r: mp | Z | zh zq ( G#3e F#3e | E3q' ) zq zh | zh zq ( A3e F#3e | mf D3q' ) zq zq D3e' G3e' | ( B3q.> A3e G3e ) E3e' ze G3e' | E3q' zq zq E3e' G3e' | ( C4q.> B3e ) zh | Z | zh zq p ( D3e Eb3e | G3q' ) zq zh | Z4 |
+r: mf | ( B3q. A3e G#3e ) E3e' ze B2e' | zq E3e' G#3e' ( G#3q. F#3e | E3q' ) C#3q' B2q' A2e' B2e'> | Z | mp ( E3q. F#3e G#3e ) B2e' E2q' | Z4 | Z4 |
+k: mp | Z6 | Z2 | mf zq F4e' Bb4e' ( D5q.> C5e | Bb4e ) G4e' ze Bb4e' F4q' G4e' Bb4e' | ( Eb5q.> D5e ) zh | Z4 |
+k: mp | zq G#4e' B4e' zq E4e' ze | ze G#4e' ze E4e' zh | zq E4e' C#4e' ze F#4e' D#4e' B3e' | Z4 | Z6 |
+p: p | ze [G#3 B3]e' zq ze [G#3 B3]e' ze [G#3 E4]e' | ze [G#3 C#4]e' zq zq [G#3 E4]q' | ze [A3 C#4]e' zq ze [A3 C#4]e' ze [A3 E4]e' | ze [A3 D#4]e' zq zq [A3 D#4]e' ze | mf ( G4s A4s B4s D5s G5s B5s A5s F#5s ) G5q' zq | p zq [G4 B4]e' ze zq [E4 B4]e' [G4 B4]e' | zq [E4 G4]e' ze zq [G4 C5]q' | zq [F#4 C5]e' ze mf ( Bb5s F5s D5s Bb4s F4s G4s A4s Bb4s ) |
+p: p | [Bb3 D4]e' zq [Bb3 D4]e' ze [Bb3 D4]e' zq | zq [Bb3 D4]e' ze ze [Bb3 F4]e' zq | zq [Bb3 G4]e' ze mf ( Db5s F5s Ab5s Db6s Ab5s Gb5s F5s Eb5s ) | pp Db5q' zq ( Ab4q Db5q | F5h. Eb5q | Db5q Bb4q' ) zq Db5q | ( Bbb4q Ab4q ) f ( E4s G#4s B4s E5s G#5s B5s C#6s A5s ) |
+p: mp | B5e' ze [G#4 B4]e' ze ze [G#4 B4]e' zq | zq [G#4 C#5]e' ze zq [G#4 C#5]e' ze | [A4 C#5]e' ze zq [A4 D#5]e' ze [A4 D#5]q' | Z | p ze [G#4 B4]e' zq ze [G#4 B4]e' zq | zq [G#4 C#5]e' ze zq [E4 G#4]q' | ze [E4 C#5]e' zq zq [E4 A4]q' | zq [D#4 A4]e' ze zh | zq B3e' E4e' ( G#4q. F#4e | E4e ) C#4e' ze E4e' ( A4q. G#4e | pp F#4q' ) zq zh | Z | [G#3 E4]w |
+p2: p | E2q' zq B2q' zq | C#3q' zq G#2q' G#2e' ze | A2q' zq E2q' zq | B2q' F#2q' B1q' zq | mp G2q' zq zq D2q' | E2q' zq B2q' zq | C3q' zq G2q' zq | D3q' zq Bb2q' zq | p Bb1q' F2q' zq F2q' | G2q' zq D2q' zq | Eb2q' zq Db2q' zq |
+p2: pp | ( Db3e Ab3e F3e Ab3e ) ( F3e Ab3e ) Db3q' | ( Bb2e F3e Db4e F3e ) Ab3e F3e Bb2q' | ( Gb2e Db3e Bb3e Db3e ) Bb3e Db3e Gb2q' | ( Gb2e Db3e A3e Db3e ) f E2q' zq |
+p2: mp | E2q' B2q' zq G#2q' | C#3q' zq G#2q' zq | A2q' zq B2q' B1q' | Z | p E2q' zq B2q' zq | C#3q' zq G#2q' ze G#2e' | A2q' zq E2q' zq | B2q' zq F#2q' zq | E2q' zq B2q' zq | C#3q' zq A2q' zq | pp B2q' zq zh | Z | [E2 B2]w |
+g: p | Z4 | Z4 | Z4 | Z4 | Z2 | B5s' E6s' B5s' E6s' zq B5s' E6s' B5s' E6s' zq | Z2 | zh pp B5s' E6s' B5s' E6s' zq | Z3 | zq p B5s' E6s' B5s' E6s' zh | B5s' E6s' B5s' E6s' ze B5s' E6s' zh | Z |
+# heard: a cheerful table where the jam is always turned away from somebody, a phone that nobody answers, and at last only the phone and the wood

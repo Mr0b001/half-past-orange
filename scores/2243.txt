@@ -1,0 +1,25 @@
+# idea: everybody comes in as a thin little tango on tiptoe; then the coat goes on, and the same tune has shoulders: the cello
+# plan: 0 the joke first: small, dry, one hand; 9.5 coat one: cello; 18.2 the second guest, smaller still, in D flat; 26.6 his coat, bass climbs by semitones; 34.9 the third is asleep: only a breath of the tune in E; 45 the raincoat as a blanket: the broadest cello; 54 snap
+# tune: three quick notes up into the accent, a proud drop of a sixth, two steps with crossed feet
+key Ab major
+meter 4/4
+tempo 116
+start 0.4
+ped beat
+hit 18.2 = 9.3
+hit 34.9 = 17.3
+hit 45.2 = 22.3
+chords: | Ab | Fm C7 | Db Ddim7 | Eb7 | Ab | Ab/C Dbm6 | Ab/Eb E7 | Fm Bb7 | Eb7 Ab7 | Db | Bbm F7 | Gb Gdim7 | Ab7 | Db/F Gb | Gdim7 Ab7 | Bbm Eb7 | Ab7 B7 | E | C#m G#7 | A A#dim7 | B7 | E7 Eb7 | Ab Ab/C | Db Ddim7 | Ab/Eb Eb7 | Ab |
+p: mp | zh ze Eb5e' F5e' G5e' | Ab5q> C5q' ( E5e F5e ) G5q' | F5q> Ab4q' ( B4e C5e ) D5q' | Db5e' C5e' Bb4e' G4e' zh |
+p: p | zq [C4 Eb4]q' [C4 Eb4]q' [C4 Eb4]q' | zq [C4 Eb4]q' [Ab3 E4]q' [Ab3 E4]q' | zq [C4 Eb4]q' [B3 D4]q' [B3 D4]q' | zq [Ab3 C4]q' [Ab3 D4]q' [Ab3 D4]q' |
+p: p | zq [G3 Db4]q' ze Ab5e' Bb5e' C6e' | Db6q> F5q' ( A5e Bb5e ) C6q' | Bb5q> Db5q' ( E5e F5e ) A5q' | Gb5e' F5e' Db5e' Bb4e' ze ( Bb5e G5e E5e ) | Gb5e' Eb5e' C5q' zq [C4 Gb4]q' |
+p: p | zq [Ab3 Db4]q' [Bb3 Db4]q' [Bb3 Db4]q' | zq [Bb3 Db4]q' [C4 Gb4]q' [C4 Gb4]q' | zq [Bb3 Db4]q' [Bb3 Db4]q' [Bb3 Db4 G4]q' | zq [Gb3 C4]q' pp ze ( B4e C#5e D#5e | E5q ) G#4q' ( C5e C#5e ) E5q' | ( C#5q ) E4q' ( G4e G#4e ) C5q' | ( A4q. C#5e ) zq ( E5e C#5e | B4h ) zh |
+p: mf | zq [G#3 D4]q' ze Eb5e' F5e' G5e' | Ab5q> C5q' [C4 Eb4]q' [C4 Eb4]q' | zq [Ab3 F4]q' [B3 F4]q' [B3 F4]q' | [C4 Eb4]q' Ab5e' G5e' ( F5e Eb5e ) Db5e' Bb4e' | [Ab4 C5]q'> zq [Ab4 C5 Eb5]q'> zq |
+p2: p | Ab2q' zh zq | F2q'> zq C3q' zq | Db3q'> zq D3q' zq | Eb3q' Bb2q' Eb2q' ( C3s D3s ) ze | mf Ab2q> Eb3q' C3q' ( B2s C3s ) ze | C3q> Ab2q' Db3q' ( D3s Db3s ) ze | Eb3q> C3q' E3q' ( D#3s E3s ) ze | F3q> C3q' Bb2q' ( A2s Bb2s ) ze |
+p2: p | Eb3q' Eb2q' Ab2q' zq | Db3q'> zq zh | Bb2q'> zq F2q' zq | Gb2q'> zq G2q' zq | mf Ab2q> Eb3q' Gb3q' ( G2s Ab2s ) ze | F2q> Db3q' Gb2q' ( F2s Gb2s ) ze | G2q> E3q' Ab2q' ( G2s Ab2s ) ze | Bb2q> F3q' Eb2q' ( D2s Eb2s ) ze |
+p2: pp | Ab2q' zq [B2 F#3]h | [E2 B2]h zh | [C#3 G#3]h [G#2 D#3]h | [A2 E3]h [A#2 E3]h | [B2 F#3]h zh |
+p2: mf | E2q' B2q' Eb2q' ( D2s Eb2s ) ze | Ab1q> Eb2q' C3q' ( B2s C3s ) ze | Db3q> Ab2q' D3q' ( C#3s D3s ) ze | Eb3q> Ab2q' Eb2q' G2q' | Ab2q'> zq [Ab1 Ab2]q'> zq |
+s: mf | Z3 | zh ze ( Eb4e F4e G4e | Ab4q.> C4e ) ( E4e F4e ) Ab4q | ( G4e Ab4e C5q.) Ab4e' F4q' | ( Eb4q.> C4e ) ( C#4e D4e G#4q ) | ( Ab4q. C5e Bb4q F4q | G4q ) zq zh |
+s: p | Z | Z | zh zq ( Bb3e C4e | mf Eb4q ) zq ze ( Ab4e Bb4e C5e | Db5q.> F4e ) ( A4e Bb4e ) Db5q | ( E5e Db5e Bb4q.) Gb4e' Eb4q' | ( F4q.> Db5e ) ( C5e Bb4e G4q ) | Ab4q' zh. |
+s: pp | Z | zh ( G#3q D#4q | C#4h ) zq ( C#4q | D#4q. F#4e ) zh |
+s: f | zh ze ( Eb4e F4e G4e | Ab4q.> C4e ) ( E4e F4e ) Ab4q | ( G4e Ab4e C5q.) Ab4e' F4q' | ( Eb4q. Ab4e ) ( Bb4e C5e ) G4q' | Ab4q'> zq [Ab3 Eb4]q'> zq |

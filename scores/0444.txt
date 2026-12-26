@@ -1,0 +1,23 @@
+# idea: four four four: a tune of nothing but fourths, stacked by one man with a crank; the last card sticks, and when it falls the whole machine says it together
+# plan: 0 accordion with the hook; 19 piano cranks it from below, accordion only nods; 28 the big wheel: B flat, then B, heavier; 37 stuck on one note; 45 nothing; 47.6 it falls: all in unison; 54 one short full stop
+# tune: a fourth, a hole, the next fourth, a hole, the third fourth held over, and a strut back down
+key A minor
+meter 4/4
+tempo 104
+swing .62
+ped beat
+start 0.5
+transpose -1
+hit 28.0 = 13.1
+hit 47.6 = 22.1
+chords: | Am7 | Em7 | G | F | Dm7 | Bm7b5 | E7 | Am | Am7 | Em7 | G | E7 | Bbm7 | Eb7 | Bm7 | E7 | F7 | E7 | E7 | E7 | N | Am7 | Em7 | F E7 | Am |
+a: mf | ( E4e A4e ) zq ( A4e D5e ) zq | ( D5e G5e_ G5q ) ( F#5e E5e ) D5q' | ( D4e G4e ) zq ( G4e C5e ) zq | ( C5e F5e_ F5q ) ( E5e D5e ) C5q' | ( F5q. E5e C5q A4q ) | zq ( B4e D5e_ D5h ) | ( G#4q B4q E5q. D5e ) | C5q' A4q' zh |
+a: p | zq [E4 G4]q' zq [E4 G4]q' | zq [D4 G4]q' zh | zq [D4 G4]q' zq [D4 G4]q' | zh ( G#4e B4e ) E5q' | mf ( F4e Bb4e ) zq ( Bb4e Eb5e ) zq | ( Eb5e Ab5e_ Ab5q ) ( G5e F5e ) Db5q' | ( F#4e B4e ) zq ( B4e E5e ) zq | ( E5q. D5e B4q G#4q ) | f ( A5q. G5e Eb5q C5q ) |
+a: mf | E5q' zq E5q' zq | E5e' E5e' zq E5e' E5e' zq | zq E5e' E5e' E5q'> zq | Z | f ( E4e A4e ) zq ( A4e D5e ) zq | ( D5e G5e_ G5q ) ( F#5e E5e ) D5q' | ( C5q. A4e ) ( B4e G#4e ) E4q' | A4q'> zh. |
+p: p | zq [G3 C4]q' zq [G3 C4]q' | zq. [G3 B3]e' zh | zq [G3 B3]q' zq [G3 B3]q' | zq. [A3 C4]e' zh | zq [F3 C4]q' zq [F3 C4]q' | [A3 D4]q' zq zq. [A3 D4]e' | zq [G#3 D4]q' zq [G#3 D4]q' | zh ( E3e G3e ) A3q' |
+p: mf | ( E3e A3e ) zq ( A3e D4e ) zq | ( D4e G4e_ G4q ) ( F#4e E4e ) D4q' | ( D3e G3e ) zq ( G3e C4e ) zq | ( C4e B3e_ B3q ) G#3q' zq |
+p: mp | zq [Ab3 Db4]q' zq [Ab3 Db4]q' | zq. [G3 Db4]e' zh | zq [A3 D4]q' zq [A3 D4]q' | zq. [G#3 D4]e' zq [G#3 D4]q' | [A3 Eb4]q. [A3 Eb4]e' zh | zq [G#3 D4]q' zq [G#3 D4]q' | zq [A#3 D4]q' zq [A#3 D4]q' | [B3 D4]q' zq zq [B3 D4]q'> | Z |
+p: mf | ( E3e A3e ) zq ( A3e D4e ) zq | ( D4e G4e_ G4q ) ( F#4e E4e ) D4q' | ( C4q. A3e ) ( B3e G#3e ) E3q' | [E3 A3 C4]q'> zh. |
+b: mp | A2q zq E2q zq | E2q zq B2q zq | G2q zq D2q zq | F2q zq C2q zq | D2q F2q A2q C3q | B2q A2q F2q D2q | E2q zq B1q zq | A1q zq A2q zq |
+b: mp | Z | Z | Z | zh E2q G#2q | Bb2q zq F2q zq | Eb2q zq Bb2q zq | B2q zq F#2q zq | E2q zq B2q zq | F2q. C2e F1q F2q | E2q' zq E2q' zq | E2q' zq E2q' E2q' | E2q' zq zq E2q'> | Z |
+b: mf | A1q' zq A1q' zq | E2q' zq E2q' D2q' | C2q F2q E2q B1q | A1q'> zh. |

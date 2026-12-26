@@ -1,0 +1,24 @@
+# idea: the statue plays its own march and does not move a muscle; its reflection plays the same march and has the giggles; the last triplet belongs to the statue
+# plan: 0 bassoon, stiff and dotted, the flute giggles in the pauses; 10.4 the orange is laid down, five notes, both lose the thread for a moment; 31.5 under water: D flat, the march melts into a long flute line over triplets, the statue hums along; 46 a pigeon: march and giggle at once; 54 the statue giggles
+# tune: a heavy tap, a dotted step, up the chord; the giggle is a triplet falling down it
+key Bb major
+meter 4/4
+tempo 94
+start 0.4
+hit 10.4 = 5.1
+hit 31.5 = 13.1
+hit 46.0 = 19.1
+chords: | Bb | Eb | F7 | Bb | Gm | Cm | F7 | Bb | Gm | C7 | F | F7 | Db | Gb | Ab7 | Db | Ebm7 | F7 | Bb | Eb Ebm | F7 | Bb |
+r: mf | Bb2q'> ( Bb2e. C3s ) D3q' F3q' | ( G3q. F3e ) Eb3q' zq | A2q'> ( A2e. Bb2s ) C3q' Eb3q' | ( D3q. C3e ) Bb2q' zq | zh G2q'> ( G2e. A2s ) | C3q' Eb3q' ( G3q. F3e ) | ( Eb3q. C3e ) A2q' zq | Bb2q' zq Bb2q'> zq | G2q' zq zh | zh zq C3q' | F3q'> ( F3e. G3s ) A3q' C4q' | ( Eb4q. D4e ) C4q' zq |
+r: p | Z2 | ( Gb3q. Eb3e C3h ) | ( Db3h F3q. Ab3e ) | ( Gb3h Bb3q Gb3q ) | cresc ( F3h Eb3q C3q ) |
+r: f | Bb2q'> ( Bb2e. C3s ) D3q' F3q' | ( G3q. F3e ) Eb3q' Gb3q' | C3q' A2q' F2q' zq | mf Bb2q' zq ( F3e3 D3e3 C3e3 ) Bb2q' |
+f: mp | Z | zh zq ( G5e3 F5e3 Eb5e3 ) | Z | zh zq ( F5e3 D5e3 Bb4e3 ) | Z2 | zh ( C5e3 Eb5e3 F5e3 ) A5q' | zq ( D5e. C5s ) D5q' F5q' |
+f: mf | G5q'> ( G5e. F5s ) D5q' Bb4q' | ( E5q. F5e ) G5q' zq | ( A5e3 G5e3 F5e3 ) C5q' zq ( C5e3 F5e3 A5e3 ) | zq ( A5e3 G5e3 F5e3 ) Eb5q' zq |
+f: mf | ( Ab5q. F5e Db5q Eb5q ) | ( F5q. Gb5e Bb5h ) | ( C6q. Bb5e Gb5q Eb5q ) | ( F5h Ab4q ) zq | ( Gb5q. F5e Eb5q Bb5q ) | ( A5h C5q Eb5q ) |
+f: f | zq ( F5e3 G5e3 F5e3 ) zq ( D5e3 F5e3 D5e3 ) | ( G5q. Bb5e ) Gb5q' zq | zq ( C5e3 Eb5e3 A5e3 ) C6q'> zq | Bb5q' zh. |
+p: p | zq [D4 F4]q' zq [D4 F4]q' | zq [Eb4 G4]q' [Eb4 G4]q' zq | zq [C4 Eb4]q' zq [C4 Eb4]q' | zq [D4 F4]q' [D4 F4]q' zq | mf ( Bb4s D5s F5s G5s ) Bb5q' zh | p zq [Eb4 G4]q' zq [Eb4 G4]q' | zq [C4 Eb4 F4]q' zh | zh zq [D4 F4]q' | zq [D4 G4]q' zq [D4 G4]q' | zq [E4 Bb4]q' zq [E4 Bb4]q' | zq [F4 A4]q' [F4 A4]q' zq | [Eb4 A4]q' zh. |
+p: p | F3e3 Ab3e3 Db4e3 F4e3 Db4e3 Ab3e3 F3e3 Ab3e3 Db4e3 F4q | Gb3e3 Bb3e3 Db4e3 Gb4e3 Db4e3 Bb3e3 Gb3e3 Bb3e3 Db4e3 Gb4q | Gb3e3 C4e3 Eb4e3 Ab4e3 Eb4e3 C4e3 Gb3q zq | F3e3 Ab3e3 Db4e3 F4e3 Db4e3 Ab3e3 ( Db5e3 F5e3 Ab5e3 ) Db6q | Gb3e3 Bb3e3 Db4e3 Eb4e3 Db4e3 Bb3e3 Gb3e3 Bb3e3 Db4e3 Eb4q | A3e3 C4e3 Eb4e3 F4e3 Eb4e3 C4e3 [A3 C4 Eb4]q' zq |
+p: mp | zq [D4 F4 Bb4]q' zq [D4 F4 Bb4]q' | zq [Eb4 G4 Bb4]q' [Eb4 Gb4 Bb4]q' zq | zq [Eb4 A4]q' zq [Eb4 A4]q' | [D4 F4 Bb4]q' zh. |
+p2: p | Bb2q' zq F2q' zq | Eb3q' zq Bb2q' zq | F2q' zq C3q' zq | Bb2q' zq F2q' zq | G2q' zh. | C3q' zq G2q' zq | F2q' zq C3q' zq | Bb2q' zq F2q' zq | G2q' zq D3q' zq | C3q' zq G2q' zq | F2q' zq C3q' zq | F2q' zh. |
+p2: p | Db2h Ab2h | Gb2h Db3h | Ab2h Eb3h | Db3h Ab2h | Eb2h Bb2h | F2h C3q' zq |
+p2: mp | Bb2q' zq F2q' zq | Eb3q' zq Eb3q' zq | F2q' zq C3q' zq | Bb2q' zq zq Bb1q' |

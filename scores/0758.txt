@@ -1,0 +1,26 @@
+# idea: breakfast is a polite tune with rests in it; the gull knows only one word, three knocks on one note, and puts it into every rest, until it simply takes the tune and leaves
+# plan: 0 three knocks, nobody understands yet; 2.4 breakfast, piano; knocks in the rests; 15.5 knocks everywhere, hemiola; 24 the gull sulks: E minor, turned back, low flute; 32 breakfast again, too friendly; 41.4 robbery: C major, the flute has the whole tune; 51 everybody in unison, three knocks
+# tune: a skip up through the chord, a slide back, a long satisfied note; then two bars of chewing
+key E major
+meter 3/4
+tempo 192
+start 0.5
+hit 15.5 = 17.1
+hit 41.4 = 45.1
+ped beat
+chords: | N | N | E | E | E | E | F#m7 | F#m7 | B7 | B7 | E | E | C#m | C#m | F#m7 | B7 | E | E | F#m7 | F#m7 | E | E | F#m7 | B7 | N | Em | Em | Am | Am | Em | Em | F#7 | B7 |
+chords: | E | E | E | E | F#m7 | F#m7 | B7 | B7 | E | C#m | F#m7 B7 | C | C | C | C | F | F | G7 | G7 | C | B7 | E | E | N | E |
+f: f | B5q'> B5q'> B5q'> | Z | Z3 | B5q'> B5q'> B5q'> | Z3 | A5q'> A5q'> A5q'> | Z3 | mf zq B5q'> B5q'> | Z | B5q'> A5q'> zq |
+f: f | B5q'> zq B5q'> | zq B5q'> zq | A5q'> zq A5q'> | zq A5q'> zq | B5q'> B5q'> B5q'> | G#5q'> zq B5q'> | zq A5q'> C#6q'> | B5q'> B5q'> B5q'> | Z |
+f: mp | ( E5h F#5q | G5h E5q ) | ( C5h E5q | A5q. G5e E5q ) | ( B4h E5q | G5q. F#5e E5q ) | ( C#5q E5q A#5q ) | B5q' zh |
+f: mp | Z3 | zq B5q'> B5q'> | Z3 | zq zq A5q'> | Z | zq G#5q'> zq | cresc A5q'> A5q'> B5q'> |
+f: f | E5q' ( G5e A5e ) C6q' | ( C6q B5q ) A5q' | G5h zq | E5q' G5q' C6q' | F5q' ( A5e B5e ) C6q' | ( D6q C6q ) A5q' | ( B5h G5q ) | ( D6q B5q F5q ) | ( E5q G5q C6q ) | ( D#6q B5q A5q ) | ( G#5h B5q | E6h ) zq | B5q'> B5q'> B5q'> | E5q'> zh |
+p: mf | Z2 | G#4q' ( B4e C#5e ) E5q' | ( E5q D#5q ) C#5q' | B4h zq | Z | A4q' ( C#5e D#5e ) F#5q' | ( F#5q E5q ) C#5q' | D#5h zq | Z | B4q' ( D#5e E5e ) G#5q' | ( G#5q F#5q ) E5q' | ( C#5h E5q ) | ( G#4q C#5q ) zq | ( A4q C#5q E5q ) | D#5q' zh |
+p: mp | [G#3 B3 E4]h [G#3 B3 E4]q_ | [G#3 B3 E4]q [G#3 B3 E4]h | [A3 C#4 E4]h [A3 C#4 E4]q_ | [A3 C#4 E4]q [A3 C#4 E4]h | [G#3 E4]h [B3 G#4]q_ | [B3 G#4]q [E4 B4]h | [E4 A4 C#5]h zq | [D#4 A4 B4]q'> zh | Z |
+p: p | zq [G3 B3]q' [G3 B3]q' | zq [G3 B3]q' zq | zq [A3 C4]q' [A3 C4]q' | zq [A3 C4]q' zq | zq [G3 B3]q' [G3 B3]q' | zq [G3 B3]q' zq | zq [A#3 E4]q' [A#3 E4]q' | [A3 D#4]q' ( F#4e G4e ) zq |
+p: mf | G#4q' ( B4e C#5e ) E5q' | ( E5q D#5q ) C#5q' | B4h zq | Z | A4q' ( C#5e D#5e ) F#5q' | ( F#5q E5q ) C#5q' | ( D#5h F#5q ) | ( A5q F#5q ) zq | B4q' ( D#5e E5e ) G#5q' | ( G#5q E5q C#5q ) | C#5q' zh |
+p: mp | ~[E4 G4 C5]q'> [G3 C4 E4]q' [G3 C4 E4]q' | zq [G3 C4 E4]q' zq | zq [G3 C4 E4]q' [G3 C4 E4]q' | zq [G3 C4 E4]q' zq | zq [A3 C4 F4]q' [A3 C4 F4]q' | zq [A3 C4 F4]q' zq | zq [G3 B3 F4]q' [G3 B3 F4]q' | zq [B3 F4]q' zq | zq [G3 C4 E4]q' zq | zq [A3 B3 D#4]q' zq | zq [G#3 B3 E4]q' [G#3 B3 E4]q' | zq [G#3 B3 E4]q' zq | mf B4q'> B4q'> B4q'> | E4q'> zh |
+b: mp | Z2 | E2h zq | B2h zq | E2h B1q | E2q' zh | F#2h zq | C#3h zq | B2h F#2q | B1q' zh | E2h zq | B2h zq | C#3h zq | G#2h zq | F#2h zq | B2q' zh |
+b: mp | E2h E2q_ | E2q B2h | F#2h F#2q_ | F#2q C#3h | E2h G#2q_ | G#2q B2h | A2h zq | B1q'> zh | Z | E2h zq | B1h zq | A1h zq | E2h zq | G2h zq | E2h zq | F#2h zq | B1q' zh |
+b: mp | E2h zq | B2h zq | E2h B1q | E2q' zh | F#2h zq | C#3h zq | B2h F#2q | B1q' zh | E2h zq | C#2h zq | F#2q' B1q' zq |
+b: mf | C2h zq | G2h zq | C2h zq | E2h zq | F2h zq | C2h zq | G2h zq | B1h zq | C2h zq | B1h zq | E2h zq | B2h zq | B1q'> B1q'> B1q'> | E2q'> zh |

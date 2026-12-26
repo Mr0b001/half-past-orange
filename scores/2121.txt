@@ -1,0 +1,35 @@
+# idea: cushions swallow everything, so the drummer plays faster and faster to be heard; then a stick flies away; somebody kindly brings a lid, and at last there is something that rings
+# plan: 0 the tapping tune, F minor, flute over bass and dry piano; 9.6 quicker; 18.8 quicker; 26.8 nerves; 34 the stick flies off: gone; 36 the tune hangs its head, D flat, slow; 44 the lid is offered, polite; 47.1 bright A major chord in the second beat of a F minor groove, and again; 55 the cushion has the last word
+# tune: tap, taka, tap! and a look over the shoulder; the answer comes late
+# heard: nervous drumming on soft things gets faster, something flies off, a sulk, then a bright metal lid joins the beat
+key F minor
+meter 4/4
+tempo 126
+start 0.5
+hit 9.6 = 5.1
+hit 18.8 = 10.1
+hit 26.8 = 15.1
+hit 33.0 = 19.1
+hit 44.0 = 24.1
+hit 47.1 = 26.1
+ped half
+chords: | Fm | Fm | C7 | C7 Fm | Bbm | Fm | Db7 | Gm7b5 C7 | Fm | Ab | Db | Bbm6 | C7 | Fm C7 | Fm | Gb | Gm7b5 | C7 | Fm N | N | Dbmaj7 | Bbm7 | Gm7b5 C7 | A6 | A6 C7 | Fm A | Bbm A | C7 A | Fm C7 | Fm |
+f: mf | C5e' C5s' C5s' F5e' ze E5e' C5e' zq | zq ze C5e' Ab5e' G5e' F5e' ze | E5e' E5s' E5s' G5e' ze Bb5e' G5e' zq | zq ze E5e' G5e' E5e' F5q' |
+f: f | F5e' F5s' F5s' Bb5e' ze A5e' F5e' zq | zq ( C5s F5s Ab5e' ) G5e' F5e' ze C5e' | Ab5e' Ab5s' Ab5s' Cb6e' ze Bb5e' Ab5e' F5e' ze | zq Db6e' Bb5e' G5e' E5e' ze C5e' | F5e' ze zh. |
+f: f | Z | F5e' F5s' F5s' Ab5e' ze G5e' F5e' ze Db5e' | G5e' G5s' G5s' Bb5e' ze A5e' G5e' ze F5e' | ( E5s F5s G5s Bb5s ) C6e' ze G5e' E5e' zq | Ab5e' G5e' F5e' ze G5e' E5e' C5e' ze |
+f: f | cresc F5e' F5s' F5s' Ab5s' Ab5s' F5e' ze C5e' F5e' Ab5e' | Bb5e' Bb5s' Bb5s' Db6e' ze Bb5s' Bb5s' Gb5e' Bb5e' ze | Db6e' ze Bb5s' Bb5s' G5e' Db6e' Bb5e' ze G5e' | ff C6e' C6s' C6s' Bb5e' G5e' ze E5s' E5s' G5s' G5s' Bb5e' | C6e'> ze zq ( F5s Ab5s C6s Eb6s F6e' ) ze | Z |
+f: p | Z | zh ( Db5q. C5e | Bb4q. ) ze zh | mp ( C#5e. C#5s F#5e ) ze ( E5e C#5e' ) zq | Z |
+f: f | C5e' C5s' C5s' F5e' ze E5e' C5e' zq | zq ze Db5e' Bb5e' A5e' F5e' ze | E5e' E5s' E5s' G5e' ze Bb5e' G5e' zq | C6e' Ab5e' F5e' ze ( E5s F5s G5e' ) E5e' ze | F5e' ze zh. |
+g: p | Z4 | Z8 | Z8 | Z3 | zh C#6e' ze zq | Z | zq A6e' ze zh | Z | zq A6e' ze zh | zh. A6e' ze | zh pp A6e' ze zq |
+p: p | ze [Ab3 C4]e' zq ze [Ab3 C4]e' zq | zq [Ab3 C4]e' ze zh | ze [Bb3 E4]e' zq ze [Bb3 E4]e' zq | zq [Bb3 E4]e' ze zq [Ab3 C4]q' |
+p: p | ze [Bb3 Db4]e' zq ze [Bb3 Db4]e' [Bb3 Db4]e' ze | [Ab3 C4]e' ze zq ze [Ab3 C4]e' zq | ze [Cb4 F4]e' ze [Cb4 F4]e' ze [Cb4 F4]e' zq | ze [Bb3 Db4]e' zq ze [Bb3 E4]e' [Bb3 E4]e' ze | mp ze C5s' C5s' F5e' Ab5e' ze G5s' F5s' C5e' ze |
+p: mf | C5e' C5s' C5s' Eb5e' ze Ab5e' G5e' Eb5e' ze | p ze [Ab3 F4]e' zq ze [Ab3 F4]e' zq | ze [Bb3 G4]e' zq [Bb3 G4]e' ze zq | zq mp C5s' C5s' E5e' ze Bb4s' Bb4s' G4e' E4e' | p ze [Ab3 C4]e' zq ze [Bb3 E4]e' zq |
+p: p | cresc ze [Ab3 C4]e' zq [Ab3 F4]e' ze zq | ze [Bb3 Gb4]e' [Bb3 Gb4]e' ze zq Db4e' ze | zq [Bb3 F4]e' [Bb3 F4]e' zq Db4e' ze | mp ze [Bb3 E4]e' zq [Bb3 E4]e' ze [Bb3 E4]e' [Bb3 E4]e' | [Ab3 C4 F4]e'> ze zh. |
+p: p | zq ze C6e' ze G5e' ze Db5e' | pp ( C5q. C5e F5q. E5e | Db5q ) zq ze ( F4e Ab4q | Bb4q ) ( Db5e Bb4e ) ( G4e E4e C4q' ) | p zq [C#4 E4]e' ze ze [C#4 F#4]e' zq | cresc ze [C#4 E4]e' zq ze [Bb3 E4]e' [Bb3 E4]e' [Bb3 E4]e' |
+p: p | ze [Ab3 C4]e' f [C#5 E5 A5]e'> ze p ze [Ab3 C4]e' zq | ze [Bb3 Db4]e' zq ze [Bb3 Db4]e' [Bb3 Db4]e' ze | ze [Bb3 E4]e' mf [C#5 E5 A5]e'> ze p ze [Bb3 E4]e' zq | ze [Ab3 C4]e' [Ab3 C4]e' ze ze [Bb3 E4]e' mf [C#5 E5 A5]e' ze | p [Ab3 C4]e' ze zq pp [C#5 E5 A5]e' ze zq |
+b: mp | F2q' zq C2e' C2e' zq | F2q' zq ze C2e' F1q' | C2q' zq G1e' G1e' zq | C2q' zq ze C2e' F2q' |
+b: mp | Bb1q' F2e' ze Bb1e' Bb1e' F2q' | F2q' C2e' ze zq Ab1q' | Db2q' Ab1e' Ab1e' Db2q' F2q' | G2q' Db2q' C2q' G1q' | F1q' C2q' F2q' ze G2e' |
+b: mp | Ab2q' Eb2e' Eb2e' Ab1q' C2q' | Db2q' Ab2q' F2e' Db2e' Ab1q' | G2q' Db2q' Bb1e' Db2e' G2q' | C2q' G2q' C2e' D2e' E2q' | F2q' Ab2q' C2e' Bb1e' G1q' |
+b: mp | cresc F1e' F1e' C2q' F2e' F2e' Ab2q' | Gb2e' Gb2e' Db2q' Gb2e' Bb2e' Gb2q' | G2e' G2e' Db2q' G2e' Bb2e' G2q' | mf C2e' C2e' G2e' G2e' C2e' C2e' Bb1e' G1e' | F1q'> zh. |
+b: p | Z | Db2q' zq ze Ab1e' zq | Bb1q' zq zh | G1q' zq C2q' zq | A1q' zq E2q' zq | cresc A1q' A1e' A1e' C2e' C2e' C2e' C2e' |
+b: mp | F2q' zq C2e' C2e' F1q' | Bb1q' zq F2e' Db2e' Bb1q' | C2q' zq G1e' G1e' C2q' | F2q' C2e' Ab1e' C2q' zq | F1q' zq zq p F1q' |

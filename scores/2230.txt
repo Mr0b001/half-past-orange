@@ -1,0 +1,21 @@
+# idea: he has hiccups: the first beat of every bar is missing; the small hand looks for it in the dark, and when it finds her, everybody lands on one
+# plan: 0 the end first, two bars; 4.4 mother sings his hiccup tune in the piano, the flute hiccups back; 20.6 the hand searches, every reach lands on another step; 32.8 found: A major, a semitone up, the tune at last on the beat; 49 home, hiccup again; a strange chord rings
+# tune: (hic) two short notes falling, then long-short, long-short, rocking on five notes
+key Ab major
+meter 6/8
+tempo 89
+start 0.4
+hit 32.9 = 17.1
+chords: | Bbm7 Eb7 | Ab | Ab Bbm7 | Ab/C Eb7 | Ab Db | Fm7 Bb7 | Ab/C Bbm7 | Fm7 Db | Bbm7 Eb7 | Ab | Fm | Cm7b5 | Dbmaj7 | Gbmaj7 | E7 | E7 | A Bm7 | A/C# E7 | A D | A/E E7 | F#m7 C#m7 | D Dm6 | A/E E7 | A Eb7 | Ab Bbm7 | Ab/C Eb7 | Dbm6/Ab |
+p: mp | ze ( Db5e Bb4e C5q Bb4e ) | Ab4q. zq. | mf ze ( Eb5e C5e Db5q Bb4e ) | ( C5q Ab4e Bb4q. ) | ze ( Eb5e C5e F5q Db5e ) | ( Eb5q C5e Bb4q. ) | ze ( Eb5e C5e Db5q Bb4e ) | ( C5q Ab4e Db5q. ) | ze ( Db5e Bb4e C5q Bb4e ) | Ab4q. zq. |
+p: p | zq [Ab3 C4]e' zq [Ab3 C4]e' | zq [Gb3 C4]e' zq. | zq [F3 C4]e' zq [Ab3 C4]e' | zq [Bb3 Db4]e' zq. | zq [G#3 D4]e' zq [G#3 D4]e' | zq. ( D4e E4e G#4e ) |
+p: mp | ze ( C#4e E4e F#4q D4e ) | ze ( E4e A4e G#4q E4e ) | ze ( C#4e E4e A4q F#4e ) | ze ( C#5e A4e B4q G#4e ) | ( C#5q. zq E5e' | F#5q. ) ze ( F4e B4e ) | ze ( E4e A4e G#4q D4e ) | C#4q. p ( Db5q Bb4e ) |
+p: mp | ze ( Eb5e C5e Db5q Bb4e ) | ( C5q Ab4e Bb4q. ) | p ~[E4 Ab4 Bb4 Eb5]h.* |
+p2: p | Bb2e F3e Ab3e Eb3q G3e | Ab2e Eb3e Ab3e C4q. | Ab2q Eb3e Bb2q F3e | C3q Ab3e Eb3q G3e | Ab2q Eb3e Db3q Ab3e | F2q C3e Bb2q D3e | C3q Ab3e Bb2q F3e | F2q C3e Db3q Ab3e | Bb2q F3e Eb2q Bb2e | Ab2e Eb3e Ab3e C4q ze |
+p2: pp | F2q C3e F3q. | Eb2q C3e Eb3q. | Db2q Ab2e F3q. | Gb2q Db3e F3q. | E2q B2e G#3q. | E2q B2e D3q. |
+p2: p | A2e E3e A3e B2e F#3e A3e | C#3e A3e C#4e E3e B3e D4e | A2e E3e A3e D3e A3e D4e | E3e A3e C#4e E2e B2e G#3e | F#2e C#3e A3e C#3e G#3e B3e | D3e A3e D4e F3e B3e D4e | E2e C#3e A3e E2e B2e G#3e | A2q E3e Eb2q Bb2e |
+p2: p | Ab2q Eb3e Bb2q F3e | C3q Ab3e Eb3q G3e | pp ~[Ab2 Db3 Bb3]h. |
+f: p | Z3 | zq. ze Eb5e' Ab5e' | Z | zq. ze D5e' F5e' | Z | zq. ze F5e' Ab5e' | Z | mp zq. ze ( Ab4e Bb4e |
+f: mp | C5q. ) ze ( C5e Eb5e | Gb5q. ) ze ( Ab4e C5e | F5q Eb5e ) ze ( Bb4e Db5e | F5q. ) ze ( B4e D5e | G#5q. ) ze ( G#4e B4e | cresc E5q D5e B4q G#4e ) |
+f: f | ( E5q C#5e D5q B4e ) | ( C#5q A4e B4q. ) | ( E5q C#5e F#5q D5e ) | ( E5q A5e G#5q. ) | mf ( A5q E5e G#5q E5e ) | ( F#5q D5e F5q B4e ) | ( E5q C#5e D5q B4e ) | dim A4q. zq. |
+f: p | Z | zq. ze Eb5e' Ab5e' | Eb5h.* |

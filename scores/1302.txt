@@ -1,0 +1,27 @@
+# idea: the whistled tune leans over like a bicycle and is picked up again; behind his back its last note falls down with everything else, and he has to come back for it
+# plan: 0 flute whistles, he strolls off, G; 11.9 one step before the last note forty bicycles go over, pair by pair, faster and faster; 16.6 he says the missing note to himself, E flat; 19 blue shade, the bassoon has the tune lying on its side; 35 footsteps; 37.7 heave, heave, up: G; 45 the tune stands, and gets its last note; 54.2 one more lies down
+# tune: a long note that tips over and slides down a fifth, a breath; two short steps pick it up again, higher
+key G major
+meter 4/4
+tempo 104
+swing .6
+start 0.5
+hit 11.9 = 6.1
+hit 37.7 = 17.1
+hit 54.2 = 24.1
+ped beat
+chords: | G | C | D7 | G | Am7 D7 | N | N | Eb | Eb | Ab | Bb7 | Eb | Cm | Fm7 | D7 | D7 | G | Em | Am7 D7 | G | C | Am7 D7 | D7 G | Em | Em |
+f: mf | ( B5q. A5e G5e D5e ) zq | ( E5e G5e ) ( C6q. B5e A5q' ) | ( A5q. G5e F#5e D5e ) zq | ( B4e D5e ) ( B5q. A5e G5q' ) | ( E5e G5e ) ( C6q. A5e F#5q' ) | Z2 | p zh ( F5e Eb5e ) G4q' | Z |
+f: p | Z | zh. ( D5e F5e ) | Z | zh. ( G5e Eb5e ) | zh. ( F5e C5e ) | Z2 |
+f: mf | ( D5e G5e ) A5q'> zh | ( E5e G5e ) B5q'> zh | ( E5e A5e ) ( C6q. A5e F#5q' ) | ( B5q. A5e G5e D5e ) zq | ( E5e G5e ) ( C6q. B5e A5q' ) | ( A5q. G5e ) ( F#5e D5e ) zq | ( C6q. A5e F#5e ) G5q.' | p zh ze ( F#5e E5q' ) | Z |
+r: mp | Z8 | ( G3q. F3e Eb3e Bb2e ) zq | ( C3e Eb3e ) ( Ab3q. G3e F3q' ) | ( F3q. Eb3e D3e Bb2e ) zq | ( G3e Bb3e ) ( Eb4q. D4e Bb3q' ) | ( C4q. Bb3e G3e Eb3e ) zq | ( Ab3q. G3e F3e C3e ) zq | ( Eb3e F#3e ) ( C4q. A3e F#3q' ) | Z |
+r: mp | zh ( D3e G3e ) B3q' | zh ( E3e B3e ) G3q' | zh zq ( C3e D3e ) | G3q' zq zq ( B3e G3e ) | E3q' zh. | zh zq ( C4e A3e ) | F#3q' zq ze B2q.' | Z2 |
+p: p | zq [B3 D4]e' ze [B3 D4]q' ( B4e D5e ) | [E4 G4]q' zq ze [E4 G4]e' zq | zq [C4 F#4]e' ze [C4 F#4]q' ( A4e C5e ) | [B3 G4]q' zq ze [B3 D4]e' [B3 D4]q' | zq [C4 E4]q' ze [C4 F#4]e' zq |
+p: mf | D6e' B5e' C#6e' Bb5e' cresc C6s A5s B5s G#5s Bb5s G5s A5s F#5s | G#5s F5s G5s E5s F#5s D#5s F5s D5s f [E3 B3 E4]q'> zq |
+p: p | zq [Bb3 Eb4]q' zh | zq [Bb3 Eb4]e' ze zq ( Bb4e Eb5e ) | zq [C4 Eb4]q' ze [C4 Eb4]e' zq | zq [Ab3 D4]e' ze zq ( Bb4e D5e | F5q' ) zq ze [G4 Bb4]e' zq | zq [Eb4 G4]e' ze [Eb4 G4]q' ( Eb5e C5e ) | zq [Eb4 Ab4]q' ze [Eb4 Ab4]e' zq | zq [C4 F#4]q' zh | pp zh. [C4 F#4]q' |
+p: p | [B3 D4]q' zq [B3 D4]q' zq | [B3 E4]q' zq [B3 E4]q' zq | zq [C4 E4]q' ze [C4 F#4]e' zq | zq [B3 D4]e' ze [B3 D4]q' ( B4e D5e ) | [E4 G4]q' zq ze [E4 G4]e' [E4 G4]q' | zq [C4 E4]e' ze [C4 F#4]q' zq | [C4 F#4]q' zq ze [B3 D4]q.' | mp F#5s D#5s F5s D5s [G3 B3 E4]q' zh | Z |
+b: mp | G2q. D2e G2q' B1q' | C2q. G2e C3q' zq | D2q. A2e D3q' zq | G2q. D2e B1q' G1q' | A1q. E2e D2q' F#2q' | Z | zh f E1q'> zq |
+b: p | Eb2q. Bb1e Eb2q' zq | Eb2q. Bb2e Eb2q' zq | Ab1q. Eb2e Ab2q' zq | Bb1q. F2e Bb2q' zq | Eb2q. Bb1e G2q' Eb2q' | C2q. G2e C3q' zq | F2q. C2e F2q' Ab2q' | D2q' zq A1q' zq | D2q' E2q' F#2q' A2q' |
+b: mp | G2q' zq G2q' D2q' | E2q' zq E2q' B1q' | A1q. E2e D2q' F#2q' | G2q. D2e G2q' B1q' | C2q. G2e C3q' zq | A1q. E2e D2q' F#2q' | D2q' A1q' ze G1q.' | p zq E2q' zh | Z |
+g: p | Z6 | zh zq D6e' D6e' | Z15 | Z | ze zq. pp D6e' D6e' zq | Z |
+# heard: a man strolls off whistling, a whole row of bicycles goes down behind him, he heaves them up again, and one lies down after all

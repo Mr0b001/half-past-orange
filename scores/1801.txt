@@ -1,0 +1,17 @@
+# idea: the lock is a slow blues that knows only one key; the first time the tune says its line in the wrong mood, the second time five notes agree and the door is major
+# plan: 0 two chords like a door; 4.6 the blues in F; 21 it does not open: the same tune in F minor; 30 second try, the tune only knocks with its last three notes; 37.9 five notes fall in place, one by one; 42 the key turns, G major; 46 F major, open; 54 far bottom, far top
+# tune: long–short–long falling through the chord, then climbing back to where it started, and one high sigh
+key F major
+meter 12/8
+tempo 87
+start 0.5
+hit 30.0 = 8.1
+hit 37.9 = 10.1
+hit 46.0 = 12.1
+chords: | C7sus4 F | F | Bb7 | F7 | Bb7 Bbm6 | Fm | Bbm6/Db | Dbmaj7 | C7 | Dm9 | G7/B C7 | F | Bb Bbm6 | F |
+p: mf | [F4 Bb4 C5]q. zq. p [F4 A4 C5]h. | mp ( C5q A4e F4q. ) ( G4q A4e C5q. | D5h. Bb4q. ) zq. | ( C5q A4e F4q. ) ( G4q A4e Eb5q. | D5q. C5e* Bb4q Db5q. ) zq. |
+p: p | ( C5q Ab4e F4q. ) ( G4q Ab4e C5q. | Db5h. Bb4q. ) zq. | pp zq. ( G4q Ab4e C5q. ) zq. | mp ( G4q Ab4e F5q. E5q. ) zq. |
+p: p | zq. ( F4e A4e C5e E5h. ) | mf ( D5q B4e G4q. ) ( G4q Bb4e E5q. ) | f ( C5q A4e F4q. ) ( G4q A4e F5q. | mf D5h. Db5q. ) zq. | p C5q. zq. pp A6h. |
+p2: mp | [C3 G3]q. zq. [F2 C3]h. | p F2q. zq [Eb3 A3]e' zq. C3q. | Bb2q. zq [Ab3 D4]e' zh. | F2q. zq [Eb3 A3]e' zq. A2q. | Bb2q. [Ab3 D4]q. Db3q. [G3 Bb3]q. |
+p2: pp | F2q. ( C3q Ab3e C4q. ) zq. | Db2q. ( Bb2q F3e G3q. ) zq. | Db2q. ( Ab2q F3e C4h. ) | C2q. ( G2q E3e Bb3h. ) | D2h._ D2h. |
+p2: mp | B1q. ( F3q D4e ) C2q. ( G3q Bb3e ) | F2q. ( C3q A3e C4q. ) A2q. | Bb2q. ( F3q Bb3e ) Bb1q. ( G3q Bb3e ) | p F1h._ F1h. |

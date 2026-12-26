@@ -1,0 +1,18 @@
+# idea: the sun has come in on tiptoe and hears her lullaby through the sleep; it is sent out once, and comes back because it has learned the tune
+# plan: 0 three bare steps of light; 3 Nina's lullaby in the cello, E major, barcarolle; the light steps into every breath, nearer each time; 20.5 it dances on her face; 25.5 the hand: mask down, C major, two octaves lower; the light feels along the edge; 40.5 the flute has the lullaby itself, she hums under it; 48 it plays in the glass; 53 her falling third, and two steps out
+# tune: a long note falls a third and turns back; a dotted sway; then a sixth up, and she sinks away from it
+key E major
+meter 6/8
+tempo 72
+start 0.5
+hit 25.5 = 11.1
+rit 2
+chords: | E | E | C#m7 | A | B7 | E | G#7/B# | F#m7 B7 | E | Am6 | C | C/E | Fmaj7 | Dm7 G7 | C | B7 | E | C#m7 | F#m7 B7 | E/G# | Am6 | E6 |
+s: mp | zq. zq B3e | ( G#4q. E4q F#4e | G#4e. A4s G#4e E4q ) B3e | ( C#4q A4e A4q G#4e | F#4q. ) zq B3e | ( G#4q. E4q F#4e | G#4e. A4s G#4e B4q G#4e ) | dim ( A4q F#4e D#4q F#4e ) | ( E4q. B3q. ) | p ( C4q. A3q ) ze |
+s: p | zq. zq G2e | ( E3q. C3q D3e | E3e. F3s E3e C3q ) G2e | ( A2q F3e F3q E3e | D3q. C3q. ) | pp ( D#3q. B2q ) ze | pp ( E3q. B3q. | C#4q. G#3q E3e ) | ( A3q. B3q A3e ) | ( G#3q B3e E4q. | dim C4q. A3q F#3e ) | pp ( G#3q. E3q. ) |
+f: p | ze B4e' E5e' G#5e' zq | Z | Z | zq. zq C#5e' | zq. ze D#5e' F#5e' | ( B5e. A5s G#5e ) zq. | zq. zq D#5e' | cresc ( C#6q. B5e A5e F#5e ) | mf ( G#5e. A5s G#5e B5q E5e ) | ( A5e. B5s A5e C6q' ) ze |
+f: pp | Z | Z | zq. ze A4e' C5e' | D5e' zq zq. | zq. zq G4e' | ( A4q. F#4q ) B4e | mf ( G#5q. E5q F#5e | G#5e. A5s G#5e E5q ) B4e | ( C#5q A5e A5q G#5e | B5q G#5e E5q. ) | dim ( F#5q. E5q C5e ) | pp B4q. zq. |
+p: pp | Z | zq. ze ( B4e E5e ) | ze [E4 G#4]e' ze zq. | zq. ze ( C#5e E5e ) | zq [E4 A4]e' [D#4 A4]e' ze ze | zq. ze ( B4e E5e ) | ze ( C5e D#5e F#5q. ) | ze [A4 C#5]e' ze ze [A4 D#5]e' ze | p ze [G#4 B4]e' ze ze [G#4 B4]e' ze | cresc ze [E4 C5]e' [E4 C5]e' ze [F#4 C5]e' ze |
+p: pp | zq. ( G3e C4e E4e | G4q. ) zq ( E4e | C5q A4e F4q. ) | ( F4q. B3q. ) | ( G3e C4e E4e G4q. ) | ( F#4q. A4q. ) | ppp ze ( B3e E4e B4q. ) | ze ( B3e E4e G#4q. ) | ze [A3 E4]e' ze ze [A3 D#4]e' ze | ze ( G#5s B5s E6s B5s ) ze ( E5s G#5s B5s G#5s ) | ze ( E5s A5s C6s A5s ) ze ( C5s E5s A5s E5s ) | ~[G#4 C#5]q ze ze B4e' E5e |
+p2: p | E2q B2e G#3q B2e | E2q B2e G#3q. | C#2q G#2e E3q G#2e | A1q E2e C#3q. | B1q F#2e A2q D#3e | E2q B2e G#3q. | B#1q G#2e D#3q. | F#2q C#3e B1q A2e | E2q B2e G#3q B2e | A1q E2e C3q. |
+p2: pp | [C2 G2]h. | E2q. C2q. | F2q C3e A2q. | D2q A2e G1q D2e | C2q G2e E3q. | B1q F#2e D#3q. | p E2q B2e G#3q B2e | C#2q G#2e E3q B2e | F#2q C#3e B1q F#2e | G#1q E2e B2q. | A1q E2e C3q. | pp [E2 B2]h. |

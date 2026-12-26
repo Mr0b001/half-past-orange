@@ -1,0 +1,23 @@
+# idea: a float that whistles too innocently: every time somebody pulls, the whistle is bitten off, and it starts again a little higher, as if nothing had been
+# plan: 0 flute whistles, F major, water in the piano; 12.4 plop; 15.3 plop, in the middle of the word; 16.5 the fish counts and thinks: the whistle deep in the bass, D minor; 25.3 and 26.4 plop, plop; F sharp major, whistling harder; 33.3 gone: under water, D flat, the whistle slow and far below; 39 out it shoots; the fish has the bread and the last word
+# tune: two small steps and a leap that lies down on the water, two small steps back
+key F major
+meter 3/4
+tempo 137
+start 0.5
+hit 12.4 = 10.1
+hit 15.3 = 12.3
+hit 25.3 = 20.1
+hit 33.4 = 26.1
+hit 39.0 = 30.1
+chords: | F | F | Dm | Gm | Gm | C7 | F | Am | C7 | Fm | C7 | F | Dm | Dm | Gm6 | Gm6 | A7 | Dm | C7 | Fm | C#7 | F# | D#m | G#m | C#7 | N | Db | Gb | Db | F | F | Gm | C7 | F | D7 | Gm | Bbm | F/C | C7 | F | F |
+f: mf | zh ( C5e D5e | A5h ) ( G5e F5e | D5q. C5e A4q' ) | zh ( D5e E5e | Bb5h ) ( A5e G5e | E5q. D5e C5q' ) | zh ( F5e G5e | C6h ) ( B5e A5e | G5q. E5e C5q' ) | Z | zq ze G4e ( C5e D5e | A5h ) Ab4q'> |
+f: p | Z | Z2 | zq ( D5e E5e Bb5q' ) | Z | zq ( A4e D5e F5q' ) | zh ( C5e D5e | Ab4q'> ) zq ( C5e D5e | G#4q'> ) mf ze G#4e ( C#5e D#5e | A#5h ) ( G#5e F#5e | D#5q. C#5e A#4q' ) | zq ( D#5e F#5e ) ( G#5e A#5e | cresc B5q. G#5e E#5e D#5e ) |
+f: f | Db5q'> zh | Z3 | ( F5s A5s C6q.> ) zq | mf zh ( C5e D5e | Bb5h ) ( A5e G5e | E5q. D5e C5q' ) | zh ( F5e G5e | C6q. A5e F#5q ) | ( G5q. A5e Bb5q' ) | zh ( Bb5e Ab5e | mp A5h ) ( G5e F5e | E5q. D5e C5q' ) | p zh ( C5e D5e | A5h ) zq |
+b: mp | F2q' zh | F2q zq C3q' | D3q zh | G2q zq D3q' | G2q zh | C3q zq G2q' | F2q zh | A2q zq E3q' | C3q C2q' zq | f F1q'> zh | p C2q' zh | F2q' zq F1q'> |
+b: mf | zh ( A2e B2e | F3h ) ( E3e D3e | Bb2q. A2e G2q' ) | zh ( G2e A2e | E3h ) ( D3e C#3e | A2q. F2e D2q' ) | p C2q' zq G2q' | f F1q'> zh | C#2q'> zh | mp F#2q zq C#3q' | D#3q zh | G#2q zq D#3q' | cresc C#3q' C#2q' C#2q' |
+b: ff | F1q'> zh | mp zh ( Ab1e Bb1e | F2h ) ( Eb2e Db2e | Ab1q ) zh | mf F2q' zq C3q' | F2q zq A2q' | G2q zh | C3q zq G2q' | F2q zh | D3q zq F#2q' | G2q zh | Bb2q zq Db3q' | C3q zh | C3q' C2q' zq | mf ( C3e D3e A2e F2e ) zq | zq p F1q' zq |
+p: p | zq ( F4e A4e C5e A4e ) | zq [C4 F4]q' zq | zq ( F4e A4e ) zq | ze [Bb3 D4]e' zq [Bb3 D4]q' | zq ( D4e G4e ) zq | zq [Bb3 E4]q' [Bb3 G4]q' | zq ( C4e F4e A4e F4e ) | zq [C4 E4]q' zq | zq ( E4e Bb4e G4e E4e ) | [F4 Ab4 C5]q' zh | Z | zq ( F4e A4e ) [F4 Ab4]q' |
+p: p | zh [F4 A4]q' | zq ( D4e F4e A4e F4e ) | ze [E4 Bb4]e' zq [D4 G4]q' | zq ( E4e G4e ) zq | zq [C#4 G4]q' zq | zq ( F4e A4e D5e A4e ) | zq [E4 Bb4]q' zq | [F4 Ab4 C5]q' zh | [E#4 B4]q' zh | zq ( F#4e A#4e C#5e A#4e ) | zq [D#4 F#4]q' zq | zq ( D#4e G#4e ) zq | [E#4 B4]q' [E#4 B4]q' [E#4 B4]q' |
+p: f | ( Ab4s F4s Db4s Ab3s F3s Db3s Ab2s F2s ) zq | pp zq ( Ab3e Db4e F4e Db4e ) | zq ( Bb3e Db4e Gb4e Bb4e ) | cresc ( Ab3e Db4e F4e Ab4e Db5e E5e ) | mf [A4 C5 F5]q' zh | p zq ( F4e A4e C5e A4e ) | zq [Bb3 D4]q' zq | zq ( E4e Bb4e G4e E4e ) | zq [C4 F4]q' [C4 A4]q' | zq ( F#4e A4e ) C5q' | zq [D4 G4]q' zq | zq ( Db4e F4e Bb4e Db5e ) | zq [C4 F4]q' zq | ze [Bb3 E4]e' zq zq | zq ( F4e A4e C5e A4e ) | zq pp [A3 C4 F4]q zq |
+# heard: something bobs and whistles, gets plucked at, whistles louder, is pulled right under, shoots up again and pretends that nothing happened

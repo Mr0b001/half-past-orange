@@ -1,0 +1,23 @@
+# idea: the tune goes round like the pencil, its end runs into its beginning; after the snap every turn shaves one more note off its front, until a single sharp note is left; and then it writes
+# plan: 0 kalimba turning over a plucked bass, two chords; 9.6 the piano turns above it, the other way round; 19 the same in minor, the bass has the tune; 28.8 snap, silence, a splinter rolls away in G; 33.3 short turns, each one note shorter, while the bass walks on as before; 45 piano presents the whole tune, kalimba under it; 53.8 three notes tried on the paper
+# tune: five beats: two quick notes up into a rocking top, then down by steps to a note that wants to go round again
+key B major
+meter 5/4
+tempo 132
+start 0.5
+hit 28.8 = 13.1
+chords: | B | C#m7 | E | F#7 | B | C#m7 | G#m | F#7 | Bm | Em | G | F#7 | N | G | Em7 | B | C#m7 | B | C#m7 | F#7 | B | C#m7 | Em6 | B |
+k: mf | F#3e B3e D#4q F#4q' ( E4e D#4e ) C#4q' | F#3e C#4e E4q G#4q' ( F#4e E4e ) D#4q' | G#3e D#4e E4q B4q' ( G#4e F#4e ) E4q' | ( C#4q. D#4e E4q ) A#3q' zq |
+k: mp | F#3e B3e D#4q F#4q' ( E4e D#4e ) C#4q' | F#3e C#4e E4q G#4q' ( F#4e E4e ) D#4q' | zh ze B3e D#4q G#4q' | ( F#4q. E4e C#4q ) A#3q' zq |
+k: p | zq D4q' zq F#4q' zq | zq E4q' zq ( G4e F#4e ) E4q' | zq D4q' zq G4q' zq | mp ( E4q. D4e C#4q ) A#3q' F#4q'> |
+k: mp | Z | Z | zw G3e' A#3e' | mf ze B3e D#4q F#4q' ( E4e D#4e ) C#4q' | zq E4q G#4q' ( F#4e E4e ) D#4q' | zq zq F#4q' ( E4e D#4e ) C#4q' | zh zq ( F#4e E4e ) D#4q' | zh zh C#4q'> |
+k: mp | D#4q' zq F#4e' D#4e' zq B3q' | zq E4q' zq C#4e' E4e' zq | zq G4q' zq ( E4e C#4e ) A#3q' | zq B3e' D#4e' F#4q' zh |
+p: p | Z | zq zq zq [G#4 B4]q' zq | zq zq zq [G#4 B4]q' zq | zq ze ( F#4e A#4q C#5q E5q ) |
+p: mf | B5e F#5e D#5q B4q' ( C#5e D#5e ) F#5q' | B5e G#5e E5q C#5q' ( D#5e E5e ) G#5q' | ( D#5q. B4e G#4q ) zq ( A#4e B4e ) | ( C#5q. E5e F#5q ) zh |
+p: p | zq [D4 F#4 B4]q' zq [F#4 B4]q' zq | zq [E4 G4]q' zq zq [G4 B4]q' | zq [D4 G4]q' zq [G4 B4]q' zq | zq [E4 A#4]q zq cresc ( C#5e E5e A#5q ) |
+p: mf | [B5 C6]e'>* ze zw | p ( D5e. B4s G4e ) ze ( B4e. G4s D4e ) ze zq | ( G4e. E4s B3e ) ze zq zh | zw zq | zq [G#4 B4]q' zh zq | zq [F#4 B4]q' zq zq [F#4 B4]q' | zq [G#4 C#5]q' zq [E4 B4]q' zq | mp ( C#5e E5e A#5q ) F#5q' ( E5e C#5e ) A#4q' |
+p: f | [F#4 F#5]e [B4 B5]e [D#5 D#6]q F#5q' ( E5e D#5e ) C#5q' | F#4e C#5e E5q [G#4 G#5]q' ( F#5e E5e ) D#5q' | G4e C#5e E5q [G4 B5]q' ( A#5e G5e ) E5q' | mp D#5q' zh p F#5e' E5e' D#5q' |
+b: mp | B1q. F#2e B2q D#2q F#2q' | C#2q. G#2e B2q E2q G#2q' | E2q. B2e E3q G#2q B2q' | F#2q. C#3e F#3q E3q C#3q' | B2q. F#2e B1q D#2q F#2q' | C#3q. G#2e E2q G#2q C#2q' | G#2q. D#3e B2q G#2q D#2q' | F#2q. C#3e A#2q F#2q A#2q' |
+b: mf | F#2e B2e D3q F#3q' ( E3e D3e ) C#3q' | B2e E3e G3q A3q' ( G3e F#3e ) E3q' | G2e B2e D3q G3q' ( F#3e E3e ) D3q' | ( C#3q. A#2e F#2q ) C#2q' F#2q'> |
+b: mp | Z | G2q' zh D2q' zq | E2q' zh F#2q F#2q' | B1q. F#2e B2q D#2q F#2q' | C#2q. G#2e B2q E2q G#2q' | B2q. F#2e D#2q F#2q B1q' | C#2q E2q G#2q B2q C#3q | F#2q. C#3e A#2q G#2q F#2q' |
+b: mf | B1q. F#2e B2q A2q G#2q | C#3q. G#2e E2q G#2q C#2q' | E2q. B2e G2q E2q F#2q' | B2q' F#2q' B1q' zh |

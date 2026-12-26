@@ -1,0 +1,22 @@
+# idea: on the air the voice may only say one note; the walk home teaches the same three syllables to leap, and even her last word is a leap
+# plan: 0 the bell, one note over sinking chords; 10 the piano goes ahead, low, soft-shoe; 20.6 she hums it herself; 30.6 round the corner: E flat, the tune upside down, piano; 40.6 home stretch, G; 48.1 E major, one note again; 55 the leap
+# tune: two dry syllables, a hole, a long one that jumps a sixth on the last moment and strolls down; the same a step lower
+key E minor
+meter 4/4
+tempo 96
+swing .62
+start 0.6
+transpose -1
+hit 30.6 = 13.1
+chords: | Em | Cmaj7 | Am9 | B7 | Em | Bm7/D | Am6/C | B7 | Em | Bm7/D | Am6/C | B7 | Eb | Cm7 | Fm7 Bb7 | B7 | Em | Bm7/D | Am6/C B7 | E | Am6/E | E |
+f: mp | ze B4e' B4e' B4e_ B4h | zh ze B4e' B4q' | ze B4e' B4e' B4e_ B4h | zh B4e' B4e' zq | Z | zh zq B4e' B4e' | Z | zh zq A4q' |
+f: mf | B4e' B4e' zq ( B4q. G5e | F#5q E5e D5e B4h ) | A4e' A4e' zq ( A4q. F#5e | E5q D#5e B4e A4q F#4q ) | p ( G4h Bb4h | C5h. G4q ) | ( C5h Bb4h ) | B4e' B4e' zq ( A4h ) |
+f: mf | B4e' B4e' zq ( B4q. G5e | B5q A5e F#5e D5h ) | ( C5q. E5e D#5q F#5q ) | ( E5h G#4h ) | mp ( A4q. C5e F#5q E5q ) | B4e' B4e' zq G#5q'> zq |
+p: pp | Z | zq [E3 G3 C4]q zh | zh zq ( E4e C4e ) | zq ( D#4e F#4e ) zh | mf B3e' B3e' zq ( B3q. G4e | F#4q E4e D4e B3h ) | A3e' A3e' zq ( A3q. F#4e | E4q D#4e B3e A3q F#3q ) |
+p: p | zq ( G4e E4e ) zh | zh zq [F#3 A3 D4]q' | zq ( F#4e E4e ) zh | zh [F#3 A3 D#4]q' zq | mf ( G5q. Eb5e Bb4h ) | Bb4e' Bb4e' zq ( C5q. G5e | Ab5q G5e F5e D5h ) | D#5e' D#5e' zq ( D#5q. F#5e ) |
+p: p | zq ( B4e G4e E4e B3e ) zq | zh zq ( F#4e D4e ) | [E3 A3 C4]q' zq [D#3 A3 B3]q' zq | pp zq [G#3 B3 E4]q B4e' B4e' zq | zq [A3 C4 F#4]q zh | zh [G#3 B3 E4]q' zq |
+p2: pp | Z4 | zq [E3 G3]q' zh | zh zq [D3 F#3]q' | zq [C3 E3]q' zh | zh [D#3 F#3]q' zq | zh [E3 G3 B3]q' zq | zq [F#3 B3]q' zh | zh [E3 A3 C4]q' zq | zq [D#3 A3]q' zh |
+p2: pp | Eb3e Bb3e G4e Bb3e Eb4e Bb3e G3q | C3e G3e Eb4e G3e Bb3q zq | F3e C4e Ab4e C4e D3e Ab3e F4q | [D#3 A3]q' zq zq [D#3 A3]q' | zh [E3 G3 B3]q' zq | zq [F#3 B3]q' zh | Z | Z3 |
+b: mp | E2q zq zh | C2q zq G2q' zq | A1q zq E2q' zq | B1q zq F#2q' D#2q' | E2q G2q B2q E2q' | D2q F#2q B2q D2q' | C2q E2q A2q C3q' | B2q A2q F#2q D#2q' |
+b: mp | E2q B2q G2q E2q' | D2q A2q B2q F#2q' | C2q A2q E2q C2q' | B1q D#2q A2q Bb1q' | Eb2h Bb2h | C2h G2h | F2h Bb1h | B1q zq F#2q D#2q' |
+b: mp | E2q G2q B2q E2q' | D2q F#2q B2q A2q' | C2q E2q B1q F#2q' | E2h zh | E2h zh | E2q' zq E2q'> zq |

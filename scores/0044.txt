@@ -1,0 +1,28 @@
+# idea: the tune hangs on one note over the bar line, as it promised, while the bass bends down under it by half steps; when it lets go, the branch sings, and the hedgehog has the same tune without the hanging, all nose and no patience
+# plan: 0 piano, A minor, long hanging notes; from below two steps of somebody waiting; cracks at 16, 21, 24.6; 25.1 it falls, 26.3 thud; 27 the branch springs up: flute, A major; 33 the hedgehog, plucked violin and bass on tiptoe; 47.6 one bite, F major; 50 the branch once more; 53 the last three steps, one of them late
+# tune: two short steps up and a note that hangs over the bar, longer than allowed
+# heard: something heavy hangs, cracks, drops; the branch flies up free; somebody small comes sniffing and bites
+key A minor
+meter 3/4
+tempo 96
+start 0.5
+transpose 1
+hit 16.1 = 9.1
+hit 25.1 = 14.1
+hit 26.3 = 14.3
+hit 33.0 = 18.1
+hit 47.6 = 26.1
+chords: | Am | E7/G# | Am/G | D7/F# | Fmaj7 | Am/E | Dm6 | E7 | Am | E7/G# | Am/G | D7/F# | F | N | A | D | A/E | A | E7 | A | D | F#m | Bm7 | E7 | E7 | F | F | E7sus4 | A | A |
+p: mp | zq ( E4e A4e C5q_ | C5q. B4e ) ( G#4e B4e | D5h_ D5e C5e ) | ( C5q. A4e F#4q' ) | zq ( A4e C5e E5q_ | E5h ) ( D5e C5e | F5h_ F5e E5e ) | ( D5q. B4e G#4q' ) |
+p: mf | zq ( C5e E5e A5q_ | A5h ) ( G#5e E5e | G5h C5q' ) | mp zq cresc ( F#5q A5q_ | A5h ) zq | mf ( A5e3 E5e3 C5e3 A4s E4s C4s A3s ) zq |
+p: p | zq [A4 C#5]e' [A4 C#5]e' ze [A4 C#5]e' | zq [A4 D5]q' [A4 D5]e' ze | zh [A4 C#5]q' | pp zh [C#4 E4]e' ze | zq [D4 G#4]e' ze zq | zh [C#4 A4]e' ze | zq [D4 F#4]e' ze zq | ( C#4e F#4e A4e F#4e ) zq | ze ( D4e F#4e A4e ) zq | Z | zh [D4 G#4]e' ze |
+p: p | [B3 C4]s'* [E4 F4]s'* ze zh | zq ( F3e A3e C4q ) | ( B3h A3q' ) | ~[A2 E3 A3]h. | Z |
+p2: p | ( A2e E3e A3q' ) zq | ( G#2e E3e B3q' ) zq | ( G2e E3e A3e E3e ) C4q' | ( F#2e D3e A3q' ) zq | ( F2e C3e A3e C3e F3q' ) | ( E2e C3e A3q' ) zq | ( D2e A2e F3e A2e B3q' ) | ( E2e B2e D3q' ) zq |
+p2: mp | A2q ( E3e A3e C4q' ) | G#2q ( E3e B3e D4q' ) | ( G2q. E3e A3q' ) | F#2q ( D3e A3e C4q' ) | ( F2q. C3e ) zq | zh f [A1 E2]q'> | Z | p zq [D3 A3]q' zq | zq [E3 A3]q' zq | Z |
+p2: pp | Z4 | Z2 | zq [E3 B3]q' zq | Z | F2h. | [E2 B2]h. | Z | Z |
+f: mp | Z4 | Z4 | Z4 | Z2 | mf ( E4s A4s C#5s E5s A5h_ | A5q B5e A5e F#5q ) | ( E5q. C#5e A4q' ) | Z | Z | Z |
+f: p | Z | ( A5q. G#5e F#5q ) | ( D5q. B4e ) zq | Z | Z | Z | zq ( A4e C5e E5q_ | E5h ) ( D5e B4e | A4q' ) zh | Z |
+v: p | Z | zh E5e' ze | Z | Z | Z | zq ze C5e' zq | Z | Z | mf [E5 F5]e'>* ze zh | Z | zh [E5 F5]e'>* ze | Z | zh [G#4 A4]e'>* D5e' | Z2 | Z2 |
+v: mp | zq E4e' A4e' C#5q' | zq B4e' G#4e' zq | zq A4e' C#5e' E5q' | ( D5e F#5e ) A4q' zq | zq F#4e' A4e' C#5q' | B4q' zq D5e' C#5e' | B4e' ze zh | zq G#4e' B4e' D5q' | C5e' ze zh | Z | Z | p zh E4e' A4e' | zq C#5q' zq |
+b: mp | Z | Z | Z | zh A1e' D2e' | Z | Z | Z | zh E2e' G#2e' | A2q' zh | Z | G2q' zh | zq F#2q' zq | F2q' zh | zh mf A1q'> | Z | Z | p zh E2e' E2e' |
+b: mp | A1q' zh | E2e' E2e' zq G#2q' | A2q' zh | D2q' zq A2e' A2e' | F#2q' zh | B1q' D2q' zq | E2e' E2e' zq E2e' G#2e' | E2q' zh | mf F1q'> zh | Z | p zq E2q' zq | A1q' zh | A1q' zh |

@@ -1,0 +1,30 @@
+# idea: the geese have one question and it never changes, whatever she answers; when she flies in front she hears herself ask it
+# plan: 0 the wedge swings along, bassoon asks "…boots?", kalimba answers politely; 18.6 the boot falls down the whole piano; E flat, half speed, roofs below, the piano has the question as a lullaby; 27 number two climbs back with it from the very bottom; 31.2 the wedge again, quietly; 43 she leads: the kalimba asks, the geese ask after her, one bar late, into B flat and E flat; 53 boots? yes
+# tune: late, two hops up to a long note, two steps back, and a big short leap: boots?
+key G major
+transpose -1
+meter 4/4
+tempo 118
+swing .64
+start 0.5
+hit 18.6 = 10.1
+hit 31.2 = 16.1
+ped beat
+chords: | G | G7 | C | Em | D7 | Em | C | G/D | D7 | Eb | Eb | Cm | Ab | F7 | D7 | G | G7 | C | Cm | G/B | E7 A7 | G | G7 | Bb | Eb | D7 | G7 | G |
+r: mf | ze D3e' G3e' B3q.> A3e' G3e' | F3q' D4q'> zh | Z | ze D3e' G3e' B3q.> A3e' G3e' | F#3q' D4q'> zh | Z | mp ze E3e' G3e' C4q. B3e' A3e' | B3q' G3q' zh | p C4q' A3q' F#3q' zq |
+r: p | Z4 | ( F2e A2e C3e Eb3e ) F3q' zq | cresc ( F#2e A2e D3e F#3e ) A3q' C4q' |
+r: mp | ze D3e' G3e' B3q.> A3e' G3e' | F3q' D4q'> zh | Z2 | zh ze D3e' G3e' B3e' | mf D4q' B3q' C#4q' A3q' | Z | ze D3e' G3e' B3q.> A3e' G3e' | F3q' D4q'> zh | zh ze Eb3e' G3e' Bb3e' | C4q' A3q' zh | p zh F3q' D4q' | Z |
+k: mp | Z | zh ze G4e' A4e' B4e' | C5q. A4e G4q' zq | Z | zh ze F#4e' A4e' C5e' | B4q. G4e E4q' zq | mf zh ze E4e' G4e' A4e' | B4q' D5q. B4e G4q' | zh ze F#4e' A4e' C5e' |
+k: mp | Z2 | zh zq ( Eb4e G4e ) | C5q. Bb4e Ab4q' zq | Z2 |
+k: mp | Z | zh ze G4e' A4e' B4e' | ( C5e D5e ) E5q. C5e A4q' | ze G4e' C5e' Eb5q. D5e' C5e' | B4q' D5q' zh | zq G#4q' zq E4q' |
+k: mf | ze D4e' G4e' B4q.> A4e' G4e' | F4q' D5q'> zh | mp ze D4e' F4e' Bb4q. A4e' G4e' | G4q' Eb5q'> zh | ze F#4e' A4e' C5q. B4e A4e' | p G4q' zh. | zq B4q' zh |
+p: p | [D4 G4]q.' [D4 G4]e' zh | zq. [B3 F4]e' zh | zq [C4 E4]q' zq. [C4 E4]e' | [E4 G4]q.' [E4 G4]e' zh | zq. [C4 F#4]e' zh | zq [B3 E4]q' zh | [E4 G4]q.' [E4 G4]e' zh | zq [D4 G4]e' ze zq. [D4 G4]e' | [C4 F#4]q' zq [C4 F#4]q' zq |
+p: mf | ( Eb6s Bb5s G5s Eb5s Bb4s G4s Eb4s Bb3s ) zh | mp ( Bb4q Eb5q G5h ) | ( F5q Eb5q C5h ) | pp zh zq ( Eb5e C5e ) | zh ze ( Eb4e A4e C5e ) | [F#4 C5]q' zh [F#4 C5]q' |
+p: p | [D4 G4]q.' [D4 G4]e' zh | zq. [B3 F4]e' zh | zq [C4 E4]q' zq. [C4 E4]e' | zq [C4 Eb4]q' zh | [D4 G4]q.' [D4 G4]e' zh | zq [G#3 D4]q' zq [G3 C#4]q' |
+p: p | [D4 G4]q' zh. | [B3 F4]q.' [B3 F4]e' zh | zq [D4 F4]q' zh | [G3 Bb3 Eb4]q.' [G3 Bb3 Eb4]e' zh | zq. [C4 F#4]e' zh | Z | pp ~[D4 G4 B4]h. zq |
+p2: p | Z10 | ze ( Bb2e G3e Bb3e Eb4e Bb3e G3e ) ze | ze ( G2e Eb3e G3e C4e G3e ) zq | ze ( Eb3e Ab3e C4e Eb4e C4e Ab3e ) ze | Z15 |
+b: mp | G1q' B1q' D2q' E2q' | F2q' D2q' B1q' G1q' | C2q' E2q' G2q' A2q' | E2q' G2q' B2q' G2q' | D2q' F#2q' A2q' C3q' | E2q' zq B1q' E2q' | C2q' E2q' G2q' E2q' | D2q' G2q' B2q' D3q' | D2q' C2q' A1q' F#1q' |
+b: p | Eb2h zh | Eb2h Bb1q' zq | C2h G2q' zq | Ab1h Eb2h | F1h. zq | D2q' zq F#1q' A1q' |
+b: mp | G1q' B1q' D2q' F2q' | G2q' D2q' B1q' G1q' | C2q' E2q' G2q' E2q' | C2q' Eb2q' G2q' A2q' | B1q' D2q' G2q' B2q' | E2q' G#2q' A1q' C#2q' |
+b: mp | G1q' zq D2q' zq | G1q' B1q' D2q' E2q' | Bb1q' D2q' F2q' D2q' | Eb2q' G2q' Bb2q' G2q' | D2q' zq A1q' zq | p G1q' zh. | G1h zh |
+# heard: a chatty flock asks the same question again and again, something falls a long way, is fetched back, and then the girl asks it herself

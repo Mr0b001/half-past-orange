@@ -1,0 +1,25 @@
+# idea: every line of her song melts at the top, one semitone and one more; she saves the best note until it is too late, and the one below, who has waited for exactly this, sings the melted song with his mouth full
+# plan: 0 kalimba, C major, a lazy summer swing, the piano drips above; 18 the piano sings about the other side of the cone, A minor; 26 she licks faster, the bass creeps up, the bassoon has smelled something; 34 up to the highest note; 37.7 plop; 39.7 the melting alone, very small; 41.7 the dog, A flat, slowly, with relish; 51.4 she begins again, the top is missing, he has it; 55 thanks
+# tune: up in a lilt to the top of the cone, there it melts by two semitones; the third line slides all the way down
+key C major
+meter 6/8
+tempo 92
+start 0.5
+hit 37.7 = 20.1
+rit 1
+chords: | C | C | F Fm | Dm | G7 Dm | F | C/G G7 | C G7 | C | Am | E7/B | E7/G# | Am | F | F#dim7 | C/G | Ab7 | G7 | G7 | N | N | Ab | Dbm Ab | Bbm7 | Eb7 | G7 | C | N | C |
+k: mf | zq. zq G3e' | ( C4q D4e E4q ) G4e' | ( A4q Ab4e G4q' ) E4e' | ( D4q. F4q ) A4e' | ( B4q Bb4e A4q' ) F4e' | ( C5e. B4s A4e F4q' ) ze | ( G4q F#4e F4q ) D4e' | ( E4e D4e C4e D4q ) B3e' | C4q' ze zq. |
+k: mp | zq. ze A3e' C4e' | E4q' ze zq. | zq. ze G#3e' B3e' | ( C4q B3e C4q ) E4e' | mf ( F4e A4e C5e ) A4q' F4e' | ( F#4e A4e C5e ) A4q' ze | ( G4e C5e E5e ) C5q' G4e' | ( Ab4e C5e Eb5e ) C5q' ze | cresc ( D4q E4e F4q ) A4e' | ( B4q D5e F5q' ) ze | Z |
+k: p | ( A4q Ab4e G4q' ) ze | Z4 | zq. zq G3e' | mf ( C4q D4e E4q ) G4e' | Z | mf E4q' ze zq. |
+p: p | ze G5e' ze ze E5e' ze | Z | zq. ze C6e' Ab5e' | Z | zq. ze D6e' A5e' | zq. zq C5e' | zq. ( B4q G4e ) | zq. zq F5e' | mp ze ( G4e C5e ) ( E5q G5e ) |
+p: mf | ( E5q D5e C5q ) A4e' | ( B4q Bb4e A4e G#4e' ) ze | ( D5q C5e B4q ) G#4e' | ( A4q G#4e A4q' ) ze | p zq. ze C6e' A5e' | zq. ze Eb6e' C6e' | zq. ze G5e' E5e' | zq. ze Eb6e' C6e' | zq A5e' zq F5e' | zq G5e' zq B5e' | Z |
+p: pp | Z | ze ( Eb4e Ab4e C5q ) ze | ze ( Fb4e Ab4e Eb4q ) ze | ze ( Db4e Ab4e Bb4q ) ze | ze ( Db4e Eb4e Bb4q ) ze | p zq. ( B4q Bb4e ) | zq. ze C6e' G5e' | Z | pp ~[G4 C5]q. zq. |
+p2: p | zq [E3 G3]e' zq [E3 G3]e' | zq [E3 G3]e' zq. | [A3 C4]q' ze [Ab3 C4]q' ze | zq [F3 A3]e' zq [F3 A3]e' | [F3 B3]q' ze zq [F3 A3]e' | zq [A3 C4]e' zq. | [E3 G3]q' ze [F3 B3]q' ze | zq [E3 G3]e' zq [F3 G3]e' | [E3 G3]q' ze zq. |
+p2: p | zq [C4 E4]e' zq [C4 E4]e' | zq [D4 E4]e' zq. | zq [D4 E4]e' zq [B3 D4]e' | [C4 E4]q' ze zq. | zq [A3 C4]e' zq. | zq [A3 Eb4]e' zq [A3 Eb4]e' | zq [G3 C4]e' zq. | zq [Gb3 C4]e' zq [Gb3 C4]e' | cresc zq [F3 B3]e' zq [F3 B3]e' | [F3 B3]q' ze zq. | mf [G1 D2]q'> ze zq. |
+p2: p | Z | Z4 | [F3 B3]q' ze zq. | zq [E3 G3]e' zq [E3 G3]e' | Z | [C3 G3]q. zq. |
+b: mp | C2q. G1q. | C2q. E2q G2e' | F2q. F1q. | D2q. A2q D2e' | G1q. D2q A1e' | F2q. C2q. | G2q. G1q B1e' | C2q. G1q. | C2q' E2e' G2q' ze |
+b: p | A1q. E2q. | B1q. E2q G#2e' | G#1q. E2q. | A1q' C2e' E2q' ze | mp F1q' F1e' C2q' ze | F#1q' F#1e' A1q' ze | G1q' G1e' C2q' ze | Ab1q' Ab1e' Eb2q' C2e' | cresc G1q' G1e' G1q' D2e' | G1q' B1e' D2q' ze | f G1q'> ze zq. |
+b: p | Z | Ab1q. Eb2q. | Db2q. Ab1q. | Bb1q. F2q. | Eb2q. Bb1q. | G1q. D2q. | C2q. G1q. | Z | C2q. zq. |
+r: p | Z12 | zq. ze B2e' C3e' | zq. ze C3e' F3e' | mp zq. ze C3e' F#3e' | zq. ze E3e' G3e' | zq. ze Eb3e' Ab3e' | cresc ( G3q A3e B3q' ) ze | zq. zq. | Z |
+r: mf | Z | ( Ab2q Bb2e C3q ) Eb3e' | ( F3q E3e Eb3q' ) C3e' | ( Bb2q C3e Db3q ) F3e' | ( G3q Gb3e F3q ) Db3e' | mp ( D3q B2e G2q' ) ze | Z | mf ( A3q Ab3e G3q' ) ze | p zq C3e' zq. |
+# heard: a child sings and licks, the top of the song slides off with a plop, and a dog enjoys it from the pavement

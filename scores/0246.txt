@@ -1,0 +1,21 @@
+# idea: the bass line of the night, buttoned up and dark, is the melody of the morning; when the zip opens it, the flute sings what the left hand has been carrying all the time
+# plan: 0 piano, D minor, a sarabande low down, the coat's line sings in the bass; 9 and 20 a chink of flute through a seam; 23.3 the zip runs up; 26 D major: the bass line is the flute's tune, the night's tune has become the tenor; 38 the hand is back, B flat; 43 half shut; 49.6 the zip runs down; 52 the night again, with one major third left inside
+# tune: a step up to the second beat that leans and sinks; under it a long note that swings down a chord and turns
+key D minor
+transpose -1
+meter 3/4
+tempo 64
+start 0.5
+rubato 4
+ped beat
+hit 23.3 = 9.1
+hit 49.6 = 18.1
+chords: | Dm | Gm | C7/E | A7 | Dm | Bb | Em7b5 A7 | D | D | D | G | A7 | D | Bm7 | Bbmaj7 | Gm6 | A7 | N | Dm | D |
+f: pp | Z3 | zh ( E4e A4e ) | Z3 | ze ( D4e F#4e A4e F#4q ) | Z |
+f: mp | ( D6q. A5e F#5e G5e ) | ( B5q. G5e D5e E5e | E5q. G5e C#6e B5e | A5h ) ze F#5e | ( D6q. C#6e A5e F#5e | dim A5h. ) | p ( G5q. E5e Bb4q ) | ( C#5q. E5e_ E5e ) ze | Z | Z | pp ze F#4e_ F#4h |
+p: mp | A3q ( [D4 F4]q. E4e ) | ( D4q [G4 Bb4]q. A4e ) | ( A4e G4e [E4 G4]q. F4e ) | [C#4 E4]h zq | ( A3e D4e [D4 F4]q. E4e ) | ( D4e F4e [F4 D5]h ) | ( [E4 Bb4]q. G4e E4e C#4e ) | p D4h. |
+p: p | ( D3e A3e cresc D4s E4s F#4s A4s B4t C#5t D5t E5t F#5t G5t A5t B5t ) |
+p: p | A3q ( F#4q. E4e ) | ( D4q B4q. A4e ) | ( A4e G4e E4q. F#4e ) | ( E4q F#4e D4e A3q ) | ( A3e D4e F#4q. E4e ) | ( D4e F4e [F4 D5]h ) | mp ( [E4 Bb4]q. A4e G4q ) | ( [C#4 G4]q. E4e C#4q ) |
+p: p | ( B5t A5t G5t F5t E5t D5t C5t Bb4t A4s G4s F4s E4s D4e A3e ) | pp A3q ( [D4 F4]q. E4e ) | D4h. |
+p2: p | ( D3q. A2e F2e G2e | Bb2q. G2e D2e E2e | E2q. G2e C3e Bb2e | A2q. G2e F2e E2e ) | ( D3q. C3e A2e F2e | Bb2q. A2e F2e D2e | G2q. E2e A2q | D2h. ) | [D2 A2]h. |
+p2: pp | D2e A2e F#3e A2e D3e A2e | G1e D2e B2e D2e G2e D2e | A1e E2e C#3e E2e A2q | D2e A2e F#3e A2e C3q | B1e F#2e D3e F#2e B2e F#2e | Bb1e F2e D3e F2e A3q | [G1 D2]h. | A1e E2e G2e E2e A2q | Z | ( D3q. A2e F2q ) | [D2 A2]h. |

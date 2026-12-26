@@ -1,0 +1,23 @@
+# idea: one bar is one turn: the tune runs round after its own tail and must end on the note it started from; it takes twelve bars before it does
+# plan: 0 bassoon, E flat, turns one to four, plucked paws, piano looks on; 13.5 stop, he sniffs, the bed is not right; 20 piano takes the turn, C minor, he grumbles behind it; 30 A flat, both, lower and sleepier; 40 G flat, nearly; 46 down, flump, a sigh; 51 the hand with the blanket: the piano has his tune, very softly, and closes the circle
+# tune: a fifth up, a step back, and round and down to where it began
+key Eb major
+meter 9/8
+tempo 97
+start 0.3
+hit 20.0 = 7.1
+hit 46.0 = 15.1
+ped half
+chords: | Eb | Fm7 | Gm Cm Cm | Bb7 Bb7 Eb | Eb | N | Cm | G7/B | Cm Cm F7 | Bb7 | Ab | Fm7 | Gb | Bb7 | Eb | Abm6 | Eb/Bb Bb7 Bb7 | Eb |
+r: mf | ( Eb3q Bb3e Ab3e. G3s F3e ) G3e' ze ze | ( F3q C4e Bb3e. Ab3s G3e ) Ab3e' ze ze | ( G3q Eb4e> D4e. C4s Bb3e ) C4q' Bb3e' | ( Ab3q D4e C4e. Bb3s Ab3e ) G3e' ze ze | ( Eb3q Bb3e Ab3q' ) ze zq. | zq. ze p F3s' F3s' F3e' zq Cb3e' |
+r: p | zq. zq. ze ( Eb3e D3e | B2q' ) ze zq. zq. | zq. ze ( G3e Eb3e ) A2e' ze ze | zq. ( F3e. D3s F3e ) Bb2q' ze |
+r: mp | ( Ab3q Eb4e> Db4e. C4s Bb3e ) C4e' ze ze | ( F3q C4e Bb3e. Ab3s G3e ) Ab3e' ze ze | p ( Gb3q Db4e Cb4q Bb3e ) zq. | ( F3q. D3q C3e ) Bb2q' ze |
+r: p | Eb2q.> zq. zq. | zq ( Cb3e Bb2q' ) ze zq. | Z | zq. pp Bb2e' Eb2e' ze zq. |
+p: p | zq. ze [Bb3 Eb4]e' ze ze ( Bb4s G4s Eb4e' ) | ze [C4 Eb4]e' ze zq. ze ( C5s Ab4s Eb4e' ) | ze [Bb4 D5]e' ze zq. ze [Eb4 G4]e' ze | ze [D4 F4]e' ze ze [D4 F4]e' ze ( G4s Bb4s Eb5e' ) ze | zq. zq. [C4 F#4]e'* ze ze | pp ( A4e* C5e' ) ze zq. zq. |
+p: mf | ( C5q G5e F5e. Eb5s D5e ) Eb5e' ze ze | ( D5q Ab5e> G5e. F5s Eb5e ) F5e' ( D5s B4s G4e' ) | ( Eb5q C6e> Bb5e. G5s Eb5e ) A5q' G5e' | ( F5q D5e Eb5e. D5s C5e ) D5q' ze |
+p: p | ze [Eb4 Ab4]e' ze zq. ( Eb5s C5s Ab4e' ) ze | ze [Eb4 Ab4]e' ze zq. ( Eb5e. C5s Ab4e' ) | ze [Db4 Gb4]e' ze zq. ( Bb4q Gb4e ) | zq. ze [D4 Ab4]e' ze zq [D4 Ab4]e' |
+p: pp | zq. ~[G3 Bb3 Eb4]q. zq. | zq. zq. ( Cb5q Ab4e ) | mp ( Bb4q F5e Eb5e. D5s C5e ) ( D5e. C5s Ab4e ) | ( Eb4q Bb4e Ab4e. G4s F4e ) Eb4q. |
+p2: p | Z6 | C3e G3e Eb4e C3q' ze C3q' ze | B2e G3e F4e B2q' ze G2q' ze | C3e G3e Eb4e C3q' ze F2q' ze | Bb2e F3e D4e Bb2q' ze Bb1q' ze | Ab2q. zq. Eb3q' ze | F2q. zq. C3q' ze | Gb2q. zq. Db3q' ze | Bb1q. zq. zq. | pp [Eb1 Eb2]q._ [Eb1 Eb2]q. zq. | [Ab1 Eb2]q. zq. zq. | Bb1e G2e Eb3e zq. Bb1e Ab2e D3e | [Eb2 Bb2]q. zq. zq. |
+b: mp | Eb2q' ze Bb1q' ze Eb2q' Bb1e' | F2q' ze C2q' ze F2q' ze | G2q' ze D2q' F2e' C2q' ze | Bb1q' ze D2q' ze Eb2q' F2e' | Eb2q' ze C2q' ze zq. | Z | p C2q' ze zq. G2q' ze | zq. D2q' ze zq. | C2q' ze zq. zq C2e' | Bb1q' ze zq. D2q' ze |
+b: p | Ab1q' ze Eb2q' ze Ab1q' ze | F2q' ze C2q' ze zq. | Gb2q' ze zq. Db2q' ze | Bb1q' ze zq. zq. | Z4 |
+# heard: a heavy fellow turns round and round after his own tail, sniffs, turns again, drops, and somebody covers him

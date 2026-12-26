@@ -1,0 +1,27 @@
+# idea: a lamp that calls all night gets only moths; when a lorry really answers, in its own heavy voice, the light forgets for a moment what it wanted to say
+# plan: 0 the light calls, A minor waltz, each call reaches one note higher; 13.5 it calls and listens, only moths; 26.5 the lorry has the call, C major, two octaves lower; 36.1 it stops: A major, call and answer in one breath, then together; 47.5 steps round the lorry; 52 the call once more, and from far away the answer under the wrong chord
+# tune: two quick steps up and a long shine; two quick steps down
+# heard: a light calls into the night, moths come, then a lorry, and the two get on
+key A minor
+transpose 1
+meter 3/4
+tempo 110
+start 0.5
+hit 26.5 = 17.1
+hit 36.1 = 23.1
+hit 47.5 = 30.1
+chords: | Am | F | Dm | E7 | C | Dm7 | E7 | Am | Am | F | D7/F# | D7 | F | Bb | E7 | E7 | C | F | F/A | G7 | C7/E | Fm | A | F#m7 | Bm7 | E7 | A7/C# | Dm | E7 | A | Dm | E7 | Am | Fmaj7 | A |
+p: mp | ( E4e A4e ) E5h> | ( D5e C5e ) A4h | ( E4e A4e ) F5h> | ( E5e D5e B4q. ) G#4e' | mf ( G4e C5e E5e G5q. ) | ( F5e E5e D5q. ) C5e' | dim ( B4q. D5e G#4q ) | A4h zq |
+p: mp | ( E4e A4e ) E5h> | Z | ( E4e A4e ) F#5h> | Z | mf ( F5q. E5e C5e A4e ) | mp ( D5q. C5e Bb4e F4e ) | dim ( E4e G#4e ) B4h | p zq [D4 G#4]q' zq |
+p: p | zq [E4 G4 C5]q' [E4 G4]q' | zq ( A4e C5e F5e C6e' ) | zq [F4 A4 C5]q' zq | ze ( B4e D5e F5e ) G5q' | zq [G4 Bb4 E5]q' [G4 Bb4 E5]q' | zq dim ( C5e Ab4e F4q' ) |
+p: mp | ( E4e A4e ) E5h> | ( D5e C#5e ) A4q' zq | zh ( F#4e B4e ) | ( G#5q. F#5e D5q' ) | f ( C#5e E5e ) A5h> | ( F5e E5e ) D5h | dim ( B4q. D5e G#4q ) | p A4q' [C#4 E4]q' zq | zq [D4 F4]q' zq | zq [D4 G#4]e' ze zq | p ( E4e A4e ) E5h | Z | pp zq ~[A3 C#4 E4]h |
+p2: p | A2q [E3 C4]q' zq | F2q [C3 A3]q' zq | D2q zq [F3 A3]q' | E2q [D3 G#3]q' zq | C3q [E3 G3]q' zq | D3q zq [F3 A3]q' | E2q [D3 G#3]q' zq | A2q' E3q' A3q' |
+p2: p | A2q [E3 C4]q' zq | F2q zq [C3 A3]q' | F#2q [D3 C4]q' zq | zq [D3 C4]q' zq | F2q [C3 A3]q' [C3 A3]q' | Bb2q [D3 F3]q' zq | E2h. | E2q' zh | Z6 |
+p2: p | A2q zq [C#3 E3]q' | F#2q [C#3 E3]q' zq | B2q zq [F#3 A3]q' | E2q [D3 G#3]q' zq | C#3q [E3 G3]q' zq | D3q zq [A3 F3]q' | E2q [D3 G#3]q' zq | A2q' zh | Z2 | A2h. | F2q [C3 A3]h | A1h. |
+r: p | Z8 | Z | zh ( C3e A2e ) | zq ( D3q F#3q | A3q ) zh | Z | Z | Z | cresc zq ( E2e F2e F#2e G2e ) |
+r: f | ( G2e C3e ) G3h> | ( F3e E3e ) C3h | ( G2e C3e ) A3h> | ( G3e F3e D3q. ) B2e' | ( E3e G3e Bb3e C4q. ) | dim ( C4e Bb3e Ab3q ) F3q' |
+r: mp | zh ( E3e A3e | C#4q. B3e A3q' ) | ( A3e F#3e D3q' ) zq | zq ( E3e G#3e B3q' ) | mp ( G3e A3e ) C#4h> | ( D4e C4e ) A3h | dim ( G#3q. F3e E3q' ) | p ( E3e D3e C#3q' ) zq | ( F3e E3e D3q. ) A2e' | dim ( B2q. A2e G#2q' ) | Z | pp ( E2e A2e ) E3h | Z |
+b: p | Z7 | zh E2q' | A2q' zq E2q' | A1q' zq C3q' | F#2q' zq A2q' | D2q' zh | F2q' zq A2q' | Bb2q' zq F2q' | E2q' zq B2q' | E2q' zh |
+b: mp | C2q' zq G2q' | F2q' zq C3q' | A2q' zq F2q' | G2q' D2q' zq | E2q' zq C3q' | F2q' zh | A2q' zh | F#2q' zq C#2q' | B1q' zh | E2q' zq G#2q' | C#2q' zq A2q' | D2q' zq F2q' | E2q' zh |
+b: mp | A2q' E2q' F#2q' | D2q' zq A2q' | E2q' B1q' zq | Z | Z | Z |
+g: p | Z7 | zh ze3 E6e3 C6e3 | Z | ze C6e' ( A6e3 E6e3 F6e3 ) zq | Z | zq ( F#6e3 D6e3 A6e3 ) C6e' ze | Z4 | Z6 | Z7 | Z4 | pp zq ( E6e3 C6e3 F6e3 ) zq | Z |

@@ -1,0 +1,30 @@
+# idea: the ferryman hums a slow blues that rises like good weather; his moustache hangs on to every last note, one bar later and an octave lower, until somebody wrings it out
+# plan: 0 slow swing, G: accordion hums up, bassoon droops after it; 11.9 one wipe, dry for a bar; 14.8 E minor, now the droop has the tune, the bass sinks by half steps, one more drop in every bar; 31.8 wrung: three twists, each a half step tighter, the drops run; 41 pouf: E flat, the hum an octave higher, both strut; 49.6 G again; 52.5 the first drop, and the moustache begins to hang
+# tune: four small steps up to a long note that is well pleased with itself, and then it slides off by half steps
+key G major
+transpose -1
+meter 4/4
+tempo 84
+swing .64
+start 0.5
+ped beat
+hit 11.9 = 5.1
+hit 31.8 = 12.1
+hit 41.0 = 15.1
+chords: | G6 | G7 | C7 | G/D D7 | G | Em | B7/D# | G7/D | C#m7b5 | Cm6 | D7 | D7b9 | A7b9/C# | Bb7b9 | Eb6 | Cm7 F7 | G/D | Am7 D7 | G6 | G |
+a: mp | ze ( D4e G4e A4e B4h_ | B4e Bb4e A4e G4e ) D4q' zq | ze ( E4e G4e A4e C5h_ | C5e B4e Bb4e A4e ) F#4q' zq | Z |
+a: p | zh. ( E4e G4e | B4h. A4q | G4h ) zh | zq ( G4e B4e C#5h | C5h. A4q | Bb4q A4h ) zq |
+a: mp | cresc ( [F#4 C5]h. F#4q ) | ( [G4 C#5]h. G4q ) | ( [Ab4 D5]h. ) zq |
+a: mf | ze ( Bb4e Eb5e F5e G5h_ | G5e F#5e F5e Eb5e ) ( C5e Eb5e ) F5q' | ze ( D4e G4e B4e D5h_ | dim D5e C5e B4e A4e ) ( F#4e A4e ) C5q' | p B4h. zq | Z |
+r: mp | Z | zh ze ( Bb3e A3e G3e | E3h. ) zq | zh ze ( C4e A3e F#3e | D3q' ) zq ze ( B2e E3e F#3e |
+r: mf | G3h_ G3e F#3e E3e B2e ) | ( F#3q. A3e G3e F#3e D#3q ) | ze ( D3e G3e A3e B3h_ | B3e Bb3e A3e G3e E3q C#3q ) | ( Eb3q. G3e A3q. G3e | dim F#3q. E3e D3q A2q ) |
+r: mp | ( D3q. Eb3e D3q ) zq | ( E3q. F3e E3q ) zq | ( F3q. Gb3e F3e D3e Bb2q' ) |
+r: mf | Eb3q' ( G3e Bb3e ) Eb3q' ze Bb2e' | ( C3e Eb3e G3e Bb3e ) A3q' F3q' | D3q' ( B3e A3e ) G3q' zq | p zh ( C4e A3e F#3e D3e | G3h ) ze ( Bb3e A3e G3e | D3h. ) zq |
+p: p | zq [B3 E4]q' zq [B3 E4]q' | zq [B3 F4]q' zh | zq [Bb3 E4]q' zq [Bb3 E4]q' | zq [B3 G4]q' [C4 F#4]q' zq | mp ( D6s B5s G5s E5s D5s B4s G4s E4s ) D4q' zq |
+p: pp | zq ze B5e' zh | ze F#5e' zq ze D#5e' zq | ze D6e' zq B5e' ze G5e' ze | E6e' ze B5e' G5e' ze E5e' zq | ze ( C6e A5e' ) ze G5e' ze Eb5e' C5e' | A5e' F#5e' ze D5e' C6e' ze A5e' F#5e' |
+p: mp | ( F#5e3 Eb6e3 C6e3 A5e3 F#5e3 Eb5e3 ) C5q' zq | cresc ( G5e3 E6e3 C#6e3 Bb5e3 G5e3 E5e3 ) C#5q' zq | ( Ab5e3 F6e3 D6e3 Cb6e3 Ab5e3 F5e3 D5e3 Cb5e3 Ab4e3 ) zq |
+p: mp | zq [G4 C5]q' ze [G4 C5]e' zq | zq [Eb4 Bb4]q' zq [Eb4 A4]q' | p zq [B3 G4]q' ze [B3 G4]e' zq | zq [C4 G4]q' zq [C4 F#4]q' | pp zq ze D6e' zh | ~[B3 E4 G4]h. zq |
+p2: p | G2q' zq D2q' zq | G2q' zq F2q' zq | C2q' zq G2q' zq | D2q' zq D2q' zq | G2q' zh. |
+p2: p | E2q' [G3 B3]q' B2q' zq | D#2q' [A3 B3]q' B2q' zq | D2q' [F3 B3]q' G2q' zq | C#2q' [G3 B3]q' G2q' zq | C2q' [Eb3 A3]q' zq G2q' | D2q' zq A1q' zq |
+p2: mp | D2q> A2q' zh | cresc C#2q> A2q' zh | Bb1q> F2q' Ab2q' zq |
+p2: mp | Eb2q' [Bb2 G3]q' Bb1q' [Bb2 G3]q' | C2q' [G2 Eb3]q' F2q' [C3 A3]q' | p D2q' [B2 G3]q' G2q' zq | A1q' zq D2q' zq | pp G2h D2h | G1h. zq |

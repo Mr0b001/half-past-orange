@@ -1,0 +1,23 @@
+# idea: the captain's tune heaves itself up a fifth, the keeper's is the same tune coming down; the salt can only pass on the one note where they meet
+# plan: 0 bassoon deep in the lock, C sharp minor, slow swing; the flute answers from far above; 11.8 the water lifts him, E minor; 23.3 the keeper sings the tune upside down and comes nearer; 34.2 both close in, a held breath; 39.9 the same E, nobody higher than the other: E major; 42.7 the tune together; 48 a pinch of salt, C major; 54 the same note once more
+# tune: a long pull up a fifth, late, over the middle of the bar, a small nod and three lazy steps back
+key E major
+meter 4/4
+tempo 85
+start 0.5
+swing .6
+hit 39.9 = 15.1
+chords: | C#m | F#m C#m | E | F#m G#7 | Em | Am Em | G | Am B7 | G#m | C#m F#7 | B | A G#7 | F#m7 | B7 | E | E | A E | C B7 | E | E |
+r: mf | ( C#3q. G#3e_ G#3q ) ( A3e G#3e ) | ( F#3q. E3e ) C#3q' zq | ( E3q. B3e_ B3q ) ( C#4e B3e ) | ( A3q G#3e F#3e ) G#3q' zq | ( E3q. B3e_ B3q ) ( C4e* B3e ) | ( A3q. G3e ) E3q' zq | ( G3q. D4e_ D4q ) ( E4e D4e ) | ( C4q B3e A3e ) B3q' zq |
+r: p | Z | zh ze ( C#4e A#3e F#3e ) | D#3q' zq zh | zh ze ( G#3e B#3e D#4e ) | mp ( F#3q. C#4e_ C#4q ) ( B3e C#4e ) | ( A3q. B3e D#4q ) zq |
+r: mf | E4h> zh | ( E3q. B3e_ B3q ) ( A3e G#3e ) | ( C#3q. E3e ) G#3q' zq | p ( E3q. G3e ) F#3q' zq | ( G#3q. F#3e ) E3q' zq | E4q zh. |
+f: mp | Z | zh ze ( E6e C#6e G#5e ) | Z | zh ze ( D#6e B#5e G#5e ) | Z | zh ze ( B5e G5e E5e ) | Z | zh ze ( A5e F#5e D#5e ) |
+f: mf | ( D#6q. G#5e_ G#5q ) ( F#5e G#5e ) | ( E5q. F#5e ) A#5q' zq | ( B5q. F#5e_ F#5q ) ( E5e F#5e ) | ( C#5q E5e F#5e ) D#5q' zq | dim ( C#5q. F#4e_ F#4q ) ( G#4e A4e ) | ( F#4q. E4e D#4q ) zq |
+f: mf | E4h zq ( B4e D#5e ) | ( E5q. B5e_ B5q ) ( C#6e B5e ) | ( A5q. G#5e ) E5q' zq | p ( G5q. E5e ) D#5q' ( F#5e A5e ) | ( G#5q. F#5e E5q ) zq | pp E4q zh. |
+p: pp | ze ( E3e G#3e C#4e ) zq [E3 G#3]q' | zq [F#3 A3]q' ze ( G#3e C#4e E4e ) | ze ( G#3e B3e E4e ) zq [G#3 B3]q' | zq [A3 C#4]q' ze ( B#3e D#4e F#4e ) |
+p: p | ( E4e3 G4e3 B4e3 ) zq ( E4e3 G4e3 B4e3 ) zq | zq [C4 E4]q' ze ( G4e B4e E5e ) | ( D4e3 G4e3 B4e3 ) zq ( D4e3 G4e3 B4e3 ) zq | zq [E4 A4]q' ze ( F#4e A4e B4e ) |
+p: p | ze ( B3e D#4e G#4e ) zq [B3 D#4]q' | ze ( G#3e C#4e E4e ) zq [A#3 E4]q' | ( D#4e3 F#4e3 B4e3 ) zq [D#4 F#4]q' zq | ze ( C#4e E4e A4e ) zq [B#3 F#4]q' | pp ze ( E4e A4e C#5e E5q ) zq | ze ( A4e B4e D#5e ) F#5q zq |
+p: mf | ( G#4e3 B4e3 E5e3 G#5e3 B5e3 E6e3 ) G#6q ( E6e B5e ) | p ze ( G#4e B4e E5e ) zq [G#4 B4]q' | ze ( E4e A4e C#5e ) zq [B3 E4]q' | pp E6s' zs G6s' E6s' C6e' ze zh | p ze ( G#4e B4e E5e ) zq B5e' B5e' | pp zq ~[G#4 B4]h. |
+p2: p | C#2h. zq | F#2h C#2q' zq | E2h B2h | F#2h G#2q' zq | E2q. B2e E3q' zq | A2h E2q' zq | G2q. D3e G3q' zq | A2q C3q B2q' zq | G#2h D#3h | C#3h F#2q' zq | B2q. F#2e D#3q' zq | A2h G#2q' zq | F#2h C#3h | B1h B2q' zq |
+p2: mp | [E2 B2]h. zq | p E2h B2h | A2h G#2q' zq | C3h B2q' zq | E2h B2q' zq | pp [E2 B2]w |
+# heard: a deep voice is lifted by water, a high voice comes down, they stand on one and the same note, somebody sprinkles salt, and they sing together

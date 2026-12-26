@@ -1,0 +1,32 @@
+export default {
+  uk: 'Нитка скінчилась за два стібки до кишені',
+  en: 'The thread ran out two stitches from the pocket',
+  draw(g, t, k) { // macro: sewing machine foot
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, run = k.seg(t, 1, 24) , rate = 1, n = k.spline(t, [[0, 0], [2, 1], [12, 16], [21, 33], [25, 38], [26, 38], [45, 38], [47, 38.4], [49, 40], [51, 41], [53, 41]]), feed = n * 44, moving = t < 25.5 || (t > 45.5 && t < 52.5), ph = k.frac(n), mv = t < 30 ? 1 - k.seg(t, 25, 25.5) : k.pulse(t, 45.5, 52.5, .5), nd = mv * k.max(0, k.sin(ph * k.PI)) ** .7, out = k.seg(t, 22, 25), thr = k.seg(t, 36, 42), blue = '#3C6FA5', cl = k.mix(blue, bg2, .22), yel = '#F2B02C';
+    k.bg(k.mix(bg, soft, .4), bg); k.box(k.L, 190, k.W, k.B, k.mix(pale, mid, .3)); k.box(k.L, 190, k.W, k.B, k.grain(k.a(mid, .7), 0, 300, 0, 900));
+    k.range(6, i => { k.box(-860 + i * 300, -500 + 30 * (i % 2) - (k.tall ? 200 : 0), 210, 420, k.mix(bg, mid, .16), 8); }); // folded fabric
+    k.at(0, k.tall ? -40 : 0, 0, 1, () => { k.box(k.L, -96, k.W, 22, k.mix(mid, deep, .1)); k.range(13, i => { const x = -860 + i * 142, c = [pop, '#3C7FB1', yel, pale, '#8C6BD1', '#4E8A4A'][i % 6], w = i % 3 ? 40 : 52; k.box(x - 32, -200, 64, 12, '#C79A6E', 4); k.box(x - w / 2, -190, w, 84, c, 8); k.box(x - w / 2, -190, w, 84, k.grain(k.dark(c, .4), x - 8, 0, x + 34, 0), 8); k.range(5, j => k.line([[x - w / 2 + 2, -178 + j * 16], [x + w / 2 - 2, -172 + j * 16]], k.a(deep, .18), 2)); k.box(x - 32, -108, 64, 12, '#C79A6E', 4); }); });
+    const Z = k.tall ? .8 : 1; k.at(0, 20, 0, Z, () => {
+      // cloth slides under the foot
+      const top = []; for (let x = -1300; x <= 1300; x += 40) top.push([x, 196 + 7 * k.noise((x + feed) / 130) + (x < -160 ? (x + 160) * -.02 : 0) - 10 * Math.exp(-(((x + 230) / 60) ** 2)) * nd]); const sh = [[-1300, 1400], ...top, [1300, 1400]]; k.poly(sh, cl); for (let i = 0; i < 60; i++) { const x = -1340 + ((i * 46 - feed % 46 + 46)); k.line([[x, 200], [x - 260, 760]], k.a(k.dark(cl, .3), .35), 7, { smooth: false }); } k.poly(sh, k.grain(k.dark(cl, .45), 0, 300, 0, 720));
+      // pocket arriving: its chalk outline
+      const pk = 40 * 44 - feed; k.poly([[pk + 20, 236], [pk + 470, 236], [pk + 400, 560], [pk - 60, 560]], k.light(cl, .12)); k.line([[pk + 20, 236], [pk + 470, 236]], k.dark(cl, .2), 5); k.line([[pk + 20, 236], [pk - 60, 560], [pk + 400, 560], [pk + 470, 236]], k.a(pale, .8), 5, { smooth: false, dash: [18, 12] }); k.line([[pk + 60, 264], [pk + 440, 264]], yel, 6, { dash: [24, 14] });
+      // seam: stitches that exist
+      for (let i = 0; i <= k.floor(n); i++) { const x = i * 44 - feed; if (x < -1300 || (i > 35 && i <= 38 && thr < 1 && t < 45)) continue; k.line([[x - 40, 222], [x - 8, 220]], k.dark(cl, .35), 11); k.line([[x - 40, 217], [x - 8, 215]], yel, 9); }
+      // presser foot
+      const st = k.mix(mid, deep, .15), sd = deep, ft = k.keys(t, [[27, 0], [28.4, -46], [42.6, -46], [44, 0]]); k.box(-46, -1700, 64, 1740 + ft, st, 8); k.box(-46, -1700, 64, 1740 + ft, k.grain(sd, -20, 0, 40, 0), 8); k.box(-66, -40 + ft, 104, 66, sd, 10); k.circle(-14, -8 + ft, 14, pale); k.line([[-23, -8 + ft], [-5, -8 + ft]], deep, 4); k.blob([[-46, 20 + ft, 1], [20, 20 + ft, 1], [30, 120 + ft], [150, 150 + ft], [206, 128 + ft], [190, 176 + ft], [110, 196 + ft, 1], [-150, 196 + ft, 1], [-150, 172 + ft], [-60, 150 + ft]], st); k.blob([[-46, 20 + ft, 1], [20, 20 + ft, 1], [30, 120 + ft], [150, 150 + ft], [206, 128 + ft], [190, 176 + ft], [110, 196 + ft, 1], [-150, 196 + ft, 1], [-150, 172 + ft], [-60, 150 + ft]], k.grain(sd, 0, 60, -40, 210));
+      k.poly([[76, 140 + ft], [102, 144 + ft], [104, 196 + ft], [74, 196 + ft]], k.mix(sd, cl, .25)); k.line([[104, 146 + ft], [106, 194 + ft]], k.a(pale, .5), 3); // slot for the needle
+      // needle bar and needle
+      const ny = -90 + nd * 118; k.box(60, -1700, 56, 1540 + nd * 118, st, 8); k.box(60, -1700, 56, 1540 + nd * 118, k.grain(sd, 84, 0, 130, 0), 8); k.box(50, -190 + nd * 118, 76, 74, sd, 10); k.circle(126, -152 + nd * 118, 18, pop); k.poly([[80, -118 + nd * 118], [98, -118 + nd * 118], [95, ny + 180], [89, ny + 214], [83, ny + 180]], k.mix(deep, mid, .35)); k.oval(89, ny + 158, 3.4, 13, 0, cl);
+      // thread: guide -> needle eye -> cloth
+      const eye = [89, ny + 158], guide = [180, -300 + 40 * nd]; if (t < 24.6) { const e = k.seg(t, 23.4, 24.6, 'in2'); k.line([[330, -1700], [330, -900], guide, [100, -100 + nd * 118], eye].map(([x, y]) => [x + 40 * e * k.sin(y * .02 + t * 12), y + 560 * e]), yel, 7); if (moving) k.line([eye, [60, 205], [6, 216]], yel, 7); }
+      if (t > 23.4 && t < 30) { const u = k.seg(t, 23.6, 27, 'in2'); k.line([[-10, 214], [14, 190 + 24 * u], [30 + 20 * k.osc(t, 1.4), 206 + 4 * u], [70, 218]].map(p => k.lerp(p, [-14, 216], k.seg(t, 28.6, 30))), yel, 7); } if (thr > 0 || t > 42) { const back = k.seg(t, 41, 44); k.line([[330, -1700], [330, -900], guide, [100, -100 + nd * 118], eye], yel, 7); k.line([eye, [70, k.lerp(130, 206, back) + 10], [-6, k.lerp(200, 216, back)]], yel, 7); }
+      // the hand comes with a new thread, misses, licks, hits
+      if (t > 27.4 && t < 46) { const p = k.keys(t, [[27.4, [1500, 620], 'soft'], [31.5, [170, 96]], [32.4, [118, 60]], [33, [150, 92]], [34.6, [180, 60]], [36.6, [104, 70]], [38.6, [104, 70]], [41, [40, 180]], [45.8, [1560, 760], 'in2']]); const tx = p[0], ty = p[1] - 0; const end = t < 41 ? [k.lerp(tx - 40, eye[0] - 26, k.seg(t, 35.4, 38)), k.lerp(ty - 10, eye[1], k.seg(t, 35, 36.6)) + 6 * k.osc(t, .5) * (1 - k.seg(t, 35, 36))] : null; if (thr <= 0 || t < 41) if (end) k.line([[430, -1700], [430, -900], [tx + 230, ty - 230], [tx + 20, ty], end], yel, 7); const s = 250, r = -2.46, X = .696 * s, Y = -.222 * s; k.hand(tx + 8 - (X * k.cos(r) - Y * k.sin(r)), ty - (X * k.sin(r) + Y * k.cos(r)), s, { pose: 'pinch', rot: r, flip: true, skin: '#C98B6B', sleeve: pop }); }
+      // the left hand guides the cloth
+      const lf = -8 * mv * k.sin(k.PI * ph) ** 2; k.hand((k.tall ? -470 : -560) + lf - (k.tall ? 40 : 200) * k.pulse(t, 26, 45, 1.5), 330, 270, { pose: 'flat', rot: -.12, skin: '#C98B6B', sleeve: pop }); 
+      if (t > 53.4) { const u = k.seg(t, 53.4, 55.2); k.hand(k.lerp(1500, 420, u), 460 - 80 * u, 230, { pose: 'flat', rot: k.PI + .25 + .1 * k.sin((t - 55) * 7) * k.pulse(t, 55, 58, .4), flip: true, skin: '#C98B6B', sleeve: pop }); }
+      k.glow(430, -330, 520, glow, .55);
+    }); k.vignette(mid, .4);
+  },
+};

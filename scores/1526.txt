@@ -1,0 +1,24 @@
+# idea: a gondolier's song from a saucepan: every verse ends on wet F sharp, one step above dry ground, and it is the lady of the ledge who finally puts the missing E under his feet
+# plan: 0 the spoon rows, E minor; 2 bassoon, the song, the drips answer; 14.5 under the grate: G major, piano sings the song in the falling light; 25.5 somebody comes out on tiptoe: C major, violin; 33 will there be room? F sharp, nobody breathes; 35 three hops; 39 the song once more, and the last note is given to him; 43 E major, all on the step; 47 the cheese: C major in the middle of E; 55 dry
+# tune: a pull up a fifth, a tumble back, a lean; and at the end of the line one foot still in the air
+key E minor
+meter 6/8
+tempo 90
+start 0.5
+hit 25.5 = 13.1
+hit 35.1 = 18.1
+ped half
+chords: | Em | Em | A7/C# | Em/B | B7 | Em | Cmaj7 | G | C | A7/C# | D | B7 | C | G/B | Am7 | Fm6 | B7 | B7 | C7 B7 | Em | B7 E | E | A | C | F#m7 B7 | E | E | E |
+r: mf | zq. zq B2e | ( E3q B3e B3e A3e G3e ) | ( A3q. E3q ) E3e | ( G3q B3e A3e G3e E3e ) | F#3q.> zq. | ( E3q B3e B3e A3e G3e ) | ( C4q. B3q G3e ) | ( D3q. ) zq. |
+r: p | zq. zq G2e | ( A2q. C#3q. ) | ( D3q. A2q. ) | ( B2q. F#3q. ) | Z | ( G3q B3e D4q B3e ) | A3q' ze zq. | ( F3q Ab3e C4q Ab3e ) | dim F#3h. | Z | zq. zq B2e |
+r: p | ( E3q B3e B3e A3e G3e ) | F#3q. zq. | mf ( E3q B3e B3e A3e G#3e ) | ( C#4q. E3q ) E3e | ( E3q C4e C4e B3e G3e ) | ( A3q. F#3q D#3e ) | ( E3h. | p E3q ) ze zq B2e' | E3q' ze zq. |
+v: p | Z4 | zq F#5e' zq D#5e' | Z | zq. zq E5e' | zq B4e' zq. | Z | zq. ze G5e' ze | zq A5e' zq. | zq. ze D#5e' B4e' |
+v: mp | E5e' ze E5e' D5e' C5e' ze | B4q' ze zq. | C5e' ze C5e' B4e' A4e' ze | Ab4q' ze zq. | Z | p B4e' ze D#5e' ze F#5e' ze | Bb4e' ze G4e' ze A4e' F#4e' |
+v: mp | Z | zq. ze E4q'> | zq. zq G#5e' | zq E5e' zq C#5e' | mf zq G5e' E5e' C5e' G4e' | mp zq E5e' zq B4e' | G#4e' ze G#4e' A4e' B4e' ze | p F#5e' ze D#5e' E5q' ze | Z |
+p: p | ze ( G4e B4e ) zq. | zq. ze G4e B4e | ze ( G4e C#5e ) zq. | zq. ze ( E4e B4e ) | ze ( A4e D#5e A4q ) ze | zq. ze G4e B4e | zq. ze ( G4e E5e ) |
+p: mf | ( G4q D5e D5e C5e B4e ) | ( E5q. G4q ) G4e | ( A4q E5e E5e D5e C#5e ) | cresc ( F#5q. A5q F#5e | dim D#5q. A4q ) ze |
+p: pp | zq. [E4 G4]q. | [D4 G4]q. zq. | zq. [C4 G4]q. | [D4 F4]q. zq. | Z | mp ze B4e' ze D#5e' ze F#5e' | p [E4 Bb4]q' ze [D#4 A4]q' ze |
+p: p | zq. ze G4e B4e | zq. pp ~[G#4 B4 E5]q. | mp ze ( B4e E5e G#5e E5e B4e ) | ze ( A4e C#5e E5q. ) | ze ( G4e C5e E5e C5e G4e ) | ze ( A4e C#5e ) ze ( A4e D#5e ) | ze ( B4e E5e G#5q. ) | zq. ze ( G#4e B4e ) | pp ~[B3 G#4 E5]q. zq. |
+p2: p | E2q B2e E3q. | E2q B2e G3q. | C#2q A2e E3q. | B1q B2e G3q. | B1q F#2e D#3q. | E2q B2e G3q. | C2q G2e E3q. | mp G2e D3e G3e B3e G3e D3e | C2e G2e E3e G3e E3e G2e | C#3e E3e A3e E3q. | D2e A2e D3e F#3e D3e A2e | B1e F#2e D#3e A3q. |
+p2: p | C2q G2e E3q. | B1q G2e D3q. | A1q E2e C3q. | Ab2q C3e F3q. | pp [B1 F#2]h. | zq. B2q' ze | C3q' ze B2q' ze |
+p2: p | E2q B2e G3q. | [B1 A2]q. pp [E2 B2]q. | mp E2e B2e E3e G#3e E3e B2e | A1e E2e C#3e E3q. | C2e G2e E3e G3e E3e G2e | F#2q C#3e B1q A2e | E2e B2e G#3e E3q. | p A2q ze B1q ze | [E2 B2]q. zq. |

@@ -1,0 +1,36 @@
+# idea: one minuet, two clocks: on the long hand every bar of it takes two, on the thin hand it takes one, and a tick every second does not wait for anybody; at the end the long hand and the thin hand play it at the same time and meet on the same note
+# plan: 0 flute, the minuet in double length, walking bassoon, tiny legs in the pizzicato; 13 she waits, looks, the bassoon goes on; 21.5 run up; 24.0 lands: A major, twice as fast, the tick begins, one every second; 36 the ride turns: F, D flat, bassoon tune with flute twirls; 46.5 nothing but the tick; 48 slow and fast tune together; 54 one A; 55, 56 tick, tick
+# tune: two steps up to a long top note and a drop to the floor; then a dotted turn that asks
+key A major
+meter 3/4
+tempo 100
+start 0.5
+hit 24.0 = 12.1
+hit 39.0 = 22.1
+hit 54.0 = 32.1
+ped half
+chords: | A | A/C# | D | Bm7 | E7/G# | E7 | F#m | A/E | D | Bm7 | E7 | A | D | E7 | A | F#m | Bm7 | E7 | A | F | F/A | Dm | Bb | Db | Ab7/Eb | E7 | N | A | A/E | Bm7 | E7 | A | N |
+f: mf | ( C#5q D5q E5q_ | E5q A4h ) | ( B4h C#5q | D5h. ) | ( B4q C#5q D5q_ | D5q G#4h ) | ( A4h B4q | C#5h ) zq | Z | zq p ( F#4q A4q | cresc G#4e B4e D5e E5e G#5s B5s ) ze |
+f: mf | C#5e' D5e' E5q'> A4q' | ( B4q. C#5e ) D5q' | B4e' C#5e' D5q'> G#4q' | ( A4q. B4e ) C#5q' | C#5e' E5e' A5q'> F#5q' | ( E5q. D5e ) B4q' | G#4e' B4e' D5e' F5e' E5q'> | A4q' zh |
+f: mp | zh ( C6s A5s F5e' ) | zh. | zh ( D6s A5s F5e' ) | zq ( F5s Bb5s D6e' ) zq | F5e' Gb5e' Ab5q'> Db5q' | ( Eb5q. F5e ) C5q' | cresc ( G#4e B4e D5e E5e G#5q'> ) | Z |
+f: f | C#5e' D5e' E5q'> A4q' | ( C#5q. D5e ) E5q' | D5e' E5e' F#5q'> B4q' | ( G#4q. B4e ) D5q' | A4q' zh | Z |
+r: mp | A2q' zq E3q' | C#3q' zq A2q' | D3q' zq A2q' | ( B2q C#3q D3q' ) | G#2q' zq B2q' | E3q' zq D3q' | F#2q' zq C#3q' | ( E3q C#3q A2q' ) | mf ( F#3q. E3e D3q ) | ( D3q C#3q B2q' ) | E2q' zh |
+r: p | Z | Z | Z | zh E2q' | F#2q' zh | zh D3q' | E3q' zh | zq C#3e' E3e' A3q'> |
+r: mf | A2e' Bb2e' C3q'> F3q' | ( D3q. C3e ) A2q' | F3e' G3e' A3q'> D3q' | ( Bb3q. A3e ) F3q' | p Db3q' zh | zq Eb3q' C3q' | B2q' zh | Z |
+r: mp | ( C#3q D3q E3q_ | E3q A2h ) | ( B2h C#3q | D3h E3q ) | A2q' zh | Z |
+v: p | zq ze E4e' ze C#4e' | Z | ze F#4e' ze A4e' zq | Z | zq ze D4e' ze B3e' | Z | ze C#4e' ze A4e' zq | zq ze E4e' ze A4e' | ze F#4e' zq A4e' ze | ze F#4e' zh | Z |
+v: mp | A4q' zq E4q' | zq A4q' zq | G#4q' zq E4q' | zq A4q' zq | A4q' zq F#4q' | zq A4q' zq | G#4q' zq E4q' | zq A4q' zq |
+v: mp | A4q' zq F4q' | zq A4q' zq | A4q' zq D4q' | zq Bb4q' zq | Ab4q' zq F4q' | zq Ab4q' zq | G#4q' zq E4q' | zq p E4q' zq |
+v: p | A4q' zq E4q' | zq A4q' zq | A4q' zq F#4q' | zq G#4q' zq | A4q' zq p A4q' | zq E4q' zq |
+g: p | Z4 | Z4 | Z3 |
+g: p | E6q' zh | Z3 | Z4 | Z4 | Z3 | zq E6q' zq |
+g: p | Z4 | pp C#6q' zh | Z |
+p: pp | zq [C#4 E4]h | Z | zq [D4 F#4]h | zq zq F#4q | zq [D4 E4]h | Z | zq [C#4 F#4]h | zq [C#4 E4]h | zq [D4 A4]h | Z | zq [D4 G#4]q' zq |
+p: p | zq [C#4 E4]q' [C#4 E4]q' | zq F#4e' ze zq | zq [D4 E4]q' [D4 E4]q' | zq E4e' C#4e' zq | zq [C#4 F#4]q' [C#4 F#4]q' | zh [D4 A4]q' | zq [D4 G#4]q' zq | [C#4 A4]q' zh |
+p: p | zq [A3 C4]q' [A3 C4]q' | ( C5e A4e F4q' ) zq | zq [A3 F4]q' [A3 F4]q' | zq [D4 F4]q' zq | zq [F4 Ab4]q' [F4 Ab4]q' | zq [C4 Gb4]q' zq | [D4 G#4]q' zh | Z |
+p: p | zq [C#4 E4]q' [C#4 E4]q' | zq [C#4 E4]q' zq | zq [D4 F#4]q' [D4 F#4]q' | zq [D4 G#4]q' zq | [C#4 E4]q' zh | Z |
+p2: p | Z4 | Z4 | Z | Z | E2h. |
+p2: p | A1q' zh | D2q' zq A2q' | E2q' zh | A1q' zq E2q' | F#2q' zh | B1q' zq F#2q' | E2q' zh | A1q' zh |
+p2: p | F2q' zh | A2q' zh | D2q' zh | Bb1q' zq F2q' | Db2q' zh | Eb2q' zq Ab1q' | E2q' zh | Z |
+p2: p | A1q' zh | E2q' zh | B1q' zq F#2q' | E2q' zq E1q' | A1q' zh | Z |
+# heard: somebody strolls along a slow hand, jumps, and the same tune suddenly runs with a clock that ticks every second and is still ticking when she has finished

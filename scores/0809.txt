@@ -1,0 +1,29 @@
+# idea: a bouncing ball is a bar of seven: one long hop, one hop, three quick ones, and then a hole in which somebody has to catch it
+# plan: 0 the ball and its catchers; 9 the piano sings, legato, the accordion throws the ball in between; 17 the cat says no, everything holds its breath; 21 off again; 31 down two more flights: C, then E flat, each landing another key; 40 three hops lower; 46 granny's lap: the same hops slow as a lullaby; 53 the boy at the top starts it once more, the bass catches it
+# tune: two falling thirds, three quick steps, landing on the first beat, silence
+key A lydian
+meter 7/8
+tempo 184
+start 0.5
+hit 17.3 = 16.1
+hit 46.0 = 41.1
+ped none
+chords: | A | A | B/A | B/A | A | B/A | E/A | A | C#m | C#m | B | B | A | F#m | B7 | N | N | N | N | A | A | B/A | B/A | A | B/A | E/A | A |
+chords: | C | C | D/C | D/C | Eb | Eb | Bb7 | Bb7 | F#m | E | B7/D# | E7 | E7 | A | A | B/A | F#m7 | Dm6/F | A/E | A | E7 | A |
+a: mf | E5q'> C#5q' B4e' A4e' G#4e' | A4q'> zq zq. | F#5q'> D#5q' C#5e' B4e' A4e' | B4q'> zq zq. | E5q' C#5q' A5q.> | ( G#5e F#5e ) D#5q' zq. | E5q' C#5e' zq B4e' G#4e' | A4q'> zq zq. |
+a: mp | Z | zq zq ( G#4e C#5e E5e ) | D#5q' zq zq. | zq zq ( F#4e B4e D#5e ) | C#5q' zq zq. | Z | mf D#5q'> B4q'> zq. | Z3 | mp zq zq ( B4e C5e C#5e ) |
+a: f | E5e' E5e' C#5q' B4e' A4e' G#4e' | A4q'> zq zq. | F#5e' F#5e' D#5q' C#5e' B4e' A4e' | B4q'> zq zq. | E5q' C#5q' A5q.> | ( G#5e F#5e ) D#5e' B4e' zq. | ( C#5e E5e ) C#5q' B4e' A4e' G#4e' | A4q'> zq zq. |
+a: mf | Z | zq zq ( G4e C5e E5e ) | F#5q' zq zq. | zq zq A4e' Bb4e' D5e' | f G5q'> Eb5q' D5e' C5e' Bb4e' | Eb5q'> zq zq. | F5q' D5q' Ab5q.> | ( G5e F5e ) D5q' zq. |
+a: f | C#5e' C#5e' A4q' F#5q.> | B4e' B4e' G#4q' E5q.> | A4e' A4e' F#4q' D#5q.> | dim ( B4q D5q E5q. | F5q E5q ) zq. |
+a: p | [C#4 E4 A4]h_ [C#4 E4 A4]q. | Z | ( D#4h F#4q. ) | ( E4h C#4q. ) | ( F4q D4q ) zq. | ( E4h C#4q. ) | mf E5q'> C#5q' B4e' A4e' G#4e' | mp B4e' G#4e' zq zq. | Z |
+v: mf | Z15 | E5e' F5e' E5e' G#5e'> zq. | Z | zq zq D5e' F5e' E5e' | A5e'> ze zq zq. | Z30 |
+b: mf | A1q' zq E2q.' | zq zq A2e' E2e' C#2e' | A1q' zq B1q.' | zq zq B2e' F#2e' D#2e' | A1q' zq E2q.' | A1q' zq zq. | A1q' zq E2q.' | zq E2q' A1q.' |
+b: mp | C#2q' zq G#2q.' | C#2q' zq zq. | B1q' zq F#2q.' | B1q' zq zq. | A1q' zq E2q.' | F#2q' zq C#2q.' | B1q'> B1q'> zq. | Z | p zq E2q' zq. | Z2 |
+b: mf | A1q' zq E2q.' | zq zq A2e' E2e' C#2e' | A1q' zq B1q.' | zq zq B2e' F#2e' D#2e' | A1q' zq E2q.' | A1q' zq zq. | A1q' zq E2q.' | A1q' B1q' B1q.' |
+b: mf | C2q' zq G2q.' | C2q' zq zq. | C2q' zq D2q.' | C2q' zq D2q.' | Eb2q' zq Bb2q.' | Eb2q' zq zq. | Bb1q' zq F2q.' | Bb1q' zq D2q.' |
+b: mf | F#2q' zq C#3q.' | E2q' zq B2q.' | D#2q' zq B2q.' | E2q' zq B2q.' | E2q' zq zq. | p A1h E2q. | A1h zq. | A1h B1q. | F#2h C#2q. | F2h zq. | E2h zq. | Z | mf zq zq B1e' C#2e' E2e' | A1q'> zq zq. |
+p: p | zq [C#4 E4]q' zq. | zq [C#4 E4]q' zq. | zq [D#4 F#4]q' zq. | zq [D#4 F#4]q' zq. | zq [C#4 E4]q' zq. | zq zq ( D#5e F#5e G#5e ) | zq [B3 E4]q' zq. | [C#4 E4]q' zq zq. |
+p: mf | ( C#5q E5q G#5q. ) | ( F#5e E5e ) C#5q' zq. | ( B4q D#5q F#5q. ) | ( E5e D#5e ) B4q' zq. | ( A4q C#5q E5q. ) | cresc ( D#5e C#5e ) A4q' F#4e' A4e' C#5e' | f [D#4 A4 F#5]q'> [D#4 A4 F#5]q'> zq. | Z4 |
+p: p | zq [C#4 E4]q' zq [C#4 E4]e' | zq [C#4 E4]q' zq. | zq [D#4 F#4]q' zq [D#4 F#4]e' | zq [D#4 F#4]q' zq. | zq [C#4 E4]q' zq. | zq zq ( D#5e F#5e B5e ) | G#5q' zq zq. | [C#4 E4]q' zq mp ( F5e E5e F5e ) |
+p: f | G5q'> E5q' D5e' C5e' B4e' | C5q'> zq zq. | A5q'> F#5q' E5e' D5e' C5e' | D5q'> zq zq. | p zq [Eb4 G4]q' zq. | zq [Eb4 G4]q' ( G5e Bb5e Eb6e ) | D6q' zq zq. | zq zq ( Bb4e D5e F5e ) |
+p: p | zq [C#4 F#4]q' zq. | zq [B3 E4]q' zq. | zq [A3 D#4]q' zq. | zq [G#3 D4]q' zq. | Z | pp zq ~[A4 C#5]q zq. | mp ( E5h C#5q. | B4q A4q G#4q. ) | A4h zq. | ( F5h D5q. | B4q A4q G#4q. ) | p [C#4 E4]q' zq zq. | Z2 |

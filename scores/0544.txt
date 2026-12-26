@@ -1,0 +1,28 @@
+# idea: a seed lands, bounces once and stays; so every line of this little swing hops, and its last note sticks while the harmony walks off under it
+# plan: 0.5 swing, C major, piano has the tune, plucked violin throws a seed into every hole; 16.5 A minor; 24.3 the crooked bun drops on top: the tune goes on standing on its head, over a bass that does not know where to stand, E flat; 36.4 the finger: bassoon, the tune the right way up, one correct step after the other; 42.5 it presses, by semitones; 48.5 the finger goes, the crooked one pops up again: upside down, content, and sticks
+# tune: a hop up a sixth, a small bounce back, and a note that will not let go
+key C major
+transpose -1
+meter 4/4
+tempo 120
+swing .62
+start 0.5
+hit 24.3 = 13.1
+hit 36.4 = 19.1
+hit 48.5 = 25.1
+chords: | C | A7 | Dm7 | G7 | C | A7 | D7 G7 | C | Am | Am/G | F#m7b5 | F7 E7 | Eb | Eb/G | Ab | Fm7 | D7/F# | G7 | C | A7 | Dm7 | F#dim7 | G7 | Db7 | C | Dm7 G7 | Db/F | C |
+p: mf | G4e' ( E5q E5e ) D5e' C5q._ | C5q* zq ( G4e A4e ) C5e' E5e' | A4e' ( F5q F5e ) E5e' D5q._ | D5q zq ( D5e E5e ) F5e' D5e' | G4e' ( E5q G5e ) F5e' E5q._ | E5q zq ( C#5e E5e ) G5e' E5e' | ( F#5e D5e C5e A4e ) B4e' F5q._ | F5e* E5q.> zh |
+p: mp | A4e' ( E5q E5e ) D5e' C5q._ | C5q zq ( E4e A4e ) B4e' C5e' | C5e' ( A5q A5e ) G5e' E5q._ | E5q zq ( D5e B4e ) G#4q' |
+p: mf | [Eb4 G4 Eb5]e'> ze zh. | p G5e' ( Bb4q Bb4e ) C5e' D5q._ | D5q* zq ( C5e Bb4e ) Ab4e' F4e' | C5e' ( Eb4q Eb4e ) F4e' G4q._ | G4q* zq ( F#4e A4e ) C5e' D5e' | ( F5e D5e B4e G4e ) zh |
+p: p | zq [E4 G4]q' zq [E4 G4]e' ze | zq [E4 G4]q' zh | zq [F4 A4]q' zq [F4 A4]e' ze | zq [Eb4 A4]q' zh | cresc zq [F4 B4]q' zq [F4 B4]q' | zq [F4 B4]q' zh |
+p: mp | G5e' ( C5q C5e ) D5e' E5q._ | E5q* zq ( D5e B4e ) G4e' B4e' | ( Db5e Ab4e ) F4e' zq E5q._ | E5q zq [E4 G4]q' zq |
+v: p | Z | zq E5e' G5e' zh | Z | zq B4e' D5e' zh | Z | zq G5e' C#5e' zh | Z | mp zh G5e' E5e' zq | p Z | zq E5e' A5e' zh | Z | zq B4e' D5e' zh | mf zh. zq | p Z | zq Eb5e' Ab5e' zh | Z | zq A5e' F#5e' zh | zh zq D5e' F5e' |
+v: p | E5e' zq. zh | zh. G5e' E5e' | Z | zh. A5e' C5e' | Z | mp zh B5e' D5e' zq | Z | p zq B4e' D5e' zh | Z | zh zq C5e' G4e' |
+r: mp | Z4 | Z3 | zh zq G2e' C3e' | Z3 | Z | Z | Z4 | zh zq G2e' B2e' |
+r: mf | G3e' ( E4q E4e ) D4e' C4q. | zh ( E3e G3e ) A3e' C#4e' | A3e' ( F4q F4e ) E4e' D4q. | zh ( D3e F#3e ) A3e' C4e' | ( B3q G3q' ) D3e' F3q.> | ( F3q Db3q' ) B2q'> zq | Z | Z | zq zq ( Ab2e F2e ) zq | zq E3e' G3e' C3q' zq |
+p2: p | C2q' [E3 G3]q' G2q' zq | A1q' [E3 G3]q' C#2q' zq | D2q' [F3 A3]q' A2q' zq | G1q' [F3 B3]q' G2q' B1q' | C2q' [E3 G3]q' G2q' zq | A1q' [E3 G3]q' C#2q' zq | D2q' F#2q' G2q' B1q' | C2q' [E3 G3]q' C2q' zq |
+p2: p | A2q' [E3 A3]q' E2q' zq | G2q' [E3 A3]q' C2q' zq | F#2q' [E3 A3]q' C2q' zq | F2q' C2q' E2q' G#2q' |
+p2: mp | [Eb2 Bb2]q'> zh. | p zq G2q' zq [G3 Bb3]e' ze | zq Ab2q' zq [Eb3 Ab3]e' ze | zq F2q' zq C3e' ze | zq F#2q' zq [C3 A3]e' ze | G2q' D2q' G1q' zq |
+p2: p | C2q' zq G2q' zq | A1q' zq E2q' zq | D2q' zq A2q' zq | D#2q' zq A2q' zq | cresc G2q' zq G1q' zq | [Db2 Ab2]q'> zq G1q' zq |
+p2: p | C2q' [E3 G3]q' G2q' zq | D2q' [F3 A3]q' G2q' zq | F2q' zq Db2q' zq | C2q' zq [C2 G2]q' zq |
+# heard: something small hops and sticks, hops and sticks; a bump, and the tune stands on its head; a big finger puts it right, with patience; it pops straight back

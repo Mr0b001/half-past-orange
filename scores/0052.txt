@@ -1,0 +1,30 @@
+# idea: a birthday song that waits for its last note; the wind takes the breath, blows, and the lamps of the piano go out row after row; one window will not go out, and it has the note
+# plan: 0 the song on the kalimba, E minor, lamps in the piano; 14 the flute breathes in; 23.3 it blows: C minor, the lamps go out from the top down, 32 dark; 34 hurrah, G major; 38 one bell blinks; 41.4 a second small puff; 45 it blinks again; 47 the song to the end
+# tune: a rocking dotted birthday upbeat, a leap of a fourth, a third more; the last note is missing
+# heard: a child's song, a deep breath, a gust, the city goes dark, one lamp comes back
+key E minor
+meter 6/8
+tempo 94
+start 0.5
+transpose -1
+hit 14.0 = 8.1
+hit 23.3 = 13.1
+hit 34.0 = 19.1
+hit 41.4 = 23.1
+hit 43.5 = 24.1
+chords: | Em | B7 | Am | Em | C | Am D7 | B7 | Am | B7/D# | F#m7b5 | B7 | B7 | Cm | Ab | Fm | D7b9 | B7 | N | G | D7 | G/B | G | N | N | N | Em | B7 | C Am | B7 | E |
+k: mp | ( B3e. C4s B3e ) E4q G4e | F#4q. B3q' ze | ( B3e. C4s B3e ) E4q A4e | G4q. ( F#4e E4e' ) ze | ( G4e. A4s G4e ) C5q B4e | A4q E4e F#4q' ze | ( B3e. C4s B3e ) D#4q' ze | Z4 | Z |
+k: mp | Z | Z4 | Z | mf ( D4e. E4s D4e ) G4q B4e | A4q. D4q' ze | ( D4e. E4s D4e ) G4q C5e | B4q. zq. | Z | Z | Z |
+k: p | ( B3e. C4s B3e ) E4q G4e | F#4q. B3q' ze | ( G4e. A4s G4e ) C5q A4e | ( B3e. C4s B3e ) D#4q' ze | zq. ze E4q |
+f: p | Z4 | Z3 | ( E4e. F4s E4e ) A4q. | cresc ( F#4e. G4s F#4e ) B4q. | ( C5q B4e ) ( C5e E5e A5e ) | mf A5q._ A5q B5e' | Z |
+f: mf | ( C6s B5s C6s G5s Eb5s D5s ) C5q' ze | zq ( Eb5s G5s Ab5q. ) | ( F5s G5s F5s Eb5s C5s Ab4s ) F4q' ze | p zq. ( Eb4e F#4e A4e | F#4q' ) ze zq. | Z |
+f: mf | zq. zq D5e' | ( F#5e. G5s F#5e ) D5q' ze | zq. ( B5q A5e ) | G5e' zq zq. | mp ( D6s C6s B5s A5s G5s E5s ) D5e' zq | Z | Z | Z4 | Z |
+p: pp | ze G5e' ze B5e' zq | ze ( A5e F#5e ) zq D#5e' | zq E5e' ( A5e C6e ) ze | B5e' zq ze G5e' E5e' | ze ( E5e G5e ) zq G5e' | C6e' zq ( A5e F#5e ) ze | ze A5e' ze F#5e' zq |
+p: pp | ( A4e C5e E5e ) zq. | cresc ze ( D#5e F#5e ) A5e' zq | ( A4e C5e E5e ) ( F#5e C5e ) ze | p ( B4e D#5e A5e ) ( F#5e D#5e A4e ) | pp [A4 D#5 F#5]q.' zq. |
+p: mf | ( G5e' Eb5e' C5e' ) [G4 Eb5]q' ze | mp ( Eb5e C5e Ab4e ) zq [C5 Eb5]e' | ( C5e Ab4e F4e ) zq. | p ( A4e F#4e ) ze [C4 Eb4]q' ze | pp ( A3e F#3e ) ze zq. | Z |
+p: mp | zq [D5 G5]e' ze [D5 G5]e' ze | ze [C5 F#5]e' [C5 F#5]e' zq. | zq [D5 G5]e' ze [E5 G5]e' ze | ( D5e' B4e' G4e' ) zq. | Z | pp zq. ( B3e. C4s B3e ) | E4q' ze zq. |
+p: pp | ze G5e' ze B5e' zq | zq D#5e' ( A5e F#5e ) ze | ze E5e' ze zq E5e' | ze A4e' ze zq. | ~[G#3 B3 E4]q. zq. |
+p2: p | E2q B2e ( G3q E3e ) | D#2q. B2q' ze | C3q A2e ( E3q C3e ) | B2q. E2q' ze | C2q G2e ( E3q G2e ) | A2q. D2q' A2e' | B1q. B2q' ze |
+p2: p | A1q E2e C3q. | D#2q A2e ( B2q A2e ) | F#2q C3e E3q. | cresc B1e F#2e B2e D#3q' B2e | B1q.' zq. | mf C2q G2e Eb3q. | mp Ab1q Eb2e C3q' ze | F2q. C2q' ze | p D2q. zq. | pp B1q. zq. | zq. [B1 F#2]q. |
+p2: mp | G2q' D3e' B2q' D3e' | D2q' A2e' zq F#2e' | B1q' G2e' D3q' ze | G1q' zh | Z2 | pp Z | E2q B2e G3q. | D#2q. B2q' ze | C2q G2e A2q. | B1q. zq. | [E2 B2]q. zq. |
+g: pp | Z4 | ze zq E6e' zq | Z | Z4 | Z4 | Z4 | Z2 | p zq. B5e' zq | ze B5e' ze B5e' zq | Z | Z | ze B5e' ze B5e' zq | zq. ze B5e' ze | Z | Z | zq. zq B5e' | Z |

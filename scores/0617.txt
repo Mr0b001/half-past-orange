@@ -1,0 +1,23 @@
+# idea: from below one only hears the lower voice of a lullaby and takes it for the whole song; whoever stands up hears that all the time there was a tune on top of it
+# plan: 0 kalimba, a small sarabande on wobbly legs, F major; 8.7 half way up: three notes from above; 15.6 down again; 21 once more, holding on; 26.2 standing: D flat, the flute has the whole upper tune and the old one walks quietly in the left hand; 42.6 a finger reaches the mobile: both tunes at once; 51.5 plop; from the mattress the lower voice again, one note is new
+# tune: a small step, a leap of a fourth that holds on to the second beat, a look round; the fifth bar reaches for the sixth
+key F major
+transpose -1
+meter 3/4
+tempo 88
+start 0.5
+hit 26.2 = 13.1
+hit 42.6 = 21.1
+chords: | F | F/A | C7/G | Bb | Dm | Gm7 | C7 | F | F | F/A | Gm7 | C7 | Db | Db/F | Ab7/Eb | Gb | Bbm | Ebm7 | Ab7 | C7 | F | F/A | C7/G | Bb | N | C7 | F |
+k: mp | C4q ( F4q. G4e | A4h ) F4q | C4q ( G4q. A4e | Bb4h. ) | D5q ( C5q. A4e | Bb4e A4e G4q ) D4q | C4q ( E4q. G4e | F4q ) zq F3q' |
+k: p | C4q ( F4q. G4e | A4h ) F4q | cresc Bb3q ( D4q. F4e | G4q. Bb4e E5q ) | Z4 | Z3 | p zh ( C4e E4e |
+k: mf | F5q' ) F4q. G4e | A4e C5e A4q F4q | C4q ( G4q. A4e | Bb4e D5e F5q' ) zq | zq f F3q'> zq | p C4q ( E4q. G4e | A4h. ) |
+f: p | Z4 | zq ( C6q A5q | G5h. ) | Z | Z | Z | zq ( C6q A5q | cresc F5q. G5e Bb5q | G5h. ) |
+f: mf | zq ( Ab5q F5q | Db5q. Eb5e F5q | Eb5h. ) | zq ( Gb5q Eb5q | Db5q. C5e Db5q | Bb4h. ) | zq ( C5q Gb5q | E5q. F5e G5q ) |
+f: f | zq ( C6q A5q | F5q. G5e A5q | G5h. ) | zq ( Bb5q G5q | F5q' ) zh | Z | pp zq ( C5h ) |
+p: pp | zq ( A3q C4q ) | zq ( C4q A3q ) | zq ( Bb3q E4q ) | ze ( D4e F4e D4e Bb3q ) | zq ( A3q F4q ) | zq ( D4q Bb3q ) | zq ( Bb3q G3q ) | ( A3e C4e ) zh |
+p: pp | zq A3q C4q | zq C4q A3q | zq ( Bb3q D4q ) | cresc ( E4q Bb4q C5q ) | p [F4 Ab4]h. | zq ( Ab4q F4q ) | [Gb4 C5]h. | zq ( Bb4q Gb4q ) | [F4 Ab4]h. | zq ( Gb4q Db4q ) | [Gb4 C5]h zq | ( Bb4q G4q E4q ) |
+p: mp | [A4 C5]e' ze ( F5e C5e A4e F4e ) | zq ( F5e C5e A4q ) | ze ( G4e E5e C5e G4q ) | ze ( F4e Bb4e D5e F5q ) | Z | pp zq ( Bb3q G3q ) | [A3 C4]h. |
+p2: p | F2h. | A2h. | G2h C3q | Bb2h. | D3h A2q | G2h. | C3h E2q | F2h zq |
+p2: pp | F2h. | A2h. | G2h. | C3h zq | mp Ab2q ( Db3q. Eb3e | F3h ) Db3q | Ab2q ( Eb3q. Gb3e | Gb3h. ) | Bb3q ( Ab3q. F3e | Gb3e F3e Eb3q ) Bb2q | Ab2q ( C3q. Eb3e | C3h ) C2q |
+p2: mp | F2e C3e A3q F3q | A2h C3q | G2e C3e E3q C3q | Bb2h zq | zq F2q'> zq | pp C3h. | [F2 C3]h. |

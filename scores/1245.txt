@@ -1,0 +1,20 @@
+# idea: every phrase gives its last note away and a child's hand takes it; six gifts, and laid side by side in the bag they are the tune itself
+# plan: 0 two chords like a door; 5 the skipping tune, each second bar ends with a gift; 23 others give too, from C, F, F sharp; 32 G minor, the bag is full; 36 everybody stops: the gifts, one after the other; 40 the tune, whole; 46.2 Bruno, who has smelled it from the second bar on, finds the address, very low; 54 one D for all
+# tune: a skipping fourth up and back, a neighbour, a third down
+key D major
+meter 4/4
+tempo 108
+start 0.4
+swing .56
+hit 46.2 = 22.1
+chords: | D A7 | N | D | A7 | Em | G | Bm | D/A | E7 | Em/G | C | F | F#7 | B7 | Gm | A7 | N | N | Gmaj7 | A7 | Em7 | N | D/F# | G A7 | D |
+p: mf | [F#4 A4 D5]q' zq [E4 G4 C#5]q' zq | Z | ( A4e D5e ) A4q' ( B4e A4e ) F#4q' | ( G4q. F#4e ) E4q' zq | ( B4e E5e ) B4q' ( C#5e B4e ) G4q' | ( E4q. F#4e ) G4q' zq | ( F#4e B4e ) F#5q' ( E5e D5e ) B4q' | ( G4q. E4e ) F#4q' zq | ( G#4e B4e ) E5q' ( D5e B4e ) G#4q' | ( A4q. F#4e ) G4q' zq |
+p: mf | ( E4e G4e ) C5q' ( B4e A4e ) G4q' | ( G4q. E4e ) F4q' zq | ( A#4e C#5e ) E5q' ( D#5e C#5e ) A#4q' | ( C#5q. A4e ) B4q' zq | ( Bb4q. A4e G4q Bb4q ) | ( D5h C#5q ) zq | Z2 | ( A4e D5e ) A4q' ( B4e A4e ) F#4q' | ( G4q. F#4e ) E4q' A4q' | ( B4e E5e ) B4q' ( C#5e B4e ) G4q' | Z | ( A4e D5e ) F#5q' ( E5e D5e ) B4q' | ( D5q. B4e ) C#5q' zq | mp D4h zh |
+p2: p | Z2 | zq [F#3 D4]q' zq [F#3 D4]q' | zq [G3 C#4]q' zh | zq [G3 E4]q' zq [G3 E4]q' | zq [G3 B3]q' zh | zq [F#3 D4]q' zq [F#3 D4]q' | zq [F#3 D4]q' zh | zq [G#3 D4]q' zq [G#3 D4]q' | zq [G3 E4]q' zh |
+p2: p | zq [G3 C4]q' zq [G3 C4]q' | zq [A3 C4]q' zh | zq [F#3 E4]q' zq [F#3 E4]q' | zq [A3 D#4]q' zh | G2q ( D3q Bb3h ) | A2q ( E3q G3h ) | Z2 | G3q [B3 F#4]q' zq [B3 D4]q' | zq [G3 C#4]q' zh | zq [G3 D4]q' zq [G3 D4]q' | Z | zq [F#3 D4]q' zq [F#3 D4]q' | zq [G3 D4]q' [G3 E4]q' zq | Z |
+b: mp | D2q' zq A2q' zq | Z | D3q' zq A2q' zq | A2q' zq E2q' C#2e' E2e' | E2q' zq B2q' zq | G2q' zq D3q' B2q' | B2q' zq F#2q' zq | A2q' zq D3q' A2q' | E2q' zq B2q' zq | G2q' zq E2q' D2q' |
+b: mp | C2q' zq G2q' zq | F2q' zq C3q' F2q' | F#2q' zq C#3q' zq | B2q' zq F#2q' zq | G2h zh | A2h zq A1q' | Z2 | G2q' zq D3q' zq | A2q' zq E2q' A2q' | E2q' zq B2q' zq | Z | mp F#2q' zq A2q' zq | G2q' zq A2q' zq | D2q' zq D2h |
+# the hand
+k: mp | Z3 | zh zq A4q | Z | zh zq D5q | Z | zh zq A4q | Z | zh zq B4q | Z | zh zq A4q | Z | zh zq F#4q | Z2 | mf ( A4q D5q ) A4q zq | ( B4q A4q ) F#4h | Z3 | zh zq A4e' A4e' | Z | zh zq A4q | D4h zh |
+# the dog
+r: mp | Z | zh A2e' B2e' C#3q' | Z11 | zh ( F#2e G2e ) A2q' | Z7 | mf D2q' A2q' ( G2e F#2e ) E2q' | mp ( D3q. A2e ) F#2q' zq | ( G2q B2q ) A2q' C#3q' | D3q' zq D2h |

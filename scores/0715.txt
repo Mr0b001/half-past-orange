@@ -1,0 +1,21 @@
+# idea: two kitchens sing two different love songs to the same cat; he alone knows that the holes of the one are the notes of the other
+# plan: 0 a door opens on the wrong chord; 3.5 downstairs, B major: flute, grand and swaying, the cello hums below; 21.5 upstairs, E major: the weightlifter, cello, a very small voice that always starts one beat late; 33.5 he eats: C major, tiptoe, plucked; his three steps and a stop always land on the note the next singer needs; 38 both songs at once; 50 the cat has gone, one shadow in G; crisp end
+# tune: downstairs leans on the first beat and leaps on the second; upstairs waits for the first beat to be over, then sighs down
+key B major
+meter 3/4
+tempo 120
+start 0.5
+chords: | G7 | F#7 | B | G#m | C#m7 | F#7 | B/D# | E | C#m7 F#7 | B | G#m | C#7 | F#m7 | B7 | E | C#m | F#m7 | B7 | E/G# | A | F#m7 B7 | E | C | Am6 | F#7 | B | G#m | C#m7 | F#7 | B/D# | E | C#m7 F#7 | B | G | Em6 | B/F# F#7 | B |
+f: mf | Z | zq zq C#5q' | ( F#5q. E5e D#5q | B4q G#5h> ) | ( G#5q. F#5e E5q | C#5q A#5h> ) | ( B5q. A#5e F#5q | G#5q E5h ) | ( G#5e F#5e E5q C#5q | B4h ) zq | ( D#5q. C#5e B4q | F5q G#5h> ) | ( A5q. G#5e E5q | D#5q A5h ) |
+f: p | G#5q' zh | zq zq ( G#5e E5e | C#5h ) zq | zq zq ( A5e F#5e | E5h ) zq | zq ( E5q C#5q | A4h F#5q | G#5q' ) zh | zq E5q' zq | zq F#5q' zq | zh ( C#5e E5e ) |
+f: mf | ( F#5q. E5e D#5q | B4q G#5h> ) | ( G#5q. F#5e E5q | C#5q A#5h> ) | ( B5q. A#5e F#5q | G#5q C#6h> ) | ( B5q G#5q A#5q | B5h. ) | mp ( D5q. E5e G5q | F#5h E5q ) | ( D#5h C#5q ) | B4q' zh |
+s: p | Z4 | zh ( E3q | F#3h. ) | zh ( D#3q | E3h. ) | ( C#3h F#3q | B2h ) zq | ( G#3h B3q | G#3h. ) | ( E3h C#3q | D#3h B2q ) |
+s: mf | zq ( G#3h | E3e G#3e C#3h ) | zq ( A3h | F#3e A3e D#3h ) | zq ( B3h | C#4q. B3e A3q ) | ( F#3h D#3q | E3h ) zq | p zq zq ( G3q | F#3h E3q | C#3h. ) |
+s: mf | zq ( D#4h | B3e D#4e G#3h ) | zq ( E4h | C#4e E4e A#3h ) | zq ( F#4h | G#4q. F#4e E4q ) | ( C#4h A#3q | B3h ) zq | mp zq ( B3h | G3e B3e C#4h ) | ( D#4q B3q A#3q ) | B3q' zh |
+p: p | [F4 G4 B4]h.> | [E4 F#4 A#4]h zq | zq [D#4 F#4]q' [D#4 F#4]q' | zq [D#4 G#4]h | zq [E4 G#4]q' [E4 G#4]q' | zq [E4 F#4]h | zq [F#4 B4]q' [F#4 B4]q' | zq ( B4q G#4q ) | zq [E4 G#4]q [E4 A#4]q | zq [D#4 F#4]q' zq |
+p: p | zq [D#4 G#4]q' [D#4 G#4]q' | zq [F4 B4]h | zq [E4 A4]q' [E4 A4]q' | zq ( A4e F#4e D#4q ) | pp ( B4e G#4e E4e G#4e B4q ) | Z | ( C#5e A4e F#4e A4e C#5q ) | Z | ( E5e B4e G#4e B4e E5q ) | zq [E4 A4]h | zq [E4 A4]q [D#4 A4]q | zq ( E4e G#4e B4e E5e ) |
+p: pp | Z2 | mp zq [E4 A#4]h | p zq [D#4 F#4]q' [D#4 F#4]q' | zq [D#4 G#4]q' zq | zq [E4 G#4]q' [E4 G#4]q' | zq [E4 F#4]q' zq | zq [F#4 B4]q' [F#4 B4]q' | zq [E4 B4]q' zq | zq [E4 G#4]q [E4 A#4]q | ( F#4e B4e D#5q ) zq | zq [D4 G4]h | zq [E4 G4]h | zq [F#4 B4]q [E4 A#4]q | zq [D#4 F#4 B4]q' zq |
+p2: p | [G2 D3]h. | F#2h zq | B2q zh | G#2q zq D#3q | C#3q zh | F#2q zq C#3q | D#3q zh | E3q zq B2q | C#3q zq F#2q | B2q zh | G#2q zq D#3q | C#3q zq G#2q | F#2q zq C#3q | B2q A2q F#2q | E2q ( B2h ) | C#3q zh | F#2q ( C#3h ) | B2q zh | G#2q ( E3h ) | A2q zq E2q | F#2q zq B2q | E2q zh |
+p2: p | C3q' zh | A2q' zh | F#2q ( G#2q A#2q ) | B2q zq F#2q | G#2q zq D#3q | C#3q zq G#2q | F#2q zq A#2q | D#3q zq B2q | E2q zq B2q | C#3q zq F#2q | B2q ( A2q F#2q ) | G2q zq D3q | E2q zq C#3q | F#2h F#2q | B1q' [B2 F#3]q' zq |
+# the cat, between two love songs
+v: mp | Z9 | zq B4e' C5e' B4e' ze | D#5q' zh | Z5 | zh F#4e' G4e' | F#4e' ze A4q' zq | Z4 | E5e' ze F5e' ze E5e' ze | G#5q' zh | Z8 | zq B4e' C5e' B4e' ze | D5q' zh | Z3 |

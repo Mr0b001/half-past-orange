@@ -1,0 +1,27 @@
+# idea: his tune always stops before its last two notes, there he knocks, and nobody answers; the two notes have been inside the violin all the time
+# plan: 0 tiptoe habanera, E minor, the bassoon asks, two notes are missing; 8.4 again, the post slips on its crooked setter, stands; 18 the piano listens in C major, slower steps; 28 knock, knock, knock; the bass holds its breath; 36.4 the violin: two notes; 37.6 again; 40 E major, the violin has the tune and the bassoon follows; 50 knock, knock: this time the answer comes at once; 55 good
+# tune: a dotted sway round the fifth, a triplet that feels its way up, a long note; then down by the same way, and two notes missing
+# heard: somebody works on tiptoe, knocks on wood, waits, and a small voice inside answers
+key E minor
+meter 2/4
+tempo 60
+start 0.4
+hit 28.0 = 15.1
+hit 36.4 = 19.1
+hit 40.0 = 21.1
+hit 50.0 = 26.1
+chords: | Em | Em/D | C | B7 | Em | A7/C# | C | B7 | Em | Em | C | G/B | Am | F#7/A# | N | N | N | N | N | N | E | E/G# | A | B7 | A Am | N | E | E |
+r: mp | ( B3e. C4s ) B3e' G3e' | ( F#3e3 G3e3 A3e3 B3q' ) | ( E4e. D4s ) C4e' G3e' | ( A3e3 G3e3 F#3e3 ) D#3e' ze | ( B3e. C4s ) B3e' G3e' | ( A3e3 B3e3 C#4e3 E4q' ) | zq ( C4e. B3s ) | ( A3e3 G3e3 F#3e3 ) D#3e' ze |
+r: p | E3e' ze zq | Z | zq ( G3e. E3s' ) | Z | zq ( E3e. C3s' ) | ( C#3e. E3s ) F#3e' ze | Z4 |
+r: p | Z2 | mf ( G#3e. A3s ) G#3e' E3e' | ( D#3e3 E3e3 F#3e3 G#3q' ) | zq ( C#4e. B3s ) | ( A3e3 G#3e3 F#3e3 ) D#3e' ze | ( E3e. F#3s ) ( E3e C3e' ) | Z | Z | zq ze E3e' |
+v: p | Z | zq ze B4e' | Z | zq ze B4e' | Z4 | Z | Z3 | Z2 | Z4 |
+v: mp | G#4e' ze E4e' ze | p G#4e' ze E4e' ze | mf B4e.' C#5s' B4e' G#4e' | F#4e3' G#4e3' A4e3' B4q' | E5e.' D#5s' C#5e' A4e' | A4e3' G#4e3' F#4e3' D#4e' zs B4s' | C#5e.' B4s' A4e' C5e' | Z | mp G#4e' ze E4e' ze | Z |
+b: p | E2e. B2s E3e' B2e' | D2e. B2s E3e' zs B2s' | C2e. G2s C3e' G2e' | B1e. F#2s B2e' ze | E2e. B2s E3e' B2e' | C#2e. A2s E3e' zs A2s' | C2e. G2s C3e' ze | B1e. F#2s B2e' ze |
+b: p | E2e' zq B1e' | E2e' ze zq | C2e. G2s C3e' ze | B1e. G2s D3e' ze | A1e. E2s C3e' ze | A#1e. F#2s C#3e' ze | Z2 | pp E2e' ze zq | E2e' ze zq |
+b: pp | E2e' ze zq | E2e' ze B1e' ze | mp E2e. B2s E3e' B2e' | G#2e. B2s E3e' zs B2s' | A2e. E2s C#3e' A2e' | B1e. F#2s B2e' ze | A2e. E2s A1e' ze | Z | p zq B1e' ze | E2e' ze zq |
+p: p | ze [E4 G4]e' ze [E4 G4]e' | ze [E4 G4]e' zq | ze [E4 G4]e' ze [E4 G4]e' | ze [D#4 A4]e' zq | ze ( G5s F#5s E5e' ) ze | ze ( G5s E5s C#5e' ) ze | ( E5s Eb5s D5s Db5s C5e' ) ze | ze [D#4 A4]e' ze ( B5s F#5s' ) |
+p: mp | [G4 B4 E5]e'> ze zq | p zq ze ( G4e | E5e. F5s E5e C5e | B4e3 C5e3 D5e3 G5q ) | ( A5e. G5s E5e C5e | C#5e3 B4e3 A#4e3 F#4q' ) |
+p: mf | [E3 B3]e' ze [E3 B3]e' ze | [E3 B3]e' ze zq | Z | pp zq B4e' ze | Z2 |
+p: p | ze [E4 G#4]e' ze [E4 G#4]e' | ze [E4 G#4]e' zq | ze [E4 A4]e' ze [E4 A4]e' | ze [D#4 A4]e' zq | [C#4 E4]e' ze [C4 E4]e' ze | mf [E3 B3]e' ze [E3 B3]e' ze | p Z | ~[G#3 E4 B4]q zq |
+p2: pp | Z8 | [E2 B2]e' ze zq | Z | C2e G2e E3q | B1e G2e D3q | A1e E2e C3q | A#1e F#2e E3q |
+p2: mp | [E2 F#2]e' ze [E2 F#2]e' ze | [E2 F#2]e' ze zq | Z4 | pp Z4 | Z | mp [E2 F#2]e' ze [E2 F#2]e' ze | Z | pp E2q zq |

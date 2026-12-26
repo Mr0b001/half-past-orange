@@ -1,0 +1,30 @@
+export default {
+  uk: 'Хліб росте, поки на нього не дивляться',
+  en: 'Bread rises only when nobody is looking',
+  draw(g, t, k) { // section of the bakery: a dozing baker, a very awake oven
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, F = 350;
+    const nap = k.keys(t, [[9, 0], [11.5, 1], [20, 1], [20.4, 0, 'out'], [25, 0], [27.5, 1], [38, 1], [38.4, 0, 'out'], [42, 0], [44, 1], [52, 1], [52.4, 0, 'out']]);
+    const grow = k.keys(t, [[11, .08], [20, .42, 'soft'], [27, .42], [38, .82], [44, .82], [52, 1]]), done = k.seg(t, 53, 56);
+    k.bg(k.mix(bg, deep, .15), k.mix(bg, bg2, .3)); for (let j = k.tall ? -17 : -12; j < 5; j++) for (let i = -13; i < 13; i++) if (k.rand(i * 31 + j) > .35) k.box(i * 96 + (j % 2 ? 48 : 0), F - 120 + j * 62 - 200, 90, 56, k.a(bg2, .16 + .14 * k.rand(i + j * 77)), 6);
+    k.box(k.L, F - (k.tall ? 0 : 2), k.W, k.B, k.mix(deep, bg, .35)); k.box(k.L, F, k.W, 12, k.mix(bg2, mid, .4)); g.fillStyle = k.speck(k.a(pale, .5), .06); g.fillRect(k.L, F + 12, k.W, 60);
+    k.at(k.tall ? -8 : -60, k.tall ? 0 : -34, 0, k.tall ? 1 : 1.17, () => {
+    if (k.tall) { for (let j = 0; j < 7; j++) for (let i = -5; i < 6; i++) { const h = 64 + j * 14, y = F + 30 + j * 64 + j * j * 7, w = 150 + j * 26; k.box(i * w + (j % 2) * w * .5 - w / 2, y, w - 8, h - 6, k.a(k.rand(i * 7 + j) > .5 ? mid : bg2, .1 + .12 * k.rand(i + j * 13)), 8); }
+      for (const [x, y, s] of [[330, 860, 1.25], [130, 930, .95]]) k.at(x, y, 0, s, () => { const S = [[-110, 0, 1], [-134, -90], [-96, -190], [-40, -214], [40, -210], [100, -186], [132, -90], [112, 0, 1]]; k.shadow(0, 4, 160, 20); k.blob(S, '#B9A184'); k.blob(S, k.grain(k.a(deep, .7), 10, -140, 90, 20)); k.blob([[-40, -206, 1], [-66, -262], [0, -240], [58, -268], [40, -206, 1]], '#A08868'); k.line([[-46, -208], [0, -200], [46, -210]], '#6A4A3E', 9); k.oval(-20, -96, 44, 52, 0, null, k.a(deep, .3), 6); k.line([[-20, -56], [-20, -132]], k.a(deep, .3), 6); }); }
+    // shelf with proofing baskets and the clock
+    k.box(-560, -150, 250, 14, k.mix(mid, deep, .3), 4); k.range(3, i => { const x = -530 + i * 74; k.blob([[x, -196, 1], [x + 62, -196, 1], [x + 52, -150], [x + 10, -150]], '#A98467'); k.oval(x + 31, -196, 31, 13 + 5 * grow, 0, pale); }); k.clock(-120, -330, 66, { face: pale, rim: k.mix(mid, deep, .4) });
+    // oven body in section
+    const wall = k.mix(bg2, pop, .22), W = [[-40, F, 1], [-60, 60, 1], [-60, -30, 1], [-20, -190], [230, -270], [500, -240], [900, -230, 1], [900, F, 1]]; k.box(190, k.T, 120, k.H / 2 - 200, k.dark(wall, .12)); k.blob(W, wall); k.blob(W, k.grain(k.a(deep, .55), 150, -200, 460, 420)); k.clip(W, () => { for (let r = 0; r < 9; r++) for (let i = 0; i < 12; i++) k.box(-70 + i * 88 + (r % 2) * 44, -260 + r * 70, 84, 66, null, 4, k.a(deep, .16), 3); }, true);
+    const cham = [[-70, 128, 1], [-70, 0, 1], [10, -60], [150, -140], [330, -140], [455, -40], [470, 128, 1]]; k.blob(cham, '#3B1B26'); k.clip(cham, () => { k.bg(k.dark('#7A2E2E', .15)); g.fillStyle = k.rad(240, 170, 20, 420, '#FFB45E', [.45, '#D9603F'], [1, '#5B2230']); g.fillRect(-100, -200, 700, 400); k.range(5, i => k.oval(60 + i * 90, -90 + 30 * k.wob(t, i, .6), 120, 26, 0, k.a(glow, .1 + .05 * k.osc(t, 3, i * .2)))); }, true); k.box(-74, 124, 560, 20, k.mix(deep, wall, .4), 4);
+    // fire below
+    const fire = [[60, 310, 1], [60, 230], [110, 186], [400, 186], [440, 230], [440, 310, 1]]; k.blob(fire, deep); k.clip(fire, () => { for (const [c, h, s] of [['#C9402F', 118, 0], ['#FF8E4A', 84, 9], [glow, 46, 20]]) k.range(9, i => { const x = 72 + i * 45, q = h * (.65 + .4 * k.wob(t, i + s, 3.2)); k.blob([[x - 32, 312, 1], [x - 18, 312 - q * .5], [x + 9 * k.wob(t, i + s + 40, 2.4), 312 - q, 1], [x + 20, 312 - q * .45], [x + 32, 312, 1]], c); }); }, true); k.range(3, i => k.at(150 + i * 105, 306, .1 - i * .1, 1, () => { k.box(-60, -13, 120, 24, '#4A2A2E', 11); k.circle(58, -1, 12, '#8A5A44'); }));
+    k.glow(250, 60, 470, '#FF9A5A', .36 + .05 * k.wob(t, 5, 4));
+    // the last loaf travels in on the peel
+    const go = k.keys(t, [[0, 0], [1.5, 0], [6, 1], [7, 1], [9, .12]]), px = k.lerp(-120, 40, go), on = t < 7;
+    const loaf = (x, y, u, i) => { const w = 54 + 18 * u, h = 20 + 74 * u, c = k.mix('#F1DDBB', '#A85E2C', k.clamp(u * 1.15 - .15)); k.oval(x, y, w, 8, 0, k.a('#2B1018', .4)); const b = [[x - w, y, 1], [x - w * .96, y - h * .5], [x - w * .4, y - h], [x + w * .4, y - h], [x + w * .96, y - h * .5], [x + w, y, 1]]; k.blob(b, c); k.blob(b, k.grain(k.a('#5E2A1A', .75 * u + .1), x - 10, y - h * .6, x - w * .5, y + 6)); for (const s of [-1, 0, 1]) k.line([[x + s * w * .45 - 8, y - h * .62], [x + s * w * .45 + 8, y - h * .93 + 5 * s * s]], k.mix('#F1DDBB', '#FFE7B8', u), 3 + 8 * u); if (i === 0 && done > 0) k.line([[x - 30, y - h * .6], [x - 8, y - h * .8], [x + 6, y - h * .55], [x + 30, y - h * .75]], '#FFF1D0', 7 * done); };
+    k.range(3, i => loaf(412 - i * 152 + (i > 1 ? 0 : 0), 124, k.clamp(grow * (1.02 - i * .03) + .015 * nap * k.wob(t, i, 2)), 2 - i ? i + 1 : 3)); if (done > 0) k.steam(258, 46, { h: 90, w: 20, alpha: .6 * done, n: 2 });
+    const ox = -330 + 40 * k.seg(t, 1.5, 6) - 60 * k.seg(t, 7, 9), tx = -52 + 120 * go, L = x => [(x - ox) / 600, (116 - (tx - x) * (.3 - .06 * nap) - F) / 600], ha = ox + 100 + 30 * go, hb = ha + 80; k.shadow(ox, F + 14, 170, 18); { const sl = .3 - .06 * nap, bk = ha - 170; k.line([[bk, 116 - (tx - bk) * sl], [tx, 116]], '#C99A6A', 13); k.line([[bk, 113 - (tx - bk) * sl], [tx, 113]], k.a(pale, .35), 3); k.box(tx - 14, 110, 130, 12, '#DDB586', 6); } const p = k.person(ox, F, 600, { look: k.cast.omar, amb: .14, lean: .02 + .1 * nap + .1 * k.pulse(t, 1.5, 9, 2.5), tilt: k.lerp(.02, .42, nap) + .02 * nap * k.osc(t, 3.4), eyes: nap > .5 ? 0 : k.max(.1, 1 - nap * 1.4) * k.blink(t), brow: k.lerp(.7, -.2, nap), mouth: k.lerp(k.lerp(.2, .9, done), -.1, nap), hands: [L(ha), L(hb)] });
+    
+    if (nap > .6) k.range(2, i => { const u = k.loop(t, 3.4, i * .5); k.circle(p.head[0] + 70 + u * 50, p.head[1] - 40 - u * 130, 6 + 13 * u, null, k.a(pale, .7 * (1 - u) * nap), 4); });
+    }); k.vignette(deep, .5);
+  },
+};

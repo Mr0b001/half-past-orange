@@ -1,0 +1,25 @@
+# idea: the class chants its sums, the sponge wipes the notes out of them one by one; only the fish is allowed to stay, and the chalk draws him a round tune out of the very same notes
+# plan: 0.5 the chant, D minor, bassoon asks, kalimba knows the answer, the flute wipes; 7 the same sums with holes; 14 third sum, F, the sponge begins to waltz off with it; 21 the fish trembles, kalimba, the bass creeps; 24.6 the sponge stops: nothing; 27 B flat, pardoned; 31 it tiptoes off; 37 one chalk line, flute, D major: the chant sung in a circle and closed on its first note; 45.5 water; 48.9 the fish swims in it, and the chant answers from outside
+# tune: one, two-two, up, back: seven plus five is; and three taps for the answer
+key D minor
+meter 4/4
+tempo 139
+start 0.5
+hit 24.6 = 15.1
+hit 37.0 = 22.1
+hit 45.5 = 27.1
+hit 48.9 = 29.1
+chords: | Dm | Dm | A7/E | A7 | Dm | Dm | A7/E | A7 | F | F/A | Bb | Bb | Em7b5 | A7 | N | N | Bb | F/A | Gm | Em7b5 | A7 | D | D/F# | Em7 | A7 | D | G/D | A7/D | D | Bm7 | Em7 A7 | D | D |
+r: mf | D3q' A3e' A3e' Bb3q' A3q' | Z | E3q' Bb3e' Bb3e' C#4q' Bb3q' | Z | D3q' zq Bb3q' zq | zh zq A2q' | E3q' zq zh | zh. C#3e' E3e' | f F3q' C4e' C4e' D4q' C4q' | Z | mf D3q' zq F3e' F3e' zq | Z | p ( E3h G3q. ) E3e' | C#3q' zq zh |
+r: p | Z | zh zq E3e' ze | mp ( D3q. F3e Bb3q. A3e | C4q A3q ) zh | p D3q' zq Bb2q' zq | G2q' zq zh | zq A2e' A2e' zh | Z4 | Z | Z | zh. A2e' C#3e' | mp D3q' A3e' A3e' B3q' A3q' | Z | zh zq ( E3e C#3e ) | D3q' zq zh | pp zh A2q' zq |
+k: mf | Z | ze F4e' ze E4e' D4q'> zq | Z | f ze G4e' ze F4e' E4q'> zq | Z | ze F4e' zq D4q' zq | Z | zh E4q' zq | Z | ze A4e' ze G4e' F4q'> zq | Z | zh D4e' ze zq | p A4e' A4e' ze Bb4e' A4e' ze A4e' ze | A4e' ze A4e' Bb4e' A4e' ze G4e' ze |
+k: pp | A4e' ze zq zh | zh A4e' ze zq | p Z | mf ze A4e' ze G4e' F4q' zq | Z | zq Bb3e' D4e' E4q' zq | Z | Z4 | Z | Z | Z | mf D4q. A4e ( A4q B4q | A4q. ) F#4e D4q zq | ( G4q. F#4e ) E4q C#4q | ze F#4e' ze E4e' D4q' zq | Z |
+f: p | Z | zh zq ( A5e F5e | D5q' ) zq zh | zh zq ( G5e E5e | C#5q' ) zq zh | zq ( D5e F5e A5q. F5e | D5q' ) zq zh | zq ( C#5e E5e G5q. E5e | C5q' ) zq zh | mp zq ( C5e F5e A5q. G5e | F5q C5q' ) zh | zq ( D5e F5e Bb5q. A5e | G5q Bb4q' ) zh | p zq ( C#5e E5e G5q' ) zq |
+f: mf | Z | Z | Z | Z | Z | Z | zh. ( A4e C#5e | D5q. A5e A5q B5q | A5h. F#5q ) | ( G5q. F#5e E5q C#5q | A4q. B4e C#5q E5q | D5h. ) zq | Z | p zh ( G5e E5e C#5q' ) | Z | zh. ( F#5e A5e | B5q' ) zq zh | Z | p zq A5e' D6e' zh |
+p: p | zq [F4 A4]e' ze zq [F4 A4]e' ze | zq [D4 A4]e' ze zh | zq [E4 G4]e' ze zq [E4 G4]e' ze | zq [C#4 G4]e' ze zh | zq [F4 A4]e' ze zq A4e' ze | zq D4e' ze zh | zq [E4 G4]e' ze zq G4e' ze | zq C#4e' ze zh | zq [F4 A4]e' ze zq [F4 A4]e' ze | zq [C4 F4]e' ze zh | zq [F4 Bb4]e' ze zq Bb4e' ze | zq [D4 F4]e' ze zh | pp zq [D4 G4]e' ze zh | zq [C#4 G4]e' ze zh |
+p: pp | Z | Z | pp ~[F4 Bb4 D5]h. ( C5e Bb4e | A4q. G4e F4q' ) zq | zq [D4 G4]e' ze zq G4e' ze | zq [D4 G4]e' ze zh | ( A4e C#5e E5e G5e ) zh | ze ( F#4e A4e D5e ) zq F#4e' ze | ze ( D4e A4e D5e ) zq A4e' ze | ze ( E4e G4e B4e ) zq G4e' ze | ze ( E4e G4e C#5e ) zq G4e' ze | ( F#4e A4e D5e F#5e A5q' ) zq |
+p: p | mp ( B4s D5s G5s D5s B5q ) ze ( G5s D5s B4q ) | ( A4s C#5s E5s C#5s G5q' ) zh | p ze [F#4 D5]e' zq zq F#5e' ze | ze ( D5e F#5e A5e ) zh | zq [G4 B4]e' ze zq [G4 C#5]e' ze | zq [F#4 A4]e' ze zh | pp ~[F#4 A4 D5]h zh |
+p2: p | D2q' zq A2q' zq | D2q' zq F2q' A2q' | E2q' zq A2q' zq | A1q' zq C#2q' E2q' | D2q' zq A2q' zq | F2q' zq D2q' zq | E2q' zq A2q' zq | A1q' zq A2q' G2q' | F2q' zq C3q' zq | A2q' zq C3q' zq | Bb1q' zq F2q' zq | Bb2q' zq A2q' zq | G2h Bb2h | A2h A1h |
+p2: pp | Z | Z | p Bb1q ( F2q D3h ) | A1q ( F2q C3h ) | G1q' zq D2q' zq | G2q' zq E2q' zq | A1q' zq zh | D2q A2q F#3h | F#2q D3h. | E2q B2q G3h | A1q E2q C#3h | D2q A2q F#3q' zq |
+p2: p | [D2 G2]h. zq | [D2 A2]h. zq | D2q' zq A2q' zq | B1q' zq F#2q' zq | E2q' zq A2q' zq | D2q' zq A2q' zq | pp [D2 A2]h zh |
+# heard: children recite sums while something wipes the notes away, it halts before one small trembling thing, and a single line is drawn round it

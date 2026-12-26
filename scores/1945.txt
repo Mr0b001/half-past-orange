@@ -1,0 +1,24 @@
+# idea: everybody calls him with the same two falling notes, each in his own key and with his own manners; the cat has a tune of his own and walks through all the keys; in the end he tries the two notes himself
+# plan: 0 swing, G minor, every three bars a window: 3.4 flute, 9 bassoon, 14.6 flute, polite; 20 A flat bassoon, 25.8 a voice as on the radio, one note, 31.4 G flat, half asleep: here the cat goes on tiptoe, the walking stops; 37 D7, high; 40 cat and bass, faster thoughts; 44 he stops; 45.6 all call at once, closer and closer; 51.5 cut; 53.5 the cat, very softly, calls himself
+# tune: three short steps and a hop too high; then he falls back on his feet. The call: short, long, a third down
+key G minor
+meter 4/4
+tempo 128
+swing .64
+start 0.6
+hit 45.6 = 25.1
+hit 53.5 = 29.1
+chords: | Gm | Gm | Gm D7 | Bb | Bb | Bb F7 | Cm | Cm | Cm G7 | Ab | Ab | Eb7 | Dm7b5 | G7 | Cm | Gb | Gb | Gb Db7 | D7 | D7 | D7 | Gm | A7 | D7 | Gm | Eb7 | Cm7 | D7 | N | Bb6 |
+v: mf | D5e' Eb5e' D5q' F#5q'* zq | G5e' D5e' Bb4q' zh | zq ze F#4e' A4q' zq | F4e' G4e' F4q' A4q'* zq | Bb4e' D5e' F5q' zh | Z | G4e' Ab4e' G4q' B4q'* ze D5e' | C5e' Eb5e' G5q' zh | zq ze Eb5e' D5e' B4e' zq |
+v: p | zq Eb5e' E5e' zq Eb5q' | C5q' zq zh | zq ze G4e' Bb4q' zq | zq C5e' C#5e' zq C5q' | B4q' zq zh | zq ze Eb4e' G4q' zq | zq Db5e' D5e' zq Db5q' | Bb4q' zq zh | Z | mf A4e' Bb4e' A4q' C5q' zq | D5e' F#5e' A5q' zh | zq ze F#5e' Eb5e' C5e' A4q' |
+v: mf | D5e' Eb5e' D5e' F#5e' zq G5e' D5e' | E5e' F5e' E5e' G5e' zq C#5q' | mp F#5q' zq zh | Z | Z | Z | Z | p D5e' Eb5e' D5q' ( F5q' D5q' ) | Z |
+f: mf | Z | zh ze D6e' Bb5q_ | Bb5q. zq. zq | Z3 | Z | zh Eb6e' Eb6e' ( C6q_ | C6e B5e D6q. ) zq. | Z3 | p Z | zh F5e' F5e' F5e' F5e' | F5e' F5q' F5e' ( Eb5q. ) ze |
+f: mf | Z3 | Z | zh ze C6e' A5q_ | A5q ( C6e A5e F#5q ) zq | Z3 | D6e' Bb5q. zq D6e' Bb5e' | zq Db6e' Bb5q. zq | Eb6e' C6e' zq Eb6e' C6e' zq | f F#6e' D6e' F#6e' D6e'> zh | Z | Z |
+r: mp | Z | Z | zh ( C3e D3e F#3q' ) | mf Z | zh ze D4e' Bb3q_ | Bb3q. ( G3e A3e F3e ) zq | Z3 | mp Z | zh Eb4e' Eb4e' ( C4q_ | C4e Bb3e Db4q. ) zq. | Z3 |
+r: p | Z | zh ( Bb3q. Gb3e_ | Gb3q. F3e ) zh | Z3 | Z3 | mf zq G3e' Eb3e' zq Bb3e' G3e' | Bb3e' G3q. zq Db4e' Bb3e' | zq C4e' G3e' zq C4e' G3e' | f D4e' A3e' D4e' A3e'> zh | Z | Z |
+p: p | zq. [Bb4 D5]e' zh | Z | zh zq. [F#4 C5]e' | zq. [D5 F5]e' zh | Z | zq [D4 F4]e' ze zh | zq. [Eb4 G4]e' zh | zq. [Eb4 G4]e' zh | zh zq [B4 F5]e' ze | pp zh [Eb5 Ab5]h | zq ( Ab5e C6e Eb6q' ) zq | zh [Db5 G5]h | zh [D5 Ab5]h | zq ( B4e D5e G5q' ) zq | zh [Eb5 G5]h |
+p: pp | zh [Bb4 Gb5]h | Z | zh [Ab4 F5]h | p zq. [F#4 C5]e' zh | Z | zq [F#4 C5]e' ze zq. [F#4 C5]e' | zq. [G4 Bb4]e' zh | zq. [G4 C#5]e' zh | Z | mp zh D5e' Bb4e' zq | ze G5e' Db5q' zq G5e' Db5e' | zq G5e' Eb5e' zq G5e' Eb5e' | mf A5e' F#5e' A5e' F#5e'> zh | Z | pp ~[F4 G4 D5]h. zq |
+p2: mp | G2q' A2q' Bb2q' D3q' | G2q' D2q' G2q' E2q' | G2q' Bb2q' A2q' F#2q' | Bb2q' A2q' G2q' F2q' | Bb1q' D2q' F2q' D2q' | Bb1q' D2q' F2q' B2q' | C3q' Bb2q' G2q' F#2q' | C2q' Eb2q' G2q' Eb2q' | C2q' Eb2q' D2q' G2q' |
+p2: p | Ab1h zh | Ab2q' zq Eb2q' zq | Eb2h zh | D2h zh | G2q' zq D2q' zq | C2h zh | Gb1h zh | Gb2q' zq Db2q' zq | Gb1q' zq Db2h | mp D2q' E2q' F#2q' G2q' | A2q' F#2q' D2q' Eb2q' | D2q' C3q' A2q' F#2q' |
+p2: mp | G2q' A2q' Bb2q' B2q' | A2q' G2q' E2q' C#2q' | D2q' zq zh | mf G1q' D2q' G2q' D2q' | Eb2q' Bb1q' Eb2q' Bb2q' | C3q' G2q' C2q' C#2q' | D2q' zq D2q'> zq | Z | pp [Bb1 F2]h. zq |
+# heard: a cat strolls past one window after another, everybody calls the same two notes, at last all together, and he says his own name

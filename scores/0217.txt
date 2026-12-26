@@ -1,0 +1,27 @@
+# idea: in every drawer lies the same bossa, a minor third lower, and in every one the last note is missing; after four falls of a third she is home again, and there it lies
+# plan: 0 kalimba, D sharp minor, stops on the leading note; the cat (plucked violin) has a question; 9 fall; 14 C minor, the cat has the tune, she asks his question; 27 A minor, the piano, half as fast; 40 F sharp minor, twice as fast, both at once, stuck on one note; 50 nothing but the bass; 52.5 E flat major, and the note
+# tune: off the beat three up a chord and hang there, down two; it ends on the note before the last
+key E minor
+transpose -1
+meter 4/4
+tempo 125
+start 0.5
+hit 52.5 = 28.1
+ped beat
+chords: | Em7 | Em7 | Am7 | Am7 B7 | B7 | N | N | C#m7 | C#m7 | F#m7 | F#m7 G#7 | G#7 | N | F7 | Bbm | Bbm/Ab | Gbmaj7 | F7 | F7 | N | D7 | Gm7 | Cm7 | Gm7 | D7 | D7 | N | E | E |
+k: f | ze E4e G4e B4q A4e' G4e' ze | F#4q. E4q. zq | ze E4e G4e C5q B4e' A4e' ze | G4e' A4e' ze B4q. D#5e' ze | Z3 |
+k: mp | Z | zh ( G#4e B4e C#5q ) | Z | zh ze ( F#4e G#4e A4e ) | mf zq C4e' C#4e' C4e' D#4e'> zq | Z | Z |
+k: p | Z | zq. ( F4e Ab4e Db5e ) zq | Z | zh ( F4e A4e C5q ) | Z | Z | Z |
+k: mp | G4s' Bb4s' D5e C5e' Bb4e' zh | zh Eb4s' G4s' C5e Bb4e' G4e' | A4e' Bb4e' ze D5q' C5e' A4e' ze | F#4e' ze F#4e' F#4e' ze F#4e' F#4e' ze | F#4e' ze zq F#4q' zq | Z | f ze E4e G#4e B4q F#4e' D#5q'> | E5q.> ze zh |
+v: mf | Z4 | zq D#5e' E5e' D#5e' F#5e'> zq | Z2 |
+v: f | ze C#5e' E5e' G#5q' F#5e' E5e' ze | D#5e' zq C#5e' zh | ze C#5e' E5e' A5q' G#5e' F#5e' ze | E5e' F#5e' ze G#5q' ze C5e' ze | Z | Z | Z |
+v: p | Z4 | zq A4e' Bb4e' A4e' C5e'> zq | Z | Z |
+v: f | zh G4s' Bb4s' D5e' C5e' Bb4e' | C5s' Eb5s' G5e' F5e' Eb5e' zh | D5e' ze D5e' ze G5e' ze Eb5e' D5e' | ze C5e' ze zq C5e' ze C5e' | zq C5e' ze zq C5e' ze | Z | zh ze B4e' zq | mf zq E5e' F5e' E5e' G#5e'> zq |
+p: p | ze [G3 D4]e' zq ze [G3 D4]e' zq | zq [G3 B3]e' ze ze [G3 B3]e' zq | ze [G3 C4]e' zq ze [G3 C4]e' zq | zq [G3 C4]e' ze ze [A3 D#4]e' zq | ze [A3 D#4]e' zq zh | mp ( F#5e D#5e F5e D5e E5e C#5e D#5e C5e | D5e B4e C#5e A#4e C5e G#4e ) zq |
+p: p | ze [E4 B4]e' zq zq. [E4 B4]e' | ze [E4 B4]e' zq zh | ze [E4 A4]e' zq zq. [E4 A4]e' | zq [E4 A4]e' ze ze [D#4 F#4]e' zq | ze [D#4 F#4]e' zq zh | mp ze [D#5 G#5]e' ze [D5 G5]e' ze [Db5 Gb5]e' ze [C5 F5]e' | ( A4e C5e Eb5e ) F5q' zq. |
+p: mf | ( Bb4q Db5q F5h | Eb5q. Db5e C5q Ab4q ) | ( Bb4q Db5q Gb5h | F5q. Eb5e F5q A5q ) | Z | mp ( F5e3 C5e3 A4e3 E5e3 B4e3 G#4e3 ) ( Eb5e3 Bb4e3 G4e3 D5e3 A4e3 F#4e3 ) | p [C4 F#4]e' zq [C4 F#4]e' zh |
+p: p | ze [Bb3 F4]e' zq ze [Bb3 F4]e' zq | ze [Bb3 Eb4]e' zq ze [Bb3 Eb4]e' zq | zq [Bb3 F4]e' ze zq [A3 F#4]q' | ze [A3 C4]e' zq ze [A3 C4]e' zq | [A3 C4]e' ze zq [A3 C4]q' zq | Z | mf [G#3 E4]e' zq [G#3 E4]e' zq [A3 D#4]q' | [G#3 B3 E4]q.> ze zh |
+b: p | E2q. B2e_ B2q E2q | E2q. B2e D3q B2q | A2q. E2e_ E2q A2q | A2q. E2e B2q F#2q | B1q' zh. | B2q. A#2e A2q G#2q | G2q F#2q G#2q zq |
+b: mp | C#2q. G#2e_ G#2q C#2q | C#2q. G#2e B2q G#2q | F#2q. C#3e_ C#3q F#2q | F#2q. C#3e G#2q D#2q | G#2q' zh. | G#2q G2q F#2q F2q | F2q. A2e C3q F2q |
+b: p | Bb2h. F2q | Ab2h. F2q | Gb2h. Db3q | F2h. C3q | F2q' zh. | A2q G#2q G2q F#2q | D2q. A2e D3q D2q |
+b: mp | G2q. D3e_ D3q G2q | C3q. G2e_ G2q C2q | G2q. D3e D2q F#2q | D2q' zq D2q' zq | D2q' zh. | mp zq D2e' ze zq D#2q' | mf E2q. B2e_ B2q F#2q | E2q.> ze zh |

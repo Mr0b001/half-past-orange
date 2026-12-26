@@ -1,0 +1,26 @@
+# idea: he rings every note of the scale but the last one, and that is why he cannot stand still over there: the leading note hangs in the air for half a minute, until he runs back for it
+# plan: 0 the bass tiptoes; 2.6 accordion, a small galop, B flat; one trial ring; 12 six bells down, six bells up, and the last one is an A; 19 giggles, off they run, the boy's kalimba in G minor, the old man puffs; 29 he stands there, D flat, a hymn, very innocent, and the A keeps nagging; 36.4 back, the galop, faster chords; 46.4 B flat! ; 50.6 away, on tiptoe
+# tune: a flick, three jumps up a chord, and a long note that skids a beat too far; the same from the next step; then it tumbles down
+key Bb major
+meter 2/4
+tempo 115
+start 0.5
+hit 12.0 = 12.1
+hit 46.4 = 45.1
+chords: | Bb | Bb | Bb | F7/A | F7 | Bb | Eb | Cm7 | F7 | Edim7 | F7 | Bb | Gm | Eb | Gm/Bb | Cm | F7 | F7 | F7 | D7 | D7/F# | Gm | Gm | Cm | Cm | A7 | D7 | Db | Ab/C | Bbm | F7/A | Db | Gb | F7 | F7 | Bb | F7/A | F7 | Bb | Eb | Edim7 | Bb/F | C7 | F7 | Bb | Eb | F7 | Bb | Bb | Eb | F7 | Bb | Bb |
+a: mf | Z | zq ze F4e' | ( F4s A4s ) Bb4e' D5e' Bb4e' | C5q.> F4e' | ( F4s A4s ) C5e' Eb5e' C5e' | D5q.> Bb4e' | ( G5e F5e ) Eb5e' D5e' | ( D5q C5e' ) ze | p A4e' C5e' Eb5q> | ( Bb4e C#5e ) E5e' ze | F5e' ze zq |
+a: mp | Z | ze D5e' D5e' ze | ze Eb5e' Eb5e' ze | ze D5e' D5e' ze | cresc ze G4e' C5e' Eb5e' | [Eb4 C5]h_ | [Eb4 C5]q' zq | Z | p Z | ze F#4e' ze F#4e' | Z | ze G4e' ze G4e' | Z | ze Eb4e' ze Eb4e' | ze E4e' ze E4e' | D4e' ze zq |
+a: p | ( Ab4q. Bb4e | C5q Eb4q ) | ( F4q. Gb4e | Eb4h ) | ( Ab4q. Bb4e | Db5q Bb4q | A4h ) | mf zq ze F4e' | ( F4s A4s ) Bb4e' D5e' Bb4e' | C5q.> F4e' | ( F4s A4s ) C5e' Eb5e' C5e' | D5q.> Bb4e' | cresc ( G5e F5e ) Eb5e' D5e' | ( C#5s E5s ) G5q. | ( F5q. D5e | C5e' ) E5e' G5e' Bb4e' | [Eb4 A4]h |
+a: f | ( F4s A4s ) Bb4e' D5e' Bb4e' | mf ( G5e F5e ) Eb5e' D5e' | C5e' D5e' Eb5e' A4e' | Bb4q' zq | Z | Z | p ze ( A4s C5s ) Eb5e' A4e' | pp Bb4e' ze zq | [D4 Bb4]h |
+k: mp | Z4 | Z | zq ze D4e' | Z | Z | Z | p zq ze G4e' | F4e' ze zq | Z4 | Z | Z | mf zq ( Eb5s C5s A4e' ) | ze ( Eb5s C5s A4e' ) ze |
+k: mf | ( D4s F#4s ) A4e' C5e' A4e' | C5q.> A4e' | ( D4s G4s ) Bb4e' D5e' Bb4e' | D5q.> Bb4e' | ( Eb5e D5e ) C5e' Bb4e' | ( Bb4q G4e' ) ze | dim A4e' C#5e' E5e' ze | A4e' ze zq | Z4 | Z4 | Z4 | Z4 | Z | Z4 |
+k: p | ( F4s A4s ) Bb4e' D5e' Bb4e' | ( D5q C5e' ) ze | Z | Z | Z |
+g: mp | Z | Z | Z | zq F6q | Z4 | Z | Z | Z | D7q C7q | Bb6q A6q | G6q F6q | Bb5q C6q | D6q Eb6q | G6q mf A6q_ | A6q zq | Z | Z4 | Z4 | Z | Z | p zq ze A6e' | Z | zq A6e' A6e' | Z | mp ze A6e' ze A6e' | Z4 | Z4 | Z2 | mf Bb6q> zq | Z | Z | Z | Z4 | Z |
+b: p | Bb1e' ze F2e' ze | Bb1e' ze F2e' F2e' | Bb1e' ze F2e' ze | A1e' ze F2e' ze | F2e' ze C2e' ze | Bb1e' ze D2e' ze | Eb2e' ze Bb1e' ze | C2e' ze G2e' ze | F2e' ze F1e' ze | E2e' ze zq | F1e' ze zq |
+b: mp | Bb2q' F2q' | G2q' D2q' | Eb2q' Bb1q' | Bb1q' G2q' | C2q' G2q' | F2q' C2q' | F1q' zq | Z | D2e' ze A2e' ze | F#2e' ze D2q' | G2e' ze D2e' ze | G2e' D2e' G1q' | C2e' ze G2e' ze | C2e' G2e' C2q' | A1e' ze E2e' ze | D2q' zq |
+b: p | Db2h | C2h | Bb1h | A1h | Db2h | Gb2q F2q | F1h | mp F2e' ze C2e' ze | Bb1e' ze F2e' ze | A1e' ze F2e' ze | F2e' ze C2e' ze | Bb1e' ze D2e' ze | cresc Eb2e' ze Bb1e' ze | E2e' ze C#2e' ze | F2q' D2q' | C2q' E2q' | F2q' F1q' |
+b: mf | Bb1q'> F2q' | Eb2e' ze Bb1e' ze | F2e' ze F1e' ze | Bb1e' F2e' Bb1q' | p Bb1e' ze F2e' ze | Eb2e' ze zq | F2e' ze F1e' ze | pp Bb1e' ze F2e' ze | Bb1h |
+p: p | Z | ze [D4 F4]e' ze [D4 F4]e' | ze [D4 F4]e' zq | ze [Eb4 A4]e' ze [Eb4 A4]e' | ze [Eb4 A4]e' zq | ze [D4 F4]e' ze [D4 F4]e' | ze [Eb4 G4]e' zq | ze [Eb4 G4]e' ze ( C5s Bb4s | A4e' ) ze zq | Z | [A3 Eb4]e' ze zq |
+p: mp | ~[D4 F4 Bb4]h | ~[D4 G4 Bb4]h | ~[Eb4 G4 Bb4]h | ~[D4 G4 Bb4]h | ~[Eb4 G4 C5]h | ~[F4 A4 C5]h | Z | Z | p ze [C4 F#4]e' zq | Z | ze [Bb3 D4]e' zq | Z | ze [C4 Eb4]e' zq | Z | ze [C#4 G4]e' zq | [C4 F#4]q' zq |
+p: pp | [F3 Db4]h | [Eb3 C4]h | [Db3 Bb3]h | [Eb3 C4]h | [F3 Db4]h | [Gb3 Db4]q zq | [Eb3 C4]h | Z | p ze [D4 F4]e' zq | ze [Eb4 A4]e' ze ( F5s Eb5s | C5e' ) [Eb4 A4]e' zq | ze [D4 F4]e' ze ( Bb5s F5s | D5e' ) [Eb4 G4]e' zq | cresc ze [E4 G4]e' ze [E4 G4]e' | ze [D4 F4]e' ze [D4 F4]e' | ze [E4 G4]e' ze [E4 Bb4]e' | [Eb4 A4 C5]h |
+p: mf | ~[D4 F4 Bb4]q' zq | p ze [Eb4 G4]e' ze [Eb4 G4]e' | ze [Eb4 A4]e' ze [Eb4 A4]e' | [D4 F4]q' zq | pp ze [D4 F4]e' zq | ze [Eb4 G4]e' zq | ze [C4 Eb4]e' zq | ze [D4 F4]e' zq | ~[D4 F4]h |

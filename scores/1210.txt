@@ -1,0 +1,29 @@
+# idea: the whole piece is one yawn: a leap up and a slow slide down; the alarm is a note she cannot reach, always a half step above her hand
+# plan: 0 the flute yawns a lazy swing tune in G over a strolling bass, the alarm ticks far away on D; 12 three times she reaches: A, C, C sharp; 21.3 the tug: D, together, too loud; 24 the clock tumbles off the table, thump; 27 E flat, the piano has the yawn, sitting on the edge of the bed; 32 a real yawn; 40 the blind flies up, G major, noon in the street; 48.3 on the air: one note, new chords
+# tune: a small stretch, a sixth up, held, and down in steps like a hand that falls back on the blanket
+key G major
+meter 4/4
+tempo 90
+swing .62
+start 0.5
+hit 21.3 = 9.1
+hit 24.0 = 10.1
+hit 40.0 = 16.1
+hit 48.3 = 19.1
+ped half
+chords: | G | Em7 A7 | Am7 | D7 | G | Am7 | D7 | A7 | D7 | N | N | Eb | Eb/G Abmaj7 | Fm7 | D7 | G | Em7 A7 | Am7 D7 | Ebmaj7 Cm6 | Am7 D7 | G |
+f: mf | ze ( G4e B4e ) ( G5q. F#5e E5e ) | ( D5q. B4e ) C#5q' zq | ze ( A4e C5e ) ( A5q. G5e E5e ) | ( F#5q. D5e ) C5q' zq |
+f: mp | zq ( D5e E5e ) G5e' ze A5q' | zh ( E5e A5e ) C6q' | ( B5e A5e F#5e D5e ) zh | cresc ( E5e G5e A5e B5e ) C#6h | f D6q'> zh. | Z | pp zh ( D5q. C5e |
+f: p | Bb4q' ) zh. | zq ze G4e ( G5q.> F5e | Eb5q D5e C5e Ab4q' ) zq | Z |
+f: mf | ze ( G4e B4e ) ( G5q. F#5e E5e ) | ( D5e B4e D5e ) C#5e' ze ( E5e G5q ) | ( A5q. G5e ) ( E5e F#5e ) D5e' ze | mp D5e' D5e' ( D5q. D5e' ) zq | ze D5e' D5e' D5e' ( D5q C5e A4e | B4q' ) zh. |
+g: pp | zh. ze D6e' | zh. D6e' ze | zh. ze D6e' | zh. D6e' D6e' | p zh. ze D6e' | zh. ze D6e' | zh D6e' D6e' ze D6e' | zh. D6e' D6e' | mp D6e' ze D6e' D6e' zh | p D6s' B5s' G#5s' ze. zh ze | Z | Z4 | Z | Z2 | Z3 |
+p: p | zq [B3 F#4]e' ze zh | zq [B3 G4]e' ze zq [C#4 G4]e' ze | zq [C4 G4]e' ze zh | zq [C4 F#4]e' ze ze ( A4e C5e ) E5e' |
+p: p | ( D5q B4e ) G4e' zh | zq [C4 G4]e' ze ze ( E4e G4e ) ze | zq [C4 F#4]e' ze ze ( F#4e A4e C5e ) | zq [C#4 G4]e' ze [C#4 G4]e' ze [D4 G#4]e' ze |
+p: f | [C4 F#4 A4 D5]e'> ze p zq ze ( C5e A4e ) F#4e' | mf ( C6s A5s F#5s Eb5s C5s A4s F#4s Eb4s ) zh | Z |
+p: p | ze ( Bb3e D4e ) ( Bb4q. Ab4e G4e ) | ( F4q. D4e ) Eb4q' zq | ze ( Ab3e C4e ) zq ( C5e Bb4e Ab4e ) | ( F#4q. A4e ) C5e' ze zq |
+p: mf | ~[B3 D4 G4]q zq D5e' ze [B4 D5]e' ze | zq [B3 G4]e' ze zq [C#4 G4]e' ze | zq [C4 G4]e' ze ze [C4 F#4]e' zq | p ~[Bb3 D4 G4]h ~[A3 Eb4 G4]h | ~[C4 E4 G4]h ~[C4 F#4 A4]q zq | pp zq ze ( G4e B4e D5e ) [B3 F#4 A4]q |
+b: p | G1q' zq D2q' G2e' ze | E2q' zq A2q' E2e' ze | A1q' zq E2q' A2e' ze | D2q' zq A1q' zq |
+b: p | G1q' zq D2q' zq | A1q' zq E2q' zq | D2q' zq F#2q' zq | A2q' G2q' F2q' E2q' | D2q'> zh. | zh F1q'> zq | zq ze D2e' zh |
+b: p | Eb2q' zq Bb1q' zq | G2q' zq Ab2q' Eb2e' ze | F2q' zq C2q' zq | D2q' zq A1q' D2q' |
+b: mp | G1q' B1q' D2q' G2e' ze | E2q' G2q' A2q' E2e' ze | A1q' C2q' D2q' F#2e' ze | mp Eb2q' zq C2q' zq | A1q' zq D2q' zq | G1q' zh. |
+# heard: somebody yawns, fails three times to reach a ticking clock, gets it, drops it, and at last lets the noon in

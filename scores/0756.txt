@@ -1,0 +1,30 @@
+# idea: the tune crawls through the wool and comes out upside down; the mother at the other end hangs from the ceiling and sings it that way, until she is turned round
+# plan: 0 piano low in the dark, bassoon pushes an elbow, E minor; 8.6 squeezing; 10.8 first hole: G major, a hand waves, kalimba; 17.4 crawl on, a third lower; 24.2 second hole: only an eye fits, one thin crack of light; 28 pushing upwards by semitones; 35.5 the neck: a pop, daylight, E major, flute: the tune upside down; 45.2 the world is turned: flute right way up, bassoon in tenths; 49 crackle of static; 52 smoothed, 55 smoothed again
+# tune: two sneaking steps, a bump on the off-beat, and back down; upside down the bump goes the other way
+# heard: something gropes in the dark, says hello through a hole, bursts out into the light on its head, and is put on its feet
+key E minor
+meter 4/4
+tempo 112
+swing .62
+start 0.5
+hit 10.8 = 6.1
+hit 24.2 = 12.1
+hit 35.5 = 17.1
+hit 45.2 = 21.3
+ped half
+chords: | Em | Am6 | Em | F#m7b5 | B7 | G | C | G D7 | Cm | Fm6 | G7 | Ab | Eb7 | N | N | B7 | E | A | E/G# | F#7 | B7 E | A | F#m7 B7 | E | E |
+p: mp | E3q' F#3q' ze ( B3q.> | A3e G3e ) F#3q' ( E3e C3e ) zq | E3q' F#3q' ze ( C4q.> | B3e A3e ) F#3q' ( E3e C3e' ) zq | ze D#3e' F#3q' ( A3e G3e F#3e D#3e' ) |
+p: p | zq [B3 D4 G4]e' ze zq [B3 D4 G4]e' ze | zq [C4 E4 G4]e' ze ze [C4 E4 G4]e' zq | zq [B3 D4 G4]e' ze [A3 C4 F#4]q' zq | mp C3q' D3q' ze ( G3q.> | F3e Eb3e ) D3q' ( C3e Ab2e ) zq | ze B2e' D3q' ( F3e Eb3e D3e B2e' ) |
+p: pp | zh ze ( Eb6q C6e | Bb5h ) zq G5e' ze | mp cresc E3q' F3q' ze ( B3q. | C4e ) ze F#3q' G3q' ze ( C#4e | D4q ) ( D#4e F#4e E4e G4e F#4e A4e' ) |
+p: f | [E4 G#4 B4]q'> zq p zq [E4 G#4 B4]e' ze | zq [E4 A4]e' ze zq [E4 A4 C#5]e' ze | zq [E4 G#4]e' ze ze [E4 B4]e' zq | zq [E4 A#4]e' ze zq [C#4 E4 A#4]e' ze |
+p: p | zq [D#4 A4]e' ze zq [E4 G#4]e' ze | zq [E4 A4]e' ze ze [E4 A4]e' zq | ze ( C#6s E6s G#5s' ) zs ze ze ( D#6s F#6s A5s' ) zs ze | zq ( B4e G#4e E4q' ) zq | zh pp ~[E4 G#4 B4]h |
+p2: p | E2q' zq B1q' zq | A1q' zq C2q' ze E2e' | E2q' zq G2q' zq | F#2q' zq C2q' zq | B1q' zq F#2q' B1q' | G2q' ze D3e' B2q' zq |
+p2: p | C2q' ze G2e' E2q' zq | G2q' zq D2q' D2e' ze | C2q' zq G1q' zq | F1q' zq Ab1q' zq | G1q' zq D2q' G1q' | [Ab1 Eb2]h zh |
+p2: p | [Eb2 Bb2]h zh | G1q' zq G#1q' zq | A1q' zq A#1q' ze A#1e' | cresc B1q' B1e' B1e' B1e' B1e' B1q' | mf [E2 B2]q.'> B2e' E3q' B2q' | mp A2q' ze E3e' C#3q' A2q' |
+p2: mp | G#2q' ze E3e' B2q' G#2q' | F#2q' ze C#3e' A#2q' F#2q' | B2q' F#2q' E2q' G#2q' | p A2q' ze E3e' C#3q' A2q' | F#2q' zq B1q' zq | E2q' zq zh | zh pp [E2 B2]h |
+r: mf | Z | zh zq ze ( D#3s E3s' ) | Z | zh zq ze ( G3s A3s' ) | zh ze B2e'> ze B2e'> | Z |
+r: p | Z | zh zq ( F#3e D3e' ) | Z | mp zh zq ze ( B2s C3s' ) | zh ze G2e'> ze G2e'> | Z2 | mp cresc zq D3e' ze zq D#3e' ze | zq E3e' ze zq E3e' E3e' | F#3q'> F#3e' F#3e' A3e' A3e' B3q'> |
+r: mf | [E3]q'> zq zh | zh zq ( C#4e A3e' ) | Z | zh zq ( E4e C#4e' ) | zh ( E3q' F#3q' | ze C#4q.> B3e A3e G#3q' ) | p ze ( A3e E3e' ) ze ze ( A3e F#3e' ) ze | zh ( E3e F#3e' ) ze ( D#3e | E3q' ) zq zh |
+k: mp | Z5 | G4q' A4q' ze ( D5q.> | C5e B4e ) A4q' ( G4e E4e' ) zq | zq B4e' G4e' zh | Z17 |
+f: mf | Z14 | Z2 | ( B5q' A5q' ) ze ( E5q.> | F#5e G#5e ) A5q' ( B5e C#6e' ) zq | ( B5q' A5q' ) ze ( D#5q.> | E5e F#5e ) A#5q' ( B5e C#6e' ) zq |
+f: mf | ( B5e A5e F#5e D#5e ) ( E5q' F#5q' | ze C#6q.> B5e A5e G#5q' ) | p Z | mp ( G#5q' F#5q' ) ze ( B4q. | E5q' ) zq zh |

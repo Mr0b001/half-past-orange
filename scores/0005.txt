@@ -1,0 +1,20 @@
+# idea: the fridge is a small cold ballroom whose band plays only while the door is open; its tune always runs to meet her and arrives a beat too early
+# plan: 0 cha-cha of the milk and the eggs, flute; 17.4 the lid sticks, sticks a half step higher, pops; 25.8 the bite: B flat major, the piano sings; 37.4 the helmet comes off: minor, long notes, the triplet comes on time for once; 45 the dance again, climbing; 55 the door shuts
+# tune: a rising triplet before the bar line, a dotted lean on the top, a drop
+key F major
+transpose 1
+meter 4/4
+tempo 116
+start 0.5
+hit 17.4 = 9.1
+hit 25.8 = 13.1
+hit 37.4 = 19.1
+chords: | F | Gm7 | Gm7 | Am7 | F7 | Eb7 | Dm7 | C7 | C7 | Db7 | C7 | C7 | A | F#m7 | Bm7 | E7 | Am7 | C7 | Fm | Db/F | Bbm6 | C7 | Gm7 | Am7 | D7 | Gm7 C7 | F |
+f: mf | zh zq ( C5e3 F5e3 A5e3 | G5q. F5e D5h ) | zh zq ( D5e3 G5e3 Bb5e3 | A5q. G5e E5q. ) C5e' | ze ( F5e E5e F5e C6q. A5e | G5q Eb5q' ) zq ( Eb5e3 G5e3 Bb5e3 | A5q. F5e D5q. F5e ) | E5q' C5q' zh | zh ze Bb5e' G5e' E5e' | zh ze B5e' Ab5e' F5e' | zh zq ( E5e3 G5e3 Bb5e3 | D6q'> ) zh. | Z6 |
+f: p | ( C5e3 F5e3 Ab5e3 G5h F5q ) | ( Db5h. F5q ) | ( Db5e3 F5e3 Bb5e3 G5h F5q ) | ( E5h ) zq mf ( C5e3 F5e3 A5e3 | G5q. F5e D5q ) ( D5e3 G5e3 Bb5e3 | A5q. G5e E5q ) ( E5e3 A5e3 C6e3 | Bb5q. A5e F#5q' ) D5q' | ( F5q. D5e E5e G5e' ) zq | F5q'> zh. |
+p: p | ze [A3 C4 F4]e' zq ze [A3 C4 F4]e' zq | ze [Bb3 D4 F4]e' zq ze [Bb3 D4]e' [Bb3 D4]q' | ze [Bb3 D4 F4]e' zq ze [Bb3 D4]e' zq | ze [C4 E4]e' zq ze [C4 E4 G4]e' [C4 E4]q' | ze [A3 Eb4]e' zq [A3 Eb4]q' zq | ze [Bb3 Db4 G4]e' zq ze [Bb3 Db4]e' zq | [A3 C4 F4]q. [A3 C4 F4]e' zh | zq [Bb3 E4]e' [Bb3 E4]e' zq [Bb3 E4]q' | mp ze [E4 Bb4]e' [E4 Bb4]e' zq. zq | ze [F4 B4]e' [F4 B4]e' zq. zq | ze [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]e' zh | zh f [E4 Bb4 D5]q'> zq |
+p: mf | zq ( E4e3 A4e3 C#5e3 B4h ) | ( A4e F#4e E4e F#4e_ F#4h ) | zq ( F#4e3 B4e3 D5e3 C#5h ) | ( B4e G#4e F#4e E4e_ E4h ) | zq ( E4e3 A4e3 C5e3 B4q. A4e ) | G4q' E4q' C4q' zq | pp ze ( Ab4e C5e F5e ) zh | ze ( Ab4e Db5e F5e ) zh | ze ( Bb4e Db5e G5e ) zh | ~[Bb3 E4 G4]h zh |
+p: p | ze [Bb3 D4 F4]e' zq ze [Bb3 D4]e' zq | ze [C4 E4 G4]e' zq [C4 E4]q' zq | ze [C4 F#4]e' zq ze [C4 F#4]e' [C4 F#4]q' | [Bb3 D4 F4]q. [Bb3 E4]e' zh | [A3 C4 F4]q'> zh. |
+p2: p | Z12 | A2e E3e C#4q E3q' zq | F#2e C#3e A3q C#3q' zq | B2e F#3e D4q F#3q' zq | E2e B2e G#3q B2q' zq | A2e E3e C4q E3q' zq | C3q' zh. | pp F2h. C3q | F2h. Db3q | Bb1h. F2q | C2h zh | Z5 |
+b: mp | F2q zq C2q' D2e' E2e' | G2q zq D2q' zq | G2q zq D2e' D2e' G2q' | A2q zq E2q' zq | F2q zq C2e' C2e' Eb2q' | Eb2q zq Bb1q' zq | D2q zq A1e' A1e' D2q' | C2q' G2q' C3q' zq | C2q'> zh. | Db2q'> zh. | C2q'> zh. | C2q' zh. |
+b: p | A1q zh E2q' | F#2q zh C#2q' | B1q zh F#2q' | E2q zh B1q' | A1q zh E2q' | C2q' D2q' E2q' zq | Z4 | mp G1q zq D2q' zq | A1q zq E2e' E2e' A1q' | D2q zq A1q' zq | G1q zq C2q' zq | F2q' zq C2e3' F2e3' A2e3' F2q'> |

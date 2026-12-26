@@ -1,0 +1,19 @@
+# idea: the cello is given one single note to hold, a D, while the others dance round it like people round a stove; when the painted sun gets its face, the D at last may sing the tune itself
+# plan: 0 the note, an upbeat; 2.7 pizzicato with Marko's octave jump over a 3+3+2 bass; 20.9 the roller: bass has the tune; 32 people stop, coats open, B flat and E flat under the same D; 43.5 G major: cello sings, the others clap along; 55 plain cadence
+# tune: a syncopated jump of an octave, tumbling back in off-beats, then a late little turn
+key G phrygian
+meter 4/4
+tempo 106
+start 0.5
+hit 43.5 = 20.1
+chords: | N | Gm | Ab | Gm | Eb | Cm9 | Ab | Gm | Gm | Gm | Eb | Bb | Ab | D7 | Bb | Ebmaj7 | Gm7 | Cm9 | D7 | G | C | G/B | Em7 | Am7 D7 | G |
+s: mp | D4w_ | p D4w_ | D4w_ | D4w_ | D4w_ | D4w_ | D4w_ | D4w_ | D4w_ | pp D4w_ | D4w_ | D4w_ | D4w_ | D4w_ | p D4w_ | D4w_ | D4w_ | D4w_ | cresc D4w |
+s: f | ( G3e G4q. F#4e D4e C4e D4e ) | ( E4q. G4e C4q ) zq | ( G3e G4q. F#4e D4e C4e D4e ) | ( B3q. D4e G3q ) zq | ( E4q. C4e F#4q. A3e ) | G3q'> zh. |
+v: mf | zh zq. D4e' | G4e' G5q'> F5e' D5e' C5e' D5q' | zq. C5e' ( Bb4e Ab4e ) G4q' | G4e' G5q'> F5e' D5e' F5e' G5q' | zq. Eb5e' ( D5e C5e ) Bb4q' | C5e' Eb5q'> D5e' C5e' Bb4e' G4q' | zq. Ab4e' ( C5e Eb5e ) D5q' | D5e' Bb4q'> G4e' zh | zh zq. D4e' |
+v: p | zq [Bb4 D5]e' zq [Bb4 D5]e' zq | zq [G4 Bb4]e' zq [G4 Bb4]e' zq | zq [F4 D5]e' zq. [F4 D5]q' | zq [Ab4 C5]e' [Ab4 C5]e' zh | zq [A4 C5]e' zq mp F4e' A4e' C5e' |
+v: mf | Bb4e' Bb5q'> A5e' F5e' Eb5e' F5q' | zq. G5e' ( F5e Eb5e ) D5q' | Bb4e' Bb5q'> A5e' G5e' F5e' D5q' | zq. Eb5e' ( D5e C5e ) G4q' | cresc A4e' C5e' ze Eb5e' F#5e' A5e' F#5q' |
+v: mp | [B4 D5]e.' [B4 D5]s' [B4 D5]e' zq [B4 D5]e' [B4 D5]q' | zq [C5 E5]e' [C5 E5]e' zq [C5 E5]q' | mf zq ze B4e' D5e' G5e' B5q' | zq [B4 E5]e' [B4 E5]e' zq G5q' | A5e' G5e' E5e' C5e' A4e' C5e' F#4q' | [G4 D5]q'> zh. |
+b: mp | Z | G2q. D2e G2q Bb2q | Ab2q. Eb2e Ab2q Eb2q | G2q. D2e G2q Bb2q | Eb2q. Bb1e Eb2q G2q | C2q. G2e C2q Eb2q | Ab1q. Eb2e Ab2q F#2q | G2q' zh. | G2q' zh D2q' |
+b: f | G2e G3q.> F3e D3e C3e D3e | Eb3q. G2e Bb2q' zq | Bb2e D3q.> F3e D3e C3e Bb2e | Ab2q. C3e Eb2q' zq | D2q' A2q' F#2q' D2q' |
+b: mf | Bb1q. F2e Bb2q D2q | Eb2q. Bb2e G2q Eb2q | G2q. D2e Bb1q G1q | C2q. G2e Eb2q C2q | D2q. A2e F#2q D2q |
+b: f | G1q. D2e G2q B2q | C3q. G2e E2q C2q | B1q. D2e G2q B2q | E2q. B2e G2q E2q | A1q E2q D2q A1q | G1q'> zh. |

@@ -1,0 +1,23 @@
+# idea: his room is seven steps long and then he must turn round, that is why he cannot sleep; under the boards somebody runs the same tune twice as fast, and she arrives
+# plan: 0 slippers, bassoon in seven, B minor; 12.2 a button falls, rolls; 15 below: the mouse has his tune, plucked, at double speed, his steps go on above; 24 she drags it, both at once; 33.8 the button is a table: D major, the piano, a candle, seven slow beats; 45 he walks again, now in step with her, softly; 54 he stops on the right board
+# tune: two slippers, a quick little turn, two slippers back and a stand by the window; the next time the window is higher
+key B minor
+transpose -1
+meter 7/8
+tempo 126
+start 0.5
+hit 12.2 = 8.1
+hit 33.8 = 21.1
+ped half
+chords: | Bm | G | Em | F#7 | Bm/D | Em | F#7 | N | Bm | Bm | G | Em | F#7 | Bm/D | Em7 | A7 | D/F# | G | C#m7b5 | F#7 | D | F#m/C# | Bm | G | Gm | D/A | A7 | D F#7 | Bm | G | Em F#7 | Bm | B |
+r: mf | ( F#3q B3q ) ( C#4e D4e C#4e ) | ( B3q G3q ) ( D4q. | B3q A3q ) ( G3e F#3e E3e ) | ( F#3h ) zq. | ( F#3q D4q ) ( E4e F#4e E4e ) | ( D4q B3q ) ( G4q. | E4q C#4q ) ( A#3e B3e C#4e ) | B3q' zq zq. |
+r: p | Z | B2q' F#2q' B2q' ze | D3q' B2q' zq. | B2q' E2q' G2q' ze | F#2q' A#2q' zq. | mp ( D3q F#3q ) ( B3e A3e F#3e ) | ( G3q E3q ) ( B3q. | A3q C#3q ) ( E3e F#3e G3e ) | ( F#3h ) ( A3q. | B3q D4q ) ( G3q. ) | cresc ( E3q G3q ) ( B3e C#4e E4e ) | ( E4h C#4q. ) |
+r: p | ( D4h_ D4q. | C#4h_ C#4q. | B3h A3q. | G3h B3q. | Bb3h G3q. | F#3h. ) ze | Z | Z | p ( F#3q B3q ) ( C#4e D4e C#4e ) | ( B3q G3q ) ( D4q. ) | ( B3q G3q ) ( A#3e B3e C#4e ) | B3q' zq zq. | pp zh ( F#3q. ) |
+v: mp | Z | zh zq B4s' D5s' | Z | zq F#5e' E5e' zq. | Z | zh zq B5s' G5s' | Z | Z | F#4e' B4e' C#5s' D5s' C#5e' ze B4e' ze | D5e' B4e' A4s' G4s' F#4e'> zq. | G4e' B4e' D5s' E5s' D5e' ze B4e' ze | G5e' E5e' C#5s' B4s' G4e'> zq. | F#4e' A#4e' C#5s' D5s' C#5e' ze E5e' A#4e' | F#5e' D5e' ze B4e' zq. | E5e' G5e' F#5s' E5s' D5e' B4q' ze | zh C#5e' E5e' A5e' | F#5e' D5e' ze A4e' zq. | B4e' D5e' E5s' D5s' B4e' G5q' ze | cresc E5e' G5e' F#5s' E5s' C#5e' ze G4e' B4e' | A#4e' C#5e' E5s' F#5s' G5e'> F#5q'> ze |
+v: p | Z4 | Z3 | zh C#5e' D5e' E5e' | F#4e' B4e' C#5s' D5s' C#5e' zq. | zh D5e' B4e' ze | E5e' B4e' zq A#4e' C#5e' ze | D5s' C#5s' B4e' ze F#4e' zq. | Z |
+p: p | zq [D4 F#4]q' zq. | zq [D4 G4]q' zq. | zq [E4 G4]q' [E4 G4]q' ze | Z | zq [F#4 B4]q' zq. | zq [G4 B4]q' zq. | zq [E4 A#4]q' [E4 A#4]q' ze | mf F#5e' zq F#5e' ze F#5e' ze | dim F#5e' F#5s' F#5s' F#5e' ze ( F#5s E5s D5s C#5s B4e' ) |
+p: pp | zq [D4 F#4]q' zq. | zh [B3 D4]q' ze | zq [B3 E4]q' zq. | zh [C#4 E4]q' ze | ze ( B4e D5e F#5e ) zq. | Z | zq [C#4 G4]q' zq. | Z | Z | cresc zq [E4 G4]q' zq. | zq [E4 A#4]q' [E4 A#4]q' ze |
+p: mp | ( A4q D5q ) ( E5e F#5e E5e ) | ( C#5q A4q ) ( F#5q. | D5q F#5q ) ( G5e A5e F#5e | B5h ) ( G5q. | Bb5q A5q ) ( G5e F5e D5e | F#5h ) ( D5q. | E5q C#5q ) ( B4e C#5e E5e ) | ( D5h ) pp zq. | zq [D4 F#4]q' zq. | zh [B3 D4]q' ze | zq [B3 E4]q' [A#3 E4]q' ze | [B3 D4]q' zq zq. | zq ~[D#4 F#4 B4]h_ [D#4 F#4 B4]e |
+p2: p | B2q' F#2q' B1q' ze | G2q' zq D2q' ze | E2q' zq B2q' ze | F#2q' ze ( G2e F#2e E2e C#2e ) | D2q' B2q' F#2q' ze | E2q' zq B2q' ze | F#2q' C#2q' F#1q' ze | Z | Z |
+p2: pp | B1q' zq zq. | G1q' zq zq. | E2q' zq zq. | F#1q' zq zq. | D2h F#2q. | E2h G2q. | A1h E2q. | D2q F#2q A2q. | G2h B1q. | cresc C#2h G2q. | F#2h F#1q. |
+p2: pp | D2q ( A2e F#3e ) A3q. | C#2q ( A2e F#3e ) A3q. | B1q ( F#2e D3e ) F#3q. | G1q ( D2e B2e ) G3q. | G1q ( D2e Bb2e ) G3q. | A1q ( F#2e D3e ) A3q. | A1q ( E2e C#3e ) G3q. | D2q A2q F#2q. | B1q' F#2q' B2q' ze | G2q' zq D2q' ze | E2q' zq F#2q' ze | B1q' zq zq. | zq [B1 F#2]h_ [B1 F#2]e |

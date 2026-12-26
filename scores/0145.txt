@@ -1,0 +1,29 @@
+# idea: above the keyboard father plays a grave nocturne; below it his toe has already heard the jazz waltz inside, and the hands find out last
+# plan: 1 hands alone, noble; the toe (plucked bass) makes one remark, then a second; 11 the toe takes the sigh and swings it, piano in the holes, the child (kalimba) giggles; 20.6 the furniture moves: a huge low octave every two bars, the hands swing now; 33 kalimba has the tune; 40.2 one held chord; 43 the toe alone in the dark; 46.8 a hand, a blanket: the nocturne again, in B flat major; the toe winks
+# tune: a long note, then long-short down to a stamp; noble in even time, wicked in swing
+key A minor
+transpose 1
+meter 3/4
+tempo 140
+start 1.0
+swing .64
+hit 20.6 = 17.1
+hit 40.2 = 32.1
+chords: | Am | Am/G | F | F | Dm | Dm/F | E7 | E7 | Am7 | D9 | Am7 | D9 | Dm7 | G7 | Cmaj7 | E7 | Am7 | Am7 | Bb7 | Bb7 | C7 | C7 | Dm6 | Dm6 | E7b9 | E7b9 | Am7 | D9 | F7 | E7 | Bbmaj7 | E7b9 | E7b9 | N | Am | D9 | A | A/C# | D | Dm6 | A/E | E7 | A | A |
+p: mf | ( E5h. | E5q D5q. C5e | A4h. ) | zq ( A4q. B4e | D5h. | D5q C5q. B4e | G#4h. | E4h. ) |
+p: p | zq. [C4 G4]e' zq | zq [C4 F#4]q' zq | ze [C4 G4]e' zh | zq. [C4 E4 F#4]e_ [C4 E4 F#4]q | zq [C4 F4]q' zq | zq. [B3 F4]e' zq | ze [B3 E4]e' zq [B3 E4]q' | zq [D4 G#4]q' zq |
+p: mf | ( E5q. D5e C5q' ) | ze ( A4e C5e D5e ) D#5e' E5e' | ( F5q. D5e Bb4q' ) | zq. ( Ab4e Bb4q' ) | ( G5q. E5e C5q' ) | ze ( Bb4e C5e E5e ) F#5e' G5e' | ( F5q. D5e B4q' ) | zq. ( F4e A4q' ) | ( G#4e B4e D5e F5e ) E5q'> | ze D5e' zq B4q' |
+p: p | zq [C4 G4]q' zq | zq. [C4 E4]e' zq | zq [A3 Eb4]q' [A3 Eb4]q' | zq. [G#3 D4]e' zq | [A3 D4]q' zh | mf ~[D4 F4 G#4 B4]h._ | [D4 F4 G#4 B4]h. | Z3 |
+p: p | ( E5h. | E5q D5q. C#5e | A4h. ) | zq ( A4q. B4e | C#5h. | dim B4q A4q. G#4e | pp A4h. ) | Z |
+p2: p | A2q E3q C4q | G2q E3q C4q | F2q C3q A3q | F2q C3q zq | D2q A2q F3q | F2q D3q A3q | E2q B2q G#3q | E2h. | Z8 |
+p2: f | [A0 A1]h._ | [A0 A1]h. | [Bb0 Bb1]h._ | [Bb0 Bb1]h. | [C1 C2]h._ | [C1 C2]h. | [D1 D2]h._ | [D1 D2]h. | [E1 E2]h._ | [E1 E2]h. | Z5 | mf [E1 E2]h._ | [E1 E2]h. | Z3 |
+p2: pp | A2q E3q C#4q | C#3q E3q A3q | D2q A2q F#3q | D2q A2q F3q | E2q C#3q A3q | E2q B2q D3q | A2q E3q zq | [A1 E2]h. |
+b: mf | Z2 | zh ze E2e' | A2q' zh | Z | zh ze E2e' | G#2e' ze B2q' zq | ze ( E2e F2e F#2e G2e G#2e ) |
+b: f | A2q. C3e E3q' | ( F#3e E3e ) C3e' A2e_ A2q | zq ( C3e D3e ) D#3e' E3e' | zh E2q' | ( F3q. D3e A2q' ) | ( B2e D3e ) F3e' G2e_ G2q | ( C3q. G2e E2q' ) | ( G#2e B2e ) D3e' E2e_ E2q |
+b: mf | A1q'> zq E2q' | A2e' ze zq ze A2e' | ( Bb2q. F2e D2q' ) | zq Ab2q' F2q' | C2q'> zq G2q' | ( Bb2e A2e ) G2e' E2e' zq | D2q. A2e B2q' | zq A2q' F2q' | E2q. B2e D3q' | G#2e' B2e' zq E2q' |
+b: mp | A2q' G2q' E2q' | D2q. A2e F#2q' | F2q' C3q' A2q' | E2q. G#2e B2q' | Bb1q. F2e D3q' | Z2 | mf ze E2e' zq ze E2e' | A2q. C3e E3q' | ( F#3e E3e ) C3e' ze zq |
+b: pp | Z | zh ze E2e' | F#2q' zh | Z | Z | zh ze E2e' | A2q' zh | zq ze C#3e' E3q' |
+k: mp | Z8 | Z3 | zq ( E4e G4e A4e' ) ze | Z3 | zq ( E4e G#4e B4e' ) ze |
+k: mf | Z | Z | Z | ze ( F4e Ab4e Bb4e ) zq | Z | ze ( E4e G4e Bb4e ) zq | Z | ze ( A4e B4e D5e ) zq | Z | Z |
+k: f | A4q. C5e E5q' | ( F#5e E5e ) C5e' A4e_ A4q | zq ( C5e D5e ) Eb5e' C5e' | B4q. G#4e E4q' | zq ( F4e A4e D5q' ) | Z5 |
+k: p | Z | Z | Z | Z | zq ( C#4e E4e A4q ) | Z | pp zq ( C#4e E4e ) zq | Z |

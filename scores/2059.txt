@@ -1,0 +1,25 @@
+# idea: she hums with the broom, five beats, because a broom has two strokes and a tap; her shadow takes it for an opera and sings it back three sizes larger, until the applause comes, and then the shadow copies the small bow
+# plan: 0 bassoon hums, E flat, the piano sweeps; the flute (the shadow) cannot keep quiet at the ends; 24 she stops in the middle of a bar, the shadow goes on: E flat minor, grand aria; 41.5 a light from above: C flat, nothing but two gloves; 44 one small bow, and the shadow makes the same; 48.3 both in tenths; 55 one turn too many
+# tune: a slow dotted sweep, a dry tap, a second sweep that leans; an answer that sits down
+key Eb major
+meter 5/4
+tempo 128
+start 0.5
+hit 24.0 = 11.1
+hit 41.5 = 19.1
+hit 48.3 = 22.1
+chords: | Eb | Cm7 | Fm7 | Bb7 | Eb/G | Ab | Eb/Bb Bb7 | Eb | Cm | D7 | N | Ebm | Abm | Ebm/Bb | Cb | Gb | F7b5 | Bb7 | Cb | N | N | Eb/G | Ab | Eb/Bb Bb7 | Eb |
+r: mp | ( Bb2q. C3e ) Eb3q' ( G3q. F3e ) | ( F3q. Eb3e ) C3q' Eb3h | ( Bb2q. C3e ) Eb3q' ( Ab3q. G3e ) | ( G3q. F3e ) D3q' F3h | mf ( G3q. Ab3e ) Bb3q' ( Eb4q. Db4e ) | ( C4q. Bb3e ) Ab3q' C4h | dim ( Bb3q. G3e ) Eb3q' ( F3q. D3e ) | Eb3h. zh | mp ( C3q. D3e ) Eb3q' ( G3q. F#3e ) | ( F#3q. A3e ) C4q' zh |
+r: p | Z | Z | zh. ( Gb3q. F3e | Eb3h. ) zh | Z | zh. ( Bb3q. Ab3e | A3h Eb3q ) zh | Z | Z | pp ( Bb2q. C3e ) Eb3q' zh | Z |
+r: mp | ( G3q. Ab3e ) Bb3q' ( Eb4q. Db4e ) | ( C4q. Bb3e ) Ab3q' C4h | dim ( Bb3q. G3e ) Eb3q' ( F3q. D3e ) | p Eb3h. zh |
+f: p | Z | Z | Z | zh. ( F5e G5e F5e D5e | Bb4q' ) zh. zq | Z | Z | zh ze ( G5e Ab5e G5e F5e Eb5e | D5q' ) zh. zq | Z |
+f: mf | zh. zq ( F5q | Bb4q. Cb5e ) Eb5q' ( Gb5q. F5e ) | ( F5q. Eb5e ) Cb5q' Eb5h | ( Bb4q. Cb5e ) Eb5q' ( Bb5q. Ab5e ) | cresc ( Ab5e Gb5e Ab5e Bb5e ) Gb5q' Eb5h | f ( Gb5q. Ab5e ) Bb5q' ( Db6q.> Cb6e ) | dim ( Cb6e Bb5e A5e Cb6e ) Eb5q' ( F5h | mp D5q. Eb5e F5q Bb4h ) |
+f: pp | Z | Z | ( Bb4q. C5e ) Eb5q' zh |
+f: p | ( Bb4q. C5e ) D5q' ( G5q. F5e ) | ( Eb5q. D5e ) C5q' Eb5h | ( G5q. Eb5e ) Bb4q' ( D5q. F5e ) | pp ( Eb5e F5e Eb5e D5e Eb5h ) zq |
+p: p | zq ( Eb5s Bb4s G4e' ) zq zq [G4 Bb4]q' | zq ( Eb5s C5s Bb4e' ) zq zq [G4 Bb4]q' | zq ( Eb5s C5s Ab4e' ) zq zq [Ab4 C5]q' | zq ( D5s Bb4s Ab4e' ) zq zh | zq ( Eb5s Bb4s G4e' ) zq zq [Bb4 Db5]q' | zq ( Eb5s C5s Ab4e' ) zq zq [Ab4 C5]q' | zq [G4 Eb5]q' zq zq [Ab4 D5]q' | zq [G4 Bb4]q' zq zh | zq ( Eb5s C5s G4e' ) zq zq [G4 C5]q' | zq [C5 F#5]q' zq zh |
+p: pp | Z | mp ( Bb3e Gb4e Eb4e Gb4e Bb3e Gb4e ) [Bb3 Gb4]q' zq | ( Cb4e Ab4e Eb4e Ab4e ) zq ( Cb4e Ab4e Eb4e Ab4e ) | ( Bb3e Gb4e Eb4e Gb4e ) [Bb3 Gb4]q' ( Cb4e Ab4e Eb4e Ab4e ) | cresc ( Cb4e Gb4e Eb4e Gb4e ) [Cb4 Gb4]q' ( Eb4e Gb4e Cb5e Gb4e ) | mf ( Db4e Bb4e Gb4e Bb4e Db4e Bb4e ) [Gb4 Bb4]q' [Gb4 Bb4]q' | dim ~[Eb4 A4 Cb5]h. zh | p zh. [Ab3 D4 F4]h |
+p: pp | ~[Eb4 Gb4 Cb5]h. [Gb4 Eb5]e' [Gb4 Eb5]e' zq | zh. [Gb4 Eb5]e' [Gb4 Eb5]e' zq | zh. [G4 Eb5]e' [G4 Eb5]e' zq |
+p: p | zq ( Bb3s Eb4s G4e' ) zq zq [Bb3 G4]q' | zq ( C4s Eb4s Ab4e' ) zq zq [C4 Ab4]q' | zq [Bb3 G4]q' zq zq [Ab3 Bb3]q' | pp ~[G3 Bb3 G4]h. zh |
+p2: p | Eb2h. Bb2h | C2h. G2h | F2h. C3h | Bb1h. F2h | G2h. Eb2h | Ab2h. Eb2h | Bb2h. Bb1h | Eb2h Bb1q Eb2q' zq | C2h. G2h | D2q. A2e D2q' zh |
+p2: p | zq ( Bb1q Cb2q D2h | mp Eb2h. ) Bb2h | Ab2h. Eb2h | Bb2h. Ab2h | cresc Cb2h. Gb2h | mf Gb2h. Db3h | dim F2h. zh | p Bb1h. zh |
+p2: pp | [Cb2 Gb2]h. zh | Z | Z | p G2h. Eb2h | Ab2h. Eb2h | Bb2h. Bb1h | pp [Eb2 Bb2]h. zh |

@@ -1,0 +1,22 @@
+# idea: the dog's promenade starts with a fifth and one step back; the sleeper's tune is a fourth that will not wake; the wrong note he adds is a kiss
+# plan: 0 already under way, sniffing low; 10 the slipper, evidence: G7 beside C sharp minor; 17 kalimba breathes in her sleep, he answers under each breath; 29.5 push and lick: the walk stumbles in half steps; 36 silence; 39.6 she laughs: E major, the two tunes fit on top of each other; one wrong note, then the right one
+# tune: fifth up, a step back, and a short sniff; hers: a skipping fourth, up and down
+key C# minor
+meter 4/4
+tempo 99
+start 0.4
+hit 29.5 = 13.1
+hit 39.6 = 17.1
+ped beat
+chords: | C#m | D7 C#m | F#m | G#7 | C#m | A7 G#7 | C#m | D7 G#7 | A | E/G# | F#m7 | B7 | C#m | D7 | G7 | N | E | E/G# | A | Am6 | E/B B7 | D7 E | E |
+r: mf | ( C#3q G#3q ) F#3q' ze E3e' | F#3e' A3e' D3q' C#3q' zq | ( F#3q C#4q ) B3q' ze A3e' | G#3e' B#3e' D#3q' G#2q' zq | ( C#3q G#3q._ G#3e F#3e E3e ) | ( G3q. E3e ) ( F#3e D#3e B#2q' ) | ( C#3q G#3q ) F#3q' ze E3e' | F#3e' A3e' C4q'> B#3q' zq |
+r: p | zh ( A2q F#3q | E3q ) zh. | zh ( C#3q A3q | F#3q ) zq D#3e' F#3e' A3q' | mf ( C#3e G#3e ) F#3e' ze ( C#3e G#3e ) F#3e' ze | cresc ( D3e A3e ) F#3e' ze ( D3e C4e ) A3e' ze | f G3e' B3e' D4e' F4e' zq F4q'> | Z |
+r: mp | ( E3q B3q ) A3q' ze G#3e' | B3e' G#3e' E3q' G#3q' zq | ( A3q E4q ) D4q' ze C#4e' | ( E4q. C4e A3q F#3q ) | ( G#3q E3q ) D#3e' F#3e' A3q' | p C4q'> zq B3q' zq | E3q' zh. |
+k: p | Z | zh E4q' ( G#4q | C#4q ) zh. | zh D#4q' ( G#4q | C#4q ) zh. | Z | zh ( G#3q C#4q | A3q ) zh. |
+k: mp | ( E4q A4q E4q F#4e E4e | E4q ) B3q' zh | ( E4q A4q E4q F#4e G#4e | A4q ) F#4q' zh | p zh zq G#4q' | zh zq A4q' | zh D4q' zq | Z |
+k: f | ( B3q E4q B3q C#4e E4e | G#4q ) E4e' G#4e' B4q' zq | ( E4q A4q E4q F#4e G#4e | A4q ) F#4e' E4e' C4q' zq | ( B3q E4q ) F#4e' A4e' D#4q' | ( F#4q. C5e>* B4q ) G#4q' | E4q' zh. |
+p: p | zq [G#3 C#4 E4]q' zq [G#3 C#4]q' | zq [F#3 C4 D4]q' [G#3 C#4 E4]q' zq | zq [A3 C#4 F#4]q' zq [A3 C#4]q' | zq [F#3 B#3 D#4]q' zq [F#3 B#3 D#4]q' | zq [G#3 C#4 E4]q' ze [E4 G#4 C#5]e' zq | zq [G3 C#4 E4]q' [F#3 B#3 D#4]q' zq | zq [G#3 C#4 E4]q' zq [G#3 C#4]q' | zq [F#3 C4 D4]q' [F#3 B#3 D#4]q' zq |
+p: pp | ( [A3 C#4]w | [G#3 B3]w | [A3 C#4]w | [A3 D#4]w ) | p zq [G#3 C#4 E4]q' zq [G#3 C#4 E4]q' | cresc zq [F#3 C4 D4]q' zq [F#3 C4 D4]q' | mf [G3 B3 F4]q' [G3 B3 F4]q' zq [G3 B3 F4]q'> | Z |
+p: pp | ze [G#3 B3 E4]e' zq ze [G#3 B3 E4]e' zq | ze [G#3 B3 E4]e' zq ze [B3 E4 G#4]e' [B3 E4 G#4]e' ze | ze [A3 C#4 E4]e' zq ze [A3 C#4 E4]e' zq | ze [A3 C4 F#4]e' zq ze [A3 C4 F#4]e' [A3 C4 F#4]e' ze | ze [G#3 B3 E4]e' zq [A3 D#4]q' zq | zh ze [G#3 B3 E4]e' zq | ~[G#3 B3 E4]q' zh. |
+p2: p | C#2q' zq G#2q' zq | D2q' zq C#2q' zq | F#2q' zq C#3q' zq | G#2q' zq D#2q' zq | C#2q' zq G#2q' zq | A2q' zq G#2q' zq | C#2q' zq G#2q' zq | D2q' zq G#2q' G#1q' | A2w | G#2w | F#2w | B2h. zq | C#2q' zq G#2q' zq | D2q' zq A2q' zq | G2q' zq G1q'> zq | Z |
+p2: p | E2q' zq B2q' zq | G#2q' zq E3q' zq | A2q' zq E2q' zq | A2q' zq F#2q' zq | B2q' zq B1q' zq | D3q' zq E2q' zq | E2q' zh. |

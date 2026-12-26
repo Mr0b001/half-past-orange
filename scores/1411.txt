@@ -1,0 +1,28 @@
+# idea: the bass is the tablecloth; when it is pulled away the gavotte goes on standing in the air, with perfect manners, and only the fork gives it away
+# plan: 0.4 a dry gavotte, A minor, piano and bass; 7 and 9 he tugs: a small slide in the bass, and it stops; 13 the bassoon draws breath, the bass winds up; 20.6 the pull: one sweep down, and nothing underneath; the tune goes on, light as before; the fork, pizzicato, swings slower and slower; 33 F major: the three pupils breathe out, bassoon; 45 the bass is laid again; 53 the last note belongs to the fork
+# tune: two polite steps on one note, a dotted bow upwards, three crisp steps back, and a stop with the heels together
+key A minor
+meter 4/4
+tempo 97
+start 0.4
+hit 20.6 = 9.1
+hit 45.0 = 19.1
+ped half
+chords: | Am | Am | E7 | Dm E7 | Am | C F | Bm7b5 | E7 | N | Am | E7 | C G/B | F E7 | F | Bb/D | F/C Dbdim7 | Dm Dm6 | E7 | Am | C F | Dm E7 | Am | Am |
+p: mf | E4q' [C4 E4]q' E5q' E5q' | ( A5q. B5e ) C6q' B5e' A5e' | G#5q' E5q'> zh | zq F5e' D5e' ( E5q D5q ) | C5q' A4q' E5q' E5q' | ( G5q. A5e ) A5e' G5e' F5e' E5e' | ( D5q. F5e ) A5q' F5e' D5e' | cresc ( B4e D5e G#5e B5e ) D6q'> zq |
+p: p | zh E5q' E5q' | ( A5q. B5e ) C6q' B5e' A5e' | G#5q' E5q' zq E5q' | ( G5q. E5e ) D5q' G5e' F5e' | ( E5e D5e C5e A4e ) G#4q' zq |
+p: pp | ze ( A4e C5e F5e ) C5q' zq | ze ( Bb4e D5e F5e ) D5q' zq | ze ( A4e C5e F5e ) ( E5e Db5e Bb4q' ) | ze ( A4e D5e F5e ) ( B4e D5e F5q' ) | ( E5e D5e B4e G#4e ) E5q' E5q' |
+p: f | ( A5q. B5e ) C6q' B5e' A5e' | ( G5q. E5e ) A5e' G5e' F5e' E5e' | ( D5e F5e A5e F5e ) E5q' G#4q' | [C4 E4 A4]q' zh. | pp ~[C4 E4 A4]h zh |
+p2: mp | A2q' zq zh | A2q' [E3 C4]q' zq [E3 C4]q' | E2q' [E3 B3]q' ( E3s F3s F#3s G3s G#3e' ) ze | [A3 D4]q' zq [G#3 D4]q' zq | A2q' [E3 C4]q' zh | C3q' [E3 C4]q' F2q' [F3 C4]q' | B2q' [F3 A3]q' zq [F3 A3]q' | ( E2e G#2e B2e D3e ) [G#3 D4]q'> zq |
+p2: f | ( E4t D4t C4t B3t A3t G3t F3t E3t D3t C3t B2t A2t G2t F2t E2t D2t ) zh | Z4 |
+p2: pp | Z | Z | Z | D3q' zq F3q' zq | E3q' D3q' B2q' zq |
+p2: p | A2q' [E3 C4]q' zq [E3 C4]q' | C3q' [E3 C4]q' F2q' [F3 C4]q' | [F3 A3]q' zq [G#3 D4]q' zq | A2q' zh. | Z |
+b: mf | A1q' zq A2q' zq | A1q' zq A2q' G2q' | E2q' zq zh | D2q' zq mf ( E2s F2s F#2s G2s G#2e' ) ze | A2q' zq A1q' zq | C2q' zq F2q' A2q' | B1q' zq D2q' F2q' | cresc E2q' G#2q' E1q'> zq |
+b: p | Z5 | F1q' zh. | D2q' zh. | C2q' zq Db2q' zq | D2q' zq F2q' zq | E2q' zq E1q' zq |
+b: mp | A1q' zq A2q' G2q' | C2q' zq F2q' A2q' | D2q' zq E2q' E1q' | A1q' zh. | Z |
+r: mp | Z | Z | zh. E3q' | Z | zh A2q' C3q' | ( E3q. G3e ) F3q' zq | zh ( D3q F3q | cresc G#3q B3q ) D4q'> zq | Z4 | zh. ( E3e G3e |
+r: mp | A3q. C4e A3q' ) zq | ( Bb3q. D4e Bb3q' ) zq | ( C4q. A3e G3e E3e Db3q' ) | zq ( F3e A3e D4q. B3e ) | ( G#3q B2q' ) zh |
+r: p | ( E3q. D3e ) C3q' E3q' | ( G3q. C4e ) A3q' zq | ( F3q. A3e ) B3q' D3q' | C3e' E3e' A2q' zh | Z |
+v: mp | Z8 | zh. ( E4e C4e ) | E4e' C4e' zq E4e' C4e' zq | E4e' B3e' zq. D4e' B3e' ze | zq E4q' C4q' zq | zh A3q' C4q' | zh. A3q' | Z | zh. p G3q' | Z | Z |
+v: p | zq C5e' E5e' zh | Z | Z | zh. C5q' | zq E5q' zh |
+# heard: strict small dance, a sweep, the floor is gone and the dance goes on standing, with one thing swinging slower and slower

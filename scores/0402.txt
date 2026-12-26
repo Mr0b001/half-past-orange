@@ -1,0 +1,23 @@
+# idea: the first match throws itself into the tune and is burnt after four bars; the second one waits for one whole empty bar, and so it can sing it to the end
+# plan: 0 scherzo-waltz, pizzicato; 5.5 a flash in G flat, spent; 10.7 the dark, cello feels its way; 17 everybody holds the breath; 18.3 it burns: cello, the whole tune over small flames; 27.5 in the lantern: D flat, wide; 37.7 the glass is down; 39 both together; 49 a moth; 54.5 out
+# tune: one dry note, a hole, one a fourth lower, then a slipping turn down; the same one step lower
+key F major
+meter 3/4
+tempo 140
+start 0.4
+transpose -1
+hit 18.3 = 15.1
+hit 37.8 = 30.1
+chords: | F | Dm | Gm7 | C7 | Gb | Gb | Fm | Fm | Dbmaj7 | Bbm6 | C7 | C7 | C7 | N | F | Dm | Gm7 | F/A | C7 | C7 | Ab7 | Db | Bbm7 | Ebm7 | Ab7 | Db | Gbmaj7 | Gm7b5 | C7 | F | F | Dm | Gm7 | F/A | A7 | Dm | Bbm6 | F/C | Gbmaj7 | C7 | F | F | F |
+v: mf | F5q' zq C5q' | ( D5q. C5e A4q ) | Bb4q' zq G4q' | cresc C5e' D5e' E5e' G5e' Bb5q' | f Db6q'> zq Bb5e' Gb5e' | Db5q' zh | p zq C5q' Ab4q' | zh F4q' | Z3 | p zq E4q' zq | zq E4q' G4q' | Z |
+v: p | F5e' A5e' C6q'> zq | zq D5q' A4q' | zh D5q' | zq C5q' zq | zq E5q' G5q' | zh E5q' | zq Eb5q' zq | Z | zh Db5q' | Z | zq C5q' Eb5q' | Z | zq Bb4q' Db5q' | Z | zh E5q' |
+v: mf | F5q'> zh | F5q' zq C5q' | ( D5q. C5e A4q ) | Bb4q' zq G4q' | A4q zq E5q' | G5q' zq E5q' | ( F5q. E5e D5q ) | Db5q' zq Bb4q' | C5q zh | mp Gb5e' Ab5e' Gb5e' F5e' zq | ze E5e' G5e' Bb5e' zq | A5q' zh | zh C5q' | F5q' zh |
+s: p | Z8 | ( F3h Ab3q | G3h F3q ) | ( E3q. F3e G3q | Bb3h. ) | ( Bb3q. G3e E3q ) | Z | mf ( F4h C4q | D4q. C4e A3q ) | ( Bb3h G3q | A3h. ) | ( G4h D4q | E4q. D4e Bb3q ) | ( C4h Eb4q ) |
+s: mf | ( F4h. | Db4q. Eb4e F4q ) | ( Gb4h Bb3q | C4h. ) | ( Ab4h F4q | Db4q. Eb4e F4q ) | ( Bb4h G4q | E4h. ) | F4q' zh | mp ( A3h C4q | F4h D4q ) | ( D4h Bb3q | C4h. ) | ( C#4h A3q | D4h F4q ) | ( G4h F4q | F4h. ) | p ( F4h. | E4h.* ) | F4h. | Z2 |
+p: p | zq [A3 C4]q' [A3 C4]q' | zq [A3 F4]q' zq | zq [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 E4]q' zq | f ~[Db4 Gb4 Bb4]h. | Z | pp zq [Ab3 C4]q' zq | zh [Ab3 C4]q' | zq ( F4e Ab4e C5q ) | Z | zq ( G4e Bb4e C5q ) | Z | zh ( C4e E4e ) | Z |
+p: p | ze A4e C5e F5e C5e A4e | ze A4e D5e F5e zq | ze G4e Bb4e D5e Bb4e G4e | ze A4e C5e F5e zq | ze G4e Bb4e E5e Bb4e G4e | ze Bb4e C5e E5e zq | ze Gb4e C5e Eb5e zq |
+p: pp | zq [F4 Ab4]h | zq ( Ab5q F5q ) | zq [Gb4 Bb4]h | zq ( Gb5q Eb5q ) | zq [F4 Ab4]h | zq ( F5q Db5q ) | zq [Db4 F4]h | zq [G3 Bb3]q zq | mp [C4 F4]q'> zh |
+p: pp | zq [A3 C4]q' zq | zq [A3 D4]q' [A3 D4]q' | zq [Bb3 D4]q' zq | zq [C4 F4]q' [C4 F4]q' | zq [G3 C#4]q' zq | zq [A3 D4]q' [A3 D4]q' | zq [G3 Db4]h | zq [A3 C4]h | ~[Bb3 Db4 Gb4]h. | zq [Bb3 E4]q' zq | mp ( D5q. C5e A4q ) | zh C4q' | [A3 C4 F4]q' zh |
+p2: p | F2q' zh | D2q' zq A2q' | G2q' zh | C2q' zq C2q' | f [Gb1 Gb2]h. | Z | pp F2h. | zh F2q' | Db2h. | Bb1h. | C2h. | C2q zq C2q' | C2q zq G2q' | Z |
+p2: p | F2h C3q | D2h A2q | G2h D3q | A2h C3q | C3h G2q | C2h G2q | Ab2h Eb3q | pp Db2q ( Ab2q F3q ) | Bb1q ( F2q Db3q ) | Eb2q ( Bb2q Gb3q ) | Ab2q ( Eb3q Gb3q ) | Db2q ( Ab2q F3q ) | Gb2q ( Db3q Bb3q ) | G2q ( Db3q Bb3q ) | C2q G2h | F2q' zh |
+p2: p | F2q' zq C3q' | D2q' zq A2q' | G2q' zh | A2q' zq C3q' | A2q' zh | D2q' zq F2q' | Bb1h. | C2h. | Gb2h. | C2q' zh | F2h. | zh C2q' | F1q' zh |

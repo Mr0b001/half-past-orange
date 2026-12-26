@@ -1,0 +1,24 @@
+# idea: three caps gossip in ragtime, and somebody under water nods: after every sentence the bass repeats its last word; when he comes up he knows the whole tune
+# plan: 0 the last word, before anybody has said anything; 3.3 flute, C, the bass nods; 14.6 piano has the gossip in A minor, flute: no!; 26 one floats, F, a long line; 33 the bass rises by half steps; 38.8 cut, and the bass alone says the refrain; a hole; one shy word back; 44.4 politely, turn by turn; 54 the last word, and it is his
+# tune: short-long-short on two notes, a jump and a hop; and the last word: three quick notes with one half step in the middle
+key C major
+transpose -1
+meter 2/4
+tempo 86
+start 0.5
+hit 38.8 = 28.1
+chords: | C | C | C | C | Dm7 | Am | D7 | G/B | G7 | C | Am | E7 | E7 | Am | F7 | Bb | G7 | C | F | F | Fm6 | C/E | C7 | Db7 | D7 | G7/D | G7 | N | N | N | N | C | C | Fm6 | C/E | D7/F# | G7 | C | N | C |
+f: mf | Z2 | ( G5s E5e G5s ) C6e' A5e' | ( G5s E5e D#5s ) E5q' | ( F5s D5e F5s ) A5e' F5e' | ( E5s C5e B4s ) C5q' | ( D5s F#5e A5s ) C6e' A5e' | ( B5s G5e F#5s ) G5q' | ( F5s A5e F5s D5e B4e ) | C5e' E5e' C5q' |
+f: p | Z | zq ze B5e' | G#5e' ze zq | zq E5e' A5e' | C6e' ze zq | zq D6s' C6s' Bb5e' | Z | mf ze ( G5e A5e B5e | C6q A5q | F5q. G5e | A5e C6q A5e | G5h ) | ( Bb5q G5q | E5q. F5e | F#5e A5e C6q ) | ( D5e F5e A5e G5e ) | cresc B5s' B5s' B5e' D6e'> ze |
+f: pp | Z3 | zq ( E5s D#5s E5e' ) | p ( G5s E5e G5s ) C6e' A5e' | Z | mp ( F5s D5e F5s ) Ab5e' F5e' | Z | mf ( D5s F#5e A5s ) C6e' A5e' | ( B5s G5e F5s ) D5e' B4e' | C5e' ze zq | p zq ( E5s D#5s E5e' ) | Z |
+b: mf | ( E2s D#2s E2e' ) zq | Z2 | mp zq ( E3s D#3s E3e' ) | Z | zq ( C3s B2s C3e' ) | Z | zq ( G2s F#2s G2e' ) | Z | zq C2e' ze | Z | zq ( B2s A#2s B2e' ) | Z | zq ( A2s G#2s A2e' ) | Z | zq ( Bb2s A2s Bb2e' ) | Z2 |
+b: p | F2h | zq F2q | D2h | E2q. G2e | mp C2q. C2e | Db2q. Db2e | D2q. D2e | D2q F2q | cresc F#2q G2q | f ( G2s E2e G2s ) C3e' A2e' | ( G2s E2e D#2s ) E2q' | Z2 |
+b: mf | Z | ( G2s E2e D#2s ) E2q' | Z | ( E3s C3e B2s ) C3q' | D2e' ze A2e' ze | G2e' ze G1e' ze | C2e' ze zq | Z | ( E2s D#2s E2e' ) C2q' |
+p: p | Z | ze [E4 G4]e' ze [E4 G4]e' | ze [E4 G4]e' ze [E4 G4]e' | ze [E4 G4]e' zq | ze [F4 A4]e' ze A4e' | ze [E4 A4]e' zq | ze [F#4 C5]e' ze C5e' | ze [D4 G4]e' zq | ze [F4 B4]e' ze B4e' | [E4 G4]e' ze G4q' |
+p: mf | ( A4s C5e A4s ) E5e' C5e' | ( B4s G#4e A#4s ) B4q' | ( D5s B4e D5s ) F5e' D5e' | ( C5s A4e G#4s ) A4q' | ( C5s A4e C5s ) F5e' Eb5e' | ( D5s Bb4e A4s ) Bb4q' | ( F5s D5e B4s ) G4e' F4e' | E4q' zq |
+p: p | ze A4e C5q | ze A4q ze | ze Ab4e C5q | ze G4q. | ze ( E4e G4q ) | ze ( F4e Ab4q ) | ze ( F#4e A4q ) | ze ( F4e G4q ) | cresc ze [F4 B4]e' ze [F4 B4]e' | Z4 |
+p: pp | ze [E4 G4]e' zq | zq ze [E4 G4]e' | ze [D4 Ab4]e' zq | zq ze [E4 G4]e' | p ze [F#4 C5]e' ze [F#4 C5]e' | [F4 B4]e' ze B4q' | [E4 G4]e' ze zq | Z | zq [E4 G4 C5]q' |
+p2: p | Z | C2e' ze G2e' ze | C2e' ze G2e' ze | C2e' ze G2q' | D2e' ze A2e' ze | A1e' ze E2q' | D2e' ze F#2e' ze | B1e' ze G2q' | G1e' ze B1e' ze | C2e' G2e' C2q' |
+p2: p | A1e' A3e' E2e' A3e' | E2e' G#3e' B1q' | E2e' G#3e' G#1e' G#3e' | A1e' A3e' E2q' | F2e' Eb3e' C2e' Eb3e' | Bb1e' F3e' F2q' | G1e' F3e' B1e' F3e' | C2e' G2e' C3q' |
+p2: p | ( F2e C3e A3e C3e ) | ( F2q A3q ) | ( F2e D3e Ab3e D3e ) | ( E2e G2e C3e G3e ) | ( G3q Bb3q ) | ( Ab3q B3q ) | ( A3q C4q ) | ( G3q B3q ) | cresc G1e' ze G1e' ze | Z4 |
+p2: pp | C2e' ze G2e' ze | C2q' zq | F2e' ze C2e' ze | E2e' ze G2q' | p F#2e' ze D2e' ze | G2e' D2e' G1q' | C2e' ze zq | Z2 |

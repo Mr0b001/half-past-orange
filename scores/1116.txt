@@ -1,0 +1,26 @@
+# idea: five nails are five small pictures of one sea; the brush stroke is the tune, every finger gets it in another colour, and the storm on the last one is exactly as big as a fingernail
+# plan: 1.5 thumb, D, flute; 6.9 second nail, B minor, bassoon; 12.3 third, G, piano then flute; 17.7 fourth, E minor, flute low; 23.1 the little one, A7, the stroke in miniature; 28.4 the hand is gone, a paper boat sails over all of them: the tune in one breath over waves; 40 storm, B minor, very high and very small; 46 through, D major, drops; 55 the brush lifts
+# tune: two little dabs, one long wet stroke, lift
+key D major
+meter 3/4
+tempo 133
+start 0.5
+hit 6.9 = 6.1
+hit 28.4 = 22.1
+hit 40.0 = 30.1
+hit 46.0 = 35.1
+chords: | D | D | D/F# | G | A7 | Bm | Bm/A | Em/G | F#7 | G | G/B | Am7/C | D7 | Em | Em/D | C | B7/D# | A7 | A7/C# | A7/E | A7 | D | Bm | G | A7/C# | F#m | Bm | Em7 | F#7 | Bm | C7 | C#dim7 | Dm6 | F#7 | D | G/D | D | Bm7 | Em7 | A7 | D | D |
+f: mp | Z | ( A4e D5e F#5q. E5e | D5q A4h ) | ( B4e D5e G5q. F#5e | E5h ) zq | Z4 | Z2 | ( E5e G5e C6q. B5e | A5h ) zq | p zq zq ( E4e G4e | B4q. A4e G4q | E4h ) ( G4e A4e | F#4h ) zq | Z | Z | zq zq A5e' ze | Z |
+f: mp | ( A4e D5e F#5q. E5e | D5q. F#5e B5q ) | ( B4e D5e G5q. F#5e | E5q. G5e C#6q ) | ( A5q. F#5e C#5q ) | ( D5e F#5e B5q. A5e | G5q E5q B4q | cresc A#4q C#5q E5q ) |
+f: mf | F#5q' zq ( G5e F#5e | E5q' ) zq ( A#5e G5e | E5q' ) zq ( Bb5e A5e | F5q' ) ze ( D5e F5e B5e | dim A#5q. F#5e E5q ) | mf ( D5h A4q ) | Z | ( A4e D5e F#5q. E5e | D5q B4h ) | mp ( G4e B4e E5q. D5e | C#5h ) zq | Z | Z |
+r: mp | Z4 | Z | ( F#3e B3e D4q. C#4e | B3q F#3h ) | ( G3e B3e E4q. D4e | C#4q A#3q' ) zq | Z4 | Z | p zh ( G3e B3e | C4q. B3e A3q | D#3h ) zq | Z4 |
+r: p | Z | zh ( B2e D3e | G3h ) zq | Z | zh ( A3e C#4e | D4q. C#4e B3q | E3h ) zq | Z | mf ( B2s C3s B2s A#2s B2q' ) zq | ( C3s Db3s C3s B2s C3q' ) zq | zq ( C#3s D3s C#3s B#2s C#3q' ) | zq ( D3e F3e A3q' ) | ( A#3q F#3q ) zq | Z |
+r: mp | ( B3e D4e G4q. F#4e | D4q A3h ) | Z | Z | ( E3q G3q ) A3q' | pp ( F#3h. | D3h ) zq |
+p: p | ~[F#4 A4]h zq | Z | zq [A3 D4]q' zq | zq [B3 D4]q' zq | zq [G3 C#4]q' ze G5s' A5s' | B5e' ze [D4 F#4]q' zq | zq [D4 F#4]q' zq | zq [B4 E5]q' zq | zq [A#4 E5]q' ze C#5s' D5s' | mf ( D5e G5e B5q. A5e | G5q D5h ) | p zq [E4 A4]q' zq | zq [F#4 C5]q' ze D5s' E5s' | E5e' ze [G4 B4]q' zq | zq zq [E4 G4]q' | zq [E4 G4]q' zq | zq [A4 B4]q' ze D#5s' E5s' |
+p: p | mp A5s' C#6s' E6q' ( D6e C#6q ) | A5q' zh | pp A5s' C#6s' G6q' ( F#6e E6q' ) | zh ( C#5e E5e ) | p zq [F#4 A4]q zq | zq D4h | zq [B3 D4]q zq | zq E4h | zq [A3 E4]q zq | zq F#4h | zq [E4 B4]q zq | zq E4q zq |
+p: mf | ( B5s A#5s B5s D6s F#5e' ) ze zq | ze ( Bb5s A5s Bb5s E6s C6e' ) zq | ( C#6s E6s C#6s Bb5s G5e' ) ze zq | ze ( D6s F6s D6s B5s F5e' ) zq | dim ( E6s C#6s A#5s F#5s E5e' ) ze zq | pp zq [D4 F#4]q zq | zq zq [D4 G4]q | zq A4q zq | zq [F#4 A4]q zq | Z | zq [C#4 G4]q zq | mp ( A4e D5e F#5q. E5e | pp D5h. ) |
+p2: p | D2q A2h | D2q A2q D3q | F#2q D3h | G2h. | A2q E3q' zq | B1q F#2h | A2h F#3q | G2q E3h | F#2q C#3q' zq | G2h D3q | B2q G3h | C3q G3h | D2q A2q' zq | E2q B2q G3q | D2q B2h | C2q G2h | D#2q B2q' zq | A1q' zh | C#2q' zq E3q' | E2q' zh | A1q' G2q' zq |
+p2: p | D2e A2e F#3h | B1q F#2h | G1e D2e B2h | C#2q A2h | F#2e C#3e A3h | B1q F#2h | E2e B2e G3h | F#2q C#3h | mp B1q' ze F#2e B1q' | C2q' ze G2e C2q' | C#2q' zq G2q' | D2q' ze A2e zq | F#2q' zh |
+p2: p | D2e A2e F#3h | D2q B2h | D2e A2e F#3h | B1q F#2h | E2e B2e G3h | A1q E2q G2q | D2q A2h | pp [D2 A2]h. |
+g: pp | Z4 | Z4 | Z4 | Z4 | Z4 | Z | Z4 | Z4 | p zh F#6e' ze | zq zq Bb6e' G6e' | ze E6e' zh | Z | zh zq | zq D6e' ze zq | Z4 | Z2 | Z |
+# heard: five careful brush strokes in five colours, a boat rocking over them, a gale the size of a thimble, and calm

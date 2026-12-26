@@ -1,0 +1,41 @@
+# idea: the flamingo is on holiday: it hops, and the owner always lands on the note it has just left; at the sea they come down on the same one
+# plan: 0 kalimba hops alone; 4.5 the owner (bassoon) is one beat late; 12.5 he struts his own march in B minor; 20.5 F major, the piano hops; 28.5 red light: everybody waits politely; 32.6 green, he is half a beat behind now; 40.5 one long leap in E flat; 49.7 the sea, half as fast; 54.8 one more hop
+# tune: long, short, up a fourth and a third, and a stamp; the stamp gets an answer from below
+key D major
+meter 2/4
+tempo 118
+start 0.4
+hit 4.5 = 5.1
+hit 28.5 = 29.1
+hit 32.6 = 33.1
+hit 49.7 = 50.1
+ped beat
+chords: | N | N | N | N | D | A7 | A7 | D | Bm | A/C# | Em7 A7 | D | Bm | Bm | F#7 | F#7 | G | D/F# | Em7 | A7 | F | C7 | C7 | F | Dm | A7/C# | Gm6 | A7 |
+chords: | N | N | N | N | D | A7 | A7 | D | Bm | A/C# | Em7 | D7 | Eb | Bb7 | Bb7 | Eb | Cm | Cm6 | Em7b5 | A7 | A7 | D | G/D | D | A7sus4 | D | D |
+k: mf | D5e' zs A4s' D5e' F#5e' | E5q'> zq | E5e' zs B4s' C#5e' G5e' | F#5q'> ze A4e' | D5e' zs A4s' D5e' F#5e' | E5q'> zq | E5e' zs A4s' C#5e' G5e' | F#5q'> zq | F#5e' zs D5s' B4e' D5e' | C#5q'> ze A4e' | B4e' zs G4s' E5e' C#5e' | D5q'> zq |
+k: p | Z | zq ze F#5e' | Z | zq C#5e' zs F#5s' | Z | zq ze D5e' | Z | mp zs A4s' C#5e' E5e' G5e' |
+k: mf | Z4 | D5e' zs A4s' F4e' A4e' | C#5q'> zq | Bb4e' zs G4s' E5e' D5e' | C#5q'> zq |
+k: p | zq A4e' A4e' | Z | zq A4e' A4e' | zq ze A4e' |
+k: f | D5e' zs A4s' D5e' F#5e' | E5q'> zq | E5e' zs A4s' C#5e' G5e' | F#5q'> zq | Z | zq ze E5e' | Z | F#5e' D5e' C5q' |
+k: f | Eb5e' zs Bb4s' Eb5e' G5e' | F5q'> zq | F5e' zs D5s' Bb4e' D5e' | Eb5q'> zq | C5e' zs G4s' Eb5e' D5e' | C5e' A4e' zq | Bb4e' zs G4s' E5e' D5e' | C#5e' E5e' G5q'> | Z |
+k: mp | D5q. A4e | D5q G5q | F#5h | zq E5q | D5h | zs A4s' D5e'> zq |
+r: mf | Z4 | Z | zq E3q' | Z | zq F#3q' | Z | zq C#3q' | Z | zq D3q' |
+r: f | B2e' ( D3s C#3s ) B2e' F#3e' | ( E3s D3s C#3e ) B2q' | C#3e' ( E3s D3s ) C#3e' F#3e' | ( E3s C#3s A#2e ) F#2q' | G2e' ( B2s A2s ) G2e' D3e' | ( C#3s D3s F#3e ) A3q'> | ( G3e E3s B2s ) E3q' | A2q' zq |
+r: mp | Z | zq G3q' | Z | zq A3q' | Z | zq C#3q' | Z | zq A2q' |
+r: p | A2e' A2e' zq | Z | A2e' A2e' zq | Z |
+r: mf | Z | ze E3e' zq | Z | ze F#3e' zq | Z | ze C#3e' zq | Z | zq D3e' C3e' |
+r: f | Z | ze F3e' zq | Z | ze Eb3e' zq | Z | ze ( C3e Eb3e A3e' ) | ( G3e E3e ) Bb2q' | A2e' C#3e' E3q' | A2q'> zq |
+r: mp | Z2 | zq ( F#3q_ | F#3e E3e A2q | D3h ) | ze D3e' zq |
+p: p | Z4 | [D4 F#4]q' zq | ze [C#4 G4]e' zq | ze [C#4 G4]e' zq | ze [D4 F#4]e' zq | [D4 F#4]q' zq | ze [C#4 E4]e' zq | [B3 E4]e' ze [C#4 G4]e' ze | [D4 F#4]q' zq |
+p: p | zq [D4 F#4]q' | zq [D4 F#4]q' | zq [E4 A#4]q' | zq [E4 A#4]q' | zq [D4 G4]q' | zq [D4 F#4]q' | zq [E4 G4]q' | [C#4 G4]q' zq |
+p: f | F5e' zs C5s' F5e' A5e' | G5q'> zq | G5e' zs E5s' G5e' Bb5e' | A5q'> zq | p ze [D4 F4]e' zq | zq [E4 G4]q' | ze [D4 E4]e' zq | [C#4 G4]q' zq |
+p: p | Z4 | [D4 F#4]q' zq | ze [C#4 G4]e' zq | ze [C#4 G4]e' zq | ze [D4 F#4]e' zq | mf F#5e' zs D5s' B4e' D5e' | C#5q'> zq | B4e' zs G4s' E5e' D5e' | ze [C4 F#4]e' zq |
+p: mp | [Eb4 G4]q' zq | ze [D4 Ab4]e' zq | ze [D4 Ab4]e' zq | ze [Eb4 G4]e' zq | [Eb4 G4]q' zq | ze [Eb4 A4]e' zq | ze [D4 G4]e' zq | [C#4 G4]e' [C#4 G4]e' [C#4 G4]q' | Z |
+p: p | D3e A3e D4e F#4e | D3e B3e D4e G4e | D3e A3e F#4q | A2e G3e D4q | [D3 A3]h | ze [F#3 A3 D4]e' zq |
+b: mf | Z4 | D2q A1q | C#2q zq | A1q E2q | D2q zq | B1q F#2q | A1q zq | E2q A1q | D2q zq |
+b: mp | B1q F#2q | B1q zq | F#2q C#2q | F#1q zq | G1q D2q | F#1q zq | E2q B1q | A1q zq |
+b: p | F2q C2q | E2q zq | C2q G2q | F2q zq | D2q A1q | C#2q zq | Bb1q G1q | A1q zq |
+b: p | zq A1q | Z | zq A1q | Z |
+b: mf | D2q A1q | C#2q zq | A1q E2q | D2q zq | B1q F#2q | A1q zq | E2q B1q | D2q C2q |
+b: f | Eb2q Bb1q | D2q zq | Bb1q F2q | Eb2q zq | C2q G2q | C2q zq | Bb1q E2q | A1q A1q | A1q'> zq |
+b: p | D2h | Z | D2h | A1h | D2h | ze D2e' zq |

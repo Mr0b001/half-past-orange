@@ -1,0 +1,21 @@
+# idea: the owner cranks out a very important cakewalk and will not hear the small question under it; one bucket later his grand tune has only its bones, and the boy hums it back to him, as it should always have gone
+# plan: 0 bassoon, D minor cakewalk; the boy asks in the holes; 12.5 the boy has a try, F major; 18.5 the awning swells, the harmony lifts by half steps, the pole pokes; 27.8 a hole; 28.9 the bucket; 31 hiccups; 35 D major, kalimba alone with the same tune, slowly; 45.5 two scoops, both dance; 53 the very last drop lands on the ice cream
+# tune: short-long-short up a chord and a stamp; short-long-short down again and a stamp
+key D minor
+meter 2/4
+tempo 80
+start 0.5
+hit 28.9 = 20.1
+hit 35.0 = 24.1
+chords: | Dm | A7 | Dm | Gm6 A7 | Bb | E7 | A7 | Dm | F | C7/E | F | A7 | Dm | Ebdim7 | E7 | F7 | F#dim7 | Gm6 | A7 | A7 | N | N | Ddim7 | D | A7/C# | D/C | G/B | Gm6/Bb | D/A | A7 | D | A7 | D7 | G Gm6 | Bb7 | N | D |
+r: mf | ( D3s F3e A3s D4q'> ) | ( C#4s Bb3e A3s E3q' ) | ( F3s A3e D4s F4q'> ) | ( E4s D4e Bb3s A3q' ) | ( D4s C4e Bb3s F3e' ) D3e' | ( E3s G#3e B3s D4q'> ) | ( C#4e. A3s G3e' ) E3e' | D3q' zq | Z | zq p G2e' C3e' | F2e' ze zq | zq ( E3e C#3e' ) |
+r: mf | ( D3s F3e A3s D4e' ) ze | ( Eb3s Gb3e A3s C4e' ) ze | ze G#3e' ( B3e D4e' ) | cresc ( Eb4q. C4e | Eb4q. C4e | E4h | f G4e' ) ze zq | ff A#1q'> zq | Z | p zq ( C3s D3e' ) zs | ( D3s F3e Ab3s ) zq | Z | Z |
+r: p | Z | zq ( B3e G3e ) | mf ( G3s Bb3e D4s E4q ) | ( F#4e. D4s A3q ) | ( C#4s B3e A3s G3e' ) E3e' | mf ( D3s F#3e A3s D4q'> ) | ( C#4s B3e A3s E3e' ) G3e' | ( F#3s A3e D4s F#4q'> ) | ( E4s D4e B3s ) Bb3e' G3e' | ( D3e Ab3q. ) | Z | p ze A2e' D3q' |
+k: mp | Z3 | zq ze ( D4s F4s' ) | Z2 | zq ze ( E4s F4s' ) | zq A3e' D4e' | mf ( C4s D4e F4s A4q ) | ( G4s E4e D4s C4q' ) | ( F4s A4e C5s A4q ) | ( G4e. E4s C#4e' ) ze | Z | p zq ze ( C4s Gb4s' ) | Z2 | zq ze Eb4e' | Z | ze G4e' ze C#4e' |
+k: mf | Z | zq D5e' ze | A4e' ze zs F4e' zs | zq ze p A3e' | mf ( D4s F#4e A4s D5q ) | ( C#5s B4e A4s E4q ) | ( F#4s A4e D5s F#5q ) | ( E5e. D5s B4q ) | mp ze D4e' ( G4e Bb4e ) | A4q ze F#4e' | ( E4s G4e A4s C#5q' ) | mf ( F#4s A4e D5s F#5q'> ) | ( E5s D5e C#5s A4e' ) B4e' | ( C5s A4e F#4s D4q'> ) | ( G4s B4e D5s ) C#5e' Bb4e' | ( F4e D4q. ) | Z | p ze F#4e' A4q' |
+p: p | ze [F4 A4]e' ze [F4 A4]e' | ze [G4 C#5]e' zq | ze [F4 A4]e' ze [F4 A4]e' | ze [G4 Bb4]e' [G4 C#5]e' ze | ze [F4 Bb4]e' ze [F4 Bb4]e' | ze [G#4 D5]e' zq | ze [G4 C#5]e' zq | [F4 A4]e' ze zq | ze ( A4s C5s F5e ) ze | ze ( G4s Bb4s E5e ) ze | ze ( A4s C5s F5e ) ze | ze [G4 A4]e' zq |
+p: p | ze [F4 A4]e' ze [F4 A4]e' | ze [Gb4 C5]e' ze [Gb4 C5]e' | ( G#4s B4e D5s G#4e' ) B4e' | cresc ze ( Eb5s F5s ) A5e' ze | ze ( Eb5s F#5s ) A5e' ze | ze ( Bb5s D6s ) E6e' ze | f [A4 C#5 G5]e' ze zq | ff ( A6t G6t E6t C#6t A5t G5t E5t C#5t A4t G4t E4t C#4t A3t G3t E3t C#3t ) | p zs D6s' ze zs A5s' ze | F5s' zs ze zq | zq [D4 F4 Ab4]e' ze |
+p: pp | ~[F#4 A4]h | ~[G4 A4]h | ~[F#4 A4]h | ~[D4 G4]h | ze ( Bb3e E4e G4e ) | ze ( A3e D4e F#4e ) | ze [C#4 G4]e' zq | p ze [F#4 A4]e' ze [F#4 A4]e' | ze [G4 A4]e' ze [G4 A4]e' | ze [F#4 C5]e' ze [F#4 C5]e' | ze [G4 B4]e' ze [E4 Bb4]e' | ~[F4 Ab4 D5]h | mp zq ze A5e' | p zq [F#4 A4 D5]q |
+p2: p | D2e' ze A2e' ze | A1e' ze E2e' ze | D2e' ze A2e' ze | Bb1e' ze A1e' ze | Bb1e' ze F2e' ze | E2e' ze B2e' ze | A1e' ze C#2e' ze | D2e' A1e' D2e' ze | F2e C3e A3e C3e | E2e C3e G3e C3e | F2e C3e A3e C3e | A1e' ze zq |
+p2: p | D2s' D2s' ze A2e' ze | Eb2s' Eb2s' ze A2e' ze | E2s' E2s' ze B2e' ze | cresc ( F2s C3s F2s C3s F2s C3s F2e' ) | ( F#2s C3s F#2s C3s F#2s C3s F#2e' ) | ( G2s E3s G2s E3s G2s E3s G2e' ) | f A2e' ze zq | ff A1q'> zq | Z | Z | p Ab2e' ze B1e' ze |
+p2: pp | D2h | C#2h | C2h | B1h | Bb1h | A1h | A1e' ze A2e' ze | p D2e' ze A2e' ze | A1e' ze E2e' ze | D2e' ze F#2e' ze | G2e' ze Bb1e' ze | Bb1h | Z | zq D2q |

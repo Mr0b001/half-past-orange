@@ -1,0 +1,18 @@
+# idea: one note of the scale has sagged overnight: every G sharp comes out as G; each turn of the peg cures one, and the last cure turns the sea to major
+# plan: 0 habanera of the bassoon alone; 4 flute, sour note at the top; 15 the piano brings the wave; 22 second turn: up it goes, not far enough; 34 third turn, bassoon climbs by half steps; 47 clean: C sharp major, tune with the true G sharp, ends on a question
+# tune: a lazy triplet up the chord and a long top note that is a half step flat; it blushes and slides away
+key C# minor
+meter 2/4
+tempo 67
+start 0.3
+hit 47.0 = 27.1
+chords: | C#m | C#m | N | N | C#m | D#7 | G#7 | G#7 | C#m | C#dim7 | F#m | G#7 | A | A#dim7 | C#m | C#m7/B | A | D7 | G#7 | G#7 | Am | A#m7b5 | B7 | B#dim7 | G#7/D# | G#7 | C# | F# | F#m C# | D#7 | G#7 | G#7 |
+r: mp | C#3e. G#3s E4e' G#3e' | C#3e. G#3s E4e' G#3e' | C#3e. G#3s E4q | C#3e. A3s E4e' G#3e' | C#3e. G#3s E4e' ze | D#3e. A3s ( C#4e F#4e ) | G#2e. D#3s B#3e' D#3e' | G#2e. D#3s F#3q | C#3e. G#3s E4e' G#3e' | C#3e. G3s E4e' G3e' | F#3e. C#4s A3e' C#4e' | G#2e' ( G#3e B#3e D#4e ) |
+r: mf | ( E4q. C#4e | E4e C#4e A#3q ) | ( C#4e3 E4e3 G#4e3 G4e E4e | D#4e C#4e G#3q ) | ( A3q. C#4e | C4e A3e F#3q ) | mp G#2e. D#3s B#3e' D#3e' | G#2e. D#3s F#3q' | A2e. E3s C4e' E3e' | A#2e. E3s C#4e' E3e' | B2e. F#3s D#4e' F#3e' | B#2e. F#3s D#4e' F#3e' | mf ( D#3q F#3q | G#3q. ) ze |
+r: mf | C#3e. G#3s E#4e' G#3e' | F#3e. C#4s A#3e' C#4e' | A3e' C#4e' G#3e' E#3e' | D#3e. A3s F##3e' A3e' | p G#2e. D#3s B#3e' D#3e' | G#3q' ze ze |
+f: mf | Z2 | zq ( C#5e3 E5e3 G5e3_* | G5e*_ G5e* F#5e E5e ) | zq ( C#5e3 E5e3 A5e3 | G5q.* F##5e | D#5e B#4e F#5q ) | ze ( G#4e B#4e D#5e | E5e3 C#5e3 E5e3 G5q_* | G5q* F#5e E5e ) | ( C#5e3 F#5e3 A5e3 C#6q | B#5e. A5s F#5e D#5e ) |
+f: mp | ( E5h_ | E5q G5q ) | G#5q' zq | zq ( E5e G#5e | C#6q. B5e | A5e F#5e C5q ) | mf ( B#4e3 D#5e3 F#5e3 G#5q_ | G#5q ) zq | ( C5e3 E5e3 A5e3 B5q | A#5e. C#6s E6q ) | ( B4e3 D#5e3 F#5e3 A5q | A5e. B#5s D#6q ) | cresc ( F#5e3 G#5e3 B#5e3 D#6q | B#5q. ) ze |
+f: f | ( C#5e3 E#5e3 G#5e3 C#6q_ | C#6e A#5e F#5e A#5e ) | ( A5e F#5e G#5q ) | mf ( F##5e3 A5e3 C#6e3 D#6q | C#6e. B#5s G#5q_ | G#5q ) ze ze |
+p: p | Z4 | zq ze [E4 G#4]e' | ze [F##3 C#4]e' zq | zq ze [B#3 F#4]e' | ze [B#3 F#4]e' zq | C#4s E4s G#4s C#5s ze G#4e' | C#4s E4s G4s A#4s ze G4e' | A3s C#4s F#4s A4s ze F#4e' | [F#4 B#4]e' zq ze |
+p: pp | ( A3e C#4s E4s A4e E4e ) | ( A#3s C#4s E4s G4s A#4s G4s E4s C#4s ) | ( G#3s C#4s E4s G#4s C#5s G#4s E4s C#4s ) | ( G#3e B3s E4s B4e E4e ) | ( A3s C#4s E4s A4s C#5s A4s E4s C#4s ) | ( A3s C4s D4s F#4s A4q ) | p [F#3 B#3 D#4]q' zq | Z | ( E4s A4s C5s E5s ) ze C5e' | ( E4s G#4s A#4s C#5s ) ze E5e' | ( D#4s F#4s A4s B4s ) ze D#5e' | ( D#4s F#4s A4s B#4s ) ze D#5e' | [F#4 B#4 D#5]h | Z |
+p: mp | ( G#3e C#4s E#4s C#5e G#4e ) | ( A#3s C#4s F#4s A#4s C#5s A#4s F#4s C#4s ) | [A3 C#4 F#4]q [G#3 C#4 E#4]q | ze [F##3 C#4]e' zq | zq ze [B#3 F#4]e' | Z |

@@ -1,0 +1,31 @@
+# idea: forty horns can shout only one note; the small boat has a whole barcarolle, and when it has passed all forty drive off humming it
+# plan: 0 the jam, bass stuck on F, two horns that disagree; 4 flute, the boat, B flat; 18 bassoon, the first driver, catches the tune in G minor; 33 the boat under the bridge: engines off, G flat, the tune at half speed, water in the piano; 44 one polite horn; 46.8 everybody drives, flute and bassoon in one tune; 53 two horns, in tune at last
+# tune: a dotted step up the chord, a push to the fifth and a dip; next time the push goes higher; rocking like a hull
+key Bb major
+meter 6/8
+tempo 92
+start 0.5
+hit 33.0 = 17.1
+hit 46.8 = 24.1
+ped half
+chords: | F7 | F7 | Bb | Gm7 C7 | Cm7 | F7 | Bb | Gm Bb | F7 | Bb D7 | Gm | Eb | Cm6 | D7 | Gm7 | C7 | Gb | Gb/Bb | B | Db7 | Ebm | Db7/F | F7 | Bb | Gm7 C7 | Gm Bb | F7 | Bb | Bb |
+f: mf | Z2 | ( Bb4e. C5s D5e F5q ) D5e' | ( G5e. F5s D5e C5q. ) | ( C5e. D5s Eb5e G5q ) Eb5e' | F5q. zq F4e' |
+f: mf | ( Bb4e. C5s D5e F5q ) D5e' | ( Bb5q> A5e G5e. F5s D5e ) | ( Eb5e. D5s C5e A4q C5e ) | Bb4q' ze zq. | Z | zq. zq ( G5e | A5e. G5s Eb5e C5q' ) ze | Z | zq. zq ( D5e | E5q. ) zq. |
+f: p | ( Gb4q Ab4e Bb4q. ) | Db5q. zq ( Bb4e | Eb5q Db5e Bb4q. ) | Ab4q. zq. | ( Bb4q Db5e Gb5q. | F5q Eb5e Db5q' ) ze | Z |
+f: f | ( Bb4e. C5s D5e F5q ) D5e' | ( G5e. F5s D5e C5q. ) | ( Bb5q> A5e G5e. F5s D5e ) | dim ( Eb5e. D5s C5e A4q C5e ) | mp Bb4q' ze zq. | Z |
+r: mf | zq. F3e'> F3e' ze | zq F3e'> zq. | Z | zq. ze mp F3e' F3e' | Z | mf ze F3e'> zq F3e' ze | Z | zq. zq mp F3e' | Z | zq. ze ( D3e F#3e ) |
+r: mf | ( G3e. A3s Bb3e D4q ) Bb3e' | ( Eb4e. D4s Bb3e G3q. ) | ( A3e. Bb3s C4e Eb4q ) C4e' | ( D4q. C4e Bb3e A3e' ) | ( G3e. A3s Bb3e D4q ) F4e' | ( E4e. D4s C4e A3q' ) ze |
+r: p | Z6 | zq. F3e' ze ze |
+r: mf | ( D3e. Eb3s F3e Bb3q ) F3e' | ( Bb3e. A3s F3e E3q. ) | ( D4q> C4e Bb3e. A3s F3e ) | dim ( C4e. Bb3s A3e F3q A3e ) | Bb3q' ze p D3e' D3e' ze | pp Bb2q. zq. |
+p: mp | zq [Eb4 A4]e' zq [Eb4 A4]e' | ze [Gb4 Bb4]e'* [F4 A4]e' zq. | p ze [D4 F4]e' ze ze D4e' F4e' | ze [D4 F4]e' ze ze [E4 Bb4]e' ze | ze [Eb4 G4]e' ze zq Eb4e' | ze [Eb4 A4]e' ze ( C5s A4s F4s Eb4s C4e' ) |
+p: p | ze [D4 F4]e' ze ze [D4 F4]e' ze | ze [D4 G4]e' ze ze [D4 F4]e' ze | ze [Eb4 A4]e' ze ze [C4 Eb4]e' ze | [D4 F4]e' ze ( F5s Bb5s D6s Bb5s F#5e D5e ) |
+p: p | zq. ze ( G5s D5s Bb4s G4s ) | ze [G4 Bb4]e' ze ( G5s Eb5s Bb4s G4s Eb4e' ) | ze [Eb4 A4]e' ze zq [Eb4 A4]e' | ( F#5s A5s C6s A5s F#5e' ) ze [F#4 C5]e' [F#4 C5]e' | zq. ze ( G5e D5e ) | ( E5s G5s Bb5s G5s E5s Bb4s ) [E4 Bb4]e'> zq |
+p: pp | Z | ze ( Db6s Bb5s Gb5s Db5s ) zq. | Z | ze ( F6s Db6s B5s Ab5s F5e' ) zq | Z | zq. ze ( Ab5s B5s Db6e' ) | [Eb4 A4]e' ze ze zq. |
+p: mp | ze [D4 F4]e' ze zq [D4 F4]e' | ze [D4 F4]e' ze ze [E4 Bb4]e' ze | ze [D4 G4]e' ze ze [D4 F4]e' ze | p ze [Eb4 A4]e' ze ze [C4 Eb4]e' ze | zq. [D4 F4]e' [D4 F4]e' ze | pp ~[D4 F4 Bb4]q. zq. |
+p2: p | Z16 |
+p2: pp | Gb2e Db3e Bb3e Db4e Bb3e Db3e | Bb2e Gb3e Db4e Bb3q. | B2e Gb3e Eb4e Gb3e B3e Eb4e | Db3e Ab3e F4e B3q. | Eb2e Bb2e Gb3e Bb3e Db4e Bb3e | F2e Db3e Ab3e B3q. | F2e C3e A3e zq. |
+p2: mp | Bb2e F3e D4e zq. | Z4 | pp [Bb1 F2]q. zq. |
+b: mp | F2q' F2e' zq F2e' | F2q' F2e' zq. | Bb1q ze D2q F2e | G2q ze C2q C2e' | C2q ze Eb2q G2e | F2q ze A2q F2e' | Bb1q ze D2q F2e | G2q ze D2q ze | F2q ze C2q F2e | Bb1q' ze D2q F#2e' |
+b: mp | G2q ze D2q G2e | Eb2q ze Bb1q ze | A1q ze C2q Eb2e | D2q ze F#2q A2e | G2q ze F2q ze | C2q ze E2e'> zq | Z6 | zq. F2q' F2e' |
+b: mf | Bb1q Bb2e' F2q D2e' | G2q G2e' C2q E2e' | G2q G2e' D2q Bb1e' | F2q C3e' A2q F2e' | mp Bb1q' ze zq. | Z |
+# heard: impatient horns wait while a small boat sings its way under a bridge, and then all of them take its song along

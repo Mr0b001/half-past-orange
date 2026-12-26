@@ -1,0 +1,33 @@
+# idea: for three hundred years she has asked the same proud question in a minor key; the dog on the floor ends each one for her, asleep, in the major
+# plan: 0 a cold hall, piano, plucked bass; 2 the portrait, flute, siciliana in E minor; 5.5 the bassoon finishes it in G, steps hurry over to him; 8.8 again, prouder; 15.6 a longer one, she leaves out the last note, he has it; 27 nobody looks up, low flute, his breath; 36 she leans out of the frame: E flat, she sings his ending as a song of her own, they go in tenths; 53 back in the frame, her question; he ends it
+# tune: a dotted siciliana step up to a high fifth and a sigh; his: the same step turned round, four notes down to sleep
+key E minor
+meter 6/8
+tempo 107
+start 0.5
+hit 36.0 = 22.1
+hit 52.8 = 32.1
+ped half
+chords: | Em | Em | B7 | G | G | C | F#m7b5 | D7 | G | C | G/B | Am | B7 | C | D7 | G | G | Em | Am | F#m7b5 | B7 | Eb | Ab | Bb7 | Eb | Cm | D7 | G | Am7 | D7 | G | Em | G |
+# the portrait
+f: mf | zq. zq B4e | ( E5e. F#5s G5e B5q ) A5e | ( F#5e. E5s D#5e B4q. ) | Z | zq. zq B4e | ( E5e. F#5s G5e C6q ) B5e | ( A5e. G5s F#5e E5q. ) | Z | zq. zq ( D5e |
+f: mf | G5q E5e C5q ) D5e | ( E5q D5e B4q. ) | ( C5e. D5s E5e A5q ) G5e | F#5q.' zq. | Z | Z | Z |
+f: mp | zq. ( B4e. C5s B4e | G4q. ) zq. | ( C5e. D5s C5e A4q. ) | Z | zq. zq ( D#5e |
+f: mf | Bb5e. Ab5s G5e Eb5q. ) | zq. ( C5e. D5s Eb5e | F5q D5e Bb4q. ) | zq. ( Bb4q Eb5e | mf G5e. F5s Eb5e C6q ) Bb5e | ( A5e. G5s F#5e D5q. ) | zq. ( G5q B5e | A5e. G5s E5e C5q. ) | ( F#5e. G5s A5e C6q A5e | B5q. ) zq. | p ( E5e. F#5s G5e B5q. ) | Z |
+# asleep
+r: mp | Z | Z | Z | ( D4e. C4s B3e G3q. ) | ( A3e G3q' ) zq. | Z | zq. zq ( A3e | A3e. B3s C4e D4q. ) | ( B3q G3e' ) zq. |
+r: mp | Z | Z | Z | zq. zq ( F#3e | G3e. A3s B3e E4q. ) | ( D4e. C4s A3e F#3q. ) | G3q.' zq. |
+r: p | Z | zq. ( E3q G3e | E3q' ) ze zq. | zq. ( C4q A3e | F#3q' ) ze zq. |
+r: p | zq. ( G3q Ab3e | C4q. ) zq. | ( Ab3e. Bb3s C4e D4q. ) | ( Eb4e. D4s C4e Bb3q' ) ze | zq. ( Eb3e. F3s G3e ) | zq. ( F#3e. G3s A3e | D4q B3e' ) zq. | ( C4e. B3s A3e E4q. ) | ( D4q. F#3q. ) | ( D4e. C4s B3e G3q' ) ze | Z | p ( D4e. C4s B3e G3q. ) |
+# the steps on the tiles
+b: p | E2q' ze zq. | Z | zq. zq B1e' | G2q' D3e' zq G2e' | D2q' ze zq. | C2q' ze zq. | Z | D2q' A2e' zq D2e' | G2q' ze zq D2e' |
+b: p | Z | Z | A1q' ze zq. | B1q' ze zq. | C2q' G2e' zq C2e' | D2q' A2e' zq D2e' | G2q' ze D2q' G1e' | zq. zq G2e' | E2q' ze zq. | Z | C2q' ze zq A1e' | B1q' ze zq. |
+b: p | Eb2q' ze zq. | Ab1q' ze zq. | Bb1q' ze F2q' ze | Eb2q' ze zq. | C2q' ze G2q' ze | D2q' ze zq. | G2q' ze D2q' ze | A1q' ze zq. | D2q' ze zq A1e' | G1q' ze zq. | E2q' ze zq. | Z |
+# the hall
+p: p | ( E3e B3e G4e ) zq. | ( B3e E4e G4e ) zq. | ( A3e D#4e F#4e ) zq. | zq. ze [G4 B4]e' ze | zq [G4 B4]e' zq. | ( C4e E4e G4e ) zq. | ze [C4 E4]e' ze zq. | zq. zq [F#4 C5]e' | ze [G4 B4]e' ze zq. |
+p: p | ( E3e C4e E4e G4q E4e ) | ( D3e B3e D4e G4q. ) | ( E3e A3e C4e E4q C4e ) | ( D#4e F#4e A4e ) zq. | ze [G4 C5]e' ze zq. | zq. ze [F#4 C5]e' ze | [G4 B4]q' ze zq. |
+p: pp | ze [D4 G4]e' ze zq. | ( B3e E4e B3e ) zq. | ( A3e E4e A3e ) zq. | zq. [E4 A4]q' ze | ~[D#4 A4]q. zq. |
+p: p | ( G3e Bb3e Eb4e G4q. ) | ze [C4 Eb4]e' ze zq. | zq. ( F4e D4e Ab4e ) | ze [Eb4 G4]e' ze zq. | ( G3e C4e Eb4e G4q. ) | ( F#4e C4e D4e ) zq. | ze [D4 G4]e' ze zq. | ze [E4 G4]e' ze zq. | ( F#4e C4e F#4e A4q. ) | ze [G4 B4]e' ze zq. | pp ( B3e E4e G4e ) zq. | zq. ~[G4 B4 D5]q. |
+p2: pp | E2q. zq. | E2q. B2q. | B1q. zq. | Z | Z | C3q. zq. | F#2q. A2q. | Z | Z | C2q. G2q. | B1q. G2q. | A1q. A2q. | B1q. zq. | Z | Z | Z | Z | E2q. zq. | A1q. zq. | Z | B1q. zq. |
+p2: p | Eb2q. Bb2q. | Ab1q. Eb2q. | Bb1q. zq. | Eb2q. G2q. | C2q. G2q. | D2q. A2q. | G2q. D3q. | A2q. E2q. | D2q. A2q. | G1q. zq. | pp E2q. zq. | [G1 D2]q. zq. |
+# heard: a proud old lady asks in minor, somebody asleep on the floor keeps answering in major, until she leans out and sings it with him

@@ -1,0 +1,25 @@
+# idea: a film-noir detective asks a silent suspect four questions; the answer is not a word but a roll, and at the second blow the suspect asks him his own question back, in major
+# plan: 0 the cat (plucked violin) over a walking bass, F minor swing; something round only hums, one note under all the chords (bassoon); 17 the paw in the air; 19.4 tap: collision, it rolls (triplets, sunny); 27 it rolls back, he goes backwards by half steps; 34 question in a whisper; 38.1 tap two: one beat of nothing, the bassoon has his four notes; 42 both roll; 53 purring
+# tune: three light steps and a stop with one paw up, a half step too high; the suspect: three quick rolls and a rest on top
+key E minor
+transpose 1
+meter 4/4
+tempo 114
+start 0.5
+swing .64
+hit 19.4 = 10.1
+hit 38.1 = 19.1
+ped beat
+chords: | Em | G/D | C#m7b5 | C7 | Am7 | B7 | F#7 | F#7/A# | C7 | N | C | F G7 | C F#dim7 | B7 | Em | Am6 | Em | C7 B7 | G | N | G | Am7 D7 | G/B E7 | Am7 D7 | G D7 | G | G6 |
+v: f | zq B4e' C5e' B4e' D#5e'> zq | zh ze F#5e' zq | zq B4e' C#5e' B4e' E5e'> zq | zh ze G5e' E5q' | zq C5e' D5e' C5e' E5e'> ze G5e' | F#5q' zq ze D#5e' B4q' | zq E5e' F#5e' E5e' A#5e'> zq | zq E5e' F#5e' E5e' A#5e' ze C#6e' | ze Bb5e' zq zh | ff E5e'> G5e' zq D#6e'> ze zq |
+v: mf | ze C6e' zq zh | Z | zh ze G5e' zq | A#5e' ze zq A5e' ze zq | G#5e' ze zq G5e' ze F#5e' ze | Z | p zq B4e' C5e' B4e' D#5e'> zq | zq B4e' C5e' B4e' E5e' ze F#5e' | f G5q'> zh. | Z |
+v: f | ze G5e' ze D5e' E5e' D5e' F#5q'> | zh ze A5e' F#5q' | zq G5e' A5e' G5e' B5e'> zq | C6q'> zq ze A5e' F#5q' | zq D5e' G5e' D5e' B4e' C5e' A4e' | p B4q' zq D5e' E5e' D5e' F#5e'> | zq G5q' zh |
+r: p | Z | ( B2q G3h. ) | Z | ( E3q G3h. ) | Z | Z | Z | ( F#3h E3h | cresc G3h. ) zq | zh zq mf ( G2e3 A2e3 B2e3 |
+r: mf | C3e3 E3e3 G3e3 C4q ) ( A3e3 G3e3 E3e3 C3q ) | ( F2e3 A2e3 C3e3 F3q ) ( E3e3 D3e3 B2e3 G2q ) | ( C3e3 E3e3 G3e3 C4q ) ( B3e3 A3e3 F#3e3 D#3q | dim B2h. ) zq | zh p ( E3e3 D3e3 B2e3 G2q ) | ( A2e3 C3e3 E3e3 A3q ) ( G3e3 F#3e3 E3e3 C3q | B2w ) | Z | Z | mf zq G3e' A3e' G3e' B3e'> zq |
+r: mp | ( G2e3 B2e3 D3e3 G3q ) ( A3e3 G3e3 E3e3 D3q ) | ( C3e3 E3e3 A3e3 C4q ) ( B3e3 A3e3 F#3e3 D3q ) | ( B2e3 D3e3 G3e3 B3q ) ( D4e3 C4e3 B3e3 G#3q ) | ( A3q. G3e ) ( F#3e3 E3e3 D3e3 C3q ) | ( B2q. G2e C3q D3q ) | p ( G2e3 A2e3 G2e3 B2e3 A2e3 G2e3 G2h ) | pp ( G2e3 A2e3 G2e3 B2e3 A2e3 G2e3 G2h ) |
+p: p | zq. [B3 G4]e' zh | ze [B3 D4]e' zq zq. [B3 D4]e' | zq. [E4 G4]e' zh | ze [Bb3 E4]e' zq [Bb3 E4]q' zq | zq. [C4 G4]e' zh | ze [A3 D#4]e' zq zq [A3 D#4]q' | zh zq. [A#3 E4]e' | zq. [A#3 E4]e' zh | ~[Bb3 E4 G4]h. zq | f [D#4 G4 A#4]e'*> zq. zh |
+p: p | zq [E4 G4]q' zq [E4 C5]q' | zq [F4 A4]q' zq [F4 B4]q' | zq [E4 G4]q' zq [F#4 C5]q' | zq [A3 D#4]q' zh | zq [G3 B3]q' zh | zq [C4 F#4]q' zq [C4 E4]q' | Z | zh zq [A3 D#4]q' | f [B3 D4 G4]q'> zh. | zh zq. p [B3 D4]e' |
+p: p | zq [B3 D4]q' zh | zq [C4 E4]q' zq. F#4e' | zq [D4 G4]q' zh | zq [C4 E4]q' zh | zq [B3 D4]q' [C4 E4]q' [C4 F#4]q' | pp ~[B3 D4 G4]h zh | zh ~[B3 D4 E4 G4]h |
+p2: p | E2q' B2q' E3q' B2q' | D2q' B2q' D3q' zq | C#2q' G2q' B2q' G2q' | C2q' G2q' Bb2q' zq | A1q' E2q' A2q' C3q' | B2q' F#2q' D#2q' B1q' | F#2q' C#3q' F#3q' E3q' | A#2q' F#2q' C#3q' zq | C2q' zh. | f [E1 E2]q'> zh. |
+p2: p | C2q G2q C3q G2q | F2q C3q G2q D3q | C2q G2q F#2q C3q | B1q' zq F#2q' zq | E2q' zq B2q' zq | A1q' zq E2q' zq | E2q' zq G2q' A2q' | C3q' G2q' B2q' B1q' | f [G1 G2]q'> zh. | Z |
+p2: pp | G2q D3q B2q D3q | A2q E3q D3q A2q | B2q D3q E3q G#2q | A2q C3q D3q D2q | G2q B2q C3q D3q | pp G2h D3h | [G1 D2]h zh |

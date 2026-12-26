@@ -1,0 +1,26 @@
+# idea: a habanera needs elbow room; with every move of the sun the notes of the duet sit nearer to each other, sixths, thirds, seconds, until nobody can breathe out; one umbrella, and they are gentlemen in sixths again
+# plan: 0 bass; 2.3 accordion, E minor, at ease, a pigeon looks in; 11 shuffling from right to left; G major, shorter; 18 shuffling: thirds, A minor, no rests; 27 seconds, elbows; 34 nobody moves, one note; the pigeon, who has room, hums the song; 41.9 something slides out from under the bench; 45.5 E major, wide, sixths, the pigeon gets a place and the last word
+# tune: a long note with a curl at its end, a bigger long note, and a dotted walk back to the bench
+key E minor
+meter 2/4
+tempo 66
+start 0.5
+hit 11.0 = 7.1
+hit 18.0 = 11.1
+hit 27.0 = 16.1
+hit 34.0 = 20.1
+hit 41.9 = 24.1
+chords: | Em | Em | Em/D | Am/C | Em/B | B7 | Em | G | G/B | Am7 D7 | E7 | Am | Dm7 | G7 | F B7 | N | Fmaj7 | Fmaj7 | B7 | N | N | N | N | B7 | B7 | E | E/G# | A | E/B | B7 | E |
+a: mf | Z | B4q ( C5s B4s A#4s B4s | E5q. D5e | C5e. B4s A4e ) C5e' | ( B4q. G4e ) | ( F#4e. G4s A4e F#4e | E4q ) zq | D5q ( E5s D5s C#5s D5s | G5q. F#5e | E5e. D5s C5e F#4e | G#4q ) zq |
+a: mp | [C5 E5]e. [B4 D5]s [C5 E5]e' [A4 C5]e' | ( [D5 F5]q. [C5 E5]e ) | [B4 D5]e. [A4 C5]s [B4 D5]e' [G4 B4]e' | ( [A4 C5]q [A4 B4]q* ) | Z |
+a: p | [B4 C5]e.* [A4 B4]s* [B4 C5]e'* [B4 C5]e'* | [B4 C5]e.* [A4 B4]s* [B4 C5]q* | pp ( [A4 B4]h* | B4h_ | B4h_ | B4h ) | Z | Z | zq ze p ( B4e_ |
+a: mf | [G#4 B4]q ) ( [A4 C#5]s [G#4 B4]s [F##4 A#4]s [G#4 B4]s | [G#4 E5]q. [F#4 D#5]e | [E4 C#5]e. [D#4 B4]s [C#4 A4]e ) [E4 C#5]e' | ( [G#4 B4]q. [E4 G#4]e ) | p ( [D#4 F#4]e. [E4 G#4]s [F#4 A4]e [D#4 F#4]e | E4h ) |
+f: p | Z | Z | ze G5s' F#5s' G5e' ze | Z | ze G5s' F#5s' E5e' ze | Z | zq ze ( B5s G5s | D5e' ) ze zq | Z | Z | zq ze ( B5s G#5s | E5e' ) ze zq | Z | ze D5s' F5s' G5e' ze | Z | zq ze ( E5s C5s |
+f: p | A4e' ) ze zq | Z | Z | Z | B4q ( C5s B4s A#4s B4s | E5q. D5e | C5e' ) ze zq | Z | Z |
+f: mp | Z | zq ( B5s A5s G#5s F#5s | E5q ) zq | ze G#5s' F#5s' G#5e' ze | Z | zq p B5s' A5s' G#5e' |
+p: p | ze [G3 B3]e' [G3 B3]e' ze | ze [G3 B3]e' [G3 B3]e' ze | ze [G3 B3]e' zq | ze [A3 E4]e' [A3 E4]e' ze | ze [G3 E4]e' zq | ze [A3 D#4]e' [A3 D#4]e' ze | mp E5s' ze D5s' C5s' ze B4s' | p ze [B3 G4]e' [B3 G4]e' ze | ze [B3 D4]e' [B3 D4]e' ze | ze [C4 E4]e' [C4 F#4]e' ze | mp B4s' ze A4s' G#4s' ze E4s' |
+p: p | ze [C4 E4]e' [C4 E4]e' ze | ze [C4 F4]e' [C4 F4]e' ze | ze [B3 F4]e' [B3 F4]e' ze | ze [A3 F4]e' [A3 D#4]e' ze | mp E4s' ze D4s' C4s' ze B3s' | pp ze [C4 E4]e' zq | ze [C4 E4]e' zq | ze [A3 D#4]e' zq | Z |
+p: pp | Z | Z | Z | mp ( B3s D#4s F#4s B4s D#5s F#5s B5e_ | B5q ) zq | p ( E4s G#4s B4s E5s B4s G#4s E4e ) | ze ( B3e E4e G#4e ) | ( E4s A4s C#5s E5s C#5s A4s E4e ) | ze ( B3e E4e G#4e ) | ze [A3 D#4]e' [A3 D#4]e' ze | pp ~[G#3 E4 B4]h |
+p2: p | E2e. B2s E3e B2e | E2e. B2s E3e B2e | D2e. B2s E3e B2e | C2e. A2s E3e A2e | B1e. G2s E3e ze | B1e. F#2s A2e B1e | E2q' zq | G2e. D3s G3e D3e | B1e. G2s D3e ze | A1e. E2s D2e A2e | E2q' zq |
+p2: p | A1e. E2s A2e E2e | D2e. A2s D3e A2e | G1e. D2s G2e D2e | F2e. C3s B1e F#2e | Z | pp F2e. C3s F3e ze | F2e. C3s zq | B1e. F#2s zq | E2e. B2s E3e ze | E2e. B2s zq | E2q' zq | Z |
+p2: p | [B1 F#2]h_ | [B1 F#2]q zq | E2e. B2s E3e B2e | G#2e. B2s E3e B2e | A2e. E3s A3e E3e | B1e. G#2s E3e ze | B1e. F#2s A2e B1e | pp [E2 B2]h |

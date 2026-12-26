@@ -1,0 +1,19 @@
+# idea: two strangers who hear only one note of each other; by moving it a sixteenth at a time they make a dance neither could have begun
+# plan: 0 one tap, one answer; 4 a rhythm, copied; 13 the pipe runs (piano), upstairs a tune on the same rhythm; 23 the key moves a third up; 33 he smiles: C, open; 41 slides to A flat; 49 back to the taps; 54 heel and spanner, top and bottom
+# tune: two quick taps, a hole, a third, and a leap that hangs; the piano groups in threes so that the accent walks
+key A minor
+meter 4/4
+tempo 118
+start 0.4
+transpose -1
+hit 23.0 = 12.1
+hit 33.0 = 17.1
+chords: | N | N | Am | Am | Am | Am | Am | Am | F | F | Am | C#m | C#m | A | F | E7 | C | C | Ab | Ab | Fm | E7 | Am | F | Am | N | Am |
+a: mf | A4q'> zq zh | A4e' A4e' zq zh | A4e' A4e' zq A4q' zq | Z | A4e' A4e' ze A4e' C5q' zq | Z | zh zq E4q' | A4e' A4e' ze A4e' ( C5q. B4e ) | ( A4q. G4e F4h ) | zh zq C5q' | E5e' E5e' ze D5e' ( C5q A4q ) |
+a: mf | ( G#4h. E4q ) | C#5e' C#5e' ze C#5e' ( E5q. D#5e ) | ( C#5q. B4e A4h ) | zq ( C5q A4q F4q ) | ( G#4h B4q ) zq | f G5e' G5e' ze G5e' ( E5q. D5e ) | ( C5q. D5e E5h ) | mf ( Eb5q. Db5e C5q Ab4q ) | zq Eb5e' Eb5e' ze C5e' zq | ( F5q. Eb5e C5q Ab4q ) | ( G#4q B4q D5q ) zq |
+a: mp | A4e' A4e' ze A4e' ( C5q. B4e ) | ( A4h. F4q ) | p A4e' A4e' zq A4q' zq | Z | A5q' zq zh |
+p: mp | zh A3q'> zq | zh A3e' A3e' zq | Z | zq A3e' A3e' zq A3q' | Z | zq A3e' A3e' ze A3e' C4q' |
+p: p | A3s E4s C4s A3s E4s C4s A3s E4s C4s A3s E4s C4s A3e' ze | A3s E4s C4s A3s E4s C4s A3s E4s zq zq | A3s F4s C4s A3s F4s C4s A3s F4s C4s A3s F4s C4s A3e' ze | zq C4s A3s F4s C4s A3s F4s C4s A3s zq | A3s E4s C4s E4s A3s E4s C4s E4s zh |
+p: p | G#3s E4s C#4s G#3s E4s C#4s G#3s E4s C#4s G#3s E4s C#4s G#3e' ze | zq G#3s E4s C#4s G#3s zh | A3s E4s C#4s A3s E4s C#4s A3s E4s C#4s A3s E4s C#4s zq | A3s F4s C4s F4s zq A3s F4s C4s F4s zq | [G#3 D4]q' zq [G#3 D4]q' zq |
+p: p | G4s C5s E5s G4s C5s E5s G4s C5s E5s G4s C5s E5s G4e' ze | zq G4s C5s E5s C5s zh | Ab4s C5s Eb5s Ab4s C5s Eb5s Ab4s C5s zh | Ab4s C5s Eb5s C5s zh Ab4s C5s Eb5s C5s | F4s Ab4s C5s F4s Ab4s C5s F4s Ab4s zh | E4s G#4s D5s E4s G#4s D5s zh ze | pp A3s E4s C4s A3s E4s C4s A3s E4s zh | A3s F4s C4s A3s zq zh | Z | mp zq A3e' A3e' zq A3q' | Z |
+p2: p | Z7 | A2h. zq | F2h. zq | F2q zq C2q zq | A2h. zq | C#2h. zq | G#2h zh | A2h. zq | F2h. zq | E2q' zq E2q' zq | C2h G2h | E2h. zq | Ab2h. zq | C3h Ab2h | F2h. zq | E2h. zq | A2h. zq | F2h. zq | A2h. zq | Z | zq zq A1h |

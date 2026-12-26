@@ -1,0 +1,31 @@
+# idea: three taps on the shell are the first three notes of the tune; shut in, it stays low and muffled; with the lid off the same tune is the sun
+# plan: 0 the tune inside the shell, piano low, A major, plucked bass, the flute finishes the sentence; 10, 13.1, 16.2 three times three taps, each a semitone higher, and a crack runs from each; 19 the knife goes round, bass sinks by semitones, E minor; 28.6 the lid flies: C major, high piano; 40 the yolk: flute, A major, an octave above the beginning; 46 and 49 two soldiers dip in the bass; 52.5 tap, tap, and the third is a chord
+# tune: tap tap tap, a leap of a sixth and two steps down; again, one step higher; then over the top
+key A major
+meter 3/4
+tempo 115
+start 0.5
+hit 10.0 = 7.1
+hit 13.1 = 9.1
+hit 16.2 = 11.1
+hit 28.6 = 19.1
+hit 40.0 = 27.1
+ped half
+chords: | A | A/C# | Bm7 | E7 | C#m7 | Bm7 E7 | A7 | A7 | Bb7 | Bb7 | B7 | B7 | Em | B7/D# | G/D | C#m7b5 | Cm6 | G7 | C | C/E | Dm7 | G7 | Em7 | Am7 | Dm7 | E7 | A | A/G# | Bm7 | E7 | D | Dm6 | A/E | E7 | A | A |
+p: mf | E4q' E4q' E4q' | ( C#5q. B4e A4q ) | F#4q' F#4q' F#4q' | ( D5q. C#5e B4q' ) | p zq [G#4 C#5]q' zq | zq [F#4 A4]e' ze [G#4 D5]q' |
+p: mf | [G4 C#5]q'> [G4 C#5]q' [G4 C#5]q' | Z | [Ab4 D5]q'> [Ab4 D5]q' [Ab4 D5]q' | Z | [A4 D#5]q'> [A4 D#5]q' [A4 D#5]q' | Z |
+p: p | ze ( E4e G4e B4e G4q ) | ze ( D#4e F#4e B4e ) A4q' | zq ( D4e G4e B4e G4e ) | ze ( E4e G4e B4e ) G4q' | ze ( Eb4e G4e C5e A4q ) | cresc zq ( G4e B4e D5e F5e ) |
+p: mf | G5q' G5q' G5q' | ( E6q. D6e C6q ) | A5q' A5q' A5q' | ( F6q. E6e D6q' ) | ( G6q. E6e B5q ) | ( C6e D6e E6e C6e A5q' ) | dim ( F5q A5q D6q ) | p ( B5q. G#5e E5q' ) |
+p: p | ze ( E4e A4e C#5e A4q ) | ze ( E4e A4e C#5e ) E4q' | zq ( D4e F#4e B4e F#4e ) | ze ( D4e G#4e B4e ) D5q' | zq ( F#4e A4e D5e F#5e ) | ze ( F4e A4e B4e A4q ) | zq ( E4e A4e C#5e E5e ) | [D4 G#4]q' zh | Z | pp zq ~[C#4 E4 A4]h |
+p2: p | zq [C#3 A3]e' ze zq | zq [E3 A3]e' ze [E3 A3]e' ze | zq [D3 A3]e' ze zq | zq [D3 G#3]e' ze [D3 G#3]e' ze | C#3q ( E3e G#3e B3q ) | B2q' [D3 A3]q' [D3 G#3]q' |
+p2: p | A2q' zh | Z | Bb2q' zh | Z | B2q' zh | Z | E2h zq | D#2h zq | D2h zq | C#2h zq | C2h zq | G2h zq |
+p2: p | ( C4e E4e G4e E4e C4q ) | ( E3e C4e G4e C4e E4q ) | ze ( D4e F4e A4e F4q ) | ( G3e D4e F4e B4e F4q ) | ( E3e B3e G4e B3e ) D4q' | ( A3e E4e G4e E4e C4q ) | zq ( D4q F4q ) | ( E3q B3q D4q' ) |
+p2: p | A2h. | G#2h. | B2h. | E2h. | D2h. | D2h. | E2h. | E2h zq | A2q' zh | pp zq [A2 E3]h |
+b: mp | A1q' zh | C#2q' zh | B1q' zh | E2q' zq B1q' | C#2q' zh | B1q' zq E2q' | mf A1q'> A1q' A1q' | Z | Bb1q'> Bb1q' Bb1q' | Z | B1q'> B1q' B1q' | Z |
+b: p | E2q' zh | D#2q' zq F#2q' | D2q' zh | C#2q' zq E2q' | C2q' zh | G1q' zh | C2q' zq G2q' | E2q' zh | D2q' zq A2q' | G2q' zh | E2q' zq B1q' | A1q' zh | D2q' zh | E2q' zq E2q' |
+b: mp | A1q. E2e A2q' | G#1q' zq E2q' | B1q. F#2e B2q' | E2q' zh | mf ( D3e B2e A2e F#2e D2q' ) | p D2q' zh | mf ( E3e C#3e B2e A2e E2q' ) | p E2q' zh | E2q' E2q' zq | pp zq A1h |
+f: mp | Z4 | mf ( E5q. G#5e C#6q ) | ( B5e A5e F#5e D5e E5q' ) | Z | mp ze ( E5s G5s C#5e Bb4e A4q' ) | Z | ze ( F5s Ab5s D5e B4e Bb4q' ) | Z | ze ( F#5s A5s D#5e C5e B4q' ) |
+f: mf | ( B5q. A5e G5q ) | ( F#5e G5e A5e F#5e D#5q' ) | ( B5q. G5e D5q ) | ( E5e G5e B5q. A5e ) | ( G5q. Eb5e C5q ) | dim ( D5q F5q D5e' ) ze |
+f: p | Z | zh ( G4e C5e | F5q. E5e D5q' ) | zh ( B4e D5e | G5q. F#5e E5q' ) | Z | zq ( D5q F5q | E5h ) zq |
+f: mf | E5q' E5q' E5q' | cresc ( C#6q. B5e A5q ) | F#5q' F#5q' F#5q' | f ( D6q. C#6e B5q' ) | ( E6q. D6e A5q ) | dim ( B5e A5e F5e D5e B4q' ) | mp ( C#5q. E5e A5q ) | ( G#5e B5e D5q' ) zq | p E5q' E5q' zq | Z |
+# heard: somebody taps on a closed little thing, cracks run, the lid comes off, and the same small tune rises like the sun

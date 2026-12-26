@@ -1,0 +1,22 @@
+# idea: he hears only what ticks; the good morning that three people offered him is answered, correctly, four minutes late, when the street is empty
+# plan: 0 Lev, bassoon, a stiff gavotte in D with a hole on the first beat, and a clock strikes exactly into it; 8.8 good morning, flute, unanswered; 17 B minor, the street gossips about him, he goes on tapping; 25.3 stop at the slow clock: B flat, to her he sings; 34 she strikes on time; 37.7 the gavotte, a wrong wall at 44; 48 the last good morning hangs there; 52 his answer
+# tune: tap, tap, a hole, tap, and four quick steps down; the greeting: a sixth up and half a step back, like a hat
+key D major
+meter 4/4
+tempo 116
+start 0.5
+hit 25.3 = 13.1
+chords: | D | D | Em7 | A7 | D | E7/G# | A | D | Bm | F#7 | G | A7 | Bb | Bb | Gm7 | Eb | C7/E | A7 | D | Em7 | A7 | Bb | Eb | A7 | N | D | D |
+r: mf | zh A3q' A3q'> | zq A3q' ( D4e C#4e B3e A3e ) | ( G3q. F#3e ) E3q' E3q'> | zq E3q' ( A3e G3e F#3e E3e ) | F#3h B3q' B3q'> | zq B3q' ( E4e D4e C#4e B3e ) | ( A3q. G#3e ) A3q' zq | ( D3e F#3e A3e C#4e ) D4q' zq |
+r: p | zq F#3q' zh | zh C#3q' C#3q' | zq D3q' zh | zh A3q' A3q'> | Bb2q'> zq zh | p ( F3q D4q. C4e Bb3q ) | ( D4q. C4e Bb3q G3q ) | ( G3q Eb4q. D4e C4q ) | cresc ( Bb3q. A3e G3q Bb3q ) | ( C#4h ) mf A3q' A3q'> |
+r: mf | zq A3q' ( D4e C#4e B3e A3e ) | ( G3q. F#3e ) E3q' E3q'> | zq E3q' ( A3e G3e F#3e E3e ) | ( F3q. G3e ) D4q'> D4q' | zq D4q' ( Eb4e D4e Bb3e G3e ) | ( A3q. G3e ) E3q' A2q' | Z | zq mp ( A2e F#3e ) E#3q>* ( F#3e E3e ) | D3q' A2q' D2q'> zq |
+f: mf | Z4 | ( A4e F#5e ) E#5q'>* zh | Z | mp ( E4e C#5e ) B#4q'>* zh | zh zq ( E5e F#5e |
+f: mf | ( D5e B5e ) A#5q'>* ( B5e A5e G5e F#5e ) | ( E5q. F#5e ) C#5q' zq | ( B4e G5e ) F#5q'>* ( G5e F#5e E5e D5e ) | ( C#5q. D5e ) E5q' zq | Z4 | Z | zh ( G5e F#5e E5e C#5e |
+f: mp | D5h. ) zq | zq ( B4e G5e ) F#5q'>* zq | ( E5q. C#5e ) A4q' zq | mf ( D5e Bb5e ) A5q'>* zq ( G5e F5e | Eb5q. F5e G5h ) | zh ( A4e F#5e ) E#5q_* | E#5q* zq zh | Z | zh A5q' zq |
+g: p | Z | A6q' zq zh | Z | E6q' zq zh | Z | ze B6e' zq zh | Z2 | Z4 | ze F6e' zq zh | Z | ze D6e' zq zh | Z | C6q' zq zh | Z | A6q' zq zh | Z | E6q' zq zh | Z | Bb6q' zq zh | Z4 |
+p: mp | zq [F#4 A4]q' zh | zq [F#4 A4]q' zh | zq [G4 B4]e' [G4 B4]e' zh | zq [G4 C#5]q' zh | zq [F#4 A4]q' zq [F#4 A4]q' | zq [G#4 D5]q' zh | zh ( E5e D5e C#5e B4e ) | ( A4q F#4q ) zq [F#4 A4]q' |
+p: p | zq [D4 F#4]q' zq [D4 F#4]q' | zq [E4 A#4]e' [E4 A#4]e' zq [E4 A#4]q' | zq [D4 G4]q' zq [D4 G4]q' | zq [C#4 G4]q' [C#4 G4]q' zq | zq D5e' ze D5e' ze ze D5e' | pp D5e' ze D5e' ze ze D5e' D5e' ze | D5e' ze ze D5e' D5e' ze D5e' ze | Eb5e' ze Eb5e' ze ze Eb5e' Eb5e' ze | cresc E5e' ze E5e' ze E5e' ze E5e' ze | mp [E4 G4 C#5]q' [E4 G4]q' zh |
+p: mp | zq [F#4 A4]q' zq [F#4 A4]q' | zq [G4 B4]q' zh | zq [G4 C#5]q' zq [G4 C#5]q' | zq [D4 F4]q' [D4 F4]q' zq | zq [G4 Bb4]e' [G4 Bb4]e' zh | zq [C#4 G4]q' zh | zh pp A4e' ze A4e' ze | A4q' zq zh | zq [E4 G4 C#5]q' [F#4 A4 D5]q' zq |
+p2: p | D2q' zq A2q' zq | D2q' zq F#2q' A2q' | E2q' zq G2q' B2q' | A2q' zq C#3q' A2q' | D3q' zq D2q' zq | G#2q' zq B2q' E3q' | A2q' zq C#3q' A2q' | D3q' zq D2q' zq |
+p2: p | B1q' zq F#2q' zq | F#2q' zq A#2q' C#3q' | G2q' zq B2q' G2q' | A2q' zq G2q' E2q' | Bb1h zh | pp Bb1q F2q D3h | G1q D2q Bb2h | Eb2q Bb2q G3h | E2q C3q G2h | [A1 A2]q' zq zh |
+p2: p | D2q' zq F#2q' A2q' | E2q' zq G2q' zq | A2q' zq C#3q' A2q' | [Bb1 Bb2]q'> zq F2q' zq | Eb2q' zq G2q' Bb2q' | A2q' zq A1q' zq | Z | Z | zq A1q' D2q' zq |

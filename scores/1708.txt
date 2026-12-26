@@ -1,0 +1,21 @@
+# idea: the caravan tune has two humps in every bar; whoever carries it must go up, down, up, down, however small he is
+# plan: 0 kalimba at once over a lazy walking bass, F; 10 piano echoes the second hump; 19 a flag has fallen: everybody waits in A major, one ant looks back; 33 on again, D flat, piano in front; 40 the bee: triplets round the tune; 54 top and bottom
+# tune: up to C and off, up to D and off, late by a swing eighth; the answer is a long flat seventh, camel-lazy
+key F major
+meter 4/4
+tempo 104
+swing .64
+start 0.5
+hit 19.0 = 9.1
+hit 33.0 = 15.1
+ped beat
+chords: | F | Eb7 | F | C7 | F | Eb7 | Bb Bbm | F | A | A | A7sus4 | A7 | Db | C7 | Db | Gb7 | C7 | F | Eb7 | A | Db | Gm7 C7 | F | F |
+k: mf | F4e A4e C5q' A4e F4e D5q' | ze C5e Db5q. Bb4e G4q' | F4e A4e C5q' A4e F4e D5q' | ze C5e E5q. D5e C5q' | F4e A4e C5q' A4e F4e F5q' | ze Eb5e Db5q. Bb4e G4e F4e | D4e F4e Bb4q' F4e Db4e Bb4q' | A4q. G4e F4q' zq |
+k: p | zq C#4e E4e A4q' zq | Z | zh D5e' D5e' zq | zq ze C#5e G4q' zq | Z | zq ze Bb4e G4e E4e zq |
+k: mf | zh zq ze Ab4e | Db5q. Bb4e Gb4q' zq | ze Bb4e C5e E5e G5q' zq | mf F4e A4e C5q' A4e F4e D5q' | ze C5e Db5q. Bb4e G4q' | E4e A4e C#5q' A4e E4e E5q' | F4e Ab4e Db5q' Ab4e F4e F5q' | D5q. Bb4e G4e E4e C4q' | F4q. A4e C5q' zq | mp ze C5e A4e G4e F4q' zq |
+b: p | F2q C3q D3q C3q | Eb2q Bb2q Db3q Bb2q | F2q A2q C3q A2q | G2q E2q C2q E2q | F2q C3q D3q F3q | Eb3q Db3q Bb2q G2q | Bb2q D3q Bb2q Db3q | C3q A2q F2q E2q |
+b: p | A2h E2h | A2h. zq | D3h E3h | G2h E2q C#2q | Db2q. Ab2e Db3h | C3h Bb2q C2q |
+b: mp | Db2q Ab2q Bb2q Ab2q | Gb2q Bb2q Db3q E3q | C3q G2q E2q C2q | F2q C3q D3q C3q | Eb2q Bb2q Db3q Bb2q | A2q C#3q E3q G2q | Ab2q F2q Db2q F2q | G2q D3q C3q E2q | F2q C2q F2q' zq | zh zq F1q' |
+p: p | zq [A3 C4]q' zh | zq [G3 Db4]q' zq C5e' Bb4e' | zq [A3 C4]q' zq ze D5e' | zq [Bb3 E4]q' zq E5e' C5e' | zq [A3 C4]q' zq [A3 D4]q' | zq [G3 Db4]q' zq D5e' Bb4e' | zq [Bb3 D4]q' zq [Bb3 Db4]q' | zq [A3 C4]q' zq C5e' A4e' |
+p: pp | ~[C#4 E4 B4]w | zq ( E5q. C#5e B4q ) | ~[D4 E4 A4]w | zh ( G5e E5e C#5q ) | ~[Ab3 F4 C5]w | p ze C4e E4e G4e Bb4q' zq |
+p: mf | Db4e F4e Ab4q' F4e Db4e Bb4q' | ze Ab4e E4q. Db4e Bb3q' | p zq [Bb3 E4]q' zq [Bb3 E4]q' | C6e3 B5e3 C6e3 A5q' zh | zq G5e3 Gb5e3 G5e3 Bb5q' zq | E6e3 D#6e3 E6e3 C#6q' zq A5e3 G#5e3 A5e3 | F5q' zq ( Ab5e3 G5e3 Ab5e3 F5q' ) | zq [Bb3 F4]q' zq [Bb3 E4]q' | zq [A3 D4]q' zq [A3 C4]q' | zh zq [C5 A5]q' |

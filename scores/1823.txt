@@ -1,0 +1,30 @@
+# idea: every time the rag comes round it has been salted once more, one sharp note too many each time, because no hand remembers; the pot nobody touched has kept the tune clean
+# plan: 0 first pot: bassoon rag, B flat, plain; 12 second pot: flute, already a pinch of C sharp, the bassoon goes on stirring below; 23.8 third pot simmers in D flat, long flute lines; 38.3 have I salted this? the rag in crumbs, everything sharp; 46.9 both hands gone, only steam; 50 the fourth lid lifts: the plain rag, tiny, in G major; 53 home, all three
+# tune: two stirring notes into a long off-beat one, a flick up and back; its answer slides down and sits
+key Bb major
+meter 2/4
+tempo 83
+start 0.5
+hit 38.3 = 27.1
+hit 46.9 = 33.1
+chords: | Bb | Eb | F7 | Bb | Eb | C7 | F7 | Bb | Bb | Eb | F7 | Bb D7 | Gm | C7 | F7 | Bb Ab7 | Db | Db/F | Gb | Gbm6 | Db/Ab | Bb7 | Ebm7 | Ab7 | Db/F | F#dim7 | N | N | N | N | F7 | N | N | N | G | C D7 | G F7 | Bb | Bb |
+r: mf | ( F3s G3s ) Bb3e> ( D4s Bb3s_ Bb3e ) | ( C4s Bb3s ) G3e> Eb3q' | ( F3s G3s ) A3e> ( C4s A3s_ A3e ) | ( Bb3s A3s F3s D3s ) F3q' | cresc ( G3s A3s ) Bb3e> ( Eb4s D4s_ D4e ) | ( C4s Bb3s ) G3e> ( E3s G3s Bb3e ) | ( A3s C4s ) Eb4e> ( D4s C4s A3e ) | dim Bb3e' F3e' Bb2q' |
+r: p | zq ( D3s F3s Bb2e' ) | ze ( G3s F3s Eb3e' ) ze | zq ( C3s Eb3s A2e' ) | ( D3e F3e F#3e A3e ) | ( Bb3q. G3e ) | ( E3e G3s Bb3s_ Bb3e E3e ) | ( F3e A3s C4s_ C4e F3e ) | Bb3e' F3e' ( Ab3e C4e ) |
+r: p | ( F3q. Ab3e ) | zq ( Db4e Ab3e ) | ( Bb3q. Gb3e ) | zq ( Eb4e A3e ) | ( Ab3q F3q | D3q. F3e ) | ( Gb3q Bb3q ) | ( C4e Ab3e Gb3e Eb3e ) | F3q' zq | Z |
+r: mf | ( F3s G3s ) Bb3e'> zq | Z | zq ( C#4s B3s ) F#3e' | zq G#3q' | p ( F3s G3s ) A3e_ A3q | ze G#3e' zq | Z | Z |
+r: p | Z | zq ( A3s F#3s D3e' ) | mf ( B3s A3s G3s D3s ) ( F3s G3s A3e ) | ( F3s G3s ) Bb3e> ( D4s Bb3s_ Bb3e ) | ze F3e' Bb2q' |
+f: mf | Z4 | Z | Z | Z | zq ze D5e' | ( F5s G5s ) Bb5e> ( C#6s Bb5s_ Bb5e ) | ( C6s Bb5s ) G5e> Eb5q' | ( F5s G5s ) A5e> ( C6s B5s_ B5e ) | ( Bb5s A5s F#5s D5s ) F#5q' |
+f: mf | cresc ( G5e. A5s Bb5e D6e ) | ( C#6s D6s C6s Bb5s ) G5q> | ( A5s C6s ) Eb6e> ( D6s B5s A5e ) | dim Bb5e' F5e' zq |
+f: p | ( Ab5q. F5e | Ab5e. Bb5s Ab5q ) | ( Gb5q. Db5e | Eb5h ) | cresc ( F5q. Db5e | F5e. Gb5s Ab5q ) | mp ( Bb5q. Gb5e | Eb5e. Db5s C5q ) | dim ( Db5h | C5q ) zq |
+f: mp | Z | ( C#5s D#5s ) F#5e'> zq | Z | ( E5s F#5s ) A5e'> zq | Z | zq p B5e' ze | Z | Z |
+f: p | Z | Z | zq ( Eb5s F5s G5e ) | mf ( F5s G5s ) Bb5e> ( D6s Bb5s_ Bb5e ) | ze D5e' Bb4q' |
+p: p | ze [D4 F4]e' ze [D4 F4]e' | ze [Bb3 Eb4]e' zq | ze [C4 Eb4]e' zq | ze [Bb3 D4]e' ( F5s D5s Bb4e' ) | ze [Bb3 Eb4]e' ze [Bb3 Eb4]e' | ze [Bb3 E4]e' zq | ze [A3 Eb4]e' ze [A3 Eb4]e' | ze [Bb3 D4]e' zq |
+p: p | ze [Bb3 D4]e' ze [Bb3 D4]e' | ze [Bb3 G4]e' zq | ze [A3 Eb4]e' ze [A3 Eb4]e' | ze [Bb3 D4]e' zq | ze [Bb3 D4]e' ze [D4 G4]e' | ze [Bb3 E4]e' zq | ze [C4 Eb4]e' ze [A3 Eb4]e' | ze [Bb3 D4]e' ze [C4 Gb4]e' |
+p: pp | ( Ab4s F4s Db4s F4s ) Ab4q | ze ( F4s Ab4s ) Db5q | ( Bb4s Gb4s Db4s Gb4s ) Bb4q | ( A4s Gb4s Eb4s Gb4s ) C5q | ze ( F4s Ab4s ) Db5q | ( Ab4s F4s D4s F4s ) Bb4q | ze ( Gb4s Bb4s ) Eb5q | ( C5s Gb4s Eb4s Gb4s ) Ab4q | ( F4s Ab4s Db5s Ab4s ) F5q | [Eb4 A4 C5]q' zq |
+p: mp | zq ze [E4 B4]e' | zq ze [F4 C5]e' | zq ze [F#4 C#5]e' | zq ze [G4 D5]e' | pp [A3 Eb4]q zq | Z | ~[Bb3 D4 G4]h | ze ( A4s C5s F#5q ) |
+p: mp | ( D5s E5s ) G5e> ( B5s G5s_ G5e ) | ( A5s G5s ) E5e> ( C5s D5s F#5e' ) | ze [B3 D4]e' ze [A3 Eb4]e' | ze [D4 F4]e' ze [D4 F4]e' | p ze ~[D4 F4 Bb4]q. |
+p2: p | Bb1e' ze F2e' ze | Eb2e' ze Bb1e' ze | F2e' ze C2e' ze | Bb1e' ze D2e' ze | Eb2e' ze G2e' ze | C2e' ze G2e' ze | F2e' ze F1e' ze | Bb1e' F2e' Bb2e' ze |
+p2: p | Bb1e' ze F2e' ze | Eb2e' ze Bb1e' ze | F2e' ze C2e' ze | Bb1e' ze D2e' ze | G2e' ze Bb1e' ze | C2e' ze G2e' ze | F2e' ze F1e' ze | Bb1e' ze Ab1e' ze |
+p2: pp | Db2q. Ab2e | F2q. Db2e | Gb2q. Db2e | Gb2q. Eb2e | Ab2q. F2e | Bb1q. F2e | Eb2q. Bb2e | Ab1q. Eb2e | F2q. Db2e | F#2q' zq |
+p2: p | Z | Z | Z | Z | F2h | Z | pp G2h | D2h |
+p2: p | G2e' ze D2e' ze | C2e' ze D2e' ze | G2e' ze F2e' ze | mp Bb1e' ze F2e' ze | [Bb1 F2]h |

@@ -1,0 +1,31 @@
+# idea: she digs to a song, and he snores the same song, four times too slow; when the sea comes in it carries his version, and the island learns hers
+# plan: 0 snoring over a pedal, G major; 5 the kalimba digs, two and two; 14 the piano has the tune, the spade answers; 23 C major, bassoon a little restless; 32.5 done, one drop; 36.5 the water: E flat, the bassoon sings his slow song whole, on triplets; 47.2 he wakes on a wrong note; looks left, looks right; 50.5 her tune over his water; 55 he lies down again
+# tune: two steps and a hole, a step that comes too soon, two back; it asks, and then it is home
+key G major
+meter 2/4
+tempo 103
+start 0.4
+ped beat
+hit 36.5 = 32.1
+hit 47.2 = 41.1
+chords: | G | G | G | G | G | G | Am/G | D7/G | G | Em | D7 | G | G | G | Am | D7 | G | Em | D7 | G | C | C | Dm7 | G7 | C | F | G7 | E7 | Am | D7 | N | Eb | Eb | Fm7 | Bb7 | Eb | Ab | Bb7 | D7 | D7 | N | N | G | Am7 | G/B | C | D7 | G |
+k: mf | Z4 | G3e' B3e' ze D4e' | ( E4e D4e ) B3q' | A3e' C4e' ze E4e' | D4h | G3e' B3e' ze D4e' | ( G4e F#4e ) E4q' | ze A4e' ( F#4e D4e ) | G4q' zq |
+k: p | ze D4e' ze B3e' | zq D4e' ze | ze E4e' ze C4e' | zq ( F#4s E4s D4e' ) | ze D4e' ze B3e' | E4e' ze zq | ze D4e' ze C4e' | zq B3e' D4e' |
+k: mf | G3e' C4e' ze E4e' | ( F4e E4e ) C4q' | A3e' D4e' ze F4e' | ( E4e D4e ) B3q' | G3e' C4e' ze E4e' | ( A4e G4e ) F4q' | ze G4e' ( F4e D4e ) | ( E4e. D4s B3e ) G#3e' | A3e' C4e' E4e' ze | F#4q'> zq | Z |
+k: pp | Z | Z | Z4 | Z | Z | Z | Z | zq G4e' E4e' |
+k: mf | G3e' B3e' ze D4e' | ( E4e D4e ) C4q' | G3e' B3e' ze D4e' | p ( G4e F#4e ) E4q' | mf ze A4e' ( F#4e D4e ) | G4q' zq |
+r: p | ( G2q B2q | D3h ) | zq ( E3q | D3q B2q ) | ( G2q B2q_ | B2e ) ze D3q | ( E3q D3q | C3h ) | ( B2q D3q_ | D3e ) ze G3q | ( F#3q E3q | D3h ) |
+r: pp | Z | zq ( B2e D3e | E3h_ | E3q D3q ) | ( B2h | G2h ) | zq ( A2q | G2h ) |
+r: p | ( C3q E3q_ | E3e ) ze G3q | ( A3q G3q | F3h ) | ( E3q G3q_ | G3e ) ze A3q | ( B3q. G3e | G#3h ) | ( A3q E3q | D3h_ | D3h ) |
+r: mf | ( Eb3e. F3s G3q_ | G3e Ab3e Bb3q | C4q. Bb3e | Ab3e F3e D3q ) | ( Eb3e. F3s G3e Bb3e | Eb4q. C4e | Bb3e Ab3e F3e D3e ) | dim ( F#3h | A3h ) |
+r: mp | C#4q'> zq | ze B2e' ze G#3e' | p Z | zq ( A3e C4e | B3h ) | ( G3e F#3e E3q | C3q D3q | pp G2h ) |
+p: pp | Z | zq ( D4e B3e ) | Z | zq ( D4e G4e ) | p ze [B3 D4]e' zq | zq [B3 D4]e' ze | ze [C4 E4]e' zq | zq [C4 F#4]e' ze | ze [B3 D4]e' ze [B3 D4]e' | ze [B3 E4]e' zq | [C4 F#4]e' ze zq | ze [B3 D4]e' ( F#4e A4e |
+p: mf | G4e' ) B4e' ze D5e' | ( E5e D5e ) B4q' | A4e' C5e' ze E5e' | D5q. ze | G4e' B4e' ze D5e' | ( G5e F#5e ) E5q' | ze A5e' ( F#5e D5e ) | G5q' zq |
+p: p | ze [E4 G4]e' zq | zq [E4 G4]e' ze | ze [F4 A4]e' zq | [D4 F4]e' ze zq | ( G4s C5s E5s C5s G4e' ) ze | ( A4s C5s F5s C5s A4e' ) ze | ( B4s D5s F5s D5s B4e' ) ze | ze [D4 G#4]e' zq | [C4 E4]e' ze zq | zq [C4 F#4]e' ze | zq pp ( Bb5e D5e ) |
+p: pp | ze3 G4e3 Bb4e3 Eb5e3 Bb4e3 G4e3 | ze3 G4e3 Bb4e3 Eb5q | ze3 Ab4e3 C5e3 Eb5e3 C5e3 Ab4e3 | ze3 Ab4e3 D5e3 F5q | ze3 G4e3 Bb4e3 Eb5e3 Bb4e3 G4e3 | ze3 Ab4e3 C5e3 Eb5e3 C5e3 Ab4e3 | ze3 Ab4e3 D5e3 F5e3 D5e3 Ab4e3 | ze3 A4e3 C5e3 F#5q | ze3 A4e3 C5e3 D5q |
+p: pp | Z | Z | ze3 B4e3 D5e3 G5e3 D5e3 B4e3 | ze3 C5e3 E5e3 G5q | ze3 B4e3 D5e3 G5e3 D5e3 B4e3 | ze3 C5e3 E5e3 G5q | ze3 C5e3 F#5e3 A5q | ~[B4 D5 G5]h |
+p2: p | G2h | Z | G2h | Z | G2q' D3q' | G2q' zq | G2q' E3q' | G2q' zq | G2q' D3q' | E2q' B2q' | D2q' A2q' | G2q' zq |
+p2: p | G2q' D3q' | B2q' G2q' | A2q' E3q' | D3e' A2e' D2q' | G2q' D3q' | E2q' B2q' | D2q' A2q' | G2q' F2q' |
+p2: p | E2q' C3q' | C2q' G2q' | D2q' A2q' | G2q' zq | C2q' G2q' | F2q' C3q' | G2q' D3q' | E2q' zq | A2q' zq | D2q' zq | Z |
+p2: p | Eb2q Bb2q | Eb2h | F2q C3q | Bb1h | Eb2q Bb2q | Ab1q Eb2q | Bb1q F2q | D2h | D2q A1q |
+p2: pp | Z | Z | G2h | A2h | B2h | C3h | [D2 C3]h | [G1 D2]h |

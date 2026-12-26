@@ -1,0 +1,31 @@
+# idea: a double bass climbs up to rescue a flute, shaking on every landing; she has lived up there all her life and only wonders who is going to get him down
+# plan: 0 bass walks up, swing in G sharp minor, flute shrugs her riff over it; 7, 12, 17, 22 the ladder stops and the bass stands trembling, she is not impressed; 23.6 he borrows her riff to give himself courage; 35 half steps, hands and feet; 40 face to face: a shriek, nothing; 41.7 E major, very polite, no swing in anybody; 50 her riff and his walk together, downwards; 55 she has the last hop
+# tune: two quick steps up to a perch, a hole, a shrug down a fourth
+key A minor
+transpose -1
+meter 4/4
+tempo 144
+start 0.4
+swing .62
+ped beat
+hit 7 = 5.1
+hit 12 = 8.1
+hit 17 = 11.1
+hit 22 = 14.1
+hit 40 = 25.1
+chords: | Am | Am | Dm6 | E7 | Am | Bm7b5 | E7 | Am | C | F#dim7 | G7 | C | F7 | E7 | Am | Dm7 | G7 | Cmaj7 | F7 | Bm7b5 | E7 | F7 | F#m7b5 | E7 | N | Fmaj7 | Dm7 | Bbmaj7 | E7 | A | D6 | Bm7 E7 | A | A6 |
+f: mf | Z | zq ( C5e E5e ) A5e' ze E5q'> | zq ( F5e E5e ) D5e' ze B4q'> | ze ( G#4e B4e D5e F5e E5e ) zq | zh. ze E5e' | A5e' ze zq ( F5q. D5e | E5q ) zq ze ( B4e D5e G#5e | A5q. E5e ) zh | Z |
+f: mf | ze ( D#5e F#5e A5e C6q'> ) ( A5e F#5e | D5h ) zq ze D5e' | E5e' zq. ( G5e A5e ) C6e' ze | G5q'> zq ( Eb5e C5e A4e C5e | B4q. ) ze zh |
+f: p | Z | zh. ze A5e' | F5e' zq. zh | zh zq ( B4e E5e ) | A5e' zq. zh | Z | zh. ze ( D5e | mp Eb5h_ Eb5e ) zq. | Z | ze ( G#4e B4e D5e F5q ) zq |
+f: f | A5e'> zq. zh | pp ( A4q C5q E5h | F5q. E5e D5h ) | zh ( D5q C5q | cresc B4h D5q ) zq |
+f: mf | zq ( C#5e E5e ) A5e' ze E5q'> | zq ( F#5e E5e ) D5e' ze A4q'> | ze ( F#5e D5e B4e ) ( G#4e B4e E5e G#5e | A5q' ) zh ze E5e' | zq ( C#5e E5e ) A5e' ze zq |
+b: mf | A1q C2q D2q D#2q | E2q' zq A2q G2q | F2q A2q D3q A2q | B2q G#2q E2q G#2q | A2q'> ze A2e' ze A2e' zq | B1q D2q F2q A2q | G#2q B2q D3q E3q | C3q'> ze C3e' ze C3e' zq |
+b: mf | C2q E2q G2q A2q | F#2q A2q C3q D#3q | D3q'> ze D3e' ze D3e' zq | C2q G2q E3q D3q | F2q C3q Eb3q F3q | E3q'> ze E3e' E3e' E3e' zq |
+b: f | zq ( C3e E3e ) A3e' ze E3q'> | zq ( F3e E3e ) D3e' ze A2q' | ze ( B2e D3e F3e ) G3q' zq | ( E3q. C3e ) B2q' G2q' | zq ( Eb3e D3e ) C3e' ze A2q' | B2q' D3q' ( F3q D3q ) | ze ( E2e G#2e B2e ) D3q' zq |
+b: mp | F2q' zq A2q' zq | F#2q' zq A2q' zq | G#2q' zq B2q' zq | f E3e'> zq. zh | Z | mp zh ( F3q A3q | Bb3h F3h ) | ( E3q D3q G#2q ) zq |
+b: mf | A3q G#3q F#3q E3q | D3q C#3q B2q A2q | B2q F2q E2q G#2q | zq ( C#3e E3e ) A3e' ze E3q'> | A2q' A1q' zh |
+p: p | zq [C4 E4]q. zq. | ze [C4 G4]e' zh. | zq [D4 F4]q' zh | zh. ze [D4 G#4]e' | [C4 E4]q' zh. | zq [A3 D4]q. zq. | ze [D4 G#4]e' zq ze [D4 G#4]e' zq | [C4 E4 A4]q' zh. | zq [E4 G4]q. zq. |
+p: mp | ze [C4 Eb4]e' zq ze [Eb4 A4]e' zq | [F4 B4]q' zh. | zq [E4 G4]q' ze [E4 G4]e' zq | ze [Eb4 A4]e' zq [Eb4 A4]q' zq | [D4 G#4 B4]q'> zh. |
+p: p | [C4 E4]q' zh [C4 E4]e' ze | [C4 F4]q' zh. | zh ze [B3 F4]e' zq | zh ze [B3 E4]e' [E4 G4]q' | [Eb4 A4]q' zh. | zq [A3 D4]q' zh | zh ze [D4 G#4]e' ze [D4 F4]e' |
+p: p | ( A4q Eb4q C5q Eb4q ) | ( A4q E4q C5q E4q ) | cresc ( B4q E4q D5q G#4q ) | ff [E4 F4 A4 D#5]e'> zq. zh | pp ~[E4 A4 C5]h zh | ~[D4 F4 C5]h zh | ~[D4 F4 A4]h zh | ~[D4 E4 G#4]h zh |
+p: mp | ze [C#4 E4]e' zq ze [C#4 E4]e' zq | zq [D4 F#4]q' zh | ze [D4 A4]e' zq [D4 G#4]q' zq | ze [C#4 E4]e' zh. | zq [C#4 F#4]e' ze [C#4 E4 A4]e' ze zq |

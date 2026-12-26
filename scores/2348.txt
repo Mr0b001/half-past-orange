@@ -1,0 +1,18 @@
+# idea: the lullaby has a hole where its highest note should be; the kettle has that note, but far too loud, and has one day to learn to give it softly
+# plan: 0 piano, D flat, a boat rocks; in bar five the top note is missing; the flute-kettle murmurs from below, each time a step higher; 17.5 B flat minor, the tune in the dark, the kettle climbs to one half step under its whistle; 34.4 lifted: nothing at all; 36.5 the lullaby again, softer; 45 in the hole stands the note, pp; 53.5 the kettle has the first bar, very softly
+# tune: long-short rocking down a chord from the third; the same a step higher; and the third time there is only a gap, and then the way down
+key Db major
+meter 6/8
+tempo 85
+start 0.5
+hit 34.4 = 17.1
+chords: | Db | Bbm | Gb | Ab7 | Db/F | Gb | Ebm7 Ab7 | Db | Bbm | F7/A | Db/Ab | Gm7b5 | Gb | F7 | Ab7 | Ab7 | N | Db | Bbm | Gb | Ab7 | Db/F | Gbm6 | Ebm7 Ab7 | Db | Db |
+p: mp | ( F5q Eb5e Db5q Ab4e ) | ( Bb4q. Db5q ) ( Ab4e | Gb5q F5e Eb5q Bb4e ) | ( C5q. Bb4q Ab4e' ) | zq ( Gb5e F5q Db5e ) | ( Eb5q Db5e Bb4q Gb4e ) | ( F4q Gb4e Ab4q C5e ) | dim Db5q. zq. |
+p: p | ( Db4q C4e Bb3q F3e ) | ( A3q. C4q F3e ) | ( F4q Eb4e Db4q Ab3e ) | ( Bb3q. Db4q. ) | cresc ( Db4q Eb4e Gb4q Db4e ) | ( C4q Eb4e A4q Eb4e ) | ( Eb4q Gb4e C5q Gb4e ) | mf [Eb4 Gb4 C5]h. | Z |
+p: pp | ( F5q Eb5e Db5q Ab4e ) | ( Bb4q. Db5q ) ( Ab4e | Gb5q F5e Eb5q Bb4e ) | ( C5q. Bb4q Ab4e' ) | zq ( Gb5e F5q Db5e ) | ( Eb5q Db5e A4q Gb4e ) | ( F4q Gb4e Ab4q C5e | Db5q. ) zq. | zq. ~[F4 Ab4]q. |
+p2: p | ( Db2e Ab2e F3e Ab3q Ab2e ) | ( Bb1e F2e Db3e F3q. ) | ( Gb2e Db3e Bb3e Db4q Db3e ) | ( Ab1e Eb2e C3e Gb3q. ) | ( F2e Db3e Ab3e Db4q Ab3e ) | ( Gb2e Db3e Bb3q. ) ze | ( Eb2e Bb2e Gb3e ) ( Ab1e Eb2e C3e ) | ( Db2e Ab2e F3e Ab3q. ) |
+p2: pp | ( Bb1q F2e ) ( Bb2q F2e ) | ( A1q F2e ) ( C3q F2e ) | ( Ab1q F2e ) ( Db3q F2e ) | ( G1q Db2e ) ( F2q Bb2e ) | cresc ( Gb1q Db2e ) ( Gb2q Bb2e ) | ( F1q C2e ) ( Eb2q A2e ) | ( Ab1q Eb2e ) ( Gb2q C3e ) | mf [Ab1 Ab2]h. | Z |
+p2: pp | ( Db2e Ab2e F3e Ab3q. ) | ( Bb1e F2e Db3q. ) ze | ( Gb2e Db3e Bb3e Db4q. ) | ( Ab1e Eb2e C3e Gb3q. ) | ( F2e Db3e Ab3e Db4q. ) | ( Gb2e Eb3e A3q. ) ze | ( Eb2e Bb2e Gb3e ) ( Ab1e Eb2e C3e ) | ( Db2e Ab2e F3e Ab3q. ) | [Db2 Ab2]h. |
+f: pp | Z | zq. ze ( F4s Gb4s F4e' ) | Z | zq. ze ( Gb4s Ab4s Gb4e' ) | Z | zq. ze ( Bb4s Cb5s Bb4e' ) | Z | p ze ( Ab4s Bb4s Ab4e ) ( Ab4e Bb4e A4e' ) |
+f: p | ( Bb4e Cb5e Bb4e Bb4q' ) ze | ( C5e Db5e C5e C5q' ) ze | ( Db5e Eb5e Db5e Db5q' ) ze | ( E5e F5e E5e F5q. ) | cresc ( F5e Gb5e F5e F5q' ) ze | ( F5s Gb5s F5s Gb5s F5e ) Eb5q' ze | mf ( F5s Gb5s F5s Gb5s F5s Gb5s F5s Gb5s F5e' ) ze | ( Gb5s Ab5s Gb5s Ab5s Gb5s Ab5s G5q.>* ) | Z |
+f: pp | Z4 | ( Ab5h.  | Gb5q. ) zq. | Z | zq. zq ( Ab4e | F5q Eb5e Db5q. ) |

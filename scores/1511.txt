@@ -1,0 +1,30 @@
+# idea: every drop lifts the swimmer by one step of the scale: A minor, B minor, and C is the record; two fingernails knock on the glass to congratulate, and the winner simply flies away
+# plan: 0 a bobbing tune, high clear piano, one plucked drop in each hole; 16 flute, B minor; 27 C major, the record: the tune twice as slow, very high, water rocking below; 39.2 knock, knock on the glass, all still; 43 the tune home in C, flute, the piano a bar behind; 50.7 off; the water still rocks, nobody on it
+# tune: three little waves on one spot, then a hop as if something had pushed from below, a hole, and a crooked climb back
+key A minor
+meter 6/8
+tempo 94
+start 0.6
+hit 39.2 = 21.1
+hit 50.7 = 27.1
+chords: | Am | E7/G# | Dm/F | Am/E | Am | G7/B | C | F#7 | Bm | F#7/A# | Em6/G | Bm/F# | G | G7/F | C/E | F | G7sus4 | C | Dm7 | G7 | N | N | C | G7/D | Dm/F | C/G G7 | Ab | G7 | C |
+p: mp | ( E5e F5e E5e ) A5e'> ze ( C5e | B4e C5e D5e E5q. ) | ( F5e E5e F5e ) B5e'> ze ( D5e | C5e B4e A4e E5q ) ze |
+p: mp | ( E5e F5e E5e ) C6e'> ze ( E5e | D5e E5e F5e G5q. ) | ( E5e. F5s E5e ) G5e' E5e' C5e' | cresc ( C#5e E5e F#5e A#5q ) ze |
+p: p | zq. ze [F#4 B4]e' ze | zq [E4 C#5]e' zq. | zq. ze [G4 B4]e' ze | zq [D4 B4]e' zq [F#4 B4]e' | zq. ( B4e D5e G5e | F5e D5e B4e G4q ) ze |
+p: pp | ( G5q. A5q. | G5q. C6q_ C6e | B5q A5e G5q D5e | E5q. ) zq ( G5e | cresc A5q G5e A5q D6e | B5q. ) zq. |
+p: mp | Z | Z | p zq. zq [E4 G4]e' | ( G4e A4e G4e ) B4e' ze ze | zq. ( A4e G4e A4e ) | [E4 C5]e' ze ze ( B4e D5e F5e ) | p ze [Eb5 Ab5]e' ze zq. | ( D5e E5e D5e ) zq. | pp zq. ~[E4 C5]q. |
+p2: p | A2e E3e C4e ze E3e A3e | G#2e E3e B3e zq. | F2e D3e A3e ze D3e A3e | E2e C3e A3e zq. |
+p2: p | A2e E3e C4e ze E3e A3e | B2e F3e D4e zq B3e' | C3q' ze zq G3e' | F#2e C#3e A#3e E3q ze |
+p2: p | B2e F#3e D4e ze F#3e B3e | A#2e F#3e C#4e zq. | G2e E3e B3e ze E3e C#4e | F#2q D3e B3q ze | G2e D3e B3e zq. | F2q D3e G3q ze |
+p2: pp | E2e C3e G3e C4e G3e C3e | F2e C3e A3e C4e A3e ze | G2e D3e C4e D4e C4e G3e | C3e G3e E4e C4e G3e ze | D2e A2e F3e C4e A3e F3e | G2e D3e B3e F4q' ze |
+p2: p | Z | Z | C3e G3e E4e ze G3e C4e | D3e G3e F4e zq. | F2e D3e A3e ze D3e F3e | G2q E3e G2q' ze | Ab2e Eb3e C4e zq. | pp G2e D3e B3e F3q ze | C2e G2e E3q. ze |
+v: p | zq. zq E4e' | zq. zq B3e' | zq. zq D4e' | Z | zq. zq A4e' | zq. ze D4e' ze | Z | zq. zq C#4e' |
+v: p | zq. zq D4e' | zq. ze A#3e' ze | zq. zq B3e' | Z | G4e' ze ze zq. | zq. zq D4e' |
+v: p | E4e' zq zq. | zq. ze ze A4e' | zq. ze D4e' ze | zq C5e' ze G4e' ze | D4e' ze A4e' ze F4e' ze | D5e' B4e' G4e' ze zq |
+v: p | Z2 | zq. zq E4e' | zq. zq G4e' | zq. zq A4e' | Z | Z | zq. zq D4e' | pp zq. zq G3e' |
+f: mp | Z8 |
+f: mf | ( F#5e G5e F#5e ) B5e'> ze ( D5e | C#5e D5e E5e F#5q. ) | ( G5e F#5e G5e ) C#6e'> ze ( E5e | D5e C#5e B4e F#5q ) ze | mp ( G5e A5e G5e ) D5e' ze ze | Z |
+f: p | Z | zq. zq ( E5e | D5q. ) zq. | zq. ( C5e E5e G5e' ) | Z | zq ( F5e D5e ) G5e' ze |
+f: mf | Z | p zq. ( B4s C5s B4s C5s B4e' ) | mf ( G5e A5e G5e ) C6e'> ze ( E5e | D5e E5e F5e G5q. ) | ( A5e G5e A5e ) D6e'> ze ( F5e | E5e F5e E5e D5q ) ze | mp ( C5s Eb5s Ab5s C6s Eb6e' ) ze ze ( C6s Eb6s | p G6e' ) ze ze zq. | Z |
+g: p | Z20 | E6q.' E6q.' | Z8 |
+# heard: something tiny bobs up step by step on the drops, somebody knocks twice on the glass, and it flies off

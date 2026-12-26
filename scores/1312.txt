@@ -1,0 +1,30 @@
+# idea: every phrase of the tarantella is a slice: whoever begins it never gets to the end, somebody else has already eaten the last bite; only the very last slice nobody dares to take
+# plan: 0 upbeat; 2.4 flute, D major, the bassoon munches her endings; 10.4 his turn, B minor, the child snatches; 18.3 the child's turn, G major, the flute snatches; 26 the piano dozes in G minor, everybody nibbles; 34 one bite each; 40 the last slice: after you, no, after you; 45.9 nobody; 47.9 the eight-year-old runs off with the whole tune
+# tune: three skips down the chord and a hop up again to the fifth; next step higher; a quick munch to finish
+key D major
+meter 12/8
+tempo 182
+start 0.5
+hit 47.9 = 25.1
+ped half
+chords: | N | D | Em A7 | D/F# | A7 D | Bm | Em F#7 | Bm/A G | F#7 Bm | G | C D7 | G/B | D7 G | Gm | Cm F7 | Bb | Em7b5 A7 | D | Em A7 | D A7 | Bbmaj7 | C | Gm6 | A7sus4 | D | Em A7 | D/F# | A7 D |
+f: mf | zh. zq. zq A4e | ( F#5q> E5e D5q ) A4e' ( D5q E5e F#5q ) A5e' | ( G5q> F#5e E5q ) B4e' zh. | ( F#5q> E5e D5q ) A4e' ( D5q F#5e A5q ) F#5e' | ( E5e F#5e G5e F#5e E5e C#5e' ) zh. |
+f: mf | Z | Z | Z | Z | Z | zh. ( A5e F#5e D5e C5q' ) ze | Z | zh. ( B5e A5e F#5e G5q' ) ze |
+f: p | Z | zh. zq A5e' F5q' ze | Z | zh. zq. zq mf A4e | ( F#5q> E5e ) zq. zq. zq A5e' | ( G5q> F#5e ) zq. zh. | mp ( F#5q. ) zq. zh. |
+f: p | ( A5h. F5h. ) | Z | ( D5h. E5h. ) | Z | Z | mp zh. ( G5e E5e C#5e A4q' ) ze | zh. ( A5q F#5e D5q ) A4e' | ( C#5e D5e E5e D5e C#5e A4e' ) p F#5q' ze zq. |
+r: mp | Z | D3q' ze zq. zq. A2q' ze | zh. mf ( C#3e E3e G3e A3q' ) ze | Z | zh. ( F#3e G3e E3e D3q' ) ze |
+r: mf | ( F#3q> E3e D3q ) B2e' ( D3q F#3e B3q ) A3e' | ( G3q> F#3e E3q ) B2e' zh. | ( D4q> C#4e B3q ) F#3e' ( B3q A3e G3q ) D3e' | ( E3e F#3e E3e C#3q' ) ze zh. | mp G2q' ze zq. D3q' ze zq. | C3q' ze zq. zh. | B2q' ze zq. D3q' ze zq. | D3q' ze zq. zh. |
+r: p | zh. zq D3e' G3q' ze | Z | zh. zq F3e' Bb3q' ze | Z | mf zq. ( D3q> A2e ) zh. | zq. ( E3q> B2e ) zh. | mp zq. ( D3q. ) zh. |
+r: p | Z | ( E3h. G3h. ) | Z | ( D3h. ) zh. | Z | mp ( E3q G3e B3q ) E3e' zh. | ( D3q F#3e A3q ) D3e' zh. | A2q' ze C#3q' ze D3q' ze zq. |
+k: mf | Z | Z | Z | Z | Z | Z | zh. ( C#4e E4e F#4e A#3q' ) ze | Z | zh. ( D4e E4e C#4e B3q' ) ze |
+k: f | ( B4q> A4e G4q ) D4e' ( G4q A4e B4q ) D5e' | ( C5q> B4e A4q ) E4e' zh. | ( B4q> A4e G4q ) D4e' ( G4q B4e D5q ) B4e' | ( A4e B4e C5e B4e A4e F#4e' ) zh. | Z |
+k: mf | zq C5e' Eb5q' ze zh. | Z | zq G4e' Bb4q' ze zh. | zh. ( D4q> E4e ) zq. | zh. ( C#4q> E4e ) ( A4q G4e ) | zh. E4q. zq. |
+k: f | Z | Z | Z | zh. zq. zq A3e | ( F#4q> E4e D4q ) A3e' ( D4q E4e F#4q ) A4e' | ( G4q> F#4e E4q ) B3e' ( A4e G4e E4e C#4q ) A3e' | ( F#4q> E4e D4q ) A3e' ( D4q F#4e A4q ) F#4e' | ( E4e F#4e G4e F#4e E4e C#4e ) D4q' p A4e' D4q' ze |
+p: p | Z | zq [D4 F#4]e' zq. zq [D4 F#4]e' zq. | zq [E4 G4]e' zq. zq [E4 G4]e' zq. | zq [D4 A4]e' zq. zq [D4 A4]e' zq. | zq [E4 G4]e' zq. zq [D4 F#4]e' zq. |
+p: p | zq [D4 F#4]e' zq. zq. zq [D4 F#4]e' | zq [B3 G4]e' zq. zq [E4 A#4]e' zq. | zq [D4 F#4]e' zq. zq. zq [B3 G4]e' | zq [A#3 E4]e' zq. zq [B3 F#4]e' zq. | zq [B3 D4]e' zq. zh. | zq [E4 G4]e' zq. zq [C4 F#4]e' zq. | zq [B3 D4]e' zq. zh. | zq [C4 F#4]e' zq. zq [B3 G4]e' zq. |
+p: mp | ( Bb4q. D5q. G5q. F5q D5e | Eb5q. C5q. A4q. F4q. ) | ( D5q. F5q. Bb5q. A5q F5e | G5q. Bb4q. C#5q. E5q. ) | p [A4 D5]q' ze zq. zq. [A4 D5]q' ze | [B4 E5]q' ze zq. zq. [C#4 G4]q' ze | [A3 D4]q' ze zq. zq. [C#4 G4]q' ze |
+p: pp | zq. ~[D4 F4 A4]q. zh. | zq. ~[E4 G4 C5]q. zh. | zq. ~[D4 G4 Bb4]q. zh. | ~[D4 E4 A4]h. zh. | Z | p zq [G4 B4]e' zq. zh. | zq [D4 A4]e' zq. zh. | zq [E4 G4]e' zq. p [D4 F#4 A4]q' ze zq. |
+p2: mp | D2q' ze zq. A1q' ze zq. | D2q' ze zq. A2q' ze zq. | E2q' ze zq. A1q' ze zq. | F#2q' ze zq. D2q' ze A2q' ze | A1q' ze E2q' ze D2q' ze zq. |
+p2: p | B1q' ze zq. F#2q' ze zq. | E2q' ze zq. F#2q' ze zq. | A1q' ze zq. G2q' ze D2q' ze | F#2q' ze C#2q' ze B1q' ze zq. | G1q' ze zq. G2q' ze zq. | C2q' ze zq. D2q' ze zq. | B1q' ze zq. G2q' ze zq. | D2q' ze zq. G2q' ze zq. |
+p2: p | G2q. Bb2q. D3h. | C3h. F2h. | Bb1q. F2q. D3h. | E2h. A1h. | D2q' ze zq. A1q' ze zq. | E2q' ze zq. A1q' ze zq. | D2q' ze zq. A1q' ze zq. |
+p2: pp | [Bb1 F2]w. | [C2 G2]w. | [G1 D2]w. | A1h. zh. | p D2q' ze zq. A2q' ze zq. | E2q' ze zq. A1q' ze zq. | F#2q' ze zq. D2q' ze A2q' ze | A1q' ze A2q' ze D2q' ze zq. |

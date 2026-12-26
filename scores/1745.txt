@@ -1,0 +1,18 @@
+# idea: five children walk trunk to tail, so the tune does too: each one takes the last note of the one in front; it works until the first one stops
+# plan: 0 kalimba, F major, a heavy swing in twelve; then piano, bassoon, the left hand, each hanging on to the one before; 20.5 the first stops, five bumps, silence; 25 a trunk goes up; 27.2 on the wall they are real: D flat, bassoon and left hand in octaves, the kalimba trots between the legs; 41 round the corner; 45 only children again; 53 the smallest runs after them
+# tune: a long swing down, three small wags of the trunk with a wrong note in the middle, a big step that stands, and a hook to hold on to
+key F major
+meter 12/8
+tempo 90
+start 0.5
+hit 20.5 = 6.1
+hit 27.2 = 7.7
+chords: | F | C7 | F/A | C7 | F F7/Eb Bb/D C7 | Bdim7 | F7 Db | Db | Gb Db/F | Ebm7 Ab7 | Db7 C7 | F | Bb F | C7 F |
+k: f | ( C4q A3e ) ( C4e B3e C4e ) F4q.> zq E4e | ( D4q Bb3e ) D4e' ze Bb3e' E4q. zq. | mp zq. ze F4e' C4e' zq. A3e' C4e' ze | ( E4q G4e Bb4q. ) zq. G4q' E4e' | f ( F4q C4e ) F4q ze A4q.> zq G4e | Ab4e'> ze D4e'> zq. zh. | Z |
+k: mp | zq. ze F4e' Ab4e' zq. ze Ab4e' F4e' | zq. Gb4e' ze Bb4e' zq. Ab4q' F4e' | ze Gb4e' Bb4e' zq. ze C4e' Eb4e' Gb4q' ze | dim F4e' ze Cb4e' zq. ( E4q C4e ) Bb3q. | mf ( C4q A3e ) ( C4e B3e C4e ) F4q. zq E4e | ( D4q Bb3e ) D4e' ze F4e' C4q. zq. | mf ze C4e' A3e' C4e' B3e' C4e' F4q'> ze zq. |
+p: p | zq. zq [F4 A4]e' zq. zq [F4 A4]e' | mf ( G4q E4e ) ( G4e F#4e G4e ) C5q.> zq Bb4e | ( A4q F4e ) A4e' ze C5e' A4q. zq. | p zq. zq [E4 Bb4]e' zq. zq [E4 Bb4]e' | f ( C5q A4e ) ( C5e B4e C5e ) F5q.> zq E5e | ze F4e'> zq zh zh | Z |
+p: p | zq. [Db5 F5]q' ze zq. [Db5 F5]q' ze | [Db5 Gb5]q' ze zq. zq. [Db5 F5]q' ze | zq. [Db5 Gb5]q' ze zq. [C5 Gb5]q' ze | dim [Cb5 F5]q' ze zq. [Bb4 E5]q. zq. | pp zq. zq [F4 A4]e' zq. zq A4e' | zq. zq [F4 Bb4]e' zq. ( A4q F4e ) | [E4 Bb4]q' ze zq. p [A3 C4]q' ze zq. |
+r: mf | F2q' ze zq. C2q' ze zq. | E2q' ze zq. C2q' ze zq. | ( C3q A2e ) ( C3e B2e C3e ) F3q.> zq E3e | ( D3q Bb2e ) D3e' ze Bb2e' E3q. zq. | f ( F3q C3e ) Eb3q C3e D3q. ( C3e D3e E3e ) | zq. B2e'> zq zq. p ( C3e F3e G#3e | mf A3q. Eb4q.> ) zq. ( Ab2e B2e C3e ) |
+r: f | ( Ab3q F3e ) ( Ab3e G3e Ab3e ) Db4q.> zq C4e | ( Bb3q Gb3e ) Bb3e' ze Db4e' Ab3q. zq. | ( Gb3q Bb3e ) Gb3q F3e Eb3q. ( C3e Eb3e Gb3e ) | dim ( F3q Db3e ) Cb3q. ( Bb2q. G2q. ) | Z | zq. zq. p F2q' ze C2q' ze | zq. zq. F2q' ze zq. |
+p2: p | F2q' ze zq. C3q' ze zq. | C3q' ze zq. G2q' ze zq. | A2q' ze zq. F2q' ze zq. | mf ( G2q E2e ) ( G2e F#2e G2e ) C3q.> zq Bb2e | F2q. Eb2q. D2q. C2q. | zh G1e'> zq. zh | zh. mf Db2q. Ab1q. |
+p2: mf | ( Ab2q F2e ) ( Ab2e G2e Ab2e ) Db3q. Db2q. | ( Bb2q Gb2e ) Bb2q Db3e Ab2q. F2q. | Eb2q. Bb2q. Ab2q. Ab1q. | dim Db2q. Ab2q. C2q. C3q. | pp F2q. zq. C3q. zq. | Bb1q. zq. F2q. zq. | C2q' ze zq. F1q' ze zq. |

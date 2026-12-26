@@ -1,0 +1,19 @@
+# idea: two waltzes live on one track, one always goes up, the other is its mirror and always goes down; for four bars a day they are in the same key
+# plan: 0 the car sets off; accordion goes up in E mixolydian; 19 the other car: C major, accordion and piano play the same tune, one of them upside down; 23 the piano rolls away downhill in minor, the accordion looks back; 34 the fog opens, E major, a wrong turn to C#; the last word is the mirror's, then both
+# tune: long–short up a fourth, a dotted turn at the top, and a fall
+key E mixolydian
+meter 3/4
+tempo 184
+start 0.5
+hit 19.0 = 20.1
+hit 34.0 = 35.1
+chords: | E | E | E | E | E | D | D | A | A | E | E | E | E/G# | D | D | C | C | Bm7 | B7 | C | C | F | G7 | Am | Am | Em/G | Em/G | F#m7b5 | B7 | Em | C | Am | F#m7 | B7 | E | E | D | D | C#7/E# | C#7 | F#m7 | B7 | E | E7/D | A/C# | Am/C | E/B | E/B | D | D | E | E | D | D | E | E |
+a: mf | zq B4q' B4q' | zq B4q' zq | zq B4q' B4q' | ( B4h E5q ) | ( G#5q. F#5e E5q ) | ( F#5h A4q ) | D5q' zq ( C#5e D5e ) | ( E5h C#5q ) | ( A4q. B4e C#5q ) | B4h. | zq B4q' B4q' | ( B4h E5q ) | ( G#5q. F#5e G#5q ) | ( A5h F#5q ) | D5q' zq ( E5e F#5e ) | ( G5h E5q ) | ( E5q. D5e C5q ) | ( B4q D5q F#5q ) | cresc ( A5q F#5q D#5q ) |
+a: f | ( G4h C5q ) | ( E5q. D5e C5q ) | ( C5h F5q ) | D5h zq | Z3 | p zh ( F#4e G4e ) | ( A4h C5q ) | ( B4q. A4e F#4q ) | G4h. | Z | zh ( A4e B4e ) | cresc ( C#5h E5q ) | ( D#5q F#5q A5q ) |
+a: f | [G#4 B4]h [B4 E5]q | ( G#5q. F#5e E5q ) | ( F#5h A4q ) | D5q' zq ( C#5e D5e ) | ( E#5h C#5q ) | ( G#5q. F#5e E#5q ) | ( F#5h A5q ) | ( A5q F#5q D#5q ) | ( E5h B4q ) | ( D5q. C#5e B4q ) | ( C#5h E5q ) | ( C5q. D5e E5q ) | ( G#5h._ | G#5q ) zq ( B4e E5e ) | ( F#5h._ | F#5q E5e D5e A4q ) | E5h. | Z2 | p ( F#4h A4q ) | B4q' zh | mf [G#4 B4 E5]q'> zh |
+p: p | zq [B3 E4]q' [B3 E4]q' | zq [B3 E4]q' zq | zq [B3 E4]q' [B3 E4]q' | zq [B3 E4]q' zq | zq [B3 E4]q' [B3 E4]q' | zq [D4 F#4]q' zq | zq [D4 F#4]q' [D4 F#4]q' | zq [C#4 E4]q' zq | zq [C#4 E4]q' [C#4 E4]q' | zq ( E5q B4q ) | ( G#4q. A4e B4q ) | zq [B3 E4]q' [B3 E4]q' | zq zq [B3 E4]q' | zq [D4 F#4]q' [D4 F#4]q' | zq [D4 F#4]q' zq | zq [C4 E4]q' [C4 E4]q' | zq zq [C4 E4]q' | zq [D4 F#4]q' zq | zq [D#4 F#4]q' [D#4 F#4]q' |
+p: mf | ( C6h G5q ) | ( E5q. F5e G5q ) | ( A5h F5q ) | B5h zq | dim ( C6h A5q ) | ( E5q. F5e A5q ) | ( G5h E5q ) | B4q' zh | p zq [C4 E4]q' zq | zq [A3 D#4]q' [A3 D#4]q' | zh ( D5e E5e ) | ( G5h E5q ) | ( C5q. B4e A4q ) | zq [A3 E4]q' [A3 E4]q' | zq [A3 D#4]q' [A3 D#4]q' |
+p: mp | zq [B3 E4]q' [B3 E4]q' | zq [B3 E4]q' zq | zq [D4 F#4]q' [D4 F#4]q' | zq [D4 F#4]q' zq | zq [C#4 G#4]q' [C#4 G#4]q' | zq zq [C#4 E#4]q' | zq [C#4 E4]q' [C#4 E4]q' | zq [D#4 F#4]q' zq | zq [B3 E4]q' [B3 E4]q' | zq [B3 E4]q' zq | zq [C#4 E4]q' [C#4 E4]q' | zq [C4 E4]q' zq | zq ( E5q B4q ) | ( G#4q. A4e B4q ) | zq [A3 D4]q' [A3 D4]q' | zq [A3 D4]q' zq | mf ( E6h B5q ) | ( G#5q. A5e B5q ) | ( A5h F#5q ) | D5h zq | ( B4q. A4e G#4q ) | [G#3 B3 E4]q'> zh |
+b: mf | E2q zh | B1q zh | E2q zh | E2q zh | B1q zh | D2q zh | A1q zh | A1q zh | E2q zh | E2q zh | B1q zh | E2q zh | G#1q zh | D2q zh | A1q zq D2q' | C2q zh | G1q zh | B1q zh | F#2q zq B1q' |
+b: mf | C2q zq G2q' | C2q zh | F2q zq C2q' | G1q zh | p A1q zh | E2q zh | G1q zh | E2q zh | F#1q zh | B1q zh | E2q zh | C2q zh | A1q zh | F#1q zh | B1q zq D#2q' |
+b: mf | E2q zq B1q' | E2q zh | D2q zq A1q' | D2q zh | E#2q zq C#2q' | G#1q zh | F#1q zq C#2q' | B1q zh | E2q zq B1q' | D2q zh | C#2q zh | C2q zh | B1q zh | E2q zh | D2q zh | A1q zh | E2q zh | B1q zh | D2q zh | A1q zh | E2q zh | E1q'> zh |

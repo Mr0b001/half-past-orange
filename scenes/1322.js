@@ -1,0 +1,28 @@
+export default {
+  uk: 'На кожному вдиху апельсин бачить море',
+  en: 'With every breath in, the orange sees the sea',
+  draw(g, t, k) { // someone's afternoon belly on a balcony
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P;
+    const snore = k.keys(t, [[33, 0], [35.4, 1, 'out2'], [36.6, 1], [37.2, -.5, 'in2'], [40, 0]]), br = -k.cos(t / 5.2 * k.TAU) * .5 + .5, B = br * (1 - k.pulse(t, 32.6, 41, .8)) + snore, lift = 96 * B, H = -160;
+    k.bg(k.mix(bg2, pale, .6), bg2); k.circle(-330, -390, 60, pale); k.glow(-330, -390, 520, glow, 1);
+    // the sea sits just behind the parapet
+    k.box(k.L, H, k.W, 260, k.mix('#79C2BC', bg2, .1)); k.box(k.L, H, k.W, 26, k.mix('#79C2BC', pale, .5)); k.range(20, i => { const x = -900 + i * 96 + 15 * k.osc(t, 5, i * .27), y = H + 24 + (i * 37) % 130; k.line([[x, y], [x + 46, y]], k.a(pale, .9), 5); }); const sx = -500 + t * 11; k.poly([[sx, H - 6], [sx + 130, H - 6], [sx + 104, H + 22], [sx + 24, H + 22]], deep); k.poly([[sx + 62, H - 190], [sx + 62, H - 14], [sx + 150, H - 14]], pale); k.poly([[sx + 54, H - 150], [sx + 54, H - 14], [sx - 4, H - 14]], '#D9586A');
+    k.range(3, i => k.bird(700 - ((t * 34 + i * 300) % 1700), -330 + i * 46, 46, { pose: 'glide', face: -1, color: '#EFEFE8' }));
+    const wl = k.mix(soft, pale, .3); k.box(k.L, -56, k.W, 560, wl); k.box(k.L, -56, k.W, 560, k.grain(k.a(mid, .5), 0, 40, 0, 420)); k.box(k.L, -84, k.W, 38, pale, 5); k.box(k.L, -48, k.W, 10, k.a(mid, .3)); k.range(7, i => { const x = -780 + i * 260; k.box(x - 30, 40, 60, 200, k.mix(wl, mid, .28), 30); });
+    k.at(610, -84, 0, 1, () => { k.poly([[-58, -96], [58, -96], [42, 0], [-42, 0]], '#B5603F'); k.box(-66, -110, 132, 24, '#B5603F', 5); k.range(9, i => { const a = -2.7 + i * .28; k.blob([[0, -104, 1], [k.cos(a) * 80 - 16, -104 + k.sin(a) * 90], [k.cos(a) * 150 + 5 * k.osc(t, 4, i * .1), -104 + k.sin(a) * 170, 1], [k.cos(a) * 80 + 16, -104 + k.sin(a) * 90]], k.mix('#6E9A5B', '#4F7A4A', i % 2)); }); });
+    // striped lounger, vest, belly
+    k.at(0, 250, 0, 1, () => { k.box(-1100, 120, 2200, 60, '#8A4B33', 8); k.range(26, i => k.box(-1100 + i * 88, 60, 46, 74, i % 2 ? pop : pale)); });
+    const sk = '#E0A57F', by = 330, crest = by - 268 - lift, hill = [[-1080, 460, 1], [-1080, 262, 1], [-640, 236], [-430, 206 - lift * .15], [-250, 150 - lift * .5], [-40, crest], [190, 128 - lift * .55], [350, 260 - lift * .1], [430, 330], [460, 460, 1]];
+    k.blob(hill, sk); k.blob(hill, k.grain(k.a('#A8603C', .8), 0, 60 - lift, 120, 470)); const vest = [[-1080, 460, 1], [-1080, 250, 1], [-650, 226], [-430, 196 - lift * .15], [-262, 144 - lift * .5], [-150, 92 - lift * .86, 1], [-120, 190 - lift * .4], [-160, 330], [-140, 460, 1]]; k.blob(vest, '#F6F1E2'); k.blob(vest, k.grain(k.a(mid, .7), -380, 190, -300, 460)); k.range(7, i => k.line([[-600 + i * 64, 232 - i * 5 - lift * .08 * i], [-590 + i * 66, 460]], k.a(mid, .3), 4));
+    k.oval(74, 156 - lift * .72, 13, 18, .3, k.a('#8E4A2E', .75)); k.range(16, i => { const x = -70 + i * 18; k.line([[x, 190 - lift * .5 + (i * 29) % 50], [x + 6, 178 - lift * .5 + (i * 29) % 50]], k.a('#5A3A2A', .5), 3); }); const sh = [[300, 480, 1], [318, 232 - lift * .16], [390, 262], [900, 250], [k.R + 200, 280, 1], [k.R + 200, 480, 1]]; k.blob(sh, '#3E6B8A'); k.blob(sh, k.grain(k.a(deep, .6), 500, 260, 520, 480)); k.line([[322, 236 - lift * .16], [344, 300], [340, 470]], '#24465E', 20);
+    // arm rests on the chest
+    k.tube([[-1010, 262], [-740, 352], [-500, 298 - lift * .2]], [140, 104, 62], sk); k.hand(-290, 262 - lift * .35, 150, { skin: sk, rot: -.16 - .1 * B, curl: [.2, .3, .32, .36, .4] });
+    if (k.tall) { k.box(k.L, 456, k.W, 700, k.mix(mid, bg, .4)); k.range(7, r => k.line([[k.L, 640 + r * r * 16], [k.R, 640 + r * r * 16]], k.a(deep, .16), 4)); k.range(9, i => k.line([[-480 + i * 120, 600], [-900 + i * 225, k.B + 20]], k.a(deep, .16), 4)); k.oval(0, 700, 620, 60, 0, k.a(deep, .2)); for (const x of [-390, 330]) { k.poly([[x, 500], [x + 56, 500], [x + 20, 760], [x - 26, 760]], '#6E3A28'); } k.range(13, i => k.poly([[-600 + i * 92, 500], [-508 + i * 92, 500], [-508 + i * 92, 590 + 9 * k.osc(t, 4, i * .1)], [-554 + i * 92, 618 + 9 * k.osc(t, 4, i * .1)], [-600 + i * 92, 590 + 9 * k.osc(t, 4, i * .1)]], i % 2 ? pop : pale)); k.box(k.L - 10, 452, k.W + 20, 56, '#8A4B33', 6); k.box(k.L - 10, 456, k.W + 20, 12, '#A8644A', 6); k.at(120, 850, 0, 1, () => { k.oval(20, 40, 120, 20, 0, k.a(deep, .22)); k.box(-60, -120, 110, 156, k.a('#E4F4F2', .9), 14); k.box(-52, -70, 94, 98, '#E9B65E', 10); k.line([[10, -60], [54, -190]], '#D9586A', 12); k.oval(-5, -120, 55, 11, 0, k.a(pale, .8)); }); }
+    if (!k.tall) { k.box(k.L - 10, 454, k.W + 20, 120, '#8A4B33'); k.box(k.L - 10, 458, k.W + 20, 12, '#A8644A'); }
+    // the orange: rolls toward the slope at the big snore and thinks better of it
+    const r = 74, roll = k.keys(t, [[0, 0], [33, 0], [36.4, -.1], [38.4, 1, 'in2'], [40.4, .9, 'out2'], [45, 0], [48, .1], [51, 0]]) + .05 * k.sin(t / 5.2 * k.TAU), x = -36 + 168 * roll, slope = .32 * roll, y = crest - r + 5 + 60 * k.max(0, roll) ** 1.7 + .0 * lift;
+    k.oval(x + 6, y + r - 2, r * .8, 11, slope, k.a('#8E4A2E', .45)); k.orange(x, y, r, { rot: x / r * 1.0 + .2 }); if (y < -84 + 50) k.glow(x - 30, y - 30, 190, glow, .35 * k.clamp((-40 - y) / 90));
+    // a fly, or the reason for the snore
+    const fp = k.spline(t, [[20, [900, -260]], [25, [260, -140]], [29, [-60, -200]], [32, [-420, 40]], [34, [-640, 80]], [37, [-700, -60]], [40, [-1000, -300]]]); if (t > 20 && t < 40) k.at(fp[0] + 9 * k.sin(t * 11), fp[1] + 9 * k.sin(t * 14), 0, 1, () => { for (const s of [-1, 1]) k.oval(-3, -9, 5, 14 + 4 * k.sin(t * 60), s * .7, k.a(pale, .9)); k.oval(0, 0, 12, 8, 0, deep); });
+  },
+};

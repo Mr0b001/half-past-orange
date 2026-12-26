@@ -1,0 +1,23 @@
+# idea: the bassoon runs in front with three proud notes, and behind him, always, nine quick ones in the flute that never get into step with the waltz
+# plan: 0 two chords like a door; 2 he only looks: a waltz on soft paws, one sausage, two, four; 14 the jump! theme, nine links flying behind; 30 round the corner, a semitone higher, nobody apologises; 46 crate, hat, pigeon: F, D flat, a heap; 50 under the bridge, slow, he counts them; 56 he on the bottom, the last link on top
+# tune: a fifth up and one step back, stamped across the bar; then a tail of nine, hopping in thirds
+key A major
+meter 3/4
+tempo 186
+start 0.4
+hit 14.0 = 15.1
+hit 46.0 = 48.1
+ped beat
+chords: | A | E7 | A | A | E7 | E7 | A | A | F#m | B7 | E7 | E7 | E7 | E7 | A | A | D | D | E7 | E7 | A | A | F#m | F#m | Bm7 | Bm7 | E7 | C#7 | D | E7 | Bb | Bb | Eb | Eb | F7 | F7 | Bb | D7 | Gm | Gm | Cm7 | Cm7 | F7 | D7/F# | Gm | Eb | F7 | F | F | Db | Db | E7 | E7 | A | A | E7 | A | A |
+r: f | Z2 | p A2q' zq E3q' | D3q' zh | zq E3q' D3q' | B2q' zh | A2q' zq E3q' | C#3q' zh | zq F#3q' C#3q' | D#3q' zh | E3q' zq B3q' | A3q' zq E3q' | cresc E3q' zq E3q' | G#3q' B3q' E3q' |
+r: f | A2h> E3q' | E3q D3h | F#2h> D3q' | A3q F#3h | E2h> B3q' | D4q G#3h | C#4q'> A3q' E3q' | A2q' zh | F#2h> C#3q' | F#3q C#3h | B2h> F#3q' | B3q A3h | G#3q'> E3q' B2q' | E#3q'> C#3q' G#2q' | D3q'> F#3q' A3q' | G#3q'> E3q' zq |
+r: f | Bb2h> F3q' | F3q Eb3h | G2h> Eb3q' | Bb3q G3h | F2h> C4q' | Eb4q A3h | D4q'> Bb3q' F3q' | F#3q'> D3q' A2q' | G2h> D3q' | G3q D3h | C3h> G3q' | C4q Bb3h | A3q'> F3q' C3q' | F#3q'> D3q' A2q' | G3q'> D3q' Bb2q' | Eb3q'> G3q' Eb3q' | F3q'> F2q' zq |
+r: ff | F2h. | Z | Db3h. | Z | p E3q' zq B2q' | D3q' zq G#2q' | ( A2q E3h | D3q C#3q ) zq | ( E3q G#3h | A3q' ) zq A2q' | A2q'> zh |
+f: mf | Z4 | p zq zq G#5e' B5e' | Z | zq zq C#6e' A5e' | Z | zq zq A5e' F#5e' | A5e' D#5e' zh | zq zq B5e' G#5e' | B5e' E5e' zh | Z | cresc zq zq E5e' G#5e' |
+f: mf | zq ze A5e' C#6e' A5e' | E5e' C#5e' E5e' A5e' E5q' | zh D6e' A5e' | F#5e' A5e' zq D6q'> | zq ze G#5e' B5e' D6e' | B5e' G#5e' E5e' zq. | zh E5e' A5e' | C#6e' E6e' C#6q' zq | zq ze A5e' C#6e' A5e' | F#5e' A5e' zq C#6q'> | zh D6e' B5e' | F#5e' A5e' B5q' zq | zq B5e' G#5e' zq | zq B5q' zq | zq A5e' D6e' zq | zq B5e' D6e' E6q'> |
+f: mf | zq D6q'> Bb5e' F5e' | Bb5e' D5e' F5q' zq | zq ze Bb5e' Eb6e' Bb5e' | G5e' Bb5e' Eb5q' zq | zq Eb6q'> C6e' A5e' | F5e' A5e' C6q' zq | zh F5e' Bb5e' | D6e' C6e' A5q' F#5q' | zq ze Bb5e' D6e' Bb5e' | G5e' D5e' G5q' zq | zq Eb6q'> C6e' G5e' | Bb5e' C6e' Eb5q' zq | zq C6e' A5e' zq | zq C6q' zq | zq D6e' Bb5e' zq | zq Bb5e' G5e' zq | zq C6e' A5e' F5q' |
+f: f | A5e' C6e' F5q' C5q' | A4e' C5e' F4e' zq. | Ab5e' Db6e' F5q' Db5q' | Ab4e' Db5e' F4e' zq. | Z | p zq zq G#5e' B5e' | Z | zq zq C#6e' A5e' | zq zq G#5e' B5e' | zq C#6e' E6e' zq | mp A5q' zh |
+p: f | [E4 A4 C#5 E5]q'> zh | [E4 G#4 D5 E5]q'> zh | p zq [C#4 E4]q' zq | zh [C#4 E4]q' | zq [D4 G#4]q' zq | zh [D4 G#4]q' | zq [C#4 E4]q' zq | zh [C#4 E4]q' | zq [C#4 F#4]q' zq | zh [D#4 A4]q' | zq [D4 G#4]q' zq | zh [D4 G#4]q' | zq [D4 G#4]q' [D4 G#4]q' | [D4 G#4]q' zh |
+p: p | zq [C#4 E4]q' [C#4 E4]q' | zq [C#4 E4]q' zq | zq [D4 F#4]q' [D4 F#4]q' | zq [D4 F#4]q' zq | zq [D4 G#4]q' [D4 G#4]q' | zq [D4 G#4]q' zq | [C#4 E4]q' zq [C#4 E4]q' | zq [C#4 E4]q' zq | zq [C#4 F#4]q' [C#4 F#4]q' | zq [C#4 F#4]q' zq | zq [D4 F#4]q' [D4 F#4]q' | zq [D4 A4]q' zq | [D4 G#4]q' zq zq | [B3 E#4]q' zq zq | [D4 F#4]q' zq zq | [D4 G#4]q' zq [D4 G#4]q' |
+p: mp | zq [D4 F4]q' [D4 F4]q' | zq [D4 F4]q' zq | zq [Eb4 G4]q' [Eb4 G4]q' | zq [Eb4 G4]q' zq | zq [Eb4 A4]q' [Eb4 A4]q' | zq [Eb4 A4]q' zq | [D4 F4]q' zq [D4 F4]q' | [C4 F#4]q' zq [C4 F#4]q' | zq [D4 G4]q' [D4 G4]q' | zq [D4 G4]q' zq | zq [Eb4 G4]q' [Eb4 G4]q' | zq [Eb4 Bb4]q' zq | [Eb4 A4]q' zq zq | [C4 F#4]q' zq zq | [D4 G4]q' zq zq | [Eb4 G4]q' zq zq | [Eb4 A4]q' zh |
+p: f | [F3 A3 C4 F4]h> zq | Z | [F3 Ab3 Db4 F4]h> zq | Z | p zq [D4 G#4]q' zq | zh [D4 G#4]q' | zq [C#4 E4]q' zq | zh [C#4 E4]q' | zq [D4 G#4]q' zq | [C#4 E4]q' zh | [C#4 E4]q' zh |

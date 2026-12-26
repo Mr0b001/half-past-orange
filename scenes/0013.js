@@ -1,0 +1,30 @@
+export default {
+  uk: 'За будинками пройшов ще один будинок',
+  en: 'Behind the houses, another house went by',
+  draw(g, t, k) { // port quarter; a liner leaves between the chimneys
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, sx = k.spline(t, [[0, 1500], [8, 1130], [30, -60], [52, -1500], [60, -2150]]);
+    g.save(); if (!k.tall) { g.translate(-60, 20); g.scale(1.3, 1.3); } k.bg(deep, bg, k.mix(bg2, mid, .3)); k.stars({ n: 100, y1: 60 }); k.moon(-300, -360, 34); k.box(k.L, 120, k.W, 600, k.mix(bg2, mid, .3)); k.range(30, i => { const y = 130 + i * 5; k.line([[-300 - 60 + 14 * k.wob(t, i, 1), y], [-300 + 60 * k.rand(i) + 14 * k.wob(t, i + 40, 1), y]], k.a(pale, .3), 3); });
+    // liner
+    k.at(sx, 20 + 6 * k.osc(t, 9), 0, .86, () => {
+      const hull = k.mix(bg2, soft, .3), up = k.mix(pale, bg2, .35); k.poly([[-760, -40], [780, -40], [720, 190], [-640, 190], [-700, 90]], hull); k.poly([[-760, -40], [780, -40], [720, 190], [-640, 190], [-700, 90]], k.grain(k.a(deep, .85), 0, -20, 40, 210)); k.box(-742, -6, 1510, 10, pop);
+      k.range(5, d => { const x0 = -640 + d * 62, w = 1330 - d * 118, y = -96 - d * 56; k.box(x0, y, w, 58, k.mix(up, bg2, d * .07), [16, 6, 0, 0]); k.box(x0 - 8, y + 50, w + 16, 8, k.mix(up, deep, .3)); });
+      k.poly([[190, -310], [390, -310], [430, -520], [310, -520]], pop); k.poly([[190, -310], [390, -310], [430, -520], [310, -520]], k.grain(k.a(deep, .8), 300, -480, 420, -370)); k.poly([[298, -480], [420, -480], [430, -520], [310, -520]], deep); k.line([[-330, -320], [-330, -510]], soft, 6); k.line([[-330, -500], [-640, -96]], k.a(soft, .5), 2); k.line([[-330, -500], [300, -500]], k.a(soft, .5), 2);
+      k.range(14, i => k.circle(k.lerp(-330, 300, (i + .5) / 14), -500 + 22 * k.sin((i + .5) / 14 * k.PI), 5, [glow, pop, '#5AD1C8'][i % 3]));
+      for (let d = 0; d < 5; d++) for (let i = 0; i < 25 - d * 2; i++) { const id = d * 40 + i, x = -608 + d * 62 + i * 50, y = -86 - d * 56, l = k.rand(id) > .24 ? 1 - .9 * k.seg(t, k.rand(id + 200, 5, 90), k.rand(id + 200, 5, 90) + .3) : .08; k.box(x, y, 32, 32, k.mix(k.dark(bg2, .3), k.mix(glow, pale, .15), l), 5); if (l > .5 && k.rand(id + 5) > .7) { const pw = 6 * k.sin(t * 1.3 + id); k.circle(x + 16 + pw, y + 15, 7, deep); k.box(x + 8 + pw, y + 21, 16, 12, deep, 4); } }
+      k.range(18, i => k.circle(-620 + i * 74, 60, 11, k.mix(deep, glow, k.rand(i + 77) > .3 ? .85 : .15))); k.glow(0, -180, 900, glow, .22);
+      k.steam(372, -520, { h: 210, w: 60, alpha: .3, color: soft, speed: .7 });
+      for (const s of [0, 1]) k.line([[-650 - 20 * s, 176], [-760 - 60 * s, 190 + 8 * s]], k.a(pale, .6), 7);
+    });
+    // sleeping quarter in front: roofs, washing, one old lady on the balcony
+    const H = [[-1220, 260, -60], [-960, 230, -180], [-730, 250, 20], [-480, 220, -120], [-260, 270, 80], [10, 210, 10], [220, 260, -150], [480, 250, 60], [730, 230, -100], [960, 260, 0]];
+    const gust = k.max(0, 1 - k.abs(sx) / 900);
+    H.forEach(([x, w, y], i) => { const c = [k.mix(bg, bg2, .5), k.mix(bg, mid, .28), k.mix(bg, pop, .12)][i % 3]; k.box(x, y, w + 4, 1500, c); if (i % 2) k.poly([[x - 14, y], [x + w / 2, y - 80], [x + w + 14, y]], k.dark(c, .25)); else k.box(x - 10, y - 14, w + 20, 20, k.dark(c, .25)); k.box(x + 30, y - 86, 34, 90, k.dark(c, .12)); k.box(x, y, w, k.min(700, k.B + 20 - y), k.grain(k.a(deep, .7), x + w * .3, y, x + w * 1.1, y + 420));
+      for (let a = 0; a < 3; a++) for (let b = 0; b < 7; b++) { const id = i * 30 + a * 7 + b, wx = x + 28 + a * (w - 60) / 2.6, wy = y + 40 + b * 118; if (wy > k.B + 20 || wx > k.R + 80 || wx < k.L - 80) continue; const wakes = k.rand(id) > .86 ? k.seg(t, 20 + k.rand(id + 1) * 14, 21 + k.rand(id + 1) * 14) * (1 - k.seg(t, 46 + 8 * k.rand(id + 2), 47 + 8 * k.rand(id + 2))) : k.rand(id) < .09 ? 1 : 0; const pass = k.max(0, 1 - k.abs(sx - wx) / 700) * .12; k.box(wx, wy, 44, 64, k.mix(k.dark(bg, .35), glow, k.max(wakes, pass)), 3); k.line([[wx + 22, wy], [wx + 22, wy + 64]], c, 5); if (wakes > .1) { k.glow(wx + 22, wy + 32, 80, glow, .3 * wakes); k.circle(wx + 22, wy + 38, 11, deep); k.box(wx + 8, wy + 48, 28, 16, deep, 6); } } });
+    // her balcony: waves a towel, the liner answers with lights
+    const bx = 60, by = 190; k.box(bx - 130, by - 170, 90, 172, k.mix(glow, pop, .2)); k.glow(bx - 85, by - 90, 200, glow, .4); const w = k.pulse(t, 22, 42, 1.5), a = k.sin(t * 4.5), p = k.person(bx + 10, by, 250, { look: { skin: '#E0A57F', hair: '#EDE7DC', style: 'bun', top: 'dress', topC: '#8C6BD1', legs: '#E0A57F' }, face: 1, amb: .2, hands: [[k.lerp(.18, .16 + .09 * a, w), k.lerp(-.44, -1.0, w)], [.19, -.44]], tilt: -.12 - .12 * w, mouth: k.lerp(.2, .55, w) }); const [hx, hy] = p.hands[0]; { const fA = q => k.sin(q * 4.5), U = [0, 1, 2, 3, 4, 5], up = U.map(i => { const q = fA(t - i * .07); return [p.palms[0][0] + i * (4 + 16 * q * w), p.palms[0][1] + i * k.lerp(17, -4 + 7 * k.abs(q), w) - 3]; }), top = up.map((v, i) => [v[0] - (6 + i * 3) * k.lerp(1, .3, w), v[1] - (8 + i * 6) * w]), bot = up.map((v, i) => [v[0] + (6 + i * 3) * k.lerp(1, .3, w), v[1] + (8 + i * 6) * w]).reverse(), cl = [...top, ...bot]; k.blob(cl, pale); k.blob(cl, k.grain(k.a(mid, .8), up[2][0], up[2][1] - 10, up[4][0], up[4][1] + 40)); k.circle(p.palms[0][0], p.palms[0][1], 8, k.mix('#E0A57F', bg, .2)); }
+    k.box(bx - 140, by, 290, 18, k.mix(mid, soft, .3)); k.range(14, i => k.line([[bx - 130 + i * 21, by], [bx - 130 + i * 21, by - 100]], k.mix(mid, soft, .2), 5)); k.box(bx - 140, by - 106, 290, 11, k.mix(mid, soft, .4), 4);
+    const ls = [[270, -190], [480, 20]]; k.line([ls[0], [380, -70 + 6 * k.osc(t, 3)], ls[1]], soft, 3); k.range(4, i => { const u = .12 + i * .25, x = k.lerp(270, 480, u), y = k.lerp(-190, 20, u) + 60 * k.sin(u * k.PI); k.at(x, y, .12 * k.osc(t, 2.4, i * .2) - .4 * gust, 1, () => k.blob([[-22, 0, 1], [22, 0, 1], [20, 62], [-20, 58]], [pale, pop, soft, '#5AD1C8'][i])); });
+    k.range(3, i => { const on = k.pulse(t, 34 + i * 1.1, 34.7 + i * 1.1, .2); if (on > 0) k.glow(sx - 284, -418, 360, pale, .9 * on); });
+    g.restore(); k.vignette(deep, .5);
+  },
+};

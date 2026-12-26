@@ -1,0 +1,23 @@
+# idea: flute and bassoon walk out as a dog and its shadow: the same tune, and the big one is twice as slow; at the corner somebody bigger casts his
+# plan: 0 upbeat; 2.6 flute trots, bassoon in long shadow notes; 13 bridge, they get proud, D major; 24.3 stop: cat; bark, she flees up the wall; 34.6 triumph: piano in full stride, tune in unison; 45 a very low shadow falls: G, C; 50.3 halt; the first bar small, alone
+# tune: a cocky upbeat of three, a fourth, a hop back, a tail-wag in dotted notes
+key B major
+meter 4/4
+tempo 108
+start 0.4
+swing .58
+hit 24.3 = 12.1
+hit 34.6 = 17.1
+chords: | N | B | B/D# | E | F#7 | B | D | D/F# | G | A7 | F#7 | N | F#7 | F#dim7 | F#7 | N | B | B/D# | E | E#dim7 | B/F# F#7 | G | C7 | N | F#7 | B |
+f: mf | zh ze F#5e G#5e A#5e | B5q' F#5e' F#5e' ( G#5e. F#5s D#5q' ) | zq D#5e' F#5e' B5q' zq | ( C#6e. B5s G#5e' E5e' ) G#5q' B5q' | ( A#5e. G#5s F#5q' ) ze F#5e G#5e A#5e | B5q' F#5e' F#5e' ( D#6e. C#6s B5q' ) | mf ( A5q. F#5e D5q ) A4e' D5e' | ( F#5q. A5e D6h ) | ( B5q. A5e G5q ) D5e' G5e' | ( E5q. G5e C#6q ) A5q' | cresc F#5e' G#5e' A#5e' C#6e' E6q' zq |
+f: f | Z | E6e'> C#6e' zq E6e'> C#6e' zq | D#6e'> C6e' ze D#6e'> ( C6e A5e F#5e D#5e ) | C#5q' zh. | p zh ze F#5e G#5e A#5e |
+f: f | B5q' F#5e' F#5e' ( G#5e. F#5s D#5q' ) | zq D#5e' F#5e' B5q' D#6q' | ( E6e. D#6s B5e' G#5e' ) B5q' E6q' | ( D6e. B5s G#5q' ) B5q' zq | D#6q' B5e' B5e' ( C#6e. A#5s F#5q' ) | mp B5q' zh. | ( C6e. Bb5s G5q' ) zh | Z | p zh ze F#5e G#5e A#5e | B5q' F#5e' F#5e' B4q' zq |
+r: mp | Z | B2h F#3q F#3q | ( G#3q. F#3e D#3h ) | E3h B3q B3q | ( C#4q. B3e A#3h ) | ( D#4q. C#4e B3q ) F#3q | ( D3h F#3h | A3h ) F#3e' A3e' D4q' | ( G3h B3h ) | ( C#4q. B3e A3q E3q ) | F#3q' A#3q' C#4q' zq |
+r: f | Z | F#2e'> F#2e' zq F#2e'> F#2e' zq | C3e'> A2e' zq zh | zh F#3e' E3e' C#3e' A#2e' | F#2q' zh. |
+r: f | B2q' F#3e' F#3e' ( G#3e. F#3s D#3q' ) | zq D#3e' F#3e' B3q' F#3q' | ( C#4e. B3s G#3e' E3e' ) G#3q' B3q' | ( G#3e. F3s D3q' ) G#3q' zq | B3q' F#3e' F#3e' ( A#3e. G#3s F#3q' ) | mf G2h D3q D3q | ( E3q. D3e Bb2h ) | Z | Z | zh B2q' zq |
+p: p | Z | zq [D#4 F#4]q' zq [D#4 F#4]q' | zq [D#4 F#4 B4]q' zh | zq [E4 G#4]q' zq [E4 G#4]q' | zq [E4 A#4]q' zh | zq [D#4 F#4]q' zq [D#4 F#4]q' | D4e F#4e A4e F#4e D4e F#4e zq | D4e F#4e A4e D5e A4e F#4e zq | D4e G4e B4e G4e D4e G4e zq | C#4e E4e G4e A4e G4e E4e zq | [C#4 E4 A#4]q' zq [C#4 E4 A#4]q' zq |
+p: pp | zq ( E4e F4e E4q ) zq | mp [E4 A#4]q' zh. | [D#4 A4]q' zq zh | mf ( E5e C#5e A#4e F#4e E4q' ) zq | Z |
+p: mf | zq [D#4 F#4 B4]q' zq [D#4 F#4 B4]q' | zq [D#4 F#4 B4]q' zq [F#4 B4]q' | zq [E4 G#4 B4]q' zq [E4 G#4 B4]q' | zq [F4 G#4 B4]q' zq [F4 G#4 B4]q' | zq [D#4 F#4 B4]q' zq [E4 F#4 A#4]q' | p [B3 D4 G4]w | [Bb3 E4 G4]w | Z | Z | zh [D#4 F#4]q' zq |
+p2: p | Z | B2q' zq F#2q' zq | D#3q' zq B2q' zq | E3q' B2q' G#2q' zq | F#2q' zq zq C#3q' | B2q' zq F#2q' D#2q' | D3h A2q F#2q | F#2h. A2q | G2q. D3e G3h | A2h E3q C#3q | F#2q' zq F#2q' zq |
+p2: mf | Z | F#1q'> zh. | Z | Z | Z |
+p2: mf | B1q' zq F#2q' zq | D#2q' zq B2q' zq | E2q' zq B2q' zq | E#2q' zq B2q' zq | F#2q' zq F#1q' zq | f [G1 G2]w> | [C2 C3]w> | [C2 C3]q'> zh. | Z | mp zh B1q' zq |

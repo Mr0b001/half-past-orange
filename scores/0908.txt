@@ -1,0 +1,32 @@
+# idea: the giant's brave march has one bar that hurts; when the tooth is out he still waits for it, and nothing comes
+# plan: 0 march, bassoon; every second bar ends in a stab from above; 19 the small dentist, flute, B minor, very kind; he trembles; 26.9 the pull: two notes a semitone apart, back and forth, higher; 34.2 pop; nothing; 37.6 the march barefoot, softly, with a hole where it hurt; 46 B flat, he dances; 52 the hole once more, he checks it, and a small smile
+# tune: a stride up the chord with a dotted kick, a proud octave, and OW
+key D major
+meter 4/4
+tempo 112
+start 0.4
+hit 26.9 = 13.1
+hit 34.2 = 16.3
+chords: | D | G A7 | A7 | D | G | E7 A7 | D/A A7 | D | Bm | Em7 | A7 | F#7 | A7 | Bb7 | B7 | N | D | G A7 | A7 | D | Bb | Gm | Em7 A7 | D | G A7 | D |
+r: mf | D3q' ( F#3e. A3s ) D4q'> A3q' | ( B3e. D4s ) B3e' G3e' E3q' zq | E3q' ( G3e. A3s ) C#4q'> A3q' | ( F#3e. G3s ) A3e' F#3e' D3q' zq |
+r: mf | G3q' ( B3e. D4s ) G4q'> D4q' | ( E4e. D4s ) B3e' G#3e' A3q' zq | ( A3e. B3s A3e' ) F#3e' ( G3e E3e ) C#3q' | D3q' A2q' D3q' zq |
+r: p | zq B2e' zq B2e' zq | zq E3e' E3e' zh | zq E3e' zq C#3e' zq | zq C#3e' C#3e' ( E3q F#3q ) |
+r: mf | ( G3q G#3q> ) ( G3e G#3q.> ) | ( Ab3q A3q> ) zq ( Ab3e A3e ) | cresc ( A3q A#3q> ) ( B3e C4q C#4e | f D4q'> ) zh. |
+r: p | Z | zh zq A2q' | E3q' ( G3e. A3s ) C#4q' A3q' | ( F#3e. G3s ) A3e' F#3e' D3q' zq |
+r: mf | D3q' ( F3e. Bb3s ) D4q'> Bb3q' | ( G3e. A3s ) Bb3e' D4e' G3q' zq | ( G3e. A3s B3e' ) G3e' ( E3e G3e ) C#3q' | D3q' zh. |
+r: p | ( B3e. D4s ) B3e' G3e' E3q' zq | zh D3q' zq |
+f: mf | Z | zh. Eb6e'> ze | Z | zh. Eb6e'> ze | Z | zh. F6e'> ze | Z | zh. Eb6e'> D6e' |
+f: p | ( F#5q. E5e D5e C#5e B4q' ) | ( G5q. F#5e E5q' ) zq | ( E5q. D5e C#5e B4e A4q' ) | ( C#5q. E5e A#4q' ) zq |
+f: mp | zh ( C#5e D5q.> ) | zh. ( Eb5q> | E5q ) zq cresc ( F#5e G5q G#5e | A5q' ) zh. |
+f: mp | Z | Z | zh ze ( E5e G5q ) | ( F#5q. E5e D5q' ) zq | Z | zq ze ( D5e G5e F5e D5q' ) | ( E5q. D5e C#5e B4e A4q' ) | ( F#5q. E5e ) D5q' zq | Z | zh zq A5q' |
+p: p | zq [F#4 A4]q' zq [F#4 A4]q' | zq [D4 G4]q' [C#4 G4]q' mf [D5 Eb5]e'*> ze | p zq [E4 G4]q' zq [E4 G4]q' | zq [D4 F#4]q' zq mf [D5 Eb5]e'*> ze | p zq [B4 D5]q' zq [B4 D5]q' | zq [G#4 D5]q' [G4 C#5]q' mf [E5 F5]e'*> ze | p zq [D4 F#4]q' zq [E4 G4]q' | [D4 F#4]q' zq [D4 F#4]q' mf [D5 Eb5]e'*> ze |
+p: p | ( B3e D4e F#4q ) zq [D4 F#4]q' | ( B3e E4e G4q ) zq [D4 G4]q' | ( A3e C#4e G4q ) zq [C#4 E4]q' | ( A#3e C#4e E4q ) [A#3 E4]q' zq |
+p: p | ze [E4 A4]e' ze [E4 A4]e' ze [E4 A4]e' [E4 A4]q' | ze [F4 Bb4]e' ze [F4 Bb4]e' zq [F4 Bb4]q' | cresc ze [F#4 B4]e' [F#4 B4]q' ze [A4 D#5]e' [A4 D#5]q' | mf [G#4 D5 F5]q'> zq A6e'> ze zq |
+p: p | D4q' ( F#4e. A4s ) D5q' A4q' | ( B4e. D5s ) B4e' G4e' E4q' zq | zq [E4 G4]q' zq [E4 G4]q' | zq [D4 F#4]q' zh |
+p: mp | zq [F4 Bb4]q' ze [F4 Bb4]e' [F4 D5]q' | zq [G4 Bb4]q' zh | zq [G4 B4]q' zq [E4 G4]q' | zq ( F#4e A4e D5q' ) zq | p zq [D4 G4]q' [C#4 G4]q' zq | zh [D4 F#4]q' zq |
+p2: p | D3q' zh. | Z | E3q' zh. | Z | G3q' zh. | Z | A2q' zh. | Z | B2h. zq | E3h. zq | A2h. zq | F#2h zh | Z4 |
+p2: p | D3q' zq A2q' zq | G2q' zq A2q' zq | Z2 | Bb2q' F3q' Bb2q' zq | G2q' D3q' zh | Z4 |
+b: mf | D2q' zq A2q' zq | G2q' zq A2q' zq | A2q' zq E2q' zq | D2q' F#2q' D2q' zq | G2q' zq D2q' zq | E2q' zq A2q' zq | A2q' zq A1q' zq | D2q' A1q' D2q' zq |
+b: p | Z4 | mp A1q' zq A1q' zq | Bb1q' zq Bb1q' zq | cresc B1q' zq B1q' C2e' C#2e' | mf D2q'> zq D2e'> ze zq |
+b: p | Z2 | A1q' zq E2q' zq | D2q' F#2q' A2q' zq | mp Bb1q' zq F2q' zq | G2q' zq D2q' Bb1q' | E2q' zq A1q' zq | D2q' zq F#2q' zq | p G2q' zq A1q' zq | zh D2q' zq |
+# heard: a brave heavy march with a stab of pain in it, a kind small voice, a long pull, pop, and then the same march smiling at the gap

@@ -1,0 +1,20 @@
+# idea: his lullaby is quite plain; after every phrase she fastens one more small ornament to it, and he walks home wearing them all, with dignity
+# plan: 0 bassoon lullaby in three, the kalimba clips two notes into every breath; 18.2 he sleeps: a third lower, she has the tune, light runs over the ceiling; 27 waking, two coins; 36.2 home: the lullaby with all its hair clips, the piano walks; 51.2 a wrong floor, the small question, this time twice, and the door
+# tune: a fifth up, a long lean one step above, back; then dotted steps down to bed
+key D major
+transpose -1
+meter 3/4
+tempo 92
+start 0.5
+hit 18.2 = 10.1
+hit 36.2 = 19.1
+hit 51.2 = 27.1
+chords: | D | D/F# | G A7 A7 | D | Bm | F#m | Em7 A7 A7 | D | A7 | Bb | F/A | Gm7 C7 C7 | F | Gm/D | A7 | D | G Gm Gm | A7 | D | D/F# | G A7 A7 | F#7 | Bm | Gm6/Bb | D/A | A7 | Bb | A7 | D |
+r: mf | ( D3q A3q. B3e | A3h F#3q ) | ( G3q. F#3e E3q | F#3q D3h ) | ( B2q F#3q. G3e | F#3h C#3q ) | ( E3q. D3e C#3q | D3h. ) | dim ( E3h. ) | pp Bb2h. | A2h. | ( G2h C3q ) | F2h. | Z | mp zh A2q' | zq D3q'> F#3q' | Z | ( C#3q E3q G3q ) |
+r: mf | ( D3q A3q A3s B3s A3e | A3q. ) F#3e' A3e' F#3e' | ( G3q A3e G3e F#3e E3e | F#3q A#2q ) C#3e' E3e' | ( B2q F#3q. G3e ) | ( Bb3q. A3e G3q ) | ( A3q. F#3e D3q ) | ( E3q. D3e C#3q ) | p ( D3h. ) | zq ( E3q C#3q ) | D3q'> zh |
+k: mp | Z | zh A4e' B4e' | Z | zh A4e' B4e' | A4q' zh | zq F#4e' A4e' F#4q' | Z | zh A4e' B4e' | A4e' B4e' C#5e' E5e' C#5q' | mf ( Bb3q F4q. G4e | F4h C4q ) | ( D4q. C4e E4q | F4q C4h ) | p zq G4e' Bb4e' G4q' | zq A4e' G4e' E4q' | F#4q' zh | Z2 |
+k: p | Z2 | zh A4e' B4e' | A#4q' zh | zq F#4e' B4e' D5q' | D5e' E5e' D5q' zq | Z | zq B4e' A4e' G4q' | mf A4e' B4e' A4q' zq | p A4e' B4e' A4q' zq | F#4q' zh |
+p: p | zq [F#4 A4]q' [F#4 A4]q' | zq [F#4 A4]q' zq | ( B4q. A4e G4q ) | zq [F#4 A4]q' zq | zq [D4 F#4]q' [D4 F#4]q' | [C#4 F#4]q' zh | ( G4q. F#4e E4q ) | zq [F#4 A4]q' zq | Z | pp ( D5e F5e Bb5e F5e D5q ) | ( C5e F5e A5e F5e C5q ) | ( Bb4e D5e G5e E5e C5q ) | ( A4e C5e F5q ) zq | mp ( D5q. Bb4e G4q ) | ( C#5q. A4e G4q ) | zq [F#4 A4 D5]q' [F#4 A4 D5]q' | ( B4q D5q Bb4q ) | [G4 C#5]q' zh |
+p: p | zq [F#4 A4]q' zq | zh [F#4 A4]q' | zq [G4 B4]q' zq | zq [E4 A#4]q' [E4 A#4]q' | zq [D4 F#4]q' zq | [E4 G4]q. ze zq | ( F#4e A4e D5e F#5e A5q ) | ( G5q E5q C#5q ) | pp ~[D4 F4 Bb4]h. | ~[C#4 G4]h. | ~[D4 F#4 A4]q zh |
+p2: p | D2e A2e F#3q A2q | F#2e D3e A3q D3q | G2e D3e B3q C#3q | D2e A2e F#3e A3e D4q | B1e F#2e D3q B2q | F#2e C#3e A3q C#3q | E2e B2e G3q A2q | D2e A2e F#3q A2q | A1e E2e C#3e G3e A3q | pp Bb1e F2e D3e F3e Bb3q | A1e F2e C3e F3e A3q | G1e D2e Bb2q C3q | F2e C3e A3e C4e A3q | p D2e G2e D3q Bb2q | A1e E2e C#3q zq | D2q zh | G2q zq Bb2q | A2q zq A1q |
+p2: p | D2q' A2q' D3q' | F#2q' D3q' A2q' | G2q' D3q' A2q' | F#2q' C#3q' A#2q' | B1q' F#2q' D3q' | Bb1q' G2q' E3q' | A1q' F#2q' D3q' | A1q' G2q' C#3q' | pp Bb1h. | A1h zq | D2q' zh |

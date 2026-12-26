@@ -1,0 +1,26 @@
+# idea: the chef sings his menu and gets the last note wrong every evening; the mouse in the lift has tasted everything and puts in the right one
+# plan: 0 milonga, C minor: bassoon, proud, last word a half step too low; 9.7 plucked violin: the right one, and the whole tune, neatly; 21.5 the lift goes up, the bass climbs by half steps, nibbles and swallows; 30 upstairs the lid is lifted: A flat major, the piano serves the tune on silver; 38 the chef again; 42.6 next dish, both at once; 51 he gets stuck before the last word; 54 she takes it with her
+# tune: two steps up and a proud lean, a step back; last word: the wall next to the door
+key C minor
+meter 4/4
+tempo 106
+start 0.5
+hit 21.5 = 10.1
+hit 30.0 = 14.1
+hit 42.6 = 20.1
+hit 54.0 = 25.1
+chords: | Cm | Cm | Fm6 | G7 | Cm | Cm | Fm6 | G7 | Cm | Cm | Db | Ddim7 | Eb7 | Ab | Ab/C | Bbm7 | Eb7 | Fm6 | G7 | Cm | Cm/Bb | Fm6/Ab | G7 | N | C |
+r: mf | zh ze ( G2e C3e D3e | Eb3q.> D3e C3q' ) G3q' | ( Ab3q.> G3e F3e ) D3e' ze F3e' | ( B2e D3e F3e Ab3e ) G3q' F#3q'>* | Z | Z2 | zh zq p ( B2e D3e | C3q' ) zq zh | Z |
+r: p | zq ze Db3e' zh | Z | zh zq ( Bb2e Db3e | C3q' ) zq zh | Z | zh zq ( F3e Db3e | Eb3q' ) zq zh | mf ze ( C3e F3e G3e Ab3q.> G3e | F3e' D3e' ) ze B2e' D3q' F#3q'>* |
+r: mf | ze ( G2e C3e D3e Eb3q.> D3e | C3e' ) ze G3q' ze ( Bb3e G3e E3e | F3q. Eb3e D3q' ) C3q' | ( B2e D3e F3e Ab3e' ) ze F3e' D3e' B2e' | mp ( D3e B2e ) zq p F#2q' zq | Z |
+v: p | Z3 | zh zq ze G4e'> | mf ze ( F#4s G4s ) C5e' D5e' Eb5q'> ze D5e' | C5e' ze G5q' ze Eb5e' C5e' ze | Ab5q'> ze G5e' F5e' D5e' ze F5e' | B4e' D5e' ze Ab5e' F#5s' G5s' ze zq | zq Eb5e' D5e' C5q' ze G4e' |
+v: mp | C5s' C5s' B4s' C5s' ze Eb5e' ze G4e' zq | Db5s' Db5s' C5s' Db5s' ze F5e' zh | ze D5e' F5s' F5s' E5s' F5s' ze Ab5e' zq | G5e' ze Eb5e' Db5e' ze Bb4e' ze G4e' | Ab4q' zq zh | zh zq p ze C5e' | Db5e' ze zq zh | zq ze Eb5e' Db5e' ze G4e' ze | Ab4e' ze zq zh | zq ze mp G4e' zq ze G4e'> |
+v: mf | C5q' zq zq ze D5e' | Eb5q'> ze D5e' C5e' ze Bb4e' ze | ze C5e' Eb5e' F5e' Ab5q'> ze G5e' | F5e' D5e' ze B4e' D5e' ze zq | zh zq ze p F#4s' G4s'> | C5e' ze G4e' ze C5e' ze zq |
+p: p | ze [Eb4 G4]e' ze [Eb4 G4]e' zh | ze [Eb4 G4]e' zq ze G4e' zq | ze [D4 Ab4]e' zq ze ( C5e Ab4e F4e ) | ze [D4 F4]e' zq [D4 F4]e' ze zq | ze [C4 Eb4]e' zq ze Eb4e' [C4 Eb4]e' ze | zq ze [C4 Eb4]e' zq [C4 Eb4]e' ze | ze [C4 D4]e' zq ze [Ab3 D4]e' zq | zq [B3 F4]e' ze [B3 F4]e' ze zq | ze [Eb4 G4]e' zq zh |
+p: p | zq ( G4e Eb4e ) zq [C4 Eb4]e' ze | zq ( Ab4e F4e ) ze [Db4 F4]e' zq | zh zq ( Ab4e B4e | cresc ze [Db4 G4]e' [Db4 G4]e' ze ( Bb4e C5e Db5e Eb5e |
+p: mf | ( F5e. Eb5s Ab5q.> G5e Eb5q ) | ( C5e Eb5e Ab5e. G5s F5e Eb5e ) C5q' | ( Bb4e. C5s Db5q. F5e Ab5q | G5e. F5s Db5e Bb4e G4q ) zq | p zq ze [D4 Ab4]e' zh | ze [D4 F4]e' zq ze F4e' zq |
+p: p | ze [Eb4 G4]e' ze [Eb4 G4]e' ze G4e' zq | ze [Eb4 G4]e' zq [E4 G4]e' ze ze G4e' | ze [D4 Ab4]e' ze [D4 Ab4]e' zh | ze [D4 F4]e' zq ze [D4 F4]e' zq | [B3 F4]e' ze zq zh | zq pp [E4 G4]e' ze [E4 G4]q zq |
+p2: mp | C2q. G2e' zq C3q' | C2q. G2e' zq Eb2q' | F2q. C3e' zq D3q' | G2q. D3e' G2q' zq | C2q. G2e' zq C3q' | C3q' ze G2e' zq Eb2q' | F2q. C3e' zq F2q' | G2q' ze D2e' G1q' B1q' | C2q' zq zh |
+p2: p | C2q. G2e' zq C3q' | Db2q. Ab2e' zq Db3q' | D2q. Ab2e' zq B2q' | cresc Eb2q. Bb2e' Eb3q' Eb2q' | mf Ab1q. Eb2e' C3q' Eb2q' | C2q. Ab2e' zq Eb3q' | Bb1q. F2e' Db3q' F2q' | Eb2q. Bb2e' zq Eb2q' | p F2q. C3e' zq D3q' | G2q' zq G1q' zq |
+p2: mp | C2q. G2e' zq C3q' | Bb1q. G2e' zq Bb2q' | Ab1q. F2e' zq Ab2q' | G1q' ze D2e' G2q' zq | G1q' zq zh | zh pp C2q zq |
+# heard: a pompous singer always misses his last note, and something tiny on tiptoe rides up and down, nibbles, corrects him and leaves with the note

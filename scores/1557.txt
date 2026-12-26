@@ -1,0 +1,24 @@
+# idea: she looks for a dog through binoculars, and the music looks for his motif: a fifth up, one step back. Each find has one wrong note: a bag, a bronze, a stranger in minor. When she lowers the glass, the right three notes trot past
+# plan: 0 the motif, wrong, twice; 5 promenade, skipping; 14 the bag again; 19 the bronze: E flat, noble, a pigeon hops on its head; 28.6 right brown, wrong dog: the promenade in G minor, bassoon; 42 major again, quicker looks; 51 the true motif; four small wet steps go on round the corner
+# tune: skipping fourths, up and down, then a long note that leans over the parapet
+key G major
+meter 4/4
+tempo 104
+start 0.5
+hit 28.6 = 13.1
+ped beat
+chords: | N | N | G | C/G | G | Am7 D7 | G/B | D7 | Eb | Ab/Eb | Eb | D7 | Gm | Cm/G | Gm | Ab | D7 | D7 | G | C/G | G/B | Am7 D7 | G | N |
+r: mf | D3q' A3q'> G#3q'* zq | D3q' A3q'> G#3e'* G#3e'* zq | Z4 | zh D3q' A3q'> | G#3q'* G#3q'* zh | ( Eb3q. Bb3e Bb3h ) | ( Ab3q. C4e Eb4h ) | ( D4q. C4e Bb3q ) G3q' | F#3q'> zh. |
+r: mf | G3e' C4e' G3q' A3e' D4e' Bb3q' | ( Eb4q.> D4e C4q' ) G3e' C4e' | Bb3e' D4e' G3q' Bb3e' Eb4e' D4q' | ( C4q. Ab3e Eb3q' ) zq | D3q' A3q'> G#3q'* zq | p zh D3q' A3q'> |
+r: mp | ( G3h. A3q | G3q. E3e C3q ) zq | ( D3q. G3e B3q ) D4q' | ( C4q. A3e F#3q ) zq | f D3q' A3q'> G3q'> zq | Z |
+p: mf | Z | zh zq D4e' D4e' | G4e' C5e' G4q' A4e' D5e' B4q' | ( E5q.> D5e C5q' ) A4e' C5e' | B4e' D5e' G4q' B4e' E5e' D5q' | ( C5q. A4e F#4q' ) zq | G4e' C5e' G4q' A4e' D5e' B4q' | C5e' B4e' A4e' G4e' F#4q' zq |
+p: p | [G4 Bb4 Eb5]q zh zq | zh C6g Bb5e' Ab5e' zq | [G4 Bb4]q zq C6g Bb5e' G5e' ze Bb5e' | [F#4 C5]q'> zq A5e' F#5e' D5q' |
+p: p | [Bb4 D5]q' zq zq [Bb4 D5]q' | zq [C5 Eb5]q' ze G5e' Eb5e' zs C5s' | [Bb4 D5]q' zq zq [G4 Bb4]q' | zq [Ab4 C5]q' ( Eb5e C5e Ab4q' ) | [F#4 C5]q' zq zq A5e' F#5e' | mp ( D5e E5e F#5e A5e C6q ) A5e' F#5e' |
+p: f | G5e' C6e' G5q' A5e' D6e' B5q' | ( E6q.> D6e C6q' ) A5e' C6e' | B5e' D6e' G5q' B5e' E5e' D5q' | ( C5q. E5e D5q' ) F#4q' | mf [B3 D4 G4]q' zh [B3 D4 G4]q' | Z |
+p2: p | Z2 | G2q' [B3 D4]q' D3q' [B3 D4]q' | G2q' [C4 E4]q' zq [C4 E4]q' | G2q' [B3 D4]q' D3q' zq | A2q' [G3 C4]q' D3q' zq | B2q' [B3 D4]q' G2q' zq | D3q' zq D2q' zq |
+p2: p | [Eb2 Bb2]h Eb3h | [Eb2 C3]h Ab3h | [Eb2 Bb2]h [G3 Bb3]h | [D2 C3]q'> zh. |
+p2: p | G2q' [D3 Bb3]q' zq [D3 Bb3]q' | G2q' [Eb3 C4]q' zq [Eb3 C4]q' | G2q' [D3 Bb3]q' zq D3q' | Ab2q' [Eb3 C4]q' Ab2q' zq | D3q' zq C3q' zq | D2q' D2e' D2e' A2q' C3q' |
+p2: mf | G2q' [B3 D4]q' D3q' [B3 D4]q' | G2q' [C4 E4]q' E3q' [C4 E4]q' | B2q' [B3 D4]q' G2q' [B3 D4]q' | A2q' [G3 C4]q' D3q' [C4 F#4]q' | G2q' zh G1q' | Z |
+b: mp | Z2 | G2q zq D2q zq | G2q zq E2q G2q' | G2q D2q' B1q D2q' | A2q E2q' D2q F#2q' | G2q zq G2q G2q' | G2q' G2q' zh | Eb2h. Bb1q | Ab2h. Eb2q | Eb2h Bb1h | D2q'> zh. |
+b: mp | G2q zq D2q zq | C3q zq G2q zq | G2q D2q' Bb1q D2q' | Ab2q Eb2q' C2q zq | D2q zh. | D2q' D2e' D2e' A1q' zq |
+b: mf | G2q D2q' B1q D2q' | C2q E2q' G2q E2q' | B1q D2q' G2q D2q' | A2q E2q' D2q F#2q' | G2q' zh D2q' | mp G2e' D2e' G2e' D2e' G2q'> zq |

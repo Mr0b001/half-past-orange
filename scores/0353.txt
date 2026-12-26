@@ -1,0 +1,33 @@
+# idea: dig, swing, uuup, and what he throws up comes down again next to him, a little lower; the whole song sinks a tone with every shift, and only when the glass is turned does the sand fall upwards and he may sit
+# plan: 0 the bass digs in seven; 2.2 bassoon, work song, B minor, sand runs down the piano; 9.3 a tone lower, A minor, the bass has the shovel; 16.3 the other hours, G major and B flat, piano in threes; 30.3 the song has holes; 35 only sand, then nothing; 39 run!; 46.4 turned: B major, everything the other way up; 53 one last grain, and he spits in his hands
+# tune: two digs, a swing, and a long throw; then two steps back and down
+key B minor
+transpose -1
+meter 7/8
+tempo 120
+start 0.5
+ped half
+hit 39.0 = 23.1
+hit 46.4 = 28.1
+hit 54.6 = 33.1
+chords: | Bm | Bm | D/A | G | F#7 | Am | C/G | F | E7 | G | D/F# | Em7 | A7 | Bb | F/A | Gm6 | F#7 | Bm | Bm | G7 | F#7 | N | Bm | D7 | F7 | G#dim7 | F#7 | B | E/B | B | C7 | F#7 | B |
+r: mf | Z | B2e' B2e' ( D3e F#3e ) B3q.> | A3e' F#3e' ( E3e D3e ) F#3q. | G2e' B2e' ( D3e G3e ) B3q.> | A#3e' F#3e' ( E3e C#3e ) F#2q' ze | p zq A2e' ze zq. | zh ( G3e E3e C3e ) | zq A2e' ze ( C3e A2e F2e' ) | zq ( E3e D3e ) B2q' ze |
+r: p | Z | zh ( F#3q. | G3q. E3h ) | ( C#3q. E3q ) zq | Z | zh ( C4q. | Bb3q. G3h ) | ( E3q. C#3q ) zq |
+r: mp | B2e' B2e' zq ( F#3q. | F#3q ) zq zq. | B2e' ze zq ( F3q. | E3q. ) zh | Z |
+r: f | B2e' B2e' ( D3e F#3e ) B3q.> | D3e' D3e' ( F#3e A3e ) C4e' A3q'> | F3e' F3e' ( A3e C4e ) Eb4q.> | zq D4e' B3e' ( G#3e B3e F3e' ) | ( C#4q.> A#3e ) F#3q' ze |
+r: mf | B3e' B3e' ( G#3e F#3e ) D#3q. | E3e' G#3e' ( B3e C#4e ) G#3q. | dim ( F#3h D#3q. ) | p ( E3h_ E3q. | E3q C#3q ) A#2q' ze | B2e' B2e' zq zq. |
+p: p | Z | zh ( F#5s E5s D5s C#5s B4e' ) | Z | zq ze ( D6s B5s G5s F#5s D5s B4s G4e' ) | zh ( E5s C#5s A#4s G4s F#4e' ) | zq [C4 E4]e' ze ( D5s C5s B4e A4e' ) | zq [E4 G4]e' ze zq. | zq [C4 F4]e' zq ( A4s F4s C4e' ) | zq [D4 G#4]e' ze [D4 G#4]q' ze |
+p: mf | ( B4q. D5q G5q | F#5q. E5q D5e' ) ze | ze ( G4e B4e E5h_ | E5q D5e C#5h ) | ( D5q. F5q Bb5q | A5q. G5e F5q. ) | dim ze ( D5e E5e D5q Bb4q | C#5q. A#4h ) |
+p: p | zh ( D5s C#5s B4s A4s F#4e' ) | zh ( B5s A5s F#5s D5s B4e' ) | zh ( D5s B4s G4s F4s D4e' ) | pp ( E5e C#5e A#4e G4e ) ( F#4e E4e C#4e' ) | Z |
+p: mf | F#4e' ze F#4e' ze ( B4s D5s F#5s B5s D6e' ) | [F#4 C5]e' ze [F#4 C5]e' ze zq. | A4e' ze A4e' ze ze ( F5e A5e' ) | cresc ( G#5s F5s D5s B4s G#4e' ) ze [F4 B4 D5]q' ze | f [A#4 C#5 E5]q.'> [A#4 C#5]e' [A#4 C#5]q' ze |
+p: p | ( B4s C#5s D#5s F#5s G#5s A#5s B5e' ) zq. | zq ( G#4s B4s C#5s E5s G#5e' ) zq | ( F#4s G#4s A#4s B4s D#5s F#5s A#5e' ) zq. | [E4 G4 Bb4]h ( C5s E5s G5s Bb5s C6e' ) | zh [E4 A#4]q' ze | zh F#5e' D#5e' B4e' |
+p2: p | Z | Z | zq [F#3 A3]e' ze [F#3 A3]q' ze | Z | zq A#3e' ze zq. | Z | zh [C3 G3]q' ze | Z | Z |
+p2: p | G2e D3e B3q D3q. | zq D3e A3q D3q | E2e B2e G3q. B2q | zq C#3e G3q E3q | Bb2e F3e D4q F3q. | zq C3e A3q F3q | G2e D3e Bb3q. E3q | zq C#3e E3q A#3q |
+p2: p | zq [D3 F#3]e' ze zq. | Z | zq [D3 F3]e' ze zq. | Z | Z |
+p2: mf | Z | Z | Z | Z | [F#2 E3]q.'> zh |
+p2: p | [B2 F#3]h zq. | [B2 G#3]h zq. | [B2 F#3]h zq. | [C3 G3]h. ze | [F#2 C#3]h zq. | zq [D#3 F#3]e' ze zq. |
+b: mf | B1e' B1e' F#2q' B1q. | B1q' F#2q' B2q. | A1q' D2q' A2q. | G1q' D2q' G2q. | F#1q' C#2q' F#2q. | A1e' A1e' ( C2e E2e ) A2q.> | G2e' E2e' ( D2e C2e ) E2q. | F1e' A1e' ( C2e F2e ) A2q.> | G#2e' E2e' ( D2e B1e ) E2q' ze |
+b: p | G1q. zh | F#1q. A1h | E2q. zh | A1q. E2h | Bb1q. zh | A1q. C2h | G1q. Bb1h | F#1q. C#2h |
+b: mp | B1e' B1e' zq B1q. | zh F#1q. | G1e' ze zq G1q. | F#1q. zh | p zh F#1q' ze |
+b: f | B1q' F#2q' B1e' F#2e' B1e' | D2q' A2q' D2e' A2e' D2e' | F2q' C3q' F2e' C3e' F2e' | G#2q' D2q' G#1e' B1e' D2e' | F#1q.'> F#1e' F#2q' ze |
+b: mp | B1h F#2q. | B1h E2q. | B1h F#2q. | C2h G2q. | F#1q C#2q F#2q' ze | B1e' B1e' ze B1e' zq. |

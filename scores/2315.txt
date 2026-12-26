@@ -1,0 +1,21 @@
+# idea: three strokes and a breath, bar after bar; when he turns on his back the breath comes first and the strokes fall out of it by themselves
+# plan: 0 cello hums it on the dry tiles over a rocking left hand; 9 the flute, high under the glass roof; 17 he stops, crouches, a held seventh; 19 dive: C minor in full motion, cello strokes, piano wake; 28 A flat, D flat; 37.7 on his back: C major, the tune turned round, flute, then cello under it; 51 a minor four, 54 C
+# tune: three quavers up by step, a leap to a long note; the next bar three quavers down and a long rest for the lungs; at the end everything the other way round
+key C minor
+meter 6/8
+tempo 96
+start 0.5
+hit 19.0 = 11.1
+hit 37.7 = 21.1
+chords: | Cm | Bb/D | Cm/Eb | G7 | Ab | Eb/G | Fm7 | G7 | Cm | G7/B | Cm | Bb/D | Ab/C | Eb/Bb | Ab | Eb/G | Db/F | Fm6 | Cm/G | G7 | C | F/A | G7/B | C | Am | Dm7 | Fm6/Ab | C/G G7 | C |
+s: mf | ( C4e D4e Eb4e G4q. ) | ( F4e Eb4e D4e Bb3q. ) | ( C4e D4e Eb4e C4q. ) | ( B3e C4e D4e G3q. ) | p Z | ( Bb3q. Eb4q. ) | ( C4q. Ab3q. ) | ( B3e C4e D4e F4q. ) | ( Eb4e D4e C4e G3q. ) | F4h. |
+s: f | ( C4e D4e Eb4e G4q. ) | ( F4e Eb4e D4e Bb3q. ) | ( C4e D4e Eb4e Ab4q. ) | ( G4e F4e Eb4e Bb3q. ) | mf ( Ab3q. C4q. | Bb3q Ab3e G3q. ) | ( Ab3e Bb3e Db4e F4q. | F4q Eb4e D4q C4e ) | f ( C4e D4e Eb4e G4q. ) | ( G4e F4e D4e B3q ) ze |
+s: mp | Z3 | zq. zq G3e | ( C4q. A3e B3e C4e ) | ( D4q. A3e B3e C4e ) | ( D4q. C4e B3e Ab3e ) | ( G3q. F3q. ) | E3h. |
+f: p | Z4 | mp ( Ab5e Bb5e C6e Eb6q. ) | ( D6e C6e Bb5e G5q. ) | ( Ab5e G5e F5e C5q. ) | D5q. zq. | Z2 | Z | zq. mf ( F5e Eb5e D5e ) | C5q. zq. | zq. ( G5e Ab5e Bb5e ) | ( Ab5e Bb5e C6e Eb6q. ) | ( D6e C6e Bb5e G5q. ) | F5q. zq. | zq. ( Ab5e G5e F5e | Eb5q. ) zq. | Z |
+f: mf | ( G5q. E5e D5e C5e ) | ( A5q. F5e E5e D5e ) | ( B5q. G5e F5e D5e ) | ( C6q. G5e F5e E5e ) | ( A5q. E5q C5e ) | ( F5q. D5e E5e F5e ) | mp ( Ab5q. F5e Eb5e D5e ) | ( E5q. D5e C5e B4e ) | C5h. |
+p: p | zq. zq [G4 C5]e' | zq. zq [F4 Bb4]e' | zq. zq [G4 C5]e' | zq. [F4 B4]e' zq | zq. zq [Eb4 C5]e' | zq. [G4 Bb4]e' zq | zq. zq [Eb4 Ab4]e' | zq. ( G5e F5e D5e ) | zq. zq [Eb4 G4]e' | ~[F4 B4 D5]q. ( G5s F5s D5s B4s G4s F4s ) |
+p: mp | ze ( G4e C5e Eb5q. ) | ze ( F4e Bb4e F4q ) ze | ze ( Ab4e C5e Eb5q. ) | ze ( G4e Bb4e Eb5q ) ze | p zq. zq [Eb4 C5]e' | zq. [Eb4 G4]e' zq | ze ( Ab4e Db5e F5q Db5e ) | ze ( Ab4e C5e D5q. ) | cresc ( C5s Eb5s G5s Eb5s C5s G4s ) ( Eb5e C5e G4e ) | ( F5s D5s B4s D5s B4s G4s ) F4q. |
+p: p | zq. zq [E4 G4]e' | zq. zq [F4 C5]e' | zq. [F4 B4]e' zq | ze ( E4e G4e C5q ) ze | zq. zq [E4 A4]e' | ze ( F4e A4e C5q. ) | ze ( F4e Ab4e D5q. ) | [E4 G4]q. F4q. | ze ( G4e C5e E5q. ) |
+p2: p | C3q G2e C3q. | D3q Bb2e D3q. | Eb3q G2e Eb3q C3e | G2q D3e F3q. | Ab2q Eb3e C3q Ab2e | G2q Eb3e Bb2q G2e | F2q C3e Ab2q F2e | G2q D3e G2q. | C3q G2e Eb2q C2e | B1h. |
+p2: mp | C2e G2e C3e Eb3q. | D2e Bb2e F3e Bb3q. | C2e Ab2e Eb3e Ab3q Eb3e | Bb1e G2e Eb3e G3q. | Ab1q Eb2e C3q Eb2e | G1q Eb2e Bb2q. | F1e Db2e Ab2e F3q. | F1e C2e Ab2e D3q. | G1e Eb2e C3e G3q Eb3e | G1q D2e G2q. |
+p2: p | C2e G2e E3e G3q. | A2e F3e C4e F3q. | B2e F3e D4e G3q. | C3e G3e E4e zq. | A2e E3e C4e A3q. | D3e A3e F4e zq. | Ab2e F3e D4e Ab3q. | G2q E3e G2q F3e | C2q G2e C3q. |

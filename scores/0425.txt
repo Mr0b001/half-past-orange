@@ -1,0 +1,19 @@
+# idea: five bars to a turn, and the fifth is always dark; each time somebody else answers out of the dark bar, and the last one is so large that it needs the whole tune
+# plan: 0 first turn, flute; dark bar, a low sea; 10.5 second turn, A minor, piano, the flute answers late; 20.5 third turn, E flat, cello and flute; 30.5 fourth, thinner, the dark bar grows to two; 42.5 the whale: cello, the tune broad and low, the light only circles over it; 54.5 home
+# tune: long, short, long, falling; the same a step lower; then a climb to the bright fourth and a rest
+key C lydian
+meter 6/8
+tempo 90
+start 0.5
+transpose -1
+chords: | C | G/B | D7/A | G | Gsus2 | Am | Em/G | F#m7b5 | B7 | Em | Eb | Bb/D | F7/C | Bb | Bb7 | Abmaj7 | Gm7 | Fm7 | G7sus4 | G7 | G7 | C | Am7 | Fmaj7 | Fm6 | C/G | G7 | C |
+f: mf | ( E5q G5e D5q. ) | ( D5q G5e B4q. ) | ( A4q C5e F#5q E5e ) | D5h. | Z | p zq. ( E5q C5e | B4q. ) zq. | zq. ( A5q F#5e | D#5q. B4q. ) | zq. mf ( G5q B4e | G4q. ) ( Bb4q Eb5e ) | F5q. ( D5q Bb4e ) | ( A4q C5e Eb5q. ) | D5q. zq. | zq. ( D5q F5e ) |
+f: mp | ( C5q Eb5e G4q. ) | ( Bb4q D5e F4q. ) | ( Ab4q C5e Eb5q D5e ) | C5h. | Z | Z | p zq. ( G5q E5e | C5q. ) zq. | zq. ( A5q E5e | F5q. D5q. ) | zq. ( G5q E5e | F5q. D5q B4e ) | E5q. zq. |
+p: p | ze G4e C5e E5q. | ze G4e B4e D5q. | ze F#4e C5e zq. | ze G4e B4e D5e B4e G4e | Z | mf ( C5q E5e B4q. ) | ( B4q E5e G4q. ) | ( F#4q A4e E5q C5e ) | B4h. | Z |
+p: p | ze G4e Bb4e Eb5q. | ze F4e Bb4e D5e Bb4e F4e | ze F4e A4e zq. | ze F4e Bb4e D5q. | [Ab4 D5]q. zq. | ze G4e C5e Eb5e C5e G4e | [F4 Bb4 D5]q. zq. | ze Eb4e Ab4e C5q. | [F4 C5]h. | pp ( B4q D5e F4q. ) | Z |
+p: pp | ze G5e E5e C5e G4e E4e | ze A5e E5e C5q. | ze F5e C5e A4e F4e C4e | ze D5e C5e Ab4q. | ze G5e E5e C5e G4e E4e | [F4 B4]q. [F4 B4]q. | E5q G5e E5q' ze |
+p2: p | C3e G3e E4e G3q. | B2e G3e D4e G3q. | A2e F#3e C4e F#3q. | G2e D3e B3e D3q. | pp [G1 G2]h. | p A2e E3e C4e E3q. | G2e E3e B3e E3q. | F#2e C3e A3e C3q. | B2e F#3e A3e D#4q. | pp [E2 B2]h. |
+p2: p | Eb2e Bb2e G3e Bb2q. | D2e Bb2e F3e Bb2q. | C2e A2e Eb3e F3q. | Bb1e F2e D3e F2q. | pp [Bb1 F2]h. | Ab1e Eb2e C3e Eb2q. | G2e D3e F3e Bb3q. | F2e C3e Ab3e C3q. | G2h. | [G1 D2]h. | Z |
+p2: pp | C2q. G2q. | A1q. E2q. | F2q. C3q. | F2q. Ab2q. | G2q. C2q. | G1q. D2q. | C2q. G2e C2q' |
+s: mf | Z4 | p ( G2q. D3q. | E3h. ) | Z2 | zq. ( A3q F#3e | G3q. ) zq. | mf ( G3q Bb3e F3q. ) | ( F3q Bb3e D3q. ) | ( C3q Eb3e A3q G3e ) | F3h. | Z | pp ( Eb3h. | D3h. ) | ( C3h. | D3h. ) | zq. ( B2q D3e ) | cresc ( F3q. G3q A3e ) |
+s: f | ( E3h. | G3q. D3q. ) | ( C3q. F3q. | Ab3q. F3q D3e ) | ( E3q. C3q. ) | ( D3q G3e B2q. ) | C3h. |

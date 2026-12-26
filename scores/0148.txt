@@ -1,0 +1,27 @@
+# idea: one proud tune in one block; the ice cracks in the middle of its second line, and from then on its two halves live a semitone apart and the hole between them grows
+# plan: 0 late slow swing in E minor, piano in block chords over a walking bass; 9.1 CRACK in the middle of a word, nobody breathes; 14 the first half in E minor (piano), the second half in F minor (bassoon), a small hole between them, then a larger one; 27 the ice rolls: they have changed sides; 33 through the glass the tune stands on its head, warm, G major; 46.7 a hand closes: one tune, both voices, one breath; 53 it melts
+# tune: a high lean and two steps down, a hole; then a shuffle round one note and a sinking; the lean is a chord as thick as ice
+key E minor
+transpose -1
+meter 4/4
+tempo 72
+swing .64
+start 0.4
+hit 9.1 = 3.3
+hit 46.7 = 15.1
+chords: | Em | Am7 B7 | Em N | N Em | Em | Bbm6 C7 | Em | Bbm6 C7 | Fm | Am7 B7 | G Cmaj7 | G/B D7 | Cm6 | B7 | G Em | Am7 B7 | Em |
+# the proud one
+p: mf | [G4 B4 E5]q.> D5e [E4 G4 B4]q' ze G4e | ( A4e C5e B4e A4e F#4q' ) zq | [G4 B4 E5]q.> D5e ff [F4 B4 E5 Bb5]q'>* zq | Z |
+p: mp | [G4 B4 E5]q. D5e [G4 B4]q' zq | p zq [Db4 G4]e' ze zq [E4 Bb4]e' ze | mp [G4 B4 E5]q. D5e B4q' zq | Z | p zq [C4 Ab4]e' ze zq ze G4e | mp zq ( A4e C5e B4e A4e F#4q' ) |
+p: mp | ( [B3 G4]q. A4e [E4 C5]q' ) ze E5e | ( D5e B4e C5e D5e F#5q' ) zq | dim ( [Eb4 G4]q. A4e [Eb4 C5]q' ) ze Eb5e | ( D#5e B4e C5e D#5e F#5q' ) zq |
+p: mf | [G4 B4 E5]q.> D5e [E4 G4 B4]q' ze G4e | dim ( A4e C5e B4e A4e F#4q. ) D#4e | p E4h ~[G3 B3 E4]h |
+# the other one
+r: mp | Z | Z | Z | Z | zh zq ze Ab3e | ( Bb3e Db4e C4e Bb3e G3q' ) zq | Z | zq ( Bb3e Db4e C4e Bb3e G3q' ) | mf F4q. Eb4e C4q' zq | Z |
+r: p | Z | ( B3e G3e A3e B3e D4q' ) zq | zh zq ze C4e | ( B3e G3e A3e F#3e D#4q' ) zq |
+r: mp | ( G3q. B3e G3q' ) ze E3e | dim ( F#3e A3e G3e F#3e D#3q. ) F#3e | p G3q' zh. |
+# the night outside
+b: p | E2q G2q' B1q E2q' | A1q' C2q B1q' D#2q | E2q G2q' zh | zh zq pp B1q' | p E2q G2q' B1q E2q' | Db2q' Bb1q C2q' E2q | E2q D2q' B1q G1q' | Bb1q' Db2q C2q' G1q | F1q' Ab1q C2q' F2q | A1q' C2q B1q' F#1q |
+b: p | G1q D2q' C2q E2q' | B1q D2q' A1q D2q' | C2q G1q' Eb2q C2q' | B1q F#1q' B1q D#2q' | G2q' D2q E2q' B1q | A1q' C2q B1q' zq | pp E2q zh. |
+# the ice
+g: p | Z2 | zh E7s'>* Bb6s' ze zq | Z4 | Z4 | Z6 |
+# heard: a proud tune in a bar cracks in the middle; its halves drift apart in two keys, stand on their head, and a hand holds them together at the end

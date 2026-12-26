@@ -1,0 +1,24 @@
+# idea: one mazurka seen through four sweet wrappers: green A major, red D minor, sleepy blue D flat, and at last clear glass, F, where nothing has to be coloured
+# plan: 0 paper crackles, then the tune, nobody knows why; 15 crackle, red: the piano has it, the flute burns above; 29.5 crackle, blue: slow, low, yawning; 44 crackle, clear: F major, both; 54 the first bar alone, slower
+# tune: a dotted kick, back, and a stamp on the third beat; the next bar stamps on the second
+key F major
+meter 3/4
+tempo 125
+start 0.5
+hit 15.0 = 11.1
+hit 29.5 = 21.1
+hit 44.0 = 31.1
+ped none
+chords: | N | E7 | A | E | D | A | A | D/A | E7 | A | N | A7 | Dm | A7 | Gm | Dm | Dm | Bb | A7 | Dm | N | Ab7 | Db | Ab | Gb | Db | Db/F | Gb | Ab7 | Db | N | C7 | F | G/F | Bb | F | F/A | Gm7 C7 | F |
+f: mf | Z | zq zq E5q' | E5e. F#5s E5q' A5q'> | G#5e F#5e E5h> | D5e. E5s D5q' F#5q'> | E5e D5e C#5h> | E5e. F#5s E5q' C#6q'> | B5e A5e F#5h> | E5e. D5s C#5q' B4q'> | A4q' zh |
+f: f | Z | zq zq A5q | ( D6h A5q | C#6h. ) | ( Bb5h D6q | A5h. ) | zq F5e A5e D6q'> | zq D6e Bb5e F5q'> | ( G5q E5q C#5q ) | D5q' zh |
+f: p | Z2 | ( Ab4q. Bb4e Ab4q | Eb5h. ) | ( Gb4q. Ab4e Bb4q | F5h. ) | ( Ab4q. Bb4e Ab4q | Gb5h Eb5q ) | ( C5q. Bb4e Gb4q ) | F4h zq |
+f: f | Z | zq zq C5q' | C5e. D5s C5q' F5q'> | B4e D5e G5h> | Bb5e. C6s Bb5q' D6q'> | C6e Bb5e A5h> | C6e. Bb5s A5q' F5q'> | G5q' E5q' zq | mp C5e. D5s C5q F5q |
+p: mp | ze E6e' D6s' B5s' ze G#5e' ze | [G#4 D5]q' zh | p zq [C#4 E4]q' [C#4 E4]q' | zq [B3 E4]q' zq | zq [A3 D4]q' [A3 D4]q' | zq [A3 C#4]q' zq | zq [C#4 E4]q' [C#4 E4]q' | zq [D4 F#4]q' zq | zq [B3 D4]q' [G#3 D4]q' | [A3 C#4]q' zh |
+p: mf | ze C#6e' Bb5s' G5s' ze E5e' ze | [G4 C#5]q' zh | [F4 A4]e. Bb4s [F4 A4]q' [F4 D5]q'> | C#5e Bb4e [E4 A4]h> | [D4 G4]e. A4s [D4 G4]q' [D4 Bb4]q'> | A4e G4e [D4 F4]h> | [F4 A4]e. Bb4s [F4 A4]q' [D5 F5]q'> | E5e D5e [F4 Bb4]h> | [E4 A4]e. G4s [C#4 E4]q' [C#4 G4]q'> | [D4 F4]q' zh |
+p: pp | ze C6e' zq Gb5e' ze | [C5 Gb5]q' zh | ze ( F5e Ab5e Db6e Ab5e F5e ) | ze ( C5e Eb5e Ab5e Eb5e ) ze | ze ( Db5e Gb5e Bb5e Gb5e Db5e ) | ze ( F5e Ab5e Db6e Ab5e ) ze | ze ( Db5e F5e Ab5e F5e Db5e ) | ze ( Db5e Gb5e Bb5e ) zq | ze ( C5e Gb5e Ab5e Gb5e ) ze | ze ( F5e Db5e Ab4e ) zq |
+p: mf | ze G5e' E5s' C5s' ze Bb4e' ze | [E4 Bb4]q' zh | p zq [A3 C4 F4]q' [A3 C4 F4]q' | zq [B3 D4 F4]q' [B3 D4]q' | mp [D4 G4]e. A4s [D4 G4]q' [F4 Bb4]q'> | A4e G4e [C4 F4]h> | zq [A3 C4 F4]q' [A3 C4]q' | [Bb3 D4 F4]q' [Bb3 E4]q' zq | Z |
+p2: p | Z | E3q' zq E2q' | A2q' zh | G#2q' E2q' zq | F#2q' zq D2q' | A2q' E2q' zq | C#3q' zq A2q' | A2q' D3q' zq | E2q' zq E2q' | A2q' E2q' A1q' |
+p2: p | Z | A2q' zq C#3q' | D3q [A3 D4]q' zq | A2q [G3 C#4]q' [G3 C#4]q' | G2q [G3 Bb3]q' zq | D3q [F3 A3]q' [F3 A3]q' | D3q' zq C3q' | Bb2q [F3 Bb3]q' zq | A2q' zq A2q' | D3q' A2q' D2q' |
+p2: p | Z | Ab2q' zh | Db3h Ab2q | C3h Ab2q | Bb2h Gb2q | Ab2h Db3q | F2h Ab2q | Gb2h Bb2q | Ab2h C3q | Db3h zq |
+p2: mp | Z | C3q' zq C2q' | F2q' zh | F2q' G2q' zq | Bb2q' zq G2q' | F2q' C3q' zq | A2q' zq F2q' | G2q' C3q' zq | Z |

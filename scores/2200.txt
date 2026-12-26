@@ -1,0 +1,25 @@
+# idea: the tower bell counts them back: it gives the first beat, they dance on the others; without the glasses nobody sees the notes, so in the middle one hand has to feel for them
+# plan: 0 the bell is the bass, A flat, a slow fox on tiptoe; accordion, the flute answers inside its long note; 7.5 lamp out, softer, closer; 13 flute leads; 22 bell over, the left hand walks; 32.4 his hand in the dark: piano alone, E major, the tune felt note by note, one wrong and put right; 44.5 the two pairs click, two notes of glass; accordion and flute in sixths, A flat; 54 they stop one step before the end, and then make it
+# tune: a short one and a long leap of a sixth, two steps sinking; the second time the leap opens wider
+key Ab major
+meter 4/4
+tempo 114.3
+start 1.2
+hit 32.4 = 16.1
+hit 44.5 = 22.1
+chords: | Ab | Ab | Fm7 | Bbm7 | Eb7 | Ab/C | Db | Bbm7 Eb7 | Ab | Ab7 | Db | Dbm6 | Ab/C F7 | Bbm7 Eb7 | Ab | E | C#m7 | A | F#m7 B7 | E | Eb7 | Ab | Fm7 | Bbm7 Eb7 | Fb | Ab |
+a: mp | Z | zq ( Eb4e C5q.> Bb4e Ab4e | F4q ) zq zh | zq ( F4e Db5q.> C5e Bb4e | G4q ) zq zh | p ze ( G4e Ab4e Eb5q. Db5e C5e | Ab4e Bb4e ) ze F4e' zh | ( Db5q. C5e ) ze ( Bb4e G4e F4e | Eb4q' ) zq zh |
+a: p | zh ze [Eb4 Gb4]e' zq | [F4 Ab4]q' zq zh | ze [Fb4 Ab4]e' zq [Fb4 Ab4]q' zq | zh zq [Eb4 A4]q' | ze ( Db4e F4e Ab4e ) ( G4e F4e ) zq | Eb4q' zq zh | Z5 | Z |
+a: mp | zq ( Eb4e C5q.> Bb4e Ab4e | ( F4e Ab4e ) Eb5q> C5e Ab4e ) zq | ( Db5q. C5e Bb4e G4e ) zq | pp zh ( Cb5e Bb4e Ab4q ) | ze ( Bb4e Ab4q ) zh |
+f: p | Z2 | zq ze ( C5e Eb5e Ab5q. | F5q' ) zq zh | zq ( Bb4e Db5e G5q. F5e | Eb5q' ) zq zh | zh ze ( Ab5e F5e Db5e | Bb4q' ) zq zh | mp zq ( Eb5e C6q.> Bb5e Ab5e |
+f: mp | Gb5q. F5e Eb5q' ) zq | zq ( F5e Db6q. C6e Ab5e | Bb5e Ab5e Fb5q' ) zq ( Db5e Eb5e | C5e Eb5e Ab5q ) ze ( G5e F5e Eb5e | Db5q. F5e Bb5e Ab5e G5e F5e | Eb5q' ) zq zh | Z5 | zh zq p ( Bb4e Db5e |
+f: mp | C5q' ) ( C5e Ab5q.> G5e F5e | Ab5q' ) zq ze ( G5e F5e Eb5e | F5q. Ab5e G5e Eb5e ) zq | pp zh ( Ab5e Gb5e Fb5q ) | ze ( G5e Ab5q ) zh |
+g: pp | Z20 | Z | Ab6e' Eb7e' zq zh | Z3 | Z |
+p: pp | zq [C4 Eb4]q' ze [C4 Eb4]e' zq | zq [Eb4 G4]e' ze zh | zq [C4 Eb4]q' zq [C4 Eb4]q' | zq [Ab3 Db4]q' zh | zq [G3 Db4]q' ze [G3 Db4]e' zq | zq [Ab3 C4]q' zh | zq [Ab3 Db4]e' ze ze [Ab3 F4]e' zq | zq [Ab3 F4]q' zq Db4q' | zq [C4 Ab4]q' ze [C4 Ab4]e' zq |
+p: p | ( C5e Bb4e Gb4q' ) zh | zq Ab4q' ze [F4 Db5]e' zq | zq [Ab4 Bb4]q' zh | zq [Eb4 Ab4]e' ze zh | zq [F4 Ab4]q' zq [Db4 G4]q' | zq [Eb4 C5]q' zq ( Eb4e G4e |
+p: p | G#4q. ) ze zq ( B4e G#5e_ | G#5q. F#5e E5q ) zq | zq ( B4e A5q.> G#5e E5e | C#5q ) zq ( D#5e E5e F#5q | ( Ab5e* G#5e ) ) B4q zq ( E5q | Db5q. C5e Bb4e G4e ) zq |
+p: p | [C4 Eb4]q' zq ze [C4 Eb4]e' zq | zq [Eb4 Ab4]q' zh | zq [Ab3 F4]e' ze zq [G3 Db4]q' | pp zq [Ab3 Cb4 Fb4]q zh | zq [Ab3 C4 Eb4]h zq |
+p2: pp | zh Eb3q' zq | zq zq Eb3q' zq | F2q' zq zq C3q' | zh Bb2q' F2q' | Eb2q' zq zh | zh C3q' Eb3q' | Db2q' zq Ab2q' zq | Bb2q' zq Eb2q' zq | zh Eb3q' zq | Ab2q' zq Gb2q' zq |
+p2: p | F2q' Ab2q' Db3q' zq | Fb2q' zq Db3q' Ab2q' | Eb2q' C3q' F2q' A2q' | Bb2q' zq Eb2q' G2q' | Ab2q' Eb2q' C2q' zq | pp ( E2e B2e G#3h ) zq | ( C#2e G#2e E3h ) B2q | ( A1e E2e C#3h ) zq | ( F#2e C#3e A3q ) ( B1e F#2e D#3q ) | ( E2e B2e G#3h ) zq | ( Eb2e Bb2e G3h ) zq |
+p2: p | Ab2q' Eb3q' C3q' zq | F2q' zq C3q' Eb2q' | Bb1q' F2q' Eb2q' zq | pp [Fb2 Cb3]h zh | zq [Ab1 Eb2]h zq |
+# heard: a clock strikes and an old dance starts between its strokes; the light goes out, one hand feels its way, two glasses click, and they are dancing again

@@ -1,0 +1,27 @@
+# idea: a waltz of a gnat round one lamp, the note B, which blinks in the piano; twice she comes down a semitone beside it, the third time exactly on it; then somebody puts the note out
+# plan: 0 the lamp blinks; 2.6 flute, first circuit in E minor; 14.4 down on C, beside; 16 second in G minor, higher; 28 skids over B flat; 31 third, low and tired, a turn through F; 40 engine off; 42.2 touchdown, B, E major, a few proud steps; 45 the bassoon is the thumb; 47.6 pressed; dark; 49 the waltz without a lamp
+# tune: one long, one short, one long, a leap up and a loop; each time round it falls a little nearer to the lamp
+key E minor
+meter 3/4
+tempo 168
+transpose -1
+start 0.5
+hit 14.4 = 14.1
+hit 42.2 = 40.1
+hit 47.6 = 45.1
+ped bar
+chords: | Em | Em | Em | Em | B7 | Em | Am | Am | B7 | Em | F#m7b5 | B7 | B7 | Cmaj7 | Cmaj7 | Gm | Gm | D7 | Gm | Cm | Eb | F7 | F7 | Bb | F7 | Bb | B7 | B7 | Em | Em | Am | Am | F | F | F#m7b5 | B7 | B7 | B7 | N | E | E | B7 | E | A | F7 | N | Em | Em | Am6 | B7 | Em |
+f: mp | Z2 | ( G5q. F#5e E5q | B5h' ) ( A5e G5e | F#5q. E5e D#5q | E5q B4q' ) zq | ( C6q. B5e A5q | E5h' ) ( C5e E5e | D#5q. F#5e A5q | G5q E5q' ) zq | ( A5e G5e E5q C5q' ) | ( A5q. F#5e D#5q | A4e B4e D#5e F#5e D#5q | C5q'> ) zh | Z |
+f: mp | ( Bb5q. A5e G5q | D6h' ) ( C6e Bb5e | A5q. G5e F#5q | G5q D5q' ) zq | ( C6q. Bb5e G5q | Eb5h' ) ( G5e Bb5e | A5q. G5e F5q | C6q A5q' ) zq | ( F5e D5e Bb4q' ) zq | ( Eb5q. C5e A4q | Bb4e'> ) Bb4e' ( A4e G4e F#4q' ) | Z2 |
+f: p | ( G4q. F#4e E4q | B4h' ) ( A4e G4e | C5q. B4e A4q | E5h' ) ( D5e C5e | mp A5q. G5e F5q | C5q A4q' ) zq | ( E5q. D5e C5q | D#5q F#5q' ) zq | dim ( A5q. F#5e D#5q | C5q.* D#5e C5q* ) | Z | mf B4e'> ze zh | ( G#5q. F#5e E5q | B5q' ) ( A5e F#5e ) D#5q' | E5q' B4q' zq | zq C#5e' E5e' zq | Z2 |
+f: p | ( G5q. F#5e E5q | B5h' ) ( A5e G5e | dim F#5q. E5e C5q | D#5q ) ( F#4q A4q | G4h ) zq |
+r: p | Z20 | Z6 | Z | Z4 | Z8 | Z2 | zh ( E2e F#2e | G#2q. A2e B2q | C3q.* C#3e E3q | mf F2q'> ) zh | Z2 | p zh ( B2e E3e | C3q' ) zh | Z | zq E3e' E2e' zq |
+p: mp | zq B4e' ze B4e' ze | zq B4e' ze zq | zq [G4 B4]e' ze [G4 B4]e' ze | zq [G4 B4]e' ze zq | zq [A4 B4]e' ze zq | zq [G4 B4]e' ze B4e' ze | zq [E4 A4]e' ze [E4 A4]e' ze | zq [E4 A4]e' ze zq | zq [F#4 A4]e' ze zq | zq [E4 G4]e' ze B4e' ze | zq [E4 A4]e' ze zq | zq [D#4 A4]e' ze zq | Z | zq B4e'> ze B4e'> ze |
+p: p | zq B4e' ze zq | zq [D4 G4]e' ze [D4 G4]e' ze | zq [D4 G4]e' ze zq | zq [C4 F#4]e' ze [D4 A4]e' ze | zq [Bb3 G4]e' ze zq | zq [Eb4 G4]e' ze [Eb4 G4]e' ze | zq [G4 Bb4]e' ze zq | zq [Eb4 A4]e' ze zq | zq [C4 F4]e' ze [Eb4 A4]e' ze | zq [D4 F4]e' ze zq | zq [Eb4 F4]e' ze zq | Z | zq B4e'> ze B4e'> ze | zq B4e' ze zq |
+p: pp | zq [B4 E5]e' ze zq | Z | zq [E4 A4]e' ze zq | ( A5q. G5e E5q' ) | zq [F4 C5]e' ze zq | ( A5q. G5e F5q' ) | zq [A4 E5]e' ze zq | zq [F#4 A4]e' ze zq | zq [F#4 B4]e' ze zq | Z | zq B4e' ze zq | mf [G#4 B4 E5]e'> ze G#5s' B5s' E6e' zq | p zq [G#4 B4]e' ze [G#4 B4]e' ze | zq [F#4 A4]e' ze zq | zq [G#4 B4]e' ze zq | zq [E4 A4]e' ze zq | Z3 |
+p: pp | zq [G4 B4]e' ze zq | zq [E4 A4]e' ze zq | zq [D#4 A4]e' ze zq | [E4 B4]h zq |
+p2: p | E2q' zh | E2q' zh | E2q' zq B2q' | E3q' zh | B2q' zq F#2q' | E2q' zq G2q' | A2q' zq E3q' | A2q' zh | B2q' zq F#2q' | E2q' zh | F#2q' zq A2q' | B2q' zh | B1q' zh | C2q'> zh | Z |
+p2: p | G2q' zq D3q' | G2q' zq Bb2q' | D2q' zq A2q' | G2q' zh | C3q' zq G2q' | Eb2q' zq Bb2q' | F2q' zq C3q' | F2q' zh | Bb2q' zq F2q' | A2q' zh | Bb2q' zh | Z2 |
+p2: pp | E2h B2q | E3h zq | A2h E3q | A2h zq | F2h C3q | F2h A2q | F#2h C3q | B2h zq | B1h F#2q | B1h zq | Z | mp E2q'> zh | E2q' zq B2q' | B1q' zq F#2q' | E2q' zh | A1q' zh | [F1 F2]q'> zh | Z |
+p2: pp | E2q zq B2q | E2h zq | A2h zq | B1h zq | E2h zq |
+# heard: something tiny waltzes round a blinking light, misses, slips, sits down at last; a big thumb, a click, and it waltzes on in the dark

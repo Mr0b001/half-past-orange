@@ -1,0 +1,22 @@
+# idea: a sneeze is a promise: twice the whole stop holds its breath and blesses it, and twice it does not come; it comes in the middle of a polite sentence, when nobody is listening any more
+# plan: 0 flute gavotte on tiptoe, D major, the bassoon has a tickle in every hole; 10 it climbs by half steps, "bless you"; 17 nothing, it sinks; 19 relief: F major, bassoon sings; 28.6 the tune with the tickle in it, second climb, higher; 40 cut; 41 "as I was saying ..."; 43.3 the sneeze; 48 everybody is wearing somebody else's tune; 53 not again
+# tune: two quick steps up, a dotted turn, a drop of a fourth; the tickle is a half step up and a held breath; bless you: a third down
+key D major
+meter 2/4
+tempo 100
+start 0.5
+hit 17.0 = 15.1
+hit 43.3 = 37.1
+chords: | D | D | D | D/F# | A7 | Bm | G | E7 | E7/G# | A7 | B7 | C#7 | B7/D# | B7 | N | D | F | F/A | Bb | C7 | F/A | Dm | Gm7 | C7 | D | D/F# | A7 | Bm G#dim | N | N | N | N | N | N | D | D/F# | N | N | N | N | D | D/F# | A7 | Bm | N | D |
+f: mf | Z | zq ze ( A4s B4s | D5e. C#5s B4e' ) A4e' | F#5q' ze ( E5s F#5s | G5e. F#5s E5e' ) C#5e' | D5q' ze ( A4s B4s | B4e. C#5s D5e' ) E5e' | ( D5e. B4s G#4q' ) | Z | zq p F#5e' D#5e'* | Z | Z | mf ze A5e'> F#5q | zq A5e' F#5e' | Z2 |
+f: p | Z | ze ( F5s G5s A5e' F5e' ) | Z | ze ( E5s F5s G5e' ) ze | Z | ze ( D5s E5s F5e' ) A5e' | Z | zq ze mf ( A4s B4s | D5e. C#5s B4e' ) A4e' | F#5q' ze ( E5s F#5s | G5e. F#5s E5e' ) C#5e' | D5e' ze zq | Z | Z |
+f: f | ze Bb5e'> G5q | zq Bb5e' G5e' | ze B5e'> G#5q | Z | p ( D5e. C#5s B4e' ) A4e' | F#5q' ze ( E5s F#5s | ff C6e'> ) zq. | Z | p ze ( A5s F5s D5s B4s G#4e' ) | Z | Z | ze A5e' F#5q' | Z | ze A5e' F#5q' | Z | Z |
+r: mp | Z3 | zq ( D3e D#3e' ) | Z | zq ( E3e F3e' ) | Z | zq ( F#3e G3e' ) | ( G#3q A3e' ) ze | ( A3q A#3e' ) ze | cresc ( B3q. C4e* | C#4q. D4e* | D#4h_ | D#4h ) | p ( D4e C#4e B3e A3e | F#3q' ) zq |
+r: mf | ( F3q. A3e | C4h ) | ( D4q. Bb3e | G3q ) C4e' Bb3e' | ( A3q. C4e | F4h ) | ( D4q. Bb3e | E3q' ) zq | p zq ( D3e D#3e' ) | zq ( E3e F3e' ) | zq ( F#3e G3e' ) | ( G#3e A3e' ) ( A#3e B3e' ) |
+r: mp | cresc ( C4q C#4q | D4q. ) B3e' | ( E4h_ | E4q F4q_ | F4h | f F#4q' ) zq | Z | zq. p ( E4s F4s | ff D2q'> ) zq | Z2 | zq ze mp ( A2s B2s | D3e. C#3s B2e' ) A2e' | F#3q' ze ( E3s F#3s | G3e. F#3s E3e' ) C#3e' | D3q' zq | pp zq ( D3e D#3e' ) | Z |
+p: p | ze [F#4 A4]e' ze [F#4 A4]e' | ze [F#4 A4]e' zq | ze [F#4 A4]e' zq | ze [F#4 A4]e' ze A4e' | ze [G4 A4]e' ze [G4 A4]e' | ze [F#4 B4]e' zq | ze [D4 G4]e' ze [D4 G4]e' | ze [D4 G#4]e' zq | [D4 G#4]e' ze zq | [E4 G4]e' ze zq | pp [D#4 A4]e' ze [D#4 A4]e' ze | cresc [F4 B4]e' ze [F4 B4]e' [F4 B4]e' | mp [F#4 A4]e' ze A4e' A4e' | [F#4 A4 B4]q zq | Z | p zq [F#4 A4]e' ze |
+p: p | ze [A4 C5]e' zq | ze [A4 C5]e' zq | ze [F4 Bb4]e' ze [F4 Bb4]e' | ze [E4 Bb4]e' zq | ( A4e C5e ) F5q' | ze [F4 A4]e' zq | ( Bb4e D5e ) G5q' | ze [G4 Bb4]e' zq | ze [F#4 A4]e' ze [F#4 A4]e' | ze A4e' zq | ze [G4 A4]e' zq | [F#4 B4]e' ze [F4 B4]e' ze |
+p: p | cresc [F#4 D5]e' ze zq | [F#4 D5]e' ze [F#4 B4]e' ze | [C#5 E5]e' ze [C#5 E5]e' ze | mf [C#5 E5]e' [C#5 E5]e' [B4 F5]e' [B4 F5]e' | f ( G#4s B4s F5s B4s G#4s B4s F5s B4s | [A4 C5 F#5]q'> ) zq | pp ze [F#4 A4]e' zq | ze A4e' zq | ff [E4 F4 A#4 B4]e'> zq. | Z3 | p ze [F#4 A4]e' zq | ze [F#4 A4]e' zq | ze [G4 A4]e' ze [G4 C#5]e' | [F#4 B4]e' ze zq | Z | [F#4 A4 D5]e' zq. |
+p2: p | D3e' ze A2e' ze | D3e' ze zq | D3e' ze A2e' ze | F#2e' ze zq | A2e' ze E2e' ze | B1e' ze F#2e' ze | G2e' ze zq | E2e' ze B2e' ze | G#2e' ze zq | A2e' ze zq | pp B2e' ze F#2e' ze | cresc C#2e' ze G#2e' ze | mp D#2e' ze F#2e' A2e' | B2q zq | Z | p D2e' ze zq |
+p2: p | F2e' ze C3e' ze | A2e' ze zq | Bb1e' ze F2e' ze | C2e' ze zq | A1e' ze F2e' ze | D2e' ze A2e' ze | G2e' ze zq | C2e' ze C#2e' ze | D2e' ze A2e' ze | F#2e' ze zq | A1e' ze E2e' ze | B1e' ze G#1e' ze |
+p2: p | cresc A1e' ze A#1e' ze | B1e' ze zq | C#2e' ze zq | mf C#2e' ze D2e' ze | f D2e' D2e' D2e' D2e' | D#2q'> zq | pp D2e' ze zq | F#2e' ze zq | ff [A#1 B1 F2]e'> zq. | Z3 | p D2e' ze zq | F#2e' ze zq | A1e' ze E2e' ze | B1e' ze zq | Z | D2e' zq. |

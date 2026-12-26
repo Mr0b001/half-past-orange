@@ -1,0 +1,20 @@
+# idea: a hunter in five-four: three sly steps and a freeze of two beats; the moth fills every freeze with a ring, a little nearer each time, until she sits in the hole itself and he does not know how to go on
+# plan: 0 the bass creeps, piano holds its breath with him; 10 rings of the flute; 20 C major, she waltzes, he turns his head; 32.9 she sits on his nose: silence, then the piano thinks the tune cross-eyed; 47.4 the tongue: missed; 49 off she goes, laughing; 53 he creeps on
+# tune: a long step, a quick one, a long one, and stop; the next bar steps back the same way
+key Ab major
+meter 5/4
+tempo 120
+start 0.4
+hit 32.9 = 14.1
+hit 47.4 = 19.4
+chords: | Ab6 | Ab6 | E7 | Eb7 | Ab6 | Fm7 | E7 | Eb7 | C | C/E | F | Fm6 | G7 | G7 | Ab6 | Ab6 | E7 | Eb7 | A7 | A7 | Ab6 | Ab6 |
+b: f | ( Ab2q. Bb2e C3q ) Eb3q'> zq | ( C3q. Bb2e Ab2q ) F2q'> zq | ( E2q. F#2e G#2q ) D3q'> zq | ( Db3q. Bb2e G2q ) Eb2q'> zq | ( Ab2q. Bb2e C3q ) F3q'> zq | ( Eb3q. C3e Ab2q ) F2q'> zq | ( E2q. F#2e G#2q ) E3q'> zq | ( Db3q. Bb2e G2q ) Eb2q'> zq |
+b: p | C2h. G2h | E2h. C3h | F2h. A2h | F2h. D2h | G2h. D2h | G1q' zh zh | Z | mp zh. F2q' zq | zh. B1q' zq | zh. Bb1q' zq | zh. f A1q'> zq | Z | mf ( Ab2q. Bb2e C3q ) Eb3q'> zq | p ( C3q. Bb2e Ab2q' ) zh |
+f: mf | Z | zh. ze ( C5e Eb5e F5e | Ab5q' ) zh zh | zh. ze ( Db5e Eb5e G5e | C6q' ) zh ( C5e3 Eb5e3 Ab5e3 C6e3 Ab5e3 Eb5e3 | C5q' ) zh ( Ab5e3 C6e3 Eb6e3 C6e3 Ab5e3 F5e3 | G#5q' ) zh ( B4e3 E5e3 G#5e3 B5e3 G#5e3 E5e3 | Db5q' ) zh ( G5e3 Bb5e3 Db6e3 Bb5e3 G5e3 D5e3 |
+f: f | E5h ) G5e C6e ( B5q G5q ) | ( E5h ) G5e C6e ( E6q C6q ) | ( A5h ) C6e F6e ( E6q C6q ) | ( Ab5h ) C6e D6e ( C6q Ab5q ) | dim ( G5e3 B5e3 G5e3 F5e3 G5e3 F5e3 D5q ) ( F5e3 G5e3 F5e3 D5e3 F5e3 D5e3 ) |
+f: p | B4h' zh. | Z | zh. ze ( C5e3 Db5e3 C5e3 ) ze | Z | zh. ( Db5e3 Eb5e3 Db5e3 ) zq | Z |
+f: f | ( G5e3 C#6e3 E6e3 C#6e3 G5e3 E5e3 ) C#5e' E5e' G5e' ze A5q'> | mp zh. ze ( C5e Eb5e F5e | Ab5q' ) zh zh |
+p: p | zh. [C4 F4]q' [C4 F4]q' | zh. [C4 F4]q' zq | zh. [D4 G#4]q' [D4 G#4]q' | zh. [Db4 G4]q' zq | zh. [C4 F4]q' [C4 F4]q' | zh. [C4 Eb4]q' zq | zh. [D4 G#4]q' [D4 G#4]q' | zh. [Db4 G4]q' zq |
+p: p | ze ( E4e G4e C5e E5e C5e ) zh | ze ( G4e C5e E5e G5e E5e ) zh | ze ( A4e C5e F5e A5e F5e ) zh | ze ( Ab4e D5e F5e Ab5e F5e ) zh | ze ( B4e D5e F5e ) zq zh | Z |
+p: mf | ( Ab4q. Bb4e C5q ) Eb5q' zq | ( C5q. Bb4e Ab4q ) F4q' zq | ( E4q. F#4e G#4q ) D5q' ( F#5q | Db5q. Bb4e G4q ) Eb4q' zq | cresc ( E4e G4e A4e C#5e E5e G5e ) f [G4 C#5 G5]q'> zq | p zh. [G4 C#5]q' zq | zh. [C4 F4]q' [C4 F4]q' | zq zh ~[D4 G4 Bb4 F5]h |
+p2: p | Z8 | Z6 | ( [Ab2 Eb3]h. C3h ) | ( [F2 C3]h. Ab2h ) | ( [E2 B2]h. D3h ) | ( [Eb2 Bb2]h. G2h ) | [A1 A2]h. [A1 A2]q'> zq | Z3 |

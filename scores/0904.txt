@@ -1,0 +1,31 @@
+# idea: the lift hurries upwards in a village dance; the cat on the counterweight sinks in a habanera and does not hurry; once in the minute they are on the same note, look at each other, and afterwards each hums what the other had
+# plan: 0 the door; 2.6 flute, D major, from below; 6 pizzicato, lazy, from the very top; each verse the flute starts higher and the cat lower; 26 a half step apart; 29.6 the same A, everybody holds the breath; 31.7 F major, the flute sings the cat's tune, the cat tries the dance on soft paws; 40.3 D, both tunes at once, as far apart as they go; 48.9 the door, birds; 53 the cat is not finished
+# tune: two quick steps and two hops, a jump to the top, tumbling home; the cat: long-short on one note, a half step down and back, and a sigh of a third
+key D major
+meter 2/4
+tempo 112
+start 0.5
+hit 29.6 = 28.1
+chords: | D | A7 | D | Bm G | A7 | D | D | Bm | Em | G | Em | D A7 | E7 | A | A7 | Bm | E7 | A | F#m | E7 | A | Em | Em | F#7 | N | N | N | N | N | F | F | Gm | Gm | C7 | F | F | A7 | D | Bm G | A7 | D | Gm | Eb | D/A | A7 | D | G/D | D | Gm/D | D | A7 | D |
+f: mf | Z2 | ( D4s E4s F#4e' ) A4e' F#4e' | B4e' A4e' D5q' | ( C#5s B4s A4e' ) G4e' E4e' | F#4e' A4e' D4q' | Z3 | ( G4s A4s B4e' ) D5e' B4e' | E5e' D5e' G5q' | ( F#5s E5s D5e' ) C#5e' A4e' | B4e' D5e' E5q' | Z4 |
+f: mf | ( A4s B4s C#5e' ) E5e' C#5e' | F#5e' E5e' A5q' | ( G#5s F#5s E5e' ) D5e' B4e' | C#5e' E5e' A4q' | Z3 | p ( E4s F#4s G4e' ) zq | G#4q' zq | Z | pp ( A4h_ | A4h ) |
+f: mp | ( A4e. A4s G#4e A4e | C5q. ) A4e | ( Bb4e. Bb4s A4e Bb4e | D5q. ) Bb4e | ( C5e. C5s B4e C5e | F5q. D5e | C5e. A4s G4e F4e | dim E4h ) |
+f: mf | ( D5s E5s F#5e' ) A5e' F#5e' | B5e' A5e' D6q' | ( C#6s B5s A5e' ) G5e' E5e' | F#5e' A5e' D5q' | ( G5s A5s Bb5e' ) D6e' Bb5e' | ( G5e' Eb5e' ) Bb5q' | ( A5s G5s F#5e' ) A5e' D5e' | E5e' G5e' C#5q' | D5q' zq |
+f: p | zq ( B5s A5s G5e' ) | F#5q' zq | zq ( Bb5s A5s G5e' ) | F#5q' zq | Z | Z |
+v: mp | Z5 | zq ze A5e' | A5e.' A5s' G#5e' A5e' | F#5q' ze F#5e' | G5e.' G5s' F#5e' G5e' | E5q' zq | Z2 | zq ze E5e' | E5e.' E5s' D#5e' E5e' | C#5q' ze C#5e' | D5e.' D5s' C#5e' D5e' | B4q' zq | Z3 |
+v: mp | zq ze B4e' | B4e.' B4s' A#4e' B4e' | G4q' ze G4e' | A#4e.' A#4s' B4e' C#5e' | p zq zs C5s' B4e' | zq Bb4q' | Z | A4q' zq | zq ze pp A4e' |
+v: p | Z | A3s' Bb3s' C4e' F4e' C4e' | Z | Bb3s' C4s' D4e' G4e' D4e' | E4q' zq | zq ze C4e' | F4e' E4e' ze D4e' | C#4q' ze C#4e' |
+v: mp | D4e.' D4s' C#4e' D4e' | B3q' ze B3e' | C#4e.' C#4s' B3e' C#4e' | A3q' ze A3e' | Bb3e.' Bb3s' A3e' Bb3e' | G3q' ze G3e' | A3e.' A3s' G#3e' A3e' | C#4q' zq | Z |
+v: p | Z2 | zq ze D4e' | D4e.' D4s' C#4e' D4e' | A3q' ze G3e' | D4q' zq |
+p: mf | [F#4 A4 D5]q' zq | [E4 G4 C#5]q' zq | p ze [F#3 A3]e' zq | ze [F#3 B3]e' ze [G3 B3]e' | ze [G3 C#4]e' ze [G3 C#4]e' | ze [F#3 A3]e' zq | [A3 D4]q zq | ze [B3 D4]e' zq | [B3 E4]q zq |
+p: p | ze [G3 D4]e' ze [G3 D4]e' | ze [G3 B3]e' ze [B3 E4]e' | ze [A3 D4]e' ze [G3 C#4]e' | ze [G#3 D4]e' zq | [A3 C#4]q zq | ze [G3 C#4]e' zq | [F#3 B3]q zq | ze [G#3 D4]e' ze [G#3 D4]e' |
+p: p | ze [A3 E4]e' zq | ze [A3 C#4]e' ze [A3 C#4]e' | ze [B3 D4]e' ze [G#3 D4]e' | ze [A3 C#4]e' zq | [G3 B3]q zq | ze [G3 B3]e' ze [G3 B3]e' | [E3 A#3]q zq | Z2 | Z | Z | Z |
+p: pp | ze [C4 F4]q. | Z | ze [D4 G4]q. | Z | ze [E4 Bb4]q. | zq ( A4e C5e ) | ze ( A4e F4e ) ze | [C#4 G4]q ( A4s B4s C#5e' ) |
+p: mp | ze [F#4 A4]e' zq | ze [F#4 B4]e' ze [G4 B4]e' | ze [E4 G4]e' ze [G4 C#5]e' | zq ze [F#4 A4]e' | ze [G4 Bb4]e' zq | ze [G4 Bb4]e' ze [G4 Bb4]e' | ze [F#4 A4]e' zq | ze [G4 A4]e' ze [E4 G4]e' | mf [F#4 A4 D5]q' zq |
+p: pp | [G4 B4]q zq | [F#4 A4]q zq | [G4 Bb4]q zq | [F#4 A4]q zq | [E4 G4 C#5]q' zq | ~[F#4 A4 D5]h |
+p2: mp | D2q' zq | A1q' zq | p D2e' ze A2e' ze | B2e' ze G2e' ze | A2e' ze E2e' ze | D2e' ze A2e. A2s | D2e. A2s D3e A2e | B1e. F#2s B2e F#2e | E2e. B2s E3q |
+p2: p | G2e' ze D3e' ze | E2q' zq | D3e' ze A2e' ze | E2e' ze B2e. B2s | A2e. E3s A3e E3e | A2e. E3s G3e E3e | B2e. F#3s B3q | E3e' ze E2e' ze |
+p2: p | A2q' zq | F#2e' ze C#3e' ze | E3e' ze B2e' ze | A2e' ze E2e. E2s | E2e. B2s E3e B2e | E2e. B2s G3e B2e | F#2e. C#3s E3q | Z2 | Z | D2h_ | D2h |
+p2: pp | F2e. C3s A3e C3e | F2e. C3s A3q | G2e. D3s Bb3e D3e | G2e. D3s Bb3q | C3e. G3s Bb3e G3e | F2e. C3s A3e C3e | F2e. C3s A3q | A2e. E3s G3q |
+p2: mp | D2e. A2s F#3q' | B1e. F#2s G2q | A1e. E2s G3e E3e | D2e. A2s F#3q' | G1e. D2s Bb2q' | Eb2e. Bb2s G3q' | A1e. A2s F#3e D3e | A1e. E2s G3e E3e | D2q' zq |
+p2: pp | D2h_ | D2h_ | D2h_ | D2h | A1q' zq | [D2 A2]h |

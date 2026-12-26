@@ -1,0 +1,16 @@
+# idea: the cook whistles and looks away; underneath, by half steps, something is growing that stops the moment she looks
+# plan: 0 flute upbeat, a siciliana over a G that never moves; 9 the cellos creep up while she looks away; 16, 25, 33, 39 a look: everything innocent, a little broken chord, eyes on the ceiling; each time the creeping starts higher; 41 no more looking; 51.2 over it goes: the flute breaks off, the piano finishes the tune, drily
+# tune: a dotted rocking figure round D, a sigh to F sharp; always the same first half, the end each time further away
+key G minor
+meter 6/8
+tempo 74
+start 0.5
+hit 51.2 = 22.1
+chords: | Gm | Gm | D7/G | Gm | Cm/G | Cm/G | D7/G | Gm | Gm | Ab/G | Ab/G | D7/G | Gm | Bb/G | Cm/G | Eb/G | D7/G | Gm | Cm/G | Edim7/G | F#dim7/G | N | Gm | Gm |
+f: mf | zq. ( D5e Eb5e D5e ) | ( D5e. Eb5s D5e ) G5q A5e | ( Bb5e. A5s G5e ) F#5q. | zq. zq D5e | ( G5e. Ab5s G5e ) C6q Bb5e | ( Ab5e. G5s F5e ) Eb5q D5e | F#5q. zq. | zq. zq D5e | ( D5e. Eb5s D5e ) Bb5q A5e | ( Ab5e. G5s F5e Eb5q. ) | C5q. zq. | zq. zq D5e |
+f: mf | ( D5e. Eb5s D5e ) G5q A5e | ( Bb5e. C6s Bb5e ) D6q. | ( C6e. Bb5s Ab5e ) G5q. | zq. ( G5q F5e ) | F#5q. zq. | cresc ( D5e. Eb5s D5e ) G5q A5e | ( C6e. Bb5s A5e ) G5q Eb5e | ( E5e. F5s G5e ) Bb5q. | ( A5e. Bb5s C6e ) Eb6q.> | Z3 |
+s: pp | Z3 | cresc ( G3q. Ab3q.* | A3q*  A3e Bb3q.* | B3q* B3e C4q. | mp C4q.' ) zq. | Z | Z | pp cresc ( Ab3q Ab3e A3q A3e* | Bb3q Bb3e* B3q B3e* ) | mp C4q.' zq. | Z | pp cresc ( Bb3q Bb3e* B3q B3e* | C4q C4e C#4q C#4e* | D4q D4e Eb4q. | mp D4q.' ) zq. | pp cresc ( D4q D4e D#4q D#4e* | E4q E4e* Eb4q Eb4e | E4e E4e E4e F4e* F4e* F4e* | mf F#4e F#4e F#4e F#4q. ) | f [G3 G4]q.> zq. | Z2 |
+p: p | zq [Bb3 D4]e' zq [Bb3 D4]e' | zq [Bb3 D4]e' zq. | zq [C4 F#4]e' zq [C4 F#4]e' | zq [Bb3 D4]e' zq [Bb3 D4]e' | zq [Eb4 G4]e' zq. | zq [Eb4 G4]e' zq [Eb4 G4]e' | mp ze D5e' C5e' A4e' F#4q' | p zq [Bb3 D4]e' zq. |
+p: p | zq [Bb3 D4]e' zq [Bb3 D4]e' | zq [Eb4 Ab4]e' zq. | mp ze Eb5e' C5e' Ab4e' Eb4q' | p zq [C4 F#4]e' zq [C4 F#4]e' |
+p: p | zq [Bb3 D4]e' zq. | zq [D4 F4]e' zq [D4 F4]e' | zq [Eb4 G4]e' zq. | mp ze Bb5e' G5e' Eb5e' Bb4q' | p zq [C4 F#4]e' ze D5e' C5e' | zq [Bb3 D4]e' zq [Bb3 D4]e' | zq [Eb4 G4]e' zq [Eb4 G4]e' | cresc zq [Bb3 C#4 G4]e' zq [Bb3 C#4 G4]e' | zq [A3 C4 Eb4]e' zq [A3 C4 Eb4]e' | Z | mf ( D4e.' Eb4s D4e' ) Bb4q' A4e | G4q.' zq. |
+p2: p | G2q. D3q. | G2q. D3q ze | G2q. D3q. | G2h. | G2q. C3q. | G2h. | G2q.' zq. | G2q. D3q. | G2q. D3q ze | G2h. | G2q.' zq. | G2q. D3q. | G2q. D3q ze | G2q. D3q. | G2h. | G2q.' zq. | G2q. D3q. | G2q G2e D3q. | G2q G2e C3q. | G2q G2e G2q G2e | G2q G2e G2q G2e | f [G1 G2]q.> zq. | Z | mp G1q.' zq. |

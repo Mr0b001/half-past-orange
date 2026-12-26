@@ -1,0 +1,18 @@
+# idea: the paw always lands where the fish was a moment ago; he goes to look behind the set, finds there only its tune, on tiptoe, and when it swims by again he is for the first time exactly on the beat
+# plan: 0 water; 2.5 flute, C minor barcarolle, one tap too late in the bends; 19 E flat, the fish shows off, taps grow bolder; 27 pounce and flick, four times, a half step up each time; 39.5 no fish, no water: the cat alone behind the set, the tune in the cellar with holes; 47.2 upside down over the edge, D flat; 51 both together; 55 C major
+# tune: a long-short swing up to a long note, a long-short sway back: a tail fin
+key C minor
+meter 6/8
+tempo 88
+start 0.5
+hit 39.5 = 20.1
+hit 47.2 = 24.1
+ped half
+chords: | Cm | Cm | Gm/Bb | Fm/Ab | G7 | Ab | Cm/G | G7 | Cm | Eb | Ab/C | Abm6 | Bb7 | Eb | C7/E | Fm | F#dim7 | G7 | G7 | Cm | Gm/Bb | Ab7 | G7 | Db | G7 | Cm | Fm6 G7 | C |
+f: mf | Z | ( G4q C5e Eb5q. | D5q C5e G4q. ) | ( Ab4q C5e F5q. | Eb5q* D5e B4q. ) | cresc ( C5q Eb5e Ab5q. | G5q F5e Eb5q C5e | dim D5q. F5q D5e | C5h. ) | ( Eb5q G5e Bb5q. | Ab5q G5e Eb5q. ) | cresc ( F5q Ab5e Cb6q. | Bb5q Ab5e F5q. ) | zq. ze ( G5s Ab5s G5e' ) | zq. ze ( Bb5s C6s Bb5e' ) | zq. ze ( Ab5s Bb5s Ab5e' ) | zq. ze ( Eb6s D6s C6e' ) | mf ( B5q. G5q F5e | dim D5q B4e G4q. ) | Z4 | Z2 | mp ( G4q C5e Eb5q. | D5q C5e B4q. ) | p C5h. |
+v: p | Z | Z | zq. ze G4e' ze | Z | zq. ze B4e' ze | Z | zq. zq Eb5e' | zq. ze F5e' ze | mp zq. G4e' G4e' B4e' | zq. ze Bb4e' ze | zq. ze Eb5e' Eb5e' | zq. ze Cb5e' ze | zq. ze F5e' D5e' | mf G4e' Bb4e' Eb5e'> zq. | G4e' C5e' E5e'> zq. | Ab4e' C5e' F5e'> zq. | A4e' C5e' F#5e'> zq. | mp ze D5e' ze ze B4e' ze | Z |
+v: mp | G4q' C5e' Eb5q' ze | D5q' C5e' G4q' ze | Ab4q' ze C5e' ze Gb5e' | F5q' ze B4e' D5e' ze | mf F5q' Db5e' Ab4q' ze | p zq. ze B4e' ze | mp G4q' C5e' Eb5q' ze | D5q' C5e' B4q' ze | p C5q' ze zq. |
+p: p | zq. zq [Eb4 G4]e | zq. [Eb4 G4]q ze | zq. [D4 G4]q ze | zq. [C4 F4]q ze | zq. [D4 F4]q ze | ze ( Ab4e C5e Eb5q ) ze | zq. [Eb4 G4]q ze | ze ( F4e B4e D5q ) ze | zq. [Eb4 G4]q ze | mp ( G4q. Bb4q Ab4e | Ab4q. C5q. ) | ( Ab4q. Cb5q. | Bb4q Ab4e F4q. ) | p [G3 Eb4]q' ze zq. | [Bb3 E4]q' ze zq. | [Ab3 F4]q' ze zq. | mp [C4 Eb4]q' ze zq [C4 Eb4]e' | p ze ( F4e B4e D5q ) ze | ze ( F4e Ab4e B4q ) ze |
+p: pp | Z | zq. ze [C4 Eb4]e' ze | Z | zq. ze [B3 F4]e' ze | mp ~[Db4 F4 Ab4]h. | Z | p zq. [Eb4 G4]q ze | [D4 F4]q ze [D4 F4]q ze | ~[E4 G4 C5]h. |
+p2: p | C2e G2e Eb3e G3q Eb3e | C2e G2e Eb3e G3q G2e | Bb1e G2e D3e G3q D3e | Ab1e F2e C3e Ab3q C3e | G1q. ( D3e F3e B3e ) | Ab1e Eb2e C3e Ab3q Eb3e | G1e Eb2e C3e G3q Eb3e | G1e D2e B2e F3q B2e | C2q. ze ( G2e Eb3e ) | Eb2e Bb2e G3e Bb3q G3e | C2e Ab2e Eb3e C4q Ab3e | Ab2e F3e Cb4e Eb4q Cb4e | Bb2e F3e Ab3e D4q Ab3e | mp Eb2q' Bb2e' zq. | E2q' Bb2e' zq. | F2q' C3e' zq. | F#2q' C3e' A2q' ze | p G2e D3e F3e B3q F3e | G1e D2e B2e F3q ze |
+p2: pp | C2q' ze zq G2e' | Bb1q' ze zq. | Ab1q' ze zq Eb2e' | G1q' ze zq. | mp [Db2 Ab2]h. | pp G1q' ze zq. | p C2e G2e Eb3e G3q Eb3e | F2e C3e Ab3e G2q D3e | ( C2e G2e E3e_ E3q. ) |

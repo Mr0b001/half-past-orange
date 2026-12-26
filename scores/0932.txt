@@ -1,0 +1,27 @@
+# idea: his work song has room for a second pair of hands at the end of every line; the one who applies brings eight, and they start one after another until the song runs by itself
+# plan: 0 bassoon scrubs alone, rub-rub-rub-rub and a stop, F sharp minor, swaying bottom of the sea; 6.7 somebody small drops two notes into the hole; 17 D major, she copies him, he stops and listens; 29 she shows off alone; 31.6 A major: first and second hand, bass and violin, third the piano's left, fourth kalimba, fifth the high piano, sixth a bell, seventh the flute, eighth the old man himself; 48.6 all of it; 52.8 a cap sinks down, F; 55 his two notes, her two notes
+# tune: four rubs to and fro, a push up, a stop; the applicant's answer is only a falling third
+key F# minor
+meter 4/4
+tempo 116
+start 0.5
+swing .6
+hit 31.6 = 16.1
+hit 52.8 = 26.1
+chords: | F#m | E | D | C#7 | F#m | Bm | C#7 | F#m | D | A | Bm | F#m | D | Bm | E7 | A | F#m | D | E7 | A | F#m | D | E7 | A D | Bm7 E7 | F | A |
+r: mf | ( F#3e A3e F#3e A3e ) C#4q'> zq | ( E3e G#3e E3e G#3e ) B3q'> zq | ( D3e F#3e A3q ) ( G#3e F#3e ) D3q' | ( C#3q. D3e ) C#3q' zq | ( F#3e A3e F#3e A3e ) C#4q' ( B3e A3e ) | ( B3e C#4e B3e C#4e ) D4q'> zq | ( C#4e B3e G#3e F3e ) C#3q' zq | ( F#3q. C#3e ) F#2q' zq |
+r: mp | ( F#3q. A3e D4q' ) zq | ( C#4q. B3e A3q' ) zq | ( B2e D3e B2e D3e ) F#3q' zq | ( C#3e F#3e ) A3q' zh | Z | ( B2e D3e B2e D3e ) zh | E3q' zh. |
+r: mf | Z6 | ( F#3e A3e F#3e A3e ) D4q'> zq | ( E3e G#3e E3e G#3e ) B3q'> zq | ( C#3e E3e A3q ) ( F#3e A3e D4q' ) | ( D4e B3e F#3q' ) ( E3e G#3e B3q' ) | dim zh. ( A3e F3e ) | mp ( C#3e E3e ) A2q' zh |
+v: mf | Z3 | zh zq B4e' G#4e' | Z | zh zq F#5e' D5e' | Z | zh zq C#5e' A4e' | Z | zh. E5e' C#5e' | zh zq D5e' B4e' | zh ( A4e C#5e A4e C#5e ) | mf zq F#5q' zq ( D5e A4e ) | zh ( B4e D5e B4e D5e ) | zq E5e' D5e' B4e' G#4e' E4q'> |
+v: mf | ( C#5e E5e C#5e E5e ) A4q'> zq | ( A4e C#5e A4e C#5e ) F#5q'> zq | ( D5e F#5e D5e F#5e ) A5q'> zq | ( B4e D5e B4e D5e ) E5q' zq | ( C#5e E5e C#5e E5e ) A4q'> C#5q' | mp zh ( C#5e A4e ) F#4q' | p zq F#4e' A4e' zh | zq E4e' G#4e' zh | zq C#4e' E4e' zh | zq D4e' F#4e' zq G#4q' | Z | zh zq p C#5e' A4e' |
+k: mp | Z15 | Z | Z | zh. A4e' D5e' | zh. G#4e' B4e' | zh zq ( E4e A4e ) | zh zq C#4e' F#4e' | Z | zh ze G#4e' ze D4e' | Z | zq B4e' D4e' zh | Z | Z |
+g: p | Z15 | Z5 | zh ze C#6e' zq | Z | zh ze B5e' zq | Z | zh ze D6e' zq | Z | Z |
+f: f | Z15 | Z6 | ( F#5e A5e ) D6q ( A5q. F#5e ) | ( G#5e B5e ) D6q' ( C#6e B5e ) G#5q' | ( A5e C#6e A5e C#6e ) D6q' ( B5e A5e ) | ( F#5e B5e F#5e B5e ) ( D6q G#5q' ) | mp zq ( A5q F5q C5q' ) | Z |
+p: p | zq [F#4 A4]e' zq [F#4 A4]e' zq | zq [E4 G#4]q' zh | zq [F#4 A4]e' ze zh | zq [F4 B4]q' zh | zq [F#4 A4]e' zq [F#4 A4]e' zq | zq [F#4 B4]q' zh | zq [F4 B4]q' zq ( G#4e B4e | A4q' ) zh. |
+p: pp | zh ze ( A4e D5e F#5e | E5q' ) zq zh | ze ( F#4e B4e D5e F#5q' ) zq | Z | [F#4 A4]q' zq [F#4 A4]q' zq | zq [D4 F#4]q' zh | [D4 G#4]q' zh. |
+p: mp | Z3 | ze B5e' zh. | ze C#6e' ze A5e' zh | ze C#6e' zh. | ze A5e' zq ze D5e' zq | Z | ze E5e' zq ze A5e' zq | Z | p zq ~[A4 C5 F5]h. | pp ~[C#4 E4 A4]w |
+p2: p | F#2q C#3q' A2q zq | E2q B2q' G#2q zq | D2q A2q' D3q zq | C#2q G#2q' B2q zq | F#2q C#3q' A2q zq | B1q F#2q' D3q zq | C#2q G#2q' zh | F#2q C#3q' zh |
+p2: pp | D2q A2q F#3q' zq | A2q E3q C#3q' zq | B1q F#2q' zh | F#2q C#3q' zh | D2q' zq A2q' zq | B1q F#2q' zh | E2q' zh. |
+p2: mp | Z | zq [A3 C#4]q' zq [A3 C#4]q' | zq [F#3 A3]q' zq [F#3 A3]q' | zq [G#3 D4]q' ze [G#3 D4]e' zq | zq [E3 A3]q' zq [E3 A3]q' | zq [F#3 A3]q' ze [F#3 A3]e' zq | zq A2q' zq A2q' | zq B2q' zq D3q' | Z | Z | p zq [F2 C3]h. | pp [A1 E2]w |
+b: mf | Z15 | A1q' ze E2e' A2q' E2q' | F#2q' ze C#2e' F#2q' E2q' | D2q' zq A1q' D2q' | E2q' ze B1e' E2q' G#2q' | A2q' zq E2q' C#2q' | F#1q' ze F#2e' C#2q' zq | D2q' A1q' D2q' F#2q' | E2q' zq E1q' G#1q' | A1q' E2q' D2q' A1q' | B1q' D2q' E2q' E1q' | mp zq F1q' zh | zq zq A1q' zq |
+# heard: a tired man scrubs the sea floor alone, a shy voice learns his song, and suddenly eight hands are at work and one cap is too small for all this happiness

@@ -1,0 +1,23 @@
+# idea: whatever he dances, the shop window repeats: an octave lower and one beat too late; the only thing they do on the beat is stand still
+# plan: 0 soft shoe: accordion over bass, a late low echo in his rests; 15.4 he stops, the echo does not; 17 D major, he walks on and shrugs; 27.6 the window dances alone, the whole tune, each bar a beat late; 38 caught: nothing; 40 F sharp major, he walks backwards; 48 the bow through the wrong door; 54 last chord, and theirs, late
+# tune: three light steps after the beat and a dotted turn on the third, two taps down
+key F# minor
+meter 4/4
+tempo 112
+start 0.5
+transpose -1
+swing .6
+hit 15.4 = 8.1
+hit 27.6 = 14.1
+hit 38.0 = 19.1
+chords: | F#m | F#m | F#m | D | Bm | F#m | C#7 | N | D | G | D/F# | Bm7 | C#7 | F#m | F#m | F#m | F#m/A | Bm C#7 | N | F# | F# | B | F# | Bm7 E7 | F#/C# C#7 | F# | F# |
+a: mf | ze C#4e' F#4e' G#4e' ( A4q. G#4e | F#4q' ) C#4q' zh | ze C#4e' F#4e' A4e' ( C#5q. B4e | A4q' ) F#4q' zh | ( D5q. C#5e B4q ) F#4q' | ( C#5q. B4e A4q ) F#4q' | ( G#4q. A4e B4q ) E#4q' | Z |
+a: mf | ( A4q D5q. C#5e A4q | B4h. ) zq | ( F#4q A4q. B4e D5q | F#5h. ) zq | ( F5q. D5e B4q ) G#4q' | F#4q' zq zh | Z3 | zh zq G#4q'> | Z |
+a: mf | ze C#4e' F#4e' G#4e' ( A#4q. G#4e | F#4q' ) C#4q' zh | ze F#4e' B4e' C#5e' ( D#5q. C#5e | A#4q' ) F#4q' zh | ( D5q. B4e G#4q ) E4q' | ( A#4q. B4e G#4q ) E#4q' | F#4q' C#4q' zh | [A#4 C#5]q'> zq zh |
+p: p | zh [C#4 F#4]q' zq | Z | zh [C#4 F#4]q' zq | Z | zq [D4 F#4]q' zq [D4 F#4]q' | zq [C#4 F#4]q' zq [C#4 F#4]q' | zq [B3 E#4]q' zq [B3 E#4]q' | Z | zq [F#4 A4]q' ze [F#4 A4]q. | zq ( D5e B4e G4q' ) zq | zq [D4 A4]q' ze [D4 A4]q. | zq ( D5e C#5e A4q' ) zq | zq [B3 E#4]q' zq [B3 E#4]q' |
+p: mf | zq ze C#4e' F#4e' G#4e' A4q_ | A4e G#4e F#4q' C#4q' zq | zq ze C#4e' F#4e' A4e' C#5q_ | C#5e B4e A4q' F#4q' zq | zq ( D5q B4q ) [B3 E#4]q'> | Z |
+p: p | zh [C#4 F#4]q' zq | Z | zh [D#4 F#4]q' zq | Z | zq [D4 A4]q' zq [D4 G#4]q' | zq [C#4 F#4]q' zq [B3 E#4]q' | zh zq [C#4 F#4]q' | Z |
+p2: mp | Z | zh ( A3q. G#3e | F#3q' ) zq zh | zh ( C#4q. B3e | A3q' ) zq zh | Z2 | zq ze C#3e' F#3e' G#3e' A3q' | Z3 | zh ze ( A3e B3e D4e | C#4q' ) zq zh | zh p [A2 F#3]q' zq | zq [A2 F#3]q' zq [A2 F#3]q' | zh [A2 F#3]q' zq | zq [C#3 F#3]q' zq [C#3 F#3]q' | zq [B2 F#3]q' zh | Z | Z |
+p2: mp | zh ( A#3q. G#3e | F#3q' ) zq zh | zh ( C#4q. A#3e | F#3q' ) zq zh | Z | zh ( A#3q F#3q' ) | zq [F#2 C#3 A#3]q'> zh |
+b: mp | F#2q' zq C#2q' zq | F#2q' zq A2q' G#2q' | F#2q' zq C#2q' zq | D2q' zq F#2q' A2q' | B2q' zq F#2q' zq | A2q' zq F#2q' zq | C#2q' zq G#2q' zq | Z | D2q' A2q' F#2q' D2q' | G2q' D2q' B1q' G1q' | F#1q' A1q' D2q' F#2q' | B1q' F#2q' A2q' B2q' | C#3q' B2q' G#2q' C#2q' |
+b: mp | F#2q' zq zh | zq F#2q' zq C#2q' | zq F#2q' zq E2q' | zq A2q' zq C#2q' | zq B1q' zq C#2q'> | Z | F#2q' zq C#2q' zq | F#2q' zq A#2q' zq | B2q' zq F#2q' zq | A#2q' zq F#2q' zq | B1q' zq E2q' zq | C#2q' zq C#2q' zq | F#2q' zq zq F#2q' | zq F#1q'> zh |

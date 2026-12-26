@@ -1,0 +1,28 @@
+# idea: downstairs a rat sings a barcarolle in the minor; its boat runs aground on three notes, and while it pokes, the harmony slides away beneath them; the wave of the street cleaners brings the major key along
+# plan: 0 the street, flute, B major; 4.8 downstairs the same tune in minor, bassoon; 17.5 stuck: the first three notes again and again over six different chords, plucked pokes; 33 the wave, piano from the bottom to the top, flute and bassoon sail in tenths, a flat sixth; 41 aboard, softly; 53 the lamp above asks, no answer
+# tune: a rocking dotted step, a sixth up, and two notes that let go
+# heard: a gondolier under the street gets stuck, pokes, and a big wave takes him along
+key C major
+transpose -1
+meter 6/8
+tempo 84
+start 0.5
+hit 17.5 = 9.1
+hit 33.0 = 16.1
+hit 41.0 = 20.1
+chords: | C | G7 | Cm | G7/B | Fm/Ab | Eb/G | Abmaj7 | G7 | Cm | Am7b5 | Abmaj7 | Fm9 | Db | Dm7b5 | G7 | C | C/E | Dm7 G7 | Ab | C/G | G7 | Am F | Fm | C | Gsus4 | C |
+f: mf | ( G4e. A4s G4e E5q C5e ) | ( D5q B4e G4q' ) ze | Z | zq. zq p G5e' | ( F5q. C5q' ) ze | Z | zq. ( C5e Eb5e G5e | F5q D5e B4q' ) ze |
+f: p | Z | zq. zq Eb5e' | ( D5e Eb5e G5e C5q' ) ze | Z | zq. ( F5q Ab4e' ) | Z | zq. mf cresc ( G4e B4e D5e ) |
+f: f | G5q. zq ( D5e | E5e. F5s E5e C6q G5e ) | ( A5q F5e D5q' ) B4e' | ( C5e. D5s C5e Ab5q Eb5e' ) | p zq. zq ( G5e | F5q. D5q' ) ze | zq. ( A4e C5e F5e | Ab5q G5e F5q D5e' ) | Z | mp ( G4e. A4s G4e D5q. ) | Z |
+r: mf | Z | zq. zq G3e' | ( G3e. Ab3s G3e Eb4q C4e ) | ( D4q B3e G3q' ) ze | ( G3e. Ab3s G3e F4q C4e ) | ( Eb4q D4e C4q Bb3e' ) | ( C4e. Bb3s Ab3e G3q Eb3e' ) | ( D3q F3e G3q' ) ze |
+r: mf | ( G3e. Ab3s G3e ) zq. | ( G3e. Ab3s G3e ) ze G3e' G3e' | ( G3e. Ab3s G3e ) zq. | cresc ( G3e. Ab3s G3e ) ( C4e. Bb3s Ab3e' ) | ( G3e. Ab3s G3e ) zq. | ( Ab3e. G3s F3e D3q' ) ze | ( G3e. Ab3s G3e ) zq. |
+r: f | ze C3e' G3e' ( E4q G3e | C4e. D4s C4e E4q C4e ) | ( F4q D4e B3q' ) G3e' | ( Ab3e. Bb3s Ab3e C4q Ab3e' ) | mp ( G3e. A3s G3e E4q C4e ) | ( D4q B3e G3q' ) A3e' | ( C4e. B3s A3e F3q' ) ze | dim ( Ab3q G3e F3q D3e ) | p C3q' ze zq. | Z | Z |
+p: p | [E4 G4]e' ze ze zq. | zq. zq. | ze ( Eb4e G4e ) zq. | ze ( D4e F4e ) zq. | zq. ze ( F4e Ab4e' ) | ze ( Eb4e G4e ) zq. | [Eb4 G4]e' ze ze zq. | ze ( B3e F4e ) zq. |
+p: p | ze Eb4e' C4e' zq. | ze C4e' Eb4e' zq [C4 Eb4]e' | ze Eb4e' C4e' zq. | ze [C4 F4]e' ze ze [C4 F4]e' ze | ze [F4 Ab4]e' ze ze [F4 Ab4]e' ze | mp [C4 F4]e' ze [C4 F4]e' ze [C4 F4]e' ze | cresc [B3 F4]e' [B3 F4]e' ze zq. |
+p: f | ( C4s E4s G4s C5s E5s G5s C6q' ) ze | mp ze ( G4e C5e E5e C5e G4e' ) | ze ( F4e A4e ) ze ( F4e B4e' ) | ze ( Eb4e Ab4e C5e Ab4e Eb4e' ) | p ze ( E4e C5e ) zq. | ze ( F4e B4e ) zq. | ze ( C4e E4e ) ze ( C4e F4e ) | ze ( Ab4e C5e ) zq. | pp ( E4e. F4s E4e C5q G4e ) | zq. ze ( C5e D5e | ~[G4 C5 E5]h. ) |
+p2: p | C3e' ze ze zq. | G2e' ze ze zq. | C2e G2e zq zq | B1e G2e zq zq | Ab1e F2e C3e zq. | G1e Eb2e Bb2e zq. | Ab1e Eb2e C3e zq. | G1e D2e zq zq |
+p2: p | C2q. zq. | A1q. zq. | Ab1q. zq. | F2q. zq. | Db2q. zq. | D2q. zq. | G1q. zq. |
+p2: mf | ( C2s E2s G2s C3s E3s G3s ) zq. | E2e C3e G3e zq. | D2e A2e zq G2e D3e | Ab1e Eb2e C3e zq. | p G1e E2e C3e zq. | G1e D2e B2e zq. | A1e E2e zq F2e C3e | F1e C2e Ab2e zq. | C2e G2e E3e zq. | G1e D2e C3e zq. | [C2 G2]h. |
+b: p | Z4 | Z4 |
+b: mf | zq. zq C2e'> | zq. A1e' zq | zq. zq Ab1e'> | F1e' zq zq C2e'> | zq. Db2e' ze Db2e'> | D2e' zq D2e' zq | G1e' ze G1e' zq. |
+b: mf | C2q.' zq G2e' | E2q.' C3q' G2e' | D2q.' G2q' D2e' | Ab1q.' Eb2q' Ab2e' | p G1q.' zq. | G1q.' zq D2e' | A1q.' F2q.' | F1q.' zq. | C2q.' zq. | Z | Z |

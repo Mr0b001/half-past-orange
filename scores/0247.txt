@@ -1,0 +1,37 @@
+# idea: the dog's round is a tune of two steps and a sniff; when he looks up, the same tune climbs the house floor by floor, and somebody up there sings it down to him
+# plan: 0 bassoon, night watchman's gavotte, it starts on the half bar; 11.8 he stands, his sentence goes up without him, tenor, accordion, treble, roof, and he cranes after it; 23.4 he walks on in A minor under the long neck, accordion; 33.8 he stands: A flat, the head comes down through three octaves to his nose; 42.3 the round again, dog in the cellar, head on the roof; 53.9 good night: she has the question, he the last note
+# tune: two short steps, a fifth apart, then a long sniff one tone higher and a shake of the ears
+key C major
+meter 4/4
+tempo 107
+start 0.5
+transpose -1
+hit 11.8 = 6.1
+hit 23.4 = 11.1
+hit 33.8 = 16.1
+hit 42.3 = 20.1
+hit 53.6 = 25.1
+ped half
+chords: | C | C/E | Dm7 | G7 | C/G G7 | C | Am | F | D7/F# | G7 | Am | Em/G | F | C/E | E7 | Ab | Ab/C | Fm | G7 C | C | Dm7 | G7 | C/G G7 | Am | C |
+r: mf | zh C3q' G3q' | ( A3q. G3e ) E3q' zq | zh D3q' A3q' | ( B3q. A3e ) F3q' G3q' | ( C4e B3e A3e G3e ) E3q' D3q' |
+r: mp | C3q'> zq zh | zh zq E3q' | zh zq ( F3e A3e | C4q' ) zq zh | zq ( B3e D4e F4q'> ) zq |
+r: mp | A2q' E3q' ( F3q. E3e ) | B2q' zq zq G2q' | F3q' C3q' ( D3q. C3e ) | G2q' zq ( C3e D3e ) E3q' | E3q' B2q' zq E2q' |
+r: p | Ab2q' zq zh | zh ( Eb3q Ab3q | C4q. Bb3e Ab3q' ) zq | zh mf C3q' G3q' |
+r: mf | ( A3q. G3e ) E3q' zq | zh D3q' A3q' | ( B3q. A3e ) F3q' G3q' | ( C4e B3e A3e G3e ) E3q' D3q' | A2q' zq zh | p zh C3h |
+# the long neck
+a: p | Z | Z | ( C5e B4e ) A4q' zh | Z | Z | Z | mp A3q' E4q' ( F4q. E4e | C4q' ) zq zh | Z | Z |
+a: mf | ( E5q. D5e C5q A4q | B4h' ) ( G4e A4e B4q | C5q. A4e F4q' ) C5q | ( E5q D5e C5e G4q' ) C5q' | ( B4q. C5e D5e E5e G#4q' ) |
+a: mp | Z | ( C5q. Ab4e Eb4q' ) zq | Z | Z |
+a: mp | zh zq ( E4e G4e | A4q. F4e D4q' ) zq | zh ( D5e F5e ) D5q' | ( E5q. D5e C5q B4q ) | C5q' zq zh | Z |
+# the floors
+p: p | zq [E4 G4]q' zq [E4 G4]q' | zq [E4 G4]q' zq ( C5e E5e | G5q' ) zq [F4 A4]q' zq | zq [F4 B4]q' ze [F4 B4]e' zq | zq [E4 G4]q' [E4 G4]q' [F4 B4]q' |
+p: mp | C4q' G4q' ( A4q. G4e ) | E4q' zq zq [C5 E5]q' | ze F4e' C5q' ( D5e C5e A4q' ) | ( D5e F#5e ) A5q' ze B5e' A5q' | ze G5e' D6q' zh |
+p: p | zq [C4 E4]q' zq [C4 E4]q' | zq [B3 E4]q' [B3 E4]q' zq | ze [A3 C4]e' zq zq [A3 C4]q' | zq [C4 E4]q' zh | [B3 D4]q' zq [B3 D4]q' zq |
+p: p | ( Eb6q. C6e Ab5q' ) zq | Z | pp zh [F4 Ab4]q' zq | [F4 B4]q' zq [E4 G4]q' zq |
+p: mp | zq [E4 G4]q' zq ( C5e E5e | G5q' ) zq [F4 A4]q' zq | zq [F4 B4]q' zq ( B5e D6e | E6q. D6e C6q B5q | C6q' ) ( A5e E5e C5q' ) zq | p C5q' G5q' ( A5q G5q ) |
+p2: p | C2q' zq G2q' zq | E2q' zq C3q' zq | D2q' zq A2q' zq | G2q' zq D2q' G1q' | G2q' zq C2q' G1q' |
+p2: p | C2q' zq zh | A1q' E2q' A2q' zq | F2q' zq C3q' zq | F#2q' zq D3q' zq | G2h' zh |
+p2: p | A1h C2h | G1h E2h | F2h A1h | E2h C2q D2q | E2h E1q' zq |
+p2: p | [Ab1 Eb2]h. zq | ( C2q Ab2q ) zh | F2q ( C3q Ab2q' ) zq | G1q' zq C2q' zq |
+p2: p | C2q' G2q' E2q' zq | D2q' zq A2q' D2q' | G1q' G2q' F2q' D2q' | G2q' E2q' C2q' G1q' | A1q' E2q' A2q' zq | [C2 G2]h. zq |
+# heard: a dog on his round stops before a house that is one animal; his little tune climbs to the roof and a long neck brings it back down to him

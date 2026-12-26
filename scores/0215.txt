@@ -1,0 +1,23 @@
+# idea: when a hill turns over in its sleep its tune turns over too: every step that went up goes down, and the city underneath only has to change from minor to major
+# plan: 0 flute over running triplets, B minor; 24.4 she turns: the same tune upside down in the piano, D major, low to high; 36 flute has it too; 43 the trams ring twice and wait; 47.1 the quilt: the tune both ways at the same time; 56 one chord
+# tune: two quick notes and a long one leaning high, a dotted sigh; upside down two quick notes falling into a low long one
+key B minor
+meter 4/4
+tempo 80
+start 0.4
+transpose -1
+hit 24.4 = 9.1
+hit 47.1 = 17.1
+chords: | Bm | Em7 | F#m/A | G | Bm | Em | C | F#7 | D | D/C | G/B | Gm/Bb | D/A | E7/G# | A7sus4 | A7 | D | Gm6/D | D/A A7 | D |
+f: mf | ( B4e D5e F#5h> G5e F#5e | E5q. D5e B4h ) | ( A4e C#5e E5h> F#5e E5e | D5q. C#5e B4h ) | ( B4e D5e F#5h> A5e B5e | G5q. F#5e E5q ) zq | ( C5e E5e G5h> B5e A5e | G5q. F#5e C#5q A#4q ) |
+f: p | zh. ( E5e D5e | C5h ) zh | Z | zq ( D5q G5h ) | mf ( A5e F#5e D5h> C#5e D5e | E5q. F#5e G#5h ) | p ( A5h. ) zq | Z |
+f: mf | ( D5e F#5e A5h> B5e A5e | G5q. F#5e E5q Bb4q ) | ( D5e F#5e A5q ) G5q. E5e | D5h. zq |
+# windows that answer; then the hill itself
+p: p | zq [D4 F#4]q' zq ( D5e B4e ) | zq [B3 G4]q' ze ( B4e E5q ) | zq [C#4 F#4]q' zq ( C#5e A4e ) | zq [B3 G4]q' ze ( D5e G5q ) | zq [D4 F#4]q' zh | zq [B3 G4]q' ze ( E5e G5e B5e ) | zq [C4 G4]q' zq [C4 G4]q' | zq [E4 A#4]q' zq [C#4 E4]q' |
+p: mf | ( A5e F#5e D5h> C#5e D5e | E5q. F#5e A5h ) | ( B5e G5e D5h> C#5e D5e | F#5q. G5e Bb5h ) | p zq [D4 F#4]q' zq [D4 F#4]q' | zq [D4 E4]q' zq [B3 D4]q' |
+# two bells of the 14
+p: mp | A5e' E5e' zq A5e' E5e' zq | pp zh A5e' E5e' zq |
+p: mp | ( A4e F#4e D4h> C#4e D4e | E4q. F#4e G4q Bb4q ) | ( A4e F#4e D4q ) [C#4 G4]q zq | ~[D4 F#4 B4 F#5]h. zq |
+p2: p | B1e3 F#2e3 D3e3 B2e3 F#2e3 D3e3 B1h | E2e3 B2e3 G3e3 D3e3 B2e3 G3e3 E2h | A1e3 F#2e3 C#3e3 A2e3 F#2e3 C#3e3 A1h | G1e3 D2e3 B2e3 G2e3 D2e3 B2e3 G2h | B1e3 F#2e3 D3e3 B2e3 F#2e3 D3e3 B1q A1q | E2e3 B2e3 G3e3 E3e3 B2e3 G2e3 E2h | C2e3 G2e3 E3e3 G2e3 E3e3 G3e3 C3h | F#2e3 C#3e3 A#3e3 E3h F#2q |
+p2: p | D2e3 A2e3 F#3e3 D3e3 A2e3 F#3e3 A2h | C2e3 A2e3 F#3e3 D3e3 A2e3 F#3e3 C3h | B1e3 G2e3 D3e3 B2e3 G2e3 D3e3 G2h | Bb1e3 G2e3 D3e3 Bb2e3 G2e3 D3e3 G2h | A1e3 F#2e3 D3e3 A2e3 F#2e3 D3e3 A2h | G#1e3 E2e3 D3e3 B2e3 E2e3 D3e3 E2h | [A1 E2]w | [A1 G2]h zh |
+p2: p | D2e3 A2e3 F#3e3 A2e3 F#3e3 A2e3 D2h | D2e3 Bb2e3 G3e3 Bb2e3 G3e3 Bb2e3 D2h | A1e3 F#2e3 D3e3 A2q A1h | [D2 A2]h. zq |

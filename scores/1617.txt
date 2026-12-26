@@ -1,0 +1,25 @@
+# idea: one long flute tune flies over four tables, and every table dances something else under it: polka, tango, charleston, a dance from the east; the customs officer stamps at each border and in the end hums the smuggled tune himself
+# plan: 0 polka, F major, bassoon; 4.5 the plane, flute; 12.6 stamp, tango, D minor, the same tune; 22.7 stamp, charleston, A flat; 32.8 stamp, a sharp fourth and a drum in the left hand, D; 44.9 three wipes of the cloth, the flute breaks off in the middle; 49 bassoon alone, polka on tiptoe, he knows the rest by heart; 55 stamp
+# tune: the plane: a long note, a small dip, a step above it, longer, and away over the top; the officer: stamp-stamp
+key F major
+meter 4/4
+tempo 119
+start 0.5
+hit 44.9 = 23.1
+chords: | F | F C7 | F | Bb | F/C | C7 | Dm | Dm7 | Gm | Dm | A7 | Dm | Ab7 | Ab7 | Db | Ab6 | Bbm7 Eb7 | A7 | D | D | Eb/D | D | Gm/D | N | N | F | Gm7 C7 | F |
+f: mf | Z | Z | ( C5h. A4q | D5h. C5q | F5w | F5q* E5e D5e C5h ) | Z | ( C5h. A4q | D5h. C5q | F5w | F5q* E5e D5e C#5h | D5q ) zq zh |
+f: mp | Z | ( C5h. Ab4q | Db5h. C5q | F5h. Eb5q | F5q Eb5e Db5e C5q* Db5q | C#5q ) zq zh | mf zh ( A5h_ | A5h. F#5q | Bb5h. A5q | cresc D6h. C6e Bb5e | dim A5q* Bb5e A5e G5q ) zq | p ( C5h. A4q | D5h ) zh | Z | Z | zq C5q' F5q' zq |
+r: mf | F3e' C3e' A3e' F3e' C4q' A3q' | ( Bb3s A3s G3e' ) E3e' G3e' C3q' zq | F3e' C3e' A3e' F3e' C4q' zq | ( D4s C4s Bb3e' ) F3e' Bb3e' D3q' zq | zq A3e' F3e' C3q' zq | ( Bb3s A3s G3e' ) E3q' zq f C3e'> C3e'> |
+r: mf | zq ( A3e. G#3s A3q F3q | D3q' ) zq zh | zq ( Bb3e. A3s Bb3q G3q | F3q' ) D3q' zh | zq ( E3e. F3s G3q E3q | D3q' ) A2q' zq f D3e'> D3e'> |
+r: mf | ze Eb3q' C4e' ze Ab3q' ze | ze C4q'> Ab3e' Eb3q' zq | ze Db4q'> Bb3e' F3q' zq | ze C4e' Bb3e' Ab3e' zq. Eb3e' | ze Db4q'> Bb3e' G3q' zq | zq E3q' zq f A2e'> A2e'> |
+r: mp | ( D3e. Eb3s F#3e G3e A3q. ) A3e' | ( Bb3s A3s G3e F#3e Eb3e F#3q' ) D3q' | ( G3e. A3s Bb3e G3e C4q.* ) Bb3e' | ( A3s Bb3s A3e F#3e G3e A3q' ) D3q' | Z | Z | zh. mp ( C3q | F3h. D3q | G3h. E3q | F3q' ) zq mf F2e'> F2q' ze |
+p: mp | zq [F4 A4]e' ze zq [F4 A4]e' ze | zq [F4 A4]e' ze zq [E4 Bb4]e' ze | zq A4e' ze zq [F4 A4]e' ze | zq [D4 F4]e' ze zh | zq A4e' ze ze [F4 A4]e' zq | zq [E4 G4]e' ze zh |
+p: mp | zq [D4 F4]q' [D4 F4]q' ze ( G#4s A4s ) | [D4 F4]q' zq [D4 F4]q' zq | zq [D4 G4]q' [D4 G4]q' ze ( C#4s D4s ) | [D4 F4]q' zq f ( A4s Bb4s A4s G#4s A4e' ) ze | mp [C#4 G4]q' [C#4 G4]q' [C#4 G4]q' zq | [D4 F4]q' zq zh |
+p: mp | [Eb4 Gb4 C5]q.> [Eb4 Gb4 C5]e' zh | zq. [Eb4 Gb4]e' zq [Eb4 Gb4]q' | [F4 Ab4]q.> [F4 Ab4]e' zh | zq. [Eb4 Gb4]e' ze ( G5s Ab5s C6e' ) ze | [F4 Ab4]q.> [G4 Db5]e' zh | [G4 C#5]q' zq zh |
+p: mp | ze A4e' A4e' ze zq [F#4 A4]e' ze | ze A4e' ze [F#4 A4]e' zh | ze Bb4e' Bb4e' ze zq [G4 Bb4]e' ze | ze [F#4 A4]e' ze [F#4 A4]e' zh | mf ( C6s Bb5s G5s F5s D5s Bb4s G4s F4s D4q ) zq | p ( Bb5s G5s F5s D5s Bb4s G4s ) ze zh | pp ( F5s D5s Bb4s G4s ) zq zh |
+p: p | zq A4e' ze zq [F4 A4]e' ze | zq [F4 Bb4]e' ze zq [E4 Bb4]e' ze | A4e' ze zq mf [F4 A4]e'> [F4 A4]q' ze |
+p2: mp | F2q' zq C3q' zq | F2q' zq C3q' zq | F2q' zq A2q' zq | Bb2q' zq F2q' zq | C2q' zq A2q' zq | C2q' zq zq C3e'> C3e'> |
+p2: mp | D2q.> A2e_ A2q D3q | D2q.> A2e_ A2q F2q | G2q.> D3e_ D3q Bb2q | D2q.> A2e_ A2q F2q | A1q.> E2e_ E2q G2q | D2q' zq zq D3e'> D3e'> |
+p2: mp | Ab1q' Eb3q' C2q' Eb3q' | Ab1q' Eb3q' Gb2q' Eb2q' | Db2q' Ab3q' F2q' Ab3q' | Ab1q' Eb3q' C2q' Eb2q' | Bb1q' F3q' Eb2q' G2q' | A1q' zq zq A2e'> A2e'> |
+p2: mp | [D2 A2]e'> ze D2e' D2e' A2q' D2q' | [D2 A2]e'> ze D2e' D2e' A2q' zq | [D2 Bb2]e'> ze D2e' D2e' Bb2q' zq | [D2 A2]e'> ze D2e' D2e' zh | [D2 G2]h. zq | Z | Z |
+p2: p | F2q' zq C3q' zq | G2q' zq C2q' zq | F2q' zq mf F1e'> F1q' ze |

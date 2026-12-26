@@ -1,0 +1,26 @@
+# idea: a round has one law: whoever begins must let his own end go by; the bassoon keeps the law for twenty seconds, politely, with a tickle in the nose
+# plan: 0 slip jig, D minor: bassoon, the piano two bars behind, the flute two more; 16.9 F major, all wagons on one table; 23 brakes; 27 he stands and taps, B flat: his own tail rolls by in two voices, one bar apart; 39 it tickles; 41.9 nobody breathes; 44 the sneeze; 46 petals; 48 D major, off again, and his last wagon is still round the corner when he is done
+# tune: a jump up the chord, long, and a nod; a tumble in short steps with a hole before the next
+key D minor
+transpose -1
+meter 9/8
+tempo 132
+start 0.5
+hit 27.0 = 14.1
+hit 44.0 = 22.1
+chords: | Dm | Gm A7 A7 | Dm | Gm A7 A7 | Dm | Gm A7 A7 | Dm | Gm A7 A7 | F | C7/E | F F/A Bb | Gm7 C7 C7 | Em7b5 A7 A7 | Bb | F/A | Bb | Eb F7 F7 | Bb | F/A | Gm | E7 | A7b9 | A7 | D | G A7 A7 | D D A7 | D |
+r: mf | ( D3q F3e A3q. ) ( G3q F3e ) | ( G3q Bb3e ) A3e' G3e' E3e' C#3q' ze | ( F3q A3e D4q. ) ( C4q A3e ) | ( Bb3q G3e ) E3e' F3e' G3e' A3q' ze |
+r: mp | D4q' ze D3q' ze zq. | zq. C#3e' E3e' G3e' ( E3q C#3e ) | ( D3q. F3q. A3q. ) | ( G3q Bb3e ) A3e' G3e' E3e' C#3q' ze | ( A3q. C4q. ) ( F3q A3e ) | ( G3q. Bb3q. ) ( E3q G3e ) | ( F3q A3e ) C4e' A3e' F3e' D3q' ze | dim ( Bb3q G3e E3q. ) zq. | ( G3q E3e C#3q. ) zq. |
+r: p | D3q' ze zq. D3q' ze | zq. C3q' ze zq. | D3q' ze zq. ze D3e' D3e' | zq. Eb3q' ze zq. | D3q' ze zq. zq. | zq. zq. ( C#3e D3e Eb3e ) | D3q' ze zq. ( D3e Eb3e E3e ) | cresc ( F3e F#3e G3e G#3q. ) zq. | mf A2q'> ze zq. zq. | Z |
+r: mf | ( D3q F#3e A3q. ) ( G3q F#3e ) | ( G3q B3e ) A3e' G3e' E3e' C#3q' ze | dim ( F#3q A3e D4q. ) C#3q' ze | p D3q. zh. |
+p: p | zq [F4 A4]e' zq [F4 A4]e' zq. | zq [D4 G4]e' zq [C#4 G4]e' zq. | mp ( D4q F4e A4q. ) ( G4q F4e ) | ( G4q Bb4e ) A4e' G4e' E4e' C#4q' ze | ( F4q A4e D5q. ) ( C5q A4e ) | ( Bb4q G4e ) E4e' F4e' G4e' A4q' ze | p zq [F4 A4]e' zq. zq. | zq. zq [E4 G4]e' zq. |
+p: p | zq [C4 F4]e' zq. zq [C4 F4]e' | zq [Bb3 E4]e' zq. zq [Bb3 E4]e' | zq [C4 F4]e' zq. zq [D4 F4]e' | zq [D4 F4]e' [C4 E4]q. zq. | zq [D4 G4]e' [C#4 G4]q. zq. |
+p: mp | ( Bb3q D4e F4q. ) ( Eb4q D4e ) | ( C4q Eb4e ) F4e' Eb4e' C4e' A3q' ze | ( D4q F4e Bb4q. ) ( G4q F4e ) | ( G4q Eb4e ) C4e' D4e' Eb4e' F4q' ze | p ( F4q D4e Bb3q. ) zq. | zq [A3 C4]e' zq. zq. | ( D4q Bb3e G3q. ) zq. | pp [B3 D4]h. zq. | mf [Bb4 C#5 G5]e'> zq zq. zq. | pp zq. ( A5e G5e E5e C#5q. ) |
+p: p | zq [D4 F#4]e' zq [D4 F#4]e' zq. | zq [D4 G4]e' zq [C#4 G4]e' zq. | zq [D4 F#4]e' zq. zq [C#4 G4]e' | ~[D4 F#4 A4]q. zh. |
+f: mf | Z4 | ( D5q F5e A5q. ) ( G5q F5e ) | ( G5q Bb5e ) A5e' G5e' E5e' C#5q' ze | ( F5q A5e D6q. ) ( C6q A5e ) | ( Bb5q G5e ) E5e' F5e' G5e' A5q' ze | ( C6q. A5q F5e G5q A5e | Bb5q. G5q E5e C5q. ) | ( A5q F5e ) C5e' F5e' A5e' ( Bb5q. | dim G5q' ) ze zq. zq. | ( E5q. C#5q' ) ze zq. |
+f: p | Z | ( A4q C5e F5q. ) ( Eb5q C5e ) | ( Bb4q D5e F5q. ) ( Eb5q D5e ) | ( Eb5q G5e ) F5e' Eb5e' C5e' A4q' ze | ( D5q F5e Bb5q. ) ( A5q F5e ) | ( F5q C5e ) A4e' Bb4e' C5e' F5q' ze | ( G5q Bb5e D6q. ) zq. | pp ( D6h. B5q. ) | mf ( Bb5s A5s G5s E5s C#5s Bb4s A4e' ) zq zq. | Z |
+f: mp | zq. zq. ( A5q F#5e | G5q B5e ) A5e' G5e' E5e' C#5q' ze | ( F#5q A5e D6q. ) ( C#6q A5e | dim B5q G5e ) F#5e' E5e' D5e' D5q. |
+p2: p | D2q' ze A2q' ze zq. | G2q' ze A2q' ze zq. | D2q' ze zq. zq. | G2q' ze A2q' ze A1q' ze | D2q' ze A2q' ze D3q' ze | G2q' ze A2q' ze zq. | D3q' ze zq. D2q' ze | G2q' ze A2q' ze A1q' ze |
+p2: p | F2q. C3q. A2q. | E2q. C3q. G2q. | F2q. A2q. Bb2q. | G2q. C2q. zq. | E2q. A1q. zq. |
+p2: pp | [Bb1 F2]h. zq. | [A1 F2]h. zq. | [Bb1 F2]h. zq. | Eb2q. F2q. zq. | [Bb1 F2]h. zq. | A1h. zq. | G2h. zq. | E2h. zq. | mf [A1 A2]e'> zq zq. zq. | pp zh. A2q. |
+p2: p | D2q' ze A2q' ze D3q' ze | G2q' ze A2q' ze A1q' ze | D2q' ze zq. A1q' ze | [D2 A2]h. zq. |

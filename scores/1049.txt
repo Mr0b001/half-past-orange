@@ -1,0 +1,22 @@
+# idea: two people say nothing for a whole tango; the scarf (flute) speaks for both, and the cello answers before its owner knows
+# plan: 0 flute asks alone, no chords; 8.8 tango, low; 21.5 the knot: G natural, stop; 24 cello pulls the other way, counter-line; 39 they smile: F sharp major, one long tune in tenths; 47 the bus stares: hard chords, silence; 51 it leaves without them: cadence, one crisp chord
+# tune: an upbeat curl round C sharp, a leap of a sixth, and a slow slide down through G natural
+key F# minor
+meter 4/4
+tempo 115
+start 0.4
+hit 21.5 = 11.1
+hit 39.1 = 19.3
+hit 47.0 = 23.1
+chords: | N | N | N | N | F#m | G/F# | F#m | Bm6/F# | C#7 | F#m G | G | N | F#m | F#m/E | Bm/D | Bm | G | F#m/C# | C#7 F# | F# | B/F# | G#m7 C#7 | N | F#m | G C#7 | F#m | F#m |
+f: mf | zh ( C#5e D5e C#5e B4e ) | ( C#5q A5h ) zq | zh ( C#5e D5e C#5e B#4e ) | ( C#5q G5h ) F#5q' | ( F#5h. ) zq | zq ( G5e F#5e ) ( G5e A5e B5q ) | ( A5q. G#5e F#5q ) C#5q' | zq ( D5e C#5e ) ( D5e E5e F#5q ) | ( G#5q. F#5e E#5q B5q | A5h ) ( B5e A5e G5e F#5e | G5q'> ) zq zh | Z |
+f: mp | zh ( C#5e D5e C#5e B4e ) | ( C#5q A5h ) G#5q' | ( F#5q. E5e D5q ) zq | Z | zq ( B5q. A5e G5q ) | ( F#5h. ) zq | zh mf ( A#5q C#6q ) | ( F#6h C#6q. A#5e ) | ( B5q. C#6e D#6q F#5q ) | ( G#5q. A#5e B5q E#5q ) |
+f: p | Z | zh ( C#5e D5e C#5e B4e ) | ( D5q. C#5e B4q G#4q ) | F#4w | Z |
+p: p | Z4 | zq [A3 C#4 F#4]q' [A3 C#4 F#4]q' zq | zq [B3 D4 G4]q' [B3 D4 G4]q' [B3 D4 G4]q' | zq [A3 C#4 F#4]q' zq [A3 C#4]q' | zq [G#3 B3 D4]q' [G#3 B3 D4]q' zq | zq [B3 E#4]q' [B3 E#4]q' [B3 E#4]q' | zq [A3 C#4 F#4]q' zq [B3 D4 G4]q' | mf [G3 B3 D4 G4]q'> zq zh | Z |
+p: p | zq [A3 C#4 F#4]q' zh | zq [A3 C#4 F#4]q' [A3 C#4]q' zq | zq [B3 D4 F#4]q' zq [B3 D4]q' | zq [B3 D4 F#4]q' [B3 D4 F#4]q' zq | [B3 D4 G4]h zh | [A3 C#4 F#4]h zh | zq [B3 E#4]q' ze A#3e C#4e F#4e | A#4e F#4e C#4e A#3e F#4e C#4e A#4e F#4e | B4e F#4e D#4e B3e F#4e D#4e B4q | [B3 D#4 G#4]q zq [B3 E#4 G#4]q zq |
+p: f | [G4 B4 D5]q'> zq [G4 B4 D5]q'> [G4 B4 D5]q'> | Z | p zq [B3 D4 G4]q' zq [B3 E#4]q' | [A3 C#4]q' zq [A3 C#4 F#4]q' zq | zq [A3 C#4 F#4]q'> zh |
+p2: mp | Z4 | F#2q> F#3q' C#3q' ( E#3s F#3s ) ze | F#2q> G3q' D3q' zq | F#2q> F#3q' C#3q' ze C#3e | F#2q> D3q' B2q' ( C3s C#3s ) ze | C#2q> C#3q' G#2q' zq | F#2q> C#3q' G2q> zq | G2q'> zq zh | Z |
+p2: p | F#2q zq C#3q' zq | E2q> E3q' C#3q' zq | D2q zq D3q' ( C#3s D3s ) ze | B1q> B2q' F#2q' zq | G2h D3h | C#3h zh | C#2q zq F#2h | F#2h C#3h | F#2h D#3h | G#2q zq C#3q zq |
+p2: f | [G1 G2]q'> zq zh | Z | p G2q zq C#2q zq | F#2q> C#3q' F#2q' zq | F#1q zq zh |
+s: mf | Z6 | p zq ( C#4h B3q | B3q G#3h ) zq | Z3 | zh mp ( G3q E#3q ) | mf ( F#3h. A3q | C#4h. ) zq | zq ( F#3e G#3e B3q. A3e | G#3q F#3q ) ( D4q. C#4e | B3h. D4q | C#4q. B3e A3q F#3q ) | ( E#3q G#3q ) F#3h | ( A#3h. C#4q | D#4q. C#4e B3h ) | ( B3h G#3h ) |
+s: p | Z | F#3h ( E#3h | D3h C#3h ) | ( A3h. F#3q ) | Z |

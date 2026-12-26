@@ -1,0 +1,27 @@
+# idea: on the front the dog is lost and very serious, on the back he sails; he is asleep and never knows it, only his tail plays along, always after the beat
+# plan: 0 bassoon, three notes as on the poster; 2.4 flute draws, a bossa in B flat, hop and slide, he sighs into the holes; 17 he rides the tram: tune in the bassoon, flute above; 24 a cloud, three cold drops; 28.4 the tail wipes everything: G flat, triplets, he sings the sea high and long; 40 the drawing goes on, now with a wave inside every line, his three notes against it; 51.6 a house: both slowly; two knocks of a tail
+# tune: a hole, a hop of a fourth to a bright note, a hole, and a slide of three that arrives before the bar
+key Bb major
+meter 4/4
+tempo 130
+start 0.5
+hit 28.4 = 16.1
+hit 40.0 = 22.1
+ped beat
+chords: | Bb | Bb | G7 | Cm7 | F7 | Bb | Bb7/Ab | Eb/G | Ebm6/Gb | Bb/F | G7 | Cm7 F7 | Bb | Gm C7 | F7b9 | Gb | Ebm7 | Abm7 | Db7 | B | F7 | Bb | G7 | Cm7 | Ebm6 | Bb/F G7 | Cm7 F7 | Bb | Gb | Bb |
+f: mf | Z | ze F5e' Bb5q'> ze ( G5e F5e D5e_ | D5q. B4e ) zq. ( D5e | Eb5q. D5e ) ze ( C5e Bb4e A4e | C5h ) zh | ze F5e' Bb5q'> ze ( G5e F5e D5e_ | D5q. Ab5e_ Ab5q ) ze ( F5e | G5q. Bb5e_ Bb5e ) Eb5e' G5q' | ( Gb5q. Eb5e C5q ) zq |
+f: mp | zh ( D5q. F5e | B5h ) zq G5e' F5e' | Eb5q' ( Bb5q A5q Eb5q | D5q' ) zq zh | zq p G5e' zq. E5e' ze | zq Gb5e' zq. ze A5e' |
+f: p | ( Bb5e3 Ab5e3 Gb5e3 Db5q ) zh | zh zq ( Gb5e3 Ab5e3 Bb5e3 | B5q. Ab5e Gb5q ) zq | zq ( F5e3 Ab5e3 B5e3 Db6q. ) ze | zh ( F#5q D#5q | cresc zq ( C5e3 Eb5e3 F5e3 A5q. ) ) ze |
+f: mf | ze F5e' Bb5q'> zq ( G5e3 F5e3 D5e3 | B4q. D5e ) zq F5e3' D5e3' B4e3' | C5e' Eb5e' G5q'> ze ( Bb5e G5e Eb5e_ | Eb5q. C5e Gb5h ) | ( F5q D5e ) Bb4e' ze ( B4e D5e G5e | f Bb5q. G5e Eb5e ) C5e' A4q' | p ( Bb4q. F5e D5h ) | ( Db5q. Bb4e Gb4h | F4q' ) zq zh |
+r: mp | Bb2q' ( F3h Eb3q | D3h. ) zq | zh ze ( B2e F3q | Eb3q ) zq zh | ze ( A2e Eb3q. C3e F2q' ) | Bb2q' zq zh | zq ( Ab2e D3e F3h | Eb3q ) zq ze ( G2e Bb2e Eb3e | Gb3h ) zh |
+r: mf | ze F3e' Bb3q'> ze ( G3e F3e D3e_ | D3q. B2e ) zq. ( D3e | Eb3q. G3e F3q A2q | Bb2q ) ze ( F3e Bb3q. A3e | G3h E3q ) zq | mp ( Gb3h F3q ) zq |
+r: mf | ( Db3q Gb3h Ab3e Bb3e | Db4h. Bb3q ) | ( Ab3q. Gb3e Eb3q Cb4q | Ab3h. ) zq | ( F#3q B3h C#4e D#4e | Eb4h. C4q ) |
+r: mp | zq ( Bb2q F3q. Eb3e | D3h. ) zq | zh ( G2e D3q C3e | Bb2h. ) zq | F2q' zq ( G2e D3q C3e | Eb3q. G3e F3q' ) A2q' | p zh ( Bb2e F3q. | Eb3q. Db3e Bb2h ) | zq Bb2e' Bb2e' zh |
+p: p | zh ze F4e' zq | zq ze F4e' zh | [B3 F4]q' ze F4e' zh | ze Eb4e' zq Eb4q' zq | [A3 Eb4]q' ze Eb4e' ze mp ( C5e Eb5e A5e | F5q' ) p ze F4e' zq [D4 F4]q' | ze F4e' zq [D4 F4]q' zq | Eb4q' ze Bb3e' zh | ze Eb4e' zq ze ( Eb5e C5e Bb4e |
+p: p | F4q' ) ze F4e' zq [D4 F4]q' | [F4 B4]q' ze B4e' zh | ze G4e' zq [Eb4 A4]q' zq | [D4 F4]q' zq zq ( D5e C5e | Bb4q' ) zq [Bb3 E4]q' zq | [A3 Eb4]q' zq cresc ( F4e3 A4e3 C5e3 Eb5e3 C5e3 A4e3 ) |
+p: pp | ze3 ( Bb4e3 Db5e3 Gb5e3 Db5e3 Bb4e3 ) Gb4q zq | ze3 ( Bb4e3 Db5e3 Gb5e3 Db5e3 Bb4e3 ) zh | ze3 ( Cb5e3 Eb5e3 Gb5e3 Eb5e3 Cb5e3 ) Ab4q zq | ze3 ( Ab4e3 Cb5e3 F5e3 Cb5e3 Ab4e3 ) zh | ze3 ( B4e3 D#5e3 F#5e3 D#5e3 B4e3 ) F#4q zq | cresc ze3 ( A4e3 C5e3 Eb5e3 C5e3 A4e3 ) [A3 Eb4]q' [A3 Eb4]q' |
+p: p | [D4 F4]q' ze F4e' zh | ze F4e' zq [B3 F4]q' zq | Eb4q' ze Bb3e' zh | zq ( Gb4e3 Bb4e3 C5e3 Eb5q ) zq | [D4 F4]q' ze F4e' [B3 F4]q' zq | ze Eb4e' zq [A3 Eb4]q' zq | pp ~[D4 F4]h zh | ~[Bb3 Db4 Gb4]h zh | [D4 F4]q' zq zh |
+p2: p | Bb1q. F2e_ F2h | Bb1q. F2e_ F2h | G1q. D2e_ D2h | C2q' zq zq G1q' | F1q. C2e_ C2q F2q | Bb1q. F2e_ F2h | Ab1q. F2e_ F2h | G1q' zq Eb2h | Gb1q. Eb2e C3q zq |
+p2: p | F2q. Bb2e_ Bb2h | G2q. D2e_ D2h | C2q. G2e F2q C2q | Bb1q' zq zh | G1h C2h | F2q' zq zh |
+p2: p | Gb1h Db2h | Eb2h Bb2h | Ab1h Eb2h | Db2h Ab2h | B1h F#2h | F1h zh |
+p2: p | Bb1q. F2e_ F2h | G1q. D2e_ D2h | C2q. G2e_ G2h | Gb1q. Eb2e_ Eb2h | F2q. Bb2e G2q G1q | C2q. G2e F2q F1q | pp Bb1h F2h | Gb1h Db2h | Bb1q' zq zh |

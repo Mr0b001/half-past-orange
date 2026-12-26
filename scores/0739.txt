@@ -1,0 +1,19 @@
+# idea: the same plain tune gets dressed: first alone, then with a scarf of dotted notes, at last in full chords; in the end she walks past in unison with it, and both are dressed the same
+# plan: 0 two chords like a door; 3 plain tune over a charleston; 13 the cello buttons it up; 23 A major: cello alone in front of the glass; 31 an arm falls off: F major; 41 everything on; 51 unison
+# tune: waits a beat, a little turn round the fifth, a drop; one step lower each time
+key F# minor
+meter 4/4
+tempo 94
+start 0.5
+hit 31.2 = 13.1
+ped beat
+chords: | F#m C#7 | F#m | E | D | C#7 | F#m | E | D | C#7 | A | E | Bm | F | F | D | C#7 | F#m | E | D | C#7 | F#m | F#m |
+p: mf | [A3 C#4 F#4]q' zq [G#3 B3 F4]q' zq | zq ( C#5e D5e C#5q. ) F#4e' | ( A4q. G#4e ) E4q' zq | zq ( A4e B4e A4q. ) D4e' | ( F4q. G#4e ) C#4q' zq | zq ( C#5s D5s C#5e. A5s G#5e C#5e ) F#4e' | ( A4e. B4s A4e G#4e ) E4q' zq | zq ( A4s B4s A4e. F#5s E5e A4e ) D4e' | ( F4e. G#4s B4e C#5e ) F5q'> zq |
+p: p | [C#4 E4]q' zh ( A4e C#5e | E5q' ) zq [B3 E4]q' zq | ze [D4 F#4]e' zq zq [D4 F#4]q' | mf [F3 A3]q'> zq zh | p zq ( C5e D5e C5q. ) F4e' | ( A4q. F#4e ) D4q' zq | ( G#4q. B4e F4q ) zq |
+p: f | zq ( [F#4 C#5]e [F#4 D5]e [F#4 C#5]q. ) A5e' | ( [E4 A4]q. G#4e ) E4q' ( G#4s B4s E5e ) | zq ( [D4 A4]e [E4 B4]e [D4 A4]q. ) F#5e' | ( [G#4 F5]q. G#5e ) C#5q'> zq | mp zq ( C#4e D4e C#4q. ) F#3e' | F#4q' zh. |
+p2: p | F#2q' zq C#2q' zq | F#2q. [C#3 A3]e' zq [C#3 A3]q' | E2q. [B2 G#3]e' zq [B2 G#3]q' | D2q. [A2 F#3]e' zq [A2 F#3]q' | C#2q. [G#2 F3]e' zq [G#2 F3]q' | F#2q. [C#3 A3]e' zq [C#3 A3]q' | E2q. [B2 G#3]e' zq E3q' | D2q. [A2 F#3]e' zq [A2 F#3]q' | C#2q' G#2q' C#3q' zq |
+p2: p | A2q. E3e ( C#3e E3e A3q ) | G#2q. E3e ( B2e E3e G#3q ) | B2q. F#3e ( D3e F#3e ) B2q | mf F2q'> zq C2q' zq | p F2q. [C3 A3]e' zq zq | D2q. [A2 F#3]e' zh | C#2q' G#2q' C#3q' ( D#3e F3e ) |
+p2: mp | F#3q' C#3q' F#2q' [C#3 A3]q' | E2q' B2q' E3q' [B2 G#3]q' | D2q' A2q' D3q' [A2 F#3]q' | C#2q' G#2q' C#3q'> zq | zq ( C#3e D3e C#3q. ) F#2e' | F#2q' zh. |
+s: p | Z | Z | zh zq ( G#3e B3e | A3q. F#3e ) zh | zh zq ( G#3e F3e ) | mp F#3q' zh ( A3e C#4e | B3q. G#3e E3q ) zq | zh zq ( F#3e A3e | G#3q. F3e C#3q ) ( C#4e D4e ) |
+s: mf | zq ( E4e F#4e E4q. ) C#4e' | ( D4q. C#4e ) B3q' ( G#3e B3e ) | ( D4e C#4e D4e F#4e B4q. ) F#4e' | ( C4h. ) zq | mp ( A3q. G3e F3q ) zq | mf ( F#3e A3e D4q. C#4e A3q ) | ( G#3q. B3e C#4q ) zq |
+s: mf | ( A3q. B3e C#4q F#4q ) | ( E4q. D4e B3q ) zq | ( F#3q. G#3e A3q D4q ) | ( C#4q. B3e G#3q ) zq | mp zq ( C#4e D4e C#4q. ) F#3e' | F#3q' zh. |

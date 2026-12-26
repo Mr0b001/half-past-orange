@@ -1,0 +1,21 @@
+# idea: whatever the town did tonight, the cat has two notes for it: mm-mm; only in the second in which the eye is shut the piano tells everything at once
+# plan: 0 walking bass, C minor, slow swing; 2.7 the cat's tune, tiptoe, ends with mm-mm; 18.5 the piano gossips the same tune in A flat, the cat: mm-mm; 29.8 the eye shuts, everything comes out in one breath; 31.4 it is open again: silence, mm-mm; 34 the night on the eye, the tune very slow, long waves; 48 the cat again, softer; the last word is the cat's
+# tune: a sly turn round one note, then a jump up a sixth and a stop; shrugging steps down; and two notes, a half step: mm-mm
+key C minor
+meter 4/4
+tempo 106
+start 0.5
+swing .62
+hit 29.8 = 14.1
+chords: | Cm6 | Cm7 | Ab7 | G7 | G7 Cm | Fm | Dm7b5 G7 | Cm6 | Ab | Dbmaj7 | Gm7b5 C7 | Fm7 | Dm7b5 G7 | N | N | Ab | Db7/Ab | Eb/G | C7/E | Fm7 | Dm7b5 G7 | Cm7 | Ab7 | Cm6 |
+v: mp | Z | zq ze G4e' Ab4e G4e' Eb5q'> | ze D5e' C5e' G4e' Ab4q' zq | zq ze G4e' Ab4e G4e' F5q'> | ze Eb5e' D5e' B4e' C5q' zq | zq ze C5e' Db5e C5e' Ab5q'> | ze G5e' F5e' Eb5e' D5q' B4q' | C5q' ze G4e' F#4q'* zq |
+v: p | Z | zh ze C5e' B4q'* | Z | zh ze C5e' B4q'* | Z | Z | pp zh ze G4e' F#4q'* | Z3 | Z | zh ze C5e' B4q'* | Z |
+v: p | zq ze G4e' Ab4e G4e' Eb5q'> | ze D5e' C5e' G4e' Ab4q' zq | pp zh ze G4e' F#4q'* |
+p: p | zh zq [Eb4 A4]e' ze | ze [Eb4 Bb4]e' zq zh | zh zq ze [C4 Gb4]e' | ze [F4 B4]e' zq zh | zh zq pp ( G6t Eb6t C6t G5t ) ze | p ze [Eb4 Ab4]e' zq zh | zh [C4 F4]q' [B3 F4]q' | zh zq ze [Eb4 A4]e' |
+p: mp | ( C5q. Db5e C5q Ab5q | F5q Eb5e Db5e Ab4h ) | ( Db5q. Eb5e Db5q Bb5q | Ab5q G5e F5e C5h ) | cresc ( F5q. Ab5e G5q F5e D5e ) | mf ( G4s Ab4s G4s Eb5s D5s C5s G4s Ab4s G4s F5s Eb5s D5s G5s Ab5s ) ze | Z |
+p: pp | zq ( C5q Db5q C5q | Ab5h. F5q | Eb5q ) ( Bb4q C5q Bb4q | G5h. E5q | C5h. ) zq | [C4 F4 Ab4]h [B3 F4 G4]h | ze [Eb4 Bb4]e' zq zh | zh zq ze [C4 Gb4]e' | ~[Eb4 A4 D5]w |
+p2: p | Z8 | [C3 Ab3]q' zq [C3 Ab3]q' zq | [Db3 Ab3]q' zq [C3 Ab3]q' zq | [Bb2 F3]q' zq [Bb2 E3]q' zq | [C3 Ab3]q' zq [C3 Eb3]q' zq | [C3 Ab3]q' zq cresc [B2 F3]q' zq | Z | Z |
+p2: pp | ( Ab2e Eb3e Ab3e C4e Eb4q ) zq | ( Ab2e F3e Ab3e Cb4e F4q ) zq | ( G2e Eb3e Bb3e Eb4e G4q ) zq | ( E2e C3e G3e Bb3e E4q ) zq | ( F2e C3e Ab3e C4e Eb4q ) zq | Z | Z | Z | Z |
+b: mp | C2q' Eb2q' G2q' B1q' | C2q' G2q' Bb2q' G2q' | Ab2q' G2q' Gb2q' Eb2q' | D2q' F2q' G2q' B1q' | G1q' B1q' C2q' Eb2q' | F2q' C3q' Ab2q' F2q' | D2q' Ab2q' G2q' F2q' | Eb2q' G2q' C2q' zq |
+b: p | Ab1q' zq Eb2q' zq | Db2q' zq Ab2q' zq | G2q' Db2q' C2q' Bb1q' | F1q' zq C2q' zq | D2q' F2q' G2q' G1q' | Z | zq C2q' zh | pp Ab1h zh | Z | G1h zh | Z | F1h zh |
+b: p | D2q' Ab1q' G1q' B1q' | C2q' G2q' Bb2q' G2q' | Ab2q' G2q' Gb2q' G2q' | C2q' zq zh |

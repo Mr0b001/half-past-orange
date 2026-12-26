@@ -1,0 +1,23 @@
+# idea: three floors of stairs, each a major third above the last: after three of them one is in the same key again, only higher and out of breath
+# plan: 0 the ring, early; 4 the window answers from above; 10 the sock falls down the piano and lands; 12 Ruta's song; 23 first floor E, 29 second floor A flat, 34 third floor C, breath gone; 45.8 the door: E again, flute and piano in thirds; 53 the ring once more, a question
+# tune: a rising triplet that arrives before the bar, a dotted note that hangs, a wide smile down
+key E major
+meter 4/4
+tempo 126
+start 0.5
+hit 11.9 = 7.1
+hit 23.1 = 13.1
+hit 45.8 = 25.1
+ped half
+chords: | N | E | E | C#m7 | F#m7 | B7 | E | A | Am6 | E/B | F#7 | B7 | E | B7/D# | E Eb7 | Ab | Eb7/G | G7 | C | Am7 | Dm7 | F#m7b5 | B7 | B7 | E | A | F#m7 | B7 | E | E |
+f: mf | zh zq ( B4e3 E5e3 F#5e3 | G#5q. F#5e ) E5q' zq | Z | zh zq ( C#5e3 E5e3 G#5e3 | A5q. G#5e ) F#5q' C#5q' | D#5q' F#5q' zh | ze G#5e' zq ( B4e E5e ) G#5q' |
+f: mf | ( C#6q. B5e ) A5q' E5q' | ( C6q. B5e ) A5q' F#5q' | ( G#5q. B5e ) E5q' zq | ( F#5q. A#5e C#6q ) E5q' | D#5q' zq zq ( B4e3 E5e3 F#5e3 |
+f: f | G#5q. F#5e ) E5q' C#5e' B4e' | ( C#5e D#5e ) F#5q' A5q' zq | G#5q' zh ( Eb5e3 G5e3 Bb5e3 | C6q. Bb5e ) Ab5q' Eb5q' | ( F5e G5e ) Bb5q' Db5q' zq | D5q' zh ( G4e3 C5e3 D5e3 | E5q. D5e ) C5q' G4q' | ( A4e C5e ) E5q' G5q' zq | mf F5e' zq F5e' A5e' ze zq | A5e' zq E5e' C5e' ze zq | zq F#5q' zq D#5q' | cresc zh zq ( B4e3 E5e3 F#5e3 |
+f: f | G#5q. F#5e ) E5q' ( C#5e E5e | C#6q. ) B5e' A5q' E5q' | ( A5q. G#5e ) F#5q' C#5q' | ( D#5q. F#5e ) A5q' zq | E5q' zq zq mf ( B4e3 E5e3 F#5e3 | B5q'> ) zh. |
+p: p | Z | zq [G#3 B3 E4]q' zq [G#3 B3]q' | mf zq ( E5e3 G#5e3 A5e3 B5q ) G#5q' | p zq [B3 E4]q' zh | zq [A3 C#4]q' zq [A3 C#4]q' | [A3 D#4]q' zq mf ( B5e A5e F#5e D#5e | [G#3 B3 E4]q'> ) zh. |
+p: p | zq [A3 C#4 E4]q' zq [A3 E4]q' | zq [A3 C4 E4]q' zq [F#3 C4]q' | zq [G#3 B3]q' zq ( E5e G#5e ) | zq [A#3 E4]q' zq [A#3 E4]q' | [A3 D#4]q' zq [A3 B3]q' zq |
+p: p | ze [G#3 B3]e' zq ze [B3 E4]e' zq | ze [A3 D#4]e' zq ze [A3 F#4]e' zq | [B3 E4]q' zq [Db4 G4]q' zq | ze [C4 Eb4]e' zq ze [Eb4 Ab4]e' zq | ze [Db4 Eb4]e' zq ze [Db4 G4]e' zq | [B3 F4]q' zq [B3 F4]q' zq | ze [G3 C4]e' zq ze [C4 E4]e' zq | ze [G3 C4]e' zq ze [A3 C4]e' zq | [A3 C4 F4]q' zh. | zq [A3 C4 E4]q' zh | [A3 D#4]q' zq [A3 D#4]q' zq | ( F#4e A4e B4e D#5e ) F#5q' zq |
+p: mf | ( E5q. D#5e ) B4q' ( A4e C#5e ) | ( E5q. G#5e ) C#5q' C#5q' | ( F#5q. E5e ) C#5q' A4q' | ( A4q. D#5e ) F#5q' zq | p zq [G#3 B3 E4]q' zh | mf [G#3 B3 E4]q'> zh. |
+b: mp | Z | E2h B2h | E2q zq G#2q B2q | C#3h G#2h | F#2h C#3h | B2q zh. | mf E2q'> zq B1q zq | mp A2h E2h | A2h C3h | B2h G#2h | A#2h F#2h | B2q A2q F#2q D#2q |
+b: mf | E2q G#2q B2q E2q | D#2q F#2q B2q A2q | G#2q E2q Eb2q G2q | Ab2q C3q Eb3q Ab2q | G2q Bb2q Eb3q Db3q | B2q G2q F2q G2q | C2q E2q G2q C3q | A2q E2q C2q E2q | mp D2q' zq A2q' zq | F#2q' zq C3q' zq | B2q' zq B1q' zq | B1q zh. |
+b: mf | E2h B2h | A2h C#3h | F#2h C#3h | B2q F#2q B1q D#2q | E2q' zq B2q' zq | E2q'> zh. |

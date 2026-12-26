@@ -1,0 +1,35 @@
+# idea: one line of dough: every seven seconds it is folded, and the same tune fits twice into the same time: once, twice, four times, eight; then it drops into the pot and is one tune again
+# plan: 0 one slap, one note; 4 G major, flute sings it once in four long bars; 11 bassoon and flute, twice; 18 E minor, four times, crossing; 25 C major, eight times in the piano, the flute has the long one again; 32 A major, everybody comes in; 39 all sizes at once over D, up to a hole; 46 into the pot: a splash; 49.5 bowls: the tune once more, warm, in tenths; one last noodle
+# tune: long, short, a jump up and back, a sigh and home
+key G major
+meter 4/4
+tempo 137
+start 0.5
+hit 4.0 = 3.1
+hit 11.0 = 7.1
+hit 18.0 = 11.1
+hit 25.0 = 15.1
+hit 32.0 = 19.1
+hit 39.0 = 23.1
+hit 46.0 = 27.1
+chords: | G | G | G | G | C | G | G | Am7 G | G | Am7 D | Em | Am6 B7 | Em | B7 Em | C | C | F | C G7 | A | F#m7 | Bm7 | E7 | D7 | G/D | A7/D | D7 | N | N | G | Em7 | Am7 D7 | G |
+f: mf | Z | Z | ( G4h. A4q | D5h B4h | C5h. A4q | G4h ) zh | Z | zh zq ( B4e C5e | D5q. ) E5e ( G5q D5q' ) | ( E5q. F#5e D5q' ) zq |
+f: mf | ( E5e. F#5s B5e ) G5e' ( A5e. F#5s E5q' ) | zh zq ze D#5e' | ( E5e. F#5s B5e ) G5e' ( A5e. C6s B5q' ) | zh zq ( D5e E5e | mp G5h. A5q | C6h A5h | Bb5h. A5q | G5h ) zq ( F5e' D5e' |
+f: f | C#5q. ) E5e ( A5q E5q' ) | zh ( F#5e. G#5s A5q' ) | ( B4q. D5e F#5q D5q' ) | zh ( G#5e. B5s D6q' ) |
+f: mf | cresc ( D5e. E5s A5e ) F#5e' zh | ( D5e. E5s B5e ) G5e' zh | ( E5e. F#5s C#6e ) A5e' zq ( C#6e A5e ) | f ( D6e. C6s A5e ) F#5e' D5e' ze zq |
+f: mp | Z | zh zq ( B4e C5e | D5q. ) E5e ( B5q G5q' ) | p ( G5q. E5e D5q' ) zq | ( E5q. C5e ) ( B4e C5e ) A4q' | B4q' zq zh |
+r: mf | Z | zh zq D3e' D3e' | G3q' zq zh | Z | zh zq E3e' F#3e' | G3q' zq zh | ( G3q. A3e D4q B3q' ) | ( C4q. A3e G3q' ) zq | zq B2q' zq G3q' | zh ze ( F#3e A3e C4e | B3q' ) zq zh |
+r: mf | ( A3e. B3s E4e ) C4e' ( D#4e. B3s A3q' ) | G3q' zq zh | ( D#4e. B3s F#3e ) A3e' G3q' zq | p zq G3q' zh | zq ze E3e' G3q' zq | zq F3q' zq A3q' | zq E3q' ( D3e F3e ) zq |
+r: mp | zq A2q' zq ( C#3e E3e | F#3q. ) E3e ( A3q F#3q' ) | zq B2q' zq ( D3e F#3e | G#3q. ) F#3e ( E3q D3q' ) |
+r: mf | zh ( F#3e. G3s C4e ) A3e' | zh ( G3e. A3s D4e ) B3e' | zh ( G3e. A3s E4e ) C#4e' | ( F#3e. A3s C4e ) A3e' D3e' ze zq |
+r: p | Z | Z | ( B3q. C4e D4q B3q' ) | ( B3q. G3e E3q' ) zq | ( C4q. A3e ) ( G3e A3e ) F#3q' | G3q' zq zh |
+p: p | Z | zq ze D4e' zh | zq [B3 D4]q' ze [B3 D4]e' zq | zq [B3 D4]q' zh | zq [C4 E4]q' ze [C4 E4]e' zq | zq ( B3e D4e G4e B4e ) D5q' | ze [D4 G4]e' zq ze [D4 G4]e' zq | ze [E4 G4]e' zq ze [D4 G4]e' zq | ze [B3 D4]e' zq [B3 D4]e' ze [B3 D4]e' ze | ze [C4 E4]e' zq ( F#4e A4e ) D5q' |
+p: p | ze [B3 G4]e' zq [B3 G4]e' ze zq | ze [E4 A4]e' zq [F#4 A4]e' ze zq | ze [B3 G4]e' zq zh | ze [A3 D#4]e' zq ( B4e. A4s G4q' ) | pp ( C4s D4s G4s E4s F4s D4s C4e ) ( E4s F4s C5s G4s A4e ) ze | ( C4s D4s G4s E4s F4s D4s C4e ) ze ( G4e E4e ) ze | ( F4s G4s C5s A4s Bb4s G4s F4e ) ze ( A4e F4e ) ze | ( E4s F4s C5s G4s A4s F4s E4e ) ( D4s G4s B4s D5s F5e ) ze |
+p: p | [C#4 E4]e' ze ze [C#4 E4]e' ze [C#4 E4]e' zq | ze ( F#4e A4e C#5e ) ze [C#4 E4]e' zq | [D4 F#4]e' ze ze [D4 F#4]e' zh | ze ( E4e G#4e B4e ) ze [D4 G#4]e' zq |
+p: p | ze [C4 F#4]e' zq ( A4s B4s E5s C5s A4e ) ze | ze [B3 G4]e' zq ( B4s C5s G5s D5s B4e ) ze | cresc ze [C#4 G4]e' zq ( C#5s D5s A5s E5s C#5e ) ze | f [C4 F#4 A4]q' zq zh |
+p: mf | ( D6s B5s G5s D5s B4s G4s D4s B3s ) p zh | Z | ze ( D4e G4e ) ze zh | ze ( D4e G4e ) ze ze ( E4e B4e ) ze | ze ( E4e G4e ) ze zh | pp ~[B3 D4 G4]h zh |
+b: mf | G2q'> zq zh | G2q' zq zq D2q' | G2q' zq D2q' zq | G2q' zq B1q' zq | C2q' zq G2q' zq | G2q' D2q' G1q' zq | G2q' zq D2q' zq | A2q' zq G2q' zq | G2q' zq B1q' zq | C2q' zq D2q' zq |
+b: mp | E2q' zq B1q' zq | A2q' zq B1q' zq | E2q' zq B1q' zq | B1q' F#2q' E2q' zq | C2q' zq G2q' zq | C2q' zq E2q' zq | F2q' zq C2q' zq | C2q' zq G1q' B1q' |
+b: mp | A1q' E2q' A2q' zq | F#2q' C#2q' zh | B1q' F#2q' B2q' zq | E2q' B1q' zq G#2q' | D2q' zq D2q' zq | D2q' zq D2q' zq | cresc D2q' D2q' D2q' D2q' | f D2q' zq zh |
+b: mf | G1q'> zq zh | p zh zq D2q' | G2q' zq D2q' zq | E2q' zq B1q' zq | A1q' zq D2q' zq | G1h ze G2e' zq |
+# heard: one tune is folded into two, four, eight of itself, falls into the pot and comes back whole, for everybody

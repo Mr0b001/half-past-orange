@@ -1,0 +1,23 @@
+# idea: for her this is not morning but the end of a long evening, so she leaves the hospital with a soft-shoe that belongs in a bar at closing time
+# plan: 0-15 under the seven strokes a tired third in the piano, two footsteps of the bass; 15 the third gets a limp and becomes a tune (accordion); 34.6 the board turns to the sun: C major, the piano has it, high; 46.9 the coat, the door, E major with a minor four; 55 the first third again, smiling
+# tune: a falling third that comes off the beat and sits down too early; every bar another third, always the same limp
+key E major
+meter 4/4
+tempo 112
+start 0.6
+swing .6
+hit 15.2 = 8.1
+hit 34.6 = 17.1
+hit 46.9 = 23.1
+hit 55.2 = 27.1
+chords: | N | C#m | C#m | B | B | C#m | N | C#m | B | A | E/G# | F#m7 | E/G# | A A#dim7 | B7sus4 | B7 | C | G/B | Am7 | F | F#m7b5 | B7 | E | A Am6 | E/B B7 | E | E |
+p: p | Z2 | ( G#4q. E4e_ E4h ) | Z | ( F#4q. D#4e_ D#4h ) | Z | zh mp ( D#4q F#4q ) |
+p: p | zq [E3 G#3]q' ze [E3 G#3]e zq | zq [D#3 F#3]q' zh | zq [E3 A3]q' ze [E3 A3]e zq | zq [E3 G#3]q' zq [E3 B3]q' | zq [E3 A3]q' ze [E3 A3]e zq | zq [E3 G#3]q' zh | zq [E3 A3]q' zq [E3 G3]q' | mp zh ( F#4e A4e B4q | D#5q. B4e_ B4q ) A4q' |
+p: mf | ( G5q. E5e_ E5q ) G5q' | ( D5q. B4e_ B4q ) D5q' | ( C6q. A5e_ A5q B5e C6e ) | ( A5q. F5e_ F5q ) zq | p zq [E4 A4]q' ze [E4 A4]e zq | [D#4 A4]h zq ( F#5e A5e ) |
+p: mp | ( G#5q. E5e_ E5q ) zq | p zq [E4 A4]q' zq [E4 F#4]q' | zq [E4 G#4]q' zq [D#4 A4]q' | mp zq ( B4e C#5e E5q ) B4q' | ( G#4q. E4e_ E4h ) |
+a: mf | Z7 | ( G#4q. E4e_ E4q ) G#4q' | ( F#4q. D#4e_ D#4q ) zq | ( C#5q. A4e_ A4q B4e C#5e ) | ( B4q. G#4e_ G#4q ) zq | ( E5q. C#5e_ C#5q ) A4q' | ( B4q E5q. C#5e B4q ) | ( C#5q. A4e G4q E4q ) | F#4h. zq | Z |
+a: p | Z | zh zq ( B4q | E4h ) zh | Z | mf ( E5q. C5e_ C5q ) A4q' | ( D#5h B4q ) zq |
+a: mf | ( B4q. G#4e_ G#4q ) B4q' | ( C#5q. A4e C5q A4q ) | ( B4q. G#4e F#4q. D#4e ) | E4h. zq | Z |
+b: mp | Z | C#2q. G#2e zh | Z | B1q. F#2e zh | Z | C#2q. G#2e zh | G#1q zq B1q zq |
+b: mp | C#2q. C#2e G#2q zq | B1q. B1e F#2q zq | A1q. A1e E2q zq | G#1q zq B1q D#2q | F#2q. F#2e C#2q zq | G#2q. G#2e E2q zq | A2q E2q A#2q E2q | B2q. B2e F#2q zq | B1q C#2q D#2q B1q |
+b: mp | C2q. C2e G2q zq | B1q. B1e G2q zq | A1q. A1e E2q G2q | F2q. F2e C2q zq | F#2q zq C2q zq | B1q zq zh | E2q. E2e B2q zq | A2q zq F#2q zq | B2q zq B1q zq | E2q. B1e E2q zq | E2q' zq zh |

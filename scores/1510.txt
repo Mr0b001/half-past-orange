@@ -1,0 +1,20 @@
+# idea: whoever hums is not afraid; Bruno's blues breaks off before its last word whenever the sky clears its throat, and the baker, who whistles the same blues in major, has the word he is missing
+# plan: 0 slow shuffle, E minor; 3.5 bassoon hums, bravely; 14.5 breaks off, far thunder in the lowest keys; 18 Omar sweeps and whistles, flute, G major, the dog tries again below; 28.6 whistle stops, thunder; 32.1 bump; two small voices; 35.6 under the table: C major, both together a tenth apart, piano rocks; 46 now the last word is there; 49.7 E major, somebody is asleep
+# tune: a short step up into a long one, a shiver round the blue note, back down; and an upbeat that wants one more word
+key E minor
+meter 12/8
+tempo 102
+start 0.5
+hit 32.1 = 10.1
+chords: | Em | Em | Em7 E7/G# | Am7 | B7 | G | C7 | G/D Em7 | F#m7b5 B7b9 | N | C | Bm7 | Am7 | B7 | E | E |
+r: mf | zh. zq. zq B2e | ( E3q G3e A3e Bb3e A3e ) ( G3q E3e' ) zq B2e | ( E3q G3e A3e Bb3e A3e ) D4q. ( B3q A3e | C4q. A3e G3e E3e ) ( G3q E3e' ) zq. | dim ( F#3q A3e C4e B3e A3e ) F#3q' ze zq. |
+r: p | Z | zh. zq. zq B2e | zh. ( E3q G3e A3e Bb3e A3e | F#3q' ) ze zq. zh. | f Bb2e'> zq zq. pp ( E3q Bb2e' ) zq G2e |
+r: p | ( E3q G3e A3e B3e A3e ) G3q. ( E3q C3e | D3q G3e A3e B3e A3e ) mp D4q. ( B3q G3e | C4q. A3e G3e E3e ) A3q. zq. | p ( F#3h. A3q. F#3q. | E3h. ) zh. | pp zq. zq. ( E2h. ) |
+f: p | Z4 | zh. zq. zq mp D4e | ( G4q B4e D5e E5e D5e ) ( B4q A4e G4q' ) B4e | ( E5q. D5e C5e Bb4e ) ( C5q E5e G5q' ) F#5e | ( D5q B4e G4e A4e B4e ) E5q. zq B4e | p ( C5q A4e F#4q' ) ze zh. | zh. zq. pp ( G4q E4e' ) |
+f: p | ( G4q B4e C5e D5e C5e ) B4q. ( G4q E4e | F#4q B4e C5e D5e C5e ) mp F#5q. ( D5q B4e | E5q. C5e B4e G4e ) C5q. zq G4e | ( A4q C5e D#5e E5e D#5e ) F#5q. ( D#5q C#5e | dim B4w ) zh | Z |
+p: p | zq. [G3 D4]q' [G3 D4]e' zq. [G3 D4]q' ze | zq. [G3 D4]q' ze zq. [B3 D4]q' [B3 D4]e' | zq. [G3 D4]q' [G3 D4]e' zq. [B3 D4]q' ze | zq. [G3 C4 E4]q' ze zq. ( E5e D5e C5e | A4q. ) [A3 D#4]q' ze pp zh. |
+p: p | zq. [B3 D4]q' [B3 D4]e' zq. [B3 D4]q' ze | zq. [Bb3 E4]q' ze zq. [Bb3 E4]q' [Bb3 E4]e' | zq. [B3 D4]q' ze zq. [B3 D4]q' ze | zq. [A3 E4]q' ze zh. | f [E3 A3 Bb3]e'> zq zq. zh. |
+p: pp | ze ( G4e E4e C4e E4e G4e ) ze ( G4e E4e C4e E4e G4e ) | ze ( F#4e D4e B3e D4e F#4e ) ze ( F#4e D4e B3e ) zq | ze ( G4e E4e C4e E4e G4e ) ze ( E4e C4e ) zq. | zq. [A3 D#4]q. zq. [A3 D#4]q. | p ( E4q G#4e A4e Bb4e A4e ) ( G#4q E4e ) zq. | pp ~[G#3 B3 E4]w. |
+p2: p | E2q. B2q E2e G2q. B2q D3e | E2q. B2q E2e G2q. D2q. | E2q. B2q E2e G#2q. B2q E2e | A2q. E2q G2e A2q. C3q A2e | B2q. F#2q' ze pp ( C1e B0e C1e B0e C1e B0e ) |
+p2: p | G2q. D2q G2e B2q. G2q D2e | C2q. G2q C2e E2q. G2q Bb2e | D2q. G2q B2e E2q. B1q E2e | F#2q. C2q. pp cresc ( C1e B0e C1e B0e C1e B0e ) | f [E1 Bb1]e'> zq zq. zh. |
+p2: pp | C2h. G2q. E2q. | B1h. D2q. F#2q. | A1h. E2q. C2q. | [B1 F#2]h. ( C1e B0e C1e B0e ) zq | E2q. B2q. E3q. zq. | [E1 B1]w. |

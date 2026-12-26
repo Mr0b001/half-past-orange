@@ -1,0 +1,22 @@
+# idea: the tune moves as a knight moves: two steps forward, one to the side; Pylyp plays it, the armour only grunts an answer; at 35 for the first time the iron one makes the move himself
+# plan: 0 the bass paces the empty hall, slow swing, A minor; the piano makes its move, the bassoon answers, short and rusty; second move higher; 25 both look at the board, E7, everything stops; 35.4 the armour moves: D flat, moonlight high in the piano; 42.5 a smile; 48 both make the move together; 54 and the next game begins
+# tune: two leaps up, and a semitone aside, and back
+key A minor
+meter 4/4
+tempo 76
+transpose -1
+swing .6
+start 0.5
+hit 35.4 = 12.1
+ped half
+chords: | Am | Am | Am/G | F E7 | Am | Dm | Bb | E7 | Am | F | E7 | Db | Gbmaj7 | Bbm | E7 | Am | Dm6 E7 | A |
+p: mp | zh. ( A4e C5e | E5q. F5e* E5q' ) ( D5e B4e | C5q. B4e G4q' ) zq | zq [A3 F4]q' zq [G#3 D4]q' | zh. ( D5e F5e | A5q. Bb5e* A5q' ) ( G5e E5e | F5q. D5e Bb4q' ) zq | zq [G#4 D5]q' zh | zq [E4 A4]q' zq A5e' G#5e' | ( A5q. G5e F5q' ) zq | [D4 G#4 B4]h' zh |
+p: pp | zq ( Ab5e Db6e F6q. Db6e | Bb5q. F5e Db5q' ) ( Eb5e Gb5e | F5q. Eb5e Db5q' ) zq | zq. ( G#4e B4e D5e E5q' ) |
+p: mf | ( C5e E5e A5q. Bb5e* A5q' ) | ( B5q. A5e G#5q' ) D5q' | p ~[E4 A4 C#5]h ( A4e C5e* E5q ) |
+p2: p | Z | [A2 E3]h zh | [G2 E3]h zh | Z | A2q' zh. | [D3 A3]h zh | [Bb2 F3]h zh | Z | [A2 E3]q' zh. | [F2 C3]h zh | [E2 B2]h' zh |
+p2: pp | Db3q Ab3q zh | Gb2q Db3q Bb3h | Bb2q F3q Db4q' zq | [E2 B2]h zh | A2q E3q C4q' zq | [D3 A3]h [E3 G#3]q' zq | [A2 E3]h. zq |
+r: p | Z3 | zq ( F3e A3e C4q. B3e | A3q' ) zh. | Z | zh. ( D3e F3e | G#3q. A3e* G#3q' ) zq | ze ( B3e C4e A3e E3q' ) zq | zh ze ( F3e A3e C4e | B3h' ) zh |
+r: mf | ( Db3e F3e Ab3q. A3e* Ab3q' ) | Z | zh. ( F3e Db3e | E3q' ) zh. | pp ( E3e A3e C4q. D4e C4q' ) | ( F3q. D3e E3q' ) B2q' | E3q' zh. |
+b: mp | A1q' zq E2q' zq | A1q' E2q' A2q' G#2q' | G2q' zq E2q' C2q' | F1q' zq E2q' B1q' | A1q' C2q' E2q' C2q' | D2q' zq A2q' F2q' | Bb1q' zq D2q' F2q' | E2q' zq B1q' zq | A1q' E2q' A2q' G2q' | F2q' zq C2q' F1q' | E2q' zh. |
+b: p | Db2q' zh. | Gb2q' zq Db2q' zq | Bb1q' zq F2q' zq | E2q' zq B1q' G#1q' | mp A1q' E2q' A2q' E2q' | D2q' F2q' E2q' B1q' | A1q' zh. |
+# heard: steps in an empty hall, somebody moves and somebody grunts; a silence; the iron one moves himself; they do it together, and one more game

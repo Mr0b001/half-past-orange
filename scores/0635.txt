@@ -1,0 +1,26 @@
+# idea: everybody agrees on "one, two, three"; the bassoon has only one question, is it ON three or AFTER three
+# plan: 0 pizzicato counts, jumps on three; 5 bassoon counts too and asks; 11 both, at cross purposes; 21 it grows warm: E major, the piano sings in the tenor; 32 trembling up by half steps; 38.7 nobody breathes; 40 one is out: A flat major, flying; 50 he counts once more; 53.6 one, two, three, and he jumps a bar late
+# tune: two knocks on the same note and a leap on three; then a quick turn downhill to where it stood
+key G# minor
+meter 3/4
+tempo 138
+start 0.4
+hit 40.0 = 31.1
+hit 53.6 = 41.1
+chords: | G#m | E | D#7 | D#7 | G#m | A#m7b5 | D#7 | D#7 | C#m | G#m/B | E | A | D#7 | D#7 | G#m | D#7 | E | E | C#m | C#m | A | F#m7 | D#m7b5 | G#7 | A | A | A#dim7 | A#dim7 | Eb7 | Eb7 | Ab | Db | Ab/C | Eb7/Bb | Bbm7 | Bdim7 | Eb7 | Eb7 | Ab | E | Ab Ab Eb7 | N N Ab |
+v: mf | G#4q' G#4q' D#5q'> | ( E5q D#5e C#5e ) B4q' | A#4q' A#4q' D#5q'> | ( C#5q A#4e G4e ) A#4q' | Z | zh E5q' | zq D#5q' D#5q' | zh D#5q'> |
+v: mf | G#4q' G#4q' E5q'> | ( D#5q B4e C#5e ) D#5q' | B4q' B4q' G#5q'> | ( E5q C#5e D#5e ) E5q' | zq G4q' A#4q' | zh D#5q' | G#4q' G#4q' B5q'> | ( A#5q G5e F5e ) D#5q' |
+v: p | Z | zq B4q' zq | Z | zh G#4q' | Z | zq E4q' A4q' | Z2 | mp cresc A4q' A4q' E5q'> | Z | A#4q' A#4q' E5q'> | zh G4q' | f Bb4e' Bb4e' Db5e' Db5e' G5e' G5e' | Z |
+v: f | Ab4q' Ab4q' Eb5q'> | ( F5q Eb5e Db5e ) F5q' | C5q' C5q' Ab5q'> | ( G5q F5e Eb5e ) Db5q' | Db5q' Db5q' Bb5q'> | ( Ab5q F5e D5e ) B4q' | Eb5q' zq ( G5e Bb5e | Db6q' ) zq Bb4q' | mf zh C5q' | zh B4q' | zq C5q' zq | zh Eb5q'> |
+r: mf | Z | zh ( B2q | D#3h. ) | Z | G#2q' G#2q' D#3q'> | ( E3q. D#3e E3q | G3h. ) | Z |
+r: mf | ( C#3h E3q | D#3h B2q ) | ( E3h G#3q | C#4h. ) | D#3q' D#3q' C#4q'> | ( A#3q. G3e D#3q ) | B2q' zq ( D#3q | G3h. ) |
+r: p | Z3 | zh ( E3q | C#3h E3q | F#3h. | A3h F#3q | G#3h. ) | mp Z | cresc A2q' A2q' E3q'> | Z | A#2q' A#2q' G3q'> | f zq Bb2q' Db3q' | Z |
+r: mf | Z | zq ( F3q Ab3q | Eb4h. | Db4h Bb3q ) | ( F3h Ab3q | B3h. ) | ( Bb3q. Ab3e G3q | F3q Eb3q Db3q ) | mp Ab2q' Ab2q' Eb3q'> | ( E3q. Eb3e E3q ) | mf Ab2q' zh | zh C4q'> |
+p: p | zq [G#3 B3]q' zq | zq [G#3 B3]q' [G#3 B3]q' | zq [G3 C#4]q' zq | Z | zq [D#4 B4]q' zq | zq [E4 A#4]q' zq | [G4 C#5]q' zh | Z |
+p: p | zq [E4 G#4]q' zq | zq [D#4 G#4]q' [D#4 G#4]q' | zq [E4 G#4]q' zq | zq [E4 A4]q' [E4 A4]q' | [G4 C#5]q' zh | zq [G4 C#5]q' [G4 C#5]q' | zq [D#4 G#4]q' zq | [C#4 G4]q' zh |
+p: mp | ( G#3h B3q | E4q D#4h ) | ( C#4h G#3q | E4h. ) | ( C#4h A3q_ | A3q B3q C#4q ) | ( A3q. C#4e F#4q | D#4h. ) | p zq [C#4 E4]q' zq | zq [C#4 E4]q' [C#4 E4]q' | zq [C#4 G4]q' zq | zq [C#4 G4]q' [C#4 G4]q' | [Db4 G4]q' [Db4 G4]q' [Db4 G4]q' | [Db4 G4]q'> zh |
+p: mp | [C4 Eb4 Ab4]q ( Eb4e Ab4e C5q ) | zq [F4 Ab4]q' [F4 Ab4]q' | zq ( Ab4e C5e Eb5q ) | zq [G4 Bb4]q' [G4 Bb4]q' | zq ( F4e Bb4e Db5q ) | zq [F4 Ab4]q' [F4 Ab4]q' | [Db4 G4]q' zq [Db4 G4]q' | [Db4 G4]q' zh | p zq [C4 Eb4]q' zq | zq [B3 G#4]q' zq | zh [Db4 G4]q' | zh [C4 Eb4 Ab4]q'> |
+p2: p | G#1q' zh | E2q' zh | D#2q' zh | D#1q' zh | G#1q' zh | A#1q' zh | D#2q' zh | Z |
+p2: p | C#2q' zh | B1q' zh | E2q' zh | A1q' zh | D#2q' zh | A#1q' zh | G#1q' zh | D#2q' zh |
+p2: p | E2q B2h | E2h. | C#2q G#2h | C#2h. | A1q E2h | F#1q C#2h | D#2q A2h | G#1h. | A1q' zh | A1q' zh | A#1q' zh | A#1q' zh | Eb2q' zh | Eb1q'> zh |
+p2: mf | Ab1q ( Eb2q C3q ) | Db2q ( Ab2q F3q ) | C2q ( Ab2q Eb3q ) | Bb1q ( G2q Eb3q ) | Bb1q ( F2q Db3q ) | B1q ( F2q D3q ) | Eb2q' Bb1q' Eb2q' | Eb1q' zh | p Ab1q' zh | E2q' zh | zh Eb2q' | zh Ab1q'> |

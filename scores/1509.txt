@@ -1,0 +1,24 @@
+# idea: the ball runs straight at the goal and the last note never falls: it lies in a puddle, half a step too low; the puddles play the whole game again under water, and only after 30 seconds may the note fall where it belongs
+# plan: 0 jig, D minor, flute on the ball, bass defends; 17 the goal is missing, silence, rings; 18 D flat, the same kicks three times as slow in the tenor of the piano; 29 flute floats, A major comes up; 38 small splashes push each other on; 48 the game, quick; 53.5 goal, puddle, goal
+# tune: three short kicks down the chord, one long, one short; then a dribble round the half step
+key D minor
+meter 6/8
+tempo 164
+start 0.5
+hit 17.0 = 16.1
+hit 48.0 = 44.1
+chords: | Dm | Dm | C | A7 | Dm | Bb | Gm A7 | Dm | F | C7 | F | A7/C# | Dm | Gm | A7 | N | Db |
+chords: | Db | Db | Gb | Ab7 | Ab7 | Db | Bbm | Bbm/Ab | Eb7/G | Ab7 | Db | Db/F | A | A/E | D/F# | D | Gm | A7 | A7 | A7 | Bb/A | A7 | Gm/A | A7 | A7 | A7 |
+chords: | Dm | Bb | F/A | Gm A7 | A7 | Dm | Db | D5 |
+f: mf | A5e' F5e' D5e' ( A5q F5e' ) | A4e' D5e' F5e' ( E5q D5e' ) | G5e' E5e' C5e' ( G5q E5e' ) | ( C#5q E5e A4q ) A4e' | A5e' F5e' D5e' ( A5q F5e' ) | ( Bb5q F5e D5q ) F5e' | ( G5e Bb5e G5e E5e C#5e E5e | D5q. ) zq A5e' | ( C6q. A5q ) F5e' | ( Bb5q. G5q ) E5e' | A5e' F5e' C5e' ( F5q A5e' ) | ( G5q E5e C#5q ) E5e' | A5e' F5e' D5e' ( A5q D6e' ) | ( Bb5q. G5q ) D5e' | cresc ( A5q G5e E5q C#5e ) | Z2 |
+f: mp | Z10 | p ( Ab5q. F5q. | Db5q. Ab5q. | A5h. ) | ( C#6q. A5q. | F#5q. A5q. | D6h. ) | ( Bb5q. G5q. | E5q. C#5q. ) | mp A5e' E5e' C#5e' zq. | Z | Bb5e' F5e' D5e' ( Bb5q F5e' ) | Z | ( G5q D5e Bb4q D5e | E5q. G5q. ) | cresc ( A5e Bb5e A5e G5e E5e C#5e | E5e G5e Bb5e A5q ) A5e' |
+f: f | A5e' F5e' D5e' ( A5q F5e' ) | ( Bb5q F5e D5q ) F5e' | ( C6q. A5q ) F5e' | ( G5e Bb5e G5e E5e C#5e E5e ) | ( A5q G5e E5q C#5e | D5q.> ) zq. | Z | A5e' D5e'> ze zq. |
+p: p | zq [F4 A4]e' zq. | zq. zq A4e' | zq G4e' zq. | zq. zq G4e' | zq [F4 A4]e' zq A4e' | zq F4e' zq. | [Bb3 D4]q. [A3 C#4]q. | ze D4e' F4e' A4e' ze ze | zq C5e' zq. | zq Bb4e' zq. | zq F4e' zq C5e' | zq A4e' zq. | zq [F4 A4]e' zq A4e' | zq D4e' zq G4e' | [C#4 G4]q. zq. | Z | pp ze ( F4e Ab4e Db5q. ) |
+p: pp | zq. ze ( Db5e F5e ) | Z | ze ( Gb4e Bb4e Db5q. ) | zq. ze ( C5e Eb5e ) | Z | ze ( Ab4e F4e Db5q. ) | zq. ze ( F5e Db5e ) | Z | ze ( G4e Bb4e Eb5q. ) | Z | p Z | zq. Ab4q. | zq. E4q. | Z | zq. A4q. | zq. ze ( A4e F#4e ) | zq. D4q. | zq. G4q. | Z | mp A4e' E4e' C#4e' zq. | Z | G4e' E4e' C#4e' zq. | zq D4e' zq. | zq C#4e' zq G4e' | cresc [C#4 G4]q. zq. | [C#4 E4]q. [C#4 G4]q. |
+p: mp | zq [F4 A4]e' zq A4e' | zq D4e' zq F4e' | zq C5e' zq A4e' | [Bb3 D4]q. [A3 C#4]q. | [C#4 G4]q. zq. | f [F4 A4]q.> zq. | pp [F4 Ab4]q.' zq. | f [A4 D5]e' [D4 A4]e'> ze zq. |
+p2: p | Z17 |
+p2: mp | ( Ab3q. F3q. | Db3q. Ab3q. | Gb3h. ) | ( Gb3q. Eb3q. | C3q. Gb3q. | F3h. ) | ( Bb3q. Ab3q. | F3q. Db3q. | Eb3h. ) | ( Ab3q. C3q. ) | p Db3e Ab3e F4q. ze | F3e Ab3e Db4q. ze | A2e E3e C#4q. ze | E3e A3e C#4q. ze | F#2e D3e A3e D3q. | D3e A3e D4e F#4q. | G2e D3e Bb3q. ze | A2e G3e C#4q. ze | Z8 |
+p2: p | Z5 | mf [D2 D3]q.> zq. | pp [Db2 Ab2]q.' zq. | Z |
+b: mp | D2q. A2q D2e | D2q. A2q. | C2q. G2q. | A1q. E2q. | D2q. A2q D2e | Bb1q. zq F2e | G2q. A2q. | D2q. zq A2e | F2q. A2q F2e | C3q. G2q. | F2q. A2q. | C#3q. A2q. | D3q. C3q. | Bb2q. G2q. | A2q. A1q. | Z2 |
+b: p | Db2q. zq Ab2e | Db2q. zq. | Gb2q. zq Db2e | Ab2q. zq Eb2e | Ab1q. zq. | Db2q. zq. | Bb2q. zq F2e | Ab2q. zq. | G2q. zq Eb2e | Ab2q. zq Ab1e | Db2q. zq. | F2q. zq Ab2e | Z6 | mp A1q. zq. | zq. zq E2e' | A1q. zq F2e' | A1q. zq. | A2q. G2q. | A2q. zq. | cresc A1q. A2q. | A1q. C#2q. |
+b: mf | D2q. A2q D2e | Bb2q. F2q. | A2q. F2q. | G2q. A2q. | A2q. A1q. | D2q.> zq. | Z | zq D2e'> zq. |

@@ -1,0 +1,29 @@
+# idea: a choro in which the boy is the flute and the staircase is the bassoon: every landing begins with the same jump of an octave, one step lower, and the stairs keep answering with their own way down
+# plan: 0 flute jumps at once, bassoon tumbles into its holes; 11 bassoon has the jump, flute shouts from above; 18.7 the banister: F major, one long slide, the bass goes down by semitones; 29.2 piano on the stairs, the two winds only call the landings; 45.5 the door, silence; 48 the sheet of homework sinks slowly with the same jump, D minor colour; 52 caught, home
+# tune: an octave up off the beat, two dry steps down, a quick turn and a landing
+key A major
+meter 2/4
+tempo 92
+start 0.5
+hit 18.7 = 15.1
+hit 29.2 = 23.1
+hit 45.5 = 36.1
+ped beat
+chords: | A | A | E7/G# | E7 | F#m | F#m | B7 | E7 | A | A7/C# | D | Dm6 | A/E | E7 | F | C/E | Cm/Eb | Bb/D | Bbm/Db | F/C | B7 | E7 |
+chords: | A | A | E7/G# | E7 | D | Dm6 | A/E | F#7 | B7 | E7 | C#7 | F#m | B7 E7 | A | N | Dm6 | Dm6 | E7 | A | E7 | A |
+f: mf | ( A4s A5e> G#5s ) F#5e' E5e' | ( C#5s D5s E5s C#5s ) A4q' | ( G#4s G#5e> F#5s ) E5e' D5e' | ( B4s C#5s D5s B4s ) G#4q' | ( F#4s F#5e> E5s ) C#5e' A4e' | zq ze ( C#5s E5s ) | ( D#5e. F#5s A5e F#5e | G#5e. E5s D5e B4e ) | C#5e' zq. |
+f: mp | zq ( G5s A5e'> ) zs | zq. ze | zq ( F5s A5e'> ) zs | mf ( E5s A5e C#6s A5e E5e ) | ( D5e B4e G#4q ) | mp ( C5q F5e A5e | C6q. Bb5s A5s | G5q. Eb5e | F5e. Eb5s D5e Bb4e ) | ( Db5q F5e Bb5e | A5h ) | ( D#5e F#5e A5q | G#5q. ) ze |
+f: mp | Z | zq ( E4s E5e'> ) zs | Z | zq ( D5s D6e'> ) zs | Z | ze ( F5e E5q ) | mf ( E5q. C#5e | E5e. C#5s A#4q ) | ( D#5e A5e F#5q ) | ( E5s G#5e. D5q ) | ( E#5e B5e G#5q ) | ( A5s F#5e. C#5q ) | cresc ( D#5e F#5e G#5e B5e ) | f A5e'> zq. |
+f: p | Z | ( A4e A5q G#5e | F5e. E5s D5q ) | ( B4e D5e G#4q ) | mf ( A4s A5e> G#5s ) F#5e' E5e' | ( D5e B4e ) G#5e' B4e' | A4e' ze A5e'> ze |
+r: mf | Z | ze ( A3s G3s F#3e E3e ) | Z | ze ( E3s D3s C#3e B2e ) | Z | ( A3s B3s C#4s A3s ) F#3q' | B2e' ze ( D#3e F#3e ) | E3e' D3e' B2e' G#2e' | f ( A2s A3e> G#3s ) F#3e' E3e' | ( C#3s D3s E3s C#3s ) G3q' | ( D3s D4e> C#4s ) B3e' A3e' | F3e' A3e' D3q' | mf ( E3q A3q ) | ( B3e D4e ) E3q' |
+r: p | Z | zq ( G3e C4e ) | ( Eb3e G3e C4q | Bb3h ) | Z | ( C3q F3q ) | ( B2e D#3e F#3q | E3e ) zq. |
+r: mp | zq ( A2s A3e'> ) zs | Z | zq ( E3s E4e'> ) zs | Z | zq ( D3s D4e'> ) zs | Z | ( C#4e B3s A3s E3q ) | ( F#3q A#2q ) | ze ( A3e F#3e ) ze | Z | C#3e' ze ( B3e G#3e ) | F#3e' zq. | B2e' ze E3e' ze | f A2e'> zq. |
+r: p | Z3 | zq ( E3e D3e ) | mf A2e' ze ( A3e E3e ) | D3e' zq G#2e' | A2e' ze A2e'> ze |
+p: p | zq [C#4 E4]e' ze | Z | zq [B3 D4]e' ze | Z | zq [A3 C#4]e' ze | Z | zq D#4e' ze | Z | zq [C#4 E4]e' ze | Z | zq [D4 F#4]e' ze | Z | zq [C#4 E4]e' ze | Z |
+p: pp | ( A4e C5e F4q ) | zq ( E4q ) | ( G4e C5e Eb4q ) | zq ( D4q ) | ( F4e Bb4e Db4q ) | zq ( C4q ) | zq [D#4 A4]q | ze [D4 G#4]e' zq |
+p: mf | ( A4s A5e> G#5s ) F#5e' E5e' | ( C#5s D5s E5s C#5s ) A4q' | ( G#4s G#5e> F#5s ) E5e' D5e' | ( B4s C#5s D5s B4s ) G#4q' | ( A4s A5e> F#5s ) D5e' A4e' | ( F5s A5s B5e ) F5q' | ( C#5s E5s A5s E5s ) C#5q' | p ze [E4 A#4]e' ze [E4 A#4]e' |
+p: p | ze [A3 D#4]e' zq | Z | ze [B3 E#4]e' zq | Z | D#4e' ze D4e' ze | f [C#4 E4]e'> zq. | Z | pp zq [F4 B4]q | Z | G#4q zq | mf zq [C#4 E4]e' ze | zq D4e' ze | [C#4 E4]e' zq. |
+p2: p | A2q. E3e' | A2q zq | G#2q. E3e' | E2q zq | F#2q. C#3e' | F#2q zq | B1q. F#2e' | E2q zq | A2h | C#3h | D2h | F2h | E2h_ | E2q zq |
+p2: p | F2h | E2h | Eb2h | D2h | Db2h | C2h | B1h | E2q zq |
+p2: mp | A2q E2e' ze | A2q' zq | G#2q E2e' ze | E2q' zq | D2q F#3e' ze | F2q' zq | E2q C#4e' ze | F#2q C#3q |
+p2: p | B1q. F#2e' | E2q zq | C#2q. G#2e' | F#2q zq | B1q E2q | f A1e'> zq. | Z | pp F2h | D2q A2q | E2q zq | mf A2q zq | E2q zq | A1e' ze A1e'> ze |

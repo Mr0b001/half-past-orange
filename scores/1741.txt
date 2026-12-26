@@ -1,0 +1,22 @@
+# idea: a bicycle goes in seven, a man on foot in quarters; as long as the chain is off, his steps are the only metre in the street, and when it bites again it runs over his tune
+# plan: 0 the chain, D minor, seven eighths, violin over the piano wheel; 8.4 it jumps off, the wheel ticks out; 12 on her knees: three tries, each breaks off; 19.1 Teo's bass walks by in B flat, singing in the wrong metre, she fumbles between his steps and copies four of them; 36 he is round the corner; 38 link by link; 43.3 it bites: D major, both tunes at once; 53 four steps from far away
+# tune: tak, ta-ta, and a long third beat that is one eighth too long; the last tooth is always a rest
+key D minor
+meter 7/8
+tempo 138
+start 0.5
+hit 19.1 = 13.1
+hit 43.3 = 29.1
+chords: | Dm | A7 | Dm | A7 | Bb | A7 | N | N | Gm6 | A7 | Gm6 | F7 | Bb | Bb | Gm7 | F7 | Dm7 | Gm7 | Cm7 | F7 | Bb/D | Ebm6 | Bb/F | C7/E | A7 | A7 | Bb7 | A7 | D | A7/C# | Bm | G | D/F# | Gm6 | A7 | D | D |
+v: f | D5q' A4e' D5e' F5q.> | E5q' C#5e' Bb4e' A4q' ze | D5q' A4e' D5e' G5e' F5e' D5e' | E5q' C#5e' G4e' A4q' ze | F5q' D5e' F5e' Bb5q.> | ze A5s' G5s' F5s' E5s' D5s' C#5s' Bb4s' zq zs | Z | Z |
+v: mp | G4q' D4e' G4e' zq. | ze C#4e' E4e' A4e' zq. | G4q' D4e' G4e' Bb4e'> zq | A4e' C5e' Eb5e' zh | Z | zh ze D5e' F5e' | Z | ze C5e' A4e' zh | F5q' D5e' zh | zh ze D5e' Bb4e' | ze G4e' C5e' Eb5q.> ze | zq. A4e' C5e' zq |
+v: mp | D5q. C5e' Bb4q' A4e' | C5q' Bb4e' Gb4e' Eb4q' ze | Z | p ze E4e' G4e' C5e' zq. | pp E4e' ze E4e' ze zq. | cresc E4e' G4e' ze E4e' G4e' ze A4e' | F4e' Ab4e' Bb4e' ze D5e' F5e' ze | mf E4e' G4e' A4e' C#5e' E5e' G5e' ze |
+v: f | D5q' A4e' D5e' F#5q.> | E5q' C#5e' B4e' A4q' ze | D5q' B4e' D5e' F#5e' E5e' D5e' | B4q' D5e' G5e' B5q.> | mf A5q' F#5e' D5e' A4q' ze | mp Bb4q' G4e' Bb4e' D5q' ze | dim C#5e' E5e' ze A4e' zq. | Z | p zh A4e' D5e' ze |
+b: mf | Z11 | pp zh F2q. | mf Bb2q. A2e G2q F2e | D2q. F2e Bb2q. | G2q. A2e Bb2q D3e | C3q. A2e F2q. | D3q. C3e A2q F2e | G2q Bb2e D3e F3q. | Eb3q. D3e C3q G2e | A2q F2e A2e C3q. |
+b: mf | D3q. C3e Bb2q A2e | Gb2q. Eb2e C3q. | dim Bb2q. A2e G2q F2e | E2q. G2e C2q. | pp zh A1q. | Z | cresc Bb1q. zh | A1q. zh |
+b: f | D3q. C#3e B2q A2e | A2q. G2e E2q. | B2q. A2e F#2q D2e | G2q. B2e D3q. | mf D3q. C#3e B2q A2e | Bb2q. G2e D2q. | dim A2q. G2e E2q. | p D3q. C#3e B2q A2e | D2h zq. |
+p: p | ze F4e' ze A4e' ze F4e' A4e' | ze G4e' ze G4e' ze C#4e' ze | ze F4e' ze A4e' zq A4e' | ze E4e' ze [C#4 E4]e' zq. | ze F4e' ze D4e' ze Bb4e' D5e' | mf [C#4 G4 Bb4]q'> zq zq. | pp A5e' A5e' ze A5e' zq A5e' | zq A5e' zh | mp zh ( F3e E3e D3e ) | zh ( Bb3e A3e G3e ) | zh ze ( D4e C#4e ) | zh ( A3e C4e Eb4e ) |
+p: pp | ~[D4 F4 Bb4]h zq. | ze ( F4e Bb4e D5e F5q. ) | ~[D4 G4 Bb4]h zq. | ze ( Eb4e A4e C5e Eb5q. ) | zh ( A4e F5e C5e ) | ( Bb4q. F4e D4q. ) | ~[Eb4 G4 Bb4]h zq. | ze ( C4e Eb4e A4e C5q. ) | ~[F4 Bb4]h zq. | ( C5q. Bb4e Gb4q. ) | ~[D4 F4 Bb4]h zq. | [E4 Bb4]h zq. |
+p: pp | zq. G3e' zq. | cresc zq. G3e' ze G3e' ze | ( Ab3e D4e ) ze Ab3e' D4e' F4e' ze | mp G3e' C#4e' G4e' ze G4e' C#5e' ze | mf [F#4 A4]e'> F#4e' ze A4e' ze F#4e' A4e' | ze G4e' ze C#4e' ze G4e' ze | ze F#4e' ze D4e' ze B4e' F#4e' | ze G4e' ze B4e' zq D4e' | p ze F#4e' ze A4e' zq. | ze G4e' ze E4e' zq. | zq G4e' zh | pp ~[F#4 A4 D5]h. ze | [F#4 A4]h zq. |
+p2: p | D2q' A2q' D2q' ze | C#2q' A2q' E2q' ze | D2q' A2q' F2q' ze | C#2q' A1q' zq. | Bb1q' F2q' Bb2q' ze | mf A1q'> zq zq. | Z | Z | p G2q. zh | A1q. zh | G2q. zh | F2q. zh | Z12 |
+p2: pp | Z | A1e' zh. | cresc Bb1e' zq. Bb1e' zq | A1e' zq A1e' zq A1e' | mf D2q'> A2q' D2q' ze | C#2q' A2q' zq. | B1q' F#2q' B2q' ze | G1q' D2q' zq. | p F#2q' D2q' zq. | G2q' zq zq. | A1q' zq zq. | Z | Z |

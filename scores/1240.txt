@@ -1,0 +1,15 @@
+# idea: two cars on one rope: when one hand comes down the other must go up; for one bar they stand on the same note, and nobody plays anything else
+# plan: 0 a question, twice, no chords; 4 the tune comes down the hill, the left hand climbs; 22 the same D, both, two seconds; 24 they part, now the left sings going down; 30 the orange crosses the gap: F major, bassoon; 38 each waves back; 44 to an empty track; 53.6 the question
+# tune: a long note, a third down, the lydian G sharp shining a step lower; each pair of bars one terrace deeper
+key D lydian
+meter 4/4
+tempo 122
+start 0.5
+hit 30.2 = 16.1
+chords: | N | N | D | E/D | Bm7 | A/C# | D | F#m7 | Gmaj7 | D/A | A7 | N | Bm | E | A | F | C/E | Gm7 | A7 | D | E/D | Gmaj7 | A7 | Bm | E | D | E/D | N |
+p: mf | ( A5q. F#5e D5q ) zq | ( B5q. G#5e E5q ) zq | ( A5h. F#5q ) | ( G#5h E5h ) | ( F#5h. D5q ) | E5w | ( F#5h. D5q ) | dim ( C#5h A4h ) | ( B4h. G4q ) | ( A4h F#4h ) | ( G4q F#4q E4h ) | p D4w |
+p: p | ze F#4e A4e D5e F#5h | ze G#4e B4e E5e G#5h | ze A4e C#5e E5e A5h | zq ~[F4 A4 C5]h. | ~[E4 G4 C5]h. zq | zq ~[F4 Bb4 D5]h. | ~[G4 C#5 E5]w | mf ( A5h. F#5q ) | ( G#5h E5h ) | ( F#5h. D5q ) | ( E5h C#5h ) | mp ( F#5q. D5e ) zh | ( G#5q. E5e ) zh | p ( A5q. F#5e D5q ) zq | ( B5q. G#5e E5q ) zq | pp A5w |
+p2: p | Z2 | D2e A2e D3e F#3e A3h | D2e B2e E3e G#3e B3h | B2e F#3e A3e D4e A3q F#3q | C#3e E3e A3e C#4e E4h | D3q ( A3q F#4h ) | F#3q ( C#4q E4h ) | G3e B3e D4e B3e zh | A3e D4e A3e F#3e zh | ( A3h C#4h ) | Z |
+p2: mf | ( D4h. B3q ) | ( B3h G#3h ) | dim ( A3h. E3q ) | p F2w | E2w | G2w | A2w | A3e F#3e D3e A2e D2h | B3e G#3e E3e B2e D2h | B3e G3e D3e B2e G2h | C#4e A3e G3e E3e A2h | B2h ( F#3q. D3e ) | E2h ( G#3q. E3e ) | D3e A2e F#2e D2e zh | pp D2w | [A2 E3]w |
+# the orange, once
+r: mf | Z15 | ( C3e F3e A3e C4e D4h | C4q. A3e C4h ) | ( Bb3q. A3e G3h ) | dim A3w | Z9 |

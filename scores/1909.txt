@@ -1,0 +1,25 @@
+# idea: he never hits the last note of his march; the neighbours, who have heard it all summer, clap and play it right
+# plan: 0 a dutiful little band in the piano, B flat; 2 the bassoon's fanfare, last note a half step wrong, a window shuts; 8.2 again, prouder, wrong again; 14.4 the serenade in G minor, the pigeon lands and answers with his own rhythm; 26.8 march in C flat, vainer; 33 he goes for the very high note over a climbing bass; 44.8 it breaks off: nothing; 47.2 the whole house has his tune, crisp, with the right last note; 54 he takes it for an encore; 56 one window shuts, softly
+# tune: ta-tata TAA, down, down; the same a third higher; a turn; and a last note that is wrong by one half step
+key Bb major
+meter 4/4
+tempo 155
+start 0.5
+hit 33.0 = 22.1
+hit 47.2 = 31.1
+chords: | Bb | Bb | Bb/D | F7 | F7 N | Bb | Bb/D | Eb | F7 N | Gm | Gm | Cm6 | D7 | Eb | Bb/D | Cm7 | F7 | Cb | Cb/Eb | Gb7 | Gb7 | Bb/F | Cm/Eb | C7/E | F7 | F#dim7 | Gm | C7/E | F7 | N | Bb | Bb/D | F7 | Bb | Bb | N | N |
+r: mf | Z | F3e.' F3s' Bb3q'> F3q' D3q' | Bb3e.' Bb3s' D4q'> C4q' zq | C4e.' C4s' Eb4q'> D4q' C4q' | A3q' B3q.>* ze zq | F3e.' F3s' Bb3q'> F3q' D3q' | D4e.' D4s' F4q'> D4q' Bb3q' | G3e.' G3s' C4q'> Bb3q' G3q' | A3q' ( C4e B3e_*  B3q ) zq |
+r: mp | zq ( D3q G3q. A3e | Bb3h A3q G3q ) | ( Eb3q. D3e C3q Eb3q | D3h' ) zh | zq ( Eb3q G3q. Ab3e | Bb3h D4q Bb3q ) | ( G3q. A3e Bb3q C4q | A3h' ) zh |
+r: mf | F#3e.' F#3s' B3q'> F#3q' D#3q' | B3e.' B3s' D#4q'> C#4q' zq | C#4e.' C#4s' E4q'> D#4q' C#4q' | A#3q' C4q.>* ze zq | cresc ( D4h.> C4e D4e | Eb4h. ) zq | ( E4h.> D4e E4e | f F4h. ) zq | F#4h> zq F#4q' | G4h> zq G4q' | ( G4q E4q G4q E4q | F4h ) F4e' zq. | Z |
+r: mf | Z | Z | Z | zq D3q' F3q' D3q' | p zh F3e.' F3s' Bb3q'> | F3q' D3q' zh | Z |
+f: p | Z9 | Z | zh ze D5e' G5e' ze | Z | mp D5e.' D5s' F#5q'> A5e' F#5e' D5q' | Z | zh Bb5e' G5e' F5q' | Z | mp C5e.' C5s' F5q'> A5q' F5e' F#5e' |
+f: p | F#5q' zh A#5e' G#5e' | F#5q' zh. | zh F#5e' C6e'* zq | Z | Bb5e' A5e' Bb5q' zh | zh G5e' F#5e' G5q' | Z | mp C6e' A5e' F5q' zq C6q' | zh A5e' F#5e' D5q' | Bb5e' A5e' G5q' zh | zq Bb5q' zq C6q' | A5q' zh. | Z |
+f: mf | F5e.' F5s' Bb5q'> F5q' D5q' | Bb5e.' Bb5s' D6q'> C6q' zq | C6e.' C6s' Eb6q'> D6q' C6q' | A5q' Bb5h> zq | Z | Z | Z |
+p: p | zq [D4 F4]e' ze zq [D4 F4]e' ze | zq [D4 F4]e' ze zq D4e' ze | zq [D4 F4]e' ze F4e' D4e' zq | zq [Eb4 A4]e' ze zq Eb4e' ze | [Eb4 A4]e' ze zq zq mf [E3 F3 B3]e'* ze | p zq [D4 F4]e' ze zq D4e' ze | zq [F4 Bb4]e' ze zq F4e' ze | ze G4e' ze G4e' [Eb4 G4]q' zq | [Eb4 A4]e' ze zq [E3 F3 B3]e'* ze mf [E3 F3 B3]e'* ze |
+p: p | [Bb3 D4]e' ze ( G4e Bb4e D5q' ) zq | Z | zq [Eb4 A4]e' ze zq G4e' ze | zq [C4 F#4]e' ze zh | [Bb3 G4]e' ze ( Bb4e Eb5e G5q' ) zq | Z | zq [Eb4 Bb4]e' ze zq G4e' ze | zq [Eb4 A4]e' ze [E3 F3 B3]e'* ze zq |
+p: p | ze D#4e' ze F#4e' ze D#4e' zq | zq [F#4 B4]e' ze ze F#4e' zq | zq [E4 A#4]e' ze zq E4e' ze | [E4 A#4]e' ze zq mf [F3 Gb3 C4]e'* ze zq | p ze Bb4e' ze Bb4e' ze zq. | cresc ze C5e' ze C5e' C5e' ze zq | ze C5e' ze C5e' ze C5e' C5e' ze | mp [A4 Eb5]q' zq [A4 Eb5]e' C5e' zq | ze D5e' ze D5e' ze zq. | mf ze D5e' ze D5e' D5e' ze D5e' ze | ze [Bb4 E5]e' ze E5e' ze [Bb4 E5]e' E5e' ze | [A4 Eb5]q' zh. | Z |
+p: mf | [D4 F4 Bb4]e' ze [D4 F4 Bb4]q'> ze [D4 F4]s' [D4 F4]s' [D4 F4]q' | [F4 Bb4]e' [F4 Bb4]e' ze [F4 Bb4]e' [F4 A4]q' zq | [Eb4 A4]e' ze [F4 A4 C5]q'> ze [Eb4 A4]s' [Eb4 A4]s' [Eb4 A4]q' | [Eb4 A4]q' [D4 F4 Bb4]h> zq | [D4 F4]q' zh. | zh zq pp [B2 F3]e'* ze | Z |
+p2: p | Bb2q' zq F2q' zq | Bb2q' zq F2q' zq | D3q' zq Bb2q' zq | F2q' zq C3q' A2q' | F2q' zh. | Bb2q' zq F2q' zq | D3q' zh Bb2q' | Eb3q' zq C3q' zq | F2q' zh. | G2h D2h | G2h Bb2h | C3h A2h | D2q' zq zh | Eb2h Bb2h | D3h Bb2h | C3h G2h | F2q' zq zh |
+p2: p | B2q' zq F#2q' zq | D#3q' zq B2q' zq | F#2q' zq C#3q' zq | F#2q' zh. | F2q' zq F2q' zq | cresc Eb2q' zq Eb2q' G2q' | E2q' zq E2q' zq | mp F2q' zq A2q' C3q' | F#2q' zq F#2q' A2q' | mf G2q' zq Bb2q' D3q' | E2q' G2q' C3q' E3q' | F3q' zh. | Z |
+p2: mf | Bb1q' zq F2q' zq | D2q' zq F2q' zq | F2q' zq C2q' zq | F2q' Bb1q' zh | Bb1q' zh. | Z | Z |
+# heard: a man blows a proud march and misses the last note until he gives up; the applause plays it correctly, and he begins again

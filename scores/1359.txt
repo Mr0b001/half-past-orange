@@ -1,0 +1,24 @@
+# idea: the cat has one lazy habanera for the dead hour; under it a low F appears that nobody ordered, a dot first, then two bars, then the whole tune has moved into its country and has wind in the sails
+# plan: 0 gait; 2.5 pizzicato, E minor, short sentences; 16.5 the F, a dot; 18.5 the letter tries to walk: the tune in the piano, stumbling; 24.5 the F again, longer; 30.5 F major, the cloud sings the cat's tune with a full bow, piano in waves; 44.5 a gust, the hat is off; silence; 47.8 the cat sits: his sentence, the F under it, and it sinks to E
+# tune: three quick steps round one note and a jump, a hole, two dry steps back
+key E minor
+meter 2/4
+tempo 60
+start 0.5
+hit 47.8 = 25.1
+chords: | Em | Em | Em | Am | Em | C | Am6 | B7 | Em | Em | Em | Am | F | F | B7 | F | F/A | Bb | Gm7 | C7 | Dm7 | Bbmaj7 | B7 | N | Em | F | Em | Em |
+v: mp | Z | ze ( B4s C5s B4e' ) E5e' | zs D#5s' E5e' B4e' ze | ze ( C5s D5s C5e' ) E5e' | zs D#5s' E5e' G4e' ze | mf ze ( E5s F#5s G5e' ) C5e' | zs F#5s' E5e' C5e' ze | D#5e.' C5s' B4e' A4e' | mp G4q' zq |
+v: p | Z | zq zs B4s' E5e' | Z | zq zs C5s' F5e' | zq ze F5s' E5s' | D#5e' ze zq |
+v: p | zq zs C5s' F5e' | Z | zq ze D5s' F5s' | G5e' ze zq | zq ze Bb4s' C5s' | D5e' ze zq | zq zs D5s' F5e' | Z | mf B5e' ze zq |
+v: mp | ze ( B4s C5s B4e' ) E5e' | zs D#5s' E5e' A4e' ze | p ze ( B4s C5s B4e' ) G4e' | zq E4q' |
+s: pp | Z8 | zq F2q* | Z | Z | Z | p F2h_ | cresc F2h | ( F#3q A3q ) |
+s: mf | ( C4e. D4s C4e F4e | E4q. C4e ) | ( D4e. Eb4s D4e F4e | Bb3q. D4e ) | cresc ( E4e. F4s G4e E4e | f A4q. F4e ) | ( D4e. E4s D4e A3e | mf B3q D#4q ) | Z |
+s: pp | Z | F2h | E2h_ | E2h |
+p: p | zq [G4 B4]e' ze | zq [G4 B4]e' ze | zq ze ( F#4s G4s | A4e' ) ze [A4 C5]e' ze | zq ze ( G4s A4s | B4e ) ze [G4 C5]e' ze | zq ze ( E4s G4s | F#4e' ) ze zq | zs [G4 B4]s' ze zq |
+p: mp | ze ( B3s C4s B3e' ) E4e' | ze. D#4s' E4e' ze | ze ( C4s D4s C4e' ) A4e' | pp ze ( C4s D4s C4e' ) F4e' | ze. E4s' F4e' A4e' | p ( B4e. A4s F#4e D#4e ) |
+p: p | ( A4e3 C5e3 F5e3 C5e3 A4e3 F4e3 ) | zq ( A4e3 C5e3 F5e3 ) | ( F4e3 Bb4e3 D5e3 Bb4e3 F4e3 D4e3 ) | zq ( F4e3 Bb4e3 D5e3 ) | cresc ( G4e3 Bb4e3 E5e3 Bb4e3 G4e3 E4e3 ) | mp ( F4e3 A4e3 D5e3 F5e3 D5e3 A4e3 ) | ( A4e3 D5e3 F5e3 A5e3 F5e3 D5e3 ) | cresc ( B3s D#4s F#4s A4s B4s D#5s F#5s A5s ) | Z |
+p: pp | zq [G4 B4]e' ze | zq [F4 A4]e' ze | zq [G4 B4]e' ze | [G3 B3]h |
+p2: p | E2e. B2s G3e B2e | E2e. B2s G3e B2e | E2e. B2s G3e B2e | A2e. E3s C4e E3e | E2e. B2s G3e B2e | C2e. G2s E3e G2e | A1e. E2s C3e F#2e | B1e. F#2s D#3e A2e | E2e' ze zq |
+p2: p | E2e' ze B2e' ze | E2e' ze B2e' ze | A1e' ze E2e' ze | pp zq C3e' ze | zq C3e' ze | p B1e. F#2s A2e F#2e |
+p2: mp | F2e. C3s A3e C3e | A2e. C3s F3e C3e | Bb1e. F2s D3e F2e | G2e. D3s Bb3e D3e | C2e. G2s E3e G2e | D2e. A2s F3e A2e | Bb1e. F2s D3e F2e | mf B1q F#2q | Z |
+p2: p | E2e. B2s G3e B2e | zq C3e ze | E2e. B2s G3e B2e | pp zq B2q |

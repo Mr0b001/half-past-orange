@@ -1,0 +1,22 @@
+# idea: "good morning" is two short notes and a jump up; "good night" is the same greeting falling down; today one boy says his to the woman who is going home
+# plan: 0 quickstep, B major, flute greets everybody; 7.7 bassoon crosses it, slow falling thirds; 25.4 the yawn, G major: bassoon, flute, piano catch it one after the other; 31.4 the crowd starts again and yawns in the middle of the greeting; 40.4 the boy: greeting from above, and she answers it upwards; 51 good night, half asleep, over the wrong chord
+# tune: tap tap, a leap that stays, a skip; the bassoon has only the fall
+key C major
+transpose -1
+meter 4/4
+tempo 132
+start 0.5
+hit 25.4 = 15.1
+hit 31.4 = 18.1
+chords: | C | C | Dm7 | C/E | Dm7 | G7 | C | A7/C# | Dm | Fm6 | C/G | Am7 D7 | Dm7/G | G7 | Abmaj7 | Abmaj7 | Db7 | Fm7 | Bb7 | Ebmaj7 | Dm7b5 | G7 | C | Dm7 | C/E | F Fm6 | C/G A7 | Dm7 G7 | C | Db7 | C |
+f: mf | zh. G4e' G4e' | ( C5q. E5e D5q ) G4e' A4e' | ( D5q. F5e E5q ) E5e' F5e' | G5q' E5q' zq A4e' B4e' | ( D5h C5e ) A4e' zq | zq B4e' C5e' ( F5q. D5e | E5q' ) zq zq G4e' A4e' | ( C#5q. E5e G5q ) A4e' A4e' | ( D5q. F5e A5q ) A5e' G5e' | ( F5h D5e ) zq. |
+f: mf | zq G5e' G5e' ( E5q. C5e | A4q. C5e F#5q ) F#5e' G5e' | cresc ( A5q. F5e D5q ) D5e' E5e' | f ( F5q. D5e B4q ) G4e'> G4e'> | Z | p zh ( Eb5h | Ab5h. Gb5e F5e | Eb5h. ) zq | zh. F4e' F4e' | ( Bb4q. D5e G5h |
+f: p | F5q. Eb5e D5q ) zq | zh. cresc G4e' G4e' | mf ( C5q. E5e G5q ) G5e' A5e' | ( A5q. F5e D5q ) zq | zh. G5e' A5e' | f ( C6q. A5e Ab5q ) zq | ( G5h. E5q | dim F5q. D5e B4q ) zq | p zq G5e' G5e' zh | Z | Z |
+r: mp | Z4 | ( F4h. D4q | D4h. B3q ) | zh ( E4h | C#4h. A3q ) | ( F4h. D4q | D4h. Ab3q ) | zh ( C4e E4q. | E4h D4q. C4e ) | ( C4h. A3q | B3h ) zh | p ( Eb3q Ab3q C4h | mp G4h. F4e Eb4e | dim Db4h. ) zq | Z | p zh ( D4q. Bb3e | Bb3h. G3q ) | ( Ab3h. F3q | G3h ) zh |
+r: mf | Z | zh. G3e' A3e' | ( C4q. E4e G4q ) E4e' D4e' | ( C4h D4h ) | ( E4h G4h | dim F4h. B3q ) | p zh. G3e' G3e' | ( F3q. Db3e Ab2q ) zq | pp ( C3q G2q C2h ) |
+p: p | ze [E4 G4]e' zq ze [E4 G4]e' zq | zq [E4 G4]e' ze zq [E4 G4]e' ze | zq [F4 A4]e' ze ze [F4 A4]e' zq | zq [G4 C5]e' ze [E4 C5]e' ze zq | ze ( A4e C5e F5e ) E5e' C5e' zq | [F4 B4]e' ze zq zh | ze E5e' G5e' ze C5e' E5e' zq | zq [G4 C#5]e' ze zh | zq [F4 A4]e' ze ze [F4 A4]e' zq | zh ze ( Ab4e D5e F5e |
+p: p | E5e' ) ze zq zh | zq [G4 C5]e' ze ze [F#4 C5]e' zq | cresc [F4 C5]e' ze [F4 C5]e' ze [F4 C5]e' ze zq | mp [F4 B4]e' [F4 B4]e' zq [F4 B4]e' ze zq | pp ~[Eb4 G4]w | Z | zh ( F4q Ab4q | C5h. Bb4e Ab4e ) | zq [D4 Ab4]e' ze zh | zq [G4 Bb4]e' ze zh |
+p: pp | zq [F4 Ab4]e' ze ze [F4 C5]e' zq | cresc ( D4e F4e G4e B4e ) D5e' B4e' zq | mp ze [E4 G4]e' zq ze [E4 G4]e' zq | zq [F4 A4]e' ze ( C5e A4e F4q' ) | zq [G4 C5]e' ze zq [G4 C5]e' ze | zq [F4 A4 C5]e' ze zq [F4 Ab4 D5]e' ze | ze ( G4e C5e E5e ) ze ( A4e C#5e E5e | dim D5q' ) zq ze ( G4e B4e D5e | p C5q' ) zq zh | pp zq [F4 Ab4 Cb5]q zh | ~[E4 G4 C5]w |
+p2: p | C3q' G2q' C3q' G2q' | C3q' zq G2q' zq | D3q' A2q' D3q' zq | E3q' zq G2q' E2q' | D2h A2h | G2h D2h | C3q' G2q' C2q' zq | C#2h A2h | D2q' A2q' D3q' zq | F2h Ab2h |
+p2: p | G2q' C3q' E3q' zq | A2h D2h | cresc G2q' G2q' zq G2q' | mp G1q' zq [G1 G2]q' zq | pp [Ab1 Eb2]w | zh ( Ab2q Eb2q ) | [Db2 Ab2]w | F2q' zq C3q' zq | Bb1q' zq F2q' zq | Eb2q' zq Bb2q' zq |
+p2: pp | D2q' zq Ab2q' F2q' | cresc G2q' A2q' B2q' D3q' | mp C3q' G2q' E2q' G2q' | D2q' A2q' zq A2q' | E2q' G2q' C3q' zq | F2h F2q Ab2q | G2h A2h | dim D2q' A2q' G2q' zq | p C2q' zq G2q' zq | pp Db2h. zq | [C2 G2]w |

@@ -1,0 +1,20 @@
+# idea: the painted supper is a dance of three steps, and for three hundred years the two beats after them have been left empty; that is where a man with a sandwich just fits in
+# plan: 0 flute and piano dance three beats and wait for two, A minor; 3 he chews into the gap, twice, by accident on the right note; 20.5 the painting listens: he hums their tune to himself, all five beats, alone; 28 A flat major: the goblet comes out, the gap closes; the cello sings, the flute is his neighbour at table; 46 everybody; 49.1 toast; 51.7 three steps, and two crumbs
+# tune: a long step and two short ones down, like a bow; twice, the second bow higher; and after each bow two empty beats
+key A minor
+transpose 1
+meter 5/4
+ped beat
+tempo 120
+start 0.5
+hit 28.0 = 12.1
+hit 49.1 = 20.1
+chords: | Am | C | Bm7b5 | E7 | Am | C | Dm7 | E7 | Am | Am | Am | Ab | Ab/C | Fm | Bbm7 | Eb7 | Fm Bbm7 | E7 | Am Dm | A | A | A |
+f: mf | ( C5q. B4e A4q ) zh | ( E5q. D5e C5q ) zh | ( F5q E5e D5e C5e B4e ) zh | ( C5q. B4e G#4q ) zh | ( C5q. B4e A4q ) zh | ( E5q. D5e C5q ) zh | cresc ( A5q G5e F5e E5e D5e ) zh | ( E5q. D5e B4q ) zh | p ( C5q. B4e A4q ) zh | Z | Z |
+f: mp | ( C5q. Bb4e Ab4q Eb5q Ab5q | G5h. ) zh | zh. ( Ab5q. G5e | F5q Db5q ) zh. | zh. ( Bb4e Db5e G5q | cresc Ab5q. G5e F5q F5q. Db5e | B4h. D5h ) | f ( C5q. B4e A4q ) ( A5q F5q | E5h.> ) zh | p ( C#5q. B4e A4q ) zh | zh. ( C#5h ) |
+s: mp | Z | zh. C3q' G2q' | Z | zh. E3q' E2q' | zh. A2q' C3q' | zh. ( E3q C3q ) | zh. ( D3q F3q ) | zh. ( E3q G#3q ) | Z | p ( C4q. B3e A3q ) ( E3q A3q ) | ( E4q. D4e C4q_ C4h_ |
+s: mf | C4q ) zq zh. | ( C4q. Bb3e Ab3q ) ( Eb4q Db4q ) | ( Eb4q. Db4e C4q ) ( Ab3q C4q ) | ( F4q Eb4e Db4e C4e Bb3e ) ( F3q Bb3q ) | ( Db4q. C4e Bb3q G3h ) | cresc ( C4q. Bb3e Ab3q ) ( Bb3q Db4q ) | ( D4q. B3e G#3q E3h ) | f ( E4q. D4e C4q ) ( F3q A3q | C#4h.> ) zh | p zh. A2q' A2q' | ( A3h. ) pp A2q' zq |
+p: p | ( A4q. G#4e E4q ) zh | ( G4q. F4e E4q ) zh | ( D5q C5e B4e A4e F4e ) zh | ( A4q. G#4e E4q ) zh | [E4 A4]q' [E4 A4]q' [E4 A4]q' zh | [G4 C5]q' [G4 C5]q' [G4 C5]q' zh | ( F5q E5e D5e C5e A4e ) zh | ( G#4q. F4e D4q ) zh | pp ( A4q. G#4e E4q ) zh | Z | Z |
+p: p | ze ( Eb4e Ab4e C5e Eb5e C5e Ab4q ) zq | ze ( Eb4e Ab4e C5e ) zh ( Eb5e C5e ) | ze ( F4e Ab4e C5e F5e C5e ) zh | ze ( Ab4e Db5e F5e ) zq ( Db5e F5e Ab5q ) | ze ( G4e Bb4e Db5e Eb5e Db5e ) zh | ze ( F4e Ab4e C5e F5e C5e ) ( Bb4e Db5e F5e Db5e ) | ze ( G#4e B4e D5e G#5e D5e B4q ) zq | mp [E4 A4 C5]q' [E4 G#4 B4]q' [E4 A4]q' [F4 A4 D5]q' [F4 A4 D5]q' | f ~[A4 C#5 E5 A5]h. zh | p ( A4q. G#4e E4q ) zh | zh. pp ~[E4 A4]h |
+p2: p | A2q' E3q' C3q' zh | C3q' G3q' E3q' zh | B2q' F3q' D3q' zh | E2q' B2q' E3q' zh | A2q' E3q' C3q' zh | C3q' E3q' G3q' zh | D3q' A3q' F3q' zh | E3q' B2q' G#2q' zh | pp A2q' E3q' C3q' zh | [A2 E3]w+q_ | [A2 E3]h. zh |
+p2: p | Ab2q Eb3q C3q Eb3h | C3q Eb3q Ab2q Eb3h | F2q C3q Ab3q F3h | Bb2q F3q Db3q Bb2h | Eb2q Bb2q G3q Eb3h | F2q C3q Ab2q Bb2q F2q | E2q B2q G#3q E3h | mp A2q' E3q' C3q' D3q' D2q' | f [A1 A2]h.> zh | p A2q' E3q' C#3q' zh | [A1 E2]w+q |

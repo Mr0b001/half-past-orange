@@ -1,0 +1,22 @@
+# idea: three harbour cranes were birds once and walk in five, because a leg that long needs one beat more: two running steps, a long stand, tip, tip
+# plan: 0 the left hand strides; 2.8 flute G major, bassoon steps where the flute stands; 21.6 they drink: E flat, bassoon sings, ripples; 31.5 torch: one held note, one foot too late; 36 on again, pp, in fragments, the bass climbs, the harmony turns faster; 47.4 one biting chord, cut; 49.7 both in tenths as if nothing had happened, and two toes
+# tune: two quick steps up a chord to a long stand on one leg, tip, tip; the answer settles in two long notes
+key G major
+transpose -1
+meter 5/4
+tempo 128
+start 0.5
+hit 31.5 = 14.1
+chords: | G | G | Am7 | D7 | G | Em7 | A7/C# | D7/C | G/B | Eb | Cm7 | Abm6 | Bb7 | N | N | G/D | Ebmaj7 | F7 | D7/F# Gm/G | Ab7 | D7b9 | G/D | Cm6/Eb D7 | G |
+f: mf | Z | ( G4e B4e D5h ) E5q' D5q' | ( C5h. A4h ) | ( F#4e A4e C5h ) D5q' C5q' | ( B4h. G4h ) | ( G4e B4e E5h ) G5q' E5q' | ( C#5h. A4h ) | cresc ( C5e D5e F#5q. E5e D5q A4q | dim G4h. ) zh |
+f: p | Z | zh ( G5q. F5e Eb5q | Eb5h. ) zh | zh ( F5q. D5e Ab4q ) | pp D5w+q_ | D5h. zh |
+f: pp | Z | ( G4e Bb4e D5h ) Eb5q' D5q' | zh. p ( A4e C5e F5q | cresc F#5q. E5e D5q ) Bb5q' A5q' | mf ( C5e Eb5e Ab5h ) Bb5q' Ab5q' | f ( C6h.>* Bb5h* ) | p ( G4e B4e D5h ) E5q' D5q' | ( C5h. A4h ) | ( B4e D5e G5h. ) zq |
+r: mp | zh. B2q' D3q' | ( G3h. B3h ) | ( E3e G3e A3h ) C4q' A3q' | ( F#3h. A3h ) | ( D3e G3e B3h ) D4q' B3q' | ( G3h. B3h ) | ( E3e G3e A3h ) C#4q' E4q' | ( D4h. F#3h | G3h. ) zh |
+r: mp | ( Bb3q. Ab3e G3q Eb3h | G3q. Ab3e C4q Eb4h | cresc Eb4q. Cb4e Ab3q F4h | dim D4q. C4e Bb3q F3h ) | Z | zh. pp B3q' zq |
+r: pp | ( D3e G3e B3h ) C4q' B3q' | ( Bb3h. G3h ) | ( F3e A3e C4h ) Eb4q' C4q' | p ( A3q. C4e D4q Bb3h ) | mp ( Ab3h Gb3q Eb4h ) | mf ( F#3h.> Eb4h* ) | p ( D3e G3e B3h ) C4q' B3q' | ( Eb4h. F#3h ) | ( G3h. ) D3q' G2q' |
+p: p | zq [B3 D4]q' [B3 D4]q' zq [B3 D4]q' | zh [B3 D4]q' zq [B3 D4]q' | zq [C4 G4]q' [C4 G4]q' zh | zh [C4 F#4]q' zq [C4 F#4]q' | zq ( D5e B4e G4q ) zh | zh [D4 G4]q' zq [D4 G4]q' | zq [C#4 G4]q' [C#4 G4]q' zh | zq [F#4 A4]q' zq [F#4 A4]q' zq | zq ( D5e B4e G4q D4h ) |
+p: pp | ze ( Bb4e Eb5e G5e Bb5q G5e Eb5e Bb4q ) | ze ( G4e C5e Eb5e ) Bb4q zh | ze ( Ab4e Cb5e Eb5e F5q Eb5e Cb5e Ab4q ) | ze ( Ab4e Bb4e D5e ) F4q zh | Z | Z |
+p: pp | zh. [D4 G4]q' zq | zh. [Bb3 D4]q' [Bb3 D4]q' | zq [A3 Eb4]q' [A3 Eb4]q' zh | p zq [C4 F#4]q' zq [D4 G4]q' [D4 G4]q' | mp zq [Gb4 C5]q' [Gb4 C5]q' zq [Gb4 C5]q' | f [Eb4 F#4 A4]h.> zh | p zh [B3 G4]q' zq [B3 G4]q' | zq [C4 G4]q' zq [C4 F#4]q' zq | zq ( D5e B4e G4q ) [D4 B4]q' zq |
+p2: p | G2h. D3h | G2h. D3h | A2h. E3q C3q | D2h. A2h | G2h. D3q B2q | E2h. B2h | C#2h. A2q G2q | C2h. A2h | B1q D2q G2q D3h |
+p2: pp | Eb2h. Bb2h | C2h. G2h | Ab1h. Eb2h | Bb1h. F2h | Z | Z |
+p2: pp | D2h. zh | D2q zq Eb2q zh | F2h. C3h | p F#2q A2q D3q G2q D3q | mp Ab2q Eb3q C3q Ab2q Eb2q | f [D2 A2]h.> zh | p D2h. G2h | Eb2h. D2h | G2h. [G1 D2]q' zq |

@@ -1,0 +1,27 @@
+# idea: every phrase ends at the right door with two dry knocks; in front of his own door the phrase stops with nothing after it, and the sleeper on the back seat says the two notes
+# plan: 0 downhill, three-three-two, bassoon drives, C lydian; 10 the flute, asleep behind him, dreams the next street; 19.5 a dog in the headlights: the motor holds its breath, four dry paws cross; 26.7 on; 28.4 fog: A flat, the piano has the tune under a lamp and knocks at two wrong doors; 38.5 bassoon and flute ask each other the way; 48 home street: the tune, and no number; 53 the flute knocks for him
+# tune: three quick steps off the beat, a long note at the corner, and two knocks on one note
+key C lydian
+transpose -1
+meter 4/4
+tempo 101
+ped half
+start 0.5
+hit 19.5 = 9.1
+hit 28.4 = 13.1
+hit 48.0 = 21.1
+chords: | C | D/C | C | D/C | Am7 | F#m7b5 B7 | Em7 A7 | Dm7 G7 | Am | Am | Fm6 | G7 | Ab | Bb/Ab | Fm7 | Db7 | Gb | Ebm7 Ab7 | Dm7b5 | G7 | C | D/C | N | C |
+r: mf | ze ( G3e C4e D4e E4q.> C4e | F#4q. E4e ) D4q' D4q' | ze ( G3e C4e D4e E4q ) ( D4e C4e | A3q. B3e ) F#3q' F#3q' | zq p ( C4q A3e G3e E3q' ) | Z | mf ze ( B3e E4e F#4e G4q.> ) E4e' | ( F4q. D4e ) B3q' B3q' |
+r: p | Z2 | zh ( Ab3e G3e F3q' ) | ze ( G3e B3e D4e F4q. ) D4e' | Z | zh. ( F3e Ab3e | C4q' ) zq zh | Z |
+r: mf | ze ( Db4e Gb3e Ab3e Bb3q. ) Gb3e' | zh. ( C4e Bb3e | Ab3q' ) zq ze ( F3e Ab3e C4e | B3q. ) G3e' zq D3q' | mf ze ( G3e C4e D4e E4q. ) C4e' | ( F#4q. E4e D4q ) zq | Z | p zq ( G3e. E3s C3q' ) zq |
+f: mf | Z3 | zh zq ( B4e D5e | ze E5e A5e B5e C6q.> A5e | A5q. C6e ) B5q' B5q' | Z | zh zq p ( D5e F5e | E5q' ) zq zh | Z3 | Z |
+f: p | zh. ( D5e F5e | Eb5q. C5e Ab4q' ) zq | Z | zh ( Db5e F5e Bb5q | Gb5q' ) zq zq ( C5e Eb5e | mp F5q. Ab5e D5q' ) zq | zh ( D5e F5e Ab5e G5e ) | zq zh. | Z | pp ze D5e' zq D5q'> D5q' | Z |
+p: p | [E4 G4]q. [E4 G4]e' zq [E4 B4]q' | zq. [F#4 A4]e' zh | [E4 G4]q. [E4 G4]e' zq [E4 G4]q' | zq. [D4 A4]e' zh | [G4 C5]q. [E4 G4]e' zq [E4 G4]q' | [E4 A4]q. [E4 A4]e' zq [D#4 A4]q' | [D4 G4]q. [D4 G4]e' zq [C#4 G4]q' | zq. [C4 F4]e' zq [F4 B4]q' |
+p: pp | zq E4e' A4e' ze G4e' E4e' ze | zq E4e' A4e' ze G4e' ze E4e' | ~[F4 Ab4 D5]h zh | p zq. [F4 B4]e' zq [F4 B4]q' |
+p: mf | ze ( Eb4e Ab4e Bb4e C5q.> Ab4e | D5q. C5e ) Bb4q' Bb4q' | ze ( C5e F5e G5e Ab5q.> F5e | F5q. Eb5e ) Cb5q' Cb5q' | pp zq. [Bb4 Db5]e' zh | [Gb4 Bb4]q. [Gb4 Bb4]e' zh | zq. [F4 Ab4]e' zh | p [F4 B4]q. [F4 B4]e' zh |
+p: p | [G4 B4]q. [E4 G4]e' zq [E4 G4]q' | zq. [F#4 A4]e' zh | Z | pp ~[E4 G4 B4]h. zq |
+p2: p | C2q. G2q. C3q | C2q. A2q. F#2q | C2q. G2q. E2q' | C2q. A2q. zq | A1q. E2q. A2q | F#2q. C3q. B1q | E2q. B2q. A1q | D2q. A2q. G1q |
+p2: pp | A1q' zh. | A1q' zh E2q' | [F1 C2]h zh | p G1q. D2q. G2q |
+p2: p | Ab1e Eb2e C3e Ab2e Eb3q zq | Ab1e F2e D3e Bb2e F3q zq | F1e C2e Ab2e Eb3e C3q zq | Db2e Ab2e F3e Cb3e Ab2q zq | Gb1q. Db2q. Bb2q | Eb2q. Bb2q. Ab1q | D2q. Ab2q. C3q' | G1q. D2q. B2q' |
+p2: p | C2q. G2q. E3q | C2q. A2q. zq | Z | pp C2q. G2q. zq |
+# heard: a night car rolling downhill, sure of every door, brakes for something on four paws, loses the way in fog, stands before the last door without a number, and somebody murmurs it

@@ -1,0 +1,20 @@
+# idea: a paso doble in search of one note: the car wants the high D, and lands a half step in front of it, then a half step behind; it slips through the D once in passing and does not notice
+# plan: 0 stamping, D minor, the accordion as bullfighter; 8.5 first try, C sharp; the two experts, piano, high and low, explain; 14.5 second, E flat; 18.5 third, far too short; 21 a scooter in B flat gets in and out with four notes; 29 on tiptoe; 33 C sharp, E flat, C sharp, E flat, faster; 41 engine off; 43 D; applause; 51 the neighbour drives away, there would have been room for a bus; out of habit he corrects once more
+# tune: a dotted flourish round one note, two stamps; the try: four half steps up and a long wrong note
+key D minor
+meter 4/4
+tempo 120
+start 0.5
+hit 33.0 = 17.1
+hit 43.0 = 22.1
+chords: | Dm | Dm | A7 | Dm | A7 | Gm A7 | Bb | Eb | Gm6 A7 | F7 | Bb | F7 | Bb | C7 | F | A7 | A7 Bb7 | N | N | A7 | N | D | D | G Em7 | D | G | A7b9 | D |
+a: mf | zh. ( F4e G4e ) | ( A4e. Bb4s A4e G4e ) F4q' D4q' | ( E4e. F4s E4e D4e ) C#4q' A3q' | ( D4e F4e A4e G4e ) ( F5q.> E5e ) | f zq ( A4s Bb4s B4s C5s C#5h> ) | p ( C#5e C5e A4q' ) zh | mf ( Bb4e. C5s Bb4e A4e ) G4q' F4q' | f zq ( B4s C5s C#5s D5s Eb5h> ) | p ( Eb5e C#5e Bb4q' ) zh | f zq ( G4s Ab4s A4s Bb4s C5h> ) |
+a: p | Z | zh [E4 F4]e'* [E4 F4]q'* ze | Z | mp ( G4e. A4s G4e F4e ) E4q' C4q' | pp A4e' ze Bb4e' ze B4e' ze C5e' ze | p C#5q. ze zh |
+a: mp | ( C#5h Eb5h ) | cresc ( C#5q Eb5q ) ( C#5q Eb5q ) | mf ( C#5e Eb5e C#5e Eb5e C#5q ) zq | f ( C#5e3 Eb5e3 C#5e3 Eb5e3 C#5e3 Eb5e3 C#5h ) | Z | f D5h.> ( E5e G5e ) | ( F#5e. G5s F#5e E5e ) D5q' A4q' | ( B4e. C#5s B4e A4e ) G4q' E4q' | ( F#4e A4e D5e F#5e ) D5q' zq | Z | p ( Eb5q C#5q ) zh | [F#4 D5]q' zh. |
+b: mp | D2q' A2q' D2q' zq | D2q' A2q' D2q' F2q' | A1q' E2q' A1q' C#2q' | D2q' zq F2q' D2q' | A1q' zh. | G2q' D2q' A2q' A1q' | Bb1q' F2q' Bb1q' D2q' | Eb2q' zh. | G2q' zq A2q' A1q' | F2q' zh. |
+b: mp | Bb1q. D2e F2q' zq | F1q. C2e A1q' zq | Bb1q. F2e D2q' zq | C2q. G2e E2q C2q | p F2q' zq F2q' zq | A1q' zh. | A1h Bb1h | cresc A1q Bb1q A1q Bb1q | A1e A2e Bb1e Bb2e A1e A2e zq | mf A1q' A2q' A1h | p A1q' zh. |
+b: mf | D2q' A2q' D2q' A2q' | D2q' A2q' F#2q' D2q' | G2q' D2q' E2q' A2q' | D2q' A2q' D2q' zq | ( G2e A2e B2e C#3e D3e E3e ) F#3q' | p Bb2q' A2q' zh | D2q' zh. |
+p: mf | [D4 F4 A4]q'> D4e3' D4e3' D4e3' [D4 F4 A4]q'> zq | p zq [A3 D4]q' zq [A3 D4]q' | zq [G3 C#4]q' zq [G3 C#4]q' | zq [F4 A4]q' zh | Z | mf zh ( G5e3 F5e3 E5e3 ) C#5q' | p zq [D4 F4]q' zq [D4 F4]q' | [G4 Bb4]q' zh. | mf zh ( E5e3 F5e3 G5e3 ) A5q' | p [A4 Eb5]q' zh. |
+p: mf | D5s' F5s' D5e' Bb4e' F5e' ( G5e F5e ) D5q' | C5s' Eb5s' C5e' A4e' Eb5e' ( F5e Eb5e ) C5q' | D5s' F5s' D5e' Bb4e' F5e' ( Bb5e A5e G5e F5e ) | dim ( E5q. C5e ) zh | pp zh. [C4 F4]q' | p zh ( E5e3 D5e3 C#5e3 ) A4q' |
+p: p | [E4 G4]q' zq [F4 Ab4]q' zq | cresc [E4 G4]q' [F4 Ab4]q' [E4 G4]q' [F4 Ab4]q' | mf zq ( E5e3 F5e3 G5e3 ) zq ( E5e3 F5e3 G5e3 ) | f A5q' G5q' [E5 G5 A5]h> | Z | [F#5 A5]q'> F#5e3' F#5e3' F#5e3' [F#5 A5]q' zq | mp zq [F#4 A4]q' zq [F#4 A4]q' | zq [G4 B4]q' zq [G4 C#5]q' | [F#4 A4]q' ( A5e3 B5e3 C#6e3 ) D6q' zq | mp ( B5e A5e G5e D5e ) B4q' zq | pp zh [G4 C#5]q' zq | [F#4 A4]q' zh. |
+p2: mf | D2q'> zq D2q'> zq | Z4 | zh. ( E3e C#3e ) | Z | Z | zh. ( G3e E3e ) | Z | p Bb2e' F3e' zq Bb2e' F3e' zq | A2e' F3e' zq A2e' F3e' zq | Bb2e' F3e' zq D3e' F3e' zq | C3q. G3e zh | Z | zh. ( G3e E3e ) | Z | Z | mp zh ( C#3e E3e ) G3q' | f A3q' G3q' [A2 E3]h> | Z | [D3 A3]q'> zq [D3 A3]q' zq | Z | Z | mp D3q' zq D3q' zq | Z | Z | p [D2 A2]q' zh. |

@@ -1,0 +1,28 @@
+# idea: the lamp's lullaby is its own nodding: long, and the head drops; each time it drops too deep somebody sits down on it, until a borrowed jacket keeps it warm enough to sleep
+# plan: 0 bassoon, G major, slow swing; 9 it nods off by semitones; 12.1 a bird lands: awake, the flute has the nod upside up, crisp; 23.4 second try, steps of a passer-by in the low piano, deeper; 31.5 it jumps, a hole; 34.7 E flat, the jacket, flute and bassoon in tenths; 46.9 the bird goes; 48 the lullaby, thinner; 54 one last nod
+# tune: long, and drop; long, and drop; a little pull upwards, and it sinks
+key G major
+meter 4/4
+tempo 84
+swing .62
+start 0.5
+hit 12.1 = 5.1
+hit 31.5 = 12.1
+chords: | G | C G/B | Am7 D7 | F7 E7 | G | Em7 | Am7 | D7 | G | C Cm6 | Gm/D | D7 | Eb | Ab Eb/G | Bb7 | Eb D7 | G | C Cm6 | G/D D7 | G |
+r: mf | ( D4q. B3e G3q' ) ( A3e B3e ) | ( C4q. A3e ) ( B3q. G3e ) | ( A3q B3e A3e F#3q' ) zq | dim ( F3q. Eb3e ) ( D3h | f D4e'> ) D4e'> zh. | p zh ze ( E3e G3e B3e | A3q' ) zh. | zh ze ( A2e D3e F#3e ) |
+r: mp | ( D4q. B3e G3q' ) ( A3e B3e ) | dim ( C4q. A3e ) ( Eb3h | D3q. C#3e C3q. Bb2e ) | f D4e'> F#4e'> zh. |
+r: mp | ( Bb3q. G3e Eb3q' ) ( F3e G3e ) | ( Ab3q. F3e ) ( G3q. Eb3e ) | ( F3q G3e Ab3e F3q' ) zq | ( G3q. Eb3e ) ( F#3q. D3e ) |
+r: p | ( D4q. B3e G3q' ) ( A3e B3e ) | ( C4q. A3e ) ( Eb4q. C4e ) | dim ( B3q A3e G3e F#3q' ) zq | pp zq ( D3q. B2e G2q ) |
+f: mf | Z4 | ze ( D5e G5e B5e ) D6e' zq B5e' | ( G5q. B5e ) E5q' ( F#5e G5e ) | ( A5q. C6e ) E5e' E5e' ( G5e A5e ) | ( F#5q E5e C5e ) A4q' zq |
+f: p | Z | Z | Z | f ( D5s F#5s A5s C6s ) D6e' zq. zq |
+f: mp | zq ( G4q. Bb4e Eb5q' ) | ( C5q. Ab4e ) ( Bb4q. G4e ) | ( D5q Eb5e F5e D5q' ) ( F5e G5e ) | ( Bb5q. G5e ) ( A5q. C6e ) |
+f: p | B5e' ze zh. | zh zq ( G5e F#5e | D5q' ) zh. | Z |
+p: p | zq [G3 B3]e' ze zq ( D4e G4e ) | ze [G3 E4]e' zq ze [G3 D4]e' zq | ze ( C4e E4e G4e ) ze [F#3 C4]e' zq | pp ze [A3 Eb4]e' zq ze [G#3 D4]e' zq | mf [G4 B4 D5]e'> zq [D4 G4]e' zq [D4 G4]e' ze | mp ze [D4 G4]e' zq [D4 G4]q' zq | ze [C4 G4]e' zq zq [C4 E4]q' | ze [C4 F#4]e' ze [C4 F#4]e' zq ( D5e C5e ) |
+p: p | zq ( G4e B4e D5q' ) zq | ze ( E4e G4e C5e ) ze ( G4e A4e C5e ) | pp ze ( G4e Bb4e D5e ) zh | mf [F#4 C5 D5]e'> ze zh. |
+p: pp | ze ( Bb4e Eb5e G5e Bb5q' ) G5e' Eb5e' | ze ( C5e Eb5e Ab5e ) ze ( Bb4e Eb5e G5e ) | ze ( D5e F5e Ab5e Bb5q' ) zq | ze ( Bb4e Eb5e Bb4e ) ze ( C5e F#5e C5e ) |
+p: pp | ze ( D5e G5e B5e ) zq ( G5e D5e ) | ze ( E5e G5e C6e ) ze ( Eb5e A5e C6e ) | ze ( B4e D5e G5e ) ze ( C5e F#5e ) ze | ~[G4 B4 D5]h zh |
+p2: p | G2q' zq D2q' zq | C3q' zq B2q' zq | A2q' zq D2q' A2q' | F2q zq E2q zq | G2q'> zq D2q' zq | E2q' B2q' zq D3q' | A2q' E2q' zq C3q' | D2q' zq A2q' D2q' |
+p2: p | G2q' D3q' B2q' D3q' | C3q' G2q' C2q' G2q' | D2q' G2q' D2q zq | D2e'> ze zh. |
+p2: p | Eb2q. Bb2e Eb3q zq | Ab1q. Eb2e G2q. Bb2e | Bb1q. F2e D3q zq | Eb2q. Bb2e D2q. A2e |
+p2: pp | G2q. D3e B3q zq | C3q. G2e C2q. G2e | D2q. B2e D2q. A2e | G1q zh. |
+# heard: somebody sings himself to sleep, is woken twice, gets a blanket, and nods off for good

@@ -1,0 +1,30 @@
+# idea: the frog is a great chansonnier: two gulps and a high note held for the gallery; after every song he looks round and only the rain claps; when he has stopped asking, a lady in the reeds knows his refrain by heart
+# plan: 0 rain, he clears his throat; 3 take one, bassoon, E minor; 10.6 he looks: two drops, one drop; 18 take two, up a third, G, with trimmings and violin; 27.6 he looks again; 33.3 off he goes: splash, C major under water, his refrain slow and low in the piano; 38.4 out he pops, hush; 44 take three, E major, all he has; 53.5 the answer, low flute
+# tune: gulp, gulp, one long high note, and down the stairs with his chin up
+key E minor
+meter 4/4
+tempo 98
+start 0.5
+hit 18.0 = 8.1
+hit 33.3 = 14.1
+hit 44.0 = 18.1
+hit 53.4 = 22.1
+chords: | Em | Em | Am F | Em/B B7 | Em | Em | B7 | G | C Cm6 | G/D D7 | G | B7 | B7 | C | C/E | Am | B7 | E | A F | E/B B7 | E | E | E |
+r: mf | zh zq B2s' B2s' ze | ze B2s' B2s' ( B3q. A3e G3e F#3e ) | E3q' B2s' B2s' ( C4q. A3e ) F3e' | ( E4q. D4e B3e G3e ) F#3e' D#3e' | E3h zh | Z | zh zq ze D3s' D3s' |
+r: mf | ( D4q. C4e B3e A3e ) G3q' | D3s' D3s' ( E4q. D4e C4e A3e ) Eb3e' | ( G4q. F#4e D4e3 B3e3 C4e3 A3q' ) | G3h zh | Z | Z |
+r: mf | Z4 | ze B2s' B2s' ( B3q. A3e G#3e F#3e ) | E3q' B2s' B2s' ( C#4q. A3e ) F3e' | cresc ( E4q. F#4e G#4e E4e ) D#4e' B3e' | f E4h zh | Z | p E2h zh |
+p: p | B5e' ze zq G5e' ze zq | zq [E4 G4]q' zq [E4 G4]e' ze | zq [E4 A4]e' ze zq [C4 A4]q' | ze [E4 G4]e' zq [D#4 A4]q' zq | zq [E4 G4]q' zh |
+p: mp | B5e' ze zq zh | zh F#5e' ze B5e' ze |
+p: p | zq [D4 G4]q' ze [D4 G4]e' zq | zq [E4 G4]e' ze zq [Eb4 G4]q' | ze [D4 G4]e' zq [C4 F#4]q' ze [C4 F#4]e' | zq [D4 G4]e' ze zh |
+p: mp | F#5e' ze B5e' ze zq A5e' ze | D#5e' ze zq F#5e' F#5s' F#5s' B5e' ze |
+p: mf | ( C7s G6s E6s C6s G5s E5s C5s G4s ) E4q' zq | pp zq ( E5q. C5e G4q ) | zh ( E5e C5e A4q' ) | zh zq B5e' ze |
+p: mp | [E4 G#4]e' ze [E4 B4]e' ze zq [E4 G#4]q' | zq [E4 A4]q' ze [C4 A4]e' [C4 A4]q' | [E4 B4]e' ze zq zq [D#4 A4]q' | ( E5e G#5e B5q' ) zh | Z | ~[E4 G#4 B4]h zh |
+p2: p | Z | E2q' B2q' E3q' B2q' | A2q' E3q' F2q' C3q' | B1q' zq B2q' F#2q' | E2q' B2q' E2q' zq | E2q' zh. | B1q' zh. |
+p2: p | G2q' D3q' B2q' D3q' | C3q' G2q' C3q' zq | D3q' G2q' D2q' A2q' | G2q' D2q' G1q' zq | B1q' zh. | F#2q' zh. |
+p2: p | C2h> G2s' G2s' ze zq | mp ( G3q. E3e D3e C3e ) A2q' | G2s' G2s' ( A3q. G3e E3e C3e ) ze | pp ( D#3q. C#3e B2q' ) zq |
+p2: mp | E2q' [B2 G#3]q' E3q' B2q' | A2q' E3q' F2q' C3q' | B1q' [G#2 E3]q' B2q' F#2q' | E2q' B2q' E3q' zq | Z | [E2 B2]h zh |
+v: p | Z | Z | Z | Z | zh zq ze B4e' | zh E5e' ze zq | Z |
+v: mp | zq ze B4e' zq D5e' B4e' | zh. G4e' C5e' | zh ze A4e' D5q' | zq ze G5e' D5e' B4e' zq | Z | zh zq ze D#5e' |
+v: mp | Z | Z | zh. E5e' ze | p zq F#5e' ze zh | mp zq B4e' G#4e' ze E5e' zq | zq C#5e' E5e' zh | zh zq F#5e' A5e' | zq ze G#5e' E5e' zq. | Z | Z |
+f: mp | Z4 | Z4 | Z4 | Z4 | Z4 | zh zq E4s' E4s' ze | ( B4q. A4e G#4e F#4e ) E4q | Z |
+# heard: a vain singer with a frog in his throat gives three encores to the rain, dives once, and at last somebody sings back

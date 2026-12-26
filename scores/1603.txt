@@ -1,0 +1,25 @@
+# idea: he dances a tango with himself in the glass; when it rolls down, a child behind it plays him the very same tango in the major, without any vanity
+# plan: 0 bassoon, D minor, tango, every phrase ends in a look at himself; 10 the flute is his reflection, a sixth above; 24.6 nearer, nearer; 27 the glass slides down; 29 a mother, a boy, a dog: kalimba, B flat, his tune; 38.5 he is given a tissue and joins, F major, all; 49.8 a last mirror, the size of a hand
+# tune: a dotted step into a proud long note, a raised eyebrow a half step below, and down again
+key D minor
+meter 4/4
+tempo 100
+start 0.5
+hit 27.0 = 12.1
+hit 38.5 = 17.1
+hit 49.8 = 22.1
+ped half
+chords: | Dm | Dm | Gm | A7 | Dm | Dm | F | Gm A7 | Dm | C7 | A7 | N | Bb | Cm | Gm | F7 | F | Bb F | F | C7 | F | Dm | A7 | D |
+r: mf | D3e. F3s A3q> ( G#3e A3e ) F3q' | ( E3e. F3s E3q ) D3q' zq | D3e. G3s Bb3q> ( A3e Bb3e ) G3q' | ( E3e. G3s Bb3q ) A3q' zq | D3e. F3s A3q> ( G#3e A3e ) F3q' | ( E3e. F3s E3q ) D3q' ( A3e Bb3e | C4q. Bb3e A3e G3e ) F3q' | ( Bb3q. A3e G3e E3e ) C#3q' | f D3e. F3s A3q> ( G#3e A3e ) D4q' | ( C4e. Bb3s G3q ) E3q' zq | dim ( G#3e A3e' ) zq ( G#3e A3e' ) zq | Z |
+r: p | Z | zh zq ze G2e' | Z | zh ( G#3e A3e' ) zq |
+r: mf | F3e. A3s C4q> ( B3e C4e ) A3q' | ( Bb3e. A3s G3q ) F3q' zq | ( D4q. C4e Bb3e A3e ) F3q' | ( Bb3q. A3e G3q ) E3q' | ( F3e. A3s C4q ) A3q' zq | mp D3e. F3s A3q> ( G#3e A3e ) F3q' | ( E3e. F3s E3q' ) zh | p zq ( G#3e A3e' ) zh |
+f: mp | Z4 | ( F4e. A4s F5q ) ( E5e F5e ) D5q' | Z | zh ( C5e E5e ) A5q' | ( D5q. F5e E5e C#5e ) A4q' | mf ( F5e. A5s F5q ) ( E5e F5e ) A5q' | ( E5e. D5s Bb4q ) G4q' zq | dim zq ( G#5e A5e' ) zq ( G#5e A5e' ) | ( A5e Ab5e G5e Gb5e F5e E5e Eb5e D5e' ) |
+f: mf | Z2 | ( D5e. G5s Bb5q> A5e Bb5e ) G5q' | ( F5e. G5s F5q ) Eb5q' zq |
+f: mf | zh zq ( A5e C6e | D6q. C6e A5q ) F5q' | ( F5q. E5e D5e C5e ) A4q' | ( D5q. C5e Bb4q ) G4q' | ( A4e. C5s F5q ) C5q' zq | Z | Z | Z |
+k: mf | Z6 | Z6 | D4e. F4s A4q> ( G4e A4e ) F4q' | ( Eb4e. F4s Eb4q ) D4q' zq | p zq G4e' D4e' zq Bb3e' D4e' | zq A4e' F4e' zq C4e' Eb4e' |
+k: mp | zq F4e' C4e' zq F4e' ze | Z | zh. C4e' F4e' | Z | mf F4e. A4s C5q> ( B4e C5e ) A4q' | Z | p zh zq D4e' ze | Z |
+p: p | zq ze [D4 F4]e' zq [D4 F4]q' | ze [D4 A4]e' zq [D4 F4]q' zq | zq ze [D4 G4]e' zq [D4 G4]q' | ze [C#4 G4]e' zq zq [C#4 G4]e' [C#4 G4]e' | zq ze [D4 A4]e' zq [D4 A4]q' | ze [D4 F4]e' zh. | zq ze [F4 A4]e' zq [F4 A4]e' ze | zq [D4 G4]q' zq [C#4 G4]q' | zq ze [D4 A4]e' zq [F4 A4]q' | ze [E4 Bb4]e' zq [E4 Bb4]q' zq | [C#4 G4]q' zh. | dim ( F5e E5e Eb5e D5e Db5e C5e B4e Bb4e' ) |
+p: p | zq ze [D5 F5]e' zq [Bb4 D5]q' | ze [G4 C5]e' zq [G4 C5]q' zq | zq ze [G4 Bb4]e' zq [G4 Bb4]q' | ze [Eb4 A4]e' zq zq [Eb4 A4]q' | mp zq ze [F4 A4]e' zq [F4 A4]q' | ze [D4 F4]e' zh. | zq ze [F4 A4]e' ze [F4 A4]e' zq | ze [E4 Bb4]e' zh. | zq [F4 A4]q' ze [F4 A4]e' zq | p zq ze [D4 F4]e' zq [D4 F4]q' | ze [C#4 G4]e' zh. | zh ~[D4 F#4 A4]h |
+p2: mp | D2q. A2e D3q' A2q' | D2q' zh C2q' | Bb1q. G2e D3q' G2q' | A1q' zh E2q' | D2q. A2e D3q' A2q' | D2q' zh E2q' | F2q. C3e F2q' A2q' | G2q' zq A1q' zq | D2q. A2e D3q' F2q' | C2q' zh Bb2q' | A2q'> zh. | Z |
+p2: p | Bb1q. F2e Bb2q' F2q' | C2q' zh G2q' | G1q. D2e G2q' D2q' | F2q' zh Eb2q' | mp F2q. C3e F2q' C2q' | Bb1q' F2q' F1q' zq | F2q. C3e F2q' A2q' | C2q' zh E2q' | F2q' C2q' F1q' zq | p D2q. A2e D3q' A2q' | A1q' zh. | zh [D2 A2]h |
+# heard: a vain tango before a mirror; the mirror sinks, somebody small plays it back kindly, all dance, and he finds one more mirror

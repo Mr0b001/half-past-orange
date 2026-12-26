@@ -1,0 +1,21 @@
+# idea: every egg on the belt is the same bar; the one that taps has a tune of its own and taps it into the hole; at the end the shell opens, and what taps it out inside is no kalimba at all but a very small flute
+# plan: 0 the belt, bassoon and piano, E minor, a dry little march, eggs in order; 5 a tap in the hole, then more; 21 the tap answers back, belt pushes on; 30.5 belt stops in mid-step; tap tap, and nobody; 34.5 a hand: G major, kalimba sings its tune, carried; 44 the straw, piano like a lullaby; 48 the belt tries to begin again, far off; 53.5 crack: the tune, flute, new
+# tune: tap-tap, and a third up that stands on one leg; carried, it goes on: up a sixth and down in straw
+key E minor
+transpose -1
+meter 4/4
+tempo 104
+start 0.5
+hit 30.5 = 14.1
+hit 53.3 = 24.1
+chords: | Em | Em | C | B7 | Em | G | Am | B7 | Em | C | Am6 | F#m7b5 | B7 | N | N | G | D/F# | Em | C | G/B | Am7 D7 | G | Em | G | G |
+r: mf | Z | E3q' ( F#3e G3e ) B3q' G3q' | C4e' B3e' ( A3e G3e ) E3q' zq | F#3q' ( G3e A3e ) D#3q' B2q' | E3q' zq zh | D4q' ( C4e B3e ) G3q' B3q' | C4e' ze ( A3e B3e ) C4q' zq | ( B3e A3e F#3e D#3e ) B2q' zq | E3q' ( F#3e G3e ) B3q' G3q' | zh ( G3e E3e ) C3q' | F#3q' ( A3e C4e ) E4q' zq | E4e' ze ( C4e A3e ) F#3q' A3e' ze | cresc D#4e' ze ( B3e A3e ) F#3e' D#3e' B2q'> |
+r: p | Z | Z | Z | zh. ( D3e F#3e | G3q' ) zq zh | zq ( E3e G3e C4q' ) zq | Z | zh ( F#3e A3e C4q' ) | B3q' zq zh | pp zq ( F#3e G3e ) B3q' zq | Z | ( B2e D3e G3q' ) zh |
+k: mp | Z | Z | zh. ze G4s' G4s' | B4q' zq zh | zq G4s' G4s' B4e' zh | zh. ze B4s' B4s' | E5q' zq zh | zh. ze B4s' B4s' | D5q' zq zh | mf ze G4s' G4s' C5e' E5q' zq. | zh. ze C5s' C5s' | E5q' zq zq. C5s' C5s' | F#5q' zq zh |
+k: mp | zh p B4s' B4s' ze zq | zq mp B4s' B4s' D5e' zh | G4s' G4s' B4q. ( D5e G5q E5e | D5q. A4e ) A4s' A4s' ( D5q. | B4q ) ( G4s' G4s' B4e E5q. D5e | C5q. G4e ) E4q' zq | p ( G4s G4s B4e D5q B4q G4q | A4q. C5e F#4q' ) zq | B4s' B4s' ze G4q' zh | Z | Z | Z |
+f: pp | Z4 | Z4 | Z4 | Z | Z | Z | Z | Z4 | Z | zh ( G5e B5e D6q_ | D6q' ) zq zh | mp D5s' D5s' G5q. ( B5q A5q | G5q. ) ze zh |
+p: p | [G3 B3]e' ze [G3 B3]e' [G3 B3]e' [G3 B3]q' zq | [G3 B3]e' ze E4e' ze [G3 B3]q' zq | [G3 C4]e' ze [G3 C4]e' E4e' [G3 C4]q' zq | [A3 D#4]e' ze F#4e' ze [A3 D#4]q' zq | ( G4e F#4e G4e B4e ) E4q' zq | [G3 D4]e' ze [G3 D4]e' G4e' [B3 D4]q' zq | [A3 E4]e' ze A4e' ze [A3 E4]q' zq | ( F#4e G4e A4e F#4e ) D#4q' zq | [G3 B3]e' ze [G3 B3]e' E4e' [G3 B3]q' zq | ( E5e D5e C5e G4e ) E4q' zq | [F#3 C4]e' ze A4e' ze [A3 E4]q' zq | [A3 E4]e' ze [A3 E4]e' C5e' zh | [A3 D#4]e' ze [A3 D#4]e' ze [A3 F#4]e' [A3 F#4]e' [A3 D#4]q'> |
+p: pp | Z | Z | ze ( D4e G4e B4e ) zq ( B4e G4e ) | ze ( D4e F#4e A4e ) zh | zq ( E4e B4e G5q' ) zq | ze ( E4e G4e C5e ) zq ( E5e C5e ) | ze ( D4e G4e B4e ) zq ( G4e D4e ) | ze ( E4e G4e C5e ) zq ( F#4e D4e ) | zh ( D5e B4e G4q' ) | [G3 B3]e' ze [G3 B3]e' [G3 B3]e' zh | [B3 D4]q' zq zh | ze ~[B3 D4 G4]q. zh |
+p2: p | E2q' zq B1q' zq | E2q' zq B1q' zq | C2q' zq G2q' E2q' | B1q' zq F#2e' ze D#2q' | E2q' zq B1q' zq | G2q' zq D2q' G2e' F#2e' | A2q' zq E2q' zq | B1q' ze B1e' F#2q' zq | E2q' zq B1q' zq | C2q' G2q' zq E2q' | A1q' zq E2e' ze A2q' | F#2q' zq C3q' A2q' | B1q' zq B2q' B1q'> |
+p2: pp | Z | Z | G2h D3q' zq | F#2h D3q' zq | E2h B2q' zq | C2h G2q' zq | B1h G2q' zq | A1h D2q' zq | G2h zh | E2q' zq B1q' zq | G2q' zq zh | ze [G2 D3]q. zh |
+# heard: eggs march past, one of them taps back; the belt stops, it is carried off singing and laid in straw; a crack, and the same tap has a beak

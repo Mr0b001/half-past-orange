@@ -1,0 +1,20 @@
+# idea: a waltz of which the third beat belongs to a wheel; when she has kicked it quiet the waltz has a hole, and it is a child who puts the missing beat back
+# plan: 0 the bass walks, the flute squeaks on three; 2 Nina's falling thirds in the piano, A flat major; 25.2 the kick: E major, the third beat stays empty, long lines lean into the hole; 42 the wheel dares it once, twice, very small; 47.2 a door: the kalimba sings Nina's tune, wheel and all; 54 the last squeak is the child's
+# tune: a tired falling third and a squeak, again one step lower, then four quick steps up and a long look back
+key A major
+transpose -1
+meter 3/4
+tempo 109
+start 0.6
+hit 25.2 = 16.1
+hit 47.2 = 29.1
+chords: | A | A | E7/G# | F#m | C#m/E | D | A/C# | Bm7 | E7 | A | E7/G# | F#m | Dm6/F | A/E | E7 | F | C7/E | Dm | Am/C | Bb | F/A | Gm7 | C7 | Dbmaj7 | Ab/C | Bm7b5 | E7 | N | A | E7/G# | F#m7 | D Dm6 | A/E | A |
+f: p | zh D#6g E6e' ze | zh D#6g E6e' ze | zh C#6g D6e' ze | Z | zh D#6g E6e' ze | zh C#6g D6e' ze | zh D#6g E6e' ze | Z | zq ze B5e' C#6g D6e' ze | zh D#6g E6e' ze | zh C#6g D6e' ze | Z | zh ze D6e' | zh D#6g E6e' ze | mp ze D6e' ze D6e' D#6g E6e'> ze | Z4 |
+f: p | ( D5h F5q | A5h G5q | Bb5h A5q | G5h E5q ) | Z2 | pp zh C#6g D6e' ze | zh C#6g D6e' ze | Z | p zh D#6g E6e' ze | zh C#6g D6e' ze | zh ze C#6e' | ( F#5q F5h | E5h ) zq | Z |
+k: mp | Z27 | zh E4q | mf ( E4q. C#4e' ) zq | ( D4q. B3e' ) zq | ( C#4e D4e E4e F#4e A4q | F#4q A4h ) | mp ( E4q. C#4e' ) zq | p zq ze C#5e' E5q' |
+p: mf | Z | ( E5q. C#5e' ) zq | ( D5q. B4e' ) zq | ( C#5e D5e E5e F#5e A5q | G#5q E5h ) | ( F#5q. D5e' ) zq | ( E5q. C#5e' ) zq | ( B4e C#5e D5e F#5e E5q | D5q B4h ) | ( E5q. C#5e' ) zq | ( D5q. B4e' ) zq | ( C#5e D5e E5e A5e B5q | A5q F5h ) | dim ( E5q. C#5e' ) zq | ( D5e C#5e B4e' ) ze zq |
+p: p | ( C5q. A4e' ) zq | ( Bb4q. G4e' ) zq | mp ( A4e Bb4e C5e D5e F5q | E5q C5h ) | ( F4e Bb4e D5h ) | ( F4e A4e C5h ) | ( G4e Bb4e D5h ) | ( E4e G4e Bb4h ) | p ( F5q Db5h | Eb5q C5h ) | ( D5q. B4e' ) zq | ( D5q. G#4e' ) zq | Z | Z | zq [B3 E4]q' zq | zq [C#4 E4]q' zq | zq ze ( A4e B4q ) | Z | ~[C#4 E4 A4]h. |
+p2: p | A2q [E3 C#4]q' zq | A2q [E3 C#4]q' zq | G#2q [E3 B3]q' zq | F#2q ( C#3q A3q ) | E2q ( C#3q G#3q ) | D3q [F#3 A3]q' zq | C#3q [E3 A3]q' zq | B2q ( F#3q D4q ) | E2q ( D3q G#3q ) | A2q [E3 C#4]q' [E3 C#4]q' | G#2q [E3 B3]q' zq | F#2q ( C#3q A3q ) | F2q ( D3q B3q ) | E2q [C#3 A3]q' zq | E2q [D3 G#3]q' zq |
+p2: pp | ( F2e C3e A3h ) | ( E2e C3e G3h ) | ( D2e A2e F3h ) | ( C3e E3e A3h ) | ( Bb1e F2e D3e F3e Bb3q ) | ( A1e F2e C3e F3e A3q ) | ( G2e D3e Bb3h ) | ( C2e G2e E3h ) | ( Db2e Ab2e F3h ) | ( C2e Ab2e Eb3h ) | [B1 F2 D3]h. | [E2 D3]h. | Z | A2q [E3 C#4]q' zq | G#2q zh | F#2q ( C#3q A3q ) | D3q F2h | E2q [C#3 A3]q' zq | [A1 E2]h. |
+b: p | A1q zq E2q' | A1q zq E2q' | G#1q zq E2q' | F#1q C#2q F#2q | E2q zq B1q' | D2q zq A1q' | C#2q zq A1q' | B1q F#2q B2q | E2q B1q E2q | A1q zq E2q' | G#1q zq E2q' | F#1q C#2q F#2q | F2q zq D2q' | E2q zq A1q' | E2q zh |
+b: p | F1h zq | E2h zq | D2h zq | C2h zq | Bb1h. | A1h. | G1h D2q | C2h zq | Db2h zq | C2h zq | B1h zq | E2h zq | Z | p A1q zq E2q' | G#1q zq E2q' | F#1q C#2q E2q | D2q F2h | E2q zq E2q' | A1h. |

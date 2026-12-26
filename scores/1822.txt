@@ -1,0 +1,19 @@
+# idea: every car sings the same song and thinks it sings alone; only the cyclist hears the choir and whistles the top line
+# plan: 0 bolero rhythm in the bass, accordion sings, only two chords; 16 the next window: piano has the song an octave higher, accordion hums against it; 32 all windows, the flute goes by above; 47 a third chord, D flat, they notice each other: one bar of nothing; 52 suddenly C major
+# tune: one note with a triplet curl that comes back to it, then a leap to a leaning long note; every second bar higher
+key C minor
+meter 3/4
+tempo 92
+start 0.5
+chords: | Cm | Abmaj7 | Cm | Abmaj7 | Cm | Abmaj7 | Cm | Abmaj7 | Cm | Abmaj7 | Cm | Abmaj7 | Cm | Abmaj7 | Cm | Abmaj7 | Cm | Abmaj7 | Cm | Abmaj7 | Cm | Abmaj7 | Fm7 | Dbmaj7 | N | Abmaj7 | C | C |
+a: mf | G4q ( Ab4e3 G4e3 F4e3 ) G4q | ( C5q. Bb4e Ab4q ) | G4q ( Ab4e3 G4e3 F4e3 ) Eb4q | C4h zq | C5q ( D5e3 C5e3 Bb4e3 ) C5q | ( Eb5q. D5e C5q ) | ( G4q Ab4q Bb4q | G4h ) zq |
+a: p | zq Eb4q' zq | zq ( Eb4q. F4e | G4h ) zq | ze ( C4e Eb4e G4e C5q ) | zq Eb4q' G4q' | zq ( C4q. D4e | Eb4q D4q ) zq | ze ( C5e Bb4e Ab4e G4e F4e ) |
+a: f | G4q ( Ab4e3 G4e3 F4e3 ) G4q | ( C5q. Bb4e Ab4q ) | G4q ( Ab4e3 G4e3 F4e3 ) Eb4q | ( C4q Eb4q G4q ) | C5q ( D5e3 C5e3 Bb4e3 ) C5q | ( Eb5q. D5e C5q ) | ( Ab4q Bb4q C5q | Db5h ) zq |
+a: mf | Z | p zq zq G4q | f G4q ( A4e3 G4e3 F4e3 ) G4q | [E4 C5]q> zh |
+f: mf | Z14 | Z | zh p ( G5e3 Ab5e3 Bb5e3 | mf C6h ) Bb5q | ( Ab5q. G5e Eb5q ) | zq ( Eb5q F5q | G5h ) zq | Eb5q ( F5e3 Eb5e3 D5e3 ) Eb5q | ( G5q. F5e Eb5q ) | ( Eb5q F5q Ab5q | F5h ) zq | Z | p zq zq Eb5q | f E5q ( F5e3 E5e3 D5e3 ) E5q | G5q> zh |
+p: p | Z | zq [C4 Eb4]q' zq | Z | zq zq [C4 Eb4]q' | zq [Eb4 G4]q' zq | zq [Eb4 Ab4]q' [Eb4 Ab4]q' | zq [Eb4 G4]q' zq | zq [C4 Eb4]q' zq |
+p: mf | G5q ( Ab5e3 G5e3 F5e3 ) G5q | ( C6q. Bb5e Ab5q ) | G5q ( Ab5e3 G5e3 F5e3 ) Eb5q | C5h zq | C6q ( D6e3 C6e3 Bb5e3 ) C6q | ( Eb6q. D6e C6q ) | ( G5q Ab5q Bb5q | G5h ) zq |
+p: mp | zq [Eb4 G4]q' [Eb4 G4]q' | zq [Eb4 Ab4]q' zq | zq [Eb4 G4]q' [Eb4 G4]q' | zq [C4 G4]q' [C4 G4]q' | zq [Eb4 G4]q' zq | zq [Eb4 Ab4]q' [Eb4 Ab4]q' | [C4 Ab4]q' zq [Eb4 Ab4]q' | [F4 Ab4]h zq | Z | p ~[Eb4 G4 C5]h zq | mf zq [E4 G4]q' [E4 G4]q' | [E4 G4 C5]q> zh |
+b: mp | C2q G2q G2e' C2e' | Ab1q Eb2q. Ab1e | C2q G2q G2e' C2e' | Ab1q Eb2q. Ab1e | C2q G2q G2e' C2e' | Ab1q Eb2q. Ab1e | C2q G2q G2e' C2e' | Ab1q Eb2e' Ab1e' Bb1q |
+b: mf | C2q G2e3' G2e3' G2e3' C2q | Ab1q Eb2q. Ab1e | C2q G2e3' G2e3' G2e3' C2q | Ab1q Eb2q G2q | C2q G2e3' G2e3' G2e3' C2q | Ab1q Eb2q. Ab1e | C2q G2q Eb2q | Ab1q Eb2e' Ab1e' Bb1q |
+b: mf | C2q G2e3' G2e3' G2e3' C2q | Ab1q Eb2q Ab2q | C2q G2e3' G2e3' G2e3' C2q | Ab1q Eb2q G2q | C2q G2e3' G2e3' G2e3' C2q | Ab1q Eb2q Ab2q | F2q C2q F2q | Db2h> zq | Z | p Ab1h zq | f C2q G2e3' G2e3' G2e3' G2q | C2q> zh |

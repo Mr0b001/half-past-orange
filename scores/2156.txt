@@ -1,0 +1,24 @@
+# idea: the blanket is exactly one bar too short: whenever the giant has it at his chin, his toes stand outside, and they say so
+# plan: 0 cello heaves, C minor, every pull a step wider; 7.5 toes, plucked; 14 second pull; 21.7 he tries it from the other end, and now the chin is cold; 28.5 the great pull; 36 a tram, in D flat, crosses the hem over his snore; 40 he turns over: E flat, the pulls get smaller; 53 one toe
+# tune: a short low note and a heave up a sixth; again, a seventh; again, a ninth, and everything slides back
+key C minor
+meter 12/8
+tempo 101
+start 0.5
+ped beat
+hit 36.0 = 11.1
+chords: | Cm | Fm6 Cm | G7 | Cm G7 | Eb Fm7 | Cm7 Eb/Bb | Ab D7 | G7 | Cm Ab | Abm6 Eb/G | Db | Fm7 Bb7 | Eb | Ab Bb7 | Eb Abm6 | Eb |
+s: mf | zq ( G2e Eb3q. ) zq ( G2e F3q. ) | zq cresc ( G2e Ab3q. dim G3q Eb3e C3q. ) | Z | zh. zq. zq ( G2e | G3q. ) zq ( G2e Ab3q. ) zq ( G2e |
+s: mf | C4q. dim Bb3q G3e Eb3q. ) zq. | Z | zq mf ( D4e F3q. ) zq ( Eb4e D3q. ) | cresc zq ( G2e Eb4q._ f Eb4q D4e C4q Ab3e | dim Cb4q Ab3e F3q. G3h. ) |
+s: pp | Ab2h.+h. | mp ( Eb4q C4e Ab3q. F3q Ab3e D3q. ) | zq p ( Bb2e G3q. ) zq ( Bb2e F3q. ) | zq ( Bb2e Eb3q. D3q C3e Bb2q. ) | pp ( G2h. Cb3q. Ab2q. | G2h. ) zh. |
+v: p | Z | zh. zq. ze G4e' G4e' | mf Ab4e' G4e' Ab4e' zq Eb5e' D5e' C#5e' D5e' zq. | p B4e' C5e' ze zq G4e' F4e' ze D4e' zq. | Z |
+v: p | zh. zq. ze G4e' G4e' | mf C5e' B4e' C5e' zq Ab5e' F#5e' F5e' F#5e' zq. | mp G5q' ze ze B4e' C5e' D5q' ze ze ze G4e' | Z | zq. pp ze G5e' F#5e' G5q' ze zq. |
+v: mp | Ab5e' Eb5e' ze Ab5e' Eb5e' ze F5e' Ab5e' Gb5e' F5q' Db5e' | p C5q' ze zq. zh. | Z2 | zh. pp ze Eb5e' D5e' Eb5q' ze | zq. ze ze D5e' Eb5q' ze zq. |
+p: p | zq. ze [Eb4 G4]q zq. ze [Eb4 Ab4]q | zq. ze [D4 Ab4]q zq [Eb4 G4]e zq. | ( F5q D5e B4q ) ze zq. ( F4e Ab4e B4e | C5q G4e Eb4q. ) zq. [F4 B4]q ze |
+p: p | zq. ze [Bb4 Eb5]q zq. ze [C5 Eb5]q | zq. ze [Eb4 G4]q zq [G4 Bb4]e zq. | ( Eb5q C5e Ab4q ) ze zq. ( C5e A4e F#4e | F4q. ) mf D6e' C#6e' D6e' zq F6e' Eb6e' D6e' Eb6e' |
+p: mf | zq. [Eb4 G4 C5]q. zq. [Eb4 Ab4 C5]q. | dim zq. [F4 Ab4 Cb5]q. zq. p ( Bb4q G4e ) | pp zq [Ab4 F5]e' zq [Ab4 F5]e' zq [Ab4 F5]e' zq. | mp ze ( Ab4e C5e Eb5q C5e ) ze ( Ab4e Bb4e D5q. ) |
+p: p | zq. ( Eb5q Bb4e ) zq. ( D5q Bb4e | C5q Ab4e Eb4q. ) zq. ( Ab4q F4e | pp Eb4q G4e Bb4q. ) [Cb4 F4 Ab4]h. | [Bb3 Eb4 G4]h. zh. |
+p2: p | C2q. G2q. Ab2q. G2q. | F2q. C3q. Eb2q. G2q. | G1q. D3q. B2q. G2q. | C2q. G2q. B1q. G2q. |
+p2: p | Eb2q. Bb2q. F2q. C3q. | C2q. G2q. Bb1q. G2q. | Ab1q. Eb2q. D2q. A2q. | G1q. D2q. G2q. B2q. |
+p2: mf | C2e G2e C3e Eb3q. Ab1e Eb2e C3e Eb3q. | dim Ab1e Eb2e Cb3e F3q. p G1e Eb2e Bb2e Eb3q. | pp [Db2 Ab2]q. zq. [Db2 Ab2]q. zq. | mp F2q. C3q. Bb1q. F2q. |
+p2: p | Eb2e Bb2e G3e Bb3q. Bb1q. F2q. | Ab1q. Eb2q. Bb1q. F2q. | pp Eb2h. [Ab1 Eb2]h. | Eb2h. zh. |

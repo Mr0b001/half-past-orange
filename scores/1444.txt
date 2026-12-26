@@ -1,0 +1,22 @@
+# idea: below they are afraid of the storm; up here it is plumbing, with overtime. One accordion is the whole shift, and only the foreman, looking down the hatch, feels sorry for the hats
+# plan: 0 valves, a rhythm; 4 tarantella on C and D flat; 13 second pipe, a fourth higher; 23 hatch open: A flat, slow song above the turning wheel; 36 lamps: one, two, three, four, each a step up; 52 the red one: everything stops on D flat; then C major
+# tune: a mordent on the fifth, a tumble to the minor third, two stamps
+key C phrygian
+meter 12/8
+tempo 180
+start 0.4
+solo
+hit 23.0 = 12.1
+hit 36.0 = 18.1
+chords: | Cm | Cm | Cm | Db Cm | Cm | Bbm Cm | Fm | Fm Gb | Fm | Ebm Db | G7 | Ab | Ab Eb/G | Fm7 | Db | Ab/Eb | Eb7 G7 | Cm | Db | Dm | Eb | Fm | Gb | G7 | Db/Ab | Bbm Db | N | C |
+a: mf | Z | zh. zq. G4e' G4e' G4e' | ( G4e Ab4e G4e ) ( F4e Eb4e F4e ) G4q' ze G4q' ze | ( Ab4e Bb4e Ab4e ) ( F4e Db4e F4e ) Eb4q. C4q' ze |
+a: mf | ( G4e Ab4e G4e ) ( C5q Bb4e ) ( Ab4e G4e F4e ) G4q' ze | ( Db5e C5e Bb4e ) ( F4e Bb4e Db5e ) C5q. zq. |
+a: f | ( C5e Db5e C5e ) ( Bb4e Ab4e Bb4e ) C5q' ze C5q' ze | ( Ab4e C5e F5e ) ( Eb5q C5e ) ( Db5e Bb4e Gb4e ) Bb4q' ze | ( C5e Db5e C5e ) ( F5q. Eb5q Db5e ) C5q' ze | ( Gb5e F5e Eb5e ) ( Bb4e Eb5e Gb5e ) F5q. Ab4q' ze | dim ( F5e D5e B4e ) ( G4e Ab4e B4e ) ( D5q. G4q. ) |
+a: mp | ( C5h. Bb4q Ab4e Eb5q. ) | ( Eb5q. C5q. Bb4h. ) | ( Ab4q. C5q F5e Eb5h. ) | ( Db5h. F5q Eb5e Db5q. ) | ( C5h. Ab4q. Eb4q. ) | ( G4q. Bb4q. ) cresc ( B4q. D5q. ) |
+a: mf | ( G4e Ab4e G4e ) ( Eb4e C4e Eb4e ) G4q> ze zq. | ( Ab4e Bb4e Ab4e ) ( F4e Db4e F4e ) Ab4q> ze zq. | ( A4e Bb4e A4e ) ( F4e D4e F4e ) A4q> ze ( A4e C5e D5e ) | ( Bb4e C5e Bb4e ) ( G4e Eb4e G4e ) Bb4q> ze zq. | f ( C5e Db5e C5e ) ( Ab4e F4e Ab4e ) C5q> ze ( C5e Eb5e F5e ) | ( Db5e Eb5e Db5e ) ( Bb4e Gb4e Bb4e ) Db5q> ze zq. | ( F5e G5e F5e ) D5q' ze ( G5e F5e D5e ) B4q' ze |
+a: f | [F4 Ab4 Db5]q' ze [F4 Ab4 Db5]q' ze [Ab4 Db5 F5]h. | dim ( F5h. Db5q. Ab4q. ) | p zh. zq. G4e' G4e' G4e' | f [G4 C5 E5]h. zh. |
+a2: mp | C3q' ze [Eb3 G3]q' ze zq. [Eb3 G3]e' ze [Eb3 G3]e' | C3q' ze [Eb3 G3]q' ze G3e' ze [Eb3 G3]e' zq. | C3q' ze [Eb3 G3]q' ze C3q' ze [Eb3 G3]q' ze | Db3q' ze [F3 Ab3]q' ze C3q' ze [Eb3 G3]q' ze |
+a2: mp | C3q' ze [Eb3 G3]q' ze G3q' ze zq. | Bb2q' ze [Db3 F3]q' ze C3q' ze [Eb3 G3]e' ze [Eb3 G3]e' | F3q' ze [Ab3 C4]q' ze C3q' ze [Ab3 C4]q' ze | F3q' ze [Ab3 C4]q' ze Gb3q' ze [Bb3 Db4]q' ze | F3q' ze zq. C3q' ze [Ab3 C4]q' ze | Eb3q' ze [Gb3 Bb3]q' ze Db3q' ze [F3 Ab3]q' ze | [G3 B3]q' ze zq. zh. |
+a2: pp | ( Ab3q. Eb3q. C4q. Eb3q. ) | ( Ab3q. Eb3q. G3q. Eb3q. ) | ( F3q. C4q. Ab3q. C4q. ) | ( Db3q. Ab3q. F3q. Ab3q. ) | ( Eb3q. Ab3q. C4h. ) | ( Db4q. Bb3q. ) G3h. |
+a2: mp | C3q' ze zq. [Eb3 G3]q' ze [Eb3 G3]q' ze | Db3q' ze zq. [F3 Ab3]q' ze [F3 Ab3]q' ze | D3q' ze [F3 A3]q' ze [F3 A3]q' ze zq. | Eb3q' ze zq. [G3 Bb3]q' ze [G3 Bb3]q' ze | mf F3q' ze [Ab3 C4]q' ze [Ab3 C4]q' ze zq. | Gb3q' ze zq. [Bb3 Db4]q' ze [Bb3 Db4]q' ze | G3q' ze [B3 D4]q' ze G3q' ze [B3 F4]q' ze |
+a2: mf | [Ab3 Db4]q' ze [Ab3 Db4]q' ze [Ab3 F4]h. | dim ( [Bb3 Db4]h. [Ab3 F4]h. ) | Z | f [C3 G3]h. zh. |

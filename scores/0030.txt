@@ -1,0 +1,35 @@
+# idea: every phrase is a drawer pulled out by the bassoon, and its last note is never sung: it is the drawer shutting; one drawer jams, and the whole tower has to give it a shove
+# plan: 0 the hand pulls, E minor; thuds with a small rattle at 7.7, 13.7, 19.7, 25.7; the flute lives in the second drawer, both squabble in the fourth; 31 push, push, nothing, a creak; 36.6 the slam: A flat, everything rattles; 41.7 gentle again; 54.7 the last one shut on tiptoe, in major
+# tune: two slow pulls upwards, a dotted look inside, then push-push, push-push – thud
+# heard: somebody shuts drawer after drawer, one sticks, the whole house shakes, good night
+key E minor
+meter 4/4
+tempo 120
+start 0.5
+transpose -1
+hit 7.7 = 5.1
+hit 13.7 = 8.1
+hit 19.7 = 11.1
+hit 25.7 = 14.1
+hit 36.6 = 19.1
+hit 41.7 = 22.1
+hit 47.7 = 25.1
+hit 54.7 = 28.1
+chords: | Em | Em | C | B7 | Em D7 | G | D7 | G | C | B7 | Em | Am | D7 | G | Em | B7 | N | N | Ab | Ab | Db B7 | Em | Am | B7 | Em | C | B7 | E |
+r: mf | ze ( B2e E3q. F#3e G3e' ) ze | ( B3q. A3e G3q ) E3q' | ( G3q. F#3e G3q B3q' ) | A3e' F#3e' zq D#3e' F#3e' zq | Z | Z | Z |
+r: mf | zh ( E3q A3q ) | ( C4q. B3e C4q E4q' ) | D#4e' B3e' zq A3e' B3e' zq | mp zh ( B2q E3q ) | ( C3q. B2e C3q E3q' ) | D3e' A3e' zq F#3e' A3e' zq |
+r: mf | zh ( B2q E3q ) | ( G3q. F#3e G3q B3q' ) | A3e' F#3e' zq D#3e' F#3e' zq | p zq D#3e' F#3e' zh | mp cresc zq ( E3q F3q F#3q' ) |
+r: mf | zh ( Eb3q Ab3q ) | ( C4q. Bb3e C4q Eb4q' ) | Db4e' Bb3e' zq B3e' F#3e' zq | Z | Z | Z | p zh ( B2q E3q ) | ( G3q. F#3e G3q ) zq | zq A3e' F#3e' zq D#3e' ze | Z |
+f: mp | Z | Z | Z | Z | zh ( D5q G5q ) | ( B5q. A5e B5q D6q' ) | C6e' A5e' zq F#5e' A5e' zq | Z | Z | Z |
+f: mp | Z | zq ( E5q. D5e C5e B4e ) | zq C5e' A4e' zq D5e' C5e' | B4q' zh. | Z | Z | p zh zq A5e' ze | Z |
+f: mf | Z | ( Eb5q. Db5e Eb5q C6q' ) | Bb5e' F5e' zq F#5e' D#5e' zq | p zh ( B4q E5q ) | ( C5q. B4e C5q E5q' ) | D#5e' B4e' zq F#4e' A4e' zq | G4q' zh. | Z | Z | Z |
+p: p | zq [B3 E4]e' ze zq [B3 E4 G4]e' ze | zq [B3 E4]e' ze [B3 G4]q' zq | zq [C4 E4]e' ze zq [C4 E4 G4]q' | zq ( B4s A4s F#4s D#4s ) zq ( A4s F#4s D#4s B3s ) |
+p: p | zh [C4 F#4]q' zq | zq [B3 D4]e' ze [B3 D4 G4]q' zq | zq ( C4s F#4s A4s C5s ) zq ( F#4s A4s C5s D5s ) | zh [B3 G4]q' zq | ze [G4 C5]e' zq [G4 C5]q' zq | zq ( D#5s B4s A4s F#4s ) zq ( B4s A4s F#4s D#4s ) |
+p: p | zh zq [G4 B4]q' | zq [A3 E4]e' ze zq [C4 E4]e' ze | zh. ( F#4s E4s D4s C4s ) | zh [B3 D4]q' zq | zq [B3 E4 G4]e' ze [B3 E4]q' zq | zq ( B4s A4s F#4s D#4s ) zq ( A4s F#4s D#4s B3s ) |
+p: pp | zh. [A#4 B4]e'* ze | cresc zq ( F#4e3 G4e3 F#4e3 ) ( G4e3 G#4e3 G4e3 ) ( G#4e3 A4e3 B4e3 ) | f [C5 Eb5 Ab5]q'> mf ( Eb5s C5s Ab4s Eb4s ) ze ( C5s Ab4s ) Eb4e' C4e' | mp zq [Ab4 C5]e' ze [Ab4 C5]e' [Ab4 C5]e' zq | zq [F4 Ab4]e' ze zq ( A4s F#4s D#4s B3s ) |
+p: pp | zh. [G4 B4]e' ze | zq [C4 E4]e' ze zq [A3 E4]e' ze | zq ( A4s F#4s D#4s B3s ) zh | zh [B3 G4]q' zq | zq [C4 E4]e' ze zh | zh. ( D#4e F#4e ) | zq ~[G#4 B4 E5]h. |
+p2: mp | Z4 | [E1 B1]q'> E2s' E2s' ze zh | Z2 | [G1 D2]q'> G2s' G2s' ze zh | Z2 | [E1 B1]q'> ze E2s' E2s' zh | Z2 | [G1 D2]q'> G2e' zs G2s' zh | Z4 |
+p2: f | [Ab1 Eb2]q'> ze Ab2s' Ab2s' zq Eb2s' Eb2s' ze | Z2 | mp [E1 B1]q'> ze E2s' E2s' zh | Z2 | p [E1 B1]q' E2s' E2s' ze zh | Z2 | pp [E1 B1]q' E2s' E2s' ze zh |
+b: mp | E2q' zq B2q' zq | E2q' zh B1q' | C2q' zq G2q' zq | B1q' zh. | E2q'> zq D2q' zq | G2q' zq D2q' zq | D2q' zh. | G2q'> zq E2q' D2q' | C2q' zq G2q' E2q' | B1q' zh. |
+b: mp | E2q'> zh. | A1q' zq C2q' E2q' | D2q' zh. | G2q'> zq B1q' zq | E2q' zq B2q' zq | B1q' zh. | Z2 | mf Ab1q'> zh Eb2q' | Ab2q' Eb2q' C2q' Eb2q' | Db2q' zq B1q' zq |
+b: p | E2q'> zh. | A1q' zq E2q' zq | B1q' zh. | E2q' zh B1q' | C2q' zq G2q' zq | B1q' zh. | E2q' zh. |

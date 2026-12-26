@@ -1,0 +1,33 @@
+# idea: her little tune has two holes in every bar, and only the gloves fit into them; in the great moment the hole is the whole bar
+# plan: 0 kalimba alone, a tune with holes; 5.0 the gloves clap into the holes; 10 the old goal creaks a story, bassoon; 17 they skip together; 24 she looks at the ball: G flat, heartbeat, nearly nothing; 34 he runs, steps come closer; 38.7 a soft thump, and nobody breathes; 40.4 the boy: oh; 42 the tune, whole, with claps, both together; 55 two claps, small
+# tune: hole, two up, hole, two back: (clap) da-da (clap) da-dum
+# heard: a child hums, claps her gloves, waits with a loud heart; running, a thump, silence; she has it
+key Bb major
+meter 3/4
+tempo 108
+start 0.5
+hit 5.0 = 4.1
+hit 10.0 = 7.1
+hit 34.0 = 21.1
+hit 38.7 = 24.1
+ped half
+chords: | Bb | Bb | F7 | Bb | Eb | F7 | Bb | Gm | Cm7 | F7 | Bb/D | Eb | Ebm | Bb/F F7 | Gb | Gb | Ebm | Cb | F7sus4 | F7 | F7 | Gb7 | G7b9 F7 | N | N | Bb | Eb | F7 | D7 | Gm | Cm7 F7 | Bb | N |
+k: mp | ze D4e' F4e' ze G4e' F4e' | ze D4e' F4e' ze Bb4e' A4e' | ze G4e' A4e' ze F4q' | mf ze D4e' F4e' ze G4e' F4e' | ze G4e' Bb4e' ze C5e' Bb4e' | ze A4e' G4e' ze Eb4e' C4e' | D4q' zh |
+k: f | Z | Z | zh ze F4e' | ze F4e' Bb4e' ze D5e' Bb4e' | ze G4e' Bb4e' ze Eb5e' D5e' | ze Gb4e' Bb4e' ze Eb5e' Db5e' | ze D5e' Bb4e' ze A4e' G4e' |
+k: p | zq Bb4q Db5q' | zh Eb5e' Db5e' | zq Gb4q Bb4q' | Z | zq C5e' Bb4e' zq | zh ze A4e' |
+k: mp | ze A4e' C5e' ze zq | cresc ze Bb4e' Db5e' ze zq | Z | Z | Z |
+k: f | ze D4e' F4e' ze G4e' F4e' | ze G4e' Bb4e' ze Eb5e' D5e' | ze C5e' A4e' ze Eb5e' C5e' | ze D5e' C5e' ze A4e' F#4e' | ze G4e' Bb4e' ze D5e' Bb4e' | ze C5e' Eb5e' ze A4e' C5e' | Bb4q' zh | Z |
+r: mf | Z4 | Z | Z | zq ( Bb2q D3e F3e | G3q. F3e ) D3q' | zq ( C3e Eb3e G3e Bb3e | A3q. G3e ) Eb3q' | D3e' ze zq ( F3e D3e ) | G3e' ze zq zq | ( Gb3e F3e Gb3e ) Bb3e' zq | ( F3q. Eb3e ) C3q' |
+r: p | Z | ( Bb2e Db3e Gb3q ) zq | Z | ( Cb3e Eb3e Ab3e Gb3e ) zq | Z | zq ( C3e Eb3e ) zq |
+r: mp | Z | cresc zh ( Gb3e E3e ) | ( F3e Ab3e B3e ) C4e' A3e' F3e' | Z | p ( Ab3e G3e Gb3e F3e E3e ) ze |
+r: mp | zh ( D3e Eb3e ) | Bb2e' ze G3q' zq | ( F3e G3e A3q ) zq | ( F#3e A3e C4e ) ze D3q' | Bb3e' G3e' ze D3e' G2q' | ( Eb3e G3e ) ze ( F3e Eb3e C3e ) | Bb2q' zh | Z |
+p: mp | Z3 | [Eb5 F5]e' ze ze [Eb5 F5]e' zq | [F5 G5]e' ze ze [F5 G5]e' zq | [Eb5 F5]e' ze ze [Eb5 F5]e' zq | [D5 F5]e' ze zq zq |
+p: p | zq ze ( D5e Bb4e G4e' ) | Z | zq zq [Eb4 A4]e' ze | [D5 F5]e' ze ze [D5 F5]e' zq | [Eb5 G5]e' ze ze [Eb5 G5]e' zq | [Eb5 Gb5]e' ze ze [Eb5 Gb5]e' zq | [D5 F5]e' ze ze [C5 Eb5]e' zq |
+p: pp | Z | zq ( Db5e Bb4e Gb4q ) | Z | zh ( Gb5e Eb5e ) | Z | zq ze [Eb5 F5]e' zq |
+p: p | Z | zh ze [E4 Bb4]e' | mp cresc [B3 Ab4]e' ze zq [Eb4 A4]e' [Eb4 A4]e' | Z | Z |
+p: p | [D5 F5]e' ze ze [D5 F5]e' zq | [Eb5 G5]e' ze ze [Eb5 G5]e' zq | [Eb5 A5]e' ze ze [Eb5 F5]e' ze ( F5s A5s | C6e' ) ze ze [C5 D5]e' zq | [D5 G5]e' ze ze [D5 G5]e' zq | [Eb5 G5]e' ze ze [Eb5 F5]e' zq | [D5 F5]e' ze ze [D5 F5]e' zq | pp [D5 F5]e' ze ze [D5 F5]e' zq |
+p2: p | Z3 | Bb2q' D3e' ze F3q' | Eb2q' Bb2e' ze G3q' | F2q' C3e' ze zq | Bb1q' zh |
+p2: p | G2q D3q' zq | C2q G2q' zq | F2q C3q' zq | D2q' Bb2e' ze D3q' | Eb2q' Bb2e' ze G2q' | Eb2q' Bb2e' ze Gb2q' | F2q' D3e' ze F2q' |
+p2: pp | Gb2e' Gb2e' zh | Gb2e' Gb2e' zh | Eb2e' Eb2e' zq Eb2e' Eb2e' | Cb2e' Cb2e' zq Cb2e' Cb2e' | F2e' F2e' zq F2e' F2e' | F2e' F2e' ze F2e' F2e' ze |
+p2: mp | F2q' F2q' F2q' | cresc Gb2e' Gb2e' ze Gb2e' Gb2e' Gb2e' | G2e' G2e' G2e' F2e' F2e' F2e' | mf [Bb1 F2]q' zh | Z |
+p2: p | Bb1q' F2e' ze D3q' | Eb2q' Bb2e' ze G2q' | F2q' C3e' ze A2q' | D2q' A2e' ze F#2q' | G2q' D3e' ze B1q' | C2q' G2e' ze F2q' | Bb1q' F2q' zq | Z |

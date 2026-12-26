@@ -1,0 +1,22 @@
+# idea: each of them has hummed half a tune for years in the wrong key and wondered where the other half was; it was behind the mirror
+# plan: 0 a knock through the wall; 2.6 flute, first half, B flat; bassoon, second half, but in D; again, higher; 18.3 both doors open: a clash, silence; 22 knocks from both sides; 26 behind closed doors they try to meet, G minor, closer and closer; 44.6 the halves fit; 53 one wrong note, the right one, the knock
+# tune: up a fourth in three light steps to a leaning note, and it stops on the second step; the other half begins on that step and runs home
+key Bb major
+meter 4/4
+tempo 120
+start 0.6
+hit 18.3 = 10.1
+hit 44.6 = 23.1
+chords: | Bb | Bb | Cm7 F7 | D | A7 D | Bb | Gm7 C7 | D | Em7 A7 | N | N | F7 | F7 | Gm | D7 | Gm | C7 | Cm7 | Cm7 | Bb/D | Ebmaj7 | F7 | Bb | Cm7 F7 | F7 | Bb Gm | Cm7 F7 | Bb |
+f: mf | Z | ze ( Bb4e C5e D5e F5q. Eb5e | D5q C5q' ) zh | Z2 | ze ( D5e Eb5e F5e Bb5q. A5e | G5q E5q' ) zh | Z2 | f D5h> zh | Z | mp zh C5e' C5e' ze C5e' | Z |
+f: mp | ze ( G4e A4e Bb4e D5q. C5e | A4q F#4q' ) zh | ze ( G4e Bb4e D5e G5q. F5e | E5q C5q' ) zh | cresc zh ( C5e D5e Eb5q | G5q. F5e Eb5q C5q ) | ( D5q. C5e Bb4q F5q ) | ( G5q. F5e Eb5q D5q | C5h ) zh |
+f: f | ze ( Bb4e C5e D5e F5q. Eb5e | D5q C5q ) zh | mf zh ( C5e D5e Eb5q ) | ( D5q. F5e Bb5q G5q ) | ( Eb5q. D5e C5q B4q*' ) | Bb4q' zh. |
+r: mp | F3e' F3e' ze F3e' zh | Z | Z | mf ze ( E4e D4e C#4e B3q. A3e | G3q E3e C#3e D3q' ) zq | Z2 | ze ( E4e D4e C#4e B3q. A3e | G3q C#3q' ) zh | f C#3h> zh | mp zh F3e' F3e' ze F3e' | Z | F3e' F3e' ze F3e' zh |
+r: mp | zh zq ( D3q | C4e Bb3e A3e G3e F#3q D3q' ) | zh zq ( D3q | Bb3e A3e G3e F3e E3q C3q' ) | cresc ( G3e F3e Eb3q ) zh | ( Eb3e F3e G3q Bb3q C4q ) | ( Bb3q. A3e F3q D3q ) | ( Eb3q. F3e G3q Bb3q | A3h ) zh |
+r: f | Z | zh zq ( F3q | C4e Bb3e A3e G3e F3q. A3e ) | mf ( Bb3q. A3e G3q D3q ) | ( Eb3q. G3e F3q A2q' ) | Bb2q' zq F3e' F3e' ze F3e' |
+p: p | Z | [D4 F4]q' zq [D4 F4]q' zq | [Eb4 G4]q' zq [Eb4 A4]q' zq | [D4 F#4]q' zq [D4 F#4]q' zq | [C#4 G4]q' zq [D4 F#4]q' zq | [D4 F4]q' zq [D4 F4]q' zq | [D4 F4]q' zq [E4 Bb4]q' zq | [D4 F#4]q' zq [D4 F#4]q' zq | [D4 G4]q' zq [C#4 G4]q' zq | Z4 |
+p: pp | zq [Bb3 D4]h zq | zq [C4 F#4]q' zh | zq [Bb3 D4]h zq | zq [Bb3 E4]q' zh | zq [Bb3 Eb4]q' zq [Bb3 Eb4]q' | zq [Bb3 G4]q' zq [Bb3 G4]q' | [Bb3 F4]h zq [Bb3 F4]q | [Bb3 G4]h zq [Bb3 G4]q | [A3 Eb4]q' zh. |
+p: mp | zq [D4 F4]q' zq [D4 F4]q' | zq [Eb4 G4]q' zq [Eb4 A4]q' | zq [Eb4 A4]q' zq [Eb4 A4]q' | zq [D4 F4]q' zq [D4 G4]q' | zq [Eb4 G4]q' zq [Eb4 A4]q' | [D4 F4]q' zh. |
+p2: p | Z | Bb2q' zq F2q' zq | C3q' zq F2q' zq | D3q' zq A2q' zq | A2q' zq D3q' zq | Bb2q' zq D3q' zq | G2q' zq C3q' zq | D3q' zq A2q' zq | E2q' zq A2q' zq | Z4 |
+p2: p | G2h. zq | F#2h zh | G2h. zq | C3h zh | C3h G2h | A2h C3h | D3h Bb2h | Eb3h C3h | F2q' zh. |
+p2: mp | Bb2q zq D3q zq | C3q zq F2q zq | F2q zq C3q zq | Bb2q zq G2q zq | C3q zq F2q zq | Bb2q' zh. |

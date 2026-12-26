@@ -1,0 +1,29 @@
+# idea: two rowers sing a round, and because the second always pulls two strokes later the boat goes round and round the bowl; it goes straight only while they sing together
+# plan: 0 flute rows, C major; 4 bassoon after him, the round; 18.6 the piano alone, A minor, noodles; 33.2 bump: the bread is a pier, A flat, a rest; 45.0 both in tenths, straight ahead; 53 and at once one is late again
+# tune: a pull down, a glide up a sixth, three small splashes and a long drop
+key C major
+meter 6/8
+tempo 100
+start 0.4
+transpose -1
+hit 33.2 = 19.1
+hit 45.0 = 26.1
+ped half
+chords: | C | G7 | C | G7/B | C/E | G7/D | C | G7 | C | E7 | Am | Am/G | F | E7 | Am | F | Dm7 | G7 | Ab | Ab | Db/Ab | Eb7/G | Ab | Fm6 | G7 | C | F | C/G | G7 | C | G7 | C |
+f: mf | ( C5q G4e ) E5q. | ( D5e E5e D5e ) B4q. | ( E5q C5e ) G5q. | ( F5e E5e D5e ) B4q' ze | ( G5e A5e G5e ) C6q G5e | F5e' F5e' F5e' ( D5q. | C5q' ) ze ( G5q E5e ) | ( D5q. B4q. ) | ( C5q G4e ) E5q. | ( D5e E5e D5e ) G#4q. |
+f: p | A4q' ze zq. | zq. ( E5e C5e A4e ) | Z | zq. ( D5e B4e G#4e ) | Z | zq. ( F5e C5e A4e ) | mf ( F5q D5e ) A5q. | cresc ( G5e A5e G5e ) B5q'> ze |
+f: mp | Z | zq. ( Eb5q. | Db5q Ab4e ) F5q. | ( Eb5e F5e Eb5e ) Db5q. | ( C5q Ab4e ) Eb5q. | ( D5q. F5q. ) | cresc ( G5e A5e B5e ) D6q' ze |
+f: f | ( C6q G5e ) E5q. | ( F5e G5e A5e ) C6q. | ( E5q C5e ) G5q. | ( F5e E5e D5e ) B4q. | mf ( C5q G4e ) E5q. | ( D5e E5e D5e ) B4q' ze | p C5q' ze zq. |
+r: mf | Z2 | ( C3q G2e ) E3q. | ( D3e E3e D3e ) B2q. | ( E3q C3e ) G3q. | ( F3e E3e D3e ) B2q' ze | ( G3e A3e G3e ) C4q G3e | F3e' F3e' F3e' ( D3q. | C3q' ) ze ( G3q E3e ) | ( D3q. B2q. ) |
+r: p | A2q' ze zq. | Z | zq. ( A2e C3e F3e ) | Z | zq. ( C3e E3e A3e ) | Z | mf ( D3q F3e ) C4q. | cresc ( B3e C4e B3e ) G3q'> ze |
+r: mf | Ab2q'> ze zq. | ( Ab3q Eb3e ) C4q. | ( Db4e Eb4e Db4e ) Ab3q. | ( G3e Ab3e G3e ) Eb3q. | ( Ab3q Eb3e ) C4q. | ( Ab3q. D4q. ) | cresc ( B3e C4e D4e ) F4q' ze |
+r: f | ( E4q E3e ) C4q. | ( A3e Bb3e C4e ) F4q. | ( C4q E3e ) E4q. | ( D4e C4e B3e ) G3q. | mp zq. zq. | Z | ( C3q G2e ) E3q'> ze |
+# the soup
+p: p | zq. [E4 G4]q' ze | zq. [F4 G4]q' ze | zq. G4q' ze | zq. [D4 F4]q' ze | [E4 G4]q' ze zq. | zq. [B3 F4]q' ze | [E4 G4]q' ze zq. | zq. [B3 F4]q' ze | zq. [C4 E4]q' ze | [B3 D4]q' ze zq. |
+p: mf | ( A4q E4e ) C5q. | ( B4e C5e B4e ) G4q. | ( A4q F4e ) C5q. | ( B4e C5e D5e ) G#4q. | ( A4q E4e ) E5q. | ( F5e E5e C5e ) A4q. | p [F4 A4]q' ze zq. | [F4 B4]q' ze zq. |
+p: mp | [C4 Eb4 Ab4]q'> ze zq. | p zq. ( C5q Ab4e ) | zq. ( Ab4q F4e ) | zq. ( Bb4q G4e ) | zq. ( C5q Ab4e ) | ( D5e C5e Ab4e F4q. ) | [F4 B4]q' ze zq. |
+p: mp | zq. [G4 C5]q' ze | zq. [A4 C5]q' ze | zq. [G4 C5]q' ze | zq. [F4 B4]q' ze | p zq. [E4 G4]q' ze | zq. [F4 G4]q' ze | [Eb4 Ab4 C5]q' ze [E4 G4]q' ze |
+p2: p | C2q G2e E3q. | B1q G2e D3q. | C2q G2e E3q. | B1q G2e D3q. | E2q C3e G3q C3e | D2q G2e B2q. | C2q G2e E3q G2e | G1q D2e B2q. | C2q G2e E3q. | E2q B2e G#2q. |
+p2: p | A1e E2e C3e E3q C3e | G1e E2e C3e E3q. | F1e C2e A2e C3q. | E1e B1e G#2e D3q. | A1e E2e C3e E3q. | F1e C2e A2e C3q. | D2q A2e C3q. | G1q' ze G2q' ze |
+p2: pp | Ab1h. | Ab1q Eb2e C3q. | Ab1q F2e Db3q. | G1q Eb2e Db3q. | Ab1q Eb2e C3q. | F1q C2e Ab2q. | G1q' ze G2q' ze |
+p2: mp | C2q G2e E3q G2e | F2q C3e A3q. | G2q E3e C3q G2e | G1q D2e B2q. | p C2q G2e E3q. | B1q G2e D3q. | Ab1q' ze C2q' ze |

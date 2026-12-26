@@ -1,0 +1,27 @@
+# idea: the small drummer in the chest plays a panic march; Nina hums the same tune at half the speed, until he notices that it is his own
+# plan: 0 heart (bass) gallops, the march rattles on the piano, A minor; 9.5 the cold coin: everything stops; then it gallops worse, Nina sighs twice above; 16 she hums the march slowly, the sticks (plucked violin) still fidget in her rests; 26 C major, he slows; 36.8 A major, both in step; 47 one heart, very calm; 54.7 lub-dub
+# tune: two short steps up to a fifth, a look at the wrong note beside it, and two steps home
+# heard: a racing heart, a cold shock, somebody hums, and the heart learns the tempo
+key A minor
+meter 4/4
+tempo 102
+start 0.5
+transpose 1
+hit 16.1 = 8.1
+hit 26.3 = 12.1
+hit 36.8 = 16.1
+hit 47.0 = 20.1
+hit 54.7 = 23.1
+chords: | Am | Dm6 | Am E7 | Am | N | Am7 | Dm6 E7 | Am | Am/G | Dm/F | E7 | C | Am7 | F | E7 | A | A/G# | Dm6 | E7 | A | F#m7 | A | A |
+b: mp | A1s' A1s' ze A1s' A1s' ze A1s' A1s' ze A1s' A1s' A1e' | D2s' D2s' ze D2s' D2s' ze ze D2s' D2s' B1q'> | A1s' A1s' ze A1s' A1s' ze E2s' E2s' ze E2q'> | A1s' A1s' ze zq A1s' A1s' A1e' ze A1s' A1s' | Z |
+b: mf | A1s' A1s' ze A1s' A1s' A1e' ze A1s' A1s' A1s' A1s' ze | D2s' D2s' ze D2s' D2s' ze E2s' E2s' ze ze E2s' E2s' | mp A1e' A1e' zq A1e' A1e' ze A1e' | G1e' G1e' zq G1e' G1e' zq | F1e' F1e' zq F2e' F1e' ze F1e' | E1e' E1e' zq E2e' E1e' zq |
+b: p | C2e' C2q' ze C2e' C2q' ze | A1e' A1q' ze A1e' A1q' ze | F1e' F1q' ze F1e' F1q' ze | E1e' E1q' ze zh | A1e' A1q' ze zq E2q' | G#1e' G#1q' ze zh | D2e' D2q' ze zq A1q' | E2e' E2q' ze zh | mp A1e' A1q' ze zh | F#1e' F#1q' ze zh | p A1e' A1q' ze zh | pp A1e' A1q' ze zh |
+p: f | A4s' C5s' E5e' ze D#5s' E5s' C5e' A4e' zq | A4s' C5s' F5e' ze E5s' F5s' D5e' B4e' zq | ( C5s D5s ) E5e' A5e'> ze ( G#5s F5s ) D5e' B4q' | A4s' C5s' E5e' ze A4s' C5s' E5e' zq A4s' C5s' | pp ~[G#5 A5 E6]q'* zh. |
+p: mp | zq A4s' C5s' E5e' ze D#5s' E5s' zq | A4s' C5s' F5e' zq ze B4s' D5s' G#4e' ze | p zq [C4 E4]e' ze zq [C4 E4]e' ze | zq [C4 E4]q' ze [B3 E4]e' zq | zq [D4 F4]e' ze zq [A3 D4]e' ze | zq [D4 G#4]q' zh |
+p: p | zq [E4 G4]q' zq [E4 G4]q' | ze ( E4e G4e C5e ) zh | zq [C4 F4]q' zq [C4 A4]q' | ze ( E4e G#4e D5e ) B4q' zq | zq [C#4 E4]q' zq [C#4 E4]q' | ze ( E4e A4e C#5e ) zh | zq [F4 B4]q' zq [D4 F4]q' | ze ( D4e G#4e B4e ) zh | zh ~[E4 A4 C#5]h | zh ~[E4 A4 C#5]h | zh. [A3 E4]q' | zh ~[E3 A3 C#4]h |
+p2: p | zq [A2 E3]e' ze zq [A2 E3]e' ze | zq [B2 F3]e' ze zq [B2 F3]e' ze | zq [A2 E3]e' ze zq [G#2 D3]e' ze | zq [A2 E3]e' ze zh | Z |
+p2: p | zq [A2 G3]e' ze zh | zq [B2 F3]e' ze zh | Z4 | ( C3q G3q E3q' ) zq | Z | ( F2q C3q A3q' ) zq | Z | ( A2q E3q A3q' ) zq | Z | ( D3q A3q B3q' ) zq | Z | Z | Z | Z | Z |
+f: mp | Z4 | Z | ( G5q. E5e ) zh | ( F5q. D5e ) zh | mf ( A4e C5e E5q. D#5e ) E5q | ( C5q A4q' ) zh | ( A4e C5e F5q. E5e ) F5q | ( D5q B4q' ) zh |
+f: mf | ( C5e D5e E5q ) A5q. G5e | ( E5q. C5e ) D5q' zq | ( A4e C5e F5q. E5e ) ( D5e C5e ) | ( B4q. G#4e ) zh | ( A4e C#5e E5q. D#5e ) E5q | ( C#5q A4q' ) zh | mp ( A4e D5e F5q. E5e ) D5q' | ( C#5q. B4e ) G#4q' zq | Z | p ( A4e C#5e E5h ) zq | ( C#5q A4q' ) zh | Z |
+v: mp | zh. E5s' E5s' ze | zh. E5s' E5s' G#5e' | Z | zh. ze E5e' | Z | zh. A4s' A4s' ze | zh. zq | Z | zh A4s' C5s' E5e' ze E5e' | Z | zh B4s' D5s' G#5e' zq |
+v: p | Z | zh A4e' C5e' E5q' | Z | zh B4e' D5e' E5q' | mp A4e' C#5e' E5q' ze D#5e' E5q' | C#5q' A4q' zh | Z | zq. ze E4e' G#4e' B4e' ze | Z | Z | Z | Z |

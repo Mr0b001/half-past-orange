@@ -1,0 +1,24 @@
+# idea: two knocks where there ought to be three: the song has a hole on the strong beat, the whole band falls into it every time, until a child's shoe sends in the third knock
+# plan: 0 vamp; 2.7 bassoon's threadbare soft-shoe in G minor, a hole on every second downbeat; 12 a child listens, kalimba; 20 an orange hops down the steps, the bassoon only stares; 24.8 B flat, knock knock KNOCK, kalimba sings, bassoon after it; 42 three notes in the air, thrown round over the beat; 46.6 G major; 53 knock ... knock ... and the third one late, very small
+# tune: a lazy long-short up the chord to two knocks, nothing, and a little turn down as if it had been meant so
+key G minor
+meter 4/4
+tempo 109
+start 0.5
+swing .64
+hit 24.8 = 12.1
+hit 53.0 = 25.1
+ped beat
+chords: | Gm | Gm | Am7b5 D7 | D7/F# | Gm | Eb | A7 | D7 | Gm | Gm/F | Em7b5 F7 | Bb | F7 | F7/A | F7 Bb | Gm | Eb Ebm6 | Bb/F | C7 | D7 | D7 | G | D7/A D7 | Em7 D7 | G | G |
+r: mf | zh. ( D3e F#3e ) | G3q. Bb3e D4q' D4q' | zq ( C4e Bb3e A3q. ) F#3e' | F#3q. A3e C4q' C4q' | zq ( Bb3e A3e G3q ) zq | cresc Eb3q. G3e Bb3q' Bb3q' | zq ( A3e G3e E3q ) C#3q' | dim ( D3q. F#3e A3q C4e A3e | G3q' ) zq G2q' zq | p zh ( D4h_ | D4q ) zh. |
+r: mp | zh. zq | C3q'> zq zh | zh. zq | A2q'> zh F3q' | mf G3q. Bb3e D4q' D4q' | Eb4q'> ( D4e C4e Bb3q Gb3q | F3q. Bb3e D4q F4q | E4q. D4e C4q Bb3q ) | p C4q' zq zh | ze C4e' zq zh |
+r: f | G3q. B3e D4q' D4q' | D4q'> ( C4e B3e A3q ) F#3q' | ( E3q. G3e A3q ) F#3q' | mf D3q' zq D3q' zq | Z |
+k: p | Z4 | Z | zh. ze Eb4e' | Z | zq F#4e' A4e' zh | zh. ze D4e' | mf ze D5e' zq ze Bb4e' zq | ze G4e' zq ze A4e' ( C4e Eb4e ) |
+k: f | Bb3q. D4e F4q' F4q' | F4q'> ( Eb4e D4e C4q. ) A3e' | A3q. C4e Eb4q' Eb4q' | Eb4q'> ( D4e C4e Bb3q ) zq | p ze D4e' zq zh | mf G4q'> zh. | mp ze F4e' ze D4e' ze Bb4e' zq | ze G4e' ze E4e' zq G4q' | p zq. F#4e' zh | cresc zh A4q' ze A4e' |
+k: mf | B4e' G4e' ze D4e' zh | D5q'> zh. | ze G4e' ze E4e' zq ( C4e D4e ) | G4q' zh. | p zq G4q' zh |
+p: p | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq [Bb3 D4]q' zh | zq [C4 G4]q' [C4 F#4]q' zq | zq [C4 D4]q' zh | zq [Bb3 D4]q' [Bb3 D4]q' zq | zq [G3 Eb4]q' zh | zq [C#4 G4]q' [C#4 G4]q' zq | zq [C4 F#4]q' zq [C4 F#4]q' | [Bb3 D4]q' zq zh | Z | zh zq [A3 Eb4]q' |
+p: p | zq [D4 F4]q' zh | mp [Eb4 A4 C5]q'> zq p [Eb4 A4]q' zq | zq [C4 F4]q' zh | mp [C4 Eb4 A4]q'> zq p [D4 F4]q' zq | mp zq [D4 G4 Bb4]q' zq ( D5e F5e | G5q'> ) zq [Gb4 C5]q' zq | zq [D4 F4]q' zq ( D5e Bb4e | C5q ) [E4 Bb4]q' zq [E4 Bb4]q' | p zh zq D5q' | cresc zh. ze [F#4 C5]e' |
+p: mf | zq [B3 G4]q' zh | [C4 F#4 A4]q'> zq [C4 F#4]q' zq | zq [B3 E4 G4]q' [C4 F#4]q' [C4 F#4]q' | [B3 G4]q' zq [B3 G4]q' zq | p zq ~[G3 D4 B4]h. |
+b: mp | G1q' D2q' G2q' D2q' | G1q D2q G2q' G2q' | zq A1q D2q zq | F#1q D2q F#2q' F#2q' | zq G2q D2q zq | Eb2q Bb2q Eb2q' Eb2q' | zq A1q E2q A2q' | D2q F#2q A2q D2q | G2q' zq G1q' zq | p F2h. zq | E2h Eb2q' zq |
+b: mf | Bb1q D2q F2q' F2q' | F2q'> zq F2q A2q | A1q C2q F2q' F2q' | F2q'> zq Bb1q D2q | G2q D2q G2q' G2q' | Eb3q'> zq Eb2q Gb2q | F2q Bb2q D3q Bb2q | C3q G2q E2q C2q | D2q' zq zh | D2q' zq zq A1q' |
+b: mf | G1q B1q D2q' D2q' | A1q'> zq D2q F#2q | E2q G2q D2q' D2q' | G1q' zq G1q' zq | p zq G1h. |

@@ -1,0 +1,26 @@
+# idea: one tune in two halves; she has the first, he has the second, and each begins exactly when the other has stopped; nine times; the tenth time they begin on the same beat with the same three notes, and the note they bump into is major
+# plan: 0 flute, first half, F minor; 4.5 plucked bass, second half; 12.6 the tram, its windows pass high in the piano, A flat, G flat; the turns get shorter; 28.8 both at once, A natural, everything stands; 33 F major, the whole tune together; 40.6 half an orange: they share one phrase, minor four; 48.5 she laughs; 50.5 the piano remembers, 54.5 the last note together
+# tune: three quick notes up to a long one, and once more round it (hers); three quick notes that turn down to a long one, and once more round it (his)
+key F minor
+meter 6/8
+tempo 88
+start 0.5
+hit 28.8 = 15.1
+hit 48.5 = 25.1
+rit 2
+chords: | Fm | C7/E | Db | Bbm7 C7 | Fm | Bbm7 Eb7 | Ab Fm7 | Db Eb7 | Gb | Bbm7 | Db | Gm7b5 | C7b9 | C7 | F | F | F | C7/E | Dm Bb | C7 F/A | F | Gm7 | F7 Bbm6 | C7 | F | F | C7 | F |
+# Ruta
+f: mf | ( C5e F5e G5e Ab5q. ) | ( G5e Ab5e C6e Bb5q ) ze | Z2 | ( C5e F5e G5e Ab5q C6e ) | ( Bb5e Ab5e F5e G5q ) ze | Z2 | mp ( Db5e Gb5e Ab5e Bb5q ) ze | Z | ( Ab4e Db5e Eb5e F5q ) ze | Z | ( E5e G5e Bb5e Db6q ) ze | Z |
+f: mf | ( C5e F5e G5e A5q._ | A5q ) ze zq. | ( C5e F5e G5e A5q C6e ) | ( G5e A5e C6e Bb5q. ) | ( C5e F5e E5e D5q. ) | ( E5e D5e Bb4e C5q ) ze | mp ( C5e F5e G5e A5q ) ze | Z | ( C5e F5e Eb5e Db5q. ) | cresc ( C5e D5e E5e G5q. ) |
+f: mf | F5e' A5e' C6e' ( A5e F5e ) C5e' | Z | p ( E5e G5e Bb5e A5q G5e ) | F5h. |
+# Teo
+b: mf | Z2 | ( C3e F3e Eb3e Db3q. ) | ( Eb3e Db3e Bb2e C3q ) ze | Z2 | ( Eb3e Ab3e G3e F3q. ) | ( Eb3e F3e Db3e Eb3q ) ze | Z | ( F3e Ab3e Gb3e F3q ) ze | Z | ( Db3e G3e F3e Db3q ) ze | Z2 |
+b: mf | ( C3e F3e G3e A3q. ) | Z | mp F2q. A2q C3e | E2q. G2q. | ( A2e D3e C3e Bb2q. ) | ( C3e Bb2e G2e A2q ) ze | F2q. zq. | mf ( G2e A2e C3e Bb2q ) ze | A2q. Bb2q. | C3q. C2q. |
+b: mp | F2q' ze zq F3e' | C3q' ze zq. | p ( C3e Bb2e G2e C2q. ) | F2h. |
+p: p | zq. zq [Ab4 C5]e' | zq. ze [E4 G4]e' ze | ze ( F4e Ab4e Db5e Ab4e F4e ) | ze ( F4e Db5e Bb4e G4e E4e ) | zq [C4 F4]e' zq. | zq [Db4 F4]e' zq [Db4 G4]e' | mp ( Eb6s C6s Ab5s C6s Eb5s Ab5s ) zq. | ( F6s Db6s Ab5s Db6s F5s Ab5s ) ze ( Bb4e G4e ) | p zq. ze ( Db6s Bb5s Gb5s Db5s ) | mp ( F6s Db6s Bb5s Db6s F5s Bb5s ) zq. | p zq. zq [F4 Ab4]e' | ze ( F4e Bb4e Db5e Bb4e F4e ) | zq. ze [E4 Bb4]e' ze | dim ( C6e Bb5e G5e E5q ) ze |
+p: p | zq. ~[F4 C5]q. | zq. ( F4e A4e C5e ) | zq [C4 F4]e' zq. | zq [E4 G4]e' ze [E4 G4]e' ze | zq. ze [F4 Bb4]e' ze | zq. ze ( F5e A5e ) | zq. zq [C4 F4]e' | ze ( D5e Bb4e G4e Bb4e D5e ) | zq [Eb4 A4]e' zq [Db4 G4]e' | zq [E4 Bb4]e' ze [E4 Bb4]e' ze |
+p: p | zq [F4 A4]e' ze [F4 A4]e' ze | mp ( C5e F5e G5e A5q. ) | pp zq [E4 Bb4]e' zq. | ~[A3 C4 F4 A4]h. |
+p2: p | F2e C3e Ab3e C4q' ze | E2e C3e G3e Bb3q' ze | Db2q. zq. | Bb1q. C2q. | F2e C3e Ab3e F3q' ze | Bb1e F2e Db3e Eb2e Bb2e G3e | Ab1q. zq. | Db2q. Eb2q. | Gb2e Db3e Bb3e Db4q' ze | Bb1q. zq. | Db2e Ab2e F3e Ab3q' ze | G1q. zq. | C2e G2e E3e Bb3q' ze | C2q. zq. |
+p2: p | zq. F2q._ | F2q. zq. | ze ( C3e A3e C4e A3e C3e ) | ze ( G3e Bb3e C4e Bb3e G3e ) | zq. ze ( F3e Bb3e ) | ze ( E3e Bb3e ) ze ( F3e C4e ) | ze ( C3e A3e C4e A3e C3e ) | [G1 G2]q. zq. | ze ( Eb3e C4e ) ze ( F3e Db4e ) | ze ( G3e Bb3e ) ze ( E3e G3e ) |
+p2: pp | ( A3e C4e A3e F3q' ) ze | [F2 C3]q ( A3e C4q. ) | [C3 G3]q. zq. | [F1 C2]h. |
+# heard: two people keep missing each other while a lit tram goes by, then both say the same three notes at once, stop, and go on together

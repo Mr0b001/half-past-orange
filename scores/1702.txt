@@ -1,0 +1,25 @@
+# idea: she trots a small tune on short legs; the wall gallops the same tune, twice as long and two storeys high, and from then on she does not know which of the two she is
+# plan: 0 bassoon and bass, a trot in F; 13.6 she sees the wall: D flat, the piano has her tune in broad octaves over a gallop, she answers from below; 24 is that me? small steps again; 30.4 a really big dog, the double bass sings the tune; 38.5 he bows, slow and courteous; 47.2 the gallop, bassoon in front, the piano as her shadow half a bar behind; 55 two short barks
+# tune: two taps, a hop, a long step up and a skip; then down with the ears flying
+# heard: something short trots along, meets something enormous that has its own tune, is bowed to, and rides away as a horse
+key F major
+meter 6/8
+tempo 132
+start 0.5
+hit 13.6 = 11.1
+hit 30.4 = 23.1
+hit 47.2 = 35.1
+ped beat
+chords: | F | C7 | Gm | F | F7 | Bb | Dm G7 | C7 | F | Bbm6 | Db | Db/Ab | Ab7 | Ab7/Eb | Db7 | Db7/F | Gb | Gbm | Db/Ab | Ab7 | C7 | C7 | F | C7 | Gm | F | F7 | Bb | Bb | Bbm | F/A | D7/F# | Gm7 | C7 | F | C7 | Gm | F | F7 | Bb C7 | F |
+r: mf | F3e' F3e' A3e' ( C4q A3e' ) | ( Bb3q G3e ) E3q' ze | G3e' G3e' Bb3e' ( D4q Bb3e' ) | ( C4q A3e ) F3q' ze | F3e' A3e' C4e' ( F4q Eb4e' ) | ( D4q Bb3e ) F3q' ze | D3e' F3e' A3e' ( B3q G3e' ) | C3q' C3e' C3q' ze | F3e' F3e' A3e' ( C4q A3e' ) | ( Db4q Bb3e' ) zq. |
+r: mp | Z | zq. ze Ab3e' Ab3e' | Z | zq. ze Ab3e' C4e' | Z | zq. ze F3e' Ab3e' | Z | zq. ( Bb3q Gb3e' ) | mf ( F3q Ab3e Db4q. ) | ( C4q Bb3e ) Ab3q' ze | p C3e' C3e' E3e' ( G3q E3e' ) | ( Bb3q G3e ) E3q' ze |
+r: mp | Z | zq. ze C4e' C4e' | Z | zq. ze A3e' C4e' | Z | zq. ( D4q Bb3e' ) | Z | Z | mf ( C4q A3e F3q. ) | ( A3q C4e F#3q' ) ze | p zq. ( Bb3q G3e' ) | cresc ze C3e' E3e' G3e' Bb3e' C4e' |
+r: f | F3e' F3e' A3e' ( C4q A3e' ) | ( Bb3q G3e ) E3q' ze | G3e' G3e' Bb3e' ( D4q Bb3e' ) | ( C4q A3e ) F3q' ze | F3e' A3e' C4e' ( F4q Eb4e' ) | ( D4q Bb3e ) C4e' G3e' E3e' | F3q' ze mp C4e' C4e' ze |
+b: mp | F2q' ze C3q' ze | C2q' ze G2q' ze | G2q' ze D3q' ze | F2q' ze A2q' C3e' | F2q' ze Eb3q' ze | Bb2q' ze D2q' ze | D2q' ze G2q' ze | C3q' G2e' C2q' ze | F2q' ze C3q' ze | Bb2q' ze zq. |
+b: mf | Db2q Db2e' Ab2q' ze | Ab1q' Ab1e' Db2q' ze | Ab2q Ab2e' Eb2q' ze | Eb2q' ze Ab1q' ze | Db2q Db2e' Ab2q' ze | F2q' ze Db2q' ze | Gb2q Gb2e' Db2q' ze | Gb2q' ze Db2q' ze | p Ab1q' ze zq. | Ab1q' ze zq. | C2q' ze zq. | C2q' ze zq C2e' |
+b: f | F2e' F2e' A2e' C3q A2e' | Bb2q G2e E2q' ze | G2e' G2e' Bb2e' D3q Bb2e' | C3q A2e F2q' ze | F2e' A2e' C3e' F3q Eb3e' | D3q Bb2e F2q' ze | p Bb1q. zq. | Bb1q. zq. | A1q. zq. | F#1q. zq. | G1q. D2q' ze | C2q' ze zq. |
+b: mf | F2q' C3e' F2q' ze | C2q' G2e' C2q' ze | G2q' D3e' G2q' ze | F2q' C3e' A2q' ze | F2q' C3e' Eb3q' ze | Bb2q' ze C3q' C2e' | F2q' ze zq. |
+p: p | zq [F4 A4]e' zq. | zq [E4 Bb4]e' ze ze [E4 G4]e' | zq [D4 G4]e' zq. | zq [F4 A4]e' zq [F4 A4]e' | zq [Eb4 A4]e' zq. | zq [D4 F4]e' ze [D4 F4]e' ze | zq [F4 A4]e' zq [F4 B4]e' | zq [E4 Bb4]e' zq. | zq [F4 A4]e' zq. | zq [Db4 G4]e' zq. |
+p: f | [Db4 Db5]q [Db4 Db5]e [F4 F5]q. | [Ab4 Ab5]q. [F4 F5]q' ze | [Gb4 Gb5]q [Eb4 Eb5]e [C4 C5]q. | [Eb4 Eb5]q. zq. | [Db4 Db5]q [F4 F5]e [Ab4 Ab5]q. | [Cb5 Cb6]q. [Ab4 Ab5]q' ze | [Bb4 Bb5]q [Gb4 Gb5]e [Db4 Db5]q. | dim [A4 A5]q. [Gb4 Gb5]q' ze | p zq [F4 Ab4]e' zq. | zq [Gb4 C5]e' zq. | zq [E4 Bb4]e' zq. | Z |
+p: mp | zq [A4 C5]e' ze [A4 C5]e' ze | zq [G4 Bb4]e' zq. | zq [G4 Bb4]e' ze [G4 Bb4]e' ze | zq [F4 A4]e' zq. | zq [A4 Eb5]e' ze [A4 Eb5]e' ze | zq [F4 Bb4]e' zq. | ( D5q F5e Bb5q. | Db5q F5e Bb5q. ) | zq [C5 F5]e' zq. | zq [C5 F#5]e' zq. | ( Bb4q D5e G5q. ) | [Bb4 E5]q' ze zq. |
+p: mp | zq. F4e' F4e' A4e' | ( C5q A4e' ) ( Bb4q G4e' ) | zq. G4e' G4e' Bb4e' | ( D5q Bb4e' ) ( C5q A4e' ) | mf zq. F4e' A4e' C5e' | ( F5q D5e' ) ( E5q Bb4e' ) | mp ~[F4 A4 C5 F5]h. |

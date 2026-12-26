@@ -1,0 +1,32 @@
+# idea: he is not a bad dancer, he only counts to two; when everybody stops and he dances alone, the teacher lays the waltz under his two, and it fits
+# plan: 0 one two three; 2.7 flute, the lesson, D minor, bassoon bumps in and says sorry (two short notes); 11.6 F major, he follows a beat late, sorry; 20.5 nearly together, he runs ahead; 30.3 collision, silence; 32 bassoon alone, a shy little dance in two, B flat; 38 D major: the waltz under it, flute on top, the ring turns; 53.5 one last sorry, this time it is hers
+# tune: a dotted turn down to a long note, the same one step on; in the hole of the fourth bar somebody treads on a foot
+key D minor
+meter 3/4
+tempo 163
+start 0.5
+hit 31.4 = 29.1
+hit 38.0 = 35.1
+chords: | Dm | Dm | Dm | Dm/A | Gm | Gm/D | A7 | A7/C# | Dm | Dm | F | F/A | Bb | Bdim7 | C7 | C7/E | F | A7 | Dm | Dm/C | Bb | Gm6 | A7 | A7/G | Dm/F | E7/D | A7 | A7 | Bb | F7 | Cm | Bb/F | F7 | A7 | D | D | G | G/B | A7 | A7/C# | D | D7 | G | Gm6 | D/F# | Fdim7 | Em7 | A7 | D | D |
+f: mf | Z2 | ( F5q. E5e D5q | A4h ) zq | ( Bb4q. A4e G4q | D5h ) zq | ( E5q. F5e G5q | C#5q E5q A4q | D5h. ) | Z |
+f: mf | ( A5q. G5e F5q | C5h ) zq | ( D5q. F5e Bb5q | Ab5h. ) | ( G5q. F5e E5q | Bb4h C5q | A4h. ) | zh ( A4q |
+f: mf | F5q. E5e D5q | A4h ) zq | ( Bb4q. D5e F5q | E5h. ) | cresc ( C#5q. E5e A5q | G5h. ) | ( F5q. E5e D5q | G#5h.> | A5h.> ) | Z | Z4 | Z | p zq ( C#5q E5q |
+f: mf | F#5q. E5e D5q | A4h ) zq | ( B4q. D5e G5q | F#5h E5q ) | ( E5q. F#5e G5q | C#5h A4q | D5h. ) | zq cresc ( D5q F#5q | f B5h. | Bb5h G5q | dim F#5q. E5e D5q | B4h ) zq | mp ( G4q. A4e B4q | E5h C#5q | D5h ) p Bb5e' A5e' | zq F#5h |
+r: mp | Z3 | zh Bb2e' A2e' | Z | zh Eb3e' D3e' | Z | zq ( F3q E3q | D3q' ) zq C#3e' D3e' | ( F3q. E3e D3q |
+r: mp | A2q' ) zq Bb2e' A2e' | zq ( C4q. Bb3e | A3q ) F3q' zq | zq Ab3e' G3e' zq | Z | zq ( G3q. F3e | E3q ) zq F3e' F3e' | zq ( C#3q E3q ) |
+r: mf | ( A3q. G3e F3q | C3h ) zq | ( D3q. F3e D4q | Bb3h. ) | ( E3q. A3e C#4q | E4q ) D#4e' E4e' zq | zq cresc ( A3q. G3e | F3q G#3q B3q | C#4h ) zq | dim Bb2e'> A2e'> zh |
+r: p | zq D3e' F3e' Bb3q' | ( A3e G3e ) F3q' Eb3e' G3e' | C4q' ( Bb3e A3e ) G3q' | F3e' Bb3e' D4q ( C4e Bb3e | A3q ) F3q' ( G3e A3e | G3q E3q C#3q ) |
+r: mp | D3e' F#3e' A3q' ( B3e A3e ) | F#3q' D3e' F#3e' A3q' | ( D4e B3e ) G3q' B2e' D3e' | G3q' ( F#3e G3e ) D3q' | E3e' G3e' C#4q' ( B3e A3e ) | G3q' E3e' G3e' A3q' | ( F#3e E3e ) D3q' F#3e' A3e' | D4q' ( C4e A3e ) F#3q' |
+r: mf | ( G3h B3q | D4h C#4e D4e | A3h. | G#3h ) zq | mp ( B3q. A3e G3q | C#3h E3q | F#3h ) zq | p zq D3h |
+p: p | zq [F3 A3 D4]q' [F3 A3 D4]q' | zq [F3 A3 D4]q' [F3 A3 D4]q' | zq [F3 A3 D4]q' [F3 A3 D4]q' | zq [F3 A3 D4]q' zq | zq [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 D4]q' zq | zq [G3 E4]q' [G3 E4]q' | zq [G3 A3 E4]q' zq | zq [F3 A3 D4]q' [F3 A3]q' | zq [F3 A3]q' zq |
+p: p | zq ( C4e F4e A4q ) | zq [A3 F4]q' zq | zq ( D4e F4e Bb4q ) | zq [D4 F4 B4]q' zq | zq ( E4e G4e Bb4q ) | zq [G3 E4]q' zq | zq ( A3e C4e F4q ) | zq [C#4 G4]q' [C#4 G4]q' |
+p: p | zh [F3 A3 D4]q' | zq [F3 A3 D4]q' zq | zh [Bb3 D4]q' | zq [Bb3 D4]q' zq | cresc zh [G3 E4]q' | zq [A3 C#4 E4]q' zq | zh [A3 F4]q' | zq [B3 D4]q' [B3 D4]q' | [C#4 A4]q'> [C#4 A4]q' zq | Z |
+p: pp | Z | zh. | zh [Eb4 G4]q' | zq [D4 F4]q' zq | zh [Eb4 A4]q' | zh. |
+p: p | zq [F#4 A4]q' [F#4 A4]q' | zq [F#4 A4]q' [F#4 A4]q' | zq [G4 B4]q' zq | zq [G4 B4]q' [G4 B4]q' | zq [G4 C#5]q' zq | zq [E4 G4]q' [E4 G4]q' | zq [F#4 A4]q' zq | zq [F#4 C5]q' [F#4 C5]q' |
+p: mp | zq ( D5e G5e D5e B4e ) | zq ( D5e G5e D5e Bb4e ) | zq ( A4e D5e A4e F#4e ) | zq ( Ab4e D5e B4e Ab4e ) | dim zq [G4 B4]q' zq | zq [G3 E4]q' [G3 C#4]q' | p [F#3 A3 D4]q' zh | zq [A3 F#4 A4]h |
+p2: p | D2q zh | A2q zh | D2q zh | A2q zh | G2q zh | D2q zh | A2q zh | C#2q zh | D2q zh | D2q zh |
+p2: p | F2q zh | A2q zh | Bb1q zh | B1q zh | C2q zh | E2q zh | F2q zh | A1q zh |
+p2: p | D2q A2q' zq | C2q zh | Bb1q F2q' zq | G2q zh | cresc A1q E2q' zq | G2q zh | F2q D3q' zq | D2q zh | A1q'> A1q' zq | Z |
+p2: pp | Z | Z | C3h. | F2h. | F2h. | A2h. |
+p2: p | D2q zh | A2q zh | G2q zh | B1q zh | A1q zh | C#2q zh | D2q zh | D2q zh |
+p2: mp | G1q D3q' zq | G1q D3q' zq | F#2q D3q' zq | F2q D3q' zq | dim E2q zh | A1q zh | p D2q' zh | zq [D2 A2]h |

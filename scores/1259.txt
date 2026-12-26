@@ -1,0 +1,17 @@
+# idea: Kefir gives a serenade to the whole house, and every window claps shut before he reaches the last note; the last window opens again and gives him that note, together with the water
+# plan: 0 siesta habanera, D; 2.2 pizzicato serenade, two leaves clap across its cadence; 7.7 next window, G lydian, swallows sing over it; 21.7 he is shut in himself: B flat, dark; outside the flute sings his song, he answers under his breath; 36 home, each try shorter, clapped off sooner; 49 all shut, nothing; 51.3 one leaf opens, softly; he dares, nobody claps; 55 the last note
+# tune: a hole, a quick turn on one note, a leap of a sixth and a stop; then a sigh with a dot; the last note is always missing
+key D major
+meter 2/4
+tempo 66
+start 0.4
+ped half
+chords: | D | D | Em7/D | A7 | G | D/F# | Em7 | A7 | Bm | F#7 | G | A7 | Bb | Bb | Gm7 | F7 | Ebmaj7 | Bb/D | Em7b5 | A7 | D | D7/C | G/B | Gm6/Bb | D/A | A7 | A7 | N | A7 D | G A7 | D |
+v: mf | Z | ze ( A4s B4s A4e' ) F#5e'> | ( E5e. D5s ) B4e' E5e' | C#5e' ( B4s A4s ) zq | ze ( B4s C#5s B4e' ) G5e'> | ( F#5e. E5s ) D5e' A4e' | ( B4e. D5s ) G5e' F#5e' | E5e' C#5e' zq | mp ze ( F#4s G4s F#4e' ) D5e'> | ( C#5e. A#4s ) zq | mf ze ( D5s E5s D5e' ) B5e'> | f A5e' G5s' E5s' zq |
+v: p | Z | zq ze ( C4s D4s | Bb3e' ) G4e' zq | zq ( C4s D4s C4e' ) | G4e' zq. | ze ( F4s G4s F4e' ) D5e' | ( C5e. Bb4s ) G4e' E4e' | cresc C#4e' E4e' zq | mf ze ( A4s B4s A4e' ) F#5e'> | ( E5e. D5s ) zq | ze ( B4s C#5s B4e' ) G5e'> | Z | mp ze ( A4s B4s A4e' ) ze | ze ( C#5s D5s C#5e' ) ze | cresc ( E5s F#5s E5e' ) zq | Z | mp ze ( A4s B4s A4e' ) F#5e'> | mf ( E5e. D5s ) B4e' C#5e' | D5e' zs A4s' D4e'> ze |
+f: mp | Z3 | zq ( E5e A5e | D5h ) | Z | zq ( B5q | A5q. G5e | F#5q ) zq | zq ( F#5e C#6e | B4q ) zq | Z | mf ( F5e. G5s F5e D6e_ | D6q C6e Bb5e | G5q ) ze ( D5e | Eb5e. F5s Eb5e A5e | G5q. F5e | D5h ) | ( E5e. F5s E5e Bb5e_ | Bb5e A5e G5q ) |
+f: mp | Z | Z | zq. ( A5e | Bb5q ) zq | Z4 | zq. ( A5e | G5e. F#5s D5e E5e | F#5q ) zq |
+p: p | ze [F#4 A4]e' ze [F#4 A4]e' | ze [F#4 A4]e' zq | ze [G4 B4]e' zq | zq mf [G4 C#5]e'> ze | p ze [D4 G4]e' zq | ze [D4 A4]e' ze [D4 F#4]e' | ze [D4 G4]e' zq | zq mf [E4 G4 C#5]e'> ze | p ze [D4 F#4]e' zq | zq mf [E4 A#4]e'> ze | p ze [D4 G4 B4]e' ze [D4 G4]e' | zq f [G4 C#5 E5]e'> ze |
+p: pp | ( Bb3e D4e F4q ) | zq [D4 F4]q | ( Bb3e D4e G4q ) | zq [Eb4 A4]e' ze | ( Bb3e D4e G4q ) | zq [D4 F4]e' ze | ( Bb3e D4e E4q ) | zq mf [E4 G4 C#5]e'> ze | p ze [F#4 A4]e' zq | zq mf [F#4 A4]e'> ze | p ze [D4 G4]e' zq | zq mf [E4 G4]e'> ze | pp ze [D4 F#4]e' zq | ze [E4 G4]e' zq | zq ff [G4 C#5 E5]e'> ze | Z | pp ze [G4 C#5]e' ze [F#4 A4]e' | p F#5s' zs D5s' B4s' zs G4s' E4s' zs | [F#4 A4 D5]e' ze zq |
+p2: p | D2e. A2s D3e A2e | D2e. A2s D3e A2e | D2e. B2s D3e B2e | A1e. E2s ze mf [A1 E2]e'> | p G2e. D3s G3e D3e | F#2e. D3s F#3e A2e | E2e. B2s E3e B2e | A2e. E3s ze mf [A1 E2]e'> | p B2e. F#3s B3e F#3e | F#2e. C#3s ze mf [F#2 C#3]e'> | p G2e. D3s B3e A3e | A2q ze f [A1 A2]e'> |
+p2: pp | [Bb1 F2]h | ( F2e Bb2e D3q ) | [G1 D2]h | F2q ze [F2 C3]e' | [Eb2 Bb2]h | D2q ze [D2 Bb2]e' | [E2 Bb2]h | A2q ze mf [A1 A2]e'> | p D2e. A2s D3e A2e | C2e. A2s ze mf [C2 F#2]e'> | p B1e. G2s D3e G2e | Bb1e. G2s ze mf [Bb1 E2]e'> | pp A1q zq | A1q zq | A1q ze ff [A1 A2]e'> | Z | pp [A1 E2]e' ze D2e. A2s | p G2e. D3s A2e C#3e | [D2 A2]e' ze zq |

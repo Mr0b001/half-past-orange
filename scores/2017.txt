@@ -1,0 +1,26 @@
+# idea: Romeo has sung the same tango for a hundred years; the pizza arrives early, always three notes before the bar, and the tower finally gets warm
+# plan: 0 Romeo, cello, a proud tango in G minor; 7.5 Ruta's triplet (pizzicato) falls into his pauses; 17.3 she stands there: freeze, he has forgotten his line; 25 the basket goes up: G major, piano waves, his first true melody, a minor four; 36.4 applause: she has his tune, he accompanies; 45 she leaves by triplets, he is left with the last bar
+# tune: a long note with a quick turn, two stamps upwards, a dotted sigh down
+key G minor
+meter 4/4
+tempo 113
+start 0.5
+hit 17.3 = 9.1
+hit 36.4 = 18.1
+ped beat
+chords: | Gm | Cm | D7 | Gm | Gm | Cm | Gm/D | A7 D7 | N | Ebmaj7 | Ebmaj7 | D7 | G | B7/F# | Em | Cm6 | D7 | Gm | Cm | D7 | Gm G7 | Cm | Eb7 D7 | Gm | A7 D7 | Gm |
+# Romeo
+s: mf | G4q. ( F#4s G4s ) Bb4q' G4q' | ( Eb4q. D4e C4h ) | F#4q. ( E4s F#4s ) A4q' F#4q' | ( D4q. C4e Bb3q ) zq | G4q. ( F#4s G4s ) Bb4q' G4q' | ( Eb4q. D4e C4q Eb4q ) | ( D4q. Eb4e D4q Bb3q ) | ( C#4q. E4e D4q C4q ) |
+s: mp | Bb3q'> zq zh | zh G4q. ( F#4s G4s ) | Bb4q' zq zh | p ( A3h C4h ) |
+s: mf | ( B3q. D4e G4h ) | ( F#4q. E4e D#4q B3q ) | cresc ( E4q. G4e B4h ) | f ( C5q. A4e G4q Eb4q ) | dim ( D4h. ) zq |
+s: mp | Bb3q' D4q' G4q' D4q' | ( C4h Eb4h ) | A3q' D4q' F#4q' D4q' | ( D4q. C4e B3h ) | ( C4q G4q. F4e Eb4q ) | ( Db4h C4h ) | mf G4q. ( F#4s G4s ) Bb4q' G4q' | ( E4q. C#4e D4q. C4e ) | Bb3h zh |
+# Ruta, always three notes early
+v: mf | Z3 | zh zq D5e3' E5e3' F#5e3' | G5q' zq zh | zh zq F5e3' G5e3' A5e3' | Bb5q' zq zq D5e' G5e' | zq A5e' G5e' F#5e' D5e' zq |
+v: mp | Z | zq D5e' D5e' G5q' zq | zq D5e' D5e' Bb5q' zq | zh zq F#5e3' A5e3' C6e3' | B5q' zq zh | zh zq D#5e3' F#5e3' A5e3' | G5q' zq zq B4e' E5e' | zh zq G5e' A5e' | zq F#5e' A5e' zq D5e3' E5e3' F#5e3' |
+v: f | G5q'> ze F#5s' G5s' Bb5q' G5q' | Eb5q' D5e' C5e' zq D5e3' E5e3' F#5e3' | F#5q'> ze E5s' F#5s' A5q' F#5q' | D5q' C5e' Bb4e' zq D5e3' F5e3' G5e3' | mf Ab5q' G5e' Eb5e' C5q' zq | mp zq G5e' Eb5e' zq C5e3' D5e3' F#5e3' | G5q' zq zh | p zh zq A4e3' C5e3' F#5e3' | G5q' zq zh |
+p: pp | [Bb3 D4]q' zq zq [Bb3 D4]q' | zq [G3 Eb4]q' zq zq | [C4 D4]q' zq zq [C4 D4]q' | zq [Bb3 D4]q' zh | [Bb3 D4]q' zq zq [Bb3 D4]q' | ze [G3 Eb4]q' [G3 Eb4]e' zh | [G3 Bb3]q' zq zh | [G3 C#4]q' zq [F#3 C4]q' zq |
+p: pp | Z | [G3 Bb3 D4]h zh | [G3 Bb3 D4]h zh | zq [F#3 C4]q' [F#3 C4]q' [F#3 C4]q' | p G3e B3e D4e G4e B4q ( D5q | B3e D#4e F#4e A4e D#5q ) zq | G3e B3e E4e G4e B4q ( E5q | G4e C5e Eb5e G5e ) A5q ( G5e Eb5e ) | F#4e A4e C5e D5e F#5q zq |
+p: mp | [Bb3 D4]q'> ze [Bb3 D4]e' zq [Bb3 D4]q' | ze [G3 Eb4]q' [G3 Eb4]e' zq [G3 Eb4]q' | [A3 C4]q'> ze [A3 C4]e' zq [A3 C4]q' | ze [Bb3 D4]q' [Bb3 D4]e' [B3 F4]q' zq | zh zq [G3 Eb4]q' | p [G3 Db4]q' zq [F#3 C4]q' zq | Z | [G3 C#4]q' zq [F#3 C4]q' zq | [G3 Bb3 D4]q' zq [G3 Bb3 D4]q' zq |
+b: mf | G2q' D2q' G2q' D2q' | C2q' G2q' C2q' Eb2q' | D2q' A2q' D2q' F#2q' | G2q' D2q' G1q' zq | G2q' D2q' G2q' D2q' | C2q' G2q' Eb2q' C2q' | D2q' G2q' D2q' G1q' | A1q' E2q' D2q' F#2q' |
+b: mp | G2q'> zq zh | Eb2h zh | Eb2h zh | D2q' A2q' F#2q' D2q' | G2h D2h | F#2h B1h | E2h B1h | C2h Eb2h | D2h D2q' F#2q' |
+b: mf | G2q' D2q' G2q' D2q' | C2q' G2q' C2q' Eb2q' | D2q' A2q' D2q' F#2q' | G2q' D2q' G1q' B1q' | C2q' G2q' C2q' zq | Eb2q' zq D2q' zq | mp G2q' D2q' G2q' D2q' | A1q' zq D2q' zq | G1q' zq G1q' zq |

@@ -1,0 +1,25 @@
+# idea: the dough breathes in and out like the man upstairs, only deeper; with every breath it is a little bigger, until it hangs over the edge of the bowl and does not know what to do
+# plan: 0 the dough, bassoon: a bar in, a bar out, the flute is the air under the lid; 20.5 the sleeper one floor higher has the same breath, piano, F minor; 30.5 the dough grows: every breath starts a step higher, bassoon and flute in turn; 43 G flat, over the edge, everybody holds the breath; 47.4 the sigh, all the way down; 52 a small new snore, and the air answers late
+# tune: three little steps up and a long hold; a dotted slide down and a stop
+key Ab major
+meter 6/8
+tempo 73
+start 0.5
+hit 47.4 = 20.1
+ped beat
+chords: | Ab | Eb7/G | Fm | Db Eb7 | Ab | Eb7/G | Db Dbm6 | Ab | Fm | C7/E | Db | Ab/C | Db | Ddim7 | Eb7 | Edim7 | Fm | Gb | Gb | Dbm6 | Ab/Eb | Ab | Ab |
+# the dough
+r: mp | ( Eb3e Ab3e Bb3e C4q. ) | ( Db4e. C4s Bb3e G3q' ) ze | ( Eb3e Ab3e Bb3e C4q Eb4e ) | ( Db4q. Bb3q' ) ze | ( Eb3e Ab3e Bb3e C4q. ) | ( Eb4e. Db4s Bb3e G3q' ) ze | mf ( F3e Ab3e Bb3e Db4q Fb4e ) | dim ( Eb4q. C4q' ) ze |
+r: p | Z | zq. zq C3e' | Z | zq. ( Eb3e. Db3s C3e ) | mp ( Db3e F3e Ab3e Bb3q' ) ze | Z | ( Eb3e G3e Bb3e Db4q' ) ze | zq. zq Db4e' | cresc ( F3e Ab3e C4e Eb4q C4e ) | mf ( Db4e Eb4e F4e Gb4q._ |
+r: mp | Gb4q ) ze zq. | mf ( Fb4q Db4e Bb3q Ab3e | dim Eb3q Db3e C3q' ) ze | p ( Eb3e Ab3e Bb3e C4q' ) ze | Z |
+# the air under the lid
+f: p | Z3 | zq. ( G5e. F5s Eb5e | C5q' ) ze zq. | Z | Z | zq. ( Eb5e. Db5s C5e ) | Z | Z | zq. zq ( C5e | Eb5q' ) ze zq. | Z | mp ( Ab4e B4e D5e F5q' ) ze | Z | ( Bb4e Db5e E5e G5q' ) ze | zq. zq ( Ab5e | cresc Bb5q ) Gb5e' ( Bb5q._ |
+f: p | Bb5q ) ze zq. | Z | zq. ( Eb5e. Db5s C5e ) | Z | pp ze ( Db5e. C5s Ab4q. ) |
+# the one upstairs
+p: pp | zq [Ab4 C5]e' zq. | zq [Bb4 Db5]e' zq [G4 Bb4]e' | zq [Ab4 C5]e' zq. | zq [Ab4 F5]e' zq. | ze [Ab4 C5]e' ze zq [Ab4 C5]e' | zq [Bb4 Db5]e' zq. | zq [Ab4 F5]e' zq [Ab4 E5]e' | zq [Ab4 C5]e' zq ( Ab4e |
+p: mp | C5e F5e G5e Ab5q. ) | ( Bb5e. Ab5s G5e E5q' ) ze | ( F5e Ab5e Bb5e C6q Ab5e ) | ( G5q. Eb5q' ) ze | p zq [F4 Ab4]e' zq [F4 Ab4]e' | zq. zq [D4 Ab4]e' | zq [G4 Db5]e' ze [G4 Db5]e' ze | zq. zq [E4 Bb4]e' | cresc ze [Ab4 C5]e' [Ab4 C5]e' ze [Ab4 C5]e' [Ab4 Eb5]e' | mf [Bb4 Db5]e' ze [Bb4 Db5]e' ~[Bb4 Db5 Gb5]q._ |
+p: mp | [Bb4 Db5 Gb5]q ze zq. | ( Bb5e Ab5e Fb5e Db5e Bb4e Ab4e | dim Eb5e C5e Ab4e Eb4q' ) ze | pp zq [Ab4 C5]e' zq. | zq. zq ~[C4 Eb4 Ab4]e_ |
+p2: p | Ab1q ( Eb2e C3q' ) ze | G1q ( Eb2e Db3q' ) ze | F1q ( C2e Ab2e ) C3e' ze | Db2q' ze Eb2q' Bb1e' | Ab1q' ze ( C3q Eb2e ) | G1q ( Eb2e Bb2q' ) ze | Db2q ( Ab2e ) Db2q' ze | Ab1q ( Eb2e Ab2q' ) ze |
+p2: p | ( F2q C3e Ab3q' ) ze | ( E2q C3e Bb3q' ) ze | ( Db2q Ab2e F3q ) Ab2e' | ( C2q Ab2e ) Eb3q' ze | Db2q' ze Ab2q' ze | D2q' Ab2e' ( B2e F3e Ab3e ) | Eb2q' ze Bb2q' ze | E2q' Bb2e' ( Db3e G3e Bb3e ) | F2q' C3e' F2q' C3e' | Gb2q' Db3e' [Gb1 Gb2]q._ |
+p2: p | [Gb1 Gb2]q ze zq. | ( Db2q Ab2e Fb3q ) Ab2e' | ( Eb2q Ab2e C3q' ) ze | Ab1q' ze zq. | zq. zq ~[Ab1 Eb2]e_ |
+# heard: something fat and content breathes under a lid, swells until it hangs over the edge, and sighs itself small again

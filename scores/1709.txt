@@ -1,0 +1,26 @@
+# idea: he asks three times with the same polite tune; the fat mop thuds no, the broom rattles no, and the thinnest voice of the house finishes his sentence for him; when the music is over, the fat one would have liked to be asked again
+# plan: 0 bassoon asks in C; 5.1 a low thud from A flat; 7.4 he asks in E flat, three dry shakes; 14.3 almost without voice, he does not get to the end; 16.6 flute, tiny, ends it; 21.4 waltz in C, she leads; 30.6 A flat: he leads, she twirls; 38.7 a trodden toe, one bar of nothing; 39.8 together; 49.1 back to the wall
+# tune: up a fifth, down a fourth, up a step and stay; the same a step higher
+key C major
+meter 3/4
+tempo 156
+start 0.5
+hit 21.4 = 19.1
+hit 49.1 = 43.1
+chords: | C | Am | Dm | G7 | Ab7 | N | Eb | Cm | Fm | Bb7 | A7 | N | C | Am | Dm | G7 | G7 | G7 | C | Am | Dm | G7/B | C | F | Dm7 | G7 | Ab | Fm | Bbm | Eb7 | Ab | Db | Bb7 | G7 | C | Am | C7/Bb | C7/E | F | Fm6 | C/G | G7 | C | Am | Fm6 | Ab | C | C |
+f: p | Z14 | ( D5q A5q E5q | F5h ) D5q' | Z | zh ( E5e D5e |
+f: mf | C5q ) ( G5q D5q | E5h ) C5q' | D5q ( A5q E5q | F5h ) D5q' | E5q ( C6q.> B5e | A5h G5q ) | dim ( F5q. E5e D5q | G5h. ) |
+f: p | Z | ze ( C6e Ab5e F5e ) Ab5q' | Z | ze ( Bb5e G5e Eb5e ) G5q' | Z | ze ( Ab5e F5e Db5e ) F5q' | ( Ab5h F5q ) | zq B5e' D6e' zq |
+f: f | C5q ( G5q D5q | E5h ) C5q' | E5q ( Bb5q F5q | G5h ) E5q' | A5q ( C6q.> A5e | Ab5q G5h ) | dim ( E5q. D5e E5q | D5q B4q' ) zq | mp C5q' zh | Z | p ( D5q Ab5h | G5q' ) zh | pp E5h._ | E5h. |
+r: mf | C3q ( G3q D3q | E3h ) C3q' | D3q ( A3q E3q | F3h ) D3q' | Z | zq p ( B2q Bb2q' ) | mf Eb3q ( Bb3q F3q | G3h ) Eb3q' | F3q ( C4q G3q | Ab3h ) F3q' | Z | zq p ( F3e E3e D3q ) | pp C3q ( G3q D3q | E3h. ) | Z | Z | zq ( B2q D3q | F3h ) zq |
+r: p | ( E3h G3q | A3h ) E3q' | ( F3h A3q | B3h ) G3q' | ( C4h G3q | F3h. ) | ( A3q. G3e F3q | D3q G3q B3q ) |
+r: mf | ( Ab3h C4q | Eb4q. Db4e C4q ) | ( Bb3h Db4q | G3h ) Eb3q' | ( Ab3h C4q | F4h Eb4q ) | ( D4q. C4e Bb3q ) | B2q'> zh |
+r: mp | ( E4q D4q B3q | C4h ) A3q' | ( G3h Bb3q | C4h ) Bb3q' | ( A3h F3q | F3q Ab3h ) | ( G3q. A3e G3q | F3q G3q' ) zq | p C3q ( G3q D3q | E3h ) C3q' | Z | Z | pp ( G3q C3h_ | C3h. ) |
+p: p | zq [E4 G4]q' [E4 G4]q' | zq [E4 A4]q' zq | zq [F4 A4]q' [F4 A4]q' | zq [F4 B4]q' zq | mf [Gb3 C4]q'> zq [Gb3 C4]q' | Z | p zq [G4 Bb4]q' [G4 Bb4]q' | zq [G4 C5]q' zq | zq [Ab4 C5]q' [Ab4 C5]q' | zq [Ab4 D5]q' zq | mf zq [G4 C#5 E5]e' [G4 C#5 E5]e' [G4 C#5 E5]q'> | Z | pp zq [E4 G4]q zq | Z3 | ~[F4 B4]h. | Z |
+p: p | zq [E4 G4]q' [E4 G4]q' | zq [E4 A4]q' zq | zq ( A4e F4e ) A4q' | zq [D4 F4]q' [D4 F4]q' | zq [E4 G4]q' zq | zq ( C5e A4e ) F4q' | zq [F4 A4]q' [F4 A4]q' | zq [F4 B4]q' zq |
+p: pp | ze ( Eb5e C5e Ab4e C5e Eb5e ) | [Ab4 C5]h zq | ze ( F5e Db5e Bb4e Db5e F5e ) | [G4 Db5]h zq | ze ( Eb5e C5e Ab4e C5e Eb5e ) | [Ab4 Db5]h zq | [Ab4 D5]h. | Z |
+p: mp | zq [E4 G4]q' [E4 G4]q' | zq ( C5e A4e ) E4q' | zq [E4 G4]q' [E4 G4]q' | zq ( C5e G4e ) E4q' | zq [A4 C5]q' [A4 C5]q' | zq [Ab4 D5]q' zq | zq [G4 C5]q' [G4 C5]q' | zq [F4 B4]q' zq | p zq [E4 G4]q' zq | Z | zq [F4 Ab4]q' zq | pp [Eb3 C4]q' zq [Eb3 C4]q' | zq ~[E4 G4 C5]h_ | [E4 G4 C5]h. |
+p2: p | C2h zq | A1h zq | D2h zq | G2h zq | mf [Ab1 Eb2]q'> zq [Ab1 Eb2]q' | Z | p Eb2h zq | C2h zq | F2h zq | Bb1h zq | Z | Z | pp C2h. | A1h. | D2h. | G2h. | G1h. | Z |
+p2: p | C2q zh | A2q zq E2q | D2q zh | B1q zq G2q | C2q zh | F2q zq C2q | D2q zh | G2q zq G1q |
+p2: p | [Ab2 Eb3]h. | F2h. | [Bb2 F3]h. | Eb2h. | [Ab2 Eb3]h. | Db2h. | Bb1h. | G1q'> zh |
+p2: mp | C2q zq G2q | A2q zh | Bb2q zq G2q | E2q zh | F2q zq C3q | F2q zh | G2q zq E2q | G1q zh | p C2q zh | A1q zh | F2q zh | pp [Ab1 Eb2]q' zq [Ab1 Eb2]q' | [C2 G2]h._ | [C2 G2]h. |

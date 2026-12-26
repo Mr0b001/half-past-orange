@@ -1,0 +1,19 @@
+# idea: the salon waltz leaves every fourth bar empty, and her snore fits exactly into the hole; on air the hole is empty, and we hear that something is missing
+# plan: 0 chairs, a snore; 3 piano waltz with the snore in the gap, flute hands her the powder; 22.7 straw and lipstick: D flat on tiptoe; 33 everybody hurries, flute on top, silence; 45 on air: flute sings, the gap stays empty; 54 the snore after all
+# tune: a long note and a fall of a sixth, a quick curl, a hop down; three bars, then a hole
+key F major
+meter 3/4
+tempo 138
+start 0.5
+transpose -1
+hit 45.0 = 35.1
+chords: | F | C7 | F | F/A | Bb | C7 | Gm7 | C7 | F | F | F7/Eb | D7 | Gm | Bbm6/Db | F/C | C7 | F | Dbmaj7 | Dbmaj7 | Gbmaj7 | Gbmaj7 | Ebm7 | Ab7 | Dbmaj7 | Db7 | Gm7b5 | C7 | Am7 | D7 | Gm7 | C7 | C7 | C7 | N | F | F/A | Bb | Bbm6/Db | F/C | C7 | F | F |
+p: mf | Z2 | ( F5h A4q ) | ( C5e D5e C5q ) F4q' | ( Bb5h D5q ) | Z | ( G5h Bb4q ) | ( D5e E5e D5q ) G4q' | ( C6h A5q ) | Z | ( F5h A4q ) | ( C5e D5e C5q ) F#4q' | ( Bb5h G5q ) | Z | ( A5h F5q ) | ( D5e E5e D5q ) C5q' | F5q' zh |
+p: p | ( F5h Ab4q ) | ( C5e Db5e C5q ) F4q' | ( Gb5h Bb4q ) | Z | ( Eb5h Gb4q ) | ( Bb4e C5e Bb4q ) Eb4q' | ( Ab5h F5q ) | Z | mp [F4 Bb4 Db5]q' zq [F4 Bb4]q' | zq [E4 Bb4]q' zq | [G4 C5 E5]q' zq [G4 C5]q' | zq [F#4 C5]q' zq | cresc [F4 Bb4 D5]q' zq [F4 Bb4]q' | zq [E4 Bb4]q' [E4 Bb4]q' | f [E4 Bb4 C5]q' zq [E4 Bb4 C5]q' | zq [E4 Bb4 C5]q'> zq | Z |
+p: p | zq ( C5q A4q ) | zq ( F4q A4q ) | zq ( D5q Bb4q ) | Z | zq ( C5q A4q ) | zq ( Bb4q G4q ) | [A4 C5]q' [A4 C5 F5]q'> zq | Z |
+p2: p | F2q [A3 C4]q' [A3 C4]q' | C2q [Bb3 E4]q' [Bb3 E4]q' | F2q [A3 C4]q' [A3 C4]q' | A2q [F3 C4]q' zq | Bb2q [F3 D4]q' [F3 D4]q' | C2q zh | G2q [F3 Bb3]q' [F3 Bb3]q' | C2q [G3 Bb3]q' zq | F2q [A3 C4]q' [A3 C4]q' | C2q zh | Eb2q [A3 C4]q' [A3 C4]q' | D2q [F#3 C4]q' zq | G2q [G3 Bb3]q' [G3 Bb3]q' | Db2q zh | C2q [F3 A3]q' [F3 A3]q' | C2q [E3 Bb3]q' zq | F2q' zh |
+p2: pp | Db2q [F3 C4]q' zq | zq [F3 C4]q' zq | Gb2q [Bb3 Db4]q' zq | Db2q zh | Eb2q [Gb3 Db4]q' zq | Ab2q [Gb3 C4]q' zq | Db2q [F3 C4]q' zq | B1q zh | p G2q' zh | C2q' zh | A1q' zh | D2q' zh | G1q' zh | C2q' zh | C2q' zh | zq C2q'> zq | Z |
+p2: p | F2q [A3 C4]q' [A3 C4]q' | A2q [F3 C4]q' zq | Bb2q [F3 D4]q' [F3 D4]q' | Db2q zh | C2q [F3 A3]q' [F3 A3]q' | C2q [E3 Bb3]q' zq | F2q' F1q'> zq | Z |
+r: mp | zq ( F2q C3q_ | C3q. B2e G2q ) | Z3 | zq ( G2q E3q_ | E3q. D3e Bb2q ) | Z2 | zq ( A2q F3q_ | F3q. E3e C3q ) | Z2 | zq ( Bb2q G3q_ | G3q. F3e C3q ) | Z2 | Z3 | pp zq ( Db3q Bb3q_ | Bb3q. A3e Gb3q ) | Z2 | zq ( F3q B3q_ | B3h ) zq | Z8 | Z7 | mf ( C3q F2h ) |
+f: mp | Z8 | zh ( E5q | F5q G5q A5q | A5q' ) zh | zh ( A5q | G5h D5q ) | ( Db5q F5q Bb5q | A5q' ) zh | zh ( Bb5q | A5q' ) zh | Z3 | zh F5q' | Z3 | zh Ab5q' |
+f: mf | ( Db5e Eb5e Db5q ) G4q' | ( E5e F5e E5q ) Bb4q' | ( G5e A5e G5q ) C5q' | ( F#5e G5e F#5q ) D5q' | ( Bb5h G5q ) | ( E5q G5q Bb5q ) | ( D6q. C6e Bb5q ) | G5q' E5q'> zq | Z | ( F5h A4q ) | ( C5e D5e C5q ) F4q' | ( Bb5h D5q ) | Z | ( A5h F5q ) | ( D5e E5e D5q ) C5q' | F5q' zh | Z |

@@ -1,0 +1,22 @@
+# idea: what they carry is a mirror: every heave of the men goes up again on the other side of the glass, upside down; only the cat finds that suspicious
+# plan: 0 tango of two carriers, D minor, bassoon falls four notes, piano rises the same four; 20 Kefir meets the other Kefir: two plucked violins, one the reflection of the other, late, less late, at once; 25.5 nobody breathes; 27.1 the mirror is put down: F sharp major, nothing but sky; 32.1 the bass lifts by half steps; 40 the last flight, tune and reflection together; 50 wrong door; 52 the cat asks once more, and the glass has gone
+# tune: a long heave, a half step down, a hole, two short steps down over the gap of the minor scale; in the glass: the same, up
+key D minor
+meter 4/4
+tempo 118
+start 0.5
+hit 27.1 = 14.1
+hit 32.1 = 16.1
+chords: | Dm | Dm | Dm/F | Gm6 | A7 | Bb | Gm7 C7 | F A7/E | Dm E7 | E7 | E7/G# | Am F7 | Eaug | F# | D#m7 A7/E | Dm | Ebdim7 | Em7b5 A7 | F F#dim7 | Gm | A7 | Dm Dm/C | Bb Em7b5 | Dm/A A7 | Ebmaj7 | A7 | Dm |
+r: mf | zh zq ( A3e C#4e | D4q.> C#4e ) ze Bb3e' A3q' | ( F3e G3e A3q' ) zh | ( E4q.> D4e ) ze Bb3e' G3q' | ( C#3e E3e A3q' ) zq ( A3e C#4e | D4q.> C#4e ) ze Bb3e' F3q' | ( G3e Bb3e D4q ) ( E4e D4e Bb3q' ) | ( A3q. G3e ) ( G3q E3q ) | dim ( F3e D3e A2q' ) zh |
+r: p | E3q' zq B2q' zq | G#2q' zq zq E3q' | A2q' zq ( C4q A3q' ) | Z | ( C#4h. A#3q | F#3h G3h ) |
+r: mf | ( D3q.> C#3e ) ze Bb2e' A2q' | ( Eb3q.> D3e ) ze C3e' A2q' | cresc ( E3q. F3e ) ( G3e A3e Bb3e C#4e ) | ( C4q. A3e ) ( C4q A3e F#3e ) | f ( Bb3q.> A3e ) ze G3e' D3q' | ( C#3e E3e G3e A3e ) ze C#4e' E4q' | ( D4q.> C#4e ) ze Bb3e' A3q' | ( D4e Bb3e F3q' ) ( E3e G3e Bb3e D4e ) | ( F4q.> E4e ) ( C#4q. E3e ) | dim ( D4q Bb3e G3e Eb3q' ) zq | p C#3q' zh. | Z |
+v: mp | Z5 | zh ze F5e' D5e' ze | Z | zh zq ze C#5e' | zh zq E5e' F5e' | mf E5e' G#5e'> zq zh | E5e' F5e' E5e' G#5e' zh | A4e' B4e' A4e' C5e' ze C5e' Eb5q'> | E5e' F5e' E5e' G#5e'> zh | Z |
+v: mp | Z | Z | zh. ze A5e' | zh ze E5e' ze G5e' | cresc ze F5e' ze A5e' ze F#5e' ze A5e' | mf D5q.> Eb5e' ze F#5e' G5q' | A4e' ze C#5e' ze E5q' zq | A4q.> Bb4e' ze C#5e' D5q' | F5e' D5e' Bb4q' zh | Z | Z | p E5e' F5e' E5e' ze zq ze E5e' | F5e' E5e' D5q' zh |
+v2: mp | Z9 | zh E4e' D#4e' E4e' C4e' | ze E4e' D#4e' E4e' C4q' zq | A4e' G4e' A4e' F4e' ze A4e' F4q'> | mf E4e' D#4e' E4e' C4e'> zh | Z | Z | Z12 |
+p: mp | [D4 F4]q'> zq [D4 F4]q' zq | p zq [D4 F4]q' zq [D4 F4]q' | mf ( A4q.> Bb4e ) ze C#5e' D5q' | p zq [Bb4 D5]q' zq [Bb4 D5]q' | mf ( C#5q.> D5e ) ze F5e' G5q' | p zq [F4 Bb4]q' zq [F4 Bb4]q' | zq [F4 Bb4]q' zq [E4 Bb4]q' | mf ( C5q. D5e ) ze E5e' G5q' | ( A5q F5e D5e ) pp zq [D4 G#4]q' |
+p: pp | zq [B3 D4]q' zq [B3 D4]q' | zh [B3 D4]q' zq | zq [C4 E4]q' [A3 Eb4]q' zq | Z | p ( C#5q. D#5e F#5h | G#5q F#5e D#5e ) ( C#5q. A4e ) |
+p: p | zq [A3 F4]q' zq [A3 D4]q' | zq [A3 Gb4]q' zq [C4 Gb4]q' | cresc zq [Bb4 D5]q' zq [C#5 E5]q' | zq [A4 F5]q' zq [C5 F#5]q' | mf zq [G4 Bb4]q' zh | ( C#5q.> D5e ) ze ( E5s F5s ) G5q' | f ( A5q.> Bb5e ) ze C#6e' D6q' | mf [D5 Bb5]q' zq [E5 G5]q' zq | zq [A4 D5]q' zq [G4 C#5]q' | dim [G4 Bb4 D5]h zh | Z | zh pp [F4 A4]q' zq |
+p2: mp | D2q'> zq A2q' ( C#3s D3s ) ze | D2q.> D3e' A2q' zq | F2q. D3e' A2q' zq | G2q. D3e' Bb2q' ( G#2s A2s ) ze | A2q. G2e' E2q' zq | Bb1q. F2e' D2q' zq | G2q' D2q' C2q' E2q' | F2q. C3e' E2q' C#2q' | D2q. A2e' E2q' zq |
+p2: p | E2q' zh. | G#2q' zq zq E2q' | A2q' zq F2q' zq | Z | pp [F#2 C#3]h. A#2q | D#2h E2h |
+p2: mp | D2q.> A2e' D2q' zq | Eb2q.> A2e' C3q' zq | cresc E2q. Bb2e' A2q' G2q' | F2q. C3e' F#2q' A2q' | mf G2q.> D3e' Bb2q' G2q' | A2q.> E3e' C#3q' A2q' | D3q' D2q' C3q' C2q' | Bb2q' Bb1q' G2q' E2q' | A2q.> D3e' A1q' A2q' | dim Eb2h zh | Z | zh pp [D2 A2]q' zq |

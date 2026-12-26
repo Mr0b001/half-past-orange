@@ -1,0 +1,25 @@
+# idea: his hop starts from the same spot each time and lands one note higher, third, fourth, fifth, sixth; the chalk is always one hop behind; at the end the instrument itself has become too short for him
+# plan: 0 kalimba, a rag in C, the bassoon draws round him; 11.4 higher: B flat, C, D; 21 closed; 22.3 A flat: the outline is a king now, the bassoon has the hop at half the speed, with crown; the boy peeps out between the bars; 41 on tiptoe; 43 arms up: a tenth, eleventh, twelfth; 49.8 there is no higher note on a kalimba, the piano lends him one; 52.5 the outline tries its first little hop: it still fits, but whom?
+# tune: hop, two little steps, and a landing that is one size larger every time
+key C major
+meter 2/4
+tempo 88
+start 0.5
+hit 22.3 = 17.1
+hit 43.0 = 32.1
+chords: | C | G7 | F/C | C | C/E | Dm7 | D7/F# | G7 C | C7 | F | Am | Em | Dm7 | G7 | G7 | G7 | Ab | Ab/C | Eb7/Bb | Eb7 | Ab | Cm7 | Bbm7 | Db | Ab | Fm | Cm7/Eb | Db7 | G7/D | G7 | G7 | C | G7 | F | C | C7/E | D7/F# | G7 C | C | G7 | C |
+k: mf | C4e' C4s' D4s' E4q'> | D4e' B3s' C4s' D4e' ze | C4e' C4s' D4s' F4q'> | E4e' C4s' D4s' E4e' ze | C4e' C4s' D4s' G4q'> | F4e' D4s' E4s' F4e' ze | C4e' C4s' D4s' A4q'> | G4s' F4s' D4s' B3s' C4e' ze |
+k: mf | C4e' C4s' D4s' Bb4q'> | Z | cresc C4e' C4s' D4s' C5q'> | Z | C4e' C4s' D4s' D5q'> | C5s' B4s' A4s' G4s' F4e' ze | zs G4s' A4s' B4s' D5e' B4e' | G4e'> ze zq |
+k: mp | Z | ze Eb4s' Ab4s' C5e' ze | Z | ze G4s' Bb4s' Db5e' ze | Z | ze G4s' Bb4s' Eb5e' ze | Z | ze Ab4s' Db5s' F5e' ze | Z | zq ze C5s' F5s' | Eb5e' ze zq | Z | Z | zq p G4e' ze | G4s' A4s' B4e' ze B4e' |
+k: f | C4e' C4s' D4s' E5q'> | D5e' B4s' C5s' D5e' ze | C4e' C4s' D4s' F5q'> | E5e' C5s' D5s' E5e' ze | C4e' C4s' D4s' G5q'> | C4e' C4s' D4s' zq | mf G5s' F5s' D5s' B4s' C5e' ze | Z | p D4e' B3s' C4s' D4e' ze | C4q' zq |
+r: mp | Z | zq ze ( G3e | A3q F3q | G3q ) zq | zq ze ( E3e | F3q A3q | F#3q A3q ) | G3e' G2e' C3e' ze | ( Bb3q G3q | A3q ) zq | ( A3q E3q | G3q ) zq | cresc ( F3q A3q | D3q F3q | B2q D3q ) | G2e'> G2e' zq |
+r: mf | Ab2q' Ab2e' Bb2e' | C3h> | Bb2q' G2e' Ab2e' | Bb2h> | Ab2q' Ab2e' Bb2e' | Eb3h> | Db3q' Bb2e' C3e' | Db3h> | cresc Ab2q' Ab2e' Bb2e' | Ab3h> | dim ( G3q Eb3e F3e | F3h ) | p ( D3q B2e C3e | D3q ) zq | Z |
+r: mp | zq ( G3q | F3q D3q | A3q C4q | G3q ) zq | ( Bb3h | cresc A3q F#3q | G3e' ) G2e' C3e' ze | p C3e' C3s' D3s' E3q' | Z | zq C3q |
+p: p | ze [E4 G4]e' ze [E4 G4]e' | ze [F4 G4]e' zq | ze [F4 A4]e' ze [F4 A4]e' | ze [E4 G4]e' zq | ze [G4 C5]e' ze [G4 C5]e' | ze [F4 A4]e' zq | ze [F#4 C5]e' ze [F#4 C5]e' | [F4 B4]e' ze [E4 G4]e' ze |
+p: p | ze [E4 G4]e' ze [E4 G4]e' | mf A5e' F5s' G5s' A5e' ze | p ze [E4 A4]e' ze [E4 A4]e' | mf B5e' G5s' A5s' B5e' ze | p ze [F4 A4]e' ze [F4 A4]e' | zq ze ( D5s F5s ) | B5e' ze [D4 F4]e' ze | [B3 F4]e'> ze zq |
+p: p | zq [C4 Eb4 Ab4]q | zq zs ( Eb5s Ab5s C6s ) | zq [Db4 G4]q | Z | zq [C4 Eb4 Ab4]q | zq zs ( Bb4s Eb5s G5s ) | zq [Db4 F4 Bb4]q | Z | zq [C4 Eb4 Ab4]q | ze ( Ab4s C5s F5e ) ze | zq [Eb4 Bb4]q | ze ( F4s Ab4s Cb5q ) | pp zq [F4 B4]e' ze | ze [F4 B4]e' zq | [F4 B4]e' ze ze [F4 B4]e' |
+p: mp | ze [E4 G4]e' ze [E4 G4]e' | ze [F4 G4]e' ze ( F5s G5s ) | ze [F4 A4]e' ze [F4 A4]e' | ze [E4 G4]e' ze ( G5s C6s ) | ze [G4 Bb4]e' ze [G4 Bb4]e' | ze [F#4 C5]e' mf A5q'> | mp [F4 B4]e' ze [E4 G4]e' C6e' | p ze [E4 G4]e' zq | zq ze [F4 G4]e' | ~[E4 G4 C5]h |
+p2: p | C2e' ze G2e' ze | B1e' ze G2e' ze | C2e' ze A2e' ze | C2e' ze zq | E2e' ze C3e' ze | D2e' E2e' F2e' ze | F#2e' ze D3e' ze | G2e' ze C2e' ze |
+p2: p | C2e' ze Bb2e' ze | F2e' ze C3e' ze | A1e' ze E2e' ze | E2e' G2e' B2e' ze | D2e' ze A2e' ze | G2e' A2e' B2e' ze | G1e' ze G2e' ze | G1e'> ze zq |
+p2: p | Ab1q Eb2q | C2q Ab2q | Bb1q Eb2q | Eb2h | Ab1q Eb2q | C2e G2e Eb3q | Bb1q F2q | Db2q Ab2q | Ab1e Eb2e C3q | F2q C3q | Eb2h | Db2h | pp D2h | G1h | G1q zq |
+p2: mp | C2e' ze G2e' ze | B1e' ze G2e' ze | F2e' ze C3e' ze | C2e' ze G2e' ze | E2e' ze C3e' ze | F#2e' ze D3e' ze | G2e' ze C2e' ze | p C2e' ze G2e' ze | G1e' ze zq | [C2 G2]h |

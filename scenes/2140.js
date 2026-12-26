@@ -1,0 +1,27 @@
+export default {
+  uk: 'У цій хвилині щонайменше триста секунд',
+  en: 'This minute has at least three hundred seconds',
+  draw(g, t, k) { // Vika’s view from the bed
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, W = k.max(k.pulse(t, 3, 15, 5), k.pulse(t, 19, 35, 6), k.pulse(t, 38, 54, 6)), big = 1 + .55 * k.seg(t, 4, 44) - .3 * k.seg(t, 53, 60), sh = W > .8 ? (W - .8) * 5 * 3 * k.sin(t * 41) : 0;
+    const wall = k.mix(bg2, '#4F8F98', .32); k.bg(k.mix(wall, deep, .15), k.mix(wall, soft, .1));
+    // the room breathes in and out with the wave
+    for (let i = 5; i > 0; i--) k.oval(0, -110, i * 175 + 60 * W * k.sin(t * 1.6 - i * .7), i * 140 + 50 * W * k.sin(t * 1.6 - i * .7), 0, k.a(i % 2 ? pop : wall, .06 + .13 * W)); for (const s of [-1, 1]) { k.poly([[s * 260, k.T], [s * 420, k.T], [s * (760 + 30 * W), 40], [s * (560 + 30 * W), 20]], k.a(pale, .09)); }
+    // window with the moon keeping out of it
+    k.box(-820, -330, 260, 330, k.mix(pale, soft, .4), 8); k.box(-804, -314, 228, 298, k.lin(0, -314, 0, -16, deep, bg)); k.moon(-690, -210, 36); k.box(-696, -314, 10, 298, k.mix(pale, soft, .4)); k.box(590, -320, 230, 210, k.mix(mid, deep, .4), 14); k.line([[606, -210], [640, -210], [660, -260 - 30 * W], [684, -160], [706, -210], [740, -210], [760, -250 - 30 * W], [782, -180], [806, -210]], '#7FE0B0', 6, { smooth: false });
+    // the clock and its honey
+    const R = 176 * big, cx = sh, cy = -190 + 46 * (big - 1) * 2, sec = k.spline(t, [[0, 0], [6, 7], [12, 13], [15, 12], [24, 21], [30, 27], [34, 25.5], [41, 35], [47, 40], [50, 40.6], [55, 52], [60, 60]]), sa = sec / 60 * k.TAU, melt = k.seg(t, 8, 46) * (1 - k.seg(t, 53, 58)), hon = k.mix(glow, '#D98A2C', .25);
+    k.glow(cx, cy, R * 2.3, glow, .35); const rim = []; for (let i = 0; i < 28; i++) { const a = i / 28 * k.TAU, dn = k.max(0, k.sin(a)); rim.push([cx + k.cos(a) * R * 1.12, cy + k.sin(a) * R * 1.12 * (1 + .1 * melt * dn) + melt * dn * R * .24 * (k.rand(i) > .55 ? k.rand(i + 9) * 1.5 : .1)]); } k.at(14, 20, 0, 1, () => k.blob(rim, k.a(deep, .35))); k.blob(rim, k.mix(pop, mid, .1)); k.blob(rim, k.grain(k.dark(pop, .5), cx, cy, cx + R, cy + R * 1.3));
+    k.circle(cx, cy, R, '#FFF8EA'); k.circle(cx, cy, R, k.grain(k.a(soft, .8), cx - R * .2, cy, cx + R * .7, cy + R * 1.2)); k.clock(cx, cy, R, { face: null, second: false });
+    const tip = r => [cx + k.sin(sa) * R * r, cy - k.cos(sa) * R * r]; k.range(7, i => { const back = sa - .1 - i * .085 * (.4 + melt), q = [cx + k.sin(back) * R * .8, cy - k.cos(back) * R * .8], m = tip(.42 + i * .06), s = melt * 16 * (1 + i * .15); k.tube([m, [(m[0] + q[0]) / 2, (m[1] + q[1]) / 2 + s], q], [11 * melt + 2, 4 * melt + 1, 13 * melt + 1], k.a(hon, .85)); }); k.tube([tip(-.16), tip(.3), [tip(.62)[0] + 6 * W * k.sin(t * 7), tip(.62)[1]], tip(.86)], [13, 11, 9, 6], hon); k.circle(cx, cy, 17, hon); { const [x, y] = tip(.8), u = k.frac(t / 4.6); k.tube([[x, y], [x, y + 30 * u + 14]], [16, 8 * (1 - u) + 5], hon); k.oval(x, y + 30 * u + 20, 9 * melt + 2, 13 * melt + 2, 0, hon); if (u > .75) k.oval(x, y + 50 + 900 * (u - .75) ** 1.6, 9, 14, 0, hon); }
+    if (t > 46.5 && t < 51) k.range(12, i => { const a = i / 12 * k.TAU; k.line([[cx + k.sin(a) * R * 1.25, cy - k.cos(a) * R * 1.25], [cx + k.sin(a) * R * 1.34, cy - k.cos(a) * R * 1.34]], k.a(pale, k.pulse(t, 46.5, 51, 1)), 8); });
+    k.at(0, 0, 0, 1, () => {
+      // two people who are entirely on her side
+      const ph = k.sin(t * (1.8 + 2.4 * W)), nx = -352 + 10 * W, dx = 352 - 10 * W; k.at(nx, 128 + 6 * ph, .05, 1, () => k.face(0, 0, 100, { look: { ...k.cast.nina, top: 'tee', topC: k.cast.nina.inner }, view: 'front', turn: .55, gaze: [.6, .5], mouth: W > .5 ? (ph > 0 ? 'open' : 'o') : .6, brow: .3 + .5 * W, eyes: k.blink(t, 1), tilt: .05 * ph, amb: .14 })); k.at(dx, 122 - 5 * ph, 0, 1, () => { k.face(0, 0, 98, { look: { skin: '#F0C3A3', hair: '#C9CED6', style: 'bun', glasses: 1, top: 'tee', topC: '#5B86A8' }, view: 'front', turn: -.5, gaze: [-.4, k.lerp(.9, -.2, k.pulse(t, 35, 38.5, .5))], mouth: k.lerp(.2, .8, k.pulse(t, 35, 38.5, .5)), brow: .4, eyes: k.blink(t, 4), tilt: .1 * k.pulse(t, 35, 38.5, .5) * k.sin(t * 6), amb: .14 }); });
+      // knees under the sheet, a landscape
+      const kn = 26 * W, sheet = [[k.L - 80, k.B + 80, 1], [k.L - 80, 440, 1], [-560, 400], [-330, 230 - kn], [-190, 196 - kn], [-70, 300], [0, 352 - 10 * W], [70, 300], [190, 196 - kn], [330, 230 - kn], [560, 400], [k.R + 80, 440, 1], [k.R + 80, k.B + 80, 1]].map(([x, y, c], i) => [x + (y < 420 ? sh * 1.4 : 0), y, c]), sc = k.mix(pale, '#8FC7DA', .3); k.blob(sheet, sc); k.blob(sheet, k.grain(k.a(mid, .7), -40, 260, 200, 640)); for (const s of [-1, 1]) for (let i = 0; i < 6; i++) k.line([[s * 190 + sh, 214 - kn], [s * (120 + i * 56), 330 + 20 * k.sin(i * 2)], [s * (90 + i * 110), k.B + 20]], k.a(mid, .16 + .12 * W), 7); k.range(16, i => k.circle(-520 + (i % 8) * 148, 440 + k.floor(i / 8) * 60 - (i % 8 === 2 || i % 8 === 5 ? 50 : 0), 7, k.a(pop, .5)));
+      // her own hands on the rails
+      for (const s of [-1, 1]) { k.line([[s * 640, k.B + 40], [s * 520, 330]], k.mix(soft, pale, .4), 34); k.line([[s * 632, k.B + 40], [s * 514, 336]], '#FFFFFF', 7); const g2 = .45 + .5 * W; k.hand(s * 700 + sh, k.B > 520 ? 560 : 520, 210, { rot: s < 0 ? -.86 : k.PI + .86, flip: s > 0, curl: [.3 + .3 * W, g2, g2, g2 + .05, g2 + .08], skin: k.cast.vika.skin, sleeve: '#B9CFE0', amb: .14 }); }
+    });
+    k.vignette(k.mix(deep, pop, .12 * W), .45 + .3 * W, .62 - .16 * W);
+  },
+};

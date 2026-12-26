@@ -1,0 +1,20 @@
+# idea: the drip is always the same F sharp, whatever the harmony; the sparrows leave it an empty chair at the end of every phrase, the pigeon has never heard of chairs
+# plan: 0 polonaise of the queue, B minor, flute, the third beat kept free for the drop (piano); 18.6 the pigeon (bass) shoves everybody into C major, the flute scolds; 27 calm, the piano alone in A flat, the bass comes home by a back door; 36.8 the pigeon tries the tune politely; both together, bigger; 53 everyone waits, and it is the pigeon who hands over the drop
+# tune: a long note with a quick bow round it, two hops down, three little steps up and an empty chair
+key B minor
+meter 3/4
+tempo 99
+start 0.5
+hit 18.6 = 11.1
+hit 36.8 = 21.1
+chords: | Bm | Bm | F#7 | A7 | D | G | Em7 | C#7 | F#7 | Bm | C | G7 | C | F | Fm/Ab | Ab | Ab7 | Db | F#7 | F#7 | Bm | F#7 | Bm/D | Em7 | A7 | D | G | C | F#7 | N | Bm |
+f: mf | Z | ( F#5q. G5s F#5s ) D5e' B4e' | C#5e' D5e' E5q'> zq | ( E5q. F#5s E5s ) C#5e' A4e' | B4e' C#5e' D5q'> zq | ( G5q. A5s G5s ) D5e' B4e' | E5e' F#5e' G5q'> zq | ( G#5q. A5s G#5s ) E#5e' C#5e' | A#4e' C#5e' E5q'> zq | D5e' C#5e' B4q' zq |
+f: mf | zq ze G5s' G5s' E5e' ze | zq A5s' G5s' F5e' zq | zq ze C6s' B5s' G5e' ze | ze A5s' Bb5s' A5e' F5e' zq | dim ( Ab5h F5q | Eb5h. ) | Z5 | Z |
+f: mp | ( F#5q. G5s F#5s ) D5e' B4e' | E5e' F#5e' G5q'> zq | mf ( A5q. B5s A5s ) G5e' E5e' | F#5e' A5e' D6q'> zq | f ( B5q. C#6s B5s ) G5e' D5e' | ( C6q. B5s A5s ) G5e' E5e' | A#4e' C#5e' E5q'> zq | Z | B4q'> zh |
+b: mp | B2q' zq F#2q' | B2q' zq F#2q' | A#2q' zq C#3q' | A2q' zq E2q' | D2q' zq A2q' | G2q' zq D3q' | E2q' zq B2q' | C#2q' zq G#2q' | F#2q' zq C#3q' | B2q' zh |
+b: f | ( C3q.> D3s C3s ) G2e' E2e' | G2e' A2e' B2q'> zq | ( E3q. F3s E3s ) C3e' G2e' | A2e' Bb2e' C3q'> zq | mp Ab2q zh | Z5 |
+b: mp | ( B2q. C#3s B2s ) F#2e' D2e' | E2e' F#2e' A#2q' zq | D3q' zq B2q' | E2q' B2q' zq | A2q' zq C#3q' | D3q' A2q' D2q' | mf ( G2q. A2s G2s ) D2e' B1e' | ( C3q. B2s A2s ) G2e' E2e' | F#2e' G#2e' A#2q'> zq | mp zq F#1q'> zq | B1q'> zh |
+p: p | ze [D4 F#4]s' [D4 F#4]s' [D4 F#4]e' ze [D4 F#4]q' | ze [D4 F#4]s' [D4 F#4]s' [D4 F#4]e' ze zq | ze [C#4 E4]s' [C#4 E4]s' zq F#5e' ze | ze [C#4 G4]s' [C#4 G4]s' [C#4 G4]e' ze zq | ze [A3 D4]s' [A3 D4]s' zq F#5e' ze | ze [B3 D4]s' [B3 D4]s' [B3 D4]e' ze zq | ze [B3 G4]s' [B3 G4]s' zq F#5e' ze | ze [B3 E#4]s' [B3 E#4]s' [B3 E#4]e' ze zq | ze [A#3 E4]s' [A#3 E4]s' zq F#5e' ze | [B3 D4]q' zh |
+p: mp | [E4 G4]e' ze zq [E4 G4]e' ze | zq [F4 B4]e' ze F5e'> ze | ze [E4 G4]s' [E4 G4]s' zq [E4 G4]e' ze | zq [F4 A4]e' ze F5e'> ze | ze ( Ab4e C5e F5e Eb5e Db5e ) | ( C5q. Db5s C5s Ab4e Eb4e ) | ( Gb4e Ab4e C5h ) | ( F5q. Gb5s F5s Db5e Ab4e ) | ( A#4e C#5e E5q. C#5e ) | p ( F#4e A#4e C#5q ) F#5e' ze |
+p: p | zq [D4 F#4]e' ze zq | ze [C#4 E4]s' [C#4 E4]s' zq F#5e' ze | ze [D4 F#4]s' [D4 F#4]s' [D4 F#4]e' ze zq | ze [B3 G4]s' [B3 G4]s' zq F#5e' ze | ze [C#4 G4]s' [C#4 G4]s' [C#4 G4]e' [C#4 G4]e' zq | ze [D4 F#4]s' [D4 F#4]s' zq F#5e' ze | mp [D4 G4]e' [D4 G4]s' [D4 G4]s' [D4 G4]e' ze zq | [E4 G4]e' [E4 G4]s' [E4 G4]s' [E4 G4]e' ze [E4 G4]e' ze | [C#4 E4]e' ze [C#4 E4]q'> zq | Z | [B3 D4 F#4]q'> zh |
+p2: p | Z15 | ( Ab2e Eb3e C4q Eb3q ) | ( Ab2e Eb3e Gb3q C3q ) | ( Db3e Ab3e F3q Ab2q ) | ( F#2e C#3e E3h ) | ( F#2q G3e F#3q. ) | Z2 | ( F#3h D3q ) | ( E3h G3q ) | ( A3h G3q ) | ( F#3h A3q ) | ( B3h G3q ) | ( G3h E3q ) | F#3q' zh | Z | [B1 F#2]q'> zh |

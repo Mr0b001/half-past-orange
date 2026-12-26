@@ -1,0 +1,44 @@
+# idea: one tune, twelve hats: whoever sits for the portrait is a bassoon in disguise; only once does he play it as himself, in the major, and just then the artist is looking at her drawings
+# plan: 0 walking bass; 2.5 sheet one, bassoon, the tune in D minor swing; 10.6 the flute paints it grand, F major; 18.7 upside down, the two disagree; 26.7 asleep, half speed, G minor; 34.8 two quick ones; 38.8 she steps back; 41.3 the real one walks by: D major, bassoon, the whole tune, soft; 47.3 she has noticed nothing, D minor, flute; 53.4 her last sheet has no last note, he puts it there
+# tune: up a fifth before the beat, one step back and stay; three small steps home
+key D minor
+meter 4/4
+tempo 119
+swing .63
+start 0.5
+hit 41.3 = 21.1
+ped none
+chords: | Dm7 | Dm7 | A7 | Gm7 | A7 Dm | F | C7 | Gm7 | A7 | Dm7 | Dm7 | Eb7 | A7 | Gm | Gm7 | Bbmaj7 | A7sus4 A7 | Dm | Bb7 | A7 | D | A7 D | G D | Dm7 | A7 | Bb7 A7 | Dm | Dm |
+# he
+r: mf | zh zq zq | D3e A3q G3e_ G3q' zq | ze F3e A3e G3e E3q' zq | D3e Bb3q A3e_ A3q' G3q' | ze G3e F3e E3e D3q' zq |
+r: mp | zh zq C3q' | zh ze E3e G3q' | zh zq D3q' | zh ze E3e C#3q' |
+r: mf | A3e D3q E3e_ E3q' zq | zh zq A2q' | Bb3e Eb3q F3e_ F3q' zq | zh ze C#3e E3q' |
+r: p | ( G2h D3h | C3q. Bb2e D3q' ) zq | zh zq F3q' | Z |
+r: mf | D3e' ze A3e'> ze G3e' ze zq | Z | mp zq ze E3e C#3q' zq |
+r: mf | ( D3e A3q G3e_ G3q F#3q | E3e F#3e A3e B3e_ B3q ) A3q' | ( D4q. B3e A3e F#3e D3q' ) |
+r: p | Z | zh ze E3e G3q' | Z | zh zq A2q' | zq D3q' zh |
+# her drawings
+f: mf | zh zq A4e C5e | D5q' zq zh | zh zq C#5e E5e | D5q' zq zh | zh zq A4e C5e |
+f: mf | F5e C6q Bb5e_ Bb5q' zq | ze A5e C6e Bb5e G5q' zq | D5e Bb5q A5e_ A5q' F5q' | ze G5e F5e E5e C#5q' zq |
+f: mf | zh zq F5e E5e | A5e D5q E5e_ E5q' zq | zh zq Db5e C5e | ze G5e E5e C#5e A4q' zq |
+f: p | zh zq zq | zh zq ( C5q | D5h A5q. G5e | E5h ) C#5q' zq |
+f: mf | zh ze D5e F5e A5e | Bb5e3 Ab5e3 F5e3 D5q' ze Ab4e D5e F5e | mp ( E5q A5h ) zq |
+f: pp | Z | Z | zh zq ze A4e |
+f: mf | D5e A5q G5e_ G5q' zq | ze F5e A5e G5e E5q' zq | mp D5e Bb5q Ab5e G5e E5e C#5q' | D5e A5q G5e' zh | Z |
+# the street
+b: mp | D2q A2q D3q C3q | Bb2q A2q F2q D2q | A1q C#2q E2q G2q | Bb2q G2q D2q G2q | A2q A1q D2q' zq |
+b: mp | F2q A2q C3q A2q | Bb2q G2q E2q C2q | G2q Bb2q D3q Bb2q | A2q G2q E2q C#2q |
+b: mp | D2q F2q A2q C3q | D3q A2q F2q D2q | Eb2q G2q Bb2q Db3q | A2q' zq A1q' zq |
+b: p | G1q zq D2q zq | G2q zq F2q zq | Bb1q zq F2q zq | A1q zq E2q C#2q |
+b: mp | D2q' A2q' D3q' zq | Bb2q Ab2q F2q D2q | A1q' zq zh |
+b: p | D2h A2h | A1h D2h | G2h D2q' zq |
+b: mp | D2q F2q A2q C3q | A2q G2q E2q C#2q | Bb1q D2q A1q C#2q | D2q' A2q. G2e' zq | Z |
+# the wall
+p: p | zq [F4 A4]e' zq [F4 A4]e' zq | zh zq [F4 C5]e' ze | zq. [G4 C#5]e' zh | zh zq [F4 Bb4]e' ze | zq [G4 C#5]q' zh |
+p: p | zq [A3 C4]e' zq [A3 C4]e' zq | ze [Bb3 E4]e' zq zh | zq [Bb3 D4]q' zh | ze [G3 C#4]e' zq zq [G3 C#4]q' |
+p: p | zh zq [F4 C5]e' ze | zq [A3 F4]e' zq [A3 F4]e' zq | zh zq [G4 Db5]e' ze | zq [G3 C#4]q' zh |
+p: pp | zh ( D5q Bb4q | A4q F4q ) zh | zq ( D4q F4q ) zq | zq [D4 E4]q' [C#4 E4]q' zq |
+p: p | zq. [F4 A4]e' zh | zq [Ab3 D4]q' zh | pp ~[C#4 G4]h. zq |
+p: p | zq [F#4 A4]h zq | zq [E4 G4]q [F#4 A4]h | zq [G4 B4]q [F#4 A4]q' zq |
+p: p | zq [F3 C4]e' zq [F3 C4]e' zq | zq. [G3 C#4]e' zh | zq [Ab3 D4]q' zq [G3 C#4]q' | zh zq [F4 A4]q' | zh zh |
+# heard: a swinging sketchbook of one character in many hats; then the model himself strolls by, warm and plain, and nobody turns round

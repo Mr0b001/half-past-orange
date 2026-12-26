@@ -1,0 +1,24 @@
+# idea: the bass walks down the same eight steps every year; after fifty years somebody notices that the major tune fits over it just as well, and has done all the time
+# plan: 0 piano hums the tune over the ground; 10.9 accordion, the leap of a sixth; 21 they talk in turns, quicker; 31 the same bass, F major: the answer; 41.5 both at once, he laughs off the beat; everybody ends on one note
+# tune: short–long, a leap of a sixth, then a dotted step leaning down; four times, each time from another height
+key F minor
+meter 3/4
+tempo 138
+start 0.5
+hit 31.0 = 25.1
+chords: | Fm | C7/E | Fm/Eb | Bb/D | Dbmaj7 | Ab/C | Gm7b5/Bb | C7 | Fm | C7/E | Fm/Eb | Bb/D | Dbmaj7 | Ab/C | Gm7b5/Bb | C7 | Fm | C7/E | Fm/Eb | Bb/D | Dbmaj7 | Ab/C | Gm7b5/Bb | C7 |
+chords: | F | C7/E | F7/Eb | Bb/D | Bbm/Db | F/C | Gm7/Bb | C7 | F | C7/E | F7/Eb | Bb/D | Bbm/Db | F/C | Gm7/Bb | C7 | F | F |
+a: mf | Z8 | ( C4q Ab4h ) | ( G4q. F4e E4q ) | ( C4q Ab4h ) | ( F4q. Eb4e D4q ) | ( C4q F4h ) | ( Eb4e F4e Eb4q C4q ) | ( Db4q. C4e Bb3q | C4h ) zq |
+a: mp | ( C4q Ab4h ) | ( G4q. F4e E4q ) | Z | zq zq ( D4q | F4q Db4q ) zq | zq zq ( Eb4q | Db4q G4h ) | cresc ( E4q G4q Bb4q ) |
+a: mf | ( C4q A4h ) | ( G4q. F4e E4q ) | ( C5q Eb5h ) | ( D5q. C5e Bb4q ) | ( Bb4q Db5h ) | ( C5e D5e C5q A4q ) | ( Bb4q. A4e G4q | E4h ) zq |
+a: f | ( C4q A4h ) | ( G4q. F4e E4q ) | ( C5q Eb5h ) | ( D5q. C5e Bb4q ) | ( F5q Db5h ) | ( C5e D5e C5q F4q ) | ( Bb4q. A4e G4q | C5h E4q | F4h. | F4q ) zh |
+p: mp | ( C5q Ab5h ) | ( G5q. F5e E5q ) | ( C5q Ab5h ) | ( F5q. Eb5e D5q ) | ( C5q F5h ) | ( Eb5e F5e Eb5q C5q ) | ( Db5q. C5e Bb4q | C5q ) [Bb3 E4]q' zq |
+p: p | zq [Ab3 C4]q' [Ab3 C4]q' | zq [G3 C4]q' zq | zq [Ab3 C4]q' [Ab3 C4]q' | zq [Bb3 D4]q' zq | zq [Ab3 Db4]q' [Ab3 Db4]q' | zq [Ab3 C4]q' zq | zq [F3 Bb3]q' [G3 Db4]q' | zq ( G4e Bb4e C5e E5e ) |
+p: mf | zq [Ab4 C5]q' zq | zq ( G5e Bb5e G5q ) | ( C5q Ab5h ) | ( F5q. Eb5e D5q' ) | zq zq ( F5e Ab5e | C6q Ab5q' ) zq | zq ( F5e Db5e Bb4q ) | zq ( Bb4e C5e E5e G5e ) |
+p: p | A5q ( F5e C5e A4q ) | zq [Bb4 E5]q' zq | zq ( A4e C5e F5q ) | zq [F4 Bb4]q' [F4 Bb4]q' | zq ( F4e Bb4e F5q ) | zq [F4 A4]q' [F4 A4]q' | zq ( D5e F5e D5q ) | zq ( Bb4e G4e E4q ) |
+p: mp | zq A5e' A5e' F5q' | zq Bb5e' Bb5e' G5q' | zq A5e' F5e' C5q' | zq [F4 Bb4]q' [F4 Bb4]q' | zq Bb5e' Bb5e' F5q' | zq A5e' A5e' F5q' | zq ( D5e F5e Bb5q ) | zq ( G5e E5e Bb4q ) | F5h. | F5q zh |
+p2: p | zq [C3 Ab3]q' [C3 Ab3]q' | zq [C3 G3]q' zq | zq [C3 Ab3]q' [C3 Ab3]q' | zq [F3 Bb3]q' zq | zq [F3 Ab3]q' [F3 Ab3]q' | zq [Eb3 Ab3]q' zq | zq [F3 Bb3]q' [F3 Bb3]q' | zq zh | Z8 |
+p2: p | Z2 | zq [C3 Ab3]q' [C3 Ab3]q' | zq [F3 Bb3]q' zq | zq [F3 Ab3]q' zq | zq [Eb3 Ab3]q' zq | zq [F3 Bb3]q' zq | [E3 Bb3]q zh | zq [C3 A3]h | zq [C3 G3]h | Z | zq [F3 Bb3]h | Z | zq [C3 A3]h | Z | zq [E3 Bb3]h | Z8 | [F2 F3]h. | [F1 F2]q zh |
+b: mp | F2h. | E2h. | Eb2h. | D2h. | Db2h. | C2h. | Bb1h Db2q | C2q G1q C2q | F2q zq C2q | E2h zq | Eb2q zq C2q | D2h zq | Db2q zq Ab1q | C2h zq | Bb1h Db2q | C2q E2q G2q |
+b: mp | F2q C2q F2q | E2h G2q | Eb2q C2q F2q | D2h Bb1q | Db2q Ab2q F2q | C2h Eb2q | Bb1q Db2q F2q | C2q Bb1q G1q | F1h C2q | E2h C2q | Eb2h A2q | D2h F2q | Db2h Bb1q | C2h F2q | Bb1h D2q | C2q D2q E2q |
+b: mf | F2q zq C2q | E2q zq G2q | Eb2q zq C2q | D2q zq F2q | Db2q zq Bb1q | C2q zq F2q | Bb1q D2q G2q | C2q G1q C2q | F1h. | F1q zh |

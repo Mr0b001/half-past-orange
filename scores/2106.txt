@@ -1,0 +1,31 @@
+# idea: there is a hole in the waltz where one tenant is asleep; strung together, the missing notes are his dream; when he wakes he plays every one of them, one beat late
+# plan: 0 accordion, C minor, every second downbeat is missing, a snore at the ends; 10.7 the piano has it, the accordion hums; 21 we go in to the sleeper: A flat, bassoon dreams the missing notes in a row; 31.5 knocking, a long yawn; 37.5 all ten, he a beat late; 47 C major, now they wait for him; 53.5 they stop, he has the last note
+# tune: three steps up, the last one short, and where the fourth should land there is nothing, only two people stumbling after it
+key C minor
+meter 3/4
+tempo 138
+start 0.5
+hit 21.0 = 17.1
+hit 31.5 = 25.1
+hit 37.5 = 29.1
+hit 53.5 = 41.1
+chords: | Cm | Cm | G7 | Cm | Fm | Cm/G | G7 | N | Cm | Cm/Eb | G7/D | Cm | Ab | Fm | D7 G7 | N | Ab | Bbm7 | Eb7/G | Ab | Fm | Db | Bbm7 | G7 | N | N | N | G7 | Cm | Cm | G7 | Cm | Ab | Cm/G | Dm7b5 G7 | Cm | C | C | G7 | C C G7 | N | C |
+a: mf | ( G4q C5q ) D5q' | zq ( D5e C5e B4q' ) | ( G4q B4q ) D5q' | zq ( Eb5e D5e C5q' ) | ( C5q Eb5q ) F5q' | zq ( F5e Eb5e D5q' ) | ( Eb5e D5e C5q' ) B4q' | Z |
+a: p | ( G4h F4q' ) | Z | ( F4h G4q' ) | Z | mf Ab4q' C5q' Eb5q' | zq ( Db5e C5e Ab4q' ) | ( F#4q A4q ) B4q' | Z |
+a: pp | Z | Z | Z | zq C5q' D5q' | Z | Z | Z | zq B4q' D5q' |
+a: mp | Z | ( G4q C5q ) D5q' | Z | Z |
+a: f | ( G4q C5q ) D5q' | zq ( D5e C5e B4q' ) | ( G4q B4q ) D5q' | zq ( Eb5e D5e C5q' ) | ( C5q Eb5q ) Ab5q' | zq ( G5e F5e Eb5q' ) | ( Ab5e G5e F5q' ) D5q' | zq ( G4e A4e B4q' ) | mp ( G4q C5q ) D5q' | zq ( D5e C5e B4q' ) | ( G4q B4q ) D5q' | dim ( E5e D5e C5q' ) B4q' | Z | Z |
+r: p | Z | Z | Z | zh ( G2q | Ab2q G2h ) | Z | Z | zh ( B1q | C2h. ) | Z | Z | zh ( G2q | Ab2q G2h ) | Z | Z | zh ( C3q |
+r: mp | Eb3h. | F3h Eb3e F3e | G3h. | C4h Bb3q | Ab3h. | C4h Ab3e F3e | Db3h F3q | D3h. ) |
+r: p | Z | Z | Z | cresc ( G2e B2e D3e F3e B3q ) |
+r: f | Z | zq Eb4q'>* zq | Z | zq F4q'>* zq | Z | zq G4q'> zq | Z | zq C4q'> zq | mf Z | E4h. | Z | mp ( G3h F3q ) | Z | p C3h. |
+p: p | zq [G3 Eb4]q' [G3 Eb4]q' | zq [G3 Eb4]q' zq | zq [F3 B3]q' [F3 B3]q' | zq [G3 Eb4]q' zq | zq [Ab3 C4]q' [Ab3 C4]q' | zq [G3 C4]q' zq | zq [F3 B3]q' [F3 B3]q' | Z |
+p: mf | ( G5q C6q ) D6q' | zq ( D6e C6e B5q' ) | ( G5q B5q ) D6q' | zq ( Eb6e D6e C6q' ) | p zq [C4 Eb4]q' [C4 Eb4]q' | zq [Ab3 F4]q' zq | zq [C4 D4]q' [B3 F4]q' | Z |
+p: pp | ze ( C5e Eb5e Ab5e Eb5e C5e ) | ze ( Db5e F5e Ab5e F5e Db5e ) | ze ( Db5e Eb5e Bb5e Eb5e Db5e ) | ( C5q Eb5q ) zq | ze ( C5e F5e Ab5e F5e C5e ) | ze ( Db5e F5e Ab5e F5e Db5e ) | ze ( Db5e F5e Bb5e F5e Db5e ) | ( B4q F5q ) zq |
+p: mp | [G3 B3]q' [G3 B3]q' zq | Z | [G3 B3]q' [G3 B3]q' zq | Z |
+p: mf | ze [G3 Eb4]e' ze [G3 Eb4]e' zq | zq [G3 C4]q' zq | ze [F3 B3]e' ze [F3 B3]e' zq | zq [G3 C4]q' zq | [Ab3 Eb4]q. [Ab3 Eb4]q. | zq [G3 C4]q' zq | [Ab3 D4]q. [F3 B3]q. | zq [Eb4 G4]q' zq | p zq [G3 E4]q' [G3 E4]q' | zq [G3 C4]q' zq | zq [F3 B3]q' [F3 B3]q' | [G3 C4]q' zh | Z | pp [G3 E4 G4]h. |
+p2: p | C2q' zh | Z | G2q' zh | Z | F2q' zh | Z | G1q' zh | Z |
+p2: p | C3q' G2q' zq | Z | D3q' G2q' zq | Z | Ab2q' zq Eb2q' | Z | D2q' zq G2q' | Z |
+p2: pp | Ab1q Eb2h | Bb1q F2h | G1q Eb2h | Ab1q Eb2q zq | F2q C3h | Db2q Ab2h | Bb1q F2h | G1q D2q zq |
+p2: mp | [G1 G2]q' [G1 G2]q' zq | Z | [G1 G2]q' [G1 G2]q' zq | p G1h. |
+p2: mf | C2q' G2q' C3q' | Z | G2q' D2q' G1q' | Z | Ab2q. Eb2q. | G2q' zh | D2q. G2q. | C2q' zh | p C2q' zq G2q' | C3h. | G2q' zq D2q' | C2q' zq G1q' | Z | pp [C2 G2]h. |

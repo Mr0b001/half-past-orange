@@ -1,0 +1,18 @@
+# idea: the gossip and the smell are the same tune; the gossip says it four times too fast, the smell takes its time, dances a habanera and arrives first
+# plan: 0 whispers on the stairs (piano); 3.4 the smell leaves Hanna's pot: accordion, low, D minor; 17.7 whispers a floor higher; 21 second floor, F minor; 28 third floor, A flat minor, and the turn into A; 35 every spoon in the air; 36.6 D major, everybody at once in gossip tempo; 43.5 bowls go down on strings, minor four; 50 one slow spoon; 55 full
+# tune: Hanna's leap of a sixth, a long note that curls down in a triplet, a dotted sway and a landing on the low note it came from
+key D minor
+meter 2/4
+tempo 71
+start 0.4
+hit 36.6 = 22.1
+chords: | Dm | A7 | Dm | A7/C# | A7/E | Dm/F | Gm | Gm6 | A7 | Dm | Fm | C7 | Fm | C7/E | C7/G | Fm/Ab | Abm | Eb7/G | E7/G# | A7 | N | D | A7/C# D | G | A7 D | G | Gm6 | D/F# | Em7 A7 | D | A7 | N | D |
+a: mp | Z | zq ze A3e | mf ( F4q_ F4e3 E4e3 D4e3 | E4e. C#4s A3q ) | ( G4q_ G4e3 F4e3 E4e3 | F4e. D4s A3e ) D4e | cresc ( Bb4q. A4e | G4e. F4s E4e D4e | dim C#4e. D4s E4e G4e | F4e D4e' ) zq | Z | zq ze C4e |
+a: mf | ( Ab4q_ Ab4e3 G4e3 F4e3 | G4e. E4s C4q ) | ( Bb4q_ Bb4e3 Ab4e3 G4e3 | Ab4e. F4s C4e ) Eb4e | mp cresc ( Cb5q_ Cb5e3 Bb4e3 Ab4e3 | Bb4e. G4s Eb4q ) | ( D5q_ D5e3 C5e3 B4e3 | C#5e. A4s E4q_ | dim E4q ) zq |
+a: f | F#4e> E4s' D4s' E4s' C#4s' A3e' | G4e> F#4s' E4s' F#4s' D4s' A3e' | B4e.> A4s' G4s' F#4s' E4s' D4s' | C#4s' D4s' E4s' G4s' F#4e' D4e' | mp ( B4q. A4e | Bb4q. G4e | A4q. F#4e | dim G4e E4e C#4e A3e ) | p ( F#4q_ F#4e3 E4e3 D4e3 | E4e. C#4s A3q ) | zq ze A3e | ( [D4 F#4]h ) |
+p: p | A4s' F5s' F5s' E5s' D5e' ze | E5s' C#5s' C#5s' D5s' E5e' ze | pp ze [A3 F4]e' ze [A3 F4]e' | ze [A3 G4]e' A4s' E5s' E5s' C#5s' | ze [C#4 G4]e' ze [C#4 G4]e' | zq F4s' D5s' D5s' C5s' | [Bb3 D4]e' ze ze [Bb3 D4]e' | ze [Bb3 E4]e' zq | [G3 C#4]e' ze zq | p A4s' F5s' F5s' E5s' D5e' A4e' |
+p: p | C5s' Ab5s' Ab5s' G5s' F5e' C5e' | cresc E5s' Bb5s' Bb5s' Ab5s' G5s' F5s' E5e' | pp ze [C5 F5]e' ze [C5 F5]e' | ze [C5 E5]e' C5s' G5s' G5s' E5s' | ze [E4 C5]e' ze [E4 C5]e' | zq C5s' Ab5s' Ab5s' F5s' | mp ( Eb5e Ab5e_ Ab5e Eb5e ) | ( Db5e G5e_ G5e Db5e ) | cresc ( E5e G#5e_ G#5e E5e ) | ( E5e G5e_ G5e C#5e ) | p A5s' A5s' ze zq |
+p: mp | ze [A4 D5]e' ze [A4 D5]e' | ze [G4 C#5]e' ze [A4 D5]e' | ze [B4 D5]e' ze [B4 D5]e' | ze [G4 C#5]e' [A4 D5]e' ze | p ( D6s B5s G5s D5s ) B4e' ze | zq ( D6s Bb5s G5e' ) | ( D6s A5s F#5s D5s ) A4e' ze | ( B4s G4s E4s B3s ) zq | pp ze [A3 D4]e' ze [A3 D4]e' | ze [G3 C#4]e' zq | A4s' F#5s' F#5s' E5s' D5e' ze | ze ~[A4 D5 F#5]q. |
+p2: p | Z | zq A2e' ze | D2e. A2s D3e A2e | C#2e. A2s C#3e A2e | E2e. A2s C#3e A2e | F2e. A2s D3q | G2e. D3s Bb2e G2e | E2q D3e Bb2e | A1e. E2s G2e C#3e | D2e. A2s D2q' |
+p2: p | F2q' zq | C2q' zq | F2e. C3s Ab2e C3e | E2e. C3s G2q | G2e. C3s E3e C3e | Ab2e. F2s C2e Eb2e | mp Ab1e. Eb2s Cb3e Eb2e | G1e. Eb2s Db3q | cresc G#1e. E2s D3e E2e | A1e. E2s C#3q | p A1q' zq |
+p2: mf | D2e' A2e' F#2e' A2e' | C#2e' A2e' D2e' A2e' | G1e' D2e' B2e' D2e' | A1e' C#2e' D2q' | mp G1e. D2s B2q | G1e. D2s Bb2q | F#1q A2e D2e | E2e B1e A1e E2e | p D2e. A2s D3e A2e | A1e. E2s G2q | Z | [D2 A2]h |

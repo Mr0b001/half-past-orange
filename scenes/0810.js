@@ -1,0 +1,30 @@
+export default {
+  uk: 'Позіхання їде зайцем від самого депо',
+  en: 'A yawn has been riding without a ticket since the depot',
+  draw(g, t, k) { // Ida at the windscreen of number 14
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, bump = 3 * k.wob(t, 1, 2.4), body = k.mix(pop, pale, .06);
+    k.bg(bg2, bg); k.range(12, i => { const s = i % 2 ? 1 : -1, z = k.loop(t, 9, i / 12), q = .25 + z * z * 2.6, x = s * (330 + 700 * q); k.box(x - 130 * q, -330 * q, 260 * q, 900 * q, k.mix(bg, mid, .18 + .3 * z)); }); k.box(k.L, 330, k.W, k.B, k.mix(bg, mid, .4)); if (k.tall) { k.cloud(-230 + t * 4, -900, 400, pale, k.a(bg, .8)); k.cloud(250 + t * 2.5, -760, 270, pale, k.a(bg, .8)); } if (k.tall) { k.oval(0, 660, 520, 46, 0, k.a(deep, .22)); for (const s of [-1, 1]) { k.box(s * 370 - 62, 540, 124, 122, deep, 26); k.line([[s * 420, 700], [s * 640, 1140]], k.a(pale, .8), 16); } k.range(3, i => { const z = k.loop(t, 9, i / 3); k.poly([[-14 - 14 * z, 690 + 400 * z], [14 + 14 * z, 690 + 400 * z], [18 + 20 * z, 760 + 440 * z], [-18 - 20 * z, 760 + 440 * z]], k.a(pale, .8)); }); }
+    k.at(0, bump + (k.tall ? 0 : 26), 0, k.tall ? 1 : .92, () => {
+      k.box(-478, -560, 956, 1160, body, [90, 90, 40, 40]); k.box(-478, -560, 956, 1160, k.grain(k.a(deep, .5), 200, 60, 520, 640), [90, 90, 40, 40]); k.box(-150, -548, 300, 76, deep, 18); k.text('14', 0, -508, 76, glow, { weight: 800 });
+      const G = [[-430, -440], [430, -440], [430, 236], [-430, 236]]; k.box(-442, -452, 884, 700, deep, 60);
+      g.save(); g.beginPath(); g.roundRect(-430, -440, 860, 676, 50); g.clip();
+      k.box(-430, -440, 860, 676, k.mix(bg, mid, .32)); k.poly([[-250, -300], [250, -300], [250, 240], [-250, 240]], k.mix(soft, mid, .22)); k.range(5, i => { for (const s of [-1, 1]) { k.poly([[s * (260 + i * 60), -260 - i * 26], [s * (310 + i * 60), -282 - i * 26], [s * (310 + i * 60), 60 + i * 20], [s * (260 + i * 60), 40 + i * 14]], k.mix(glow, pale, .2)); } }); k.line([[-420, -360], [420, -360]], mid, 8);
+      // the yawn: [x, y, r, start, look]
+      const Y = (s, d = 3) => k.pulse(t, s, s + d, .7), F = [[-322, -36, 74, 12, { skin: '#8A5A3E', hair: '#1E1A26', style: 'afro', topC: '#D9A227' }], [-226, -178, 52, 17, { skin: '#F0C3A3', hair: '#C9CED6', style: 'ring', glasses: 1, topC: mid }], [-88, -212, 44, 21.5, { skin: '#E0A57F', hair: '#8E4A2A', style: 'pony', topC: '#7FB7A6' }], [112, -214, 44, 25, { skin: '#C98A60', hair: '#3A2622', style: 'bob', topC: '#B65B7A' }], [232, -170, 54, 29, { skin: '#F0C3A3', hair: '#5A3322', style: 'mop', topC: deep, beard: 1 }], [326, -30, 72, 33, { skin: '#E8B48E', hair: '#1E1A26', style: 'long', hat: 'beanie', hatC: '#C9566B', topC: '#C9566B' }]];
+      for (const [x, y, r, s, look] of [...F].sort((a, b) => a[2] - b[2])) { const w = Y(s), lw = 4 * k.osc(t, 2.4, x * .01); k.face(x + lw, y - 8 * w, r, { view: 'front', look, turn: x < 0 ? .3 : -.3, tilt: -.14 * w * (x < 0 ? 1 : -1), eyes: w > .3 ? 0 : k.blink(t, x), mouth: w > .45 ? 'o' : k.lerp(0, .5, w), brow: w, seed: x }); if (w > .45) k.oval(x + lw + (x < 0 ? 1 : -1) * r * .11, y - 8 * w + r * .6, r * .16 * w, r * .24 * w, 0, '#6B1F2E'); }
+      // Ida
+      const w = k.max(Y(5.5, 3.6), Y(40, 4.6)), sus = k.pulse(t, 23, 37, .6), fy = 6 - 10 * w, tl = -.09 * w + .02 * k.osc(t, 6); k.face(0, fy, 116, { view: 'front', look: k.cast.ida, turn: k.keys(t, [[0, 0], [3, -.2], [10, 0], [22, 0], [24, .3], [30, .3], [33, -.25], [38, 0]]), tilt: tl, gaze: [k.keys(t, [[22, 0], [23.4, .9], [30, .9], [31, -.8], [36, -.8], [38, 0]]), sus * -.4], eyes: w > .3 ? 0 : k.blink(t, 1), mouth: w > .3 ? 'o' : k.keys(t, [[37, .1], [38, -.3], [40, -.3], [46, .2], [50, .9]]), brow: k.max(w, .5 * sus) });
+      if (w > .3) { k.oval(3, fy + 72, 25 * w, 36 * w, 0, '#6B1F2E'); k.oval(3, fy + 90, 16 * w, 13 * w, 0, '#D9626E'); }
+      { const a = .16 * k.wob(t, 3, .5); k.at(0, 300, a, 1, () => { g.beginPath(); g.ellipse(0, 0, 176, 122, 0, k.PI, k.TAU); g.strokeStyle = k.mix(deep, mid, .2); g.lineWidth = 24; g.stroke(); k.line([[0, 0], [0, -110]], k.mix(deep, mid, .2), 18); }); }
+      // one hand rises to the second yawn, too late
+      const cv = k.keys(t, [[41, 0], [42.4, 1.06, 'out'], [42.8, 1], [45, 1], [46.6, 0, 'in2']]); if (cv > 0) { const [hx, hy] = k.arc([330, 480], [74, 154], cv, 20); k.hand(hx, hy + fy - 12, 138, { rot: k.lerp(-1.5, -2.35, cv), flip: true, skin: k.cast.ida.skin, sleeve: k.cast.ida.topC, curl: [.25, .2, .16, .2, .3], spread: .25 }); }
+      // reflections of the street slide across the glass
+      k.range(6, i => { const x = ((i * 330 + t * 110) % 1980) - 960; k.poly([[x, -440], [x + 120, -440], [x - 60, 240], [x - 180, 240]], k.a(glow, i % 2 ? .2 : .1)); }); k.range(4, i => { const u = k.loop(t, 7, i / 4); k.blob([[-430, -440 + 30 * i], [-430 + 220 * (1 - u), -440], [-430 + 120 * (1 - u), -330], [-430, -260]], k.a('#7E9E5A', .13)); });
+      g.restore();
+      k.line([[60, 244], [60 + 330 * k.cos(-.35 - 1.7 * k.pulse(t, 52, 55.4, 1.2)), 244 + 330 * k.sin(-.35 - 1.7 * k.pulse(t, 52, 55.4, 1.2))]], deep, 11); k.circle(60, 244, 16, deep);
+      k.box(-478, 262, 956, 26, pale); for (const s of [-1, 1]) { k.circle(s * 350, 396, 62, deep); k.circle(s * 350, 396, 50, glow); k.circle(s * 350, 396, 50, k.grain(mid, s * 350, 390, s * 350 + 40, 450)); k.box(s * 350 - 62, 330, 124, 10, k.a(deep, .5), 5); } k.box(-190, 340, 380, 110, k.dark(body, .22), 16); k.range(6, i => k.box(-160 + i * 56, 360, 34, 70, k.dark(body, .4), 6)); k.box(-74, 294, 148, 42, deep, 10); k.digits(0, 315, 30, glow, {}); k.box(-520, -300, 60, 170, deep, 16); k.box(460, -300, 60, 170, deep, 16);
+    });
+    // it jumps out: a cyclist catches it
+    const cx = k.spline(t, [[44, 1500], [49, 700], [53, 430], [60, 250]]), cw = k.pulse(t, 53, 57.5, .7); if (t > 44) k.at(0, k.tall ? 260 : 0, 0, 1, () => k.face(cx, 330 + 6 * k.osc(t, .9), 120, { view: 'side', face: -1, look: { skin: '#C98A60', hair: '#1E1A26', style: 'short', hat: 'helmet', hatC: '#7FB7A6', topC: '#E9E1C8' }, eyes: cw > .3 ? 0 : k.blink(t, 9), mouth: cw > .35 ? 'open' : .1, tilt: -.25 * cw, brow: cw, wind: .5 }));
+  },
+};

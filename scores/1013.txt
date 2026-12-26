@@ -1,0 +1,23 @@
+# idea: the gauge measures the wind note by note, higher and higher, and sticks on C sharp, one half step before the end; the note it could not reach is the one the wet finger finds without looking
+# plan: 0 the needle ticks in D; 2.5 flute, a windy chanson, the piano measures every phrase; 14 the piano has the tune, correct and proud, the flute gusts; 25 climbing; 29.4 off the scale: F sharp minor, waves in the bass, the needle hammers on one note; 38 knock, knock; 40 only a draught; 44.9 the finger: the chanson, soft, with a B flat in it; 53 the needle still says C sharp, the flute says D
+# tune: a short breath, a leap of a sixth to a dotted turn, and a long lower note
+key D major
+meter 3/4
+tempo 131
+start 0.5
+hit 29.4 = 22.1
+hit 44.9 = 33.1
+ped bar
+chords: | D | D | D | G/B | Em7 | A7 | Bm | E7/G# | A7 | D | D | D7/C | G/B | Gm/Bb | D/A | B7 | E7 | A7 | Bb | C | A7/C# | F#m | F#m/E | D | Bm | A#dim7 | F#7/A# | Bm | C#m7b5 | N | N | N | D | G/B | Em7 | A7/C# | Gm/Bb | D/A | A7 | D |
+f: mf | Z | zh A4q | ( F#5q. E5e D5q | B4h ) A4q | ( G5q. F#5e E5q | C#5h ) A4q | ( B5q. A5e F#5q | E5q D5q ) B4q | ( A4q. C#5e G5q | F#5h ) zq |
+f: p | Z | ze ( F#5e A5e C6e A5q' ) | Z | ze ( G5e Bb5e D6e Bb5q' ) | ( A5h F#5q ) | ( D#5q. F#5e A5q ) | ( G#5h. | cresc G5h E5q ) | ( D5e F5e Bb5h ) | ( E5e G5e C6h ) | ( E5e G5e A5q ) A5q |
+f: f | ( C#6h. | A5h F#5q ) | ( E5h. | dim D5h B4q ) | mf ( G5h. | E5q. F#5e G5q | F#5h. ) | p ( E5h. | zq ) pp ( G5e A5e G5e E5e | A5e G5e E5q ) zq | zh p A4q |
+f: mp | ( F#5q. E5e D5q | B4h ) A4q | ( G5q. F#5e E5q | C#5h ) D5q | ( Bb5q. A5e G5q | F#5q E5q ) D5q | dim ( C#5h. | p D5h. ) |
+p: p | zq [F#4 A4]q' [F#4 A4]q' | D5q' zq [F#4 A4]q' | zq [F#4 A4]q' [F#4 A4]q' | zq D5q' D5q' | zq [G4 B4]q' [G4 B4]q' | zq E5e' E5e' E5q' | zq [D4 F#4]q' [D4 F#4]q' | zq [D4 G#4]q' [D4 G#4]q' | zq [C#4 G4]q' [C#4 G4]q' | ze G5e' G5e' G5e' mf A4q' |
+p: mf | F#5q. E5e' D5q' | B4q' A4q' A4q' | G5q. F#5e' E5q' | D5q' Bb4q' A4q' | A5q. G5e' F#5q' | B5q' A5q' F#5q' | E5q. F#5e' G#5q' | A5q' zq A5q' | cresc Bb5e' Bb5e' zq Bb5q' | C6e' C6e' zq C6q' | C#6e' C#6e' C#6q' C#6q' |
+p: mf | C#6q'> zq C#6e' C#6e' | zq C#6q' C#6q' | p C#6e' C#6e' zq C#6q' | zq C#6q' zq | C#6q' C#6e' C#6e' zq | zh C#6q' | C#6q' zh | mp zq [G4 B4]q' [G4 B4]e' [G4 B4]e' | zh pp C#6q' | Z | zh. |
+p: p | ze ( F#4e A4e D5e ) zq | ze ( G4e B4e D5e ) zq | ze ( G4e B4e D5e ) zq | ze ( G4e C#5e E5e ) zq | ze ( G4e Bb4e D5e ) zq | ze ( F#4e A4e D5e ) zq | zq pp C#6q' C#6q' | p ~[F#4 A4 D5]h. |
+p2: p | D2h. | D2q A2q F#3q | D2q A2q F#3q | B1h D3q | E2q B2q G3q | A1q. E2e C#3q | B1q F#2q D3q | G#1q E2q B2q | A1h G2q | D2q A2q F#3q |
+p2: p | D2q' [A3 D4]q' [A3 D4]q' | C2q' [F#3 D4]q' [F#3 D4]q' | B1q' [G3 D4]q' [G3 D4]q' | Bb1q' [G3 D4]q' zq | A1q' [F#3 D4]q' [F#3 D4]q' | B1q' [A3 D#4]q' [A3 D#4]q' | E2q' [B3 D4]q' [B3 D4]q' | A1q' [G3 C#4]q' [G3 C#4]q' | cresc Bb1q' [F3 D4]q' [F3 D4]q' | C2q' [G3 E4]q' [G3 E4]q' | C#2q' [G3 E4]q' [G3 E4]q' |
+p2: f | F#1e C#2e F#2e A2e C#3e A2e | E2e C#3e F#3e C#3e A2q | dim D2e A2e D3e F#3e A3e F#3e | B1e F#2e B2e D3e B2q | mp A#1e E2e G2e C#3e E3e C#3e | A#1e E2e F#2e C#3e F#2q | B1e F#2e D3e B2e F#2q | C#2q G2q E3q | pp [A1 E2]h._ | [A1 E2]h. | zh. |
+p2: p | D2q A2q F#3q | B1q G2q D3q | E2q B2q G3q | C#2q G2q E3q | Bb1q G2q D3q | A1q F#2q D3q | pp A1h. | D2h. |

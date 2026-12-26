@@ -1,0 +1,19 @@
+# idea: six parasols, six leaps, each one step wider than the last; the sixth is an octave and does not come down again
+# plan: 0 a question on the bare flute; 4 milonga, the bass goes down the Andalusian stairs, over it the flute leaps a third, a fourth, a fifth …; 27 number six pulls: D major, the tune lies on the water; 41 the lifeguard's bass runs after it; 50 small again; 54 a chord with a parasol in it
+# tune: one short step to push off, a leap, and a sideways slide down; only the size of the leap changes
+key B minor
+meter 4/4
+tempo 107
+start 0.5
+hit 27.0 = 13.1
+ped half
+chords: | N | N | Bm | A | G | F#7 | Bm | A | G | F#7 | Em7 | F#7 | D | A/C# | Bm7 | F#7 | G | D/F# | Gm6 | A7 | D | A/C# | G | F#7 | Cmaj7 | N |
+f: mf | zq F#4e' G4e' ( B4q. A4e | G4e F#4e E4q' ) zh | ze B4e' ( D5q. C#5e B4q | A4q' ) zq ze A4e' ( D5q | C#5e B4e G4q' ) ze B4e' ( F#5q_ | F#5q E5e D5e C#5q' ) zq | ze B4e' ( G5q. F#5e D5q | C#5q' ) zq ze A4e' ( G5q_ | G5e F#5e D5q' ) zh |
+f: mf | ze E4e' ( E5q. D5e C#5q | B4q' ) zq ze E5e' ( D5q | cresc C#5q E5q F#5q A#5q | f B5q. A5e F#5h_ | F#5q ) E5q ( C#5q. D5e | F#5q. D5e B4h_ | B4q ) zq ( A#4q C#5q | B4q. D5e G5h_ | G5q F#5q ) D5q. E5e' | ( E5q. D5e Bb4h | C#5q' ) zq ze A4e' ( A5q |
+f: mf | F#5q. E5e D5h ) | zq A4e' G5e_ ( G5q E5q ) | ( D5q. B4e G4h ) | ze F#4e' ( E5q. C#5e A#4q ) | mp ( B4h. ) zq | Z |
+p: p | Z2 | zq. [F#3 B3 D4]e' zq [F#3 B3 D4]q' | zq. [E3 A3 C#4]e' zq [E3 A3]q' | zq. [G3 B3 D4]e' zq [G3 B3 D4]q' | zq. [F#3 A#3 E4]e' [F#3 A#3 E4]q' zq | zq. [F#3 B3 D4]e' zq [F#3 B3 D4]q' | zq. [E3 A3 C#4]e' zq [E3 A3]q' | zq. [G3 B3 D4]e' [G3 B3 D4]q' zq | zq. [F#3 A#3 E4]e' zq [F#3 A#3]q' | zq [G3 B3 D4]e' zq [G3 B3 D4]e' zq | [F#3 A#3 E4]q' zq [F#3 A#3 E4]q' [F#3 A#3 E4]q' |
+p: mp | D3e A3e D4e F#4e A4e F#4e D4q | C#3e A3e E4e A4e E4q zq | B2e F#3e D4e F#4e A4e F#4e D4q | F#3e C#4e E4e A#4e E4q zq | G2e D3e B3e D4e G4e D4e B3q | F#3e A3e D4e A4e F#4q zq | G2e D3e Bb3e E4e G4e E4e Bb3q | A2e E3e C#4e G4e E4q zq |
+p: p | zq. [F#3 A3 D4]e' zq [F#3 A3 D4]q' | zq. [E3 A3]e' [E3 A3]q' zq | zq. [G3 B3 D4]e' zq [G3 B3]q' | zq. [F#3 A#3 E4]e' [F#3 A#3 E4]q' zq | mp ~[E3 G3 B3 F#4]h. zq | Z |
+b: mf | Z | zh zq F#2q' | B1q. F#2q. B1q' | A1q. E2q. A1q' | G1q. D2q. G1q' | F#1q. C#2q. F#2q' | B2q. F#2q. B1q' | A1q. E2q. A2q' | G2q. D2q. G1q' | F#1q. C#2q. F#1q' | E2q. B1q. E2q' | F#2q' zq F#2q' F#1q' |
+b: p | D2h. A1q' | C#2h zh | B1h. F#2q' | F#1h zh | G1h. D2q' | mf F#2e' E2e' D2e' E2e' F#2q' zq | G2e' F#2e' E2e' D2e' Bb1q' zq | A1e' B1e' C#2e' E2e' A2q' G2q' |
+b: mp | D2q. A1q. D2q' | C#2q. A1q. C#2q' | B1q. D2q. G1q' | F#1q. C#2q. F#1q' | C2h. zq | Z |

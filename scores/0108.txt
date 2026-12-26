@@ -1,0 +1,29 @@
+# idea: the birds have a long sentence, and its last note is always missing; the ship knows exactly that one note
+# plan: 0 the harbour rocks, flute; 6.4 the ship says the last note, low D, and the chords go up over it like rings of steam; 10 birds flutter; 12.4 the word climbs the terraces: left hand, bassoon, right hand, flute, each a floor higher; 24.2 where the last note should be the tug squeaks it, and the birds laugh; 28 far bay in B flat; 40 home, the windows go dark one after another; 52 the ship says it once more, under a chord it never had
+# tune: short–looong and two little steps, like a wave that lifts a boat; then it sinks and waits for its last note
+key D major
+transpose -1
+meter 6/8
+tempo 90
+start 0.4
+hit 6.4 = 4.1
+hit 24.2 = 13.1
+ped bar
+chords: | D | Bm7 | C | D | Bb/D | C/D | G | D/F# | Em | G | D/F# | Em7 A7 | D | D | Bb | Gm | Cm7 | F7 | Gbmaj7 | A7 | D | Bm7 | C | Em7b5 | D/A | A7sus4 | E/D | D |
+f: mp | ( A4e D5q. F#5e E5e ) | ( D5q B4e A4q. ) | ( G4e C5q. E5e D5e' ) | Z | p zq. ze F5e' D5e' | ze G5e' E5e' zq. | Z2 | zq. zq B4e' |
+f: mf | ( D5e G5q. B5e A5e ) | ( A5q F#5e D5q. ) | ( E5q G5e C#5q. ) | Z | p ze A5e' F#5e' A5e' D5e' ze |
+f: p | ( F4e Bb4q. D5e C5e ) | ( Bb4q G4e D5q. ) | mp ( G4e C5q. Eb5e D5e ) | ( C5q A4e F4q. ) | ( Bb4e F5q. Eb5e Db5e ) | ( C#5q E5e G5q. ) |
+f: p | Z2 | ( G4e C5q. E5e D5e ) | ( Bb4q G4e E4q. ) | pp ( A4e D5q. F#5e E5e ) | ( D5q B4e A4q' ) ze | Z2 |
+r: mf | Z | zq. ( F#3e D3e B2e ) | Z | f D2h._ | dim D2h. | Z2 | mp ( A3e D4q. F#4e E4e ) | D4q' ze zq. |
+r: mp | ( G3q. B3q D4e ) | ( D4q. A3q. ) | ( G3q B3e A3q. ) | mf ( C#4s D4s ) D4e'> ze D4q> ze | Z |
+r: p | Z | zq. ( Bb3e A3e G3e ) | Z | zq. ( F3e G3e A3e ) | ( Bb3q. Gb3q ) ze | A3q' ze zq. |
+r: p | Z | zq. ( F#3e D3e B2e ) | Z3 | Z | mp D2h. | Z |
+p: p | Z | zq. zq F#5e' | zq. ze ( G5e E5e ) | mf ze ( A3e D4e F#4e A4e D5e ) | dim ze ( Bb3e D4e F4e Bb4e D5e ) | p ( E5e C5e G4e ) E4q. | Z | zq. ze A4e' D5e' | mp ( B4e E5q. G5e F#5e ) |
+p: p | E5e' ze [D4 G4]e' zq [D4 G4]e' | zq [D4 F#4]e' zq. | zq [E4 G4]e' zq [E4 G4]e' | Z2 |
+p: pp | Z | zq. ( F5e D5e Bb4e ) | Z | zq. ( A5e F5e C5e ) | Z | zq [E4 G4]e' zq. |
+p: p | ( A4e D5q. F#5e E5e ) | ( D5q B4e A4q. ) | Z | zq. ( G4e Bb4e E5e ) | pp zq. ze [F#4 A4]q | zq. [D4 G4]q. | ~[G#4 B4 E5]h. | ~[A4 D5 F#5]h. |
+p2: p | D2e A2e F#3e A3q. | B1e F#2e D3e A3q F#3e | C2e G2e E3e G3e E3e C3e | f [D1 D2 A2]h.> | Z | p [C3 G3]q. zq. | mp ( D3e G3q. B3e A3e ) | F#2e D3e A3e zq. | E2e B2e G3e B3q. |
+p2: mp | G2e D3e B3e D4e B3e D3e | F#2e D3e A3e D4q. | E2e B2e G3e A2e E3e G3e | D2e' zq zq. | zq. zq D3e' |
+p2: p | Bb1e F2e D3e F3q. | G1e D2e Bb2e D3q. | C2e G2e Eb3e Bb3e G3e Eb3e | F2e C3e Eb3e zq. | Gb1e Db2e Bb2e Db3q Bb2e | A1e E2e C#3e G3q. |
+p2: p | D2e A2e F#3e A3q. | B1e F#2e D3e A3q. | C2e G2e E3e G3e E3e C3e | E2e Bb2e G3e zq. | pp A1e F#2e D3e A3q. | A1q. A2q. | p [D1 D2]h. | [D2 A2]h. |
+# heard: a ship says one deep word, it climbs from house to house up the hill, a cheeky little tug says it too, and the birds laugh

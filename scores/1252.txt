@@ -1,0 +1,26 @@
+# idea: a sculptor's horse is a polonaise; the sun takes away the hoofs, then the mane, then the bars themselves, and what is left of the grand tune is exactly what a sparrow says in one breath
+# plan: 0 drum rhythm, chips; 2.3 the horse, cello, E minor, eight proud bars; 16.7 slimmer, G major, the flute has half of it, the cello hangs its head in C minor; 25.7 he steps back, only the drum, very soft; 29.3 it melts: the first three notes sink through E flat, D flat, C; 44 the sparrow, E major, complete; 51.3 it bathes, the cello tries one grand cadence, the bird has the last word
+# tune: a dotted kick up to a high proud step, two trotting back; a flourish and two stamps
+key E minor
+meter 3/4
+tempo 100
+start 0.5
+hit 44.0 = 25.1
+hit 51.3 = 29.1
+ped beat
+chords: | Em | Em | B7/D# | Am/C | B7 | Em | C | Am6 B7 B7 | Em | G | D7/F# | Cm/Eb | D7 | D7 | N | N | Eb | Bb/D | Db | Ab/C | Cm | B7 | B7 | B7 | E | B7/D# | A/C# | E | B7 | B7 | E |
+s: mf | Z | ( B3e. E4s ) G4q'> F#4e' E4e' | ( D#4e E4s F#4s ) B3q' B3q' | ( C4e. E4s ) A4q'> G4e' E4e' | ( F#4s G4s F#4s D#4s ) B3q' zq | cresc ( E4e. G4s ) B4q'> A4e' G4e' | ( E4e F#4s G4s ) C4q' E4q' | dim ( F#4e E4s D#4s ) E4e' C4e' B3e' D#4e' | E4q' zh |
+s: mp | Z | zq ( D4e C4e A3q ) | ( C4e. Eb4s ) G4q'> F4e' Eb4e' | ( D4e C4s Bb3s ) A3q' zq | ( F#3h. | B2h._ | B2h ) zq |
+s: p | ( Bb3e. Eb4s G4h ) | ( F4h. ) | ( Ab3e. Db4s F4h ) | ( Eb4h. ) | ( G3e. C4s Eb4h ) | ( D#4h. | F#3h. | B2h ) zq |
+s: p | Z | zq B3q' zq | Z | zh ( E3e G#3e ) | mp ( F#3e. B3s ) D#4q'> C#4e' B3e' | ( F#4e E4s D#4s ) E4e' C#4e' B3e' D#4e' | p E4h. |
+f: mf | Z | Z7 | Z | ( D5e. G5s ) B5q'> A5e' G5e' | ( F#5e G5s A5s ) D5q' zq | Z | zh ( C5e A4e | F#4h. ) | Z | Z |
+f: p | Z | ( Bb4e. D5s F5h ) | ( Db5h. ) | ( Ab4e. C5s Eb5h ) | ( C5h. ) | ( F#4e. A4s D#5h | C5h B4q ) | Z |
+f: mp | ( B4e. E5s ) G#5e' ze F#5e' E5e' | ( D#5e E5s F#5s ) B4e' ze B4e' ze | ( C#5e. E5s ) A5e' ze G#5e' E5e' | ( G#5s F#5s E5s D#5s ) E5e' ze zq | ze ( F#5s G5s F#5s G5s F#5e' ) ze ( D#6s B5s | A5e' ) ze zh | pp zq ( B4e. E5s ) G#5e' ze |
+p: p | ze [G3 B3]s' [G3 B3]s' [G3 B3]e' [G3 B3]e' [G3 B3]e' ze | ze [G3 B3]s' [G3 B3]s' [G3 B3]e' ze [G3 B3]e' ze | ze [A3 B3]e' zq ( D#5s F#5s B5e' ) | ze [A3 C4]s' [A3 C4]s' [A3 C4]e' ze [A3 E4]e' ze | zh ( B5s A5s F#5s D#5s ) | ze [B3 E4]s' [B3 E4]s' [B3 E4]e' ze [B3 E4]e' ze | ze [G3 C4]e' ze [G3 E4]e' zq | [A3 C4]e' ze [A3 C4]e' ze [A3 D#4]e' ze | [G3 B3]e' ze ( G5s F#5s D5s B4s G4e' ) ze |
+p: p | ze [B3 D4]s' [B3 D4]s' [B3 D4]e' ze [B3 D4]e' ze | ze [C4 D4]e' zh | zq [G3 C4]e' ze [G3 C4]e' ze | zh ( D5s C5s A4e' ) | ze [A3 C4]s' [A3 C4]s' [A3 C4]e' ze zq | Z | pp zh F#5s' ze. |
+p: pp | zq ( G4e Bb4e Eb5q ) | zq ( F4e Bb4e ) zq | zq ( F4e Ab4e Db5q ) | zq ( Eb4e Ab4e ) zq | zq ( Eb4e G4e C5q ) | zq ( D#4e A4e ) zq | A5s' ze. zq F#5s' ze. | zq D#5s' ze. zq |
+p: pp | ze [G#4 B4]e' zq [G#4 B4]e' ze | ze [F#4 A4]e' zq [F#4 A4]e' ze | ze [E4 A4]e' zq [E4 A4]e' ze | ze [G#4 B4]e' zh | p ze [A3 D#4]s' [A3 D#4]s' [A3 D#4]e' ze [A3 D#4]e' ze | [A3 F#4]e' ze [A3 E4]e' ze [A3 D#4]e' ze | pp ~[G#3 B3 E4]h. |
+p2: p | E2e' ze zq B2e' ze | E2e' ze B2e' ze E2e' ze | D#2e' ze B1e' ze zq | C2e' ze A2e' ze C2e' ze | B1e' ze F#2e' ze zq | E2e' ze B2e' ze E2e' ze | C2e' ze G2e' ze C2e' ze | A1e' ze B1q' B1q' | E2q' zh |
+p2: p | G2e' ze D2e' ze G2e' ze | F#2e' ze D2e' ze zq | Eb2e' ze C2e' ze Eb2e' ze | D2e' ze A2e' ze zq | D2q' zh | pp B1e' ze B1s' B1s' ze zq | B1e' ze zh |
+p2: pp | Eb2h. | D2h. | Db2h. | C2h. | [C2 G2]h. | [B1 F#2]h. | Z | Z |
+p2: pp | E3e' ze zq B2e' ze | D#3e' ze zh | C#3e' ze zq A2e' ze | E3e' ze zh | p B1e' ze F#2e' ze B2e' ze | B1q' B1q' B1q' | pp [E2 B2]h. |

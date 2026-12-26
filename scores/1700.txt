@@ -1,0 +1,31 @@
+# idea: the boy remembers only the first three notes of his mother's song; the shadow, who is long, brings the next line in notes twice as long; only she herself knows how it ends
+# plan: 0 between the strokes of the bell he kicks three notes about; 15.4 the shadow: the same song slow and deep in the left hand, D minor light, he waves; 24.4 she: flute, the whole song, F major; 33.4 he runs; 36.4 the arms: D flat, almost nothing; 43.9 home, he has the whole song, she a third above, the shadow walks below; 53 he stops after three notes, the shadow finishes
+# tune: skip down a third and up to the top, hold; three steps down and a hop
+key F major
+meter 6/8
+tempo 120
+start 0.4
+hit 15.4 = 11.1
+hit 24.4 = 17.1
+hit 33.4 = 23.1
+hit 36.4 = 25.1
+hit 43.9 = 30.1
+chords: | N | F | N | F | Am7 | Dm | Bb | Bb | C7 | C7 | Am/C | Dm/F | C/E | Am/C | Gm/D | Eb/G | F | Am7 | Gm7 | Bb | F/A | C7 | Bb | C7 | Db | Db | Bbm7 | Ebm7 | C7 | F | Am7 | Gm7 | Bb C7 | F/A | Gm7 C7 | F | F |
+k: mp | Z | ( C4q A3e ) F4q' ze | Z | ( C4q A3e ) F4q' A3e' | zq E4e' D4e' C4e' ze | ( C4q A3e ) F4q' ze | zq. ze D4e' F4e' | ( D4q Bb3e ) G4q' ze | E4e' ze G4e' E4e' ze C4e' | zq. ( C4e' ze E4e' ) |
+k: p | Z | zq. ze A4e' F4e' | Z | mp zq C4e' ( E4q G4e ) | Z | zq. ( Bb4e G4e Eb4e ) |
+k: p | zq. zq C5e' | C5e' A4e' ze zq. | zq. zq D5e' | D5e' Bb4e' ze zq. | zq. zq C5e' | cresc Bb4e' G4e' ze E4e' F4e' G4e' |
+k: mf | F4e' D4e' F4e' Bb4e' F4e' Bb4e' | cresc G4e' E4e' G4e' C5e' D5e' E5e' | p F5q' ze zq. | Z4 |
+k: mf | ( C4q A3e ) F4q. | ( E4q D4e ) C4q' ze | ( D4q Bb3e ) G4q. | ( F4q D4e ) E4q' ze | ( C4q A3e ) F4q A4e' | dim G4q F4e' E4q D4e' | p ( C4q A3e ) F4q' ze | Z |
+f: p | Z16 |
+f: mf | ( C5q A4e F5q. ) | ( E5q D5e C5q' ) ze | ( D5q Bb4e G5q. ) | ( F5q E5e D5q' ) ze | ( C5q A4e F5q A5e ) | ( G5q E5e C5q ) ze | mp ( D5h.> | E5h. ) |
+f: p | zq. ( Ab4q F4e | Db5h. ) | ( C5q Bb4e Ab4q. ) | ( Bb4q Gb4e Eb5q. | G4h. ) |
+f: mp | ( A4q F4e A5q. ) | ( G5q F5e E5q' ) ze | ( F5q D5e Bb5q. ) | ( A5q F5e G5q' ) ze | ( A5q F5e C6q. | dim Bb5q A5e G5q E5e | p F5h._ | F5q ) ze zq. |
+p: pp | Z | zq. ze [C4 A4]e' ze | Z | zq. ze [C4 A4]e' ze | Z | p zq. ze [A3 F4]e' ze | ze [Bb3 F4]e' ze zq. | zq. ze [Bb3 F4]e' ze | ze [Bb3 G4]e' ze zq. | zq. ze [Bb3 E4]e' ze |
+p: pp | ze [E4 A4]e' [E4 A4]e' zq. | ze [F4 A4]e' [F4 A4]e' ze [F4 D5]e' ze | ze [E4 G4]e' [E4 G4]e' zq. | ze [E4 A4]e' [E4 A4]e' zq. | ze [G4 Bb4]e' [G4 Bb4]e' zq. | ze [G4 Bb4]e' [G4 Bb4]e' zq. |
+p: p | ze C4e' F4e' ze C4e' F4e' | ze C4e' G4e' zq C4e' | ze D4e' F4e' ze Bb3e' F4e' | ze D4e' F4e' zq D4e' | ze C4e' F4e' ze C4e' F4e' | ze Bb3e' E4e' ze Bb3e' E4e' | cresc ze [D4 F4]e' [D4 F4]e' ze [D4 F4]e' [D4 F4]e' | ze [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]e' |
+p: pp | ~[Db4 F4 Ab4]h. | Z | zq. [Db4 F4]q. | [Db4 Gb4]h. | zq. [Bb3 E4]q. |
+p: p | ze A3e' C4e' ze A3e' C4e' | ze C4e' G4e' zq C4e' | ze Bb3e' D4e' ze Bb3e' D4e' | ze Bb3e' D4e' ze Bb3e' E4e' | ze C4e' F4e' ze C4e' F4e' | ze Bb3e' D4e' ze Bb3e' ze | pp zq. ze [A3 C4]e' ze | zq. [A3 C4 F4]q. |
+p2: pp | Z | F2h. | Z | F2h. | A2q. E2q. | D2q. A2q. | Bb2h. | F2q. Bb2q. | C3h. | G2q. C2q. |
+p2: mf | ( C3h A2q | F3h. ) | ( E3h D3q | C3h. ) | ( D3h Bb2q | G3h. ) |
+p2: p | F2q. C3q. | A2q. E3q. | G2q. D3q. | Bb2q. F2q. | A2q. F2q. | C3q. G2q. | Bb2q. F2q. | C3q. C2q. | pp [Db2 Ab2]h. | [Db2 Ab2]h. | [Bb1 F2]h. | [Eb2 Bb2]h. | [C2 G2]h. |
+p2: mp | ( C3h A2q | E3h. ) | ( D3h Bb2q | F3q. C3q. ) | ( C3h A2q | D3q. C3q. ) | p F2h. | mp ( E3e D3e C3e F2q. ) |

@@ -1,0 +1,28 @@
+# idea: his step is a gavotte of whole numbers; the fountain knows his total and always throws it beside him, a little nearer each time; wet, he finds out that the sum is in A major
+# plan: 0 one splash; 1.7 the accountant, cello, dry and correct; the flute drops into the gaps; 11 the children skip past in C; 20 he again, the splashes come tighter; 27 piano alone, a falling bass, his tune thinks aloud; 36.6 hit: E flat, the wrongest chord; 41 he walks on, singing; 45.6 both tunes together; 50 the first bar, very quiet; a last wrong figure, and it balances
+# tune: two straight steps, a polite turn, two straight steps; no step is ever longer than allowed
+key A minor
+meter 2/4
+tempo 107
+start 0.6
+hit 36.6 = 33.1
+hit 45.6 = 41.1
+ped half
+chords: | Am | Am | Am | E7/G# | E7 | Am | F | Dm6 | E7 | Am | C | G7/B | C | C7/Bb | F/A | B7 | E7 | E7 | Am | Am | Gm6/Bb | A7 | Dm | Dm | Dm | A7/C# | Am/C | E7/B | Bb | Dm/A | E7/G# | E7 | Eb7 | N | N | E7 | A | E7 | D | E7 | A | E7 | A | E7 | Am | Am | Bbmaj7 | E7 | A |
+s: mf | Z | A3q' E3q' | ( C4e B3e ) A3q' | B3q' G#3q' | ( D4e C4e ) B3q' | C4q' A3q' | ( F3e G3e ) A3e' C4e' | ( B3q. A3e | G#3e F#3e ) E3q' | A3q' zq |
+s: p | ( C4h | B3h | G3h | Bb3h | A3h | F#3q A3q | G#3q B3q | E3q ) zq |
+s: mf | A3q' E3q' | ( C4e B3e ) A3q' | Bb3q' G3q' | ( E4e D4e ) C#4q' | ( D4q. E4e | F4e D4e ) A3q' | Z8 | f [Eb3 Bb3]q'> zq | Z3 |
+s: mf | ( C#4q. E4e | D4e C#4e B3q ) | ( F#3e A3e D4e. C#4s | B3q G#3q ) | f A3q' E3q' | ( D4e C#4e ) B3q' | C#4q' A3q' | ( G#3e B3e ) E3q' | p A3q' E3q' | ( C4e B3e ) A3q' | Z | zq E3q' | A3q'> zq |
+f: mp | A5s' E5s' C5e' zq | Z | zq ze ( C6s' A5s' ) | Z | zq B5s' G#5s' E5e' | Z | ze A5s' F5s' C5e' ze | Z | zq E5s' G#5s' B5e' | ze A5e' zq |
+f: mf | ( G5e. E5s ) C5e' E5e' | ( F5e. D5s ) B4q' | ( E5e. G5s ) C6e' G5e' | ( Bb5e A5e ) G5e' E5e' | ( A5e. F5s ) C5e' F5e' | ( D#5e F#5e ) A5q' | ( G#5e E5e ) B4e' D5e' | E5q' zq |
+f: mp | ze C6s' A5s' E5e' ze | ze E5s' A5s' C6e' ze | ze D6s' Bb5s' G5e' ze | ze G5s' A5s' C#6e' ze | A5s' F5s' D5e' ze D5e' | F5s' A5s' D6e' zq | Z8 |
+f: f | ( G5s Bb5s Db6s Bb5s ) G5e' Eb5e' | dim ( Db5s Bb4s ) G4e' zq | Z | mp zq ( B4e D5e ) | C#5q' ze A5e' | ( G#5s E5s ) B4e' zq | F#5q' ze A5e' | ( G#5s F#5s E5s D5s ) B4e' ze |
+f: f | ( C#5e. E5s ) A5e' E5e' | ( G#5e. E5s ) B4q' | ( E5e. A5s ) C#6e' A5e' | ( B5e G#5e ) E5q' | Z | p zq ze ( C6s' A5s' ) | ( D5e. F5s ) A5e' F5e' | ( G#5s F#5s ) E5e' zq | C#5q'> zq |
+p: p | Z | ze [C4 E4]e' ze [C4 E4]e' | ze [C4 E4]e' zq | zq ze [D4 E4]e' | ze [D4 G#4]e' zq | Z | ze [C4 F4]e' zq | Z | ze [D4 G#4]e' zq | [C4 E4]e' ze zq |
+p: p | ze [E4 G4]e' ze [E4 G4]e' | ze [D4 F4]e' zq | ze [E4 G4]e' zq | Z | ze [C4 F4]e' zq | Z | ze [D4 G#4]e' zq | zq ( B4e G#4e ) |
+p: p | Z | zq ze [C4 E4]e' | Z | zq ze [C#4 G4]e' | Z | ze [D4 F4]e' zq |
+p: mp | zq A4q | ( E5q. F5e | E5e D5e C5q ) | ( B4q. G#4e | F4e G4e Bb4q ) | ( D5q. F5e | E5e D5e B4q ) | zq D4e' E4e' | f [G4 Bb4 Db5 Eb5]q'> zq | Z | p ze ( C#5s A4s ) E4e' ze | Z |
+p: p | ze [E4 A4]e' zq | Z | ze [F#4 A4]e' zq | ze [D4 G#4]e' zq | mp ze [C#4 E4]e' zq | ze [D4 G#4]e' zq | ze [E4 A4]e' zq | Z | Z2 | p ~[D4 F4 A4]h | [D4 G#4]e' ze zq | mf [C#4 E4 A4]q'> zq |
+p2: p | A2q' zq | A2q' zq | A2q' E2q' | G#2q' zq | E2q' zq | A2q' zq | F2q' C3q' | D2q' zq | E2q' B2q' | A2q' zq | C3h | B2q' G2q' | C3h | Bb2q' C3q' | A2h | B1q' F#2q' | E2q' zq | E2q' zq |
+p2: p | A2q' zq | A2q' E2q' | Bb2q' zq | A2q' E2q' | D2q' zq | D3q' zq | ( D3e A3e F3q ) | ( C#3q E3q ) | ( C3e A3e E3q ) | ( B2q E3q ) | ( Bb2e F3e D3q ) | ( A2q D3q ) | ( G#2e E3e D3q ) | E2e' ze zq | f [Eb2 Bb2]q'> zq | Z | Z | p E2e' ze G#2e' ze |
+p2: p | A2q E3q | G#2q E3q | F#2q D3q | E2q zq | mp A2q' E2q' | G#2q' E2q' | A2q' C#3q' | E2q' D2q' | Z2 | p Bb1h | E2e' ze zq | mf [A1 E2]q'> zq |

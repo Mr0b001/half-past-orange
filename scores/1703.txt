@@ -1,0 +1,33 @@
+# idea: the sun has one lazy sentence and all day to say it; she types, holds up a folder, holds up a hand; only when the sunglasses are on does she sing along
+# plan: 0 the sun leans in, she types back, always the same bass A G F E; 11.5 the folder: the sun goes underneath, low, and comes round the edge; 20.9 the hand: sunlight between the fingers, chopped into bits; 30.4 it has sat down on the report, F, she gives up line by line; 38 only the bass, somebody brings something; 40.1 glasses on: A major, cool, everybody on the sun's side; 54 one last key of the typewriter
+# tune: a small kick, two steps up, and it sits down before the beat and stays
+# heard: somebody lazy leans on somebody busy; the busy one hides, scolds, and in the end puts on sunglasses and swings
+key A minor
+meter 4/4
+tempo 126
+start 0.5
+swing .62
+hit 11.5 = 7.1
+hit 20.9 = 12.1
+hit 40.1 = 22.1
+ped half
+chords: | Am7 | G6 | Fmaj7 | E7 | Am7 | G6 | F6 | E7 | Am7 | G6 | Bb7 E7 | Am7 | G6 | F6 | E7 | Am7 E7 | Fmaj7 | C/E | Dm7 | Bb7 | E7 | A6 | G6 | Dmaj7 | E9 | A6 | Dm6 | A/E E7 | A6 |
+f: f | ze E5e' ( G5e A5e_ A5h | G5e E5e D5q' ) zh | ze C5e' ( E5e F5e_ F5h | E5e D5e B4q' ) zh | ze E5e' ( G5e A5e_ A5q. C6e | B5e G5e E5q. ) D5e' zq |
+f: mp | ze C5e' zh. | ze ( B4e D5e E5e_ E5q ) zq | ze E4e' ( G4e A4e_ A4h | B4e D5e G5q. ) E5e' zq | mf ( F5e Ab5e D6q' ) ( B5e G#5e ) E5e' ze |
+f: f | ze E5e' ze G5e' ze A5e' zq | zq G5e' ze E5e' D5e' zq | ze C5e' ze E5e' F5e' ze zq | E5e' ze D5e' ze zq ze B4e' | ( C5e E5e A5q' ) ( G#5e B5e ) E5q' |
+f: mf | ze C5e' ( E5e A5e_ A5h | G5e E5e C5q. ) E5e' zq | ze D5e' ( F5e A5e_ A5q. C6e | D6e Bb5e F5q. ) D5e' zq | dim ( E5e D5e B4q' ) zh |
+f: f | ze E5e' ( F#5e A5e_ A5h | B5e G5e E5q' ) zh | ze F#5e' ( A5e C#6e_ C#6q. A5e | B5e G#5e F#5q' ) zh | ze E5e' ( F#5e A5e_ A5q. C#6e | D6e B5e A5q. ) F5e' zq | p ( E5e F#5e A5q' ) zq ( G#5e B5e | A5q' ) zq zh |
+v: mp | Z | zh ze B4e' D5e' B4e' | Z | zq ze G#4e' B4e' D5e' E5e' ze | Z | zh ze D5e' B4e' G4e' |
+v: mp | A4e' C5e' ze E5e' A4e' C5e' E5e' ze | p zh. B4e' G4e' | Z | Z | Z |
+v: p | A4e' ze C5e' zq ze C5e' A4e' | B4e' ze zq ze G4e' B4e' ze | zq C5e' zq A4e' C5e' ze | zq ze D5e' B4e' G#4e' ze E4e' | zq ze C5e' zq ze D5e' |
+v: p | Z | zh ze G4e' C5e' E5e' | Z | Z | ze B4e' G#4e' ze zh |
+v: mp | Z | zh ze B4e' D5e' E5e' | Z | zq G#4e' ze B4e' D5e' ze E5e' | Z | Z | Z | zh p A4e' A4e' zq |
+b: mp | A2q' E2q' A2q' C3q' | G2q' D2q' G2q' B2q' | F2q' C3q' A2q' F2q' | E2q' B2q' G#2q' E2q' | A2q' C3q' B2q' A2q' | G2q' B2q' D3q' G2q' |
+b: mp | F2q' A2q' C3q' F2q' | E2q' D2q' E2q' G#2q' | A2q' E3q' C3q' A2q' | G2q' D3q' B2q' G2q' | Bb2q' F2q' E2q' G#2q' | p A2q' zq E2q' zq | G2q' zq D2q' zq | F2q' zq C2q' zq | E2q' zq G#2q' B2q' | A2q' C3q' B2q' E2q' |
+b: mp | F2h' C3q' A2q' | E2h' G2q' C3q' | D2h' A2q' C3q' | Bb1h' F2q' D2q' | E2q' zq ze B1e' D2e' E2e' |
+b: mp | A1q. E2e' A2q' C#3q' | G2q. D2e' G2q' B2q' | D2q. A2e' D3q' A2q' | E2q. B2e' D3q' G#2q' | A2q' F#2q' E2q' C#2q' | D2q. A2e' F2q' D2q' | E2q' C#2q' E2q' G#2q' | A2q' E2q' A1q' zq |
+p: p | zq [C4 E4 G4]e' ze zq ze [C4 E4 G4]e' | zh [B3 D4 E4]e' ze zq | zq [A3 C4 E4]e' ze zq ze [A3 C4 E4]e' | zh. [G#3 D4]e' ze | zq [C4 E4 G4]e' ze ze [C4 E4 G4]e' zq | zq ze [B3 D4 E4]e' zh |
+p: mf | [A3 C4 D4 F4]q'> zq ze p [A3 D4]e' zq | zq [G#3 D4]e' ze zh | mp ze [G4 C5]e' ze [G4 C5]e' zh | zq ze [E4 B4]e' zq [E4 B4]e' ze | [F4 Ab4 D5]q' zq [G#4 D5]q' zq |
+p: p | Z | Z | Z | Z | zh zq ( G#4e B4e ) |
+p: p | zq ( A4e C5e E5q ) zq | zq ( G4e C5e E5q ) zq | zq ( F4e A4e C5q ) zq | zq ( F4e Ab4e D5q ) zq | [G#4 D5]q' zq zh |
+p: mf | [C#4 F#4 B4]q'> ze [C#4 F#4]e' zq [C#4 F#4]e' ze | zq [B3 E4 A4]e' ze ze [B3 E4 A4]e' zq | zq ze [C#4 F#4 A4]e' zq [C#4 F#4 A4]e' ze | zq [D4 F#4 G#4]e' ze zh | p zq [C#4 F#4 B4]e' ze ze [C#4 F#4 B4]e' zq | zq [B3 F4 A4]q' zq [B3 F4 A4]e' ze | zq [C#4 A4]e' ze [D4 G#4]e' ze zq | zq [C#4 F#4 B4]e' ze zh |

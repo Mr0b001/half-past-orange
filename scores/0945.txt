@@ -1,0 +1,30 @@
+# idea: the digger's own dance is a big scoop: down, down, and up again with something in it; to do the same thing with a teaspoon he must learn it from somebody one metre fifty high
+# plan: 0.5 bassoon and bass, F sharp minor, the scoop in full weight; 11.5 small quick steps of the flute; 13.4 stop, nobody breathes; 15.3 she shows the scoop in A major, tiny; he tries it, spills it, tries again; 30 the pot remembers the ninth century: the scoop is an old round dance on open fifths, D minor; 45 one more spoon; 48.4 she smiles: both have the tune together; 55 the last crumb
+# tune: two wide lazy steps down a chord, three little ones, and a lift that stays in the air
+key A major
+meter 6/8
+tempo 98
+start 0.5
+hit 13.4 = 8.1
+hit 48.4 = 27.1
+chords: | F#m | C#7 | Bm | C#7 F#m | F#m/A | D7 | G#7 C#7 | N | A | E7/G# | A | E7/B | D | A/C# | Bm7 | E7 | Dm | C | Dm | Am | F | G | Em7 Am | Bm7 | E7 | E7 | A | D Dm6 | A/E E7 | A | A |
+r: f | ( C#3q. A2q F#2e ) | ( G#2e A2e B2e ) C#3q' ze | ( D3q. B2q G#2e ) | ( F2e G#2e B2e ) A2q'> ze | ( F#3q. C#3q A2e ) | ( F#2e A2e C3e ) D3q' ze | ( B#2q D#3e ) ( C#3q B2e ) | F#2e'> zq zq. |
+r: mp | Z | Z | ( E3q. C#3q A2e ) | ( B2e C#3e D3e ) f E2e'> zq | Z | zq. zq p E3e | ( D4q. B3q F#3e ) | ( G#3e A3e B3e ) D4q' ze |
+r: mp | D3e' zq A2e' zq | Z | D3e' zq A2e' D3e' ze | ( E3q D3e C3q. ) | F2e' zq C3e' zq | ( G3q F3e D3q ) ze | ( G3q. E3q C3e ) | ( B2e D3e F#3e ) A3q' ze | Z | p zq. ( B2e D3e E3e ) |
+r: mf | ( C#3q. A2q E2e ) | ( F#2e A2e D3e ) F3q' ze | ( E3e C#3e A2e ) ( G#2e B2e D3e ) | C#3q' ze zq. | p ze A2e' ze zq. |
+f: mf | Z5 | zq. zq ( C5s D5s | D#5s F#5s G#5s D#5s F#5e' ) ( E#5s G#5s B5s G#5s B5e' ) | Z |
+f: mp | ( E5q. C#5q A4e ) | ( B4e C#5e D5e ) E5q' ze | zq. zq A5e' | Z | ( F#5q. D5q A4e ) | ( B4e C#5e E5e ) A5q' ze | zq. ( F#5e D5e ) ze | zq. zq E5e' |
+f: p | Z | Z | ( A5q. F5q D5e ) | ( E5e F5e G5e ) A5q' ze | Z | zq. ( B5q G5e ) | Z | zq. zq D5e | ( G#5q. E5q B4e ) | ( D5e E5e F#5e ) G#5e' zq |
+f: mf | ( E5q. C#5q A4e ) | ( B4e D5e F#5e ) B5q'> ze | ( A5e E5e C#5e ) ( D5e B4e G#4e ) | A4q' ze zq. | p E5e' zq zq. |
+p: mp | ze [F#3 C#4]e' ze ze [F#3 C#4]e' ze | ze [F3 B3]e' ze zq [F3 B3]e' | ze [F#3 D4]e' ze ze [F#3 D4]e' ze | ze [F3 C#4]e' ze ze [F#3 C#4]e' ze | ze [A3 C#4]e' [A3 C#4]e' zq [A3 C#4]e' | ze [A3 C4]e' ze zq [A3 C4]e' | [F#3 B#3]e' zq [F3 B3]e' zq | [F#3 A3 C#4]e'> zq zq. |
+p: p | ze C#4e' E4e' ze E4e' ze | ze [D4 E4]e' ze zq. | ze [E4 A4]e' ze ze [E4 A4]e' ze | zq. zq ( G#5s B5s | A5e' ) zq ze [D4 F#4]e' ze | ze [E4 A4]e' ze ze [E4 A4]e' ze | ze [F#4 A4]e' ze zq. | ze [E4 G#4]e' [E4 G#4]e' zq. |
+p: p | ( A4q. F4e. E4s D4e ) | ( E4e F4e G4e ) C5q' ( B4e | A4e. G4s F4e A4q D5e ) | ( C5e B4e G4e ) A4q' ze | mp ( C5q. A4e. G4s F4e ) | ( G4e A4e B4e ) D5q' ( C5e | B4e. A4s G4e C5q E5e ) | dim ( D5q. B4q F#4e ) | p ze [D4 G#4]e' ze ze [D4 G#4]e' ze | ze [D4 G#4]e' ze zq. |
+p: mp | ze ( A4s C#5s E5e' ) ze [C#4 E4]e' ze | ze [D4 F#4]e' [D4 F#4]e' ze [D4 F4]e' [D4 F4]e' | ze [E4 A4]e' ze ze [D4 E4]e' ze | zq. ( E5q C#5e | A4e ) zq ~[C#4 E4 A4]q. |
+p2: p | Z8 | A2q. E3q' ze | G#2q. E3q' ze | A2q. C#3q' ze | B2q. zq. | D3q. A2q' ze | C#3q. A2q' ze | B2q. F#3q' ze | E2q' ze zq. |
+p2: p | [D3 A3]q' ze [D3 A3]q' ze | [C3 G3]q' ze zq. | [D3 A3]q' ze [D3 A3]e' [D3 A3]e' ze | [A2 E3]q' ze zq [A2 E3]e' | [F2 C3]q' ze [F2 C3]q' ze | [G2 D3]q' ze zq. | [E2 B2]q' ze [A2 E3]q' ze | B2q. F#3q' ze | E2q. B2q' ze | E3q' ze zq. |
+p2: p | A2q. E3q' ze | D3q. zq. | Z | zq. A2q. | Z |
+b: mf | F#1q' ze C#2e' zq | C#2q' ze G#1e' zq | B1q' ze F#2e' zq | C#2q' ze F#1q' ze | A1q' ze C#2e' zq | D2q' ze A1e' zq | G#1q' ze C#2q' ze | F#1e'> zq zq. |
+b: p | Z2 | A1q' ze E2e' zq | B1q' ze f E1e'> zq | p D2q' ze zq. | C#2q' ze zq A1e' | B1q' ze F#2e' zq | E2q' ze zq. |
+b: p | D2q' ze zq D2e' | C2q' ze G1e' zq | D2q' ze zq A1e' | A1q' ze E2e' zq | F1q' ze zq C2e' | G1q' ze D2e' zq | E1q' ze A1q' ze | B1q' ze F#1e' zq | E1q' ze zq E1e' | E1q' ze zq. |
+b: mp | A1q' ze E2e' zq | D2q' ze F2e' zq | E2q' ze E1q' ze | A1q' ze zq. | Z |
+# heard: a very big thing dances, is stopped, and learns from a small voice to do the same movement with a spoon

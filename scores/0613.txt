@@ -1,0 +1,25 @@
+# idea: the big march is in F; the smallest one yaps two notes from another key and nobody listens; when the road turns round, those two notes turn out to be the key of the whole walk
+# plan: 0 bassoon marches in F, piano strides, after each phrase a tiny yap, flute, A flat and D flat; 18 the piano leads the march, the yaps come at the wrong places; 26 the lead is tight; 28.7 full stop: tug, yap, tug, yap; 33.5 she sits; a small question from the bassoon; 38.4 D flat: the flute walks in front with the march upside down, the bassoon trots behind and copies; 47 both ways up at once; 55 the bassoon says the yap
+# tune: a proud long step up a fifth, two back; four short steps, stop, and in the stop: yap-yap
+key F major
+transpose -1
+meter 4/4
+tempo 112
+start 0.5
+hit 28.7 = 14.1
+hit 38.4 = 18.1
+ped beat
+chords: | F | C7 | F | G7 C7 | Dm | Gm C7 | F Dm | C7 F | Bb | F/A | Gm7 | C7 | C7 | N | N | N | Ab7 | Db | Ab7/Eb | Db/F | Gbmaj7 Ab7 | Bbm | Ebm7 Ab7 | Db | Ebm7 Ab7 | Db |
+r: mf | F3q.> C4e A3q' F3q' | G3e' A3e' Bb3e' G3e' C3q' zq | A3q.> D4e C4q' A3q' | ( B3e A3e ) G3e' F3e' E3q' zq | D3q.> A3e F3q' D3q' | ( Bb3q. A3e ) G3e' E3e' C3q' | F3q.> C4e A3q' D4q' | ( C4e Bb3e ) G3e' E3e' F3q' zq |
+r: mp | zh. ( F3e D3e | C3q' ) zq zq ( A3e C4e | Bb3q. A3e G3q' ) F3q' | E3q' zq ( G3e Bb3e E4q' ) | f C4q.> G3e E3q'> C3q'> | C3q'> C3q'> zh | C3e'> C3e' C3q'> zh | ze C3e' zq C3q'> zq | p zq ( E3q Eb3h ) |
+r: mp | Z | zh Ab3e' Gb3e' Eb3q' | Z | zh. Ab2q' | mf Db3q.> Ab3e F3q' Db3q' | Eb3e' F3e' Gb3e' Eb3e' Ab2q' zq | F3q.> Bb3e Ab3q' F3q' | ( Gb3q. F3e ) Eb3e' C3e' Ab2q' | Db3q' zq p Ab2e' Db3q' ze |
+f: p | Z | zh. Ab5e' Db6e' | Z | zh. Ab5e' Db6e' | Z | Z | ze Ab5e' Db6e' ze zh | zh. Ab5e' Db6e' |
+f: mp | Z | zq Ab5e' Db6e' zh | Z | ze Ab5e' Db6e' ze zh | zh. mf Ab5e' Db6e' | zh Ab5e' Db6q'> ze | zh. Ab5e' Db6e' | zh. ze Db6e'> | Z |
+f: mf | F5q.> Bb4e Db5q' F5q' | ( Eb5e Db5e ) C5e' Eb5e' Ab5q' zq | Ab5q.> Db5e F5q' Ab5q' | ( Bb5e Ab5e ) Gb5e' Bb5e' C6q' zq | zq ( Db6q Bb5e Ab5e F5q' ) | zh. ( C5e Eb5e | Ab5q. Gb5e F5q' ) Db5q' | ( Eb5e F5e ) Gb5e' Ab5e' Bb5q' C6q' | Db6q' zq zh |
+p: p | zq [A3 F4]q' zq [A3 F4]q' | zq [Bb3 E4]q' zq [E4 G4]e' ze | zq [C4 F4]q' zq [C4 F4]q' | zq [B3 F4]q' [Bb3 E4]q' zq | zq [A3 F4]q' zq [A3 D4]q' | zq [D4 G4]q' ze [Bb3 E4]e' zq | zq [C4 F4]q' zq [A3 F4]q' | zq [E4 Bb4]q' [F4 A4]q' ( C5e D5e |
+p: mf | Bb4q.> F5e D5q' Bb4q' | C5e' D5e' Eb5e' C5e' F4q' ) zq | ( D5q.> G5e F5q' ) D5q' | ( E5e D5e ) C5e' Bb4e' G4q' zq | mp zq [Bb3 E4]q' [Bb3 E4]e' [Bb3 E4]e' zq | mf [E4 G4 C5]e' ze [E4 G4 C5]q'> zh | [E4 G4 C5]e' [E4 G4]e' [E4 G4 C5]q'> zh | p ze [E4 G4]e' zq [E4 G4]q' zq | Z |
+p: mp | zq [F4 Ab4]q' zq [F4 Ab4]q' | zq [Gb4 C5]q' zq [Gb4 C5]e' ze | zq [F4 Ab4]q' zq [Ab4 Db5]q' | zq [F4 Bb4]q' [Gb4 C5]q' ( Eb5e C5e | Bb4q' ) [F4 Db5]q' zq [F4 Db5]q' | zq [Gb4 Bb4]q' zq [Gb4 C5]q' | zq [F4 Ab4]q' zq [Ab4 Db5]q' | zq [Gb4 Bb4]q' ze [Gb4 C5]e' zq | [F4 Ab4]q' zq zh |
+p2: mp | F2q' zq C2q' zq | C2q' zq G2q' C2q' | F2q' zq A2q' F2q' | G2q' zq C2q' zq | D2q' zq A2q' zq | G1q' zq C2q' E2q' | F2q' zq D2q' zq | C2q' zq F2q' zq | Bb1q' [F3 Bb3]q' F2q' [F3 Bb3]q' | A1q' [F3 A3]q' C2q' zq | G2q' [D3 Bb3]q' D2q' [D3 Bb3]q' | C2q' zq E2q' G2q' | C2q' zq C2q' zq |
+p2: mf | C2e' ze C2q'> zh | C2e' ze C2q'> zh | p zh C2q' zq | zq p Ab1h zq |
+p2: mp | Db2q' zq Ab2q' zq | Eb2q' zq Ab1q' C2q' | F2q' zq Db2q' zq | Gb2q' zq Ab2q' zq | Bb1q' zq F2q' zq | Eb2q' zq Ab1q' C2q' | Db2q' zq F2q' Db2q' | Gb1q' zq Ab1q' zq | Db2q' zq p Db1q' zq |
+# heard: a proud heavy march with a very small dog in it, a tug of war on a hill, and then the whole parade walking the other way behind the smallest

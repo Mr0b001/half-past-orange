@@ -1,0 +1,22 @@
+# idea: the pocket watch is right, the tower comes in one eighth too late, bar after bar, with great dignity; two knocks of a cane, and from then on they walk together
+# plan: 0 upbeat; 1.5 the watch ticks with one tooth missing, accordion: a brisk walk in seven; the bass always an eighth behind; 19 he compares: A minor, the piano has the tune; 31 only watch and tower, quarrelling; 38.2 two knocks; 40 all on the beat, the whole tune; 53 the bass has the last word
+# tune: three quick steps, two proud ones; a bow on a long note; three quick steps down and the hat back on
+key C# minor
+meter 7/8
+tempo 203
+start 0.5
+hit 38.2 = 38.1
+ped beat
+chords: | N | C#m | A | G#7 | C#m | C#m | A | G#7 | C#m | E | B7 | E | G#7 | C#m | A | G#7 | C#m | C#m | Am | Dm | E7 | Am | C | G | Am | E7 | F#m | D7 | G#7 | G#7 | N | N | N | N | N | N | N | N | G#7 |
+chords: | C#m | A | G#7 | C#m | C#m | A | G#7 | C#m | E | A | G#7 | D7 G#7 | C#m | C#m | C#m |
+a: mf | zq. zq ( G#4e B4e ) | ( C#5e D#5e E5e ) G#5q' E5q' | ( F#5q. E5q ) C#5q' | ( D#5e E5e D#5e ) C5q' G#4q' | C#5q. zq ( G#4e B4e ) | ( C#5e D#5e E5e ) G#5q' A5q' | ( A5q. E5q ) C#5q' | ( F#5e E5e D#5e ) C5q' D#5q' | C#5q.> zq zq | ( G#4e A4e B4e ) E5q' G#5q' | ( F#5q. D#5q ) B4q' | ( G#5e F#5e E5e ) B4q' E5q' | D#5q. zq ( G#4e B4e ) | ( C#5e D#5e E5e ) G#5q' A5q' | ( A5q. E5q ) C#5q' | ( F#5e E5e D#5e ) C5q' D#5q' | C#5q.> zq zq | Z |
+a: p | zq. [C5 E5]q' zq | zq. [D5 F5]q' zq | zq. [B4 D5]q' [B4 D5]q' | [A4 C5]q. zq zq | mp ( E5e F5e G5e ) C5q' E5q' | ( D5q. B4q ) G4q' | ( C5e B4e A4e ) E5q' C5q' | B4q. zq zq | ( A4e B4e C#5e ) F#5q' C#5q' | ( D5q. C5q ) A4q' | ( D#5e C5e G#4e ) C5q' D#5q' | G#4q. zq zq | Z8 | zq. mf zq ( G#4e B4e ) |
+a: f | ( C#5e D#5e E5e ) G#5q' E5q' | ( F#5q. E5q ) C#5q' | ( D#5e E5e D#5e ) C5q' G#4q' | C#5q. zq ( G#4e B4e ) | ( C#5e D#5e E5e ) G#5q' A5q' | ( A5q. E5q ) C#5q' | ( F#5e E5e D#5e ) C5q' D#5q' | C#5q. zq ( E5e F#5e ) | ( G#5e F#5e E5e ) B4q' G#5q' | ( A5q. E5q ) C#5q' | ( D#5e C5e D#5e ) F#5q' G#5q' | ( A5q. ) ( G#5q F#5q ) | ( E5e D#5e C#5e ) G#4q' C#5q'> | Z2 |
+p: p | zq. G#4e' G#4e' zq | G#4e' G#4e' ze G#4e' G#4e' zq | A4e' A4e' ze zq A4q' | F#4e' F#4e' ze F#4e' F#4e' zq | G#4e' G#4e' ze zq G#4q' | zq. [E4 G#4]q' [E4 G#4]q' | zq. [E4 A4]q' zq | zq. [C4 F#4]q' [C4 F#4]q' | ( G#5e E5e C#5e ) G#4q' zq | zq. [E4 G#4]q' zq | zq. [D#4 A4]q' [D#4 A4]q' | zq. [E4 G#4]q' zq | ( D#5e C5e G#4e ) F#4q' zq | G#4e' G#4e' ze G#4e' G#4e' zq | A4e' A4e' ze zq A4q' | F#4e' F#4e' ze F#4e' F#4e' zq | G#4e' G#4e' ze zq G#4q' | mf zq. zq ( E5e G#5e ) |
+p: mf | ( A5e B5e C6e ) E6q' C6q' | ( D6q. A5q ) F5q' | ( G#5e A5e G#5e ) E5q' B4q' | A5q. zq zq | p zq. [G4 C5]q' zq | zq. [G4 B4]q' [G4 B4]q' | zq. [E4 A4]q' zq | mp ( G#5e F5e E5e ) D5q' B4q' | p zq. [F#4 A4]q' zq | zq. [F#4 A4]q' zq | zq. [F#4 G#4]q' [F#4 G#4]q' | [C4 F#4]q. zq zq |
+p: mp | C#5e' C#5e' ze C#5e' C#5e' zq | C#5e' C#5e' ze C#5e' C#5e' zq | C#5e' C#5e' ze C#5e' zq. | C#5e' C#5e' ze zq zq | C#5e' C#5e' ze zq zq | C#5e' ze ze zq zq | Z | f [C4 F#4 G#4]q'> ze [C4 F#4 G#4]q'> zq | Z |
+p: mp | zq. [E4 G#4]q' [E4 G#4]q' | zq. [E4 A4]q' ( E5e A5e ) | zq. [C4 F#4]q' [C4 F#4]q' | ( G#5e E5e C#5e ) G#4q' zq | zq. [E4 G#4]q' [E4 G#4]q' | zq. [E4 A4]q' ( C#6e A5e ) | zq. [C4 F#4]q' [C4 F#4]q' | ( G#5e E5e C#5e ) G#4q' zq | zq. [E4 G#4]q' [E4 G#4]q' | zq. [E4 A4]q' zq | zq. [C4 F#4]q' zq | [F#4 C5]q. [F#4 C5]q' zq | [E4 G#4]q. [E4 G#4]q' [E4 G#4]q'> | p C#5e' C#5e' ze C#5e' C#5e' zq | Z |
+b: mp | Z | ze C#2q G#2q zq | ze A1q E2q zq | ze G#2q D#2q zq | ze C#2q G#2q C#3q | ze C#2q G#2q zq | ze A1q E2q zq | ze G#2q D#2q zq | ze C#2q zq zq | ze E2q B2q zq | ze B1q F#2q zq | ze E2q G#2q zq | ze G#2q D#2q C2q | ze C#2q G#2q zq | ze A1q E2q zq | ze G#2q D#2q zq | ze C#2q G#2q C#3q | ze C#2q zq zq |
+b: mp | ze A1q E2q zq | ze D2q A2q zq | ze E2q B2q zq | ze A1q E2q A2q | ze C2q G2q zq | ze G2q D2q zq | ze A2q E2q zq | ze E2q G#2q zq | ze F#2q C#3q zq | ze D2q A2q zq | ze G#2q D#2q zq | ze G#1q zq zq |
+b: mf | zq. zq zq | ze C#2q> zq zq | zq. zq zq | ze C#2q> zq zq | ze C#2q> zq zq | ze C#2q> G#2q zq | Z | f G#1q'> ze G#1q'> zq | Z |
+b: mf | C#2q. G#2q zq | A1q. E2q A1q | G#1q. D#2q zq | C#2q. G#2q C#3q | C#2q. G#2q zq | A1q. E2q A2q | G#2q. D#2q zq | C#2q. E2q G#2q | E2q. B2q zq | A2q. E2q C#2q | G#2q. D#2q zq | D2q. G#2q G#1q | C#2q. G#2q C#2q'> | Z | ze C#2q> zq zq |

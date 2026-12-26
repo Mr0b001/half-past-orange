@@ -1,0 +1,24 @@
+# idea: she flies in long curves over a small voice that asks the same question in every street; when her wings stop beating she hears that he has been humming her tune all the time
+# plan: 0 flute, long curves over beating piano waves, A major, the bassoon calls a fifth from below; 16 he falls behind, F; 23 the wrong street, C major: he calls, and for the first time she calls back; 32 the wings stop: one held note, the bassoon sings her tune; 44 both together; 52 his question once more, and she ends it
+# tune: a long glide, two quick beats of the wing, a higher glide; his call: a fifth up, one step back
+key A major
+meter 3/4
+tempo 126
+start 0.5
+hit 32.0 = 23.1
+hit 44.0 = 31.1
+ped bar
+chords: | A | D/A | A | E/A | F#m | C#m7 | D | E7 | A | D/A | A7/G | D/F# | Dm/F | A/E | Bm7b5/D | E7 | C | F | G/B | Am | F | E7 | A | D/A | A | F#m | Bm7 | E7 | C#7 | F#m | D | E/D | A/C# | Bm7 | E7 | A | Dm6/A | A |
+f: mf | ( E5h D5e C#5e | F#5h. ) | ( E5h D5e C#5e | B4h. ) | ( A4h B4e C#5e | G#5h. | F#5q. E5e D5q | B4h ) zq | ( E5h D5e C#5e | F#5h. ) | cresc ( G5h F#5e E5e | A5h. ) | dim ( F5h E5e D5e | C#5h A4q ) | ( B4h. ) | Z |
+f: p | Z | zh. | mp ( G4q D5h | C5h ) zq | cresc ( A5h G5e F5e | G#5h F#5q ) | pp E5h._ | E5h. | Z | zh zq | p ( D5h. | B4h C#5e D5e | E#5h. | F#5h ) zq |
+f: mf | ( F#5h E5e D5e | G#5h. ) | f ( A5h G#5e F#5e | dim D5h F#5q | E5q. D5e B4q | p C#5h. ) | ( A4q E5q D5q | C#5h. ) |
+r: mp | Z | D3q' A3h | Z | ( E3q B3h | A3h ) zq | zq ( C#3q G#3q | F#3h ) zq | zh E3q' | Z | mf ( D3q A3h | G3h ) zq | Z | p ( D3q A3h | G#3h* E3q ) | zh. | pp ( B2q E3h ) |
+r: mf | ( C3q G3h | F3h ) zq | Z | Z | p ( F2q C3h | B2h ) zq | mf ( E3h D3e C#3e | F#3h. ) | ( E3h F#3e G#3e | A3h C#4q | D4h C#4e B3e | cresc D4h B3q | C#4q. B3e G#3q | A3h. ) |
+r: mf | ( D4h C#4e B3e | E4h. ) | ( C#4h B3e A3e | D4h B3q | dim G#3h. ) | p ( A2q E3h | D3h. | A2h. ) |
+p: p | ( C#4e E4e A4e E4e C#4q ) | ( D4e F#4e A4e F#4e D4q ) | ( C#4e E4e A4e E4e ) zq | ze ( B3e E4e G#4e E4q ) | ( C#4e F#4e A4e F#4e C#4q ) | ze ( E4e G#4e B4e G#4q ) | ( D4e F#4e A4e F#4e ) zq | ( D4e E4e G#4e D4e B3q ) |
+p: p | ( C#4e E4e A4e E4e C#4q ) | ze ( F#4e A4e D5e A4q ) | ( C#4e E4e A4e C#5e A4q ) | ze ( A4e D5e F#5e D5q ) | dim ( D4e F4e A4e F4e D4q ) | ze ( C#4e E4e A4e E4q ) | ( D4e F4e A4q ) zq | ( G#3e D4e E4q ) zq |
+p: pp | zq [E4 G4]q' [E4 G4]q' | zq [F4 A4]q' zq | zq [D4 G4]q' [D4 G4]q' | zq ( C4e E4e A4q ) | cresc ( C4e F4e A4e C5e A4e F4e ) | ( D4e G#4e B4e D5e B4e G#4e ) | pp ~[A3 C#4]h. | ~[A3 D4]h. | Z | zq [C#4 F#4]h | ~[B3 D4 F#4]h. | zq [D4 G#4]h | [B3 E#4]h G#4q | ( A4e F#4e C#4q ) zq |
+p: p | ( D4e F#4e A4e D5e A4e F#4e ) | ( E4e G#4e B4e E5e B4q ) | ( E4e A4e C#5e E5e C#5e A4e ) | ze ( F#4e A4e B4e A4q ) | ( D4e G#4e B4q ) zq | ( E4e A4e C#5q ) zq | pp ~[F4 B4]h. | ~[E4 A4]h. |
+p2: p | A2h E3q | A2h. | A2h E3q | A2h. | F#2h C#3q | C#3h. | D3h A2q | E2h B2q | A2h E3q | A2h. | G2h E3q | F#2h D3q | F2h D3q | E2h. | D2h. | E2h zq |
+p2: pp | C3h G2q | F2h C3q | B2h. | A2h E3q | F2h C3q | E2h B2q | [A2 E3]h. | [A2 F#3]h. | [A2 E3]h. | F#2h. | B2h. | E2h B2q | C#2h. | F#2h C#3q |
+p2: p | D3h A2q | D2h B2q | C#2h A2q | B1h F#2q | E2h B2q | A2h. | [A1 A2]h. | [A1 E2]h. |

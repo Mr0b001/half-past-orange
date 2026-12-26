@@ -1,0 +1,24 @@
+# idea: five beats: four he hangs on, on the fifth he slips a semitone; the little boat hums one note, A, that is wrong nearly everywhere, until he has slipped far enough down for it to be right
+# plan: 0 fridge hum, the boat's A; 3.5 the whale, bassoon, A minor; 9.5 slip: G# minor, he rests, piano; 18.2 slip: G minor; 21 slip: F# minor; 27 slip: F minor; 33 E minor, tired, in crumbs; 39 nothing but the A; 44.5 the pull, faster and faster; 45.8 clack: D major; now both have the tune, in tenths, and the fifth beat holds; 56 two steps of the bass
+# tune: heave (long, short, long), stand; and slip
+key A minor
+transpose 1
+meter 5/4
+tempo 100
+start 0.5
+hit 9.5 = 4.1
+hit 18.2 = 7.1
+hit 33.0 = 12.1
+hit 45.8 = 16.1
+chords: | Am | Am | Dm6 | G#m | C#m6 | G#m | Gm | F#m | F#m | Fm | Bbm6 | Em | Em | Cmaj7 | A7 | D | D | G6 | D |
+r: mf | zh ( A2q. C3e E3q' ) | ( A2q. C3e E3q ) E3q' zq | ( F3q. E3e D3q ) B2q' ( C3e B2e* ) | B2q' zh zh | Z | ( B2q. D#3e G#3q ) G#3q' ( G#3e G3e* ) | ( G3q. F3e D3q ) Bb2q' ( Bb2e A2e ) | A2q' zh zh | ( C#3q. F#3e A3q ) A3q' ( A3e Ab3e* ) | ( Ab3q. G3e F3q ) C3q' zq | zh zq zq ( F3e E3e* ) | dim E3q' zq G3q' zh | mp zq B2q' zq zh | Z | cresc zh zq ( A2e C#3e ) ( E3s G3s G#3s A3s ) |
+r: mf | D4q'> zq mp ( F#3q. E3e D3q ) | ( D3q. F#3e A3q ) A3q' ( F#3e A3e ) | ( B3q. A3e G3q ) E3q' ( F#3e E3e ) | p D3q' zq zq zh |
+f: p | A5e' A5e' zq zh. | zh zq zq A5e' A5e' | Z | zq A5e' A5e' zq zh | zh. zq A5e' A5e' | Z | zq zq zq A5e' A5e' zq | zq ( A5e G#5e A5q ) zh | zh. zq A5q' | zq zq zq A5e' A5e' zq | zq A5e' A5e' zh. | zq A5e' A5e' zh A5q' | zh zq A5e' A5e' zq | zq ( A5q. G5e A5q ) zq | cresc A5q' zq A5e' A5e' A5e' A5e' ( D6s C#6s C6s B5s ) |
+f: mf | A5q'> zq f ( A4q. G4e F#4q ) | ( F#4q. A4e D5q ) C#5q' ( A4e C#5e ) | ( D5q. C#5e B4q ) G4q' ( A4e G4e ) | p F#4q' zq zq zh |
+p: p | [C4 E4]h. zh | zq [C4 E4]e' ze zq [C4 E4]e' ze zq | zq [F4 A4]e' ze zq [D4 F4]q' zq | mp ( G#4q. B4e D#5q ) D#5q' zq | ( E5q. D#5e C#5q ) A#4q' ( B4e A#4e ) | p zq [B3 D#4]e' ze zq [B3 D#4]e' ze zq | zq [D4 Bb4]e' ze zq [D4 G4]q' zq | mp ( F#4q. A4e C#5q ) C#5q' ( D5e C#5e ) | p zq [C#4 F#4]e' ze zq [C#4 F#4]e' ze zq | zq [C4 Ab4]e' ze zq [Ab3 F4]q' zq | mp ( Db5q. C5e Bb4q ) G4q' ( F4e E4e* ) | p zq zq zq [G4 B4]e' ze zq | pp zh zq zq [E4 G4]e' ze | [E4 B4]h. zh | cresc [G4 C#5]q' zq [G4 C#5]e' [G4 C#5]e' [G4 E5]e' [G4 E5]e' [G4 A4 E5]e' ze |
+p: mf | [F#4 A4 D5]q'> pp zq ze ( D4e F#4e A4e ) zq | pp ze ( A3e D4e F#4e ) zq ze ( A4e D5e' ) ze | ze ( B3e D4e E4e ) zq ze ( G4e B4e' ) ze | pp ~[A3 D4 F#4]h. zh |
+p2: p | [A2 E3]h. zh | A2h. E2h | D3h. B2q zq | G#2q. D#3e B3q G#3q D#3q | C#3q. G#3e E3q A#2q zq | G#2h. D#3h | G2h. D3h | F#2q. C#3e A3q F#3q zq | F#2h. C#3h | F2h. C3h | Bb2q. F3e Db3q G2q zq | E2h. zh | E2h. zh | [C2 G2]h. zh | A1q' zq A2q' G2q' E2q' |
+p2: mf | [D2 A2]q'> zq zq zh | pp D2q. A2e F#3q A2q D3q | G2q. D3e B3q E2q A2q | [D2 A2]h. zh |
+b: p | A1q' zq zq zh | A1q' zq E2q' zq zq | D2q' zq F2q' B1q' zq | G#1q' zq zq D#2q' zq | C#2q' zq E2q' zq zq | G#1q' zq B1q' D#2q' zq | G1q' zq Bb1q' D2q' zq | F#1q' zq zq C#2q' zq | F#1q' zq A1q' C#2q' zq | F1q' zq Ab1q' C2q' zq | Bb1q' zq zq zq zq | E1q' zq zq zh | Z2 | zq zq A1q' B1q' C#2q' |
+b: mp | D2q'> p zq zq A1q' zq | D2q' zq F#2q' A1q' D2q' | G1q' zq B1q' E2q' A1q' | zq A1q' D2q' zh |
+# heard: something heavy heaves itself along and slips, again and again, gives up; then a pull, a clack, and two are together

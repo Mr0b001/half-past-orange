@@ -1,0 +1,23 @@
+# idea: for a hundred years the bronze poet has had a line that lacks its last note; people hurry past, one man comes back and puts the note where it belongs
+# plan: 0 bassoon, E minor, the line, twice, always stopping one step above home, rain in single drops; 18.4 the stranger whistles it in passing, does not finish it either; 22.9 he stops, only the poet's two last notes; 27 he turns back and climbs, flute, step by step; 36.9 the missing E, and it is E major; the line goes to its end; 50 he walks off whistling; 55 one cold sigh, home
+# tune: an arm stretched out: a sixth up, a long lean, small steps back, and a hole where the last note should be
+key E minor
+meter 3/4
+tempo 80
+start 0.5
+hit 22.9 = 11.1
+hit 36.9 = 17.1
+ped bar
+chords: | Em | Am6 | Am7 | G | C | Am | F#m7b5 | B7 | G | D7 | B7 | B7 | Em/G | Am6 | Am/C | B7 | E | E6 | F#m7 | C#m | F#m7 B7 B7 | E | E/G# | Am6 | E |
+# the poet
+r: mf | ( E3q C4q. B3e | A3e G3e A3q ) F#3q' | ( E3q D4q. C4e | B3q. A3e B3q' ) | ( G3q E4q. D4e | C4e B3e C4q ) A3q' | dim ( F#3e G3e A3q. G3e | F#3h ) zq | Z2 | p zq ( G3q F#3q_ | F#3q ) zh | Z4 |
+r: mp | E3h zq | ( E3q C#4q. B3e | A3e G#3e A3q ) F#3q' | mf ( G#3q E4q. D#4e | C#4e B3e A3q F#3q | E3h ) zq | Z | p ( C4q. B3e A3q | G#3h. ) |
+# the stranger
+f: mp | Z8 | ze ( G4e E5q. D5e | C5e B4e C5q ) A4q' | Z2 | p ( E4q C5q. B4e | A4e G4e A4q ) F#4q' | cresc ( F#4e G4e A4q. B4e | C5e D5e D#5q ) zq |
+f: p | ( E5h B4q' ) | Z | zh ( C#5e E5e | B4q' ) zh | zh ( C#5e D#5e | E5q' ) zh | mp ze ( G#4e E5q. D#5e | C5e B4e A4q' ) zq | Z |
+p: pp | zh ze B5e' | zq [E4 C5]q' ze E5e' | zh ( G5e E5e ) | zq [D4 G4]q' ze B5e' | ze G5e' zh | zq [E4 A4]q' ( C6e A5e ) | zh ze E5e' | zq ( D#5e F#5e B5q' ) |
+p: p | zq [B3 D4]q' ze [B3 D4]e' | zq [C4 F#4]q' zq | B5q' zh | zh ze F#5e' | pp zq ( G3e B3e E4q' ) | zq ( A3e C4e E4q' ) | zq [C4 E4]q ze E4e | zq [A3 D#4]q ( F#5e A5e ) |
+p: pp | ~[E4 G#4 B4]h. | ze G#5e' zh | zq [E4 A4]q' ze C#6e' | zh ( G#5e E5e ) | zq [E4 A4]q' [D#4 A4]q' | ze ( B4e E5e G#5e B5q' ) | zq [B3 E4]q' zq | zh ze C6e' | ~[E4 B4 E5]h. |
+p2: p | E2q ( B2e E3e ) zq | A1q. E2e C3q' | A1q ( G2e C3e E3q' ) | G1q. D2e B2q' | C2q ( G2e C3e E3q' ) | A1q. E2e C3q' | F#2q ( C3e E3e ) zq | B1q F#2q' zq | mp G2q' D3q' B2q' | D2q' A2q' D3q' | pp B1h. | Z |
+p2: p | G2h. | A2h E2q | C3h A2q | B2h B1q | pp [E2 B2]h. | p E2q ( B2e E3e ) zq | F#2q. C#3e zq | C#2q ( G#2e C#3e E3q' ) | F#2q A2q B2q | E2q. B2e E3q' | G#2q' B2q' zq | A1q E2q' zq | [E2 B2]h. |
+# heard: somebody in bronze says one sentence without its end, steps go by, one comes back, climbs, and gives him the last note

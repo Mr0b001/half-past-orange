@@ -1,0 +1,18 @@
+# idea: the whole household has rehearsed for a catastrophe on tiptoe; the bell says one word and then everybody would really like to go on dancing
+# plan: 0 tiptoe swing, tune in the piano, cello whispers behind the door; 14 the one stroke; 18 the relief: cello sings the same tune in G, wide and warm; 36 a cautious look: again?; 41 the tune an octave higher over the cello, a bedtime swing; 54 E flat major, asleep
+# tune: three tiptoes up a chord and a long lean on the wrong neighbour that slides home late
+key E minor
+meter 4/4
+tempo 107
+swing .64
+start 0.5
+transpose -1
+hit 14.0 = 7.1
+chords: | Em | Em | Am6 | B7 | C7 | B7 | Em | N | G | Em7 | Am7 | D7 | G | B7/F# | Em | C | F#m7b5 | B7 | Em | Cmaj7 | Am6 | C7 B7 | Em C7 | B7 | E |
+p: mp | ze B3e' E4e' G4e' ( A#4q.* B4e_ | B4q' ) zq zh | ze C4e' E4e' A4e' ( D#5q.* C5e | B4q' ) zq zh | cresc ze G4e' Bb4e' C5e' ( Eb5q.* E5e_ | E5e D#5e ) zq [A3 D#4]q' zq | f [E3 B3 E4]q'> zh. | Z |
+p: p | zq [G3 B3 D4]q' ze [G3 B3]e' zq | zq [G3 D4]q' zq ( G4e B4e | D5q' ) [G3 C4 E4]q' ze [G3 C4]e' zq | zq [F#3 C4]q' ze ( A4e C5e D5e ) | zq [G3 B3 D4]q' ze [G3 B3 D4]e' zq | zq [A3 D#4]q' ze ( D#5e C#5e B4e ) | zq [G3 B3 E4]q' ze [G3 B3]e' zq | ze ( E5e G5e E5e C5q ) [G3 C4]q' | mp ze A3e' C4e' E4e' ( G4q.* F#4e_ | F#4q' ) zq [A4 D#5]e' [A4 D#5]e' zq |
+p: mf | ze B4e' E5e' G5e' ( A#5q.* B5e_ | B5q G5e E5e ) B4q' zq | ze C5e' E5e' A5e' ( G5q. F#5e | E5e C5e Bb4e G4e ) ( A4e B4e D#5q' ) | p zq [G3 B3 E4]q' ze [G3 Bb3 E4]e' zq | zq [A3 D#4]q' zh | ~[G#3 E4 G#4 C#5]q zh. |
+p2: p | E2q' zq B2q' zq | E2q' zq G2q' G#2q' | A2q' zq C3q' zq | B2q' F#2q' B1q' zq | C2q' G2q' Bb2q' G2q' | B1q' F#2q' A2q' zq | [E1 E2]h.> zq | Z | G2q D3q F#2q D3q | E2q B2q D3q B2q | A2q E3q G2q E3q | F#2q C3q D2q F#2q | G2q D3q B2q G2q | F#2q D#3q B2q A2q |
+p2: p | G2q E3q E2q G2q | C2q G2q E3q zq | F#2q' zq C3q' zq | B1q' zq B2q' zq | E2q B2q G3q B2q | C2q G2q E3q G2q | A1q E2q F#2q C3q | C2q G2q B1q F#2q | E2q' zq C2q' zq | B1q' F#2q' B2q' zq | [E2 B2]q zh. |
+s: p | Z | zh ( E3e G3e F#3q ) | Z | zh ( D#3e F#3e A3q ) | cresc zh ( G3q. Bb3e | A3h ) zh | Z | pp zh zq ( A3e B3e | mf D4e G4q F#4e_ F#4q. E4e | D4h ) zq ( B3e D4e | E4e G4q E4e_ E4q D4e C4e | B3q. A3e F#3h ) | ze ( B3e D4e G4e B4q. A4e | F#4h D#4q ) B3q | ( G4e B4q G4e_ G4q F#4e E4e | C4h. ) zq |
+s: p | Z | zh zq ( B3e C4e | B3h ) ( G3q. F#3e | E3q. G3e B3h ) | ( C4q. B3e A3q F#3q | G3h F#3h ) | mp ze B2e' E3e' G3e' ( A#3q.* B3e_ | B3q' ) zq ( D#3e F#3e A3q | G#3q ) zh. |

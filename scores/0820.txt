@@ -1,0 +1,26 @@
+# idea: asleep, the tune is a slow dream that starts in the middle; awake, it is the same tune with its shirt on back to front, chased by a bass that has been up for hours
+# plan: 0 piano dreams, swing without a pulse, the alarm says octaves; 13.3 he sits up; 15 the bass starts walking; 19 run: the tune in tempo; 24 dressing, holes; 32 run in D minor, wrong key; 38.5 out of the door, the top; 45 an empty room; 47.5 back for the board; 51.4 gone; 54 the dream's first bar, nobody in it
+# tune: a falling third and a jump of a fifth, three lazy steps down
+key B minor
+meter 4/4
+tempo 120
+swing .64
+start 0.4
+hit 13.3 = 7.3
+hit 18.9 = 10.1
+hit 32.0 = 17.1
+hit 38.5 = 20.1
+hit 47.5 = 24.3
+hit 51.4 = 26.3
+ped none
+chords: | Bm | A | G | F#7 | Bm | A | G F#7 | Bm | F#7 | Bm | A | G | F#7 | Em7 | A7 | F#7 | Dm | C | Bb A7 | Bm | A | G | F#7 | N | Em7 | F#7 | Bm | N |
+p: p | ( D5e C#5e B4q ) zq ( F#4e B4e ) | ( C#5h E4q ) zq | ( D5e C#5e B4q ) zq ( G4e B4e ) | ( A#4h C#5q ) zq | ( F#5q. E5e D5q B4q ) | ( C#5h A4q ) zq | ( B4q G4q ) mf [E4 F#4 A#4]q'> zq | Z | p zh ( F#4e G4e A#4e C#5e ) |
+p: mf | D5e B4e' F#5q'> ( E5e D5e ) B4q' | ( C#5e D5e E5e A4e ) C#5q'> zq | B4e D5e' G5q'> ( F#5e D5e ) B4q' | ( A#4e C#5e E5e G5e ) F#5q'> zq | zq ( G5e E5e ) D5q' B4q' | zq ( G5e E5e ) C#5q' ze A4e' | zq ( E5e C#5e ) A#4e' zq. |
+p: f | F5e D5e' A5q'> ( G5e F5e ) D5q' | ( E5e G5e C6e G5e ) E5q' zq | D5e F5e' Bb5q'> ( A5e G5e ) C#5q' | D6e B5e' F#6q'> ( E6e D6e ) B5q' | ( C#6e E6e A5e C#6e ) E5q'> zq | dim ( B5e G5e D5e B4e ) G4q' zq | p A#4q' zq zh | Z |
+p: mf | ( G4e B4e E5e G5e ) F#5q' E5q' | ( C#5e E5e A#4e C#5e ) f [A#4 E5 F#5]q'> zq | mf D5e B4e' F#5q'> zh | pp ( D5q C#5q B4h ) |
+p2: pp | B2w | A2w | G2w | F#2w | B2w | A2w | G2h mf F#2q' zq | p zh zq [A3 D4]q' | zq [A#3 E4]q' zh |
+p2: p | zq [F#3 A3 D4]q' zq ze [F#3 A3 D4]e' | zq [E3 A3 C#4]q' zh | zq. [G3 B3 D4]e' zq [G3 B3]q' | zq [E3 A#3 C#4]q' zh | [G3 B3 D4]q' zq. [G3 B3 D4]e' zq | [G3 C#4]q' zq zq [G3 C#4]q' | [E3 A#3 C#4]q' zq zh |
+p2: mp | zq [F3 A3 D4]q' zq ze [F3 A3 D4]e' | zq [E3 G3 C4]q' zh | zq [F3 Bb3 D4]q' zq [G3 C#4]q' | zq [F#3 B3 D4]q' ze [F#3 B3 D4]q.' | zq [E3 A3 C#4]q' zh | zq. [G3 B3 D4]e' zh | p [E3 A#3]q' zq zh | Z | zq [G3 B3 D4]q' zh | zq [E3 A#3]q' zh | zq [F#3 B3 D4]q' zh | Z |
+b: mp | Z7 | B1q D2q F#2q D2q | F#2q E2q C#2q A#1q | B1q D2q F#2q B2q | A2q G2q E2q C#2q | G2q B2q D3q B2q | F#2q A#2q C#3q F#2q | E2q G2q zq B2q | A2q zq E2q C#2q | F#2q zq C#2q F#2q |
+b: mf | D2q F2q A2q D3q | C3q Bb2q G2q E2q | Bb2q F2q A2q C#3q | B2q F#2q D2q B1q | A1q C#2q E2q A2q | G2q D2q B1q G1q | p F#1q zq zh | Z | mf E2q G2q B2q E3q | C#3q A#2q F#2q> zq | B1q zq zh | Z |
+v: mp | Z2 | B4s' B5s' zq. zh | Z | B4s' B5s' B4s' B5s' zq zh | Z | zh f B4s' B5s' zq. | Z2 | mp Z3 | zh zq A#5e' C#6e' | Z2 | zh zq C#5e' E5e' | Z2 | Z2 | zh zq A5e' C#6e' | Z | p zq B4s' B5s' zq. zq | zh mf B4s' B5s'> ze zq | Z | zh A#5q'> zq | zh p B5e' F#5e' zq | Z |

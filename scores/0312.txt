@@ -1,0 +1,15 @@
+# idea: after every deal the owl hoots twice, that is its whole job; exactly once it has to look away, and then she wins and it is her bassoon that hoots
+# plan: 0 bassoon deals, two flicks and a slip, owl in the gap; 20 she looks round: her knock, no hoot, again; 25 the seven slides in semitones; 30 victory in F: flute has the tune, bassoon hoots; 42 trouble in the bass; 45 a new deal, both at once; 54 the owl has the last word
+# tune: two short flicks, a hole, a leap that slides back; two short steps to finish
+key A minor
+meter 4/4
+tempo 98
+start 0.5
+transpose -1
+hit 25.0 = 11.1
+chords: | Am | Am | E7/G# | E7 | Am/C | Dm | E7 | Am | N | N | N | C7 | F | F/A | C7 | F | Bbmaj7 | E7 | Am | Am | E7/G# | F E7 | Am |
+r: mf | A3e' C4e' ze E4e ( D4q.* B3e | C4q' ) A3q' zh | G#3e' B3e' ze D4e ( C4q.* A3e | B3q' ) E3q' zh | A3e' C4e' ze E4e ( G4q.* E4e | F4q' ) D4q' zh | ( D4q. C4e B3e A3e G#3q | A3q' ) zq zh | E3e' zq. zh | E3e' zq. zq p E3e' ze |
+r: p | ( C4e C#4e D4e D#4e E4q ) zq | Z | Z | zh mp C4e' ( A3q. ) | Z | zh C4e' ( A3q. ) | ( D4q. C4e Bb3e A3e F3q ) | ( G#3q E3h ) zq | mf A3e' C4e' ze E4e ( D4q.* B3e | C4q' ) A3q' zh | G#3e' B3e' ze D4e ( C4q.* A3e | A3q' ) C4q' ( B3q* G#3q | A3q' ) zq zh |
+f: mp | Z | zh E5e' ( C5q. ) | Z | zh E5e' ( B4q. ) | Z | zh F5e' ( D5q. ) | Z | zh E5e' ( C5q. ) | zh E5e' ( C5q. ) | Z2 | zh zq ( C5e E5e ) | mf F5e' A5e' ze C6e ( Bb5q. G5e | A5q' ) F5q' zh | E5e' G5e' ze Bb5e ( A5q. F5e | G5q' ) F5q' zh | ( F5q. E5e D5e C5e A4q | G#4h ) zh | Z | zh E5e' ( C5q. ) | ( E5q. D5e E5h ) | ( F5q' ) A5q' ( G#5q E5q ) | zh E5e' ( C5q. ) |
+p: p | zq [C4 E4]q' zh | zq [C4 E4]q' zh | zq [B3 E4]q' zh | zq [B3 D4]q' zh | zq [E4 A4]q' zh | zq [D4 A4]q' zh | zq [B3 E4]q' zq [B3 D4]q' | zq [C4 E4]q' zh | Z | Z | Z | zh pp [Bb3 E4]q' [Bb3 E4]q' | p zq [C4 F4]q' zq [Bb3 E4]q' | zq [C4 F4]q' zh | zq [Bb3 E4]q' zq [C4 E4]q' | zq [A3 C4]q' zh | [A3 D4]h. zq | [B3 D4]h. zq | zq [E4 A4]q' zq [E4 G#4]q' | zq [E4 A4]q' zh | zq [B3 E4]q' zq [B3 E4]q' | [C4 F4]q' zq [B3 D4]q' zq | [C4 E4]q' zq zh |
+p2: p | A2q' zq E2q' zq | A2q' zq zh | G#2q' zq E2q' zq | E2q' zq zh | C3q' zq A2q' zq | D3q' zq zq A2q' | E2q' zq E2q' zq | A2q' zq zh | Z | Z | Z | C3q' zq C2q' zq | F2q' zq C3q' zq | A2q' zq zq F2q' | C3q' zq G2q' zq | F2q' zq zh | ( Bb2h A2h | G#2h E2h ) | A2q' zq E2q' zq | A2q' zq C3q' A2q' | G#2q' zq E2q' zq | F2q' zq E2q' zq | A2q' zq A1q' zq |

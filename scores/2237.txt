@@ -1,0 +1,23 @@
+# idea: whatever she does, the water writes it down in light, a moment late: first a footprint after every phrase, and when she lies still on her back, the glow follows every single note, like an outline
+# plan: 0 flute, barefoot barcarolle, F minor; prints in the kalimba after each line; 19.6 the kick lands on the next note of the tune: E major, one spray, a few stars fall; 28 she wades deeper, the bass sinks, tune low; 33 only the dark water; 35.4 floating, F major: the tune again, the kalimba an eighth behind and an octave below; 47 a dolphin signs in the left hand; 53 the glow is still there when she is not
+# tune: a rocking step over and back, down to the foot, and stand; then the arm goes up
+key F minor
+meter 6/8
+tempo 78
+start 0.5
+hit 19.6 = 9.1
+hit 35.4 = 16.1
+chords: | Fm | Fm | Bbm7 | Gm7b5 | Ab | Dbmaj7 | C7 | C7 | E | C#m | A | Gm7b5 | C7b9 | Bbm6/Db | C7 | F | F | Bbmaj7 | C7 | F/A | Dbmaj7 | C7b9 | F | F |
+f: mf | ( C5q Db5e C5q Ab4e | F4q. ) zq F4e | ( Db5q Eb5e Db5q Bb4e | G4q. ) zq G4e | cresc ( C5q Eb5e Ab5q G5e ) | ( F5q. Eb5q Db5e ) | dim ( C5q Bb4e G4q E4e | G4q. ) zq. |
+f: mp | ( B5q. G#5q F#5e | E5q. ) zq C#5e | ( E5q F#5e E5q C#5e ) | dim ( Db5q. Bb4q G4e ) | p ( C5q Db5e C5q G4e | F4q. ) zq. | Z |
+f: mp | ( C5q D5e C5q A4e | F4q. ) zq F4e | ( D5q E5e D5q Bb4e | G4q. ) zq G4e | cresc ( C5q F5e A5q G5e ) | ( F5q. Eb5q Db5e ) | dim ( C5q Db5e Bb4q G4e ) | p ( C5q D5e C5q' ) ze | Z |
+k: p | Z | zq. ( C5e' Ab4e' ) ze | Z | zq. ( Db5e' Bb4e' ) ze | Z | zq. ze ( Ab4e' F4e' ) | Z | zq. ( Bb4e' G4e' ) ze | Z | zq. ( B4e' G#4e' ) ze | Z | zq. ze ( Bb4e' F4e' ) | Z | zq. ( Db4e' Bb3e' ) ze | zq. ze G3e' ze |
+k: p | ze C4e' ze D4e' C4e' ze | A3e' ze F3e' zq. | ze D4e' ze E4e' D4e' ze | Bb3e' ze G3e' zq. | ze C4e' ze F4e' A4e' ze | G4e'* ze F4e' ze Eb4e' ze | ze C4e' ze Db4e' Bb3e' ze | ze C4e' ze D4e' C4e' ze | pp ze C5e' ze D5e' C5e' ze |
+p: pp | zq. zq [Ab3 C4]e' | ze [Ab3 C4]e' ze zq. | zq. zq [Ab3 Db4]e' | ze [Bb3 Db4]e' ze zq. | zq. zq [C4 Eb4]e' | ( Ab4e F4e C4e ) zq. | zq. zq [Bb3 E4]e' | ze [Bb3 E4]e' ze zq. |
+p: p | ( E4s B4s E5s G#5s B5s E6s ) zq. | pp zq. zq ( G#5e | E5e C#5e A4e ) zq. | zq. zq [Bb3 F4]e' | ze [Bb3 E4]e' ze zq. | ze [Bb3 Db4]e' ze zq. | ( Bb3e E4e Db4e Bb3q. ) |
+p: pp | ~[A3 C4 F4]q. zq. | zq. ( C5e A4e C5e ) | ~[A3 D4 F4]q. zq. | zq. ( E5e C5e Bb4e ) | ~[C4 F4]q. zq. | zq. ze ( Ab4e F4e ) | ~[Bb3 E4]q. zq. | zq. [A3 F4]q. | Z |
+p2: p | F2e C3e Ab3e zq C3e | F2e C3e F3e Ab3q. | Bb1e F2e Db3e zq F3e | G2e Db3e F3e Bb2q. | Ab2e Eb3e Ab3e zq Eb3e | Db2e Ab2e F3e Ab3q. | C2e G2e E3e zq G3e | C3e G2e E2e C2q. |
+p2: p | E2q. B2q G#3e | C#2e G#2e E3e G#3q. | A2e E3e A3e zq E3e | G2e Db3e F3e Bb3q. | C2e G2e E3e zq G2e | Db2e F2e Bb2e G2q. | dim C2q. ( G1q C2e ) |
+p2: pp | F1e C2e A2e F3q. | F2e C3e A3e zq C3e | Bb1e F2e D3e Bb3q. | C2e G2e E3e zq G3e | A1e F2e C3e A3q. | p ( Db2s Ab2s Db3s F3s Ab3s C4s F4q' ) ze | pp C2e G2e Db3e zq G2e | F2e C3e A3e zq. | [F1 C2]q. zq. |
+g: pp | Z9 | ze B6e' zq G#6e' ze | zq E6e' zq. | Z13 |
+# heard: a slow walk by black water, light after every step, a splash of stars, then somebody floats and glows

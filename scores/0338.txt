@@ -1,0 +1,21 @@
+# idea: they sing in their sleep; he hangs on to the end of her lines, and the teeth click on the off-beat, and after fifty-one years the click is the best part of the song
+# plan: 0 the clicks without a tune; 5 her song, his echo under the last note; 28 his verse, a third away in E flat, now she echoes; 45.8 a hand: chattering, nothing; 50 the song again, half asleep, minor four; 55 a chord that belongs to neither
+# tune: a long high fifth that rolls off to the tonic in two swinging steps; the next line starts a step higher
+key G major
+transpose -1
+meter 4/4
+tempo 102
+swing .64
+start 0.5
+hit 45.8 = 20.1
+hit 53.0 = 23.1
+ped beat
+chords: | G6 | G6 | G6 | E7 | Am7 | D7 | G6 | G7 | C | Cm6 | G/D | E7 | A7 D7 | G6 | Eb | C7 | Fm7 | Bb7 | D7 | N | N | G6 | Cm6 | Ebmaj7 |
+f: mf | Z2 | ( D5q. B4e ) G4q' zq | ( E5q. D5e ) B4q' G#4q' | ( C5e E5e A5q. ) G5e E5q' | ( F#5q. E5e ) C5q' zq | ( D5q. B4e ) G4q' zq | ( F5q. D5e ) B4q' zq | ( E5e G5e C6q. ) B5e A5q' | ( G5q Eb5q C5h ) | ( B4q. D5e ) G5q' zq | ( G#5q. F5e ) E5q' zq | ( C#5q E5q ) ( F#5e D5e C5q ) | G4q' zh. |
+f: mp | zh zq ( Eb5e G5e ) | zh zq ( G5e Bb5e ) | zh ( C6q Ab5q ) | ( Bb5q. Ab5e F5h ) | F#5q' zh. | Z2 | p ( D5q. B4e ) G4q' zq | ( Eb5h D5h ) | D5w |
+s: mp | Z2 | zh zq ( B3e G3e ) | zh ( D4q B3q ) | zq ( C4q. B3e A3q ) | ( D4h. ) ( F#4e D4e ) | zh zq ( B3e G3e ) | zh ( D4q F4q ) | ( E4h. G4q ) | ( Eb4h A3h ) | zh zq ( B3e D4e ) | zh ( B3q D4q ) | ( C#4h D4h ) | B3q' zq ( D4q. F4e ) |
+s: mf | ( G4q. Eb4e ) Bb3q' zq | ( Bb4q. G4e ) E4q' zq | ( Ab4q. G4e F4q Eb4q ) | ( D4q. F4e Bb4h ) | ( A4q. F#4e D4q ) zq | Z2 | p zh zq ( B3e G3e ) | ( C4h A3h ) | Bb3w |
+p: mp | zq [E4 B4]e' [E4 B4]e' zq [E4 B4]q' | zq [E4 B4]e' [E4 B4]e' zq [E4 B4]q'> | p zq [B3 E4]q' zq [B3 E4]q' | zq [B3 D4]q' ze [B3 D4]e' zq | zq [C4 E4]q' zq [C4 G4]q' | zq [C4 F#4]e' [C4 F#4]e' zq [C4 F#4]q' | zq [B3 E4]q' zq [B3 E4]q' | zq [B3 F4]q' ze [B3 F4]e' zq | zq [E4 G4]q' zq [E4 G4]q' | [Eb4 G4]q' zq [Eb4 A4]q' zq | zq [B3 D4]q' zq [B3 G4]q' | zq [D4 G#4]e' [D4 G#4]e' zq [D4 G#4]q' | zq [C#4 G4]q' zq [C4 F#4]q' | zq [E4 B4]e' [E4 B4]e' zq [E4 B4]q' |
+p: p | zq [Eb4 G4]q' zq [Eb4 Bb4]q' | zq [E4 Bb4]q' ze [E4 Bb4]e' zq | zq [Eb4 Ab4 C5]q' zq [Eb4 Ab4 C5]q' | zq [D4 Ab4]e' [D4 Ab4]e' zq [D4 Ab4]q' | zq [C4 F#4]e' [C4 F#4]e' zq [C4 F#4]e' [C4 F#4]e' | mf [E4 B4]e' [E4 B4]e' ze [E4 B4]e' ze [E4 B4]e' [E4 B4]e' ze | Z | pp zq [B3 E4]q' zq [B3 E4]q' | zq [Eb4 G4]q' zh | ~[G3 Bb3 D4 G4]w |
+p2: p | G2q' zq D2q' zq | G2q' zq D2q' zq | G2q' zq D3q' zq | E2q' zq B2q' zq | A2q' zq E2q' G2q' | D3q' zq A2q' F#2q' | G2q' zq D3q' zq | G2q' F2q' D2q' B1q' | C2q' E2q' G2q' zq | C3q' zq Eb2q' zq | D2q' zq D3q' zq | E2q' zq B2q' zq | A2q' zq D2q' zq | G2q' D2q' G2q' zq |
+p2: p | Eb2q' zq Bb2q' zq | C3q' zq G2q' zq | F2q' zq C3q' zq | Bb2q' zq F2q' zq | D3q' zq D2q' zq | Z2 | G2q' zq D2q' zq | C2h Eb2h | [Eb2 Bb2]w |

@@ -1,0 +1,28 @@
+# idea: everybody runs towards the note of the bell and stops one step short of it: the tune ends on B, always, and the C never comes
+# plan: 0 kalimba whispers the tune over a pumping bass, seven beats, C; 9.8 the piano takes it; 19 a semitone higher in the bass, heavy boots, the others giggle; 28 the lesson stands still: A flat, F minor, D flat, the clock creeps; 40.9 the whole corridor; 51.3 the janitor leans on the door: everything held; the kalimba alone tries once more and stops on B
+# tune: up the chord in seven, a curl, two hops; then higher, and a B that hangs in the air
+key C major
+meter 7/8
+tempo 181
+start 0.5
+hit 40.9 = 36.1
+hit 51.3 = 45.1
+ped half
+chords: | C | F | C | G7 | Am | F | G7 | G7 | C | F | C | G7 | Am | F | G7 | G7 | Db | Gb | Db | Ab7 | Bbm | Gb | Ab7 | Ab7 | Abmaj7 | Abmaj7 | Fm | Fm | Db | Db | Dm7b5 | Dm7b5 | G7 | G7 | G7 | C | F/A | C/G | G7 | Am | F | G7 | G7 | G#dim7 | G7 | G7 | N | N |
+k: mf | C4e E4e G4q ( A4e G4e E4e ) | F4q' A4q' zq. | C4e E4e G4q ( C5e B4e A4e ) | B4q' zq zq. | A4e C5e E5q ( D5e C5e A4e ) | F4q' A4q' zq. | G4e A4e B4q ( D5e C5e D5e ) | B4q' zq zq. |
+k: mp | Z | zh ( C5e A4e F4e ) | Z | zq D4e' F4e' G4q.' | Z | zh ( F4e A4e C5e ) | Z | zq D5q' B4q.' | Z | zh Bb4e' Db5e' ze | Z | zh ( C5e Ab4e Gb4e ) | Z2 | Z | zh Eb5e' C5e' ze |
+k: p | Z | zh ( G4e C5e Eb5e ) | Z | zh ( F4e Ab4e C5e ) | Z4 | cresc G4e A4e B4q zq. | Z | G4e A4e B4q' D5e' F5e' ze |
+k: mf | Z | zh ( C5e A4e F4e ) | Z | zq B4q' ( D5e C5e B4e ) | Z | zh ( C5e A4e F4e ) | Z | zq D5q' F5q.' | zq D5q' F5q.'> | Z2 | p G4e A4e B4q zq. | B4q' zq zq. |
+p: p | Z | zq [F4 C5]q' zq. | zq [E4 G4]q' zq. | zq [F4 B4]q' ( B5e A5e G5e ) | Z | zq [F4 C5]q' ( A5e F5e C5e ) | zq [F4 B4]q' zq. | zq [F4 B4]q' ( D5e E5e F5e ) |
+p: mf | C5e E5e G5q ( A5e G5e E5e ) | F5q' A5q' zq. | C5e E5e G5q ( C6e B5e A5e ) | B5q' zq zq. | A5e C6e E6q ( D6e C6e A5e ) | F5q' A5q' zq. | G5e A5e B5q ( D6e C6e D6e ) | B5q' zq zq. |
+p: p | zq [F4 Ab4]q' zq. | zq [Gb4 Bb4]q' zq Gb5e' | zq [F4 Ab4]q' zq Ab5e' | zq [Gb4 C5]q' zq. | zq [F4 Bb4]q' zq. | zq [Gb4 Bb4]q' ( Db6e Bb5e Gb5e ) | zq [Gb4 C5]q' zq Eb5e' | Z |
+p: mp | ( C5h Eb5q. ) | ( G5q Eb5q C5q. ) | ( Ab4h C5q. ) | F4h zq. | ( F5h Ab5q. ) | ( F5q Db5q Ab4q. ) | ( Ab4h C5q. ) | ( F5q D5q C5q. ) | p zq [F4 B4]q' zq. | zq [F4 B4]q' zq [F4 B4]e' | cresc [F4 B4]q' zq zq. |
+p: f | C5e E5e G5q ( A5e G5e E5e ) | F5q' A5q' zq. | C5e E5e G5q ( C6e B5e A5e ) | B5q' zq zq. | A5e C6e E6q ( D6e C6e A5e ) | F5q' A5q' zq. | G5e A5e B5q ( D6e C6e D6e ) | B5q' zq F6q.' | [B5 D6]q' zq [D6 F6]q.'> | mp ~[F3 B3 D4 G4]h_ [F3 B3 D4 G4]q._ | [F3 B3 D4 G4]h_ [F3 B3 D4 G4]q. | Z2 |
+p2: p | Z16 | Z8 |
+p2: pp | [Ab2 Eb3]h zq. | Z | [F2 C3]h zq. | Z | [Db3 Ab3]h zq. | Z | [D3 Ab3]h zq. | Z | Z3 | Z13 |
+b: mp | C2q' G2q' E2q.' | F2q' zq C2q.' | C2q' G2q' E2q.' | G1q' zq zq. | A1q' E2q' A2q.' | F2q' zq C2q.' | G2q' D2q' B1q.' | G1q' zq D2e' E2e' F2e' |
+b: mp | C2q' zq G2q.' | F2q' C2q' A1q.' | C2q' zq E2q.' | G2q' zq G1q.' | A1q' zq A2q.' | F2q' zq C2q.' | G2q' D2q' B1q.' | G1q' zq A1e' B1e' C2e' |
+# boots
+b: f | Db2e F2e Ab2q ( Bb2e Ab2e F2e ) | Gb2q' Bb2q' zq. | Db2e F2e Ab2q ( Db3e C3e Bb2e ) | C3q' zq zq. | Bb2e Db3e F3q ( Eb3e Db3e Bb2e ) | Gb2q' Bb2q' zq. | Ab2e Bb2e C3q ( Eb3e Db3e Eb3e ) | C3q' zq zq. |
+b: p | Ab1q' zq zq. | Ab1q' zq Ab1q.' | F1q' zq zq. | F1q' zq F1q.' | Db2q' zq zq. | Db2q' zq Db2q.' | D2q' zq zq. | D2q' zq D2q.' | cresc G1q' zq G1q.' | G1q' zq G1q.' | G1q' G1q' A1e' B1e' ze |
+b: mf | C2q' G2q' E2q.' | A2q' F2q' C2q.' | G2q' E2q' C2q.' | G1q' zq D2q.' | A1q' C2q' E2q.' | F2q' zq A2q.' | G2q' F2q' D2q.' | G1q' zq G2q.' | G#1q' zq G#2q.'> | mp G1h_ G1q. | Z3 |

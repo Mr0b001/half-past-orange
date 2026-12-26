@@ -1,0 +1,28 @@
+# idea: she looks for tonight's voice: one sentence, almost all on a single note; first much too important, in the bassoon, then much too cute, in the flute; and the whole time the cello has been humming the right one behind the kitchen door
+# plan: 0 a note, its echo, a beguine in slippers, the cello hums half the sentence; 13 gargle; 18.9 the low voice, F minor down the stairs; 28.1 the high voice, A major; 37.4 the cat judges, both voices quarrel on tiptoe; 46.5 the right voice, cello, everything fits; 55 crisp
+# tune: a gap, one note said five times unevenly, a little lift and a curl home
+key Ab major
+meter 4/4
+tempo 104
+start 0.4
+hit 46.5 = 21.1
+chords: | Ab | Ab | Fm7 | Bbm7 | Eb7 | Edim7 | Edim7 | C7 | Fm | Eb | Db | C7 | A | F#m7 | D | E7 | Db7 | Db7 | Gb7 | Eb7 | Ab | Fm7 | Bbm7 Eb7 | Ab |
+s: p | Z | ze C4e' C4e' C4q C4e' ( Eb4e Db4e ) | ( C4q. Ab3e Eb3q ) zq | ze Db4e' Db4e' Db4q Db4e' ( F4e Eb4e ) | ( Db4q. Bb3e G3h ) | Z2 | zh ( Bb3q G3q | Ab3h ) zh | Z2 | zh ( E3q Bb3q |
+s: p | A3h ) zq ( C#4q | E4h. C#4q | D4h. ) ( B3q | G#3h B3h ) | Z3 | zh ze mp ( Bb3e Db4e G4e ) |
+s: f | ze C4e' C4e' C4q C4e' ( Eb4e Db4e ) | ( C4q. Eb4e Ab4q. ) G4e | ( F4e Db4e ) Bb3q ( Bb3e C4e ) Db4q | C4q' zq [Eb3 C4]q'> zq |
+r: mf | Z | Z | zh zq C3e' C3e' | Z | zh Eb3e' Eb3e' zq | ( Bb2e B2e C3e C#3e ) D3q' zq | Z | zh zq ( G2e E2e ) |
+r: f | ze C3e' C3e' C3q C3e' ( Eb3e Db3e ) | ( Bb2q. G2e Eb2h ) | ze Bb2e' Bb2e' Bb2q Bb2e' ( Db3e C3e ) | ( Bb2q. G2e C2h ) |
+r: p | Z3 | zh zq ( G#2e B2e ) | mp ze B2e' B2e' ze zh | ze B2e' B2e' B2q' ze zq | ze Bb2e' Bb2e' ze Bb2e' ze E2q'> | Z | Z | mp zh ( Ab2q C3q | Db3q' ) zq zh | zh Ab2q'> zq |
+f: mf | Z | Z | zq C5e' C5e' zh | Z | zh zq G5e' G5e' | ( Bb5e3 C#6e3 Bb5e3 C#6e3 Bb5e3 C#6e3 Bb5q' ) zq | ( G5e3 Bb5e3 G5e3 Bb5e3 G5e3 Bb5e3 E5q' ) ( E5e3 G5e3 E5e3 | C5q' ) zh. |
+f: p | Z4 |
+f: mf | ze C#6e' C#6e' C#6q C#6e' ( E6e D6e ) | ( C#6q. A5e F#5q' ) zq | ze D6e' D6e' D6q D6e' ( F#6e E6e ) | ( D6q. B5e G#5q' ) zq | mp zh ze Ab5e' Ab5e' ze | zh ze Cb6e' Cb6e' Cb6e' | Z3 | mp zh ( Eb5q C5q | Bb4q' ) zq ( Db5e Eb5e ) G5q | Ab5q' zq C5q'> zq |
+p: p | Eb5q' zq Eb4q' zq | ze [C4 Eb4]e' zq ze [C4 Eb4]e' zq | ze [C4 Eb4]e' zq ( Ab4e C5e Eb5q ) | ze [Db4 F4]e' zq ze [Db4 F4]e' [Db4 F4]q' | ze [Db4 G4]e' zq ze [Db4 G4]e' [Db4 G4]q' | [Bb3 E4]q' zh. | zh [Bb3 E4]q' zq | mp ( E4e G4e Bb4e C5e ) E5q' zq |
+p: p | ze [Ab3 F4]e' zq ze [Ab3 F4]e' zq | ze [G3 Eb4]e' zq ( Bb4e Eb5e G5q ) | ze [Ab3 F4]e' zq ze [Ab3 F4]e' zq | ze [Bb3 E4]e' zq ( E5e C5e Bb4e G4e ) | ze [C#4 E4]e' zq ze [C#4 E4]e' [C#4 E4]q' | ze [C#4 E4]e' zq ( E4e A4e C#5q ) | ze [D4 F#4]e' zq ze [D4 F#4]e' [D4 F#4]q' | ze [D4 G#4]e' zq ( E4e G#4e B4q ) |
+p: pp | [F4 Cb5]q' zh. | Z | zh zq ( Bb4e E5e ) | mf ( G5q. Eb5e Db5e Bb4e G4e Eb4e ) |
+p: mp | Z | zh ( C5e Eb5e ) Ab5q | Z | [C4 Eb4 Ab4]q' zq [C4 Eb4 Ab4]q'> zq |
+p2: p | Z | Ab2q. Eb3e Ab3q Eb3q | F2q. C3e Ab3q C3q | Bb2q. F3e Ab3q F3q | Eb2q. Bb2e G3q Bb2q | E2q' zh. | E2q' zq G2q' zq | C2q. G2e E3q zq |
+p2: p | F2q. C3e F3q C3q | Eb2q. Bb2e Eb3q Bb2q | Db2q. Ab2e Db3q Ab2q | C2q. G2e C3q zq | A2q. E3e A3q E3q | F#2q. C#3e A3q C#3q | D2q. A2e F#3q A2q | E2q. B2e D3q zq |
+p2: pp | Db2q' zq Ab2q' zq | Db2q' zq Ab2q' ( B2e C3e ) | Gb2q' zq Db3q' zq | p Eb2h zh |
+p2: mp | Ab2q. Eb3e Ab3q Eb3q | F2q. C3e Ab3q C3q | Bb2q. F3e Eb2q Bb2q | Ab2q' Eb2q' [Ab1 Ab2]q'> zq |
+# Kefir judges: three steps and a stop; then he likes the right voice and plays along
+v: p | Z18 | mp ze Db5e' ze Eb5e' ze Db5e' Gb5q'> | Z | p ze [Ab4 C5]e' zq ze [Ab4 C5]e' [Ab4 C5]q' | ze [Ab4 C5]e' zq zh | ze [Ab4 Db5]e' zq [G4 Bb4]q' [G4 Bb4]q' | Z |

@@ -1,0 +1,24 @@
+# idea: a gentleman's chanson loses the same beat again and again; the child frightens the beat back into place, the song may bloom at last, and its very last note is hiccuped away by the strict lady
+# plan: 0 bassoon sings at once, hiccup on the third beat of every second bar, kalimba giggles, piano tuts; 21 the same in F, he is ashamed; 29 everybody holds breath; 34.6 BOO; 37 refrain, bassoon and kalimba together, no gap; 44.9 the last note goes to the piano, hic; 50 again, on another beat; 53 all in unison, eyes on the ceiling; 55.9 hic
+# tune: two notes run up to a long third, a turn, a sigh of three beats; then the hole
+key D major
+meter 4/4
+tempo 96
+start 0.25
+hit 28.7 = 12.3
+hit 34.6 = 15.1
+hit 44.9 = 19.1
+hit 50.4 = 21.2
+hit 55.9 = 23.3
+chords: | D | Em7 | Bm | F#m | G | D/F# | Em7 | A7 | F | Bb | Gm | A7 | A7 | A7 | A7b9 | D | G | Gm6/A | D/A | D/F# | Em7 A7 | N | N |
+r: mf | ( A2e D3e F#3q. E3e F#3e A3e ) | ( G3q. E3e ) C#4g D4e'> ze zq | ( B2e D3e F#3q. E3e D3e F#3e ) | ( A3q. F#3e ) B#3g C#4e'> ze zq | ( D3e G3e B3q. A3e B3e D4e ) | ( A3q. F#3e ) C#4g D4e'> ze zq | ( E3e G3e D4q. B3e G3e E3e ) | ( C#4q. A3e ) D#4g E4e'> ze zq |
+r: mp | ( C3e F3e A3q. G3e A3e C4e ) | ( Bb3q. F3e ) C#4g D4e'> ze zq | ( G3e Bb3e D4q. C4e Bb3e G3e ) | ( A3q. G3e ) D#4g E4e'> ze zq | Z2 | f Bb2q'> zh zq |
+r: mp | zq ( D3e F#3e A3q. D4e ) | ( B3q. A3e G3q D4q ) | ( D4q. Bb3e G3q E3q ) | Z | mp ( A2e D3e F#3q. E3e F#3e A3e ) | G3e' ze zq ( E3q C#3q ) | p ( D3h. A2q ) | D3q zh. |
+k: mp | Z | zh ze E4e' ( G4e E4e ) | Z3 | zh ze F#4e' ( A4e F#4e ) | Z3 | zh ze F4e' ( Bb4e F4e ) | Z2 | p zh ( C#4e E4e G4q ) | Z | f [G4 Bb4]q'> zh mf ( A3e D4e ) |
+k: f | ( F#4q. E4e F#4e A4e D5q ) | ( B4q. A4e G4e B4e D4q ) | ( E4q. D4e E4e G4e C#4q ) | Z | zh. ( D4e F#4e ) | Z | p ( D4h. A3q ) | D4q zh. |
+p: p | zq [F#4 A4]e' zq [F#4 A4]e' zq | Z | zq [D4 F#4]e' zq [D4 F#4]e' zq | zh zq ( C#5e B4e ) | zq ( D5e. B4s G4q ) zq | Z | zq ( E5e. D5s B4q ) zq | zh ze ( G4e C#5e E5e ) |
+p: p | ( F5q. C5e A4q ) zq | Z | zq [G4 Bb4 D5]q' zq [G4 Bb4]q' | zh zq [G4 C#5]q' | pp zq [G4 C#5]q' zh | zq [G4 C#5]e' ze zh | f [C#4 G4 Bb4 E5]q'> zq zh |
+p: p | zq [D4 A4]e' zq [D4 A4]e' zq | ze pp ( D5e B5e G5e D5q ) zq | ze ( D5e Bb5e G5e E5q ) zq | f G#4g A4e'> ze zh. | p zq [F#4 A4]e' zq [F#4 A4]e' zq | zq f G#4g A4e'> ze zh | p ( D5h. A4q ) | zh f G#4g A4e'> ze zq |
+p2: p | D2q F#3q A3q F#3q | E2q G3q B3e' ze zq | B1q F#2q D3q F#3q | F#2q C#3q A3e' ze zq | G2q. D3e B3q D3q | F#2q. D3e A3e' ze zq | E2q. B2e G3q B2q | A2q. E3e G3e' ze zq |
+p2: p | F2q' [C3 A3]q' zq [C3 A3]q' | Bb1q' [F2 D3]q' zh | G2q' [D3 Bb3]q' zq [D3 Bb3]q' | A2q' [E3 C#4]q' zh | pp A1h zh | A1q' zh. | f [A1 A2]q'> zq zh |
+p2: p | D2e A2e F#3e A3e D3q F#3q | G2e D3e B3e D4e G3q D3q | A2e E3e Bb3e E4e G3q E3q | f [A2 F#3]e'> ze p A2q' zq A2q' | F#2q. D3e A3q D3q | E2q zq A2q zq | p ( D3h. A2q ) | D2q zq [D3 F#3]e' ze zq |

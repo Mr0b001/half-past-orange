@@ -1,0 +1,28 @@
+# idea: the herd takes long smooth steps, the stool three little ones for each and is always behind the bar line; the old wardrobe goes back for it, and from then on the three steps sound from inside
+# plan: 0 the herd, habanera, bassoon is the wardrobe, plucked violin the stool; 9 the wide plain, piano sings; 17 the stool later and later; 21 the wardrobe stops, three steps all alone; 23 it walks back, C major, tender; 33.9 the door opens, a run, a jump; 38.5 shut; 41 on, F minor, the steps now sit in the middle of the tune; 55 a knock from inside
+# tune: a long heavy step and a swing of the hips, a fifth up; and after every line tick-tick-tock
+key E minor
+transpose -1
+meter 4/4
+tempo 116
+start 0.5
+hit 21.0 = 11.1
+hit 33.9 = 17.1
+hit 41.0 = 20.1
+chords: | Em | Am7 | G | B7 | Em | A7 | Cmaj7 | B7 | Em | Am6 | N | C | G/B | Am7 | F#m7b5 | B7 | B7 | N | N | Fm | Bbm7 | Ab | C7 | Fm | Db C7 | F |
+r: mf | ( E3q. B3e ) B3q' ( A3e G3e | A3q. C4e A3q' ) zq | ( G3q. D4e ) D4q' ( C4e B3e | B3q. A3e F#3q' ) zq | Z | zh zq ( G3e E3e | C3q' ) zq zh | zh zq ( F#3e D#3e | E3q. B3e ) E4q' ( D4e B3e | C4q. B3e A3q' ) zq |
+r: mp | Z | ( G3q. E4e ) E4q' ( D4e C4e | D4q. B3e G3q' ) zq | ( A3q. E4e ) E4q' ( D4e C4e | C4q. A3e F#3q' ) zq | zh ( B3q A3e F#3e ) | p ( D#3q F#3q ) zh | Z | zh ( E3q G3q ) |
+r: mf | ( F3q. C4e ) C4e3' C4e3' C4e3' ( Bb3e Ab3e | Bb3q. Db4e Bb3q' ) zq | ( Ab3q. Eb4e ) Eb4e3' Eb4e3' Eb4e3' ( Db4e C4e | C4q. Bb3e G3q' ) zq | mp ( F3q. C4e ) F4q' ( Eb4e C4e | Db4q' ) zq ( Bb3e G3e E3q' ) | F3q' zq zh |
+v: mp | Z | zh zq B4e3' B4e3' E5e3' | Z | zh zq B4e3' B4e3' F#5e3' | Z | zh zq C#5e3' C#5e3' G5e3' | Z | zh zq A4e3' A4e3' D#5e3' | zq B4e3' B4e3' E5e3' zh | Z |
+v: p | zq B4e3' B4e3' E5e3' zh | Z | zh zq pp B4e3' B4e3' G5e3' | Z | zh p zq C5e3' C5e3' F#5e3' | zq B4e3' B4e3' D#5e3' zq mp B4e3' B4e3' F#5e3' | zh cresc A4e3' A4e3' B4e3' C5e3' C5e3' D#5e3' | mf F#5e3' F#5e3' A5e3' B5q'> zh | Z |
+v: p | Z | zh zq Bb3e3' Bb3e3' F4e3' | Z | zh zq Bb3e3' Bb3e3' E4e3' | Z | Z | zh pp A3e3' A3e3' C4e3' zq |
+p: p | Z | zq [G4 C5]e' ze [E4 G4]q' zq | zq [G4 B4]e' ze zq [B4 D5]e' ze | zq [A4 D#5]e' ze [F#4 A4]q' zq | mf ( E5q. D5e B4q ) ( G4e A4e | C#5q. B4e A4q' ) zq | ( G4q. C5e E5q ) ( D5e C5e | B4q. D#5e F#5q' ) zq | p zq [G4 B4]e' ze zq [B4 E5]e' ze | zq [F#4 C5]e' ze [E4 A4]q' zq |
+p: pp | Z | zq G4e' C5e' zq E5e' C5e' | zq G4e' B4e' D5q' zq | zq G4e' C5e' zq E5e' G4e' | zq A4e' C5e' E5q' zq | zq F#4e' A4e' zh | [D#4 A4]q ze ( A4e B4q' ) zq | Z | Z |
+p: p | zq [Ab4 C5]e' ze zq [Ab4 C5]e' ze | zq [F4 Ab4]e' ze ( Db5e F5e Ab5q' ) | zq [Ab4 C5]e' ze zq [C5 Eb5]e' ze | zq [G4 Bb4]e' ze ( E5e G5e Bb5q' ) | mp ( F5q. Eb5e C5q ) ( Ab4e Bb4e | Db5q. F4e E4q' ) zq | zq ~[A4 C5]q zh |
+p2: p | Z4 | E3e' ze zq [G3 B3]e' ze zq | E3e' ze zq [G3 C#4]e' ze zq | E3e' ze zq [G3 B3]e' ze zq | D#3e' ze zq [A3 B3]e' ze zq | Z2 |
+p2: pp | Z | C3q' zq G3q' zq | B2q' zq G3q' zq | A2q' zq G3q' zq | F#2q' zq C3q' zq | B2q' zq zh | Z | Z | mp [E2 B2]q'> zq zh |
+p2: p | Z4 | F3e' ze zq [Ab3 C4]e' ze zq | [F3 Ab3]q' zq [E3 Bb3]q' zq | Z |
+b: mf | E2q. B1e E2q' B1q' | A1q. E2e A2q' E2q' | G2q. D2e G2q' D2q' | B1q. F#2e B2q' A2q' | G2q. B1e E2q' B1q' | A1q. E2e C#2q' A1q' | C2q. G2e C2q' E2q' | B1q. F#2e D#2q' B1q' | E2q. B1e E2q' G2q' | A2q. E2e F#2q' zq |
+b: p | Z | Z | Z | A1q. E2e C2q' zq | F#2q. C2e A1q' zq | B1q. F#2e B1q' zq | Z | Z | mp zh E2q' Eb2q' |
+b: mf | F2q. C2e F2q' C2q' | Bb1q. F2e Db2q' Bb1q' | Ab1q. Eb2e Ab2q' Eb2q' | C2q. G2e E2q' C2q' | mp F2q. C2e Ab1q' C2q' | Db2q. Ab1e C2q' zq | F1q' zq zh |
+# heard: something heavy strolls, something small trips behind, the heavy one waits, opens a door, shuts it, and strolls on with a tick-tick-tock in its belly

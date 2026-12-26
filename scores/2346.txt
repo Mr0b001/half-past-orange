@@ -1,0 +1,21 @@
+# idea: the father tells, the child always says the last three notes for him, she knows the story by heart; one evening line stays open, and he has to say them himself, in major, very softly
+# plan: 0 bassoon tells, kalimba shuts the door with three notes, twice; 13.1 page: the wood, E flat minor, tiptoe, the child is quicker than the wolf; 28 the story walks over to her: D major, kalimba sings the tune herself, he only finishes; 41 home again; 47 three notes are missing, breath; 52 he says them
+# tune: a leap of a fifth with a dot, three quick steps and a rest on top, a dotted stair down; three little notes
+key Bb minor
+meter 3/4
+tempo 110
+start 0.5
+hit 13.1 = 9.1
+hit 28.0 = 18.1
+chords: | Bbm | Bbm | F7 | Bbm | Gb | Ebm | F7 | Bbm | Ebm | Ebm | Cb | Cb | Abm6 | Bb7 | Ebm | Edim7 | F7 | D | D | A7 | D | Bm | Em | F7 | F7 | Bbm | Bbm | F7 | N | Gb | Ebm6 | Bb/F | F7 | Bb |
+r: mf | ( Bb2q F3q. Eb3e | F3e Gb3e F3h ) | ( Eb3q. Db3e C3q ) | Z | ( Db3q Bb3q. Ab3e | Gb3e F3e Eb3h ) | ( Eb3q. C3e A2q ) | Z |
+r: pp | Eb3q' Gb3q' zq | ( Bb3q. Ab3e Gb3q ) | Cb3q' Eb3q' zq | ( Gb3q. F3e Eb3q ) | F3q' Ab3q' zq | ( D4q. C4e Ab3q ) | cresc ( Gb3q Bb3q Eb4q ) | ( Db4q Bb3q G3q ) | A2q'> zh |
+r: pp | ( F#3h. | D3h A2q ) | ( C#3h E3q ) | mf F#3e' E3e' D3q' zq | p ( D3h F#3q | G3h B3q ) | ( A3h. | Eb3h C3q ) |
+r: mf | ( Bb2q F3q. Eb3e | F3e Gb3e F3h ) | ( Eb3q. Db3e C3q ) | Z | ( Db3q Bb3q. Ab3e | Gb3e F3e Eb3h ) | dim ( F3q. Eb3e D3q ) | p zh ( D3e C3e | Bb2q' ) zh |
+k: mf | Z3 | Db5e' C5e' Bb4q' zq | Z3 | Db5e' C5e' Bb4q' zq | mf zq zq ( Gb4e Bb4e ) | Eb5q' zq zq | zq zq ( Eb4e Gb4e ) | Cb5q' zq zq | zq zq ( F4e Ab4e ) | D5q' zq ( Bb4e D5e ) | Eb5q' zh | zq Db5e' Bb4e' G4q' | zq C5e' Bb4e' A4q' |
+k: mf | D4q A4q. G4e | A4e B4e A4h | G4q. F#4e E4q | Z | F#4q D5q. C#5e | B4e A4e G4h | A4q. G4e Eb4q | zh zq | p Z | zq zq Db4q | Z | Z6 |
+p: p | zq [Db4 F4]q' zq | zq ( Bb4e Db5e F5q ) | zq [C4 Eb4]q' zq | zh [Db4 F4]q' | zq [Bb3 Gb4]q' zq | zq ( Bb4e Gb4e Eb4q ) | zq [A3 Eb4]q' zq | zh [Db4 F4]q' | zq [Gb3 Bb3]q' [Gb3 Bb3]q' | zq [Gb3 Bb3 Eb4]q' zq | zq [Gb3 Cb4]q' [Gb3 Cb4]q' | zq [Gb3 Cb4 Eb4]q' zq | zq [Ab3 Cb4]q' [Ab3 Cb4]q' | zq [Ab3 D4]q' zq | [Gb4 Bb4]q' zq [Gb4 Bb4]q' | [G4 Bb4]q' zq [G4 Db5]q' | [A3 Eb4]q' zh |
+p: pp | ze F#5e A5e D6e A5q | ze F#5e A5e D6e zq | ze E5e G5e C#6e G5q | ze F#5e A5e D6e zq | ze D5e F#5e B5e F#5q | ze E5e G5e B5e zq | ze Eb5e A5e C6e A5q | ze C5e Eb5e A5e F5q |
+p: p | zq [Db4 F4]q' zq | zq ( Bb4e Db5e F5q ) | zq [C4 Eb4]q' zq | zh pp [Db4 F4]q | zq [Bb3 Gb4]q zq | zq ( C5e Gb4e Eb4q ) | zq [Bb3 D4]q zq | zq [A3 Eb4]q zq | [Bb3 D4 F4]q' zh |
+p2: p | Bb1h F2q | Bb2h zq | A1h F2q | Bb1h zq | Gb1h Db2q | Eb2h zq | F1h C2q | Bb1q F2q Bb1q | Eb2q' zq Bb1q' | Eb2q' zh | Cb2q' zq Gb1q' | Cb2q' zh | Ab1q' zq Eb2q' | Bb1q' zq D2q' | Eb2q' zq Eb2q' | E2q' zq E2q' | F2q' zh |
+p2: pp | [D2 A2]h. | D2h. | [C#2 A2]h. | D2h. | B1h F#2q | E2h B2q | F2h. | F2h C2q | p Bb1h F2q | Bb2h zq | A1h F2q | pp [Bb1 F2]h. | Gb1h Db2q | Eb2h C3q | F2h Bb2q | F2h zq | [Bb1 F2]q' zh |

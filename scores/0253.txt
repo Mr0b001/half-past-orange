@@ -1,0 +1,25 @@
+# idea: his waltz is correct and has no salt in it: not one note outside the scale; he measures two spoons through the wire, spills half, and when the tune comes back it is full of semitones, and that is what they thank him for
+# plan: 0 it rings into a waltz that has already begun; 8.4 accordion, G, plain as bread; 13.2 a pizzicato quack from the receiver, C; they talk; 22.8 he looks for the salt, E minor, piano; 31.2 it trickles, all chords slide by half steps; 37.2 the waltz, salted; 46.8 cake from downstairs, E flat, accordion and quack in tenths; 52.8 home, hung up, click
+# tune: hallo-o, who? then two quick steps and a stamp
+key G major
+transpose -1
+meter 3/4
+tempo 150
+start 1.2
+ped bar
+chords: | G | G | G | G | D7 | D7 | G | G | Am | D7 | C | C | F | G7 | C | Am | D7 | G | Em | Em/D | Cmaj7 | B7 | Em | Am | B7 | E7 | Eb7 | D7 | Db7 | D7 | G | E7 | Am | D7 | C | G/B | A7 | D7 | Eb | Eb/G | Ab | D7 | G | G | Ebm | G |
+a: mf | Z6 | ( D5h B4q | G4q' ) G4e' A4e' B4q' | ( C5h A4q | F#4q' ) F#4e' A4e' D5q' | G4q' zh | zq p ( E5h | F5h. | mf D5q' ) zh | Z | A4e' B4e' C5q' zq | Z | ( B4q. A4e G4q' ) |
+a: p | Z4 | ( G5h E5q | C5q' ) C5e' B4e' A4q' | ( B4h D#5q | E5q' ) zh | Z4 |
+a: mf | ( D5h C#5e D5e | B4q' ) G#4e' A4e' B4q' | ( C5h B4e C5e | A4q' ) F#4e' G#4e' A4q' | cresc ( E5h D#5e E5e | D5q' ) C#5e' D5e' G5q' | ( G5e F#5e E5q. C#5e | D5q' ) zh |
+a: mf | ( Bb4h G4q | Eb4q' ) Eb4e' F4e' G4q' | ( C5h Ab4q | F#4q' ) F#4e' A4e' D5q' | dim ( D5h B4q | G4q' ) zh | Z | p [B3 G4]q' zh |
+v: mp | Z8 | Z | Z | mf G4q' zq E4q' | C4q' C4e' D4e' E4q' | A4q' zq F4q' | D4q' D4e' E4e' F4q' | E4e' F4e' G4q' zq | Z | F#4e' G4e' A4q' D4q' | Z |
+v: p | zh B4q' | G4q' zh | zh G4q' | F#4q' zh | zq B4q' zq | zh E4q' | F#4q' A4q' zq | zq E5e' D5e' zq | zh Db5e' Bb4e' | zq A4e' F#4e' zq | F4e' Ab4e' zh | zq F#4q' zq |
+v: mp | zh B4q' | zh E5e' D5e' | zh A4q' | zh D5e' C5e' | zh G4q' | zh B5e' A5e' | G5q' zq G4q' | A4e' C5e' F#5q' zq |
+v: mf | ( G5q' ) zq Eb5q' | Bb4q' G4e' Ab4e' Bb4q' | Ab5q' zq C5q' | A4q' A4e' C5e' F#5q' | p F5q' zq D5q' | B4q' B4e' C5e' D5q' | Z | D4q' zh |
+p: mp | D5s' E5s' D5s' E5s' D5s' E5s' D5s' E5s' D5e' ze | zq [B3 G4]q' [B3 G4]q' | D5s' E5s' D5s' E5s' D5s' E5s' D5s' E5s' D5e' ze | zq D5s' E5s' D5s' E5s' D5e' ze | p zq [C4 F#4]q' [C4 F#4]q' | zq [C4 F#4]q' zq | zq [B3 D4]q' [B3 D4]q' | zq [B3 D4]q' zq | zq [C4 E4]q' [C4 E4]q' | zq [C4 D4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq [E4 G4]q' zq | zq [F4 A4]q' [F4 A4]q' | zq [F4 B4]q' zq | zq [G4 C5]q' [G4 C5]q' | Z | zq [F#4 C5]q' zq | zq [G4 B4]q' zq |
+p: mp | ( E5h G5q | B5q ) B5e' A5e' F#5q' | ( G5h E5q | D#5q ) D#5e' F#5e' B4q' | p zq ( G4e B4e G4q ) | zq ( E4e A4e E4q ) | zq ( D#4e F#4e A4q ) | pp D6e' ze B5e' C6e' ze G#5e' | ze Bb5e' ze Db6e' Bb5e' ze | C6e' A5e' ze F#5e' ze A5e' | B5e' ze Ab5e' F5e' zq | ze F#5e' D5e' C5e' zq |
+p: p | zq [B3 G4]q' [B3 G4]q' | zq [D4 G#4]q' zq | zq [C4 E4]q' ze [C4 E4]e' | zq [C4 F#4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq [D4 G4]q' zq | zq [C#4 G4]q' [C#4 G4]q' | zq [C4 F#4]q' zq |
+p: p | ze ( G4e Bb4e Eb5e Bb4q ) | ze ( G4e Bb4e Eb5e ) zq | ze ( Ab4e C5e Eb5e C5q ) | zq [F#4 C5]q' zq | zq [G4 B4]q' [G4 B4]q' | zq [G4 B4]q' zq | mp zq Eb5s' Gb5s' Eb5s' Gb5s' Eb5e' ze | p [D4 G4]q' zh |
+b: mp | G2q' zh | D2q' zh | G2q' zh | B1q' zh | D2q' zh | A1q' B1q' C2q' | G1q' zh | G2q' zq F2q' | E2q' zh | D2q' zq D2q' | C2q' zh | G2q' zh | F2q' zq A2q' | G2q' zh | C2q' zh | A1q' E2q' zq | D2q' zh | G2q' zq F#2q' |
+b: p | E2q' zh | D2q' zh | C2q' zq E2q' | B1q' zh | E2q' zq G2q' | A2q' zh | B1q' zq B1q' | E2h zq | Eb2h zq | D2h zq | Db2h zq | D2q' A2q' C3q' |
+b: mp | G2q' zh | E2q' zq G#2q' | A2q' zh | D2q' zq D2q' | C2q' zh | B1q' zq D2q' | A1q' zq C#2q' | D2q' zh | Eb2q' zq Bb2q' | G2q' zh | Ab2q' zq Eb2q' | D2q' zh | G1q' zq D2q' | G2q' zh | Eb2q' zh | G1q' zh |

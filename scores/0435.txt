@@ -1,0 +1,17 @@
+# idea: nobody in this piece plays on the third beat: there is a hole in the groove, cut like a puzzle piece; when the last piece is found it is the highest note and everybody lands on it
+# plan: 0 bass and piano with the hole; 3 kalimba, the tune around it; 13 a short answer; 18 piano higher, F minor, B flat; 33 the thief: kalimba and bass only, A flat seven; 43 everyone holds breath; 47.4 the piece goes in, on three; 55 the third beat has the last word
+# tune: three notes up a chord, a hole, one step lower; then a lazy dotted third down
+key C major
+meter 4/4
+tempo 95
+start 0.5
+transpose -1
+hit 47.4 = 19.1
+chords: | C | C | Am7 | Dm7 | G7 | C/E | F | C7 | F | Fm | Bb7 | A7 | Dm7 | Ab7 | Ab7 | G7sus4 | G7 | N | C | Am7 | Dm7 G7 | C |
+k: mf | Z | ( G3e C4e E4q ) zq D4q | ( C4q. A3e_ A3h ) | ( A3e D4e F4q ) zq E4q | ( D4q. B3e_ B3h ) | Z8 | mp ( Ab3e C4e Eb4q ) zq Gb4q | ( Eb4q. C4e_ C4h ) | Z3 | mf ( G3e C4e E4q ) G4q> D4q | ( C4q. A3e_ A3h ) | ( A3e D4e F4q ) zh | zh E4q' zq |
+p: p | ze [E4 G4]q' zq. [E4 G4]q' | ze [E4 G4]e' zh. | ze [G4 C5]q' zq. [G4 C5]q' | ze [F4 A4]e' zh. | ze [F4 B4]q' zq. ( B4e C5e | mp D5e C5e G4q' ) zq C5q | ( A4q. C5e_ C5h ) |
+p: mf | ( G4e Bb4e E5q ) zq D5q | ( C5q. A4e_ A4h ) | ( Ab4e C5e F5q ) zq Eb5q | ( D5q. Bb4e_ Bb4h ) | ( G4e C#5e E5q ) zq G5q | ( F5q. D5e_ D5h ) | Z | pp ze [Gb4 C5]q' zq. [Gb4 C5]q' | mp ( G4e C5e D5q ) zq F5q | cresc ( D5q. B4e_ B4q ) G4q' | Z |
+p: mf | ( G4e C5e E5q ) G5q> D5q | ( C5q. A4e_ A4q ) ( G4e A4e ) | ( D5e E5e F5q ) B5q> G5q | mp ( E5q. D5e C5q' ) zq |
+p2: p | Z7 | zq [E3 Bb3]q' zh | zq. [C3 A3]e' zh | zq [Ab3 C4]q' zh | zq. [Ab3 D4]e' zh | zq [G3 C#4]q' zh | zq. [F3 A3]e' zh | Z4 | Z | zh [E3 C4]q'> zq | zq. [E3 G3]e' [E3 G3]q' zq | zh [F3 B3]q'> zq | zh [E3 G3]q' zq |
+b: mp | C2q G2q' zq E2q' | C2q G2q' zq G2q' | A2q E2q' zq G2q' | D2q A2q' zq F2q' | G2q D2q' zq B1q' | E2q G2q' zq C2q' | F2q C3q' zq A2q' | C2q G2q' zq E2q' | F2q C2q' zq E2q' | F2q C3q' zq Ab2q' | Bb1q F2q' zq Bb1q' | A1q E2q' zq G2q' | D2q A2q' zq C3q' |
+b: mp | Ab2q Eb2q' zq Gb2q' | Ab1q Eb2q' zq Ab1q' | G1q D2q' zq G2q' | G2q F2q' zq D2q' | G1q' zh. | mf C2q G2q' C3q'> G2q' | A2q E2q' A1q' C2q' | D2q A2q' G2q'> B1q' | C2q' zq C2q'> zq |

@@ -1,0 +1,22 @@
+# idea: in his sleep Teo sings a lullaby and leaves out every last note, because the other one in the bed has it: A; after the fall they have changed places, and now the bass dreams his tune and he snores the A
+# plan: 0 slow swing, bassoon sings, the plucked bass says A where the tune stops; 13 a second verse climbs nearer to the edge; 22.9 it slips, half step by half step, and hits the A by itself; 26.1 a hum in the strings; 29 the bass sings asleep, F and E minor, bassoon on the floor: A; 40 the blanket comes down in soft thirds; 47 both together in tenths, and both say A
+# tune: two lazy steps up to a long note, a lean above it, a sigh, and the last note is somebody else's
+key A major
+meter 4/4
+tempo 75
+swing .62
+start 0.5
+hit 26.1 = 9.1
+chords: | A | E7/A | Bm7 | A/C# | A7 | D | Bm7 E7 | N | A | Fmaj7 | Em7 | Dm6 | Am7 | Bm7 E7 | A | D Dm6 | A |
+r: mp | zq ( E3e F#3e A3q. C#4e | B3h. ) zq | zq ( E3e F#3e B3q. D4e | C#4q. B3e G#3h ) | cresc zq ( A3e B3e C#4q. E4e | mf F#4q. E4e D4q A3q ) | ( B3q. C#4e D4q G#3q ) | p ( B3q Bb3e A3e ) cresc ( G#3e G3e F#3e3 D3e3 B2e3 ) |
+r: p | A2q'> zh. | zh. pp A2q_ | A2q' zq zq A2q_ | A2q' zh A2q_ | A2q' zq zq A2q_ | A2q' zh ( G#3e B3e |
+r: mp | C#4h ) mf ( E3e F#3e C#4q | D4q. C#4e B3q F3q | A3w ) |
+b: mp | A1h. zq | zq E2e A1e_ A1h | A1h. zq | zq E2e A1e_ A1h | A1q. E2e G2q zq | D2q. A1e D2q zq | B1q zq E2q zq | Z |
+b: mp | zq ze A1e_ A1h | mf zq ( E2e F2e A2q. C3e | B2h. ) zq | zq ( E2e F2e B2q. D3e | C3q. B2e G2h ) | ( B2q. C#3e B2q G#2q ) |
+b: mp | A1h. ( A2e B2e | F#2q. A2e F2q D2q | A1w ) |
+p: p | zh [C#4 E4]q' ze [C#4 E4]e' | zq [D4 G#4]q ze ( C#5e E5q ) | zh [D4 A4]q' ze [D4 A4]e' | zq [E4 A4]q ze ( B4e G#4q ) | zq [C#4 G4]q' zq [E4 A4]q' | zq [F#4 A4]q' ze ( D5e C#5e A4e ) | zq [D4 A4]q' [D4 G#4]q' zq | pp [D4 F4]h zh |
+p: pp | zq ( E5e3 A5e3 E5e3 C#5q ) zq | [A3 E4]h zq ( C5e E5e | D5q ) [B3 G4]q zh | [A3 F4]h zq ( D5e F5e | E5q ) [C4 G4]q zh | p ( [D5 F#5]q [C#5 E5]q ) ( [B4 D5]q [G#4 B4]q ) |
+p: p | zq [C#4 E4]q' ze ( E5e C#5e A4e ) | zq [A3 F#4]q' zq [B3 F4]q' | pp ze ( E4e A4e C#5e E5h ) |
+p2: p | A2q. E3e A3q zq | A2q. E3e zh | A2q. F#3e A3q zq | C#3q. E3e zh | A2q. E3e G3q zq | D3q. A3e zh | B2q. F#3e E3q D3q | Z |
+p2: pp | Z | F2q. C3e zh | E2q. B2e zh | D2q. A2e zh | A2q. E3e zh | B2q F#3q E3q B2q |
+p2: p | A2q. E3e A3q zq | D3q A2q B2q F2q | [A1 E2]w |

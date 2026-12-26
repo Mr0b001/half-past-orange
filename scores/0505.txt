@@ -1,0 +1,23 @@
+# idea: there is a room in the box and somebody left the piano on; the crane hums along so that it need not be afraid, one beat late like every pendulum, and when it sets the room down it knows the song by heart
+# plan: 0 a cat jumps twice; 4 the room goes up: piano song, C major, barcarolle, bassoon a beat behind; 24 the trolley stops, the song swings on by itself, A flat, high and wide; 32 down: the crane has the song now, the bass sinks by half steps, the piano only drips behind; 41 one step, one more; 47 it stands; 49 the cat jumps again; the piano begins the song, the crane ends it
+# tune: up like a swing, long-short-long, and back a little lower; every time a little wider
+key C major
+transpose -1
+meter 6/8
+tempo 90
+start 0
+hit 24.0 = 13.1
+hit 32.0 = 17.1
+hit 47.0 = 24.1
+chords: | N | G7 | C | G/B | Dm | F C | F | C/E | Am D7/F# | G7 | C | E7/B | Ab | Db/Ab | Ab | Fm6/Ab | C/G | B7/F# | F6 | C/E | Ebdim7 | Dm7 | G7 | C | G7 | C | G/B | C |
+p: mp | Z2 | ( E4q G4e C5q. ) | ( B4q G4e D4q. ) | ( F4q A4e D5q. ) | ( C5q A4e G4q. ) | cresc ( A4q C5e F5q. ) | ( E5q C5e G4q. ) | dim ( A4q C5e E5q D5e ) | ( B4q D5e G4q' ) ze |
+p: mp | ( E4q G4e C5q D5e | E5q. G#4q. ) | pp ( Eb5q C5e Ab5q. ) | ( Ab5q F5e Db5q. ) | ( C5q Eb5e C6q. ) | ( Ab5q F5e D5q' ) ze |
+p: pp | zq. ze ( G4e E4e' ) | zq. ze ( F#4e D#4e' ) | zq. ze ( A4e F4e' ) | zq. zq G4e' | zq ( C5e A4q' ) ze | zq. zq F4e' | Z |
+p: p | [E4 G4]q. zq. | Z | ( E4q G4e C5q. ) | zq. zq G4e' | pp ~[E4 G4 C5]h. |
+p2: p | Z2 | C3e G3e E4e G3q C3e' | B2e G3e D4e G3q. | D3e A3e F4e A3q D3e' | F2e C3e A3e E3q. | F2e C3e A3e C4q A3e | E2e C3e G3e C4q. | A2e E3e C4e F#2q A3e | G2e D3e B3e F3q. |
+p2: p | C3e G3e E4e G3q. | B2e E3e D4e E3q. | pp Ab2q. Eb3q C4e | Ab2q. F3q. | Ab2q. Eb3q Ab3e | Ab2q. F3q. | p G2q. zq. | F#2q. zq. | F2q. zq. | E2q. zq. | Eb2q. zq. | D2q. zq. | G1q. zq. |
+p2: p | [C2 G2]h. | zq. ze ( D3e F3e ) | C3e G3e E4e G3q. | B2e G3e D4e G3q. | pp [C2 G2]h. |
+r: p | zq. G2q. | ( G2q. ) zq. | zq. ( E3q G3e | D3q. ) ( B2q D3e | F3q. ) ( A3q F3e | E3q. ) zq. | zq. ( C4q A3e | G3q. ) ( E3q C3e | E3q. F#3q A3e | G3q. ) ( D3q B2e |
+r: p | C3q. ) ( E3q F3e | G#3q. B3q. | C4h. ) | zq. pp ( Ab3q F3e | Eb3h. ) | zq. ( B2q D3e ) |
+r: mp | ( E3q G3e C4q. ) | ( B3q F#3e D#3q. ) | ( D3q F3e C4q. ) | C4q' ze zq G3e | ( Eb3q F#3e C4q. ) | dim A3q' ze ( F3q D3e ) | ( B2q D3e ) D3q' ze | p C3q. zq. | Z | zq. zq C4e | mp ( B3q G3e D3q. ) | p C3h. |
+v: p | zq. ze A4e' D5e' | ze B4e' F5e' zq. | Z8 | Z6 | Z7 | Z | mp zq. ze B4e' F5e' | E5q' ze zq. | Z | p ze G4e' C5e' zq. |

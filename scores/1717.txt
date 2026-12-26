@@ -1,0 +1,29 @@
+# idea: he hums a milonga on the train's wheels; the shadow under the bridge has the same tune in the wrong key; without a floor the hum gets lost, and a finger-long fish pulls it straight
+# plan: 0 the hum; 7.6 the train, bass on short-short-long; 19 the shadow: E flat minor, low piano sings; 33.8 gone, hum without wheels; 40.5 the bite: jerks by half steps, one breath; 50.5 a light engine: G major, both at once
+# tune: upbeat D, a dotted climb up the chord, a long note one step too high
+key G minor
+meter 2/4
+tempo 84
+start 0.5
+hit 33.8 = 24.1
+hit 40.5 = 29.1
+hit 50.5 = 36.1
+chords: | Gm | Gm | D7/F# | Gm/F | C7/E | Eb | Eb | D7 | D7 | Gm | Bb/F | C7/E | D7 | Ebm | Ebm | Cb | Cb | Abm | Bb7 | Gb/Bb | D7/A | D7 | Gm | Gm | D7/F# | Gm/F | A7/E | D7 | D7 | Eb7 | Ebdim7 | E7 | A7 | Eb | D7 | G | C | D7 | G |
+a: mf | zq ze D4e | ( G4e. A4s Bb4e D5e | C5q. A4e ) | ( Bb4e. A4s G4e D4e | E4q. ) ze | ( G4e. Bb4s Eb5e G5e | F5q. Eb5e ) | ( D5e. C5s A4e F#4e | D4q ) ze D5e | ( G5e. F5s D5e Bb4e | D5q. Bb4e ) | ( C5e. E5s G5e E5e ) | ( D5s C5s Bb4e A4e ) ze |
+a: p | Z | zq ( Bb4e Eb5e ) | Z | zq ( Gb5e Eb5e ) | ( Cb5e. Bb4s Ab4e Eb4e | F4q. Ab4e ) | ( Db5e. Cb5s Bb4e Gb4e ) | ( F#4q. A4e ) | ( C5e. Bb4s A4e F#4e ) | G4q ze D4e |
+a: mp | ( G4e. A4s Bb4e D5e | C5q. A4e ) | ( Bb4e. A4s G4e ) ze | ze ( C#4e E4e G4e | F#4q ) zq |
+a: mf | ze F#5e'> zq | G4s' Bb4s' Db5e' G5e'> ze | ze Gb5e'> zq | G#4s' B4s' D5e' G#5e'> ze | A5e'> G5e' E5e' C#5e' | p ( Bb4e. G4s ) Eb4e' ze | zq ze D5e |
+a: f | ( G5e. A5s G5e D5e | E5q. C5e ) | ( D5e. C5s A4e F#4e ) | G4e' ze [G4 B4 D5]e'> ze |
+b: mp | G2q. D2e | G2q zq | F#2q. D2e | F2q zq | E2q. D2e | mf Eb2s' Eb2s' Bb2e' ze Eb2e' | Eb2s' Eb2s' G2e' ze Bb2e' | D2s' D2s' A2e' ze D2e' | D2s' D2s' F#2e' A2e' ze | G2s' G2s' D3e' ze G2e' | F2s' F2s' Bb2e' ze D3e' | E2s' E2s' C3e' ze G2e' | D2s' D2s' A2e' F#2e' ze |
+b: p | Eb2q. Bb2e | Eb2q Gb2q | Cb3q. Gb2e | Cb3s' Cb3s' Gb2e' ze Eb2e' | Ab2s' Ab2s' Eb3e' ze Ab2e' | Bb2q. F2e | Bb2q. Gb2e | A2q. D2e | D2s' D2s' A2e' ze D2e' | G2q zq |
+b: p | Z | zq ze F#2e' | F2e' ze zq | E2q. A2e | D2q zq | p D2e' ze D3s' D3s' ze | Eb2e' ze ze Eb3e'> | Eb2e' ze Eb3s' Eb3s' ze | E2e' ze ze E3e'> | A2e' ze A2e' ze | Z | D2s' E2s' F#2e' A2e' ze |
+b: mp | G2s' G2s' D3e' ze B2e' | C3s' C3s' G2e' ze C2e' | D2s' D2s' A2e' C3e' A2e' | G2e' ze G1e'> ze |
+p: p | ze [G3 Bb3]e' ze [G3 Bb3]e' | ze G3e' ze [D4 G4]e' | ze [A3 C4]e' ze A3e' | ze [G3 Bb3]e' zq | ze Bb3e' ze [G3 Bb3]e' | ze [G3 Bb3]e' ze G3e' | ze [G3 Bb3]e' zq | ze [F#3 C4]e' ze F#3e' | ( C5e. A4s F#4e C4e ) | ze [Bb3 D4]e' ze Bb3e' | ( F4e. G4s Bb4e ) ze | ze [Bb3 E4]e' ze Bb3e' | ze [F#3 C4]e' ze zs zs |
+p: mp | ( Eb4e. F4s Gb4e Bb4e | Ab4q. F4e ) | ( Gb4e. F4s Eb4e Cb4e | Bb3q ) zq | Z | ( D4e. F4s Ab4e D5e ) | ze [Db4 Gb4]e zq | p ( C5e. Bb4s A4e F#4e | A4q. F#4e ) | ze [Bb3 D4]e' zq |
+p: pp | ( D5q. Bb4e | A4q. ) ze | zq [Bb3 D4]e' ze | ( C#5q. A4e | C5q ) zq |
+p: p | [C4 F#4]e' ze zq | ze [Db4 G4]e' zq | [C4 Gb4]e' ze zq | ze [D4 G#4]e' zq | [C#4 G4]e' ze zq | Z | p ze [F#3 C4]e' ze F#3e' |
+p: mp | ( B4e. C5s B4e G4e | G4q. E4e ) | ze [F#3 C4]e' ze F#3e' | [G3 B3 D4]e' ze [B3 D4 G4]e'> ze |
+p2: p | Z8 | Z | Z | Z3 |
+p2: p | Eb2e Bb2e Gb3e Bb2e | Eb3q Gb3q | Cb3e Gb3e Eb3q | Cb3q Eb3e ze | ( Eb3e Cb4e Ab3q ) | ( F3q Ab3e ) ze | ( Gb3e Bb3e Gb3q ) | ( F#3q C4q ) | F#3q ze ze | Z |
+p2: pp | Z | F#3q D3q | F3q D3e ze | E3q ( G3q | F#3q ) zq | Z6 | Z |
+p2: p | G3q D3q | C3q G3q | Z | Z |

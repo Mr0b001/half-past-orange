@@ -1,0 +1,18 @@
+# idea: the shepherd counts in fours; the violin always comes with one sheep, that is one note, too many, and it is the best one
+# plan: 0 two chords, a gate; 4 bass walks round the flock, violin riff with an extra note; 16 the extra note goes for a walk; 31 the flock runs, the bass circles upward; 45.5 the gate: silence, counting; 48 riff again, short; 54 a wrong note, then the cloud itself
+# tune: three notes swinging down a minor chord and a late G sharp that does not belong and stays
+key B dorian
+meter 4/4
+tempo 124
+swing .62
+start 0.4
+hit 45.5 = 24.1
+chords: | Bm7 | E9 | Bm7 | E9 | Bm7 | E9 | Bm7 | E9 | Em7 | A7 | Bm7 | G#m7b5 | Em7 | A7 | Dmaj7 | C#m7b5 F#7 | Bm7 | E9 | Bm7 | E9 | Em7 | A7 | C#m7b5 F#7 | N | Bm7 | E9 | Bm7 | N |
+p: p | [A3 D4 F#4]q.> [G#3 D4 F#4]e' zh | zq. [G#3 D4 F#4]e' zh | Z | [G#3 D4 F#4]q. [G#3 D4 F#4]e' zh | Z | zq. [G#3 D4 F#4]e' zh | Z | [G#3 D4]q.' [G#3 D4 F#4]e' zh | [G3 D4 F#4]q. [G3 D4 F#4]e' zh | zh zq. [G3 C#4 F#4]e' | Z | [G#3 D4 F#4]q. [G#3 B3 F#4]e' zh |
+p: p | zq. [G3 B3 F#4]e' zh | [G3 C#4 F#4]q. [G3 C#4 E4]e' zh | zh zq. [F#3 C#4 E4]e' | [G3 B3 E4]q. [A#3 E4 G4]e' zh | mp [A3 D4 F#4]q. [A3 D4 F#4]e' zh | ze [G#3 D4 F#4]q. zh | [A3 D4 F#4]q. [A3 D4 A4]e' zh | ze [G#3 D4 F#4]q. zq. [G#3 D4 F#4]e' | [G3 D4 F#4]q. [G3 D4 B4]e' zh | ze [G3 C#4 F#4]q. zh | mf [G3 B3 E4]q. [A#3 E4 G4]e'> zh | Z | Z | p zq. [G#3 D4 F#4]e' zh | [A3 D4 F#4]q. [G#3 C#4 F#4]e' zh | Z |
+b: mp | Z2 | B1q D2q F#2q G#2q | E2q G#2q B2q C#3q | B2q A2q F#2q D2q | E2q F#2q G#2q A#2q | B2q F#2q D2q C#2q | E2q zq B1q D#2q | E2q G2q B2q G2q | A2q E2q C#2q A1q | B1q D2q F#2q A2q | G#2q F#2q D2q B1q |
+b: mp | E2h B2h | A2h E2q C#2q | D2h A2h | C#2q G2q F#2h | B2q D3q B2q A2q | G#2q B2q E2q D2q | B1q F#2q B2q C#3q | D3q B2q G#2q E2q | E2q F#2q G2q B2q | A2q C#3q E3q C#3q | C#3q G2q F#2q> zq |
+b: mp | Z | B1h F#2h | E2q zq zh | B1q zq zq F#2q | B1q> zq zh |
+v: mf | Z4 | F#5e' D5e' B4q' zq G#4q | zh ze F#4e' A4e' B4e' | F#5e' D5e' B4q' zq. G#5e | zq E5q' zh | G5e' E5e' B4q' zq C#5q | zh ze E5e' G5e' A5e' | F#5q' D5e' B4e' zq G#4q | B4e' D5e' F#5q' zh |
+v: mf | ze G5e zq F#5e' D5e' zq | C#5q' zq ze G5e zq | F#5e' E5e' C#5q' zh | G5q' ze E5e' A#4q' zq | mf F#5e' D5e' B4e' D5e' ze G#5e zq | B5q' G#5e' E5e' zh | A5e' F#5e' D5q' ze G#5e zq | ze E5e' F#5e' G#5e' B5q' zq | G5e' E5e' B4e' G5e' zq C#5q | ze E5e' G5q' ze C#6e zq | f B5e' G5e' E5q' A#5q'> zq |
+v: p | zh F#5q' zq | F#5e' D5e' B4q' zq G#4q | Z | F#5e' D5e' B4q' zh | mp G4q'* zq G#4q'> zq |

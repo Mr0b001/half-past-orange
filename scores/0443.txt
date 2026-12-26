@@ -1,0 +1,28 @@
+# idea: his whole declaration is built on the two notes of a bell he does not dare to press; she knows it by heart, and when at last it rings and he forgets everything, she says it for him
+# plan: 0 he hums the bell and stammers, B major, swing; 8.1 again, a leap higher; 13.8 a third time, the words are gone; 17.6 down the stairs in the minor, somebody plucked repeats him behind the door; 25 back up; 29 the great version, E flat major, almost perfect; 40.6 the balloon bursts: a hole; 44.3 the real bell; he stammers; 48 she plays his sentence to the end; 53.8 the bell upside down
+# tune: two bell notes falling, three stammers, a leap, and an embarrassed slide back to the mat
+# heard: somebody nervous practises for a doorbell, runs away, comes back, grows splendid, has a bang, rings, forgets his line and is helped by the one inside
+key C major
+transpose -1
+meter 4/4
+tempo 126
+start 0.5
+swing .62
+hit 40.6 = 22.1
+ped beat
+chords: | C | C6 | A7 | Dm7 G7 | C | C6 | D7 G7 | Am | Am | Am/G | F | Dm7 | E7 | Am | B7 | E | C#m7 | A | Am6 | F#7 | B7 | N | N | C | C | C6 | A7 | Dm7 G7 | C |
+r: mf | zh ze G3e' G3e' G3e' | ( C4q. A3e G3q' ) zq | ze E3e' F3e' F#3e' ( G3q Bb3q | A3q. F3e D3q' ) ze B2e' | C3q' zq ze G3e' G3e' G3e' | ( E4q. C4e G3q' ) zq | ze F#3e' A3e' C4e' ( B3q. F3e | E3q' ) zq zh | ze A3e' A3e' ze ze A3e' zq |
+r: mp | ( E3q. C3e A2q' ) zq | ( C3q. A2e F2q' ) zq | Z | zh. ze B2e' | A2q' C3q' E3q' ze E3e' | ( F#3q. E3e D#3q' ) B2q' |
+r: f | ze G#3e' G#3e' G#3e' ( E4q. C#4e | B3q. G#3e E3q' ) zq | ze A3e' B3e' C#4e' ( F#4q. E4e | C4q. B3e A3q' ) zq | ze E3e' F#3e' A#3e' ( C#4q. E4e | cresc D#4q. B3e A3q' ) ( F#3e D#3e | E3e' ) ze zq zh |
+r: p | Z | Z | ze G3e' G3e' G3e' zh | zh. ze G3e' | Z | Z | zq ze G2e' C3q' zq |
+v: p | Z | Z | Z | Z | Z | zh. E5e' C5e' | Z | Z | zh. E5e' C5e' | zh ze A4e' A4e' A4e' | mp E5q'> ze C5e' A4q' zq | ze F4e' A4e' C5e' D5q' ze B4e' | G#4q' zq zh | Z | zh. D#5e' B4e' |
+v: p | Z | zh ze E5e' C#5e' ze | Z | zh ze E5e' C5e' ze | Z | Z | Z | zh ze B4e' zq | Z | Z |
+v: mf | ze G4e' G4e' G4e' C5q'> ze A4e' | G4q' ze E4e' F4e' F#4e' G4e' Bb4e' | A4q' ze F4e' D4q' B4q' | C5q' zq zh |
+p: mf | E5q' C5h zq | p zq [E4 A4]e' ze ze [E4 G4]e' zq | zq ze [G4 C#5]e' zq [G4 C#5]e' ze | zq [F4 A4]e' ze ze [F4 B4]e' zq | mf E5q' C5h zq | p zq [G4 A4]e' ze ze ( E5e G5e A5e | D5q' ) [F#4 C5]e' ze zq [F4 B4]e' ze | mf E5q' C5h zq | p zh. [C5 E5]e' ze |
+p: pp | zq [E4 A4]q' zh | zq [F4 A4]q' zh | zq [F4 A4]q' zh | ( G#5e E5e D5e B4e ) zh | p zq [C4 E4]e' ze zq [C4 E4]e' ze | zq [D#4 A4]e' ze zh |
+p: mp | G#5q' E5q' zh | p zq [E4 B4]e' ze ze ( B4e C#5e E5e ) | A5q' [C#5 E5]e' ze zh | zq [F#4 C5]e' ze ze ( A4e C5e E5e ) | F#5q' [E4 A#4]e' ze zh | cresc zq [D#4 A4]e' ze [F#4 B4]q' zq | ff [G4 C#5 F#5 C6]s'> zs ze zq zh | Z |
+p: mf | E5q C5h. | pp zh. [E4 G4]e' ze | p zq [E4 A4]e' ze zh | zq [E4 G4]e' ze zh | zq [C4 F4]e' ze zh | zh ( C5q E5q ) |
+b: mp | C2q' zq G2q' zq | A2q' G2q' E2q' C2q' | A1q' C#2q' E2q' A2q' | D2q' F2q' G2q' B1q' | C2q' zq G2q' zq | A2q' E2q' C2q' E2q' | D2q' F#2q' G2q' G1q' | A1q' zq E2q' zq | A1q' zh. |
+b: p | G2q' E2q' C2q' zq | F2q' C2q' A1q' zq | D2q' A1q' F1q' zq | E2q' zq zh | A1q' zq C2q' E2q' | B1q' D#2q' F#2q' A2q' |
+b: mf | E2q' G#2q' B2q' G#2q' | C#2q' E2q' G#2q' E2q' | A1q' C#2q' E2q' A2q' | A1q' C2q' F#2q' E2q' | F#2q' A#2q' C#3q' F#2q' | B1q' D#2q' F#2q' B2q' | E2e' ze zq zh | Z |
+b: p | Z | Z | C2q' zq A1q' zq | A1q' C#2q' E2q' C#2q' | D2q' F2q' G2q' G1q' | C2q' zq zh |

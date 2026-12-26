@@ -1,0 +1,23 @@
+# idea: every sentry asks for the password: five notes, and he waits for two; the curtain does not know it, the cat knows it and is not to be trusted, a sleeping hand gives it without being asked
+# plan: 0 the bassoon's challenge three times, the piano answers wrong three times; he dozes; 14 bolt upright; 17 two ears in the window: A flat minor, pizzicato asks back; growl; 27 the cat says the password, in the wrong harmony; 30.5 he turns round, twice; 35 the same question, very soft, E major; 38 the hand: the right two notes; lullaby; 53 far away the cat asks once more, he answers asleep
+# tune: one step, two quick ones, and two strides up; the password is two notes down
+key Ab major
+meter 2/4
+tempo 80
+start 0.5
+chords: | Ab | Ab | Bbm | Bbm | C7 | C7 | Eb7 | Ab | Ab | Ab | N | Abm | Abm | E | Dbm | Abm/Eb | Abm/Eb | Bbm7b5 | Eb7 | Emaj7 |
+chords: | Abm | Ab | Bb7 | E | N | E | E | E | C#m7 | A | E/B | Ab | Fm7 | Eb7 | Ab | Ab | Ab |
+r: mf | Eb3e' Eb3s' Eb3s' Ab3e' C4e'> | Z | F3e' F3s' F3s' Bb3e' Db4e'> | Z | cresc G3e' G3s' G3s' C4e' E4e'> | Z | dim ( Db4e. C4s Bb3e G3e ) | ( Ab3q Eb3q | pp C3h ) | f Eb3e'> Eb3s' Eb3s' Ab3e' C4e'> | Z |
+r: p | Z | zq Ab2e'> ze | Z | zq ( E3e Db3e ) | mp Eb3e' Eb3s' Eb3s' E3q'> | zq ze D3e' | Db3e' Db3s' Db3s' E3q'> | zq ( Eb3e Db3e | B2q' ) zq |
+r: mp | zq ze Eb3e' | ( Ab2s C3s Eb3s C3s ) Ab2q' | ( Bb2s D3s F3s D3s ) Bb2q' | pp B2e' B2s' B2s' E3e' G#3e' | Z | Z | p ( F#3q E3q ) |
+r: p | ( G#3q. B3e | A3q G#3q ) | ( E3q. C#3e | D#3q B2q ) | mp ( Eb3e. Eb3s Ab3e C4e | Bb3q Ab3q ) | p ( G3e. Ab3s Bb3e Db4e | C4q Eb3q | pp Ab2h ) | ( Bb2e Ab2q ) ze |
+v: mp | Z4 | Z4 | Z3 | Eb5e' Eb5s' Eb5s' Ab5e' B5e'> | zq. ze | ( B4e. Bb4s Ab4e' ) Eb4e' | ( E5e. Eb5s Db5e' ) ze | Z | B4e' ze Eb5e' ze | ze E5s' E5s' Ab4e' ze | ( Ab5s Gb5s Eb5s Db5s ) Bb4e' ze | p ze ( Bb4e Ab4e' ) ze | Eb4e' zq. |
+v: pp | Z | zq ze Ab4e' | Z4 | Z4 | Z4 | p Eb5e' Eb5s' Eb5s' Ab5e' C6e' | Z |
+p: p | zq Eb4e' ze | ze ( E5e F5e' ) ze | zq [Db4 F4]e' ze | ze ( C5e Db5e' ) ze | zq [Bb3 E4]e' ze | ze ( F#5e G5e' ) ze | [Bb3 Db4]q zq | ze [Ab3 C4]e zq | Z | mf [C4 Eb4 Ab4]e'> zq. | Z |
+p: pp | ze [Ab3 B3]e' zq | ze [Ab3 B3]e' ze [Ab3 B3]e' | ze [G#3 B3]e' zq | ze [Ab3 Db4]e' ze [Ab3 Db4]e' | Z | ze [Ab3 B3]e' zq | ze [Ab3 Db4]e' ze [Ab3 E4]e' | ze [G3 Db4]e' zq | [G#3 D#4]h |
+p: pp | ze B3e' ze B3e' | zq Eb4e' ze | zq D4e' ze | ze [G#3 B3]e' zq | Z | p ( F#4q E4q ) | zq ( B4e. B4s |
+p: p | E5e G#5e F#5e E5e ) | zq ( C#5e. C#5s | E5e A5e G#5e F#5e | E5q ) zq | ze [C4 Eb4]e ze [C4 Eb4]e | ze ( Eb5e C5e Ab4e | Db5e. C5s Bb4e G4e | Ab4q ) zq | pp ze [Eb4 Ab4]e zq | zq ~[Ab3 C4 Eb4]q |
+p2: p | Ab2e' ze Eb2e' ze | Ab2e' ze Eb2e' ze | Bb2e' ze F2e' ze | Bb2e' ze F2e' ze | C3e' ze G2e' ze | C3e' ze C2e' ze | Eb2q Bb2q | Ab2q Eb2q | Ab1h | mf Ab2e'> zq. | Z |
+p2: p | Ab2e' ze Eb2e' ze | Ab2e' ze Eb2e' ze | E2e' ze B2e' ze | Db2e' ze Ab2e' ze | Eb2h | Eb2e' ze Bb2e' ze | Bb1e' ze F2e' ze | Eb2e' ze G2e' ze | E2h |
+p2: p | Ab1e' ze Eb2e' ze | Ab2q' zq | Bb2q' zq | E2e' ze B2e' ze | Z | [E2 B2]h | E2s B2s G#3s B3s G#3s B2s E2e |
+p2: pp | E2s B2s G#3s B3s G#3s B2s E2e | C#2s G#2s E3s G#3s E3s G#2s C#2e | A1s E2s C#3s E3s A3s E3s C#3s E2s | B1s B2s G#3s B2s B1q | Ab2e Eb3e Ab3e Eb3e | F2e C3e Ab3e C3e | Eb2e Bb2e G3e Bb2e | Ab2e Eb3e C3e Eb2e | Ab1e Eb2e C3q | [Ab1 Eb2]h |

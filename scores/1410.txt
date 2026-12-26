@@ -1,0 +1,19 @@
+# idea: the tune goes past every note except one, and everybody in the room hears that it is A; A is the boy, he giggles in the holes
+# plan: 0–3 the bass tiptoes, it will not say A either; 3 piano looks here and there, the kalimba gives itself away in every rest; 17 somebody else is hidden much worse: high and far off; 29 a run; 37 all quiet, one giggle; 41 bread: F major, and A in the tune at last; 48 the first tune, now with its note; 53 the bass says it too
+# tune: a third up with a lean, back, and a stop just beside the right note; each time from another side
+key A phrygian
+meter 3/4
+tempo 104
+start 0.4
+hit 41.2 = 25.1
+chords: | N | N | Em7b5 | C7/E | Gm | Gm | Bb | Gm | C7/E | N | C7 | C7 | Bb/F | Bb | Gm/D | Em7b5 | Gm | N | Gm | C7 | Bb | Edim | N | N | F | F | Bb | F/C | Em7b5 | C7 | Bb/D | Am | A5 |
+p: mf | Z2 | ( G4q Bb4q. G4e | E4q' ) zh | ( G4q C5q. Bb4e | G4q' ) zh | ( Bb4q D5q. C5e | Bb4q G4h ) | ( E4q G4q Bb4q' ) | Z |
+p: mp | ( E5q D5e C5e Bb4q | G4q' ) zh | ( F5q E5e D5e C5q | Bb4q' ) zh | ( D5q C5q Bb4q | G4q. E4e G4q ) | ( Bb4q. G4e Bb4q' ) | zh. | mf G4e' Bb4e' D5e' Bb4e' G4q' | E4e' G4e' C5e' G4e' E4q' | F4e' Bb4e' D5e' Bb4e' F5q' | ( E5q Bb4q G4q' ) | pp ( Bb4q G4h ) | Z |
+p: mf | ( C5q A4q. C5e | F5h C5q ) | ( D5q Bb4q. D5e | C5q A4h ) | ( G4q Bb4q. G4e | E4q' ) zq G4q' | ( Bb4q D5q. Bb4e | A4h. ) | p ~[E4 A4]h. |
+p2: p | Z2 | zq [G3 Bb3]h | Z | zq [Bb3 D4]h | zh [Bb3 D4]q' | zq [D3 F3]h | zq [Bb3 D4]q' zq | zq [C3 Bb3]h | Z |
+p2: p | zq [E3 Bb3]h | zq [G3 Bb3]q' zq | zq [F3 Bb3]h | zq [F3 Bb3]q' zq | zq [G3 Bb3]h | zq [G3 Bb3]h | zq [D3 Bb3]q' zq | Z | zq [Bb3 D4]q' zq | zq [Bb3 C4]q' zq | zq [Bb3 D4]q' zq | [E3 Bb3]h zq | Z2 |
+p2: mp | F3e C4e F4h | F3e C4e F4e C4e A3q | Bb2e F3e Bb3h | C3e F3e A3h | zq [G3 Bb3]h | zq [G3 Bb3]q' zq | zq [F3 Bb3]h | zq [C4 E4]h | [A2 E3]h. |
+k: mp | Z3 | zq A3e' A3e' zq | Z | zq A3q' zq | Z2 | Z | zq A3e' A3e' A3q' | Z | zq. A3e' zq | Z | zh A3q' | Z3 | zq A3e' A3e' zq | Z4 | Z | zq zq. A3e' | Z4 | Z | zq A3q' zq | Z | zq A3e' A3e' C4q' | Z |
+b: mp | E2q' zq G2q' | Bb1q' zh | E2q' zh | E2q' zq E2q' | G2q' zh | G2q' zq D2q' | Bb1q' zh | G1q' zq D2q' | E2q' zq G2q' | Bb1q' zh |
+b: mp | C2q' zh | E2q' zq C2q' | F2q' zh | Bb1q' zq F2q' | D2q' zh | E2q' zq E2q' | G2q' zh | Z | G1q' zq D2q' | C2q' zq G2q' | Bb1q' zq F2q' | E2q' zh | Z2 |
+b: mp | F2q zq C2q | F2q zq A2q | Bb2q zq F2q | C2q zq C2q | E2q' zh | C2q' zq E2q' | D2q' zq E2q' | A1h. | A1h. |

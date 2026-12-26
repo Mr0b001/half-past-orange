@@ -1,0 +1,21 @@
+# idea: the belly breathes in the bassoon, every breath one step wider; the thread is a little stitching figure of the pizzicato that has one stitch less after every snap
+# plan: 0 a slow siciliana, bassoon, stitches of four; 13 snap: three stitches, B minor; 23 snap: two; 28 snap: one, the bassoon in C, much too wide; 33.5 it flies: a hole, far notes; 37 empty and content: the piano sings, B flat; 44.4 the pin: D major, stitched together; 54 the last breath, and one stitch
+# tune: a dotted sway on one note, then a leap that grows: a fifth, a sixth, a seventh, an octave, a tenth; and a lazy way down
+key D major
+meter 6/8
+tempo 78
+start 0.4
+hit 33.5 = 15.1
+chords: | D | A7/C# | D | G | Em | A7 | Bm | F#7/A# | Bm/A | E7/G# | Gm | A7 | C7 | C7 | N | N | Bb | Eb/Bb | Cm7 F7 | A7 | D | G Gm6 | D/A A7 | D |
+r: mf | ( D3e. E3s D3e A3q G3e ) | ( E3e. F#3s E3e C#3q. ) | ( D3e. E3s D3e B3q A3e ) | ( G3e. F#3s G3e D4q B3e ) | ( E3e. F#3s E3e D4q C#4e ) | ( A3q G3e ) E3q'> ze |
+r: mf | ( D3e. E3s D3e D4q C#4e ) | ( A#3e. B3s C#4e F#3q. ) | ( D3e. E3s F#3e E4q D4e ) | cresc ( B3e. C#4s D4e ) E3q'> ze | f ( D3e. E3s D3e F4q Eb4e ) | ( C#4e. D4s E4e A3q. ) | ( C3e. D3s C3e E4q D4e ) | ( Bb3e. C4s D4e G4q.> ) |
+r: p | Z | zq. A2q. | ( Bb2q. ) zq D3e | ( Eb3e. F3s Eb3e Bb2q. ) | ( C3q Eb3e A3q. ) | ( G3e. F#3s E3e C#3q. ) | mf ( D3e. E3s D3e A3q G3e ) | ( B3e. A3s G3e Bb3q G3e ) | ( F#3e. G3s A3e C#3q. ) | p ( D3q. D2q. ) |
+v: mp | zq. F#4e' A4e' F#4e' | A4e' ze G4e' zq. | zq. F#4e' A4e' F#4e' | B4e' ze G4e' zq. | zq. G4e' B4e' G4e' | C#5e' ze zq mf F#5q'> |
+v: mp | zq. F#4e' B4e' ze | A#4e' zq zq. | zq. F#4e' B4e' ze | D5e' ze ze mf G#5q'> ze | mp zq. G4e' ze ze | A4e' zq zq. | mf G5q'> ze zq. | zq. E4e' zq |
+v: p | A5q'> ze zq. | zq. zq E5e' | Z | zq. G4e' ze Bb4e' | Z | mp A4e' C#5e' A4e' G4e' ze ze | F#4e' A4e' F#4e' zq. | G4e' B4e' G4e' Bb4e' ze ze | zq. G4e' E4e' ze | zq. zq pp F#4e' |
+p: p | [F#4 A4]q. zq. | [E4 G4]q. zq E4e | [F#4 A4]q. zq. | [G4 B4]q. ( D5q B4e ) | [E4 G4]q. zq. | [C#4 G4]q. zq. |
+p: p | ze ( D4e F#4e ) zq. | ze ( C#4e E4e ) zq ( F#4e ) | ze ( D4e F#4e ) zq. | cresc ze ( D4e G#4e ) zq. | mp ze ( Bb3e D4e G4e Bb4e D5e ) | ze ( C#4e G4e ) zq. | ze ( E4e G4e Bb4e C5e E5e ) | [Bb4 E5]q. zq. |
+p: pp | zq. ( E5e A5e E6e | C#6q. ) zq. | mp ( D5e. Eb5s D5e Bb4q F4e ) | ( G4e. Ab4s G4e Eb4q G4e ) | ( Bb4e. C5s Bb4e A4q Eb4e ) | p ( G4q. E4q. ) | [F#4 A4]q. zq ( D5e | B4q. Bb4q. ) | [D4 A4]q. [C#4 G4]q. | ~[D4 F#4]h. |
+p2: p | D2q A2e D3q. | C#2q A2e E3q. | D2q A2e F#3q. | G2q D3e B3q. | E2q B2e G3q. | A2q E3e zq. |
+p2: p | B1q F#2e D3q. | A#1q F#2e C#3q. | A1q F#2e D3q. | G#1q E2e D3q. | G1q D2e Bb2q. | A1q E2e G2q. | C2q G2e E3q. | C2q G2e C3q.> |
+p2: p | Z | zq. ( A2q G2e | F2q ) D3e Bb2q. | Bb2q G3e Eb3q. | C3q G2e F2q C3e | A2q E3e A2q. | D2q A2e D3q. | G2q D3e G2q D3e | A2q F#3e A2q E3e | D2h. |

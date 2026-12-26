@@ -1,0 +1,21 @@
+# idea: every phrase of the milonga fills one jar: six of them end on the sixth note of the scale, the seventh ends on the seventh, and there the day is left standing on the shelf
+# plan: 0 one note, its echo; 5 cello tune over 3+3+2, up to the sixth; 23.6 the light goes down: flute, G flat, D flat, minor; 39.7 cello again, this time the phrase stops on A flat, the seventh; 51 home; 53.6 all stop, the flute fills one more jar alone
+# tune: four quick steps up that spill over the bar line and stay hanging, then a loose turn down
+key Bb mixolydian
+meter 4/4
+tempo 104
+start 0.5
+ped half
+chords: | Bb | Bb | Bb | Abmaj7 | Eb | Bb/D | Bb7 | Ab | Eb | F7 | Gb | Db/F | Ebm7 | Ab7 | Gb | Cm7b5 | F7 | Bb | Abmaj7 | Bb7 | Eb/G | Ebm6/Gb | Bb/F | Bb7 |
+s: mf | F4h zh | zh zq. F3e | ( Bb3e C4e D4q. F4e G4q_ | G4q. F4e Eb4e C4e ) zq | ( Eb4e F4e G4q. F4e Eb4q | F4q D4e C4e D4q ) zq | ( Bb3e C4e D4q. F4e G4q_ | G4q. Ab4e Eb4e C4e ) zq | ( Bb3e Eb4e G4q. F4e Eb4q ) | ( F4q. Eb4e C4q A3q ) |
+s: p | ( Bb3h. Db4q ) | ( Ab3q. Db4e Ab3h ) | ( Bb3h Gb3h ) | ( C4q. Bb3e Ab3h ) | ( Db4h. Bb3q ) | ( Gb3h C4h ) | ( Eb4q. C4e A3q ) F3q |
+s: mf | ( Bb3e C4e D4q. F4e G4q_ | G4q. F4e Eb4e C4e ) zq | ( Bb3e C4e D4q. F4e Ab4q_ | Ab4h. G4q ) | ( Gb4q. F4e Eb4q C4q ) | ( D4q. C4e Bb3q' ) zq | Z |
+f: p | Z | Z2 | zh zq ( C5e Eb5e | G5q. F5e Eb5q ) zq | zh zq ( F5e D5e ) | Z | zh zq ( Eb5e Ab5e | G5q. Eb5e Bb4q ) zq | zh ( C5e Eb5e A5q ) |
+f: mf | ( Bb4e Db5e Gb5q. F5e Db5q ) | ( Ab4e Db5e F5q. Eb5e Db5q ) | ( Gb4e Bb4e Eb5q. Db5e Bb4q ) | ( C5q. Eb5e Gb5h ) | f ( Bb5q. Ab5e Gb5e F5e Db5q ) | dim ( Eb5q. Gb5e Bb4h ) | p ( A4q. C5e Eb5q ) zq |
+f: p | Z | zh zq ( C5e Eb5e | F5q. D5e Bb4q ) zq | zh ( Bb4e Eb5e G5q ) | ( Eb5h. Gb5q ) | F5q' zq zh | mp ( Bb4e C5e D5q. F5e Ab5q ) |
+p: p | zh F5h | ze [F4 Bb4]e' zq ze [F4 Bb4]e' zq | ze [F4 Bb4 D5]e' zq ze [F4 Bb4]e' zq | ze [G4 C5]e' zq ze [Ab4 C5]e' zq | ze [G4 Bb4]e' zq ze [G4 Bb4]e' zq | ze [F4 Bb4]e' zq [F4 Bb4 D5]q' zq | ze [F4 Bb4 D5]e' zq ze [F4 Bb4]e' zq | [Eb4 Ab4 C5]e' zq [Eb4 Ab4]e' zh | ze [G4 Bb4]e' zq ze [G4 Bb4]e' zq | [Eb4 A4 C5]e' zq [Eb4 A4]e' zh |
+p: pp | ( Bb3e Db4e Gb4e Db4e Bb3e Db4e Gb4q ) | ( Ab3e Db4e F4e Db4e Ab3q ) zq | ( Bb3e Db4e Gb4e Db4e Bb3e Db4e Gb4q ) | ( C4e Eb4e Gb4e Eb4e C4q ) zq | ( Db4e Gb4e Bb4e Gb4e Db4q Gb4q ) | [Bb3 Eb4 Gb4]h zh | [A3 Eb4]q. [A3 Eb4]q. zq |
+p: p | ze [F4 Bb4 D5]e' zq ze [F4 Bb4]e' zq | [Eb4 G4 C5]e' zq [Eb4 C5]e' zh | ze [F4 Bb4 D5]e' zq ze [F4 D5]e' zq | ze [Bb4 Eb5]e' zq ze [Bb4 Eb5]e' zq | ~[Bb3 Eb4 Gb4 C5]h. zq | ze [F4 Bb4 D5]e' zq [F4 Bb4]q' zq | Z |
+p2: p | Z | Bb2q. F2q. Bb2q | Bb2q. F2q. Bb2q | Ab2q. Eb3q. C3q | G2q. Eb3q. Bb2q | D3q. Bb2q. F2q | Bb2q. F3q. D3q | Ab2q. Eb2q. Ab2q | Eb2q. Bb2q. G2q | F2q. C3q. A2q |
+p2: p | Gb2h. Db3q | F2h. Db3q | Eb2h. Bb2q | Ab2h. Eb3q | Gb2q. Db3q. Gb2q | C3h Eb2h | F2q. C3q. F2q |
+p2: p | Bb2q. F3q. D3q | Ab2q. Eb3q. C3q | Bb2q. F2q. D3q | G2q. Eb3q. Bb2q | Gb2h. Eb2q | F2q. D3q. F2q | Bb1q' zq zh |

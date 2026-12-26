@@ -1,0 +1,18 @@
+# idea: a cha-cha that can only count to three: one, two, cha-cha-cha; after the theft the count stops at two, and the three comes from under the counter
+# plan: 0.4 the theft first: three steps and a pounce; 4.7 the count in the piano, plucked bass; 21.8 the cat on tiptoe, G minor; 31 one more count; 33.4 the pounce, silence; 38 half a tone higher: the piano says one, two, the violin has the three; 47 a hand counts again: one, two, nothing; 55 unison
+# tune: two dry steps up a chord and three quick knocks; then a dotted shrug down
+key A minor
+meter 4/4
+tempo 112
+start 0.4
+transpose -1
+hit 33.4 = 16.1
+chords: | E7 | N | Am7 | Dm7 | E7 | Am7 | Fmaj7 | G/B | E7 | Am7 | Am7 | E7 | Gm | D7 | F E7 | N | Bbm7 | Bbm7 | Ebm7 | F7 | Bbm7 | Bbm7 | Gbmaj7 | Ebm7 | F7 | Bbm7 |
+v: mf | E5q' F5q'* E5q' zq | f G#5q'> zh. | Z | p zh zq A4e' F4e' | Z | zh zq E5e' C5e' | Z | zh zq D5e' B4e' | Z | zh zq E5e' D#5e' |
+v: mf | E5q' F5q' E5q' zq | zq G#5q'> E5e' D5e' B4q' | D5q' Eb5q' D5q' zq | zq F#5q'> D5e' C5e' A4q' | p zh zq E5e' F5e' | ff G#5q'> zh. | Z | mf zh F5e' F5e' F5q' | p zh zq Eb5e' Db5e' | mf zh Eb5e' Eb5e' Eb5q' | p zh zq Db5e' Bb4e' | Z | mf F5q' Gb5q' F5q' zq | zq A5q'* Gb5e' Eb5e' Bb4q' | zq C5q' zq A4q' | mp Bb4q'> Db5q'> Bb4e' Bb4e' Bb4q'> |
+p: mf | Z2 | A4q' C5q' E5e' E5e' E5q' | ( D5q. C5e A4q' ) zq | G#4q' B4q' D5e' D5e' D5q' | ( C5q. B4e A4q' ) zq | A4q' C5q' F5e' F5e' F5q' | ( D5q. C5e B4q' ) zq | mp G#4q' D5q' F5e' F5e' E5q' | A4q' zh. |
+p: p | zq [A3 C4 E4]q' ze [A3 C4 E4]e' zq | [G#3 D4]q' zh [G#3 D4]q' | zq [Bb3 D4 G4]q' ze [Bb3 D4 G4]e' zq | [A3 C4 F#4]q' zh [C4 F#4]q' | mf A4q' C5q' D5e' D5e' zq | f [E4 G#4 D5]q'> zh. | Z | mp Bb4q' Db5q' zh | ( Eb5q. Db5e Bb4q' ) zq | A4q' C5q' zh | ( Db5q. C5e Bb4q' ) zq | mf Bb4q' Db5q' zh | mp ( Bb4q Db5q F5h ) | ( Eb5q. Db5e Bb4q' ) zq | A4q' C5q' Eb5e' Eb5e' Eb5q' | mf [Bb4 Bb5]q'> Db5q'> Bb4e' Bb4e' Bb4q'> |
+p2: p | Z2 | zq. [A3 C4]e' zh | zq [F3 A3]q' zh | zq. [G#3 D4]e' zh | zq [A3 C4]q' zh | zq. [F3 A3 C4]e' zh | zq [G3 D4]q' zh | zq. [G#3 D4]e' zh | [A3 C4 E4]q' zh. |
+p2: pp | Z4 | p zq [A3 C4]q' zq [G#3 D4]q' | Z | Z | p zq. [Bb3 Db4]e' zh | zq [Gb3 Bb3]q' zh | zq. [A3 C4]e' zh | zq [F3 Bb3]q' zh | zq [Db3 F3]q' zh | Gb2q Db3q Bb3h | zq [Gb3 Bb3]q' zh | zq [F3 A3]q' zq [Eb3 A3]q' | zh Bb3e' Bb3e' Bb3q'> |
+b: mp | E2q' zh. | f E2q'> zh. | mp A1q. E2e G2q A2q' | D2q. A2e C3q D3q' | E2q. B1e D2q E2q' | A1q. E2e G2q' G#2q' | F2q. C2e E2q F2q' | B1q. D2e G2q' F2q' | E2q. B1e D2q E2q' | A1q' E2q' A2e' A2e' A2q' |
+b: p | A2q' zq E2q' zq | E2q' zq G#2q' zq | G2q' zq D2q' zq | D2q' zq F#2q' zq | F2q. F2e E2q E2q' | f E2q'> zh. | p Bb1q. F2e Ab2q Bb2q' | Bb1q. F2e Ab2q Bb2q' | Eb2q. Bb2e Db3q Eb3q' | F2q. C2e Eb2q F2q' | Bb1q. F2e Ab2q' A2q' | Bb2q' F2q' zh | Gb2q. Db2e Gb2h | Eb2q. Bb1e Db2q Eb2q' | F2q' zq F2q' A1q' | mf Bb1q'> Db2q'> Bb1e' Bb1e' Bb1q'> |

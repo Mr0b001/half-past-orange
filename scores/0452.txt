@@ -1,0 +1,29 @@
+# idea: the heron copies the sway of the reeds one bar late; by the end nobody, not even she, can say which of the two is the reed
+# plan: 0 the reed (bassoon) sways, A flat minor, the heron (flute) a bar behind; 9 a dragonfly, plucked; 13.5 it sits down and is taken in; 15.5 she sways better than the reeds, B major; 30.2 it flies, everything stops; 32 the strike, water; 36 what she has caught limps: a boot in the bassoon; 38 gulp; 40 she looks innocent, with the boot; 49.5 she lets it drop; 51 both sway in one breath
+# tune: a lazy swing out and back, and a long lean at the end of it
+# heard: a reed sways and somebody imitates it, a small thing lands, a sudden stab into water, something wrong and heavy comes up, and then again only reeds
+key A minor
+transpose -1
+meter 6/8
+tempo 96
+start 0.4
+hit 32.0 = 18.1
+hit 49.5 = 27.1
+ped half
+chords: | Am | Am | D/A | G | F | C/E | Bm7b5 | E7 | C | G | Am | Em | F | Dm | Bm7b5 | E7 | E7 | F | F | Am | D7 | Dm | Am | Bb | E7 | E7 | Am | Am | D/A | Am |
+r: mp | ( A3q C4e B3q A3e | E4q. ) zq. | ( D4q E4e D4q C4e | G3q. ) zq. | ( F3q A3e C4q B3e | G3q. ) zq. | ( D4q. B3q A3e | G#3q. ) zq. |
+r: p | Z | zq. ( D3q G3e | A3q.' ) zq. | zq. ( G3q B3e | C4q.' ) zq. | zq. ( A3q C4e | B3q. ) zq. | zq. ( G#3q E3e | E3q' ) ze zq. |
+r: mf | Z | Z | A2q'> A2e' ( Eb3q D3e | A2q.' ) zq. | p D2q' ze zq A2e' | A2q' ze zq E2e' | Bb2q' ze zq F2e' | E2q' ze zq B1e' | E2q' ze zq. | Z |
+r: mp | ( A3q C4e B3q A3e | D4q E4e D4q C4e | A3q. ) zq. |
+f: mp | Z | ( A4q C5e B4q A4e | E5q. ) zq. | ( D5q E5e D5q C5e | A4q. ) zq. | ( G4q C5e E5q D5e | F5q. ) zq. | ( E5q F5e E5q D5e |
+f: mf | E5q G5e F#5q* E5e | D5q. ) ( B4q D5e | C5q E5e D5q B4e | G4q. ) zq. | ( A4q C5e A5q G5e | F5q. D5q' ) ze | ( E5q F5e D5q B4e | G#4q. ) zq. | Z | ( E6s C6s A5e' ) ze zq. | Z |
+f: p | Z | zq A5e'> D5q. | ( D5q F5e E5q D5e | C5q. ) ( A4q C5e | Bb4q D5e C5q Bb4e | G#4q. ) zq. | zq B4e' ( D5q C5e | A4q.' ) zq. | ( A4q C5e B4q A4e | D5q E5e D5q C5e | A4q. ) zq. |
+v: p | Z | Z | Z | Z | zq. ze A4e' B4e' | C5q' ze ze E5e' D5e' | B4e' ze F5e' zq. | E5q.' zq. | Z | zq. zq G5e' | Z | zq. ze B4e' E5e' | Z | Z | zq. zq F5e' | Z | mp E4e' G#4e' B4e' E5q'> ze | Z | Z |
+v: p | Z | Z | Z | zq. ze C5e' E5e' | Z | Z | Z | Z | Z | Z | zq. zq E5e' |
+p: pp | zq. [E4 A4]q. | zq. ( E5e C5e A4e ) | zq. [F#4 A4]q. | zq. ( D5e B4e G4e ) | zq. [F4 A4]q. | zq. ( E5e C5e G4e ) | zq. [F4 A4]q. | zq. ( G#5e E5e B4e ) |
+p: p | [E4 G4]q.' zq E4e' | [D4 G4]q.' zq. | [E4 A4]q.' zq E4e' | [E4 G4]q.' ( B5e G5e E5e ) | [F4 A4]q.' zq C5e' | [F4 A4]q.' zq. | [D4 A4]q.' zq. | [D4 G#4]q.' ( B4e D5e E5e | G#5q.' ) zq. |
+p: mf | ( C6s A5s F5s C5s A4s F4s C4q' ) ze | pp zq. ( F5e A5e C6e' ) | zq. [C4 E4]q' ze | [F#4 C5]q' ze zq. | zq. [A4 D5]q' ze | zq. [E4 A4]q' ze | zq. [D4 F4]q' ze | zq. [D4 G#4]q' ze | zq. [D4 G#4]q' ze |
+p: p | zq ( A4e C5e E5e A5e' ) | pp zq. ( E5q C5e ) | zq. [F#4 A4]q. | ~[C4 E4 A4]h. |
+p2: p | A2q. E3q. | A2h. | A2q. F#3q. | G2h. | F2q. C3q. | E2h. | B2q. F3q. | E2h. | C3q E3e G3q.' | B2q D3e G3q.' | A2q C3e E3q.' | E2q G2e B2q.' | F2q A2e C3q.' | D2q F2e A2q.' | B2q D3e F3q.' | E2q G#2e B2q.' | E2q.' zq. |
+p2: mf | [F1 C2]h._ | dim [F1 C2]h. | Z | Z | Z | Z | Z | Z | Z |
+p2: mp | [A1 E2]q.> zq. | p A2q. E3q. | A2q. F#3q. | [A1 E2]h. |

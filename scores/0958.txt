@@ -1,0 +1,23 @@
+# idea: the hat dances the mazurka much better than its owner, and the wind is an excellent partner
+# plan: 0–8 only the limp of a mazurka: rest, stamp, rest; 8 the gust: flute, long bows; 11 the man's mazurka in bassoon, a gentleman; 27 the hat is off: flute has his tune, he runs behind in short notes; 44 caught: G major in A, wide; 49 it is gone again: two notes; 54 a wrong bow, then the right one
+# tune: a stamp on two, a turn and a proud drop of a fifth; when the flute has it, it is the same tune with no feet
+key A mixolydian
+meter 3/4
+tempo 140
+start 0.5
+hit 8.2 = 7.1
+hit 27.6 = 22.1
+hit 44.8 = 35.1
+chords: | A5 | A5 | A5 | G/A | G/A | A5 | N | G/A | A | A | A | G | D/F# | A | A | G | Em7 | A | F#m | Bm7 | E7 | A | G | D/F# | A | F#m | G | Em7 | A | Bb | Bb | Gm | Em7 | E7 | G | G | D | A7 | N | N | A | A |
+r: mf | Z8 | A2q' zh | Z | ( A3e B3e C#4q.> A3e ) | ( B3e C#4e D4h> ) | ( A3e B3e A3q.> F#3e ) | E3q' A2q'> zq | ( A3e B3e C#4q.> E4e ) | ( D4e C#4e B3h> ) | ( G3e A3e B3q.> G3e ) | ( E3e C#3e A2q'> ) zq | ( F#3e G#3e A3q.> C#4e ) | ( D4q B3q'> ) F#3q' | ( G#3e A3e B3q D3q ) |
+r: mp | zq A2q'> zq | zq D3e' D3e' zq | F#3e' zq F#3e' zq | zq E3e' C#3e' A2q' | F#2q' zq C#3e' C#3e' | zq G2q' zq | E3e' G3e' zq B2q' | A2q' zh | f ( Bb2q F3q.> D3e ) | Bb2e' D3e' F3e' D3e' zq | G3q' zq D3q' | cresc ( E3e F#3e G3e A3e B3e C#4e ) | ( D4q> B3q G#3q ) |
+r: f | G4h.> | dim ( D4h B3q ) | ( A3e B3e A3q.> F#3e ) | mp E3q' zh | Z | Z | ( Bb2h.* | A2h. ) |
+# the wind, later the hat
+f: p | Z6 | mf ( D6h.> | dim B5h A5q ) | ( C#6h. | A5h ) zq | Z3 | pp zh ( C#6s D6s E6e ) | Z2 | zh ( B5s C#6s D6e ) | E6q zh | Z | Z | p zq ( B5q D6q ) |
+f: f | ( A5e B5e C#6q. A5e ) | ( B5e C#6e D6h ) | ( A5e B5e A5q. F#5e ) | E5h zq | ( A5e B5e C#6q. E6e ) | ( D6e C#6e B5h ) | ( G5e A5e B5q. G5e ) | E5h zq | mf ( Bb5e C6e D6q. Bb5e ) | F5h zq | ( G5e A5e Bb5q. D6e ) | ( B5h. | D6h ) zq |
+f: p | Z | zh ( D5s G5s B5e ) | Z | Z | mf zq ( E5s G5s B5s D6s E6q ) | ( D6h B5q ) | pp ( D6h.* | C#6h ) zq |
+# the limp
+p: p | zq [A3 E4]q'> zq | Z | zq [A3 E4]q'> [A3 E4]q' | zq [B3 D4 G4]q'> zq | zh [B3 D4 G4]q' | zq [A3 E4]q'> zq | Z | Z |
+p: p | zq [A3 E4]q'> zq | zq [A3 E4]q'> [A3 E4]q' | zq [E4 A4]q' zq | zq [D4 G4]q' [D4 G4]q' | zq [D4 F#4]q' zq | zh [C#4 E4]q' | zq [E4 A4]q' zq | zq [D4 G4]q' [D4 G4]q' | zq [D4 G4]q' zq | zq [C#4 E4]q' zq | zq [C#4 F#4]q' [C#4 F#4]q' | zq [D4 A4]q' zq | [D4 G#4]q' zh |
+p: p | zq [C#4 E4]q' [C#4 E4]q' | zq [B3 D4]q' zq | zq [A3 D4]q' [A3 D4]q' | zq [A3 C#4]q' zq | zq [A3 C#4]q' [A3 C#4]q' | zq [B3 D4]q' zq | zq [G3 D4]q' [B3 D4]q' | Z | zq [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 D4 F4]q' zq | zq [Bb3 D4]q' [Bb3 D4]q' | [B3 D4 G4]h. | [B3 D4 E4]h zq |
+p: mp | ~[G3 D4 G4 B4]h. | Z | zq [F#4 A4 D5]q' zq | zq [E4 G4 C#5]q' zq | Z | Z | pp [G4 Bb4]h.* | ~[E4 A4]h. |

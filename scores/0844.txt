@@ -1,0 +1,21 @@
+# idea: her heart goes in quarters, the other one in eighths, exactly twice as fast: so the child can sing her own waiting tune inside hers, two times while she sings it once
+# plan: 0 flute, D major, her tune, twice, then a question that hangs over G minor, the bass is her own pulse; 21.3 found: B flat, galloping small beats, and the kalimba sings her tune at double speed; 29 both; 34 a few tears in E flat minor; 41.4 a kick, everything stops, another; 46.5 her tune in D with the small one running inside it; 54 the child has the last word
+# tune: a sixth up from the upbeat, a dotted sigh of three steps down, a small turn, and home by a fifth
+key D major
+meter 3/4
+tempo 70
+start 0.5
+hit 21.3 = 9.1
+hit 41.4 = 17.1
+chords: | D | D/F# | Gmaj7 | Em7 | Em7/G | A7 | Bm Bm/A | Gm6 | Bb | Bb/D | Gm7 | Cm7 F7 | Bb | Ebmaj7 | Ebm6 | A7b9 | N | A7 | D/F# | Gmaj7 | Em7 A7 | D |
+f: mp | zh A4q | ( F#5q. E5e D5q ) | ( E5e F#5e B4h ) | zh B4q | ( G5q. F#5e E5q ) | ( F#5e G5e C#5h ) | cresc ( A5q. F#5e D5e F#5e | dim G5e F#5e E5h ) |
+f: p | Z | Z | ( D5h ) zq | ( Eb5q C5q ) F4q | mp ( D5q. C5e Bb4q ) | ( C5e D5e G4h ) | ( Gb5q. F5e Eb5q | dim F5e Gb5e C#5h ) |
+f: mp | Z | zh A4q | ( F#5q. E5e D5q ) | ( E5e F#5e B4h ) | zq ( G5q E5e C#5e | p D5h. ) |
+k: p | Z7 | Z | zh ze F4e | ( D5e. C5s Bb4e C5s D5s G4q ) | zq ze G4e ( Eb5e. D5s | C5e D5s Eb5s A4q ) zq | zq ze F4e' ( D5e. C5s | Bb4e C5s D5s G4e' ) ze zq | Z | Z |
+k: mf | D4s' A4s' F#5e'> zh | zq zs D4s' A4s' F#4s' G5e'> ze | mp zq ze ( B3e F#4e. E4s | D4e E4s F#4s B3e' ) ze zq | zq ze ( B3e G4e. F#4s | p E4e C#4s D4s F#4q ) zq |
+p: p | zq [A3 F#4]q [A3 F#4]q | zq [A3 D4]q [A3 D4]q | zq [B3 D4]q [B3 D4]q | zq ( B3e D4e G4q ) | zq [B3 D4]q [B3 E4]q | zq [G3 E4]q [G3 E4]q | ze [B3 D4]q. [A3 D4]q | zq [Bb3 D4]q ( C#4e Bb3e ) |
+p: pp | zq ~[F4 Bb4 D5]h | Z | zq ~[F4 Bb4]h | zq [Eb4 G4]q [Eb4 A4]q | zq [D4 F4]h | zq [D4 G4]q zq | zq [C4 Gb4]h | [C#4 G4 Bb4]h zq |
+p: pp | Z | zq [C#4 G4]h | zq [A3 D4]q [A3 D4]q | zq [B3 D4]q [B3 D4]q | zq [B3 D4]q [G3 C#4]q | ~[A3 D4 F#4]h. |
+p2: p | D3q D3q D3q | F#2q F#2q F#2q | G2q G2q G2q | E2q E2q E2q | G2q G2q G2q | A2q A2q G2q | B2q B2q A2q | Bb2q Bb2q zq |
+p2: pp | Bb2e' F3e' Bb2e' F3e' Bb2e' F3e' | D3e' F3e' D3e' F3e' D3e' F3e' | G2e' D3e' G2e' D3e' G2e' D3e' | C3e' G3e' C3e' G3e' F2e' Eb3e' | Bb2e' F3e' Bb2e' F3e' Bb2e' F3e' | Eb3e' Bb3e' Eb3e' Bb3e' Eb3e' Bb3e' | Eb2q Bb2q Eb3q | A2h zq |
+p2: p | Z | A2e' E3e' A2e' E3e' A2e' E3e' | F#2e' D3e' F#2e' D3e' F#2e' D3e' | G2e' D3e' G2e' D3e' G2e' D3e' | E2e' B2e' E2e' B2e' A2e' G3e' | pp D2e' A2e' D2e' A2e' [D2 A2]q |

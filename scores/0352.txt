@@ -1,0 +1,27 @@
+# idea: there is so much bride in this taxi that her tune spills over every bar line; the driver has two grunts for it, until she throws him her flowers and he finds himself holding the melody
+# plan: 0 gliding, B major, flute in the middle of a sigh, street lamps in the piano, two grunts of the bassoon; 20 the piano dreams on; 25 red light, G major, nothing moves but the motor; 31 she takes a swing, 33.2 the bouquet lands: the bassoon sings her tune, shyly; 41 green: both together, home by the back door; 53.5 one grunt, now a tender one
+# tune: a small lift, a long lean, and a soft fall of lace down to the minor
+# heard: a full, sleepy car glides past lamps, stops at a light, something is thrown and caught, and the gruff voice drives on singing
+key C major
+transpose -1
+meter 4/4
+tempo 98
+start 0.5
+hit 25.0 = 11.1
+hit 33.2 = 14.1
+hit 41.0 = 17.1
+ped half
+chords: | C | E7 | Am | Gm7 C7 | F | Fm6 | Em7 A7 | Dm7 G7 | C | E7 G7sus4 | Ab | Fm7 | Bb7 | Ab | Fm7 | Dm7b5 G7 | C | E7 | F Fm6 | C/G G7 | Ab | C |
+f: mf | ze ( G4e E5h D5e C5e | D5q. B4e G#4q' ) zq | ze ( A4e E5h C5e A4e | Bb4q. A4e G4q' ) zq | ze ( C5e A5h G5e F5e | D5q. C5e Ab4q' ) zq | ze ( G4e E5q. D5e C#5e E5e | F5q. D5e B4q' ) zq | Z | zh ( D5q F5e D5e |
+f: p | Eb5q' ) zq zh | ze ( C5e Ab5h G5e F5e | cresc D5q' ) zq ( F5s G5s Ab5s Bb5s C6s D6s F6e' ) | Z | zh zq ( Bb4e C5e | D5q. ) C5e' ( B4q D5q ) |
+f: mf | ze ( G4e E5h D5e C5e | D5q. B4e G#4q' ) ze E5e | ( A5q. G5e F5e D5e Ab4q' ) | ( G4e C5e E5q. D5e B4q' ) | p ( C5h. Eb5q | E5h. ) zq |
+r: p | Z | zh zq E3e' E3e' | Z | zh zq C3e' C3e' | Z | zh zq C3e' Ab2e' | Z | zh D3q' G2q' | Z | Z | Z | zh zq C3e' C3e' | Z |
+r: mf | ze ( Eb3e C4h Bb3e Ab3e | C4q. Bb3e Ab3q' ) zq | ze ( F3e D4q. C4e B3e Ab3e |
+r: mp | G3q' ) zq ( G3q E3q | G#3q. E3e B2q' ) zq | ( C3e F3e A3q' ) ( Ab3e F3e D3q' ) | ( E3q G3q ) ( F3q D3q' ) | p zh ( Ab2q Bb2q | C3q' ) zq zq C3e' C3e' |
+p: p | [E4 G4]q' zq ( G5s E5s C5s G4s ) zq | zq ( B5s G#5s E5s D5s ) zh | [C4 E4]q' zq ( A5s E5s C5s A4s ) zq | zq ( D5s Bb4s G4s F4s ) ( E4q' Bb4q' ) | [F4 A4]q' zq ( C6s A5s F5s C5s ) zq | zq ( Ab5s F5s D5s Ab4s ) zh | [D4 G4]q' zq [C#4 G4]q' zq | zq ( A5s F5s D5s A4s ) zq ( D5e F5e ) |
+p: mp | ze ( G4e E5h D5e C5e | D5q. B4e G4q' ) zq |
+p: pp | [C4 Eb4]e' ze [C4 Eb4]e' ze zh | [C4 Eb4]e' ze [C4 Eb4]e' ze zh | [D4 Ab4]e' ze [D4 Ab4]e' ze zh | ~[Eb4 Ab4 C5]h zh | zh ( Ab4e C5e Eb5q' ) | [F4 Ab4]h [F4 B4]q' zq |
+p: p | [E4 G4]q' zq ( G5s E5s C5s G4s ) zq | zq ( B5s G#5s E5s D5s ) zh | zq ( C6s A5s F5s C5s ) zq ( D6s Ab5s F5s D5s ) | zq ( C6s G5s E5s C5s ) zh | pp zq ( Ab4e C5e Eb5e Ab5e C6q' ) | zh ~[E4 G4 C5]h |
+p2: p | C2e G2e E3q zq G2q' | E2e B2e G#3q zh | A2e E3e C4q zq E3q' | G2e D3e Bb3q C3e G2e zq | F2e C3e A3q zq C3q' | F2e C3e Ab3q zh | E2e B2e G3q A2e E3e zq | D2e A2e F3q G2e D3e zq | C2e G2e E3e G3e C4q G3q' | E2e B2e G#3q G2e D3e C4q' |
+p2: pp | Ab2e' Ab2e' ze Ab2e' zh | F2e' F2e' ze F2e' zh | Bb1e' Bb1e' ze Bb1e' zh | Ab1e Eb2e C3q zh | F2e C3e Ab3q zh | D2q Ab2q G2q G1q' |
+p2: p | C2e G2e E3q zq G2q' | E2e B2e G#3q zh | F2e C3e A3q F2e D3e zq | G2e E3e C4q G2e F3e zq | pp Ab1e Eb2e C3q zh | [C2 G2]h zh |

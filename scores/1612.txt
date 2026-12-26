@@ -1,0 +1,26 @@
+# idea: three heads have a tune that sticks on its second bar; the man outside whistles the same tune and simply goes past the place
+# plan: 0 bassoon and piano, A minor, the thought sticks on D; 7 the washer's flute behind the glass; 13 foam; 15.0 the first long stroke: C major, the tune runs over the sticking place into the sky; 28 one head tries it alone, softly, in A flat, sticks once more; 34.4 it goes on! bassoon and flute, all heads one after the other; 53 the two stuck notes again, now a joke
+# tune: three little steps up to a leaning note, then two knocks where the next note should be
+# heard: somebody is stuck on the same two notes, a clean stroke opens the air, and suddenly the sentence can be finished
+key C major
+meter 6/8
+tempo 109
+start 0.5
+hit 15.0 = 10.1
+hit 34.4 = 22.1
+ped half
+chords: | Am | E7 | Am | E7 | Am | E7/G# | C/G | Dm/F | E7 | C | F | C/E | G7/D | Am | Em | Dm7 | G7 | Ab | Db7 | Fm | G7 | C | F | G/B | E7/G# Am | C/E | F | G7 | Am | Fmaj7 | D7/F# | G6 | G7 | C G7 | C |
+r: mf | ( A3e B3e C4e E4q C4e ) | D4e' D4e' ze D4e' ze ze | ( A3e B3e C4e E4q C4e ) | D4e' ze ze D4e' D4e' ze | p A3q' ze zq. | zq. ze D4e' D4e' | Z | zq. ze D4e' D4e' | D4e' ze ze zq. |
+r: p | Z | zq. ( C4q A3e' ) | Z | zq. ( B3q G3e' ) | Z | zq. ( G3q B3e' ) | Z | zq. ze G3e' G3e' | mp ( Ab3e Bb3e C4e Eb4q C4e ) | Db4e' Db4e' ze zq. | ( Ab3e C4e Eb4e F4q Eb4e ) | D4e' D4e' ze cresc ( D4e E4e F4e ) |
+r: f | ( C4e D4e E4e G4q E4e ) | ( F4q D4e A3q' ) ze | ( G3e A3e B3e D4q B3e ) | ( E4q D4e C4q' ) ze | mp zq. ( E3q G3e ) | A3q' ze zq. | zq. ( D4q B3e ) | ( C4q. A3q' ) ze | Z | mf D4e' D4e' ze ( D4e E4e F#4e | G4q' ) ze zq. | zq. ( F4q D4e | E4q' ) ze p D4e' D4e' ze | C4q' ze zq. |
+f: p | Z4 | ( A4e B4e C5e E5q C5e ) | ( D5q. B4q ) G#4e' | mp ( G4e C5e E5e G5q E5e ) | ( F5q. D5q ) A4e' | ( B4e D5e E5e G#5q. ) |
+f: f | ( C5e D5e E5e G5q E5e | F5q. A5q ) C6e' | ( G5q E5e C5q' ) E5e' | ( D5q. B4q' ) ze | ( E5e F5e G5e C6q A5e | B5q. G5q ) E5e' | ( A5q F5e D5q' ) F5e' | ( E5q. D5q' ) ze | Z | mp ze ( Ab5e F5e Db5q' ) ze | Z | zq. zq ( G5e |
+f: f | C6q. ) zq. | mf ( A5e G5e A5e C6q A5e | B5q' ) ze zq G5e' | ( G#5e B5e D6e C6q ) A5e' | f ( C5e D5e E5e G5q E5e | F5q A5e C6q. ) | ( B5q G5e D5q ) F5e' | ( E5q. C5q' ) ze | Z | Z | f ( G5e A5e B5e D6q B5e | A5q G5e ) F5q' D5e' | mf ( C5q' ) ze zq. | zq C6e' zq. |
+p: p | zq C4e' zq. | zq G#4e' zq B3e' | ze C4e' ze zq. | zq. ze G#4e' ze | zq C4e' zq. | zq E4e' zq. | ze C4e' ze zq C4e' | zq [A3 F4]e' zq. | pp ( E4s G#4s B4s E5s G#5s B5s E6q' ) ze |
+p: mp | ( E4e G4e C5e E5q' ) ze | ( F4e A4e C5e A4q' ) ze | zq [G4 C5]e' zq G4e' | ( F4e B4e D5e F5q' ) ze | ( E4e A4e C5e E5q' ) ze | zq B4e' zq. | ( F4e A4e D5e A4q' ) ze | [F4 B4]q. zq. |
+p: pp | zq [Eb4 Ab4]e' zq. | zq. zq [F4 Cb5]e' | zq [Ab4 C5]e' zq. | mp zq [F4 B4]e' zq F4e' |
+p: mp | ze [G4 C5]e' [G4 C5]e' zq. | zq [F4 C5]e' zq. | ze B4e' ze zq. | zq G#4e' zq A4e' | ( E4e G4e C5e G4q' ) ze | ( F4e A4e C5e A4q' ) ze | zq [F4 B4]e' zq. | zq [E4 A4]e' zq. | mf ( F5e G5e A5e C6q A5e ) | ( D5q A5e F#5q' ) ze | mp ze B4e' B4e' zq. | zq [F4 B4]e' zq F4e' | zq [E4 G4]e' zq. | ~[E4 G4 C5]q. zq. |
+p2: p | A2q. E2q' ze | E2q. zq. | A2q. zq. | E2q. zq. | A2q. C3q' ze | G#2q. zq. | G2q. C3q' ze | F2q. zq. | E2q. zq. |
+p2: mp | C2q G2e C3q. | F2q. C3q' ze | E2q. C3q' ze | D2q G2e B2q. | A2q. E3q' ze | E2q. B2q' ze | D2q A2e F3q. | G2q. G1q' ze |
+p2: p | Ab1q. Eb2q' ze | Db2q. zq. | F2q. C3q' ze | G2q. zq. |
+p2: mp | C2q' G2e' C3q' ze | F2q' C3e' zq. | B1q' ze D3q' ze | G#1q' ze A1q' ze | E2q. C3q' ze | F2q C3e F3q. | G2q. B2q' ze | A2q' E2e' A1q' ze | F2q. C3q' ze | F#2q. zq. | G2q' D3e' E3q' ze | G2q' ze G1q' ze | C2q' ze G2q' ze | C2q. zq. |

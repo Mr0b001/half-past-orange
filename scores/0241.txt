@@ -1,0 +1,32 @@
+# idea: the tune is a door drawn from this side, and the knocker has drawn the same door from the other: his is hers in the mirror, down where hers goes up; when both are played at once, it opens
+# plan: 0 tiptoe in C; 2.2 flute draws: up, across, down, two dots, and somebody always taps three; 15.5 the piano colours it in, A minor to B; 25.6 three knocks, everything stops; 27–35 she answers with two, he insists, she learns three; 35.4 E flat, kalimba: the door upside down; 42 both doors at once, opening; 48.8 home in tenths; 54 he taps two, she adds the third
+# tune: a dry low step and a leap of a tenth that stays up there; a wobble of the pencil; down; dot, dot
+key C major
+transpose -1
+meter 3/4
+tempo 108
+start 0.5
+hit 25.6 = 16.1
+hit 35.4 = 22.1
+ped beat
+chords: | C | Cmaj7 | Cmaj7/E | Am7 | G | F | F/A | Dm7 | E7 | Am | Am/G | F#m7b5 | B7 | Em | G7 | N | N | Ab | G7 | N | Bb7 | Eb | Eb/Bb | Gm | Fm7/Ab | Ab | Ab | Eb/G | G7 | Cmaj7 | Em/B | Fmaj7 | G7 | C |
+f: mf | Z | G4e' ze ( B5h_ | B5q. A#5e B5e A5e | E5h ) zq | D5e' D5e' zh | A4e' ze ( C6h_ | C6q. B5e C6e A5e | F5h ) zq | E5e' E5e' zh |
+f: p | zq ( E5q G5q | A5q. G5e E5q | C5h. ) | zq ( B4e D#5e F#5e A5e | mf G5q. F#5e G5e B5e | cresc A5q F5e D5e B4q' ) |
+f: p | Z | zq F#5h | Z | zq G4e' G4e' zq | Z | mp zq Bb4e' Bb4e' Bb4q' |
+f: pp | Z | zq ( G4q Bb4q | D5h. ) | ( C5h Ab4q' ) |
+f: mf | Ab4e' ze ( C6h_ | C6q. B5e C6e Bb5e | G5h ) zq | D5e' D5e' zh |
+f: mf | G4e' ze ( B5h_ | B5q. A#5e B5e G5e | dim A5q. E5e C5q ) | p D5e' D5e' zh | zq C5q' zq |
+k: mp | Z4 | zq. B3e' B3e' B3e' | Z3 | zq. B3e' B3e' B3e' | Z3 | zq. D#4e' D#4e' D#4e' | Z2 |
+k: f | G4e' G4e' G4q'> zq | Z3 | Bb4e' Bb4e' Bb4q'> zq | Z |
+k: mf | G4e' ze ( Eb3h_ | Eb3q. E3e Eb3e F3e | Bb3h ) zq | C4e' C4e' zh | C5e' ze ( Ab3h_ | Ab3q. A3e Ab3e Bb3e | Eb4h ) zq | F4e' F4e' zh |
+k: mf | E4e' ze ( G4h_ | G4q. F#4e G4e E4e | dim C4q. A3e F3q ) | p zq. B3e' B3e' B3e' | C4e' C4e' zh |
+p: p | zq [E4 G4]q' zq | zq [E4 G4]q' zq | zh [G4 C5]q' | zq ( C5e A4e E4q' ) | [B3 F4]q' zh | zq [C4 F4]q' zq | zh [C5 F5]q' | zq ( D5e A4e F4q' ) | [B3 D4 G#4]q' zh |
+p: mf | E4e' ze ( C5h_ | C5q. B4e C5e A4e | F#4h ) zq | B4e' B4e' zh | p ze [G4 B4]e' zq [G4 B4]q' | cresc zq [F4 B4]q' [F4 B4]q' |
+p: pp | Z | Z | zh [Eb4 Ab4]q' | zh [B3 F4]q' | Z | p ~[Ab3 D4 F4]h. |
+p: pp | ze ( Bb4e Eb5e G5e Eb5q ) | ze ( Bb4e Eb5e G5e Bb5q ) | ze ( Bb4e D5e G5e D5q ) | ze ( Ab4e C5e F5e C5q ) | p ze ( C5e Eb5e Ab5e Eb5q ) | ze ( Ab4e C5e Eb5e Ab5e Eb5e ) | ze ( Bb4e Eb5e G5e ) zq | zq [F4 B4]q' [F4 B4]q' |
+p: p | zq [E4 G4]q' [E4 B4]q' | zq [G4 B4]q' zq | zq ( A4e C5e E5q ) | [B3 F4]q' zh | zq [E4 G4]q' zq |
+p2: p | C3q' zq G2q' | C3q' zq G2q' | E2q' zq C3q' | A2q' zq E2q' | G2q' D3q' zq | F2q' zq C3q' | A2q' zq F2q' | D2q' zq A2q' | E2q' B2q' zq |
+p2: p | A2e E3e A3q E3q | G2e E3e A3q E3q | F#2e C3e A3q E3q | B2q' F#2q' B1q' | E2e B2e G3q B2q | cresc G2e D3e F3e D3e G2q' |
+p2: pp | Z | Z | Ab1e' ze ( C3h ) | G2q' zh | Z | p Bb1h. |
+p2: p | Eb2h. | Bb1h. | G2h Bb2q | Ab2h C3q | Ab2q Eb3q C3q | Ab2q Eb3q Ab2q | G2q Eb3q Bb2q | G2q' D3q' B2q' |
+p2: p | C2q' G2q' E3q' | B1q G2q' E2q' | F2q C3q A2q | G2q' zq G1q' | C2q' G2q' zq |

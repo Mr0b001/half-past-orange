@@ -1,0 +1,37 @@
+# idea: every floor is the same rag one key higher; the old man in the bassoon pants up the stairs, the cat in the violin takes the same steps a floor below him, and on the roof she already sits there
+# plan: 0 ground floor, G minor, bassoon; 9.3 stairs, B flat, the cat has the rag; 19 stairs, E flat: a nap, the piano dreams the rag slowly; 29.1 C minor, both short of breath; 39.2 the last stairs over D, half steps; 49.2 the roof, G major, violin first; he breaks off, she lands
+# tune: cakewalk: short-long-short, two dry steps, then a long lean on the wrong note; the stairs: two up, one back
+key G minor
+meter 2/4
+tempo 97
+start 0.5
+hit 9.3 = 8.1
+hit 19.0 = 16.1
+hit 29.1 = 24.1
+hit 39.2 = 32.1
+hit 49.2 = 40.1
+chords: | Gm | Gm | D7/F# | Gm | C7/E | Eb | D7 | G7/B | Cm | Bb | F7/A | Bb | Eb/G | C7/E | F7 | Bb7/D | Eb | Eb | G7/D | Cm | Fm | Abm6 | Eb/Bb Bb7 | G7/B | G7 | Cm | G7/D | Cm/Eb | Ab | Dm7b5 | G7 | D/F# | G#dim7 | A7 | A7 | Bbdim7 | D7/A | D7 | D7 | G | A7 | Cm/Eb | D7 | G |
+r: mf | zq ze D3e' | G3s Bb3e A3s G3e' D3e' | ( F#3e A3e C4q ) | Bb3s D4e C4s Bb3e' G3e' | ( E3e G3e Bb3q ) | G3s Bb3e Eb4s D4e' Bb3e' | ( A3e F#3e ) D3e' ze | B2s' D3s' C3s' E3s' D3q' |
+r: mp | C3s' Eb3s' D3s' F3s' Eb3q' | Z | zq ( C4e A3e | Bb3e ) ze zq | zq ( Bb3e G3e | E3e' ) ze zq | A3e' C4e' Eb4q' | mf D3s' F3s' E3s' G3s' F3q' |
+r: p | G3e' ze zq | Z | zq ( D3e F3e ) | Eb3q' zq | Z | ( Cb4q. Ab3e | G3q ) F3e' ze | mf B2s' D3s' C3s' F3s' D3q' |
+r: mf | D3e' F3e' E3e' G3e' | C4s Eb4e D4s C4e' ze | ( B3e D4e F4q ) | Eb4s G4e F4s Eb4e' ze | ( C4e Ab3e Eb3q ) | ze F3s' Ab3s' D4e' ze | ze D3s' G3s' B3e' ze | F#2s' A2s' G2s' B2s' A2q' |
+r: mf | G#2e' B2e' A2e' ze | ze ( E3e G3e A3e ) | ( C#4q. A3e ) | ( Db4q. Bb3e ) | cresc D3e' F#3e' E3e' A3e' | G3s' B3s' A3s' C4s' B3e' D4e' | C4e' A3e' F#3e' D3e' |
+r: f | Z | zq ( E3e G3e ) | G3s Bb3e' A3s G3e' Eb3e' | mp D3s F#3e' E3s D3e' ze | Z |
+v: p | Z4 | zq ze E4e' | D4s' G4s' zq. | zq ze F#4e' | Z |
+v: mf | p B3s' D4s' C4s' Eb4s' D4e' ze | mf Bb4s D5e' C5s Bb4e' F4e' | A4e' C5e' Eb5q' | D5s F5e' Eb5s D5e' Bb4e' | G4e' Bb4e' D5q' | Bb4s C5e' E5s G5e' E5e' | Eb5e' C5e' A4e' ze | Z |
+v: p | D4e' F4e' Eb4e' ze | Z3 | zq ze Ab4e' | F4e' ze zq | zq ze Bb4e' | Z |
+v: mf | p B3s' D4s' C4s' F4s' D4e' ze | zq C5s Eb5e' D5s | C5e' ze B4e' D5e' | F5e' ze Eb5s G5e' F5s | Eb5e' ze C5e' Ab4e' | F4e' ze ze Ab4e' | F4e' ze zq | Z |
+v: mp | A3e' D4e' B3e' ze | ze E4e' G4e' A4e' | zq C#5e' ze | zq Db5e' ze | cresc A4e' C5e' B4e' ze | ze D5e' F#5e' ze | A5e' F#5e' ze D5e' |
+v: f | G5s B5e' A5s G5e' D5e' | C#5e' E5e' G5q' | zq ze Eb5e' | F#5e' A5e' ze C6e' | B5e' G5e' zq |
+p: p | ze D4e' zq | ze D4e' zq | ze [A3 C4]e' zq | ze D4e' zq | ze [G3 C4]e' zq | ze [G3 Eb4]e' zq | ze [F#3 C4]e' zq | F4e' ze zq |
+p: p | Eb4e' ze zq | ze F4e' zq | ze Eb4e' zq | ze F4e' zq | ze Eb4e' zq | ze Bb3e' zq | ze C4e' zq | Ab4e' ze zq |
+p: mp | ( G4e. Bb4s Eb5q | D5e. C5s Bb4e G4e ) | ( Ab4e. G4s F4q | G4e. C5s Eb5q ) | ( F5e. Eb5s C5e Ab4e | Eb5q. Cb5e ) | ( Bb4e. G4s Ab4e D4e ) | p F4e' ze zq |
+p: p | F4e' ze zq | ze Eb4e' zq | ze F4e' zq | ze G4e' zq | ze Eb4e' zq | F4q' zq | F4q' zq | F#4e' ze zq |
+p: p | Z | [C#4 G4]q zq | Z | G4q zq | cresc F#4e' ze zq | F#4e' ze zq | [F#4 C5]e' ze zq |
+p: mf | ze D4e' zq | ze G4e' zq | ze Eb4e' zq | p ze [A3 C4]e' zq | mf zq [B3 D4 G4]e'> ze |
+p2: p | G2e' ze D2e' ze | G2q' zq | F#2e' ze D2e' ze | G2q' zq | E2q' zq | Eb2q' zq | D2e' ze A2e' ze | Z |
+p2: p | Z | Bb2q' zq | A2q' zq | Bb2e' ze D3e' ze | G2q' zq | E2q' C3e' ze | F2q' zq | Z |
+p2: pp | Eb2e ( Bb2e G3q ) | Eb2e ( G2e Eb3q ) | D2e ( B2e G3q ) | C2e ( G2e Eb3q ) | F2e ( C3e Ab3q ) | Ab2e ( Eb3e Cb4q ) | Bb2q Bb2q | Z |
+p2: p | Z | C3q' zq | D3q' zq | Eb3q' zq | Ab2q' zq | D2q' zq | G2q' zq | Z |
+p2: p | Z | A2q zq | A2q zq | Bb2q zq | cresc A2q' zq | Z | D2e' ze zq |
+p2: mp | G2e' ze D3e' ze | A2q' zq | Eb3q' zq | D3q' zq | zq [G1 G2]e'> ze |

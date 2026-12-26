@@ -1,0 +1,29 @@
+# idea: he has only one song for hills and it always slips back one step; she overtakes him with the same song, only hers has wheels
+# plan: 0 bassoon climbs in F sharp minor, a waltz with one bad knee: short step, heavy step; 21.9 behind him something hums; 24.5 Hanna passes: accordion, A major, a real musette; 36 he puffs after her in halves, the bass goes up by half steps; 44.6 no breath left; 46 the top: his tune has the high note at last, quiet, and nothing slips; she has the last word, far ahead
+# tune: a short step and a heavy long one, a slip back and two little ones down; every start one stone higher
+key F# minor
+meter 3/4
+tempo 126
+start 0.5
+hit 24.5 = 18.1
+hit 46.0 = 33.1
+chords: | F#m | F#m/E | D | A/C# | A | Bm | E7/G# | C#7 | D | Bm | C#m7 | A | Bm7 | G#m7b5 | C#7 | C#7 | E7 | A | E7/G# | D | A/C# | F#m | A/C# | Bm7 | E7 | F#m | F#m/E | D | D#dim7 | A/E | E#dim7 | E7 | A | A/C# | D | A/C# | Bm7 E7 | A | A |
+r: mf | F#3q' ( A3h> | G#3q ) F#3q' C#3q' | F#3q' ( B3h> | A3q ) G#3q' E3q' | A3q' ( C#4h> | B3q ) A3q' F#3q' | ( G#3q. A3e B3q | G#3h ) zq |
+r: mf | F#3q' ( D4h> | C#4q ) B3q' F#3q' | E3q' ( C#4h> | B3q ) A3q' E3q' | dim D3q' ( B3h> | A3q ) G#3q' F#3q' | ( E#3q. F#3e G#3q | C#3h ) zq | Z |
+r: p | A2q' zq E3q' | G#2q' zh | D3q' zq A3q' | C#3q' zh | F#2q' zq C#3q' | A2q' zh | B2q' zq F#3q' | E3q' zh |
+r: mp | zq ( A3q G#3q' ) | zq ( B3q A3q' ) | cresc zq ( F#3q A3q' ) | mf ( C4h> B3q' ) | ( C#4q. D4e E4q ) | ( D4q. B3e G#3q ) | E3q' zh |
+r: mf | A3q' ( E4h | D4q ) C#4q' A3q' | A3q' ( F#4h | E4q ) C#4q' A3q' | dim ( B3q. C#4e G#3q | mp A3h._ | A3h ) zq |
+a: p | Z4 | Z4 | Z4 | Z | Z | Z | pp zq ( G#4h | B4q ) A4q' E4q' |
+a: mf | A4q' ( C#5h> | B4e C#5e B4q' ) E4q' | A4q' ( D5h> | C#5e D5e C#5q' ) A4q' | C#5q' ( F#5h> | E5e F#5e E5q' ) A4q' | ( B4q. C#5e D5q | C#5e B4e A4e G#4e E4q' ) |
+a: p | A4q' ( C#5h | B4q ) A4q' zq | pp A4q' ( D5h | C5q ) zh | Z | Z | Z |
+a: pp | Z | zq ( E4e A4e C#5q | D5h. ) | zq ( A4e C#5e E5q | D5h. ) | A4q' ( C#5h | B4q ) A4h |
+p: p | zq [A3 C#4]q' zq | zq [A3 C#4]q' zq | zq [F#3 A3]q' zq | zq [A3 E4]q' zq | zq [C#4 E4]q' zq | zq [B3 D4]q' [B3 D4]q' | zq [B3 D4]q' zq | zq ( B3e G#3e E#3q ) |
+p: p | zq [F#3 A3]q' zq | zq [B3 D4]q' zq | zq [G#3 B3]q' zq | zq [A3 C#4]q' [A3 C#4]q' | zq [A3 D4]q' zq | zq [B3 D4]q' zq | zq [G#3 B3]q' zq | Z | pp zq [G#3 D4]q' [G#3 D4]q' |
+p: p | ze ( E4e C#5e E5e C#5e E4e ) | zq [G#4 D5]q' [G#4 D5]q' | ze ( F#4e A4e D5e A4e F#4e ) | zq [E4 A4]q' [E4 A4]q' | ze ( A4e C#5e F#5e C#5e A4e ) | zq [A4 C#5]q' [A4 C#5]q' | ze ( F#4e B4e D5e B4e F#4e ) | zq [G#4 D5]q' zq |
+p: p | [A3 F#4]q' zh | [B3 F#4]q' zh | [A3 F#4]q' zh | cresc [A3 F#4]q' zq [A3 F#4]q' | [A3 E4]q' [C#4 A4]q' [E4 C#5]q' | mf [D4 G#4 B4]q'> zh | Z |
+p: p | zq ( E5q C#5q ) | zq ( E5q A4q ) | zq ( F#5q D5q ) | zq ( E5q A4q ) | zq [D4 F#4]q [D4 E4]q | pp ze ( E4e A4e C#5e E5q ) | [E4 A4 C#5]h. |
+p2: mp | [F#1 F#2]q' zh | E2q' zq C#2q' | [D2 A2]q' zh | C#2q' zq E2q' | [A1 A2]q' zh | B1q' zq D2q' | [G#1 G#2]q' zh | C#2q' zq G#2q' |
+p2: mp | [D2 A2]q' zh | B1q' zq F#2q' | [C#2 G#2]q' zh | A1q' zq C#2q' | B1q' zh | G#1q' zq B1q' | C#2q' zh | Z | p E2q' zh |
+p2: p | A2q' zq E3q' | G#2q' zh | D2q' zq A2q' | C#2q' zh | F#2q' zq C#3q' | C#2q' zh | B1q' zq F#2q' | E2q' ( F#2q G#2q ) |
+p2: p | F#2q' zq C#2q' | E2q' zq C#2q' | D2q' zq A1q' | cresc D#2q' zq C2q' | E2q' zq C#2q' | mf E#2q' zq B1q' | [E1 E2]q'> zh |
+p2: p | ( A1e E2e C#3e E3e C#3q ) | ( C#2e A2e E3q ) zq | ( D2e A2e F#3e A3e F#3q ) | ( C#2e A2e E3q ) zq | B1q F#2q E2q | pp ( A1q E2q C#3q ) | [A1 E2]h. |

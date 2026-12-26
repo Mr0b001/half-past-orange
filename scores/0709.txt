@@ -1,0 +1,34 @@
+# idea: five ties are one tune in five suits; the newspaper (bassoon) says no in two notes, until the fifth, which is the first again, and then it can suddenly sing the whole thing
+# plan: 0 tie one, B major, flute, a light two-step; no; 10.9 tie two, a tango in G sharp minor; no, faster; 20.1 tie three, D major, the piano wears it low and loose; no; 29.1 tie four, C major, everything at once and far too grand; NO; 40 tie one again; the paper hums along; 50 yes, in octaves; 54.4 the knot is pulled
+# tune: a dotted loop round one note and a drop of a fifth; then a bow; the same loop one step lower
+key B major
+meter 2/4
+tempo 96
+start 0.6
+hit 10.9 = 9.1
+hit 20.1 = 17.1
+hit 29.1 = 24.1
+hit 40.0 = 33.1
+hit 50.0 = 41.1
+chords: | B | B/D# | C#m7 | F#7 | B/D# | E | F#7 | F#7 | G#m | G#m | D#7 | D#7 | G#m | C#m | D#7 | A7 | D | D | Em7 | A7 | D | G7 | G7 | C | C/E | F | G7 | Am | F | Fm6 | G7 | F#7 | B | B/D# | C#m7 | F#7 | B/D# | E | Em6 | F#7 | B | G#m7 | C#m7 F#7 | B | B |
+f: mf | ( F#5e. G#5s F#5e ) B4e' | ( D#5q. C#5e ) | ( E5e. F#5s E5e ) A#4e' | ( C#5q. B4e ) | ( F#5e. G#5s F#5e ) B5e' | ( A#5e G#5e ) ( F#5e E5e | C#5q ) zq | zq ( D#5s E5s D#5e ) |
+f: mf | ( D#5e. E5s D#5e ) G#4e' | ( B4q. A#4e ) | ( C#5e. D#5s C#5e ) G4e' | ( A#4q. G#4e ) | ( D#5e. E5s D#5e ) G#5e' | ( E5e. D#5s C#5e E5e | D#5q ) zq | Z |
+f: p | zq ze ( A5e | F#5q ) zq | zq ze ( G5e | E5q ) zq | Z | zq ( D5e F5e ) | cresc ( G5e B5e D6q ) |
+f: f | ( G5e. A5s G5e ) C5e' | ( E5q. ) ( F5s G5s ) | ( A5e. B5s A5e ) D5e' | ( F5q. ) ( G5s A5s ) | ( C6e. D6s C6e ) E5e' | ( A5e G5e F5e C5e ) | ( D5q. C5e ) | B4e' ze zq | Z |
+f: p | ( F#5e. G#5s F#5e ) B4e' | ( D#5q. C#5e ) | ( E5e. F#5s E5e ) A#4e' | ( C#5q. B4e ) | mf ( F#5e. G#5s F#5e ) B5e' | ( A#5e G#5e ) ( F#5e E5e ) | ( G5q. F#5e | E5q C#5q ) |
+f: f | ( F#5e. G#5s F#5e ) B5e' | ( D#6q. C#6e ) | ( B5e G#5e ) ( A#5e C#6e ) | B5e' ze zq | Z |
+r: mf | Z6 | zq D3e' B2e' | Z | Z6 | zq D3e' B2e' | ze D3e' B2e' ze | p Z | ze ( F#3e E3e D3e ) | Z | ze ( G3e E3e C#3e ) | Z | zq mf D3e' B2e' | Z |
+r: f | ( C3e G3e ) ( E3q | G3h ) | ( F3e C4e ) ( A3q | B3h ) | ( A3e E4e ) C4q | ( A3q F3q ) | ( Ab3q. G3e ) | mf D4e'> B3e'> G3e'> ze | p F#3e' ze zq |
+r: p | Z3 | zq ( E3e C#3e ) | ( D#3e. E3s D#3e ) F#3e' | ( G#3q. B3e ) | cresc ( C#4q. B3e | A#3q E3q ) | f ( D#3e. E3s D#3e ) F#3e' | ( B3q. G#3e ) | ( E3e C#3e ) ( F#3e A#3e ) | B3e' ze zq | mp ze D3e' B2e' ze |
+p: p | ze F#4e' zq | ze [D#4 F#4]e' zq | ze [E4 G#4]e' zq | ze [E4 A#4]e' zq | ze [F#4 B4]e' ze B4e' | G#4e' ze zq | [A#4 E5]q zq | [A#3 E4]e' ze zq |
+p: p | ze G#4e' zq | zq [B3 D#4]e' ze | ze G4e' zq | zq ( G4s G#4s A#4e ) | ze B4e' zq | [E4 G#4]e' ze [E4 C#5]q | [C#4 G4]q zq | zq [C#4 G4]e' ze |
+p: mf | ( A4e. B4s A4e ) D4e' | ( F#4q. ) ( G4s G#4s ) | ( G4e. A4s G4e ) C#4e' | ( E4q. ) ( F4s F#4s ) | ( A4e. B4s A4e ) D5e' | ( B4e. A4s F4q ) | mf [F3 B3]e' ze [G3 B3 F4]q |
+p: f | mf ze G4e' zq | zq ( G4s C5s E5e ) | ze A4e' zq | zq D5q | ze E4e' A4e' ze | F4q zq | [F4 Ab4]h | [F4 G4 B4]e'> ze zq | Z |
+p: pp | Z | zq D#5q | Z | zq C#5q | p ze F#4e' ze B4e' | ze [G#4 B4]e' ze G#4e' | mp ze G4e' ze B4e' | [E4 A#4]e' ze zq |
+p: mf | ze F#4e' ze B4e' | ze B4e' zq | G#4e' ze A#4e' ze | [D#4 F#4 B4]e' ze zq | zq p F#4e' ze |
+p2: p | B2e' ze F#2e' ze | D#3e' ze zq | C#3e' ze zq | F#2e' ze zq | D#3e' ze B2e' ze | E2e' ze B2e' ze | F#2q zq | F#2e' ze zq |
+p2: p | G#2e. D#3s G#3q | G#2q zq | A#2e. D#3s G3q | D#2q zq | G#2e. D#3s G#3q | E3e C#3e G#2q | D#2q zq | A2e' E2e' zq |
+p2: p | D2q' A2q' | D2q' C3q' | E2q' zq | A2q' zq | D2q' F#2q' | G2q' zq | mf [G1 G2]e' ze G1q |
+p2: f | mf C2q. G2e | E2q C3q | F2q. C3e | G2q D3e B2e | A2q. E2e | F2q C2q | F2h | [G1 G2]e'> ze zq | Z |
+p2: p | B2e' ze zq | D#3e' ze zq | C#3e' ze zq | F#2e' ze zq | D#3e' ze B2e' ze | E2e' ze zq | E2e' ze G2e' ze | F#2e' ze F#2e' ze |
+p2: mf | B1q' F#2q' | G#2q' D#3q' | C#2q' F#2q' | B1e' ze zq | zq [B1 F#2]e' ze |

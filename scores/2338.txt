@@ -1,0 +1,20 @@
+# idea: every time the gavotte comes back, somebody has put a few more of its notes into the box; the lion stays outside and keeps the one low note
+# plan: 0 two chords, the lion's E flat; 5 flute and bassoon have all notes; 14 the second half; 23 one step too far, E major, and back; 26 lid open: A flat minor, the caretaker looks at each toy, bassoon sings; 41 the gavotte with holes, then with more holes; the bassoon keeps its E flat; last chord is suddenly major
+# tune: gavotte upbeat of two quarters, a skip down, two quick notes and a hop; polite bows at the half bars
+key Ab major
+meter 4/4
+tempo 112
+start 0.5
+hit 26.3 = 13.1
+hit 41.4 = 20.1
+chords: | Ab | Eb7 | Ab | Bbm/Eb | Eb7 | Ab | Fm | Db | Bb7 | Eb7 | Fb | Eb7 | Abm | Abm | E | Dbm | Abm/Eb | Bb7b5 | Eb7 | Ab | Bbm/Eb | Eb7 | Abm | Eb7 | Ab |
+f: mf | Z | zh Eb5q' Eb5q' | Ab5q' Eb5q' ( Db5e C5e ) Eb5q' | Db5q' Bb4q' F5q' F5q' | Bb5q' G5q' ( F5e Eb5e ) Db5q' | C5q' Ab4q' C5q' C5q' | F5q' C5q' ( Bb4e Ab4e ) C5q' | Db5q' F5q' Ab5q' Ab5q' | D5q' Bb4q' ( C5e D5e ) F5q' | Eb5q' G5q' Bb5q. G5e | Ab5q' Fb5q' Cb6q. Ab5e | Eb5q' zh. |
+f: p | Z2 | zh zq ( E5e G#5e | Ab5q. Fb5e Db5h ) | zh ( Eb5q Cb5q ) | ( Ab4q. D5e Fb5q ) zq | zh Eb5q' Eb5q' |
+f: mf | Ab5q' Eb5q' zq Eb5q' | Db5q' zq F5q' F5q' | Bb5q' G5q' zh | zq Eb5q' Cb5q' zq | Bb4q' zq Eb5q' zq | Ab4q' zh. |
+r: mf | Eb3q'> zh. | Eb3q'> zh. | C4q' Ab3q' ( F3e Eb3e ) C4q' | Bb3q' G3q' Db4q' Db4q' | G3q' Bb3q' ( Ab3e G3e ) Bb3q' | Ab3q' Eb3q' Ab3q' Ab3q' | Ab3q' F3q' ( G3e Ab3e ) F3q' | F3q' Ab3q' F3q' Db3q' | F3q' D3q' ( Eb3e F3e ) Ab3q' | G3q' Eb3q' G3q. Eb3e | Fb3q' Ab3q' Fb3q. Fb3e | Bb2q' Eb3q' zh |
+r: mf | ( Eb3q. Fb3e Eb3q Ab3q | Cb4h. Bb3q ) | ( G#3q. B3e E3h ) | ( Fb3q. Eb3e Db3q Ab3q | Cb4q. Bb3e Ab3q Eb3q ) | ( D3h Fb3h ) | dim ( Eb3h. ) zq | mp Eb3q' zq zq C4q' | zq Eb3q' zh | Eb3q' zq zq Bb3q' | Eb3q' zh. | Eb3q' zq zq Eb3q' | C3q' zh. |
+p: p | [C4 Eb4 Ab4]h zh | [Db4 G4]h zh | zq [C4 Eb4]q' zq [C4 Eb4]q' | zq [Db4 F4]q' zq [Db4 F4]q' | zq [Db4 G4]q' zq [Db4 G4]q' | zq [C4 Eb4]q' zh | zq [Ab3 C4]q' zq [Ab3 C4]q' | zq [Ab3 Db4]q' zq [Ab3 Db4 F4]q' | [Ab3 D4]q' zq [Ab3 D4]q' zq | zq [G3 Db4]q' [G3 Db4]q' zq | zq [Ab3 Cb4]q' [Ab3 Cb4]q' zq | zh ( G4e Bb4e Db5e Eb5e ) |
+p: pp | ze Eb4e Ab4e Cb5e Eb5q zq | ze Eb4e Ab4e Cb5e Ab4q zq | ze E4e G#4e B4e E5q zq | ze Db4e Fb4e Ab4e Db5q zq | ze Eb4e Ab4e Cb5e Eb5q zq | ze D4e Fb4e Ab4e zq [D4 Ab4]q | [Db4 G4]h zh |
+p: p | zq [C4 Eb4]q' zq [C4 Eb4]q' | zq [Db4 F4]q' zq zq | zq [Db4 G4]q' zh | [Cb4 Eb4]q' zh. | zh [G3 Db4]q' zq | [C4 Eb4 Ab4]q' zh. |
+p2: p | Ab1h zh | Eb2h zh | Ab1q' zq Eb2q' zq | Eb2q' zq Bb1q' zq | Eb2q' zq Bb1q' zq | Ab1q' zq Ab2q' G2q' | F2q' zq C2q' zq | Db2q' zq Ab2q' zq | Bb1q' zq F2q' zq | Eb2q' zq Bb1q' zq | Fb2q' zq Cb2q' zq | Eb2q' zh. |
+p2: pp | Ab1w | Ab1h Ab2h | E2w | Db2w | Eb2h Eb1h | Bb1h Bb2h | Eb2h zh | p Ab1q' zq Eb2q' zq | Eb2q' zq zh | Eb2q' zq Bb1q' zq | Z | Eb2q' zq zh | [Ab1 Ab2]q' zh. |

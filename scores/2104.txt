@@ -1,0 +1,22 @@
+# idea: a five-note brushing song, hummed with a mouth full of foam; the big one always loses the last note, and what he was saving comes out as a sneeze
+# plan: 0 the final cadence first; 3 bassoon hums, two brushes in the piano; 14 the small one shows him how, piano on top; 27 both at once, one beat apart; 35 the bass climbs in semitones: a... a...; 41 the sneeze; 46 the song again, quite clean; 54 a chord of mint
+# tune: a dotted run up into a long fifth, a limp down that lands on the low note; only B flat, C, D, E flat, F and the F below
+key Bb major
+meter 4/4
+tempo 88.7
+start 0.4
+hit 41.0 = 16.1
+ped beat
+chords: | F7 Bb | Bb | Bb F/Bb | Bb Eb/Bb | F7 Bb | Bb | Gm F/A | Bb Eb | F7 Bb | Bb/D | Eb Cm7 | Bb/D Eb | F7 Gm | G7/B C7 | C#dim7 D7 | Gb | N | Bb | Gm Cm7 | F7 Gb | Bbmaj9 |
+r: mf | ( C4e. D4s ) Eb4e' A3e' Bb3q' zq | ( Bb2e. C3s ) D3e' F3e' ( F3q. Eb3e ) | ( D3e. Eb3s ) C3e' C3e' F2q' zq | ( Bb2e. C3s ) D3e' F3e' ( Eb3q. D3e ) | C3q' F2q' zh | p zh. F2q' | zq Bb2q' zh | zq D3e' D3e' zq C3e' C3e' | A2q' zq D3q' Bb2q' |
+r: p | zq ( Bb3e. C4s ) D4e' F4e' F4q_ | ( F4e Eb4e ) ( D4e. Eb4s ) C4e' C4e' F3q' | zq ( Bb3e. C4s ) D4e' F4e' ( Eb4q_ | Eb4e D4e ) C4q' zh | mp zq [E4]q' zq E4q' | cresc zq F4e' zq F#4e' F#4e' F#4e' | ff ( G4s F4s Db4s Bb3s ) Gb2q'> zh | Z |
+r: mp | zh. ( F3e. Eb3s | D3q' ) zq zq ( G3e. F3s | Eb3q' ) zq zq Db3q' | ( D3e. Eb3s ) C3q' zh |
+b: mp | F2q' Bb1q' zh | Bb2q' zq F2q' zq | Bb2q' zq zq F2q' | Bb2q' zq Bb2q' zq | F2q' F2q' Bb1q' zq | Bb2q' zq F2q' zq | G2q' D2q' A2q' F2q' | Bb2q' zq Eb2q' G2q' | F2q' F2q' Bb1q' C2q' |
+b: mp | D2q' D3q' zq D2q' | Eb2q' Eb3q' C3q' C2q' | D2q' D3q' Eb2q' Eb3q' | F2q' F3q' G2q' G3q' | cresc B2q' zq C3q' zq | C#3q' zq D3q' D3q' | ff Gb2q'> zh. | Z | p Bb1q' zq F2q' zq | G2q' zq C2q' zq | F2q' zq Gb2q' zq | Bb1q' zh. |
+p: p | Z | zq F4e' G4e' zq F4e' G4e' | zq F4e' G4e' F4e' G4e' zq | zq F4e' G4e' zq G4e' F4e' | zq C5e' A4e' D5q' zq |
+p: mf | ( Bb4e. C5s ) D5e' F5e' ( F5q. Eb5e ) | ( D5e. Eb5s ) C5e' C5e' F4q' zq | ( Bb4e. C5s ) D5e' F5e' ( Eb5q. D5e ) | C5q' F4q' Bb4q' zq |
+p: f | ( Bb4e. C5s ) D5e' F5e' ( F5q. Eb5e ) | ( D5e. Eb5s ) C5e' C5e' F4q' zq | ( Bb4e. C5s ) D5e' F5e' ( Eb5q. D5e ) | C5q' F4q' Bb4e' C5e' D5q' | zq [F4 D5]q' zq [G4 E5]q' | cresc zq [G4 E5]q' zq [A4 F#5]q' | ff [Gb4 Bb4 Db5 F5]q'> zh. | pp zh zq F5q' |
+p: mp | ( Bb4e. C5s ) D5e' F5e' ( F5q. Eb5e ) | ( D5e. Eb5s ) C5e' C5e' F4q' zq | ( Bb4e. C5s ) D5e' F5e' ( F5q. Db5e ) | p ~[A4 C5 F5]h. zq |
+p2: p | [Eb3 A3]q' [D3 Bb3]q' zh | F3e G3e zq F3e G3e zq | F3e G3e zh F3e G3e | F3e G3e zq G3e F3e zq | [Eb3 A3]q' zq [D3 F3]q' zq |
+p2: p | [D3 F3]q' zq F3e G3e zq | [D3 G3]q' zq [C3 F3]q' zq | F3e G3e zq G3e Bb3e zq | [Eb3 A3]q' zq [D3 F3]q' zq | F3e G3e F3e zq G3e F3e ze | G3e Bb3e G3e zq Bb3e G3e ze | F3e Bb3e F3e zq G3e Bb3e ze | [A3 Eb4]q' zq [Bb3 D4]q' zq | [F3 B3]q' zq [E3 Bb3]q' zq | [E3 Bb3]q' zq [F#3 C4]q' zq | ff [Gb2 Db3]q'> zh. | Z |
+p2: p | D3q ( F3e G3e ) F3q zq | [Bb2 D3]q' zq [C3 Bb3]q' zq | [A2 Eb3]q' zq [Gb2 Db3]q' zq | ~[Bb2 F3 D4]h. zq |

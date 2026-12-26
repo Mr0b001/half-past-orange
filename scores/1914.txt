@@ -1,0 +1,35 @@
+# idea: he eats like a typewriter, line after line with a bell at the end; the highest note of the tune is a tooth, it breaks out in line three, and from then on every line has a hole that he sings right past
+# plan: 1.1 the hands; 3 line one, kalimba, G major; 10.4 line two, piano, crumbs from the kalimba; 17.8 line three, 22.7 crack, silence, he goes on; 25.2 line four in E flat, butter, legato, with the hole; 32.6 line five, G, hole; 40 full, slow chewing in the low piano; 47.4 a big smile: the hole; the cob, a plucked bass, still has the note
+# tune: four nibbles up a chord, a gap, and a long bite on the high D; then crumbs
+key G major
+meter 4/4
+tempo 130
+start 1.1
+hit 3.0 = 2.1
+hit 25.2 = 14.1
+hit 47.4 = 26.1
+ped half
+chords: | G | G | D7 | G | D7 | C | G/B | Am7 | D7 | G | D7 | G | D7 | Eb | Bb7 | Eb | Ab D7 | G | D7 | Em | Am7 D7 | G | Cm6 | G | A7 D7 | G | D7 | G | G |
+k: mf | zh zq B3e' C4e' | ( D4e G4e ) B4e' G4e' ze D5q.> | ze C5e' A4e' F#4e' A4q' zq | ( D4e G4e ) B4e' G4e' ze D5q.> | C5e' A4e' ( F#4e. G4s A4e' ) D4e' zq |
+k: p | Z | zh D4e' G4e' zq | Z | ze F#4e' A4e' ze zh |
+k: mf | ( D4e G4e ) B4e' G4e' ze D5q.> | ze C5e' A4e' F#4e' A4q' zq | ( D4e G4e ) B4e' G4e' zh | zh ( F#4e. G4s A4e' ) D4e' |
+k: mp | Z | zh ze D4e' F4e' ze | Z | zh ( F#4e. G4s A4e' ) C5e' |
+k: mf | ( D4e G4e ) B4e' G4e' zh | ze C5e' A4e' F#4e' A4q' zq | ( E4e G4e ) B4e' G4e' zh | C5e' A4e' ( F#4e. E4s D4e' ) D4e' zq |
+k: p | Z | zq. Eb4e' G4e' ze zq | Z | zh ze ( F#4e. E4s D4e' ) |
+k: mf | ( D4e G4e ) B4e' G4e' zh | p ze C5e' A4e' F#4e' A4q' zq | pp ( D4e G4e ) B4e' G4e' zh | Z |
+p: p | zh zq [B3 D4]e' ze | zq [B3 D4]e' ze zq [B3 D4]e' ze | zq [C4 F#4]e' ze zq [C4 D4]e' ze | zq [B3 D4]e' ze zq [B3 D4]e' [B3 D4]e' | zq [C4 F#4]e' ze zq mp ( D6s C6s A5s F#5s ) |
+p: mf | ( G4e C5e ) E5e' C5e' ze G5q.> | ze F5e' D5e' B4e' D5q' zq | ( A4e C5e ) E5e' C5e' ze G5q.> | F#5e' D5e' ( A4e. B4s C5e' ) A4e' ( C6s A5s F#5s D5s ) |
+p: p | zq [B3 D4]e' ze zq [B3 D4]e' ze | zq [C4 F#4]e' ze zq [C4 D4]e' ze | zq [B3 D4]e' ze ze f [D5 Eb5]e'>* zq | zh p zq [C4 F#4]e' ze |
+p: mp | ( Eb4q G4q ) ( Bb4q G4q ) | zq ( Ab4e. G4s F4q D4q ) | ( Eb4q G4q ) ( Bb4q. G4e ) | ( C5q Ab4e ) ze zq p ( C6s A5s F#5s D5s ) |
+p: p | zq [B3 D4]e' ze zq [B3 D4]e' [B3 D4]e' | zq [C4 F#4]e' ze zq [C4 D4]e' ze | zq [B3 E4]e' ze ze [B3 E4]e' zq | zq [C4 E4]e' ze zq ( D6s C6s A5s F#5s ) |
+p: mp | ( D4q G4q B4q G4q ) | ( Eb4q. A4e G4q ) zq | ( D4q G4q B4q. G4e | E4q C#4q' ) zq [C4 F#4]e' ze |
+p: p | zq [B3 D4]e' ze zq [B3 G4]e' ze | zq [C4 F#4]e' ze zq [C4 F#4]e' ze | zh. pp [G4 B4]q_ | [G4 B4]h zh |
+p2: p | Z5 | [C3 G3]e' ze zq zh | [B2 G3]e' ze zq zh | [A2 G3]e' ze zq zh | [D3 C4]e' ze zq zh | Z4 |
+p2: p | Eb2q Bb2q Eb3h | Bb1q F2q D3h | Eb2q Bb2q G3h | Ab2q Eb3q D3e' ze zq | Z4 |
+p2: p | [G2 D3]h. zq | [C2 G2]h. zq | [G2 D3]h. zq | [A1 E2]h D2q' zq | Z4 |
+b: mp | zq D2q' zq D2q' | G2q' zq D2q' G2e' ze | F#2q' zq D2q' zq | G2q' zq B2q' G2q' | A2q' F#2q' D2q' zq | C2q' zq G2q' C2e' ze | B1q' zq G2q' zq | A1q' zq E2q' A2q' | D2q' F#2q' A2q' zq |
+b: mp | G2q' zq D2q' G2e' ze | F#2q' zq D2q' zq | G2q' zq D2e' ze zq | zh D2q' F#2q' | Eb2q' zq zq Bb1q' | Bb1q' zq F2q' zq | Eb2q' zq G2q' zq | Ab2q' zq D2q' zq |
+b: mp | G2q' zq D2q' G2e' ze | A2q' zq F#2q' D2q' | E2q' zq B1q' E2e' ze | A1q' zq D2q' zq | Z | zh zq C2q' | Z | zh D2q' zq |
+b: mp | G2q' zq D2q' zq | F#2q' zq D2q' zq | G1q' zh. | ze D3q.> G1q' zq |
+g: p | Z4 | zh. ze D6e | Z3 | zh. ze C6e | Z7 | zh. ze C6e | Z3 | zh. ze D6e | Z8 |
+# heard: rows of corn gobbled with a bell at the end of the line, a crack, and a cheerful tune with a gap in it

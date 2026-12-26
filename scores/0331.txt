@@ -1,0 +1,22 @@
+# idea: nothing happens here except that everything doubles: one note, two, four, eight; and each breath of the tune reaches one step higher
+# plan: 0 one bubble, a kalimba, then two, then four, over a slow bass; 9 the piano makes a tune of it, breathing in, breathing out, E flat dorian; 17 one breath further each time; 26 a small pop; 30 the finger: the whole floor sinks a semitone, two bars of dent, nobody breathes; 35 it comes back up, note by note, G flat; 41 the tune with twice as many notes under it; 49.5 pop; 52 the third bubble swells, higher, and the minute is over before it bursts
+# tune: a short breath, a long lean upward, and a small sinking fourth
+key Eb dorian
+meter 3/4
+tempo 86
+start 0.4
+hit 26.0 = 13.1
+hit 29.9 = 15.1
+hit 35.0 = 17.1
+hit 49.5 = 24.1
+ped bar
+chords: | Ebm | Ebm | Ebm7/Db | Ab7/C | Ebm | Ab/C | Cbmaj7 | Bbm7 | Ebm | Ab/C | Cbmaj7 | Db7sus4 | Gb | N | D7 | D7 | Ebm | Gb/Db | Cbmaj7 | Gb/Bb | Abm7 | Cb | Db7 | Gb | Cb | Cbm6 | Gb |
+k: p | zq Eb4e' ze zq | zh Eb4e' Gb4e' | zq Db4e' Eb4e' zq | ( Eb4e' Gb4e' ) ze Ab4e' C5q' | zq. Gb4e' Eb4e' ze | zh ( Eb4e Gb4e | Bb4q' ) zh | zh. | zq. Eb4e' Gb4e' Bb4e' | Z | zq. ( Gb4e Bb4e ) ze | Z |
+k: mp | ( F5s Gb5s ) Db5e' zh | Z | Z2 | pp zh Eb4e' ze | zq Gb4e' ze Db4e' Gb4e' | p zq ( Eb4e Gb4e ) Bb4q' | Z | zh ( Eb4e Gb4e | Cb5q' ) zh | zq ( Ab4e Cb5e ) F4q' | mp ( F5s Gb5s ) Db5e' zh | Z | p zq Gb4e' Ab4e' Bb4q' | Z |
+p: pp | Z3 | zh ( Eb5e C5e |
+p: mp | Bb4e Eb5q. Db5e Bb4e ) | ( C5e Ab4q. ) zq | ( Bb4e Eb5e F5e Gb5q. ) | ( F5e Db5q. ) zq | ( Bb4e Eb5e Gb5e Ab5q Gb5e ) | ( Eb5q C5e Ab4q. ) | ( Gb4e Bb4e Eb5e Bb5q. | cresc Ab5e Gb5e Ab5h ) |
+p: p | [Bb4 Db5]q' zh | zh ( Db5e Bb4e ) | mp ~[F#3 C4 D4]h. | pp zh ( C4e D4e | Eb4q ) zh | ( Db4e Gb4q. ) zq | ( Eb4e Gb4e Bb4e Eb5q. ) | mf ( Bb4e Db5e Gb5e Ab5q Gb5e ) | ( Eb5e Cb5e ) Ab4q zq | ( Bb4e Eb5e Gb5e Cb6q Bb5e | cresc Ab5e Gb5e Ab5h ) | mp [Bb4 Db5]q' zh | p ( Bb4e Eb5e Gb5e Bb5q Gb5e ) | ( Eb5e Ab5e Bb5e Cb6q. ) | pp ~[Bb4 Db5 F5]h. |
+p2: pp | Eb2q Bb2h | Eb2q Bb2h | Db2q Bb2h | C2q Gb2h | Eb2q ( Bb2e Gb3q. ) | C2q ( Ab2e Eb3q. ) | Cb2q ( Gb2e Eb3q. ) | Bb1q ( F2e Db3q. ) | Eb2q ( Bb2e Gb3e Bb3q ) | C2q ( Ab2e Eb3e Ab3q ) | Cb2q ( Gb2e Eb3e Gb3q ) | Db2q ( Ab2e Gb3e Cb4q ) | Gb2q' zh | Z | p [D2 A2]h. | Z |
+p2: p | Eb2h Bb2q | Db2q ( Bb2e Gb3q. ) | Cb2q ( Gb2e Eb3e Gb3q ) | Bb1e Gb2e Db3e Gb3e Bb3e Gb3e | Ab1e Eb2e Cb3e Eb3e Gb3e Eb3e | Cb2e Gb2e Eb3e Gb3e Bb3e Gb3e | Db2e Ab2e F3e Ab3e Cb4e Ab3e | Gb2q' zh | Cb2e Gb2e Eb3e Gb3e Eb3q | Cb2e Ab2e Ebb3e Ab3q. | [Gb1 Db2]h. |
+b: p | Eb2h. | zq Eb2q' Bb1q' | Db2h. | C2q zq Ab1q' | Eb2h zq | C2q zq Eb2q' | Cb2h Gb2q' | Bb1q zq Db2q' | Eb2q' zq Bb1q' | C2q zq Ab1q' | Cb2h Gb1q' | Db2q' Ab2q' Db2q' | Gb1q' zh | Z | mf D2h.> | Z | p Eb2q' zh | Db2q' zh | Cb2q' zq Gb2q' | Bb1q' zq Db2q' | Ab1q' Eb2q' zq | Cb2q' zq Eb2q' | Db2q' Ab1q' Db2q' | Gb1q' zh | Cb2q' zq Gb1q' | Cb2h zq | Z |
+# heard: something breathes in the dark and grows with every breath; a finger pushes it in, it comes back bigger, and the last bubble never bursts

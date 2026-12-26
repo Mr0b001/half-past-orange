@@ -1,0 +1,23 @@
+# idea: always the same stroke, two bars long, only its last note stands one step higher on every plate; when no plate is left the last note simply goes on without the tune
+# plan: 0 the stroke, flute, a new plate every two bars, last note F sharp, G sharp, A, B; 12 the apprentice, piano left hand, F sharp minor, the flute glides; 22 F major, thoughts of elsewhere; 34 plates again, faster turnover, to the high E; 49.5 the belt stops: the wing alone; 54 a wrong chord, the right one
+# tune: a broken chord thrown up like a wing, a hop back, a falling third, and one long note that has moved
+key A major
+meter 6/8
+tempo 144
+start 0.15
+hit 49.5 = 40.1
+chords: | A | A | D | A/C# | E7 | F#m | D | Bm7 | E7 | F#m | C#7/G# | F#m/A | B7 | D | A/C# | Bm7 | E7 | F | F | Bb/D | C7/E | F/A | Bb | Gm7 | C7 | Bdim7 | E7 | A | D | A/C# | E7 | F#m | D | Bm7 | C#7 | D | D#dim7 | E7 | E7 | N | D | Dm6 | Bb7 | A |
+f: mf | Z | ( E5e A5e C#6e ) B5q' A5e' | ( F#5q D5e ) F#5q'> ze | ( E5e A5e C#6e ) E6q' C#6e' | ( B5q G#5e ) G#5q'> ze | ( F#5e A5e C#6e ) B5q' A5e' | ( F#5q D5e ) A5q'> ze | ( F#5e B5e D6e ) C#6q' B5e' | ( G#5q E5e B5q. ) |
+f: p | ( A5h._ | G#5q. F5q. ) | ( F#5h. | D#5q. F#5q. ) | ( A5h._ | A5q. E5q. ) | ( F#5q. D6q. | C#6q. B5q. ) |
+f: mf | ( A5q C5e F5q A5e | C6q. ) A5q' ze | ( Bb5q F5e D5q F5e | G5q. E5q. ) | ( F5q A5e C6q F6e | D6q. Bb5q. ) | ( A5q G5e Bb5q G5e | E5q. ) zq. | Z | zq. ( E5e G#5e B5e ) |
+f: mf | ( E5e A5e C#6e ) B5q' A5e' | ( F#5q D5e ) A5q'> ze | ( E5e A5e C#6e ) E6q' C#6e' | ( D6q B5e ) B5q'> ze | ( F#5e A5e C#6e ) B5q' C#6e'> | ( F#5e A5e D6e ) C#6q' D6e'> | ( F#5e B5e D6e ) C#6q' E6e'> | ( C#6q G#5e E#5q. ) | cresc ( F#5q A5e D6q F#6e | D#6q. A5q. ) | ( B5q G#5e E5q G#5e | D6q. B5q' ) ze |
+f: p | ( E5e A5e C#6e ) E6q. | ( F#5e A5e D6e ) F#6q. | ( F5e B5e D6e ) A6q._ | A6q' ze zq. | ( C#6e A5e E5e ) A5q' ze |
+p: p | ze C#5e' A4e' zq. | ze [C#4 E4]e' zq [C#4 E4]e' ze | zq [D4 F#4]e' zq. | zq [C#4 E4]e' zq. | zq [D4 G#4]e' zq. | ze [C#4 F#4]e' zq [C#4 F#4]e' ze | zq [D4 F#4]e' zq. | zq [D4 A4]e' zq. | zq [D4 G#4]e' zq. |
+p: mp | ( F#4e A4e C#5e ) B4q' A4e' | ( G#4q F4e ) C#4q' ze | ( F#4e A4e C#5e ) B4q' A4e' | ( F#4q D#4e ) B4q' ze | ( F#4e A4e D5e ) C#5q' B4e' | ( A4q E4e ) C#5q' ze | ( D4e F#4e B4e ) A4q' F#4e' | ( G#4q E4e ) D5q' ze |
+p: p | zq. [A4 C5]q' ze | zq A4e C5q. | zq. [F4 Bb4]q' ze | zq Bb4e C5q. | zq. [F4 C5]q' ze | zq F4e Bb4q. | zq. [F4 Bb4]q' ze | [E4 Bb4]q. ( G4e Bb4e C5e | mp D5q B4e F4q D4e | E4q. ) zq. |
+p: p | ze [C#4 E4]e' ze zq. | zq [D4 F#4]e' zq. | ze [E4 A4]e' zq [E4 A4]e' ze | zq [D4 G#4]e' zq. | ze [C#4 A4]e' ze zq. | ze [D4 A4]e' ze zq. | ze [D4 B4]e' ze zq. | ze [E#4 B4]e' zq [E#4 B4]e' ze | ze [F#4 A4]e' ze zq. | ze [F#4 C5]e' ze zq. | [E4 G#4]q' ze [E4 B4]q' ze | [G#4 D5]q' ze zq. |
+p: p | Z | zq. ~[D4 F#4 A4]q. | zq. ~[D4 F4 B4]q. | mf [Ab4 D5 F5]q'> ze zq. | p zq. [C#4 E4 A4]q' ze |
+b: mp | A2q. zq. | A2q. zq. | D2q. A2q ze | C#2q. A2q. | E2q. B2q ze | F#2q C#2e F#2q. | D2q. A2q ze | B1q F#2e B2q. | E2q. G#2q ze |
+b: mp | F#2q. C#3q ze | G#2q. C#2q ze | A2q. F#2q ze | B1q. D#2q ze | D2q. F#2q ze | C#2q. A1q ze | B1q. D2q ze | E2q B1e E2q. |
+b: mp | F2q. C2q. | F2q ze zq. | D2q. Bb1q. | E2q ze zq. | A2q. F2q. | Bb1q ze zq. | G2q. D2q. | C2q. E2q. | B1h. | E2q. G#2q. |
+b: mp | A2q. zq. | D2q. zq. | C#2q. A2q. | E2q. zq. | F#2q. E2q. | D2q. C#2q. | B1q. D2q. | C#2q. G#2q. | D2q. A2q. | D#2q. A2q. | E2q B2e E3q. | E2q' ze zq. | Z4 | zq. A1q'> ze |

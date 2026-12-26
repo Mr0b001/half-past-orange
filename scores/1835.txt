@@ -1,0 +1,15 @@
+# idea: every reader forgets something of himself inside the book; the librarian reads the bookmarks, not the books
+# plan: 0 accordion: a tidy little fugue subject; 6 bassoon answers, somebody else has read the same page; 23 Eb with a lydian light; 34 the ham: the fugue forgets to be a fugue and sighs; 40 stretto, two readers at one box; 50 all stop, bassoon reads on for one bar
+# tune: an eighth late, a fourth and a third up like a chin over a counter, then a small turn and a sigh Ab-G
+key C minor
+meter 4/4
+tempo 86
+start 0.5
+hit 34.0 = 13.1
+chords: | Cm | G7 | Gm | D7 | Gm C7 | F7 Bb7 | Cm | G7 | Eb | F/Eb | Eb | G7 | Ab | Bb/Ab | Cm | Cm G7 | Ab Dm7b5 | Cm/G G7 | N | N |
+a: mf | ze G4e C5q' Eb5q' ( D5e C5e ) | ( B4e C5e ) D5e' G4e' Ab4q G4q | mp ( D5q. C5e Bb4q ) zq | ( A4e Bb4e C5q ) zq ( F#4e A4e ) | ( Bb4e D5e ) G5q' ( E5e G5e ) Bb4q' | ( A4e C5e ) F5q' ( D5e F5e ) Ab4q' |
+a: mp | ( G5q. F5e Eb5q ) zq | ( D5e Eb5e F5q ) zq ( B4e D5e ) | p ze Bb4e Eb5q' G5q' ( F5e Eb5e ) | ( F5e G5e ) A5e' F5e' D5q C5q | ( Bb4h C5q Bb4q ) | ( Ab4h G4h ) |
+a: pp | [Ab3 C4 Eb4]w | [Ab3 Bb3 D4]h. zq | mf ze G4e C5q' Eb5q' ( D5e C5e ) | ( B4e C5e ) D5e' G4e' Ab4q G4q | f ( C5q. Eb5e ) Ab5q' ( G5e F5e ) | ( Eb5q D5q C5q B4q ) | C5q'> zq zh | Z |
+r: mf | Z2 | ze D3e G3q' Bb3q' ( A3e G3e ) | ( F#3e G3e ) A3e' D3e' Eb3q D3q | mp ( G3q. F3e E3q ) C3q' | ( F3q. Eb3e D3q ) Bb2q' | mf ze G2e C3q' Eb3q' ( D3e C3e ) | ( B2e C3e ) D3e' G2e' Ab2q G2q |
+r: p | ( Eb3h. D3q | C3h A2h ) | mp ze Bb2e Eb3q' G3q' ( F3e Eb3e ) | ( D3e Eb3e ) F3e' B2e' C3q D3q | mf zq ( Eb3q Ab3q C4q | Bb3q. Ab3e F3q D3q ) | zh ze G3e C4q' | Eb4q' ( D4e C4e ) ( B3e C4e ) D4e' B3e' |
+r: mf | ( Ab2q. C3e F3q ) D3q' | G2h. ( Ab2e G2e ) | mp C3q' Eb3q' ( D3e C3e ) ( B2e C3e ) | D3e' G2e' zq C2q> zq |

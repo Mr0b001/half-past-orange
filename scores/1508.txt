@@ -1,0 +1,28 @@
+# idea: a silent film with its own pianist; each stroke of the wipers cuts it, and the next face goes on singing the tune where the last one was wiped away; only the man without an umbrella gets his scene to the end
+# plan: one bar = the wipers once left, once right (2.6 s), in the left hand; 0 a lady, flute; 13 two in thirds under one umbrella, piano; 23.4 an old lady and a dog, plucked violin, D minor; 33.8 the man, bassoon, strides; 44.2 the wipers stop too: he bows, down a seventh; 46.8 he runs: the tune in one piece at last; 52 green light; one wipe, and half of another
+# tune: two upbeats, a long step over the top and back; where the last note should come there is a wiper
+key C major
+meter 4/4
+tempo 92.3
+start 0
+swing .6
+ped half
+hit 44.2 = 18.1
+hit 52.0 = 21.1
+chords: | C | C | Am | Dm7 G7 | C | F | Fm6 | C/G E7 | A7 | Dm | Dm | Gm6 | A7 | C | C/E | F | D7/F# | G7 | C A7 | Dm7 G7 | C | C |
+f: mf | zq G4e' A4e' ( C5q. E5e | D5q' ) G4e' A4e' ( C5q. G5e | E5q' ) C5e' D5e' ( E5q. A5e | F5q' ) D5e' E5e' ( F5q. B5e' ) | p C6e' ze zh. |
+f: p | Z4 | Z4 | Z4 | Z | mf zq G4e' A4e' C5e' E5e' D5e' C#5e' | D5e' F5e' A5e' G5e' ( F5q D5e' ) B4e' | C5q' zh. | p zq G5e' A5e' zh |
+p: p | [E4 G4]q' zh. | zh [E4 G4]e' ze zq | Z | zh zq [D4 F4]q' |
+p: mf | zq [E4 G4]e' [F4 A4]e' ( [A4 C5]q. [C5 E5]e | [A4 D5]q' ) [F4 A4]e' [A4 C5]e' ( [C5 F5]q. [F5 A5]e | [D5 Ab5]q' ) [D5 F5]e' [B4 D5]e' ( [Ab4 C5]q. [F4 Ab4]e | [E4 G4]q' ) zq zq [D5 G#5]e' [E5 B5]e' | dim ( [E5 C#6]q. [C#5 A5]e ) [A4 G5]q' zq |
+p: pp | zh [F4 A4]q' zq | zq [F4 A4]e' ze zh | zh [E4 Bb4]q' zq | [E4 G4]e' ze zh. |
+p: p | zq [E4 G4]e' ze zh | zh [E4 G4]e' ze zq | zq [F4 A4]e' ze zh | [F#4 C5]e' ze zq [F#4 C5]e' ze zq |
+p: pp | Z | mp ze [E4 G4]e' ze [E4 G4]e' ze [E4 G4]e' ze [E4 G4]e' | ze [F4 A4]e' ze [F4 A4]e' ze [F4 B4]e' ze [F4 B4]e' | mf ~[E4 G4 C5 E5]q' zh. | Z |
+p2: p | ( C3e G3e E4q' ) ( E4e G3e C3q' ) | ( C3e G3e E4q' ) ( D4e G3e C3q' ) | ( A2e E3e C4q' ) ( C4q E3e A2e' ) | ( D3e A3e C4q' ) ( B3e F3e G2q' ) |
+p2: p | ( C3e G3e C4e E4e' ) zq C3q' | ( F2e C3e A3q' ) ( A3e C3e F2q' ) | ( F2q D3e Ab3e' ) ( Ab3e D3e F2q' ) | ( G2e E3e C4q' ) ( B3e G#3e E3q' ) | ( A2e E3e G3e C#4e' ) zq A2q' |
+p2: pp | ( D3e A3e F4q' ) ( F4e A3e D3q' ) | D3q' ( A3e F3e ) D3q' zq | ( G2e Bb2e E3q' ) ( E3e Bb2e G2q' ) | ( A2e G3e C#4q' ) ( C#4e G3e A2q' ) |
+p2: p | ( C3e G3e C4q' ) ( G3e E3e C3q' ) | ( E3e G3e C4q' ) ( C4e G3e E3q' ) | ( F2e C3e A3q' ) ( A3e C3e F2q' ) | ( F#2e D3e A3q' ) ( C4e A3e F#2q' ) |
+p2: p | [G2 F3]q' zh. | C3q' G2q' A2q' E3q' | D3q' A2q' G2q' B2q' | C3q' zh. | pp ( C3e G3e E4q' ) E4e' ze zq |
+v: mf | Z4 | Z4 | Z | zh D4s' E4s' F4e' A4q'> | zq A4e' D5e' ( F5q. E5e' ) | D5e' ze G4s' A4s' Bb4e' zq E5e' D5e' | C#5q' zq A4s' B4s' C#5e' E5q' | Z4 | Z4 | Z |
+r: mf | Z4 | Z4 | Z4 | Z | zq G3e' A3e' ( C4q. E4e | D4q' ) G3e' A3e' ( C4q. G3e | A3q' ) F3e' G3e' ( A3q. C4e | D4q. C4e A3q F#3q ) |
+r: mp | ( F4q. G3e ) zq ( A3e G3e ) | mf G3e' E3e' C3e' E3e' A2e' C#3e' E3e' G3e' | F3e' A2e' D3e' F3e' G2e' B2e' D3e' F3e' | E3q' zh. | Z |
+# heard: wipers swing left and right, faces pass one by one, one man stops, bows deeply and runs, and the light turns green

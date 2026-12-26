@@ -1,0 +1,23 @@
+# idea: the family honour is two dry notes that never dance; the sock above them dances a habanera, and when one peg gives up the whole street hangs a semitone higher on a single C
+# plan: 0 the pegs and the hips of the piano; 4 flute, the tune; 20.5 the first peg lets go: F minor, the tune deep in the piano, one peg left, the flute only sighs; 40.8 the last peg slips back a semitone, everybody holds breath; 42 the tune, both pegs dance along; 54 a wrong chord, then E major, very dry
+# tune: a dotted neighbour note, a sixth up that is held across the bar, two steps down and a stamp
+key E minor
+meter 2/4
+tempo 66
+start 0.5
+hit 20.5 = 12.1
+hit 40.8 = 23.1
+ped half
+chords: | Em | Em | Em | Em | B7/F# | B7 | Em/G | C | Am | F#m7b5 | B7 | Fm | Fm | C7/G | C7 | Fm/Ab | Db | Bbm | Gb | C7 | Db7 | C7 | N | Em | Em | F#m7b5 | B7 | C | Am B7 | F/A | E |
+f: mf | Z2 | ( B4e. C5s B4e G5e_ | G5e F#5e E5q' ) | ( A4e. B4s A4e F#5e_ | F#5e E5e D#5q' ) | ( B4e. C5s B4e G5e_ | G5e A5e G5q' ) | ( E5e. F#5s G5e C6e_ | C6e B5e A5q ) | F#5e' A5e' D#5q'> |
+f: p | Z2 | ze ( E5e G5q_ | G5e Bb5e G5e E5e ) | ( F5h | F5e Eb5e Db5q ) | Z | zq ( Db5e Bb5e_ | cresc Bb5e. Ab5s G5e E5e ) | ( F5e. Gb5s F5e Ab5e_ | Ab5e G5e E5e C5e' ) | Z |
+f: mf | ( B4e. C5s B4e G5e_ | G5e F#5e E5q' ) | ( C5e. D5s C5e A5e_ | A5e F#5e D#5q' ) | ( E5e. F#5s E5e C6e_ | C6e A5e F#5e D#5e ) | ( F5e. G5s F5e A5e | G#5q' ) zq |
+v: mp | ze E4e' ze B4e' | ze E4e' zq | zq. B3e' | zq. E4e' | B4e' zq. | zq. F#4e' | B4e' zq. | zq C4e' E4e' | C5e' zq. | zq E4e' F#4e' | B4e' F#4e' B3q'> |
+v: p | zq. C4e' | Z | zq. C4e' | zq. C4e' | Z | zq. Ab4e' | Z | zq. Db4e' | zq. C4e' | Z | C4e' zq C4e' | mf C4q'> B3q'> |
+v: mp | ze E4e' ze B4e' | zq E4e' B4e' | C5e' zq E4e' | zq F#4e' B3e' | G4e' zq G4e' | A4e' zq B3e' | C5e' ze C4e' ze | [B3 E4]q'> zq |
+p: p | zq [G3 B3]e' ze | ze [G3 B3]e' ze [G3 B3]e' | ze [G3 B3 E4]e' zq | zq. [G3 B3]e' | ze [A3 D#4]e' zq | zq. [A3 D#4]e' | ze [G3 E4]e' zq | zq [G3 E4]e' [G3 E4]e' | zq [C4 E4]e' ze | zq [A3 E4]q | [B3 D#4]e' ze [A3 D#4]q'> |
+p: mf | ( C4e. Db4s C4e Ab4e_ | Ab4e G4e F4q ) | ( Bb3e. C4s Bb3e G4e_ | G4e F4e E4q ) | ( C4e. Db4s C4e Ab4e_ | Ab4e Bb4e Ab4q ) | ( F4e. Gb4s Ab4e Db5e_ | Db5e Cb5e Bb4q ) | p zq [E4 Bb4]e' [E4 Bb4]e' | zq [F4 Cb5]e' [F4 Cb5]e' | [E4 Bb4]q zq | Z |
+p: p | ze [G3 B3 E4]e' ze [G3 B3]e' | zq ( E4e G4e | A4e ) ze [A3 E4]e' ze | zq [A3 D#4]e' ze | ze [G3 E4]e' ze [G3 E4]e' | [C4 E4]q' [A3 D#4]q' | ~[A3 C4 F4]h | [G#3 B3 E4]q' zq |
+p2: p | E2e. B2s E3e B2e | E2e. B2s G3e B2e | E2e. B2s E3e B2e | E2q. B2e | F#2e. B2s D#3e B2e | B1q. F#2e | G2e. B2s E3e B2e | C3q. G2e | A2e. E3s A3e E3e | F#2e. C3s A3e C3e | B1e. F#2s B2e D#3e |
+p2: p | F2h | F2q. C3e | G2h | C3q. G2e | Ab2q. C3e | Db2q. Ab2e | Bb1e. F2s Bb2e F2e | Gb2q. Db3e | C2e. G2s Bb2e G2e | Db2e. Ab2s Cb3e Ab2e | C2q. G2e | Z |
+p2: p | E2e. B2s E3e B2e | E2q. D3e | F#2e. C3s E3e C3e | B1e. F#2s B2e D#3e | C2e. G2s E3e G2e | A2e E2e B1e F#2e | F2e. C3s F3e A2e | [E2 B2]q' zq |

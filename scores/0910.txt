@@ -1,0 +1,21 @@
+# idea: a chanson sung with the mouth full: every bite swallows the last note of the line; the bird collects the missing notes, and in the end he owns the whole song
+# plan: 0 the bite; 3 bassoon, chanson over a two-beat bass, the last note always eaten; 22 a visitor: the flute sings the same lines, the bassoon supplies the notes; 36.4 the sandwich is shared: F major, both at once, sixths; 46 home, quicker breath; 53 the bassoon breaks off, the flute finishes from above
+# tune: three notes up to a lazy long one, a leap, two short steps, and nothing where home should be
+key F# minor
+meter 4/4
+tempo 101
+start 0.4
+hit 22.0 = 10.1
+hit 36.4 = 16.1
+ped beat
+chords: | F#m | F#m | F#m | Bm7 | E7 | A | D | G#m7b5 | C#7 | F#m | F#m | Bm7 | E7 | A | D C7 | F | Dm | Gm7 | C7 | F C#7 | F#m | Bm7 | G#m7b5 C#7 | F#m |
+r: mf | zh ze F#3e' F#3e' ze | zq ( C#3e F#3e A3q. G#3e ) | ( F#3e C#4q. ) B3e' A3e' zq | zq ( D3e F#3e B3q. A3e ) | ( G#3e D4q. ) C#4e' B3e' zq | zq ( E3e A3e C#4q. B3e ) | ( A3e F#4q. ) E4e' D4e' zq | zq ( B3e D4e F#4q. E4e ) | ( D4q C#4q ) E#3q' zq |
+r: mp | zq F#2q' zq C#3q' | zq F#2q' zq ( G#3e F#3e ) | zq B2q' zq F#3q' | zq E3q' zq ( B3e A3e ) | zq A2q' zq E3q' | F#3q' A2q' ( G3q E3q ) |
+r: mf | zq ( C3e F3e A3q. G3e ) | ( F3e D4q. ) C4e' A3e' zq | zq ( D3e G3e Bb3q. A3e ) | ( G3e E4q. ) D4e' C4e' zq | ( A3q. C4e ) ( G#3q E#3q ) | mf zq ( C#3e F#3e A3q. G#3e ) | ( F#3e D4q. ) C#4e' B3e' zq | ( D4q. B3e ) G#3e' E#3e' zq | Z |
+f: mf | Z7 | Z | zh zq p E#5q' | F#5q'> ( C#5e F#5e A5q. G#5e ) | ( F#5e C#6q. ) B5e' A5e' zq | zq ( D5e F#5e B5q. A5e ) | ( G#5e D6q. ) C#6e' B5e' zq | zq ( E5e A5e C#6q. B5e ) | ( A5e F#5q. ) E5e' Bb5e' zq |
+f: f | zq ( A4e C5e F5q. E5e ) | ( D5e A5q. ) G5e' F5e' zq | zq ( Bb4e D5e G5q. F5e ) | ( E5e C6q. ) Bb5e' G5e' zq | ( F5q. A5e ) ( B5q G#5q ) | mp zq A5q' zq C#6q' | zq ( B5e A5e ) F#5q' zq | zh zq mf ( B5e G#5e ) | ( E#5e F#5h ) zq. |
+p: f | [F#4 A4 C#5 F#5]q'> [A3 C#4]q' zh | p zq [A3 C#4 F#4]q' zh | zq [A3 C#4]q' zq [C#4 F#4 A4]q' | zq [A3 D4 F#4]q' zh | zq [B3 D4 G#4]q' zq [D4 G#4 B4]q' | zq [C#4 E4 A4]q' zh | zq [A3 D4 F#4]q' zq [D4 F#4 A4]q' | zq [B3 D4 F#4]q' zh | zq [B3 E#4]q' zq [B3 E#4]q' |
+p: p | zq [A3 C#4 F#4]q' ze [A3 C#4]e' [A3 C#4]q' | zq [A3 C#4 F#4]q' zh | zq [A3 D4 F#4]q' ze [A3 D4]e' [A3 D4]q' | zq [B3 D4 G#4]q' zh | zq [C#4 E4 A4]q' ze [C#4 E4]e' [C#4 E4]q' | [A3 D4 F#4]q' zq [Bb3 E4]q' zq |
+p: p | ( A4e C5e F4e C5e A4e C5e ) zq | ( A4e D5e F4e D5e A4e D5e ) zq | ( Bb4e D5e G4e D5e F4e D5e ) zq | ( Bb4e E5e G4e E5e Bb4e E5e ) zq | [A3 C4 F4]q' zq [B3 C#4 G#4]q' zq | zq [A3 C#4 F#4]q' ze [A3 C#4]e' [A3 C#4]q' | zq [A3 D4 F#4]q' zq [A3 D4]q' | [B3 D4 F#4]q' zq [B3 E#4]q' zq | zq [A3 C#4]q' zh |
+p2: p | F#2q' zh. | F#2q' zq C#3q' zq | A2q' zq F#2q' zq | B2q' zq F#2q' zq | E3q' zq B2q' ( G#2e B2e ) | A2q' zq E2q' zq | D3q' zq A2q' zq | G#2q' zq D3q' zq | C#3q' zq C#2q' zq |
+p2: p | F#2q' zh. | A2q' zq F#2q' zq | B2q' zh. | E2q' zq B2q' zq | A2q' zh. | D3q' zq C3q' zq | F2q ( C3q A3q ) zq | D2q ( A2q F3q ) zq | G2q ( D3q Bb3q ) zq | C3q ( G3q E3q ) zq | F2q' zq C#3q' zq | F#2q' zq C#3q' zq | B2q' zq F#2q' zq | G#2q' zq C#3q' zq | F#2q' zh. |

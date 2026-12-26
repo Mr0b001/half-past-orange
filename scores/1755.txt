@@ -1,0 +1,21 @@
+# idea: the bass has his real legs, short ones, five to the bar with a limp; the cello has the legs in the shadow and steps over an octave without effort
+# plan: 0 bass limps alone; 5.5 cello, enormous leaps; 17 the dance: the piano joins with dry off-beats; 31 a stranger too long even for him: B flat; 36 a second pair of shoes, flute: they finish each other's sentences; 44.5 hats up: all wait; D major to the end
+# tune: low D, up a tenth to F, sinking home by steps; three beats and two
+key D minor
+meter 5/4
+tempo 115
+start 0.5
+hit 17.0 = 7.1
+hit 44.5 = 18.1
+chords: | Dm | Dm | Dm | Dm/C# | Dm/C | G7/B | Dm | Dm/C# | Dm/C | G7/B | Bb | A7 | Bb | Eb | Dm | Gm7 | Em7b5 A7 | Bbmaj7 | D | G/D | A7/D | D |
+s: mf | Z2 | ( D3q F4h ) ( E4q D4q ) | ( C#3q A3h ) ( B3q A3q ) | ( C3q F4h ) ( G4q E4q ) | ( D4h. B3q G3q ) |
+s: f | ( D3q F4h ) E4q' D4q' | ( C#4q. D4e E4q ) ( A3h | A3q ) F4h ( G4q A4q ) | ( F4h. D4q B3q ) | ( Bb3q D4q F4q ) Bb4q' F4q' | ( G4q. F4e E4q C#4h ) |
+s: p | ( D3w Bb2q ) | ( Eb3w Bb2q ) | zh. ( F4q D4q ) | ( Bb3h. ) zh | zh. ( G4q E4q ) |
+s: p | D4w_ D4q | mf ( D3q F#4h ) ( E4q D4q ) | ( B3h. ) ( D4q G4q ) | ( G4q. F#4e E4q C#4h ) | ( D4q F#4h. ) zq |
+b: mf | D2q zq A1q D2q zq | D2q zq A1q D2q ( E2e F2e ) | D2q zh A1q zq | C#2q zq zq A1q zq | C2q zh G1q zq | B1q zq zq G1q A1q |
+b: mf | D2q zq A1q D2q zq | C#2q zq E2q A1q zq | C2q zq F2q A1q C2q | B1q zq D2q G1q zq | Bb1q zq D2q F2q zq | A1q zq E2q A1q C#2q |
+b: p | Bb1q zh F2q zq | Eb2q zh Bb1q zq | D2q zq zq A1q zq | G1q zq D2q zh | E2q zq zq A1q zq | Z | mf D2q zq A2q F#2q zq | D2q zq zq G2q zq | D2q zq A1q D2q E2q | D2w zq |
+p: p | Z6 | ze [F4 A4]e' zq [F4 A4]q' zh | zq [E4 A4]q' zq. [E4 A4]e' zq | zq [F4 A4]q' zq zq [F4 A4]q' | ze [F4 B4]e' zq zq [F4 B4]q' zq | zq [F4 Bb4]q' [F4 Bb4]q' zh | [E4 G4]q' zh [G4 C#5]q' zq |
+p: mf | ( F5q. D5e Bb4q F4h ) | ( G5q. Eb5e Bb4q G4h ) | mp zq [F4 A4]q' zq zh | zh [F4 Bb4]q' [F4 Bb4]q' zq | zq [G4 Bb4]q' zh [G4 C#5]q | ~[Bb3 F4 A4]w_ [Bb3 F4 A4]q |
+p: mp | zq [F#4 A4]q' [F#4 A4]q' zq [F#4 A4]q' | zq [G4 B4]q' zq [G4 B4]q' zq | zq [E4 G4]q' [G4 C#5]q' zh | ~[F#4 A4 D5]w zq |
+f: mf | Z13 | Z | ( A5q. G5e F5q ) zh | ( Bb5q. A5e G5q F5q D5q ) | ( G5q. F5e E5q ) zh | Z | zh. ( F#5q A5q ) | ( G5q. A5e B5q ) zh | zh. ( E5q G5q ) | ( F#5q A5h. ) zq |

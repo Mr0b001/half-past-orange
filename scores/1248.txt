@@ -1,0 +1,23 @@
+# idea: a man with a stiff step finds squares under his shoes, and his step falls into them: one, one, two together, one, two together; somebody small has always known this tune
+# plan: 0 the office step, E minor, plucked bass and a dry piano; 9 it hesitates, puts down the case; 14.9 the piano hops, G major, the bass lands with it; 25 the telephone buzzes in the violin, the hops go round it; 30.6 the turn: B flat, on one leg, softer, and the kalimba lands one bar behind; 38 it buzzes once more; 46.3 the case again, the office step tries; 48.5 the kalimba hops on alone, and the man cannot help it
+# tune: one foot, one foot, both feet, one; both feet, one, and stand
+key G major
+meter 4/4
+tempo 120
+swing .6
+start 0.5
+hit 14.9 = 8.1
+hit 30.6 = 16.1
+hit 46.3 = 24.1
+chords: | Em | Em | Am6 | B7 | Em | C | D7 | G | C D7 | Em Am | D7 G | G | C Cm | G/D E7 | A7 D7 | Bb | Eb F7 | Gm Cm | F7 Bb | Bb | Eb Ebm | Bb/F G7 | Am7 D7 | Em | Am7 D7 | G | C D7 | G |
+p: mf | ( E4q G4e. ) F#4s E4q' B3q' | ( E4q G4e. ) A4s B4q' zq | ( C5q A4e. ) G4s F#4q' E4q' | D#4q' F#4q' B3q' zq | p ( E4q G4e. ) F#4s E4q' zq | zq G4q' zh | zq F#4e' F#4e' zq ( A4e C5e ) |
+p: f | B4q' D5q' [G4 G5]e' [G4 G5]e' D5q' | [A4 E5]e' [A4 E5]e' C5q' ( B4e A4e ) F#4q' | G4q' B4q' [C5 E5]e' [C5 E5]e' C5q' | [C5 F#5]e' [C5 F#5]e' A4q' [B4 G5]q'> ( D5e C5e ) | B4q' D5q' [B4 G5]e' [B4 G5]e' D5q' | mf [G4 E5]e' [G4 E5]e' ze C5e' ( Eb5e D5e ) C5q' | ( B4e D5e ) G5q' ze [D5 B5]e' [D5 G#5]q' | dim ( G5e E5e ) C#5q' ( A4e F#4e ) zq |
+p: p | D4q' F4q' [D4 Bb4]e' [D4 Bb4]e' F4q' | [G4 Bb4]q' zq [Eb4 A4]q' zq | [D4 Bb4]q' zq [Eb4 G4]e' [Eb4 G4]e' zq | [Eb4 A4]q' zq [D4 Bb4]q' zq | mp ( D5e F5e ) Bb5q' ze [D5 F5]e' [D5 F5]q' | ( G5e Eb5e ) Bb4q' ( Gb5e Eb5e ) Bb4q' | [F4 D5]q' zq [F4 B4]q' zq | zq [G4 C5]q' zq [F#4 C5]q' |
+p: mf | ( E4q G4e. ) F#4s E4q' B3q' | p zq [G4 C5]q' zq [F#4 C5]e' ze | zq [B3 D4]q' zq [B3 D4]q' | mp zh [A4 F#5]e' [A4 F#5]e' D5q' | p B4q' D5q' ~[B3 D4 G4]h |
+k: mp | Z8 | Z7 | Z |
+k: mf | Bb3q' D4q' [F4 Bb4]e' [F4 Bb4]e' F4q' | [Eb4 G4]e' [Eb4 G4]e' D4q' ( C4e D4e ) Eb4q' | [F4 A4]e' [F4 A4]e' C4q' [D4 Bb4]q'> zq | Bb3q' D4q' [F4 Bb4]e' [F4 Bb4]e' F4q' | [Eb4 G4]e' [Eb4 G4]e' Eb4q' zh | zh ze F4e' D4q' | ( E4e C4e ) A3q' zh | Z |
+k: mf | zh zq ( D4e F#4e ) | G4q' B4q' [D4 D5]e' [D4 D5]e' B4q' | [E4 C5]e' [E4 C5]e' G4q' zq F#4e' F#4e' | G4q' zh. |
+v: p | Z8 | Z4 | zh A4s' A4s' A4s' A4s' A4e' ze | zh. B4s' B4s' B4e' | zq A4s' A4s' A4s' A4s' A4e' ze zq | Z4 | zh. F4s' F4s' F4e' | zq Gb4s' Gb4s' Gb4s' Gb4s' Gb4e' ze zq | Z | Z | Z4 | Z |
+b: mp | E2q' B1q' E2q' G2q' | E2q' B1q' G1q' B1q' | A1q' E2q' A1q' C2q' | B1q' F#2q' D#2q' B1q' | p E2q' zq B1q' zq | C2q' zh. | D2q' zh. | G1q' zq G2e' G2e' D2q' | C2q' zq D2q' A1q' | E2q' B1q' A1q' E2q' | D2q' zq G1q' B1q' | G1q' D2q' G2e' G2e' D2q' | C2q' zq C2q' G1q' | D2q' zq E2q' B1q' | A1q' zq D2q' zq |
+b: p | Bb1q' zq F2q' zq | Eb2q' zq F2q' zq | G2q' zq C2q' zq | F2q' zq Bb1q' D2q' | mp Bb1q' F2q' Bb2e' Bb2e' F2q' | Eb2q' zq Eb2q' Bb1q' | F2q' zq G2q' D2q' | A1q' zq D2q' zq | mp E2q' B1q' E2q' G2q' | p A1q' zq D2q' zq | G1q' zq G2e' G2e' D2q' | C2q' zq D2q' zq | zq D2q' G1q' zq |
+# heard: a man walks to a meeting, stops, hops there and back while a telephone buzzes, takes his case, and a child finishes the game

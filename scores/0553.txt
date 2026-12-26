@@ -1,0 +1,26 @@
+# idea: a clock with a limp: the beat has seven teeth, not eight; every turn of the key reaches one note higher, and nobody ever hears the bell
+# plan: 0 ticking in 2+2+3; 3 piano winds: E, F sharp, G, G sharp; 15.2 wound: the violin has a small tea dance, F major; 25 the foreman nods, D flat, the ticks lose their teeth; 35.4 the spoon: winding again, wilder, both hands; 47 everybody holds his breath, one tick; 50 the spring lets go into A major, and the bass clicks shut
+# tune: two quick, one short, one long, and each time the long one is further away; then it rattles back
+key A minor
+meter 7/8
+tempo 150
+start 0.5
+transpose -1
+hit 15.2 = 11.1
+hit 35.4 = 25.1
+hit 47.0 = 33.1
+chords: | Am | Am | Am | E7/B | D7/C | F | C | Dm | E7 | E7/G# | Am | Am | F | F | Bb | C7 | F | Dbmaj7 | Dbmaj7 | Gbmaj7 | Gbmaj7 | Bbm7 | Ab7 | Ab7 | Am | D7/F# | C/G | E7/G# | F/A | Dm/B | E7 | E7 | N | N | A | D | A | A |
+v: mp | E5e' ze E5e' ze E5e' zq | E5e' ze E5e' ze B4e' zq | p E5e' ze zq E5e' zq | zq E5e' ze B4e' zq | F#5e' ze zq F#5e' zq | zq F5e' ze C5e' zq | G5e' ze zq G5e' zq | zq F5e' ze D5e' zq | E5e' ze E5e' ze E5e' zq | E5e' ze E5e' ze E5e' zq | mf A5q' zq zq. | mp zq E5e' ze A4e' zq |
+v: mf | C5e D5e F5q' A5q. | G5e F5e C5q' D5q. | D5e F5e Bb5q' A5q. | G5e E5e Bb4q' C5q. | A4e C5e F5q' F4q. | p F5e' ze zq Db5e' zq | F5e' ze zq zq. | zq F5e' ze zq. | zq zq Db5e' zq | F5e' ze zq zq. | Z | zq zq Eb5e' Eb5e' ze |
+v: p | E5e' ze zq E5e' zq | zq F#5e' ze zq. | G5e' ze zq G5e' zq | zq G#4e' ze zq. | A4e' ze zq A5e' zq | zq A4e' ze zq. | zq E5e' ze E5e' zq | E5e' ze zq E5e' zq | pp zq E5e' ze zq. | Z | mp zq C#5e' ze E5e' zq | zq D5e' ze F#5e' zq | zq C#5e' ze E5e' zq | A5e' ze zq zq. |
+p: mf | Z2 | ( A4e B4e C5q E5q. ) | ( D5e C5e B4q G#4q. ) | ( A4e B4e C5q F#5q. ) | ( E5e D5e C5q A4q. ) | ( A4e B4e C5q G5q. ) | ( F5e E5e D5q A4q. ) | cresc ( B4e C5e D5q G#5q. ) | ( B5e A5e G#5q E5q. ) | [C5 E5]q' zq zq. | Z |
+p: p | zq A4e' ze zq. | zq zq A4e' zq | zq Bb4e' ze zq. | zq Bb4e' ze zq. | zq [A4 C5]q' ( C5q. |
+p: mp | F4e Ab4e C5q Ab4q. ) | ( Ab4e Bb4e C5q F5q. ) | ( Eb5e Db5e Bb4q Gb4q. ) | ( F4e Gb4e Bb4q Db5q. ) | ( C5e Bb4e Ab4q F4q. ) | ( Eb4e Gb4e C5q Ab4q. ) | zq zq. zq |
+p: f | ( A4e B4e C5q E5q. ) | ( A4e B4e C5q F#5q. ) | ( A4e B4e C5q G5q. ) | ( A4e B4e D5q G#5q. ) | cresc ( A4e C5e F5q A5q. ) | ( B4e D5e F5q B5q. ) | [G#4 B5]q'> [G#4 B5]q'> [G#4 B5]q.> | ( B5e A5e G#5q E5q. ) | Z2 |
+p: mf | ( A4e B4e C#5q E5q. ) | ( F#5e E5e D5q B4q. ) | ( A4e B4e C#5q A5q. ) | [C#5 E5]e' ze zq zq. |
+p2: p | Z | zq [C4 E4]e' ze [C4 E4]e' zq | zq zq [C4 E4]e' zq | zq [D4 E4]e' ze zq. | zq zq [F#3 D4]e' zq | zq [A3 C4]e' ze zq. | zq zq [G3 E4]e' zq | zq [A3 D4]e' ze zq. | zq zq [G#3 D4]e' zq | [G#3 D4]e' ze zq [G#3 D4]q. | [A3 C4]q' zq zq. | Z | Z4 | Z |
+p2: pp | ( Db3q Ab3q F3q. ) | ( Db3q Ab3q C4q. ) | ( Gb2q Db3q Bb3q. ) | ( Gb2q Db3q F3q. ) | ( Bb2q F3q Db4q. ) | ( Ab2q Eb3q Gb3q. ) | [Ab2 Gb3]h zq. |
+p2: mp | zq zq [C4 E4]e' zq | zq [C4 D4]e' ze zq. | zq zq [C4 E4]e' zq | zq [B3 E4]e' ze zq. | zq zq [C4 F4]e' zq | zq [A3 F4]e' ze zq. | E3q' E3q' E3q. | [E3 D4]q' zq zq. | Z2 | p zq [C#4 E4]e' ze zq. | zq [F#3 A3]e' ze [G#3 D4]e' zq | zq [E3 C#4]e' ze zq. | [E3 A3]e' ze zq zq. |
+b: mp | A1q zq E2q. | A1q zq E2q. | A1q E2q A2q. | B1q E2q G#2q. | C2q F#2q A2q. | F2q C2q A1q. | G2q E2q C2q. | F2q D2q A1q. | B1q E2q G#2q. | G#1q B1q E2q. | A1q' zq zq. | A1q zq E2q. |
+b: mp | F2q C2q A1q. | F2q zq C2q. | Bb1q F2q D2q. | C2q G2q E2q. | F2q zq C2q. | p Db2q zq zq. | Z | Gb1q zq zq. | Z | Bb1q zq zq. | Ab1q zq zq. | Ab1q zq Eb2q. |
+b: mf | A1q E2q A2q. | F#1q zq D2q. | G1q C2q E2q. | G#1q zq E2q. | A1q C2q F2q. | B1q zq F2q. | E2q E2q E2q. | E2q' zq zq. | Z2 | A1q E2q C#2q. | D2q A1q E2q. | A1q E2q C#2q. | zq E2e' ze A1q.> |

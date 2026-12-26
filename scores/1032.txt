@@ -1,0 +1,19 @@
+# idea: the quarrel is about one semitone: violin says F sharp, bassoon says G; strangers hold both down, and in the end each defends the other's note
+# plan: 0 the joke: a claim, a correction; 8 the case opens: they interrupt each other sooner and sooner; 24 both at once; 31.6 the lock clicks: only a held G; 34 bassoon sings the violin's tune, slowly, and likes it; 44 violin takes the G; 53 bass closes the file
+# tune: three knocks on one note, a drop to the B below, and back up to the note it began with; the answer is the same a semitone higher
+key B minor
+meter 4/4
+tempo 94
+start 0.4
+hit 8.1 = 4.1
+hit 31.6 = 13.1
+hit 55.4 = 22.3
+chords: | N | N | N | Bm | Cmaj7 | Bm | Cmaj7 | Bm Cmaj7 | Bm Cmaj7 | Bm | Cmaj7 | Cmaj7 | N | Bm | Bm | Cmaj7 | Cmaj7 | Bm Cmaj7 | Bm Cmaj7 | Cmaj7 | Bm | Cmaj7 Bm |
+v: mf | F#5e' F#5e' F#5q' ( F#5e D5e ) B4q' | ( C#5e D5e ) F#5q'> zh | zh zq. F#5e' | f F#5e' F#5e' F#5q' ( F#5e D5e ) B4q' | ( D5e E5e ) G4q' zh | F#5e' F#5e' F#5q' ( A5e F#5e ) D5q' | zh zq G4e' B4e' |
+v: f | F#5e' F#5e' F#5q'> zh | A5e' A5e' A5q'> zh | ( B5e A5e ) F#5q' ( D5e C#5e ) B4q' | ( B4e C5e ) E5q' ( G5e E5e ) C5q' | cresc E5e' G5e' B5q' C6q'> zq |
+v: p | Z2 | zh zq. F#5e' | zq E5e' G5e' B4q' zq | zh ze C5e' E5q' | mf zh G5e' G5e' G5q' | ( G5e E5e ) C5q' G5e' G5e' G5q' | ( G5e E5e ) C5q' ( D5e E5e ) G5q'> | Z | p zq G5q'> zh |
+r: mf | Z | zh zq G3q'> | G3e' G3e' G3q' ( G3e E3e ) C3q' | zh zq ( B2e C#3e ) | f G3e' G3e' G3q' ( G3e E3e ) C3q' | ( D3e C#3e ) B2q' zh | G3e' G3e' G3q' ( B3e G3e ) E3q' |
+r: f | zh G3e' G3e' G3q'> | zh B3e' B3e' B3q'> | ( B2e C#3e ) D3q' ( F#3e E3e ) D3q' | ( E3e D3e ) C3q' ( B2e C3e ) E3q' | cresc G3e' E3e' D3q' C3q'> zq |
+r: p | zh G3h_ | G3q ( F#3q. E3e D3q | mp F#3h ) ( B2q. C#3e | E3h ) ( G3q. F#3e | E3h C3h ) | cresc ( D3q. E3e ) F#3q' zq | F#3e' F#3e' F#3q'> zh | Z | p ( F#3h D3h | C3h B2q' ) zq |
+b: mf | Z3 | B1q zq F#2q zq | C2q zq zq G2q | B1q zq F#2q D2q | C2q zq G2q zq | B1q zq C2q zq | B1q zq C2q zq | B1q D2q F#2q B2q | C3q B2q G2q E2q | C2q zq C2q'> zq |
+b: p | Z | zh F#2h | B1h zq F#2q | C2h zq G2q | C2h zh | B1q F#2q C2q G2q | B1q zq C2q zq | mp C2q E2q G2q zq | B1h zh | mf zq C2q B1q' B1q'> |

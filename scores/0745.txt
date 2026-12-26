@@ -1,0 +1,28 @@
+# idea: she sings in the sofa's warmth, her toes answer from far away; every sock falls one step short of the last note, and only the third arrives
+# plan: 0 toes (kalimba) and bass, lazy bossa; 4.6 flute, B major, the wide sixth; 10.9 first sock: a fall that stops one note early; 13 the tune again, the piano turns it; 22 second sock, short again; 26.4 two kicks from inside, the bass; 30 the tongs: G major, on tiptoe, long flute notes over staccato; 39 the third fall lands on its B; 41 the toes dance, tune in two voices; 52 two more kicks, and the toes wiggle
+# tune: a leap up a sixth that comes too early, and a lazy way down
+key B major
+meter 4/4
+tempo 116
+start 0.5
+ped half
+hit 10.9 = 6.1
+hit 22.0 = 11.3
+hit 39.0 = 20.1
+chords: | B6 | B6 | B6 | C#m7 F#7 | B6 | E6 | F#7 | B6 | G#m7 | C#7 | F#7 | N | Em6 | F#7 | G | Em7 | Am7 | D7 | F#7 | B6 | B6 | C#m7 F#7 | G#7 | C#m7 | Em6 F#7 | B6 | B6 |
+f: mf | Z | zh zq ze ( B4e | G#5q. F#5e D#5e F#5e C#5q_ | C#5e B4e C#5q ) zq ze ( C#5e | A#5q. G#5e F#5e C#5e D#5q' ) | Z |
+f: mf | zh zq ze ( C#5e | G#5q. F#5e D#5e F#5e B4q' ) | ze ( D#5e F#5e B5e_ B5q G#5e F#5e | E#5q. G#5e C#5q' ) zq | ( E5q. C#5e ) zh | Z |
+f: p | zq ( G5q. F#5e E5e C#5e | A#4q' ) zq zh | mp ze ( B4e G5e_ G5q. ) F#5e' D5e' | ze ( B4e E5q ) zh | ze ( C5e A5e_ A5q. ) G5e' E5e' | ze ( C5e F#5q ) zh | zh zq ze ( E5e |
+f: mf | D#5q' ) zq zq ze ( B4e | G#5q. F#5e D#5e F#5e C#5q_ | C#5e B4e C#5q ) zq ze ( C#5e | B#5q. A#5e G#5e F#5e D#5q' ) | zq ze ( E5e G#5q. B5e | dim G5q. E5e C#5e A#4e C#5q | B4q' ) zq zh | p zh ( G#5e F#5e ) D#5e' ze |
+k: p | ze B4e' B4e' ze zq ze F#4e' | ze B4e' B4e' ze zh | Z | zh zq F#4e' F#4e' | zh zq B4e' B4e' | Z | zh zq E5e' C#5e' | zh zq D#5e' B4e' | Z | Z | Z | Z |
+k: p | Z | zh zq ze F#4e' | zq B4e' ze D5e' ze zq | zq G4e' ze B4e' ze zq | zq C5e' ze E5e' ze zq | zq A4e' ze C5e' ze D5e' ze | mp G5q'> zq zh |
+k: mp | zh B4e' B4e' ze F#4e' | zh zq B4e' B4e' | zh zq E5e' E5e' | zh ze D#5e' B#4q' | Z | zh zq E5e' C#5e' | ze B4e' B4e' ze zh | zq pp B4e' B4e' ze F#4e' ze B4e' |
+b: mp | B1q. F#2e' zq F#2e' ze | B1q. F#2e' zq G#2q' | B1q. F#2e' zq B2e' F#2e' | C#2q. G#2e' F#2q' zq | B1q. F#2e' zq D#2q' |
+b: mp | E2q' zq zh | F#2q. C#3e' zq A#2q' | B2q. F#2e' zq D#2q' | G#2q. D#3e' zq B2e' G#2e' | C#2q. G#2e' zq B2q' | F#2q. C#2e' zh | Z |
+b: p | E2q. B2e' zq mf F#2e'> E2e'> | p F#2q' zq mf F#2e'> E2e'> zq | G2e' ze zq D2e' ze zq | E2e' ze zq B2e' ze zq | A2e' ze zq E2e' ze zq | D2e' ze zq A2e' ze zq | F#2q' zq zq ze F#2e'> |
+b: mf | B1q. F#2e' zq B2e' F#2e' | B1q. F#2e' zq G#2q' | C#2q. G#2e' F#2q' zq | G#1q. D#2e' zq B#2q' | C#3q. G#2e' zq E2q' | E2q' zq F#2q' zq | p B1q' mf F#2e'> B1e'> zh | p B1q' zq zh |
+p: p | Z | ze [D#4 G#4]e' zq [D#4 G#4]q' zq | zq ze [D#4 F#4]e' zq [D#4 F#4]e' ze | ze [E4 G#4]e' zq ze [E4 A#4]e' zq | zq ze [D#4 G#4]e' zq [D#4 G#4]q' |
+p: mf | ( G#5s F#5s E5s C#5s B4e' ) A4e' ze zq. | p zq ze [E4 A#4]e' ze [E4 A#4]e' zq | ze [D#4 G#4]e' zq zq [D#4 F#4]q' | zq ze [F#4 B4]e' ze [F#4 B4]e' zq | ze [E#4 B4]e' zq ( B4e G#4e E#4q' ) | zh mf ( C#6s A#5s F#5s E5s ) ( C#5e' C5e' ) | Z |
+p: pp | zh ze [G4 C#5]e' zq | ze [E4 A#4]e' zq zh | [B3 G4]e' ze zq zh | [B3 E4]e' ze zq zh | cresc [C4 G4]e' ze zq ze [C4 G4]e' zq | [C4 F#4]e' ze zq [D4 F#4]e' [D4 F#4]e' zq | mp cresc ze ( F#4e A#4e C#5e E5e F#5e A#5e C#6e |
+p: f | ( B5s ) G#5s F#5s D#5s B4q'> zq [D#4 G#4]q' | mp ( D#5q. D#5e B4e D#5e G#4q' ) | ze [E4 G#4]e' zq ze [E4 A#4]e' zq | ( D#5q. F#5e E#5e D#5e B#4q' ) | zq [E4 B4]e' ze zq [E4 G#4]q' | ze [C#4 G4]e' zq ze [E4 A#4]e' zq | p zh ze [D#4 G#4]e' zq | pp zh. [G#4 C#5]q' |
+# heard: somebody hums on her back; far away toes wriggle, something is thrown and falls short, twice; then, on tiptoe, it lands

@@ -1,0 +1,32 @@
+# idea: she has a fine tune, but the wind takes away the last step of it, every time; a lady with a trolley gets there, even a snail gets there; when the wind turns she gets it for nothing
+# plan: 0 flute pedals up through D major and hangs one step below the top, a gust pushes her back; 8.5 again from C, lower, worse; 14.4 the lady strolls past in F, bassoon, and arrives without trying; 24 the snail, plucked violin, D flat, half speed, arrives too; 31.5 the pedals nearly stand; 37.5 the wind turns, D major, quick, everything goes; 48 the top note at last, hands off; 52 downhill in tenths; 55.5 far behind the snail nods
+# tune: two pushes and a long lean, three quick turns of the pedal, up again; the last stair creaks and she never stands on it
+key D major
+meter 4/4
+tempo 124
+start 0.4
+hit 14.4 = 8.1
+hit 24.0 = 13.1
+hit 37.5 = 20.1
+hit 48.0 = 26.1
+chords: | D | G D | Em7 | A7 | C | F C | Dm6 | F | Bb F | Gm7 | C7 F | F | Db | Db | Gb | Ab7 Db | A7 | A7 | A7 | A7 | D | G D | Em7 | A7 | A7 | D | G | D/F# | Em7 A7 | D |
+f: mf | D5e' F#5e' ( A5q. F#5e G5e A5e | B5q. A5e F#5q' ) zq | E5e' G5e' ( B5q. G5e A5e B5e | C#6h> ) zh | mp C5e' E5e' ( G5q. E5e F5e G5e | A5q. G5e E5q' ) zq | D5e' F5e' ( A5q> B5q._ B5e' ) |
+f: p | zh ( A4e3 C5e3 F5e3 C5q' ) | Z | zh ( Bb4e3 D5e3 G5e3 D5q' ) | Z | zq ( C5e3 F5e3 A5e3 F5q' ) zq | Z | zh. Ab4e' F4e' | Z | Z |
+f: p | zq A4e' C#5e' ( E5q. C#5e' ) | zq C#5e' E5e' G5q' zq | pp ze E5e' zh. | cresc zh ( E5e3 F#5e3 G5e3 A5e3 B5e3 C#6e3 ) |
+f: f | D5e' F#5e' ( A5q. F#5e G5e A5e | B5q. A5e F#5q' ) D5q' | E5e' G5e' ( B5q. G5e A5e B5e | C#6q. ) B5e' A5e' ( B5e C#6e B5e | A5q ) E5e' G5e' ( A5e3 B5e3 C#6e3 ) C#6q |
+f: f | D6h. ( B5e A5e | mf B5q. G5e D5q' ) zq | ( A5q. F#5e D5q ) F#5e' A5e' | ( G5q. E5e C#5q. E5e | D5q' ) zh. |
+r: p | zh zq A2q' | G2q' zq D3q' zq | Z | zq ( G3e E3e C#3e A2e G2q' ) | zh zq G2q' | F2q' zq C3q' zq | zh ( F3e D3e B2e G2e ) |
+r: mf | F2e' A2e' ( C3q. A2e Bb2e C3e | D3q. C3e A2q' ) zq | G2e' Bb2e' ( D3q. Bb2e C3e D3e | E3q. ) C3e' F3q'> zq | mp zh ( C3e A2e F2q' ) | Z | Z | Z | Z |
+r: p | A2q' zq A2q' zq | A2q' zh. | zq A2q' zh | Z |
+r: mf | zh zq D3q' | ( G3q. E3e D3q' ) zq | zh zq E3q' | ( E3q. G3e A3q' ) zq | zq ( C#3q E3q G3q |
+r: mp | F#3h. ) ( G3e F#3e | G3q. E3e B2q' ) zq | ( F#3q. D3e A2q ) D3e' F#3e' | ( E3q. C#3e A2q. C#3e | D3q' ) zh. |
+v: p | Z4 | Z3 | Z4 | Z | mp Db4q' F4q' Ab4q' zq | F4q' Gb4q' Ab4q' zq | Gb4q' Bb4q' Db5q' zq | C5q' zq Db5q' zq | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | p zq C#5q' D5q' zq |
+p: p | zq [F#4 A4]e' ze zh | ze [G4 B4]e' zq [F#4 A4]e' ze zq | zq [E4 B4]e' ze zh | mf ( E6e C#6e A5e G5e E5e C#5e A4e G4e' ) | p zq [E4 G4]e' ze zh | zh [E4 G4]e' ze zq | mp zh ( B5e A5e F5e D5e ) |
+p: p | zq [F4 A4]e' ze zh | zq [F4 Bb4]e' ze zh | zq [G4 Bb4]e' ze zh | ze [E4 Bb4]e' zq [F4 A4]q' zq | zq [F4 A4]e' ze zh |
+p: pp | zh. Ab5q' | Z | zh. Bb5q' | C6q' zq Ab5q' zq | ze ( G4e C#5e G4e ) zh | zq ( G4e C#5e' ) zh | Z | cresc ( A3e C#4e E4e G4e A4e C#5e E5e G5e ) |
+p: mf | [D4 F#4 A4]q' ze [F#4 A4]e' zh | zq [G4 B4]e' ze ze [F#4 A4]e' zq | [E4 G4 B4]q' ze [G4 B4]e' zh | zq [E4 G4]e' [E4 G4]e' zh | cresc ( A3e C#4e E4e G4e ) zq [E4 A4]q' |
+p: mf | [F#4 A4 D5]q ( A4e D5e F#5e D5e A4q' ) | ze ( D4e G4e B4e D5q' ) zq | mp zq [F#4 A4]e' ze zh | [E4 B4]q' zq [E4 G4]q' zq | ~[D4 F#4 A4]q zh. |
+p2: p | D2q' zq A2q' A1q' | G1q' zq D2q' zq | E2q' zq B2q' G2q' | A1q' E2q' zh | C2q' zq G2q' G1q' | F1q' zq C2q' zq | D2q' A2q' zh |
+p2: p | F1q' zq C2q' zq | Bb1q' zq F1q' C2q' | G1q' zq D2q' zq | C2q' zq F1q' zq | F1q' C2q' zh | pp Db2h Ab2h | Db2h Ab2q' zq | Gb1h Db2h | Ab1h Db2q' zq | A1h zh | A1h zh | A1q' zh. | Z |
+p2: mf | D2q' A2q' D3q' zq | G2q' zq F#2q' A2q' | E2q' B2q' G2q' zq | A1q' zq A2q' C#3q' | A2q' G2q' E2q' A1q' | D2q. A2e D3q' zq | G1q. D2e B2q' zq | F#2q' zq D3q' zq | E2q' zq A1q' zq | [D2 A2]q zh. |
+# heard: somebody pedals up a tune and is blown back before the last note, others stroll and crawl to it at leisure, then the wind turns and she lands on it with both hands free

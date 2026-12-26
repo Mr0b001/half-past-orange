@@ -1,0 +1,23 @@
+# idea: the mask sleeps in a perfect cello lullaby; under it two plucked eyes know the same lullaby too, but at double speed and wide awake
+# plan: 0 cello, C major, very proper; in every breath two blinks; 8.5 a car passes over the ceiling (piano); 20.4 the mask is lifted: E major, the eyes run through the tune, bass on tiptoe; 29 a second car; 34 thinking, a third lower; 40.6 mask on: lullaby and eyes at the same time, and it fits; 53.8 the cello sleeps: blink, blink
+# tune: an upbeat and a sixth up to a long note, two steps down, home on a sigh; blink, blink
+key C major
+transpose -1
+meter 4/4
+tempo 72
+start 0.5
+hit 20.4 = 7.1
+hit 40.6 = 13.1
+ped half
+chords: | C | Am7 | Dm7 | G7 | C/E | F Fm | E | C#m7 | A F#m7 | B7 | C6 A7 | Dm7 G7 | C | Am7 | F Fm | C/G G7 | C |
+s: mp | ( G3q E4h D4e C4e ) | ( A3h. ) zq | ( A3q F4h E4e D4e ) | ( B3h. ) zq | cresc ( C4q G4h F4e E4e ) | dim ( D4q. C4e Ab3h ) | Z |
+s: p | Z | Z | zh ( D#3q F#3q | G3h E3h | F3h ) zh | mp ( G3q E4h D4e C4e ) | ( A3h. ) ( C4q | F4q. E4e D4q Ab3q ) | dim ( G3h B3q D4q | pp C4h. ) zq |
+v: p | Z | zh. C5e' C5e' | Z | zh ze D5e' ze D5e' | zq C5e' zq E5e' zq | zh zq Bb4e' C5e' |
+v: mp | ze B3e' G#4e' ze F#4e' E4e' ze C#4e' | ze C#4e' A4e' ze G#4e' F#4e' ze D#4e' | ze E4e' C#5e' ze B4e' A4e' G#4e' ze | F#4q' ze D#4e' ze F#4e' A4q' | mp ze C4e' E4e' ze D4e' C4e' ze C#4e' | ze A3e' F4e' ze E4e' D4e' B3q' |
+v: p | zq ze G4e' E5e' ze D5e' C5e' | A4e' ze ze C5e' ze G4e' zq | ze C5e' A5e' ze G5e' F5e' ze D5e' | ze E5e' zq ze D5e' zq | pp zh E5e' zq E5e' |
+p: pp | zq [E4 G4]q zq [E4 G4]q | zq [E4 G4]q ( C5e B4e G4q ) | zq [F4 A4]q ze ( A5s F5s D5s C5s A4s F4s ) | zq [D4 F4]q zq [B3 F4]q | zq [E4 G4]q zq [G4 C5]q | zq [F4 A4]q [F4 Ab4]h |
+p: p | [G#3 B3]e' zq [G#3 B3]e' zq [G#3 B3]e' ze | [B3 E4]e' zq [B3 E4]e' zq [B3 E4]e' ze | [C#4 E4]e' zq [C#4 E4]e' ze ( E6s C#6s A5s F#5s E5s C#5s | B4e' ) ze [A3 D#4]e' zq [A3 D#4]e' zq | pp ( G4q. E4e ) ( C#4q G4q ) | ( F4q. A4e ) [B3 F4]h |
+p: pp | zq [E4 G4]q zq [E4 G4]q | zq [E4 G4]q zq [C4 E4]q | zq [C4 A4]q zq [C4 Ab4]q | zq [E4 G4]q [D4 F4]h | ~[E4 G4]h. zq |
+p2: pp | C2q G2q ( E3h ) | A1q E2q ( C3h ) | D2q A2q ( F3h ) | G1q D2q ( F3q D3q ) | E2q C3q ( G3h ) | F2q C3q ( Ab2q C3q ) |
+p2: p | E2e' ze B1e' ze E2e' ze G#2e' ze | C#2e' ze G#2e' ze C#3e' ze B2e' ze | A2e' ze E2e' ze F#2e' ze C#3e' ze | B1e' ze F#2e' ze B2e' ze zq | pp C2q G2q A1q E2q | D2q A2q G1q D2q |
+p2: pp | C2q G2q ( E3q G3q ) | A1q E2q ( C3q E3q ) | F2q C3q ( Ab2q C3q ) | G2q E3q G1q D2q | [C2 G2]h. zq |

@@ -1,0 +1,23 @@
+# idea: a very heavy minuet is lifted by one step after each bow; the finery on top of it, a leaf in the flute, thinks this is a ball, until everything slides off
+# plan: 0.5 dark earth, E minor, bassoon and bass heave, piano drops; 8 a step up, F; 17 G minor, the flute rides on top with the same tune turned round; 24.5 the last heave, A flat, 27.5 it tips: a slide down, three things land; 32 a beetle shakes himself in the piano, B7, the pulse goes on; 36.5 E major: the minuet with a light head; 53 a small bow, and one step up that nobody asked for
+# tune: a dotted heave, a third, a long note on the wrong beat, then a slip of a half tone that turns out to be the next floor
+key E minor
+meter 3/4
+tempo 120
+start 0.5
+hit 17.0 = 12.1
+hit 27.6 = 19.1
+hit 36.5 = 25.1
+chords: | Em | Em | Am6 | B7 | C7 | F | Fm | Bbm6 | C7 | D7 | D7 | Gm | Gm | Cm6 | D7 | Gm Eb7 Eb7 | Ab | Db7 | N | N | N | B7 | B7 | B7 | E | E | A | F#7/A# | B7 | E/G# | C#m | F#7 | B7 | A Am6 Am6 | E/B B7 B7 | F | E |
+r: mp | ( E2q. F#2e G2q' | B2h.> ) | ( C3q. B2e A2q' | F#2q ) A#2q' B2q' | ( C3q E3q' ) zq | mf ( F2q. G2e Ab2q' | C3h.> ) | ( Db3q. C3e Bb2q' | G2q ) B2q' C3q' | ( D3q. C3e A2q' ) | cresc ( F#2e A2e C3e D3e F#3q' ) |
+r: mf | ( G2q. A2e Bb2q' | D3h.> ) | ( Eb3q. D3e C3q' | A2q ) C#3q' D3q' | ( G3q Eb3q' ) Eb3q' | f ( Ab2q. Bb2e C3q' | Eb3q ) F3q'> zq | Z6 |
+r: mp | E3e' ze zq G#3q' | zq ( B3q G#3q' ) | ( C#4q. B3e A3q' | F#3q ) zq zq | ( A3q. G#3e F#3q' | E3q ) zq zq | E3q' ( G#3q C#4q' ) | ( A#3q F#3q' ) zq | ( B2q. C#3e D#3q' | E3q ) ( F#3q A3q' ) | ( G#3q F#3q' ) zq | p zq A2q' C3q' | B2q' E2q' zq |
+f: mp | Z11 | zq ( D5q. Bb4e | G5h ) F#5q' | ( G5q. A5e C6q' | A5q ) ( F#5q D5q' ) | ( Bb5q. G5e ) Db5q' | mf ( Eb5q. F5e Ab5q | Cb6h.> ) | f ( Bb5t A5t Ab5t G5t F#5t F5t E5t Eb5t D5e' ) ze zq | Z5 |
+f: mf | ( E5q. F#5e G#5q' | B5h. ) | ( A5q. G#5e E5q' | C#5q ) ( E5q F#5q' ) | ( D#5q. E5e F#5q' | G#5h ) zq | ( E5q. D#5e C#5q' | E5q ) ( A#4q C#5q' ) | ( F#5q. E5e D#5q' | C#5q ) ( E5q F#5q' ) | mp ( G#5q. F#5e ) D#5q' | p F5q.' zq. | E5h zq |
+p: p | zh B4e' G5e' | ze E5e' zq B5e' ze | Z | zq D#5e' ze zq | zh E5e' Bb5e' | Z | ze Ab5e' ze C6e' zq | zh Db5e' G5e' | ze E5e' zq zq | zq F#5e' C5e' zq | zh ze D6e' |
+p: p | zq [Bb3 D4]e' ze [Bb3 D4]e' ze | zq [Bb3 D4]e' ze zq | zq [C4 Eb4]e' ze [A3 Eb4]e' ze | zq [A3 C4]e' ze zq | zq [Bb3 Db4]e' ze [Bb3 Db4]e' ze | zq [C4 Eb4]e' ze [C4 Eb4]e' ze | zq [Cb4 F4]e' ze zq |
+p: mf | ze ( C#5t C5t B4t Bb4t A4t G#4t G4t F#4t F4e' ) ze ze | zq mp [F#3 G3]q'> zq | pp C6e' ze zq zq | p A4s B4s C5e' ze A4e' F#4e' ze | A4s B4s D#5e' ze C5e' ze A4e' | cresc ( F#4e A4e B4e D#5e F#5e' ) ze |
+p: p | zq [G#3 B3]e' ze [B3 E4]e' ze | ze ( E4e G#4e B4e E4q' ) | zq [C#4 E4]e' ze [C#4 E4]e' ze | zq [A#3 E4]e' ze zq | zq [A3 D#4]e' ze [A3 D#4]e' ze | ze ( B3e E4e G#4e B4q' ) | zq [E4 G#4]e' ze [E4 G#4]e' ze | zq [E4 F#4]e' ze zq | zq [A3 D#4]e' ze [D#4 A4]e' ze | zq [A3 C#4]q' [A3 C4]q' | ze ( B3e E4e' ) ze [A3 D#4]q' | Z | pp ~[G#3 B3]h zq |
+b: mp | E1q.' zq. | Z | A1q.' zq. | B1q' zq zq | C2q' G1q' zq | F1q.' zq. | Z | Bb1q.' zq. | C2q' zq zq | D2q' zq A1q' | D2q' zq zq | G1q.' zq. | zq D2q' zq | C2q.' zq. | D2q' zq D2q' | G2q' Eb2q' zq | mf Ab1q.' zq. | Db2q' zq zq | Z | zq zq E1q'> | Z | p B1q' zq F#2q' | B1q' zq zq | A1q' B1q' zq |
+b: p | E2q' zq zq | G#2q' zq B1q' | A1q' zq E2q' | A#1q' zq zq | B1q' zq F#2q' | G#1q' zq zq | C#2q' zq G#2q' | F#2q' zq C#2q' | B1q' zq zq | A1q' zq zq | B1q' zq B1q' | F1q' zq zq | E1q' zq zq |
+# heard: something heavy lifts a whole ballroom step by step out of the earth, the finery slides off, and it dances on much lighter

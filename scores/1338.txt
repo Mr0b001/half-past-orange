@@ -1,0 +1,22 @@
+# idea: the hand always reaches from the same note, each time for something further away, and always puts it back; meanwhile the cold gets up and leaves
+# plan: 0 piano waltz in C, the hand reaches a sixth, a seventh, a ninth; 14 the lid is open: A flat, the flute rises out; 26 hand and cold together; 40.6 they go; the last customer: the flute has the tune of the hand, low and warm; 53 one breath of A flat, then the lid
+# tune: G, a leap that hesitates, two steps back, and down to G again
+key C major
+meter 3/4
+tempo 120
+start 0.5
+hit 14.0 = 10.1
+hit 40.6 = 28.1
+chords: | C | C | G7/D | C | F | C/E | Fm/Ab | G7 | G7 | Abmaj7 | Abmaj7 | C | C | Abmaj7 | Abmaj7 | C/G | G7 | C | C7/E | F | Fm6/Ab | C/E | Ebdim7 | Dm7 | G7 | Abmaj7 | G7 | C | F | Fm6/Ab | C/E | Abmaj7 | Abmaj7/Eb | C/G | G7 | Abmaj7 | Abmaj7/Eb | C |
+p: mf | ( G4q. E5e ) D5q' | ( C5e B4e ) G4h | ( G4q. F5e ) E5q' | ( D5e C5e ) G4h | ( G4q. A5e ) G5q' | ( F5e E5e ) C5q' E5q' | ( D5e C5e ) Ab4q' C5q' | ( B4q. A4e ) B4q | D5q' zh |
+p: p | zq [C4 Eb4]q' [C4 Eb4]q' | zq [C4 Eb4]q' zq | zq [C4 E4]q' [C4 E4]q' | zq ( G4q. E5e ) | D5q' [C4 Eb4]q' [C4 Eb4]q' | zq [C4 Eb4]q' zq | zq ( G4q. A5e ) | G5q' [F4 B4]q' zq |
+p: mp | ( G4q. E5e ) D5q' | ( C5e Bb4e ) G4h | ( G4q. A5e ) G5q' | ( F5e D5e ) Ab4h | ( G4q. G5e ) E5q' | ( Eb5e C5e ) A4h | ( A4q. F5e ) D5q' | ( B4e A4e ) G4h | ( G4q. G5e ) Eb5q' | ( D5e B4e ) G4q' zq |
+p: p | [E4 G4 C5]q' zh | zq [A4 C5]q' [A4 C5]q' | zq [Ab4 D5]q' zq | zq [G4 C5]q' [G4 C5]q' | ~[Eb4 G4 C5]h. | zq [Eb4 G4]q' zq | zq [E4 G4]q' [E4 G4]q' | zq [F4 B4]q' zq | zq [C4 Eb4]q' [C4 Eb4]q' | ~[C4 Eb4 G4]h. | [E4 G4 C5]q' zh |
+p2: p | zq [E3 C4]q' [E3 C4]q' | zq [E3 C4]q' zq | zq [F3 B3]q' [F3 B3]q' | zq [E3 C4]q' zq | zq [F3 C4]q' [F3 C4]q' | zq [G3 C4]q' zq | zq [F3 C4]q' [F3 C4]q' | zq [F3 B3]q' zq | zq [F3 B3]q' [F3 B3]q' | Z8 |
+p2: p | zq [E3 C4]q' [E3 C4]q' | zq [E3 Bb3]q' zq | zq [F3 C4]q' [F3 C4]q' | zq [F3 D4]q' zq | zq [G3 C4]q' [G3 C4]q' | zq [F#3 C4]q' zq | zq [F3 C4]q' [F3 C4]q' | zq [F3 B3]q' zq | zq [Eb3 C4]q' [Eb3 C4]q' | zq [F3 B3]q' zq | Z11 |
+# the cold
+f: p | Z | zq G5h | Z | zq C6h | Z4 | zh. | mf ( Eb5q. G5e C6q | Bb5h G5q ) | ( E5q. G5e C6q | B5h G5q ) | ( Eb5q. G5e D6q | C6q. Bb5e Ab5q ) | ( G5q. E5e C5q | D5h F5q ) |
+f: mp | Z | zq ( E5e G5e C6q ) | Z | zq ( F5e Ab5e D6q ) | C6h zq | zq ( C6e A5e F#5q ) | F5h. | zq ( B5e G5e D5q ) | ( Eb5h G5q ) | ( F5h D5q ) |
+f: mf | ( G4q. E5e ) D5q' | ( C5e B4e ) A4h | ( Ab4q. F5e ) D5q' | ( C5e B4e ) G4h | ( G4q. C6e ) Bb5q' | ( Ab5e G5e ) Eb5h | ( E5q. D5e C5q ) | ( D5q. C5e A4q ) | p ( G4q. Eb5e ) C5q' | ( G5h._ | G5h. ) |
+b: mp | C2q G2q zq | E2q zh | D2q G2q zq | C2q zh | F2q C3q zq | E2q zq C2q | Ab1q Eb2q zq | G1q D2q zq | G1q zh | Ab1h. | Eb2h Ab1q | C2h. | G2h E2q | Ab1h. | Eb2h Ab2q | G2h. | G1q D2q G2q |
+b: mp | C2q G2q zq | E2q C2q zq | F2q C3q zq | Ab2q F2q zq | E2q G2q zq | Eb2q A2q zq | D2q A2q F2q | G2q D2q B1q | Ab1q Eb2q C2q | G1q zh | C2q zh | F2q C2q zq | Ab1q zh | E2q G2q zq | Ab1h. | Eb2h. | G2q zq C2q | G1q zh | Ab1h. | Eb2h zq | C2q' zh |

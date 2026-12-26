@@ -1,0 +1,19 @@
+# idea: she says everything on one note, and the city below changes the chord under every word; only after a sip of tea does the note dare to move
+# plan: 0–24 one Ab spoken in swing over a bass that walks away; 24.4 she drinks: the bass tells her sentence; 32.1 the same words become a tune; 44 A major seventh, a window opens; 51 her note again, home; the bass has the last word
+# tune: long–short, a hole, two quick ones into a syncopation; first all on Ab, then with a leap of a sixth
+key Db major
+meter 4/4
+tempo 98
+start 0.5
+swing .63
+hit 24.4 = 11.1
+hit 32.1 = 14.1
+chords: | Dbmaj7 | Bb7/D | Ebm11 | Ab7 | Dbmaj7/F | E7 | Ebm11 | D7b5 | Dbmaj7 | Ab7 | Db7 | Gb7 | Ab7sus4 | Dbmaj7 | Bb7/D | Ebm7 | Ab7 | Dbmaj7 | Amaj7 | Gbm6 | Ab7 | Db6 | Db6 |
+p: mf | Ab4q. Ab4e zq Ab4e Ab4e | Ab4q' ze Ab4q.> zq | zq Ab4e Ab4e Ab4q' ze Ab4e | zh Ab4e Ab4e' zq | Ab4q. Ab4e zq Ab4e Ab4e | G#4q' ze G#4q.> zq | zq Ab4e Ab4e Ab4q' Bb4e Ab4e_ | Ab4h zh | ze Ab4e Ab4e Ab4e' zq Ab4q' | Ab4q. Ab4e' zh |
+p: p | Z | zh ze ( Fb5e Db5e Bb4e | Ab4q' ) zq zh |
+p: mf | Ab4q. Db5e zq Eb5e F5e | Ab5q' ze F5q.> zq | zq Gb5e F5e Eb5q' ze Db5e | C5q ( Eb5e Gb5e ) F5e Eb5e' zq | F5q. Ab5e zq Bb5e Ab5e | G#5q' ze E5q.> C#5q | zq A4e Db5e Eb5q' ze Db5e | ( Db5e C5e ) Ab4q' zh | mp Ab4q. Ab4e zq Ab4e Ab4e | Ab4q' zq zh |
+# the left hand: a small band in the next room
+p2: p | ze [F3 C4]e' zq [F3 C4]q zq | [Ab3 D4]q. [Ab3 D4]e' zh | ze [Gb3 Db4]e' zq zq [Gb3 Db4]q' | [Gb3 C4]q. [Gb3 C4]e' zh | ze [Ab3 C4]e' zq [Ab3 C4]q zq | [D4 G#3]q. [D4 G#3]e' zh | zq [Gb3 Db4]q' zh | [F#3 C4]q. [F#3 C4]e' zh | ze [F3 C4]e' zq [F3 C4]q zq | [Gb3 C4]q. [Gb3 C4]e' zh |
+p2: p | zq [F3 Cb4]q' zq [F3 Cb4]e' ze | zq [Fb3 Bb3]q' zh | zq [Gb3 Db4]q' ze [Gb3 C4]q. | ze [F3 C4]e' zq [Ab3 C4]q zq | [Ab3 D4]q. [Ab3 D4]e' zh | ze [Gb3 Db4]e' zq [Gb3 Db4]q' zq | [Gb3 C4]q. [Gb3 C4]e' zh | ze [Ab3 C4]e' zq [F3 C4]q zq | [C#4 E4]q. [G#3 C#4]e' zh | ze [A3 Eb4]e' zq [A3 Db4]q zq | [Gb3 Db4]q. [Gb3 C4]e' zh | ze [F3 Bb3]e' zq zh | [F3 Bb3 Db4]q' zq zh |
+b: mp | Db2q' zq Ab2q F2q | D2h Bb2q Ab2q | Eb2q' zq Bb2q Gb2q | Ab2h Gb2q Eb2q | F2q' zq Ab2q F2q | E2h B2q G#2q | Eb2q' zq Bb1q C2q | D2h Ab2q D2q | Db2q' zq F2q Ab2q | Ab1q C2q Eb2q Gb2q |
+b: mf | F2q. F2e zq Ab2e Bb2e | Cb3q' ze Bb2q. Gb2q | Ab2q' zq zq Ab1q | mp Db2q F2q Ab2q F2q | D2q F2q Bb2q Ab2q | Eb2q Gb2q Bb2q Gb2q | Ab2q Gb2q Eb2q Ab1q | Db2q F2q Ab2q Bb2q | A2q E2q C#2q E2q | Gb2q Db2q A1q Db2q | Ab1q C2q Eb2q C2q | Db2q' zq zq Ab2q | mf Db3q' zq Ab2q' Db2q'> |

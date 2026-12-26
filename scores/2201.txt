@@ -1,0 +1,21 @@
+# idea: every bar ends with a wag of three, but two of the three tubes are dead: first one drop, then two; when the electrician has found the fault the tail wags whole and the limp becomes a dance
+# plan: 0 the limp in the piano, one drop; 4 bassoon climbs the ladder; 18 piano has the tune in G, two drops now; 32 everything dark, one buzzing note; 36 E major, three drops, bassoon and tail together; 48 down the ladder; 52 wink: the tail alone, and one more
+# tune: two plain steps up a ladder and a long one, then a slippery turn back down; seven to the bar, two and two and three
+key E dorian
+meter 7/8
+tempo 120
+start 0.5
+transpose 1
+hit 36.0 = 21.1
+chords: | Em | Em | Em | A/E | Em | Bm7 | G | D/F# | C#m7b5 | B7 | G | D/F# | Em7 | C | Am7 | D7 | G | F#m7b5 | B7 | N | E | A/E | E | C#m7 | A | E/G# | F#m7 | B7 | C | D | E | E |
+r: mf | Z2 | E3q' G3q' ( B3q. | C#4e B3e A3q F#3q. ) | E3q' G3q' ( C#4q. | B3h ) zq. | ( D4q. C#4e B3q. | A3e B3e A3q F#3q. ) | ( G3q E3q C#3q. | D#3h ) zq. | p Z | ( D3h F#3q. | G3h B3q. | E3h G3q. ) | ( E3q C4q A3q. | F#3h ) zq. | ( B3q. A3e G3q. | A3e B3e A3q E3q. ) | ( B3h_ B3q. ) | Z |
+r: f | E3q' G#3q' ( B3q. | C#4e B3e A3q F#3q. ) | E3q' G#3q' ( E4q. | C#4h ) zq. | ( D#4q. E4e C#4q. | B3e C#4e B3q G#3q. ) | ( A3q F#3q E4q. | D#4e C#4e A3q F#3q. ) | mf ( G3q E3q C3q. ) | ( A3q F#3q D3q. ) | E3q' zq zq. | zh zq. |
+# the tubes, one after the other
+v: p | zh E5e' zq | zh E5e' zq | zh E5e' zq | zh E5e' zq | zh G5e' zq | zh F#5e' zq | zh D5e' zq | zh D5e' zq | zh E5e' zq | zh D#5e' zq | zh D5e' G5e' ze | zh A5e' zq | zh ze G5e' E5e' | zh E5e' G5e' ze | zh E5e' C5e' ze | zh zq. | zh ze G5e' D5e' | zh A4e' C5e' ze | zh B4e' ze B4e' | pp ze B4e' zq zq. |
+v: mp | zh E5e' G#5e' E5e' | zh ze A5e' E5e' | zh G#5e' B5e' G#5e' | zq E5e' ze zq. | zh A5e' E5e' C#5e' | zh ze B5e' G#5e' | zh A5e' F#5e' C#5e' | zq ( A5e F#5e D#5q. ) | zh E5e' G5e' C5e' | zh F#5e' ze D5e' | zh mf E5e' G#5e' E5e' | zh mp E5e' G#5e' E5e' |
+p: p | zq [G3 B3]e' ze zq. | zq [G3 B3]e' ze [G3 B3]e' zq | zq [B3 E4]e' ze zq. | zq [C#4 E4]e' ze zq [C#4 E4]e' | zq [B3 E4]e' ze zq. | zq [D4 F#4]e' ze ( F#4e A4e B4e | D5q ) [B3 G4]e' ze zq. | zq [D4 F#4]e' ze zq [D4 F#4]e' | zq [E4 G4]e' ze zq. | zq [A3 D#4]e' ze ( F#4e A4e B4e ) |
+p: mf | G4q' B4q' ( D5q. | E5e D5e C#5q A4q. ) | G4q' B4q' ( E5q. | G5h_ G5q. ) | ( C5q. B4e E5q. | D5e C5e A4q F#4q. ) | p zq [D4 G4]e' ze zq. | zq [E4 A4]e' ze zq [E4 A4]e' | zq [D#4 A4]e' ze zq. | pp A#4e' ze A#4e' ze zq A#4e' |
+p: mp | zq [G#4 B4]e' ze zq. | zq [A4 C#5]e' ze zq [A4 C#5]e' | zq [G#4 B4]e' ze ( B4e C#5e D#5e | E5q ) [G#4 C#5]e' ze zq. | zq [A4 C#5]e' ze zq [A4 C#5]e' | zq [G#4 B4]e' ze zq. | zq [A4 C#5]e' ze ( E5e C#5e A4e | F#4q ) [A4 D#5]e' ze zq. | [E4 G4 C5]q'> [E4 G4 C5]e' ze zq. | [F#4 A4 D5]q'> [F#4 A4 D5]e' ze zq. | [G#4 B4 E5]q'> zq zq. | Z |
+p2: p | E2e' ze B2e' ze zq. | E2e' ze B2e' ze G2q. | E2e' ze B2e' ze zq. | E2e' ze A2e' ze E3e' zq | E2e' ze B2e' ze G2q. | B1e' ze F#2e' ze A2q. | G2e' ze D3e' ze zq. | F#2e' ze D3e' ze A2q. | C#2e' ze G2e' ze zq. | B1e' ze F#2e' ze A2e' F#2e' D#2e' |
+p2: p | G2q D3q B2q. | F#2q D3q A2q. | E2q B2q D3q. | C2q G2q E3q. | A1q E2q C3q. | D2q A2q F#2q. | G2e' ze D3e' ze zq. | F#2e' ze C3e' ze zq. | B1e' ze F#2e' ze zq. | Z |
+p2: mp | E2q> B2q E3e' B2e' G#2e' | E2q> A2q E3q. | E2q> B2q G#3q. | C#2q> G#2q E3e' B2e' G#2e' | A1q> E2q C#3q. | G#1q> E2q B2q. | F#2q> C#3q A2q. | B1q> F#2q A2e' F#2e' D#2e' | C2q G2q E3q. | D2q A2q F#3q. | E2q'> zq zq. | zh ze ze E2e'> |

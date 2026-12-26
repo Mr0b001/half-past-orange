@@ -1,0 +1,26 @@
+# idea: a rag for five fingernails: the same stroke of the brush, each time on a higher finger; under it a telephone, the bassoon, hums on one note and will not wait until it is dry
+# plan: 0 the brush; 3 thumb, flute, F; five strokes, higher and higher, and the phone clears its throat after each; 34.4 she blows: D flat, slow swing in the piano, the bassoon trembles closer; 43 the phone sings the rag itself; 47 smear, silence; 49 the thumb once more, with patience; 55 brr
+# tune: a syncopated stroke up a third, back, and down a sixth; then two dots to dry
+key F major
+meter 2/4
+tempo 88
+start 0.6
+hit 34.4 = 26.1
+hit 47.0 = 35.1
+ped half
+chords: | F | C7 | F | D7 | Gm7 | C7 | F | A7/E | Dm | G7 | C7 | F | Bb | Bdim7 | F/C | D7 | G7 | C7 | Am | D7 | Gm7 | C7 | Bb | C7 | A7 | Db | Ab7/C | Gb/Bb | Gbm6/A | Db/Ab | Gm7b5 | C7 | C7 | C7b9 | N | F | D7 | Gm7 | C7 | F | F |
+f: mf | Z2 | ( A5s C6e A5s ) C5q' | ( F#5s A5e F#5s ) C5q' | ( D5s F5e G5s Bb5e ) A5s' F5s' | E5e' G5e' ze C5e' | ( A5s C6e A5s ) C5q' | ( C#5s E5e G5s ) A5q' | F5e' D5q' ze | ( B4s D5e F5s G5e ) F5s' D5s' | ( E5s G5e E5s ) Bb4q' | A4e' F4e' ze ( F5s F#5s ) |
+f: mf | ( G5s Bb5e G5s ) D5q' | ( Ab5s B5e Ab5s ) D5q' | ( A5s C6e A5s F5e ) C5e' | F#5e' A5e' zq | ( B5s D6e B5s ) F5q' | ( Bb5s G5e E5s ) C5q' | ( C6s E6e C6s ) A5q' | ( A5s F#5e C5s ) D5q' | Bb5e' G5e' ze ( A5s Bb5s ) | C6e' Bb5e' G5e' E5e' | D5e' F5e' ze G5e' | E5e' G5e' ze C#6e' | mp ( A5q G5q ) |
+f: p | ( F5h_ | F5q ) ( Eb5e C5e | Db5h_ | Db5q ) ( Eb5e Db5e | F5q. ) ze | Z | mf zq ( G5s Bb5e G5s ) | cresc E5e' G5e' ( Bb5s C6e Bb5s ) | f Db6e'> zq. | Z |
+f: mp | ( A5s C6e A5s ) C5q' | ( F#5s A5e F#5s ) C5q' | ( D5s F5e G5s Bb5e ) A5s' F5s' | E5e' G5e' ze C5e' | F5e' zq. | Z |
+r: mp | Z | zq C3s' C3s' C3e' | A2e' ze zq | ( D3q. C3e | Bb2q G2q ) | zq C3s' C3s' C3e' | F2e' ze zq | ( E3q. C#3e | D3q F3q | B2q G2q ) | zq C3s' C3s' C3e' | F2e' ze zq | ( D3q. F3e | D3q Ab3q | A3q F3q ) | zq D3s' D3s' D3e' | ( G3q. F3e | E3q C3q | A2q. C3e | F#3q D3q ) | Z | zq C3s' C3s' C3e' | Z | zq C3s' C3s' C3e' | C#3e' ze zq |
+r: p | Z | zq Ab2s' Ab2s' Ab2s' Ab2s' | ( Gb3q. Eb3e | Eb3q A2q ) | Ab2s' Ab2s' Ab2s' Ab2s' zq | mf ( Bb3s Db4e Bb3s ) F3q' | ( G3s Bb3e G3s ) E3q' | C3s' C3s' C3s' C3s' E3q' | f E3e'> zq. | Z |
+r: p | ( F3q. E3e | D3q A2q | Bb2q. D3e | C3q Bb2q ) | A2e' zq. | mp zq F2s' F2s' F2s' F2s' |
+p: p | ze [A3 C4]e' ze C4e' | ze [Bb3 E4]e' zq | ze [A3 F4]e' zq | ze F#4e' zq | ze [Bb3 F4]e' zq | Z | ze [A3 F4]e' zq | ze G4e' zq | ze [D4 F4]e' zq | ze B4e' zq | ze [E4 Bb4]e' zq | ze F4e' zq |
+p: p | ze Bb4e' zq | zq ze F4e' | ze F4e' ze A4e' | ze F#4e' zq | ze B4e' zq | Z | ze A4e' ze C5e' | Z | ze Bb4e' zq | Z | ze D5e' zq | Z | [E4 G4 C#5]q zq |
+p: mp | ze ( Ab4e F4s Ab4e. | C5q. Bb4e | Bb4e Db5e Gb4q | A4q. Ab4e | Ab4e F4e Db4q ) | p ze [F4 Bb4]e' zq | ze [E4 Bb4]e' zq | ze [E4 G4]e' ze [E4 Bb4]e' | f [E4 G4 Bb4]e'> zq. | Z |
+p: p | ze [A3 F4]e' zq | ze [C4 F#4]e' zq | ze [Bb3 F4]e' zq | ze [Bb3 E4]e' zq | [A3 C4 F4]e' zq. | Z |
+p2: p | F2e' ze C3e' ze | G2e' ze zq | F2e' ze C3e' ze | D2e' ze zq | G2e' ze D3e' ze | C3e' ze zq | F2e' ze C3e' ze | E2e' ze zq | D3e' ze A2e' ze | G2e' ze zq | C2e' ze G2e' ze | F2e' ze zq |
+p2: p | Bb2e' ze F2e' ze | B2e' ze zq | C3e' ze A2e' ze | D2e' ze zq | G2e' ze D3e' ze | C3e' ze zq | A2e' ze E2e' ze | D2e' ze zq | G2e' ze zq | C3e' ze zq | Bb2e' ze zq | C3e' ze zq | A2q E2q |
+p2: p | Db2e Ab2e F3q | C2e Ab2e Eb3q | Bb1e Gb2e Db3q | A1e Gb2e Eb3q | Ab1e Ab2e F3q | G1e' ze zq | C2e' ze G2e' ze | C2e' ze zq | f [C2 C3]e'> zq. | Z |
+p2: p | F2e' ze C3e' ze | D2e' ze zq | G2e' ze D3e' ze | C3e' ze zq | F2e' zq. | Z |

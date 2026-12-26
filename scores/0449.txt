@@ -1,0 +1,24 @@
+# idea: her song leaves one bar free at the end of every line; two trams snore into it, much too long and in the wrong key, and only one breathes just there, as if it had always been a duet
+# plan: 0 tiptoe bass, piano hums, A minor; 5 the hole, a breath far off that nobody notices; 7.6 snore one, B flat minor; 12.8 hums again; 18.2 snore two, F sharp, with a whistle; 23.4 F major, she remembers; 30.5 it is only the cat; 34 the song in crumbs, then nothing; 41 the breath, A major, under her song; 49.8 the accordion sings, she hums above it; 55 both breathe out
+# tune: an upbeat, a rocking third and back, a leap to the fifth and three sinking steps to a question
+key A minor
+transpose -1
+meter 6/8
+tempo 102
+start 0.5
+hit 41.0 = 24.1
+chords: | Am | Am | Am/C | E7 | Bbm | Bbm | Bbm E7 | Am | Dm | E7 | F# | F# | F# E7 | F | C/E | Dm7 | Am | Bb | Bbmaj7 | E7 | Am | E7 | N | A | A | A/C# | E7 | E7 | A | D | E7 A | A |
+p: mp | zq. zq E4e | ( A4q C5e B4q A4e | E5q. D5q C5e | B4q. ) zq. | Z | Z | zq. zq E4e | ( A4q C5e B4q A4e | F5q. E5q D5e | G#4q. ) zq. |
+p: p | Z | Z | zq. zq ( G4e | C5q. A4q C5e | G5q. E5q C5e | D5q F5e E5q D5e | C5q. A4q. ) | Z | zq. ( D5q F5e | E5q. ) zq E4e |
+p: pp | ( A4q C5e B4q' ) ze | zq. ( B4q G#4e | E4q' ) ze zq. | zq. zq p E4e |
+p: mp | ( A4q C#5e B4q A4e | E5q. D5q C#5e | B4q. ) zq. | Z | p ( C#5q E5e D5q C#5e | A5q. G#5q E5e | dim D5q. C#5q. ) | pp [E4 C#5]h. |
+p2: pp | Z | zq [A3 C4]e' zq [A3 C4]e' | zq [A3 C4]e' zq. | zq [G#3 D4]e' zq. | Z3 | zq [A3 C4]e' zq [A3 C4]e' | zq [A3 D4]e' zq [A3 D4]e' | zq [G#3 D4]e' zq. | Z3 |
+p2: pp | F3e A3e C4e A3q. | E3e G3e C4e G3q. | D3e A3e C4e A3q. | A2e E3e C4e E3q. | Z | Bb2e F3e A3e D4q. | E3e G#3e D4e zq. | zq [A3 C4]e' zq. | zq [G#3 D4]e' zq. | Z | Z |
+p2: p | A2e E3e A3e C#4q A3e | C#3e A3e C#4e A3q. | E3e G#3e D4e zq. | Z | A2e E3e A3e E3q. | D3e A3e D4e A3q. | E3e B3e D4e A2q. | pp [A2 E3]h. |
+a: pp | Z3 | zq. ( E4q. | F4q. ) zq. | Z7 | zq. ( E4q. | F4q. ) zq. | Z7 | zq. ( E4q. | E4q' ) ze zq. |
+a: p | ( [A3 E4]h. | [C#4 E4]q. ) zq. | Z | zq. ( [B3 E4]q. | [D4 E4]q. [B3 G#4]q. | mp A4q C#5e B4q A4e | F#5q. E5q C#5e | dim B4q. A4q._ | pp A4h. ) |
+r: mp | Z4 | ( Db2q. F2q. | Db3q. ) ze Db3e' Db3e' | Bb2q. zq. | Z3 | zq. ( C#3e F#3e A#3e | C#4q. ) ( C#4e B3e A#3e | F#3q' ) ze zq. | Z4 |
+r: pp | D2s D2s D2s D2s F2s D2s ze D2s D2s D2s D2s | Z | Z4 | Z5 | p ( A2q. E3q. | D3q. A3q. | dim G#3q. E3q. | A2h. ) |
+b: mp | A1e' ze E2e' A1e' zq | A1e' zq E2e' zq | C2e' zq A1e' zq | E2e' zq zq. | Z2 | zq. E2e' zq | A1e' zq E2e' zq | D2e' zq F2e' zq | E2e' zq zq. | Z2 | zq. E2e' ze G#2e' |
+b: p | F2e' zq C2e' zq | E2e' zq C2e' zq | D2e' zq A1e' zq | A1e' zq zq. | Z | zq. Bb1e' zq | E2e' zq G#1e' zq | A1e' zq E2e' zq | E2e' zq zq. | Z | Z |
+b: p | A1q. E2q. | C#2q. A1q. | E2q. zq. | E2q. G#2q. | A2q. E2q. | D2q. A2q. | E2q. A1q. | A1h. |

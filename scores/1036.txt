@@ -1,0 +1,27 @@
+# idea: the greengrocer weighs six eighths into every bar and the wind always puts in the seventh; when the orange lies in the pan the wind sings the whole bar itself
+# plan: 0 bass weighs; 2 accordion's market cry, six eighths, the flute adds one; 14.6 the orange: D major, flute has the cry; 27 hush, an empty pan; 33 the orange rolls away: accordion low, through C and F; 45.5 the shout, both together; 54 one crisp chord
+# tune: a fourth down and back, three quick steps to a leaning note; the last eighth belongs to somebody else
+key B minor
+meter 7/8
+tempo 148
+start 0.4
+hit 14.6 = 11.1
+hit 27.0 = 20.1
+hit 33.0 = 24.1
+hit 45.5 = 33.1
+chords: | Bm | Bm | A | Bm | G | Em | A | Bm | F#7 | Bm | D | G | Gm7 | C7 | D | B7 | Em | F#7 | Bm | N | N | N | N | Bm | G | Em | C | Am | F | F#7 | F#7 | F#7 | Bm | G | Em6 | F#7 | Bm | Bm |
+a: mf | Z | B4q' F#4q' ( B4e C#5e ) ze | ( D5q.* C#5e ) A4q' ze | B4q' F#4q' ( B4e C#5e ) ze | ( E5q.* D5e ) B4q' ze | G4q' B4q' ( E5e D5e ) ze | ( C#5q. B4e ) G4q' ze | F#4q' B4q' ( D5e C#5e ) ze | ( C#5q. A#4e ) F#4q' ze | B4q'> zh ze |
+a: p | zq [F#4 A4]e' zq [F#4 A4]e' ze | zh ze mp ( B4e D5e ) | p zq [D4 G4]e' zq [D4 G4]e' ze | zh ze mp ( E4e G4e ) | p zq [D4 F#4]e' zq [D4 F#4]e' ze | zh ze mp ( F#4e A4e ) | p zq [E4 G4]e' zq [E4 G4]e' ze | zh ze mp ( A#4e C#5e ) | zq. ( F#4e B4e D5e F#5e ) |
+a: p | Z2 | B4q' F#4q' zq. | Z |
+a: mf | ( B3e C#4e D4e F#4e ) ( D4e C#4e B3e ) | ( D4q. B3e ) G3q' ze | ( E4e F#4e G4e B4e ) ( G4e F#4e E4e ) | ( G4q. E4e ) C4q' ze | ( A4e B4e C5e E5e ) ( C5e B4e A4e ) | ( C5q. A4e ) F4q' ze | ( F#4e A#4e C#5e E5e ) ( C#5e A#4e F#4e ) | ( E5q. C#5e ) A#4q' ze | F#4q' F#4q' F#4q.'> |
+a: mf | B4q' F#4q' ( B4e C#5e D5e ) | ( B4q. A4e ) G4q' ze | G4q' E4q' ( G4e F#4e E4e ) | ( E4q. A#4e ) C#5q' ze | B4q' F#4q' ( B4e C#5e ) ze | [D4 F#4 B4]q'> zh ze |
+f: mp | Z | zh. D6e' | zh. C#6e' | zh. D6e' | zh. B5e' | zh. G5e' | zh. E5e' | zh. F#5e' | zh. E5e' | zq cresc ( F#5e B5e C#6e D6e F#6e ) |
+f: f | D6q' A5q' ( D6e E6e F#6e ) | ( E6q.* D6e ) B5q' ze | Bb5q' G5q' ( Bb5e C6e D6e ) | ( C6q. Bb5e ) G5q' ze | A5q' F#5q' ( A5e B5e C#6e ) | ( D#6q. C#6e ) A5q' ze | G5q' E5q' ( G5e A5e B5e ) | ( C#6q. A#5e ) F#5q' ze | B5q.> zh |
+f: p | Z | zh. F#5e' | Z | cresc zh ( F#5e G5e A#5e ) |
+f: mp | Z | zh ( G5e B5e D6e ) | Z | zh ( G5e C6e E6e ) | Z | zh ( A5e C6e F6e ) | Z | zh ( A#5e C#6e E6e ) | F#6q.> zh |
+f: f | D6q' B5q' ( D6e E6e F#6e ) | ( G6q. F#6e ) D6q' ze | E6q' B5q' ( E6e D6e C#6e ) | ( A#5q. C#6e ) F#5q' ze | zh. D6e' | B5q'> zh ze |
+b: mf | B1q' F#2q' B2q. | B1q' F#2q' B2e F#2e D2e | A1q' E2q' A2q. | B1q' F#2q' B2e F#2e D2e | G1q' D2q' G2q. | E2q' B1q' E2e F#2e G2e | A2q' E2q' C#2q. | B1q' D2q' F#2q. | F#1q' C#2q' F#2e E2e C#2e | B1q' zq zq. |
+b: mf | D2q' A2q' D3q. | G2q' D2q' B2q. | G2q' D2q' Bb2e A2e G2e | C2q' G2q' E2q. | D2q' A2q' F#2q. | B1q' F#2q' A2e F#2e D#2e | E2q' B2q' G2q. | F#2q' C#2q' A#1q. | B1q' zq zq. |
+b: p | B1q. zh | Z | zq zq F#1q. | Z |
+b: mf | B1q' zq F#2q.' | G1q' D2q' G2q. | E2q' zq B1q.' | C2q' G2q' C3q. | A1q' zq E2q.' | F2q' C2q' A2q. | F#2q' zq C#2q.' | F#1q' C#2q' F#2q. | F#2q' F#2q' F#2q.'> |
+b: f | B1q' F#2q' B2e F#2e D2e | G1q' D2q' G2q. | E2q' B1q' G2e F#2e E2e | F#2q' C#2q' F#1q. | B1q' F#2q' B2q ze | B1q'> zh ze |

@@ -1,0 +1,31 @@
+# idea: tonight the bass is the musician and the man is the instrument; she shows him a waltz, he sings it half a tone too high, and nothing helps but to tune him like a string
+# plan: 0 piano opens the club; 3 the bass has the tune, G major; 13.2 Teo, bassoon, a semitone sharp over the right chords; 18 three dry steps; 22.5 tuning: too high, too low, there; 32 in tune, the bass walks; 41 E flat; 50.2 she plays the first bar, he comes in sharp again; one step on his foot; home
+# tune: long, short, long round a third, then a leap of a fourth held for a whole bar
+key G major
+meter 3/4
+tempo 138
+start 0.4
+transpose -1
+swing .6
+hit 13.2 = 11.1
+hit 22.5 = 18.1
+hit 32.0 = 25.1
+hit 50.2 = 39.1
+ped beat
+chords: | G6 | G6 | G6 | G6 | G7 | C | Cm6 | G/D | D7 | G6 | G6 | G6 | G7 | C | N | N | N | N | N | N | G5 | D7 | D7 | D7 | G6 | Em7 | G7 | C | Cm6 | G/D | A7 | D7 | Eb | Eb | Ab7 | G/D | A7 | D7 | N | N | N | G | G6 |
+b: f | Z2 | D3q. B2e D3q | G3h. | F3q. D3e B2q | C3h E3q | Eb3q. C3e Eb3q | D3h B2q | A2q. B2e D3q | G2h zq |
+b: mp | G2q' zh | G2q' zq D2q' | G2q' zh | C3q' zq G2q' | f G2q'> G2q'> G2q'> | Z | zq zq D3q' |
+b: mf | D3q'> zh | D3q' D3q' zq | D3q'> zh | G2h. | mp D2q' zq D2q' | D2q' zq F#2q' | A2q' C3q' F#2q' |
+b: mp | G2q B2q D3q | E3q D3q B2q | G2q A2q B2q | C3q G2q E2q | Eb3q C3q A2q | D3q B2q G2q | A2q B2q C#3q | D3q C3q A2q | Eb2q G2q Bb2q | Eb3q Bb2q G2q | Ab2q C3q Eb3q | D3q B2q G2q | A2q G2q E2q | D2q F#2q A2q |
+b: f | D3q. B2e D3q | Z | G2q'> G2q'> zq | G2q' zq D2q' | G1q'> zh |
+# the man
+r: mf | Z9 | zq zq Eb3q'* | Eb3q.* C3e* Eb3q* | G#3h.* | F#3q.* D#3e* C3q* | C#3q'* zh | Z | zq Eb3q'* zq | Z |
+r: mp | zq ( Eb3h* | Eb3q'* ) zh | zq ( Db3h* | cresc D3h. ) | ( D3h F#3q | A3h. ) | zq ( C4q A3q ) |
+r: f | D3q. B2e D3q | ( G3h. | F3q. ) D3e B2q | ( C3h E3q | Eb3q. ) C3e Eb3q | ( D3h G3q ) | ( C#4q. A3e G3q | F#3h A3q ) | mf ( Bb3q. G3e Bb3q | Eb4h. | C4q. Ab3e Gb3q ) | ( G3h B3q | C#4q. A3e G3q | cresc F#3h A3q ) |
+r: mf | Z | ( G#3h.* | G#3q'* ) zq ( F#3q | G3h. | B3q' ) zh |
+# the club
+p: mp | [B3 E4]q' ze [B3 E4]e' zq | [B3 E4]q' zq [B3 E4]q' | p zq. [B3 E4]e' zq | zq [B3 E4]q' [B3 E4]q' | zq. [B3 F4]e' zq | zq [G3 E4]q' [G3 E4]q' | zq. [A3 Eb4]e' zq | zq [B3 D4]q' [B3 D4]q' | zq. [F#3 C4]e' zq | [B3 E4]q' [B3 E4]q' zq |
+p: p | zq. [B4 D5]e' zq | zq [B4 D5]q' [B4 D5]q' | zq. [B4 F5]e' zq | [G4 E5]q' zh | Z | mp zq zq ( F#5e E5e | D5q' ) zh |
+p: p | Z | zq zq D5q' | Z | ( D5e G5e B5q ) zq | cresc [F#4 C5]q' zq [F#4 C5]q' | zq [F#4 C5]q' [F#4 C5]q' | [F#4 C5]q' zq ( D5e F#5e ) |
+p: mp | zq. [D4 E4 B4]e' zq | zq [D4 G4]q' ( B4e D5e ) | zq. [B3 F4]e' zq | zq [C4 G4]q' ( E5e G5e ) | zq. [C4 Eb4 A4]e' zq | zq [D4 G4]q' [D4 G4]q' | zq. [C#4 G4]e' zq | [C4 F#4]q' zq ( D5e F#5e ) | zq. [G4 Bb4]e' zq | zq [G4 Bb4]q' ( Bb5e G5e ) | zq. [Gb4 C5]e' zq | zq [G4 B4]q' [G4 B4]q' | zq. [G4 C#5]e' zq | [F#4 C5]q' [F#4 C5]q' zq |
+p: mp | Z3 | zq [B3 D4]q' [B3 D4]q' | [B3 E4 A4]q'> zh |

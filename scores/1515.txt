@@ -1,0 +1,19 @@
+# idea: up here it is a holiday with one leg shorter; the growl from below is the same half step that will shake the plane, but the flute takes it for a joke
+# plan: 0 the joke, two low cello notes; 3 limping dance, flute, the bass rises; 22 the cellos sing the clouds; 34 looking for a way down, each try half a step higher; 41 the bump: the joke explained; 46 dance again, smaller; 55 top and bottom
+# tune: a short step and a big sixth, always leaning on the second beat, a fifth beat too many
+key C major
+meter 5/4
+tempo 125
+start 0.5
+hit 34.0 = 15.1
+hit 41.2 = 18.1
+chords: | N | Cadd9 | Em7 | C/E | F | F#m7b5 | Am/G | G#dim7 | Am | F | Dm7 | Bb | C | G7sus4 | Cm | Dbmaj7 | D7 | Ab | N | Cadd9 | Em7 | F G7sus4 | C |
+f: mf | Z | ( G4q E5h D5h | C5q B4h. ) zq | ( G4q E5h G5h | A5q F5h. ) zq | ( E5q C6h B5h | A5q E5h. ) zq | ( F5q D5h B4h | C5h. ) zh |
+f: pp | ( A5w_ A5q | A5h. ) zh | ( F5w_ F5q | E5h. ) zh | Z | mf ( G4q Eb5h D5h ) | ( Ab4q F5h Eb5h ) | cresc ( A4q F#5h E5h ) | Z2 | mp ( G4q E5h D5h | C5q B4h. ) zq | ( G4q E5h ) C5q' zq | Z |
+s: mp | ( Db3e C3e Db3h ) zh | Z6 | Z | zh. ( G3h | mf C4q A4h G4h | F4q D4h. ) zq | ( Bb3q F4h D4h | E4q C4h. ) zq | p zh ( G3h. | Eb3h. ) zh | ( F3h. ) zh | ( F#3h. ) zh |
+s: f | ( Db3e C3e Db3h. ) ( C3e Db3e | dim C3h. ) zh | Z2 | Z | p zh. C4h |
+p: p | Z | ze G3e E4e G4e zq ( D4q G4q ) | ze G3e D4e G4e zq ( B3q D4q ) | ze G3e C4e E4e zq ( G4q C4q ) | ze A3e C4e F4e zh. | zq ( C4q E4q ) zq A3q | zq ( C4q E4q ) zh | zq ( B3q F4q ) zh | zq ( E4q G4q E4q ) zq |
+p: pp | zh ( C5q F5q C5q ) | zh. ( A4q D5q ) | zh ( Bb4q D5q Bb4q ) | zh. ( G4q E5q ) | zq ( C4q D4q F4q ) zq |
+p: p | zq [G3 C4]q' zq [G3 C4]h | zq [Ab3 C4]q' zq [Ab3 C4]h | zq [A3 C4]q' zq [A3 C4]h | mf ~[Eb4 Ab4 C5]h. zh | Z | p ze G3e E4e G4e zh. | ze G3e D4e G4e zh. | zh zq [F4 B4]h | zh. pp C7h |
+p2: p | Z | C3h. zh | E3h. zh | E3h. zh | F3h. zh | F#3h. zh | G3h. zh | G#3h. zh | A3h. zh | F2h. C3h | D3h. A2h | Bb2h. F2h | C3h. G2h | G2w zq |
+p2: p | C3h. zh | Db3h. zh | D3h. zh | mf [Ab1 Ab2]w_ [Ab1 Ab2]q | Z | p C3h. zh | E3h. zh | F2h. G2h | C2w zq |

@@ -1,0 +1,26 @@
+# idea: the alarm accuses the cat a semitone too high; he politely puts his walk into its key, and from then on thirty sirens are his band
+# plan: 0 Kefir struts over the roofs, B flat minor, bass on tiptoe; 12 his last note is stolen by a siren, F sharp and D, he freezes; 16 he walks on in B minor, the siren's own key, more cars join; 35 he sits: the same siren is the third of D major, a lullaby, he washes; 44 curls up, D flat, the cars drop out one by one; 53 the last siren stops before its last note, he gives it in his sleep
+# tune: a step, two quick ones, a hop and a stop; then the slide and a falling third, which is also every siren in the world
+key Bb minor
+meter 4/4
+tempo 125
+swing .6
+start 0.5
+hit 12.0 = 7.1
+hit 35.0 = 19.1
+hit 44.0 = 23.1
+chords: | Bbm | Bbm | F7/A | F7 | Bbm7/Ab | Gb F7 | N | N | Bm | Bm | F#7/A# | F#7 | Bm/A | G | Em7 | A7 | F#7 | Bm A7 | D | G/D | D | Gm6/D A7 | Db | Gbmaj7 | Db/Ab | Ab7 | Db | N | Db |
+v: mf | Bb4q' ( C5e Db5e ) F5q'> zq | ( E5e F5e ) Db5q'> zq Bb4e' C5e' | Db5q' ( Eb5e Db5e ) C5q' A4e' ze | F4q'> zh. | Bb4q' ( C5e Db5e ) F5q' Ab5e'> ze | ( G5e Ab5e ) F5q' zq cresc ( E5e F5e ) |
+v: p | Z | zh. ze C#5e' | mp B4q' ( C#5e D5e ) F#5q'> zq | ( F5e F#5e ) D5q'> zq B4e' C#5e' | D5q' ( E5e D5e ) C#5q' A#4e' ze | F#4q' zq ze F#4e' A#4e' C#5e' |
+v: mf | B4e' C#5e' D5q' F#5q' A5e'> ze | ( G#5e A5e ) F#5q'> zh | ( F#5e G5e ) E5q' zq B4e' D5e' | ( D#5e E5e ) C#5q' zq A4e' C#5e' | E5q' ( F5e E5e ) C#5q' A#4e' ze | ( F5e F#5e ) D5q' ( D#5e E5e ) C#5q'> |
+v: p | Z | zh. ( C#5e D5e | B4q' ) zq ( G#4e A4e ) F#4q' | ze ( E5e D5e Bb4e ) A4q' zq | Z4 | Z | Z | pp Db5q' zh. |
+a: mf | Z4 | Z2 | f F#5q'> D5q' F#5q' D5q' | mf F#5q' D5q' zh | Z | mp zh F#5q' D5q' | Z | zq F#5e' C#5e' F#5q' zq | Z | zh F#5e' D5e' F#5e' D5e' | zh [E5 G5]q' [B4 E5]q' | mf zq G5q' E5q' zq | F#5e' C#5e' zq F#5e' C#5e' zq | f [D5 F#5]q'> D5q' [C#5 E5]q'> C#5q' |
+a: p | ( F#5q. D5e_ D5q ) zq | ( G5q. D5e ) B4q zq | ( A5q F#5q D5q ) zq | ( G5q E5e C#5e_ C#5q ) zq | Z | pp zh ze F5e' Db5e' ze | Z | zh ze Eb5e' C5q' | Z | p zq ( E5e F5h_ ) F5e | Z |
+p: p | Z3 | zq A4e' C5e' Eb5q' zq | Z2 | Z2 | Z | zq. F#6e' D6e' F#6e' zq | Z | zq zh ( C#6e E6e | F#6q' ) zq zq ( B5e D6e | G6q' ) D6q' zh | Z | pp zh E6q' C#6q' | zq F#6e' C#6e' zq ( A#5e3 C#6e3 E6e3 | F#6q' ) D6q' E6e' C#6e' E6q' |
+p: p | Z | zq D5e' B4e' zh | zh zq F#5e' D5e' | Z | mp ( Db5q Eb5e F5e Ab5h ) | ( G5e Ab5e F5q ) zq ( Db5e Eb5e | F5q ) ( Gb5e F5e Eb5q C5q | Ab4h ) zh | p ( Db5q Eb5e F5e Ab5q ) zq | Z | pp ~[F4 Ab4]h. zq |
+p2: p | zq [Db4 F4]e' ze zh | zq [Db4 G4]e' ze zh | zq [C4 Eb4]e' ze zq [C4 Eb4]e' ze | Z | zq [Db4 F4]e' ze zq [Db4 F4]e' ze | zq [Bb3 Db4]e' ze zq [A3 Eb4]e' ze | Z2 | zq [D4 F#4]e' ze zh | zq [B3 D4]e' ze zh | zh zq [C#4 E4]e' ze | zq [A#3 E4]e' ze zh |
+p2: p | zq [B3 F#4]e' ze zq [B3 F#4]e' ze | zq [B3 D4]q' [B3 D4]e' ze zq | zq [B3 G4]e' ze zh | zq [C#4 G4]q' ze [C#4 G4]e' zq | zq [A#3 E4]e' ze zh | [B3 D4]q' zq [C#4 G4]q' zq |
+p2: pp | ze ( A2e F#3e A3e D4q ) zq | ze ( B2e G3e D4q. ) zq | ze ( A2e F#3e D4e A3q ) zq | ze ( Bb2e G3q C#4q ) zq | ze ( Ab2e F3e Ab3e Db4q ) zq | ze ( Bb2e F3e Db4q. ) zq | ze ( Ab2e F3e Ab3e Db4q ) zq | ze ( Eb3e Gb3e C4q. ) zq | ze ( Ab2e F3e Ab3q. ) zq | Z | ~[Db3 Ab3]h. zq |
+b: mp | Bb1q' zq F2q' zq | Bb1q' zq Db2q' ( E2e F2e ) | A1q' zq C2q' Eb2q' | F2q' C2q' A1q' F1q'> | Ab1q' zq Db2q' F2q' | Gb1q' Bb1q' F1q' zq | Z | p zh. F#1q' | mp B1q' zq F#2q' zq | B1q' D2q' F#2q' B1q' | A#1q' zq C#2q' E2q' | F#2q' E2q' C#2q' A#1q' |
+b: mp | A1q' zq D2q' F#2q' | G2q' D2q' G1q' F#1q' | E1q' B1q' E2q' G2q' | A2q' E2q' A1q' C#2q' | F#2q' C#2q' A#1q' F#1q' | B1q' F#2q' A1q' E2q' | p D2h. zq | D2h zh | D2h. zq | D2h A1h | Db2q. Ab1e Db2q zq | Gb1q. Db2e Gb2q zq | Ab1h Eb2q zq | Ab1h zh | Db2q' Ab1q' Db2q' zq | Z | Db2h. zq |
+# heard: a cat strolls over the roofs, a siren steals his last note, and he walks on in its key until all of them sing him to sleep

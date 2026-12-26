@@ -1,0 +1,21 @@
+# idea: from bar 21 on one note is missing in the tune, always the same one; everybody hears it except the woman
+# plan: 0 two chords like a door; 2.5 flute mazurka complete; 25 stolen: the top note is gone, a hole in its place; 38 she counts the row in pizzicato, stops above nothing; 46 the hole itself, a whole bar; 48 the sparrow sings the missing note, long: B major
+# tune: dotted hop on one, weight on two; every fourth bar reaches the same high A, like a tomato in its row
+key B minor
+meter 3/4
+tempo 145
+start 0.5
+hit 25.3 = 21.1
+hit 45.6 = 37.1
+chords: | Em6 | F#7 | Bm | Bm | A7 | D | Em7 | Bm/D | C#7 | F#7 | Bm | Bm/A | G | G#dim7 | D/A | Em7 | C#m7b5 | F#7 | Bm | F#7 | Bm | Bm | A7 | D | Em7 | Am7 | D7 | G | Gmaj7 | F#7 | Bm | Em | C#m7b5 | F#7 | Bm | Em6 | N | G | A7 | B | E/B | Em6/B | B | B | B |
+f: mf | Z2 | B4e. C#5s D5q> B4q' | ( D5e. E5s F#5h> ) | E5e. F#5s G5q> E5q' | ( F#5e G5e A5h> ) | G5e. A5s B5q> G5q' | ( F#5e. E5s D5h> ) | ( E#5e F#5e G#5q> ) B4q' | ( C#5q A#4h> ) |
+f: mf | B4e. C#5s D5q> B4q' | ( D5e. E5s F#5h> ) | G5e. A5s B5q> D5q' | ( B5e A5e G#5h> ) | A5e. G5s F#5q> D5q' | ( G5e F#5e E5h> ) | ( G5e. F#5s E5q> ) C#5q' | ( E5q C#5h> ) | p ( B4s C#5s ) D5e' zq zq | zh ( F#5s E5s ) C#5e' |
+f: p | Z | zq ( D5s E5s ) F#5e' zq | mf E5e. F#5s G5q> E5q' | ( F#5e G5e ) zh | G5e. A5s B5q> G5q' | ( C6e B5e ) zh | F#5e. G5s zq D5q' | ( B4e D5e G5h> ) | p ( F#5q. E5e D5q ) | ( C#5q A#4h ) |
+f: p | Z5 | ( G5s E5s ) C#5e' zq zq | Z | mp zq B5h_ | cresc B5q ( A5h_ | mf A5q G#5e F#5e D#5q ) | E5e. F#5s G#5q> B5q' | dim ( G5e F#5e E5h> ) | p D#5e. E5s F#5q> D#5q' | ( F#5e D#5e B4h ) | zq B5q' zq |
+p: mp | [G3 B3 C#4 E4]h.> | [F#3 A#3 E4]h zq | p [D4 F#4]q' zh | zq [D4 F#4 B4]q' [D4 F#4]q' | zq [C#4 G4]q' [C#4 G4]q' | zq [D4 F#4]q' zq | zq [D4 G4 B4]q' [D4 G4]q' | zq [D4 F#4]q' zq | zq [E#4 G#4 B4]h | zq [E4 A#4]q' [E4 A#4]q' |
+p: p | zq [D4 F#4]q' [D4 F#4]q' | zq [D4 F#4 B4]q' zq | zq [D4 G4 B4]h | zq [D4 F4 B4]q' [D4 F4]q' | zq [D4 F#4 A4]q' zq | zq [D4 G4 B4]q' [D4 G4]q' | zq [E4 G4 B4]h | zq [E4 A#4]q' zq | [D4 F#4]q' zh | [E4 A#4]q' zh |
+p: p | Z | [D4 F#4]q' zh | zq [C#4 G4]q' [C#4 G4]q' | zq [D4 F#4]q' zq | zq [D4 G4 B4]q' [D4 G4]q' | zq [E4 G4 C5]q' zq | zq [C4 F#4 A4]q' [C4 F#4]q' | zq [D4 G4 B4]q' zq | zq ~[D4 F#4 B4]h | zq [E4 A#4]q' zq |
+p: pp | [D4 F#4]h. | [E4 G4 B4]h. | [E4 G4 B4]h. | [E4 F#4 A#4]h. | [D4 F#4 B4]h. | [C#4 E4 G4]h zq | Z | p zq ~[G3 D4 G4]h | zq ~[G3 C#4 E4]h | zq ~[F#3 D#4 F#4]h | zq [G#3 E4]q' [G#3 E4]q' | zq [G3 C#4 E4]q' zq | zq [F#3 D#4 F#4]q' [F#3 D#4]q' | ~[F#3 B3 D#4]h. | [B3 D#4 F#4 B4]q' zh |
+p2: p | E2h. | F#2h zq | B2q zh | zh F#2q | A2q zh | D3q zh | E3q zh | D3q zh | C#3q zh | F#2q zh | B2q zh | A2q zh | G2q zh | G#2q zh | A2q zh | E2q zh | C#3q zh | F#2q zh | B2q zh | F#2q zh |
+p2: p | Z | B2q zh | A2q zh | D2q zh | E2q zh | A2q zh | D3q zh | G2q zh | G2q zh | F#2h. | Z7 | G2h. | A2h. | B1h. | B1q zh | B1q zh | B1q zh | B1h. | B1q' zh |
+v: mp | Z18 | zh A4e' ze | zq C#5e' ze zq | pp D5e' F#5e' zq B5e' ze | Z9 | mp B4q' D5q' F#5q' | E5q' zq G5q' | E5q' G5q' B5q' | zq A#5q' C#5q' | D5q' F#5q' B5q' | G5q' E5q' zq | Z | Z8 |

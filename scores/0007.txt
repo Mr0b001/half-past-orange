@@ -1,0 +1,29 @@
+# idea: the front door is always one corner further: each time the tune reaches it, the harmony turns a corner instead, a third lower; four corners make a block, and nobody was in a hurry
+# plan: 0 habanera; 1.9 Hanna, accordion, first side of the block, C; 12.8 Jozef, cello, the same street in A; 23.7 the piano remembers, F sharp, very soft; 32 E flat: both, he one beat behind her; 38 they stand and look up: a dark chord, two half words; 43.5 the street again, side by side; 53 home at last - he starts another round, she closes the door
+# tune: two steps before the bar, a sixth up and held; a small turn of three; one step higher; and at the end a corner
+key C major
+transpose -2
+meter 2/4
+tempo 88
+start 0.5
+hit 38.0 = 28.1
+chords: | C | C | Am7 | Dm7 | G7 | C/E | F | G7 | E7 | A | F#m7 | Bm7 | E7 | A/C# | D | E7 | C#7 | F# | D#m7 | G#m7 | C#7 | F#/A# | Bb7 | Eb | Cm7 | Fm7 | Bb7 | Abm6 | Abm6 | C/G | G7 | C | A7/C# | Dm7 | G7 | C7/E | Fmaj7 Fm6 | G7 | C | E7 | C |
+a: mf | zq ( G4e A4e | E5q.> D5e | C5e3 D5e3 C5e3 A4q ) | ( F5q. E5e | D5q ) ze G4e | ( E5e. D5s C5e E5e | cresc A5q G5e F5e ) | dim ( E5e. D5s B4e G4e | B4q. ) ze |
+a: p | Z | Z | zq ( D5e C#5e | B4q ) ze ( G#4e | A4q. ) ze | zq ( A4e. B4s | G#4e' ) ze zq | zq ze pp ( G#4e | F#4q ) zq | Z4 |
+a: mf | zq p ( Bb4e C5e | f G5q. F5e | Eb5e3 F5e3 Eb5e3 C5q ) | cresc ( Ab5q. G5e | F5q. ) ze | Z | pp zq ( Eb5e F5e | E5q. D5e | D5q ) mp ( G4e A4e |
+a: mf | E5q. D5e | C#5e3 D5e3 C#5e3 A4q ) | ( F5q. E5e | D5q ) ze G4e | ( E5e. D5s C5e E5e | A5q dim G5e F5e ) | p ( E5e. D5s B4e D5e | C5q. ) ze | ze pp B4e' zq | [E4 C5]h |
+s: p | Z | Z | zq ( E3e C3e | A3q. ) ze | ze ( G3e B3e D4e | C4q ) zq | zq ze ( A3e | G3q. F3e | E3q ) mf ( E3e F#3e |
+s: mf | C#4q.> B3e | A3e3 B3e3 A3e3 F#3q ) | ( D4q. C#4e | B3q ) ze E3e | ( C#4e. B3s A3e C#4e | cresc F#4q E4e D4e ) | dim ( C#4e. B3s G#3e E3e | G#3q. ) ze |
+s: p | Z4 | zq ze ( C#3e | D3q. ) ze |
+s: p | ( Bb3e C4e G4q_ | G4e F4e Eb4e3 F4e3 Eb4e3 | cresc C4q ) ( Ab4q_ | Ab4e G4e F4q ) | pp ( Cb4h | Ab3q. ) ze | ( G3q. A3e | B3q ) zq |
+s: mp | ( C4q. B3e | A3q E3q ) | ( D4q. C4e | B3q ) ze B3e | ( Bb3q G3q | C4q dim Ab3q ) | p ( G3q F3q | E3q ) mp ( E3e F#3e | G#3q ) zq | pp [C3 G3]h |
+p: p | ze [E4 G4]e' ze [E4 G4]e' | ze [E4 G4]e' ze [E4 G4]e' | ze [E4 G4]e' zq | ze [F4 A4]e' ze [F4 A4]e' | ze [F4 B4]e' ( G5s F5s D5e' ) | ze [G4 C5]e' zq | ze [A4 C5]e' ze [A4 C5]e' | ze [F4 B4]e' zq | ze ( D5e G#4e E4e ) |
+p: pp | ze ( E4e A4e C#5e ) | zq [E4 A4]q' | ze ( D4e F#4e B4e ) | zq [G#4 D5]q' | ze ( E4e A4e E4e ) | zq [F#4 A4]q' | ze ( D4e G#4e B4e ) | mp zq ( C#5e D#5e |
+p: p | A#5q. G#5e | F#5e3 G#5e3 F#5e3 D#5q ) | ( B5q. A#5e | G#5q ) ze C#5e | ( A#5e. G#5s F#5e A#5e | cresc D6q Ab5e F5e ) |
+p: pp | zq [G4 Bb4]e' ze | zq [G4 C5]e' ze | zq [Ab4 C5]e' ze | zq [Ab4 D5]e' ze | pp ~[F4 Ab4 Cb5]h | Z | ~[E4 G4 C5]h | [F4 B4]q zq |
+p: p | ze [E4 G4]e' ( G5s E5s C5e' ) | ze [E4 G4]e' zq | ze [F4 A4]e' ze [F4 A4]e' | zq ( B4s D5s F5e' ) | ze [G4 Bb4]e' zq | [A4 C5 E5]q [Ab4 C5]q | ze [F4 B4]e' ze [F4 B4]e' | ze ( G5e E5e C5e ) | [E4 G#4 D5]q zq | pp ~[G3 E4 G4]h |
+p2: p | C3e. G2s G2e E2e | C2e. G2s E3e G2e | A2e. E2s C3e E2e | D2e. A2s F3e A2e | G2e. D3s B2e G2e | E2e. C3s G3e C3e | F2e. C3s A3e C3e | G2e. D3s B2q | E2e. B2s G#3q |
+p2: p | A2q. E3e | F#2q. C#3e | B2q. F#3e | E2q. B2e | C#3q. A2e | D2q. A2e | E2q. B2e | C#2q. G#2e |
+p2: pp | F#2e C#3e A#3e C#3e | D#3e A#3e C#4e A#3e | G#2e D#3e B3e D#3e | C#3e G#3e B3e E#3e | A#2e F#3e C#4e F#3e | Bb2e F3e Ab3q |
+p2: p | Eb3q' Bb2q' | C3q' G2q' | F2q' C3q' | Bb2q' Bb1q' | pp [Ab1 Ab2]h | Z | G2h | G2e. D3s G2q |
+p2: p | C2e. G2s E3q | C#2e. A2s E3e G2e | D2e. A2s F3q | G2e. D3s B2e G2e | E2e. C3s G3e Bb2e | F2q F2q | G2e. D3s G2e G1e | C2e. G2s E3q | E2q zq | pp [C2 G2]h |

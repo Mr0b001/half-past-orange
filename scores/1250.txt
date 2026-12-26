@@ -1,0 +1,29 @@
+# idea: the tram's little engine tune is always in a hurry; whoever steps down into the shade takes it along and sings it at half speed, until Ida's two notes call everybody back into the timetable
+# plan: 0 engine and bassoon, B minor; 11.5 the doors: flute, the same tune slower, D major; 22.5 the wheels stand still, the piano has it in the tenor, G major; 33 both winds sit down in it, a breath of E flat; 41.3 the bell, a fourth, twice; 43 all aboard, bassoon and flute at once; 53 round the corner, major
+# tune: short, long, short, and two steps: a limp up the chord and a hop back; the shade makes it long, dotted and round
+key B minor
+meter 2/4
+tempo 88
+start 0.4
+hit 41.3 = 31.1
+chords: | Bm | Bm/A | Em/G | Em | G | C#m7b5 | F#7 | Bm | A7 | D | D/C# | Bm7 | Gm6/Bb | D/A | E7/G# | A7 | G | G/F# | Em | Cm6/Eb | G/D | E7/D | A7/C# | D7/C | G/B | Eb/Bb | Eb/Bb | D/A | Gm6/Bb | F#7/A# | N | N | Bm | Em/G | G | C#m7b5 | F#7 | Bm | Em F#7 | Bm | B |
+r: mf | ( F#3s B3e D4s C#4e ) B3e' | F#3q' zq | ( E3s G3e B3s A3e ) G3e' | E3q' zq | ( G3s B3e D4s E4e ) D4e' | ( C#4q B3e G3e ) | ( A#3s C#4e E4s D4e ) C#4e' | B3q' F#3q' |
+r: p | Z | zq ( A3e F#3e ) | E3q' zq | zq ( D4e B3e ) | ( Bb3q G3q ) | A3q' zq | ( G#3q B3q | C#4q A3q ) |
+r: pp | Z | Z | zq. B2e' | ( C3q Eb3q | D3h ) | Z | zq ( E3e G3e | F#3q A3q ) |
+r: mp | ( G3e. B3s D4e E4e | Eb4q. D4e ) | ( Bb3e. G3s Eb3q ) | ( D3e. F#3s A3e D4e | E4q D4q ) | dim ( C#4q A#3q ) | Z | ze F#3e' F#3e' F#3e' |
+r: mf | ( F#3s B3e D4s C#4e ) B3e' | ( E3s G3e B3s A3e ) G3e' | ( G3s B3e D4s E4e ) D4e' | ( C#4q B3e G3e ) | ( A#3s C#4e E4s D4e ) C#4e' | B3q' ( F#3s B3s D4e' ) | ( E4q C#4q ) | mp ( F#3s B3e D4s C#4e ) B3e' | B2e' ze B1e' ze |
+f: mp | Z | zq ( D5s C#5s B4e' ) | Z | zq ( G5s F#5s E5e' ) | zq. B5e' | ( G5e E5e ) C#5q' | Z | zq ( F#5e G5e |
+f: mf | A5q. ) A4e | ( A4e. D5s F#5e E5e | D5q. ) A4e | ( B4e. D5s A5e F#5e | E5q. ) D5e | ( F#5e. G5s A5e D5e | E5q. ) F#5e | ( G5e. E5s C#5q ) |
+f: p | Z | zq. ( B4e | E5q G5q | F#5q Eb5q | D5q. ) ze | Z | zq. ( A4e | C5q D5q ) |
+f: mp | ( G5q. F#5e | G5q Bb5q | G5q. ) Eb5e | ( F#5q. A5e | G5q Bb5q ) | ( A#5q F#5q ) | mf A5q'> E5q' | A5q'> E5q' |
+f: mf | ( F#5q. E5e | B4q E5q ) | ( D5q G5q | E5q. C#5e ) | ( F#5q E5q ) | D5q' ( B4s D5s F#5e' ) | ( G5q A#5q ) | mp B5e' F#5e' D5e' ze | D#5e' ze zq |
+p: p | ze [B3 D4]e' zq | Z | ze [B3 E4]e' zq | Z | ze [B3 D4]e' zq | Z | ze [A#3 E4]e' ze [A#3 E4]e' | Z |
+p: p | [C#4 G4]q zq | Z | zq [D4 F#4]q | Z | ze [Bb3 E4]q. | Z | zq [D4 G#4]q | [C#4 G4]q zq |
+p: mf | ( D4e. G4s B4e A4e | G4q. ) D4e | ( E4e. G4s D5e C5e | A4q. G4e ) | ( D4e. G4s B4e D5e | C#5q B4e G#4e ) | ( A4e. C#5s E5e G5e | F#5q D5e A4e ) |
+p: p | B4q zq | zq [G4 Bb4]e' ze | zq [G4 Bb4]e' ze | Z | zq [D4 E4]q | [C#4 E4]q zq | Z | Z |
+p: p | ze [B3 D4]e' zq | Z | ze [B3 D4]e' zq | ze [B3 E4]e' zq | ze [A#3 E4]e' zq | Z | [B3 E4]e' ze [A#3 E4]e' ze | Z | [B3 D#4]e' ze zq |
+p2: mp | B1e. F#2s B2e F#2e | A1e. F#2s B2q | G1e. E2s B2q | E2e. B1s E2q | G2e. D2s B2q | C#2e. G2s B2q | F#2e. C#2s A#2q | B1q zq |
+p2: p | A2q zq | D2e A2e F#3q | C#2h | B1e F#2e D3q | Bb1h | A1e F#2e D3q | G#1h | A1q C#3q |
+p2: p | G2q D3q | F#2h | E2q B2q | Eb2h | D2q B2q | D2h | C#2q G2q | C2h |
+p2: p | B1e G2e D3q | Bb1h | Bb1h | A1e F#2e D3q | Bb1h | A#1q F#2q | Z | mp ze F#2e' F#2e' F#2e' |
+p2: mp | B1e. F#2s B2e F#2e | G1e. E2s B2q | G2e. D2s B2q | C#2e. G2s B2q | F#2e. C#2s A#2q | B1e. F#2s B2q | E2q F#2q | B1q zq | B1e' ze zq |

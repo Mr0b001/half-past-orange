@@ -1,0 +1,25 @@
+# idea: a rag for a clock and two pigeons, every bar belongs to somebody else; when a pigeon leaves, nobody takes over its bar, and the works stamp on through the hole
+# plan: 0 stride piano; bar by bar: piano, flute, piano, bassoon; 20 trio in F minor, the old bassoon leads; 26.2 the rag again over a darker bass; 31 the flute goes: its bars stay empty; 36 the bassoon goes; 41 the off-beats go; 46.3 single teeth, the bass climbs by half steps to the bell; 54 a strange chord holds its breath
+# tune: a syncopated hop down the chord that always hands its last note to the neighbour
+key Ab major
+meter 2/4
+tempo 98
+start 0.4
+hit 26.2 = 22.1
+hit 46.3 = 39.1
+ped half
+chords: | Ab | Ab | Bb7 | Eb7 Ab | Ab7 | Db E | Ab/Eb F7 | Bb7 Eb7 | Ab | Ab | Bb7 | Eb7 Ab | Db | Ddim7 | Ab/Eb F7 | Bb7 Eb7 | Ab | Fm | C7 | Fm Db | Eb7 |
+chords: | Fm | Fm | Bb7 | Eb7 Ab | Ab7/Gb | Db/F | Ab/Eb F7 | Bb7 Eb7 | Fm | Fm | Bb7 | Eb7 | Ab7 | Db | Ddim7 | Ab/Eb | Bb7 Eb7 | Ab | A | Bb7 | Bdim7 | C7 | Db | E/B |
+p: mf | Eb5s' C5e Ab4s C5e' Eb5e' | zh | D5s' F5e D5s Ab4e' D5e' | zh | Gb5s' Eb5e C5s Eb5e' Gb5e' | zh | C5s' Eb5e C5s ( A4e C5e ) | zh | Eb5s' C5e Ab4s C5e' Eb5e' | zq zs C5s Eb5e' | D5s' F5e D5s Ab4e' Bb4e' | zh |
+p: mf | F5s' Ab5e F5s ( Db5e F5e ) | zq [Ab4 D5 F5]q'> | C5s' Eb5e C5s ( A4e C5e ) | D5e' Bb4s Db5s' ze G4e' | Ab4q' zq | p zs [Ab4 C5]s' ze zq | zs [Bb4 E5]s' ze zs [Bb4 E5]s' ze | zs [Ab4 C5]s' ze zq | mf ( Bb4s Db5s G5e ) Db5e' Bb4e' |
+p: f | Eb5s' C5e Ab4s C5e' Eb5e' | zh | D5s' F5e D5s Ab4e' D5e' | zh | C6s' Gb5e Eb5s Gb5e' C6e' | Z | mf C5s' Eb5e C5s ( A4e C5e ) | Z | Eb5s' C5e Ab4s C5e' Eb5e' | Z | mp D5s' F5e D5s Ab4e' ze | Z | Gb5s' Eb5e C5s ze Eb5e' | Z | p D5s' F5e Ab4s ze ze | Z | ze D5s' Bb4s' zq |
+p: pp | ze Eb5e' zq | zq ze E5e' | zq. zs D5s' | zq Ab4e' ze | zq. E5e' | Z | mp [E4 G#4 C#5 F#5]h>* |
+f: mf | Z | Ab5s' F5e Ab5s Eb5q'> | Z | zq zs Eb5s Ab5e' | Z | F5s' Ab5e F5s ( E5e Ab5e ) | Z | zq ze G5e' | Z | C6s' Ab5e C6s Eb5q'> | Z | zq zs Eb5s Ab5e' | Z | B5s' Ab5e F5s B5q'> | Z | zq ( Bb5s Ab5s G5e' ) | C6s' Ab5s' ze Eb5e' ze |
+f: mp | zq ( C5s Db5s C5e' ) | zq ( E5s F5s E5e' ) | zq ( F5s G5s Ab5e' ) | Z | mf Z | C6s' Ab5e C6s Eb5q'> | Z | zq zs Eb5s Ab5e' | C6e'> ( Eb6s C6s mp Ab5s Eb5s ) ze | Z19 |
+r: mf | Z | zq zs Ab2s C3e' | Z | Eb3s' F3e G3s Ab3e' ze | Z | zq ze Ab2e' | Z | Bb2s' D3e F3s Eb3e' G2e' | Z | zq zs Ab2s C3e' | Z | Eb3s' F3e G3s Ab3e' ze | Z | zh | Z | Bb2s' D3e F3s Eb3e' G2e' | Ab2e' zq. |
+r: f | F2s' Ab2e C3s F3e'> C3e' | E3s' G3e E3s C3e' Bb2e' | Ab2s' C3e F3s Ab3e'> F3e' | ( G3e F3s Eb3s ) Bb2e' G2e' |
+r: mf | Z | zq zs Ab2s C3e' | Z | Eb3s' F3e G3s Ab3e' ze | Z | Db3s' F3e Ab3s Db3e' ze | Z | Bb2s' D3e F3s Eb3e' G2e' | mp Ab2e' ( C3s Eb3s ) p Ab3e' ze | Z15 |
+p2: p | Ab2e' [Ab3 C4]e' Eb2q' | Ab2e' [Ab3 C4]e' C3e' [Ab3 C4]e' | Bb2q' F2e' [Ab3 D4]e' | Eb2e' [G3 Db4]e' Ab2q' | Ab2e' [Gb3 C4]e' ze [Gb3 C4]e' | Db3e' [F3 Db4]e' E3e' [G#3 C#4]e' | Eb3q' F2e' [A3 Eb4]e' | Bb2e' [Ab3 D4]e' Eb2q' | Ab2e' [Ab3 C4]e' ze [Ab3 C4]e' | Ab2q' zq | Bb2e' [Ab3 D4]e' F2q' | Eb2e' [G3 Db4]e' Ab2e' ze |
+p2: p | Db3e' ze Ab2e' [F3 Db4]e' | D3q' Ab2e' ze | Eb3e' [Ab3 C4]e' F2q' | Bb2e' [Ab3 D4]e' Eb2e' ze | Ab2e' Eb2e' Ab1e' ze | F2e' zq. | C3e' zq. | F2e' ze Db3e' ze | Eb3e' ze Eb2e' ze |
+p2: mp | F2e' [Ab3 C4]e' C2e' [Ab3 C4]e' | F2e' [Ab3 C4]e' C3q' | Bb2e' [Ab3 D4]e' ze [Ab3 D4]e' | Eb2e' [G3 Db4]e' Ab2e' [Ab3 C4]e' | Gb2e' [Gb3 C4]e' Eb2q' | F2e' [F3 Db4]e' ze [F3 Db4]e' | Eb2e' [Ab3 C4]e' F2e' [A3 Eb4]e' | Bb2q' Eb2e' [G3 Db4]e' | F2e' [Ab3 C4]e' C2e' [Ab3 C4]e' | F2e' ze [Ab3 C4]q' | Bb2e' [Ab3 D4]e' F2e' ze | ze [G3 Db4]e' Bb2q' |
+p2: p | Ab2e' [Gb3 C4]e' ze Eb2e' | Db3e' zq. | D3e' ze Ab2e' ze | Eb3e' zq. | Bb2e' ze Eb2e' ze | mp Ab2q' zq | A2q' zq | Bb2q' zq | B2q' zq | C3q' zq | Db3q' zq | [E2 B2]h> |

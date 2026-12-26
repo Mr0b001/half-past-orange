@@ -1,0 +1,13 @@
+# idea: mother and son walk round one tune, each on the other half of it; it only sounds complete when both halves are put on top of each other
+# plan: 0 a step without a tune; 3 flute has the first half, bassoon only steps; 12 the halves change places; 21 E minor, they call, half a bar apart; 34 he sits down: one long note in A flat, she looks everywhere; 45.6 both halves at once; 54 the same G, the very same one
+# tune: first half a dotted hop to G and a long bow down; second half a triad with a skip, made exactly to fit under it
+key G major
+meter 4/4
+tempo 107
+start 0.5
+hit 45.6 = 21.1
+chords: | N | G | C | Am7 D7 | G | G | C | Am7 D7 | G | Em | Am | B7 | B7 | Em | C7 | Ab | Ab/C | D7 | D7 | D7 | G | C | Am7 D7 | G | G |
+f: mf | Z | ( D5q. E5e G5h ) | ( E5q. D5e C5h ) | ( A4q C5q F#5q. E5e ) | D5h. zq | G4q' B4q' ( D5q. B4e ) | C5q' zq ( E4q G4q ) | ( F#4q A4q ) D4q' C5q' | B4h. zq | ( B4q E5q. D5e B4q ) | ( C5q A4h ) zq | Z | ( B4q. C5e D#5h ) | ( E5q G5q ) zh | zh ( E5q. D5e ) |
+f: p | Eb5w_ | Eb5h zh | Z | zh zq D5q' | zq D5q' zh | mf ( D5q. E5e G5h ) | ( E5q. D5e C5h ) | ( A4q C5q F#5q. E5e ) | D5h. zq | mp G4w |
+r: mp | G2q' D3e' D3e' G2q' zq | G2q' D3e' D3e' G2q' zq | C3q' zq G2q' zq | A2q' zq D3h | G2q' D3e' D3e' G2q zq | mf ( D3q. E3e G3h ) | ( E3q. D3e C3h ) | ( A2q C3q F#3q. E3e ) | D3h. zq | mp E3q' zq B2q' zq | zh ( A2q C3q ) | ( F#3q. G3e A3q D#3q ) | B2h zh | zh ( E3q G3q ) | ( C3h Bb2h ) |
+r: mf | ( C3q Eb3q Ab3q. G3e ) | ( F3q Eb3q C3h ) | zq ( D3q A3q. G3e ) | ( F#3h C3q ) zq | zq ( A2q C3q F#3q ) | mf G3q' B3q' ( D4q. B3e ) | C4q' zq ( E3q G3q ) | ( F#3q A3q ) D3q' C4q' | B3h. zq | mp G4w |

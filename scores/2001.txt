@@ -1,0 +1,25 @@
+# idea: his waltz was written for two; he plays two bars and leaves two bars empty, politely, until somebody's flute fits exactly into the hole
+# plan: 0 the cello invites, two bars tune, two bars only feet; 11 he hears the answer in his head; 15 the glove tears the tune: right hand has one half, left hand the other; 28 the glove asks about the second ticket: B major, the tune in the tenor; 40 he begins once more; 43.7 the flute comes in, exactly in the hole; 51 both, a minor four, a question
+# tune: a rest, a short note that leaps a sixth and hangs over the bar, a dotted sigh; the answer is the sigh turned upwards
+key Eb major
+meter 3/4
+tempo 100
+start 0.5
+hit 15.0 = 9.1
+hit 28.0 = 16.1
+hit 43.7 = 25.1
+chords: | Eb | Bb7/D | Cm | G7/B | Ab | C7/G | Fm7 | Bb7 | Cm | Cm/Bb | Ab | G7 | Cm | F7/A | F#7 | B | F#/A# | G#m7 | D#m/F# | Em6 | B/F# | Bb7 | Eb | Bb7/D | Cm | G7/B | Ab | C7/G | Abm6/Cb | Bb7 | Eb |
+# he
+s: mf | zq ( Bb3e G4q. | F4q. Eb4e D4q ) | Z2 | zq ( C4e Ab4q. | G4q. F4e E4q ) | Z2 | Z2 | zq mp Ab3e' F4q'> ze | Z | zq ( G3e Eb4q. | C4q. D4e Eb4q | E4h C#4q ) |
+s: p | Z4 | ( G3h. | F#3h. | F3h ) zq | mf zq ( Bb3e G4q. | F4q. Eb4e D4q ) | mp ( Eb4h. | D4h B3q ) | mf zq ( C4e Ab4q. | G4q. F4e E4q ) | zq ( Ab3e F4q. | D4q. Eb4e F4q | G4h. ) |
+# somebody else
+f: mp | Z6 | zq ( Eb5e C5q. | D5q. Eb5e F5q ) | G5q' zh | zh p Eb5s' D5s' C5e' | Z | zh D5s' C5s' B4e' | Z3 |
+f: p | Z | zh ( F#5q | B4h ) zq | zh ( A#4q | C#5h. | D#5h B4q | D5h ) zq | Z2 | mf zq ( G5e Eb5q. | F5q. G5e B5q | C6q. Bb5e Ab5q | Bb5q. Ab5e G5q ) | zq ( Cb5e Ab5q. | F5q. G5e Ab5q | Bb5h. ) |
+p: p | zq [G3 Eb4]q' [G3 Eb4]q' | zq zq [Ab3 F4]q' | zq [Eb4 G4]q' ( C5e Eb5e | D5q' ) zq [F4 B4]q' | zq [Eb4 Ab4]q' [Eb4 Ab4]q' | zq zq ( G4e Bb4e | Ab4q' ) zq [Ab4 C5]q' | zq [Ab4 D5]q' [Ab4 D5]q' |
+p: mf | zq G4e' Eb5q'> ze | zh [G4 Eb5]q' | zq Ab4e' F5q'> ze | zh [F4 B4]q' | p zq [G4 C5]q' [G4 C5]q' | zq [F4 A4]q' ( C5e Eb5e | C#5q' ) [E4 A#4]q' zq |
+p: mp | zq ( F#3e D#4q. | C#4q. B3e A#3q ) | zq ( B3e F#4q. | D#4q. C#4e A#3q ) | zq ( C#4e B4q. | A4q.* G#4e F#4q ) | ( F4e Ab4e ) D5q' zq |
+p: p | zq [G3 Eb4]q' ( Bb4e G4e | Ab4q' ) zq [Ab3 F4]q' | ze G4e C5e Eb5e C5e G4e | ze G4e B4e D5e zq | ze C4e Eb4e Ab4e Eb4e C5e | ze E4e G4e C5e Bb4q | ze Ab4e Cb5e Eb5e Cb5e F4e | [Ab4 D5]q zq [D4 Ab4]q | ~[G3 Eb4 G4 D5]h. |
+p2: p | Eb2h zq | D2h Bb2q' | C2q' G2q' Eb3q' | B1q' G2q' D3q' | Ab2h zq | G2h E3q' | F2q' C3q' Ab3q' | Bb1q' F2q' D3q' |
+p2: mp | C2q' zq G2q' | D3q.' C3e' Bb2q' | Ab2q' zq Eb2q' | F3q.' Eb3e' D3q' | p C3e G2e Eb2e G2e C3q | A1e F2e C3e F2e Eb3q | F#2e C#3e E3e C#3e A#2q |
+p2: pp | B1q F#2q D#3q | A#1q F#2h | G#1q D#2q B2q | F#1q D#2h | E2q B2q G3q | F#2q B2h | Bb1q F2q D3q | p Eb2q Bb2h | D2q Bb2q Ab2q |
+p2: p | C2e G2e Eb3e G2e C3q | B1e G2e D3e G2e F3q | Ab1e Eb2e C3e Eb2e Ab2q | G1e G2e E3e G2e C3q | Cb2e Ab2e F3e Ab2e Eb3q | Bb1q F2q Bb2q | Eb2h. |

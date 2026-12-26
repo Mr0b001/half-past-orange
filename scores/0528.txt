@@ -1,0 +1,31 @@
+# idea: three voices plait one tune: flute over, bassoon under, and the third, the plucked violin, gets only the two notes that are left; when the plait is done it is allowed to sing the whole thing
+# plan: 0.5 C major, 9/8: flute, bassoon, two offended plucks; 12.5 tighter, they pass every beat; 20.5 A minor, the two quarrel about who goes over, the pluck says its two notes louder; 32.5 F, the plait gets thin, half the notes; 40.5 all three on one bar, a knot; 44.5 hands away: silence, two plucks alone; 47 the third strand sings it all, the others play its two notes; 55 two notes
+# tune: three quick steps up and over a long note, the same under it, and a short high-low: me too
+key C major
+transpose -1
+meter 9/8
+tempo 135
+start 0.5
+hit 44.5 = 23.1
+chords: | C | F/C G7 C | C | Dm7 G7 C | F | C/E | Dm7 G7 G7 | C G7 C | Am | E7/G# | Am/G | F E7 E7 | Am | Dm | Am/E | E7 | F | Fm | C/E | A7 | Dm7 | G7 | N | C | F/C G7 C | F Fm C | Dm7 G7 C | C |
+f: mf | ( E5e D5e E5e G5q. ) zq. | Z | ( E5e D5e E5e A5q. G5q ) ze | Z | ( A5e G5e A5e C6q. ) zq. | zq. zq. ( G5e E5e C5e | D5q. ) zq. ( B4e C5e D5e | E5q C5e D5q B4e C5q' ) ze |
+f: mf | ( E5e D#5e E5e A5q. ) zq. | zq. ( D5q B4e G#4q' ) ze | ( E5e D#5e E5e C6q. ) zq. | zq. ( B5e G#5e E5e ) zq. | ( C6e B5e A5e ) zq. ( A5e G5e E5e ) | zq. ( F5e E5e D5e ) zq. | ( E5e D#5e E5e C6q A5e ) zq. | ( B5q G#5e E5q' ) ze zq. |
+f: p | ( A5q. G5q. F5q. ) | zq. ( Ab5q. F5q' ) ze | ( G5q. E5q. ) zq. | zq. ( C#5e D5e E5e G5q. ) | cresc ( F5e E5e F5e A5q. ) ( F5e A5e C6e ) | f ( B5q. A5q F5e D5q' ) ze | Z |
+f: p | Z | zh. G5q' E5e' | zq. ( F5q. E5q' ) ze | zq. ( D5q. ) zq. | Z |
+r: mf | zq. zq. ( C4e B3e A3e | A3e G3e A3e B3q. ) zq. | zq. zq. ( C4e B3e C4e | A3e G3e F3e D3q. ) zq. | zq. zq. ( A3e C4e A3e | G3e F3e G3e C4q. ) zq. | zq. ( D4e C4e A3e G3q' ) ze | ( G3q. F3q. E3q' ) ze |
+r: mf | zq. zq. ( C4e B3e A3e | B3e A#3e B3e ) zq. zq. | zq. zq. ( E4e D4e C4e | A3q. G#3q' ) ze zq. | zq. ( C4e B3e A3e ) zq. | ( F3e E3e D3e ) zq. ( A3e B3e C4e ) | zq. zq. ( C4e B3e A3e | G#3q. B3q' ) ze zq. |
+r: p | Z | zq. ( C4q. ) zq. | zq. zq. ( G3q E3e | C#3q. ) zq. zq. | cresc zq. zq. ( A3e G3e F3e | G3e F3e G3e B3q D4e B3q' ) ze | Z |
+r: p | ( G3q. E3q. ) zq. | zq. ( D3q. E3q' ) ze | Z | zh. E3q' C3e' | Z |
+v: mp | Z | zh. G4q'> E4e' | Z | zh. C5q'> G4e' | Z | Z | zq. zq A4e' zq. | zh. ze G4e'> E4e' |
+v: mf | Z | zh. D5q'> B4e' | Z | zh. D5q'> B4e' | Z | Z | Z | zh. D5e'> D5e' B4e'> |
+v: p | Z | zh. C5q' Ab4e' | Z | zh. zq. | zq. ze C5e' A4e' zq. | mf B4e' D5e' F5e' zq. F5q'> D5e'> | p zh. G4q'> E4e' |
+v: mf | E5e' D5e' E5e' G5q.> C5e' B4e' A4e' | A4e' G4e' A4e' B4q.> zq. | A4e' G4e' A4e' C5q' Ab4e' G4e' E4e' C4e' | dim D4q' F4e' B3e' C4e' D4e' C4q' ze | p zq. G4q'> E4e' zq. |
+p: p | zq. [E4 G4]q' ze zq. | zq. B4q' ze zq. | zq. [E4 G4]q' ze zq. | zq. B4q' ze zq. | zq. [F4 A4]q' ze zq. | zq. G4q' ze zq. | [F4 A4]q' ze zq. F4q' ze | zq. [D4 F4]q' ze zq. |
+p: p | zq. E4q' ze zq. | [D4 E4]q' ze zh. | zq. E4q' ze zq. | zq. zq [D4 G#4]e' zq. | zq. E4q' ze [C4 E4]q' ze | zq. A4q' ze zq. | zq. [C4 E4]q' ze zq. | zq. G#4q' ze zq. |
+p: pp | zq. ( C5e A4e F4e ) zq. | zh. ( C5e Ab4e F4e ) | zq. ( C5e G4e E4e ) zq. | zq. zq [C#4 G4]e' zq. | cresc zq. A4q' ze [D4 A4]q' ze | mf F4q' ze [D4 F4]q' ze B4q'> ze | Z |
+p: pp | zh. [E4 G4]q' ze | zq. F4q' ze zq. | zh. [E4 G4]q' ze | zq. F4q' ze zq. | ~[E4 G4 C5]q. zh. |
+p2: p | C3q' ze G2q' ze zq G2e' | C3q' ze G2q' ze C3q' ze | C3q' ze G2q' ze zq. | D3q' ze G2q' ze C3q' ze | F2q' ze C3q' ze zq C3e' | E2q' ze C3q' ze zq. | D2q' ze G2q' ze B2q' ze | C3q' ze G2q' ze C2q' ze |
+p2: p | A2q' ze E3q' ze zq E3e' | G#2q' ze E2q' ze zq. | G2q' ze E3q' ze zq. | F2q' ze E2q' ze zq B1e' | A1q' ze E2q' ze zq. | D2q' ze A2q' ze F2q' ze | E2q' ze C3q' ze zq. | E2q' ze B2q' ze E2q'> ze |
+p2: pp | F2e C3e A3e zq. zq. | F2e C3e Ab3e zq. zq. | E2e C3e G3e zq. zq. | A2e E3e G3e zq. zq. | cresc D2q' ze A2q' ze D2q' ze | mf G1q' ze G2q' ze G1q'> ze | Z |
+p2: pp | C2q. G2q. zq. | C2q. G2q. C3q. | F2q. F2q. C3q. | D2q. G2q. C2q. | [C2 G2]q. zh. |
+# heard: two voices climb over each other, a third one says "me too" after every line, there is a knot, a silence, and then the small one sings

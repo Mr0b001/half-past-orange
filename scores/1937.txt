@@ -1,0 +1,23 @@
+# idea: a customer admires herself in a polonaise; the seamstress has pins in her mouth and can only hum two notes: up is yes, down is no; the whole piece waits for one long yes
+# plan: 0 piano opens the mirror; 2 flute, polonaise in G minor, hums in its holes; 14 the phone, louder; 23.5 the sleeve goes wrong: a chord from next door; 26 D flat: the hum becomes a song, piano sways; 34 both at once, she argues, no, no; 43.5 G major, the hum carries the tune in sixths; 53 cadence and one very small yes
+# tune: dotted turn, two steps down, a leap that stands still in front of the mirror
+key G minor
+meter 3/4
+tempo 95
+start 0.5
+hit 23.5 = 13.1
+hit 43.5 = 24.1
+hit 53.0 = 29.1
+chords: | Gm | Gm | D7/F# | Gm/F | Cm/Eb | D7 | Eb | Bb/D | Cm7 | F7 | Bb | A7 | Ab7 | Db | Gb/Db | Ab7/C | Dbmaj7 | Bbm7 | Ebm7 | A7 | Dm | Gm6 | D7 | G | D7/F# | G7/F | C/E Cm6/Eb | D7 | G | G |
+f: mf | Z | ( D5e. Eb5s D5e Bb4e ) G5q' | ( F#5e. G5s F#5e D5e ) A5q' | ( G5e. A5s Bb5q. A5e ) | ( G5e F5e Eb5q' ) zq | ( D5e. C5s A4e F#4e ) zq | ( Bb4e. C5s Bb4e G4e ) Eb5q' | ( D5e. Eb5s D5e Bb4e ) F5q' | ( Eb5e. F5s G5q. F5e ) | ( Eb5e D5e C5q' ) zq | ( D5e. Eb5s F5e D5e ) Bb5q' | cresc ( C#5e. D5s E5e G5e ) A5q' | f [C6]q'> zh |
+f: p | Z4 | mp ( F5e. Gb5s F5e Db5e ) Ab5q' | ( Gb5e. Ab5s Gb5e Eb5e ) Bb5q' | mf ( G5e. A5s G5e E5e ) C#5q' | ( F5e. G5s A5e F5e ) D5q' | ( E5e. F5s G5e E5e ) Bb5q' | ( A5e F#5e D5q' ) zq |
+f: f | ( D5e. E5s D5e B4e ) G5q' | ( F#5e. G5s A5e F#5e ) D6q' | mf ( B5e. A5s G5e F5e ) D5q' | ( E5e. F5s G5e E5e ) ( Eb5e C5e ) | ( D5e. E5s F#5e A5e ) C6q' | B5q' zh | Z |
+s: mp | zh ( D3e G3e ) | Z | zh ( A3e D4e ) | Z | zh ( C4e G3e ) | zh ( D4e A3e ) | Z | zh ( F3e Bb3e ) | Z | zh ( C4e F3e ) | zh ( F3e D4e ) | Z | zh ( Eb4e Ab3e |
+s: mf | Ab3e. Bb3s Ab3e F3e Db4q ) | ( Bb3e. Cb4s Db4q. Bb3e ) | ( C4e. Db4s Eb4e C4e Gb3q ) | ( F3e. Gb3s Ab3h ) | zh ( F4e Db4e ) | zh ( Gb4e Eb4e ) | zh ( E4e A3e ) | ( D4e. C4s A3q. F3e ) | ( Bb3e. A3s G3e E3e G3q ) | ( A3e. Bb3s C4q ) ( A3e D4e |
+s: mf | B3e. C4s B3e G3e D4q ) | ( A3h C4q ) | ( D4e. C4s B3e G3e F3q ) | ( G3e. A3s C4q ) ( A3e G3e ) | ( F#3e. G3s A3e C4e D4q ) | G3q' zh | p ( D3e G3e' ) zh |
+p: mp | [G4 Bb4 D5]e'> G4s' G4s' G4e' Bb4e' G4q' | ze [G4 Bb4]e' zq Bb4q' | ze C5e' zq C5q' | ze [G4 Bb4]e' Bb4e' ze zq | ze [Eb4 G4]e' zq ( C5e G4e ) | [F#4 C5]e' ze F#4e' A4e' F#4q' | ze [G4 Bb4]e' zh | ze [F4 Bb4]e' zq F4q' | ze [Eb4 G4]e' G4e' ze zq | [Eb4 A4]e' ze A4e' C5e' A4q' | ze [F4 Bb4]e' zq Bb4q' | ze [E4 G4]e' [E4 G4]e' ze [E4 C#5]q' | f [Gb4 C5 Eb5]q'> zh |
+p: p | ze Ab4q Db5q Ab4e | ze Bb4q Db5q Bb4e | ze Ab4q Eb5q Ab4e | ze Ab4e F4e C5q. | [F4 Ab4]q' zh | Z | ze G4e' zq G4q' | ze A4e' zq A4q' | ze Bb4e' Bb4e' ze zq | [F#4 C5]e' ze F#4e' A4e' C5q' |
+p: mf | ze [G4 B4]e' zq B4q' | ze [F#4 C5]e' zq [F#4 A4]q' | ze B4e' B4e' ze zq | ze [G4 C5]e' zq C5q' | [F#4 C5]e' ze F#4e' A4e' C5q' | [B3 D4 G4]q' zh | p zq [B3 G4]e' zq. |
+p2: mp | G2q' G2q' D3q' | G2q' zq D3q' | F#2q' zh | F2q' zq D3q' | Eb2q' zh | D2q' D3q' A2q' | Eb2q' zq Bb2q' | D3q' zh | C3q' G2q' Eb2q' | F2q' C3q' A2q' | Bb2q' zq D3q' | A2q' A2q' C#3q' | f [Ab1 Ab2]q'> zh |
+p2: p | Db3h Ab2q | Db3h Gb2q | C3h Ab2q | Db3h C3q | Bb2q' zq Db3q' | Eb3q' zq Gb2q' | A2q' zh | D3q' zq A2q' | G2q' zq E2q' | D3q' C3q' A2q' |
+p2: mf | G2q' zq D3q' | F#2q' zh | F2q' G2q' B2q' | E2q' zq Eb2q' | D2q' D3q' D2q' | G2q' zh | p zq G1e' zq. |

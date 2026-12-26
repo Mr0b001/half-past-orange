@@ -1,0 +1,21 @@
+# idea: hopscotch: one foot, two feet, and stand; square seven is painted on nothing: first the foot slips, then it wobbles, then it falls out of the sky as a star, and in the end the game simply has seven squares
+# plan: 0 flute hops, E major; 7.6 the piano hops, the flute answers on every landing; 16.6 a lower, softer path in C sharp minor; 20.4 floating over the city, C major, no ground; 31 back up on tiptoe; 34 number seven falls; 36.8 the bass dares to hop, all wait at the hole; 44.5 everybody, without seven; 52 three small hops
+# tune: one long hop, two short ones, a landing and a hole; each landing one square higher, then a run home over the loose one
+key E major
+meter 2/4
+tempo 126
+start 0.4
+transpose -1
+hit 34.0 = 36.1
+ped beat
+chords: | E | E | B7 | A | E | C#m | F | E | E | G#7 | B7 | A | E/G# | C#m | F | F | E | C#m | C#m | A | A | C | C | F/C | F/C | Fm/C | Fm/C | C | C | Db | Db | B7 | B7 | B7 | B7 | F | N | N | E | E | B7 | A | E | C#m | N | E | E | G#7 | B7 | A | E | C#m | F#m7 B7 | E | E | N | E |
+f: mf | B4q' E5e' F#5e' | G#5q'> zq | B4q' F#5e' G#5e' | A5q'> zq | G#5q' B5e' A5e' | G#5e' F#5e' E5q' | F5e'>* E5e' F5q' | E5q' zq | Z | zq B#4e' D#5e' | F#5q' zq | zq C#5e' E5e' | B5q' zq | zq G#5e' E5e' | zq A5e' C6e' | A5q' zq | G#5q' zq |
+f: p | ( G#4q. C#5e | E5q. D#5e ) | ( C#5q. B4e | A4q C#5q ) | mp ( G5h | G5q. E5e ) | ( A5h | F5q ) zq | ( Ab5q. G5e | F5q C5q ) | ( E5h_ | E5q ) zq | ( F5q. Db5e | Ab4h ) | Z | cresc B4e' ze D#5e' ze | F#5e' ze A5e' ze | B5e' C6e' B5e' C6e' | f ( C6s A5s F5s E5s C5s A4s F4e ) | Z2 |
+f: mp | Z | zq G#5e' B5e' | Z | zq A5e' C#6e' | Z | Z | Z | Z | f B4q' E5e' F#5e' | G#5q'> zq | B4q' F#5e' G#5e' | A5q'> zq | G#5q' B5e' A5e' | G#5e' F#5e' E5q' | A5q' F#5e' D#5e' | E5q'> zq | Z | p zq B5q' | Z |
+p: p | zq [G#4 B4]q' | ze [G#4 B4]e' [G#4 B4]q' | zq [A4 D#5]q' | ze [A4 C#5]e' [A4 C#5]q' | zq [G#4 B4]q' | zq [G#4 C#5]q' | [F4 A4]q' zq | ze [G#4 B4]e' [G#4 B4]q' |
+p: mf | B4q' E5e' F#5e' | G#5q'> zq | B4q' F#5e' G#5e' | A5q'> zq | G#5q' B5e' A5e' | G#5e' F#5e' E5q' | F5e'* E5e' F5e'* E5e' | F5e'* E5e' F5q'* | E5q' zq |
+p: p | ze E4e G#4e E4e | ze E4e G#4q | ze E4e A4e E4e | ze E4e A4q | pp ( C3e3 G3e3 E4e3 G4q ) | ( C4e3 G4e3 C5e3 E5q ) | ( C3e3 A3e3 F4e3 A4q ) | A3e' C4e' F4q' | ( C3e3 Ab3e3 F4e3 Ab4q ) | ( C4e3 F4e3 Ab4e3 C5q ) | ( C3e3 G3e3 E4e3 G4q ) | G3e' C4e' E4q' | ( Db3e3 Ab3e3 F4e3 Ab4q ) | ( F4e3 Ab4e3 Db5e3 F5q ) | p zq [A3 D#4]q' | cresc [A3 D#4]q' zq | [A3 F#4]q' [A3 F#4]q' | [A3 D#4 A4]q' [A3 D#4 A4]q' | f [A3 C4 F4]q'> zq | Z2 |
+p: p | zq [G#4 B4]q' | [G#4 B4]q' zq | zq [A4 D#5]q' | [A4 C#5]q' zq | mf G#5q' B5e' A5e' | G#5e' F#5e' E5q' | Z | p ze [G#4 B4]e' [G#4 B4]q' | mp zq [G#4 B4]q' | ze [G#4 B#4]e' [G#4 B#4]q' | zq [A4 D#5]q' | ze [A4 C#5]e' [A4 C#5]q' | zq [G#4 B4]q' | zq [G#4 C#5]q' | [A4 C#5]q' [A4 D#5]q' | [G#4 B4]q'> zq | mp zq G#4e' B4e' | Z | ~[E4 G#4 B4 E5]q'> zq |
+b: mp | E2q' zq | B1q' E2q' | F#2q' zq | A2q' B2e' A2e' | G#2q' zq | C#3q' B2e' A2e' | F2q'> zq | E2q' B1q' | E2q' B2q' | E2q' D#2q' | F#2q' B1q' | A1q' C#2q' | G#2q' E2q' | C#2q' C#3q' | F2q' F2q' | F2q' zq | E2q' D#2q' |
+b: p | C#2q. G#2e | C#3q G#2q | A2q. E2e | A1q B1q | C2h | Z | C2h | Z | C2h | Z | C2h | Z | Db2h | Ab1h | B1q' zq | cresc B1q' zq | B1q' B1q' | B1q' B1q' | f F1q'> zq | Z | Z |
+b: mf | B2q' E3e' F#3e' | G#3q'> zq | B2q' F#3e' G#3e' | A3q'> zq | mp E2q' G#2q' | C#3q' B2e' A2e' | Z | E2q' B1q' | mf E2q' B2q' | E2q' D#2q' | F#2q' B1q' | A1q' C#2q' | B1q' E2q' | C#2q' G#2q' | F#2q' B1q' | E2q'> zq | B2e' E3e' zq | Z | E2q'> zq |

@@ -1,0 +1,24 @@
+# idea: the bass falls one half step with every floor, and the orange does not notice: over the falling ground her rag climbs a little higher at every window
+# plan: 0 slow-motion rag, flute, G major, bass goes down the whole house; 21 piano has the tune, flute greets the windows; 29 the awning gives way: A flat, as low as it goes; 31.6 up: E flat, no ground at all, two bars of air; 36.8 a smaller hop; 39.5 she rolls; 43 the basket: G, the bass lies still at last, tune at its ease, a bird looks; 53 for a moment the awning again, then home
+# tune: a short push, a long hop up, back; then two quick curtseys down
+key G major
+transpose -1
+meter 4/4
+tempo 92
+start 0.5
+hit 29.0 = 12.1
+hit 43.0 = 17.1
+chords: | G | D/F# | G7/F | C/E | Cm/Eb | G/D | A7/C# | D7/C | G/B | Bbdim7 | Am7 D7 | Ab | Eb | Ab6 Bb7 | Cm6 | D7 | G | C/G Cm/G | G | D7 Ab7 | G |
+f: mf | ( D5e G5q D5e ) ( E5e D5e B4q' ) | ( A4q. B4e A4q ) ze C5e' | ( B4e F5q D5e ) ( E5e D5e B4q' ) | ( C5q. E5e G5q ) zq | ( C5e G5q Eb5e ) ( F5e Eb5e C5q' ) | ( B4q. D5e G5q ) ze G5e' | ( E5e A5q G5e ) ( F#5e E5e C#5q' ) | ( F#5q. E5e D5q ) zq |
+f: p | zh ze B5e' D6e' ze | zq C#6e' ze zh | mp ( C6e B5e A5e C6e ) ( A5e F#5e D5q' ) | dim ( Ab4h. ) f ( C5s Eb5s Ab5s Bb5s |
+f: mf | Eb6q. D6e Bb5h ) | ( C6q. Bb5e Ab5q F5q ) | ze mp ( C5e Eb5e A5e_ A5q ) ( G5e Eb5e ) | dim ( D5e C#5e D5e Eb5e ) ( D5e C5e ) A4e' ze |
+f: p | ( D5e G5q D5e ) ( E5e D5e B4q ) | ( C5e E5q C5e ) ( Eb5e C5e A4q ) | ( B4q. D5e G5q ) B5e' D6e' | ( C6q. A5e ) ( Gb5e Eb5e C5q ) | ( B4h. ) zq |
+p: p | zq [G4 B4]e' ze zq [G4 B4]e' ze | zq [F#4 A4]e' ze ze [D4 F#4]e' ze D5e' | zq [G4 B4]e' ze zq [F4 B4]e' ze | zq [E4 G4]e' ze ( G5e E5e C5e G4e ) | zq [G4 C5]e' ze zq [Eb4 G4]e' ze | zq [D4 G4]e' ze ze ( B4e D5e B4e ) | zq [C#4 G4]e' ze zq [G4 C#5]e' ze | zq [F#4 C5]e' ze ( A4e C5e F#4e A4e ) |
+p: mf | ( D5e G5q D5e ) ( E5e D5e B4q' ) | ( E5e G5q E5e ) ( C#5e Bb4e G4q' ) | p [C5 E5]q' zq [C5 F#5]q' zq | Z |
+p: p | ze3 ( G4e3 Bb4e3 Eb5e3 G5e3 Bb5e3 ) zh | ze3 ( F4e3 Ab4e3 C5e3 F5e3 Ab5e3 ) ( D5e3 Bb4e3 Ab4e3 ) zq | zq [Eb4 A4]e' ze zh | [F#4 A4]h zh |
+p: pp | ze [B3 G4]e' zq ze [B3 G4]e' zq | ze [C4 G4]e' zq ze [C4 G4]e' zq | ze [B3 G4]e' zq zq ( G4e' B4e' ) | [C4 F#4]h [C4 Gb4]h | [B3 D4 G4]h. zq |
+p2: p | zq D4e' ze zq D4e' ze | zq D4e' ze zh | zq D4e' ze zq D4e' ze | zq C4e' ze zh | zq C4e' ze zq C4e' ze | zq B3e' ze zh | zq A3e' ze zq A3e' ze | zq A3e' ze zh |
+p2: p | zq [D4 G4]e' ze zq [D4 G4]e' ze | zq [Db4 E4]e' ze zq [Db4 E4]e' ze | [G3 C4]q' zq [F#3 C4]q' zq | f [Ab1 Ab2]h.> zq |
+p2: pp | [Eb3 Bb3]h. zq | [Ab2 C4]h [Bb2 Ab3]h | [C3 G3]q' zq zh | Z | G2q' zq D3q' zq | G2q' zq Eb3q' zq | G2q' zq D3q' zq | D3h Ab2h | [G2 D3]h. zq |
+b: mf | G3q. D3e G3q' zq | F#3q. D3e F#3q' zq | F3q. D3e F3q' zq | E3q. C3e E3q' zq | Eb3q. C3e Eb3q' zq | D3q. B2e D3q' zq | C#3q. A2e C#3q' zq | C3q. A2e C3q' zq | B2q. G2e B2q' zq | Bb2q. G2e Bb2q' zq | A2q' E2q' D2q' A1q' | f Ab1h.> zq |
+b: mp | Z | Z | C2q'> zq zq G1q' | D2h. zq | p G1h> zh | G1q' zq zq G2q' | G1h zh | D2q' zq Ab1q' zq | G1h. zq |

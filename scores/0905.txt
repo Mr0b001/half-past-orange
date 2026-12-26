@@ -1,0 +1,22 @@
+# idea: the jig is ordered in four bars, but every time she draws it, it comes out larger: five, six, eight; the extra bar is always too wide, three beats where two should be
+# plan: 0 four bars, then five; 10 the bass draws it in six; 16 piano again; 22 a look at the plan, tea; 24 the child who will live there: F major, a long line over waves; 38 the jig, both hands of the trio at once; 48 it unrolls over the edge of the table; 54 rest, three short notes
+# tune: a sixth on tiptoe, a tumble down, a stop; the extra bar limps in three
+key A major
+meter 6/8
+tempo 173
+start 0.4
+hit 24.2 = 24.1
+ped half
+chords: | A | A/G# | F#m7 | E7 | D | A/C# | E7/B | A | E7 A | A | A/G# | F#m7 | B7 | Bm7 | E7 | A | A/G# | A/G | D/F# | Dm/F | E7 | E7 | N | F | F | Bbmaj7 | F/A | Gm7 | C7 | Am7 | Dm7 | Db | Db | Ebm7 | Ab7 | Db | E7 | E7 | A | A/G# | F#m7 | E7 | D | A/C# | Bm7 | E7 | A7 | D | D#dim7 | A/E | E7 | A | A |
+p: mf | A4q C#5e F#5q'> E5e | ( C#5e B4e A4e ) E4q' ze | A4q C#5e F#5q' A5e | ( G#5e F#5e E5e ) B4q' ze | D5q F#5e B5q'> A5e | ( F#5e E5e C#5e ) A4q' ze | G#4q B4e E5q' D5e | C#5q' E5q' A5q'> | ( G#5e E5e B4e ) A4q' ze |
+p: p | zq [C#4 E4]e' zq. | zq [C#4 E4]e' zq [C#4 E4]e' | zq. zq [C#4 E4 A4]e' | zq [A3 D#4]e' zq. | zq [B3 D4]e' zq [D4 A4]e' | zq [D4 G#4]e' ( B4e C#5e D5e ) |
+p: mf | E5q C#5e A5q'> G#5e | ( E5e D5e B4e ) E4q' ze | E5q C#5e A5q' G5e | ( F#5e D5e A4e ) F#4q' ze | F5q'> D5q' A4q' | G#4q' B4q' E5q'> | ( D5e B4e G#4e ) E4q' ze | Z |
+p: mp | ( F4q. D5q. | C5q Bb4e A4q C5e | D5q. Bb5q. | A5q G5e F5q. ) | ( G4q. F5q. | E5q D5e C5q Bb4e ) | ( A4q C5e E5q. ) | ( D5q. A4q. ) |
+p: mp | ( Ab4q. F5q. | Eb5q Db5e C5q Eb5e | F5q. Db6q. | C6q Bb5e Ab5q Gb5e | F5q. ) zq. | cresc zq ( G#4e B4e D5e E5e ) | G#5q' E5q' D5q'> |
+p: f | A4q C#5e F#5q'> E5e | ( C#5e B4e A4e ) E4q' ze | A4q C#5e F#5q' A5e | ( G#5e F#5e E5e ) B4q' ze | D5q F#5e B5q'> A5e | ( F#5e E5e C#5e ) A4q' ze | D5q' F#5q' A5q'> | G#5q' E5q' B4q' | G5q' E5q' C#5q' | F#5q' A5q' D6q'> | C6q' A5q' F#5q' | ( E5e C#5e A4e ) E5q' ze | ( D5e B4e G#4e ) E4q' ze | [A4 C#5]q' ze zq. | zq p E5e' ( C#5e' E5e' ) A5e' |
+p2: p | Z23 | F2e C3e A3e F3q. | F2e C3e A3e C4q ze | Bb2e F3e D4e Bb3q. | A2e F3e C4e A3q ze | G2q. ( D3q Bb3e ) | C3e G3e Bb3e E3q ze | A2e E3e C4e G3q. | D3e A3e C4e F3q ze |
+p2: p | Db2e Ab2e F3e Db3q. | Db2e Ab2e F3e Ab3q ze | Eb2q. ( Bb2q Gb3e ) | Ab2e Eb3e Gb3e C3q ze | Db2e Ab2e F3e Ab3q. | Z17 |
+b: mp | A2q. E2q' ze | G#2q. E2q' ze | F#2q. C#2q' ze | E2q. G#2q' ze | D2q. A2q' ze | C#2q. E2q' ze | B1q. E2q' ze | A1q' C#2q' E2q' | E2q' ze A1q' ze |
+b: f | A2q C#3e E3q'> D3e | ( C#3e B2e G#2e ) E2q' ze | F#2q A2e C#3q' A2e | B2q' A2q' F#2q'> | D2q' F#2q' B2q' | ( G#2e F#2e E2e ) E2q' ze |
+b: mp | A2q. E2q' ze | G#2q. E2q' ze | G2q. E2q' ze | F#2q. D2q' ze | F2q' D2q' A1q' | E2q' G#2q' B2q' | E2q. E1q' ze | Z | Z8 | Z5 | zq. zq E2e' | E2q' D2q' B1q' |
+b: mf | A2q. E2q ( F#2e | G#2q. ) E2q' ze | F#2q. C#2q' ze | E2q ( F#2e G#2q ) E2e' | D2q. A2q' ze | C#2q. E2q' ze | B1q' D2q' F#2q' | E2q' G#2q' E2q' | mp A2q' G2q' E2q' | D2q' F#2q' A2q' | D#2q' F#2q' A2q' | E2q. C#2q' ze | E2q. E1q' ze | A1q' ze zq. | Z |

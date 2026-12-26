@@ -1,0 +1,24 @@
+# idea: one kolomyika rolls down the corridor on a crooked wheel; every open door steals it for its own play: chess, opera, a lullaby
+# plan: 0.5 upbeat; 2.6 the dance, flute, the wheel (a hole that moves) in the piano; 13 two chess players, cello, a move and a move; 17 a boy conducts it as grand opera; 21 on, cello has the dance; 31.4 Vika: E flat, her sixth, waves; 38.5 on, both together; 50.5 Nina's tired thirds; 54.6 a chord that does not say what it thinks
+# tune: four short knocks, a quick turn, and a stamp on the home note
+key C minor
+meter 4/4
+tempo 116
+start 0.5
+hit 31.5 = 16.1
+hit 38.5 = 19.3
+hit 50.5 = 25.1
+ped beat
+chords: | N | Cm | Cm G7 | Cm Fm | G7 Cm | Cm G7 | Cm | Fm G | Ab | Db | Cm7 F7 | Bb7 Eb | Ab Dm7b5 | G7 Cm | Fm Bb7 | Eb | Ab | Eb/G Fm7 | Bb7 G7 | Cm | Cm G7 | Fm Bb7 | Eb G7 | Cm G7 | Cm | Ab G7 | Abmaj7 |
+f: mf | zh zq G4e' B4e' | G5e' Eb5e' F5e' G5e' ( Ab5s G5s F5e ) Eb5q'> | C5e' Eb5e' D5e' B4e' C5q'> G4q' | C5e' C5e' Eb5e' G5e' ( F5s Eb5s D5e ) C5q'> | G5e' D5e' ( F5s Eb5s D5e ) C5q'> zq | p zq F5e' G5e' ( Ab5s G5s F5e ) D5q' | Z2 | f ( C6h. G5q ) | ( Ab5q. G5e F5q Db5q ) |
+f: mp | zh ( A5q. G5e ) | ( F5q. Ab5e G5q ) zq | ( C6q. Bb5e Ab5q. F5e ) | ( G5q B5q C6q ) zq | Z | p Z | zh ze ( Eb5e Ab5e C6e ) | ( Bb5q. Ab5e G5q ) zq | zh mf G4e' B4e' D5e' F5e' |
+f: f | G5e' Eb5e' F5e' G5e' ( Ab5s G5s F5e ) Eb5q'> | C5e' Eb5e' D5e' B4e' C5q'> G4q' | Ab5e' Ab5e' F5e' Ab5e' ( Bb5s Ab5s G5e ) F5q'> | Eb5e' G5e' Bb5e' G5e' ( F5s Eb5s D5e ) B4q'> | dim G5e' Eb5e' zq F5e' D5e' zq | Z | p ( G5q Eb5q ) ( F5q D5q ) | Z |
+s: mp | Z5 | Z | ( G3q. Ab3e ) G3e' Eb3e' zq | ( F3q. G3e ) F3e' D3e' zq | mf ( Eb4q. C4e Ab3q ) zq | ( F4q. Db4e Ab3h ) |
+s: mf | C4e' Eb4e' D4e' C4e' ( F4s Eb4s D4e ) C4q'> | D4e' D4e' F4e' Ab4e' ( G4s F4s Eb4e ) Bb3q' | C4e' Eb4e' Ab4e' G4e' ( F4s Eb4s D4e ) C4q'> | B3e' D4e' F4e' D4e' Eb4q'> C4q' | dim ( Ab3q. C4e Bb3q ) ( Bb3q | mp G4h. F4e Eb4e ) | ( C4q Ab4h G4e F4e ) | ( G4q. F4e Eb4q C4q ) | D4h zh |
+s: mf | Z | zh zq G3q' | ( C4q. Ab3e D4q. Bb3e ) | ( G4q. Eb4e D4q ) zq | Z | p ( Eb4q C4q ) zh | ( C4h B3h ) | Z |
+p: p | Z | ze G4e' zq ze [Eb4 G4]e' zq | zq ze G4e' ze [F4 B4]e' zq | zq ze [Eb4 G4]e' ze [F4 Ab4]e' ze [F4 Ab4]e' | ze [F4 B4]e' zq ze [Eb4 G4]e' zq | ze G4e' zq ze G4e' ze B4e' | zh zq G4e' C5e' | zh zq G4e' B4e' | [Eb4 Ab4 C5]q'> ze C5s' C5s' [Ab4 C5]q' zq | [Db4 F4 Ab4]q'> ze Ab4s' Ab4s' [F4 Ab4]q' zq |
+p: p | ze [Eb4 G4]e' zq ze [Eb4 A4]e' zq | zq ze Ab4e' ze G4e' zq | ze Ab4e' zq zq ze Ab4e' | ze [F4 B4]e' zq ze [Eb4 G4]e' ze [Eb4 G4]e' | [F4 Ab4]q' zq [D4 Ab4]q' zq | Z3 | Z |
+p: p | ze G4e' ze G4e' ze [Eb4 G4]e' zq | zq ze G4e' ze [F4 B4]e' zq | zq ze [F4 Ab4]e' ze Ab4e' ze [D4 Ab4]e' | ze [Eb4 Bb4]e' zq [F4 B4]q' zq | zq ze [Eb4 G4]e' zq ze [F4 B4]e' | [Eb4 G4]q zq zh | Z | pp ~[Ab3 C4 D4* G4]w |
+p2: p | Z | C3q' G2q' C3q' zq | C3q' zq G2q' B2q' | C3q' zq F2q' C3q' | G2q' B2q' C3q' zq | C3q' zq B2q' G2q' | C3q' zq zh | F2q' zq G2q' zq | mp Ab2q' ze Ab2s' Ab2s' Eb2q' Ab2q' | Db3q' ze Db3s' Db3s' Ab2q' Db2q' |
+p2: p | C3q' zq F2q' C3q' | Bb2q' zq Eb2q' Bb2q' | Ab2q' Eb2q' D2q' zq | G2q' B2q' C3q' zq | F2q' zq Bb2q' zq | Eb2e Bb2e G3e Bb3e Eb3e Bb3e G3e Bb2e | Ab2e Eb3e C4e Eb3e Ab3q Eb3q | G2e Eb3e Bb3q F2e C3e Ab3q | Bb2e F3e Ab3q G2q zq |
+p2: p | C3q' G2q' C3q' zq | C3q' zq G2q' B2q' | F2q' zq Bb2q' F2q' | Eb2q' Bb2q' G2q' zq | C3q' zq G2q' zq | C2q zq ( G3e Eb3e ) zq | Ab2h G2h | [Ab1 Eb2]w |

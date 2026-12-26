@@ -1,0 +1,30 @@
+# idea: the leaves know the broom's dance better than the man with the broom; while he yawns through it at half speed, they get up and sweep him aside
+# plan: 0 broom strokes; 3.7 plucked violin, the leaves' little mazurka, A major; 16 the sweeper hums it, bassoon, F sharp minor, leaves click in his holes; 26 he rests: F major, the same tune very slow; 36.1 they rise, whirling, through B flat and B; 43.6 the great stroke, right across the keyboard, he hops away; 47 a second one; 50.4 one leaf comes down alone; he says thank you
+# tune: a stroke, two quick crumbs and a drop; then a gap, and three crumbs back up
+key A major
+meter 3/4
+tempo 112
+start 0.5
+ped half
+hit 36.1 = 23.1
+hit 43.6 = 28.1
+hit 50.4 = 32.1
+chords: | A | E7 | A | E7/G# | D | A/C# | A | E7 | F#m B7 | E7 A | F#m | C#7 | F#m | Bm | F#m/C# | G#7 C#7 | F | F/A | Bb | Gm | F | C7 | F7 | Bb | B7 | E7 | E7 | A | D | E7 | A | A | Dm6/A | A |
+v: mf | Z | zq B4e' C#5e' D5q' | E5q'> C#5e' E5e' A4q' | zq B4e' C#5e' D5q' | F#5q'> D5e' F#5e' B4q' | zq C#5e' D5e' E5q' | A5q'> E5e' C#5e' A4q' | zq G#4e' B4e' D5q' | C#5e' A4e' ze D#5e' B4q' | E5e' D5e' A4q' zq |
+v: p | Z | zh G#4e' B4e' | Z | zh D5e' F#5e' | zq C#5q' zq | zh ze G#5e' | Z | zh ze A4e' | Z | zh ze D5e' | Z | Z |
+v: mp | F5q'> C5e' F5e' A4q' | ze D5e' F5e' D5e' Bb5q' | cresc F#5q'> D#5e' F#5e' B4q' | ze E5e' G#5e' E5e' B5q' | zq ze B4e' D5e' G#5e' |
+v: mf | A5q'> zq zq | F#5q'> D5e' F#5e' A4q' | zq B4e' C#5e' D5q' | C#5q'> zq zq | p E5q' C#5e' E5e' A4q'> | Z | zh A4q' |
+r: mf | Z4 | Z | zh A2q' | Z | Z | Z | zq zq ze ( E3e |
+r: mf | F#3q.> C#3e F#3e A3e | G#3q' ) zq zq | ( A3q. F#3e A3e C#4e | B3q' ) F#3q' zq | ( C#4q. A3e F#3q | B#2e D#3e E#3q' ) zq |
+r: p | ( C4q. A3e C4q | F3q' ) zh | ( D4q. Bb3e D4q | G3q' ) zh | ( C4q A3q F3q | E3q. G2e' ) zq | Z4 | Z |
+r: mf | zq C#3e'> E3e'> zq | zq ( D3e F#3e A3q' ) | Z | zq C#3e'> E3e'> A2q' | Z | p ( F3q. D3e F3q | E3q' C#3q' ) zq |
+p: p | ( E4s F#4s A4s B4s C#5e' ) ze zq | ( D5s B4s G#4s F#4s E4e' ) ze zq | zq [C#4 E4]e' ze zq | zq zq ( D5s B4s G#4e' ) | zq [D4 F#4]e' ze zq | zq zq ( E5s C#5s A4e' ) | zq [C#4 E4]e' ze [C#4 E4]e' ze | zq [D4 G#4]e' ze zq | [C#4 F#4]e' ze zq [D#4 A4]e' ze | [D4 G#4]e' ze [C#4 E4]q' zq |
+p: p | zq [A4 C#5]e' ze [A4 C#5]e' ze | zq zq ( E#5s C#5s B4e' ) | zq [A4 C#5]e' ze zq | zq [D4 F#4]e' ze ( F#5s D5s B4e' ) | zq [A4 C#5]e' ze zq | zq [F#4 B#4]e' ze [E#4 B4]e' ze |
+p: pp | zq ( A4e F4e C4q ) | zq ( C5q A4q ) | zq ( Bb4e F4e D4q ) | zq ( D5q Bb4q ) | zq ( A4q C5q ) | zq ( Bb4e G4e E4q ) |
+p: p | cresc ( C4s Eb4s F4s A4s C5e' ) ze zq | ( D4s F4s Bb4s D5s F5e' ) ze zq | mp ( D#4s F#4s A4s B4s D#5s F#5s A5e' ) zq | ( E4s G#4s B4s D5s E5s G#5s B5e' ) zq | mf ( D5s E5s G#5s B5s D6e' ) ze zq |
+p: f | ( C#6s B5s A5s F#5s E5s C#5s B4s A4s F#4s E4s C#4e' ) | p zq [D4 F#4]e' ze [D4 F#4]e' ze | f ( D6s B5s G#5s E5s D5s B4s G#4s E4s D4s B3s G#3e' ) | p zq [C#4 E4]e' ze zq | Z | pp zq [B3 D4]q' zq | zq ( E4s A4s C#5e' ) zq |
+p2: p | A2q' zh | E2q' zh | A2q' zq E3q' | G#2q' zq B2q' | D3q' zq A2q' | C#3q' zq E3q' | A2q' zq E3q' | E2q' zq G#2q' | F#2q' zq B2q' | E2q' A2q' zq |
+p2: p | F#2q' zq C#3q' | C#3q' zq G#2q' | F#2q' zq C#3q' | B2q' zq F#2q' | C#3q' zq A2q' | G#2q' zq C#3q' |
+p2: pp | F2h. | A2h. | Bb2h. | G2h. | F2h. | C3q. ze zq |
+p2: p | Eb3q' zq F2q' | D3q' zq Bb2q' | mp D#3q' zq B2q' | D3q' zq E2q' | E2q' zh | mf [A1 A2]q' zh | p D3q' zq A2q' | mf [E2 E3]q' zh | p A2q' zq E2q' | A1q' zh | pp F2q' zq zq | A2q' zh |
+# heard: small dry things dance round a man with a broom; he hums, dozes; they whirl up, take one huge stroke and he has to jump; one leaf lands on him

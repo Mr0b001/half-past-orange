@@ -1,0 +1,21 @@
+# idea: a bass is tuned E, A, D, G; the guests inside notice before the orchestra does that this is not a check of the strings but already a dance
+# plan: 0 the guests come down on a gavotte in C minor, flute first, then the piano in E flat; 19.8 they sit, someone coughs; 24.2 the ceiling: open E, dust; 27 open A; D; G; 36.3 they have understood: a two-step in C on E A D G, the bass leads; 50.8 lights down; 53 four strings once more, pp, two feet still dancing
+# tune: two steps, a bow with a frill, and an indignant sniff up a seventh
+key C minor
+meter 4/4
+tempo 113
+start 0.5
+hit 24.2 = 12.1
+hit 36.3 = 18.1
+chords: | Cm | Cm G7 | Cm G7 | Gm A7 | D7 G | Eb Bb7 | Eb Bb7 | Fm C7 | Fm G7 | Cm/Eb | Ab G | E | A7 | A7 D7 | D7 | G7 | G7 | C | E7 | A7 | D7 | G7 | C | A7 D7 | G7 | N | C |
+f: mp | zh G4q' C5q' | ( Eb5q. D5s C5s B4q' ) Ab5q'> | ( G5q F5e Eb5e D5q' ) G5q' | ( Bb5q. A5s G5s E5q' ) C#6q'> | ( C6q Bb5e A5e G5q' ) zq | Z | p zh ( D5q. F5e | Eb5q' ) zq ( E5q. G5e | F5q' ) zq ze ( D5e B4q |
+f: p | C5q' ) zq zh | pp ( Ab4q C5q B4q' ) zq | Z | zq ( E5s F5s E5e' ) zh | zq ( C#5s D5s E5e' ) zh | zq F#5e' F#5e' ze ( A5e F#5q | p F5e' ) F5e' zq ze ( B5e G5q | cresc F5q' ) zq G4q' C5q' |
+f: mf | ( E5q. D5s C5s B4q' ) A5q'> | G#5e' G#5e' ze ( B5e G#5q' ) E5q' | cresc ( A5q. G5s F#5s E5q' ) C#6q'> | f C6e' C6e' ze ( A5e F#5q' ) D5q' | ( F5q. E5s D5s B4q' ) Ab5q'> | mf G5e' E5e' ze ( C5e E5q' ) G5q' | dim ( C#5e E5e G5q ) ( F#5e A5e C6q | p B5q. A5s G5s F5q' ) zq | zh pp G4q' C5q' | ( Ab5e G5e' ) zq zh |
+p: p | Z | zq [Eb4 G4]q' [D4 F4]q' zq | zq [Eb4 G4]q' zh | zq [D4 G4]q' [E4 G4]q' zq | zq [F#4 C5]q' mf Bb4q' Eb5q' | ( G5q. F5s Eb5s D5q' ) C6q'> | ( Bb5q Ab5e G5e F5q' ) Bb4q' | ( Ab5q. G5s F5s E5q' ) Db6q'> | ( C6q Bb5e Ab5e G5q' ) zq |
+p: p | ze G5e' ze G5e' zh | zh ze ( D4s Eb4s D4q' ) | zq mp ( B5s G#5s E5s B4s G#4q ) zq | zh zq ( C#6s A5s G5s E5s | C#5q ) zq zq ( C6s A5s F#5s D5s | p A4q ) zq [C4 F#4]e' [C4 F#4]e' zq | zh [B3 F4]e' [B3 F4]e' zq | mp zq [B3 F4]e' [B3 F4]e' zq [B3 F4]q' |
+p: mp | zq [E4 G4]e' [E4 G4]e' ze [E4 G4]e' zq | zq [D4 G#4]e' [D4 G#4]e' zq ze ( G#4e | A4q ) [C#4 G4]e' [C#4 G4]e' ze [C#4 G4]e' zq | zq [C4 F#4]e' [C4 F#4]e' zq ze [C4 F#4]e' | mf ( D5e B4e G4e F4e E4q' ) zq | [C5 E5]e' [C5 E5]e' zq ze [E4 G4]e' [E4 G4]q' | mp zq [G4 A4]q' zq [F#4 C5]q' | p zq [F4 B4]q' zh | Z | mp ~[E4 G4 C5]h zh |
+p2: p | Z5 | Eb2q' [Bb2 G3]q' Bb1q' [Ab2 F3]q' | G2q' [Bb2 Eb3]q' D2q' [Ab2 F3]q' | F2q' [C3 Ab3]q' E2q' [Bb2 G3]q' | F2q' [Ab2 C3]q' G2q' zq |
+p2: pp | Z17 | p [C3 G3]h zh |
+b: p | C2q zq zh | C2q' Eb2q' G1q' B1q' | C2q' zq B1q' G1q' | G2q' zq A1q' C#2q' | D2q' F#2q' G1q' zq | Eb2q zq Bb1q zq | G1q zq D2q zq | F2q zq E2q C2q | Ab1q F2q G1q zq |
+b: pp | Eb2q' zq zh | Ab1q' zq G1q' zq | ff E1w> | zh ff A1h>_ | A1h mf D2h>_ | D2h zq D2q' | mf G2h> zq G1q' | mp cresc G2q' F2q' D2q' B1q' |
+b: f | C2q> E2e G2e zq G1q | E1q> B1e E2e zq G#1q | A1q> E2e A2e zq A1q | D2q> A2e D3e zq A2q | G2q> D2e G1e zq B1q | C2q G2e C3e zq G1q | mf A1q C#2q D2q F#2q | mp G2q' zq G1q' zq | p E1q A1q D2q G2q | mp C2h zh |

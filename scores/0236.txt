@@ -1,0 +1,26 @@
+# idea: the cloud's tune ends in a curl, and each time the scissors come one note earlier; in the mirror the piano plays her tune upside down against her, and there every note is back, because clouds grow
+# plan: 0 two snips and a plucked bass; 3 the cloud, flute, C major, soft shoe; 13 again, snip, snip, less and less; 24 she rains: C minor, broken triplets; 34 the barber works: E flat, the piano is brisk, scissors everywhere, the cloud swells; 45 stop; 47 the mirror: flute and piano in contrary motion, both whole; 55 home, two last hairs
+# tune: three lazy steps up a chord into a leaning note, then four small steps to a high one that floats; answer from above, curl at the end
+key C major
+transpose -1
+meter 4/4
+tempo 92
+start 0.5
+swing .6
+ped beat
+hit 24.2 = 10.1
+hit 47.2 = 19.1
+chords: | C | C6 | Am7 | Fmaj7 | G7 | C/E | A7 | Dm7 G7 | Fm6 | Cm | Ab | Fm7 | Bb7 | Eb | Cm7 | Ab | C/G | G7 | C6 | Am7 | Fmaj7 Dm7 | C |
+f: mf | Z | zq ( G4e C5e E5q. D5e | C5e D5e E5e G5e_ G5h ) | zq ( A5e G5e E5q. C5e | D5q. E5e D5e C5e A4e G4e' ) | zq ( G4e C5e E5q. D5e | C#5e D5e E5e G5e' ) zh | zq ( A5e G5e F5e' ) ze zq | p zq ( C5e Ab4e' ) zh |
+f: mp | zq ( G4e C5e Eb5h | D5q. C5e Ab4h ) | zq ( F4e Ab4e C5q. Bb4e | Ab4q F4q D4h ) | Z | Z | mf cresc zq ( C5e Eb5e Ab5q. G5e | E5e G5e C6h. | dim B5q. A5e F5e D5e' ) zq |
+f: p | zq ( G4e C5e E5q. D5e | C5e D5e E5e G5e_ G5h ) | zq ( A5e G5e E5e C5e D5q | C5h. ) zq |
+v: mp | zq E5s' E5s' ze zq D5s' D5s' ze | Z | Z | Z | zh. zq | Z | zh D5s' D5s' ze zq | zh ze D5s' D5s' zq | p zh Ab4s' Ab4s' ze zq | Z4 |
+v: p | zh zq G4s' G4s' ze | zh Bb4s' Bb4s' ze Eb5s' Eb5s' ze | ze C5s' C5s' zq zq Ab4s' Ab4s' ze | ze G4s' G4s' ze G4s' G4s' ze C5s' C5s' zq | mf ze B4s' B4s' ze D5s' D5s' F5q'> zq | Z3 | pp zq ze G4s' G4s' zh |
+p: p | Z | zq [E4 A4]q' zq. [E4 G4]e' | zh zq [E4 G4]q' | ze [A3 E4]e' zq zq [A3 C4]q' | ze [B3 F4]e' zq zh | zq [E4 G4]q' zq. [E4 G4]e' | zh ze ( G4e E4e C#4e ) | [A3 F4]q' zq [B3 F4]e' ( F4e D4e B3e' ) | [Ab3 D4]q' zh. |
+p: pp | zh. ze ( C6e | Bb5e Ab5e ) zq zh | zh. ze ( Ab5e | G5e F5e ) zq zq [D4 Ab4]q' |
+p: mf | zq Bb4e' Eb5e' G5q.> F5e | Eb5e' F5e' G5e' Bb5e' zh | p zq [Eb4 C5]e' [Eb4 C5]e' zq [Eb4 Ab4]e' ze | [E4 G4]e' ze [E4 G4]e' ze [E4 G4]e' ze [E4 G4]e' ze | [D4 F4]q' zq [B3 F4]q'> zq |
+p: p | zq ( A5e E5e C5q. D5e | E5e D5e C5e A4e_ A4h ) | zq ( G4e A4e C5e E5e D5q | E4h. ) zq |
+p2: pp | Z4 | Z4 | Z | C3e3 G3e3 Eb4e3 G3e3 C4e3 G3e3 D3e3 G3e3 C4e3 zq | Ab2e3 Eb3e3 C4e3 Eb3e3 Ab3e3 Eb3e3 C3q zq | F2e3 C3e3 Ab3e3 C3e3 Eb4e3 C3e3 Ab2e3 Eb3e3 C4e3 zq | Bb2e3 F3e3 D4e3 F3e3 Ab3e3 F3e3 zh |
+p2: p | [Eb3 Bb3]q' zq [Eb3 Bb3]q' zq | [Eb3 G3]q' zq [G3 Bb3]q' zq | Z | Z | Z | [E3 G3]h zh | [C3 G3]h zh | [A2 E3]h [F2 C3]h | [C2 G2]h. zq |
+b: mp | C2q' zq G1q' B1q' | C2q' zq G2q' zq | A1q' zq E2q' G2q' | F2q' zq C2q' F2q' | G2q' D2q' G1q' zq | E2q' zq C2q' G1q' | A1q' C#2q' E2q' zq | D2q' A1q' G1q' zq | F1q' zh. | C2h zh | Ab1h zh | F1h zh | Bb1h zq D2q' |
+b: mp | Eb2q' Bb1q' Eb2e' F2e' G2q' | C2q' G2q' C2e' D2e' Eb2q' | Ab1q' Eb2q' Ab2e' G2e' F#2q' | cresc G2q' G1q' G2q' G1q' | mf G2q' D2q' G1q'> zq | p C2q' zq G2q' zq | A1q' zq E2q' zq | F2q' zq D2q' G1q' | C2q' zh. |

@@ -1,0 +1,25 @@
+# idea: the cloth goes to and fro in the tune, and the shoes learn it by being rubbed; as soon as he snores they dance it, and his snore is their trombone
+# plan: 0 bassoon polishes, slow swing, the shoes tap back; 10 piano has it, he hums under it; 20 he nods, the tune sinks through the floor, two snores; 25 one shoe tries, another; 29.4 off: the tune with spring heels, D major, walking bass, a snore on the wrong beat; 38 bows at the window, F major, to every side; 44 round the corner, smaller and higher; 53.4 he wakes: the beginning, with a question; one pair answers from far
+# tune: to and fro, to and fro, a long leaning note, and a heel
+key A mixolydian
+transpose -1
+meter 4/4
+tempo 98
+swing .62
+start 0.4
+hit 29.4 = 13.1
+hit 38.2 = 16.3
+hit 53.4 = 22.3
+chords: | A | G/A | D6 | A E7 | A | A7/G | D/F# Dm/F | A/E E7 | A | Dm/A | N | N | D | D7/F# | G | A7 F | F | Bb | A7 | D | G Gm | D | N |
+r: mf | ( C#3e E3e C#3e E3e A3q. ) F#3e' | ( D3e G3e D3e G3e B3q' ) zq | ( A3e F#3e B3e A3e F#3q. ) D3e' | ( E3e C#3e B2e C#3e ) E3q' zq | p A2q' zq. E3e' zq | zq G2q' zq ( B2e C#3e | D3q' ) zq F3q' zq | E3q' zq ( D3e B2e' ) zq |
+r: mp | ( C#3e E3e C#3e E3e A3q. F#3e | dim F3e D3e A2e F2e E2q' ) zq | zq p D2q. ( E2e F2q' ) | zh zq ( E2q | E2q' ) zh. | zh zq ( F#2e A2e' ) | zq ( B1q. D2e' ) zq | zh mp ( C3e F3e ) C3q' | zq ( A2e C3e F3q' ) zq | zq ( D3e F3e Bb2q' ) zq | zh ( E2q. C#2e' ) | zh pp zq ( D2q | B1q' ) zh. | mp zh ( C#3e E3e C#3e E3e | A3q.> ) ze zh |
+p: p | zh. A4e' A4e'> | zh zq G4s' A4s' B4e' | zh. A4e' D5e'> | zh ze E5e' D5e' B4e' | mf ( C#5e E5e C#5e E5e A5q. ) F#5e' | ( D5e G5e D5e G5e C#5q' ) zs G4s' A4e' | ( A5e F#5e B5e A5e F5q. ) D5e' | ( E5e C#5e B4e C#5e ) D5q' G#4q' |
+p: p | zh zq A4e' A4e' | Z | zh. ze A5e' | zq A4e' A5e' zq mp A4s' B4s' C5s' C#5s' | f D5e' F#5e' D5e' F#5e' A5q'> ze F#5e' | A5e' F#5e' D5s' E5s' F#5e' C5q'> zq | B4e' D5e' B4e' D5e' G5q. F#5e' | E5e' C#5e' A4q' p ~[A4 C5 F5]h | zq ~[C5 F5 A5]h F5e' C5e' | ~[Bb4 D5 F5]h ze ( G5e F5e D5e | mp C#5e' ) E5e' C#5e' E5e' A5q'> ze G5e' |
+p: mp | F#5e' D5e' F#5e' A5e' D6q' ze B5e' | dim D6e' B5e' G5s' A5s' B5e' Bb5q' zq | p A5e' F#5e' A5q' zh | zh p E5s' E5s' A4e' zq |
+p2: p | A2q' [A3 C#4]q' zq [A3 C#4]q' | A2q' [B3 D4]q' zq [B3 D4]q' | D2q' [A3 D4]q' zq [F#3 B3]q' | A2q' zq E2q' zq | A2q' [C#4 E4]q' A2q' [C#4 E4]e' ze | G2q' [C#4 E4]q' zq [A3 E4]q' | F#2q' [A3 D4]q' F2q' [A3 D4]q' | E2q' [A3 C#4]q' [G#3 D4]q' zq |
+p2: pp | [A2 E3]q' zh. | [A2 F3]q' zh. | Z | Z | p zq [F#3 D4]e' ze zq [F#3 D4]e' ze | zq [A3 C4]e' ze ze [A3 C4]e' zq | zq [G3 B3]e' ze zq [B3 D4]e' ze | zq [G3 C#4]e' ze [F2 C3]h | zq [A3 C4]q' zq [A3 C4]q' | [Bb2 F3]h zq [Bb3 D4]q' | zq [G3 C#4]e' ze zq [G3 C#4]e' ze |
+p2: ppp | zq [A3 D4]e' ze zq [F#3 D4]e' ze | zq [B3 D4]e' ze zq [Bb3 D4]e' ze | zq [A3 D4]e' ze zh | Z |
+b: mp | A1q' zq E2q' zq | A1q' zq G2q' E2q' | D2q' zq A1q' zq | A1q' C#2q' E2q' zq | A1q E2q A2q E2q | G2q E2q C#2q G2q | F#2q D2q F2q D2q | E2q A1q E2q' G#1q' |
+b: p | A1q' zh. | D2q' zh. | pp zq E2q' zh | zq E2q' zq B1q' | mp D2q F#2q A2q. B2e | C3q A2q F#2q D2q | G2q B2q D3e B2e G2q | A2q E2q F2q' zq | F2q' zq C2q' zq | Bb1q' zq F2q' zq | A1q C#2q E2q G2q |
+b: pp | D2q F#2q A2q F#2q | G2q D2q Bb1q G1q | pp D2q' A1q' zh | Z |
+# heard: a man rubs and hums himself to sleep, light feet dance off with his tune, and he wakes with half of it in his mouth

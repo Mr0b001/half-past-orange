@@ -1,0 +1,25 @@
+# idea: he whistles the same jig up every flight, a third higher each time and with less breath; at the top it finally gets its missing bass note, and that note is the horn
+# plan: 0 flute whistles, D major, plucked steps; 6.5 out of breath, only steps; 9.3 F major, holes; 17 landing: far off the horn, two notes; 20.6 A flat, he breathes between the notes; 29.6 B major, only the first steps are left, the bass climbs on alone; 38 the top, wide, the cold kettle; 45 the horn, and over it the whole tune, unhurried; 52.2 it says it once more, softly
+# tune: a dotted hop up a third, the same a step higher with a long top note, a turn, three quick steps to the landing
+key D major
+meter 6/8
+tempo 120
+start 0.5
+hit 9.3 = 7.1
+hit 20.6 = 14.1
+hit 29.6 = 20.1
+hit 45.0 = 30.1
+hit 52.2 = 35.1
+chords: | D | A7/C# | Em7 | A7 | D | C7 | F | C7/E | Gm7 | C7 | F | Bbm | Bbm6 Eb7 | Ab | Eb7/G | Bbm7 | Eb7 | Ab | F#7 | B | B/D# | E | F#7 | Emaj7 | F#7sus4 | B | G#m7 | E | F#7sus4 | B | E/B | C#m7/B | F#7/B | Em6/B | B | B |
+f: mf | ( D5e. E5s D5e F#5q D5e ) | ( E5e. F#5s E5e A5q. ) | ( G5q E5e F#5q D5e ) | E5e' C#5e' A4e' D5q' ze | zq. zq ze | Z | ( F5e. G5s F5e A5q F5e ) | ( G5e. A5s G5e ) zq. | ( Bb5q G5e ) ze A5e' F5e' | G5e' ze E5e' zq. | F5q' ze zq. | Z | Z |
+f: mf | ze ( Ab4e. Bb4s ) C5q ze | ze ( Bb4e. C5s ) Eb5q ze | zq. ze ( Db5e Bb4e ) | C5e' zq Bb4e' zq | Ab4q' ze zq. | Z | p ( B4e. C#5s B4e ) zq. | ( C#5e. D#5s C#5e ) zq. | Z | Z |
+f: p | ( G#5h._ | G#5q. F#5q. ) | ( D#5e. E5s D#5e F#5q. ) | Z | zq. ( G#5q E5e | C#5q. B4q. ) | mf ( B4e. C#5s B4e D#5q B4e ) | ( C#5e. D#5s C#5e G#5q. ) | ( E5q C#5e D#5q B4e ) | ( C#5e. B4s A#4e C#5q. ) | dim ( E5e. D#5s C#5e B4q. ) | p B4h. | zq. pp F#5e' D#5e' B4e' |
+b: mf | D2q' A2e' F#2q' A2e' | C#2q' A2e' E2q' A2e' | E2q' B2e' G2q' B2e' | A1q' E2e' A2q' ze | D2e' ze E2e' F#2e' ze G2e' | A2e' ze Bb2e' C3e' ze E2e' | F2q' C3e' A2q' C3e' | E2q' C3e' G2q' C3e' | G2q' D3e' Bb2q' D3e' | C2q' G2e' E2q' G2e' | F2e' ze G2e' A2e' ze A2e' | Bb2q.' zq. | Z |
+b: p | Ab1q' Eb2e' C2q' Eb2e' | G1q' Eb2e' Bb1q' Eb2e' | Bb1q' F2e' Db2q' F2e' | Eb2q' Bb2e' G2q' Eb2e' | Ab1e' ze Bb1e' C2e' ze Db2e' | E2e' ze F#2e' A#2e' ze C#3e' | B1q' F#2e' D#2q' F#2e' | D#2q' F#2e' B2q' D#2e' | E2e' ze F#2e' G#2e' ze A#2e' | B2e' ze C#3e' D#3e' zq |
+b: p | E2q. B2q. | F#2h. | B1q. F#2q. | G#1q. D#2q. | E2q. B2q. | F#2q. C#2q. | Z | zq. F#2q' ze | zq. G#2q' ze | zq. F#2q' ze | Z | Z | Z |
+r: p | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | ( Bb1h._ | Bb1q. Eb2q. ) |
+r: pp | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z |
+r: mf | ( B1h._ | B1h._ | B1h._ | dim B1h. ) | Z | p ( B1h._ | B1h. ) |
+p: p | Z | ze [A3 G4]e' ze ze [A3 G4]e' ze | ze [B3 G4]e' ze ze [B3 G4]e' ze | ze [C#4 G4]e' ze ze [D4 F#4]e' ze | ze ( F#4e A4e D5q' ) ze | ze ( G4e Bb4e E5q' ) ze | ze [A3 C4]e' ze ze [A3 C4]e' ze | ze [Bb3 C4]e' ze ( E5e. D5s C5e ) | ze [Bb3 D4]e' ze ze [Bb3 D4]e' ze | ze [Bb3 E4]e' ze ( Bb4e. A4s G4e | F4q' ) ze zq. | ~[Db4 F4 Bb4]h. | ( G4q. Db4q. ) |
+p: p | ze [C4 Eb4]e' ze zq. | ze [Db4 Eb4]e' ze zq. | ze [Db4 F4]e' ze ( Ab4e. Bb4s Ab4e ) | ze [Db4 G4]e' ze ze [Db4 G4]e' ze | zq. ( C5e Ab4e Eb4e ) | zq. ( C#5e A#4e E4e ) | zq [B3 D#4]e' zq. | zq [B3 F#4]e' zq. | ( G#4e B4e E5e G#5q ) ze | ( F#4e A#4e C#5e E5q ) ze |
+p: pp | ( D#4e G#4e B4e D#5e B4e G#4e ) | ( E4e B4e C#5e E5e C#5e B4e ) | ( D#4e F#4e B4e D#5e B4e F#4e ) | ( D#4e F#4e G#4e B4q. ) | ( G#4e B4e E5e B4q. ) | ( F#4e B4e C#5e F#5q ) ze | ~[D#4 F#4 B4]q. zq. | zq. [E4 G#4 B4]q' ze | zq. [E4 G#4]q' ze | zq. [E4 A#4]q' ze | [E4 G4 C#5]h. | Z | ~[D#4 F#4 B4]h. |

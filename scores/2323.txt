@@ -1,0 +1,26 @@
+# idea: the pulse is a habanera and stays exactly normal; only the highest note of his tune is half a step too high every time, until at last the whole song has moved up half a step, and nobody treats it
+# plan: 0 the heart alone, B flat minor; 2 accordion, the tune, its top note D flat, D, E flat; the flute counts in tired thirds; 16.7 she forgets to count: flute, D flat major; 29.5 the heart misses a beat; 31.2 the wish, D major, no heartbeat, star light; the top note F sharp, G, A; 41.8 she lays something round his shoulders; 45.5 the pulse is back and normal, the key is not
+# tune: a small dotted sway on one note, a step up, and a jump to a long note that wants to be higher
+key Bb minor
+meter 2/4
+tempo 66
+start 0.4
+hit 31.2 = 18.1
+hit 45.5 = 26.1
+chords: | Bbm | Bbm | Bbm | Bbm/Ab | Bb7/Ab | Ebm/Gb | Ebm | C7 | F7 | Db | Db | Gb | Gb | Ab7 | Ab7 | Db | A7 | D | D | Bm | G | Em7 | D/A | Gm6 | A7 | D | D | Gm | D/A A7 | D | D |
+a: mp | Z | ( F4e. Gb4s F4e Bb4e ) | ( Db5q.> C5e ) | ( F4e. Gb4s F4e Bb4e ) | ( D5q.> C5e ) | ( F4e. Gb4s F4e Bb4e ) | cresc ( Eb5q.> Db5e ) | mf ( C5e. Db5s C5e G4e ) | dim ( A4q F4e' ) ze |
+a: p | Z | zq ( F4e Ab4e | Bb4q Gb4q' ) | Z | zq ( Gb4e C5e ) | ( Eb5q C5q | Ab4q' ) zq | Z |
+a: pp | ( A4e. B4s A4e D5e ) | ( F#5q.> E5e ) | ( A4e. B4s A4e D5e ) | ( G5q.> F#5e ) | p ( A4e. B4s A4e D5e ) | cresc ( A5q.> F#5e ) | dim ( E5q D5e Bb4e | A4q G4q ) |
+a: mp | ( A4e. B4s A4e D5e ) | ( F#5q.> E5e ) | dim ( D5q Bb4q | A4q G4q ) | p ( A4e. B4s A4e F#4e | D4q' ) zq |
+f: p | Z2 | zq ( F5e' Db5e' ) | Z | zq ( F5e' D5e' ) | Z | zq ( Gb5e' Eb5e' ) | Z | zq ( Eb5e Gb5e |
+f: mf | F5e. Gb5s F5e Ab5e | Bb5q Ab5e F5e ) | ( Db5e. Eb5s Db5e Gb5e | Bb5q.> Ab5e ) | ( Gb5e. F5s Eb5e C5e | Eb5q. Gb5e ) | dim ( F5q Db5q' ) | Z |
+f: p | Z2 | Z | zq ( D5e B4e ) | Z | zq ( F#5e D5e | mp D5e. Eb5s D5e G5e ) | ( E5q. C#5e ) |
+f: p | D5q' zq | zq ( A5e' F#5e' ) | ( D5e. Eb5s D5e G5e | F#5q E5e C#5e ) | zq pp ( F#5e' D5e' ) | Z |
+p: pp | Z | ze [Bb3 Db4]e' zq | zq ze [F4 Bb4]e' | ze [Bb3 Db4]e' zq | zq ze [F4 Bb4]e' | ze [Bb3 Eb4]e' zq | zq ze [Gb4 Bb4]e' | ze [Bb3 E4]e' ze [Bb3 E4]e' | ze [A3 Eb4]e' zq |
+p: p | ze ( Ab4s F4s Db4e' ) ze | ze ( F4s Ab4s Db5e' ) ze | ze [Bb3 Db4]e' zq | ze ( Gb4s Bb4s Db5e' ) ze | ze ( Gb4s Eb4s C4e' ) ze | ze [Gb3 C4]e' ze [Gb3 C4]e' | ze ( Ab4s Db5s F5e' ) ze | pp zq ( G4s A4s C#5s E5s ) |
+p: pp | zq ( F#5e A5e | D6q' ) zq | zq ( F#5e B5e | D6q' ) zq | zq ( G5e B5e ) | ze ( A4s D5s ) zq | ~[Bb3 E4]h | ze [G3 C#4]e' zq |
+p: pp | ze [D4 F#4]e' zq | zq ze [F#4 A4]e' | ze [Bb3 D4]e' zq | ze [D4 F#4]e' ze [C#4 E4]e' | ze [A3 D4]e' zq | ze ( A4s D5s F#5q ) |
+p2: p | Bb1e. F2s Bb2e F2e | Bb1e. F2s Bb2e F2e | Bb1e. F2s Db3e F2e | Ab1e. F2s Bb2e F2e | Ab1q D3e F2e | Gb1e. Eb2s Bb2e Eb2e | Eb2e. Bb2s Gb3e Bb2e | C2e. G2s E3e G2e | F1q' C2e' F2e' |
+p2: p | Db2e. Ab2s F3e Ab2e | Db2q F3e Ab2e | Gb1e. Db2s Bb2e Db2e | Gb2q Bb3e Db3e | Ab1e. Eb2s C3e Eb2e | Ab1q Gb2e Eb2e | Db2e. Ab2s F3e Ab2e | A1q' zq |
+p2: pp | ( D2s A2s D3s F#3s A3q ) | ( D3s A3s D4s A3s F#3q ) | ( B1s F#2s B2s D3s F#3q ) | ( G2s D3s G3s D3s B2q ) | ( E2s B2s E3s G3s D4q ) | ( A1s A2s D3s F#3s D4q ) | G2h | A1q E2q |
+p2: p | D2e. A2s D3e A2e | D2e. A2s F#3e A2e | G1e. D2s Bb2e D2e | A1e. F#2s A2e E2e | D2e. A2s D3e A2e | D2e. A2s D2q' |

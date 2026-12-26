@@ -1,0 +1,24 @@
+# idea: the alarm is in the wrong key and has far more rhythm than she has; but when it is dead at last and she is up, it is the alarm's rhythm that she hums
+# plan: 0 F, slow swing, bassoon asleep on falling thirds; 9 the blinds open, the piano climbs stripe by stripe; 18 alarm, bells in E, small and stubborn; the hand hits the wrong things in the bass; 26.5 caught, silence; 29.4 the mask goes up: D flat, very soft; 38.5 a yawn, four notes up to the top of the bassoon and a slide of chords down; 44 she sits: the old third in the alarm's rhythm, bass walks; 55 one more third, piano
+# tune: a long note and a third down into the pillow, a rest, the same third again and quicker; at the end: ta-ta, hole, ta, and the third
+key F major
+meter 4/4
+tempo 84
+start 0.6
+swing .6
+hit 18.0 = 7.1
+hit 38.5 = 14.1
+chords: | Fmaj7 | Dm7 | Gm7 | C7/E | F/A | Bb C7 | E | E | E | N | Db | Gbmaj7 | Db/Ab | Bbm7 A7 | Abm7 G7 | C7sus4 C7 | F D7 | Gm7 C7 | F/A Bbm6 | F |
+r: p | ( C4h A3q' ) zq | ( C4q. A3e F3q' ) zq | ( Bb3h G3q' ) zq | ( Bb3q. G3e E3q' ) zq | ze ( F3e A3e C4e D4q. C4e | Bb3q. A3e G3q' ) zq | Z | Z | zh ze ( G3e. E3s ) ze | Z |
+r: p | Z | zq ( Db4q. Bb3e Gb3q' ) | ze ( Ab3e Ab3e' ) ze ( F3q' ) zq | cresc ( D3s F3s Bb3s D4s G4h. | dim F4h_ F4e ) ze zq |
+r: mf | zh ( G3e A3e Bb3e B3e ) | C4e' C4e' ze ( A3e. F3s ) A3e' D4q' | Bb3e' Bb3e' ze ( G3e C4q. ) Bb3e | mp A3e' A3e' ze ( F3e Db4q. Bb3e | p C4q' ) zq zh |
+p: pp | zq ( E4e C5e A4q ) zq | zq ( F4e C5e A4e F4e ) zq | zq ( F4e D5e Bb4q ) zq | ( E4e G4e Bb4e C5e E5q' ) zq | ( F4e A4e C5e F5e A5q' ) zq | cresc ( F4e Bb4e D5e F5e ) ( G4e C5e E5e Bb5e ) | Z | zh. zq | Z | Z |
+p: pp | ~[F5 Ab5 Db6]h. ( Ab5q | F5h. ) ( Bb5e Ab5e | F5q. Db5e Ab4q ) zq | p zq [F4 Db5]q [A4 C#5]h | zq [Ab4 B4]q [G4 B4]h |
+p: p | ze [F4 Bb4]e' zq ze [E4 Bb4]e' C5e' C5e' | ze [E4 A4]e' zq ze [C5 F#5]e' zq | ze [F4 D5]e' zq ze [E4 Bb4]e' [E4 D5]e' ze | ze [C5 F5]e' zq ze [Db5 G5]e' zq | p ze ( C5q A4q. ) zq |
+p2: pp | F2q C3q zh | D2q A2q zh | G2q D3q zh | E2q C3q zq G2q | A2q F3q zh | Bb2q. F3e C3q. G3e | Z | zh ze C#2e' zq | Z | Z |
+p2: pp | Db3q Ab3q zh | ( Gb2e Db3e F3e Bb3e ) zh | ( Ab2e Db3e F3e Ab3e ) zh | p Bb2q F3q A2q G3q | Ab2q Eb3q G2q F3q |
+p2: p | C3q' zq zq [G3 E4]e' ze | Z | Z | zq F3e' ze zq G3e' ze | zq F3h. |
+b: p | F2q' zh. | D2q' zh. | G1q' zq zq B1q' | C2q' zh. | A1q' zh. | Bb1q' zq C2q' zq | Z | mp zq. F1e'> zh | ze A#1e'> zq zq. G1e'> | mf E1q'> zq zh | Z | Z | p zh zq Ab1q' | Bb1q' zq A1q' zq | Ab1q' zq G1q' zq |
+b: mp | C2q' zq C2e' ze D2e' E2e' | F2q' A2q' D2q' F#2q' | G2q' D2q' C2q' E2q' | A2q' F2q' Bb1q' Db2q' | p C2q' F1q' zh |
+g: p | Z6 | B5e' B5e' ze G#6e' E6q' zq | B5e' B5e' ze G#6e' E6q' ze B5e' | mp B5e' B5e' ze G#6e' E6e' B5e' B5e' G#6e' | B5e' zq. zh | Z7 | p zh ze C6e' C6e' ze | zh zq C6e' C6e' | Z |
+# heard: sleep, a small stubborn bell, a hand that hits everything else first, a tremendous yawn, and then she hums the bell

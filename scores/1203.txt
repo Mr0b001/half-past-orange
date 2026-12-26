@@ -1,0 +1,23 @@
+# idea: two drops run down one glass: stuck, stuck, stuck, then a slide. The accordion always starts first; the answer comes nearer every time, and at the end it is the answer that leads
+# plan: 0 he starts, the piano a bar behind, over a lazy habanera; 14 he smiles: a leap of an octave; 19 only half a bar between them; 25 A flat major: the drop swims, wide triplets, he knocks in vain; 36 both stuck on G; 41.5 the fall and her laugh; 45 the piano leads, he follows and pays; 55 a question on the fifth
+# tune: three knocks on the same note, the third one long, then four quick steps down the glass
+key C major
+meter 4/4
+tempo 87.5
+start 0.4
+hit 41.5 = 16.1
+ped half
+chords: | C | C | Em7 Dm7 | Dm7 | G7 | Am | F | C/E | A7 | Ab | Ab/C | Fm7 | Db | G7sus4 | G7 | C | F Fm | C/G | Dm7 G7 | C | G |
+a: mf | zh C5e' C5e' C5q> | ( B4s A4s G4s E4s ) G4q zh | zh D5e' D5e' D5q> | ( C5s A4s F4s D4s ) F4q. ( A4e D5e F5e ) | ( F5q. D5e ) B4q' zq | ( A4e. C5s A5q.> G5e E5e C5e ) | mp ( F5q. E5e ) C5q' zq | E5e' E5e' E5q> ( D5s C5s A4s G4s ) C5q | mf zh E5e' E5e' E5q> |
+a: p | ( Eb5s Db5s C5s Ab4s ) C5q zh | zq Eb4e' Eb4e' zh | zh Ab4e' Ab4e' zq | zq F4e' F4e' F4q zq | mp G4e' G4e' zq G4e' G4e' zq | cresc G4e' G4e' zq G4e' G4e' G4q> | f ( E5s D5s C5s G4s ) C5q zh |
+a: mf | zh C5e' C5e' C5q> | ( B4s A4s G4s E4s ) G4q ( C5e. E5s A5q ) | ( F5q. D5e B4e D5e ) zq | zh C5e' C5e' C5q> | p ( B4s A4s G4s E4s ) D4q' zh |
+p: mf | Z | zh E5e' E5e' E5q> | ( D5s C5s B4s G4s ) B4q zh | zh F5e' F5e' F5q> | ( E5s D5s B4s G4s ) D5q zh | zh zq. C6e' | f ( A5q. G5e F5e C5e ) zq | zh G5e' G5e' G5q> | mf ( F5s E5s C#5s A4s ) G5q zq ( G5e Bb5e |
+# the drop swims
+p: mf | C6q. ) ( Ab5e Eb5q C5e Db5e ) | ( Eb5q. Ab5e C6h ) | ( Bb5q. Ab5e F5q Eb5q ) | ( F5q. Ab5e Db6h ) | mp zq C6e' C6e' zq C6e' C6e' | cresc zq B5e' B5e' zq B5e' B5e' | f ( C6s B5s A5s G5s E5s D5s C5s G4s ) E5q' G5q'> |
+p: mf | A5e' A5e' A5q> ( Ab5s G5s F5s D5s ) F5q | E5e' E5e' E5q> ( D5s C5s A4s G4s ) zq | A5e' A5e' A5q> ( G5s F5s D5s B4s ) F5q | E5e' E5e' E5q> ( D5s C5s A4s G4s ) zq | mp D5q'> zh. |
+p2: p | zq [E3 G3]q' zh | zq [E3 G3]q' zq [E3 C4]q' | zq [G3 D4]q' zq [F3 A3]q' | zq [F3 C4]q' zh | zq [F3 B3]q' zq [F3 B3]q' | zq [E3 C4]q' zq [E3 C4]q' | zq [A3 C4]q' zq [F3 C4]q' | zq [G3 C4]q' zh | zq [G3 C#4]q' zq [G3 C#4]q' |
+p2: p | Ab2e3 Eb3e3 C4e3 Ab3e3 Eb3e3 C4e3 Ab3h | C3e3 Ab3e3 Eb4e3 C4e3 Ab3e3 Eb3e3 Ab3h | F2e3 C3e3 Ab3e3 Eb4e3 Ab3e3 C3e3 F3h | Db3e3 Ab3e3 F4e3 Db4e3 Ab3e3 F3e3 Ab3h | [G2 D3]h zh | [G2 F3]h zh | zq [E3 G3]q' zh |
+p2: p | zq [F3 C4]q' zq [F3 Ab3]q' | zq [G3 C4]q' zh | zq [F3 A3]q' zq [F3 B3]q' | zq [E3 C4]q' zq [E3 C4]q' | [G3 B3]q' zh. |
+b: mp | C2q. G2e C3q' G2q' | C2q. G2e C2q' zq | E2q. B2e D2q' A2q' | D2q. A2e F2q' D2q' | G2q. D2e B1q' G1q' | A1q. E2e A2q' E2q' | F2q. C2e F2q' A2q' | E2q. G2e C3q' zq | A2q. E2e C#2q' A1q' |
+b: mp | Ab1h Eb2h | C2h Ab2h | F2h C2h | Db2h Ab2q Ab2q | G2q' zq G2q' zq | G2q' G2q' G2q' G1q' | f C2q.> G2e C3q' zq |
+b: mf | F2q. C2e F2q' Ab2q' | G2q. E2e C2q' zq | D2q. A2e G2q' B1q' | C2q. G2e C2q' E2q' | G1q'> zh. |

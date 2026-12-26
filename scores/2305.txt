@@ -1,0 +1,19 @@
+# idea: five pins hold a bar of five beats; every pin that comes out takes one beat of the accompaniment with it, until nothing holds and the hair falls
+# plan: 0 five dry beats; 5 first pin, cello tune, four beats left; 14 second, piano has the tune, three left; 23 third, E flat, two left; 32 fourth, A flat minor, one left; 41.1 the fifth: C major, no beat is dry any more, everything falls in waves; 54.6 three short notes
+# tune: a limping turn around one note, a leap of a sixth, and a slow way back; every verse leaps to a new height
+key C minor
+meter 5/4
+tempo 133
+start 0.5
+hit 5.0 = 3.1
+hit 41.1 = 19.1
+chords: | Cm | Cm | Cm | Gm7 | Dm7b5 | Cm | Ab | Cm/G | Fm | G7 | Eb | Bb/D | Db | Ab/C | Abm/Cb | Eb/Bb | Adim7 | G7 | C | F | Fm6/Ab | C/E | Ab | G7 | C |
+s: mf | Z2 | ( G3q. Ab3e G3q Eb4h ) | ( D4q. C4e Bb3q G3h ) | ( G3q. Ab3e G3q F4h ) | ( Eb4q. D4e C4q ) zh | Z | zh. p ( G3q C4q ) | ( Ab3h. F3h ) | ( G3q. F3e D3q ) zh |
+s: mf | ( Bb3q. C4e Bb3q G4h ) | ( F4q. Eb4e D4q Bb3h ) | ( Ab3q. Bb3e Ab3q F4h ) | ( Eb4q. Db4e C4q ) zh | p ( B3h. Eb4h ) | ( Bb3h. G3h ) | cresc ( A3q. Bb3e C4q Eb4h ) | ( D4q. Eb4e F4q B3h ) |
+s: f | ( G3q. A3e G3q E4h ) | ( F4h A4q. G4e C4q ) | ( Ab4q. G4e F4q D4h ) | dim ( E4h. ) zq G3q | mp ( Ab3q. Bb3e C4q Eb4h ) | ( D4q. C4e B3q ) zh | p C4h. zh |
+p: p | Z | zh. ( G5e Ab5e G5e Eb5e ) | C5q zh zh | zh. ( D5e Eb5e D5e Bb4e ) | Z | zh. ( G5e Ab5e G5e Eb5e ) | mf ( C5q. Db5e C5q Ab5h ) | ( G5q. F5e Eb5q C5h ) | ( C5q. Db5e C5q C6h ) | ( B5q. Ab5e G5q ) zh |
+p: p | Z | zh. ( F5e G5e F5e D5e ) | Z | zh. ( C5e Db5e C5e Ab4e ) | mf ( Eb5q. E5e Eb5q B5h ) | ( Bb5q. Ab5e G5q Eb5h ) | cresc ( Gb5q. F5e Eb5q C6h ) | ( B5e G5e F5e D5e ) B4q zh |
+p: mp | ( C6e G5e E5e D5e C5e G4e E5e D5e C5e G4e ) | ( C6e A5e F5e E5e C5e A4e ) zh | ( D6e Ab5e F5e D5e Ab4e F5e D5e Ab4e ) zq | ( C6e G5e E5e C5e ) zq zh | p zh. ( C5e Db5e C5e Ab4e ) | Z | mp zq E5q' G5q' C5q' zq |
+# the pins: five, four, three, two, one, none
+p2: p | C3q' G3q' C4q' G3q' Eb3q' | C3q' G3q' C4q' Eb4q' G3q' | C3q' G3q' C4q' Eb4q' zq | G2q' D3q' Bb3q' D3q' zq | D3q' Ab3q' C4q' Ab3q' zq | C3q' G3q' Eb3q' G3q' zq | Ab2q' zq C4q' Eb3q' zq | G2q' zq C4q' Eb3q' zq | F2q' zq Ab3q' C3q' zq | G2q' zq F3q' B3q' zq |
+p2: p | Eb2q' zq Bb3q' zh | D3q' zq Bb3q' zh | Db3q' zq Ab3q' zh | C3q' zq Ab3q' zh | B2q' zh zh | Bb2q' zh zh | A2q' zh zh | G2q' zh zh | mp [C2 G2]h. G2h | F2h. C3h | Ab2h. F2h | E2h. C3h | p Ab2h. Eb3h | G2h. D3h | [C2 G2]h. zh |

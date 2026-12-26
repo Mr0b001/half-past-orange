@@ -1,0 +1,27 @@
+# idea: a waltz that always misses its last note, and each time it does, something deep down licks its lips; when the clasp falls, the drain dances with it to the very same tune
+# plan: 0 piano waltz, B major; 8.5 and 14 the home note is missing, the bells click beside it, the bassoon hopes from below; 17.4 closed; 20 the earring swings alone; 27.2 it falls, bounces quicker and quicker; 30 G major, round the sink: bassoon has the waltz, greedy; 39.4 it wobbles on the rim, no one breathes; 43.5 the first tune, trembling; 50 the hole again; 51.5 the note; the drain swallows nothing
+# tune: two reaching steps and a sixth that trembles once round itself; three steps home, and home is not there
+key C major
+transpose -1
+meter 3/4
+tempo 128
+start 0.5
+hit 27.2 = 20.1
+hit 39.4 = 29.1
+hit 51.5 = 38.1
+chords: | C | C | C/E | G7 | Dm7 | G7 | N | C | Am | D7 | N | G7 | C | C | Am | F | Dm7 | G7 | G7 | N | N | Ab | Ab | Gb | Ebm | Ab7 | Db | N | N | N | G7 | C | C/E | G7 | Dm7 | G7 | N | C | F | G7 | C |
+p: mf | Z | zq ( G4q A4q | E5h D#5e E5e | D5q ) ( A4q B4q | F5h E5e F5e | E5q D5q ) B4q'> | Z | zq ( G4q A4q | E5q. F5e G5q | A5q F#5q ) C#5q'> | Z | ( D5q F5q B5q | C6h. ) |
+p: mf | ( G5q. E5e C5q | E5h D5e C5e | A4q. C5e F5q | A5h ) zq | dim ( B4q D5q F5q | F5e D5e ) zh | f ( C6s A5s F5s D5s B4s G4s D4s B3s ) zq | Z |
+p: p | zq [Eb4 Ab4]q' [Eb4 Ab4]q' | zq [C4 Eb4]q' [C4 Eb4]q' | zq [Db4 Gb4]q' [Db4 Gb4]q' | zq [Eb4 Gb4]q' zq | zq [Eb4 Gb4]q' zq | zq [Db4 F4]q' zq | Z | Z2 | pp zq [B3 F4]h |
+p: pp | zq ( G4q A4q | E5h D#5e E5e | cresc D5q ) ( A4q B4q | F5h E5e F5e | mp E5q D5q ) B4q' | Z | mf [E4 G4 C5]h. | ( E5q. F5e A5q | G5q E5q B4q | [E4 G4 C5]q' ) zh |
+p2: p | C2q G2q E3q | C3q [E3 G3]q' [E3 G3]q' | E2q [E3 G3]q' zq | G2q [F3 B3]q' [F3 B3]q' | D2q [F3 A3]q' [F3 A3]q' | G2q [F3 B3]q' zq | Z | C2q [E3 G3]q' [E3 G3]q' | A2q [E3 C4]q' zq | D2q [F#3 C4]q' [F#3 C4]q' | Z | G2q D3q F3q | mp C3q G3q C4q |
+p2: p | C2h G2q | A2q E3q C4q | F2q C3q A3q | D2q A2h | G2q D3q B3q | [G2 F3]q' zh | f [G1 D2]q'> zh | Z |
+p2: p | Ab1q zh | Ab2q zq Eb2q | Gb2q zq Db2q | Eb2q zq Bb1q | Ab1q zq Eb2q | Db2q zh | Z | Z2 | pp G1h. |
+p2: pp | C3q [E3 G3]q' zq | E2q [E3 G3]q' zq | G2q [F3 B3]q' [F3 B3]q' | D2q [F3 A3]q' zq | G2q [F3 B3]q' zq | Z | mf C2q G2q E3q | F2q C3q A3q | G2q D3q F3q | [C2 G2]q' zh |
+g: mp | Z2 | Z4 | zq C#6e' D6e' zq | Z2 | Z | zq Eb6e' C#6e' zq | Z | ze E6e' G6e' C6e' zq |
+g: p | Z | zh E6e' C6e' | Z | zh F6e' D6e' | Z | zq G6e' F6e' ze G6e' | mf zq ze G6e' zq | E6e' zq C6e' ze A5e' | ze G5e' ze G5e' G5e' G5e' |
+g: mp | zq C6e' Eb6e' C6e' ze | zq Db6e' Bb5e' zq | zq Bb5e' Eb6e' Bb5e' ze | zq C6e' Gb5e' zq | zh Ab5e' F5e' | zq B5e' C6e' zq | p B5q' C6q' B5q' | C6q' zh | Z |
+g: p | Z4 | Z | Z | mp ze E6e' G6e' C6e' zq | Z | zq F6e' D6e' zq | C6q' zh |
+r: p | Z6 | ( G2h Ab2q ) | G2q' zh | Z | Z | ( F#2h G2q ) | G2q' zh | mp zq ( E3q D#3q | D3h ) zq | Z | zh ( C3q | F3h E3q | D3h. ) | cresc zq ( Ab2h | mf G2q' ) zh | Z |
+r: mf | zq ( Eb3q F3q | C4h B3e C4e | Bb3q ) ( F3q Gb3q | cresc Db4h C4e Db4e | f C4q Bb3q ) Gb3q'> | ( Ab3q. F3e Db3q | dim G2h. ) | Z | Z | Z |
+r: pp | Z5 | mp ( G2h Ab2q | mf G2q' ) zq ( E3q | Eb3h D3q | dim Db3q B2q G2q | C2q' ) zh |

@@ -1,0 +1,29 @@
+# idea: one waltz is good evening for five and good morning for one: the owl yawns the supper tune at half speed, and only in the air does he catch up with it
+# plan: 0 flute lays the table; 8 the alarm, two notes that quarrel; 13 bassoon, the same tune twice as slow, the flute still chewing between his notes; 25 coffee: D major, piano in the tenor, the two find each other; 38 he goes to the edge, B flat seven, everybody stops eating; 47 he flies: tune, descant and waves; 55 major
+# tune: long, a half step under it, long again, then two hops down
+key D minor
+meter 3/4
+tempo 132
+start 0.5
+hit 13.0 = 10.1
+hit 47.0 = 35.1
+chords: | Dm | Dm | A7/E | A7 | Dm/F | Gm | A7 | Dm | N | Dm | Dm/C | Bb | Dm/A | Gm | Gm/Bb | A7/E | A7 | A7 | D | D/C# | Bm | Em7 | A7 | F#m | B7/D# | Em7 | Gm6 | D/A | Bb7 | Bb7/D | Em7b5 | A7/C# | A7 | A7 | Dm | Dm/F | Gm | A7 | Bb | A7 | D |
+f: mf | ( A5q. G#5e A5q ) | F5q' D5q' zq | ( G5q. F#5e G5q ) | E5q' C#5q' zq | ( F5e G5e A5q D6q ) | ( Bb5q. A5e G5q ) | ( F5q E5q C#5q ) | D5q' zh | Z |
+f: p | Z2 | Z | zq F5q' D5q' | Z2 | zh ( D5q | E5q' ) C#5q' zq | zq ( E5e F5e G5e E5e |
+f: p | F#5q' ) zh | Z2 | Z | mp zq ( E5q G5q | F#5q. E#5e F#5q ) | ( D#5q A5q F#5q ) | ( G5q. F#5e E5q | Bb5h G5q | F#5h E5q ) |
+f: p | Z | zq F5q' D5q' | Z | zq G5q' E5q' | Z | Z |
+f: f | ( F5h. | A5q. G#5e A5q ) | ( D5h. | G5q. F#5e G5q ) | ( F5e Eb5e D5q F5q | mf E5q. G5e C#5q ) | D5q' zh |
+r: mf | Z8 | Z | ( A3h. | G#3q A3h | F3h. | D3h ) zq | ( G3h. | F#3q G3h | E3h. | C#3h ) zq | Z |
+r: mp | Z4 | ( A3q. G#3e A3q ) | ( C#4h A3q ) | ( B3q. A#3e B3q ) | ( G3h B3q | D4q. C#4e Bb3q | A3h C#3q ) |
+r: mp | ( F3q. E3e F3q ) | D3q' Bb2q' zq | ( G3q. F#3e G3q ) | E3q' C#3q' zq | cresc ( A3q. G#3e A3q_ | A3h. ) |
+r: f | ( A3q. G#3e A3q | F4h D4q ) | ( G3q. F#3e G3q | E4h C#4q ) | ( F3e G3e Bb3q D4q | mf C#4q. Bb3e A3q ) | D3q' zh |
+p: p | zq [F4 A4]q' [F4 A4]q' | zh [F4 A4]q' | zq [E4 G4]q' [E4 G4]q' | zq zq [C#4 G4]q' | zq [F4 A4]q' zq | zq [D4 Bb4]q' [D4 Bb4]q' | zq [C#4 G4]q' zq | mf zq Bb5e' A5e' Bb5e' A5e' | Bb5e' A5e' zq Bb5e' A5e' |
+p: p | zq [D4 F4]h | Z | zq [D4 F4]h | zq zq A4q' | zq [D4 Bb4]h | Z | zq [C#4 G4]h | zq zq G4q' | Z |
+p: mf | ( F#4q. E#4e F#4q | A4h F#4q ) | ( D4q. C#4e D4q | B4q A4q G4q ) | p zq [C#4 E4]h | zq C#4q E4q | zq [F#4 A4]q' [D#4 A4]q' | zq [E4 G4]h | zq E4q G4q | zq [F#4 A4]q' [E4 G4]q' |
+p: p | zq [D4 Ab4]q' [D4 Ab4]q' | Z | zq [D4 Bb4]q' [D4 Bb4]q' | Z | zq [E4 G4]q' [E4 G4]q' | Z |
+p: mf | ze A4e D5e F5e D5e A4e | F4e A4e D5q zq | ze Bb4e D5e G5e D5e Bb4e | E4e A4e C#5q zq | ze F4e Bb4e D5q. | [E4 G4]q' zh | [F#4 A4]q' zh |
+p2: p | D3q' zh | D3q' zh | E3q' zh | A2q' zq C#3q' | F3q' zh | G2q' zh | A2q' zq A2q' | D3q' zh | Z |
+p2: p | D2h A2q | C3h. | Bb2h F2q | A2h. | G2h D3q | Bb2h. | E3h A2q | A2h. | A2q B2q C#3q |
+p2: p | D3q A3h | C#3q A3h | B2q F#3h | E3h. | A2h. | F#2q C#3h | D#3h. | E3q B3h | Bb2q G3h | A2h A2q |
+p2: p | Bb2h. | D3h. | E3h Bb2q | C#3h. | A2h A2q | A2h. |
+p2: mf | D2q A2q F3q | F2q D3h | G2q D3q Bb3q | A2q E3h | Bb2q F3h | A2q' zq A1q' | D2q' zh |

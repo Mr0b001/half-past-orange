@@ -1,0 +1,30 @@
+# idea: the shadow runs the same tune, an octave lower, until it finds that one can also sit down; it takes the tram, sings the tune at half the speed and still has the last bar before him
+# plan: 0 flute the runner, bassoon his shadow in exact octaves, plucked bass the feet, A minor; 9 the shadow is an eighth late; 17 it drags, 19.5 sits down with a sigh; 21 he runs on alone; 25 a tram bell; 27 C major, piano on rails, the shadow at ease, he pants behind; 36 A flat, a tunnel; 44 the stop: it waits, quiet, he comes with his tired tune; 52 it sings his last bar before him; 54.5 together, three short notes
+# tune: two quick feet and a stamp, a gap, three quick feet down
+key A minor
+meter 4/4
+tempo 116
+start 0.5
+hit 17.0 = 9.1
+hit 27.0 = 14.1
+hit 44.0 = 22.1
+ped half
+chords: | Am | Am E7 | Am C | Dm E7 | Am | C E7 | Dm G7 | C Am | Am | Dm E7 | Am | F E7 | G7 | C | F G7 | C A7 | Dm7 G7 | Ab | Db Bb7 | C/G | F G7 | Am | Dm | Am | Dm E7 | Bb E7 | Am |
+f: f | A4e' C5e' E5q'> ze D5e' C5e' B4e' | C5e' A4e' ze E5e' B4q' zq | A4e' C5e' E5q'> ze G5e' F5e' E5e' | ( D5q. C5e B4q' ) zq | C5e' E5e' A5q'> ze G5e' E5e' D5e' | E5e' C5e' ze D5e' B4q' zq | F5e' D5e' ( B4q. C5e ) D5e' F5e' | ( E5q. C5e A4q' ) zq |
+f: f | A4e' C5e' E5q'> ze D5e' C5e' B4e' | ( D5q. F5e E5q' ) zq | C5e' E5e' A5q'> ze G5e' E5e' C5e' | ( A5q. F5e ) E5q' zq | ze F5e' D5e' ze B4e' ze zq |
+f: p | zh. G5e' G5e' | ze A5e' zq zh | zh. G5e' G5e' | zq. F5e' D5e' ze B4e' ze | zh. Eb5e' Eb5e' | ze F5e' Ab5e' ze zh | mp C5e' E5e' G5q' ze F5e' E5e' D5e' | zq. A5e' G5e' ze D5e' ze |
+f: mp | Z | mf A4e' D5e' F5q'> zq E5e' D5e' | C5e' A4e' zq E5q' zq | A4e' ze D5e' ze ( B4q. G#4e | A4e' ) ze zq zh | zq A4e' ze C5e' ze A4e' ze |
+r: p | A3e' C4e' E4q' ze D4e' C4e' B3e' | C4e' A3e' ze E4e' B3q' zq | A3e' C4e' E4q' ze G4e' F4e' E4e' | ( D4q. C4e B3q' ) zq | ze A3e' C4e' E4q' ze C4e' B3e' | ze G3e' E3e' ze G#3e' B3e' zq | ze A3e' F3e' ( D3q. B2e ) ze | ze ( E3q. C3e A2q' ) ze |
+r: mp | zh A3e' C4e' E4q'> | zq ( F3q. E3e C3e. A2s | E2q'> ) zq zh | Z | Z |
+r: mf | ( C3e E3e G3q._ G3e ) F3e' E3e' | ( F3q. A3e G3q' ) zq | ( C3e E3e G3q. ) C4e' ( B3e A3e | A3q. G3e F3q' ) zq | ( Ab2e C3e Eb3q. ) Ab3e' ( G3e F3e | F3q. Eb3e D3q' ) zq | zh. ( E3e G3e | C4q. A3e G3q' ) zq |
+r: p | zh ( E3e D3e C3q' ) | Z | zq. ze zq. C3e' | F3e' ze zq zh | mf D4e' Bb3e' ( G#3q. A3e ) B3e' D4e' | pp A3q' C4e' ze E4e' ze A3e' ze |
+b: p | A2q' E2q' C3q' E2q' | A2q' C3q' G#2q' E2q' | A2q' E2q' C3q' G2q' | D3q' A2q' E2q' G#2q' | A2q' E2q' C3q' A2q' | C3q' G2q' E2q' B2q' | D3q' A2q' G2q' B2q' | C3q' G2q' A2q' zq |
+b: mp | A2q' E2q' C3q' E2q' | D2q' F2q' E2q' zq | A2q' C3q' E3q' A2q' | F2q' A2q' E2q' G#2q' | p G2q' zq D2q' zq |
+b: mp | C2q.> C2e' G2q' zq | F2q. F2e' G2q' B2q' | C3q. G2e' A2q' C#3q' | D3q. A2e' G2q' D2q' | Ab2q. Ab1e' Eb2q' zq | Db2q. F2e' Bb2q' D2q' | G2q. C3e' G2q' E2q' | F2q. A2e' G2q' G1q' |
+b: p | A1q' zh. | D2q' zq A2q' zq | A2q' zq E2q' zq | D2q' zq E2q' zq | Bb1q' zq E2q' zq | A1q' zq zh |
+p: p | zq [C4 E4]e' ze zq ze [C4 E4]e' | zh ze [D4 G#4]e' zq | zq [C4 E4]e' ze zq [C4 G4]e' ze | zh. ( G#4s B4s D5e' ) | zq [C4 E4]e' ze ze [C4 E4]e' zq | zh ze [D4 G#4]e' ze [D4 G#4]e' | zq [D4 A4]e' ze zq [D4 G4]e' ze | zh. ( E5s C5s A4e' ) |
+p: p | zq [C4 E4]e' ze zh | zq [D4 A4]e' ze zq [D4 G#4]e' ze | zq [E4 A4]e' ze ze [C4 E4]e' zq | zq [C4 A4]e' ze ze [D4 G#4]e' ze [D4 G#4]e' | cresc ze [F4 B4]e' [F4 B4]e' ze [F4 B4]e' [F4 B4]e' ze [F4 B4]e' |
+p: p | ( G5s E5s C5e' ) [E4 G4]e' ze ( G5s E5s C5e' ) [E4 G4]e' [E4 G4]e' | ( A5s F5s C5e' ) [F4 A4]e' ze [F4 B4]e' [F4 B4]e' ze ( D5s F5s | G5e' ) ze ( E5s C5s G4e' ) ze [G4 C#5]e' [G4 C#5]e' ze | ( F5s D5s A4e' ) [F4 C5]e' ze ( D5s B4s G4e' ) ze [F4 B4]e' | pp ( C6s Ab5s Eb5e' ) [C5 Eb5]e' ze zq ( Ab5s Eb5s C5e' ) | ( Db6s Ab5s F5e' ) [Ab4 F5]e' ze [Ab4 D5]e' [Ab4 D5]e' ze [F4 D5]e' | p ze [E4 G4]e' ze [E4 G4]e' zq [E4 G4]e' ze | zq [F4 A4]e' ze dim [F4 B4]e' ze [F4 B4]e' ze |
+p: pp | [E4 A4 C5]h* zh | zq [D4 F4]e' ze zh | zh [C4 E4]e' ze zq | zq [D4 F4]e' ze zq [D4 E4]e' ze | zq [D4 F4]e' ze zq [D4 G#4]e' ze | [C4 E4]e' ze zq zh |
+g: p | Z12 | zq A6e' E6e' zh | Z7 | zh. A6e' E6e' | Z6 |
+# heard: a runner and his shadow keep step, the shadow sits down, rides the tram, and hums his last bar before he arrives

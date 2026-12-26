@@ -1,0 +1,32 @@
+# idea: three gates, a number and a wheel, all for a tango that is only an appetite: he opens the box, sings one line in B major to the sandwich, and locks it up again
+# plan: 0 bassoon tango on tiptoe, B minor, flute lifts a gate after each line; 14.4 the number, nine keys; 20.2 the wheel groans round, 28 the round door opens: G major; 37.6 the lid: the tune as a tender song, flute, B major; 43.8 shut, tango again; 51 one longing look back; 53.3 the gates fall, three soft thuds; he still listens
+# tune: a sly look left, a stamp, a look right and stop
+key B minor
+meter 4/4
+tempo 112
+start 0.4
+hit 14.4 = 8.1
+hit 20.2 = 11.1
+hit 28.0 = 15.1
+hit 37.6 = 19.1
+hit 43.8 = 22.1
+hit 53.3 = 27.1
+hit 55.1 = 28.1
+ped half
+chords: | Bm | F#7/A# | F#7 | Bm | Em | A7 D | C7 F#7 | N | N | Bm | Bm/D | Em | C#m7b5 | F#7 | G | Em7 | C | F#7 | B | G#m7 E | C#m7 F#7 | Bm | F#7/A# | Em | C7 F#7 | B | N | N |
+r: mf | ( F#3s G3s F#3e ) B3q'> ( A#3e B3e ) D4q' | ( C#4e. B3s A#3e ) F#3e' zh | ( F#3s G3s F#3e ) C#4q'> ( B3e C#4e ) E4q' | ( D4e. C#4s B3e ) F#3e' zh | ( B3s C#4s B3e ) E4q'> ( D4e C#4e ) B3q' | ( A3e. B3s C#4e ) D4e' zh | ( G3e F#3e E3e ) C#3e' F#2q' zq |
+r: p | zh zq ( F#2e G2e | F#2e' ) ze zq ( F#2e G2e ) F#2e' ze | zh ze ( F#3s G3s ) F#3q' | mp ( B2q. D3e ) F#3q' zq | ( B2q. E3e ) G3q' zq | ( C#3q. E3e ) B3q' zq | ( F#3e E3e C#3e ) A#2e' F#2e' F#2e' zq |
+r: p | Z | zh ( G3s A3s G3e ) B3e' ze | ( E3s F#3s E3e ) G3q' ze E3e' zq | zq ( F#3s G3s F#3e ) A#3q' zq | Z | zh zq ( B2e D#3e | E3q' ) zq ( C#3e E3e ) F#3e' ze |
+r: mf | ze ( F#3s G3s F#3e ) B3e'> ( A#3e B3e ) D4q' | ( C#4e. B3s A#3e ) F#3e' zh | ( B3s C#4s B3e ) E4q'> ( D4e C#4e ) B3q' | dim ( G3e F#3e E3e ) C#3e' F#2q' zq | p zh zq ze F#2e' | B2e' ze zq zh | pp zq ( F#3s G3s F#3e ) zh |
+f: mp | Z | zh ( F#4s A#4s C#5s E5s ) F#5e' ze | Z | zh ( F#4s B4s D5s F#5s ) B5e' ze | Z | zh ( A4s D5s F#5s A5s ) D6e' ze | Z | Z | Z | Z | Z | zh zq ze B5e' | Z | zh zq ( A#5e B5e ) |
+f: mp | ( D5q. B4e G5q ) zq | ( E5q. D5e B4q ) ze D5e' | ( E5q. G5e E5q ) C5q' | ( C#5q. A#4e ) F#4q' zq | mf ( F#4s G#4s F#4e B4q. ) A#4e ( B4e D#5e | C#5e. B4s G#4e ) ( E5q. D#5e ) C#5e' | dim ( B4q. C#5e A#4q ) zq |
+f: p | Z | zh ( E5s C#5s A#4s F#4s ) E4e' ze | Z | zh zq ( A#4e C#5e ) | ze ( F#4s G#4s F#4e B4q. ) A#4e' B4e' | Z | Z |
+g: p | Z7 | F#5e' F#5e' B5q' D6q' B5e' F#5e' | zq B5e' D6e' ze F#6q' ze | B5s' D6s' B5e' zq zh | Z4 | zq D6e' G6e' zh | Z3 | zh D#6e' ze zq | Z8 | Z |
+p: mp | zq [D4 F#4]q' [D4 F#4]q' zq | zq [C#4 E4]q' zh | zq [A#3 E4]q' [A#3 E4]q' ze [A#3 E4]e' | zq [D4 F#4]q' zh | zq [B3 G4]q' [B3 G4]q' zq | zq [C#4 G4]q' zh | [Bb3 E4]q' zq [A#3 E4]q' zq |
+p: pp | zh zq [D4 G4]e' ze | zh [D4 F#4]e' ze [C#4 E4]e' ze | [B3 D4 F#4]q' zq zh | p zq ze ( D4e F#4q' ) zq | ze ( G4s E4s B3e ) ze zq [E4 G4]q' | cresc ze ( G4s E4s C#4e ) ze zh | [E4 A#4]e' [E4 A#4]e' zq [E4 C#5]e' ze zq |
+p: p | ~[B3 D4 G4]q ze ( D4e G4e B4e ) zq | zq ( G4e B4e D5q ) zq | ze ( G4e C5e ) ze ze ( G4e E4e ) ze | pp [E4 A#4]q' zq zh | ~[D#4 F#4]q ze ( B3e D#4e F#4e ) zq | ~[B3 D#4]q zq ( B3e E4e G#4e ) ze | ~[E4 G#4]q ze ( B3e C#4e E4e ) zq |
+p: mp | [D4 F#4]e' ze zq [D4 F#4]q' [D4 F#4]q' | zq [C#4 E4]q' zh | zq [B3 G4]q' ze [B3 G4]e' [B3 G4]q' | [Bb3 E4]q' zq [A#3 E4]q' zq | pp ~[D#4 F#4]h zh | Z | Z |
+p2: mp | B1q'> zq F#2q' zq | A#1q' zq F#2q' zq | F#2q'> zq C#3q' zq | B2q' zq F#2q' zq | E2q'> zq B2q' zq | A2q' zq zh | C2q' zq F#1q' zq | pp [F#1 F#2]h zh | Z | B1q' zq zq F#2q' |
+p2: p | ( D2e F#2e B2q ) zq D2q' | ( E2e G2e B2q ) zq E2q' | ( C#2e G2e B2q ) zq G2q' | mp [F#1 F#2]q' zq [F#1 F#2]e' ze zq | p ( G1q D2q B2h ) | ( E2q B2q G3q ) zq | ( C2q G2q E3q ) zq | [F#1 C#2]q' zq zh | ( B1q F#2q D#3q ) zq | ( G#1q D#2q ) ( E2q B2q ) | ( C#2q G#2q ) ( F#2q C#3q' ) |
+p2: mp | [B1 F#2]q'> zq F#2q' zq | A#1q' zq F#2q' zq | E2q'> zq B2q' G2q' | C2q' zq F#1q' zq | pp ( B1e F#2e D#3q ) zh | mp [B1 F#2]q' zq [G1 D2]q' zq | p [B0 F#1]h zh |
+# heard: a guard tiptoes through gates, keys and a wheel to one tender look into a box, and shuts it all again

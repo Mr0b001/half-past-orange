@@ -1,0 +1,22 @@
+# idea: he plays a tune of seven notes; then, on one breath, the same seven notes again, twelve bars long; everybody else dances under the rope and counts how many are left
+# plan: 0 hopping notes, bassoon as the saxophone, F minor swing; 5 the seven for the first time, quick; 10 again, with answers; 20.5 the seven in slow motion, each quieter: C, D flat, C, A flat, B flat, G, F; the bass plays the hopping tune, the harmony walks away under the note; 48.6 out: silence, a gasp in the piano; 51 the seven at full speed, but the seventh is only a puff
+# tune: hop, hop, a hole, a leap; and a tail of seven that goes up one step before it rolls downstairs
+key F minor
+meter 4/4
+tempo 100
+swing .62
+start 0.5
+ped half
+hit 20.5 = 9.1
+hit 48.6 = 21.1
+chords: | Fm | Db7 C7 | Fm | Bb7 C7 | Fm | Db7 C7 | Bbm7 Eb7 | Abmaj7 C7 | Fm | Dbmaj7 | Bbm7 | Gb7 | D7 | F7 | Db | Bdim7 | Gm7b5 | C7/E | C7 | Fm | N | Db7 C7 | Fm9 |
+r: mf | F3e' Ab3e' ze C4e'> ze Ab3e' F3q' | ( C4e Db4e C4e Ab3e Bb3e G3e ) F3q' | ze Ab3e' F3e' C4e'> zq ( Eb4e C4e | D4q' ) zq zh | F3e' Ab3e' ze C4e'> ze Ab3e' F3e' Ab3e' | ( C4e Db4e C4e Ab3e Bb3e G3e ) F3q' | ze Db4e' Bb3e' F3e' ( G3e Bb3e Db4q' ) | C4e' ( Ab3e G3q' ) zq ze ( B3e |
+r: mf | C4w_ | dim C4w | Db4w_ | Db4w | p C4w_ | C4w | Ab3w_ | Ab3w | pp Bb3w | G3w_ | G3h F3h_ | F3w ) | Z | mf ( C4e Db4e C4e Ab3e Bb3e G3e ) zq | pp ze F3e' zq zh |
+p: p | zq [Ab4 C5]e' ze zh | zh zq ze C5e' | zq [Ab4 C5]e' ze zh | mp ze F5e' D5e' Ab4e' ( Bb4e3 G4e3 E4e3 ) C4q' | p zq [Ab4 C5]e' ze zq [Ab4 C5]q' | zh zq ze C5e' | zq [Ab4 Db5]q' zq [G4 Db5]q' | mp ze G5e' Eb5e' C5e' ( Bb4e G4e E4q' ) |
+p: p | zq ze Ab4e' ze C5e' zq | zq [F4 Ab4]e' ze zq ze [F4 Ab4]e' | ze F5e' Db5e' Ab4e' zh | zq [E4 Bb4]e' ze zh | ze F#4e' A4e' zq D5e' ( F#5e D5e | Eb5q' ) zq zq [Eb4 A4]q' | zq [F4 Db5]q' zh | ze D5e' F5e' Ab5e' zh | zq [F4 Db5]q' zq [F4 Db5]e' ze | zq E5e' ze zq C5e' ze | zq Bb4e' ze zh | ze [Ab4 C5]e' zq zh |
+p: mf | zq ( F4t Ab4t B4t D5t F5t Ab5t B5t D6t ) F6q' zq | mp [F4 B4]q' zq [E4 Bb4]q' ze C5e' | pp zq ~[Eb4 Ab4 C5]h. |
+b: mp | F2q C2q F2q Ab2q | Db2q F2q C2q E2q | F2q C2q Ab2q F2q | Bb2q F2q C3q' C2q' | F2q C2q F2q Ab2q | Db2q F2q C2q E2q | Bb1q Db2q Eb2q G2q | Ab2q Eb2q C2q' zq |
+# the others, dancing under the rope
+b: mf | F2e' Ab2e' ze C3e'> ze Ab2e' F2q' | Db2e' F2e' ze Ab2e'> ze F2e' Db2q' | Bb1e' Db2e' ze F2e'> zq ( Ab2e F2e | Gb2q ) Bb2e' ze E2e' Gb2e' Db2q' | D2e' F#2e' ze A2e'> ze F#2e' D2q' | F2e' A2e' ze C3e'> ze A2e' Eb2q' | mp Db2q' ze Ab2e' zq F2q' | B1q' ze F2e' zq D2q' | G2q' zq Db2q' zq | E2q' zq C2q' zq | p C2q' zq G2q' zq | F2q' zq zh |
+b: mp | Z | Db2q' zq C2q' zq | p zq F1h. |
+# heard: a man holds a tune on a single breath while the band counts and dances, then he gasps and plays it all at once

@@ -1,0 +1,20 @@
+# idea: the cloud hums to himself and does not know that he is somebody's roof; when he turns over, the roof falls in, and they come back one by one because it was a good roof
+# plan: 0 light on water, slow five; 3 the flute hums, B dorian; the fish, plucked, walk on tiptoe only while he rests; 18 deeper: G minor, the hum lower, nearly asleep; 33 he holds his breath; 36.4 the roll: a wave down and up the piano, C major, fish in all directions; 39 only rings; 42 one fish, two, and the hum again, D major; 51.5 a small mouth tries a toe; a giggle; B major
+# tune: a long note that rocks once and sinks through a third into the water; the fish: three small steps and a look
+key B dorian
+meter 5/4
+tempo 100
+start 0.4
+hit 36.4 = 13.1
+hit 51.5 = 18.1
+ped half
+chords: | Bm9 | Bm9 | E/B | Bm7 | E7/B | G | A/G | Gm | Gm/F | Eb | Cm7/Eb | F#7 | C | N | D | G/D | Em7 | F#7 | B |
+f: mp | Z | ( F#5q. G#5e F#5q D5q B4q ) | ( C#5q. B4e G#4q' ) zq zq | ( F#5q. G#5e A5q F#5q D5q ) | ( E5h B4q' ) zq zq | mf zq ( B4e D5e G5q. F#5e D5q ) | ( E5q. C#5e A4q' ) zq zq | mp ( D5q. Eb5e D5q Bb4q G4q ) | ( A4q. Bb4e G4q' ) zq zq | ( G4q Bb4q Eb5q. D5e Bb4q ) | dim ( C5q. Bb4e G4q ) zq zq | pp zq ( A#4e C#5e E5h ) zq |
+f: mp | Z | Z | ( A5q. B5e A5q F#5q D5q ) | ( E5q. D5e B4q' ) zq zq | ( G5q. A5e G5q E5q B4q ) | p zq zq zq ( E5s' F#5s' A#5s' C#6s' ) A#5e' ze | ( F#5q. G#5e F#5q D#5q' ) zq |
+v: p | Z | Z | zh zq B4e' D5e' C#5e' ze | Z | zh ze G#4e' B4e' D5e' ze C#5e' | zq zh zq A4e' B4e' | zh C#5e' A4e' ze B4e' C#5q' | Z | zh zq Bb4e' D5e' C5e' ze | zq zq zh ze Eb4e' | zh ze G4e' ze C5e' Bb4q' | Z |
+v: mf | ze G4s' C5s' E5e' ze D5s' G5s' ze C6e' ze E5e' ze | p Z | zh zq ze F#4e' A4e' ze | zq zq zq B4e' D5e' C#5e' B4e' | zh ze G4e' B4e' D5e' ze B4e' | zq A#4e' A#4e' zq zh | zh zh D#5e' ze |
+p: pp | ( F#4e C#5e D5e F#5e ) zq ( C#5e A4e F#4q ) | zq ( D4e F#4e A4q ) zh | ( E4e G#4e B4e E5e ) zq zh | zq ( D4e F#4e A4e C#5e A4q ) zq | ( D4e G#4e B4q ) zq zh | p zq ( D4e G4e B4e G4e D4q ) zq | ( C#4e E4e A4e C#5e A4q ) zh | pp zq ( Bb3e D4e G4e D4e Bb3q ) zq | ( Bb3e D4e F4e Bb4e ) zq zh | zq zq ( G4e Eb4e Bb3q ) zq | ( Eb4e G4e C5q ) zq zh | [E4 A#4]h. zh |
+p: f | ( G5s E5s C5s G4s E4s C4s G3s C4s E4s G4s C5s E5s dim G5s C6s E6s G6s ) p E6q | pp zq G5e ze zq ( E5e G5e ) zq | p zq ( F#4e A4e D5e A4e F#4q ) zq | ( G4e B4e D5e G5e D5q ) zh | zq ( E4e G4e B4e D5e B4q ) zq | pp [E4 A#4]q zq zq zh | zq ( B3e D#4e F#4e B4e D#5h ) |
+p2: pp | B1q F#2q D3h zq | B1q F#2q D3q zh | B1q G#2q E3h zq | B1q F#2q zq D3q zq | B1q G#2q D3h zq | p G2q D3q zq B2q zq | G2q E3q A2q zh | pp G2q D3q zq Bb2q zq | F2q D3q Bb2h zq | Eb2q Bb2q zq G3q zq | Eb2q Bb2q C3h zq | F#2h. zh |
+p2: f | [C2 G2]h. p zh | pp zq zh C3h | p D2q A2q zq F#3q zq | D2q B2q G3h zq | E2q B2q zq G3q zq | pp F#2q zq zq zh | B1q F#2q zh zq |
+# heard: a man floats and hums, small feet tiptoe under him, one great splash, rings, and shyly everybody comes back; somebody tastes his toe

@@ -1,0 +1,27 @@
+# idea: the ferry has an old broad song that draws breath for exactly one beat after every line; the scooter knocks everywhere else, always in somebody's way, and at the end it jumps into that breath as if the song had been written round it
+# plan: 0 bassoon shanty, G major, the piano is the water; the flute buzzes into the middle of the lines; 19 cars, E minor, the piano has the song, short; 33.4 full: all stop, he measures the gap in B major, three soft steps and a space; 41 come on, come on: the flute dares, the dominant climbs; 47.4 it hops in: the song and in every breath the scooter; 54 ramp up
+# tune: an upbeat and four broad steps up, a rocking turn, a stop and one beat of air
+key G major
+transpose -1
+meter 4/4
+tempo 102
+start 0.5
+hit 33.4 = 15.1
+hit 47.4 = 21.1
+chords: | G | G | C G | Am7 D7 | Em D7 G G | G/B | C | A7/C# | D7 | Em | Am6/C | B7 | Em A7 | D7 | B | E/B | B | F#7/A# | Am7 | D7 | G | C G | Am7 D7 | Em7 A7/C# D7 D7 | G |
+r: mf | zh. D3q | ( G3q. A3e B3q D4q ) | ( E4q D4e B3e ) D4q' zq | ( C4q. B3e A3q C4q ) | ( B3q A3e F#3e ) G3q' zq | ( G3q. A3e B3q D4q ) | ( E4q G4e E4e ) D4q' zq | ( C#4q. B3e A3q E4q | D4q. C4e A3q' ) zq |
+r: p | ( G2h B2h | C3h. ) zq | ( D#3h F#3h | E3h ) C#3q' zq | D3q' zh. |
+r: p | Z | Z | Z | zh. C#3q' | ( C3h E3h | cresc F#3h. ) D3q |
+r: mf | ( G3q. A3e B3q D4q ) | ( E4q D4e B3e ) D4q' zq | ( C4q. B3e A3q C4q ) | p ( B3q G3e C#3e ) D3q' zq | G2h. zq |
+f: p | Z | zh ze ( B4s C5s D5e' ) ze | Z | zq ( F#5s G5s A5e' ) zh | zh ze ( B4s C5s D5e' ) ze | Z | ze ( G5s A5s B5e' ) ze zh | zh ( E5s F#5s G5e' ) ze E5e' | F#5q' zh. |
+f: mp | zh ze ( G5s A5s B5e' ) ze | zq C6e' ze zh | ( D#5s E5s F#5e' ) zq zh | zh. ( G5s F#5s E5e' ) | mf zq ( A5s B5s C6e' ) ( A5s B5s C6e' ) C6q'> |
+f: p | Z | zh zq ( G#4s A4s B4e' ) | Z | zh. ( E5s F#5s G5e' ) | ( E5q. D5e C5q ) ( E5s F#5s G5e' ) | cresc ( A5q. G5e F#5q E5q ) |
+f: mf | D5q' zq zh | zh. ( B5s C6s D6e' ) | E5q' zh. | p zh. ( D5s E5s F#5e' ) | G5q' zh. |
+p: p | ( D4e G4e B4e G4e D4e G4e ) zq | ( D4e G4e B4e G4e ) zh | ( E4e G4e C5e G4e D4e G4e B4e ) ze | ( E4e G4e C5e ) ze ( C4e F#4e A4e ) ze | [E4 G4]q' [C4 F#4]q' [B3 G4]q' zq | ( D4e G4e B4e D5e B4e G4e D4q ) | ( E4e G4e C5e E5e C5e G4e E4q ) | ( E4e G4e A4e C#5e A4e G4e E4q ) | ( D4e F#4e A4e C5e A4e F#4e ) zq |
+p: mf | B4q.' C5e' E5q' G5q' | ( A5q G5e E5e ) C5q' zq | B4q.' A4e' F#4q' D#4q' | ( E4q F#4e G4e ) A4q' zq | [F#4 C5]q' zq [F#4 C5]q'> zq |
+p: pp | [D#4 F#4 B4]h. zq | [E4 G#4]q' [E4 G#4]q' [E4 G#4]q' zq | [D#4 F#4]q' [D#4 F#4]q' [D#4 F#4]q' zq | [C#4 E4]q' [C#4 E4]q' [C#4 E4]q' zq | p ze C4e' zq ze [C4 G4]e' zq | cresc ze [C4 F#4]e' zq [C4 F#4]e' ze [C4 F#4 A4]q' |
+p: p | ( D4e G4e B4e D5e B4e G4e D4e B3e ) | ( E4e G4e C5e G4e ) [D4 G4 B4]q' zq | ( E4e G4e C5e E5e ) ( C5e A4e F#4e D4e ) | [D4 G4]q' [E4 G4]q' [C4 F#4]q' zq | ~[B3 D4 G4]h. zq |
+p2: p | G2h D2h | G2h. D3q | C2h G2q zq | A2h D2h | E2q' D2q' G2q' zq | B1h G2h | C2h. G2q | C#2h. A2q | D2h. zq |
+p2: mp | E2q' [G2 E3]q' B1q' [G2 E3]q' | C2q' [A2 E3]q' E2q' zq | B1q' [A2 D#3]q' F#2q' [A2 D#3]q' | E2q' B2q' A1q' zq | D2q' zq D2q'> zq |
+p2: pp | [B1 F#2]h. zq | B1q' B1q' B1q' zq | B1q' F#2q' B2q' zq | A#1q' F#2q' A#2q' zq | p A1h E2q zq | D2h A1q D2q |
+p2: mp | G1h D2h | C2h G2q' zq | A1h D2h | E2q' C#2q' D2q' zq | p [G1 D2]h. zq |

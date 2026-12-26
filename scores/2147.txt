@@ -1,0 +1,29 @@
+# idea: after every phrase the dog holds the one note that does not exist in this tango, the major third; the accordion corrects him, then gives in, and by the end the whole square plays in the dog's key
+# plan: 0 tango in G minor, accordion over the piano; 8.8 the dog: B natural, long; the accordion taps B flat, twice; 17 again, and it becomes G7; 19 both together; 28.2 the bellows stop; 30 the dog alone, G major, slow, he has known the song all along; 42.6 the coin: the tango in his key, in tenths; 51 one last B flat, politely; he waits; 53 B
+# tune: three steps up to a long leaning note, two short ones down, and a leap to the fifth
+key G minor
+meter 4/4
+tempo 116
+start 0.5
+hit 28.2 = 14.3
+hit 42.6 = 21.1
+ped beat
+chords: | Gm | Gm | Gm/F | Eb7 D7 | Gm | Gm | Cm | Am7b5 D7 | Gm G7 | Cm | F7 | Bb Eb | Am7b5 D7 | D7 | N | G | Em7 | C | Cm6 | G/D D7 | G | G7/F | C/E Cm6/Eb | G/D D7 | Eb | G | G |
+a: mf | zh ze D4e' G4e' A4e' | ( Bb4q.> A4e G4q' ) D5q' | ( D5q. C5e Bb4q' ) ze ( G4e | C#5q. Bb4e A4e' ) F#4e' ( A4e F#4e ) | G4q' zq ze Bb4e' Bb4q' |
+a: mf | ( Bb4q.> A4e G4q' ) D5q' | ( G5q. F5e Eb5q' ) ze ( D5e | C5q. ) ( Eb5e D5e' ) C5e' A4e' F#4e' | G4q' zq p [D4 F4]h |
+a: mf | ( G4e C5e Eb5q. D5e C5q ) | ( F4e A4e Eb5q. D5e C5q ) | ( D5q. F5e_ F5q Eb5q ) | cresc ( C5q. Eb5e D5e C5e A4e F#4e ) | dim A4h zh |
+a: p | Z5 | zh ze D4e' G4e' A4e' |
+a: mf | ( B4q.> A4e G4q' ) D5q' | ( D5q. C5e B4q' ) ze ( A4e | G4e C5e E5q Eb5q. C5e ) | ( B4q. D5e A4e' ) F#4e' ( A4e C5e ) | dim ( Bb4h. ) zq | zh pp ( B4h | [G4 B4]h ) zh |
+r: mf | Z4 | zq B3h.>* | Z | Z | Z | zq mf B3h.> | mp ( C4h. G3q | A3h. ) ( G3e A3e | Bb3q. C4e Bb3q G3q ) | ( C4h A3q F#3q ) | Z |
+r: p | zh B3h_ | ( B3q. A3e G3q D4q ) | ( D4q. C4e B3h ) | mp ( G3e A3e C4e E4e_ E4q. ) ze | ( Eb4q. G4e_ G4q Eb4q ) | p ( D4q. B3e A3h ) |
+r: mf | ( G3q.> F#3e D3q' ) B3q' | ( B3q. A3e G3q' ) ze ( F3e | E3e G3e C4q C4q. A3e ) | ( G3q. B3e F#3e' ) D3e' ( F#3e A3e ) | G3q' zh. | p ( B3w | B3h ) zh |
+p: p | ze [Bb3 D4]e' zq [Bb3 D4]q' zq | zq [Bb3 D4]e' ze ze [Bb3 D4]e' zq | zq [Bb3 D4]e' ze zq ( G4e F4e | [Db4 G4]q' ) zq zq [C4 F#4]q' | [Bb3 D4]q' zh. |
+p: p | zq [Bb3 D4]e' ze ze [Bb3 D4]e' zq | zq [C4 Eb4]e' ze ze [C4 Eb4]e' zq | zq [C4 Eb4]q' zq [C4 F#4]q' | [Bb3 D4]q' zh [B3 F4]q' |
+p: mp | ze [C4 G4]e' zq ze [C4 G4]e' zq | ze [C4 Eb4]e' zq ze [A3 Eb4]e' zq | ze [D4 F4]e' zq ze [Bb3 G4]e' zq | cresc ze [C4 Eb4]e' ze [C4 Eb4]e' ze [C4 F#4]e' ze [C4 F#4]e' | mf [C4 F#4]q'> zh. |
+p: pp | Z | zq ( G4q D5h ) | zq ( G4q B4h ) | zq ( G4q E5h ) | zq ( A4q C5h ) | ( D5q B4q C5h ) |
+p: mp | zq [B3 D4]e' ze ze [B3 D4]e' zq | zq [B3 F4]e' ze zq ( G4e F4e | E4q' ) zh [C4 Eb4]q' | zq [D4 G4]q' zq [C4 F#4]q' | p ~[Eb4 G4]w | pp ~[D4 G4]w | Z |
+p2: mp | G2q.> D3e_ D3q Bb2q' | G2q. D3e_ D3q Bb2q' | F2q. D3e_ D3q Bb2q' | Eb2q. Bb2e D2q' A2q' | G2q' zh. |
+p2: mp | G2q. D3e_ D3q Bb2q' | C3q. G2e_ G2q Eb2q' | A2q. Eb2e D2q' F#2q' | G2q' zq G2q' B2q' |
+p2: mp | C3q' G2q' C2q' Eb2q' | F2q' C3q' F2q' A2q' | Bb2q' F2q' Eb2q' G2q' | cresc A2q' Eb2q' D2q' F#2q' | mf [D2 A2]q'> zh. |
+p2: pp | Z | ( G2h D3h ) | ( E2h B2h ) | ( C2q G2q E3h ) | ( C2q G2q Eb3h ) | D2h. D2q' |
+p2: mp | G2q. D3e_ D3q B2q' | F2q. D3e_ D3q B2q' | E2q. C3e Eb2q. C3e | D2q' B2q' D2q' F#2q' | p [Eb2 Bb2]h zh | pp G2h D3h | p G2q' D2q' G1q' zq |

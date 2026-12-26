@@ -1,0 +1,25 @@
+# idea: he beats time for a town that has not hired him, and it answers one beat late every time; when at last they are together he cuts them off, and the town simply plays on
+# plan: 0 accordion alone with his march, C minor, a window answers late; 9 the houses join, 17 flute has the tune, he gives the upbeats; 25 E flat, the tram bows its long line in the left hand; 33 all together, the bass climbs by half steps; 43.6 cut! and after a breath the town goes on without him, C major, very soft; 49 the cardigan; the last bar, and one window late again
+# tune: a firm first beat, two quick steps to a long dotted lean, and a small turn that walks back down
+key C minor
+meter 4/4
+tempo 116
+start 0.5
+hit 43.6 = 22.1
+chords: | Cm | Cm | G7/B | G7 | Cm | Ab | Dm7b5 G7 | Cm | Cm | Fm | G7 | Cm C7 | Eb | Bb7/D | Cm7 | Gm | Ab | A7b5 | Eb/Bb | Bdim7 | Cm Ab7 G7 G7 | N | C | F | Fm6 G7 | C | C |
+a: mf | C4q' ( Eb4e F4e ) G4q.> F#4e | ( G4e Ab4e G4e F4e ) Eb4q' zq | D4q' ( F4e G4e ) Ab4q.> G4e | ( F4e Eb4e D4e C4e ) B3q' zq | C4q' ( Eb4e F4e ) G4q.> C5e | ( C5e B4e C5e D5e ) Eb5q' C5q' | ( Ab4q. F4e ) ( D4e F4e B3q' ) | C4q' G3q' C4q' zq |
+a: p | zh. ( G4e Bb4e | C5q' ) zh. | zh. ( B4e D5e | Eb5q' ) zh ( Bb4e C5e | mp Db5h.> C5q | Ab4h. ) ( Bb4e Ab4e | G4h. Eb4q | D4h. ) zq |
+a: mf | C4q' ( Eb4e F4e ) Ab4q.> G4e | cresc A3q' ( Eb4e F4e ) A4q.> Gb4e | Bb3q' ( Eb4e G4e ) Bb4q.> Ab4e | ( Ab4e F4e D4e F4e ) B4q' D5q' | f Eb5q'> C5q'> B4h> | Z |
+a: p | Z | Z | zh ( B3q. D4e | E4h. ) zq | Z |
+f: p | Z | zh. ( Eb5e C5e | G4q' ) zh. | zh. ( D5e F5e | Eb5q' ) zh. | zh. ( Eb5e C5e | D5q' ) zh. | zh. ( G4e B4e |
+f: mf | C5q' ) ( Eb5e F5e ) G5q.> F#5e | ( G5e Ab5e G5e F5e ) Eb5q' C5q' | D5q' ( F5e G5e ) Ab5q.> G5e | ( F5e Eb5e D5e C5e ) E5q' zq | Bb4q' ( Eb5e F5e ) G5q.> Eb5e | ( F5e G5e F5e D5e ) Bb4q' zq | C5q' ( Eb5e G5e ) Bb5q.> G5e | ( A5e Bb5e A5e G5e ) D5q' zq |
+f: mf | zq C5q' ( Eb5e F5e ) Ab5q> | cresc zq C5q' ( Eb5e G5e ) A5q> | zq Eb5q' ( G5e Ab5e ) Bb5q> | ( Ab5e F5e D5e F5e ) Ab5q' B5q' | f C6q'> Ab5q'> G5h> | Z |
+f: p | C5q' ( E5e F5e ) G5q. F#5e | ( G5e A5e G5e F5e ) E5q' C5q' | ( Ab5q. F5e ) ( D5e F5e B4q' ) | C5q' G4q' C5q' zq | zq pp ( E5e C5e G4h ) |
+p: p | Z | Z | Z | Z | zq [G3 Eb4]q' zq [G3 Eb4]q' | zq [Eb4 Ab4]q' zq [Eb4 Ab4]q' | zq [F3 C4]q' zq [F3 D4]q' | [Eb4 G4]q' zq [Eb4 G4]q' zq |
+p: p | zq [C4 G4]q' zq [C4 G4]q' | zq [C4 Ab4]q' zq [C4 F4]q' | zq [B3 F4]q' zq [B3 F4]q' | zq [Eb4 G4]q' zq [Bb3 E4]q' | ze ( G4e Bb4e G4e ) ze ( G4e Bb4e G4e ) | ze ( F4e Ab4e F4e ) ze ( F4e D4e Ab3e ) | ze ( Eb4e G4e Eb4e ) ze ( Eb4e G4e Eb4e ) | ze ( D4e G4e D4e ) Bb3q' zq |
+p: mf | zq [C5 Eb5]q' zq [C5 Eb5]q' | cresc zq [C5 Eb5]q' zq [A4 Eb5]q' | zq [Bb4 Eb5]q' zq [Bb4 G5]q' | zq [Ab4 D5]q' zq [B4 F5]q' | f [Eb4 G4 C5]q'> [Eb4 Gb4 C5]q'> [D4 F4 B4]h> | Z |
+p: pp | zq [E4 G4]q' zq [E4 G4]q' | zq [F4 A4]q' zq [F4 A4]q' | [D4 F4]q' zq [D4 F4]q' zq | zq [E4 G4]q' zq [E4 G4]q' | [E4 G4 C5]h. zq |
+p2: p | C2q' zh. | C3q' zq G2q' zq | B2q' zh. | G2q' zq G1q' zq | C2q' zq G2q' zq | Ab2q' zq C2q' zq | D2q' zq G2q' zq | C2q' G2q' C2q' zq |
+p2: p | C3q' zq G2q' zq | F2q' zq C3q' zq | G2q' zq D2q' zq | C2q' zq C3q' Bb2q' | mp ( Eb2h. G2q | D2h. F2q | C2h Eb2h | G2h. ) zq |
+p2: mf | Ab1h Ab2h | cresc A1h A2h | Bb1h Bb2h | B1h B2h | f [C2 C3]q'> [Ab1 Ab2]q'> [G1 G2]h> | pp Z |
+p2: pp | C2q' zq G2q' zq | F2q' zq C2q' zq | F2q' zq G2q' zq | C2q' zq G1q' zq | [C2 G2]h. zq |

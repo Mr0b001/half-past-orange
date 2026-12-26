@@ -1,0 +1,32 @@
+# idea: his song and the song of the stars are the same song at two speeds; they fit from the first lap, but he has headphones on
+# plan: 0 already rolling, piano and plucked bass, C dorian; every fourth bar he is in the air (5.4, 12.4, 19.1, 26, 33.1): bass silent, a star runs down the flute; 14 the bass has the riff; 19 flute, A flat, long and high, he only a pulse; 33 both songs at once; 45 the wheels slow down; 52.3 stop; 54 headphones off, C major: he hears it
+# tune: a hole on the beat, three quick steps up to the third, a hook; then late, a fourth higher, and rolling back; the stars sing it long
+key C dorian
+meter 4/4
+tempo 138
+start 0.4
+hit 5.4 = 4.1
+hit 19.1 = 12.1
+hit 33.1 = 20.1
+hit 52.3 = 31.1
+ped half
+chords: | Cm7 | F7 | Cm7 | Ab | Cm7 | F7 | Eb | G7 | Cm7 | F7 | Bb7 | Eb | Ab | Ab | Eb/G | Db | Fm7 | Bb7 | Ab | G7 | Cm7 | F7 | Cm7 | Ab | Fm7 | G7 | Cm | Fm7 | Db | G7 | N | C | C |
+p: mf | ze G4e' C5e' D5e' Eb5q' D5e' C5e' | ze F5q.> ( Eb5e D5e C5e' ) ze | ze G4e' C5e' D5e' ( Eb5e. D5s C5e Bb4e ) | [C5 C6]q'> zq zh |
+p: mf | ze G4e' C5e' D5e' Eb5q' G5e' F5e' | ze A5q.> ( G5e F5e Eb5e' ) ze | ze Bb4e' Eb5e' F5e' ( G5e. F5s Eb5e Bb4e ) | [D5 D6]q'> zq zh |
+p: p | zq [Eb4 Bb4]e' ze zq. [Eb4 Bb4]e' | zq [Eb4 A4]e' ze zh | zq [D4 Ab4]e' ze zq. [D4 Ab4]e' | mf [Eb5 Eb6]q'> zq zh |
+p: p | ze Eb4e Ab4e C5e zq Ab4e' ze | zq Eb4e Ab4e C5e' ze zq | ze Eb4e G4e Bb4e zq G4e' ze | mp [Db5 F5]q'> zq zh | p ze Eb4e Ab4e C5e zq Ab4e' ze | zq D4e Ab4e Bb4e' ze zq | cresc ze Eb4e' Ab4e' C5e' Eb5e' ze Ab4e' C5e' | mf [B4 B5]q'> zq zh |
+p: mf | ze G4e' C5e' D5e' Eb5q' D5e' C5e' | ze F5q.> ( Eb5e D5e C5e' ) ze | ze G4e' C5e' D5e' ( Eb5e. D5s C5e Bb4e ) | [C5 C6]q'> zq zh |
+p: mp | ze C5e' F5e' G5e' Ab5q' G5e' F5e' | ze D5q. ( C5e B4e G4e' ) ze | dim ze G4e' C5e' D5e' Eb5q' zq | p ze C5e' zq Eb5q' zq | ze Ab4e' zq zh | ze F4e' zq zq G4q' |
+p: pp | Z | ~[C4 E4 G4]h. zq | ze G4e' C5e' D5e' E5h |
+p2: p | zq [Eb3 Bb3]q' zq. [Eb3 Bb3]e' | zq [Eb3 A3]q' zq [Eb3 A3]q' | zq [Eb3 Bb3]q' zq. [Eb3 Bb3]e' | Z | zq [Eb3 Bb3]q' zh | zq [Eb3 A3]q' zq. [Eb3 A3]e' | zq [G3 Bb3]q' zh | Z | Z4 |
+p2: p | zq [Eb3 C4]q' zh | zq [Eb3 C4]q' zq. [Eb3 C4]e' | zq [Eb3 Bb3]q' zh | Z | zq [Eb3 Ab3]q' zh | zq [D3 Ab3]q' zq. [D3 Ab3]e' | zq [Eb3 C4]q' zq [Eb3 C4]q' | Z |
+p2: p | zq [Eb3 Bb3]q' zh | zq [Eb3 A3]q' zq. [Eb3 A3]e' | zq [Eb3 Bb3]q' zh | Z | zq [Eb3 Ab3]q' zh | zq [F3 B3]q' zq. [F3 B3]e' | zq [Eb3 G3]q' zh | zq [Eb3 Ab3]q' zh | zq. [F3 Ab3]e' zh | Z | Z | pp [C2 G2]h. zq | Z |
+b: mp | C2q' ze C2e' G2q' Bb2q' | F2q' ze F2e' C3q' A2q' | C2q' ze G2e' Bb2q' G2q' | Z | C2q' ze C2e' G2q' Bb2q' | F2q' ze C3e' A2q' F2q' | Eb2q' ze Eb2e' Bb2q' G2q' | Z |
+b: f | ze G2e' C3e' D3e' Eb3q' D3e' C3e' | ze F3q.> ( Eb3e D3e C3e' ) ze | ze F2e' Bb2e' C3e' ( D3e. C3s Bb2e Ab2e ) | Z |
+b: mp | Ab2q' ze Eb2e' zq Ab2q' | F2q' zq Ab2q' ze Eb2e' | G2q' ze Eb2e' zq Bb2q' | Z | F2q' ze C2e' zq F2q' | Bb2q' zq F2q' ze D2e' | Ab2q' ze Ab2e' Bb2q' C3q' | Z |
+b: mp | C2q' ze C2e' G2q' Bb2q' | F2q' ze F2e' C3q' A2q' | C2q' ze G2e' Bb2q' G2q' | Z | F2q' ze F2e' C3q' Ab2q' | G2q' ze D2e' B1q' G2q' | C2q' zq G2q' zq | F2q' zh. | Db2q' zh. | G1q' zh. | p C2q' zh. | Z2 |
+f: mp | Z3 | zq ( Eb6e C6e Ab5e Eb5e' ) zq | Z3 | zq ( D6e B5e G5e F5e' ) zq |
+f: p | zh ( G5q. F5e | Eb5q. C5e A4q' ) zq | zh ( F5q. Ab5e | mp Bb5h. ) zq |
+f: mf | ( C6q. Bb5e Ab5q Eb5q | F5q. G5e Ab5q' ) zq | zq ( Bb5q G5q. Eb5e | F5h Ab5q' ) zq | ( Ab5q. G5e F5q C5q | D5q. Eb5e F5q Bb5q | C6h. ) zq | zq ( D6e B5e G5e F5e' ) zq |
+f: mf | ( G5q. F5e Eb5q Bb4q | C5q. D5e Eb5q A5q | G5h. ) zq | ( C6q. Bb5e Ab5q Eb5q | F5q. G5e Ab5q C6q | B5h G5q' ) zq | zq mp ( G5q. F5e Eb5q | C5h ) zh | ( F5q. Eb5e Db5q' ) zq | p ( D5q. C5e B4q' ) zq | Z | ( G5q. F5e E5q C5q | G5h. ) zq |
+# heard: somebody rolls and jumps to his own song while a slower one crosses the sky; he stops, takes the headphones off, and it is the same

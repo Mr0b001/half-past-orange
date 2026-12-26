@@ -1,0 +1,12 @@
+# idea: the conversation has a rhythm of its own, short-short and a long look; when the voices no longer reach, the rhythm goes on alone in the hands
+# plan: 0 habanera on the road; 3 flute asks, piano answers over the bar line; 13 the road tilts, two chords only; 19 hands: two taps here, two taps there; 29 F minor, both sing at the same time without hearing it; 42 taps, nearer and nearer; 53 C major, one gesture for two
+# tune: two quick steps up onto a long leaning note, and a last word that drops; without the pitch only pa-pa remains
+key C minor
+meter 4/4
+tempo 92
+start 0.5
+hit 52.9 = 21.1
+chords: | Cm | Cm | Cm | Abmaj7 | Abmaj7 | Abmaj7 | Abmaj7 | Cm | Cm | Abmaj7 | Abmaj7 | Fm | Fm/Ab | Dbmaj7 | G7sus4 | G7 | N | N | N | N | C | C |
+f: mf | Z | zq ( G4e C5e Eb5q. D5e | G4h ) zh | zq ( Ab4e C5e G5q. Eb5e | C5h. ) zq | Z | Z | mp zq G5e' G5e' zq Eb5e' C5e' | Z | mf zq ( Ab4e C5e Ab5q. G5e | Eb5q. D5e C5q Eb5q ) | cresc ( F5q. G5e Ab5q C6q | f C6h Ab5h ) | mf ( F5q. Eb5e Db5q Ab5q | G5q. F5e D5h | B4h. ) zq | p zq G5e' G5e' zh | Z | zq G5e' G5e' zq G5e' G5e' | Z | mf ( G4e C5e E5h. ) | C5q' zq zh |
+p: mf | zq. [Eb4 G4]e' zq [Eb4 G4]q' | zq. [Eb4 G4]e' zh | zq ( Eb5e D5e C5e G4e Eb4q ) | zq. [C4 Eb4]e' zh | zh ( G4e Ab4e C5q ) | zq ( C5e Eb5e G5q. F5e | Eb5h. ) zq | zq. [Eb4 G4]e' zq [Eb4 G4]q' | mp zq G4e' G4e' zq Eb4e' C4e' | zq. [C4 Eb4]e' zq [C4 Eb4]q' | zq. [C4 G4]e' zh | mf ( Ab4q. Bb4e C5q Eb5q | Eb5h C5h ) | ( Ab4q. G4e F4q Db5q | C5q. C5e B4h | F4h. ) zq | Z | p zq G4e' G4e' zh | zq G4e' G4e' zq [G4 B4]e' [G4 B4]e' | Z | mf ( E4e G4e C5h. ) | [E4 G4]q' zq zh |
+b: mp | C2q. G2e C2q G1q | C2q. G2e C2q G2q | C2q. G2e Eb2q C2q | Ab1q. Eb2e Ab1q Eb2q | Ab1q. Eb2e Ab2q' zq | Ab1q. Eb2e C2q Eb2q | Ab1q. Eb2e Ab2q G2q | C2q. G2e C2q G1q | C2q' zq zh | Ab1q. Eb2e Ab1q Eb2q | Ab2q. Eb2e Ab1q G1q | F1q. C2e F2q C2q | Ab1q. Eb2e Ab2q F2q | Db2q. Ab1e Db2q Eb2q | G2q. D2e G1q D2q | G1h G2q' zq | Z | Z | zh zq p G1e' G1e' | Z | mf C2q. G2e C2q G1q | C2q' zq zh |

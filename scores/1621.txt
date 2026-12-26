@@ -1,0 +1,15 @@
+# idea: the speck on the tooth runs, the mirror is always half a bar behind; nobody asks the patient
+# plan: 0–18 right hand runs, left hand follows with the same words; 18 the chase gets closer, turn by turn, one beat behind; 28 hiding: single notes in the dark; 34 over the molars, into a dead end; 44.6 caught: one chord, silence; 47 relief in D major; 54 top and bottom
+# tune: a falling fourth, stop, a little turn above it, and gone
+key D dorian
+meter 4/4
+tempo 93
+start 0.4
+hit 44.6 = 18.1
+chords: | Dm | G | F | C | Dm | G | Em7 | A7 | Bb | C7 | Am | Dm | Dm | Gm | A7 | Dm | E7 | A7b9 | D | G | A7 | D |
+p: mf | D5e' A4e' zq ( F5e E5e ) D5q' | ( B4e D5e ) G4q' zh | F5e' C5e' zq ( A5e G5e ) F5q' | ( E5e G5e ) C5q' zh | D5e' A4e' D5e' F5e' ( A5q. G5e ) | ( F5e D5e B4e D5e ) G5q' zq | ( E5s F5s ) G5e' zq ( E5s F5s ) G5e' zq | C#5e' E5e' A4q' zh |
+p: f | ( D5e F5e ) Bb5q' ( A5e F5e ) D5q' | ( E5e G5e ) C6q' ( Bb5e G5e ) E5q' | dim ( C5e E5e ) A5q' zh | Z | pp zq. A5e' zq D5e' ze | zq G5e' zq. ( Bb5s A5s G5s F5s ) | mf ( E5e C#5e ) A4q' ( G5e E5e ) C#5q' | cresc ( F5e D5e ) A4e' F5e' ( A5e F5e ) D5q' | ( G#5e E5e ) B4e' D5e' ( E5e G#5e B5q ) |
+p: ff | [C#5 G5 Bb5]q'> zq zh | mp ( F#5q. E5e D5q A4q ) | ( B4q. D5e G5q F#5q ) | ( E5q C#5q ) A5q' zq | p zq D6q' zh |
+p2: mp | zh D3e' A2e' zq | ( F3e E3e ) D3q' ( B2e D3e ) G2q' | zh F3e' C3e' zq | ( A3e G3e ) E3q' ( E3e G3e ) C3q' | zq D3e' A2e' D3e' F3e' A3q' | ( G3e F3e D3e B2e ) G2q' B2q' | zq ( E3s F3s ) G3e' zq ( E3s F3s ) G3e' | zq C#3e' E3e' A2q' zq |
+p2: mp | zq ( D3e F3e ) Bb3q' ( A3e F3e ) | C3q' ( E3e G3e ) Bb3q' ( G3e E3e ) | zq ( C3e E3e ) A3q' zq | p D3e' zq. A2e' zq. | D3q' zh A2q' | ( G2q Bb2q ) zh | mp zq ( E3e C#3e ) A2q' ( G3e E3e ) | zq ( F3e D3e ) A2e' F3e' A3q' | ( E3e G#3e ) B2q' ( E3e D3e B2e G#2e ) |
+p2: f | [A2 G3]q'> zq zh | p D3q ( A3q F#4q ) zq | G2q ( D3q B3q ) zq | A2q ( G3q C#4q ) zq | D2h. zq |

@@ -1,0 +1,27 @@
+# idea: whatever degree the red has just reached with great effort, the ladybird already dances on the next one; only once they stand on the same note, and then she remembers that she has wings
+# plan: 0 two quarter-steps; 2 gavotte in D, flute, the bassoon climbs in its holes; 13.8 half a step hotter, E flat, he has the tune and she waits above; 28.8 E major on the smooth glass: his tune at half speed, she walks; 42 F, he is right behind her; 48.8 he creeps up to her A; 51.7 D, she flies; 55 two steps into the air
+# tune: two steps before the bar, a long turn that runs down, one stamp below; then the same one degree higher
+key D major
+meter 4/4
+tempo 144
+start 0.5
+hit 51.7 = 32.1
+ped half
+chords: | N | D | D/F# | Em7 | A7 | D | B7/D# | Em A7 | D Bb7 | Eb | Eb/Bb | Fm7 | Bb7 | Eb | C7/E | Fm7 Bb7 | Eb |
+chords: | E | C#m | B7/A | E/G# | F#m7 | B7 | E E7/D | C7 | F | Gm7 C7 | F/A F#dim7 | Gm7 C7 | F | N | D | G Gm6 | D |
+f: mf | zh A4q' D5q' | ( F#5q.> E5e D5q' ) B4q' | A4q' zq mp ( B4e C#5e ) D5q' | mf ( G5q.> F#5e E5q' ) C#5q' | A4q' zq mp ( C#5e D5e ) E5q' | mf ( A5q.> F#5e D5q' ) F#5q' | ( A5q F#5e D#5e ) B4q' B4q' | dim ( E5q. G5e ) ( F#5e E5e C#5q' ) | D5q' zq zh |
+f: p | zh zq Eb5e' G5e' | Bb5q' zq zh | zh zq F5e' Ab5e' | Bb5q' zq mp ( Ab5e F5e ) D5q' | mf ( Bb5q.> G5e Eb5q' ) G5q' | ( Bb5q G5e E5e ) C5q' C5q' | dim ( F5q. Ab5e ) ( G5e F5e D5q' ) | Eb5q' zq zh |
+f: pp | zh ze B4e' E5e' G#5e' | zh zq C#5e' E5e' | F#5e' ze D#5e' ze zh | zh ze E5e' G#5e' B5e' | A5q' zq zq C#5e' E5e' | D#5e' ze F#5e' ze zh | zh B5q' G#5q' | mp cresc E5q' zq C5q' F5q' |
+f: mf | ( A5q.> G5e F5q' ) D5q' | ( Bb5q.> A5e G5q' ) E5q' | f ( C6q.> A5e F#5q' ) A5q' | ( D6q Bb5q' ) ( G5q E5q' ) | dim ( A5w_ | p A5h. ) zq | mf ( A4e D5e F#5e A5e D6q. A5e ) | dim ( B5q. A5e G5q' ) E5q' | p D5q' zq A5q' D6q' |
+r: mp | Z | Z | zq ( D3e E3e F#3q' ) zq | Z | zq ( E3e F#3e G3q' ) zq | Z | zq ( F#3e G#3e A3q' ) zq | Z | mf zh Bb2q' Eb3q' |
+r: mf | ( G3q.> F3e Eb3q' ) C3q' | Bb2q' zq ( C3e D3e ) Eb3q' | ( Ab3q.> G3e F3q' ) D3q' | Bb2q' zq ( D3e Eb3e ) F3q' | mp Eb3q' zq zh | ze ( E3e G3e Bb3e C4q' ) zq | Z | zq ( Eb3e F3e G3q' ) zq |
+r: mp | ( G#3h. F#3q | E3h C#3h ) | ( B2h C#3q D#3q | E3h. ) zq | ( A3h. G#3q | F#3h A3h | G#3h. D3q | E3q' ) zq zh |
+r: mp | cresc zq ( A3q. G3e F3q' ) | zq ( Bb3q. A3e G3q' ) | mf zq ( C4q. A3e F#3q' ) | zq ( D4q Bb3q G3q' ) | dim ( F3h G3q G#3q | p A3h. ) zq | mp zh A2q' D3q' | ( G3q. F#3e E3q' ) Bb2q' | p D3h. zq |
+p: p | Z | zq [F#4 A4]q' zq [F#4 A4]q' | zh [D4 A4]q' zq | zq [G4 B4]q' zh | zh [C#4 G4]q' zq | zq [F#4 A4]q' zq [F#4 A4]q' | zq [A3 D#4]q' zh | zq [B3 G4]q' [C#4 G4]q' zq | [D4 F#4]q' zq [D4 Ab4]q' zq |
+p: p | zq [Bb3 Eb4]q' zq [Bb3 Eb4]q' | zh ze [Eb4 G4]e' zq | zq [C4 Eb4]q' zq [C4 Eb4]q' | ze [D4 Ab4]e' zq zh | mp zq [Eb4 G4]q' [Eb4 G4]q' zq | zq [Bb3 E4]q' zh | zq [C4 Ab4]q' zq [D4 Ab4]q' | [Eb4 G4]q' zq zh |
+p: pp | ( E4e G#4e B4q ) zh | ( E4e G#4e C#5q ) zh | zh ( F#4e A4e D#4q ) | ( E4e B4e G#4q ) zh | ( E4e A4e C#5q ) zh | zh ( D#4e A4e F#4q ) | ( E4e G#4e B4e G#4e ) [D4 G#4]h | cresc zq [E4 Bb4]q' zq [E4 Bb4]q' |
+p: mp | zh zq [F4 A4]q' | zh zq [E4 Bb4]q' | cresc zh zq [Eb4 A4]q' | [G4 Bb4]q' zq [E4 Bb4]q' zq | dim [F4 A4 C5]h zh | Z | mf [F#4 A4]q' zq ze [F#4 A4]e' zq | dim [G4 B4]q' zq [G4 Bb4]q' zq | p [F#4 A4]q' zq zh |
+p2: p | Z | D2q' zq A2q' zq | F#2q' zq zh | E2q' zq B2q' zq | A2q' zq zh | D2q' zq A2q' zq | D#2q' zq zh | E2q' zq A1q' zq | D2q' zq Bb1q' zq |
+p2: p | Eb2q' zq G2q' zq | Bb1q' zq zh | F2q' zq C2q' zq | Bb1q' zq zh | Eb2q' zq Bb2q' zq | E2q' zq zh | F2q' zq Bb1q' zq | Eb2q' zq zh |
+p2: pp | [E2 B2]w | [C#2 G#2]w | [A1 F#2]w | G#1h B1h | [F#2 C#3]w | [B1 F#2]w | E2h D2h | cresc C2q' G2q' C2q' zq |
+p2: mp | F2q' zq F2q' zq | G2q' zq C3q' zq | cresc A2q' zq F#2q' zq | G2q' zq C2q' zq | dim [F1 F2]h zh | Z | mf [D2 A2]q' zq D3q' zq | dim G2q' zq Bb2q' zq | p [D2 A2]h. zq |

@@ -1,0 +1,25 @@
+# idea: for every star that falls while he sleeps the rabbit writes down one note; the sky holds its breath exactly as long as the boy is awake; and when the rabbit reads his list aloud, it is the boy's own lullaby
+# plan: 0 habanera in the car, kalimba lullaby, A flat; stars at 3, 8, 12, 17, 20, 24, 27, each lands on the next note of the list and is noted down, dry, too late, ever faster; 27.8 he opens his eyes: nothing, one question of three notes; 33 eyes shut: at once a star, A major, the flute dances outside with his tune; 42 home by the semitone; 46 kalimba and flute together; 50 last star; 51 the list; 55 the question once more
+# tune: a sleepy sixth up, a long lean, and a slither down in dotted steps; a star is five notes in half a second
+key Ab major
+meter 2/4
+tempo 66
+start 0.5
+chords: | Ab | Ab | Fm7 | Db | Eb7 | Eb7/G | Ab | C7 | Fm | Db Dbm | Ab/Eb | Eb7 | Ab7 | Db | Bbm7 Eb7 | N | Bb7/D | Eb7 |
+chords: | A | D | A/C# | Bm7 | E7 | A | E7 Eb7 | Ab | Fm7 | Db Eb7 | Ab/Eb | Bbm7 Eb7 | Ab |
+k: mf | zq ze Eb4e | ( C5q. Bb4e ) | ( Ab4e. G4s F4e Eb4e ) | F4q ze Db4e | ( Bb4q. Ab4e ) | ( G4e. F4s Eb4e Db4e ) | C4q ze C4e | ( Bb4q. Ab4e ) | ( G4e. Ab4s F4e C4e ) | Db4q ( F4e E4e ) | ( Eb4e. Ab4s G4e C4e ) | ( Db4q Bb3e ) ze |
+k: p | zq ze Eb4e | ( Cb5q Ab4e ) ze | Z | mp ze Eb4e Ab4e D5e_ | D5q zq | ( Db4q. Bb3e ) | Z |
+k: p | zq ze A3e | ( E4q. C#4e ) | Z | zq ze E4e | ( C#5q A4e ) ze | zq ze Eb4e |
+k: mf | ( C5q. Bb4e ) | ( Ab4e. G4s F4e Eb4e ) | ( F4q G4e ) ze | Z | Z | p ze ( Eb4e Ab4e D5e ) |
+f: p | Z | zq ( C6t Bb5t Ab5t F5t Eb5e_ | Eb5q ) zq | Z | ( Eb6t Db6t Bb5t G5t C5q. ) | Z | zq ( Eb6t C6t Ab5t F5t Bb4e_ | Bb4q ) zq | Z | ( F6t Db6t C6t Bb5t Ab5q ze ) | zq mp ( C6t Ab5t F5t D5t G5e_ | G5q. ) ze | zq cresc ( Gb5e. Ab5s ) |
+f: mf | ( Db6t Bb5t Ab5t Gb5t F5q ) ( Ab5e | Bb5e ) ( D6t C6t Bb5t G5t Eb5q' ) | Z | Z | Z |
+f: mf | ( E6t C#6t B5t A5t E5q ) E5e | ( F#6t D6t A5t F#5t A5q ) E5e | ( C#6q. B5e ) | ( A5e. G#5s F#5e E5e ) | ( D5q. ) D5e | dim ( C#6t A5t E5t C#5t C#5e. D5s E5e | F#5e E5e Eb5e ) ze |
+f: p | ( Eb6t C6t Ab5t Eb5t Ab5q. ) | ( C5q Eb5e Ab5e ) | zq ( Db6t Bb5t G5t F5t Eb5e' ) | Z3 |
+p: p | ze [Ab3 C4]e' [Ab3 C4]e' ze | ze [Ab3 C4]e' zq | zq ze Eb6s' Eb5s' | ze [Ab3 F4]e' [Ab3 F4]e' ze | ze [G3 Db4]e' zq | zq Eb6s' C5s' ze | ze [Ab3 C4]e' ze [Ab3 Eb4]e' | ze Eb6s' Bb4s' zq | ze [Ab3 C4]e' [Ab3 C4]e' ze | ze [Ab3 F4]e' ze [Ab3 E4]e' | F6s' Ab5s' ze ze [Ab3 C4]e' | ze C6s' G5s' ze [G3 Db4]e' |
+p: mp | ze [Gb4 C5]e' [Gb4 C5]e' [Gb4 C5]e' | ze [F4 Ab4 Db5]e' [F4 Ab4 Db5]e' Db6s' F5s' | cresc [Ab4 Db5]e' [Ab4 Db5]e' [G4 Db5]e' D6s' Eb5s' | Z | p zq. ( F5e | pp Eb5q ) zq |
+p: mp | ze [E4 A4 C#5]e' [E4 A4 C#5]e' [E4 A4 C#5]e' | ze [F#4 A4 D5]e' [F#4 A4 D5]e' ze | ze [E4 A4]e' [E4 A4]e' [E4 A4]e' | ( F#6t D6t B5t F#5t D5e ) [F#4 B4]e' ze | ze [G#4 B4]e' [G#4 B4]e' E6s' E5s' | ze [E4 A4]e' ze [E4 A4]e' | p ze [D4 G#4]e' [Db4 G4]e' ze |
+p: p | ze [Ab3 C4]e' [Ab3 C4]e' ze | ze [Ab3 C4]e' Eb6s' Ab5s' ze | ze [Ab3 F4]e' zq | mp Eb5e' C6q' Bb5e' | Ab5e.' G5s' F5e' Eb5e' | Z |
+p2: p | Ab1e. Eb2s Ab2e Eb2e | Ab1e. Eb2s Ab2e Eb2e | F2e. C3s Ab3e C3e | Db2q' F3e Ab2e | Eb2e. Bb2s G3e Bb2e | G2e. Bb2s Eb3e Bb2e | Ab2q Eb3q' | C2e. G2s E3e G2e | F2e. C3s Ab3e C3e | Db2q Ab2q | Eb2e. Ab2s C3e Ab2e | Eb2e. Bb2s Eb2q |
+p2: mp | Gb2e. Eb3s C3e Gb2e | F2e. Db3s Ab2e F2e | cresc Bb1e. F2s Eb2e Bb2e | Z | pp [D2 Bb2]h | [Eb2 Bb2]q zq |
+p2: mp | A1e. E2s A2e E2e | D2e. A2s D3e A2e | C#2q' ( E3e A2e ) | D2e. B2s F#3e B2e | E2e. B2s E3e D3e | A1q C#3q' | E2e. B2s Eb2e Bb2e |
+p2: p | Ab1e. Eb2s Ab2e Eb2e | F2e. C3s Ab3e C3e | Db2e. Ab2s Eb2e Bb2e | Eb2q' zq | Bb1q' Eb2q' | [Ab1 Eb2]q' zq |

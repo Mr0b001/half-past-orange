@@ -1,0 +1,21 @@
+# idea: officially it is a polka about addresses; but every letter that falls in lets out one line of what is written inside, and the box hums along before it remembers itself
+# plan: 0 piano polka in A minor, tune at once; 4 airmail: flute; 9.5 a postcard; 15 the pink one: cello, F instead of A minor; 21.5 the thick official one: low bass; 28 a leaf, no address: the longest song; 41 the door opens, light, C major; 51 empty; the first bar alone, slowly
+# tune: a nervous turn round E, a jump, two stamps
+key A minor
+meter 2/4
+tempo 111
+start 0.5
+hit 9.5 = 9.1
+hit 21.5 = 20.1
+hit 41.0 = 38.1
+hit 51.3 = 48.1
+chords: | Am | Am | E7 | F | C | E7 | Am | E7 | C | Am | Dm | E7 | Am | F | Bb | C7 | F | E7 | E7 | Am | Am/G | F#dim7 | E7 | Am | E7 | F | F | Dm7 | G7 | C | Am | Dm7 | Bb/D | E7 | E7 | Am | E7 | C | G/B | Am | E7/G# | F | C/E | Dm7 | G7 | C | E7 | F | N | Am | Am | Am |
+p: mf | E5e' D#5e' E5e' A5e' | ( C6e B5e ) A5q' | G#5e' B5e' E5e' D5e' | C5q' zq | Z | zq mp ( G#4s B4s D5s E5s ) | mf C5e' E5e' A5e' C6e' | ( B5e G#5e ) E5q' | G5e' F#5e' G5e' C6e' | ( E6e D6e ) C6q' | A5e' F5e' D5e' F5e' | ( E5e D5e ) B4q' | C5q' A4q' | p zq [A3 C4]q' | zq [Bb3 D4]q' | zq [Bb3 E4]q' | zq [A3 C4]q' | mf E5e' D#5e' E5e' G#5e' | B5q' E5q' |
+p: mp | [A3 C4 E4]q' zq | zq [A3 E4]q' | zq [A3 C4 Eb4]q' | mf G#5e' A5e' B5e' G#5e' | ( C6e B5e ) A5q' | G#5e' E5e' zq | pp ( A4e C5e F5e A5e ) | ( G5e F5e C5e A4e ) | ( F4e A4e C5e D5e ) | ( B4e D5e F5e B5e ) | ( G4e C5e E5e G5e ) | ( E5e C5e A4e E4e ) | ( F4e A4e D5e F5e ) | ( F5e D5e Bb4e F4e ) | mp E5e' D#5e' E5e' G#5e' | ( B5e D6e ) G#5q' | A5q' zq | [G#4 B4 D5 E5]h |
+p: f | E5e' D#5e' E5e' G5e' | ( B5e A5e ) G5q' | E5e' C5e' E5e' A5e' | ( C6e B5e ) G#5q' | A5e' C6e' ( F6e E6e ) | C6q' G5q' | dim ( F5e E5e ) D5e' A5e' | G5e' F5e' ( D5e B4e ) | p C5q' zq | zq ( D5e B4e ) | C5q' zq | Z | pp E5q D#5q | E5q A5q | Z |
+b: mp | A1q' E2q' | A1q' E2q' | E2q' B1q' | F2q zq | C2q zq | E2q' zq | A1q' E2q' | E2q' G#2q' | C2q' G2q' | A1q' E2q' | D2q' A2q' | E2q' G#2q' | A2q' zq | F2q zq | Bb1q zq | C2q zq | F2q zq | E2q' B1q' | E2q' zq |
+b: f | ( A1e B1e ) C2q | A1e' G1e' zq | F#1q> F#1e' A1e' | mp E2q' B1q' | A1q' E2q' | E2q' zq | F2q zq | Z | D2q zq | G1q zq | C2q zq | A1q zq | D2q zq | Z | E2q zq | Z | A1q' zq | E2h |
+b: p | C2q' G2q' | B1q' G2q' | A1q' E2q' | G#1q' E2q' | F2q' C2q' | E2q' zq | D2q' A2q' | G1q' zq | C2q' zq | E2q zq | F2q zq | Z4 |
+f: mp | Z3 | ( A5q. C6e | G5e E5e D5e C5e ) | E5q zq | Z3 | Z8 | Z2 | Z6 | p C6h_ | cresc ( C6e A5e G5e F5e ) | ( A5q. G5e | F5e D5e B4e D5e ) | mf ( E5q G5q | C6q. B5e ) | ( A5e F5e D5e F5e ) | dim ( Bb5q F5q ) | p E5h | Z3 |
+f: pp | Z4 | ( A5h | G5h ) | ( F5q. A5e ) | ( G5q F5q ) | E5q zq | Z | ( C6e A5e ) F5q | Z4 |
+s: mf | Z13 | ( A3e C4e F4e A4e ) | ( G4q. F4e ) | ( G4e E4e D4e Bb3e ) | A3q zq | Z20 | p ( G3q C4q ) | ( D4e. C4s B3q ) | ( C4e. B3s A3q ) | ( B3q G#3q ) | ( A3q C4q ) | ( E4e. D4s C4q ) | ( D4q A3q ) | ( B3q D4q ) | ( E4e D4e ) C4q | B3h | A3h | Z4 |

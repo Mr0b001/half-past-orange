@@ -1,0 +1,16 @@
+# idea: 22:22 is two knocks, a colon and two knocks; four times the same figure steps down from the board into the water, always one voice more, and at the end the bells must say 22:23
+# plan: 0 the board: bells knock, the piano turns it into a bolero; 4.5 first swan, cello; 21 second swan, piano on top; 29 a figure nobody has rehearsed: A flat lydian, cello and piano glide apart; 37 all four together, wide; 53.5 bells: two, two, two, three
+# tune: two dry knocks on one note, then the neck: a leap of a fifth that bends back; the last note of every line looks sideways
+key E minor
+meter 3/4
+tempo 88
+start 0.4
+transpose 1
+chords: | Em | Em | Em | Bm/D | C | D | D/F# | Em/B | Am B7 | Em | Em | Bm/D | C | D7 | G | A/G | G | A/G | Em | Bm/D | C | D | D/F# | G | Am F#m7b5 | B7 | Em |
+s: mf | Z2 | B3e' B3e' ( F#4q. E4e | D4q. E4e B3q ) | B3e' B3e' ( G4q. F#4e | E4q. D4e F#4q ) | D4e' D4e' ( A4q. G4e | F#4e3 G4e3 F#4e3 E4q B3q ) | ( C4q. E4e D#4q | E4h. ) | p ( G3h B3q | F#3h. ) | ( E3h G3q | A3q C4q F#3q ) |
+s: mf | ( B3h D4e C#4e | E4q. C#4e A3q ) | ( B3q D4q G4q | cresc E4q. C#4e E4q ) | f E4e' E4e' ( B4q. A4e | F#4q. G4e D4q ) | E4e' E4e' ( C5q. B4e | A4q. G4e F#4q ) | D4e' D4e' ( A4q. G4e | B4e3 A4e3 G4e3 D4q G4q ) | dim ( E4q. A4e G4e E4e | D#4q. F#4e A3q ) | p G3q' zh |
+g: mp | B5e' B5e' zq B5e' B5e' | Z | Z | zh B5e' B5e' | Z | zh D6e' D6e' | Z | zh B5e' B5e' | Z | B5e' B5e' zq B5e' B5e' | Z | zh D6e' D6e' | Z | zh C6e' C6e' | Z | zh C#6e' C#6e' | Z | zh C#6e' C#6e' | Z | zh F#5e' F#5e' | Z | zh A5e' A5e' | Z | zh B5e' B5e' | Z | mp B5e' B5e' zq B5e' C#6e' | Z |
+p: p | Z | zq [G3 B3]e' [G3 B3]e' zq | zq [G3 B3]e' [G3 B3]e' zq | zq zq [B3 F#4]q' | zq [G3 E4]e' [G3 E4]e' zq | zq zq [A3 F#4]q' | zq [A3 D4]e' [A3 D4]e' zq | zq [G3 E4]q' zq | [A3 E4]q zq [A3 D#4]q | zq [G3 B3]e' [G3 B3]e' zq | mf B4e' B4e' ( F#5q. E5e | D5q. E5e B4q ) | B4e' B4e' ( G5q. F#5e | E5q. D5e C5q ) |
+p: mf | D5e' D5e' ( B5q. A5e | G5q. A5e C#5q ) | D5e' D5e' ( D6q. C#6e | B5q. A5e G5q ) | G5e' G5e' ( G5q. F#5e | B4q. D5e F#5q ) | G5e' G5e' ( E5q. D5e | C5q. D5e A4q ) | F#5e' F#5e' ( D5q. E5e | D5e3 C5e3 B4e3 G4q B4q ) | dim ( C5q. E5e C5q | B4q A4q ) zq | p zq [G3 B3 E4]e' [G3 B3 E4]e' [G3 B3 E4]q' |
+p2: p | E2q' B2e3' B2e3' B2e3' B2q' | E2q' B2e3' B2e3' B2e3' E3q' | E2q' B2e3' B2e3' B2e3' G2q' | D2q' B2q' F#2q' | C2q' G2e3' G2e3' G2e3' C3q' | D2q' A2q' D3q' | F#2q' D3e3' D3e3' D3e3' A2q' | B1q' G2q' E3q' | A1q' E2q' B1q' | E2q' B2e3' B2e3' B2e3' G2q' | E2q B2e G3e E3e B2e | D2q B2e F#3e D3e B2e | C2q G2e E3e C3e G2e | D2q A2e F#3e C3e A2e |
+p2: p | G2e D3e B3e D3e G3e D3e | G2e E3e A3e E3e C#3e E3e | G2e D3e B3e D3e G3e D3e | cresc G2e E3e A3e E3e C#3e A2e | mf E2q B2e3 B2e3 B2e3 G3q | D2q B2e3 B2e3 B2e3 F#3q | C2q G2e3 G2e3 G2e3 E3q | D2q A2e3 A2e3 A2e3 F#3q | F#2q D3e3 D3e3 D3e3 A3q | G2q D3q B2q | dim A2q E3q F#2q | B1q F#2q zq | p E2q' zh |

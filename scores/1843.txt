@@ -1,0 +1,27 @@
+# idea: her walk is a tune with a skip in it; he hums it at the window, and other people's feet do not know the skip
+# plan: 0 he remembers her walk, piano over a walking bass, his ear goes up; 10 quick heels, B, he jumps up: no; 14 he hums it himself, D minor; 22.9 a man with a stick: no; 29 waiting, D flat, the tune under the lamp; 42 he holds his breath; 44.9 the pavement itself has the skip, he knows it before the bar is over; 54 the door
+# tune: a short step, a long leaning one, a skip and a leap; two quick steps and a wait
+key F major
+meter 4/4
+tempo 108
+swing .62
+start 0.5
+hit 10.0 = 5.1
+hit 22.9 = 11.1
+hit 44.9 = 21.1
+hit 54.0 = 25.1
+chords: | F6 | Dm7 | Gm7 C7 | F6 | B7 | B7 | Dm | Dm | Gm | A7 | Dm | C#7 | C7 | Dbmaj7 | Fm | Gbmaj7 | F7 | Bb | C7 | C7 | F6 | Dm7 | Gm7 | F/C C7 | F |
+p: mf | A4q' C5q.> A4e D5q' | C5e' A4e' ze F4e_ F4q zq | G4q' Bb4q.> G4e C5q' | ( A4q. G4e F4q ) zq | Z | Z | p zq [D4 F4]e' ze zq. [D4 F4]e' | zq [D4 F4]e' ze zh | zq [D4 G4]e' ze zq. [D4 G4]e' | zq [C#4 G4]e' ze zh |
+p: p | Z | Z | zh ( G4e E4e C4q' ) | mp ( Ab4q C5q. Ab4e Db5q | C5e Ab4e F4h ) zq | ( Gb4q Bb4q. Gb4e Db5q | C5e A4e F4h ) zq | cresc ( Bb4q D5q. Bb4e F5q | E5q. D5e C5q Bb4q | dim G4h ) zh |
+p: mf | Z | Z | G4q' Bb4q.> G4e D5q' | cresc ( A4e C5e F5q ) G5e' E5e' C5q' | f [A4 C5 F5]q'> ( A5e F5e ) C5q' zq |
+p2: p | zq [F3 A3 D4]q' zh | zq. [F3 A3 C4]e' zh | zq [F3 Bb3 D4]q' zq [E3 Bb3]q' | zh [F3 A3]q' zq | Z6 |
+p2: mp | [D2 A2]q. A2e' [D2 A2]q' zq | dim [C#2 G#2]q. G#2e' zh | pp [C2 G2]h zh | p Db3e Ab3e C4e Ab3e F3e C3e Ab3q | C3e Ab3e C4e Ab3e F3q' zq | Gb2e Db3e Bb3e Db3e F3e Bb3e Db4q | F2e C3e A3e C3e Eb3q' zq | Bb2e F3e D4e F3e Bb3e D4e F4q | C3e G3e Bb3e G3e E3e G3e Bb3q | C3h zh |
+p2: p | Z | Z | zq [F3 Bb3]q' zq [F3 Bb3]q' | zq [F3 A3 C4]q' zq [E3 Bb3]q' | mf [F2 C3]q'> zq zh |
+r: mp | Z | zh zq ( C3e F3e | G3q' ) zq zh | zh ze ( C3e F3e A3e' ) | mf ze B3e'> zq zh | dim zh ( C4q.* B3e | p A3q ) ze ( D3e F3q' ) zq |
+r: mf | F3q' A3q.> F3e Bb3q' | ( A3e G3e' ) ze D3e_ D3q zq | ( E3e G3e C#4e A3e E3q' ) zq | ze D4e'> zq zh | dim zh ( C#4q. B3e | p Bb3e G3e E3q' ) zh |
+r: p | Z | zh ( C4q Ab3q' ) | Z | zh ( Eb4q C4q' ) | Z | Z | Z |
+r: mf | Z | zh cresc F3e' A3e' C4q' | Bb3q' D4q.> Bb3e F4q' | ( E4e C4e A3q ) G3e' Bb3e' C4q' | f F4q'> ( C4e A3e ) F3q' zq |
+b: mp | F2q A2q C3q A2q | D3q C3q A2q F2q | G2q Bb2q C3q E2q | F2q C2q F2q zq | mf B1e' F#2e' B1e' F#2e' A2e' F#2e' B1e' ze | dim B1e' F#2e' ze F#2e' B1e' ze zq | p D2q' zq A2q' zq | D2q' zq F2q' zq | G2q' zq D2q' zq | A1q' zq C#2q' E2q' |
+b: p | Z | Z | C2q' zq zq C2q' | Db2h zh | F2h C2h | Gb2h zh | F2h zh | Bb1h zh | C2h zh | C2q' zq zh |
+b: f | F2q' A2q.> F2e Bb2q' | A2e' F2e' ze D2e_ D2q A1q' | mf G1q' Bb1q.> G1e D2q' | C2q' E2q' G2q' Bb2q' | F2q'> zq F1q' zq |
+# heard: somebody waits at a window, springs up twice for the wrong feet, and the third time the feet have her skip in them

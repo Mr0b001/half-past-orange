@@ -1,0 +1,23 @@
+# idea: she builds the cot out of a lullaby, one rod a bar, and after every cadence there is one note too many, an A flat that fits nowhere; it does not come from the box, it comes from the one the cot is for
+# plan: 0 soft-shoe; 2.6 flute, C major, a sixth up and small steps down; the kalimba drops its A flat into each hole; 20 the piano builds on, flute hands over the rods; 28.6 she rubs her back: A flat major, there the odd note is at home, the lullaby whole and slow; 44.3 found: the note alone; 46.5 the kalimba sings the tune itself, the A flat is built in; 52.6 a wobble, and it stands
+# tune: a leap of a sixth, a dotted lean, three little steps that turn on their heel, and home a fourth lower
+key C major
+meter 4/4
+tempo 110
+start 0.5
+swing .62
+hit 44.3 = 21.1
+hit 52.6 = 25.1
+chords: | C | C | Am7 | Dm7 | G7 | C7/Bb | F/A | C/G G7 | C | F | F#dim7 | C/G A7 | D7 G7 | Ab | Fm7 | Dbmaj7 | Bbm7 Eb7 | Ab/C | Dbm6 | G7b9 | N | C | Fm6/Ab | C/G G7 | F#dim7 | C |
+f: mp | zh zq ( G4q | E5q. D5e ) C5e' D5e' E5q' | ( A4q. G4e' ) zq ( A4q | F5q. E5e ) D5e' E5e' F5q' | ( B4q. A4e' ) zq ( C5q | G5q. E5e ) C5e' E5e' G5q' | ( A5h F5q ) A4q' | ( G4e C5e E5q. D5e B4q | C5q' ) zh. |
+f: p | zh ze C5e' F5q' | zh ze C5e' Eb5q' | zh ze C#5e' E5q' | ( F#5q. D5e F5q ) mp ( Eb4q | C5h Bb4q. Ab4e | Ab4q. Bb4e C5h ) | ( F5h Eb5q. Db5e | C5q. Db5e Bb4h ) | cresc ( Eb5h Ab5q. G5e | mf Fb5q. Eb5e Db5h ) | dim ( D5q. Ab4e B4h ) | Z |
+f: p | Z | zh zq ( D5q | mp E5q. D5e ) C5e' D5e' B4q' | Z | p zq ( D5e E5e ) C5h |
+k: p | Z | Z | zh Ab4q'* zq | Z | zh Ab4q'* zq | Z | Z | Z | mp zq Ab4q'* zq Ab4q'* |
+k: p | Z | Z | Z | Z | Z | pp zh. ( Eb4e Ab4e ) | Z | zh. ( Eb4e G4e | Ab4q' ) zh. | zh. ( Ab3e Db4e ) | Z | mf Ab4q'> zq Ab4q' p ( G3q |
+k: mp | E4q. D4e ) C4e' D4e' E4q' | ( Ab3q. G3e' ) zh | Z | p zh Ab4q'* zq | zq Ab4q' ( G4h ) |
+p: p | zq [E4 G4]q' ze [E4 G4]e' zq | zq [E4 G4]q' ze [E4 G4]e' zq | zq [E4 G4]q' zh | zq [F4 A4]q' ze [F4 A4]e' zq | zq [D4 F4]q' zh | zq [E4 Bb4]q' ze [E4 Bb4]e' [E4 Bb4]q' | zq [F4 C5]q' ze [F4 C5]e' zq | zq [E4 G4]q' zq [D4 F4]q' | [E4 G4]q' zh. |
+p: mp | ( A4q. G4e ) F4e' G4e' A4q' | ( C5q. A4e' ) zq ( A4q | G4q. E4e ) G4e' A4e' C#5q' | ( C5q. A4e B4q ) zq | pp ( Eb4e Ab4e C5e Ab4e ) ( Eb4e Ab4e ) zq | ( Eb4e Ab4e C5e Ab4e ) zh | ( F4e Ab4e C5e Ab4e ) ( F4e Ab4e ) zq | ( F4e Ab4e F4q ) ( Eb4e G4e Db5q ) | ( Eb4e Ab4e C5e Eb5e C5e Ab4e ) Eb4q | ( Fb4e Ab4e Bb4e Db5e Bb4e Ab4e ) Fb4q | ( F4e Ab4e B4q ) zh | Z |
+p: pp | zq [E4 G4]q' ze [E4 G4]e' zq | zq [D4 F4]q' ze [D4 F4]e' zq | p zq [E4 G4]q' zq [D4 F4]q' | ( [Eb4 A4]e [F#4 C5]e [Eb4 A4]e [F#4 C5]e ) [Eb4 A4]q zq | pp zh ~[E4 G4 C5]h |
+p2: p | C3q' zq G2q' zq | C3q' zq G2q' zq | A2q' zq E2q' zq | D2q' zq A2q' zq | G2q' zq D2q' zq | Bb2q' zq G2q' zq | A2q' zq F2q' zq | G2q' zq G2q' zq | C3q' G2q' E2q' C2q' |
+p2: p | F2q' [C3 A3]q' zq [C3 A3]q' | F#2q' [C3 A3]q' zq [C3 A3]q' | G2q' [C3 E3]q' A2q' [C#3 G3]q' | D2q' [C3 F#3]q' G2q' zq | pp Ab2h. Eb3q | F2h. C3q | Db2h. Ab2q | Bb1h Eb2h | C2h. Ab2q | Db2h. Bb2q | [G1 D2]h. zq | Z |
+p2: p | C3q' zq G2q' zq | Ab2q' zq F2q' zq | G2q' zq G1q' zq | C2h. zq | zh pp [C2 G2]h |

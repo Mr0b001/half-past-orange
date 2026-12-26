@@ -1,0 +1,30 @@
+# idea: the meeting is three knocks and a raised eyebrow; at sea the same phrase has all the time in the world, and under the water the meeting goes on knocking; when they ask him, he answers with the sea, and it is a vote in favour
+# plan: 0 dry piano, plucked violin objects, F sharp minor; 7 in the middle of a sentence the talk dissolves; 9 D lydian, the flute sails, triplets below, far away the violin knocks on; 28 a storm in the cup: the knocks are thunder; 38.5 calm water, A major; 49.4 the meeting, all eyes on him; a hole; the flute: aye; everybody agrees; 55 the cup still moves
+# tune: three knocks, a hop, a step back; at sea a long note, the hop, a long step back, and the answer lower
+# heard: a dull meeting melts into a sea trip with a small storm, somebody asks him something, he says yes by accident
+key F# minor
+meter 4/4
+tempo 112
+start 0.5
+hit 7.0 = 4.1
+hit 28.0 = 14.1
+hit 38.5 = 19.1
+hit 49.4 = 24.1
+hit 54.8 = 27.1
+chords: | F#m | Bm | C#7 | F#m | Dmaj7 | A/C# | Bm7 | E7 | Dmaj7 | A/C# | Bm7 | E7 | A C#7 | F#m | E6 | D7 | C#7 | C#7 | A | F#m7 | D | Dm6 | A | F#m | N | A | Dmaj7 A |
+p: mf | F#4e' F#4e' F#4e' A4e'> G#4q' zq | F#4e' F#4e' F#4e' B4e'> A4q' ze F#4e' | C#5e' C#5e' zq C#5e' C#5e' D5q'> | F#4e' F#4e' p F#4e' zq. zq |
+p: pp | ze3 ( A4e3 D5e3 F#5e3 D5e3 A4e3 ) zq ( A4e3 D5e3 A4e3 ) | ze3 ( A4e3 C#5e3 E5q ) zh | ze3 ( F#4e3 B4e3 D5e3 B4e3 F#4e3 ) zh | ze3 ( G#4e3 B4e3 E5q ) zq ( D5e3 B4e3 G#4e3 ) |
+p: pp | ze3 ( A4e3 D5e3 F#5q ) ( D5e3 A4e3 F#4e3 ) zq | ze3 ( A4e3 C#5e3 E5e3 C#5e3 A4e3 ) zh | zq [F#4 B4 D5]q zh | ze3 ( G#4e3 B4e3 D5e3 B4e3 G#4e3 ) zq [G#4 D5]q | [A4 C#5]h cresc [G#4 B4 E#5]h |
+p: f | F#5e' F#5e' F#5e' A5e'> ( G#5s F#5s C#5s A4s ) F#4q' | zq E5e' G#5e'> ( F#5s E5s C#5s B4s ) G#4q' | F#5e' F#5e' F#5e' C6e'> ( B5s A5s F#5s D5s ) C5q' | mf E#5e' E#5e' zq G#5e' G#5e' zq | dim ( B5e3 G#5e3 E#5e3 D5e3 B4e3 G#4e3 ) p E#4q zq |
+p: pp | ze3 ( E4e3 A4e3 C#5q ) zh | ze3 ( E4e3 A4e3 C#5e3 A4e3 E4e3 ) zh | ze3 ( F#4e3 A4e3 D5q ) zq [F#4 A4]q | ze3 ( F4e3 B4e3 D5q ) zh | [E4 A4 C#5]h zh |
+p: f | F#4e' F#4e' F#4e' A4e'> G#4q' zq | Z | mp A4e' A4e' A4e' C#5e'> B4q' ze A4e' | pp ~[A3 D4 F#4 G#4]h [A3 C#4 E4]h |
+p2: mp | F#2q' C#3q' F#2q' zq | B2q' F#3q' D3q' zq | C#3q' G#2q' E#3q' C#3q' | F#2q' zq zh |
+p2: p | [D2 A2]h F#3h | [C#2 A2]h E3h | [B1 F#2]h D3h | [E2 B2]h G#3q zq | [D2 A2]h F#3h | [C#2 A2]h E3h | [B1 F#2]h D3h | [E2 B2]h D3h | [A1 E2]h C#2h |
+p2: f | [F#1 F#2]q> zq C#3e' C#3e' F#3q' | [E1 E2]q> zq B2e' B2e' E3q' | [D2 D3]q> zq A2e' A2e' D3q' | [C#2 C#3]q> zq mf G#2e' G#2e' C#3q' | dim C#2h zh |
+p2: p | [A1 E2]h C#3h | [F#2 C#3]h A3h | [D2 A2]h F#3h | [D2 A2]h F3h | [E2 C#3]h zh | mp F#2q' C#3q' F#2q' zq | Z | A2q' E3q' E2q' zq | pp [D2 A2]h [A1 E2]h |
+f: mf | Z4 | ( F#5q. A5e G#5h ) | ( E5q. F#5e C#5q' ) zq | ( D5q. F#5e E5q C#5e D5e | B4h ) zq ze E5e' | ( F#5q. A5e G#5q B5q | C#6q. A5e E5q' ) zq | ( B5q A5e F#5e D5q' ) zq | ( G#5q. F#5e E5q D5q | C#5q' ) zq zh |
+f: mf | Z | zh zq ( B5s C#6s E6e' ) | Z | zq ( B5s C#6s D6e' ) zq ( B5s C#6s D6e' ) | Z |
+f: p | ( C#5q. E5e D5h ) | ( C#5q. B4e A4q' ) zq | ( F#5q. A5e G#5q E5q | F5q. D5e B4q' ) zq | ( A4q. B4e C#5h ) | Z | mp zh ( E5e A5e' ) zq | Z | pp zh ( C#5q. E5e ) |
+v: mp | zh zq C#5e' A4e' | zh zq D5e' B4e' | zq G#4e' B4e' zh | zh zq. C#5e' |
+v: pp | Z | zh A4e' A4e' A4e' B4e' | Z | zq G#4e' G#4e' G#4e' B4e' zq | Z | zh A4e' A4e' A4e' C#5e' | Z | zq G#4e' G#4e' zh | Z |
+v: mf | zq C#5e' C#5e' zh | zq B4e' B4e' zh | zq D5e' D5e' zh | Z2 | Z | pp zh zq A4e' A4e' | Z2 | zh C#5e' C#5e' C#5e' D5e' | mf zh zq C#5e' A4e' | Z | mp zh zq C#5e' E5e' | Z |

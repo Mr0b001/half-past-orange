@@ -1,0 +1,22 @@
+# idea: the sea climbs one semitone with every bar, the early walker's chanson comes down the stairs to meet it; they let each other pass, politely
+# plan: 0 in the middle of a chanson, flute; the bassoon is the next stair, always a semitone higher; 18 the fog hums the song itself; 29 both on one step; 31.3 inside the fog: E flat, veiled; 45 the song again, 48 the gull; 52 a wrong chord, the right one
+# tune: a long note that rocks once and drops a third, a leap down, two quick notes to get back up
+key C major
+meter 4/4
+tempo 108
+start 0.5
+transpose -1
+hit 31.3 = 15.1
+chords: | C | C#dim7 | Dm7 | D#dim7 | C/E | F | F#dim7 | G7 | C | C#dim7 | Dm7 | Fm | C/E | G | Eb | Eb/G | Ab | Abm | Eb/Bb | G7 | C | C#dim7 | Dm7 G7 | C Db | C |
+f: mf | ( G5q. A5e G5q ) E5q' | ( E5e G5e ) Bb4q' zq ( G4e Bb4e ) | ( F5q. G5e F5q ) D5q' | ( C5e D#5e ) A4q' zq ( A4e C5e ) | ( E5q. G5e C6q ) G5q' | ( A5q. G5e F5q C5q ) | ( Eb5q. D5e C5q A4q ) | ( B4q D5q ) G4q' zq |
+f: p | zh ze G5e' E5e' C5e' | zh ze G5e' E5e' Bb4e' | ( A4q. C5e F5q ) zq | zh ( Ab5q F5q ) | E5q' zq zq ( C5e E5e ) | D5q' B4q' ( G5h |
+f: pp | Bb5h G5q. F5e ) | Eb5h. zq | zh ( Ab5q. G5e ) | ( Eb5q B4q ) zh | Z | zh zq ( G4e B4e ) |
+f: mf | ( G5q. A5e G5q ) E5q' | ( E5e G5e ) Bb4q' ( G5e Bb5e C#6e E6e ) | ( D6q. A5e ) ( F5q B4q ) | C5q' zq ( Ab5q F5q ) | E5q' G5q' C5q' zq |
+r: mp | Z | zh zq C#3q' | D3h zh | zh zq D#3q' | E3h zh | zh zq F3q' | F#3h zh | zh ( G3q F3q ) |
+r: mf | ( G3q. A3e G3q ) E3q' | ( E3e G3e ) Bb2q' zq ( G2e Bb2e ) | ( F3q. G3e F3q ) D3q' | ( C3e D3e ) F3q' zq ( F3e Ab3e ) | ( C4q. B3e C4q ) G3q' | zq B3e' D4e' ( G3h | p Eb3h ) zh | zh ( Bb3q. Ab3e ) | ( C4h. Eb4q ) | ( B3q. Ab3e Eb3h ) | ( G3q. F3e Eb3q ) Bb2q' | zq B2e' D3e' G3h |
+r: mp | C3h zh | C#3h zh | zh ( G3q F3q ) | E3q' zq F3q' zq | C3q' zq C2q' zq |
+p: p | zq [G3 C4 E4]q' zq [G3 C4 E4]q' | zq [G3 Bb3 E4]q' zh | zq [A3 C4 F4]q' zq [A3 C4 F4]q' | zq [A3 C4 F#4]q' zh | zq [G3 C4 E4]q' zq [G3 C4 E4]q' | zq [A3 C4 F4]q' ze [A3 C4]e' zq | zq [A3 C4 Eb4]q' zq [A3 C4]q' | zq [G3 B3 F4]q' zh |
+p: p | ze G4e C5e E5e zq C5e G4e | ze G4e Bb4e E5e zh | ze A4e C5e F5e zq C5e A4e | ze Ab4e C5e F5e zh | ze G4e C5e E5e zq [G4 C5]q' | zq [G4 B4]q' zh |
+p: pp | ze Eb4e G4e Bb4e Eb5e Bb4e G4e ze | ze Eb4e G4e Bb4e zq G4e Eb4e | ze Eb4e Ab4e C5e Eb5e C5e Ab4e ze | ze Eb4e Ab4e B4e zh | ze Eb4e G4e Bb4e Eb5e Bb4e G4e ze | zq [F4 B4]q zh |
+p: p | zq [G3 C4 E4]q' zq [G3 C4 E4]q' | zq [G3 Bb3 E4]q' zh | zq [A3 C4 F4]q' zq [G3 B3 F4]q' | [G3 C4 E4]q' zq [Ab3 Db4 F4]q' zq | [G3 C4 E4]q' zq [E4 G4]q' zq |
+p2: p | C2h G2h | C#2h G2h | D2h A2h | D#2h A2h | E2h C3h | F2h C3h | F#2h C3h | G2h D2h | C2q. G2e C3q zq | C#2q. G2e E2q zq | D2q. A2e D3q zq | F2q. C3e Ab2q zq | E2h C3h | G2h. zq | pp Eb2w | G2w | Ab2w | Ab2h Eb3h | Bb2w | G2h zh | p C2h G2h | C#2h G2h | D2h G2h | C2q' zq Db2q' zq | C2q' zq C2q' zq |

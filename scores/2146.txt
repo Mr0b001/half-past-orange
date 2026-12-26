@@ -1,0 +1,25 @@
+# idea: the watch ticks in twos, the one who bends over it whistles in threes, and the new hand opens and shuts whenever it likes; then the fist closes round the finger and holds time still
+# plan: 0 tick; 3 kalimba, B flat: flower, fist; 13.6 a low whistle in three over the tick; 25.6 the clasp: tick stops, G flat, the hand wakes; 34.6 the fist closes, two bars nobody moves; 37.2 all three at once, the tick now muffled in the fist; 50 a wrong chord, a last flower; 55 fist
+# tune: four quick notes that open like a hand and stay open; a hole; one short low note: shut
+key Bb major
+meter 2/4
+tempo 92
+start 0.5
+hit 25.6 = 20.1
+hit 34.6 = 27.1
+chords: | Bb | Bb | Bbmaj7 | Bbmaj7 | Cm7 | F7 | Dm7 | C7 | F7 | Bb | Bb | Cm7 | Cm7 | Bb/D | Gm7 | Gm7 | C7 | F | F7 | N | Gbmaj7 | Gbmaj7 | Ebm7 | Ebm7 | B | F7 | Bbmaj7 | Bbmaj7 | Bb | Cm7 | Cm7 | Bb/D | Gm7 | Gm7 | C7 | F | F7 | Gbmaj7 | Gbmaj7 | F7 | Bbmaj7 | Bb |
+k: mp | Z2 | ( Bb3s D4s F4s A4s_ A4q_ | A4e ) ze Bb3e'> ze | ( C4s Eb4s G4s Bb4s_ Bb4q_ | Bb4e ) ze F3e'> F3e' | mf ( D4s F4s A4s C5s_ C5e. Bb4s | G4e E4e ) C4e'> ze | ( Eb4s F4s A4s D5s_ D5e C5e | A4e' ) ze Bb3e'> ze |
+k: p | zq ze Bb3e' | Z | ( C4s Eb4s G4s Bb4s_ Bb4e ) ze | zq Bb3e' ze | Z | ( G3s Bb3s D4s F4s_ F4e ) ze | G3e' ze zq | Z | zq ze Eb4e' | Z |
+k: p | ( Gb3s Bb3s Db4s F4s_ F4q_ | F4e ) zq. | ( Gb3s Bb3s Eb4s Gb4s_ Gb4q_ | Gb4e ) ze zq | ( B3s D#4s F#4s A#4s_ A#4q_ | cresc A4q ) zq | mf ( A4s F4s D4s Bb3s_ Bb3q_ | Bb3h ) |
+k: mp | ( Bb3s D4s F4s A4s_ A4e ) ze | zq C4e' ze | ( C4s Eb4s G4s Bb4s_ Bb4e ) ze | zq Bb3e' ze | ze ( G3s Bb3s D4s F4s_ F4e | D4e' ) ze G3e' G3e' | mf ( C4s E4s G4s Bb4s_ Bb4e ) C4e' | zq C4e' ze | ze ( F4s A4s C5s Eb5s_ Eb5e | Db5e. Bb4s ) Gb4e' ze | Z | p zq ze ( F3s A3s | mp D4s F4s A4s D5s_ D5q_ | D5e ) ze Bb3e'> ze |
+f: p | Z4 | Z4 | zq ze ( C5s D5s | Eb5e C5e A4e' ) ze | mp ( F5q. G5e | Eb5q ) ( D5q_ | D5e Eb5e C5q ) | ( D5q. F5e | Bb4q ) ( G5q_ | G5e A5e F5q ) | cresc ( E5q. G5e | C5q ) ( A5q_ | dim A5q F5e Eb5e | D5e' ) zq. |
+f: pp | Z | zq ( Db5e. Bb4s | Gb4h_ | Gb4q ) ( Db5e. Eb5s | D#5h | cresc C5q Eb5q | p D5h_ | D5h ) |
+f: mf | ( F5q. G5e | Eb5q ) ( D5q_ | D5e Eb5e C5q ) | ( D5q. F5e | Bb4q ) ( G5q_ | G5e A5e F5q ) | cresc ( E5q. G5e | C5q ) ( C6q_ | C6q A5e F5e ) | dim ( F5q. Db5e | Bb4q Db5q | C5h | p A4h | Bb4e' ) ze zq |
+p: p | F5e' ze F4e' ze | F5e' ze F4e' ze | F5e' ze F4e' ze | F5e' ze F4e' D5e' | Eb5e' ze G4e' ze | Eb5e' ze A4e' ze | F5e' ze A4e' ze | E5e' ze ze ( Bb4e | A4e' ) ze F4e' ze | D5e' ze F4e' ze |
+p: p | [D4 F4]e' ze [D4 F4]e' ze | [Eb4 G4]e' ze [Eb4 G4]e' ze | [Eb4 G4]e' ze ze [Eb4 G4]e' | [D4 F4]e' ze [F4 Bb4]e' ze | [D4 F4]e' ze [D4 F4]e' ze | ze [D4 F4]e' ze [D4 G4]e' | [E4 Bb4]e' ze [E4 Bb4]e' ze | [F4 A4]e' ze [F4 C5]e' ze | mp [Eb4 A4]e' ze [Eb4 A4]e' [Eb4 A4]e' |
+p: mf | F5e'> F4e'> zq | pp ze ( Bb4e Db5e F5e_ | F5e Db5e Bb4q ) | Z | zq ( Eb5e Gb5e | F#5q D#5q | cresc [Eb4 A4]q ) zq | pp ~[F4 A4 D5]h_ | [F4 A4 D5]h |
+p: p | zq [D4 F4]e' ze | zq [Eb4 G4]e' ze | zq [Eb4 G4]e' [Eb4 G4]e' | zq [F4 Bb4]e' ze | zq [D4 Bb4]e' ze | [D4 F4]e' ze ze [D4 F4]e' | mp zq [E4 Bb4]e' ze | zq [F4 A4]e' [F4 A4]e' | ze ( A4s C5s Eb5s F5s A5e ) | mp ~[Bb4 Db5 F5]h | Z | p [Eb4 A4]h | Z | F5e' ze F4e' ze |
+p2: p | Bb2e' ze zq | Bb2e' ze F2e' ze | Bb2q. F2e | Bb2q D2q | C3q. G2e | F2q A2q | D3q. A2e | C3q E3q | F2e C3e Eb3e ze | Bb2e F3e Bb1e' ze |
+p2: p | Bb2q. F2e | C3q. G2e | A2q. C3e | D3q. Bb2e | G2q. D3e | F2q. D3e | E2q. C3e | A2q. F2e | F2e' ze C3e' A2e' |
+p2: pp | Z | [Gb2 Db3]h_ | [Gb2 Db3]h | [Eb2 Bb2]h_ | [Eb2 Bb2]h | [B1 F#2]h | [F2 C3]q zq | pp ~[Bb1 F2 D3]h_ | [Bb1 F2 D3]h |
+p2: mp | Bb2e' Bb2e' D2e' ze | C2e' ze G2e' ze | A2e' A2e' C2e' ze | D2e' ze Bb2e' ze | G2e' G2e' D2e' ze | F2e' ze G2e' ze | E2e' E2e' C2e' ze | F2e' ze A2e' ze | F2e C3e A2e F2e | Gb2e Db3e Bb3q | [Gb2 Db3]h | p F2h | ~[Bb1 F2]h | Bb1e' ze zq |

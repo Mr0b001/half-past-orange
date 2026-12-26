@@ -1,0 +1,18 @@
+# idea: the singer has the blues, the smallest glass has the same tune and thinks it is an opera; the glass dares the high note, falls, and is caught
+# plan: 1 one note and its echo from the cupboard; 5 accordion sings a slow blues; 14 the glass answers two octaves higher; 24.5 the singer shows how it is done; 32 the glass again, bolder; 36 duet in sixths, climbing by semitones; 48.4 the high note, and down it goes; 52 caught: a short plain cadence, together
+# tune: a lazy climb in long and short, a leaning sixth above, and then it tumbles down through the blue note
+key Ab major
+meter 12/8
+tempo 92
+start 1.0
+hit 48.4 = 13.1
+ped half
+chords: | N | Ab7 | Db7 | Ab | Adim7 | Bbm7 Eb7 | Ab7 | Db7 | Ddim7 | Ab/Eb | Db Ddim7 | Ab/Eb E7 | N | Eb7 Ab |
+a: mp | Eb4q. zq. zh. | mf ( C5q Eb5e F5q. ) ( Eb5e C5e Ab4e Bb4q. ) | ( B4q. Ab4e F4e Ab4e ) ( B4q Ab4e F4q ) ze | Eb4q. zq. zh. | zh. zq. ze Eb4e' ze | zh. zq. ( F4e G4e Ab4e ) | ( C5q. Ab4q C5e ) ( F5q Eb5e C5q. ) | ( B4q Db5e F5q. ) ( Ab5q F5e Db5q. ) | D5q. zq. zh. |
+a: mf | ( C5q Eb5e F5q. ) ( Eb5e C5e Ab4e Bb4q. ) | ( Db5q F5e Ab5q. ) ( F5e D5e B4e D5q. ) | cresc ( Eb5q. C5q Eb5e ) ( E5q. G#4q B4e ) | f F5q'> ze zq. zh. | mp zq. ( F5e Eb5e G4e ) Ab4q' ze zq. |
+p: p | zh. Eb6q. zq. | Z2 | zh. mp ( C6q Eb6e F6q. ) | ( Eb6e C6e A5e Bb5q. ) ( A5q C6e Eb6q. ) | ( Db6q. Bb5e Ab5e F5e ) ( G5q Bb5e Eb6q' ) ze | p Z2 | mf ( F6q D6e B5q. ) ( Ab5q B5e D6q. ) |
+p: mf | ( Ab5q C6e Db6q. ) ( C6e Ab5e Eb5e G5q. ) | ( F5q Db6e F6q. ) ( D6e B5e Ab5e B5q. ) | cresc ( C6q. Ab5q C6e ) ( B5q. D6q E6e ) | f Ab6q.> dim ( F6e Db6e Ab5e ) ( E5e Db5e Bb4e ) zq. | mp zh. [C5 Eb5]q' ze zq. |
+p2: p | Z | zq. [Gb3 C4]e' [Gb3 C4]e' [Gb3 C4]e' zq. [Gb3 C4]e' [Gb3 C4]e' ze | zq. [F3 B3]e' [F3 B3]e' [F3 B3]e' zq. [F3 B3]q. | ze ze [Eb3 C4]e' [Eb3 C4]q. ze ze [Eb3 C4]e' [Eb3 C4]q. | zq. [Gb3 C4]e' [Gb3 C4]e' [Gb3 C4]e' zq. [Gb3 C4]e' [Gb3 C4]e' ze | ze ze [Ab3 Db4]e' [Ab3 Db4]q. ze ze [G3 Db4]e' [G3 Db4]q. | zq. [Gb3 C4]e' [Gb3 C4]e' [Gb3 C4]e' zq. [Gb3 C4]e' [Gb3 C4]e' [Gb3 C4]e' |
+p2: p | zq. [F3 B3]e' [F3 B3]e' [F3 B3]e' zq. [F3 B3]q. | ze ze [F3 B3]e' [F3 B3]q. ze ze [Ab3 D4]e' [Ab3 D4]q. | mp Eb3e Ab3e C4e Ab3q. Eb3e Ab3e C4e Ab3q. | F3e Ab3e Db4e Ab3q. F3e Ab3e D4e Ab3q. | cresc Eb3e Ab3e C4e Ab3e Eb3e C3e E3e G#3e B3e D4e B3e G#3e | Z | p zq. [G3 Db4]q. [Ab3 C4]q' ze zq. |
+b: mp | Z | Ab2q Ab2e Eb2q. Ab2q Gb2e Eb2q. | Db2q Db2e Ab2q. Db3q B2e Ab2q. | Ab2q. Eb2q Eb2e Ab2q. G2q G2e | A2q A2e Eb2q. A2q Gb2e Eb2q. | Bb2q. F2q Bb2e Eb2q. G2q G2e | Ab2q Ab2e Eb2q. Ab2q Gb2e Eb2q. | Db2q Db2e Ab2q. Db3q B2e Ab2q. | D2q. Ab2q Ab2e D3q. B2q B2e |
+b: mp | Eb2q Eb2e Eb2q. Eb2q Eb2e Eb2q. | Db2q F2e Ab2q. D2q F2e Ab2q. | Eb2q Eb2e Eb3q. E2q E2e E3q. | Z | zq. Eb2q. Ab1q' ze zq. |

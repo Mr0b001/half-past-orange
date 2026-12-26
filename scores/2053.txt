@@ -1,0 +1,21 @@
+# idea: the fish has heard them for three evenings and knows their waltz by heart; they themselves always begin at the same moment and stop at the same moment, and only a very stupid joke teaches them to take turns
+# plan: 0 the fish: piano, round and slow like fins, he clears his throat, she too; 11.8 both start, both stop, the fish finishes the line, three times; 23 a waiter on tiptoe, C minor, the bassoon counts his steps; 30 the fish turns, G flat; 37.8 two breadsticks: the bassoon is a walrus, the flute laughs; 41.5 the waltz for two, one speaks while the other holds; 54.7 a chord that has not decided
+# tune: a long note that wags its tail (three quick ones), then a leap that sinks one step
+key Eb major
+meter 3/4
+tempo 97
+start 0.5
+hit 11.8 = 7.1
+hit 37.8 = 21.1
+chords: | Eb | Ab/Eb | Bb7/D | Eb | C7/E | Fm Bb7 | Eb | Ab | Bb7/D | Gm | Ab | F7/A Bb7 | Cm | Cm/B | Cm/Bb | Am7b5 | Gb | Cb/Gb | Fm7b5 | Bb7 | N | Bb7 | Eb | Ab/Eb | Bb7/D | G7/B | Cm | Abm6 | Eb/Bb Bb7 | Cbmaj7/Eb |
+# he
+r: mf | Z | zh Bb2q' | Z | zq ( G2e Bb2e ) Eb3q' | Z | Z | ( G3q. Ab3e G3e Eb3e ) | Z | ( F3q. G3e F3e D3e ) | Z | ( Ab3q. Bb3e Ab3e F3e ) | Z | mp C3q' ( G2e F#2e ) G2q' | zq B2q' zq | Bb2q' ( G2e F#2e ) G2q' | zq A2q' ( C3e Eb3e | F#3h. | Eb3h ) zq | zq ( Ab2e B2e Eb3q | D3h ) zq |
+r: f | Bb2e'> Bb3q.> Bb2q' | F2e' F3q.> ( E3e F3e ) | mf ( G3q. Ab3e G3e Eb3e ) | C4h.> | ( F3q. G3e F3e D3e ) | B3h.> | ( Eb3q G3q C4q ) | ( B3q. Ab3e F3q ) | ( G3q. Eb3e Ab3q ) | mp Bb3h. |
+# she
+f: mf | Z | Z | zh F5q' | zh ( G5e F5e ) | E5q' zh | Z | ( G5q. Ab5e G5e Eb5e ) | Z | ( F5q. G5e F5e D5e ) | Z | ( Ab5q. Bb5e Ab5e F5e ) | Z | p Eb5q' zh | zh D5q' | Z | zq C5q' zq | mp zq ( Bb4e Db5e Gb5q ) | ( Gb5q. Eb5e B4q ) | ( Ab5h. | F5h ) zq |
+f: f | zq zq ( F5s Ab5s F5s Ab5s ) | D5e' ( F5s Ab5s F5s Ab5s ) Bb5e' D5e' D5e' | mf Eb5h.> | ( Ab5q. Bb5e Ab5e F5e ) | ( D5h Bb4q ) | ( G5q. Ab5e G5e F5e ) | ( Eb5q. D5e C5e Eb5e ) | ( Ab5h F5q ) | ( Bb5q. C6e Bb5e F5e ) | mp ( F5h. ) |
+# the fish
+p: mp | ( G4q. Ab4e G4e Eb4e ) | ( C5h Ab4q ) | ( F4q. G4e F4e D4e ) | ( Bb4h G4q ) | ( G4q. Ab4e G4e E4e ) | ( C5q Ab4q F4q ) | p zq [G4 Bb4]q' zq | mp ( C5h Ab4q ) | p zq [F4 Ab4]q' zq | mp ( Bb4h G4q ) | p zq [Eb4 C5]q' zq | mp ( C5e Eb5e A4e C5e Ab4q ) | pp zq [Eb4 G4]q' zq | zq [Eb4 G4]q' [Eb4 G4]q' | zq [Eb4 G4]q' zq | zq [Eb4 G4]q' [Eb4 G4]q' | mp ( Bb4q. B4e Bb4e Gb4e ) | ( Eb5h B4q ) | ( Ab4q. Bb4e Ab4e F4e ) | ( D5h Ab4q ) |
+p: p | Z | zq [D4 Ab4]q' [D4 Ab4]q' | ze G4e Bb4e Eb5e Bb4e G4e | ze Ab4e C5e Eb5q. | ze F4e Ab4e Bb4e Ab4e F4e | ze F4e G4e B4q. | ze G4e C5e Eb5e C5e G4e | ze F4e Ab4e B4q. | ze G4e Bb4e Eb5e [Ab4 D5]q | ~[G4 Bb4 D#5]h. |
+p2: p | Eb2q Bb2q Eb3q | Eb2q C3h | D2q Bb2q Ab3q | Eb2q Bb2h | E2q C3q Bb3q | F2q C3q Bb2q | Eb2q' Bb2q' zq | Ab2q Eb3h | D2q' Bb2q' zq | G2q D3h | Ab2q' Eb3q' zq | A2q C3q Bb2q | C2q' zq Eb3q' | B1q' zq zq | Bb1q' zq Eb3q' | A1q' zh | Gb1q Db2q Bb2q | Gb2q Eb3h | F2q B2q Ab3q | Bb1q F2h |
+p2: p | Z | Bb1q' F2q' zq | Eb2q Bb2q G3q | Eb2q C3h | D2q Bb2q F3q | B1q G2h | C2q G2q Eb3q | Ab1q F2h | Bb1q Eb2q F2q | Eb2h. |

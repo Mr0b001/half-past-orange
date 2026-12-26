@@ -1,0 +1,17 @@
+# idea: a camp-fire song loses one voice after another; what is left under the sand is the same refrain in major, and the stray dog finds it
+# plan: 0 the last three notes first; 5 refrain, flute, bassoon and strumming; 24 they stand up one by one, the harmony hangs, each line shorter; 34 the dog: E flat major, bassoon alone has the refrain over slow waves; 49 flute far away answers; 53 first bar, one voice
+# tune: a rest, two knocks and a leap of a fourth, then a syncopated turn that never quite sits down
+key C minor
+meter 4/4
+tempo 100
+start 0.5
+hit 34.2 = 15.1
+chords: | N | N | Cm | G7sus4 G7 | Bb | Gm | Fm | G7sus4 G7 | G7 | Cm | Abmaj7 | Fm7 | Bb7sus4 | Bb7 | Eb | Bb7sus4 | Cm7 | Ab | Abm6 | Eb/Bb | Bb7 | Eb | N |
+f: mf | B4q D5q C5q' zq | Z | zq G4e' G4e' C5q. Bb4e | ( C5e D5q Eb5e D5h ) | zq F5e' Eb5e' D5q. C5e | ( D5e Bb4q. G4h ) | zq Ab4e' Ab4e' F5q. Eb5e | ( Eb5e D5q C5e D5h ) | zq G5e' F5e' ( D5q B4q ) | C5q' zh. |
+f: mp | zq G4e' G4e' ( Eb5q. D5e ) | ( Eb5e C5q. Ab4h ) | p zq Ab4e' Ab4e' F5q' zq | Z3 | Z2 | Z | pp zq Bb4e' Bb4e' Eb5q. D5e | ( F5e Eb5q. ) zh | Z2 |
+r: mp | G2q' G2q' C3q' zq | Z | Eb3q' G3q' Eb3q. D3e | ( G3q. A3e B3h ) | D3q' F3q' ( Bb3q. A3e ) | ( Bb3e G3q. D3h ) | C3q' F3q' ( Ab3q. G3e ) | ( C4h B3q ) zq | ( B3q. C4e D4q G3q ) | C3q' zh ( G3e Ab3e |
+r: mp | C4h Bb3q G3q | Ab3h. ) zq | ( Eb3q. F3e Ab3h_ | Ab3h ) zh | mf zq Bb3e' Bb3e' Eb4q. D4e | ( Eb4e C4q Bb3e Ab3h ) | zq G3e' Ab3e' ( Bb3q. G3e ) | ( C4e Eb4q. Ab3h ) | zq Ab3e' Bb3e' ( Cb4q. Ab3e ) | ( Bb3e G3q. Eb3h ) | dim ( F3q. Eb3e Ab3q D3q ) | Eb3q' zh. | pp zq Bb2e' Bb2e' Eb3h |
+p: p | Z | ~[G3 C4 Eb4]q ze [G3 C4 Eb4]e' zq [G3 C4 Eb4]e' [G3 C4 Eb4]e' | zq [G3 C4 Eb4]e' [G3 C4 Eb4]e' zq [G3 C4 Eb4]q' | zq [F3 C4 D4]e' [F3 C4 D4]e' ze [F3 B3 D4]e' zq | zq [F3 Bb3 D4]e' [F3 Bb3 D4]e' zq [F3 Bb3 D4]q' | zq [G3 Bb3 D4]e' [G3 Bb3 D4]e' ze [G3 Bb3]e' zq | zq [F3 C4 F4]e' [F3 C4 F4]e' zq [Ab3 C4]q' | zq [F3 C4 D4]e' [F3 C4 D4]e' zh | [F3 B3 G4]q' zq [F3 B3 G4]q' zq | [Eb3 G3 C4]q' zh. |
+p: pp | ~[G3 C4 Eb4]q zq zq [G3 C4]q' | zq [Ab3 Eb4]e' [Ab3 Eb4]e' zh | zq [Ab3 Eb4]q' zh | zh p ( Ab4e F4e D4e Bb3e ) | zq ( G4e Bb4e ) zq ( Bb4e G4e ) | zq ( Ab4e Eb5e ) zh | zq ( G4e Bb4e ) zq ( Eb5e Bb4e ) | zq ( Ab4e C5e ) zq ( Eb5e C5e ) | zq ( F4e Cb5e ) zh | zq ( G4e Bb4e ) zh | zq [F4 Ab4]q zh | pp [G4 Bb4]h zh | Z |
+p2: p | Z | C2q zq G1q zq | C2q zq G2q zq | G2q zq D2q zq | Bb1q zq F2q zq | G2q zq D2q zq | F2q zq C2q zq | G2q zq D2q zq | G1q zq B1q zq | C2q' zh. |
+p2: pp | Ab1h Eb2h | F2h zh | Bb1h zh | Bb1h zh | p Eb2e Bb2e Eb3e G3e Eb3e Bb2e Eb2q | Bb1e F2e Bb2e Eb3e Bb2e F2e Bb1q | C2e G2e C3e Eb3e C3e G2e C2q | Ab1e Eb2e C3e Eb3e C3e Eb2e Ab1q | Ab1e Eb2e Cb3e F3e Cb3e zq. | Bb1e Bb2e Eb3e G3e Eb3h | Bb1h F2h | [Eb2 Bb2]h zh | Z |

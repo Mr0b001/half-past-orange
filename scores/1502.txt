@@ -1,0 +1,34 @@
+# idea: the old man may only play his tango between two storms, and each time he must stop and count: five, three, one; after the one he has no light and no accompaniment, only the tune
+# plan: 1 accordion and bass, a sly C minor; 6 flash; five counts, bass sinks; 11.4 thunder far below; the tune goes on, piano in it now; 24 flash, three counts, 27.4 thunder nearer; A flat, warmer and braver; 41 flash, one count, 42.3 thunder over everything, dark; 45 the piano finds two notes, then the accordion the rest, very small; 53 one finger; home
+# tune: nothing on the beat, two quick steps, a lean, and a sly step back
+key C minor
+meter 2/4
+tempo 120
+start 1.0
+hit 6.0 = 6.1
+hit 11.4 = 11.1
+hit 24.0 = 24.1
+hit 27.4 = 27.1
+hit 41.0 = 41.1
+hit 42.2 = 42.1
+ped half
+chords: | Cm | Cm | G7 | G7 | Cm | N | N | N | N | N | N | Cm | Cm/Eb | Fm | Fm | G7 | G7 | Cm | C7 | Fm | Dm7b5 | G7 | G7 | N | N | N | N | Ab | Ab | Eb/G | Eb/G | Fm7 | Bb7 | Eb | C7/E | Fm | F#dim7 | Cm/G | G7 | G7 | N | N | N | N | Cm | Cm | G7 | Cm | Fm | Dm7b5 | G7 | G7 | N | G7 | Cm |
+a: mf | ze ( G4s A4s B4e. C5s ) | ( Eb5e. D5s ) C5e' ze | ze ( F4s G4s Ab4e. B4s ) | ( D5e. C5s ) B4e' G4e' | ze ( G4s B4s ) C5e' ze | Z | Z4 | Z |
+a: mp | ze ( G4s A4s B4e. C5s ) | ( Eb5q D5e ) C5e' | ze ( C5s D5s Eb5e. F5s ) | ( Ab5e. G5s ) F5e' ze | ze ( D5s Eb5s F5e. D5s ) | ( B4e. Ab4s ) G4e' ze | ( G4e C5e ) Eb5q' | ze ( E5s F5s G5e. E5s ) | ( Ab5e. G5s F5e ) C5e' | ze ( D5s Eb5s ) F5e' Ab5e' | ( G5e. F5s ) D5e' B4e' | ze G4s' A4s' B4e' ze |
+a: mf | Z4 | ze ( Eb4s F4s G4e. Ab4s ) | ( C5e. Bb4s ) Ab4e' ze | ze ( Bb4s C5s D5e. Eb5s ) | ( G5q F5e ) Eb5e' | ( C5s Eb5s Ab5e ) G5e' F5e' | ze ( D5s Eb5s ) F5e' Ab5e' | ( G5e. F5s ) Eb5e' ze | ( C5s E5s G5e ) ze E5e' | ( Ab5e. G5s F5e ) C5e' | ze ( Eb5s F#5s ) A5e' ze | ( G5e. F5s Eb5e ) C5e' | cresc ze ( D5s Eb5s ) F5e' D5e' | B4e' D5e' G5e' ze |
+a: p | Z4 | Z2 | ze ( F4s G4s Ab4e. B4s ) | ( D5e. C5s ) G4e' ze | ze ( C5s D5s Eb5e. F5s ) | ( Ab5e. G5s F5e ) D5e' | zq B4e' ze | ( D5e. C5s B4e' ) ze | Z | pp ze ( G4s A4s B4e ) ze | ( C5q. ) ze |
+b: mp | C2e. G2s' ze G2e' | C3q' G2e' ze | G1e. D2s' ze F2e' | G2q' D2e' ze | C2e' ze zq | p C3e' ze zq | B2e' ze zq | Bb2e' ze zq | A2e' ze zq | Ab2e' ze zq | Z |
+b: mp | C2e. G2s' ze G2e' | Eb2q' G2e' ze | F2e. C3s' ze Ab2e' | F2q' C2e' ze | G1e. D2s' ze D2e' | G2q' F2e' ze | C2e. G2s' ze Eb2e' | E2q' G2e' ze | F2e. C3s' ze C3e' | D2q' Ab2e' ze | G2e. D2s' ze D2e' | G1e' ze zq |
+b: mp | C3e' ze zq | B2e' ze zq | Bb2e' ze zq | Z | Ab1e. Eb2s' ze Eb2e' | Ab2q' Eb2e' ze | G2e. Eb2s' ze Bb2e' | G2q' zq | F2e. C3s' ze C3e' | Bb1q' F2e' ze | Eb2e. Bb2s' ze Bb2e' | E2q' C3e' ze | F2e. C3s' ze C3e' | F#2q' A2e' ze | G2e. Eb2s' ze Eb2e' | G2q' D2e' ze | G1e' ze zq |
+b: pp | C3e' ze zq | Z3 | Z2 | G1q' zq | C2q' zq | F2q' C2e' ze | D2q' zq | G2e' ze D2e' ze | G1e' ze zq | Z | p G1e' ze zq | C2q' zq |
+g: p | Z4 | Z | zq G5e' ze | zq A5e' ze | zq B5e' ze | zq C6e' ze | zq D6e' ze | Z4 | Z4 | Z4 | Z | mp zq B5e' ze | zq C6e' ze | zq D6e' ze | Z4 | Z4 | Z4 | Z2 | mf zq D6e' ze | Z4 | Z4 | Z3 | pp zq G5e' ze | Z2 |
+p: p | Z4 | Z | mf ( Db7t Bb6t G6t E6t Db6e' ) zq | Z4 | Z |
+p: p | Z | zq ( G4s C5s Eb5e' ) | Z | ze [Ab4 C5]e' zq | Z | zq ( D5s F5s G5e' ) | ze [Eb4 G4]e' zq | Z | ze [Ab4 C5]e' ze [Ab4 C5]e' | Z | ze [F4 B4]e' ze [F4 B4]e' | zq ze F4e' |
+p: f | ( Db7t Bb6t G6t E6t Db6t Bb5t G5t E5t ) zq | Z | Z | Z |
+p: p | zq ze [C5 Eb5]e' | ze [C5 Eb5]e' zq | Z | zq ( G5s Bb5s Eb6e' ) | ze [Ab4 C5]e' zq | ze [Ab4 D5]e' zq | zq ( Bb5s G5s Eb5e' ) | Z | ze [Ab4 C5]e' ze [Ab4 C5]e' | ze [A4 C5]e' zq | ze [G4 C5]e' zq | ze [F4 B4]e' ze [F4 B4]e' | [F4 B4]e' [F4 B4]e' [F4 B4]e' ze |
+p: ff | ( G7t Db7t Bb6t G6t E6t Db6t Bb5t G5t ) zq | f [Db3 G3 C4]e'> ze zq | Z2 | pp ze ( G4s A4s B4q | C5e' ) ze zq | Z | Z | zq [Ab4 C5]e' ze | Z | zq [F4 B4]e' ze | Z | Z | Z | ~[Eb4 G4]h |
+p2: pp | Z4 | Z4 | Z2 | p ( C2q Db2q |
+p2: pp | C2q ) zq | Z4 | Z4 | Z3 | Z3 | mf ( [C1 C2]q Db2q |
+p2: p | Ab1q ) zq | Z4 | Z4 | Z4 | Z |
+p2: ff | [C1 G1]h_ | dim [C1 G1]h_ | [C1 G1]h | Z4 | Z4 | pp ( Db2q C2q ) | Z | Z |
+# heard: an old man plays a sly little dance, a flash, he counts to five; again, three; again, one, and it is dark; and in the dark he finishes the dance

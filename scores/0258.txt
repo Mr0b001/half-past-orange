@@ -1,0 +1,21 @@
+# idea: a schottische for a man without a heel: every line hops in the air where the stamp should be, and the cat puts a wrong note into the hole; when the heel is knitted the stamp comes, and nobody can stop him any more
+# plan: 0 accordion, E minor, needles in the piano; 9.6 piano has it, the cat pulls the wool; 14 oops, a stitch lost; 20 C major: she looks at him, long thread; 34 row by row, softer, only needles; 44.2 the heel: one low stamp, wait; 48.7 the tune with all its stamps, G major into E minor; 54 the cat gets the last stitch right
+# tune: two quick stitches and three hops, two quick stitches, a hop, and nothing where the foot comes down
+key E minor
+transpose -1
+meter 2/4
+tempo 99
+start 0.4
+hit 44.2 = 37.1
+hit 48.7 = 41.1
+chords: | Em | B7 | G | Am | Em/G | F#m7b5 | B7 | N | Em | B7 | G | Am C | B7 | N | F#7 | B7 | C | C | G/B | G/B | Am | Am | F | F | C/E | C/E | F#m7b5 | B7 | Em | D | C | B7 | Em | Am6 | B7 | N | N | N | B7 | B7 | Em | B7 | G | Am C | B7 | Em | E |
+a: mf | ( E4s F#4s G4e ) B4e' B4e' | ( A4s B4s A4e ) F#4e' ze | ( G4s A4s B4e ) D5e' D5e' | ( C5s D5s C5e ) A4e' ze | ( B4e. C5s B4e G4e ) | ( A4e. B4s A4e E4e ) | G4e' F#4e' D#4e' F#4e' | Z | zq G4e' ze | zq D#4e' ze | zq B4e' ze | ( E5e. D5s C5e A4e ) | F#4e' ze zq | Z | zq ( A#4e C#5e | B4q. ) ze |
+a: mp | ( G4q. A4e | G4e E4e C5q_ | C5e B4e D5q | G4h ) | ( A4q. B4e | A4e E4e C5q | A4h_ | A4q ) ( B4e C5e | E5q. D5e | C5e G4e E5q | dim E5e D5e C5e A4e | F#4h ) | p ( E4s F#4s G4q' ) ze | ( D4s E4s F#4q' ) ze | ( C4s D4s E4q' ) ze | ( B3s C4s D#4q' ) ze | pp ( E4h_ | E4h | D#4h ) | Z |
+a: mf | Z | Z | p ( F#4s G4s A4e ) ze cresc ( A4s B4s | C5e ) ( B4s C5s D#5e F#5e ) | f ( E4s F#4s G4e ) B4e' B4e' | ( A4s B4s A4e ) F#4e' B3e'> | ( G4s A4s B4e ) D5e' D5e' | ( C5s D5s C5e ) ( E5e D5s C5s | B4e' ) A4e' ( F#4e D#4e | E4q' ) zq | p [G#3 E4]h |
+v: p | Z | zq ze F5e' | Z | zq ze Bb4e' | Z4 | ( B4s C5s B4e' ) zq | ze F#5e' ze F5e' | ( D5s E5s D5e' ) zq | Z | ze B4s' C5s' D#5e' F5e'> | Z | ze E5e' C#5e' ze | zq ze A4e' | Z4 | zq C5e' E5e' | Z | zq A4e' C5e' | F5e' ze zq | Z4 | Z4 | zq ze E5e' | zq ze F5e' | zq B4e' ze | Z | Z | zq p ze F5e' | Z2 | mp ze G4e' ze G4e' | Z | ze B4e' ze G4e' | Z | ze A4e' zq | p zq E5s' F#5s' G5e' | E5e' ze zq |
+p: p | ze G5s' F#5s' ze E5e' | ze D#5s' E5s' zq | ze G5s' A5s' ze B5e' | ze A5s' E5s' zq | ze [E4 G4]e' ze [E4 G4]e' | ze [E4 C5]e' zq | ze [D#4 A4]e' ze [D#4 A4]e' | Z | mf ( E5s F#5s G5e ) B5e' B5e' | ( A5s B5s A5e ) F#5e' ze | ( G5s A5s B5e ) D6e' D6e' | ( C6s D6s C6e ) A5e' ze | p [D#4 A4]e' ze zq | Z | ze [E4 A#4]e' ze [E4 A#4]e' | ze [D#4 A4]e' ze ( F#4s A4s ) |
+p: pp | ze ( G4e E4e G4e ) | zq ( E5e G4e ) | ze ( G4e D4e G4e ) | zq ( D5e B4e ) | ze ( A4e E4e A4e ) | zq ( E5e A4e ) | ze ( A4e F4e A4e ) | zq ( F5e C5e ) | ze ( E4e C5e E4e ) | zq ( G4e C5e ) | ze ( A4e E4e A4e ) | ze D#4e' zq | ze E5s' G5s' ze ze | ze F#5s' A5s' ze ze | ze E5s' G5s' ze ze | ze D#5s' F#5s' ze ze | ze B4s' G5s' zq | ze C5s' F#5s' zq | ze A4s' D#5s' ze A4e' | Z |
+p: p | Z | Z | ze [D#4 A4]e' zq | cresc ze [D#4 A4]e' [D#4 A4]e' [D#4 A4]e' | mf ze [G3 E4]e' ze [G3 E4]e' | ze [A3 D#4]e' zq | ze [B3 G4]e' ze [B3 G4]e' | ze [A3 E4]e' zq | ze [A3 D#4]e' [A3 D#4]e' ze | [G3 B3]e' ze zq | pp ~[G#4 B4]h |
+p2: p | E2e' ze B2e' ze | D#2e' ze B2e' ze | G2e' ze D3e' ze | A2e' ze E2e' ze | G2e' ze E2e' ze | F#2e' ze C3e' ze | B1e' ze B2e' ze | Z | E2e' ze B2e' ze | D#2e' ze B2e' ze | G2e' ze B2e' ze | A2e' ze C3e' ze | B1e' ze zq | Z | F#2e' ze C#3e' ze | B2e' ze zq |
+p2: pp | C2q G2q | E3h | B1h | D3h | A1q E2q | C3h | F2h | A2h | E2q C3q | G2h | F#2q C3q | B1h | E2e' ze zq | D2e' ze zq | C2e' ze zq | B1e' ze zq | G1e' ze zq | A1e' ze zq | B1e' ze zq | Z |
+p2: f | [E1 E2]q'> zq | Z | p B1e' ze zq | cresc B1e' ze B1e' B1e' | f E2e' ze B1e' ze | F#2e' ze B1e' [B1 B2]e'> | G2e' ze D2e' ze | A2e' ze C2e' [C2 C3]e'> | B1e' ze B2e' ze | [E1 E2]e'> ze zq | p [E2 B2]h |

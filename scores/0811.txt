@@ -1,0 +1,22 @@
+# idea: the bass is the cake: one low D that never leans, whatever minuet the others sway to; when the tram brakes the whole world slips a semitone and the D stays on its plate
+# plan: 0 minuet with the weight on the wrong beat, piano; 13 the cello leans the other way, G minor and B flat over the same D; 26 both, against each other; 35 the harmony tilts further and further; 41.4 the jolt: E flat, the D under it does not move; 45 the tune gets up a semitone too high, finds its way back; 54 one wrong note, the right one
+# tune: a short step and then a long lean on the second beat; the answer straightens up again
+key D major
+meter 3/4
+tempo 111
+start 0.5
+hit 41.4 = 26.1
+ped beat
+chords: | D | A7/D | Bm/D | G/D | Em/D | A7/D | D | D | Gm/D | C/D | Bb/D | F/D | Eb/D | D7 | Gm/D | A7/D | D | A7/D | Bm/D | G/D | Em/D | D7 | G/D | E7/D | Gm6/D |
+chords: | Eb/D | Eb/D | Eb | Bb/D | A7/D | D | A7/D | N | D |
+p: mf | A4q' ( D5q. E5e ) | ( F#5q E5e ) C#5q' ze | B4q' ( D5q. E5e ) | ( G5q. F#5e ) D5q' | ( E5e F#5e ) G5q' B4q' | ( C#5e D5e ) E5q' G4q' | F#4q' ( A4q. B4e ) | A4q' zh |
+p: p | zq [Bb4 D5]q' zq | zq zq [C5 E5]q' | zq [Bb4 D5]q' zq | zq [A4 C5]q' [A4 C5]q' | zq zq [G4 Eb5]q' | zq [A4 C5]q' zq | zq zq [G4 Bb4]q' | cresc zq ( C#5q E5q ) |
+p: mf | A5q' ( D6q. C#6e ) | ( B5q A5e ) E5q' ze | F#5q' ( B5q. A5e ) | ( G5q. F#5e ) D5q' | ( E5e F#5e ) G5q' B4q' | ( F#5e G5e ) A5q' C5q' | cresc B4q' ( D5q. G5e ) | ( G#5q E5e ) B4q' ze | Bb4q' ( E5q. G5e ) |
+p: f | [Eb4 G4 Bb4 Eb5]q'> zh | Z | mp Bb4q' ( Eb5q. F5e ) | ( G5q F5e ) D5q' ze | ( E5e G5e ) E5q' C#5q' | A4q' ( D5q. E5e ) | ( F#5q. E5e ) C#5q' | ( E5q D#5q'* ) zq | [F#4 D5]q' zh |
+p2: mp | D2q zq [F#3 A3]q' | D2q zq [G3 C#4]q' | D2q [F#3 B3]q' zq | D2q zq [G3 B3]q' | D2q [G3 B3]q' zq | D2q zq [G3 A3]q' | D2q [F#3 A3]q' zq | D2q zh |
+p2: p | D2q zh | D2q zh | D2q zh | D2q zh | D2q zh | D2q zh | D2q zh | D2q zh |
+p2: mp | D2q [F#3 A3]q' [F#3 A3]q' | D2q zq [G3 C#4]q' | D2q [F#3 B3]q' zq | D2q [G3 B3]q' [G3 B3]q' | D2q zq [G3 B3]q' | D2q [F#3 C4]q' zq | D2q zq [G3 B3]q' | D2q [G#3 B3]q' zq | D2q [G3 Bb3]q' [G3 Bb3]q' |
+p2: mf | D2q> zh | Z | D2q zh | D2q zq [F3 Bb3]q' | D2q zq [G3 C#4]q' | D2q [F#3 A3]q' zq | D2q zq [G3 A3]q' | Z | D2q'> zh |
+s: mf | Z7 | zh p D3q | mf ( D3q Bb3q. A3e ) | ( C4q. G3e E3q' ) | ( F3q D4q. C4e ) | ( A3q. G3e F3q' ) | ( G3q Eb4q. D4e ) | ( C4q. A3e F#3q' ) | ( Bb3q. A3e G3q' ) | ( E3q C#4q. A3e ) |
+s: mp | ( F#3q. E3e D3q ) | ( E3e G3e ) A3q' zq | ( D3q F#3q. G3e | B3q. A3e G3q' ) | zq ( E3q G3q | A3q. G3e F#3q' ) | cresc ( G3q B3q. D4e ) | ( D4q. B3e G#3q' ) | ( G3q Bb3q. E4e ) |
+s: f | Eb4q'> zh | Z | p zq zq ( G3q | Bb3q. G3e F3q' ) | ( G3q. E3e C#3q' ) | ( D3q F#3q. G3e | A3q. G3e E3q' ) | Z | F#3q' zh |

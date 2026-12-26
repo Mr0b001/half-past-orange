@@ -1,0 +1,27 @@
+# idea: the doorkeeper counts on six legs, and the sixth leg stays in the air: every line of his tune has five notes and a hole, until she lands in it
+# plan: 0 bassoon counts, F with its bright fourth, the piano rocks; 15 the piano, a whole hive, hums the tune, he goes on counting under it; 23 a flute very far away; 30 it gets dark, D flat, he counts again on one note; 38 the door, a soft thump; the rocking goes on, lower; 46.5 she is out there, singing his five notes; he answers; 54.6 the sixth note is she
+# tune: five steps up and over, like five legs, one missing; then two long sighs
+key F lydian
+meter 6/8
+tempo 96
+start 0.5
+hit 38.0 = 21.1
+hit 46.5 = 25.1
+hit 54.6 = 29.1
+ped half
+chords: | F | F | G/F | F | Dm | Am | G7 | C7 | F | F | G/F | Em | Dm | Bb | C7sus4 | C7 | Db | Db | Ab/C | Bbm6 | Fm | Fm | Db | C7 | F | G/F | Dm | C7 | F |
+r: mf | ( C3e F3e A3e C4e B3e ) ze | ( A3q. G3q'* ) ze | ( D3e G3e B3e D4e C4e ) ze | ( B3q.* A3q' ) ze | ( F3e A3e D4e F4e E4e ) ze | ( C4q. A3q' ) ze | ( B3e D4e F4e E4e D4e ) ze | ( C4q G3e E3q' ) ze |
+r: p | Z | zq. ( F3e G3e A3e | B3q' ) ze zq. | zq. ( G3e B3e E3e | F3q' ) ze zq. | zq. ( F3e D3e F3e | G3q' ) ze zq. | mp ( E3e G3e Bb3e C4e Bb3e ) ze |
+r: mp | ( Ab3q. F3q' ) ze | zh. | Ab3e' Ab3e' Ab3e' Ab3e' Ab3e' ze | ( G3q. F3q' ) ze | p Z | ( C3e F3e Ab3e C4e Bb3e ) ze | ( Ab3q. F3q' ) ze | ( E3q. G3q' ) ze |
+r: p | Z | mp ( D3e G3e B3e D4e C4e ) ze | ( A3q. F3q' ) ze | cresc ( C3e E3e G3e C4e Bb3e ) ze | mp ( A3q. F3q. ) |
+f: pp | Z11 | zq. ( B5e G5e E5e ) | Z3 | Z | zq. ( Ab5e F5e Db5e ) | Z | Z6 |
+f: mp | ( C5e F5e A5e C6e B5e ) ze | ( A5q.* G5q' ) ze | ( F5e A5e D6e C6e A5e ) ze | ( G5q. E5q' ) A5e_ | ( A5q. C5q. ) |
+p: p | zq. zq [F4 A4]e' | zq. zq [F4 A4]e' | zq. zq [F4 B4]e' | zq. ze ( A4e C5e ) | zq. zq A4e' | zq. ze ( E4e A4e ) | zq. zq G4e' | zq. ze ( G4e Bb4e ) |
+p: mf | ( C5e F5e A5e C6e B5e ) ze | ( A5q. G5q'* ) ze | ( D5e G5e B5e D6e C6e ) ze | ( B5q. G5q' ) ze | ( F5e A5e D6e F6e E6e ) ze | ( D6q. Bb5q' ) ze | dim ( C6e Bb5e G5e F5e D5e ) ze | ( E5q. C5q' ) ze |
+p: p | zq. ze ( Db5e F5e ) | [F4 Ab4]q ze zq. | zq. zq [Eb4 Ab4]e' | zq. ze ( Db5e G4e ) | mp [F2 C3 Ab3]q'> ze zq. | pp zq. zq [F4 Ab4]e' | zq. zq [F4 Ab4]e' | [E4 Bb4]q ze zq. |
+p: pp | zq. zq [F4 A4]e' | zq. zq [F4 B4]e' | zq. ze ( D4e F4e ) | [E4 Bb4]q. zq. | p ~[F4 A4 C5]q. zq. |
+p2: p | F2e C3e A3e C3q. | F2e C3e A3e C3e A2e C3e | F2e D3e B3e D3q. | F2e C3e A3e C3q. | D2e A2e F3e A2q. | A2e E3e C4e E3q. | G2e D3e F3e B2q. | C2e G2e E3e G2q. |
+p2: p | F2e C3e A3e C4q C3e | F2e C3e A3e zq. | F2e D3e B3e D4q D3e | E2e B2e G3e zq. | D2e A2e F3e A3q A2e | Bb1e F2e D3e zq. | C2e G2e F3e Bb3q. | C2e G2e E3e zq. |
+p2: p | Db2e Ab2e F3e Ab3q. | Db2e Ab2e F3e Ab3e F3e Ab2e | C2e Ab2e Eb3e Ab3q. | Bb1e F2e Db3e G3q. | F1q'> ze zq. | pp F2e C3e Ab3e C3q. | Db2e Ab2e F3e Ab2q. | C2e G2e E3e G2q. |
+p2: pp | F2e C3e A3e C3q. | F2e D3e B3e D3q. | D2e A2e F3e A2q. | C2e G2e E3e G2q. | F2q. C3q. |
+# heard: something counts to five again and again and waits for six; a door shuts, it gets dark, a small voice comes home and is the sixth

@@ -1,0 +1,19 @@
+# idea: a goods train is a twelve-bar blues; the twelfth bar does not turn round as it should, it looks out of the window
+# plan: 0 one bar of wheels; 3 eleven wagons, one bar each: bassoon pulls, cello answers; 32.4 the twelfth: the wheels fade, the bass slips up a semitone; 35 the sea, A flat, cello; 44.4 a whistle, the last four wagons, both at once; 53.7 brakes, one chord aside, home
+# tune: three swinging steps up through the crooked third, a bump on top, and back into the seat
+key C mixolydian
+meter 12/8
+tempo 135
+start 0.4
+transpose -1
+hit 35.0 = 14.1
+hit 44.4 = 17.7
+chords: | C7 | C7 | F7 | C7 | C7 | F7 | F#dim7 | C7/G | A7 | Dm7 | G7 | C7 | G7 | Abmaj7 | Fm7 | Abmaj7/Eb | Dbmaj7 G7 | C7 | A7 | Dm7 G7 | C7 |
+r: mf | zh. zq. zq G2e | ( C3q Eb3e E3q ) G3e' ( A3q G3e E3q. ) | ( F3q Eb3e C3q. ) zq. zq. | zh. zq. zq G2e | ( C3q Eb3e E3q ) G3e' ( Bb3q G3e E3q ) C3e' | ( F3q Ab3e A3q ) C4e' ( D4q C4e A3q. ) | ( A3q F#3e Eb3q. ) zq. zq. | zh. zq. zq E3e | ( G3q A3e C#4q ) A3e' ( G3q E3e C#3q. ) | ( D3q F3e A3q ) C4e' ( A3q F3e D3q ) F3e' | ( G3q B3e D4q ) B3e' ( F3q D3e B2q ) G2e' | C3q' zq. ze G2q' A2e' Bb2q' B2e' | p C3q. zq. zh. |
+r: p | Z2 | zh. zq. zq C3e | Db3h. mf zq. zq G2e | ( C3q Eb3e E3q ) G3e' ( A3q G3e E3q. ) | ( G3q A3e C#4q ) A3e' ( G3q E3e C#3q. ) | ( D3q F3e A3q ) F3e' ( G3q F3e B2q ) G2e' | C3q' zq. ze ze Db3q' C3q'> ze |
+s: mf | Z2 | zh. zq G3e ( Bb3q C4e | Eb4q. C4q Bb3e G3q. ) zq. | zh. zq. zq. | Z | zh. zq. ze ( C4e Eb4e | E4q. G4q E4e C4q. ) zq. | Z | mp ( F4h. E4q. D4q. | F4h. D4q. B3q. ) | C4q' zq. ze zh. | mf zq. ( G3q B3e D4q. F4q. ) |
+s: mf | ( Eb4h. C4q Eb4e Ab4q. | G4q. F4h. Ab3q. ) | ( C4q. Eb4q G4e Bb4q. Ab4q. ) | ( F4h. ) zq. zq. | zh. zq G3e ( Bb3q C4e | C#4h. ) zq G3e ( Bb3q C#4e | D4q. F4q D4e ) ( B3q. D4q. ) | E4q' zq. ze ze F4q' E4q'> ze |
+p: p | zq [E4 Bb4]e' zq. zq [E4 Bb4]e' zq. | zq. zq [E4 Bb4]e' zh. | zq [Eb4 A4]e' zq. zq [Eb4 A4]e' zq. | zq. zq [E4 Bb4]e' zh. | zq [E4 Bb4]e' zq. zq [E4 Bb4]e' [E4 Bb4]q' ze | zq. zq [Eb4 A4]e' zh. | zq [Eb4 A4]e' zq. zh. | zq. zq [E4 Bb4]e' zh. | zq [G4 C#5]e' zq. zq [G4 C#5]e' [G4 C#5]q' ze | zq. zq [F4 C5]e' zh. | zq [F4 B4]e' zq. zq [F4 B4]e' [F4 B4]q' ze | [E4 Bb4]q' zq. ze zh. | pp zq. ( D5q. B4q. F4q. ) |
+p: pp | Eb4e G4e C5e G5e C5e G4e Eb4e G4e C5e Eb5e C5e ze | Eb4e Ab4e C5e F5e C5e Ab4e Eb4e Ab4e C5e Eb5q. | Eb4e G4e C5e G5e C5e G4e Eb4e G4e C5e Bb5e C5e ze | F4e Ab4e C5e F5q. mf [F4 B4 D5]q'> [F4 B4 D5]e'> zq. | p zq [E4 Bb4]e' zq. zh. | zq. zq [G4 C#5]e' zh. | zq [F4 C5]e' zq. zq [F4 B4]e' [F4 B4]q' ze | [E4 Bb4]q' zq. ze ze [F4 Ab4 B4]q' [E4 G4 C5]q'> ze |
+p2: p | C2q' G2e' A2q' G2e' C2q' G2e' A2q' Bb2e' | C3q.' G2q.' E2q.' G2q.' | F2q' C3e' D3q' C3e' F2q' A2e' C3q.' | C2q' G2e' A2q' G2e' C2q.' E2q.' | C3q.' Bb2q.' G2q.' E2q.' | F2q' C3e' D3q' C3e' Eb3q' D3e' C3q.' | F#2q.' A2q.' C3q.' Eb3q.' | G2q' E3e' C3q' G2e' E2q.' G2q.' | A2q.' E2q.' C#2q.' A1q.' | D2q' A2e' C3q' A2e' D3q.' C3q.' | B2q.' G2q.' D2q.' G1q.' | C2q' zq. ze zh. | pp G1h. zh. |
+p2: pp | Ab1q. Eb2q. C3q. Eb2q. | F1q. C2q. Ab2q. C2q. | Eb2q. Ab2q. C3q. Ab2q. | Db2h. p G1q' G1e' zq. | C2q' G2e' A2q' G2e' C2q.' E2q.' | A1q.' C#2q.' E2q.' G2q.' | D2q' A2e' C3q' A2e' G2q' D2e' G1q.' | C2q' zq. ze ze Db2q' C2q'> ze |

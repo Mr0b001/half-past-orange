@@ -1,0 +1,33 @@
+# idea: whatever goes up is paid for by something that goes down: for every stair of the tune the bass sinks one; only the pigeon has it for nothing
+# plan: 0.5 first flight, bassoon up, plucked bass down, F sharp minor; 9.9 second flight from a third higher, piano, the bassoon puffs; 19.3 third flight, short of breath, a pigeon flutters in; 28.7 he drops on the stool, D major: the pigeon sings his stairs without any stairs; 37 off it flies; 38.4 last flight, all, the bass goes down two octaves; 49.4 the lit dial, F sharp major: a ticking with one tick missing, and the weight touches the floor
+# tune: two quick steps and a foot put down, again a step higher, then a leap and a look down the shaft
+key F# minor
+meter 4/4
+tempo 104
+start 0.5
+hit 28.7 = 13.1
+hit 38.4 = 17.1
+hit 49.4 = 22.1
+ped half
+chords: | F#m F#m/E | D A/C# | Bm F#m/A | C#7/G# C#7 | A A/G# | F#m F#m/E | D A/C# | Bm7 E7 | C#m C#m/B | A E/G# | F#m7 C#m/E | D#dim7 E7 | D | G/B | Em7 A7 | D C#7 | F#m F#m/E | D A/C# | Bm F#m/A | G#m7b5 D/F# | C#7/E# C#7 | F# | F# | F# |
+r: mf | ( F#3e G#3e ) A3q'> ( G#3e A3e ) B3q' | ( A3e C#4e ) E4q.> ( D4e C#4q' ) | ( B3e C#4e ) D4q' ( A3e B3e ) C#4q' | ( G#3q. B3e ) E#3q' zq |
+r: p | zq ze E3e' zq ze E3e' | zh ( A3q F#3q' ) | zq ze B2e' zq ze C#3e' | ( D3q. C#3e ) B2q' zq |
+r: mp | ( C#3e D#3e ) E3q' zh | ( E3e G#3e ) C#4q. ( B3e A3q' ) | zq ( G#3e F#3e ) G#3q' zq | p ( F#3e G3e ) A3q' zq G#3e' ze |
+r: p | ( D3h. ) zq | zh ( B2q D3q' ) | zh. ( C#3e E3e | F#3q' ) zq zh |
+r: mf | zh zq ( C#3e E3e | A3e C#4e ) E4q.> ( D4e C#4q' ) | zh zq ( A3e C#4e | D4e E4e ) F#4q.> ( E4e D4q' ) | ( B3e C#4e ) D4q' ( C#4q B3q' ) | Z | p ( F#3e G#3e ) A#3q' zh | Z |
+f: p | Z8 | ( G#5s B5s C#6e' ) ze B5e' zh | zh zq ( E5s G#5s B5e' ) | Z | zq C#6e' C#6e' zh |
+f: mp | zh ( F#5e G5e ) A5q | ( G5e B5e ) D6q. ( C#6e B5q ) | ( A5e B5e ) C#6q' ( G5e A5e ) B5q' | ( F#5q ze ) ( C#5s E#5s G#5s B5s C#6s E#6s ) G#6e' ze |
+f: mf | ( F#5e G#5e ) A5q'> ( G#5e A5e ) B5q' | zh zq ( F#5e A5e | B5e C#6e ) D6q' ( A5e B5e ) C#6q' | zh ( F#5e G#5e A5e B5e ) | cresc ( C#6e D6e ) B5q' ( E#5e G#5e ) C#6q' | Z | Z | Z |
+p: p | zq [A3 C#4]q' zq [A3 C#4]q' | zq [F#4 A4]q' ze ( A4e E5q' ) | zq [D4 F#4]q' zq [C#4 F#4]q' | zq [E#4 B4]q' ze ( E#5e G#5e B5e ) |
+p: mf | ( A4e B4e ) C#5q'> ( B4e C#5e ) D5q' | ( C#5e E5e ) A5q.> ( G#5e F#5q' ) | ( E5e F#5e ) G#5q' ( D5e E5e ) F#5q' | ( E5q. C#5e ) B4q' zq |
+p: p | zq [E4 G#4]q' zq [E4 G#4]q' | zq [E4 A4]q' zh | zq [E4 A4]q' zq [E4 G#4]q' | zq [F#4 C5]q' zq [D4 G#4]q' |
+p: pp | zq ( A4e D5e F#4q ) zq | zq ( G4q B4q ) zq | zq ( G4e B4e E4q ) zq | zq ( A4q G#4q' ) zq |
+p: mp | zq [A4 C#5]q' zq [A4 C#5]q' | zq [F#4 A4]q' ze [E4 A4]e' zq | zq [D4 F#4]q' ze [C#4 F#4]e' zq | zq [D4 G#4]q' ze [F#4 A4]e' zq | cresc [G#4 B4]q' [G#4 B4]q' zq [E#4 B4]q' | mp ~[A#4 C#5 F#5 A#5]h. zq | pp zh zq ( C#5e F#5e | ~[A#5 C#6 F#6]h. ) zq |
+p2: p | Z4 | A3q' zq G#3q' zq | F#3q' [A3 C#4]q' E3q' zq | D3q' [F#3 A3]q' C#3q' zq | B2q' [A3 D4]q' E3q' zq | C#3q' zq B2q' zq | A2q' zh. | F#2q' zq E2q' zq | D#2q' zq E2q' zq |
+p2: p | [D2 A2]h.> zq | B2q G3q D3q zq | E3q B3q A2q zq | D3q' zq C#3q' zq |
+p2: mp | F#3q' zq E3q' zq | D3q' zq C#3q' zq | B2q' zq A2q' zq | G#2q' zq F#2q' zq | cresc E#2q' zq C#2q' C#2e' ze | mp F#2h. zq | Z | pp zh [F#2 C#3]h |
+b: mf | F#3q' ze F#3e' E3q' zq | D3q' ze D3e' C#3q' zq | B2q' ze B2e' A2q' zq | G#2q' zq C#2q' zq | mp A2q' zq G#2q' ze G#2e' | F#2q' zq E2q' zq | D2q' ze D2e' C#2q' zq | B1q' zq E2q' zq |
+b: mp | C#3q' zh. | A2q' zq G#2q' zq | F#2q' zq E2q' zq | D#2q' zq E2q' E1q' | D2q'> zh. | p B1q' zh. | E2q' zq A1q' zq | D2q' zq C#2q' zq |
+b: mf | F#3q' ze F#3e' E3q' zq | D3q' ze D3e' C#3q' zq | B2q' ze B2e' A2q' A2q' | G#2q' ze G#2e' F#2q' F#2q' | E#2q' E#2q' C#2q' C#2q' | mp F#2h zh | Z | pp zq F#1h. |
+g: pp | Z21 | zq C#6q' C#6q' zq | C#6q' zq C#6q' zq | C#6q' zh. |
+# heard: somebody climbs a tower while a weight sinks past him; he sits down, a pigeon mocks him, he goes on, and at the top a clock ticks in the light

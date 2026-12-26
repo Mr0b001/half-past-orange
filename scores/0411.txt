@@ -1,0 +1,20 @@
+# idea: a lazy dog's blues in which every second bar is one long breath on the glass; when the cat comes, one of the breaths is not his
+# plan: a breath every 6 s; 1.0 bassoon, D dorian, low, bass strolls; 4, 10, 16, 22, 28 the chord blooms and shrinks; 13 piano takes the question; 25 B flat, the room is empty, piano alone; 31 tiptoe, pizzicato with his tune at double speed; 37 nose to nose: one chord, nobody breathes; 40 both, he the tune, she the breath; 52 off she goes; 53 one more breath, and it is in major
+# tune: a fifth up, one step back, a shrug of two notes, and then a very long breath
+key D dorian
+transpose -1
+meter 4/4
+tempo 80
+swing .62
+start 1.0
+hit 37.0 = 13.1
+ped half
+chords: | Dm7 | G9 | Am7 | Dm9 | Dm7 | G9 | Bbmaj7 A7 | Dm9 | Bbmaj7 | Ebmaj7 | Dm | Dm/C A7 | Bbmaj7 | Dm7 | G9 | Bbmaj7 A7 | Dm7 | G9 | D |
+r: mf | ( D3q A3q. G3e F3e G3e ) | B3h.> zq | ( C4q. A3e G3q E3q ) | ( F3e E3e D3h ) zq | Z | zh zq ze G3e' | ( D4q. C4e C#4q. A3e ) | ( F3e E3e D3h ) zq | Z | pp G3h. zq |
+r: p | Z | zh zq ( A2q | D3h.> ) zq | mf ( D3q A3q. G3e F3e G3e ) | B3q. ze zh | ( D4q. F4e E4q C#4e A3e ) | dim ( F3q. E3e D3q' ) zq | p B2h. zq | pp ( D3q A3h ) zq |
+v: p | Z | Z | Z | Z | Z | Z | Z | Z | Z | zh zq ze A4e' | mp D4e' A4e' ze G4e' F4e' G4e' A4q' | ze A4e' C5e' ze C#5e' E5e' ze G5e' | F5q'> zh ze E5e' |
+v: mp | zh. ze D5e' | ze D5e' A5e' ze G5e' F5e' ze G5e' | A5q' zh. | ze A4e' D5q' ze C5e' A4e' ze | F4e' G4e' ze A4e' zh | Z |
+p: p | zq [C4 F4]e' ze zq [C4 F4]e' ze | ~[B3 F4 A4]h. ( G4e E4e ) | zq [C4 E4 G4]e' ze zq [C4 E4]e' ze | ~[C4 E4 A4]h. zq | mf ( D5q A5q. G5e F5e G5e ) | ~[A4 B4 F5]h. ze ( E5e | p D5q. ) C5e' [G4 C#5]q' zq | ~[C4 E4 A4]h. zq | mp ( D5q. F5e A5q. F5e ) | p ~[G4 Bb4 D5]h. zq |
+p: pp | zq [D4 F4]e' ze zh | zq [D4 F4]e' ze zq [C#4 G4]e' ze | p ~[A3 D4 F4]h zh | pp zq [C4 F4]e' ze zq [C4 F4]e' ze | p ~[B3 F4 A4]h zh | zq [D4 F4]e' ze zq [C#4 G4]e' ze | zq [C4 F4]e' ze zq [C4 F4]e' ze | ~[B3 F4 A4]h. zq | ~[D4 F#4 A4]h. zq |
+p2: mp | D2q A2q C3q A2q | G2q F2q D2q B1q | A1q E2q G2q C3q | D3q C3q A2q F2q | D2q A2q C3q A2q | G2q F2q D2q B1q | Bb1q F2q A1q C#2q | D2q A2q F2q D2q | p ( Bb1e F2e D3e A3e F3h ) | ( Eb2e Bb2e G3e D3e Bb2h ) |
+p2: p | D2q' zq A2q' zq | C2q' zq A1q' zq | Bb1h zh | mp D2q A2q C3q A2q | G2q F2q D2q B1q | Bb1q F2q A1q C#2q | D2q A2q F2q A1q | p G1h. zq | pp ( D2q A2h ) zq |

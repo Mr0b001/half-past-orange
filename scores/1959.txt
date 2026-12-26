@@ -1,0 +1,22 @@
+# idea: his sentence has a hole where the first word should be; every wrong word he tries leads the whole sentence into a wrong key; the right one is the simplest note there is, and it takes a stage to find it
+# plan: 0 the hall murmurs behind the curtain, pp, dotted; 3.3 bassoon, a proud sentence in B flat, its first beat empty; 14.5 wrong word, wrong key: B major, D flat, A; 25.8 stuck on a question; 28.6 pockets, everything short; 37 a paper: two notes of the tram bell, a tram ticket; 42.6 a hand on his shoulder: the sentence low and warm in the piano, still without the word; 50.4 breath; 53 curtain: the low B flat at last, and it goes on by itself
+# tune: (nothing), a dotted step up a chord to a long proud note, and down with dignity
+key Bb major
+meter 4/4
+tempo 86
+start 0.5
+ped half
+hit 28.6 = 11.1
+hit 42.6 = 16.1
+hit 53.0 = 20.1
+chords: | Bb | Bb/D | Eb Bb/D | Cm7 | F7 | B | Db | A | Dm7 G7 | C7 F7 | Bbm | Gb7 | Cm7b5 F7 | Am | F7b9 | Bb/F Bb/D | Eb Bb/D | Cm7 Ebm6 | F7sus4 | Bb | Bb |
+r: mf | Z | zq ( D3e. F3s Bb3q. A3e | G3q. Eb3e F3q' ) zq | zq ( Eb3e. G3s C4q. Bb3e | A3q. G3e F3q' ) zq | zq ( D#3e. F#3s B3q' ) zq | zq ( F3e. Ab3s Db4q' ) zq | zq ( C#3e. E3s A3q. G#3e | cresc F3q A3q ) ( B3q D4q | mf E4q.> D4e Eb4q' ) zq |
+r: mp | zq ze ( Db3s F3s Bb3e' ) ze zq | Cb4e' ze Bb3e' ze zq ( Ab3s Gb3s Fb3e' ) | ze ( Eb3s Gb3s C4e' ) ze ze ( C4s A3s Gb3e' ) ze | Z | zh p ( Gb3q. F3e_ | F3h ) zh | Z | zh zq ( Gb3q | F3h. ) zq | mf ( Bb2q.> ) ze ( D3e. F3s Bb3q | D4h. ) zq |
+p: pp | [D4 F4 Bb4]q' ze. [D4 F4 Bb4]s' [F4 Bb4 D5]q' zq | [D4 Bb4]q' zq zh | zh zq ze. [F4 Bb4]s' | [Eb4 G4]q' zq zh | [Eb4 A4]q' zq zq ( A4e. C5s ) |
+p: p | F#4q'> zq zq ( D#5e. F#5s ) | Ab4q'> zq zq ( F5e. Ab5s ) | E5q'> zq zh | zq [A3 F4]q' zq [B3 F4]q' | [Bb3 G4]q' zq [A3 Eb4]q' zq |
+p: p | ( Bb4s A4s Bb4s Db5s ) ze F5e' ze Db5e' zq | ze ( Bb4s Cb5s ) Bb4e' Gb4e' ze Fb5e' zq | ( C5s Bb4s C5s Eb5s ) Gb5e' ze ( A4s G4s A4s C5s ) Eb5e' ze | mp zq A5e' E5e' zq p A5e' E5e' | pp zq [C5 Eb5]q' zq [A4 C5]q' |
+p: p | zq ( D4e. F4s Bb4q. A4e | G4q. Eb4e F4q' ) zq | zq ( Eb4e. G4s C5q. Bb4e ) | pp ~[F4 Bb4 C5]h. zq | f ~[F4 Bb4 D5]h ze. [F4 Bb4 D5]s' [Bb4 D5 F5]q' | [D5 F5 Bb5]h.> zq |
+p2: pp | Bb1q' ze. F2s' Bb2q' F2q' | D2q' ze. Bb2s' D3q' zq | Eb2q' ze. Bb2s' D2q' zq | C2q' ze. G2s' C3q' zq | F2q' ze. C3s' F2q' Eb2q' |
+p2: p | B1q' ze. F#2s' B2q' zq | Db2q' ze. Ab2s' Db3q' zq | A1q' ze. E2s' A2q' zq | D2q' zq G2q' zq | C2q' zq F2q' zq |
+p2: p | Bb1e' ze zq Db2e' ze Bb1e' ze | Gb1e' ze zq zq Bb1e' ze | C2e' ze zq F1e' ze zq | [A1 E2]q' zh. | F1q' zh. |
+p2: p | [F2 D3]h [D2 Bb2]h | [Eb2 Bb2]h [D2 Bb2]h | [C2 G2]h [Eb2 C3]h | pp [F1 F2]h. zq | f [Bb1 F2]h ze. F2s' Bb1q' | [Bb1 F2]h.> zq |

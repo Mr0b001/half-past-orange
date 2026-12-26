@@ -1,0 +1,18 @@
+# idea: the end of the tune arrives first and has its supper; the rest is one single sentence so long that three people must carry it, and the last bit still asks where the end was
+# plan: 0 the cadence (the head) alone; 2 milonga, kalimba walks it from hand to hand, never a full stop; 23 D flat, piano: a warm river uphill, kalimba only holds the corners; 37 bass alone has the tail of it for two bars; 41 again, all three; 53 one step before home
+# tune: three quick steps up, then three-three-two on a chord, tipping over into the next bar
+key F mixolydian
+meter 4/4
+tempo 106
+start 0.5
+hit 36.8 = 17.1
+chords: | F | F | Eb/F | F | Bb/F | F | Eb | Bb | Cm7 | F | Db | Ab/C | Bbm | Fm | Gb | C7 | F | F | F | Eb/F | Bb | Bbm | F/C | C7 |
+k: mf | A4e' G4e' F4q' ze C4e F4e A4e | C5q. Bb4e zq A4e G4e | Bb4q. G4q. Eb4q | A4q. F4e zq F4e G4e | Bb4q. F4q. D4q | A4q. C5e zq C5e D5e | Eb5q. D5e zq Bb4e G4e | D4q. F4q. Bb4q | G4q. Eb4q. D4q | F4e' zq. zh |
+k: p | zq. F4e' zq Ab4q' | Z | zh zq Db5e' Bb4e' | C5q' zh. | zq. Bb4e' zq Gb4q' | E4e' G4e' Bb4q' zh | Z | mf zh ze C4e F4e A4e |
+k: mf | C5q. Bb4e zq A4e G4e | Bb4q. G4q. Bb4e C5e | D5q. F5e zq D5e Bb4e | Db5q. Bb4q. F4q | A4q. C5e zq C5e A4e | G4e' A4e' Bb4q' zh |
+b: mp | Z | F2q. C2q. F2q | F2q. Bb1q. Eb2q | F2q. C2e zq C2q | F2q. Bb1q. D2q | F2q. C2q. A1q | Eb2q. Bb1q. G1q | Bb1q. F2e zq Bb1q | C2q. G2q. Eb2q | mf F2e G2e A2q' zq C3e Eb3e |
+b: p | Db3h. Ab2q | C2q. Ab2q. Eb2q | Bb1q. F2q. Db3q | F2q. C2h ze | Gb2h. Db2q | C2q. G2q. E2q | f F2q. G2e zq A2e C3e | Eb3q. C3e A2q ze F2e |
+b: mp | F2q. C2q. A1q | Eb2q. Bb1q. G1q | Bb1q. F2e zq D2q | Bb1q. F2q. Db2q | C2q. A2q. F2q | C2q' G1q' C2q' zq |
+p: p | Z | ze [F3 A3]e' zq ze [F3 A3]e' zq | ze [G3 Bb3]e' zq ze [G3 Bb3]e' zq | zq [F3 A3 C4]q' zh | ze [F3 Bb3 D4]e' zq zq [F3 Bb3]q' | ze [F3 A3 C4]e' zq ze [F3 C4]e' zq | zq [G3 Bb3 Eb4]q' zq [G3 Bb3]q' | ze [F3 Bb3 D4]e' zq ze [F3 Bb3]e' zq | zq [G3 Bb3 Eb4]q' zh | zh ze ( C4e F4e Ab4e ) |
+p: mf | ( F5q. Eb5e Db5h_ | Db5e ) C5e ( Eb5q. Ab4e C5q | F5q. Db5e Bb4q. C5e | Ab4h. ) ( Ab4e C5e ) | ( Eb5q. Db5e Bb4q Db5e Eb5e | E5q. C5e Bb4q G4q ) | p A4q' zh. | Z |
+p: p | ze [F3 A3]e' zq ze [F3 A3 C4]e' zq | zq [G3 Bb3 Eb4]q' zq [G3 Bb3]q' | ze [F3 Bb3 D4]e' zq ze [F3 Bb3]e' zq | zq [F3 Bb3 Db4]q' zh | ze [A3 C4 F4]e' zq ze [A3 C4]e' zq | zq [Bb3 E4]q' [Bb3 E4 G4]q' zq |

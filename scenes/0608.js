@@ -1,0 +1,33 @@
+export default {
+  uk: 'Море будить човни по одному, без крику',
+  en: 'The sea wakes the boats one by one, without shouting',
+  draw(g, t, k) { // low tide, five boats asleep on their sides, the water comes back
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, W = k.keys(t, [[7, 474], [9, 466, 'in'], [44, 326, 'out']]), sand = k.mix(mid, bg2, .38);
+    k.bg(k.mix(bg, mid, .15), bg, bg2, soft); k.circle(-250, -300, 62, k.a(pale, .85)); k.glow(-250, -300, 300, pale, .3); k.range(4, i => k.oval(-600 + i * 420 + 16 * k.osc(t, 23, i * .3), -250 + 70 * (i % 2), 300, 34, 0, k.a(soft, .4))); if (k.tall) k.range(6, i => k.oval(-430 + 190 * i + 16 * k.osc(t, 25, i * .2), -980 + 118 * ((i * 2) % 5), 210 + 40 * (i % 3), 24, 0, k.a(soft, 0.32)));
+    // breakwater and its little light
+    k.blob([[k.L - 60, 130, 1], [-700, 70], [-200, 86], [250, 96], [430, 128], [470, 170, 1], [k.L - 60, 170, 1]], k.mix(mid, bg, .45)); k.poly([[356, 96], [396, 96], [388, -26], [364, -26]], k.mix(pale, bg, .3)); k.poly([[361, 40], [391, 40], [389, 6], [363, 6]], k.mix(pop, bg, .3)); k.box(362, -50, 28, 24, k.mix(mid, glow, .35 + .65 * k.max(0, k.osc(t, 5)))); k.glow(376, -38, 130, glow, .7 * k.max(0, k.osc(t, 5))); k.poly([[356, -50], [396, -50], [376, -70]], k.mix(mid, deep, .3));
+    k.range(5, i => k.oval(-800 + i * 400 + 26 * k.osc(t, 26, i * .25), 150, 330, 46, 0, k.a(soft, .55)));
+    // wet sand with ripples
+    k.box(k.L, 160, k.W, k.B, sand); k.box(k.L, 160, k.W, k.B, k.grain(k.a(deep, .45), 0, 260, 0, 760)); k.range(34, i => { const y = 176 + 300 * (i / 34) ** 1.3, x = k.lerp(-1000, 1000, k.rand(i)); k.line([[x, y], [x + 40, y - 5], [x + 90 + y * .2, y]], k.a(i % 3 ? soft : deep, .35), 3 + y * .008); });
+    // boats from the bow: rot rests on the bilge, then floats upright
+    const boat = (x, s, side, t0, c, kind, foot) => { const wake = k.seg(t, t0, t0 + 2.4, 'in2'), sp = t < t0 + 2.4 ? 0 : k.settle(t, t0 + 2.4, .2, .34, .5), rot = side * (.62 * (1 - wake) - sp) + (t > t0 ? .022 * k.osc(t, 4.4, x * .01) * wake : k.settle(t, t0 - 1.6, .025, 1.6, 1.8)), y = k.lerp(foot, k.min(foot, W + 40 * s), k.seg(t, t0, t0 + 3)) + (wake > .9 ? 3 * k.osc(t, 3.6, x * .013) : 0);
+      const dk = k.dark(c, .4), hull = [[-92, -150, 1], [0, -166], [92, -150, 1], [80, -70], [34, -8], [0, 0, 1], [-34, -8], [-80, -70]];
+      k.shadow(x + side * 50 * (1 - wake), foot + 4, 130 * s, 16, deep, .45 * (1 - wake)); k.at(x, y, 0, s, () => k.at(side * 62 * (1 - wake), -14 * (1 - wake), rot, 1, () => {
+        const m = kind === 1 ? 330 : 270; k.tube([[0, -150], [0, -150 - m]], [11, 5], k.mix(deep, mid, .3), true); k.line([[0, -140 - m], [-84, -152]], k.a(deep, .6), 2.5); k.line([[0, -140 - m], [84, -152]], k.a(deep, .6), 2.5); if (kind !== 2) { k.line([[-50, -300], [50, -300]], k.mix(deep, mid, .3), 7); k.tube([[-46, -290], [0, -280], [46, -290]], [20, 28, 20], k.mix(pale, bg, .15)); }
+        const L = -rot * .9 + .1 * k.osc(t, 2.9, x * .01) * wake; k.at(0, -218, L, 1, () => { k.line([[0, 0], [0, 26]], deep, 3); k.box(-9, 26, 18, 24, k.mix(glow, pop, .1), 5); k.glow(0, 38, 60, glow, .5 * wake); });
+        if (kind === 1 || kind === 3) { k.box(-52, -236, 104, 92, k.mix(pale, c, .12), [16, 16, 0, 0]); k.box(-52, -236, 104, 92, k.grain(k.a(mid, .8), 0, -210, -60, -140), [16, 16, 0, 0]); for (const q of [-40, 6]) k.box(q, -218, 34, 34, k.mix(deep, glow, .75 * k.seg(t, t0 + 3, t0 + 3.6)), 6); k.box(-62, -246, 124, 14, k.mix(c, deep, .2), 6); }
+        k.blob(hull, c); k.blob(hull, k.grain(dk, 20, -120, -90, -10)); k.clip(hull, () => k.box(-120, -58, 240, 80, k.mix(deep, c, .25)), true); k.tube([[-96, -152], [0, -168], [96, -152]], 15, k.mix(pale, c, .15)); k.line([[0, -164], [0, -6]], dk, 7); for (const q of [-1, 1]) { k.oval(q * 40, -118, 10, 7, q * .2, deep); k.line([[q * 88, -140], [q * 93, -108]], k.mix(deep, mid, .4), 3); k.box(q * 93 - 10, -112, 20, 40, k.mix(pale, mid, .3), 10); } })); };
+    const all = () => { boat(-380, 1.04, -1, 22, '#3F7F88', 1, 372); boat(392, 1.1, 1, 27, k.mix(mid, deep, .25), 3, 372); boat(-150, 1.36, -1, 15, '#E0B45E', 0, 420); };
+    all();
+    // the youngest keeps sleeping, with a gull on its side
+    const T0 = 40, up = k.seg(t, T0, T0 + 2.4), gl = k.seg(t, 38.6, 42, 'soft'); boat(150, .92, 1, T0, pop, 2, 434);
+    // water: a thin tongue first, then a sheet
+    const wat = k.mix(k.mix(mid, bg, .55), soft, .22), lap = 8 * k.osc(t, 6.4), edge = Array.from({ length: 23 }, (_, i) => { const x = -1210 + i * 110; return [x, W + lap + 7 * k.sin(i * 1.3 + t * .7) + 4 * k.sin(i * .6 - t * .4)]; }); if (t > 6) { const a = k.seg(t, 6, 9), low = W + 900; g.fillStyle = k.a(wat, .8 * a); k.path([...edge, [k.R + 60, low, 1], [k.L - 60, low, 1]], true); g.fill(); g.fillStyle = k.lin(0, W, 0, W + 260, k.a(soft, 0), k.a(mid, .6)); k.path([...edge, [k.R + 60, low, 1], [k.L - 60, low, 1]], true); g.fill(); k.line(edge, k.a(pale, .8 * a), 6); k.line(edge.map(([x, y]) => [x + 40, y + 15]), k.a(pale, .3 * a), 4);
+      k.range(26, i => { const y = W + 26 + (i % 9) * (30 + (i % 9) * 3), x = -1000 + 2000 * k.rand(i) + 20 * k.osc(t, 7, i * .13), w = 30 + (y - W) * .3; k.line([[x - w, y], [x + w, y]], k.a(i % 3 ? pale : deep, .3 * a), 4); });
+      [[-150, 17.4, 1.16], [-380, 24.4, 1.04], [392, 29.4, 1.1], [150, 42.4, .92]].forEach(([x, t1, s]) => k.range(3, i => { const u = (t - t1 - i * .8) / 4; if (u > 0 && u < 1) k.oval(x, W + 16 * s, (80 + 230 * u) * s, (12 + 34 * u) * s, 0, null, k.a(pale, .7 * (1 - u)), 5 * (1 - u) + 1); })); }
+    { const gx = k.lerp(218, 540, gl), gy = 434 - 174 - 420 * gl * gl - 60 * k.sin(gl * k.PI); k.bird(gx, gy + (t < 38.6 ? 0 : 0), 66, { pose: gl > 0 ? 'fly' : 'perch', color: '#F4EDE8', face: gl > 0 ? 1 : (t > 15 && t < 19) || (t > 24 && t < 29) ? 1 : -1, tilt: t < 38.6 ? .12 * k.osc(t, 5) : -.2, flap: t * 3.4 }); void up; }
+    // a crab leaves before it gets wet
+    const cx = k.spline(t, [[0, -20], [4, 10], [6, 10], [9, -60], [13, -330], [17, -560], [22, -1300]]), cy = 462 - 20 * k.seg(t, 9, 17); if (t < 22) k.at(cx, cy - 2 * k.abs(k.sin(cx * .2)), 0, 1.15, () => { for (const q of [-1, 1]) { k.range(3, i => k.line([[q * 16, 2], [q * (30 + i * 5), -8 + i * 3], [q * (32 + i * 8) + 5 * k.sin(cx * .2 + i * 2), 12]], k.dark(pop, .3), 4)); k.line([[q * 18, -4], [q * 32, -20]], pop, 6); k.at(q * 33, -24, q * .5 + .2 * k.osc(t, 1.3, q * .2), 1, () => k.blob([[-7, 5], [-8, -7], [-1, -13, 1], [1, -4, 1], [7, -12, 1], [8, 2]], pop)); k.line([[q * 7, -9], [q * 8, -19]], pop, 3); k.circle(q * 8, -20, 3.6, deep); } k.oval(0, 0, 24, 14, 0, pop); k.oval(5, -5, 12, 5, 0, k.light(pop, .3)); });
+    k.range(4, i => k.oval(-700 + i * 460 + 30 * k.osc(t, 21, i * .3), 205, 330, 30, 0, k.a(soft, .28))); k.vignette(mid, .4);
+  },
+};

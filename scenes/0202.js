@@ -1,0 +1,36 @@
+const R = (n, f) => Array.from({ length: n }, (_, i) => f(i));
+export default {
+  uk: 'Ліфту сниться, що він поїхав убік',
+  en: 'The lift dreams of going sideways',
+  draw(g, t, k) {
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, F = 210, fy = i => 395 - i * F; // floor lines
+    k.bg(deep, bg, k.mix(bg2, mid, .5)); k.stars({ n: 110, y1: 200 }); k.moon(k.tall ? 330 : 440, -350, 54);
+    const z0 = k.tall ? .94 : 1.2, zz = .5 * k.seg(t, 22, 29) * (1 - k.seg(t, 38, 46)), camX = k.keys(t, [[0, -270], [23, -270], [34, 60, 'soft'], [44, 318, 'soft'], [60, 318]]);
+    k.at((k.tall ? 0 : 60) - camX * zz, (k.tall ? 0 : -28) + 25 * zz, 0, z0 + zz, () => { // the camera leans in while it squeezes through
+    k.range(12, i => { const x = -900 + i * 165, h = 70 + k.rand(i) * 150; k.box(x, 400 - h, 160, h + 20, k.mix(bg, bg2, .55)); if (k.rand(i + 5) > .6) k.box(x + 50, 430 - h, 18, 24, k.a(glow, .7)); }); k.box(k.L - 120, 395, k.W + 240, k.B, k.dark(bg, .35)); if (k.tall) { R(4, i => { const y = 440 + i * 175, P = [[k.L - 120, 1400], ...R(12, j => [k.L - 120 + j * 115, y + 20 * k.sin(j * 1.1 + i * 2)]), [k.R + 120, 1400]]; k.poly(P, k.mix(k.dark(bg, .3), bg2, .22 + i * .14)); k.poly(P, k.grain(k.a(deep, .8), 0, y - 20, 160, y + 260)); }); R(16, i => { const x = -500 + 1040 * k.rand(i * 3), y = 500 + 560 * k.rand(i * 7); k.oval(x, y, 14 + 22 * k.rand(i), 9 + 11 * k.rand(i + 4), .4 * i, k.a(soft, .16)); }); k.line([[560, 600], [300, 600], [270, 630], [270, 800], [240, 830], [-60, 830]], k.mix(mid, bg, .45), 24); k.line([[80, 395], [80, 830]], k.mix(mid, bg, .45), 18); } // earth, stones and a pipe under the house
+    const X = k.keys(t, [[0, -270], [23, -270], [34, 60, 'soft'], [44, 318, 'soft'], [53, 318], [60, 286]]), Yc = k.spline(t, [[0, 185], [4, 90], [8, -235], [11, -235], [16, -10], [19, -10], [21.5, -25], [23, -25], [44, -25], [60, -25]]), bang = k.max(0, k.sin(k.clamp((t - 20) / .5) * 3.14)) + k.max(0, k.sin(k.clamp((t - 21.4) / .5) * 3.14)), out = k.seg(t, 23, 26), open = k.seg(t, 45, 47.5);
+    // the building, cut open
+    const x0 = -520, x1 = 150, wall = k.mix(bg2, mid, .45); k.box(x0 - 16, -500, x1 - x0 + 32, 900, wall); k.box(x0 - 16, -500, x1 - x0 + 32, 900, k.grain(k.a(deep, .5), -200, 0, 300, 500));
+    if (k.tall) { k.box(x0 - 16, k.T - 120, x1 - x0 + 32, k.H / 2 + 120, wall); k.range(4, i => k.box(-110, -650 - i * 130, 80, 80, k.dark(wall, .4), 4)); }
+    k.range(5, i => { const y = fy(i), rm = [k.mix(bg2, '#7A4A6A', .5), k.mix(bg2, '#48608E', .5), k.mix(bg2, mid, .2), k.mix(bg2, '#6A5A48', .4), bg2][i]; k.box(-168, y - F + 14, 302, F - 14, rm); k.box(-168, y - F + 14, 302, F - 14, k.grain(k.a(deep, .7), 60, y - 100, 160, y)); k.box(x0, y - F + 14, 138, F - 14, k.dark(rm, .25)); k.poly(R(8, j => [[x0 + j * 17, y - j * 24], [x0 + j * 17 + 17, y - j * 24]]).flat().concat([[x0 + 136, y], [x0, y]]), k.dark(wall, .3)); });
+    // ground: bicycle; first: dinner table left as is; top: plants
+    const b = fy(0); k.circle(-90, b - 34, 32, null, soft, 5); k.circle(20, b - 34, 32, null, soft, 5); k.line([[-90, b - 34], [-60, b - 84], [-14, b - 84], [-34, b - 34], [-90, b - 34]], pop, 6, { smooth: false }); k.line([[20, b - 34], [-4, b - 98], [14, b - 104]], pop, 6, { smooth: false });
+    const c = fy(1); k.box(-120, c - 74, 170, 9, soft, 4); k.line([[-104, c - 68], [-112, c]], soft, 7); k.line([[34, c - 68], [42, c]], soft, 7); k.box(-60, c - 96, 20, 22, pale, 3); k.oval(-6, c - 78, 24, 6, 0, pale); k.person(94, c, 165, { look: { hair: '#CFC9D6', style: 'bun', topC: '#B65B7A' }, face: -1, pose: 'sit', tilt: .35, eyes: 0, amb: .3 }); k.box(86, c - 44, 38, 44, k.dark(soft, .5), 4);
+    k.range(3, i => { const px = -120 + i * 96, y = fy(3); k.box(px - 20, y - 36, 40, 36, k.mix('#B9684A', bg, .3), [2, 2, 12, 12]); k.range(5, j => k.tube([[px, y - 36], [px + (j - 2) * 12, y - 84], [px + (j - 2) * 30, y - 104 + k.abs(j - 2) * 14 + 3 * k.osc(t, 4, i * .3 + j * .1)]], [7, 13, 2], k.mix('#4E8F6A', bg2, .35))); });
+    // floor two: the sleeper whose room it crosses. She lifts her feet
+    const e = fy(2), lift = k.pulse(t, 25.5, 36, 1.6), bx = -20; k.box(-168, e - 196, 302, 5, k.a(soft, .4)); k.at(0, 0, 0, 1, () => { k.box(bx - 90, e - 44, 210, 18, soft, 6); for (const q of [-84, 104]) k.box(bx + q, e - 30, 10, 30, k.dark(soft, .3)); k.box(bx + 108, e - 88, 12, 62, soft, 5); });
+    // cable, pulley, the car
+    k.box(-350, k.tall ? k.T - 120 : -500, 158, k.tall ? 635 - k.T : 895, k.dark(bg, .35)); for (const q of [-342, -200]) k.line([[q, k.T - 120], [q, k.tall ? 510 : 395]], k.a(soft, .35), 4, { smooth: false }); k.range(24, i => k.box(-350, -900 + i * 56, 9, 5, k.a(soft, .4)));
+    const cut = X > -262; if (cut) k.alpha(1 - k.seg(t, 38, 42), () => { k.box(-196, Yc - 92, k.min(X + 78, x1 + 20) + 196, 184, k.dark(bg, .15)); k.range(9, i => { const q = -190 + i * 40; if (q < k.min(X + 60, x1)) { k.poly([[q, Yc - 92], [q + 14, Yc - 104], [q + 28, Yc - 92]], wall); k.poly([[q, Yc + 92], [q + 14, Yc + 103], [q + 28, Yc + 92]], wall); } }); });
+    const by = k.lerp(e - 46, Yc - 98, lift); k.at(bx, by, 0, 1, () => { k.box(-88, -14, 200, 16, pale, 7); k.blob([[-60, -12], [-30, -44 - 3 * k.osc(t, 4)], [50, -40], [84, -14]], pop); k.blob([[-60, -12], [-30, -44], [50, -40], [84, -14]], k.grain(k.a(deep, .6), 0, -40, 20, 0)); k.blob([[70, -12], [80, -36], [112, -34], [116, -12]], soft); k.face(88, -32, 17, { look: { hair: '#5B2D22', style: 'curly' }, bust: false, tilt: -1.4, eyes: 0, amb: .25 }); });
+    k.line([[-270, k.T - 120], [-270, cut ? Yc - 106 : Yc - 98]], pale, 4, { smooth: false }); if (cut) { k.circle(-270, Yc - 106, 14, soft); k.circle(-270, Yc - 106, 5, deep); k.line([[-262, Yc - 116], [X, Yc - 116], [X, Yc - 94]], pale, 4, { smooth: false }); }
+    const sw = .05 * k.sin((t - 44) * 1.7) * Math.exp(-k.max(0, t - 44) * .12) * k.seg(t, 40, 44); k.at(X + bang * 9, Yc - 110, sw, 1, () => {
+      if (X > 150) { k.circle(0, -6, 13, soft); k.circle(0, -6, 5, deep); } k.box(-70, 16, 140, 192, k.mix('#8A7466', soft, .25), 8); k.box(-70, 16, 140, 192, k.grain(k.a(deep, .6), 0, 90, 60, 230), 8); const L = k.mix(glow, pale, .3); k.box(-56, 42, 112, 154, L); k.glow(0, 110, 190 + 70 * open, glow, .55); k.box(-56, 42, 112, 154, k.grain(k.a(mid, .45), 0, 90, 0, 220)); k.circle(40, 118, 5, deep); k.circle(40, 134, 5, deep); k.line([[-50, 140], [28, 140]], k.a(deep, .5), 5);
+      const pr = k.seg(t, 50, 52.5, 'out'); if (t > 47.5) k.bird(k.lerp(260, -8, pr), k.lerp(-60, 194, pr), 52, { pose: pr < 1 ? 'fly' : 'perch', face: -1, color: k.mix(bg2, mid, .3), flap: t * 3 });
+      for (const s of [-1, 1]) k.box(s < 0 ? -58 - 0 * open : 58 - 58 + 56 * open, 42, s < 0 ? 58 - 54 * open : 58 - 54 * open, 154, k.mix(soft, mid, .35), 2); if (open < 1) k.line([[0, 46], [0, 192]], k.a(deep, 1 - open), 3); k.box(-26, 22, 52, 14, deep, 4); k.poly(X > -260 && t < 44 ? [[4, 24], [16, 29], [4, 34]] : [[-5, 33], [0, 24], [5, 33]], pop);
+    });
+    k.range(10, i => { const u = (t - 23.2 - i * .12) / 1.6; if (u > 0 && u < 1) k.poly([[0, 0], [14, 4], [8, 15]].map(([a, q]) => [-190 + a + u * (60 + 90 * k.rand(i)), Yc - 60 + k.rand(i + 3) * 130 + q + 160 * u * u]), k.a(wall, 1 - u)); });
+    });
+    k.vignette(deep, .5);
+  },
+};

@@ -1,0 +1,27 @@
+# idea: the class sings its march exactly on the beat, Marko sings it half a step too late and is alone; then one after another falls in with him, and late becomes the beat
+# plan: 0 the flock: flute, a square school march, E major; 7.5 Marko (kalimba) behind it; 14.4 his turn: the whole march is off the beat now, piano and flute with him; 26.6 the shoe: everybody waits, a foot taps; 30 the race, C sharp minor, one bar you, one bar me; 44.4 the smallest one rides on his shoulders: the march broad and high; 54.9 everybody lands together, Marko a little later
+# tune: tap, tap, and a dotted swing down; tap, tap, and home; the same half a beat late becomes a dance
+key E major
+meter 4/4
+tempo 138
+start 0.5
+hit 26.6 = 16.1
+hit 44.4 = 26.1
+ped beat
+chords: | E | A B7 | E | B7 | E | A | E/B B7 | E | E | A B7 | E | E7 | A | Am6 | E/B B7 | N | N | C#m | F#7 | B7 | G#7 | C#m | A | F#m7 | B7 | E | A | E/G# | C#7 | F#m7 B7 | E | E |
+f: mf | E5q' E5q' ( G#5q. F#5e | E5q' ) C#5q' B4h | G#4q' B4q' ( E5q. G#5e | F#5h. ) zq | E5q' E5q' ( G#5q. B5e | C#6q' ) A5q' E5h | ( G#5q. E5e ) F#5q' D#5q' | E5q' zq zh |
+f: p | Z | zh zq B4e' D#5e' | ze E5e' zq zh | ze ( B4e D5e E5q. ) zq | p ze E5e' ze E5e' ze ( A5q B5e | ze C6e' ) ze A5e' ze ( E5q. | cresc ze G#5e' ) ze E5e' ze F#5e' ze D#5e' |
+f: mp | Z | p zh zq B4q' | mf ( G#5q. F#5e E5q C#5q | F#5h. ) zq | ( F#5q. E5e D#5q B4q | G#5h. ) zq | ze E5e' ze E5e' ze ( G#5q B5e | C#6q. A5e E5h ) | cresc ze ( C#5e E5e F#5e A5h | B5q. A5e F#5e D#5e B4q' ) |
+f: f | ( E5h G#5q. F#5e | E5h C#5h ) | ( B4h E5q. G#5e | E#5h. ) zq | dim ( F#5q. E5e D#5q F#5q | E5h. ) zq | mp G#5q'> zh. |
+k: mf | Z4 | ze E4e' ze E4e' ze ( G#4q F#4e | ze E4e' ) ze C#4e' ze E4e' zq | zh zq ze D#4e' | E4e' zq B3e' E4e' G#4e' ze B4e' |
+k: f | ze E4e' ze E4e' ze ( G#4q F#4e | ze E4e' ) ze C#4e' ze B3q. | ze G#3e' ze B3e' ze ( E4q G#4e | ze F#4e' ) ze E4e' B3q' zq | ze E4e' ze E4e' ze ( A4q B4e | ze C5e' ) ze A4e' ze E4q. | ze G#4e' ze E4e' ze F#4e' ze D#4e' |
+k: p | zq E4e3' F#4e3' E4e3' D#4q' zq | zq E4e3' F#4e3' G#4e3' B4q' zq | Z | mf zh ze A#3e' C#4e' E4e' | Z | zh ze C4e' D#4e' F#4e' | ze G#4e' ze G#4e' ze ( C#5q D#5e | E5q. C#5e A4h ) | cresc ze A4e' C#5e' A4e' E4q' zq | zh ze F#4e' A4e' B4e' |
+k: mp | zh ze B4e' ze G#4e' | zq ze C#5e' ze A4e' zq | zh ze B4e' ze G#4e' | zq ze B4e' ze C#5e' zq | ze C#5e' ze A4e' zh | zq ze B3e' E4e' G#4e' ze B4e' | mf ze [E4 G#4]e zq zh |
+p: p | [G#3 B3]q' [G#3 B3]q' [G#3 B3]q' [G#3 B3]q' | [A3 C#4]q' [A3 C#4]q' [A3 D#4]q' zq | [G#3 B3]q' zq [G#3 B3]q' zq | [A3 D#4]q' zq ( B4e A4e F#4e D#4e ) | [G#3 B3]q' [G#3 B3]q' [G#3 B3]q' [G#3 B3]q' | [A3 C#4]q' [A3 C#4]q' [A3 C#4]q' zq | [G#3 E4]q' zq [A3 D#4]q' zq | [G#3 E4]q' zq zq ze [G#3 E4]e' |
+p: pp | ze [G#3 B3]e' ze [G#3 B3]e' zq ze [G#3 B3]e' | ze [A3 C#4]e' zq ze [A3 D#4]e' zq | ze [G#3 B3]e' ze [G#3 B3]e' zq ze [G#3 B3]e' | ze [G#3 D4]e' ze [G#3 D4]e' zh | ze [A3 C#4]e' ze [A3 C#4]e' zq ze [A3 C#4]e' | ze [A3 C4]e' zq ze [A3 C4]e' zq | zq ze [B3 E4]e' zq ze [A3 D#4]e' |
+p: p | Z | Z | zq ze [G#3 E4]e' zh | ze [A#3 E4]e' zh. | zq ze [A3 D#4]e' zh | ze [B#3 F#4]e' zh. | mp ze [C#4 E4]e' zq ze [C#4 E4]e' zq | [C#4 E4]q' [C#4 E4]q' ze [C#4 E4]e' zq | cresc ze [C#4 E4]e' zq ze [C#4 E4]e' zq | [D#4 A4]q' [D#4 A4]q' [D#4 A4]q' zq |
+p: mp | ( E4e G#4e B4e E5e B4e G#4e E4q ) | ( E4e A4e C#5e E5e C#5q ) zq | ( G#4e B4e E5e B4e G#4q ) zq | ( E#4e G#4e B4e C#5e B4q ) zq | dim [E4 A4]q' zq [D#4 A4]q' zq | p [G#3 E4]q' zq zh | [G#3 B3 E4]q zh. |
+b: mp | E2q' B1q' E2q' G#2q' | A2q' E2q' B1q' B2q' | E2q' B1q' E2q' G#2q' | B2q' F#2q' B1q' D#2q' | E2q' B1q' E2q' G#2q' | A2q' E2q' C#2q' A1q' | B1q' zq B1q' zq | E2q' zq B1q' zq |
+b: p | E2q' B2q' G#2q' E2q' | A2q' E2q' B1q' D#2q' | E2q' B2q' G#2q' E2q' | E2q' zq D2q' B1q' | A1q' E2q' A2q' E2q' | C2q' E2q' A2q' F#2q' | B1q' B2q' B1q' zq | mp zh E2q' zq | zh E2q' E2q' |
+b: mf | C#2q' G#2q' C#3q' G#2q' | F#2q' C#3q' A#2q' F#2q' | B1q' F#2q' B2q' F#2q' | G#2q' D#2q' B#1q' G#1q' | C#2q' E2q' G#2q' C#3q' | A2q' E2q' C#2q' A1q' | cresc F#2q' C#3q' A2q' F#2q' | B2q' A2q' F#2q' B1q' |
+b: mf | E2h B2h | A2h E2h | G#2h E2h | C#3h G#2h | mp F#2q' zq B1q' zq | E2q' zq B1q' zq | E2h zh |

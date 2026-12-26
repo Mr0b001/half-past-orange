@@ -1,0 +1,21 @@
+# idea: all night she has been one note in the ether, B, and only the chords round it changed; her own record begins one step away from that note and keeps falling towards it; when it breaks off, it is the B that finishes the song
+# plan: 0 the signal, short short long, over a slow foxtrot in E minor, answers from dark windows; 21.8 the needle: E major, flute; the signal is still in the piano; 38.4 headphones off: the same song in C, close; 48 E major again, a minor four, it stops; 54.5 short short long
+# tune: a very long note, two quick ones falling off it, and a low one that swings over the bar's middle
+key E minor
+transpose -1
+meter 4/4
+tempo 76
+swing .62
+start 0.5
+hit 21.8 = 8.1
+hit 38.4 = 13.1
+ped half
+chords: | Em | Cmaj7 | Am6 | B7 | Em/G | F#m7b5 | B7 | E | C#m7 | F#7 | B7 | G#7 | C | Am7 | F#m7b5 B7 | E/B | A Am | E |
+p: mp | B4e' B4e' zq B4h | B4e' B4e' zq. B4e B4q | zq B4e' B4e' B4h | B4e' B4e' zq B4q. B4e | B4q. B4e B4h | ze B4e' B4e' ze [E4 A4 C5]h | B4e' B4e' zq [D#4 A4 B4]q zq |
+p: p | zq [G#4 B4]q' zq [G#4 B4]q' | zq [E4 G#4]q' zq B4e' B4e' | zq [E4 A#4]q' zq. [E4 A#4]e' | zq [D#4 A4]q' zq B4e' B4e' | zq [D#4 F#4]q' ( G#4e B#4e D#5e F#5e ) |
+p: p | [E4 G4]q ( G4e C5e B4q ) [E4 G4]q' | zq ( E4e G4e ) zq B4e' B4e' | [E4 A4 C5]q. [E4 A4]e' [D#4 A4]q. [D#4 A4]e' | zq [G#4 B4]q' zq [G#4 B4]q' | [E4 A4]q. [E4 A4]e zh | mp B4e' B4e' zq [E4 G#4 B4]h |
+p2: p | E2q [B2 G3]q' B1q [B2 G3]q' | C2q [G2 E3]q' G1q [B2 E3]q' | A1q [E2 C3]q' E2q [F#2 C3]q' | B1q [F#2 D#3]q' F#2q [A2 D#3]q' | G2q [B2 E3]q' E2q [B2 G3]q' | F#2q [C3 E3]q' C3q A2q' | B1q [F#2 D#3]q' zq B2q' |
+p2: p | E2q. B2e G#3q B2q | C#2q. G#2e E3q B2q | F#2q. C#3e A#3q C#3q | B1q. F#2e D#3q A2q | G#1q. D#2e B#2q G#2q | C2q. G2e E3q G2q | A1q. E2e C3q G2q | F#2q C3q B1q A2q | B1q. G#2e E3q B2q | A1q. E2e A1h | E2h [E1 E2]h |
+f: p | Z | zh ( G5q. F#5e | E5q ) zh. | zh ( F#5q. E5e | D#5q ) zh. | zh ( A5q. G5e | F#5q. D#5e B4q ) zq |
+f: mf | ( G#5h. F#5e E5e ) | ( C#5q. E5e_ E5h ) | ( F#5h. E5e C#5e ) | ( B4q. D#5e_ D#5q ) ( E5e F#5e ) | ( G#5q. D#5e_ D#5h ) |
+f: mp | ( E5h. D5e C5e ) | ( A4q. C5e_ C5q ) ( D5e E5e ) | ( G5q. F#5e_ F#5q D#5q ) | mf ( G#5h. F#5e E5e ) | ( C#5q. C5e_ C5q ) zq | Z |

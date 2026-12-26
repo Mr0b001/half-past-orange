@@ -1,0 +1,22 @@
+# idea: a tune that is nearly all one note, and the piano has it a semitone too low; the fork says which note was meant, the water bends it again, and the spoon, who has known it all along, sings the whole song
+# plan: 0 piano, the song on D sharp, unsure; 7.8 the fork: E, flute, long, and the song goes on in A minor; 18.8 in the water: B flat, ripples, the note swims; 33.2 the stem on the table: one low E; 35 kalimba, alone: the song; 44 all in A major; 55 the spoon has the last note
+# tune: three times the same note with a small dotted lilt, then down a third and one step back up
+key A minor
+transpose 1
+meter 6/8
+tempo 98
+start 0.5
+hit 18.8 = 11.1
+hit 33.2 = 19.1
+chords: | G#m | E | A#m7b5 | D#7 | Am | Am/G | Fmaj7 | Dm6/F | E7sus4 | E7 | Bb | Gm | Eb | F7 | Bb | Gb | Ebm6 | E7sus4 | N | N | C | G/B | Am | F | C#m | A | Dm6/F | E7 | A | Fmaj7 | A |
+p: mp | D#5q D#5e ( D#5e. E5s D#5e | B4q C#5e B4q. ) | C#5q C#5e ( C#5e. D#5s C#5e | dim A#4q. G4q. ) | pp zq. ze ( C5e A4e ) | zq. ze [A4 C5]e' ze | ze ( A4e C5e ) zq. | ze ( F4e A4e B4e A4e F4e ) | zq. ze [A4 B4]e' ze | zq. [G#4 D5]e' zq |
+p: p | ( F5s D5s Bb4s F4s Bb4s D5s ) F5q. | ( G5s D5s Bb4s G4s Bb4s D5s ) G5q ze | ( Bb5s G5s Eb5s Bb4s Eb5s G5s Bb5s G5s Eb5s Bb4s G4e ) | ( A4s C5s Eb5s F5s Eb5s C5s ) A4q. | ( F5s D5s Bb4s F4s Bb4s D5s ) zq. | ( Gb5s Db5s Bb4s Gb4s Bb4s Db5s Gb5s Bb5s Db6q ) | dim ( C6s Gb5s Eb5s C5s Gb4s Eb4s ) zq. | pp [A4 B4]h. | Z | Z |
+p: pp | Z | zq. ze ( D5e G5e | E5q. ) zq. | ze ( C5e F5e A5q. ) | ze ( G#4e C#5e G#5q. ) | zq. ze ( C#5e E5e ) | ze ( B4e D5e ) zq. | zq. ze ( D5e B4e ) | ze ( C#5e E5e A5q. ) | zq. ze ( E5e C5e ) | pp ~[C#4 A4 E5]h. |
+p2: p | G#2q D#3e B3q. | E2q B2e G#3q. | A#2q E3e C#4q. | D#3q. G3q. | A2e E3e A3e C4q. | G2e E3e A3e C4q. | F2e C3e A3e E3q. | F2q D3e A3q. | E2q. B2e E3e A3e | G#3q E3e B2q. |
+p2: pp | Bb2h. | G2q D3e Bb3q. | Eb2h. | F2q C3e A3q. | mp Bb3q Bb3e ( Bb3e. C4s Bb3e | Gb3q Ab3e Gb3q. ) | p Eb3h. | E2h. | mp [E1 E2]h._ | [E1 E2]h. |
+p2: pp | C3h. | B2q. G3q. | A2q E3e C4q. | F2q. A3q. | C#3e G#3e C#4e G#3q. | A2e E3e C#4e E3q. | F2e D3e B3e A3q. | E2e B2e G#3e D3q. | A2q E3e C#4q. | F2q. C3q A3e | [A1 E2]h. |
+f: p | Z4 | E5h._ | E5q. ( E5e. F5s E5e | C5q D5e C5q E5e | mp A5q. F5q D5e | B4q. ) ( D5e. E5s D5e | dim B4q C5e G#4q. ) |
+f: pp | F5q F5e ( F5e. Gb5s F5e | D5q Eb5e D5q. ) | Z | zq. ( Eb5e. F5s Eb5e | D5q. ) zq. | Z | ( Eb5q. Gb5q. | E5h. ) | Z4 | Z |
+f: pp | zh. | mp E5h._ | E5q. ( E5e. F#5s E5e | D5q. B4q D5e | G#5q F#5e E5q. ) | E5q E5e ( E5e. F#5s E5e | C5q D5e C5q. ) | pp E5h. |
+k: pp | Z | Z | Z4 | zq. zq E4e' | Z | zq. zq E4e' | E4q. zq. | Z4 | Z3 | zq. E4q. | Z |
+k: mf | E4q E4e E4e. F4s E4e | C4q D4e C4q. | D4q D4e D4e. E4s D4e | B3q. A3q. | cresc A4q. F4q C4e | f E4q. G#4q E4e | C#4q. A3q. | D4q D4e D4e. E4s D4e | dim B3q C#4e D4q. | p C#4q. zq. | zq. zq E4e | A3h. |

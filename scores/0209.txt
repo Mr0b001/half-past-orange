@@ -1,0 +1,18 @@
+# idea: the room gets smaller: every verse of the small one is a bar shorter than the last and ends with two knocks on the wall; at the third there is nothing to say any more, one only hears that there are two hearts
+# plan: 0 the big heart, short-long (piano, B major); 2.9 kalimba, a sarabande of six bars; 15.6 knock knock, the heart misses a bar; 19.3 a hand from outside: the cello, E major; kalimba again, three bars, knocks in the middle of the word; 37 the cello, dark; 42 both hearts alone, the small one goes twice as fast; 44.5 the tune, one bar and a half; the cello ends it; 55 two knocks, asleep
+# tune: a short step and a leap of a sixth that leans over the bar, short, long
+key C major
+transpose -1
+meter 3/4
+tempo 74
+start 0.5
+hit 15.6 = 7.1
+hit 42.0 = 18.1
+chords: | C | C | F/A | Dm7 | G7 | Am | G7 | C7/E | F | Bb | Gm7 C7 | F | Bb | Db | N | Bbm | G7 | C | C | F/A | Dm7 | G7 | C |
+k: mf | Z | E4q C5q. B4e | A4q G4h | F4q D5q. C5e | B4q G4h | cresc A4e C5e B4e D5e E5q | f E5e'> E5e'> zh | Z4 |
+k: f | A4q F5q. E5e | D5q C5h | Ab4q F5q. Eb5e | f Db5e'> Db5e'> zh | Z3 |
+k: mp | E4q C5q. B4e | A4q G4h | p F4q zh | Z | pp zq E5e' E5e' zq |
+s: mp | Z7 | zq ze ( G3e E4q | D4q C4q. A3e | Bb3q F3h ) | ( G3e A3e Bb3q E4q | C4q. ) ze zq | p zq ( Bb3e C4e D4q | Db4q Ab3h ) | Z | mf ( F3q Db4q. C4e | Bb3q dim G3h ) | Z | Z | p zq ( F3e A3e C4q | D4q C4q. A3e | dim B3q G3q. F3e | E3h. ) |
+p: pp | zq. ( E3e G3e C4e ) | ze ( G3e C4e E4e C4e G3e ) | ze ( F3e C4e F4e C4e ) ze | ze ( F3e A3e D4e C4e A3e ) | ze ( F3e B3e D4e B3e ) ze | ze ( E3e A3e C4e E4e C4e ) | Z | zq. ( G3e Bb3e C4e ) | ze ( A3e C4e F4e C4e A3e ) | ze ( F3e Bb3e D4e Bb3e ) ze | ze ( F3e Bb3e D4e E4e Bb3e ) | ze ( A3e C4e F4e ) zq |
+p: pp | ze ( F3e Bb3e D4e F4e D4e ) | ze ( F3e Ab3e Db4e F4e Db4e ) | Z | p ze ( F3e Bb3e Db4e Bb3e F3e ) | ze ( F3e B3e D4e F4e ) ze | mp C5e' C5e' zq C5e' C5e' | pp zq C4e' C4e' zq | ze ( F3e C4e F4e ) zq | ze ( F3e A3e D4e C4e A3e ) | ze ( F3e B3e D4e ) zq | ~[G3 C4]h. |
+p2: p | C2q G2h | C2q G2h | A1q F2h | D2q A2h | G1q D2h | A1q E2h | Z | zh E2q | F2q C3h | Bb1q F2h | G1q D2q C2q | F2q C3h | Bb1q F2h | Db2q Ab2h | Z | Bb1q F2h | G1q D2h | mp C2q G2h | p C2q G2h | A1q F2h | D2q A2h | G1q D2h | pp C2q G2h |

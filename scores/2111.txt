@@ -1,0 +1,29 @@
+# idea: A flat minor, very grave, but the third hand has found one key, C natural, and keeps putting it on the last beat; in the end the piece gives in and turns major
+# plan: 0 bass; 2.7 the grave little rag; 18.1 the wrong C; 25.3 again, an octave higher; 32.3 both together: freeze, the C rings and chords are tried on under it, F minor, D flat, D seven; 43 off again on tiptoe; 51.4 the C, and A flat major under it
+# tune: three quick steps down onto a syncopated low note, then a proud leap and a stop
+key Ab minor
+meter 2/4
+tempo 101.4
+start 0.35
+hit 18.1 = 16.1
+hit 25.3 = 22.1
+hit 32.3 = 28.1
+hit 51.4 = 44.1
+ped beat
+chords: | Abm | Abm | Abm | Fb | Eb7 | Abm | Abm | Dbm | Eb7 | Abm | Eb7 | Abm | Fb | Dbm6 | Eb7 | Ab | Abm | Abm | Fb | Dbm6 | Eb7 | Ab | Eb7 | Abm | Fb | Dbm6 | Eb7 | N | N | Fm | Fm | Dbmaj7 | Dbmaj7 | D7 | D7 | Eb7 | Abm | Fb | Dbm6 | Eb7 | Fb | Dbm6 | Eb7 | Ab | Dbm6 | Ab | Ab |
+b: mf | Ab2e' zs Eb2s' Ab2e' Cb3e' | Bb2e' Ab2e' Eb2e' ze | Ab2e' ze Eb2e' ze | Fb2e' ze Cb3e' ze | Eb2e' ze Bb2e' G2e' | Ab2e' Eb2e' Ab2e' ze | Ab2e' ze Cb3e' ze | Db3e' ze Ab2e' ze | Eb2e' ze Bb2e' ze | Ab2q' zs Ab2s' G2s' Ab2s' | Eb2e' F2e' G2e' Bb2e' | Ab2e' ze Eb2e' ze | Fb2e' ze Cb3e' ze | Db3e' ze Bb2e' ze | Eb3e' Bb2e' Eb2e' ze |
+b: mp | Z | zs Cb3s'> Cb3e' Ab2e' ze | Ab2e' ze Eb2e' ze | Fb2e' ze Cb3e' Ab2e' | Db3e' ze Bb2e' ze | Eb3e' Bb2e' Eb2e' ze | Z | zs Cb3s'> Cb3e' G2e' Eb2e' | Ab2e' Cb3e' Eb3e' Ab2e' | Fb2e' Ab2e' Cb3e' Fb2e' | Db3e' Cb3e' Bb2e' Db3e' | Eb3e' Bb2e' Eb2e' ze |
+b: p | Z | Z | zq F2e' ze | F2e' ze zq | zq Db2e' ze | Db2e' ze zq | zq D2e' ze | D2e' ze zq | Eb2e' ze Bb2e' G2e' |
+b: mp cresc | Ab2e' ze Eb2e' ze | Fb2e' ze Cb3e' ze | Db3e' ze Bb2e' ze | Eb3e' Bb2e' G2e' Eb2e' | Fb2e' Cb3e' Ab2e' Fb2e' | Db2e' Ab2e' Fb2e' Db2e' | Eb2e' G2e' Bb2e' Db3e' |
+b: f | Ab2e' ze Eb2e' C3e' | Db3e' ze Bb2e' ze | Ab2e' C3e' Eb3e' ze | Ab2e'> ze zq |
+p: mf | Z2 | ( Eb5s Db5s Cb5s ) Ab4s_ Ab4e Bb4e' | Cb5e' Fb5e'> Eb5e' ze | ( Db5s Cb5s Bb4s ) G4s_ G4e Ab4e' | Bb4e' Db5e'> Cb5e' ze | p zs [Cb5 Eb5]s' ze zs [Cb5 Eb5]s' ze | zs [Db5 Fb5]s' ze ze [Ab4 Db5]e' | zs [Bb4 Db5]s' ze zs [G4 Db5]s' ze | [Ab4 Cb5]e' ze zq | Z |
+p: mf | ( Eb5s Db5s Cb5s ) Ab4s_ Ab4e Bb4e' | Cb5e' Eb5e'> Ab5e' ze | ( Fb5s Eb5s Db5s ) Bb4s_ Bb4e Db5e' | Cb5e' Bb4e' G4e' ze | f C5q> zq | Z | f ( Eb5s Fb5s Eb5s ) Ab4s_ Ab4e Cb5e' | Eb5e' Ab5e'> Fb5e' ze | ( Fb5s Eb5s Db5s ) Bb4s_ Bb4e Db5e' | Cb5e' Bb4e' G4e' ze | f C6q> zq | Z |
+p: f | ( Eb6s Db6s Cb6s ) Ab5s_ Ab5e Bb5e' | Cb6e' Fb6e'> Eb6e' ze | ( Fb5s Eb5s Db5s ) Bb4s_ Bb4e Db5e' | Cb5e' Bb4e' G4e' Bb4e' | [C5 C6]h> | Z |
+p: p | C5q ( Ab4e F4e | C5h ) | C5q ( Db5e Ab4e | C5h ) | C5q ( D5e F#5e | C5h ) | pp ze ( Db5e Bb4e G4e ) |
+p: mp cresc | ( Eb5s Db5s Cb5s ) Ab4s_ Ab4e Bb4e' | Cb5e' Fb5e'> Eb5e' ze | ( Fb5s Eb5s Db5s ) Bb4s_ Bb4e Db5e' | Cb5e' Bb4e' G4e' Bb4e' | ( Ab5s Fb5s Cb5s ) Ab4s_ Ab4e Cb5e' | Fb5e' Ab5e'> Bb5e' Ab5e' | G5e' Eb5e' Db5e' Bb4e' |
+p: f | [Ab4 C5]q'> ( Eb5s Db5s C5s ) Ab4s | Bb4e' Fb5e'> Db5e' ze | ( Eb5s Db5s C5s ) Ab4s_ Ab4e Bb4e' | [Ab4 C5]e'> ze C6e' ze |
+p2: p | Z2 | ze Cb4e' ze Eb3e' | ze Cb4e' ze Ab3e' | ze [G3 Db4]e' ze [G3 Db4]e' | ze [Ab3 Cb4]e' [Ab3 Cb4]e' ze | mf ( Eb4s Db4s Cb4s ) Ab3s_ Ab3e Bb3e' | Cb4e' Fb4e'> Db4e' ze | ( Db4s Cb4s Bb3s ) G3s_ G3e Ab3e' | Bb3e' Db4e'> Cb4e' ze | zs [G3 Db4]s' [G3 Db4]e' [G3 Db4]e' ze |
+p2: p | ze Cb4e' ze Eb3e' | ze Cb4e' ze Ab3e' | ze Bb3e' ze Fb3e' | Db4e' ze G3e' ze | Z | ze mf [Ab3 Cb4]e'> [Ab3 Cb4]e' ze | p ze Cb4e' ze Eb3e' | ze [Ab3 Cb4]e' [Ab3 Cb4]e' ze | ze Bb3e' ze Fb3e' | Db4e' ze G3e' ze | Z | ze mf [G3 Db4]e'> [G3 Db4]e' ze |
+p2: mp | Z2 | ze Bb3e' ze Fb3e' | Db4e' ze G3e' ze | Z2 | pp ~[F3 Ab3]h | Z | ~[Db3 Ab3]h | Z | ~[D3 A3]h | Z | [Db3 G3]h |
+p2: p cresc | Z2 | ze Bb3e' ze Fb3e' | Db4e' ze G3e' ze | ze Cb4e' ze Ab3e' | ze Bb3e' ze Fb3e' | [G3 Db4]e' [G3 Db4]e' [G3 Db4]e' ze |
+p2: mf | [Eb3 C4]e' ze [Eb3 C4]e' ze | ze [Fb3 Bb3]e' [Fb3 Bb3]e' ze | ze [Eb3 C4]e' ze [Eb3 C4]e' | [Eb3 C4]e'> ze zq |

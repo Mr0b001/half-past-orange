@@ -1,0 +1,25 @@
+# idea: a juggler swings in five, the fifth beat is always an orange that the children catch; at 23 it does not come down, and he goes on counting to four with a hole in every bar
+# plan: 0 swing in five, bassoon throws, kalimba catches on five; 14 bridge, higher; 23.2 the fifth beat is empty, everybody waits; 25 he counts four, walks round the hat in A flat minor, the children giggle in the hole; 38 he plays the tune with the hole and gets used to it; 52.4 the orange falls on the fifth beat, louder than it ever was
+# tune: two quick notes up, two throws, a turn down; on five somebody else has the last word
+key Eb major
+meter 5/4
+tempo 146
+start 0.5
+hit 23.2 = 12.1
+hit 52.4 = 26.1
+swing .62
+ped beat
+chords: | Eb | Cm7 | Fm7 | Bb7 | Eb | C7 | Fm7 Bb7 | Ab | Db7 | Gm7 C7 | F7 Bb7 | N | N | Abm | Abm/Gb | Fm7b5 | E7 | Eb/Bb | Bdim7 | Cm7 | F7 | Bb7 | Eb | C7 | Fm7 Bb7 | N | Eb |
+# he throws
+r: mf | ( Eb3e G3e ) Bb3q' C4q' ( Bb3e G3e ) zq | ( Eb3e G3e ) Bb3q' G3q' Eb3q' zq | ( F3e Ab3e ) C4q' Eb4q' ( C4e Ab3e ) zq | ( F3e Ab3e ) D4q' Bb3q' F3q' zq | ( Eb3e G3e ) Bb3q' C4q' ( Bb3e G3e ) zq | ( E3e G3e ) Bb3q' Db4q' ( C4e Bb3e ) zq | ( Ab3e C4e ) Ab3q' F3q' D3q' zq |
+r: mf | ( C4h Eb4e C4e ) Ab3q' zq | ( B3h Db4e B3e ) Ab3q' zq | ( Bb3h D4e Bb3e ) E3q' zq | cresc ( A3e C4e ) Eb4q' D4q' ( Bb3e Ab3e ) zq | Z | mp Eb3q' F3q' G3q' Ab3q' zq |
+r: mp | ( Ab3e Cb4e ) Eb4q' Cb4q' Ab3q' zq | ( Ab3e Gb3e ) Eb3q' Gb3q' Eb3q' zq | ( F3e Ab3e ) Cb4q' Ab3q' F3q' zq | ( E3e G#3e ) B3q' D4q' B3q' zq | Bb3q' Bb3q' G3q' Eb3q' zq | B2q' D3q' F3q' Ab3q' zq |
+r: mf | ( Eb3e G3e ) Bb3q' C4q' ( Bb3e G3e ) zq | ( Eb3e A3e ) C4q' A3q' F3q' zq | ( F3e Ab3e ) D4q' C4q' ( Bb3e Ab3e ) zq | ( Eb3e G3e ) Bb3q' C4q' ( Bb3e G3e ) zq | ( E3e G3e ) Bb3q' Db4q' C4q' zq | ( Ab3e C4e ) Ab3q' F3q' D3q' zq | p Eb3q' F3q' G3q' Ab3q' zq | f ( Bb2e D3e ) Eb3q'> zh. |
+# the children catch
+k: mp | zh zh Eb5q' | zh zh G4q' | zh zh C5q' | zh zh D5q' | zh zh Eb5q' | zh zh E5q' | zh zh F5q' | zh zq Eb5e' C5e' Ab4q' | zh zq B4e' Ab4e' F4q' | zh zq D5e' Bb4e' E5q' | zh zh D5q' | Z2 |
+k: p | zh zh Cb5e' Ab4e' | Z | zh zh Ab4e' Cb5e' | zh zh G#4e' D5e' | Z | mp zh zh F4e' Ab4e' | Z | zh. Eb5e' C5e' zq | Z | zh. zq Bb4e' G4e' | Z | zh. zq Bb4e' D5e' | mf zh zh Eb5q'> | f zq G4e' Bb4e' Eb5q'> zh |
+p: p | Z4 | [Bb3 D4 G4]q. [Bb3 D4 G4]e' zh zq | [Bb3 E4 G4]q. [Bb3 E4 G4]e' zh zq | [Ab3 Eb4]q' zq [Ab3 D4]q' zh |
+p: mp | ze [C4 G4]e' zq [C4 G4]q' zh | ze [B3 F4]e' zq [B3 F4]q' zh | ze [Bb3 F4]e' zq [Bb3 E4]q' zh | [A3 Eb4]q' zq [Ab3 D4]q' [Ab3 D4]q' zq | Z2 | Z4 | p [G3 Eb4]q. [G3 Eb4]e' zh. | [Ab3 D4 F4]q' zh zh |
+p: p | zq [Bb3 Eb4]q. [Bb3 Eb4]e' zh | zq [A3 Eb4]q. [A3 Eb4]e' zh | zq [Ab3 D4]q. [Ab3 D4]e' zh | [G3 D4]q. [G3 D4]e' zh zq | [Bb3 E4]q. [Bb3 E4]e' zh zq | [Ab3 Eb4]q' zq [Ab3 D4]q' zh | Z | f zq ze [Db4 G4]e'* [D4 G4]q'> zh |
+b: mf | Eb2q G2q Bb2q C3q Bb2q | C3q Bb2q G2q Eb2q C2q | F2q Ab2q C3q Ab2q F2q | Bb1q D2q F2q Ab2q Bb2q | Eb2q G2q Bb2q C3q Db3q | C3q Bb2q G2q E2q C2q | F2q Ab2q Bb2q Ab2q F2q | Ab2q Eb2q C2q Eb2q Ab2q | Db2q F2q Ab2q B2q Ab2q | G2q D2q C2q E2q G2q | F2q C2q Bb1q D2q F2q | Eb2q' zh zh |
+b: mp | Z | Ab2q Eb2q Cb3q Ab2q zq | Gb2q Eb2q Cb3q Gb2q zq | F2q Cb3q Ab2q F2q zq | E2q B2q G#2q E2q zq | Bb1q Eb2q G2q Bb2q zq | B2q Ab2q F2q D2q zq | mf C2q Eb2q G2q Bb2q zq | F2q A2q C3q A2q zq | Bb2q Ab2q F2q D2q zq | Eb2q G2q Bb2q Bb2q zq | C3q Bb2q G2q E2q zq | F2q Ab2q Bb2q Bb1q zq | Z | f zq Bb1e' D2e' Eb2q'> zh |

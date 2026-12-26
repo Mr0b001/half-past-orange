@@ -1,0 +1,18 @@
+# idea: from the bowl one hears two pieces: a small waltz that yawns twice in every bar, and big steps; when he lifts her, the small waltz sits on top of the steps and the two were one piece all the time
+# plan: 0 piano: her waltz, D major, water round it; 9.5 steps in the hall, bassoon; 18.5 he stands and sings it to her in G; 27.5 bending: G minor, B flat, up; 34.3 carried: her waltz above, his great strides below; 47.8 through a door of E flat; 52 both in unison, and the lamp
+# tune: two quick steps and a long yawn, two quick steps and a long yawn, two quick steps, one more, and asleep
+key D major
+transpose -1
+meter 3/4
+tempo 80
+start 0.5
+hit 34.3 = 16.1
+ped bar
+chords: | D | A7/C# | Bm | F#m | D | F#m/C# | G | A7 | G | D/F# | Em | Bm | Gm | Bb | A7 | D | A7/C# | Bm | D7/C | G | D7/F# | Eb | D/A | A7 | D |
+p: mp | ( D5e E5e F#5h ) | ( A5e F#5e E5h ) | ( D5e E5e F#5q B5q ) | A5h. | p zq [F#4 A4]q ( D5e E5e ) | zq [F#4 A4]q ( A5e F#5e ) | zq [G4 B4]q ( D5e E5e ) | [G4 C#5]h ( A4e C#5e ) |
+p: p | ze D4e ( G4e B4e D5q ) | ze D4e ( F#4e A4e D5q ) | ze E4e ( G4e B4e E5q ) | ze D4e ( F#4e B4e D5q ) | ( D5q. Bb4e G4q ) | ( F4e Bb4e D5h ) | [G4 C#5]h ( E5e G5e ) |
+p: mf | ( D5e E5e F#5h ) | ( A5e F#5e E5h ) | ( D5e E5e F#5q B5q ) | ( A5h F#5e D5e ) | ( G4e A4e B4h ) | ( D5e B4e A4h ) | ( G4e A4e Bb4q Eb5q ) | ( D5h. ) | mp ( D4e E4e F#4h ) | [F#4 A4 D5]h zq |
+p2: pp | D3e A3e D4e A3e F#3q | C#3e G3e A3e G3e E3q | B2e F#3e B3e F#3e D3q | F#2e C#3e A3e C#3e A3q | D2h A2q | C#2h A2q | B1h G2q | A1h E2q | [G2 D3]h B3q | [F#2 D3]h A3q | [E2 B2]h G3q | [B1 F#2]h B2q | p [G2 D3]h. | [Bb1 F2]h. | A1h ( E2e A2e ) |
+p2: p | D2q ( A2e F#3e D3q ) | C#2q ( A2e G3e E3q ) | B1q ( F#2e D3e B2q ) | C2q ( A2e F#3e D3q ) | B1q ( G2e D3e B2q ) | F#2q ( C3e A3e D3q ) | Eb2q ( Bb2e G3e Eb3q ) | A1q ( F#2e D3e A2q ) | A1h zq | [D2 A2]h zq |
+r: mp | Z4 | ( A2q D3h ) | ( F#3q. E3e C#3q ) | ( D3q G3h ) | ( E3q. D3e C#3q ) | mf ( G3e A3e B3h ) | ( D4e B3e A3h ) | ( G3e A3e B3q E4q ) | D4h ( B3e A3e ) | mp ( G3q Bb3q D4q ) | cresc ( D4q F4h ) | mf ( G4q. E4e C#4q ) |
+r: mp | ( D3q A3h ) | ( C#3q G3h ) | ( B2q F#3q D4q ) | ( C4q. B3e A3q ) | ( G3q D4h ) | ( F#3q C4h ) | ( Eb3q Bb3h ) | ( A3q. G3e F#3q ) | ( D3e E3e F#3h ) | D3h zq |

@@ -1,0 +1,28 @@
+# idea: three leaves lie on the bass: for thirty seconds it cannot leave its note, the dance starts and starts and gets stuck; each kick lets it slip one semitone, and then the harmony falls down the drain through all the fifths at once
+# plan: 0 bass stuck on E, bassoon starts a tarantella and runs into the wall, the cello rises like water; 14 kick, a gush, stuck on E flat; 21 kick, D; 27.5 kick, C sharp, the drain opens its mouth and thinks; 33 everything runs: A minor, round and round, piano has the dance, cello sings against it; 42 again in A major, bassoon and piano; 51 the last water, in gulps; 55 dry
+# tune: a swing down to the fifth, three quick steps up, and a long note against the wall
+key A minor
+meter 6/8
+tempo 162
+start 0.4
+hit 14.0 = 13.1
+hit 21.0 = 19.1
+hit 27.5 = 25.1
+hit 33.0 = 30.1
+chords: | E5 | Am/E | F/E | Am/E | F/E | Am/E | Bdim/E | E7 | E7 | Am/E | F/E | E7 | E7 | B7/D# | Em/D# | B7/D# | Em/D# | B7/D# | B7/D# | Dm | Bb/D | Dm | Bb/D | G7/D | G7/D | A7/C# | A7/C# | N | E7 | Am | Dm | G7 | C | F | Bdim | E7 | Am | A | D | B7/D# | E7 | F | Bb | E7 | A | Dm6/A | A | N | A7 | A |
+r: mf | Z | ( A3q E3e ) A3e' B3e' C4e' | ( D4h.*_ | D4q* ) ze zq. | ( A3q E3e ) A3e' C4e' D4e' | ( Eb4h.* | D4q ) ze zq. | Z | mp zq. ( B3e C4e D4e | E4q ) ze ( E4e D4e C4e | cresc D4q* ) ze ( D4e C4e B3e | C4q* B3e ) G#3e' B3e' E3e' |
+r: f | E2q.> zq. | mf ( F#3q B2e ) F#3e' G3e' A3e' | ( B3h. ) | ( F#3q B2e ) F#3e' A3e' B3e' | ( C4h.* | cresc B3q A3e ) F#3e' D#3e' B2e' | f D#2q.> zq. | mf ( F3q D3e ) F3e' G3e' A3e' | ( Bb3h. ) | ( A3q F3e ) A3e' Bb3e' C4e' | ( D4h. | cresc F4q D4e ) B3e' G3e' F3e' |
+r: f | D2q.> zq. | p ( C#3h. | E3h. ) | Z | mf zq. E3e' E3e' E3e' | mf A2q' ze zq. | zq. A2e' ze D2e' | G2q' ze zq. | zq. G2e' ze C2e' | F2q' ze zq. | Z | E2q' ze B2q' E3e' | A2q' ze zq E3e' |
+r: f | ( A3q E3e ) A3e' B3e' C#4e' | ( D4q F#4e ) D4e' C#4e' A3e' | ( B3q F#3e ) B3e' C#4e' D#4e' | p ( E4q. D4q. ) | mp ( C4q F3e ) A3e' C4e' F4e' | ( D4q Bb3e ) D4e' C4e' Bb3e' | dim ( B3q G#3e ) E3e' F#3e' G#3e' | mp A3q' ze zq. | ( A3q F3e ) D3e' F3e' A3e' | p E3q' ze zq. | Z | ze ( G2e A2e ) ze ( G2e A2e ) | mp A2q' ze zq. |
+s: pp | E3h._ | E3h. | F3h.* | E3h. | p F3h.* | A3h. | cresc B3h. | G#3h. | B3h._ | B3q. A3q. | C4h. | D4h. | f E4q' zq. ze | p D#3h. | E3h.* | F#3h. | cresc G3h. | A3h. | f B3q' zq. ze | p D3h. | F3h. | A3h. | cresc Bb3h. | B3h. | f D4q' zq. ze | pp G3h._ | G3h._ | G3h._ | cresc G#3h. |
+s: mp | ( C4q. E4q. | F4q. A3q. ) | ( B3q. D4q. | E4q. G3q. ) | ( A3q. C4q. | D4q. F4q. ) | ( E4q. D4q. | C4h. ) | ( C#4h. | A3q. D4q. ) | ( D#4h. | E4q. B3q. ) | ( A3q. C4q. | Bb3h. ) | dim ( G#3h. | A3h. ) | p ( B3q. F3q. | E3h. ) | Z | Z | Z |
+p: p | zq E4e' zq. | Z | zq. zq [F4 A4]e' | ze [E4 A4]e' zq. ze | Z | zq. [Eb4 A4]e' zq | ze ( B4e D5e F5q. ) | zq. [D4 G#4]e' [D4 G#4]e' ze | zq [D4 G#4]e' zq. | Z | zq [F4 A4]e' zq. | cresc zq [D4 G#4]e' ze [D4 G#4]e' [D4 G#4]e' |
+p: f | ( B5s A5s G#5s F5s E5s D5s B4s G#4s F4s E4s D4s B3s ) | p Z | zq. zq [G4 B4]e' | Z | ze ( E4e G4e B4q. ) | zq. cresc A4e' A4e' ze |
+p: f | ( D#6s C6s B5s A5s F#5s D#5s C5s B4s A4s F#4s D#4s C4s ) | p Z | zq. zq [F4 Bb4]e' | zq. zq ( F5e | D5e Bb4e F4e ) zq. | zq. cresc B4e' B4e' ze |
+p: f | ( F6s D6s B5s G5s F5s D5s B4s G4s F4s D4s B3s G3s ) | pp [E4 G4]h. | Z | zq. zq ( E5e | cresc D5e B4e G#4e ) E4e' G#4e' B4e' |
+p: f | ( A5q E5e ) A5e' B5e' C6e' | D6q'> ze zq ( D5e | G5q D5e ) G5e' A5e' B5e' | C6q'> ze zq ( C5e | F5q C5e ) F5e' G5e' A5e' | B5q'> ze D5e' C5e' B4e' | ( E5q B4e ) E5e' F5e' G#5e' | A5e' E5e' C5e' A4q' ze |
+p: mp | ze A5e' A5e' ze C#6e' ze | ze [F#5 A5]e' ze zq. | ze A5e' A5e' ze B5e' ze | f ( E5q B4e ) E5e' F#5e' G#5e' | ( A5q F5e ) C5e' F5e' A5e' | ( Bb5q F5e ) D5e' F5e' Bb5e' | dim ( B5e G#5e E5e D5e B4e G#4e ) | mp ( C#5q A4e ) E4q' ze | p ( B4e F4e D4e ) zq. | ( C#5e A4e E4e ) zq. | Z | ze ( G4s A4s ) ze zq. | mp [C#4 E4 A4]q' ze zq. |
+p2: p | E2q B2e E3q. | E2q. zq. | E2q B2e E3q. | E2q. zq. | E2q. zq B2e | E2q. zq. | E2q. E2q. | E2q. zq. | E2q B2e E3q. | E2q. zq. | E2q. E2q. | cresc E2q' E2e' E2q' E2e' |
+p2: f | [E1 E2]q.> zq. | p D#2q. zq. | D#2q B2e E3q. | D#2q. zq. | D#2q. D#2q. | cresc D#2q' D#2e' D#2q' ze | f [D#1 D#2]q.> zq. | p D2q. zq. | D2q Bb2e F3q. | D2q. zq. | D2q. D2q. | cresc D2q' D2e' D2q' D2e' | f [D1 D2]q.> zq. | pp C#2h. | Z | C#2h. | cresc E2q. E2q. |
+p2: mp | A2q' E3e' zq. | D2q' A2e' zq. | G2q' D3e' zq. | C2q' G2e' zq. | F2q' C3e' zq. | B1q' F2e' zq. | E2q' B2e' zq. | A1q' ze zq A2e' |
+p2: mp | A1q' E2e' zq. | D2q' A2e' F#3q' ze | D#2q' A2e' F#3q' A2e' | E2q' B2e' zq. | F2q' C3e' A3q' ze | Bb1q' F2e' zq. | dim E2q' B2e' zq. | p A1q' ze zq. | A1q' F2e' zq. | A1q' ze zq. | Z | Z | mp [A1 E2]q' ze zq. |

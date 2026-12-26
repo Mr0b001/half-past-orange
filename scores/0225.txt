@@ -1,0 +1,24 @@
+# idea: a camel walks in five; in the eye of the needle the whole tune has to pull in its belly: every leap becomes a half step; on the other side the leaps spring open again
+# plan: 0 bassoon in a rolling five, the piano is the harness; 19 the riders, C major, piano above; 24.0 breath in: the same tune in half steps, almost nothing under it; 36 a silence; 41.8 out, A major, wider than before; 53 two dry steps, the last one lower
+# tune: long, short, a step and two knocks on the top note; three beats and two beats
+key A minor
+meter 5/4
+tempo 128
+start 0.4
+transpose -1
+hit 24.0 = 11.1
+hit 41.8 = 19.1
+ped beat
+chords: | Am | E7b9 | Am | Gm | Bm7b5 | E7b9 | Dm6 | E7 | C | G7 | N | N | N | N | N | N | N | N | A | D | A/C# | Dm | E7 | A |
+r: mf | ( A2q. B2e C3q ) E3q' E3q' | ( F3q. E3e D3q ) E3h | ( A2q. B2e C3q ) A3q' A3q' | ( G3q. F3e E3q ) D3h | ( D3q. E3e F3q ) B3q' B3q' | ( A3q. G#3e F3q ) E3h | ( D4q. C4e B3q ) A3q' F3q' | ( E3q. F3e D3q ) B2q' zq |
+r: p | C3q' zh G2q' zq | B2q' zh G2q' G2q' |
+r: p | ( E3q. F3e E3q ) F3q' E3q' | ( D#3q. E3e D#3q ) E3q' zq | Z | ( E3q. F3e E3q ) F#3q' F3q' | ( E3q. D#3e E3q ) F3q' zq | E3q' zh F3q' zq | zq E3q' zh E3q' | Z |
+r: f | ( A2q. B2e C#3q ) E3q' E3q' | ( F#3q. E3e D3q ) A3h | ( A2q. B2e C#3q ) C#4q' C#4q' | ( D4q. C4e A3q ) F3h | ( E3q. G#3e B3q ) D4q' B3q' | A3q' zh A2q' zq |
+# harness; then the riders; then one thread
+p: p | zq [C4 E4]q' [C4 E4]q' zq [C4 E4]q' | zq [D4 G#4]q' zq zq [D4 G#4]q' | zq [C4 E4]q' [C4 E4]q' zq [C4 E4]q' | zq [Bb3 D4]q' zq [Bb3 D4 G4]q' zq | zq [D4 F4]q' [D4 F4]q' zq [D4 F4]q' | zq [D4 G#4]q' zh ( B4e D5e ) | zq [F4 A4]q' [F4 A4]q' zq [F4 A4]q' | zq [D4 G#4]q' zq [D4 G#4]q' zq |
+p: mf | ( E5q. D5e C5q ) G5q' G5q' | ( F5q. E5e D5q ) B4q' zq |
+p: pp | Z2 | ( E5q. F5e E5q ) D#5q' E5q' | Z | zh. ( E5q F5q ) | ( E5q. D#5e E5q ) zh | zh. ( F5q E5q ) | Z |
+p: mp | zq [C#4 E4 A4]q' [C#4 E4]q' zq [C#4 E4]q' | zq [D4 F#4]q' zh ( F#5e A5e ) | zq [C#4 E4 A4]q' [C#4 E4]q' zq [C#4 E4]q' | zq [D4 F4]q' zh ( F5e A5e ) | zq [D4 G#4]q' [D4 G#4]q' zq [D4 G#4]q' | [C#4 E4]q' zh [C#4 E4 A4]q' zq |
+p2: p | A2q zh E2q zq | E2q zh B2q zq | A2q zh E2q zq | G2q zh D2q zq | D2q zh F2q zq | E2q zh G#2q zq | F2q zh D2q zq | E2q' zh E2q' zq | C2q G2q E3q C3q zq | G2q D3q F3q G2q zq |
+p2: pp | A1q' zh E2q' zq | G#1q' zh E2q' zq | G1q' zh E2q' zq | F#1q' zh E2q' zq | F1q' zh D2q' zq | F1q' zh C2q' zq | E1q' zh B1q' zq | Z |
+p2: mp | A1q E2q zq A2q zq | D2q zh F#2q zq | C#2q zh A2q zq | D2q zh A2q zq | E2q zh G#2q zq | A1q' zh A1q' zq |

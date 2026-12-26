@@ -1,0 +1,28 @@
+# idea: the tune has room for one, with a hole on every second beat; each newcomer sits down in a hole, until four people and a dog make one single line without a gap
+# plan: 0.5 the bassoon runs alone, C, half of every bar is empty; 8.8 the flute jumps into the first hole; 20.8 the piano, stout, F, the rhythm gets broader; 31 the dog, two yaps, nobody asked him; 39.8 the kalimba, the child: all holes are full, one note each; 49 the umbrella turns inside out: a breath, an open chord upwards, drops; 52.8 they laugh and run on, and the last hole stays open
+# tune: hop-and-run, and a hole; hop-and-run, and a hole; then the long leg over the puddle
+key C major
+meter 6/8
+tempo 153
+start 0.5
+hit 8.8 = 8.1
+hit 20.8 = 18.1
+hit 31.0 = 26.1
+hit 39.8 = 34.1
+hit 49.0 = 42.1
+chords: | C | C | F | G7 | C | Am | G7 | C | C | F | G7 | Am | E7 | F | D7 | G7 | C7 | F | F | Bb | C7 | F | Dm | Gm7 | C7 | A7 | A7 | Dm | Dm | Ab | Ab | G7 | G7 | C | C | F | G7 | C/E | A7 | Dm | G7 | N | N | N | C | G7 | C |
+r: mf | ( G2q C3e ) E3e' zq | ( D3q C3e ) G2e' zq | ( A2q C3e ) F3e' zq | ( E3q D3e ) B2e' zq | ( G2q C3e ) E3e' zq | ( C4q. A3q ) E3e' | ( G3q F3e ) D3e' zq | ( G2q C3e ) E3e' zq | ( D3q C3e ) G2e' zq | ( A2q C3e ) F3e' zq | ( E3q D3e ) B2e' zq | ( A2q C3e ) E3e' zq | ( D3q B2e ) G#2e' zq | ( A2q C3e ) F3e' zq | F#3q' D3e' ( A2q C3e ) | B2q' ze G2q' ze | ( Bb2q C3e ) E3q' ze |
+r: mp | F3q' ze C3q' ze | A2q' ze F2q' ze | Bb2q' ze D3q' ze | C3q' ze G2q' ze | F2q' ze A2q' ze | ( D3q. A3q ) F3e' | G3q' ze D3q' ze | C3q' ze zq. | A2e' zq zq. | Z | ( D3q F3e ) A3e' zq | ( G3q F3e ) D3e' zq | ( C3q Eb3e ) Ab3e' zq | ( G3q F3e ) Eb3e' zq | D3q' ze B2q' ze | G2q' ze zq. |
+r: mp | C3q' ze zq G2e' | C3e' zq zq. | F3q' ze zq C3e' | B2e' zq zq. | C3q' ze zq E3e' | C#3e' zq zq. | D3q' ze zq A2e' | B2e' zq zq. | Z | zq. zq G2e' | Z | mp ( G2q C3e ) E3e' zq | ( D3q B2e ) G2e' zq | C3q' ze zq. |
+f: mf | Z4 | Z3 | f zq. zq ( G5e | E5q' ) ze zq ( G5e | A5q' ) ze zq ( C6e | B5q' ) ze zq ( G5e | C6q. ) zq ( A5e | G#5q' ) ze zq ( B5e | A5q G5e ) F5q' E5e' | ( F#5q A5e C6q. ) | mp ( B5q G5e ) D5q' ze | ( E5q G5e Bb5q' ) ze |
+f: mp | A5q' ze zq. | zq. zq ( C5e | D5q' ) ze zq ( F5e | E5q' ) ze zq ( G5e | A5q. ) zq ( F5e | A5q F5e D5q' ) ze | ( Bb5q. G5q ) D5e' | E5q' ze zq. | Z | zq. zq ( E5e | F5q' ) ze zq ( D5e | A5q' ) ze zq ( F5e | mf C6q. Ab5q Eb5e | C5q. Eb5q Ab5e ) | ( B5q G5e ) F5q' ze | cresc D5e' F5e' ze G5q' ze |
+f: f | ( G4q C5e ) E5e' zq | ( D5q C5e ) G4e' zq | ( A4q C5e ) F5e' zq | ( E5q D5e ) B4e' zq | ( C5q E5e ) G5e' zq | ( A5q G5e ) C#6e' zq | ( D6q. A5q F5e | B5q. D6q' ) ze | ff ( G5s C6s E6e' ) ze zq. | Z | mp zq. ( A5e F#5e D5e ) | Z | zq. zq G5e' | E5q' ze zq. |
+k: p | Z4 | Z4 | Z4 | Z4 | Z | Z4 | Z4 | mf E4e' E4e' ze zq. | zq. zq. | F4e' F4e' ze zq. | Z | zq. Eb4e' Eb4e' ze | Z | zq. D4e' D4e' ze | Z |
+k: mf | zq. ze G4e' E4e' | zq. ze E4e' D4e' | zq. ze A4e' F4e' | zq. ze G4e' D4e' | zq. ze E4e' C4e' | zq. ze G4e' E4e' | zq. ze F4e' D4e' | ze G4e' G4e' ze F4e' D4e' | Z | mp zq C5e' zq. | zq G4e' zq. | zq. ze C5e' G4e' | zq. ze F4e' D4e' | zq. E4e' zq |
+p: p | zq. zq G4e' | Z | zq. zq F4e' | Z | zq. zq [E4 G4]e' | zq E4e' zq. | zq. zq [D4 F4]e' | Z | zq. zq G4e' | zq. ze [C4 F4]e' ze | Z | zq. ze [C4 E4]e' ze | zq. ze D4e' ze | zq. ze [C4 F4]e' ze | zq F#4e' zq. | zq [D4 F4]e' zq. | zq [E4 Bb4]e' zq [E4 Bb4]e' |
+p: mf | ( C4q F4e ) [F4 A4]q.> | ( G4q F4e ) [F4 C5]q' ze | ( D4q F4e ) [F4 Bb4]q.> | ( A4q G4e ) E4q' ze | ( C4q F4e ) [F4 A4]q.> | ( D5q. A4q ) F4e' | ( G4q Bb4e D5q. ) | ( C5q Bb4e ) G4q' ze | p zq [C#4 G4]e' zq. | zq [C#4 G4]e' zq [C#4 G4]e' | zq A4e' zq. | zq [D4 F4]e' zq. | zq [Eb4 Ab4]e' zq. | zq [Eb4 Ab4]e' zq. | zq [D4 F4]e' zq. | zq [D4 F4]e' zq. |
+p: pp | zq E4e' zq. | Z | zq F4e' zq. | Z | zq G4e' zq. | Z | zq F4e' zq. | Z | f ~[C4 G4 D5 G5]q. zq. | p zq. zq E6e' | zq D6e' zq. | Z | zq [D4 F4]e' zq. | pp [E4 G4 C5]q. zq. |
+p2: p | C2q' ze zq. | Z | F2q' ze zq. | G2q' ze zq. | C2q' ze zq. | A1q' ze zq. | G1q' ze zq. | C2q' ze G2q' ze | C2q' ze zq. | F2q' ze C2q' ze | G2q' ze zq. | A2q' ze E2q' ze | E2q' ze zq. | F2q' ze C2q' ze | D2q' ze zq. | G1q' ze D2q' ze | C2q' ze zq. |
+p2: mp | F1q.> zq. | Z | Bb1q.> zq. | C2q.> zq. | F1q.> zq. | D2q.> zq. | G1q.> zq. | C2q.> zq. | p A1q' ze zq. | A1q' ze E2q' ze | D2q' ze zq. | D2q' ze A2q' ze | Ab1q' ze zq. | Ab1q' ze Eb2q' ze | G1q' ze zq. | G1q' ze D2q' ze |
+p2: mp | C2q' ze G2q' ze | C2q' ze zq. | F2q' ze C2q' ze | G1q' ze zq. | E2q' ze C2q' ze | A1q' ze zq. | D2q' ze A2q' ze | G1q' ze zq. | mf [C2 G2]q. zq. | Z | Z | p C2q' ze zq. | G1q' ze zq. | C2q. zq. |
+# heard: one runs with a hole in his tune, others hop into the hole one after another until it is full, then whoops, the umbrella, three drops, and on they go

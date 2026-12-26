@@ -1,0 +1,30 @@
+# idea: this morning (08:04) the bassoon played a neat little gavotte about being a good dog and she only waved; tonight the same notes have no strength to be neat, and the kalimba finally plays them with him
+# plan: 0 two chords, a door; tail; 9.1 the hug: the gavotte an octave higher, slow, dotted, one long breath over moving piano; 24.4 the umbrella stand falls; 26.6 eleven hours in B flat minor, kalimba asks, cello under her; 35.5 the tram ticket: gavotte exactly as in the morning, in D, dry and proud; 44 home, all together; 54.9 one long B flat
+# tune: Bruno's own from 08:04: a fifth up, one step back, down to the second, and home by steps
+key Bb major
+meter 4/4
+tempo 109
+start 0.4
+hit 9.1 = 5.1
+hit 35.5 = 17.1
+ped half
+chords: | Cm7 | F7 | F7 | F7 | Bb | Bb/A Gm | Bb/F | Gm7 | Ebmaj7 | Bb/D | Cm7 C7/E | Cb7 | Bbm | Gb | Ebm6 | F7 | D A7 | D | D G | F7 | Bb | Gm7 | Ebmaj7 Ebm6 | Bb/F F7 | Bb | Bb |
+r: mf | Z | zh F2e' F2e' zq | zq F2e' F2e' zq F2e' F2e' | F2e' F2e' A2e' A2e' C3e' C3e' ( Eb3e A3e ) | f ( Bb3q. F4e_ F4h ) | mf ( Eb4q. D4e C4q Bb3q ) | ( D4q. Eb4e F4h ) | ( Bb3h. ) zq | ( Bb3q. F4e_ F4q G4q ) | ( F4q. Eb4e D4h ) | ( C4q. D4e Eb4q E4q ) | F4q'> zh. |
+r: mp | zh zq ( F3e Gb3e ) | F3q' zq zh | zh ( C4q. Bb3e ) | A3q' zh A2q' |
+r: mf | D3q' A3q' ( G3e F#3e ) E3q' | ( F#3e G3e ) A3q' D3q> zq | D3q' A3q' ( B3e A3e ) G3q' | ( F3e G3e A3e Bb3e ) C4q ( A3e C4e ) |
+r: f | ( Bb3q. F4e_ F4h ) | ( Eb4q. D4e C4q D4q ) | mf ( Eb4q. F4e Gb4q. Eb4e ) | ( D4q. C4e_ C4q A3q ) | ( Bb3w_ | Bb3h ) zh |
+k: mp | Z4 | Z | zh zq ( F4e Bb4e ) | F4e' G4e' zq zh | zq ( F4e Bb4e ) F4e' G4e' zq | Z | zh ( F4e Bb4e ) F4q' | Z | zh zq ( F4e Gb4e ) |
+k: mf | ( Bb3q. F4e_ F4q ) ( Eb4e Db4e | C4q ) ( Db4e Eb4e F4q' ) zq | ( Bb3q. F4e_ F4q ) ( Gb4e F4e | Eb4e E4e ) F4q' zh |
+k: mf | Z | zh zq A4e' F#4e' | Z | zh zq F4e' A4e' |
+k: mp | ( D4q. Bb4e_ Bb4h ) | ( G4q. F4e Eb4q F4q ) | ( G4q. Ab4e Bb4q. Gb4e ) | ( F4q. Eb4e_ Eb4q C4q ) | Bb3e' ( F4e Bb4e F4e G4q F4q ) | Bb4h zh |
+s: p | Z4 | Z4 | ( G3h. D4q ) | ( Bb3h F3h ) | ( G3h Bb3h ) | A3q' zh. | ( Db3h F3h ) | ( Bb3q. Ab3e Gb3h ) | ( Gb3h C4h ) | A3h zh | Z4 | mp ( D4h Bb3h ) | ( G3h Bb3q. D4e ) | ( G4h Gb4h ) | ( F4h Eb4h ) | ( D4w_ | D4h ) zh |
+p: mp | [Eb3 G3 Bb3]h. zq | [Eb3 A3 C4]h. zq | Z | cresc zh [Eb4 A4]q' [Eb4 A4]q' |
+p: p | ze F4e Bb4e D5e F5e D5e Bb4q | ze F4e A4e D5e ze G4e Bb4e D5e | ze F4e Bb4e D5e F5q zq | ze F4e Bb4e D5e Bb4q ( F5e D5e ) | ze G4e Bb4e D5e G5e D5e Bb4q | ze F4e Bb4e D5e F5q zq | ze G4e Bb4e Eb5e ze G4e Bb4e E5e | f [Eb4 A4 B4]q'> [Eb4 A4]e' ze ze A4e' zq |
+p: pp | zq [Db4 F4]q' zq [Db4 F4]q' | zq [Db4 Gb4]q' zh | zq [C4 Gb4]q' zq [C4 Gb4]q' | zq [C4 Eb4]q' zh |
+p: p | zq [F#4 A4]q' zq [G4 C#5]q' | zq [F#4 A4]q' [F#4 A4 D5]q' zq | zq [F#4 A4]q' zq [G4 B4]q' | zq [Eb4 A4]q' zh |
+p: p | ze D5e F5e Bb5e D6e Bb5e F5q | ze D5e G5e Bb5e F5e D5e Bb4q | ze D5e G5e Bb5e ze Eb5e Gb5e C6e | ze D5e F5e Bb5e ze C5e Eb5e A5e | p ~[D4 F4 Bb4]w | Z |
+p2: mp | C3h. zq | F2h. zq | Z | F2q' zq F2q' A2q' |
+p2: p | Bb2h F3h | A2h G2h | F2h D3h | G2h F2h | Eb2h Bb2h | D2h Bb2h | C2h E2h | f [Cb2 Gb2]q'> zh. |
+p2: pp | Bb2q' zq F2q' zq | Gb2q' zq zh | Eb2q' zq Gb2q' zq | F2q' zq zh |
+p2: p | D3q' zq A2q' zq | D3q' zq D3q' A2q' | D3q' zq G2q' zq | F2q' zq F2q A2q |
+p2: mp | Bb2e F3e D3e F3e Bb2h | G2e D3e Bb3e D3e G2h | Eb2e Bb2e G3e Bb2e Eb2e C3e Gb3q | F2e D3e Bb3q F2e C3e A3q | p [Bb1 F2]w | Z |

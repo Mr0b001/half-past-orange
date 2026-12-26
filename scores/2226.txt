@@ -1,0 +1,23 @@
+# idea: the vixen has the timetable in her feet: her walking bass stops one beat before every door flies open, never one beat after; only behind the wall, where nobody keeps time, does she walk straight through
+# plan: 0 the walk, one bar with a hole; 4 flute, sly, C minor; 10 door one: bang, she had stopped long ago; 14 the piano goes on with her tune; 22 door two: E flat, a plate, the flute sings; 33 behind the wall: A flat, three cubs fall over each other; 43 home, tune and cubs at once; 53 the bass counts them: one, two, three
+# tune: waits a beat, slinks up a third and a fourth to a crooked long note, falls down two steps and listens
+key B minor
+meter 4/4
+tempo 122
+start 0.4
+swing .62
+ped half
+transpose 1
+hit 22.0 = 12.1
+hit 33.0 = 18.1
+chords: | Bm | Bm | Bm | F#7 | Bm | F#7 | F#7 | Bm | G7 | C#m7b5 | F#7 | D | Bm7 | G | Em7 | A7 | A7 | G | C/G | G | D7 | Em7 F#7 | Bm | F#7 | Bm | G7 F#7 | Bm | Bm |
+f: mf | Z2 | zq ( B4e D5e F#5q. E#5e | E5e C#5e ) zh. | zq ( B4e D5e G5q. F#5e | E5e C#5e A#4q' ) zh | Z | p zh zq ( D5e F#5e | G5q ) zh. | zh zq ( E5e G5e | F#5q' ) zh. |
+f: mf | ( F#5q. E5e D5q A4q | B4q. D5e F#5h ) | ( G5q. F#5e D5q B4q | E5h. ) ( D5e E5e | G5q. E5e C#5q A4q | C#5h' ) zh | ( D5e3 G5e3 B5e3 ) D5q' zh | zh ( E5e3 G5e3 C6e3 ) E5q' | ( D5e3 G5e3 B5e3 ) ( A5e3 F#5e3 D5e3 ) G5q' zq | zq A5e' C6e' ( A5q F#5q ) | ( G5q. E5e ) C#5q' zq |
+f: mf | zq ( B4e D5e F#5q. E#5e | E5e C#5e ) zq ( A#5e3 F#5e3 E5e3 ) C#5q' | zq ( B4e D5e B5q. A5e | F5q. D5e E5q C#5q ) | B4q' zh. | Z |
+# doors, and the plate
+p: p | Z | zh ze [D4 F#4]e' zq | zq [D4 F#4]q' zh | zh [A#3 E4]q' zq | zq [D4 F#4]q' zh | zh zq. mf [F#3 A#3 E4 G4]e'> | [E3 A#3 C#4 F#4]e'> ze zh. | mp zq ( B3e D4e F#4q. E#4e | F4e D4e ) zq [F4 B4]q' zq | zq ( C#4e E4e G4q. F#4e | E4e C#4e A#3q' ) zh |
+p: p | [F#4 A4]q. [F#4 A4]e' zh | zq [D4 F#4]q' zq [D4 F#4]q' | [B3 G4]q. [B3 G4]e' zh | zq [D4 G4]q' zq [D4 G4]q' | zq [C#4 G4]q' zq [C#4 G4]q' | zq ( G4e E4e C#4q ) zq | mp zq [B3 D4 G4]q' ( G4e3 B4e3 D5e3 ) G4q' | ( E4e3 G4e3 C5e3 ) E4q' zq [E4 G4]q' | zq [D4 G4]q' zq ( D5e3 B4e3 G4e3 ) | ( F#4e3 A4e3 C5e3 ) F#4q' zq [C4 F#4]q' | [D4 G4]q' zq ze [E4 A#4]e' zq |
+p: p | zq [D4 F#4]q' zh | zq [A#3 E4]q' zh | zq [D4 F#4]q' ( D5e3 B4e3 F#4e3 ) D4q' | [F4 B4]q' zq [E4 A#4]q' zq | [D4 F#4]q' zq zh | Z |
+b: mf | B1q F#2q A2q G#2q | G2q F#2q' zq C#2q | B1q D2q F#2q B2q | A#2q F#2q' zq C#2q | B1q D2q E2q F#2q | A#2q F#2q' zh | zq p F#2e' G2e' F#2q' zq | mf B1q D2q F#2q B2q | G2q B2q A2q F2q | E2q G2q B2q C#3q | F#2q' zh. |
+b: mp | D2h A2q F#2q | B1h F#2q A2q | G2h D2q B1q | E2h B2q G2q | A1h E2q G2q | A2q' G2q' E2q' C#2q' | mf G1q B1q D2q G2q | C3q G2q E2q C2q | B1q D2q G2q B2q | D3q C3q A2q F#2q | E2q G2q F#2q C#2q |
+b: mf | B1q D2q F#2q B2q | A#2q F#2q E2q C#2q | B1q D2q E2q F#2q | G2q F2q F#2q F#1q | B1q' zq B1q' zq | B1q'> zq zh |

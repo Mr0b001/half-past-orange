@@ -1,0 +1,29 @@
+# idea: umbrellas are better mannered than people; she bows down where he bows up, always the same figure in the mirror; only when three rims touch do they sing in the same direction, and underneath nobody has noticed
+# plan: 0 under the bell only her steps; gavotte in E minor, plucked violin; 14 he comes the other way, cello, her tune upside down; 24 after you, no, after you: both start, both stop; 28 both tunes at once, through G and C; 40 the rims touch: E major, one long line, rain; 47 they part, but now he ends her sentence the right way up
+# tune: two steps and a stamp, a little turn down to the crooked note, two steps again
+key E minor
+meter 4/4
+tempo 139
+start 0.5
+hit 40.0 = 24.1
+ped half
+chords: | Em | Em B7 | Am | Am Em | G | G/B Em | Am B7 | Em | Em C | Em Am | G | G/B Em | C Am | F#7 B7 | N | Em | G | C | Am/C | D7 | G/B E7/G# | Am F | F#7 B7 | E | C#m7 | A Am6 | E/B B7 | Em | Em B7 | C Am | Am6 B7 | E | E |
+v: mf | zh B4q' E5q' | G5q'> F#5e' E5e' D#5q' B4q' | C5q' zq A4q' C5q' | E5q'> D5e' C5e' B4q' zq | zh B4q' D5q' | G5q'> F#5e' E5e' D5q' B4q' | C5q' A4q' D#5q' F#5q' | E5q' zq zh |
+v: p | Z | zq B4e' E5e' zh | zh. D5e' B4e' | zq G4e' B4e' zh | zh. E5e' C5e' | zq A#4e' C#5e' D#5q' zq | mf zq B4q' zh | Z |
+v: mf | zh B4q' D5q' | G5q'> F#5e' E5e' D5q' C5q' | E5q' zq A4q' C5q' | F#5q'> E5e' D5e' C5q' A4q' | B4q' D5q' zq E5e' D5e' | cresc C5q' E5q' A5q'> G5e' F5e' | E5q' C#5q' D#5q' F#5q' |
+v: p | G#5q' zq zq B4q' | zq E5q' zh | zq C#5q' zq C5q' | zh A4q' zq |
+v: mp | zh B4q' E5q' | G5q'> F#5e' E5e' D#5q' zq | Z | zh ze D#5e' F#5q' | E5q' zq B4q' E5q' | E4q' zh. |
+s: mp | Z | Z4 | Z2 | zh ( E4q B3q |
+s: mf | G3q A3e B3e C4q' ) E4q' | ( B3q. G3e ) ( E4q C4q | B3q C4e D4e G4q' ) D4q' | ( D4q. B3e ) G3q' E3q' | ( E4q. C4e ) A3q' E3q' | ( F#3q A#3q B3q' ) zq | zq B3q' zq zq | zh ( E4q B3q |
+s: mp | G3q A3e B3e D4q' ) G4q' | ( E4q. C4e ) ( G3q E3q | C3q D3e E3e A3q' ) E4q' | ( D4q. A3e ) F#3q' D3q' | ( G3q B3q E4q. D4e | cresc C4q A3q F3q A3q | C#4q. A#3e B3h ) |
+s: p | ( B3q. C#4e E4q G#4q_ | G#4h F#4q E4q | C#4q. E4e F#4q G#4q | E4h D#4q ) zq | Z | zh mp ( B3q D#4q | G4q> F#4e E4e C4q' A3q' | ( F#3q. A3e B3q' ) A3q' | ( G#3h E3h | [E3 B3]q' ) zh. |
+p: p | Z | Z | zq [A3 E4]q' zq [A3 E4]q' | zq [A3 E4]q' [G3 E4]q' zq | zq [B3 D4]q' zq [B3 G4]q' | zq [B3 D4]q' zq [B3 E4]q' | zq [C4 E4]q' [B3 D#4]q' zq | [B3 E4]q' zq zh |
+p: p | zq ( G4e B4e E5q' ) zq | zq [B3 E4]q' [C4 E4]q' zq | ( G4e B4e D5e B4e G4q' ) zq | zq [B3 G4]q' [B3 E4]q' zq | ze G4e' C5e' ze ze A4e' C5e' ze | [A#3 E4]q' zq [A3 D#4]q' zq | pp zq [A3 D#4 F#4]q' zq [A3 D#4 F#4]q' | ( G4e E4e B4e G4e ) zh |
+p: p | zq [B3 G4]q' zq [B3 G4]q' | ze E4e' G4q' zq [C4 G4]q' | zq [C4 E4]q' ze E4e' A4q' | zq [C4 F#4]q' zq [C4 F#4]q' | [B3 G4]q' zq [B3 E4]q' zq | cresc [C4 E4]q' [C4 E4]q' [C4 F4]q' [C4 F4]q' | [A#3 E4]q' zq [A3 D#4]q' zq |
+p: pp | ( B5e G#5e E5e B4e ) ze ( G#5e E5e B4e ) | ( B5e G#5e E5e C#5e ) ze ( E5e C#5e B4e ) | ( A5e E5e C#5e A4e ) ( F#5e E5e C5e A4e ) | ( G#5e E5e B4e G#4e ) ( F#5e D#5e A4q' ) |
+p: p | zq [B3 G4]q' zh | zq [B3 E4]q' [A3 D#4]q' zq | zq [C4 E4]q' zq [C4 E4]q' | zq [C4 F#4]q' [A3 D#4]q' zq | [B3 G#4]q' zq [B3 G#4]q' zq | [B3 E4 G#4]q' zh. |
+p2: p | E2q' zh. | zq zq B1q' zq | A1q' zq C3q' zq | A2q' zq E2q' zq | G2q' zq D2q' zq | B1q' zq E2q' zq | A1q' zq B1q' zq | E2q' B2q' E2q' zq |
+p2: p | E2q' zq C2q' zq | E2q' zq A2q' zq | G2q' zq D2q' zq | B1q' zq E2q' zq | C2q' zq A1q' zq | F#1q' zq B1q' zq | Z | E2q' zq B2q' zq |
+p2: p | G2q' zq B2q' zq | C2q' zq G2q' zq | C3q' zq A2q' zq | D2q' zq F#2q' zq | B1q' zq G#1q' zq | cresc A1q' E2q' F2q' C2q' | F#1q' zq B1q' zq |
+p2: pp | [E2 B2]w | [C#2 G#2]w | A1h ( E2q F#2q ) | B1h B1h |
+p2: p | E2q' zq B1q' zq | E2q' zq B1q' zq | C2q' zq A1q' zq | F#2q' zq B1q' zq | E2q' zq B1q' zq | [E1 E2]q' zh. |

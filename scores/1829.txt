@@ -1,0 +1,24 @@
+# idea: the button's tune hangs half a step too low; a thumb straightens it, every stitch gives it one more voice, and when somebody tugs at it, it holds
+# plan: 0 flute, crooked mazurka, F minor over a loose thread of piano; 6.5 the thumb: A flat becomes A; 9.8 first pass, F major; 16 second, the plucked needle goes in; 22 the wrong side of the cloth, D flat, the piano sings low; 28 fourth pass back to C seven; 38.6 round and round, smaller and smaller; 46.5 scissors; 48 snip, silence; 52.5 the tug: up, and it stays up
+# tune: a dotted dip and a pull up a sixth on the second beat; then it sinks a third, Nina's third
+key F major
+meter 3/4
+tempo 120
+start 0.5
+hit 9.8 = 7.1
+hit 38.6 = 26.1
+hit 48.0 = 32.1
+hit 52.5 = 35.1
+chords: | Fm | Bbm/F | Fm | N | N | C7 | F | Dm | Gm7 | C7 | F/A | Dm | Gm7 C7 | F | Db | Gb | Ebm7 | Ab7 | Db/F | Gm7b5 | C7/E | C7 | F | Dm | Gm7 C7 | F/C | F/C | C7 | C7 | C7 | C7 | N | N | N | F | Bbm6/F | F |
+f: p | ( F5e. C5s Ab5q.> G5e | F5q Db5q' ) zq | ( F5e. C5s Ab5q. Gb5e | F5q ) zh | Z | zh ( C5e E5e ) | mp ( F5e. C5s A5q.> G5e | F5q D5q' ) zq | ( D5e. C5s Bb5q.> A5e | G5q E5q' ) zq | mf ( F5e. C5s C6q.> Bb5e | A5q F5q' ) ( D5e E5e | F5q' ) ( G5q.> E5e | F5q' ) zh |
+f: p | Z | zh Bb5e' Gb5e' | Z | zq ( C5e Eb5e Ab5q ) | mp ( Ab5e. F5s Db6q.> C6e | Bb5q G5q' ) zq | ( G5e. E5s C6q. Bb5e | G5q E5q' ) zq | mf ( F5e. C5s A5q' ) zq | zq ( F5e. D5s A5q' ) | dim ( G5e. F5s D5q ) ( C5e E5e ) |
+f: mp | ( F5e A5e C6e A5e F5e A5e | C6e ) zq zq. | zq ( E5e G5e Bb5e G5e | E5e ) zq zq. | p ( F5s E5s F5s E5s F5e E5e ) zq | Z | Z | Z | zh p C5e' ze | mf ( F5e. C5s A5h>_ | dim A5q. G5e F5q | F5h. ) |
+v: p | Z6 | Z4 | zq C5e' ze F4e' ze | zq A4e' ze D4e' ze | zq Bb4e' ze zq | A4e' C5e' F5e' ze zq | zq F4e' ze zq | zq Gb4e' ze zq | Z | zq Gb4e' C5e' ze Ab4e' | zq Ab4e' ze F5e' ze | zq Db5e' ze Bb4e' ze | zq C5e' ze G4e' ze | mp ( C5e' E5e' G5e' ) ze zq | zq C5e' ze A4e' ze | F4e' ze zq A4e' ze | zq B3e' ze C4e' ze |
+v: p | Z | zq zq A4e' F4e' | Z | zq zq G4e' E4e' | zh C5e' ze | zq G4e' ze G4e' ze | mf G4s' C5s' ze zh | Z | Z | p zq F4e' ze zq | Z | zq C5e' F4e' ze ze |
+p: pp | zq [Ab3 C4]q' zq | zq [Bb3 Db4]q' zq | zq [Ab3 C4]q' zq | zq ( Ab4q C5q ) | mp ( Ab4q. A4e_ A4q ) | p zq [Bb3 E4]q' zq | zq [A3 C4]q'> [A3 C4]q' | zq [A3 D4]q'> zq | zq [Bb3 D4]q'> [Bb3 F4]q' | zq [Bb3 E4]q'> zq | zq [C4 F4]q'> [C4 F4]q' | zq [A3 F4]q' zq | zq [Bb3 D4]q' [Bb3 E4]q' | [A3 F4]q' zq ( F4e G4e ) |
+p: mp | ( Ab4e. F4s Db5q.> C5e | Bb4q Gb4q' ) zq | ( Gb4e. F4s Eb5q. Db5e | C5q Ab4q' ) zq | p zq [F4 Ab4]q' [F4 Ab4]q' | zq [Db4 F4]q' zq | zq [C4 G4]q' [Bb3 E4]q' | zq [Bb3 E4]q' zq | zq [A3 C4]q'> [A3 F4]q' | zq [A3 D4]q'> zq | zq [Bb3 D4]q' [Bb3 E4]q' |
+p: p | [A3 F4]q' zh | ( C5e A4e F4e A4e C5e A4e ) | [Bb3 E4]q' zh | ( Bb4e G4e E4e G4e Bb4e G4e ) | pp zq zq [E4 G4]q' | [E4 Bb4]q' zh | Z | Z | Z | pp zq [A3 C4]q [A3 C4]q | zq [G3 Db4]h | ~[A3 C4 F4]h. |
+p2: p | F2h. | F2h zq | F2h. | Z | Z | C2q' zq zq | F2q' zq C3q' | D2q' zq zq | G2q' zq D3q' | C2q' zq G2q' | A2q' zq F2q' | D2q' zq A2q' | G2q' zq C2q' | F2q' C2q' zq |
+p2: pp | ( Db2q Ab2q F3q ) | ( Gb2q Db3q Bb3q ) | ( Eb2q Bb2q Gb3q ) | ( Ab1q Eb2q C3q ) | p F2q' zq Db3q' | G2q' zq Db3q' | E2q' zq C3q' | C2q' zq zq | F2q' zq C3q' | D2q' zq A2q' | G2q' zq C2q' |
+p2: p | C2q' zq C3q' | zq C3q' zq | C2q' zq C3q' | zq C3q' zq | C2q' zq zq | C2q' zq zq | Z | Z | Z | F2h. | F2h. | [F1 C2]h. |
+# heard: something hangs by a thread, is sewn on turn by turn, wound round, snipped, tugged, and it holds

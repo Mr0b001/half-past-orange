@@ -1,0 +1,23 @@
+# idea: the first cry of somebody new goes out in rings: each time the leap is wider and it comes from further away, room, stairs, dog, sky; and where everything ends the ship says it back, the same leap, so low that it is almost water
+# plan: 0 accordion behind glass, E flat, the cry in the tune at once; 11.5 the dog on the hill has it, C minor, high bassoon; 17 accordion answers him; 23 the ring runs out over the roofs: hardly anything, piano high, A flat minor, the bass goes down step by step; 31 the ship: the same leap at the bottom, C flat; 43 tram bell, everything remembers itself, E flat, accordion and dog in two voices; 54 the smallest cry
+# tune: an upbeat, a leap that hangs over the beat, and two steps down as if somebody were being rocked
+key Eb major
+meter 4/4
+tempo 84
+start 0.4
+hit 31.0 = 12.1
+ped half
+chords: | Eb | Cm | Ab | Bb7 | Cm | G7/B | Fm | G7 | Ab | Abm6 | Eb/Bb Bb7 | B | B | Abm7 | Bb7sus4 Bb7 | Eb | Cm | Ab Abm6 | Eb/Bb Bb7 | Eb |
+a: mf | zq. G4e Eb5q. D5e | ( C5q. D5e G4q' ) zq | zq. Ab4e F5q. Eb5e | ( D5q. C5e Bb4q' ) zq | Z | Z | zq. C5e Ab5q. G5e | ( F5q. Eb5e D5q' ) zq | Z | Z |
+a: p | zq ( Bb4e C5e D5q' ) zq | Z | zh zq. F#4e | Eb5q. Db5e ( B4q Ab4q | Bb4q' ) zq zq zq |
+a: mf | zq. G4e Eb5q. D5e | ( C5q. D5e G4q. ) Bb4e | ( Ab5q. G5e ) ( F5q Eb5q | dim G4q. Bb4e F4q' ) zq | Z |
+r: mf | Z | Z | Z | zh zq. G3e | Eb4h ( D4q. C4e | B3q. D4e G3q' ) zq | Z | zh zq. Eb3e | p C4q. Bb3e Ab3q' zq | Z | Z |
+r: mf | ( D#2q. B2e_ B2h | A#2q. G#2e F#2q' ) zq | Z | Z |
+r: mp | zh zq ( Bb3e C4e | Eb4q. D4e C4q' ) zq | zq. Eb3e B3q. Ab3e | ( Bb3q. G3e D3q' ) zq | Z |
+p: p | zq [Bb3 Eb4]q' ze [Bb3 Eb4]e' zq | zq [Eb4 G4]q' zq. ( G5e | F5q. Eb5e ) C5q' zq | zq [Ab3 D4]q' ze [Ab3 D4]e' zq | zq [Eb4 G4]q' ze [Eb4 G4]e' zq | zq [F4 G4]q' zq ( F5e D5e ) | zq [Ab3 C4]q' ze [Ab3 C4]e' zq | zq [B3 F4]q' zh |
+p: pp | zq. Eb5e C6q. Bb5e | ( Ab5q. F5e Eb5q' ) zq | [G4 Eb5]q' zq zh | zh zq. F#5e | D#6q. C#6e ( B5q F#5q ) | [Gb4 Cb5]q' zq zh | zq [Ab4 Eb5]q' zq [Ab4 D5]q' |
+p: p | zq [Bb3 Eb4]q' Eb5e' Bb4e' zq | zq [Eb4 G4]q' ze [Eb4 G4]e' zq | zq [C4 Eb4]q' zq [Cb4 F4]q' | zq [Bb3 Eb4]q' zq [Ab3 D4]q' | zq. G4e Eb5q' zq |
+p2: p | Eb2q. Bb2e Eb3q' Bb2q' | C2q. G2e C3q' G2q' | Ab2q. Eb3e Ab2q' Eb2q' | Bb2q. F2e Bb2q' D3q' | C3q. G2e C3q' G2q' | B2q. G2e B2q' D3q' | F2q. C3e F2q' C3q' | G2q. D3e G2q' zq |
+p2: pp | Ab2q. Eb3e C3q' zq | Ab2q. Eb3e B2q' zq | Bb2q' zq Bb1q' zq | [B1 F#2]h zh | [B1 F#2]h zh | Ab1q. Eb2e B2q' zq | Bb1q. F2e Bb2q' zq |
+p2: p | Eb2q. Bb2e Eb3q' Bb2q' | C2q. G2e C3q' G2q' | Ab2q. Eb3e Ab2q' F2q' | Bb1q. F2e Bb2q' zq | [Eb2 Bb2]h. zq |
+# heard: somebody small cries behind a window, a dog takes it up, it travels over the roofs, and far below a ship answers

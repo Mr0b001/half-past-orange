@@ -1,0 +1,17 @@
+# idea: somebody on the last carriage hears both of them at once: her line high, his line low, and they fit
+# plan: 0 a soft bossa: flute speaks, plucked bass answers, she looks right and left; 15 a third away, further apart; 30.6 breath on the glass, everything holds; 34.4 one finger draws the line from low to high: now both play at the same time; 53 all stop, the bass goes on alone
+# tune: high: a leaning long note, a dip and a hop; low: three quick steps up into a landing
+key Bb major
+meter 4/4
+tempo 127
+start 0.5
+hit 34.4 = 19.1
+chords: | Bb6 | Bb6 | Ab6 | Ab6 | Bb6 | Gm7 | Cm7 | F7 | Eb | Ebm6 | Bb/D | G7 | Cm7 | Gbmaj7 | Cm7 | F7sus4 | F9 | F9 | Bb6 | Bb6 | Ab6 | Eb | Ebm6 | Bb/D | G7 | Cm7 | F7 | Bb6 | Ab6 | N |
+f: mf | ( F5q. D5e ) G5q' zq | Z | ( Eb5q. C5e ) F5q' zq | Z | ( F5q. D5e ) G5q' F5e' D5e' | Z | ( Eb5q. D5e ) C5e' D5e' zq | zh zq ( C5e D5e ) | ( G5q. F5e ) Bb5q' zq | Z | ( D5q. F5e ) Bb5q' zq | Z | ( Eb5q. G5e ) C6q' zq | Z | dim ( Eb5q. D5e ) C5e' Bb4e' zq | Z | Z | Z |
+f: f | zh zq ( C5e D5e ) | ( F5q. D5e ) G5q'> F5e' D5e' | ( Eb5q. C5e ) F5q'> Eb5e' C5e' | ( G5q. F5e ) Bb5q. G5e | ( Gb5q. Eb5e C5h ) | ( D5q. F5e Bb5h ) | ( B4q. D5e ) F5q' G5q' | ( Eb5q. D5e ) C5e' Eb5e' zq | ( A5q. G5e ) F5e' Eb5e' C5q' | ( D5q. C5e Bb4h_ | Bb4q ) zq zh | Z |
+b: mf | Bb1q. F2e F2q zq | ze F2e G2e Bb2e D3q'> zq | Ab1q. Eb2e Eb2q zq | ze Eb2e F2e Ab2e C3q'> zq | Bb1q. F2e F2q zq | ze G2e A2e Bb2e D3q'> C3q' | C2q. G2e G2q zq | ze F2e A2e C3e Eb3q'> zq | Eb2q. Bb1e Bb1q zq | ze Eb2e Gb2e Bb2e C3q'> zq | D2q. F2e F2q zq | ze G2e B2e D3e F3q'> zq | C2q. G2e G2q zq | ze Gb2e Bb2e Db3e F3q'> zq | C2q. G2e G2q zq | F2q. C3e F2h | Z | Z |
+b: mf | Bb1q. F2e F2q zq | ze F2e G2e Bb2e D3q'> zq | ze Eb2e F2e Ab2e C3q'> zq | ze Eb2e G2e Bb2e Eb3q'> zq | ze Eb2e Gb2e Bb2e C3q'> zq | ze D2e F2e Bb2e D3q'> zq | G2q. D3e G2q zq | ze C2e Eb2e G2e Bb2q'> zq | F2q. C3e A2q' zq | ze F2e G2e Bb2e D3q'> zq | ze Eb2e F2e Ab2e C3q'> zq | Bb2q'> zq zh |
+p: p | [Bb3 D4 G4]e' zq [Bb3 D4 G4]e' zh | [Bb3 D4 G4]e' zq [Bb3 D4 G4]e' zq [Bb3 D4 G4]q' | [Ab3 C4 F4]e' zq [Ab3 C4 F4]e' zh | [Ab3 C4 F4]e' zq [Ab3 C4 F4]e' zh | [Bb3 D4 G4]e' zq [Bb3 D4 G4]e' zh | zq [Bb3 D4 F4]q' ze [Bb3 D4 F4]e' zq | [Bb3 Eb4 G4]e' zq [Bb3 Eb4 G4]e' zh | zq [A3 Eb4 G4]q' zh |
+p: p | [G3 Bb3 Eb4]e' zq [G3 Bb3 Eb4]e' zh | zq [Gb3 C4 Eb4]q' ze [Gb3 C4 Eb4]e' zq | [F3 Bb3 D4]e' zq [F3 Bb3 D4]e' zh | zq [F3 B3 D4]q' ze [F3 B3 D4]e' zq | [G3 Bb3 Eb4]e' zq [G3 Bb3 Eb4]e' zh | zq [F3 Bb3 Db4]q' zh | [G3 Bb3 Eb4]e' zq [G3 Bb3 Eb4]e' zh | zq [Bb3 Eb4]q' zh | pp ~[F2 A3 Eb4 G4]w | zh zq ( F3e A3e ) |
+# the line on the glass
+p: f | ( Bb3e D4e F4e G4e Bb4q. ) ze | p [Bb3 D4 G4]e' zq [Bb3 D4 G4]e' zh | zq [Ab3 C4 F4]q' ze [Ab3 C4 F4]e' zq | [G3 Bb3 Eb4]e' zq [G3 Bb3 Eb4]e' zh | zq [Gb3 C4 Eb4]q' zh | [F3 Bb3 D4]e' zq [F3 Bb3 D4]e' zh | zq [F3 B3 D4]q' ze [F3 B3 D4]e' zq | [G3 Bb3 Eb4]e' zq [G3 Bb3 Eb4]e' zh | zq [A3 Eb4 G4]q' zq [A3 Eb4]q' | [Bb3 D4 G4]e' zq [Bb3 D4 G4]e' zh | [Ab3 C4 F4]q'> zq zh | Z |

@@ -1,0 +1,28 @@
+# idea: the man at the basin croons; the one in the mirror is always one beat later and twice as good; when the dryer dies the man stops, and the mirror has not noticed
+# plan: 0 bass tiptoes, D minor swing, drops; 4.5 the dryer starts; he hums, the mirror tries a note; 13.5 he sings aloud, bassoon, flute answers in his holes; 30 the mirror has the song, F major, and he only does the doo-doo; 42.6 the dryer dies, all stop; 44.8 the flute sings on alone, hears itself, breaks off; 49 both, very politely, D minor; 55 the mirror winks
+# tune: a pick-up, then the octave above it far too early, held like a star, and three steps down with the hip
+key D minor
+meter 4/4
+tempo 113
+start 0.6
+swing .62
+hit 13.5 = 7.1
+hit 42.8 = 21.1
+chords: | Dm | Dm | Dm | Bb7 A7 | Dm | Em7b5 A7 | Dm7 | Dm7 G7 | C7 | A7 | D7 | Gm7 | Em7b5 A7 | Dm C7 | F | D7 | Gm7 | C7 | F Bb7 | Em7b5 A7 | N | N | N | Dm Bb7 | Em7b5 A7 | Dm | Dm6 |
+b: mp | D2q' zq A1q' zq | D2q' F2q' G2q' G#2q' | A2q' zq D2q' zq | Bb1q' D2q' A1q' C#2q' | D2q' zq A1q' C2q' | E2q' Bb1q' A1q' C#2q' |
+b: mp | D2q' zq A2q' F2q' | D2q' C2q' B1q' G1q' | C2q' E2q' G2q' zq | A2q' G2q' E2q' C#2q' | D2q' zq F#2q' A2q' | G2q' F2q' D2q' Bb1q' | E2q' Bb1q' A1q' zq | D2q' zq C2q' E2q' |
+b: mp | F2q' zq C3q' A2q' | D2q' F#2q' A2q' C3q' | Bb2q' G2q' D2q' G2q' | C2q' zq E2q' G2q' | F2q' A2q' Bb2q' D2q' | E2q' G2q' A2q' A1q' | D2q' zq zh |
+b: p | Z | Z | D2q' A1q' Bb1q' D2q' | E2q' Bb1q' A1q' C#2q' | D2q' zq A1q' zq | zq D2h. |
+r: mf | Z4 | ze D3e' ( A3q. G3e ) F3q' | zq ( E3e F3e G3e A3e ) zq |
+r: mf | ze D3e' D4q.> C4e A3q' | ze A3e C4e A3e ( G3e G#3e A3q' ) | ze E3e' E4q.> D4e Bb3q' | ze G3e Bb3e G3e ( E3e C#3e A2q' ) | ze F#3e' F#4q.> Eb4e C4q' | ze Bb3e D4e C4e Bb3e G3e Bb3q' | ze G3e A3q' ze C#3e E3q' | D3q' zq zh |
+r: p | zq C3e' C3e' zq F3e' ze | zq D3e' D3e' zq A3e' ze | zq Bb2e' Bb2e' zq D3e' ze | zq C3e' C3e' ze E3e G3q' | zq A2e' C3e' zq D3e' F3e' | zq E3e' G3e' zq A2e' ze | Z |
+r: mp | zh ze D3e' zq | Z | ze D3e' D4q. C4e A3q' | ze G3e Bb3e G3e ( E3e C#3e E3q' ) | D3q' zq zh | Z |
+f: p | Z4 | zh zq ze A4e' | zh ze ( G5e E5e C#5e' ) |
+f: mp | zh ze D5e' ( F5e. D5s ) | zh zq ze ( E5e | G5q' ) zq ze ( G5e Bb5e G5e' ) | zh. ( E5e3 G5e3 A5e3 | C6q' ) zq zh | zh zq ( D5e3 F5e3 A5e3 | Bb5q. ) G5e' zq C#5e' ze | ze D5e A5e D5e ( G5e E5e C5q' ) |
+f: f | ze F4e' F5q.> E5e C5q' | ze C5e Eb5e C5e ( A4e C5e F#5q' ) | ze G4e' G5q.> F5e D5q' | ( E5e3 G5e3 Bb5e3 ) C6q.> Bb5e G5q' | A5e C6e A5e' F5e' ( D5e F5e Ab5q' ) | ze Bb5e G5e E5e ( C#5e E5e A5q | mf A4e' ) ze zq zh |
+f: mf | ze D5e' D6q.> C6e A5q' | ze A5e C6e A5e p ( G5e G#5e ) zq | mp zh ze F5e' ( A5e. F5s | Bb5q. ) G5e' zq ( C#5e E5e | D5q' ) zq zh | p ze A5e' A4q' zh |
+p: p | zh ze A5e' zq | zq F5e' ze zh | ( D4s F4s E4s G4s F#4s A4s G#4s B4s A4s D5s C#5s F5s G5e' ) ze | zq ze [Ab4 D5]e' zq ze [G4 C#5]e' | [F4 C5]q.' [F4 A4]e' zh | [G4 D5]q.' [G4 C#5]e' zh |
+p: p | [F4 C5]q.' [F4 C5]e' zh | [F4 B4]q.' ze zh | zq ze [E4 Bb4]e' zh | [G4 C#5]q.' [G4 C#5]e' zh | zq ze [C5 F#5]e' zh | [F4 Bb4]q.' [F4 D5]e' zh | zq [G4 D5]e' ze zq [G4 C#5]e' ze | [F4 A4]q' zq [E4 Bb4]q.' ze |
+p: p | [A3 E4]q.' [A3 E4]e' zh | zq ze [C4 F#4]e' zh | [Bb3 F4]q.' [Bb3 F4]e' zh | zq ze [Bb3 E4]e' zh | [A3 E4]q.' [Ab3 D4]e' zh | zq ze [G3 C#4]e' zh | mf ( G5s E5s F5s D5s Eb5s C5s C#5s A4s Bb4s G4s F4s E4s D4e' ) ze |
+p: p | Z | Z | [F4 C5]q.' [Ab4 D5]e' zh | [G4 D5]q.' [G4 C#5]e' zh | zq [F4 A4]e' ze zh | pp zh ~[F4 B4 E5]h |
+# heard: a man croons over his hair-dryer, his reflection does it better, and goes on singing after the plug is pulled

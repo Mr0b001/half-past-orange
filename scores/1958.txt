@@ -1,0 +1,24 @@
+# idea: a polonaise is a way of walking to dinner; the small turn in it is a spoon, and with every bar somebody puts down his spoon, until the proudest dance of the town can only hum its long notes
+# plan: 0 procession, accordion, F major, bassoon has the bellies; 13.8 the tower: two strokes, nobody moves; 17.5 soup, the bassoon swallows the tune an octave down, the accordion sips; 25 somebody is late: tiny running turns of the piano in D flat, everyone holds the spoon still; 31 all together, f, over a bass that climbs; 40 turns fall out, chords grow warm and heavy; 48.2 full: the bassoon at half speed; 55 one last sip
+# tune: knock, a quick turn, two steps and a proud leap onto the weak beat; then a long bow downwards
+key F major
+meter 3/4
+tempo 94
+start 0.5
+hit 13.8 = 8.1
+hit 48.2 = 26.1
+ped beat
+chords: | F | C7/E | Gm | F/A | Bb | Gm7 | C7 | F5 | F5 | F | C7/E | Gm | F/A Ab7 | Db | Ab7/C | Db/F C7/G | F/A | D7/F# | Gm | Bbm6 | F/C | Bdim7 | Gm7/Bb | C7 | F7 | Bb | Bbm6 | F/C | F |
+a: mf | C5e' ( C5s D5s ) C5e' A4e' F5q'> | ( E5q. D5e Bb4q ) | D5e' ( D5s E5s ) D5e' Bb4e' G5q'> | ( F5q. E5e C5q ) | cresc F5e' ( F5s G5s ) F5e' D5e' A5q'> | ( G5q. F5e D5q ) | C5e' ( C5s D5s ) E5e' F5e' ( G5e E5e ) | F5q' zh | Z |
+a: p | zh ze ( F5s G5s | G5q' ) zh | zh ze ( Bb4s C5s | C5q' ) zq ( C5q | pp Db5h. | C5h. | Db5q. C5q. ) |
+a: f | A4e' ( A4s Bb4s ) A4e' C5e' F5q'> | ( Eb5q. D5e A4q ) | Bb4e' ( Bb4s C5s ) Bb4e' D5e' G5q'> | ( F5q. Db5e Bb4q ) | mf A4e' ze A4e' C5e' F5q' | ( F5q. D5e B4q ) | mp Bb4q' ( D5q G5q | E5q. D5e C5q ) | p ( Eb5h. | D5h. | Db5h. | C5h Bb4q | A4q ) ze ( C5s D5s ) C5q' |
+r: mp | F3q' zh | zh ( G3e E3e ) | G3q' zh | zh ( C4e A3e ) | Bb3q' zq ( F3e D3e ) | ( Bb3q. A3e G3q ) | E3e' ze D3e' ze C3q' | F2q' zh | Z |
+r: mf | C4e' ( C4s D4s ) C4e' A3e' F4q'> | ( E4q. D4e Bb3q ) | D4e' ( D4s E4s ) D4e' Bb3e' G4q'> | ( F4q. C4e Ab3q' ) | Z | Z | Z |
+r: mp | ( A2q. C3e F3q | F#3q. A3e C4q | Bb3q. A3e G3q | Db4q. Bb3e G3q | A3q ) zh | zq ( G#3q D4q | D4q. C4e Bb3q ) | ( G3q. F3e E3q ) |
+r: p | ( A3q C4e D4e C4q ) | mp ( A3q F4h | Db4h Bb3q ) | p ( A3h G3q | F3h. ) |
+p: p | ze [A3 C4]s' [A3 C4]s' [A3 C4]e' ze zq | ze [Bb3 C4]e' zq [Bb3 C4]q' | ze [Bb3 D4]s' [Bb3 D4]s' [Bb3 D4]e' ze zq | ze [A3 C4]e' zq [A3 C4]q' | mp ze [Bb3 F4]s' [Bb3 F4]s' [Bb3 F4]e' ze zq | ze [Bb3 D4]e' zq [Bb3 D4]q' | [Bb3 E4]e' ze [Bb3 E4]e' ze [Bb3 E4]q' | mf [C4 F4]q zh | mp [C4 F4]q zh |
+p: p | zq [A4 C5]q' zq | zq ( C5e Bb4e G4q ) | zq [G4 Bb4]q' zq | [A4 C5]q' zq ( Ab4s Gb4s F4s Eb4s ) | mp F5e' ( F5s Gb5s F5s Db5s Ab4s Db5s F5e' ) ze | Gb5e' ( Gb5s Ab5s Gb5s Eb5s C5s Eb5s Gb5e' ) ze | Ab5e' ( Ab5s Bb5s Ab5s F5s Db5s F5s ) Bb5e' G5e' |
+p: mp | ze [C4 F4]s' [C4 F4]s' [C4 F4]e' ze [C4 F4]q' | ze [C4 F#4]e' zq [C4 F#4]q' | ze [D4 G4]s' [D4 G4]s' [D4 G4]e' ze [D4 G4]q' | ze [Db4 G4]e' zq [Db4 G4]q' | p ze [C4 F4]e' zq [C4 F4]q' | ze [D4 G#4]e' zh | p zq [D4 F4]h | zq [Bb3 E4]h | pp zq [A3 Eb4]h | zq [Bb3 D4 F4]h | zq [Bb3 Db4 G4]h | zq [A3 F4]q [Bb3 E4]q | ~[A3 C4 F4]h. |
+p2: p | F2q' C3q' F2q' | E2q' C3q' zq | G2q' D3q' G2q' | A2q' F3q' zq | mp Bb2q' F3q' D3q' | G2q' D3q' G2q' | C2q' G2q' C3q' | mf [F1 C2]h zq | mp [F1 C2]h zq |
+p2: p | F2q' C3q' zq | E2q' zq C2q' | G2q' D3q' zq | A2q' zq Ab2q' | pp [Db2 Ab2]h zq | [C2 Ab2]h zq | [F2 Db3]q. [G2 E3]q. |
+p2: mf | A2q' F2q' C3q' | F#2q' D2q' A2q' | G2q' D3q' Bb2q' | Bb1q' F2q' Db3q' | mp C2q' A2q' zq | B1q' G#2q' zq | p Bb1h. | C2h. | F1h. | Bb1h. | Bb1h. | C2h C2q | [F1 C2]h. |

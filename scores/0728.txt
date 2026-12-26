@@ -1,0 +1,31 @@
+# idea: he hums the lullaby and always one note is missing, because that is where the one free hand has to do something; when the baby sleeps he hums it to the end, and then the toast wants to speak
+# plan: 0 bassoon hums in E over a slow rocking bass, the piano is one hand, single notes in his gaps; 10.1 crack, the egg fries; 22 the jar: everything pushes against one semitone; 27.6 the lid flies; 30 the child (kalimba) reaches out and wants the tune, C major; 40 asleep: the tune complete, the hand on tiptoe; 49 toast! nobody breathes; 53 the last note, very soft
+# tune: a lazy dotted third down and a swing up, one step lower, one step lower, and a small turn that lacks its last word
+# heard: a father hums and cooks with one hand, fights a jar, the baby babbles, falls asleep, and the toaster nearly ruins it
+key E major
+meter 4/4
+tempo 100
+start 0.5
+hit 10.1 = 5.1
+hit 27.6 = 12.1
+hit 49.0 = 21.1
+chords: | E | F#m7 | E/G# | B7 | C#m7 | F#m7 | A | Am6 | B7 | B7 | B7 | E7 | C | F | C/E | G7 | B7 | E | F#m7 B7 | E | N | N | E |
+r: mp | ( B3q. G#3e C#4q B3q' ) | ( A3q. F#3e B3q ) zq | ( G#3q. E3e A3q G#3q' ) | ( F#3e G#3e F#3e E3e D#3q' ) zq |
+r: mp | zq ze G#3e ( C#4q B3q' ) | ( A3q. F#3e B3q ) zq | ( C#4q. A3e E4q C#4q' ) | ( C4e B3e A3e F#3e E3q' ) zq |
+r: p | ( B2e C3e' ) zq ( B2e C3e' ) zq | mp ( C3e C#3e' ) zq ( C3e C#3e' ) ze C#3e' | cresc ( C#3e D3e' ) ( C#3e D3e' ) ( D3q. D#3e' ) | Z |
+r: p | Z | zh ( A3e G3e F3q' ) | Z | zh ( F3e E3e D3q' ) |
+r: p | zh zq B2q | ( B3q. G#3e C#4q B3q ) | ( A3q. F#3e B3q A3q' ) | pp ( G#3q. E3e F#3h ) | Z | Z | zq ( D#3q E3q' ) zq |
+p: mf | zh zq ze G#5s' B5s' | zh ze ( E5e A5q' ) | zq ze B4e' zh | zh ( B4s D#5s F#5s A5s ) ze C6g B5e' |
+p: mf | [D#5 E5]e'> ze ( G#5s A5s G#5s E5s ) p ( G#5s A5s G#5e' ) zq | zh ze ( A5s B5s A5e' ) C#5e' | ze ( E5s F#5s E5e' ) zq zq. | zh zq ( F#5s E5s C5e' ) |
+p: mp | zq [A4 D#5]e' [A4 D#5]e' zq [A4 D#5]q' | zq [A4 D#5]e' [A4 D#5]e' zq [A4 E5]e' [A4 E5]e' | cresc ze [A4 E5]e' [A4 E5]e' ze [A4 F5]e' [A4 F5]e' [A4 F#5]e' [A4 F#5]e' |
+p: f | [D5 G#5 E6]e'> ze dim ( D6s B5s G#5s E5s D5s B4s G#4s E4s ) zq | p zh zq ze E5s' G5s' | zq. A5e' zh | zh ze ( G5s E5s C5e' ) ze | zh B4e' ze D5e' ze |
+p: pp | zq B4e' ze zq D#5e' ze | zh zq ze B5e' | zh ze D#5e' zq | zq E5e' ze zh |
+p: f | ( B4t E5t G#5t B5t E6e'> ) ze p B5s' G#5s' zh | Z | pp zq [A4 D#5]q [G#4 E5]q zq |
+b: pp | E2h B2q' zq | F#2h C#3q' zq | G#2h E2q' zq | B1h F#2q' A2q' |
+b: p | C#2q'> zq G#2q' zq | F#2h C#2q' zq | A1h E2q' A2q' | A1h E2q' zq |
+b: pp | B1q' zq B1q' zq | B1q' zq B1q' B1q' | cresc B1q' B1q' B1q' B1q' | mf E2q'> zh. |
+b: p | C2h G2q' zq | F2h C2q' zq | E2h G2q' zq | G2q' D2q' G1q' zq | B1h F#2q' zq |
+b: pp | E2h B2q' zq | F#2h B1h | E2h zh | Z | Z | zh E2h |
+k: p | Z2 | zh zq ( E4e G#4e' ) | Z4 | zh zq ( E4e A4e' ) | Z4 |
+k: mf | ( G4q. E4e' A4q ) G4q' | ( F4e' A4e' ) C5q' ( A4e F4e' ) zq | ( E4q. C4e' ) ( G4e A4e' ) G4q' | D4e' D4e' ( F4e E4e' ) zh | p ( D#4q. F#4e' ) zh | pp zh zq E4q | Z | Z |
+k: p | Z | zh ( E4e G#4e' ) zq | Z |

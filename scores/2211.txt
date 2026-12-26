@@ -1,0 +1,23 @@
+# idea: his pride is a slow bolero that must not move a muscle; everything round it begins to prickle, twice as fast, three times as fast, and at last the one thing he cannot order about, a drop, comes down by itself
+# plan: 0 bolero on tiptoe, E minor; 2.2 bassoon, chin up; 9 friends giggle in his holes; 16.6 again, higher, piano in triplets, then in sixteenths, the pizzicato prickles; 31.9 milk: C major, a cradle song of the piano, he says no, no, no, no; 42.7 he holds one note, a tear walks down; 48 the tune in E major, quite hoarse, and one more, please
+# tune: a stamp, a fifth up and stay with a little toss of the head; then a haughty step down
+key E minor
+transpose 1
+meter 3/4
+tempo 100
+start 0.4
+hit 31.9 = 18.1
+hit 42.8 = 24.1
+chords: | Em | Em | Em | B7 | B7 | Em | Am/C | F | Em | G | Cm/G | D7 | D7 | Em | E7 | Am6 | B7 | C | G/B | Am7 | D7 | C/E | Am6 | N | N | B7 | E | A6 | F | E |
+r: mf | Z | E3q'> ( B3q. A3s B3s | C4q B3h ) | ( A3q. G3s A3s B3q | F#3h ) zq | E3q'> ( B3q. A3s B3s | D4q C4h ) | ( B3e3 C4e3 B3e3 A3q F3q | E3h ) zq |
+r: mf | G3q'> ( D4q. C4s D4s | Eb4q D4h ) | ( C4q. B3s C4s D4q | A3h ) zq | cresc E3q'> ( B3q. A3s B3s | E4q D4h ) | f ( C4e3 D4e3 C4e3 B3q A3q | dim B3h. ) |
+r: p | Z | zq G3e' F#3e' G3q' | Z | zq A3e' G#3e' A3q' | Z | zq C4e' B3e' C4e' B3e' | pp B3h._ | B3h._ | B3h. | mp E3q' ( B3q. A3s B3s | C#4q B3h ) | dim ( B3e3 C4e3 B3e3 A3q F3q | p E3h. ) |
+v: mp | Z4 | zh B4s' C5s' B4e' | Z | Z | Z | zq ze B4s' C5s' B4e' G4e' |
+v: mp | Z | zh ze G4e' | Z | zq F#4e' A4e' ze C5e' | zq ze G4e' zq | ze E5e' zq zq | mf A4e' ze zq F#5e' ze | cresc D#5e' F#5e' ze A4e' B4s' C5s' B4e' |
+v: p | Z | Z | Z | Z3 | mp zq G5q' zq | F#5q' zq F5e' E5e' | D#5e' C5e' A4e' F#4e' zq | Z | p zh B4s' C#5s' B4e' | Z | zq B4s' C5s' B4e' zq |
+p: p | Z | zq [G4 B4]e' ze zq | zq [G4 B4]e' ze [G4 B4]e' ze | zq [D#4 A4]e' ze zq | zq [D#4 A4]e' ze zq | zq [G4 B4]e' ze zq | zq [E4 A4]e' ze [E4 A4]e' ze | zq [F4 A4]e' ze zq | zq [G4 B4]e' ze zq |
+p: p | zq ( B4e3 D5e3 G5e3 ) zq | zq ( C5e3 Eb5e3 G5e3 C5e3 Eb5e3 G5e3 ) | zq ( A4e3 C5e3 F#5e3 ) zq | zq ( A4e3 C5e3 F#5e3 A5e3 F#5e3 C5e3 ) | cresc ze ( G4s B4s E5s B4s G4s B4s ) zq | ze ( G#4s B4s E5s B4s G#4s B4s D5s B4s G#4s B4s ) | mf ( A4s C5s F#5s C5s A4s C5s F#5s C5s ) [A4 C5]e' ze | dim ( A4s B4s D#5s B4s F#5s D#5s B4s A4s ) F#4e' ze |
+p: mp | ( E5h D5e C5e | G4h. ) | ( A4h C5e E5e | D5h. ) | ( E5h G5e E5e | C5h. ) | Z | Z | Z | p zq [G#4 B4]e' ze zq | zq [A4 C#5]e' ze zq | zq [F4 A4]q zq | pp ~[G#4 B4]h. |
+p2: p | E2e' B2s' B2s' B2e' B2e' B2e' B2e' | E2e' B2s' B2s' B2e' ze B2e' ze | E2e' B2s' B2s' B2e' ze B2e' B2e' | B1e' F#2s' F#2s' F#2e' ze F#2e' ze | B1e' F#2s' F#2s' F#2e' ze zq | E2e' B2s' B2s' B2e' ze B2e' ze | C2e' A2s' A2s' A2e' ze A2e' A2e' | F2e' C3s' C3s' C3e' ze C3e' ze | E2e' B2s' B2s' B2e' B2e' zq |
+p2: p | G2e' D3s' D3s' D3e' ze D3e' ze | G2e' Eb3s' Eb3s' Eb3e' ze Eb3e' ze | D2e' A2s' A2s' A2e' ze A2e' ze | D2e' C3s' C3s' C3e' ze C3e' C3e' | cresc E2e' B2s' B2s' B2e' ze B2e' ze | E2e' D3s' D3s' D3e' ze D3e' ze | mf A1e' F#2s' F#2s' F#2e' ze F#2e' F#2e' | dim B1e' F#2s' F#2s' F#2e' ze B1q' |
+p2: p | ( C3q G3q E3q ) | ( B2q G3q D3q ) | ( A2q G3q E3q ) | ( D3q A3q F#3q ) | ( E3q G3q C3q ) | ( A2q E3q F#3q ) | Z | Z | zh pp B1q' | p E2e' B2s' B2s' B2e' ze B2e' ze | A1e' E2s' E2s' E2e' ze zq | F1h C2q | pp E2e' B2s' B2s' B2q' [E1 E2]q |

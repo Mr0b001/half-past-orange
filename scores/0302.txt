@@ -1,0 +1,17 @@
+# idea: the drop beats three and three and two, and whoever cannot sleep must sing to its beat; the thread takes the beat away, and afterwards one misses it
+# plan: 0 drops alone set the gait; 5 flute, a syncopated tune that dodges the drops; 24 the drop falters; 31 the thread is tied: no beat, wide waves in C, the flute flies; 50 home in the major, and now the piano knocks the drop's rhythm for fun
+# tune: a late jump of a fourth and a third, a quick step back; then the same a step lower
+key E minor
+meter 4/4
+tempo 102
+start 0.5
+transpose -1
+hit 31.0 = 14.1
+chords: | Em | Em | Em | Em/G | D/F# | D | C | Am7 | B7 | Em | Em | Em/D | N | Cmaj7 | G/B | Am7 | Fmaj7 | Em/B | Cmaj7 | Am6 | B7 | E | E | E |
+v: mp | B4e' zq B4e' zq E5q' | B4e' zq B4e' zh | Z | zh B4e' B4e' E5q' | Z | zh A4e' zq D5e' | zh. G4q' | Z | zh zq. A4e' | zh B4e' B4e' E5q' | B4e' zq B4e' zq E5q' | zq. B4e' zh | p B4e' zh.. | Z11 |
+f: mf | Z2 | ze B4e ( E5q G5e F#5q. ) | ( E5e B4q. ) zh | ze A4e ( D5q F#5e E5q. ) | ( D5e A4q. ) zh | ze G4e ( C5q E5e D5q. ) | ( C5e E5e A5q. G5e E5q ) | ( F#5e D#5q. B4h ) | ( E5h. ) zq | Z2 | p zh zq ( D5e E5e |
+f: mf | G5h. F#5e E5e | D5h B4h ) | ( E5h. D5e C5e | A5h C5h ) | ( B5h. A5e G5e | E5h G5h ) | ( F#5q. E5e C5h | dim F#5h. ) zq | mp ze B4e ( E5q G#5e F#5q. ) | ( E5e B4q. ) zh | Z |
+p: p | Z | zq. [G3 B3]e' zq [G3 B3]q' | zq. [G3 B3]e' zq [G3 B3]q' | zq [G3 B3]q' zh | zq. [F#3 A3]e' zq [F#3 A3]q' | [F#3 A3]q. [F#3 A3]e' zh | zq. [G3 B3]e' zq [E3 G3]q' | zq [G3 C4]q. [G3 C4]e' zq | [A3 D#4]h zq. [A3 D#4]e' | [G3 B3]q. [G3 B3]e' zh | mp ze G4e ( B4q D5e B4q. ) | ( G4e B4q. ) zh | Z |
+p: p | ze E4e G4e B4e E4h | ze D4e G4e B4e D4q G4q | ze E4e G4e C5e E4h | ze E4e A4e C5e E4q A4q | mp ze E4e G4e B4e E4q G4q | ze E4e G4e B4e E4h | ze E4e F#4e A4e E4q F#4q | [D#4 A4]h. zq | p zq. [G#3 B3]e' zq [G#3 B3]q' | zh mp B4e' B4e' E5q' | B4e' zq B4e' [G#4 B4 E5]q' zq |
+p2: p | Z | E2q. B2e zh | E2q. B2q. E2q | G2q. B2q. zq | F#2q. A2q. D3q | D2q. A2q. zq | C2q. G2q. C3q | A2q. E3q. G2q | B2q. F#2q. A2q | E2q. B2q. E3q | E2q. B2q. E3q | D2q. B2q. zq | Z |
+p2: mp | C2q G2q E3h | B1q G2q D3h | A1q E2q C3h | F2q C3q A3h | B1q G2q E3h | C2q G2q E3h | A1q E2q C3h | B1q F#2q A2h | p E2q. B2q. E3q | E2q. B2q. zq | zh zq E2q' |

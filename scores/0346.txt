@@ -1,0 +1,18 @@
+# idea: she hums a blues with closed lips from flower to flower, and each time it is the next chord that opens; the bee on her shoulder knows only one trill, until it has listened long enough
+# plan: 0 bass strolls, the bee trills once; 3.8 first flower, cello, C; 13.8 second, F; 23.8 third, up to the G, E major opens; 30.5 the bee tries it alone; 33.8 fourth, A minor, down through F minor; 43.8 both together, an octave apart; 50 A flat; 53.8 home, the piano says amen
+# tune: a lazy upbeat, a fourth, a blue third that slides down two steps and sits on the fifth: mm, mm-hm, mm
+key C mixolydian
+transpose -1
+meter 12/8
+tempo 108
+start 0.5
+ped half
+chords: | C7 | C7 | F6 | C7 | F7 | D7 | C7 | C | E7 | Am7 | Am | Fm6 | C7 | C7 | F6 | Ab7 G7 | C |
+s: mf | Z | zq. ( G3q C4e Eb4q D4e C4q. ) | ( A3q C4e G3h. ) zq. | Z | zq. ( A3q C4e F4q Eb4e C4q. ) | ( D4q C4e A3h. ) zq. | Z | zq. ( G3q C4e G4q F4e E4q. ) | ( D4q B3e G#3h. ) zq. | Z |
+s: mf | zq. ( A3q E4e A4q G4e E4q. ) | ( Ab4q F4e D4q. C4q. ) zq. | p zq. zq. zq. ( Bb3q G3e ) | mf zq. ( G3q C4e Eb4q D4e C4q. ) | ( A3q C4e F3h. ) zq C4e | ( Eb4q. C4q Ab3e ) ( B3q D4e F3q. ) | ( E3q F3e G3h. ) zq. |
+f: p | zq. zq. zq. ( G5s F#5s G5s F#5s G5e' ) | Z | zq. zq. zq. ( A5s G#5s A5s G#5s A5e' ) | ( Bb5q G5e E5q. ) zh. | Z | zq. zq. zq. ( F#5s E5s F#5s E5s F#5e' ) | ( G5q E5e C5q Bb4e C5q. ) zq. | Z | zq. zq. zq. ( G#5s F#5s G#5s B5s E5e' ) |
+f: mp | zq. ( E5q A5e C6q B5e A5q. ) | ( G5q E5e C5q. ) zh. | Z | zq. ( G5q E5e Eb5q C5e D5q Eb5e | mf C5q. ) ( G4q C5e Eb5q D5e C5q. ) | ( C5q E5e G5q. A5q G5e F5q. ) | ( Eb5q. Gb5q Eb5e ) ( D5q F5e B4q. ) | C5h. zq. zq. |
+p: p | zq [E4 Bb4]e' zq. zq. zq. | zq [E4 Bb4]e' zq. zq [E4 Bb4]e' zq. | zq [F4 A4]e' zq [F4 C5]e' zq. zq. | zq. ( G4q Bb4e C5q Bb4e G4q E4e ) | zq [Eb4 A4]e' zq. zq [Eb4 A4]e' zq. | zq [F#4 C5]e' zq [F#4 C5]e' zq. zq. | zq. zq. zq. ( E4q G4e | [E4 C5]q' ) ze zq. zq [E4 G4]e' zq. | zq [E4 D5]e' zq. ze ( E4e G#4e B4q D5e ) | zq [G4 C5]e' zq. zq [G4 C5]e' zq. |
+p: p | zq [G4 C5]e' zq. zq [G4 C5]e' zq. | [F4 Ab4 D5]q. zq [F4 Ab4]e' [D4 F4 Ab4]q. zq. | zq [E4 G4]e' zq [E4 Bb4]e' zq. zq. | zq [E4 Bb4]e' zq. zq [E4 Bb4]e' zq. | zq [F4 A4]e' zq [F4 A4]e' zq. [F4 C5]q. | [Gb4 C5]q. zq [Gb4 C5]e' [F4 B4]q. zq. | zq. zq. mp [F4 A4 C5]q. [E4 G4 C5]q. |
+b: p | C2q E2e G2q A2e Bb2q A2e G2q E2e | C2q. G2q C2e Bb2q. G2q. | F2q A2e C3q A2e F2q D2e F2q. | C2q E2e G2q A2e Bb2q A2e G2q G#2e | A2q. F2q C2e F2q. C3q. | D2q F#2e A2q C3e A2q F#2e D2q. | C2q E2e G2q E2e C2q E2e G2q B2e | C3q. G2q E2e C2q. G2q. | G#2q B2e D3q B2e E2q F#2e G#2q. | A2q C3e E3q C3e A2q G2e E2q G#2e |
+b: mp | A2q. E2q A1e C2q. E2q. | F2q. D2q F2e Ab2q F2e Ab2q. | G2q E2e C2q E2e G2q A2e Bb2q B2e | C3q. G2q E2e C2q. E2q. | F2q A2e C3q A2e F2q C2e F2q G2e | Ab2q. Eb2q Ab1e G1q. D2q. | C2q. zq. F1q. C2q. |

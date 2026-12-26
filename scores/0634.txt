@@ -1,0 +1,25 @@
+# idea: the hands know the ladder by heart, the ladder does not know the hands: the climber's tune is always the same, and every rung puts a strange chord under it
+# plan: 0 bassoon: hold on, reach, two small steps; the bass one rung higher in each bar, C sharp minor; 11.5 piano higher up, the same tune over four strangers; 23 a rest, two short breaths, a look down; 29 a bird: flute, E major, no bass any more, nothing under the feet; 39.8 climbing again, the flute goes along; 45.4 the nest: chirping, on tiptoe; 51 the last rungs, the last step is left out; 53.4 the flute takes it
+# tune: a low note to hold on to, a reach of a fifth, and two little steps while the other hand follows
+# heard: somebody climbs and climbs, gets his breath, suddenly there is only air and a bird, and near the top something small is chirping
+key C# minor
+meter 5/4
+tempo 112
+start 0.5
+hit 29.0 = 11.1
+hit 45.4 = 17.1
+chords: | C#m | E | F#m | G#7 | Amaj7 | E7/B | Dmaj7 | G#7/B# | A | B7 | E | G#m | A | Am6 | C#m | A#m7b5 | E/B | F#m7 | B7 | E |
+r: mf | ( C#3q G#3q. ) F#3e' ( E3e F#3e ) C#3e' ze | ( E3q B3q. ) A3e' ( G#3e A3e ) E3e' ze | ( G#3e A3e ) C#4q.> B3e' ( A3e G#3e ) F#3q' | ( G#3q. F#3e ) D#3q' zh |
+r: p | zh zq ( C#4e B3e ) A3q' | zh zq ( B3e A3e ) G#3q' | Z | zh zq ( D#4e C4e ) G#3q' | ( E3e C#3e' ) zq ( E3e C#3e' ) zh | zh zh zq | Z4 |
+r: mf | ( C#3q G#3q. ) F#3e' ( E3e F#3e ) C#3e' ze | ( E3q C#4q. ) A#3e' ( G#3e A#3e ) E3e' ze | Z | pp ( G#3e A3e ) C#4q. B3e' ( A3e G#3e ) F#3q' | mp cresc ( F#3q B3q. ) A3e' ( B3e C#4e ) D#4e' ze | Z |
+f: mp | Z9 | zh zh zq | mf ( E5q B5q. ) A5e ( G#5e A5e ) E5q | ( G#5q D#6q. ) C#6e ( B5e C#6e ) G#5q | ( A5e B5e ) C#6q. E6e ( C#6e B5e ) A5q' | ( C6q. B5e ) A5q ( F#5q. E5e ) |
+f: p | zq ze ( G#5e E5q' ) zh | zh zq ( C#6e A#5e G#5q' ) | zq ( B5s C#6s B5e' ) zq ( B5s C#6s B5e' ) G#5e' ze | zh zq ( C#6s D#6s C#6e' ) A5e' ze | Z | mp ( E5q B5h. ) zq |
+b: mp | C#2q' zh G#2q' ze G#2e' | E2q' zh B2q' zq | F#2q' zq ze C#3e' F#2q' A2q' | G#2q' zq D#2q' G#2q' ze G#1e' |
+b: p | A1q' zh E2q' ze A2e' | B1q' zh E2q' G#2q' | D2q' zq A2q' D2q' ze D2e' | C2q' zh G#1q' zq | A1q' zq A1q' zh | B1q' zh zh | Z4 |
+b: mp | C#2q' zh G#2q' ze B#1e' | A#1q' zh E2q' ze G#2e' | p B1q' zh zh | Z | mp cresc B1q' zq C#2q' D#2q' ze F#2e' | p E2q' zh zh |
+p: p | zh [E4 G#4]e' ze zq ze [E4 G#4]e' | zh [E4 G#4]e' ze zq [G#4 B4]e' ze | zq ze [C#4 F#4]e' zq [C#4 F#4]e' ze zq | zh [C4 F#4]e' ze ze ( D#5e C5e' ) ze |
+p: mp | ( C#5q G#5q. ) F#5e' ( E5e F#5e ) C#5e' ze | ( E5q B5q. ) A5e' ( G#5e A5e ) E5e' ze | ( G#5e A5e ) C#6q.> B5e' ( A5e G#5e ) F#5q' | ( G#5q. F#5e ) D#5q' zh | p zh zq ( C#6e A5e E5q' ) | zq ( F#6e D#6e A5e F#5e B4q ) zq |
+p: p | zq [G#4 B4]q' zh ze [G#4 B4]e' | zq [G#4 B4]q' ze [B4 D#5]e' zh | zq [A4 E5]q' zq [C#5 E5]q' zq | [C5 E5]q. zq. zh |
+p: p | zh [E4 G#4]e' ze zq ze [E4 G#4]e' | zh [E4 G#4]e' ze zq [C#4 G#4]e' ze | pp [E4 G#4]e' ze zh [E4 G#4]e' ze zq | [C#4 E4]e' ze zh zh | mp zh [D#4 A4]e' ze zq [D#4 A4]e' ze | pp zq ~[G#4 B4 E5]h. zq |
+p2: pp | Z4 | zq [A3 E4]e' ze zh ze [A3 E4]e' | zq [B3 D4]e' ze zq [B3 D4]e' ze zq | zq [A3 F#4]e' ze zh [A3 F#4]e' ze | zq [C4 G#4]q. ze zh | [A2 E3]q zh zh | [B2 F#3]h. zh |
+p2: p | ( E3e B3e E4e G#4e B4q ) ( G#4e E4e B3q ) | ( D#3e B3e D#4e G#4q ) D#4e ( B3e D#4e G#3q ) | ( A2e E3e C#4e E4e A4q ) ( E4e C#4e A3q ) | ( A2e E3e C4e F#4q ) C4e ( A3e E3e C3q ) | Z4 | Z | pp zq [E2 B2]h. zq |

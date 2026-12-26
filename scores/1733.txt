@@ -1,0 +1,25 @@
+# idea: the wardrobe limps down the street to a polka with one hop too many; when its door swings open there is still a ballroom inside, in a key from another house
+# plan: 0 polka in G minor, the accent sits on the last eighth; 9 the bass and piano push; 20 the door: B major, soft, the piano dances alone with moths; 28.9 back on the road, piano has the polka, accordion puffs; 40 the ballroom's tune in G major rides along; 55 the door slams, three times
+# tune: two quick pick-ups, four dry steps down the chord, a dotted hitch, and a hop on the last eighth
+key G minor
+meter 2/4
+tempo 117
+start 0.5
+hit 20.0 = 20.1
+hit 28.9 = 29.1
+chords: | N | Gm | Gm | D7 | D7 | D7 | D7 | Gm | Gm | Cm | F7 | Bb | Bb | Eb | Cm6 | D7 | Gm | Ab | D7 | B | B/D# | G#m | G#m | E | C#m7 | F#7 | F#7 | D7/F# | Gm | Gm | D7/F# | D7 | F7/Eb | F7 | Bb/D | Bb | Cm | A7/C# | D7 | D7 | G | G/B | Em | Em | Cmaj7 | Cm6/Eb | G/D | E7 | A7 | D7 | Gm | Ab | D7 | G |
+a: mf | zq. D5s Eb5s | D5e' Bb4e' G4e' Bb4e' | A4e. G4s A4e' D5e'> | C5e' A4e' F#4e' A4e' | G4e. F#4s G4e' ze | Z | zq. C5s D5s | C5e' A4e' F#4e' A4e' | Bb4e. A4s G4e' D5e'> |
+a: mf | Eb5e' C5e' G4e' C5e' | A4e. Bb4s C5e' F5e'> | D5e' Bb4e' F4e' Bb4e' | D5e. C5s Bb4e' Bb4e'> | G4e' Bb4e' Eb5e' G5e' | F#5e. G5s A5e' Eb5e'> | D5e' C5e' A4e' F#4e' | G4q' zq | mp ( Ab4q. C5e | C5q ) zq |
+a: pp | ( F#4h_ | F#4h ) | Z | zq ( B4e D#5e | E5q G#4q ) | ( G#4h | A#4q. ) ze | ( C#5q. A#4e | A4q ) zq |
+a: mp | ze G4e' zq | ze [G4 Bb4]e' zq | ze A4e' zq | ze [F#4 C5]e' zq | ze A4e' zq | ze A4e' zq | ze Bb4e' zq | ze F4e' zq | ( Eb5q. G5e ) | ( G5q. E5e ) | cresc ( F#5q. A5e ) | ( C5e D5e ) zq |
+a: f | ( D5q. B4e | G4q. ) A4s B4s | ( B4q. G4e | E4q ) ze D5s Eb5s | E5e' C5e' G4e' B4e' | A4e. G4s A4e' Eb5e'> | D5e' B4e' G4e' B4e' | G#4e. A4s B4e' E5e'> | G5e' E5e' C#5e' E5e' | D5e. E5s F#5e' A5e'> | mp G5e' D5e' Bb4e' G4e' | ( Ab4q. C5e ) | C5e' A4e' F#4e' A4e' | f G4e' ze zq |
+b: mp | G2q' ze D3e' | G2q' D3q' | G2q' Bb2q' | D3q' A2q' | D3q' D2q' | mf D2e' F#2e' A2e' C3e' | D3e. C3s A2q' | mp D2q' A2q' | G2q' D3q' |
+b: mp | C3q' G2q' | F2q' A2q' | Bb2q' F2q' | Bb2q' D3q' | Eb2q' zq | C3q' Eb2q' | D2q' zq | G2e' G2e' zq | Ab2q. Eb3e | D3q zq |
+b: pp | B1q. F#2e | D#2h | G#2q. D#2e | G#1h | E2q. B2e | C#2h | F#2q. C#3e | F#2h | cresc F#2q. D2e |
+b: mp | G2q' D3q' | G2q' G2q' | F#2q' D3q' | D2q' F#2q' | Eb3q' C3q' | F2q' A2q' | D3q' zq | Bb1q' D2q' | C3q' zq | C#3q' zq | cresc D3q' A2q' | D2e' E2e' F#2e' A2e' |
+b: mf | G2q. D3e | B2q. G2e | E2q. B2e | E3q D3q | C3q' G2q' | Eb3q' zq | D3q' B2q' | E2q' zq | A2q' E2q' | D3q' D2q' | mp G2q' D3q' | Ab2q' Eb3q' | D3q' D2q' | f G2e' G1e'> zq |
+p: p | Z | ze [Bb3 D4]e' zq | ze D4e' zq | ze [A3 C4]e' zq | ze A3e' ze F#3e'> | Z | mp ze [F#4 C5]e' ze ze | p ze [A3 C4]e' zq | ze D4e' zq |
+p: p | ze G4e' zq | ze Eb4e' zq | ze F4e' zq | ze [D4 F4]e' zq | Eb4q' zq | [Eb4 A4]q' zq | [F#4 C5]q' zq | mp ze [G4 Bb4]e' [G4 Bb4]e' ze | Z | zq ( F#4e A4e |
+p: mp | D#5q. B4e | F#4q. ) G#4s A#4s | ( B4q. G#4e | D#4q ) ze E4e | ( G#4q. B4e | E5q. D#5e ) | ( C#5e. A#4s F#4e E4e | C#5q. ) ze | zq ze mf D5s Eb5s |
+p: mf | D5e' Bb4e' G4e' Bb4e' | A4e. G4s A4e' D5e'> | C5e' A4e' F#4e' A4e' | D5e. C5s A4e' F5e'> | Eb5e' C5e' A4e' C5e' | C5e. Bb4s A4e' F5e'> | D5e' Bb4e' F4e' Bb4e' | F5q' zq | p ze Eb4e' zq | ze E4e' zq | ze F#4e' zq | Z |
+p: p | ze G4e' zq | ze D4e' zq | ze G4e' zq | ze E4e' zq | ze E4e' zq | ze C4e' zq | ze D4e' zq | ze D4e' zq | ze [C#4 G4]e' zq | ze [C4 F#4]e' zq | ze D4e' zq | [Eb4 Ab4]q' zq | [C4 F#4]q' zq | f [G3 B3 D4]e' [G3 B3 D4]e' [G4 B4 D5]e'> ze |

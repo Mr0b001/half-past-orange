@@ -1,0 +1,18 @@
+# idea: a slow blues for a man who pulls and a tune that needs no strength: he gets stuck on the same note until he lifts in her rhythm
+# plan: 0 she hums; 4.6 he pulls, C and back down; 13 he pulls again, E flat, F, and down; 21 she chalks her hands, he pants; 29 a semitone higher both together; 38.3 overhead: F major, sparrows; 50 a wrong D flat on the way down, one satisfied grunt
+# tune: long–short, long, up to the blue A flat and home; swinging in threes
+key F major
+meter 12/8
+tempo 90
+start 0.5
+hit 38.3 = 10.1
+chords: | F7 | F7 | Bb7 | F7 | F7 | Bb7 | C7 | Db7 | C7 | F | Bb7 | F/C D7 | Db7 C7 | F |
+f: mf | ( C5q D5e F5q. ) ( Ab5q F5e D5q C5e ) | A4q. zq. zh. | zq. ( D5q F5e Ab5q. ) ( F5q D5e ) | ( C5q. A4q. ) zh. | zh. zq ( C5e D5e F5e D5e ) | ( F5q. D5q Bb4e ) Ab4q. zq C5e | ( E5q G5e E5q C5e ) Bb4q. zq. |
+f: mf | cresc ( Db5q Eb5e Ab5q. ) ( Cb6q Ab5e F5q Db5e ) | ( C5q D5e G5q. ) ( Bb5q G5e E5q G5e ) | f ( C6h. A5q. ) ( F5q D5e ) | mf D6e' ze Bb5e' F5q. zq Bb5e' D6e' ze Bb5e' | ( C5q D5e F5q. ) ( A5q F#5e D5q. ) | ( Ab5q F5e Db5q. ) E5q. zq. | p F5h. zh. |
+# the strong man
+r: mf | zh. zq. zq C2e' | cresc ( F2q. A2q. C3q. ) ( B2e Bb2e A2e ) | mf ( Ab2q F2e ) zq. zh. | cresc F2q.> ( A2q. C3q. Eb3q. ) | f F3q.> ( E3e Eb3e D3e ) ( C3q Ab2e ) F2q. | p zq. Bb2e' zq zq. Bb2e' zq | zh. zq. ( G2q C3e ) |
+r: mp | cresc Db3q. ( Db3q Eb3e F3q. Ab3q. ) | C3q. ( C3q D3e E3q. G3q. ) | f ( A3h. C4q. ) ( A3q F3e ) | mf ( D3q. F3q. ) Bb2q.  zq. | ( F3q A3e C4q. ) ( F#3q A3e D3q. ) | ( Ab3q. F3q Db3e ) ( E3q. C3q. ) | zq G2e' F2q.> zh. |
+p: p | zq [Eb4 A4]e' zq. zq [Eb4 A4]e' zq. | zq [Eb4 A4]e' zq [Eb4 A4]e' zh. | zq [D4 Ab4]e' zq. zq [D4 Ab4]e' zq [D4 Ab4]e' | zq [Eb4 A4]e' zq. zh. | [Eb4 A4 C5]q.> zq. zq [Eb4 A4]e' zq. | zh. zq [D4 Ab4]e' zq. | zq [E4 Bb4]e' zq. zh. |
+p: pp | zq [F4 Cb5]e' zq [F4 Cb5]e' zq [F4 Cb5]e' zq. | cresc zq [E4 Bb4]e' zq [E4 Bb4]e' zq [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]e' [E4 Bb4]e' | mf [F4 A4 C5]q [F4 A4 C5]e' zq. zq [F4 A4]e' zq [F4 A4]e' | mp zq [D4 Ab4]e' zq. zq [D4 Ab4]e' zq. | zq [F4 A4]e' zq [F4 A4]e' zq [F#4 C5]e' zq. | [F4 Cb5]q. zq. [E4 Bb4]q. zq. | p ~[Eb4 A4 C5]h. zh. |
+p2: p | F2q. zq. C2q. zq. | F2q. C2q. F2q. C2q. | Bb1q. zq. F2q. zq. | F2q. C2q. A1q. C2q. | F1q. zq. F2q. zq. | Bb1q. zq. F1q. zq. | C2q. zq. G1q. zq. |
+p2: mp | Db2q. Ab2q. Db2q. Ab1q. | C2q. G2q. C2q. E2q. | mf F2q. C2q. F2q. A2q. | Bb2q. F2q. Bb1q. D2q. | C2q. F2q. D2q. A1q. | Db2q. Ab1q. C2q. G1q. | F1q. zq. zh. |

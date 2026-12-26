@@ -1,0 +1,30 @@
+# idea: the toupee was the bass: when it flies away the music loses its low notes, and from then on nothing can fall any more; it floats, dances and laughs an octave up; at the end the old bass flies past in the sky for a moment
+# plan: 0 bassoon, a buttoned-up gavotte, low oom-pah; 4 gusts, flute; 9.6 it lifts; 11.4 gone: a sweep, silence at the bottom; 13 the same tune high and thin, he is ashamed; 24 the sparrow sits down: flute, B flat, warm, the tune begins to sway; 41 he laughs: D major, both dance; 53.6 the oom-pah of the beginning passes very softly; the sparrow has the last word
+# tune: two buttons, a stiff bow up a fifth, and a nod; without the bass the same notes slip off the beat
+key D major
+meter 4/4
+tempo 130
+start 0.5
+hit 11.4 = 7.1
+hit 24.0 = 14.1
+hit 41.0 = 23.1
+hit 53.6 = 30.1
+ped half
+chords: | D | A7 | D/F# | G A7 | D | Em7 A7 | N | D | A/C# | Bm7 | F#m | G | Gm6 | Bb | F/A | Gm7 | C7 | F | Dm7 | Gm7 | Eb | A7 | D | G/B | Em7 | A7 | F#m7 B7 | Em7 A7 | D | D | D |
+r: mf | D3q' D3q' ( A3q. G3e ) | F#3e.' E3s' C#3q' E3q'> zq | D3q' D3q' ( B3q. A3e ) | G3e.' F#3s' E3e.' D3s' C#3q'> zq | D3q' D3q' ( A3q. G3e ) | cresc F#3e.' G3s' E3q' C#3q' A2q' |
+r: p | Z | zh A3q' A3q' | ( E4q. D4e ) C#4q' zq | zq B3e.' C#4s' ( D4q A3q' ) | Z | zq B3q' ( D4q. B3e ) | Bb3q' zq zh |
+r: p | Z | zh zq F3e' G3e' | ( Bb3q. A3e G3q' ) zq | Z | zq A3e' C4e' ze A3e' F3q' | Z | zq ze D3e' G3e' Bb3e' D4q' | ( C4q. Bb3e G3q' ) zq | mp cresc zq A3e' A3e' ze C#4e' E4e' ze |
+r: mf | D4e' ze D4e' A3e'> ze ( F#3e A3q' ) | ze B3e' D4e' B3e'> ( G3q B3q' ) | E4e' ze E4e' B3e'> ze ( G3e B3q' ) | C#4e' B3e' A3e' G3e'> zh | ze A3e' C#4e' E4e'> ( D#4q B3q' ) | ( G3q. B3e ) C#4e' E4e' ze A3e' | D4q'> zq zh | Z | Z |
+f: mf | Z | zh zq ( B5s C#6s D6e' ) | Z | zh zq ( C#6s D6s E6e' ) | ( D6s C#6s B5s A5s ) F#5e' zh ( B5s C#6s | cresc D6e' ) ze ( B5s C#6s D6e' ) ze ( C#6s D6s E6q' ) |
+f: p | Z | Z | Z | Z | zh ( F#5q. C#5e | D5q' ) zq zh | zh ( E5s G5s Bb5e' ) zq |
+f: mp | Bb4e' ze Bb4e' F5e'> ze ( Eb5e D5q' ) | C5e' A4e' ze C5e'> zh | Bb4e' ze Bb4e' G5e'> ze ( F5e D5q' ) | E5e' C5e' ze Bb4e'> zh | A4e' ze A4e' ( F5e_ F5q E5e C5e | D5q. ) F5e' ( A5q G5e F5e ) | ( D5q. Bb4e' ) zh | zh ( Eb5e G5e Bb5q' ) | ( A5q. G5e E5q ) C#5q' |
+f: mf | D5e' ze D5e' A5e'> ze ( G5e F#5q' ) | D5e' B4e' ze D5e'> ze ( G5e B5q' ) | G5e' ze G5e' B5e'> ze ( A5e G5q' ) | E5e' C#5e' ze E5e'> ( A5s B5s C#6s A5s E5q' ) | ze C#5e' E5e' A5e'> ( B5q A5e F#5e ) | ( G5e F#5e E5e G5e ) ( E5q. C#5e ) | D5q'> zq zh | pp zh D5e' ze D5e' A5e'> | ze ( G5e F#5q' ) zh |
+p: p | zq [F#4 A4]q' zq [F#4 A4]q' | zq [E4 G4]q' zq G4q' | zq [F#4 A4]q' zq A4q' | zq [D4 B4]q' zq [E4 G4]q' | zq [F#4 A4]q' zq A4q' | zq [E4 G4]q' zq [E4 G4]q' |
+p: mf | ( A2s D3s F#3s A3s D4s F#4s A4s D5s F#5s A5s D6s F#6s ) zq | p zq [F#4 D5]e' ze zq [F#4 D5]e' ze | zq ze [E4 A4]e' zq C#5e' E5e' | zq [F#4 A4]e' ze zq F#5e' ze | zq [F#4 C#5]e' ze zh | ( G4q B4q D5q' ) zq | ( G4q Bb4q ) zh |
+p: p | ze D4e' F4q' ze [D4 F4]e' zq | zq [C4 F4]e' ze zh | ze D4e' G4q' ze [D4 G4]e' zq | zq [E4 G4]e' ze ( Bb5e G5e E5q' ) | ze C4e' F4q' zh | zq [C4 F4]e' ze zq [D4 F4]q' | ze D4e' G4q' zh | zq [Bb3 Eb4]e' ze zh | ze [C#4 G4]e' zq ze [C#4 G4]e' zq |
+p: mp | zq [F#4 A4]e' ze zq A4e' ze | zq G4e' ze zq D4e' ze | zq [G4 B4]e' ze zq B4e' ze | zq [E4 G4]e' ze zq G4e' ze | zq E4e' ze zq A4e' ze | zq G4e' ze zq [E4 G4]e' ze | [F#4 A4]q'> zq zh | pp zq [F#4 A4]q' zq [F#4 A4]q' | zq [F#4 A4]q' zh |
+p2: mp | D2q' zq A1q' zq | C#2q' zq A1q' zq | F#2q' zq D2q' zq | G2q' zq A2q' A1q' | D2q' zq A1q' zq | E2q' zq A1q' zq |
+p2: p | Z | zq D4q' zh | C#4q' zq zh | zq D4q' zh | C#4q' zq zh | Z | Z |
+p2: p | Bb3q' zh. | A3q' zh ze A3e' | G3q' zh. | C4q' zh. | A3q' zh ze C4e' | D4q' zh. | G3q' zh. | G3q' zh. | A3q' zh. |
+p2: p | D4q' zh A3q' | B3q' zh. | E4q' zh B3q' | C#4q' zh. | C#4q' zq B3q' zq | B3q' zq A3q' zq | D4q' zq zh | pp D2q' zq A1q' zq | D2q' zq zh |
+# heard: something stiff loses its hat in the wind, stands there bare and embarrassed, a bird sits down on it, and it laughs and dances

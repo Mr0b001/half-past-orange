@@ -1,0 +1,25 @@
+# idea: she tells everything except the last word; the bass, who washes her hair, knows it from the first bar and keeps it for himself until the towel
+# plan: 0 bassoon tells, bossa, every sentence stops before its D; the piano goes "no!"; 20 the scandal in B flat, higher and quicker; 31 she whispers over a sinking bass; 39.5 rinse: piano alone sings, warm water; 48.4 towel: the sentence once more, and the bass says the word
+# tune: in on the off-beat, three steps up to a note that will not let go, a sly slide down, and then the hole where the last word should be
+key D mixolydian
+meter 4/4
+tempo 108
+start 0.5
+hit 39.5 = 18.1
+hit 48.4 = 22.1
+chords: | D | Am7 | C | G A7sus4 | D | Bm7 | Em7 | A7sus4 | Bb | Gm7 | C7 | F | Bbmaj7 | Em7b5 A7 | Dm | Dm/C | G/B Gm/Bb | D/A | G/B | C G/B | Gm/Bb A7 | D | Am7 C | G A7 | D |
+r: mf | ze ( A3e D4e E4e F#4q. E4e | C4e A3q. G3q' ) zq | ze ( G3e C4e D4e E4q. D4e | B3e G3q. E3q' ) zq | ze ( A3e D4e E4e F#4q. A3e | D4e C#4e B3q F#3q' ) zq | ze ( G3e B3e D4e G4q. F#4e | E4e D4q. E4q' ) zq |
+r: mf | ze ( D4e F4e D4e G4q. F4e | D4e Bb3e' ) ze ( A3e Bb3e D4e F4e' ) ze | ze ( E4e G4e E4e Bb3q. C4e | A3e' ) F3e' ze ( C4e A3e' ) F3e' zq | ze ( F3e Bb3e D4e F4q. D4e | E4e D4q. C#4q' ) zq |
+r: p | ze ( F3e A3e C4e D4q. A3e | F3e' ) ze ze ( A3e C4q. A3e | B3q. G3e Bb3q. G3e | F#3h ) zh | Z | zh ze ( D3e E3e G3e | G3q. D3e E3q' ) zq |
+r: mf | ze ( A3e D4e E4e F#4q. E4e | C4e A3q. G3q' ) zq | ze ( B3e G3e B3e C#4q. E4e' ) | Z |
+p: p | zq [F#4 A4]e' ze zq [F#4 A4]e' ze | zh zq ze [G4 C5]e' | zq [E4 G4]e' ze zq [E4 G4]e' ze | zh zq ze [G4 D5]e' | [F#4 A4]q' zq zq [F#4 A4]e' ze | zh zq ( D5e C#5e | B4q' ) zq zq [G4 B4]e' ze | zh ze D5e' E5e' G5e' |
+p: p | [D4 F4]e' zq [D4 F4]e' zh | zh zq ze [F4 Bb4]e' | [E4 Bb4]e' zq [E4 Bb4]e' zh | zh zq C5e' F5e' | mp A5q' zq zq ze [F4 A4]e' | [G4 Bb4]q' zq [G4 C#5]q' ( A4e C#5e ) |
+p: p | [F4 D5]q' zh. | zq [F4 A4]e' ze zh | zq [D4 G4]e' ze zq [D4 G4]e' ze | mf zq ( F#4e A4e D5q. E5e | D5q. B4e G4q D5q | E5e F#5e G5q. F#5e D5q | Bb4q. D5e C#5q ) ze A4e |
+p: p | [F#4 A4]e' zq [F#4 A4]e' zh | zq ze [G4 C5]e' zq [G4 C5]q' | [G4 B4]q' zq [G4 C#5]q' zq | zq ze A4e' [F#4 A4 D5]q' zq |
+p2: p | ze D4e' zh. | zq [E3 C4]e' ze zh | ze E4e' zh. | zq [D3 B3]e' ze [G3 D4]q' zq | zh A3e' ze zq | zq [D3 A3]e' ze zh | zh B3e' ze zq | zq [D3 G3]e' ze zh |
+p2: p | zq ze Bb3e' zh | zq [D3 F3]e' ze zh | zq ze G3e' zh | zq [C3 A3]e' ze zh | zq [F3 A3]e' ze zh | zq [Bb3 D4]e' ze zq [G3 C#4]e' ze |
+p2: p | zq [A3 D4]q' zh | Z2 | A2e F#3e A3e D4e A3e F#3e D3e F#3e | B2e G3e B3e D4e B3e G3e D3q | C3e G3e C4e E4e B2e G3e D4q | Bb2e G3e Bb3e D4e A2e G3e C#4q |
+p2: p | zq ze D4e' zh | zq [E3 C4]e' ze zh | zq [D3 B3]e' ze zq [G3 C#4]e' ze | Z |
+b: mp | D2q. A2e A2q zq | A1q. E2e A2q D3e' ze | C2q. G2e G2q. C2e | G1q. D2e A1q D3e' ze | D2q. A2e A2q zq | B1q. F#2e B2q A2e F#2e | E2q. B2e B2q. E2e | A1q. E2e A2q D3e' ze |
+b: mp | Bb1q. F2e Bb2q zq | G1q. D2e G2q. Bb2e | C2q. G2e C3q. G2e | F2q. C2e F1q A1q | Bb1q. F2e A2q zq | E2q. Bb1e A1q C#2q | D2q. A2e F2q zq | C2q. A2e F2q zq |
+b: mp | B1q. G2e Bb1q. G2e | A1h zh | B1h zh | C2h B1h | Bb1h A1h | D2q. A2e A2q. D2e | A1q. E2e C2q. G2e | G1q. D2e A1q C#2q | D3q'> zq D2q'> zq |

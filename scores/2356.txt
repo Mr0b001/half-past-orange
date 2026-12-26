@@ -1,0 +1,18 @@
+# idea: the orange went up in five notes like a small sun; under the earth the same five notes go down, and only then is the tune at home
+# plan: 0 four notes of the sun, the fifth is missing; 5.5 cello talks to the pot over a milonga on tiptoe; 25.5 two pats; 28 water: D major, piano sings, drops that slowly find a rhythm; 40 the bass digs upwards by half steps; 46 B flat major: five notes down in the cello, five up in the piano; the tune in major; top and bottom
+# tune: two quick notes and a long one leaning over the third beat, a sigh in three steps; the next bar lets go
+key Bb minor
+meter 4/4
+tempo 86
+start 0.5
+hit 46.0 = 17.1
+chords: | Bbm | Bbm | Bbm | Gb | Ebm | F7 | Bbm | Gb | F7 | Bbm | D | Bm | Gm6 | D/A | Eb7 | F7 | Bb | Bb Ebm6 | Bb/F F7 | Bb |
+s: mf | Z | zh zq p ( Bb2e C3e | mf F3e Bb3e Db4q. C4e Bb3e Ab3e | Gb3q. Bb3e F3h ) | ( Gb3e Bb3e Eb4q. Db4e C4e Bb3e | A3q. C4e F3h ) | ( F3e Db4e F4q. Eb4e Db4e C4e | Bb3q. Db4e Gb3h ) | ( Eb4q. Db4e C4q A3q | Bb3h ) zh |
+s: p | zh ( F#3q A3q | D4q. B3e F#3h ) | zq ( Bb3q. A3e G3q | F#3h. ) zq | mp ( G3e Bb3e Eb4q. Db4e Bb3e G3e | cresc A3e C4e F4q. Eb4e C4e A3e ) |
+s: f | ( Bb3q G3q F3q D3q | Bb2h ) ( Eb3q Gb3q | mf F3e Bb3e D4q. C4e A3e C4e | Bb3h. ) zq |
+p: p | ( Bb4q Db5q F5q Gb5q ) | zq [F4 Db5]q' zh | ze [Db4 F4]e' zq ze [Db4 F4]e' zq | zq [Db4 Gb4]q' zq ( Bb4e Db5e ) | ze [Bb3 Gb4]e' zq ze [Bb3 Gb4]e' zq | zq [A3 Eb4]q' zq ( A4e C5e ) | ze [Db4 F4]e' zq ze [F4 Bb4]e' zq | zq [Db4 Gb4]q' zq ( Db5e F5e ) | ze [Eb4 A4]e' zq [Eb4 A4]q' zq | zh mp [Db4 F4]q' [Db4 F4]q' |
+p: mf | ( A4e D5e F#5q. E5e D5e C#5e | B4q. D5e A4h ) | ( Bb4e D5e G5q. F#5e E5e D5e | A5q. F#5e D5h ) | p ze Db5e' zq Bb4e' Db5e' zq | ze Eb5e' C5e' zq Eb5e' A4e' C5e' |
+p: mf | ( D4e F4e Bb4q. D5e F5e G5e | A5e Bb5q. ) ( Bb4e Gb4e C5q ) | p ze [F4 Bb4]e' zq [Eb4 A4]q' zq | [D4 F4]q zq [D4 F4 Bb4]q' zq |
+p2: p | [Bb2 F3]h. zq | Bb1q. F2e Bb2q F2q | Bb1q. F2e Bb2q F2q | Gb1h Db2q Gb2q | Eb2q. Bb2e Gb2q Bb1q | F2q zq A1q C2q | Bb1q. F2e Db3q F2q | Gb1h. Db2q | F1q. C2e F2q A2q | Bb1q. F2e [Bb1 Bb2]q' [Bb1 Bb2]q' |
+p2: p | D2e A2e D3e F#3e A2h | B1e F#2e B2e D3e F#2h | Bb1e G2e Bb2e E3e G2h | A1e F#2e A2e D3e A2h | Eb2q. Bb2e G3q E2q | cresc F2q. C3e A3q A1q |
+p2: mf | Bb1q. F2e D3q F2q | Bb1h Gb2q Eb2q | F2q. D3e F1q C2q | Bb1h Bb1q' zq |

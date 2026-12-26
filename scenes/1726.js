@@ -1,0 +1,36 @@
+export default {
+  uk: 'Його тінь доїхала трамваєм',
+  en: 'His shadow took the tram and got there first',
+  draw(g, t, k) { // jogger, tired shadow
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, Y = 250, v = 300, sh = k.mix(mid, deep, .42);
+    // an arm swings round its shoulder S (length R) and is straight where the elbow changes sides
+    const sw = (S, R, a, b, u) => { const po = p => [k.atan2(S[1] - p[1], p[0] - S[0]), k.hypot(p[0] - S[0], p[1] - S[1])], [p, r] = po(a), [q0, s] = po(b), q = q0 - k.TAU * k.floor((q0 - p) / k.TAU + .5), h = k.lerp(p, q, u), m = k.PI, f = x => k.abs(((x % m) + m) % m - m / 2), w = k.E.soft(k.clamp(1 - (m / 2 - f(h - .838)) / .4)), z = k.lerp(k.lerp(r, s, u), R * 1.03, w); return [S[0] + z * k.cos(h), S[1] - z * k.sin(h)]; };
+    const d = k.spline(t, [[0, 0], [14, 14 * v], [40, 38 * v], [50, 47.4 * v], [53, 49.2 * v], [55, 49.6 * v], [60, 49.6 * v]]), end = 49.6 * v;
+    k.bg(k.mix(bg2, pale, .45), bg2); k.circle(-560, -300, 70, pale); k.glow(-560, -300, 600, glow, .9); const strip = (p, w, f) => { const o = d * p; for (let i = k.floor((k.L + o - 600) / w); i <= k.floor((k.R + o + 100) / w); i++) f(i * w - o, i); };
+    // seaside promenade: sea, masts, palms, balustrade
+    k.box(k.L, -40, k.W, 200, k.mix(pop, bg2, .45)); k.range(22, i => k.box(k.L + ((k.rand(i) * k.W + t * 9 - d * .02) % k.W + k.W) % k.W, -30 + 90 * k.rand(i + 30), 90, 4, k.a(pale, .6), 2)); k.range(16, i => { const w = 50 + 110 * k.rand(i + 7); k.box(-560 - w / 2 + 16 * k.osc(t, 2.4, i * .23), -34 + i * 11, w, 5, k.a(pale, .7), 3); }); strip(.05, 420, (x, i) => { const y = -34 + 40 * k.rand(i), b = 4 * k.osc(t, 3, i * .3); k.poly([[x - 40, y + b], [x + 46, y + b], [x + 30, y + 20 + b], [x - 28, y + 20 + b]], i % 2 ? '#C8504F' : deep); k.poly([[x, y - 6 + b], [x, y - 110 + b], [x + 52, y - 8 + b]], pale); });
+    strip(.42, 760, (x, i) => { const s = 12 * k.osc(t, 5, i * .3); k.tube([[x, 170], [x + 16, -80], [x + 50 + s, -300]], [40, 30, 22], k.mix(mid, deep, .2)); k.range(8, j => { const a = -2.9 + j * .38, L = 170; k.tube([[x + 50 + s, -300], [x + 50 + s + k.cos(a) * L * .6, -320 + k.sin(a) * L * .55], [x + 50 + s + k.cos(a) * L, -270 + k.sin(a) * L * .4 + 10 * k.osc(t, 2, j * .2)]], [10, 32, 4], k.mix('#7E8F4A', mid, .1 + .1 * (j % 3))); }); });
+    k.box(k.L, 40, k.W, 20, k.mix(soft, pale, .3)); strip(1, 74, x => k.blob([[x - 11, 60], [x - 17, 90], [x - 8, 130], [x - 14, 152], [x + 14, 152], [x + 8, 130], [x + 17, 90], [x + 11, 60]], k.mix(soft, mid, .12))); k.box(k.L, 150, k.W, 24, k.mix(soft, mid, .2)); k.box(k.L, 172, k.W, k.B, k.mix(bg, bg2, .3)); g.fillStyle = k.speck(k.a(mid, .4), .1); g.fillRect(k.L, 172, k.W, k.B); strip(1, 320, x => k.line([[x, 176], [x - 260, k.B]], k.a(mid, .3), 5));
+    // rails in the foreground carry the shadow of a tram that has no tram
+    k.box(k.L, 392, k.W, 12, k.mix(mid, deep, .4)); k.box(k.L, 452, k.W, 14, k.mix(mid, deep, .45));
+    const S = (c, a, f) => k.layer(q => { f(q); q.setTransform(1, 0, 0, 1, 0, 0); q.globalCompositeOperation = 'source-in'; q.fillStyle = c; q.fillRect(0, 0, q.canvas.width, q.canvas.height); }, { alpha: a }), gs = (q, y, sx, sy, f) => { q.save(); q.transform(1, 0, -sx, -sy, y * sx, y + y * sy); f(); q.restore(); };
+    const px = k.keys(t, [[0, -120], [50, -120], [55, 60]]), stop = k.seg(t, 53.6, 54.8), tired = k.seg(t, 9, 16), look = { skin: '#E0A57F', hair: '#8A4B2A', style: 'curly', beard: 1, top: 'tee', topC: '#C8504F', bot: 'shorts', botC: '#33405E', shoe: pale, bulk: 1.12 };
+    // shadow x relative to runner: attached until 17, then lags, sits on a bench at 21, rides 27..44
+    const dAt = x => k.spline(x, [[0, 0], [14, 14 * v], [40, 38 * v], [50, 47.4 * v], [53, 49.2 * v], [55, 49.6 * v], [60, 49.6 * v]]), u17 = k.clamp((t - 17) / 3), own = t < 17 ? d : dAt(17) + 415 * (1 - (1 - u17) ** 2), lag = own - d, still = u17 > .86, sitS = k.seg(t, 19.7, 20.7), bnX = -120 + dAt(17) + 415 - 40 - d;
+    const tramX = t < 45 ? k.keys(t, [[27, k.L - 1500], [34, -560], [38, -300], [44, k.R + 200, 'in2']]) : 0, back = k.seg(t, 45, 45.01), wx = end + 250 - d, join = k.seg(t, 55.4, 57);
+    S(sh, .6, q => {
+      if (t < 26) gs(q, Y, .95, .5, () => { k.person(px + lag, Y, 400, { look, amb: 0, pose: 'run', to: 'stand', u: k.seg(u17, .5, .95), dist: own * .85, lean: .5 * tired * (1 - .6 * sitS), tilt: .4 * tired, hip: [-.1 * sitS, .2 * sitS], feet: sitS > 0 ? [[.035 + .135 * sitS, 0], [-.035 + .135 * sitS, 0]] : undefined, hands: [[.12, -.32 - .06 * sitS], [.06, -.3 - .06 * sitS]], reach: k.seg(tired, .3, .7) }); k.box(bnX - 90, Y - 112, 180, 16, '#000', 4); k.box(bnX - 80, Y - 100, 12, 100, '#000'); k.box(bnX + 66, Y - 100, 12, 100, '#000'); });
+      if (t >= 27 && t < 45) { k.box(tramX, 306, 820, 210, '#000', 26); k.line([[tramX + 420, 512], [tramX + 470, 560], [tramX + 400, 580]], '#000', 8, { smooth: false }); for (const x of [110, 220, 600, 710]) k.circle(tramX + x, 306, 30, '#000'); }
+      if (t >= 45) { const X = k.lerp(wx, px, join), up = k.pulse(t, 50, 55, .6), fit = k.seg(t, 56.7, 57.3), far = sw([0, -.743], .335, [.18, -.5], [.17 + .04 * k.osc(t, .8), -1.02], up); gs(q, Y, .95, .5, () => k.person(X, Y, 400, { look, amb: 0, pose: 'stand', to: 'walk', u: k.pulse(t, 55.3, 57.1, .35), dist: wx - X, face: k.turn(t, [[56.8, 1]], -1, .5), hands: [k.lerp([.07, -.42], [.12, -.42], fit), k.lerp(far, [.16, -.6], fit)] })); }
+
+    });
+    if (t >= 27 && t < 45) { k.range(5, i => { const x = tramX + 70 + i * 150; k.box(x, 392, 108, 82, k.a(bg2, .75), 8); }); k.layer(() => { [1, 3].forEach(i => { k.circle(tramX + 124 + i * 150, 440, 20, sh); k.box(tramX + 100 + i * 150, 392, 48, 40, sh, 12); }); const w = k.keys(t, [[34, 0], [36, 1]]), x = tramX + 424; k.circle(x, 442, 21, sh); k.circle(x - 14, 436, 12, sh); k.box(x - 26, 392, 52, 40, sh, 12); k.tube([[x + 18, 400], [x + 40, 430], [x + 36 + 9 * k.sin(t * 7), 462]], [12, 10, 8], sh); }, { alpha: .75 }); }
+
+    if (t < 26) { k.box(bnX - 90, Y - 112, 180, 16, '#B5583E', 4); k.box(bnX - 90, Y - 100, 180, 5, k.a(deep, .4)); for (const x of [-80, 66]) k.box(bnX + x, Y - 98, 12, 98, k.mix(mid, deep, .5), 3); }
+    const p = k.person(px, Y, 400, { look, amb: 0, pose: 'run', to: 'stand', u: stop, dist: d * .85, mouth: t < 40 ? k.lerp(.8, .1, k.seg(t, 23.5, 24.1)) : [.1, 'o', k.seg(t, 52.9, 53.1)], tilt: k.pulse(t, 23, 27, .6) * .5 + .3 * k.pulse(t, 29, 33, .6), brow: k.pulse(t, 23, 34, .6) * .8, wind: .8 * (1 - stop), hands: [[.12, -.42], [.16, -.6]], reach: stop });
+    if (stop < 1) k.range(3, i => { const u = k.loop(t, .8, i / 3); k.circle(px - 40 - 120 * u, Y - 6 - 30 * u, 6 + 12 * u, k.a(soft, .7 * (1 - u) * (1 - stop))); });
+    // finish: a chalk line and grandma with a bottle of water
+    const fx = end + 130 - d; if (fx < k.R + 300) { const gm = k.tall ? 200 : 260, fy = (k.B - 170) / 304; k.poly([[fx, 176], [fx + 26, 176], [fx + 26 - 206 * fy, 176 + 304 * fy], [fx - 220 * fy, 176 + 304 * fy]], pale); k.person(fx + gm, Y - 20, 330, { look: { skin: '#F0C3A3', hair: '#EDE7DC', style: 'bun', glasses: 1, top: 'dress', topC: '#7B4A5C', legs: '#E0A57F' }, face: -1, amb: 0, hands: [[.2, -.6], undefined], mouth: .9 }); k.box(fx + gm - 76, Y - 262, 20, 50, k.a(pop, .8), 6); }
+    k.vignette(mid, .3);
+  },
+};

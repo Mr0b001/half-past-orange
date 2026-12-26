@@ -1,0 +1,24 @@
+# idea: two neighbours have played mirror for twenty years: whatever the flute lifts, the bassoon lowers by the same step; then one of them forgets, and for the first time they sing the same tune in the same direction
+# plan: 0 two chords, the door; 2 gavotte in E minor, exact mirror; 19.5 the bird sits down between them: C major, the piano sings in the tenor, the two only nod; 33.5 the slip, a hole; 36 G major, bassoon first, then both in tenths, biscuits; 48 the mirror once more, only for fun; 52 one wrong note, then the right one
+# tune: two upbeat steps, a dotted long note on one, a turn, two hops; the bassoon has it upside down
+key E minor
+meter 4/4
+tempo 102
+start 0.5
+hit 33.5 = 15.1
+ped beat
+chords: | Em F Em Em | Em | B7 | Em | D7/F# | Em/G | B7 | Em | C | G7/B | C7/Bb | F/A | Fm/Ab | B7 | N | G | D/F# | Em | A7 D7 | G | B7/F# | Em | F Fm6 B7 B7 | Em |
+f: mf | zh B4q' E5q' | ( G5q. F#5e ) E5q' B4q' | ( F#5q. G5e ) A5q' F#5q' | ( G5e A5e ) B5q' zq E5q' | ( A5q. G5e ) F#5q' D5q' | ( E5e F#5e ) G5q' zq E5q' | F#5q' A5q' ( F#5e E5e D#5e F#5e ) | E5q'> zq zh |
+r: mf | zh E4q' B3q' | ( G3q. A3e ) B3q' E4q' | ( A3q. G3e ) F#3q' A3q' | ( G3e F#3e ) E3q' zq B3q' | ( F#3q. G3e ) A3q' C4q' | ( B3e A3e ) G3q' zq B3q' | A3q' F#3q' ( A3e B3e C4e A3e ) | B3q'> zq zh |
+p: p | [G3 B3 E4]q'> [A3 C4 F4]q'> zh | zq [E4 G4]q' zq [E4 G4]q' | zq [D#4 A4]q' [D#4 A4]q' zq | zq [E4 G4]q' [E4 B4]e' [E4 G4]e' zq | zq [D4 A4]q' zq [D4 F#4]q' | zq [D4 G4]q' [E4 G4]e' [E4 B4]e' zq | zq [D#4 A4]q' zq [D#4 A4]q' | zq [E4 G4]q' mp ( E4e F4e G4e B4e ) |
+p2: mp | E2q'> F2q'> zh | E2q' zq B2q' zq | D#3q' zq B2q' zq | E3q' zq B2q' G2q' | F#2q' zq D3q' zq | G2q' zq B2q' E2q' | B2q' zq F#2q' B1q' | E2q' zq ( E3q D3q ) |
+# the bird between the balconies
+f: p | Z | zh ze G5e' F5e' ze | Z | zq. C6e' A5q' zq | Z | zh ze pp F#5e' D#5e' ze |
+r: p | Z | zh ze G3e' B3e' ze | Z | zq. F3e' A3q' zq | Z | zh ze pp A2e' B2e' ze |
+p: mp | ( C5q. B4e G4q E4q ) | ( F4e G4e A4q D5h ) | ( C5q. Bb4e G4q E4q ) | ( F4e G4e A4q C5h ) | ( Ab4q. G4e F4q D5q ) | dim ( C5q B4e A4e F#4q ) zq |
+p2: p | C3e G3e E3q ze G3e E3q | B2e G3e D3q ze G3e F3q | Bb2e G3e E3q ze G3e C3q | A2e F3e C3q ze F3e A3q | Ab2e F3e C3q ze F3e D3q | B2q ( A2e F#2e ) B1q' zq |
+# the slip
+f: mf | B4q' E5q'> zh | Z | zh zq ( D5e C5e ) | ( B4e E5e G5q. F#5e ) E5q' | ( C#5e E5e ) A5q ( F#5q. A5e ) | ( G5q. F#5e E5e D5e ) B4q' | zq ( B4e D#5e ) F#5q. A5e | mp ( G5q. F#5e ) E5q' B4q' | ( C5e D5e ) C5q' zq D#5q' | p F5e'>* zq E5e' zh |
+r: mf | B3q' F4q'>* zh | mf ( D3e G3e B3q. A3e ) G3q' | ( D3e F#3e A3q. G3e ) F#3q' | ( G3e C4e B3q. A3e ) G3q' | ( A3e C#4e ) E4q ( C4q. F#3e ) | ( B3q. A3e G3e F#3e ) G3q' | zq ( D#3e F#3e ) A3q. C4e | mp ( G3q. A3e ) B3q' E4q' | ( A3e G3e ) Ab3q' zq A3q' | p F3e'>* zq E3e' zh |
+p: p | Z | zq [B3 D4 G4]q' zq [B3 D4]q' | ze [A3 D4]e' zq [D4 A4]q' zq | zq [G4 B4]q' ze [G4 B4]e' zq | zq [G4 C#5]q' zq [F#4 C5]q' | ze [D4 G4]e' [D4 G4]q' zh | [B3 D#4]q' zq zq [D#4 A4]q' | zq [E4 G4]q' zq [E4 G4]q' | [C4 F4]q' [C4 F4]q' zq [D#4 A4]q' | zq. [G4 B4]e' zh |
+p2: mp | Z | G2q D3q' B2q' D3q' | F#2q D3q' A2q' D3q' | E2q B2q' G2q' B2q' | A2q E3q' D3q' C3q' | B2q' G2q' D3q' G2q' | F#2q' B2q' D#3q' B2q' | E2q' zq B2q' zq | F2q' Ab2q' B2q' B1q' | zq. E2e' E1q' zq |

@@ -1,0 +1,25 @@
+# idea: the knee groans two notes, a half step down, and always after the sentence; the barometer turns its needle in the same hole; on the day both say it on the same beat the groan turns out to be the most beautiful bar of the waltz
+# plan: 0 a waltz that puts its weight on two; 2 the knee, bassoon; 3.3 accordion, A minor, the bass goes down the stairs in half steps; 14.5 second sentence, braver; 27 the needle trembles alone; 28.6 both at once; 31.4 he rubs it: F major, accordion and bassoon in tenths, piano in waves; 42.6 the waltz again, the groan now inside it, in time; 52 A major, and the knee has the last word
+# tune: short, looong; short, looonger; a dotted step back down, and a hole where the knee says: ow-ow
+key A minor
+meter 3/4
+tempo 128
+start 0.5
+hit 28.6 = 21.1
+chords: | Am | Am | Am | E7/G# | Am/G | D7/F# | Fmaj7 | Dm6 | E7 | E7 | C | G/B | Bb | A7 | Dm | B7/D# | Am/E | E7 | F | N | F E7 | C | F | C7/E | Bb/D | Dm | F | Bbm6 | C7 | E7 | Am | E7/G# | Am/G | D7/F# | Fmaj7 | Dm6/F | E7 | A | A | A |
+a: mp | Z2 | A4q ( C5h | B4q ) ( E5h | D5q. ) ( C5e A4q | F#4q. ) ze zq | A4q ( C5h | B4q ) ( F5h | E5q. ) ( D5e B4q | G#4q. ) ze zq |
+a: mf | C5q ( E5h | D5q ) ( G5h | F5q. ) ( E5e D5q | C#5q. ) ze zq | cresc D5q ( F5h | D#5q ) ( A5h | mf A5q. ) ( E5e C5q | dim B4h G#4q | p A4h. ) | Z |
+a: f | ( F5q> E5h | mp F5q E5h ) | p ( A4q C5h | Bb4q E5h | D5q. C5e A4q | F4h ) zq | ( A4q cresc C5h | mp Bb4q F5h | dim E5q. D5e Bb4q | G#4h. ) |
+a: mp | A4q ( C5h | B4q ) ( E5h | D5q. ) ( C5e A4q | F#4q. A4e C5q ) | cresc E5q ( A5h | mf F5q. ) ( D5e B4q ) | dim ( F5q E5h | p C#5h. ) | Z | Z |
+r: mp | Z | zq ( F3q E3q' ) | Z3 | zq ( Eb3q D3q' ) | Z3 | mf zq ( F3q E3q' ) |
+r: p | zq ( G2q C3q | D3h ) zq | ( F3h D3q ) | mf zq ( Bb3q A3q' ) | mp ( A3h F3q | F#3h B2q | C3h E3q | dim D3h B2q | C3h. ) | Z |
+r: f | ( F3q> E3h | mp F3q E3h ) | p ( F3q A3h | G3q C4h | Bb3q. A3e F3q | D3h ) zq | ( F3q cresc A3h | mp G3q Db4h | dim C4q. Bb3e G3q | E3h. ) |
+r: p | zq ( F3q E3q | D3h ) zq | zq ( F3q E3q ) | mp ( Eb3q D3h ) | cresc ( C3q F3h | mf A3h F3q ) | dim ( F3q E3h | p A2h ) zq | pp zq ( F3q E3q_ | E3h. ) |
+p: p | zq [C4 E4]q' zq | zq [C4 E4]q' zq | zq [C4 E4]q' zq | zq [B3 D4]q' ze E4e' | zq [C4 E4]q' zq | zq [A3 C4]q' ( D6e C6e ) | zq [A3 C4]q' zq | zq [A3 D4]q' ze D4e' | zq [G#3 D4]q' zq | zq ( C6e3 D6e3 C6e3 B5q' ) |
+p: p | zq [E4 G4]q' ze [E4 G4]e' | zq [D4 G4]q' zq | zq [D4 F4]q' ze [D4 F4]e' | zq ( Bb5e3 C6e3 Bb5e3 A5q' ) | zq [F4 A4]q' zq | zq [F#4 A4]q' ze [F#4 A4]e' | zq [C4 E4]q' zq | zq [B3 D4]q' zq | zq [A3 C4]h | pp ( C6e3 D6e3 C6e3 B5q' ) zq |
+p: mf | ( [F4 A4 C5]q> [E4 G#4 D5]h ) | p ( [C4 F4]q [C4 E4 G4]h ) | Z | pp zh ( G5e E5e ) | Z | zq ( A5e F5e D5e A4e ) | Z | zh ( Db6e Bb5e | G5q ) zh | zq ( B5e3 C6e3 B5e3 A#5q' ) |
+p: p | zq [C4 E4]q' zq | zq [B3 D4]q' ( E6e D6e ) | zq [C4 E4]q' zq | zq [C4 F#4]q' ze [C4 F#4]e' | mp zq [C4 E4]q' [C4 E4]q' | zq [B3 F4]q' zq | p ( [A3 C4]q [G#3 D4]h ) | pp ze ( A3e C#4e E4e A4q ) | Z | ~[A3 C#4 E4 A4]h. |
+p2: p | A2q' zh | A2q' zh | A2q' zh | G#2q' zh | G2q' zh | F#2q' zh | F2q' zh | D2q' zq F2q' | E2q' zq B2q' | E2q' zh |
+p2: p | C2q' zq G2q' | B1q' zq G2q' | Bb1q' zq F2q' | A1q' zh | D2q' zq A2q' | D#2q' zq B2q' | E2q' zq A2q' | E2q' zh | F2h. | Z |
+p2: mf | ( F2q> E2h ) | p ( [F2 C3]q [C2 G2]h ) | pp F2e C3e F3e C3e A2e C3e | E2e C3e G3e C3e E2e G2e | D2e Bb2e F3e Bb2e D2e F2e | D2e A2e D3q zq | F2e C3e F3e C3e A2e F2e | Bb1e F2e Db3e F2e G2e Bb2e | C2e G2e E3e G2e C2q | [E2 B2]h. |
+p2: p | A2q' zq E2q' | G#2q' zh | G2q' zq E2q' | F#2q' zq D2q' | mp F2q' zq C3q' | F2q' zq D2q' | p E2h. | pp A1q ( E2h ) | Z | [A1 E2]h. |

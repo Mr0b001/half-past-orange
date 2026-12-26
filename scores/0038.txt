@@ -1,0 +1,27 @@
+# idea: a hymn of good behaviour, sung by somebody whose tail swings; the hymn and the swagger have the same notes, and the green light only takes off its Sunday clothes
+# plan: 0 flute low and pious, D minor; after each line the tail (piano) wags in swing; 20 the taxi drives through the red with the forbidden dance in the bass; 25.5 she holds one long, offended note; 33 green: D major, the hymn struts; 46 she looks back, pious again for two bars; 54.5 the tail
+# tune: long, then a dotted step up a third and sinking down the ladder of a church; later the same with the accents behind the beat
+key D minor
+transpose 1
+meter 4/4
+tempo 88.6
+swing .64
+start 0.5
+hit 33.0 = 13.1
+chords: | Dm | Gm/D Dm | Gm6 | A7 | Dm | F/C | Bb | A7 | Eb7 | Ab7 | A7sus4 | A7 | D | B7 | E7 | A7 | D/F# B7 | Em7 A7 | Bbmaj7 | A7 | D |
+f: mp | ( D5h F5q. E5e | D5q Bb4q A4h ) | ( Bb4q. A4e G4q D5q | C#5h. ) zq | ( D5h F5q. G5e | A5q F5q C5h ) | ( D5q. C5e Bb4q F5q | E5h ) zh |
+f: mf | zh ze ( Db5e Bb4q' ) | zh ze ( Gb5e Eb5q' ) | pp ( D5w_ | cresc D5h C#5q ) mf ze A4e' |
+f: mf | D5q' ze F#5e_ F#5e E5e D5q' | D#5q' ze B4e_ B4e A4e F#4e A4e | ( B4q. D5e ) G#4e' B4e' D5e' E5e' | C#5q' ze G5e_ G5e E5e C#5e A4e | cresc D5q' ze F#5e_ F#5e A5e B5q'> | ( G5q. E5e ) C#5e' E5e' A4q' |
+f: p | ( D5h F5q. E5e | D5q C#5q A4h ) | zq ze pp A4e' D5q zq |
+p: p | [F4 A4]h zh | [D4 G4]h [D4 F4]q zq | [E4 G4]h zh | [G3 E4]q ze ( Bb4e A4e Ab4e ) G4e' E4e' | [F4 A4]h zh | [F4 A4]h ze ( Ab4e G4e F4e ) | [F4 Bb4]h zh | [G4 C#5]q ze ( Bb4e A4e Ab4e ) G4e' ze |
+p: mf | Bb4q' ze G4e_ G4e F4e Eb4q' | C5q' ze Ab4e_ Ab4e Gb4e Eb4q' | pp [D4 E4 G4]q zq zh | zh zq [C#4 G4]e' ze |
+p: mp | zq [F#4 A4]e' ze zq [F#4 A4]e' ze | zq [A4 D#5]e' ze zq [A4 D#5]e' ze | zq [G#4 D5]e' ze zq [G#4 D5]e' ze | zq [G4 C#5]e' ze ze ( Bb4e A4e Ab4e ) | zq [F#4 A4]e' ze zq [D#4 A4]e' ze | zq [G4 B4]e' ze [G4 C#5]e' ze zq |
+p: p | [F4 A4]h zh | [E4 G4]h zh | pp ze ( Bb4e A4e Ab4e ) [F#4 A4]h |
+p2: pp | D3w | D3w | G2h Bb2h | A2h zh | D3w | C3w | Bb2h F2h | A2h zh |
+p2: p | [Eb3 Db4]q' ze [Eb3 Db4]e' zh | [Ab2 Gb3]q' ze [Ab2 Gb3]e' zh | pp A2h zh | Z |
+p2: p | D3q' [A3 D4]e' ze A2q' [A3 D4]e' ze | B2q' [A3 D#4]e' ze F#2q' [A3 D#4]e' ze | E3q' [G#3 D4]e' ze B2q' [G#3 D4]e' ze | A2q' [G3 C#4]e' ze E3q' zq | F#2q' [A3 D4]e' ze B2q' [A3 D#4]e' ze | E2q' [B3 D4]e' ze A2q' zq |
+p2: pp | Bb2w | A2h. zq | zh [D2 A2]h |
+b: p | D2q' zq A1q' zq | Bb1q' zq D2q' zq | G1q' zq Bb1q' zq | A1q' zq zh | D2q' zq A1q' zq | C2q' zq A1q' zq | Bb1q' zq F1q' zq | A1q' zq mf ( A1e C2e D2e E2e ) |
+b: mf | Eb2q G2q Bb2q Db3e Bb2e | Ab2q Gb2q Eb2q C2e Ab1e | dim A1q' zq zh | pp A1q' zq zq A1e' ze |
+b: mf | D2q F#2q A2q F#2q | B1q D#2q F#2q A2q | G#2q E2q B1q D2q | C#2q E2q A1q C#2e A1e | F#1q A1q B1q D#2q | E2q G2q A2q A1q |
+b: p | Bb1q' zq F2q' zq | A1q' zq zh | pp zh D2q' zq |

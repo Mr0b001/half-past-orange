@@ -1,0 +1,22 @@
+# idea: the office march and the sea have the same five notes; at the office every note is stamped, at sea nobody knows where a bar begins
+# plan: 0 piano march in dry chords, bassoon walks to work; 9 a draught through the keyhole: flute with two notes of the sea; 17 the key turns, the march loses its left foot; 25 the sea: F major, the piano rolls, flute sings the march four times as slow; 44 bassoon walks in, they sing together; 52 one bar of office, far away; 54 three short notes: the crab goes to work
+# tune: a stamp on the fifth, a skip up to the root, a step back, a hop to the third and down
+key A major
+meter 4/4
+tempo 116
+start 0.4
+hit 25.0 = 13.1
+hit 44.3 = 22.2
+chords: | A | E7 | A | E7 | F#m | B7 | E7 | A | D | E7 | E7 | C7 | F | F/A | Bb | Gm7 C7 | Dm | Bbmaj7 | Gm7 | C7 | A7/C# | Dm | Bbm6/Db | F/C | C7 | A | A |
+r: mf | E3q' ( A3e G#3e ) C#4q' A3q' | ( B3e. A3s G#3e F#3e ) E3q' zq | E3q' ( A3e G#3e ) C#4q' E4q' | ( D4e. C#4s B3e G#3e ) E3q' zq | F#3q' ( A3e G#3e ) C#4q' A3q' | ( B3e. A3s F#3e D#3e ) B2q' zq | ( D3q G#3q ) B2q' E3q' | C#3q' A2q' zh | D3q' ( F#3e E3e ) A3q' F#3q' | ( G#3e. F#3s E3e D3e ) B2q' zq | E3q' zh. | ( G3h E3h |
+r: p | F3h. ) zq | Z2 | zh ( D3q E3q | F3h. ) zq | Z | ( D3q. F3e Bb3h | A3q G3q E3h ) | zh ( E3q G3q |
+r: mf | A3h_ A3q. ) F3e | ( Bb3q. Db4e F4h ) | ( E4q. D4e C4q A3q ) | ( Bb3q. G3e E3h ) | p E3q' ( A3e G#3e ) C#4q' A3q' | mf A2e' A2e' zq A2q'> zq |
+f: p | Z | zh zq ( B5q | A5h ) zh | Z | zh zq ( C#6q | B5h ) zh | Z | zq ( E5q A5h | F#5h ) zh | zh zq ( G#5q | B5h. ) zq | zh ( Bb5h |
+f: mf | C5h F5h_ | F5q. E5e A5h ) | ( F5q. D5e Bb4h ) | ( D5q. F5e E5h ) | ( A5q. G5e F5q D5q | A5h. ) zq | ( G5q. F5e D5q Bb4q | C5h E5h ) | ( C#5q. E5e A5h |
+f: mf | F5q. E5e D5q A5q ) | ( Bb5h. Db6q ) | ( C6q. Bb5e A5q F5q ) | dim ( D5q. E5e G5h ) | pp ( E5h. ) zq | Z |
+p: p | zq [C#4 E4]q' zq [C#4 E4]q' | zq [B3 D4]q' [B3 D4]q' zq | zq [C#4 E4]q' zq [C#4 E4]q' | zq [B3 D4]q' ze ( G#4e B4e D5e ) | zq [C#4 F#4]q' zq [C#4 F#4]q' | zq [A3 D#4]q' [A3 D#4]q' zq | zq [B3 D4]q' zq [B3 D4]q' | zq [C#4 E4]q' ze ( E4e A4e C#5e ) | zq [D4 F#4]q' zq [D4 F#4]q' | zq [B3 D4]q' [B3 D4]q' zq | p zq [B3 D4]q' zh | zq [Bb3 E4]q' zh |
+p: pp | ze ( A4e C5e F5e C5h ) | ze ( A4e C5e E5e C5h ) | ze ( F4e Bb4e D5e Bb4h ) | ( G4e Bb4e D5q ) ( G4e Bb4e E5q ) | ze ( F4e A4e D5e A4h ) | ze ( F4e A4e D5e Bb4h ) | ( D4e G4e Bb4e D5e Bb4h ) | ( E4e G4e Bb4q ) ( G4e C5e E5q ) | ze ( G4e A4e E5e C#5h ) |
+p: p | ze ( F4e A4e D5e A4h ) | ze ( G4e Bb4e Db5e Bb4h ) | ze ( A4e C5e F5e C5h ) | zh [E4 Bb4]h | pp zq [C#4 E4]q' zq [C#4 E4]q' | mf [C#4 E4]e' [C#4 E4]e' zq [C#4 E4 A4]q'> zq |
+p2: p | A2q' zq E2q' zq | G#2q' zq E2q' zq | A2q' zq C#3q' zq | B2q' zq E2q' zq | F#2q' zq C#2q' zq | B1q' zq F#2q' zq | E2q' zq G#2q' zq | A2q' E2q' A1q' zq | D2q' zq A2q' zq | B1q' zq E2q' zq | E2q' zh. | C2h zh |
+p2: p | F2q C3q A3h | A2q F3q C4h | Bb1q F2q D3h | G2h C2h | D2q A2q F3h | Bb1q F2q D3h | G2q D3q Bb2h | C2h Bb1h | C#2q A2q G3h |
+p2: p | D2q A2q F3h | Db2q Bb2q G3h | C2q A2q F3h | C2h zh | pp A2q' zq E2q' zq | mf A2e' A2e' zq A1q'> zq |

@@ -1,0 +1,27 @@
+# idea: a line that must not shake, in a tango that must; twice the tango knocks it off, the whole carriage whispers her tune and looks away; only when the light is red and the tango holds its breath does the line go all the way, from F sharp to F sharp
+# plan: 0 cello, sly tango, F sharp minor; 11.5 the pencil: half step by half step; 13.7 bump; 15.6 plucked whispering behind newspapers; 23 again, 25.5 bump; 27.5 D major, a longer bow, the tango steps come slower and slower; 36.6 red, nothing moves; 38.5 the line, in long notes over new chords; 48 F sharp major; 52 green, off we go
+# tune: a rest, two quick steps up, two dry taps, then a note that is a half step wrong and leans into the right one
+key F# minor
+meter 4/4
+tempo 126
+start 0.5
+hit 13.7 = 8.1
+hit 25.5 = 14.1
+hit 36.6 = 20.1
+hit 52.0 = 28.1
+ped half
+chords: | F#m | F#m | G#m7b5 | Bm | A | E7 | C#7 | N | F#m | F#m | G#m7b5 | Bm C#7 | F#7 | N | D | D/F# | Bm7 | G#7 | C#7 | F#m | F#m G | A F#7/A# | Bm7 A/C# | D A/E | C#7 | F# | F# | F#m | C#7 F#m |
+s: mf | zq ( F#3e G#3e A3q' ) C#4q' | ( B#3e* C#4e_ C#4h ) zq | zq ( G#3e A3e B3q' ) D4q' | ( C#4e* D4e_ D4h ) zq | zq ( C#4e D4e E4q' ) C#4q' | ( A#3e* B3e_ B3q ) zq G#3q' |
+s: p cresc | ( C#4e D4e D#4e E4e E#4q. ) f F#4e | G4e'>* ( F4s E4s D#4s D4s C#4e' ) zh | Z | p zh ( F#3e G#3e F#3e G#3e ) | Z | zh ( C#3e D3e E3q |
+s: p cresc | F#3e G3e G#3e A3q A#3e B3e C4e ) | f ( F4e'>* E4e F4e D4e B3q' ) zq | mp ( F#3h. A3q | D4h. C#4e B3e | A3h. F#3q | dim G#3h. B#3q | C#3h. ) zq | Z |
+s: p | ( F#3h G3q. G#3e | A3h. A#3q | B3q. B#3e C#4h | cresc D4q. D#4e E4h | mf E#4h. G#4q | dim F#4w_ | F#4h ) zh | mf zq ( F#3e G#3e A3q' ) C#4q' | ( B#3e* C#4e_ C#4q ) mp F#3h |
+v: p | Z | zh zq F#4e' G#4e' | Z | zh. A4e' B4e' | Z | zh zq E5e' D5e' | Z | Z | mp zq F#4e' G#4e' A4q' C#5q' | B#4e'* C#5e' zq zh | zq G#4e' A4e' B4q' D5q' | C#5e'* D5e' zq zh |
+v: p | Z | mf zh zq G5e' F5e' | p D5e' ze zq zh | Z | zq F#4e' A4e' D5q' zq | Z | Z | Z | Z4 | Z | p zq F#4e' G#4e' A#4q' C#5q' | zh zq B#4e'* C#5e' | mp zh zq A4e' B4e' | C5e'* C#5e' zq p zq B#4e'* C#5e' |
+p: p | [A3 C#4]q' zq [A3 C#4]q' [A3 C#4]q' | ze [A3 C#4]e' zq [A3 C#4]q' zq | [B3 D4]q' zq [B3 D4]q' [B3 D4]q' | ze [B3 F#4]e' zq [B3 F#4]q' zq | [A3 E4]q' zq [A3 E4]q' [C#4 E4]q' | ze [G#3 D4]e' zq [G#3 D4]q' [G#3 D4]q' | pp [G#3 B3]q' zq [G#3 B3]q' zq |
+p: f | [C4 F#4 G4 C5]q'> zh. | p [A3 C#4]q' zh. | zq ( C#5e B4e ) A4q' zq | [B3 D4]q' zh. | zq ( D5e C#5e ) B4q' zq | pp [A#3 E4]q' zq [A#3 E4]q' [A#3 E4]q' |
+p: f | [B3 F4 G4 B4]q'> zh. | p zq ( F#4e A4e D5q ) A4q' | zq ( F#4e A4e C#5q ) A4q' | zq ( D4e F#4e B4q ) zq | zh ( D#4e F#4e B#4q ) | zh. pp [E#4 B4]q' | ~[C#4 F#4 A4]w |
+p: pp | zq [A3 C#4]h [B3 D4]q | zq [C#4 E4]h [C#4 E4]q | zq [D4 F#4]q zq [E4 A4]q | zq [F#4 A4]q zq [E4 A4]q | zq ( G#4e B4e C#5q ) [G#4 B4]q | zq ( A#4e C#5e F#5h ) | zh pp [A#3 C#4]q' zq | mf [A3 C#4]q' zq [A3 C#4]q' [A3 C#4]q' | [G#3 E#4]q' zq p ~[A3 C#4 F#4]h |
+p2: mp | F#2q'> zq C#3q' ( E#2s F#2s ) ze | F#2q' zq A2q' G#2q' | G#2q'> zq D3q' ( A#2s B2s ) ze | B2q' zq F#2q' B1q' | A2q'> zq E3q' ( G#2s A2s ) ze | E2q' zq B2q' E2q' | p C#3q' zq C#2q' zq |
+p2: f | [C2 G2]q'> zh. | p F#2q' zq zh | F#2q' zq C#3q' zq | G#2q' zq zh | B2q' zq C#3q' zq | p F#2q' zq C#3q' ( E#2s F#2s ) ze |
+p2: f | [G1 D2]q'> zh. | p D2q. A2e F#3q zq | F#2q. C#3e A3q zq | B2q zq F#3q zq | G#2q zh. | C#2q zh. | [F#1 C#2]w |
+p2: pp | F#2h G2h | A2h A#2h | B2h C#3h | D3h E3h | C#3h C#2h | [F#2 C#3]w | F#2q' zq F#2q' zq | mf F#2q'> zq C#3q' ( E#2s F#2s ) ze | C#2q' zq p [F#1 F#2]h |

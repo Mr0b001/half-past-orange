@@ -1,0 +1,22 @@
+# idea: the last word of the sentence is always missing: three times the cello stops on the leading note, three times quick fingers snatch the letter back; in the end the box says the word, far too low
+# plan: 0 the box waits, siciliana; 2.5 first try, D minor; 11.1 snatched; 13 pizzicato argues with itself, B flat; 19.7 second try, F major, further; 24.4 snatched; 26.6 a heart is added: D flat, scribbling piano, two hearts of pizzicato; 33 third try, the longest; 39 one leading note, everybody waits; 43.4 it falls, the low D; 45.6 D major, the sentence dances; 52 may I have it back? No
+# tune: an upbeat leaps a sixth, a dotted sway, and the sentence stops one note before its end
+key D minor
+transpose -1
+meter 6/8
+tempo 84
+start 0.4
+hit 11.1 = 6.1
+hit 24.4 = 12.1
+hit 43.4 = 21.1
+chords: | Dm | Dm | Em7b5 A7 | Dm/F Gm | A7 | N | Bb | Eb | A7 | F | C7/E F7/Eb | N | Db | Gb | Db/Ab A7 | Dm/F | Gm Gm/F | Eb | E7 | A7 | N | D | G | Em7 A7 | Bbmaj7 | D |
+s: mp | zq. zq A3e | ( F4e. E4s F4e A4q F4e ) | ( E4e. D4s E4e G4q E4e ) | ( D4q A3e Bb3q D4e ) | ( E4q. C#4q ) ze | Z | Z | Z | zq. zq C4e | mf ( A4e. G4s A4e C5q A4e ) | ( G4e. F4s G4e ) ( A4e. Bb4s C5e ) | Z |
+s: p | Z | zq. ( Bb3q Db4e | F4q Eb4e ) zq A3e | mp ( F4e. E4s F4e A4q G4e ) | cresc ( D4e. C#4s D4e Bb4q A4e ) | mf ( G4q Eb4e ) ( Bb3q G3e ) | ( G#3q B3e E4q D4e ) | dim ( C#4h._ | Z | mf ( F#4e. E4s F#4e A4q F#4e ) | ( G4e. F#4s G4e B4q G4e ) | ( E4e. D4s E4e C#4e. B3s C#4e ) | ( D4q. F3q. ) | pp F#3h. |
+v: p | A4e' ze D5e' A4e' zq | Z | zq. ze E5e' C#5e' | Z | zq. zq A4e' | mf E5s' C#5s' A4e' ze zq. | mp D5e' zq F5e' ze D5e' | Eb5e' ze G5e' Bb4e' zq | C#5e' zq E5e' ze A4e' | zq. ze C5e' F5e' | zq. ze A4e' C5e' | mf Bb5s' G5s' E5e' ze C5s' A4s' F4e' ze |
+v: p | F4e' ze Ab4e' ze Db5e' ze | Gb4e' ze Bb4e' ze Db5e' ze | F5e' ze Db5e' E5e' zq | Z | zq. ze D5e' G5e' | ze Bb4e' Eb5e' zq. | zq. ze G#4e' B4e' | C#5e' zq zq. | Z | mp ze D5e' A5e' zq F#5e' | ze D5e' G5e' zq B4e' | ze G5e' E5e' ze C#5e' A4e' | p D5s' E5s' F5e' ze A5e' zq | F#5e' zq zq. |
+p: p | zq. ze [F4 A4]e' ze | zq. ze ( D5e A4e ) | zq. ze [C#4 G4]q | ze [A4 D5]e' ze ze [G4 D5]e' ze | ~[E4 G4 A4]q. zq. | Z | zq. ze [D4 F4 Bb4]e' ze | zq. zq [Eb4 G4]e' | ze [C#4 G4]e' ze ( Bb4e A4e G4e ) | F4q' ze ze [A4 C5]e' ze | ze [Bb4 E5]e' ze ze [A4 Eb5]e' ze | Z |
+p: pp | ( F5s Ab5s Db5s F5s Ab4s Db5s ) F4e' ze Ab4e' | ( Gb5s Bb5s Db5s Gb5s Bb4s Db5s ) Gb4e' zq | ( F5s Ab5s Db5s F5s ) ze [C#5 G5]e' zq | p ze ( A4e D5e ) ze ( A4e F5e ) | ze ( G4e D5e ) ze ( Bb4e D5e ) | ze ( G4e Bb4e Eb5q. ) | ze ( G#4e B4e E5e D5e B4e ) | pp ( A4e E5e C#5e G5q. ) |
+p: mf | ( G5s E5s C#5s A4s G4s E4s C#4s A3s ) zq | p ze [F#4 A4 D5]e' [F#4 A4 D5]e' ze [A4 D5]e' ze | ze [G4 B4 D5]e' [G4 B4 D5]e' ze [G4 B4]e' ze | ze [G4 B4]e' ze ze [G4 A4 C#5]e' ze | ze ( F4e A4e D5q. ) | pp zq. [D4 A4]e' zq |
+p2: p | D2e. A2s D3e A2q' ze | D2e. A2s D3e A2q. | E2q. A2q. | F2q' ze G2q' ze | A1e. E2s A2e C#3q ze | A2e' zq zq. | Bb1e. F2s Bb2e D3q' ze | Eb2e. Bb2s Eb3e Bb2q' ze | A1e. E2s G2e C#3q' ze | F2e. C3s F3e C3q' ze | E2q C3e Eb2q C3e | E2e' zq zq. |
+p2: pp | Db2h. | Gb2h. | Ab2q. A1q. | p F2e. D3s A3e F2q. | G2e. D3s Bb3e F2q. | Eb2q Bb2e G3q. | E2q B2e G#3q. | A1h. | f [D1 D2]q.> zq. |
+p2: p | D2q' A2e' D3q' A2e' | G2q' D3e' B2q' G2e' | E2q' B2e' A1q' E2e' | Bb1q F2e D3q. | zq. mp [D1 D2]e' zq |

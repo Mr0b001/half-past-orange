@@ -1,0 +1,20 @@
+# idea: the mole owns a nocturne without a rhythm, the street owns a rhythm without a tune; it takes him a quarter of an hour of complaining to notice
+# plan: 0 nocturne, bassoon over wide triplets; 6.0 the drill: a foreign note, dotted; 11 from the top, crosser; 26.0 the drill again, he knocks back in its holes; 32 F minor: his tune over the drill's habanera, proud; 42.6 silence above: he sings and taps the rhythm himself; the drill has the last word, very softly
+# tune: a fourth up into a syncopated long note, a step higher, then a fall of a sixth
+key Ab major
+meter 4/4
+tempo 87
+start 0.5
+hit 6.0 = 3.1
+hit 26.0 = 10.1
+hit 42.6 = 16.1
+chords: | Ab | Eb7/G | N | N | Ab | Eb7/G | Fm Cm | Dbmaj7 Dbm6 | Ab/Eb Eb7 | N | N | Fm | Bbm/F | C7/E | Fm C7 | Ab | Eb7/G | Db Dbm | Ab/Eb Eb7 | Ab |
+r: mf | ( Eb3q Ab3q. Bb3e C4q | Db4q. C4e Eb3q ) zq | zh. p Eb3e' Eb3e' | Fb3q' D3q' zh | mf ( Eb3q Ab3q. Bb3e C4q | Db4q. Eb4e G3q ) zq | ( Ab3q. G3e Eb3q ) C3e' C3e' | ( F3q. Eb3e Fb3q ) Db3q' | ( C3q Eb3q. ) Db3e' Bb2q' | f zq. A2e'> zh | zq B2e' B2e' zq C3e' C3e' |
+r: f | ( C3q F3q. G3e Ab3q | Bb3q. Ab3e C3q ) zq | ( C3q E3q. F3e G3q | Ab3q. F3e E3q ) C3q' | p ( Eb3q Ab3q. Bb3e C4q | Db4q. C4e Eb3q ) zq | ( Db3q F3q. Ab3e Cb4q | C4q. Ab3e G3q ) Bb2q' | Ab2q' zh. |
+# the lamp made of a glow-worm; later his broom keeps time
+p2: p | Ab2e3 Eb3e3 C4e3 Ab3e3 Eb3e3 C3e3 Ab2e3 Eb3e3 C4e3 zq | G2e3 Eb3e3 Db4e3 Bb3e3 Eb3e3 Db3e3 G2h | Z2 | Ab2e3 Eb3e3 C4e3 Ab3e3 Eb3e3 C3e3 Ab2e3 Eb3e3 C4e3 zq | G2e3 Eb3e3 Db4e3 Bb3e3 Eb3e3 Db3e3 G2h | F2e3 C3e3 Ab3e3 F2q' C2e3 G2e3 Eb3e3 C2q' | Db2e3 Ab2e3 F3e3 C4q Db2e3 Ab2e3 E3e3 Bb3q | Eb2e3 C3e3 Ab3e3 zq [Eb2 Db3]q' zq | Z2 |
+p2: mp | F2q. C3e F3q' C3q' | F2q. Db3e F3q' Db3q' | E2q. C3e G3q' C3q' | F2q. C3e E2q' C3q' | pp Ab2q. Eb3e Ab3q' Eb3q' | G2q. Eb3e Bb3q' Eb3q' | Db2q. Ab2e E3q' Ab2q' | Eb2q. C3e Eb2q' Db3q' | Ab1q. Eb2e Ab2q' zq |
+p: mp | Z | zh ( Eb5q. C5e | [G4 Bb4]q' ) zh. | Z2 | zh ( Bb4q. Db5e | Eb5q C5q ) zh | zh zq ( E5e Db5e | C5q ) zq zh | Z2 | zq [Ab4 C5]q' ze [Ab4 C5]e' zq | zq ( Db5q. C5e Bb4q ) | zq [G4 Bb4]q' ze [G4 C5]e' zq | ( C5q. Db5e ) [Bb4 E5]q' zq |
+p: p | Z | zh ( Eb5q. C5e | Ab4q ) zq zh | zh ( Bb4q Db5q ) | [Ab4 C5]q' zh. |
+# the street
+b: f | Z2 | F#2q.> F#2e'> F#2q'> G2q'> | F#2q'> zh. | Z5 | F#2q.> zq. F#2q'> | G2q'> zq F#2q'> zq | mf F1q. C2e F2q' C2q' | Bb1q. F2e Bb2q' F2q' | C2q. G2e Bb2q' G2q' | F2q' C2q' C2q' E2q' | Z4 | zh pp Eb2e' Ab1q'> ze |

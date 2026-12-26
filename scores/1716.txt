@@ -1,0 +1,22 @@
+# idea: the smallest piece on the board practises a polonaise on one single note; when it is crowned, the same three knocks become leaps
+# plan: 0 the bassoon knocks, one step, never two; 7 the flute dreams what is coming; 12.6 one square on, F major; 22 nobody dares, the bass climbs in half steps; 30.9 crowned: D major, flute; 43 the black king falls; 46 the pawn's own small knock; 54 flute breaks off, the bassoon lands
+# tune: knock, knock-knock, a long note and one step up; the next bar one step down; later the step is a fourth and a sixth
+key D minor
+meter 3/4
+tempo 100
+start 0.5
+hit 12.6 = 8.1
+hit 30.9 = 18.1
+chords: | Dm | Dm | Gm/Bb | A7 | Dm | Gm | A7 | F | C7/E | Dm | Bb | Gm | Eb | Edim7 | Bb/F | G#dim7 | A7 | D | G | A7/C# | D | Bm | E7 | A7 | Bb7 | Gm6 | D/A | A7 | D | Gm6/D A7 | D |
+r: mf | A3e' A3s' A3s' A3q Bb3q' | A3e' A3s' A3s' A3q F3q' | G3e' G3s' G3s' G3q A3q' | ( E3q. F3e ) A3q' | F3q' zh | Bb3e' Bb3s' Bb3s' Bb3q A3q' | ( C#4q. Bb3e ) G3q' |
+r: mf | C4e' C4s' C4s' C4q D4q' | C4e' C4s' C4s' C4q Bb3q' | ( A3q. Bb3e C4e D4e ) | ( F4q D4q ) Bb3q' | ( G3h. | Bb3q G3q Eb3q ) | p zq ( G3q. Bb3e | D4q. C4e Bb3q ) | pp B3e' B3s' B3s' B3q' zq | cresc C#4e' C#4s' C#4s' C#4q' E4q' |
+r: mf | ( D4q. C#4e A3q ) | ( B3q. A3e G3q ) | A3e' A3s' A3s' A3q C#4q' | ( D4h A3q ) | D4e' D4s' D4s' D4q F#4q' | ( E4q. D4e B3q ) | C#4e' C#4s' C#4s' C#4q E4q' | ff D4q'> zh | Z | p A3e' A3s' A3s' A3q B3q' | A3e' A3s' A3s' A3q G3q' | mp ( F#3q. G3e A3q ) | ( Bb3q G3q ) C#4q' | mf zq D3q'> zq |
+f: p | Z | Z | Z | zh ( C#5e E5e | D5q. E5e F5e A5e | Bb5h A5e G5e ) | ( E5h C#5q ) |
+f: p | ( C5h. ) | zq ( Bb4e C5e E5e G5e ) | F5h zq | zh ( Bb4e C5e | mp D5e ) D5s' D5s' D5q Eb5q' | ( D5q. C5e Bb4e G4e ) | p ( Db5h Bb4q ) | F5h. | ( G#5q. F5e D5q ) | cresc ( A5q. G5e E5e C#5e ) |
+f: f | A5e' A5s' A5s' D6q F#5q' | B5e' B5s' B5s' D6q G5q' | ( C#6q. B5e A5e G5e ) | F#5e' F#5s' F#5s' A5q D5q' | ( B4q. D5e F#5q ) | ( G#5q. F#5e E5q ) | ( A5h G5q ) | ff F5q'> zh | p zq ( D5q. Bb4e | A4h. ) | zq ( E5q. C#5e ) | D5e' D5s' D5s' D5q E5q' | D5e' D5s' D5s' G5q E5q' | mf A5e' A5s' A5s' zh |
+p: p | zq A4e' A4s' A4s' A4q' | zq F4e' F4s' F4s' F4q' | zq [D4 G4]q' zq | zq C#5q' G4q' | ze A4s' A4s' A4e' ze zq | zq [D4 G4]q' zq | zq G4q' zq |
+p: p | ( A4q. G4e F4q ) | zq E4q' zq | zq ( A4q F4q ) | zq [F4 Bb4]q' zq | zq D4q' D4q' | zq Eb4h | pp ( Bb4q G4q Db4q ) | zq ( F4q D4q ) | zq D4q' zq | cresc G4e' G4s' G4s' G4q' [E4 A4]q' |
+p: mf | [F#4 A4]e' zq. zq | [G4 B4]e' zq. zq | zq ( E4e G4e A4q ) | zq [F#4 A4]q' [F#4 A4]q' | zq [D4 F#4]q' zq | zq ( G#4e B4e D5q ) | zq [G4 C#5]q' zq | ff [F4 Ab4 D5]e'> D5s Bb4s Ab4s F4s D4s Bb3s Ab3q' | Z | pp zq ( F#4q D4q ) | zq [E4 G4]q' zq | p zq [F#4 A4]q' zq | zq D4q' C#4q' | mf zq [D4 F#4 A4]q'> zq |
+p2: p | D3q' A2q' zq | D3q' zq C3q' | Bb2q' zq zq | A2q' zq A2q' | D3q' zq C3q' | Bb2q' D3q' G2q' | A2q' zq A2q' |
+p2: p | F2q ( C3q A3q ) | E2q' C3q' zq | D3q ( A3q F3q ) | Bb2q' F3q' D3q' | G2q' D3q' zq | Eb2q ( Bb2q G3q ) | pp E2h. | F2h Bb2q | G#2h. | cresc A2q' A2q' A2q' |
+p2: mf | D2q' A2q' F#3q' | G2q' D3q' B2q' | C#3q' zq E2q' | D3q' zq F#2q' | B2q' F#3q' D3q' | E2q' B2q' zq | A2q' E3q' C#3q' | ff [Bb1 Bb2]q'> zh | p zq [E2 Bb2]h | pp A2h. | A2q' zq E2q' | p D3q' A2q' zq | D2q' zq A2q' | mf zq [D2 A2]q'> zq |

@@ -1,0 +1,23 @@
+# idea: the evening sings a lullaby with a gap in it, and his snore fits the gap exactly; the whole beach can be tidied round these two notes, until one evening bar comes and the gap stays empty
+# plan: 0 barcarolle in B flat, flute = sea wind, bassoon = sleeper, two notes in every gap; 14.7 the crab, pizzicato, sideways in G minor; 25 it stops and looks: one snore, it jumps; 31 it walks on, G flat, the lullaby low above its feet; 43 B flat, dusk, higher; 51.5 the snore does not come; he is awake and sings the first bar himself, as a question; a crab's shrug
+# tune: a long note dips and rocks up higher, once more, stops; (two notes: in, out)
+key Bb major
+meter 6/8
+tempo 88
+start 0.6
+hit 25.0 = 13.1
+hit 51.5 = 26.1
+chords: | Bb | Bb | Eb/Bb | Bb | Gm7 | Eb | F7 | Gm | Gm | D7/F# | Gm | A7 | D7 | N | N | Gb | Gb | Cb | Db | Ebm | Cb | F7 | Bb | Eb | F7 | N | Gb | Bb |
+f: mf | ( F5q. D5q G5e | F5q' ) ze zq. | ( G5q. Eb5q Bb5e | F5q' ) ze zq D5e' | ( D5e F5e Bb5e A5q F5e | G5q. Eb5q C5e | A5q G5e Eb5q C5e | D5q' ) ze zq. |
+f: p | Z7 | mp ( Db5q. Bb4q Eb5e | Db5q' ) ze zq Ab4e' | ( Eb5q. Cb5q Gb5e | Db5q' ) ze zq. | ( Bb4e Db5e Gb5e F5q Db5e | Eb5q. Cb5q Ab4e ) | cresc zq ( C5e Eb5e G5e A5e ) | mf ( Bb5q. F5q D6e | C6q Bb5e G5q Eb5e | dim F5q. Eb5q C5e ) | Z | Z | Z |
+r: p | Z | zq. ( D3e F3q' ) | Z | zq. ( D3e F3q' ) | Z | zq. ( C3e Eb3q' ) | Z | zq. ( D3e G3q' ) | Z | zq. ( D3e F#3q' ) | Z | zq. ( E3e G3q' ) | zq. zq ze | mp ze ( D3e F#3q.> ) ze | p zq. ( D3e F3q' ) |
+r: p | Z | zq. ( Db3e Gb3q' ) | Z | zq. ( Db3e F3q' ) | Z | zq. ( Eb3e Gb3q' ) | Z | zq. ( D3e F3q' ) | Z | zq. ( Eb3e A3q' ) | mp ze ze D3e' ( F3q B3e'> ) | ( Bb3q. Gb3q Db4e' ) | Z |
+v: mp | Z7 | G4e' F#4e' G4e' ze ze Bb4e' | A4e' ze G4e' F#4e' ze ze | A4e' G#4e' A4e' zq C5e' | Bb4e' ze D5e' C#5e' D5e' ze | zq E5e' ze C#5e' A4e' | F#4e' zq zq. | zq. ze f D5s' Eb5s' A5e'> | p zq. zq. |
+v: p | ze Bb4e' ze ze Bb4e' Db5e' | ze Gb4e' F4e' Gb4e' ze ze | ze Ab4e' ze ze Eb4e' G4e' | Ab4e' ze Bb4e' ze ze F4e' | Gb4e' zq ze Gb4e' F4e' | ze Ab4e' ze zq. | Z | zq. ze Bb4e' D5e' | Z3 | pp zq. zq Db5e' | mp C5e' B4e' Bb4e' zq. |
+p: p | zq [Bb4 D5]e' zq [Bb4 D5]e' | zq. ze ( F5e Bb5e ) | zq [Bb4 Eb5]e' zq. | ze ( F5e D6e Bb5q ) ze | zq [F4 Bb4]e' zq [F4 Bb4]e' | zq [G4 Bb4]e' zq. | zq [Eb4 A4]e' zq [Eb4 A4]e' | Z |
+p: p | zq. ze ( D5e Bb4e ) | zq. zq [F#4 C5]e' | zq. ze ( G5e F5e ) | zq. [C#5 G5]e' zq | pp [F#5 C6]q. zq. | Z | ~[Gb4 Bb4 F5]h. |
+p: pp | zq ( Bb5e Gb5q ) ze | zq. ze ( Db6e Bb5e ) | zq ( Gb5e Eb5q ) ze | zq. ze ( Ab5e F5e ) | zq ( Gb5e Bb4q ) ze | zq. ( Eb5e Gb5e Ab5e ) | zq [Eb4 A4]e' zq [Eb4 A4]e' | p zq [D5 F5]e' zq [D5 F5]e' | zq. [Bb4 Eb5]e' ( G5e Bb5e ) | zq [Eb4 A4]e' zq. | Z | pp [Gb4 Bb4]q. zq. | ~[F4 Bb4 D5]h. |
+p2: p | Bb1e F2e D3e F3q F2e | Bb1e F2e D3e F2q. | Bb1e G2e Eb3e G3q G2e | Bb1e F2e D3e F2q. | G1e D2e Bb2e D3q F3e | Eb2e Bb2e G3e Bb2q. | F2e C3e A3e Eb3q C3e | G1e D2e Bb2e D3q. |
+p2: pp | G2q ( D3e Bb3q ) ze | F#2q ( D3e A3q ) ze | G2q ( D3e Bb3q ) ze | A2q ( E3e C#4q ) ze | D2q. zq. | Z | Z |
+p2: pp | Gb1e Db2e Bb2e Db3q. | Gb1e Db2e Bb2e Db3q Bb2e | Cb2e Gb2e Eb3e Gb3q. | Db2e Ab2e F3e Ab2q. | Eb2e Bb2e Gb3e Bb3q Bb2e | Cb2e Gb2e Eb3e Gb2q. | cresc F2e C3e A3e C4q A3e | mp Bb1e F2e D3e Bb3q F3e | Eb2e Bb2e G3e Bb3q G3e | dim F2e C3e A3e Eb3q. | Z | pp [Gb2 Db3]q. zq. | [Bb1 F2]h. |
+# heard: the sea rocks somebody who snores in time; a small thing walks sideways round him, gets a fright; at last he wakes and all are gone

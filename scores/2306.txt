@@ -1,0 +1,21 @@
+# idea: freewheeling home needs no effort, so the tune only ever falls and lets a semitone lift it again; the amber lamps blink wherever they like, and nobody obeys
+# plan: 0 one lamp blinks alone; 2.8 lazy swing downhill, piano over two-beat bass; 21 the bass rolls the tune itself; 32.3 the cat crosses: everything stands, three steps, a stop, a wait; 39 downhill again a semitone higher, without apology, and back; 54.9 the gate, a chord left open
+# tune: a long high note tumbles through a chord to a short low one; after a rest a chromatic push climbs back to the top of the next hill
+key Eb major
+meter 4/4
+tempo 104
+swing .62
+start 0.5
+hit 32.3 = 15.1
+hit 54.9 = 25.1
+chords: | N | Eb6 | Eb6 | Fm7 | Bb7 | Ebmaj7/G | Gbdim7 | Fm7 Bb7 | Eb6 | Ab7 | Ab7 | Eb6/Bb | F7 | B7 | N | N | B7 | E6 | E6 | F#m7 | Bb7 | Eb6 | Cm7 | Fm7 Bb7 | Ebmaj7 |
+p: mf | Z | ( Bb5q. G5e Eb5e C5e ) Bb4q' | zq. C#5e ( D5e Eb5e ) G5q' | ( Ab5q. F5e Eb5e C5e ) Ab4q' | zq. C#5e ( D5e F5e ) Ab5q' | ( Bb5q. G5e Eb5e D5e ) Bb4q' | zq. D5e ( Eb5e Gb5e ) A5q' | ( Ab5e F5q. ) ( D5e C5e ) Bb4q' | Eb5q' zq zh | Z2 | ( Bb5q. G5e Eb5e C5e ) Bb4q' | zq. B4e ( C5e Eb5e ) A5q' | ( A5e F#5q. ) D#5q' zq |
+p: mf | Z3 | ( B5q. G#5e E5e C#5e ) B4q' | zq. D5e ( D#5e E5e ) G#5q' | ( A5q. F#5e E5e C#5e ) A4q' | zq. C#5e ( D5e F5e ) Ab5q' | ( Bb5q. G5e Eb5e C5e ) Bb4q' | zq. B4e ( C5e Eb5e ) G5q' | mp ( Ab4e F4q. ) D4q' zq | Eb4q' zh. |
+p2: p | Z | zq [G3 C4]q' zq [G3 Bb3]q' | zq. [G3 C4]e' zh | zq [Ab3 C4]q' zq [Ab3 C4]q' | zq. [Ab3 D4]e' zh | zq [Bb3 D4]q' zq [Bb3 D4]q' | zq. [A3 Eb4]e' zh | zq [Ab3 C4]q' zq [Ab3 D4]q' | zq. [G3 C4]e' zq [G3 C4]q' | zq [Gb3 C4]q' zq [Gb3 C4]q' | zq. [Gb3 C4]e' zh | zq [G3 Eb4]q' zq [G3 Eb4]q' | zq. [A3 Eb4]e' zh | zq [A3 D#4]q' zh |
+p2: p | Z2 | pp ~[B2 A3 D#4]h zh | p zq [G#3 C#4]q' zq [G#3 B3]q' | zq. [G#3 C#4]e' zh | zq [A3 C#4]q' zq [A3 E4]q' | zq. [Ab3 D4]e' zh | zq [G3 C4]q' zq [G3 Bb3]q' | zq. [G3 Bb3]e' zh | zq [Ab3 C4]q' zq [F3 Ab3]q' | [G3 Bb3 D4]h. zq |
+# amber lamps, each with its own opinion
+v: mp | zq Bb4e' zq Bb4e' zq | zh. C5e' ze | ze G4e' zq zh | zh. D5e' ze | F4e'* zq. zh | zh. Eb5e' ze | ze C5e' zq zh | Z | zq Eb5e' zq G5e' zq | zq Gb5e' zq Eb5e' zq | ze C5e' zq. Gb5e' zq | zh. C5e' ze | ze Eb5e' zq zh | Z |
+# the cat takes its time
+v: mf | zq D5e' Eb5e' D5e' F#5e' zq | Z | zq D#5e' E5e' D#5e' A5e' zq | p zh. C#5e' ze | ze G#4e' zq zh | zh. E5e' ze | F4e' zq. zh | zh. C5e' ze | ze G4e' zq zh | zh zq Ab4e' D5e' | zq G5e' zq. zq |
+b: mp | Z | Eb2h Bb1h | Eb2h C2q Eb2q | F2h C2h | Bb1h D2h | G2h Eb2h | Gb2h C2h | F2q C2q Bb1q D2q | Eb2h Eb2q G2q | f ( Ab2q. F2e Eb2e C2e ) Ab1q' | zq. B1e ( C2e Eb2e ) Gb2q' | mp Bb1h G2h | F2h C2q A1q | B1h F#2h |
+b: mp | Z | zh Bb1e' zq. | Z | E2h B1h | E2q G#2q B2h | F#2h C#2h | Bb1h D2q F2q | Eb2h Bb1h | C2h G1h | F1h Bb1h | Eb2h. zq |

@@ -1,0 +1,26 @@
+# idea: the machine plays its merry waltz for everybody, and does not care; the man sings a smaller one under it; the bear, who hangs in the middle, decides for himself
+# plan: 0 the machine: piano, bright, E flat, blinking; bassoon hums along, counting coins; 9.5 the claw comes down by half steps; 15.4 it has him: up, G major, hope; 27.2 slips; 28.4 a kalimba: he holds on by himself, C flat major, over the gap; 36.4 falls, thump, nothing; 38.5 is it true?; 45 cheek to cheek: the machine's waltz as a slow song, both; 53 the bulbs blink for the next one
+# tune: a long one that swings, two quick ones round it and a hop down; the third time the hop goes up
+key Eb major
+meter 3/4
+tempo 122
+start 0.5
+hit 15.4 = 11.1
+hit 27.2 = 19.1
+hit 36.4 = 25.1
+hit 45.0 = 31.1
+chords: | Eb | Eb | Bb7 | Bb7 | Eb | Cm | Ab | Adim7 | Bb7 | Bb7#5 | G | G | D7 | D7 | G | E7 | Am7 | D7 | N | N | Cb | Gb7 | Cb | Bb7 | N | N | Eb | Cm | Fm7 | Bb7 | Eb | Gm | Ab | Abm6 | Eb/Bb | Bb7 | Eb | Eb |
+p: mf | ( G5q. Ab5s G5s Eb5q' ) | ze Bb4e' G5e' Bb4e' zq | ( F5q. G5s F5s D5q' ) | ze Bb4e' zq F5e' ze | ( G5q. Ab5s G5s Bb5q' ) | ( C6e G5e Eb5q' ) zq | dim ( Eb5q. D5e C5q' ) | p [C5 Eb5]q' zh | [B4 D5]q' zq [Bb4 D5]q' | cresc [A4 C#5]q' [Ab4 C5]q' zq |
+p: mp | [G4 B4 D5]q'> zh | ze G4e' B4e' D5e' zq | ze A4e' zq C5e' ze | ze F#4e' A4e' C5e' zq | ( B5q. C6s B5s G5q' ) | zq [E4 G#4]q' [E4 G#4]q' | ( C6q. B5e A5q' ) | cresc ze F#4e' A4e' C5e' F#5e' A5e' |
+p: f | ( Bb5e Gb5e E5e C5e Bb4e Gb4e ) | p E4q' zh | pp zq [Eb4 Gb4]q' [Eb4 Gb4]q' | zq [Fb4 Ab4]q' zq | zq [Eb4 Gb4]q' [Eb4 Gb4]q' | zq [D4 Ab4]q' zq | Z | Z | p ze Bb4e' zq zq | ze G4e' C5e' ze zq | zq [Ab4 C5]q' zq | cresc zq [Ab4 D5]q' [Ab4 D5]q' |
+p: mp | ( G5h Ab5e G5e | D5h ) Bb4q | ( Eb5h F5e Eb5e | Cb5h ) Ab4q | ( Bb4q Eb5q G5q | F5q. D5e Bb4q ) | p ( G5q. Ab5s G5s Eb5q' ) | ze pp Bb4e' G5e' Bb4e' zq |
+p2: p | Eb2q' [G3 Bb3]q' [G3 Bb3]q' | Bb1q' [G3 Bb3]q' zq | D2q' zq [Ab3 Bb3]q' | F2q' [Ab3 Bb3]q' zq | Eb2q' [G3 Bb3]q' [G3 Bb3]q' | C2q' zq G3q' | Ab1q' zq Eb3q' | A1q' zq Eb3q' | Bb1q' zh | Bb1q' zq F#2q' |
+p2: p | [G1 G2]q' zq D3q' | G2q' zq B2q' | F#2q' [A3 C4]q' [A3 C4]q' | D2q' [A3 C4]q' zq | G2q' [B3 D4]q' zq | E2q' zq B2q' | A2q' [G3 C4]q' zq | D2q' A2q' D3q' | Z | C2q' zh |
+p2: pp | Cb2q' zq Gb2q' | Db2q' zq Bb2q' | Cb2q' zq Gb2q' | Bb1q' zq F2q' | Z | mp [Eb1 Eb2]q'> zh | p Eb2q' zh | C2q' zq G2q' | F2q' zh | Bb1q' zq F2q' |
+p2: p | ( Eb2q Bb2e G3e Bb2q ) | ( G2q D3q Bb3q ) | ( Ab2q Eb3e C4e Eb3q ) | ( Ab2q F3q ) zq | ( Bb2q G3q ) zq | ( Bb1q Ab2q D3q ) | Eb2q' [G3 Bb3]q' [G3 Bb3]q' | Eb2q' zh |
+r: p | Z | zh ( Bb2q | D3q. Eb3s D3s Bb2q' ) | zh ( Bb2q | Eb3q. F3s Eb3s G3q | G3e Eb3e C3q' ) zq | ( C3q. D3e Eb3q' ) | zh ( Eb3e C3e | D3q' ) zq ( D3e Bb2e | C#3q' C3q' ) zq |
+r: mf | zh ( D3q | B3q. C4s B3s G3q' ) | zh ( D3q | C4q. D4s C4s A3q | B3q' ) zq ( B3e D4e | E4q. D4e B3q' ) | zh ( A3e C4e | cresc D4q. C4e A3q' ) | Z | Z3 | Z | zh p Bb2q' | Z | Z |
+r: p | zh ( Bb2e D3e | Eb3q' ) zq ( Eb3e G3e | Ab3q. G3e F3q' ) | zq ( Ab3q F3q ) | mp ( Eb3q G3q. F3e | Bb3h ) zq | ( Ab3q. G3e Ab3q | Cb4q Ab3q ) zq | ( G3q. Ab3e Bb3q | Ab3q F3q D3q ) | Eb3q' zh | Z |
+k: p | Z | Z4 | zq ze G4e' ( Bb4e Eb5e' ) | Z4 | Z8 | Z | mf ze Eb4e' Fb4e' F4e' Gb4q'> | ( Eb5q. Fb5s Eb5s Cb5q' ) | ze Db5e' Ab4e' Fb4e' zq | ( Eb5q. Fb5s Eb5s Gb4q' ) | ze F4e' Ab4e' D5e' F5q' | ( Bb4s Ab4s F4s D4s Bb3q' ) zq | Z |
+k: mp | ze G4e' ze Bb4e' zq | Eb5q' zh | Z | zh ze Bb4e' | zq G4e' Ab4e' Bb4q' | zq ze D4e' G4q' | zq Ab4e' C5e' Eb5q' | zh Cb5q' | Bb4q' zh | Z | zq ze Bb4e' Eb5q' | Z |
+# heard: a fairground machine turns, something is lifted, slips, holds on with its own hands, falls with a thump; a moment of silence, and then somebody is very happy with something small

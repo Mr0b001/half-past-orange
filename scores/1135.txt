@@ -1,0 +1,20 @@
+# idea: three flats quarrel with the same tune, each a floor higher, and the brush climbs through all of them; on the roof it turns out to be a song
+# plan: 0 refrain, flute scolds, stride; 10 next floor, bass and flute interrupt each other; 19 refrain in the bass, the flute shrieks above; 29 the rods push up by semitones; 36.6 out: B major sky, crows in triplets; 46 the scolding tune as a round-dance in major; 55 unison
+# tune: two hammered notes, a turn of a semitone, a leap up a fourth with the finger raised
+key B phrygian
+meter 4/4
+tempo 101
+start 0.4
+hit 36.6 = 16.1
+chords: | Bm Em | Am Bm | Bm D | Am Bm | Em | Em C | Am | B7 | Bm Em | Am Bm | Bm D | Am Bm | C C#dim | D D#dim | E F#7 | B | E/B | B | C#m7 F#7 | B E | F#7 B | B G | C F#7 | B |
+f: mf | B4e' B4e' ( C5e B4e ) E5q'> D5q' | C5e' C5e' ( D5e C5e ) B4q' zq | B4e' B4e' ( C5e B4e ) F#5q'> E5q' | ( D5e C5e ) A4q' B4q' ze B5e' | ( B5q. A5e ) G5e' E5e' zq | zq. B5e' ( C6q. B5e | A5e' ) E5e' C5e' A4e' zq E5e' F#5e' | D#5q'> zq zq ( F#5s G5s A5e ) |
+f: mp | B5q.> A5e G5e' E5e' zq | zq E5e' C5e' D5q' ( F#5s G5s A5e ) | f B5q.> A5e F#5e' D5e' zq | zq C5e' E5e' F#5q' zq | mf G5e' G5e' ( E5e C5e ) E5e' G5e' zq | A5e' A5e' ( F#5e D5e ) F#5e' A5e' zq | cresc B5e' B5e' ( G#5e E5e ) C#6e' C#6e' ( A#5e F#5e ) |
+f: f | D#6h.> ( C#6e B5e | C#6q. B5e G#5h | F#5q ) p ( B5e3 A#5e3 B5e3 ) zq ( D#6e3 C#6e3 B5e3 ) | ( G#5q. B5e ) A#5h | mf B4e' B4e' ( C#5e B4e ) E5q'> G#5q' | ( A#5e C#6e ) E5q' D#5q' zq | f B4e' B4e' ( C#5e B4e ) D6q'> B5q' | ( G5e E5e ) C5q' ( A#4e C#5e E5e F#5e | B4q'> ) zh. |
+b: mp | B1q' F#2q' E2q' B1q' | A1q' E2q' B1q' zq | B1q' F#2q' D2q' A2q' | A1q' E2q' B1q' ( A#1e B1e ) | mf zh E2e' E2e' ( F2e E2e ) | A2q'> G2q' zh | zh A1e' A1e' ( B1e C2e ) | B1q' zq B1q' zq |
+b: f | B1e' B1e' ( C2e B1e ) E2q'> D2q' | C2e' C2e' ( D2e C2e ) B1q' zq | B1e' B1e' ( C2e B1e ) F#2q'> E2q' | ( D2e C2e ) A1q' B1q' zq | mp C2q' C2q' C#2q' C#2q' | D2q' D2q' D#2q' D#2q' | E2q' E2q' F#2q' F#2q' | Z4 |
+b: mf | B1q' F#2q' E2q' B1q' | F#2q' C#2q' B1q' zq | B1q' F#2q' G2q' D2q' | C2q' zq F#1q' zq | B1q'> zh. |
+p: p | ze [D4 F#4]e' ze [D4 F#4]e' ze [E4 G4]e' ze [E4 G4]e' | ze [C4 E4]e' ze [C4 E4]e' ze [D4 F#4]e' zq | ze [D4 F#4]e' ze [D4 F#4]e' ze [D4 F#4]e' ze [D4 A4]e' | ze [C4 E4]e' ze [C4 E4]e' [B3 D4 F#4]q' zq |
+p: mp | zq ze [G3 B3 E4]e' zh | zq [G3 B3 E4]q' zq [G3 C4 E4]q' | zq [A3 C4 E4]q' zh | [A3 D#4]q' zq [A3 D#4]q' zq |
+p: p | zq [F#3 B3 D4]q' zq [G3 B3 E4]q' | zq [E3 A3 C4]q' zq [F#3 B3 D4]q' | zq [F#3 B3 D4]q' zq [F#3 A3 D4]q' | zq [E3 A3 C4]q' [F#3 B3 D4]q' zq | cresc zq [E4 G4]q' zq [E4 G4]q' | zq [F#4 A4]q' zq [F#4 A4]q' | zq [G#4 B4]q' zq [F#4 A#4 E5]q' |
+p: pp | F#4e B4e D#5e B4e F#5e D#5e B4q | G#4e B4e E5e B4e G#5e E5e B4q | F#4e B4e D#5e ze F#5e D#5e zq | G#4e C#5e E5e zq C#5e A#4q | p ze [D#4 F#4]e' ze [D#4 F#4]e' ze [E4 G#4]e' ze [E4 G#4]e' | ze [E4 A#4]e' ze [E4 A#4]e' [D#4 F#4]q' zq | mp ze [D#4 F#4]e' ze [D#4 F#4]e' ze [D4 G4]e' ze [D4 G4]e' | [E4 G4]q' zq [E4 A#4]q' zq | [B3 B4]q'> zh. |
+p2: pp | Z15 | B2h F#3h | B2h E3h | B2h F#3h | C#3h F#2h | Z4 | B2q'> zh. |

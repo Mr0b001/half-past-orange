@@ -1,0 +1,22 @@
+# idea: bassoon and piano look at the same train and quarrel about one half step; when the last lamp is gone, each has taken over the other's opinion
+# plan: 0 wheels in the bass, bassoon asks and lands on D sharp, the piano says E; 19 dark wagons, E minor, the piano tells a story and in B major the D sharp is right; 37 the quarrel again, both at once; 47 the lamp: all stop, the wheels go on; 49 they swap; 54 wheels
+# tune: two quick steps up, a leaning third, and a fall onto the wrong neighbour, held with dignity
+key D major
+meter 4/4
+tempo 103
+start 0.5
+transpose -1
+hit 47.0 = 21.1
+chords: | D | D#dim7 | D Em7 | D#dim7 Em7 | Em7 | A7 | D | D#dim7 | Em | Em/D | C7 | B7 | Em | Cmaj7 | F7 | A7 | D | D#dim7 | Em7 | G A7 | D | D | Em7 | D |
+b: mp | D2e' D2e' zq A2e' A2e' zq | D2e' D2e' zq A2q' ze A2e' | D2e' D2e' zq E2e' E2e' zq | D#2e' D#2e' zq ze E2e' B2q' | E2e' E2e' zq B2e' B2e' zq | A2e' A2e' ze E2e' A1q' C#2q' | D2e' D2e' zq A2e' A2e' zq | D#2q' zq A2e' A2e' D#2q' |
+b: p | E2q. E2e B2q zq | D2q. D2e B2q zq | C2q. C2e G2q Bb2q | B1q. B1e F#2q B2q | E2q. E2e G2q B2q | C2q. C2e G2q zq | F2q. F2e C3q A2q | A1e' A1e' zq E2e' E2e' C#2q' |
+b: mp | D2e' D2e' zq A2e' A2e' zq | D#2e' D#2e' zq A2q' ze A2e' | E2e' E2e' ze B2e' E2q' zq | G2e' G2e' zq A2e' A2e' C#3q' | D2e'> D2e' zq A2e' A2e' zq | D2e' D2e' zh. | E2e' E2e' zq A2q' zq | p D2e' D2e' zq A2e' A2e' D2q' |
+r: mf | zq F#3e' G3e' ( A3q. F#3e ) | D#3h> zh | zh zq D3e' D3e' | D#3q'> D#3q'> zh | zq G3e' A3e' ( B3q. G3e ) | ( E3q A3q. G3e F#3e E3e ) | D3q' zq ( D3e F#3e A3q ) | D#3h.> zq |
+r: p | Z | zh ( G3q F#3q | E3h. ) zq | mf zq D#3q.> D#3e D#3q' | p Z | ( E3h G3h ) | ( A3h. Eb3q | E3q ) zq zh |
+r: mf | zq F#3e' G3e' ( A3q. F#3e ) | D#3h.> zq | zq G3e' A3e' ( B3q. C#4e ) | ( D4q. B3e G3q E3q ) | D3q'> zh. | p zq F#3e' G3e' ( A3q. F#3e ) | E3h. zq | Z |
+p: mp | Z | zh zq F#4e' G4e' | ( A4q. F#4e ) E4q' E4q'> | zh E4e' E4e' E4q'> | Z | zh zq ( E5e C#5e ) | ( D5q. A4e ) F#4q' zq | zq ( C5e A4e ) F#4q' B4q |
+p: mf | ( E5q. D5e B4q G4q ) | ( A4h. ) B4q | ( E5q. D5e Bb4q G4q ) | F#4h. B4q | ( G5q. F#5e E5q B4q ) | ( C5h. ) E5q | ( Eb5q. C5e A4q F4q ) | ( G4q C#5q E5q ) zq |
+p: mp | zh zq F#4e' G4e' | zq E4e'* E4e'* E4q'*> zq | zh zq ( G4e B4e ) | ( D5q. B4e ) C#5q' ( E5e C#5e ) | D5q'> zh. | Z | p zh D#5e'* D#5e'* D#5q'* | Z |
+p2: pp | Z | ze [F#3 A3 C4]e' zq ze [F#3 C4]e' zq | ze [F#3 A3 D4]e' zq ze [G3 B3]e' zq | Z | ze [G3 B3 D4]e' zq ze [G3 D4]e' zq | ze [G3 C#4]e' zq zq [G3 C#4]q' | ze [F#3 A3]e' zq ze [F#3 A3]e' zq | zh. [F#3 A3]q' |
+p2: p | zq [G3 B3]q' ze [G3 B3]e' zq | zq [F#3 B3]q' ze [F#3 B3]e' zq | zq [G3 Bb3]q' ze [G3 Bb3]e' zq | zq [A3 D#4]q' ze [A3 D#4]e' zq | zq [G3 B3 E4]q' ze [G3 B3]e' zq | zq [G3 B3 E4]q' ze [G3 B3]e' zq | zq [A3 Eb4]q' ze [A3 Eb4]e' zq | zq [G3 C#4]q' zh |
+p2: pp | ze [F#3 A3 D4]e' zq ze [F#3 D4]e' zq | ze [F#3 C4]e' zq zh | ze [G3 B3 D4]e' zq ze [G3 D4]e' zq | [B3 D4]q' zq [G3 C#4]q' zq | [F#3 A3]q' zh. | Z3 |

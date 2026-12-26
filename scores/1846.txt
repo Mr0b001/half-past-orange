@@ -1,0 +1,26 @@
+# idea: the jig is water in a hose: a child steps on it and the tune loses its last note, then two, then everything, because she is humming all of it herself, darker
+# plan: 0 flute jig in B flat, the kalimba trips after it; 14 the flute runs dry note by note; 25.8 kalimba alone with the tune, G minor, then B flat minor, the bass creeps; 37 pressure from below; 40.6 the sandal lifts: C major, a tone too high, everybody wet; ends on the fifth, dripping
+# tune: long, short, then three little steps, and a leap that leans on the top
+key Bb major
+meter 6/8
+tempo 108
+start 0.5
+hit 25.8 = 16.1
+hit 40.6 = 25.1
+chords: | Bb | Eb | F7 | Bb/D | Bb | C7/E | F7 | Bb | Gm | Eb | Cm | Bb/D | Db | Ab7/C | F7 | Gm | Eb | D7/F# | Gm | Bbm | Gb | F7/Eb | G7/D | G7 | C | F | G7 | C/E | Db | G7/D | F | G7 | C |
+f: mf | ( F5q D5e Bb4e C5e D5e | G5q. F5q ) D5e' | ( Eb5q C5e A4e Bb4e C5e | F5q. D5q. ) | ( F5q D5e Bb4e C5e D5e | G5q A5e Bb5q ) G5e' | ( F5e Eb5e D5e C5q A4e | Bb4q' ) ze zq. |
+f: mp | ( F5q D5e Bb4e C5e ) ze | ( G5q. F5e' ) ze ze | ( Eb5q C5e A4e' ) ze ze | ( F5q. ) zq. | p ( F5q Db5e' ) zq. | Eb5e' ze ze zq. | C5e' ze ze zq. |
+f: pp | Z6 | Z | zq. zq ( D5e | mp cresc F5q D5e G5q B5e ) |
+f: f | ( G5q E5e C5e D5e E5e | A5q. G5q ) E5e' | ( F5q D5e B4e C5e D5e | G5q. E5q. ) | ( Ab5q F5e Db5e Eb5e F5e | B5q. A5q ) G5e' | ( C6q A5e F5e G5e A5e | G5e F5e E5e D5q B4e ) | G5q'> ze zq. |
+k: mp | Z | zq. zq Bb3e' | Eb4e' C4e' ze zq. | zq. ( Bb3e D4e F4e ) | D4q' ze zq. | Z | zq. zq F4e' | ( D4q Bb3e F3q. ) |
+k: mp | Z | zq. zq Bb3e' | ( G3e C4e Eb4e ) zq. | zq. ( Bb3e D4e F4e ) | zq. ( Ab3e Db4e F4e ) | zq. ( Gb4q Eb4e | A3q. ) zq. |
+k: mf | ( D4q Bb3e G3e A3e Bb3e | Eb4q. D4q ) Bb3e' | ( C4q A3e F#3e G3e A3e | D4q. ) zq. | ( F4q Db4e Bb3e C4e Db4e | Gb4q. F4q ) Db4e' | ( Eb4q C4e A3q. ) | ( F4q D4e B3q. ) | zq. ( G3e B3e D4e ) |
+k: mf | E4q' ze zq. | zq. zq C4e' | F4e' D4e' ze zq. | zq. ( C4e E4e G4e ) | F4q' ze zq. | zq. ( B3e D4e F4e ) | A3q' ze C4q' ze | zq. zq F4e' | ( E4q C4e G3q. ) |
+p: p | ze [D4 F4]e' [D4 F4]e' zq. | ze [Bb3 Eb4]e' ze zq. | ze [A3 Eb4]e' [A3 Eb4]e' zq. | ze [Bb3 F4]e' ze zq. | ze [D4 F4]e' [D4 F4]e' zq. | ze [Bb3 E4]e' ze ze [E4 G4]e' ze | [A3 Eb4]q. [A3 C4]q. | ze ( F4e Bb4e D5q. ) |
+p: p | ze [Bb3 D4]e' ze ze [Bb3 D4]e' ze | ze [Bb3 Eb4]e' ze zq. | ze [G3 C4]e' ze ze [G3 Eb4]e' ze | ze [F3 Bb3]e' ze zq. | [F3 Ab3 Db4]q. zq. | [Gb3 Eb4]q. zq. | [A3 Eb4]q' ze zq. |
+p: pp | Z | zq. ( G4q. | F#4q. ) zq. | zq. ( Bb4q A4e ) | ( Ab4q. ) zq. | zq. ( Bb4q. | A4q. ) ( C5q. | B4q. ) ( D5q. ) | mp cresc [B3 F4]e' [B3 F4]e' [B3 F4]e' [B3 F4]e' [B3 F4]e' [B3 F4]e' |
+p: mp | ze [E4 G4]e' [E4 G4]e' ze ( C5e E5e ) | ze [C4 F4 A4]e' ze zq. | ze [B3 F4]e' [B3 F4]e' ze ( B4e D5e ) | ze [C4 G4]e' ze zq. | ze [Db4 F4 Ab4]e' [Db4 F4 Ab4]e' zq. | ze [D4 F4 B4]e' ze ze [D4 F4 B4]e' ze | [C4 F4 A4]q. [A4 C5 F5]q. | [B3 F4]q. [F4 B4]q. | [C4 E4 G4]q'> ze zq. |
+p2: p | Bb2q. F2q. | Eb2q. Bb2q. | F2q. C3q. | D2q. Bb2q. | Bb1q. D2q. | E2q. C2q. | F2q. F2q. | Bb2q. Bb1q. |
+p2: p | G2q. D2q. | Eb2q. zq. | C2q. zq. | D2h. | Db2h. | C2h. | F1q. zq. |
+p2: p | G2q. D2q G2e | Eb2q. Bb2q. | F#2q. D2q. | G2q F2e E2q. | Bb1q. F2q Bb1e | Gb2q. Db2q. | Eb2q. C2q. | D2q. G2q. | cresc G1e G2e G1e G2e G1e G2e |
+p2: mf | C2q. G2q. | F2q. C3q. | G2q. D2q. | E2q. C3q. | Db2q. Ab2q. | D2q. G2q. | F2q. A2q. | G2q. G1q. | C2q'> ze zq. |

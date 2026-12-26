@@ -1,0 +1,26 @@
+# idea: a stick can only knock, long, long, short; every time round the knock has put out another leaf, until a bird believes it
+# plan: 0 the knock; 5 bassoon milonga over a climbing bass, a leaf of flute here and there; 22 the flute has the whole tune; 33 a bird sits down: A flat, the piano flows, the branch holds still; 45.5 off it flies, the tune in two bars; 50 box shut: the knock again, one wrong note, the right one
+# tune: jumps in early, leans on a long note, steps up on the last beat; the next bar sinks back
+key C major
+meter 4/4
+tempo 109
+start 0.5
+transpose -1
+hit 32.9 = 16.1
+hit 45.5 = 22.1
+ped beat
+chords: | C5 | C5 | C | Dm7 | Em7 | F | F#dim7 | G7 | Am7 | D7 | C | Dm7 | E7 | F | G7 | Ab | Ab | Db | Dbm6 | Ab/Eb | G7 | C | F G7 | C | N | C |
+r: mf | Z | C3q.' C3q.' C3q' | ( G3e C4q B3e ) C4q' E4q'> | ( D4q. C4e ) A3q' zq | ( G3e B3q A3e ) B3q' D4q'> | ( C4q. B3e ) A3q' zq | ( A3e C4q B3e ) C4q' Eb4q'> | ( D4q. C4e ) B3q' G3q' | ( E4q. D4e ) C4q' A3q' | ( F#3e A3q C4e ) B3q' A3q' |
+r: mp | G3q.' E3q.' C3q' | ( F3h. E3q' ) | E3q.' B2q.' E3q' | ( A3q. G3e F3q ) zq | G3q.' D3q.' G2q' |
+r: p | Ab2h. zq | Eb3h. zq | ( F3q. Ab3e Db4h ) | ( Ab3h Bb3h ) | ( C4q. Bb3e Ab3q ) zq | cresc ( G3h. B3q' ) |
+r: f | ( G3e C4q B3e ) C4q' E4q'> | ( D4q. C4e ) B3q' G3q' | mf C3q.' C3q.' C3q' | mp C3q.' C3q.' Db3q'>* | C3q'> zh. |
+f: p | Z3 | zh zq D5e' F5e' | Z | zh A4e' C5e' zq | Z | zh zq F5e' D5e' | zh ( E5e C5e ) zq | mp zh ( C5e D5e F#5q' ) |
+f: mf | ( G4e C5q B4e ) C5q' E5q'> | ( D5q. C5e ) A4q' zq | ( G#4e B4q A4e ) B4q' E5q'> | ( C5q. A4e ) F5q' E5q' | ( D5q. F5e ) B5q'> zq |
+f: mp | ( Eb5q. C5e Ab4h ) | zq ( C5q Eb5q Ab5q ) | ( F5h. Ab5e F5e ) | ( E5q. Db5e Ab4h ) | zq ( Ab4q C5q Eb5q ) | cresc ( D5h F5q B5q ) | f C6q'> G5e' E5e' zh | Z4 |
+p: p | Z2 | ze [E4 G4]e' ze [E4 G4]e' zq [E4 G4]e' ze | ze [F4 A4]e' zq ze [F4 A4]e' zq | ze [G4 B4]e' ze [E4 G4]e' zq [E4 G4]e' ze | ze [A4 C5]e' zq zh | ze [F#4 A4]e' ze [F#4 A4]e' zq [Eb4 A4]e' ze | ze [F4 B4]e' zq ze [F4 B4]e' zq | ze [G4 C5]e' zh ze [E4 G4]e' | ze [F#4 C5]e' ze [F#4 C5]e' zh |
+p: p | zq [E4 G4]q' zq [E4 G4]e' ze | zq [F4 A4]q' zh | zq [D4 G#4]q' zq [D4 G#4]e' ze | zq [F4 A4]q' zh | [F4 B4]q.' [F4 B4]q.' [F4 B4]q' | Z6 |
+p: mf | ze [E4 G4]e' ze [E4 G4]e' zq [E4 G4]e' ze | ze [F4 A4]e' zq ze [F4 B4]e' zq | p zq [E4 G4]q' zh | Z | [E4 G4 C5]q'> zh. |
+p2: p | C3q.' C3q.' C3q' | C2q.' G2q.' C2q' | C2q. G2q. E2q' | D2q. A2q. D2q' | E2q. B2q. E2q' | F2q ( C3e A2e F2q ) E2q' | F#2q. C3q. F#2q' | G2q. D3q. B2q' | A2q. E3q. C3q' | D3q' C3q' A2q' F#2q' |
+p2: p | C2q. G2q. E2q' | D2q. A2q. F2q' | E2q. B2q. G#2q' | F2q ( C3e A2e F2q ) A2q' | G2q. D3q. G2q' |
+p2: p | Ab2e3 Eb3e3 C4e3 Eb4e3 C4e3 Eb3e3 Ab3h | Ab2e3 Eb3e3 C4e3 Eb4e3 C4e3 Ab3e3 Eb3h | Db3e3 Ab3e3 F4e3 Ab4e3 F4e3 Ab3e3 Db4h | Db3e3 Ab3e3 E4e3 Bb4e3 E4e3 Ab3e3 Db3h | Eb3e3 Ab3e3 C4e3 Eb4e3 C4e3 Ab3e3 Eb3h | G2q ( D3q B3q ) zq |
+p2: mf | C2q. G2q. E2q' | F2q' zq G2q' zq | p C2q.' G2q.' C2q' | Z | C2q'> zh. |

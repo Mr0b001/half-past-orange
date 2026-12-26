@@ -1,0 +1,22 @@
+# idea: he built his whole life around that clock, and now it comes to him, one step at a time, dressed for a tango
+# plan: 0 the beat without a tune; 4 flute dances, E minor; 20 the shadow (cello) walks in under it, pigeons leave in pairs; 28.6 it touches him: everything stops; 31 E major with a minor cloud, he and the shadow in two voices; 42.6 he slides along the bench, tango again; 51 asleep; last chord belongs to neither key
+# tune: late upbeat, up a chord onto a long note that leans back; the second half always one step more stubborn
+key E minor
+meter 4/4
+tempo 120
+start 0.6
+hit 28.6 = 15.1
+hit 42.6 = 22.1
+chords: | Em | Em | Em | Em | Am | Am6 | B7 | B7 | Em/G | C B7 | Em | C | F#m7b5 | B7 | N | E | Am6/E | E | Am6/E | G#m C#7 | F#7 B7 | Em | Am | Em/B | B7 | E | Am6/E | Fmaj7/E |
+f: mf | Z2 | ze B4e ( E5e F#5e ) G5q. F#5e | ( E5q. D#5e ) B4h | ze C5e ( E5e G5e ) A5q. G5e | ( F#5q. E5e ) C5h | ze B4e ( D#5e F#5e ) A5q. G5e | ( F#5e G5e F#5e D#5e ) B4h | ( G5q. F#5e E5q B4q ) | ( C5q E5e D#5e ) ( F#5q B4q ) |
+f: p | ( E5s F#5s ) G5e' zq zh | zh ( G5s A5s ) B5e' zq | Z | zq ( D#6s C6s ) A5e' zh | Z |
+f: mp | zq ( B4q E5q G#5q ) | ( F#5h. E5q ) | zq ( B4q G#5q B5q ) | ( A5h. F#5q ) | ( G#5q. F#5e E#5h ) | ( F#5q. E5e D#5h ) |
+f: mf | ze B4e ( E5e F#5e ) G5q. B5e | ( C6q. B5e ) A5h | ze B4e ( E5e G5e ) B5q. A5e | dim ( G5e A5e F#5e D#5e ) B4h | p E5w | Z2 |
+# piano: tango in both hands; at rest, his clock with the one missing stroke
+p: p | zq [G3 B3 E4]q' [G3 B3 E4]q' [G3 B3 E4]q' | zq [G3 B3 E4]q' zq [G3 B3 E4]q' | zq [G3 B3 E4]q' [G3 B3 E4]q' [G3 B3 E4]q' | zq [G3 B3 E4]q' [G3 B3]q' zq | zq [A3 C4 E4]q' [A3 C4 E4]q' [A3 C4 E4]q' | zq [A3 C4 F#4]q' zq [A3 C4 F#4]q' | zq [A3 B3 D#4]q' [A3 B3 D#4]q' [A3 B3 D#4]q' | zq [A3 B3 D#4]q' zh | zq [G3 B3 E4]q' [G3 B3 E4]q' zq | zq [G3 C4 E4]q' zq [A3 D#4]q' |
+p: pp | zq B5q' B5q' zq | B5q' zq zh | zq C6q' C6q' zq | C6q' zq zh | zh zq mp B5q' | p zq ~[G#4 B4 E5]h. | zq [F#4 A4 C5]q' zq [F#4 A4 C5]q' | zq ~[G#4 B4 E5]h. | zq [F#4 A4 C5]q' [F#4 A4 C5]q' zq | zq [G#4 B4 D#5]q' zq [G#4 B4]q' | zq [A#4 C#5]q' zq [A4 D#5]q' |
+p: mp | zq [G3 B3 E4]q' [G3 B3 E4]q' [G3 B3 E4]q' | zq [A3 C4 E4]q' zq [A3 C4 E4]q' | zq [G3 B3 E4]q' [G3 B3 E4]q' [G3 B3 E4]q' | zq [A3 B3 D#4]q' zq zq | pp zq B5q' B5q' zq | B5q' zq ~[F#4 A4 C5]h | ~[F3 C4 A4 E5]w |
+p2: mp | E2q> E3q' B2q' ( D#3s E3s ) ze | E2q> E3q' B2q' zq | E2q> zq B2q' ( D#3s E3s ) ze | E2q> zq G2q' B2q' | A2q> zq E2q' ( G#2s A2s ) ze | A2q> zq C3q' A2q' | B2q> zq F#2q' ( A#2s B2s ) ze | B2q> A2q' G2q' F#2q' | G2q> zq B2q' zq | C3q> zq B2q' zq | Z5 |
+p2: p | E2h. zq | E2h. zq | E2h. zq | E2h. zq | G#2h C#3h | F#2h B2h |
+p2: mp | E2q> zq B2q' ( D#3s E3s ) ze | A2q> zq E2q' zq | B2q> zq G2q' ( A#2s B2s ) ze | B1q> zq F#2q' zq | p E2h. zq | E2h. zq | pp E1w |
+s: p | Z9 | zh zq B2q | ( E3h. F#3q | G3h. A3q | C4h. B3q | A3h D#3h ) | mp E3w | p ( E3h. G#3q | A3h. C4q ) | ( B3h. E4q | C4h. A3q ) | ( B3h G#3h | A#3h A3h ) | G3h zh | Z3 | pp ( B3w | A3h C4h ) | Z |

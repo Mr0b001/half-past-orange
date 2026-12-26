@@ -1,0 +1,28 @@
+# idea: the lift tune is one note away from home when the doors open, on every floor; nobody has ever heard the end of it except the old lady who rides to the roof
+# plan: 0 accordion, piano, bass, a lazy swing in F sharp minor that avoids its home note; 10 the dentist's floor, the same tune with chattering teeth in the piano; 20 ballet, A major on points, one foot wrong; 30 jungle, the bass creeps through it in D minor; 39.5 the board, higher, higher, 44.4 plunge, bubbles; 49.3 the roof: F sharp major, and there is the note
+# tune: two steps, a hole, a hop up onto a lazy long note; the same again, sinking; the last note is missing
+key F# minor
+meter 4/4
+tempo 98
+swing .62
+start 0.4
+hit 44.4 = 19.1
+chords: | F#m7 | Bm6 | F#m7/A D | G#m7b5 C#7 | Dmaj7 | Bm6 | Dmaj7 D#dim7 | Bm7 C#7 | A | E7 | A | E7/G# | Dm | A7 | Dm Dm/F | E7b9 | Am7 | D7 D#dim7 | Emaj9 | C#7sus4 | F# | G#m7 C#7 | F# |
+a: mf | ( C#4e E4e ) ze G#4e' ( A4q. E4e ) | ( B4e A4e ) ze E4e' ( G#4q. ) ze | ( C#4e E4e ) ze G#4e' ( B4q A4e C#5e ) | ( B4q. A4e G#4q ) E#4q' |
+a: p | zh. ze F#4e' | zh zq ze D4e' | mp ( A4q. B4e C#5q F#5q ) | ( D5q. C#5e B4q ) E#4q' |
+a: p | Z | Z | ( E4e A4e ) ze B4e' ( C#5q. A4e ) | ( D5e C#5e ) ze A4e' ( G#4q' ) zq |
+a: p | Z | zh ze ( E4e C#5e A4e ) | zq ze D5e' ( F5q. D5e ) | ( E5q. D5e B4e G#4e ) ze E4e' |
+a: mp | ( G4e A4e ) ze C5e' ( E5q. C5e ) | cresc ( F#4e A4e ) ze D5e' ( F#5q A5q' ) | Z | pp ( F#4h G#4h ) |
+a: mf | ( C#4e E#4e ) ze G#4e' ( A#4q. E#4e ) | ( B4e A#4e ) ze D#4e' ( G#4q E#4q | p F#4h. ) zq |
+p: p | zq [E3 A3]e' ze zq ze [E3 A3]e' | zq [D3 G#3]e' ze zq [D3 G#3]e' ze | zq ze [E3 A3]e' zq [F#3 A3]e' ze | zq [D3 B3]e' ze zq ( B4e' G#4e' ) |
+p: mp | C#5s' C#5s' E5e' ze G#5e' A5s' A5s' ze ze E5e' | B5s' B5s' A5e' ze E5e' G#5s' G#5s' G#5e' zq | zq [F#4 A4]e' ze zq [F#4 A4]e' ze | zq [D4 F#4]e' ze zq [B4 E#5]q' |
+p: p | ( E5e A5e ) ze B5e' ( C#6q. A5e ) | ( D6e C#6e ) ze A#5e'> zh | zh zq E5e' C#5e' | zq [D4 G#4]e' ze zq B5e' G#5e' |
+p: pp | zq ze [F4 A4]e' zh | zq ze [E4 G4]e' zh | [F4 A4]e' ze zq zq [A4 D5]e' ze | zq [F4 G#4]e' ze [F4 G#4]e' ze zq |
+p: p | zq [G4 C5]e' ze zq [G4 C5]e' ze | cresc [F#4 C5]q' [F#4 C5]q' [F#4 C5]q' [A4 C5 F#5]q' | mf ( G#5e3 B4e3 G#4e3 F#4e3 E4e3 B3e3 ) dim ( G#3e3 B3e3 E4e3 F#4e3 G#4e3 B4e3 | pp C#5h ) zh |
+p: p | zq [E#4 G#4]e' ze zq [F#4 A#4]e' ze | zq [B3 F#4]e' ze zq [B3 E#4]e' ze | ~[A#3 C#4]h ze ( C#5e A#4e F#5e ) |
+p2: mp | Z4 | D3q' zq zq D3q' | B2q' zq zq D3q' | zq F#3q' zq A3q' | Z | Z4 | Z4 | Z | Z | [E2 B2]w | [C#3 F#3]h. zq | Z3 |
+b: mp | F#2q' ( C#2q F#2q ) E2q' | D2q' ( F#2q B2q ) G#2q' | A2q' E2q D2q' F#2q | G#2q' D2q C#2q' B1e' C#2e' | D2q' zq A2q' zq | B1q' zq F#2q' zq | D2q' A2q D#2q' F#2q | B1q' F#2q C#2q' C#2e' D#2e' |
+b: p | A1q' zq E2q' zq | G#1q' zq zh | A1q' E2q' A2q' zq | G#1q' E2q' E1q' zq |
+b: mf | ( A1e C2e ) ze E2e' ( F2q. C2e ) | ( G2e F2e ) ze C#2e' E2q' zq | ( A1e C2e ) ze E2e' ( F2q A2q ) | ( G#2q. F2e E2q ) E1q' |
+b: mp | A1q' E2q' A2q' G2q' | cresc F#2q' D2q' D#2q' F#2q' | mf E1q'> zh. | p zh C#2q' C#2q' |
+b: mp | F#2q' C#2q F#2q' A#2q | G#2q' D#2q C#2q' C#2q' | p F#2q' zq zq F#1q' |

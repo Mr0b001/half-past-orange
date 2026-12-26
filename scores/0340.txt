@@ -1,0 +1,25 @@
+# idea: he swims his own national anthem as a quiet bossa, and at every wall, where the applause should come, there is only a frog; so the frog has to be the audience, the passenger and the jury
+# plan: one length = four bars = 7.6 s; 0 kalimba there, 5.7 croak; 7.6 back; 13.9 the frog hops on; 15.2 E minor, piano swims, frog hums; 22.8 E flat, the moon: the frog sings; 30.4 climbing home; 38 the last length, all; 45.6 touch: nobody claps; 48 frog off; 49.4 he asks; 53.2 two croaks: gold
+# tune: a proud dotted step up a fourth and a third, a long note leaning over the top, then two late little strokes and a landing
+key G major
+transpose -1
+meter 4/4
+tempo 126.3
+start 0.2
+hit 22.8 = 13.1
+hit 45.6 = 25.1
+ped half
+chords: | G6 | Em7 | Am7 | D7 | Am7 | D7 | G6 | G6 B7 | Em7 | Cmaj7 | F#m7b5 B7 | Em7 | Ebmaj7 | Ebmaj7 | Abmaj7 | Bb7 | Ebmaj7 | Cm7 | Am7b5 | D7 | G6 | Em7 | Am7 D7 | Bdim7 E7 | Am7 | Am7 | Cm6 | D7 | G6 | G6 |
+k: mf | G4q. A4e ze B4e D5q' | ( E5q. D5e ) B4q' zq | ze C5e' ze A4e' ( B4q. G4e ) | A4q' zq zh | A4q. B4e ze C5e E5q' | ( F#5q. E5e ) C5q' zq | ze B4e' ze A4e' ( G4q. F#4e ) | G4q' zq zh |
+k: p | zh ze G4e' zq | ze E4e' G4q' zh | zh ze A4e' F#4q' | zq G4q' zh | Z | zh ze Bb4e' G4e' ze | Z | ze F4e' Ab4e' zq. zq |
+k: mf | G4q. Ab4e ze Bb4e Eb5q' | ( Eb5q. D5e ) C5q' zq | cresc ze C5e' ze A4e' Eb5q. D5e | C5q' zq ze D4e' F#4e' A4e' |
+k: f | G4q. A4e ze B4e D5q' | ( E5q. D5e ) B4q' zq | ze C5e' ze A4e' ( F#5q. E5e ) | D5q. B4e ( G#4q. B4e ) | A4q'> zq zh | Z | p G4q. A4e ze B4e Eb5q' | D5q' zq zh | Z | pp ze B4e' D5e' G4e' zh |
+r: p | Z | Z | Z | mp zh D2e' ze D3q'> | Z | Z | Z | zh ( B2e D#3e F#3e B3e |
+r: mp | E3q' ) zq ( G3h | E3h ) zh | zq ( E3e F#3e A3h | G3q. F#3e E3q ) zq | mf ( Bb3q. C4e D4q G4q | F4q. Eb4e D4h ) | ( C4q. D4e Eb4q G3q | Ab3q. G3e F3q ) Bb2q' |
+r: pp | ( Eb3h. G3q | C3h Eb3q G3q ) | ( A2h C3q Eb3q | D3h ) zh | mp ( B2q. D3e G3h_ | G3q. F#3e E3h ) | ( C4q. A3e ) ( C4q. A3e | B3q. D3e ) ( E3q. D3e ) | C3q' zq zh | mp zh ( E2s A2s C3s E3s A3q'> ) | Z | zh. zq | mf D2e' ze D3q'> zq G2e' ze | G2q'> zq zh |
+p: pp | zq [B3 E4]e' zq [B3 E4]e' zq | ze [B3 D4]e' zq zq [B3 D4]q' | zq [C4 G4]e' zq [C4 E4]e' zq | ze [C4 F#4]e' ze [C4 F#4]e' zh | zq [C4 G4]e' zq [C4 G4]e' zq | ze [C4 E4]e' zq zq [C4 F#4]q' | zq [B3 E4]e' zq [B3 E4]e' zq | ze [B3 D4]e' ze [B3 D4]e' zh |
+p: mp | E5q. F#5e ze G5e B5q' | ( C6q. B5e ) G5q' zq | ze A5e' ze E5e' ( F#5q. D#5e | E5h ) zh | pp ze ( G5e Bb5e D6e Bb5q ) zq | Z | ze ( G5e C6e Eb6e C6q ) zq | zh ze ( D5e F5e Ab5e ) |
+p: p | zq [G4 Bb4]e' zq [G4 Bb4]e' zq | ze [Eb4 G4]e' zq zq [Eb4 G4]q' | zq [Eb4 G4]e' zq [Eb4 G4]e' zq | ze [C4 F#4]e' zq zh | mp ze [B3 E4]e' zq ( D5e E5e G5q' ) | ze [B3 G4]e' zq ( G5e F#5e D5q' ) | zq [C4 E4]e' zq [C4 F#4]e' zq | zq [D4 F4]e' zq [D4 G#4]e' zq | [C4 E4 G4]q'> zq zh | Z | pp ze [Eb4 A4]e' zq zh | [C4 F#4]q' zh. | Z | p ~[B3 E4 A4]h. zq |
+p2: p | G2q. D3e_ D3q' D2q' | E2q. B2e_ B2q' B1q' | A1q. E2e_ E2q' E2q' | D2q. A2e zh | A1q. E2e_ E2q' G2q' | D2q. A2e_ A2q' A1q' | G1q. D2e_ D2q' G2q' | G2q. D2e B1q' zq |
+p2: p | E2q. B2e_ B2q' E2q' | C2q. G2e_ G2q' C2q' | F#2q. C3e B1q. F#2e | E2q' B2q' ( G2e F2e D2q' ) | pp ( Eb2q Bb2q G3h ) | ( Eb2q Bb2q F3h ) | ( Ab1q Eb2q C3h ) | ( Bb1q F2q D3h ) |
+p2: p | Eb2q. Bb2e_ Bb2q' Eb2q' | C2q. G2e_ G2q' C2q' | A1q. Eb2e_ Eb2q' G2q' | D2q. A2e D2q' F#2q' | mp G2q. D3e_ D3q' D2q' | E2q. B2e_ B2q' B1q' | A1q. E2e D2q. A2e | B1q. F2e E2q. B2e | A1q'> zq zh | Z | p C2h. G2q | D2q' zh. | Z | [G1 D2]h. zq |

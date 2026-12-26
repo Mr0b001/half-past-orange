@@ -1,0 +1,27 @@
+# idea: at every falling star the blues stops on a chord from another sky; and whoever then whispers his wish, child, woman, man, whispers the same four notes; at the end all say them together, and the smallest is a little late
+# plan: 0 kalimba, a slow night blues in A flat; 6 star, E major, first wish; 9 flute, F minor; 15.1 star, A major, second wish; 19 the plucked bass has the tune, a blue note; 23.1 star, D major, third wish; 27 one dozes, the piano dreams the tune in E; 33 star, the piano's wish; 36 kalimba and flute; 41 star, C major; 45 all talk at once; 50 star, B major, silence; 52 one wish, all of them
+# tune: long-short up a chord, one turn at the top and a rest on the fifth; the wish: long-short, long-short, four notes down, home
+key Ab major
+meter 12/8
+tempo 96
+start 0.5
+hit 6.0 = 2.7
+hit 15.1 = 5.1
+hit 23.1 = 7.1
+hit 33.0 = 9.7
+hit 41.0 = 11.7
+hit 50.0 = 14.1
+ped beat
+chords: | Ab Db/Ab Ab Ab7 | Db Eb7 E E | Ab Fm7 Db Eb7 | Fm Fm/Eb Bbm7 C7 | A Fm7 Db Db | Db Db Db7 Gb | D Ab/C Bbm7 Eb7sus4 | E A/E E C#m7 | A E/G# Db Db | Bbm7 Eb7sus4 Ab Db | Ab Db C C | Fm7 Db Ab Fm7 | Db Ab/Eb Bbm7 Eb7 | B B Ab/Eb Eb7sus4 | Ab |
+# the children
+k: mf | C4q Eb4e Ab4q F4e Eb4q. zq Eb4e | F4q Eb4e C4q Bb3e' zq. zq. | mp Eb4q C4e Bb3q Ab3e_ Ab3q. zq. | Z6 |
+k: mf | zq. zq. C4q Eb4e Ab4q F4e | Eb4q. F4q Eb4e' zq. zq. | p Eb4q C4e Bb3q Ab3e_ Ab3q. zq. | mp Ab3q Db4e Eb4q Ab4e F4q Db4e Eb4q' ze | zq. zq. zq. p Eb4q C4e | Bb3q Ab3e_ Ab3q. zq. zq. |
+f: mp | Z2 | zq. zq. zq. zq ( Eb5e | C5q F5e Ab5q G5e F5q Db5e E5q' ) ze | p zq. ( Eb5q C5e Bb4q Ab4e_ Ab4q. ) | Z | Z3 |
+f: pp | zq. zq. ( Eb5q Ab5e Db6q Ab5e | C6q. ) ( Ab5q F5e' ) zq. zq. | mp zq. zq. ( C5q Eb5e Ab5q F5e | cresc F5q Ab5e C6q Bb5e Ab5q F5e G5q' ) ze | p zq. zq. ( Eb5q C5e Bb4q Ab4e_ | Ab4q. ) zq. zq. zq. |
+p: pp | zq [Ab4 C5]e' zq [Ab4 Db5]e' zq [Ab4 C5]e' zq [Gb4 C5]e' | zq [Ab4 Db5]e' zq. ~[G#5 B5 E6]q. zq. | pp zq. zq [Ab4 C5]e' ze ( F4e Ab4e Db5q ) ze | p ze ( F4e Ab4e ) ze ( Eb4e Ab4e ) ze ( Db4e F4e ) [E4 Bb4]q' ze | ~[E5 A5 C#6]q. zq. zq. ( Ab5e F5e Db5e ) |
+p: p | zq [Ab4 Db5]e' ze [Ab4 F5]e' ze zq [Ab4 Cb5]e' ( Db5e Bb4e Gb4e ) | ~[D5 F#5 A5]q. zq. zq [Ab4 Db5]e' ( Eb5e Db5e Ab4e ) | mf ( G#4q B4e E5q C#5e B4q. ) zq ( B4e | C#5q B4e G#4q F#4e' ) ~[F5 Ab5 Db6]q. p ( Eb5q C5e | Bb4q Ab4e_ Ab4q. ) zq [Ab4 C5]e' zq [Ab4 Db5]e' |
+p: p | zq [Ab4 C5]e' zq [Ab4 Db5]e' ~[G5 C6 E6]q. zq. | zq. zq. ze [Ab4 C5]e' ze ze [Ab4 C5]e' ze | mp zq [Ab4 Db5]e' zq [Ab4 C5]e' ze [Ab4 Db5]e' ze [G4 Db5]e' ze [G4 Db5]e' | pp ~[F#5 B5 D#6]q. zq. zq. zq. | ~[C4 Eb4 Ab4]h. zh. |
+p2: p | Z | zq. zq. [E3 B3]q. zq. | Z2 | [A2 E3]q. zq. zq. zq. | ze ( Ab3e Db4e ) zq. ze ( Ab3e F4e ) ze ( Bb3e Db4e ) | [D3 A3]q. zq. zq. zq. | pp ze ( B3e E4e ) ze ( A3e E4e ) ze ( G#3e E4e ) ze ( G#3e C#4e ) | ze ( E3e C#4e ) ze ( B3e E4e ) [Db3 Ab3]q. zq. | ze ( F3e Db4e ) ze ( Bb3e Db4e ) zq. zq. | zq. zq. [C3 G3]q. zq. | Z | ze ( Ab3e F4e ) ze ( Ab3e Eb4e ) ze ( F3e Db4e ) ze ( Bb3e Db4e ) | [B2 F#3]q. zq. zq. zq. | [Ab2 Eb3]h. zh. |
+b: p | Ab2q. Ab1q Eb2e Ab2q. C3q Ab2e | Db3q. Eb2q. zq. zq. | Ab2q. F2q C2e Db2q. Eb2q Bb2e | F2q. Eb2q C3e Bb2q. C3q G2e | zq. F2q. Db2q. Ab2q. | mf F2q Ab2e Db3q Bb2e Cb3q.> Bb2q Gb2e' | p zq. Eb3q C3e Bb2q Ab2e_ Ab2q. |
+b: p | E2q. A1q. E2q. C#2q G#2e | A2q. G#2q. zq. Db2q. | Bb1q. Eb2q. Ab2q. Db3q. | Ab2q Eb2e Db2q. zq. zq. | F2q. Db2q. Ab2q. mp C3q Eb3e | mf F3q Ab2e C3q Ab2e Bb2q F2e G2q' ze | p zq. zq. Eb3q C3e Bb2q Ab2e | Ab1h. zh. |
+# heard: friends hum a slow blues in the grass; at every star they hold their breath, somebody whispers, and at last they all whisper the same thing

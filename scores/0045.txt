@@ -1,0 +1,19 @@
+# idea: an alibi of four notes: everybody in the house has it ready, each at his own height; only the hedgehog sings it upwards, as a question, and gets a yes
+# plan: 0 a cosy blues in the piano, plucked strings nodding; 7.5 the thump; 11 the alibi goes round on tiptoe; 21 the house talks it over in swing; 27 C major, very sure of itself; 33 they stop dead; 35.5 a small nose in the bass; 38 B major, his party; 54.8 the next one falls
+# tune: a hole on the beat, three quick notes up and half a step down, a stop; then a dotted fall
+key B minor
+meter 4/4
+tempo 112
+start 0.5
+transpose -1
+swing .6
+hit 7.5 = 4.1
+hit 35.5 = 17.1
+chords: | Bm | F#7 | Em | N | Bm | Bm | Em | Bm | Bm | Em | F#7 | Bm | C | C | F#7 | F#7 | N | B | G#m | C#m7 | F#7 | B7/D# | E Em | B/F# F#7 | B | B |
+p: mf | ( F#4q. B4e D5q ) C#5q' | ( B4e C#5e A#4q ) F#4q' zq | ( G4q. B4e E5q D5q ) | [B3 D4 F#4]q'> zq zh | Z2 | pp zq [G4 B4]q' zh | mf ze F#3e' B3e' A#3e' B3q' zq | p zq [D4 F#4]q' ze [D4 F#4]q. | zq [E4 G4]q' zq [E4 G4]e' [E4 G4]e' | ze [E4 A#4]q. zq [E4 A#4]q' | [D4 F#4]q' zq ze [D4 F#4]e' [D4 G4]q' |
+p: mf | ze G4e' C5e' B4e' ( E5q. D5e | C5q' ) zq ( G4e A4e C5q' ) | ( E5q. C#5e A#4q ) F#4q' | [E4 A#4]q'> zq zh | Z | ze F#4e' B4e' A#4e' ( D#5q. C#5e | B4q. G#4e ) zh | ( E5q. D#5e C#5q ) G#4q' | ( C#5q. B4e A#4q ) F#4q' | p zq [F#4 A4]q' ze [F#4 A4]q. | mf ( E5q. D#5e G5q ) E5q' | p [D#4 F#4]q' zq [E4 A#4]q' zq | zq [D#4 F#4]q' [D#4 F#4]q' zq | Z |
+p2: mp | B2h F#2h | F#2h C#2h | E2h G2h | f [B0 B1]h zh | Z8 | mp C2q' [E3 G3]q' G2q' [E3 G3]q' | C2q' [E3 G3]q' E2q' [E3 G3]q' | F#2q' [E3 A#3]q' C#2q' [E3 A#3]q' | F#2q'> zq zh | Z9 | f [B0 B1]q'> zq zh |
+b: mp | Z4 | Z | ze F#2e' B2e' A#2e' B2q' zq | E2q' zq zh | B1q' zq zh | B1q' D2q' F#2q' B2q' | E2q' G2q' B2q' G2q' | F#2q' E2q' C#2q' F#2q' | B1q' F#2q' B1q' zq | Z4 |
+b: mf | ze F#2e' B2e' A#2e' C#3q' zq | B1q' D#2q' F#2q' B2q' | G#2q' D#2q' G#2q' F#2q' | C#2q' E2q' G#2q' C#3q' | F#2q' C#2q' F#2q' E2q' | D#2q' F#2q' B2q' A2q' | E2q' B2q' E2q' G2q' | F#2q' D#2q' F#2q' C#2q' | ze F#2e' B2e' A#2e' B2q' zq | Z |
+v: p | zh zq [D5 F#5]q' | zh zq [C#5 E5]q' | zh zq [E5 G5]q' | Z | mf ze F#4e' B4e' A#4e' zq D5q' | Z | ze G4e' B4e' A#4e' zq E5q' | Z | D5q. C#5e B4e' F#4e' zq | ze G4e' B4e' E5e' zq D5q' | C#5q. A#4e' zq F#4e' G4e' | F#4q' zh. |
+v: p | zq E5e' zq. G5e' ze | zq E5e' G5e' zh | zq C#5e' ze zq E5q' | Z | Z2 | zh ze B4e' E5e' D#5e' | E5q' zh. | zq E5e' zq. C#5e' A#4e' | mf ze F#4e' B4e' A#4e' zq D#5q' | p zq G#4e' B4e' zq B4q' | mf ze D#5e' F#5e' D#5e' C#5q' A#4q' | B4q' zq zh | Z |

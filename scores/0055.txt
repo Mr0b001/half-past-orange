@@ -1,0 +1,19 @@
+# idea: the letter outside is a polite gavotte; what is under the stamp has been singing all the time, in the bassoon under the flute, only nobody listened to the lower voice
+# plan: 0 the gavotte step; 3 flute, stiff and correct, the secret beneath; 23 steam: E flat over D, the gavotte dissolves; 35 the secret alone in the piano, wide waves, no hurry; 46 the gavotte again, the bassoon sings out now; 53.5 pressed down, the bass signs
+# tune: the secret: a dotted sigh through a broken chord, then two steps up into its light; the gavotte: two pecks and a bow
+key D major
+meter 4/4
+tempo 84
+start 0.5
+transpose -1
+hit 35.0 = 13.1
+hit 53.5 = 19.3
+chords: | D | G D/F# | A | G D/F# | Em A | Bm | Em | A7 | Eb/D | Cm/D | D7sus4 | N | G D/F# | A/E | G F#7 | Bm E7 | G D/F# | A7 | A7 D | D |
+f: mf | zh F#5q' F#5q' | ( G5q. F#5e ) D5q' D5q' | ( E5h ) A5q' A5q' | ( B5q. A5e ) F#5q' D5q' | ( E5q. D5e C#5q' ) A4q' | ( D5q. E5e F#5q' ) B4q' | ( G5q. F#5e E5q' ) B4q' | ( C#5q D5q E5h ) | p ( Eb5q. D5e Bb4h ) | ( Eb5q. D5e C5h ) | ( G5h.. ) ze | Z |
+f: pp | Z | zh zq. A5e' | ( B5h A#5h | B5h G#5h ) | mf ( G5q. F#5e ) D5q' D5q' | ( E5h ) A5q' A5q' | ( G5q. E5e ) D5h | Z |
+r: p | Z | ( D4q. C#4e A3q F#3q | E3q A3q C#4h ) | ( D4q. C#4e A3q F#3q | G3q B3q A3h ) | ( B3h F#3h | G3q. A3e B3q E3q | A3h ) zh | ( G3h Bb3h | C4h G3h | A3h. ) zq | Z |
+r: p | Z3 | zh zq E3q' | f ( D4q. C#4e A3q F#3q | E3q A3q C#4h ) | mf ( E4q. C#4e A3h ) | p D3q' D2q'> zh |
+p: p | [F#4 A4]q' [F#4 A4]q' zh | zq [G4 B4]q' zq [F#4 A4]q' | zq [E4 A4]q' zq [E4 A4]q' | zq [G4 B4]q' zq [F#4 A4]q' | zq [G4 B4]q' [E4 G4]q' zq | zq [D4 F#4]q' zq [D4 F#4]q' | zq [E4 G4]q' zq [E4 G4]q' | zq [C#4 G4]q' [C#4 G4]q' zq |
+p: pp | ze Bb3e3 Eb4e3 G4e3 Bb4e ze G4e3 Eb4e3 Bb3e3 G3e | ze C4e3 Eb4e3 G4e3 C5e ze G4e3 Eb4e3 C4e3 G3e | [G3 C4 D4]h. zq | mp zh zq A4q | mf ( D5q. C#5e A4q F#4q | E4q A4q C#5h ) | ( D5q. C#5e A#4q F#5q | E5h D5h ) | p zq [G4 B4]q' zq [F#4 A4]q' | zq [E4 A4]q' zq [E4 G4]q' | zq [C#4 G4]q' [F#4 A4]h | zq [D4 F#4]h. |
+p2: p | D3q' D3q' zh | G2q' zq F#2q' zq | A2q' zq C#3q' zq | G2q' zq F#2q' zq | E2q' zq A2q' zq | B2q' zq D3q' zq | E2q' zq G2q' zq | A2q' zq A2q' zq | D2h D3h | D2h D3h | [D2 A2]h. zq | Z |
+p2: p | G2e D3e B3e D3e F#2e D3e A3q | E2e C#3e A3e C#3e E3e A3e C#4q | G2e D3e B3e D3e F#2e C#3e E3q | B2e F#3e D4e F#3e E2e B2e G#3q | G2q' zq F#2q' zq | A2q' zq C#3q' zq | A2q' zq D3h | D2w |

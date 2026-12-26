@@ -1,0 +1,27 @@
+# idea: he needs a stone after every two bars, she sings the same tune in boots and never stops; when she lifts him, his tune comes up with him, a whole step higher
+# plan: 0 schottische in C: accordion (he) two bars, then a bar in which the bass lays a brick and taps it twice; four times, each brick a stranger chord; 24 no brick left, a foot in the air; 26.7 A flat: bassoon in boots wades through without a hole, he wobbles in half steps; 40 a kiss, two long notes; 43.5 heave; 45.6 D major, she carries the tune below, he sails above; 54 his first two notes, and the bass taps the ground
+# tune: a short step and a long leap of a sixth, three small steps down, and a hop to see if it holds
+key C major
+meter 4/4
+tempo 109
+start 0.4
+swing .62
+hit 26.7 = 13.1
+hit 45.6 = 22.1
+chords: | C6 | Am7 | G7 | C | Em7 | A7 | Dm7 | G7 | E7 | A7 | Dm6 | G7 | Ab | Fm7 | Db | Eb7 | C7/E | Fm | Db | G7 | A7 | D | Bm7 | Em7 A7 | Em7 A7 | D |
+a: mf | ( G4e E5q. ) D5e' C5e' A4q' | ( G4e A4e ) C5q' E4q' zq | Z | ( G4e E5q. ) D5e' C5e' D5q' | ( B4e A4e ) G4q' B4q' zq | Z |
+a: mf | ( A4e F5q. ) E5e' D5e' B4q' | ( A4e B4e ) D5q' F4q' zq | Z | cresc ( G4e E5q. ) G5e' E5e' C#5q' | dim ( D5e F5e ) A4q' B4q' zq | p zq B4q' zh |
+a: p | Z | zh zq ( G4e Ab4e | F4e Gb4e F4q' ) zh | zh ( Db5e C5e Db5e D5e | E5q' ) zh. | zq pp ( Ab4e G4e Ab4e A4e Bb4e C5e |
+a: p | F5h. Eb5q | D5h. ) zq | Z | mf zq ( A4q D5q. F#5e | E5q D5e B4e F#4q ) zq | cresc ( B4e G5q. ) F#5e' E5e' C#5q' | dim ( B4e C#5e ) E5q' A4q' zq | p ( A4e F#5q. ) zh |
+r: p | Z5 | zh ( E3e C#3e ) A2q' | Z2 | zh ( G#2e B2e ) E3q' | Z2 | mp zh ( D3e Eb3e F3e G3e ) |
+r: mf | ( Eb3e C4q. ) Bb3e' Ab3e' F3q' | ( Eb3e F3e ) Ab3q' C4q' ( Bb3e Ab3e ) | ( F3e Db4q. ) C4e' Bb3e' Ab3q' | ( G3e Bb3e ) Db4q' G3q' ( F3e Eb3e ) | ( E3e C4q. ) Bb3e' G3e' E3q' | dim ( F3e G3e ) Ab3q' C4q' ( Bb3e C4e |
+r: p | Db4h. C4q | B3h. ) zq | mp cresc zh ( A2e C#3e E3e G3e ) | mf ( A2e F#3q. ) E3e' D3e' B2q' | ( A2e B2e ) D3q' F#3q' ( E3e D3e ) | ( B2e G3q. ) F#3e' E3e' C#3q' | dim ( G2e A2e ) C#3q' E3q' zq | p D3q' zh. |
+p: p | zq [C4 E4]q' ze [C4 E4]e' zq | zq [C4 G4]q' zh | zh ( F5e D5e B4e G4e ) | zq [C4 E4]q' ze [C4 G4]e' zq | zq [D4 E4]q' ze [B3 E4]e' zq | zq ( G5e E5e ) C#5e' ze zq |
+p: p | zq [C4 F4]q' ze [C4 F4]e' zq | zq [B3 F4]q' zh | zq ( B5e G#5e E5e D5e B4q' ) | zq [C#4 G4]q' ze [C#4 E4]e' zq | zq [D4 F4]q' ze [B3 F4]e' zq | pp zh [B4 F5]q' zq |
+p: pp | zq ze [C5 Eb5]e' zq ze [C5 Eb5]e' | zq [C5 Eb5]e' ze zh | zq ze [Ab4 Db5]e' zq ze [F4 Db5]e' | zq [G4 Db5]e' ze zh | zq ze [Bb4 E5]e' zq ze [G4 C5]e' | zq [Ab4 C5]e' ze zh |
+p: pp | zh ( F4e Ab4e Db5e F5e ) | zh ( D5e B4e G4e F4e ) | Z | p zq [D4 F#4]q' ze [D4 F#4]e' zq | zq [D4 F#4]q' ze [D4 A4]e' zq | zq [E4 G4]q' ze [C#4 G4]e' zq | zq [D4 G4]q' [C#4 G4]q' zq | pp ~[D4 F#4 A4]h. zq |
+p2: p | C3q' zq G2q' zq | A2q' zq E2q' zq | Z | C3q' zq G2q' zq | E2q' zq B2q' zq | Z | D3q' zq A2q' zq | G2q' zq D2q' zq | Z | A2q' zq C#3q' A2q' | D3q' zq F2q' zq | Z |
+p2: pp | [Ab2 Eb3]h. zq | [F2 C3]h. zq | [Db3 Ab3]h. zq | [Eb2 Bb2]h. zq | [E2 C3]h. zq | [F2 C3]h zh | [Db2 Ab2]h. zq | [G2 D3]h. zq | Z | p D3q zq A2q zq | B2q zq F#2q zq | E2q B2q A2q E2q | E3q' zq A2q' zq | [D2 A2]h. zq |
+b: mp | C2q' zh. | Z | mf G1q> zq D2e' D2e' zq | mp C2q' zh. | Z | mf A1q> zq E2e' E2e' zq | mp D2q' zh. | Z | mf E1q> zq B1e' B1e' zq | mp A1q' zh. | zh. D2q' | G1q' zh. |
+b: mf | Ab1q' C2q' Eb2q' Ab2q' | F2q' C2q' Ab1q' C2q' | Db2q' F2q' Ab2q' Db2q' | Eb2q' G2q' Bb2q' Eb2q' | E2q' C2q' G1q' C2q' | dim F1q' C2q' F2q' zq |
+b: p | Db2q' zh. | G1q' zh. | mp A1q> zh. | mf D2q' F#2q' A2q' F#2q' | B1q' D2q' F#2q' B2q' | E2q' G2q' A2q' C#2q' | dim E2q' D2q' A1q' zq | p D2q' zq A2e' A2e' zq |

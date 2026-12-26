@@ -1,0 +1,24 @@
+# idea: the tune has a hole where its top note should be; he searches everywhere, in wrong keys; the girl with two teeth missing has had it all along
+# plan: 0 bass; 4 piano, bossa, the tune with the hole; 19 the briefcase: G, C, nothing; 30.7 the kalimba plays the same tune with the missing note; 42 E major, all of it, nobody lacks anything; 53 one wrong note, then the right one
+# tune: four soft knocks round the fifth, a sigh, then a step up towards a note that does not come
+key C# phrygian
+meter 4/4
+tempo 127
+start 0.5
+hit 30.7 = 17.1
+hit 42.0 = 23.1
+ped half
+chords: | C#m | D | C#m | D | C#m | D | A | Bm | D | C#m | Gmaj7 | Gmaj7 | Cmaj7 | Cmaj7 | F#m7b5 | G#7 | C#m | D | C#m | D | F#m7 | B7 | E | F#m7 | B7 | E | A | B7 | E | E |
+p: f | Z2 | ze G#4e' A4q' ( G#4e E4q. ) | ze F#4e' A4q'> zh | ze G#4e' A4q' ( G#4e E4q. ) | ze D4e' F#4q'> zh | ze C#5e' D5q' ( C#5e A4q. ) | ze B4e' D5q'> zh | ze F#4e' A4q' ( B4e A4q. ) | G#4q' zh. |
+p: mp | ze ( D5e F#5e B5q. ) F#5e' ze | zq ( A5e F#5e ) D5q'> zq | ze ( E5e G5e B5q. ) G5e' ze | zq ( A4e G4e ) E4q'> zq | ( C5q. A4e F#4h ) | ( G#4q. F#4e C4q ) zq |
+p: p | [E4 G#4]e' zq [E4 G#4]e' zh | zq [F#4 A4]q' ze [F#4 A4]e' zq | [E4 G#4]e' zq [E4 G#4]e' zq [E4 G#4]e' ze | zq [D4 F#4]q' ze [D4 F#4]e' zq | [C#4 E4]e' zq [C#4 E4]e' zq [E4 A4]e' ze | zq [D#4 A4]q' zq [D#4 A4]q' |
+p: f | ( E5q. G#5e B5q G#5q ) | ( A5q. F#5e C#5q ) zq | zq ( D#5e F#5e A5q. F#5e ) | ( G#5q. E5e B4q ) zq | mp [C#4 E4]e' zq [C#4 E4]e' zq [E4 A4]e' ze | zq [D#4 A4]q' zq [D#4 A4]q' | mf [G#3 E4]e' zq G#4e' A4q' zq | zq E4q' zh |
+p2: pp | Z2 | zq [E3 B3]q' ze [E3 B3]e' zq | [F#3 A3]e' zq [F#3 A3]e' zh | zq [E3 B3]q' ze [E3 B3]e' zq | [F#3 A3]e' zq [F#3 A3]e' zq [F#3 A3]q' | zq [E3 A3]q' ze [E3 A3]e' zq | [F#3 B3]e' zq [F#3 B3]e' zh | zq [F#3 A3]q' ze [F#3 A3]e' zq | [E3 G#3]q' zh. |
+p2: pp | [F#3 B3]w | Z | [E3 B3]w | Z | [E3 A3]h [E3 A3]h | [F#3 C4]h zh | Z6 |
+p2: pp | zq [G#3 B3]q' ze [G#3 B3]e' zq | [E3 A3]e' zq [E3 A3]e' zq [A3 C#4]q' | zq [A3 B3]q' ze [A3 B3]e' zq | [G#3 B3]e' zq [G#3 B3]e' zh | Z4 |
+k: p | Z3 | zh zq C#4q' | Z | zh zq A3q' | Z | zh zq F#4q' | Z | zh E4e' D4e' C#4q' | Z4 | zq A4e' F#4e' zh | zh zq C4e' D#4e' |
+k: f | ze G#4e' A4q' G#4e E4q. | ze F#4e' A4q' D5q'> C#5e' A4e' | ze G#4e' A4q' G#4e E4q. | ze F#4e' A4q' F#5q'> D5e' A4e' | ze A4e' C#5q' A4e E4q. | ze A4e' B4q' F#5q'> D#5q' |
+k: mp | E5q' zq zq B4e' G#4e' | zq F#4e' A4e' E4q' zq | zq F#4e' A4e' D#5q' zq | zq G#4e' B4e' E5q' zq | f ze C#5e' E5q' C#5e A4q. | ze B4e' D#5q' F#5q'> D#5e' B4e' | zh zq ze F4e'* | E4q' zh. |
+b: p | C#2q. G#2e G#2q. C#2e | D2q. A2e A2q ( F#2e D2e ) | C#2q. G#2e G#2q. C#2e | D2q. A2e A2h | C#2q. G#2e G#2q. C#2e | D2q. A2e A2q. F#2e | A1q. E2e E2q. A2e | B1q. F#2e F#2h | D2q. A2e A2q. D2e | C#2q' zh. |
+b: p | G2q. D2e D2h | G1q. D2e G2h | C2q. G2e G2h | C2q. G2e E2h | F#2q. E2e C3q. A2e | G#2q. D#2e G#1q zq | C#2q. G#2e G#2q. C#2e | D2q. A2e A2h | C#2q. G#2e G#2q. C#2e | D2q. A2e A2q. D2e | F#2q. C#3e C#3q. F#2e | B1q. F#2e B2h |
+b: mp | E2q. B2e B2q. E2e | F#2q. C#3e C#3q. A2e | B1q. F#2e F#2q. B2e | E2q. B2e G#2h | A1q. E2e E2q. A2e | B1q. F#2e B2q zq | E2q' zh. | zq E2q' zh |

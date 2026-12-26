@@ -1,0 +1,23 @@
+# idea: two neighbours dance the same gavotte on two balconies, one bar apart; her last note is F, his is E, and that is the whole quarrel
+# plan: 0 flute upstairs, bassoon downstairs one bar behind, piano dry and polite; 17 forty-one, forty: F against E; 20 quarrel; 28 again in D flat, now only a beat behind, running piano between them; 37 quarrel, faster, the piano slams; 45.5 peace: the gavotte in sixths, minor four; 54 B flat major, and the bassoon still counts one more
+# tune: two short upbeats, a dotted step at the top and two short steps down; the next bar rests on its first note
+key Bb minor
+meter 4/4
+tempo 112
+start 0.5
+hit 20.0 = 10.1
+hit 37.0 = 18.1
+hit 45.4 = 22.1
+chords: | N | Bbm | F7 | Bbm | Gb | Ebm | F7 | Cm7b5 F7 | Bbm | N | N | Gb7 | F7 | Db | Ab7 | Db/F | Gb | N | N | Gb7 | F7 | Db | Gb Gbm6 | Db/Ab Ab7 | Db | Bb |
+f: mf | zh F5q' Bb5q' | ( Db6q. C6e ) Bb5q' F5q' | ( A5h C6q ) zq | zh Bb5q' Db6q' | ( Db6q. Bb5e ) Gb5q' Db5q' | ( Eb5h Gb5q ) zq | zh F5q' A5q' | ( C6q. Bb5e ) A5q' Eb5q' | F5h zh |
+f: f | F5e' F5e' F5q' zh | zh F5e' F5e' F5q'> | Bb5q' ze Ab5e' Gb5q' zq | ( A5q. G5e ) A5q' C6q' | mf ( Ab5q. Gb5e ) F5q' Db5q' | ( Eb5q. F5e Gb5q ) C5q' | ( F5q. Gb5e ) Ab5q' Db6q' | ( Bb5h Gb5q ) zq |
+f: f | F5e' F5e' ze F5e' F5e' ze F5q'> | ze F5e' F5e' ze F5e' F5e' F5q'> | ( Bb5e Ab5e Gb5e Fb5e ) Db5q' zq | F5q'> zq F5q' Ab5q' | mf ( Db6q. C6e ) Bb5q' Ab5q' | ( Db6h A5q ) Gb5q' | ( F5q. Gb5e ) Ab5q' C6q' | Db6h zh | D5h. zq |
+r: mf | Z | zh F3q' Bb3q' | ( C4q. Bb3e ) A3q' F3q' | ( Db4h Bb3q ) zq | zh Bb3q' Db4q' | ( Eb4q. Db4e ) Bb3q' Gb3q' | ( A3h C4q ) zq | zh Eb3q' C3q' | zh E3h* |
+r: f | zh E3e' E3e' E3q' | E3e' E3e' E3q'> zh | zq Bb2q' ze C3e' Db3q' | ( C3q. D3e ) Eb3q' A2q' | mf zq ( F3q. Eb3e ) Db3q' | Ab2q' ( C3q. Db3e Eb3q ) | zq ( Db3q. Eb3e ) F3q' | Ab3q' ( Gb3h Bb2q ) |
+r: f | ze E3e' E3e' ze E3e' E3e' E3q'> | E3e' E3e' ze E3e' E3e' ze E3q'> | zh ( Bb2e C3e Db3e Fb3e ) | F2q'> zq Db4q' Bb3q' | mf ( F4q. Eb4e ) Db4q' F4q' | ( Gb4h Eb4q ) Db4q' | ( Db4q. Eb4e ) Gb4q' Eb4q' | F4h zh | F3h ze p E3e' F3q' |
+p: p | Z | zq [Db4 F4]q' zq [Db4 F4]q' | zq [Eb4 A4]q' zh | zq [Db4 F4]q' ( F4e Bb4e Db5q' ) | zq [Db4 Gb4]q' zq [Db4 Gb4]q' | zq [Eb4 Gb4]q' zh | zq [Eb4 A4]q' ( C5e A4e F4q' ) | zq [Eb4 Gb4]q' zq [Eb4 A4]q' | [Db4 F4]q' zq zh |
+p: p | Z2 | mf zq [Bb3 Fb4]q' zq [Bb3 Fb4]q' | [A3 Eb4]q' zh. | p ze Db5e F5e Ab4e Db5q zq | ze C5e Eb5e Ab4e C5q zq | ze Db5e F5e Ab4e Db5e F5e zq | ze Db5e Gb5e Bb4e Db5q zq |
+p: mf | [E4 F4]q'>* zh. | zh. [E4 F4]q'>* | zq [Bb3 Fb4]q' zq [Bb3 Fb4]q' | [A3 Eb4]q'> zh. | p ze Ab4e Db5e F5e zq Ab4e Db5e | ze Bb4e Db5e Gb5e ze A4e Db5e Eb5e | ze Ab4e Db5e F5e ze Gb4e C5e Eb5e | ~[F4 Ab4 Db5]h. zq | [F4 Bb4]h zh |
+p2: p | [Bb2 F3]q' zq [Bb2 F3]q' zq | Bb2q' zq F2q' zq | F2q' zq C3q' zq | Bb2q' zq Db3q' Bb2q' | Gb2q' zq Db3q' zq | Eb2q' zq Bb2q' zq | F2q' zq A2q' F2q' | C3q' zq F2q' zq | Bb1q' zq Bb2q' zq |
+p2: p | Z2 | mf Gb2q' zq Db3q' zq | F2q' zh. | p Db3q Ab3q F3h | C3q Ab3q Gb3h | F2q Db3q Ab3h | Gb2q Db3q Bb2h |
+p2: mf | Gb2q'> zh. | zh. Gb2q'> | Gb2q' zq Db3q' zq | F2q'> zh. | p Db2q Ab2q F3h | Gb2q Db3q A2h | Ab2q F3q Ab2q Eb3q | [Db2 Ab2]h. zq | [Bb1 F2]h zh |

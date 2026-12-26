@@ -1,0 +1,19 @@
+# idea: a child counts by swinging, each time one note higher; the teacher on the ground does the sum in dry steps and is always right; then a shoe falls into her bag, and it turns out that she remembers the tune
+# plan: 0 kalimba, D major: up, hang, stumble back; bassoon adds up below; 14 kicking harder: F major, the flute goes where the feet point; 26 D again, higher and higher, everybody; 37.4 the shoe: one long arc of the flute, nothing under it; 40.5 bag, thud, hole; 43.6 the teacher sings the swing in B flat, softly; 50 small swings in D, both; the sum comes out
+# tune: three quick notes up and hang there without weight, then two uneven steps back
+key D major
+meter 6/8
+tempo 115.8
+start 0.1
+hit 40.5 = 27.1
+chords: | D | G/D | D | A7 | Bm | E7 | A | A7 | D | F | Dm7 | Bb | C7 | F/A | Bbm6 | C7 | A7 | D | G/D | D/F# | A7/G | F#7 | Bm | G | Gm6 | A7sus4 | N | N | Bb | Eb/Bb | Bb/D | Gm7 | D/A | A7 | D | D |
+k: mf | ( D4e F#4e A4e D5q. ) | B4q' A4e' G4q' ze | ( D4e F#4e A4e E5q.* ) | D5q' C#5e' A4q' ze | ( D4e F#4e B4e F#5q. ) | E5q' D5e' B4q' ze | Z | zq. ze G4e' E4e' | F#4q' zq. ze | Z | Z4 | Z | Z | zq. zq ( E4e |
+k: f | ( D4e F#4e A4e D5q. ) | B4q' A4e' G4q' ze | ( D4e A4e D5e F#5q. ) | E5q' C#5e' A4q' ze | ( F#4e A#4e C#5e G5q. ) | F#5q' D5e' B4q' ze | ( G4e B4e D5e G5q. ) | Z | Z | Z | Z | Z | Z | p zq. ze Bb4e' F4e' | zq. ze G4e' D4e' | mf ( D4e F#4e A4e D5q. ) | C#5q' A4e' G4q' ze | p ( D4e F#4e A4e F#4q. ) | Z |
+r: mp | Z | zq. D3e' D3e' G2e' | F#2q' zq. ze | zq. C#3e' E3e' A2e' | D3q' zq. ze | zq. B2e' D3e' G#2e' | mf C#3e' B2e' A2e' C#3e' E3e' A2e' | G3q' F#3e' E3e' C#3e' A2e' | D3q' ze D2q' ze | Z | p zq. F3e' A3e' D3e' | F3q' zq. ze | zq. G3e' Bb3e' E3e' | C3q' zq. ze | zq. ( Db3q F3e | E3q. ) C3e' Bb2e' G2e' | A2q' zq. ze |
+r: mp | zq. F#2e' A2e' D3e' | G3q' zq. ze | Z | zq. A2e' C#3e' E3e' | zq. A#2e' C#3e' F#3e' | D4q' B3e' F#3q' ze | zq. B2e' D3e' G3e' | Bb3q' zq. ze | Z | f A2q'> zq. ze | zq. ze A2e' A2e' | p ( Bb2e D3e F3e Bb3q. | G3q Eb3e Bb2q. ) | ( D3e F3e Bb3e D4q. | Bb3q G3e D3q. ) | p ( A2e D3e F#3e A3q. ) | G3q' E3e' C#3q' ze | zq. A2e' A2e' C#3e' | D3q' ze D2q' ze |
+f: mp | Z8 | zq. zq C5e | mf ( C5e F5e A5e C6q. ) | A5q' F5e' D5q' ze | ( D5e F5e Bb5e D6q. ) | C6q' Bb5e' G5q' ze | ( C5e F5e A5e F6q. | Db6q Bb5e G5q. ) | ( E5e G5e Bb5e C6q. ) | cresc A5q' G5e' E5q' C#5e' |
+f: p | ( F#5q. A5q. | G5q. B5q ) ze | ( A5q. D6q. | C#6q A5e G5q. ) | ( A#5q. C#6q. | B5q F#5e D5q. ) | cresc ( B5q. D6q._ | f D6q. C#6e Bb5e G5e | dim E5q. D5q A4e ) | Z4 | Z2 | pp ( F#5q. A5q. | E5q. G5q. | F#5q. ) zq. | Z |
+p: p | zq. ze F#4e A4e | [G4 B4]q zq. ze | zq. ze F#4e A4e | [E4 G4]q zq. ze | zq. ze F#4e B4e | [D4 G#4]q zq. ze | [C#4 E4]q' ze [C#4 E4]q' ze | Z | mp ze F#4e' A4e' D5q' ze | ze ( A4e C5e F5q. ) | ze [F4 A4]q zq. | ze ( Bb4e D5e F5q. ) | ze [E4 Bb4]q zq. | ze ( A4e C5e F5q. ) | ze [F4 G4]q zq. | ze [E4 Bb4]q zq. | cresc [E4 G4]q' ze [E4 G4 C#5]q' ze |
+p: p | ze A4e D5q zq | ze [B3 D4]q zq. | ze A4e D5q zq | ze [G4 C#5]q zq. | ze A#4e C#5q zq | ze [F#4 B4]q zq. | cresc ze B4e D5q zq | f [G4 Bb4 E5]q'> zq. ze | Z | f [A2 A3]q'> zq. ze | Z | pp zq. ze F4e Bb4e | zq. ze G4e Bb4e | zq. ze F4e Bb4e | [F4 Bb4]q. zq. | pp zq. ze F#4e A4e | [E4 G4]q zq. ze | [F#4 A4]q zq. ze | [F#4 A4 D5]q' zq. ze |
+p2: p | D2q A2e F#3q. | D2q. B2q. | D2q A2e F#3q. | A1q. E2q. | B1q F#2e D3q. | E2q. B2q. | A1q' ze E2q' ze | A1q' ze zq. | D2q' ze A1q' ze | F2q C3e A3q. | D2q. A2q. | Bb1q F2e D3q. | C2q. G2q. | A1q F2e C3q. | Bb1q. F2q. | C2q. G2q. | cresc A1q' ze A1q' ze |
+p2: mf | D2q A2e F#3q. | D2q. B2q. | F#2q A2e D3q. | G2q. E2q. | F#2q C#3e A#3q. | B1q. F#2q. | G2q D3e B3q. | [Bb1 Bb2]q'> zq. ze | Z | f [A1 E2]q'> zq. ze | Z | pp Bb1q F2e D3q. | Bb1q. G2q. | D2q F2e Bb2q. | G1q. D2q. | p A1q A2e F#3q. | A1q. E2q. | D2q. zq. | D2q' ze D1q' ze |

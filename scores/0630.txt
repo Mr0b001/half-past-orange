@@ -1,0 +1,19 @@
+# idea: whenever the hand comes down, the clock has just walked one beat further: the tune starts a beat later in every line; in the end the hand sleeps, and the clock does not
+# plan: 0 ticking, a snore; 3.9 the bell, then the tiptoe march, piano, A; 9.5 pat, too late, three times; 18.7 C major: the bassoon grumbles and feels its way along the chest; 27.8 it teeters; 30.3 the fall; 32.5 in the laundry: F, the march deep down and muffled, the bassoon yawns itself to sleep; 46 A again, as if nothing had happened; 53 everybody has stopped, one goes on
+# tune: the bell: two quick strokes and a hop; the legs: two steps up, a stand, two steps back, a hole
+key A major
+meter 4/4
+tempo 106
+start 0.5
+hit 30.3 = 14.1
+chords: | A | A | A | Bm7 E7 | A | F#m | D | E7 | C | Am7 G/B | Dm7 | E7 | E7 | N | F | Gm7 C7 | F | Gm7 C7 | F | Fm6 | A/E | Bm7 E7 | D Dm6 | A | A |
+g: p | Z | zh. E6s' E6s' E6e' | C#6q' zh. | zh. ze B5e' | zh. ze E6s' E6s' | F#6e' C#6e' zh. | zh. E6s' E6s' E6e' | D6q' zh. | Z | zh. E6s' E6s' E6e' | C6q' zh. | zh E6s' E6s' E6e' zq | p E6e' ze zq E6e' ze ze F6e'* | Z2 |
+g: pp | zh. C6s' C6s' C6e' | A5q' zh. | zh. C6s' C6s' C6e' | A5q' zh. | Z | zh. E6s' E6s' E6e' | B5q' zh. | Z | p zq E6s' E6s' E6e' C#6q' zq | E6s' E6s' E6e' C#6q' zh |
+r: p | ( E3q. C#3e A2h ) | Z2 | zh ( E3q. D3e | C#3q' ) zh. | F#2q'> zh. | A2q'> A2q' zh | zh p ( B2q. D3e | mf E3q. G3e C4q. B3e | A3q G3e E3e D3h ) | ( F3q. A3e D4q. C4e | B3h ) zh | Z2 |
+r: mp | ( C4q. A3e F3h | Bb3q. G3e E3h ) | ( A3q. C4e F4h | dim D4q Bb3e G3e_ G3h ) | p ( A3h. G3q | F3w ) | pp zh ( E3q. C#3e | D3h. ) zq | ( F#3h F3h | E3h. ) zq | Z |
+p: f | Z2 | A4e' C#5e' E5q' C#5e' A4e' zq | B4e' D5e' F#5q' E5e' G#4e' zq | zq A4e' C#5e' E5q' C#5e' A4e' | zq A4e' C#5e' F#5q' E5e' C#5e' | zh F#4e' A4e' D5q' | C#5e' B4e' zq G#4e' B4e' E5q' |
+p: p | ze [E4 G4]e' zq ze [E4 G4]e' zq | ze [E4 A4]e' zq ze [D4 B4]e' zq | ze [F4 A4]e' zq ze [F4 A4]e' zq | [E4 G#4 D5]q' zq B4e' C5e' B4e' ze | ( B4e C5e ) zq ( B4e C5e ) ( D5e D#5e ) | f E5s' D5s' B4s' G#4s' F4s' E4s' D4s' B3s' zh |
+p: pp | zh. [A3 C4]q' | zh. [Bb3 E4]q' | [A3 C4]q' zh. | zq [Bb3 D4]q' zh | ze ( F4e A4e C5e ) zh | ze ( F4e Ab4e D5e ) zh | mf A4e' C#5e' E5q' C#5e' A4e' zq | zq B4e' D5e' F#5q' E5e' G#4e' | zh F#4e' A4e' D5e' F5e' | E5q' zh C#5e' A4e' | Z |
+p2: p | A2e' ze E3e' ze A2e' ze E3e' ze | A2e' ze E3e' ze A2e' ze zq | A2q' zq E2q' zq | B2q' zq E2q' zq | A2q' zq zq E2q' | F#2q' zq C#3q' zq | D2q' zq A2q' zq | E2q' zq B2q' zq |
+p2: p | C2q G2q E3q G2q | A2q E2q B1q G2q | D2q A2q F3q A2q | E2q' zh. | E2e' zq. ze E2e' zq | zh ff [F1 C2 F2]q'> zq |
+p2: p | F2e' A2e' C3q' A2e' F2e' zq | G2e' Bb2e' D3q' C3e' E2e' zq | zq F2e' A2e' C3q' A2e' F2e' | zh G2e' Bb2e' E2q' | p F2q' C3q' A2q' C3q' | F2q' D3q' Ab2q' D2q' | E2q' zq A2q' zq | B1q' F#2q' E2q' zq | D2q' zq F2q' zq | A2q' E2q' zh | zh A1q' zq |

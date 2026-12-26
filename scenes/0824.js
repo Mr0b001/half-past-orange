@@ -1,0 +1,50 @@
+export default {
+  uk: 'Нагорі знову рухають меблі',
+  en: 'They are moving the furniture upstairs again',
+  draw(g, t, k) { // under the pavement lives a light sleeper
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, S = -170, st = k.frac(t * 1.9), thud = k.sin(st * 28) * Math.exp(-st * 7) * (t < 44 ? 1 : .5), dirt = k.mix(bg, mid, .62);
+    k.bg(k.mix(bg2, pale, .3), bg2); if (k.tall) { k.cloud(-230 + t * 4, -960, 400, pale, k.a(bg, .8)); k.cloud(250 + t * 2.5, -900, 270, pale, k.a(bg, .8)); } k.range(14, i => { const x = -1180 + i * 176, h = 150 + 160 * k.rand(i); k.box(x, S - h, 170, h, k.mix(bg, mid, .2)); });
+    // furniture, that is, people
+    const stopT = k.pulse(t, 19, 25, .5); k.range(9, i => { const dir = i % 2 ? 1 : -1, v = 110 + 50 * k.rand(i), x = dir * (((k.rand(i + 30) * 2700 + t * v) % 2700) - 1350); k.person(x, S + 4, 640, { face: dir, pose: 'walk', dist: t * v, look: { top: ['coat', 'jacket', 'longcoat', 'dress'][i % 4], topC: [pop, '#D9A227', '#5B86C9', '#7FB7A6', deep, '#B65B7A'][i % 6], legs: '#E0A57F', botC: [deep, '#35507A', '#8C6A58'][i % 3], shoe: ['#6B3B2E', deep, pop, pale][i % 4] }, seed: i }); });
+    // someone who heard the broom
+    if (t > 15 && t < 34) { const x = k.keys(t, [[15, 1300, 'lin'], [19.6, 20], [25.6, 20], [31, -1300, 'lin']]); k.person(x, S + 4, 640, { face: -1, pose: 'walk', to: 'stand', u: k.seg(t, 19.2, 19.7) * (1 - k.seg(t, 25.5, 26)), dist: 1300 - x, look: { top: 'coat', topC: '#D9A227', botC: deep, shoe: pop, skin: '#8A5A3E' }, lean: .5 * stopT, seed: 77 }); const sx = x + 150; k.box(sx - 40, S - 150, 92, 130, '#8C5A44', 10); k.circle(sx - 20, S - 12, 14, deep); k.circle(sx + 34, S - 12, 14, deep); k.line([[sx - 10, S - 150], [sx - 10, S - 260]], deep, 6); }
+    // pavement and earth
+    k.box(k.L, S, k.W, k.B - S, dirt); k.range(18, i => { k.box(-1190 + i * 134, S - 4, 128, 40, k.mix(soft, mid, .25 + .1 * (i % 2)), 5); }); k.box(k.L, S + 36, k.W, 16, k.mix(mid, deep, .2)); g.fillStyle = k.grain(k.a(deep, .5), 0, S + 80, 0, 900); g.fillRect(k.L, S + 52, k.W, k.B + 200);
+    k.range(30, i => { const x = -1160 + 2320 * k.rand(i), y = S + 90 + 620 * k.rand(i + 40); if (k.hypot(x / 1.7, y - 180) > 320) k.blob([[x - 26, y], [x - 8, y - 20], [x + 24, y - 12], [x + 28, y + 12], [x - 6, y + 20]], k.mix(dirt, i % 2 ? soft : deep, .3)); });
+    k.tube([[k.L - 40, 330], [-760, 300], [-620, 370], [-520, 340]], [90, 70, 80, 90], k.mix(dirt, deep, .3)); k.tube([[k.R + 40, 60], [820, 110], [640, 170], [500, 190]], [80, 80, 70, 90], k.mix(dirt, deep, .3)); k.range(3, i => { const x = 640 + i * 110; k.tube([[x, S + 40], [x + 14, S + 120], [x - 12, S + 200], [x + 20, S + 270]], [12, 9, 6, 2], k.mix(mid, soft, .35)); });
+    { const w = k.osc(t, 3), wx = -720 + 40 * k.osc(t, 14); k.tube([[wx - 90, 120], [wx - 40, 100 + 12 * w], [wx + 20, 124 - 12 * w], [wx + 84, 106]], [16, 22, 22, 14], '#C9837A'); }
+    // the room
+    const room = [[-500, 360], [-520, 120], [-380, -30], [-40, -72], [300, -40], [500, 110], [500, 350], [380, 424], [-380, 424]]; k.blob(room.map(([x, y]) => [x * 1.035, 190 + (y - 190) * 1.05]), k.mix(dirt, deep, .4)); k.blob(room, k.mix(soft, glow, .3)); k.clip(room, () => {
+      k.range(22, i => k.box(-540 + i * 50, -100, 24, 560, k.a(pop, .1))); k.blob(room, k.grain(k.a(mid, .8), 60, 120, 560, 460)); k.box(-540, 372, 1080, 120, k.mix(mid, deep, .15)); k.range(8, i => k.line([[-500 + i * 140, 372], [-540 + i * 150, 440]], k.a(deep, .4), 4));
+      k.oval(80, 400, 230, 20, 0, k.mix(pop, pale, .35));
+      // family portrait, keeps going crooked
+      k.at(-236, 86, .1 * k.sin(t * .8) + thud * .13, 1, () => { k.line([[0, -76], [0, -50]], deep, 3); k.box(-62, -52, 124, 112, '#A9763A', 6); k.box(-50, -40, 100, 88, pale, 3); for (const [x, z] of [[-20, 1], [22, .8]]) { k.blob([[x - 20 * z, 48], [x - 16 * z, 8], [x, -12 * z], [x + 16 * z, 8], [x + 20 * z, 48]], '#5E5763'); k.circle(x, 4, 6 * z, '#E8A6A0'); } });
+      // lamp: a jar with a glow-worm
+      k.at(130, -66, thud * .22 + .05 * k.osc(t, 4), 1, () => { k.line([[0, 0], [0, 90]], deep, 4); k.box(-26, 90, 52, 62, k.a(pale, .8), 14); k.box(-20, 82, 40, 12, deep, 4); k.glow(0, 124, 230, glow, .9); k.tube([[-12, 134], [0, 122 + 4 * k.osc(t, 2)], [13, 132]], [11, 14, 10], '#E3C94A'); });
+      // bed
+      k.box(200, 292, 270, 40, '#8C5A44', 10); k.box(448, 210, 26, 190, '#8C5A44', 10); k.box(206, 320, 20, 80, '#8C5A44'); k.box(208, 262, 250, 40, pale, 16); k.blob([[380, 266], [390, 226], [440, 224], [450, 266]], '#EAD6A8');
+      // table with a cup
+      k.box(-440, 268, 150, 14, '#8C5A44', 5); k.line([[-420, 280], [-430, 392]], '#8C5A44', 12); k.line([[-310, 280], [-300, 392]], '#8C5A44', 12); k.at(-370, 266 - 6 * k.max(0, thud), thud * .06, 1, () => { k.box(-22, -36, 44, 38, pop, [4, 4, 16, 16]); k.steam(0, -40, { h: 60, w: 12, alpha: .7, color: pale }); }); k.box(-338, 256, 34, 10, '#5B86C9', 2);
+      // dust from every footstep
+      k.range(16, i => { const u = k.frac(t * 1.9 / 2 + (i % 2) * .5), n = k.floor(t * 1.9 / 2 + (i % 2) * .5), x = -420 + 880 * k.rand(i + n * 17); k.circle(x + 6 * k.sin(u * 9), -40 + 330 * u * u + 40 * u + 60 * k.abs(x / 500) ** 2, 5 * (1 - u * .6), k.a(mid, .8 * (1 - u))); });
+    }, true);
+    // the shaft to the surface with a manhole made of a bottle cap
+    const out = k.keys(t, [[42.5, 0], [45, 1], [51.4, 1], [53.2, 0, 'in2']]);
+    k.box(-34, S - 8, 104, 130, k.mix(dirt, deep, .4), 8); k.range(4, i => k.box(-20, S + 34 + i * 30, 76, 8, '#A9763A', 3));
+    // the mole
+    const knock = k.pulse(t, 13.4, 20, .4) * k.max(0, k.sin(t * 7)), arrive = k.keys(t, [[0, 330], [9, 330], [12.4, 60], [22, 60], [26, -130], [33, -130], [41, 18], [54, 18], [58, 330]]), lie = (1 - k.seg(t, 7.6, 9.2)) + k.seg(t, 58, 59.8), X = arrive, walk = k.sin(X / 13), Ym = 398 - (398 - (S + 34)) * out;
+    const fur = '#5E5763', fp = '#E8A6A0'; const flip = P => P.map((p, i) => { const q = P[P.length - 1 - i]; return [-q[0], q[1]]; }), turnP = (P, c) => P.map((p, i) => k.lerp(p, flip(P)[i], (1 - c) / 2)); // c: 1 looks right, 0 at us, -1 left
+    const lift = k.seg(t, 29, 31, 'soft'), capAt = [k.lerp(-96, -6, lift), k.lerp(2, -168, lift) - 40 * k.sin(lift * k.PI)], acorn = () => { const b = [[-46, 10, 1], [-40, -26], [0, -46], [40, -26], [46, 10, 1]]; k.blob(b, '#A9763A'); k.blob(b, k.grain('#5E3A1C', 0, -30, 30, 16)); k.tube([[-4, -44], [2, -60]], 9, '#5E3A1C'); };
+    const mole = c => { const sn = Math.sqrt(1 - c * c), op = (1 - k.seg(lie, .4, .6)) * (1 - .9 * k.pulse(t, 45, 52, .25)), b = turnP([[-74, 0], [-84, -70], [-60, -140], [0, -176], [56, -146], [76, -76], [70, 0]], c); k.blob(b, fur); k.blob(b, k.grain('#2E2A36', 10 * c, -120, -70 * c, 10)); k.blob(turnP([[-40, -4], [-46, -60], [0, -92], [44, -60], [42, -4]], c), k.mix(fur, pale, .25)); k.tube([[44 * c, -124], [68 * c, -122 + 4 * sn], [92 * c, -116 + 6 * sn]], [46, 40 + 4 * sn, 28 + 6 * sn], k.mix(fur, pale, .12)); k.circle(104 * c, -120 + 8 * sn, 13, fp); k.circle(107 * c, -124 + 8 * sn, 4, pale); for (const s of [-1, 1]) for (const a of [-1, 0, 1]) k.line([[84 * c + s * 12 * sn, -110 + 4 * sn], [(70 + 10 * a) * c + s * (42 + 4 * a) * sn, -84 + 3 * k.osc(t, .7, a * .2) - (16 - 9 * a) * sn]], k.a(deep, .6), 3);
+      for (const s of [-1, 1]) { const x = 49 * c + s * 27 * sn, y = -131 - 12 * sn; k.line([[x - 7, y + 2 - 3 * op], [x, y + 6 - 5 * op], [x + 7, y + 2 - 3 * op]], deep, 5); if (op > .1) k.oval(x - c, y, 5, 5 * op, 0, deep); } for (const q of [0, 1]) k.oval(-30 + q * 60 + walk * (q ? 9 : -9), 0, 28, 11, 0, fp); if (t > 29) k.at(...capAt, -.12 * lift, 1, acorn); };
+    const paw = ([x, y, r]) => k.at(x, y, r, 1, () => { k.oval(0, 0, 24, 20, 0, fp); k.range(4, i => k.tube([[14, -14 + i * 9], [32, -18 + i * 12]], [9, 4], fp)); });
+    const cT = k.turn(t, [[21.9, -1], [32.9, 1]], 1, .6), B = k.pulse(t, 12.6, 21, .5), grab = k.seg(t, 28.4, 29) * (1 - k.seg(t, 31, 31.5)), hands = c => { const m = (P, Q, u) => P.map((p, i) => k.lerp(p, Q[i], u)); let P = [[56, -58 + 4 * walk, .7], [-50, -56 - 4 * walk, 2.2]]; P = m(P, [[-P[1][0], P[1][1], k.PI - P[1][2]], [-P[0][0], P[0][1], k.PI - P[0][2]]], (1 - c) / 2); P = m(P, [[48, -84 - 26 * knock, -1.3], [44, -150 - 26 * knock, 4.98]], k.seg(B, .3, 1)); P = m(P, [[capAt[0] + 52, capAt[1] - 12, -1.8], [capAt[0] - 52, capAt[1] - 12, 4.98]], grab); P = m(P, [[60, -30, -.2], [-66, -30, 3.3]], k.clamp(out * 3)); return m(P, [[74 * c, -78, -1.5], [-20, -40, 2.2]], k.seg(lie, 0, .35)); };
+    if (t <= 29) k.at(-226, 400, 0, 1, acorn); // the acorn cap waits on the floor
+    const blanket = () => { const q = k.seg(lie, .3, 1), bl = [[198, 306], [200, k.lerp(280, 206, q)], [250, k.lerp(258, 150, q) + 5 * k.osc(t, 3.6) * q], [k.lerp(320, 292, q), k.lerp(256, 154, q)], [k.lerp(350, 318, q), k.lerp(270, 200, q)], [k.lerp(352, 322, q), 304]]; k.blob(bl, pop); k.blob(bl, k.grain(k.dark(pop, .45), 240, 180, 330, 320)); k.range(4, i => k.circle(236 + i * 30, 252 + 14 * (i % 2), 7, pale)); if (t < 7) k.range(3, i => k.line([[400 + i * 14, 74 - 10 * thud], [404 + i * 18, 52 - 10 * thud]], pop, 5)); }; blanket();
+    if (lie > 0) k.at(k.lerp(330, 246, lie), k.lerp(398, 228, lie) - 60 * k.sin(lie * k.PI) - 4 * thud * lie, k.PI / 2 * k.seg(lie, .2, 1) + .04 * walk * (1 - lie), k.lerp(1, .84, lie), () => { const c = k.lerp(1, -1, k.seg(lie, .05, .5)); mole(c); hands(c).forEach(paw); }); else k.at(X, Ym, .04 * walk, 1, () => {
+      if (B > .02) { const top = k.lerp(-70, -430, B) - 26 * knock; k.line([[50, -40], [40, top + 40]], '#A9763A', 13); k.blob([[14, top + 48], [22, top], [60, top], [68, top + 48]], '#D9B25A'); k.range(5, i => k.line([[20 + i * 10, top + 46], [26 + i * 8, top + 6]], '#A9763A', 3)); } // the broom comes up from behind his back
+      mole(cT); hands(cT).forEach(paw); });
+    k.alpha(k.seg(lie, .45, .75), blanket);
+    if (out > .02) k.at(-34 + 104 * 0, S - 6, -1.9 * k.clamp(out * 3), 1, () => k.box(0, -8, 104, 14, k.mix(mid, deep, .3), 5)); else k.box(-34, S - 14, 104, 14, k.mix(mid, deep, .3), 5);
+  },
+};

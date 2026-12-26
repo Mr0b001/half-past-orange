@@ -1,0 +1,21 @@
+# idea: the town is under water, so the tune has a reflection: the bassoon plays it upside down, and never quite at the same time
+# plan: 0 piano rocks; 2.6 flute, a barcarolle with a leap that hangs; 11.4 the reflection, bassoon; 20 deeper; 27.4 a bite: B major, he reels it in, running piano, the bassoon pulls down, the flute up; 41.2 it is only a hat: tune and reflection at last at the same moment; 53 two drips in the bass
+# tune: a leap of a sixth that hangs across the beat and slides off; then two long waves, one step lower
+key F lydian
+meter 6/8
+tempo 82
+start 0.5
+transpose -1
+hit 27.4 = 13.1
+hit 41.2 = 19.1
+chords: | F | F | Dm7 | G/F | C/E | F | C/E | G/D | Dm7 | Am | D9 | C7 | B | B/D# | E | C#m | F#7 | C7 | F | G/F | F | G7 | C7 | F | F |
+f: mf | Z | ( C5e A5q. G5e E5e ) | ( F5q. D5q. ) | ( B4e G5q. F5e D5e ) | ( E5q. C5q. ) | p zq. ( C6q. | B5q. G5q. ) | zq. ( B5q A5e | F5q. A5q. ) | mf ( E5e C6q. B5e G5e ) | ( A5q. F#5q. ) | ( G5e E5q. D5e C5e ) |
+f: f | F#5h._ | F#5q. zq. | ( B4e G#5q. F#5e E5e ) | ( E5q. C#5q. ) | ( A#4e F#5q. E5e C#5e ) | cresc ( E5q. G5q. ) | f ( C5e A5q. G5e E5e ) | ( F5q. D5q. ) | ( C5e A5q. B5e C6e ) | ( D6e B5q. A5e F5e ) | dim ( E5q. Bb4q. ) | p ( A4e F5q. E5e C5e ) | A4e' zq zq. |
+r: mp | F2e' zq C3e' ze C3e' | F2q. zq. | zq. ( A3q G3e | B2q. ) zq. | zq. ( G3q E3e ) | mf ( A3e C3q. D3e F3e ) | ( E3q. G3q. ) | ( B3e D3q. E3e G3e ) | ( F3q. A3q. ) | p ( C3q. E3q. ) | ( D3q A3e C4q. ) | ( Bb3q. G3q. ) |
+r: mf | ( D#4q B3e F#3q. ) | ( B2q F#3e B3q. ) | ( E3q. G#3q. ) | ( C#4q G#3e E3q. ) | ( F#3q A#3e C#4q. ) | ( C4q. Bb3q G3e ) | ( A3e C3q. D3e F3e ) | ( G3q. B3q. ) | ( A3e C3q. B2e A2e ) | ( G2e B2q. D3e F3e ) | dim ( G3q. E3q. ) | p ( F3e A2q. C3e G2e ) | F2e' zq C3e' F2e' ze |
+p: p | zq. ( G4e A4e C5e ) | ze [A3 C4]e' ze zq. | zq. ( F4e A4e C5e ) | ze [B3 D4]e' ze zq [B3 D4]e' | zq. ( G4e C5e E5e ) | zq. ( A4e C5e E5e ) | ( C5q. G4q. ) | zq. ( G4e B4e D5e ) | ( C5q. A4q. ) | ze [C4 E4]e' [C4 E4]e' zq [C4 E4]e' | ze [C4 F#4]e' [C4 E4]e' zq [C4 F#4]e' | ze [Bb3 E4]e' [Bb3 E4]e' zq [Bb3 E4]e' |
+p: mp | [F#4 B4]e' D#5s F#5s B4s D#5s F#4e B4e D#5e | [F#4 B4]e' D#5s F#5s B4s F#5s D#5q. | [G#4 B4]e' E5s G#5s B4s E5s G#4e B4e E5e | [G#4 C#5]e' E5s G#5s C#5s G#5s E5q. | [A#4 C#5]e' E5s F#5s C#5s E5s A#4e C#5e E5e | cresc [Bb4 C5]e' E5s G5s C5s E5s [Bb4 E5]e' [Bb4 E5]e' [Bb4 E5]e' |
+p: p | ( A4e C5e E5e C5q. ) | ( G4e B4e D5e B4q. ) | ( A4e C5e E5e A4q. ) | ( F4e B4e D5e F5q. ) | [Bb4 E5]q. [G4 Bb4]q. | pp ( G4e A4e C5e A4q. ) | [A4 C5]e' zq zq. |
+p2: p | F2e C3e A3e C4q. | F2e C3e A3e C4q A3e | D2e A2e F3e A3q. | F2e D3e G3e B3q G3e | E2e C3e G3e C4q. | F2q. C3q. | E2q. C3q. | D2q. G2q. | D2q. A2q. | A2e E3e C4e E3q. | D2e A2e F#3e A2q. | C2e G2e E3e G2q. |
+p2: mf | B1q. F#2q. | D#2q. B1q. | E2q. B1q. | C#2q. G#1q. | F#1q. C#2q. | C2q. C2e' C2e' C2e' |
+p2: p | F2e C3e A3e C4q A3e | F2e D3e G3e B3q G3e | F2e C3e A3e zq. | G2e D3e B3e D3q. | C2q. C3q. | F2e C3e A3e C4q. | F1e' zq zq. |

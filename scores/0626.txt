@@ -1,0 +1,23 @@
+# idea: he hums the first half of a habanera, and the second half answers from higher up every time; the cup has it
+# plan: 0 bassoon whistles at work, whole tune; 11.4 a button: from now on the piano finishes his phrases, each time higher; 28.4 the pigeon: E minor, flute, lazy; 36 he stands and thinks; a bar of nothing; 42 the tune again, both halves at last together; he stops, the flute takes the last sip
+# tune: a slow triplet into a leap (first half), a dotted slide and two short steps (second half)
+key E major
+meter 2/4
+tempo 77.7
+start 0.6
+hit 28.4 = 19.1
+hit 42.3 = 28.1
+ped half
+chords: | E | E | B7 | B7 | E | A | E/G# | F#7 | B7 | E | B7 | B7 | E | C#m | G#m/B | A | F#m7b5 | B7 | Em | B7 | C | G/B | Am | F#m7b5 | B7 | N | N | E | B7 | B7 | E | A Am | E/B | F#7 B7 | B7 | E |
+r: mf | zq. B2e | ( E3e3 F#3e3 G#3e3 ) B3q> | ( A3e. G#3s ) F#3e' B2e' | ( D#3e3 E3e3 F#3e3 ) A3q> | ( G#3e. F#3s ) E3e' B2e' | ( E3e3 F#3e3 G#3e3 ) C#4q> | ( B3e. A3s ) G#3e' E3e' | ( F#3e A#3e C#4q ) | B2q' ze B2e' | ( E3e3 F#3e3 G#3e3 ) B3q> | zq ze B2e' | ( D#3e3 E3e3 F#3e3 ) A3q> | zq ze B2e' | ( E3e3 F#3e3 G#3e3 ) C#4q> | zq ze G#3e' | ( C#4e. B3s ) A3e' E3e' | ( A3e. F#3s ) C4e' A3e' | B2e' ze zq |
+r: mp | Z | zq ze B2e' | ( E3e3 G3e3 A3e3 ) C4q | zq ze D3e' | ( C4e. B3s ) A3e' E3e' | ( F#3e3 A3e3 C4e3 ) E4q> | ( D#4e. C#4s ) B3q | zq B2e' ze | zq ze B2e |
+r: f | ( E3e3 G#3e3 B3e3 ) E4q> | ( A3e. G#3s ) F#3e' B2e' | ( D#3e3 F#3e3 A3e3 ) C#4q> | ( G#3e. F#3s ) E3e' B2e' | ( E3e C#4e ) ( C4q ) | ( B3e. A3s ) G#3e' E3e' | ( F#3e A#3e ) D#3e' B2e' | Z | Z |
+# upstairs
+p: p | ze [G#3 B3]e' ze [G#3 B3]e' | ze [G#3 B3]e' zq | ze [A3 D#4]e' ze [A3 D#4]e' | ze [A3 D#4]e' zq | ze [B3 E4]e' ze [B3 E4]e' | ze [C#4 E4]e' zq | ze [B3 E4]e' ze [B3 E4]e' | ze [A#3 E4]e' [A#3 E4]q' | mf ( A4e. G#4s ) F#4e' B3e' | p ze [B3 E4]e' zq | mf ( A4e. G#4s ) F#4e' B3e' | p ze [A3 D#4]e' zq | mf ( G#5e. F#5s ) E5e' B4e' | p ze [C#4 E4]e' zq | mf ( B5e. A#5s ) G#5e' D#5e' | p ze [A3 C#4]e' ze [A3 C#4]e' | ze [A3 E4]e' [A3 E4]q' | mp zq ( A5e F#5e ) |
+p: p | zq [G3 B3 E4]q' | ze [A3 D#4]e' zq | zq [G3 C4 E4]q' | ze [G3 D4]e' ze [G3 D4]e' | ze [C4 E4]e' zq | ~[A3 C4 E4]q zq | ze [A3 D#4]e' zq | Z | Z |
+p: mf | ze [B3 E4]e' ze [B3 E4]e' | ( A5e. G#5s ) F#5e' B4e' | p ze [A3 D#4]e' ze [A3 D#4]e' | mf ( G#5e. F#5s ) E5e' B4e' | p ze [C#4 E4]e' ze [C4 E4]e' | mf ( B5e. A5s ) G#5e' E5e' | p ze [A#3 E4]e' [A3 D#4]q' | Z | [G#3 B3 E4]q'> zq |
+p2: mp | E2e. B2s E3e B2e | E2e. B2s E3e ze | B1e. F#2s B2e F#2e | B1e. F#2s B2e ze | E2e. B2s E3e B2e | A1e. E2s A2e ze | G#1e. E2s B2e E2e | F#1e. C#2s F#2e ze | B1e. F#2s B2e ze | E2e. B2s E3e B2e | B1e. F#2s B2e ze | B1e. F#2s B2e F#2e | E2e. B2s E3e ze | C#2e. G#2s C#3e G#2e | B1e. G#2s B2e ze | A1e. E2s A2e E2e | F#1e. C2s F#2e ze | B1q' zq |
+p2: p | E2q zq | B1q. F#2e | C2q zq | B1q. G2e | A1e. E2s A2e ze | F#1q zq | B1e. F#2s B2e ze | B1e. F#2s B2e' ze | B1e' ze zq |
+p2: mp | E2e. B2s E3e G#2e | F#2e. B2s D#3e ze | B1e. F#2s D#3e B2e | G#2e. B2s E3e ze | A1e. E2s C3e E2e | B1e. E2s G#2e ze | F#1e. C#2s B1q' | Z | [E1 E2]q'> zq |
+# the pigeon
+f: mp | Z18 | ( E5e3 F#5e3 G5e3 ) B5q> | ( A5e. G5s ) F#5e' B4e' | ( E5e3 G5e3 A5e3 ) C6q> | ( B5e. A5s ) G5e' D5e' | p E5q' zq | Z | zq ze B5s' B5s' | B5e' ze zq | Z | Z7 | mf ( A5e. G#5s ) F#5e' D#5e' | E5q'> zq |

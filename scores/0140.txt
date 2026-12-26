@@ -1,0 +1,26 @@
+# idea: a cha-cha has a hole where the three quick notes belong; the hummed tune leaves it open, and nobody dares; one pop alone is a mistake, three are a dance
+# plan: 0 somebody hums over the turning plate, accordion, D minor, with holes; 7.7 the first pop, much too loud: everybody stops; 11 on; two pops, then three: that is what the hole was for; 21 the piano takes the tune, the strings the holes; 33.6 D major, all of them have the tune, 44 the accordion only gapes; 50.2 the plate stops, one is late; 52 the hum again, and the three, softly
+# tune: a hole, a step, a turn of four quick notes, a leap of a fourth - and an open place for cha-cha-cha
+key D minor
+transpose 1
+meter 4/4
+tempo 116
+start 0.5
+hit 50.2 = 25.1
+chords: | Dm | Dm | A7 | Dm | N | Dm | D7 | Gm | A7 | Dm | Dm | A7 | Dm D7 | Gm7 | C7 | F | D | D | A7 | D | D7 | G | Gm6 A7 | D | N | D | D |
+a: mp | zq A4q' ( Bb4e A4e ) G4e' A4e' | D5q' zh ( C#5e D5e ) | E5q' C#5q' ( A4e G4e ) E4q' | F4q' zh. | Z | p zq A4q' ( Bb4e A4e ) G4e' A4e' | F#5q' zh ( E5e F#5e ) | G5q' D5q' ( Bb4e A4e ) G4q' | ( A4e Bb4e ) C#5q' ( E5e D5e ) C#5q' | D5q' zh. |
+a: pp | zq ( D4h. | C#4h E4h | F4q. E4e F#4h ) | zq ( G4q. A4e Bb4q | C5h. Bb4q | A4q' ) zh. |
+a: mp | Z | zq F#4e' F#4e' A4q' zq | Z | zq F#4e' A4e' D5q' zq | zh ( F#4e A4e C5e D5e | mf B4w | dim Bb4h A4h ) | F#4q' zh. | Z | p zq A4q' ( B4e A4e ) G4e' A4e' | pp [F#4 D5]h. zq |
+v: mf | Z3 | zh A5q'> zq | Z2 | p zq A4e' D5e' zh | Z | Z | mp zq D5e' D5e' F5q' zq |
+v: pp | Z | zq G4e' A4e' C#5q' zq | Z | zq D5e' D5e' F5q' zq | ze E5e' zq zh | mp zq C5e' F5e' A5q' C5q' |
+v: mf | zq A4q' B4e' A4e' G4e' A4e' | D5q'> D5e' D5e' F#5q' C#5e' D5e' | E5q' C#5q' A4e' G4e' E4q' | F#4q' A4e' D5e' F#5q' zq | zq A4q' B4e' A4e' G4e' A4e' | G5q'> G5e' G5e' B5q' F#5e' G5e' | E5q' G5q' C#5e' E5e' A4q' | D5q' zq mp ze F#5e' zq | pp zh. ze A4e'> | Z | zq D5e' D5e' F#5q' zq |
+v2: p | Z4 | Z4 | Z4 | Z4 | ze F#4e' zq zh | zh ze A4e' zq | ze G4e' ze G4e' zh | zh ze F#4e' A4e' ze | mp ze F#4e' ze F#4e' ze C5e' ze C5e' | ze B4e' D5e' ze ze B4e' D5e' ze | ze Bb4e' ze D5e' ze G4e' ze G4e' | p ze A4e' zq zh | Z3 |
+p: pp | zq [D4 F4]q' zq [D4 F4]q' | zq [D4 F4]q' zh | zq [E4 G4]q' zq [C#4 G4]q' | zq [D4 F4]q' zh | Z | zq [D4 F4]q' zq [D4 F4]q' | zq [D4 A4]q' zh | zq [D4 G4]q' zq [D4 G4]q' | zq [E4 G4]q' zq [E4 G4]q' | [D4 F4]q' zh. |
+p: mf | zq A5q' ( Bb5e A5e ) G5e' A5e' | E5q' zh ( C#5e E5e ) | F5q' D5q' ( F#5e A5e ) C6q' | Bb5q' zh ( G5e Bb5e ) | D6q' Bb5q' ( G5e E5e ) C5q' | A5q' zh. |
+p: mp | zq [D5 F#5]q' zq [D5 F#5]q' | [A4 F#5]q' zq zq [A4 F#5]e' [A4 F#5]e' | zq [G4 E5]q' zq [G4 E5]q' | [F#4 D5]q' zq zq ( A5e F#5e ) | zq [F#4 C5]q' zq [F#4 C5]q' | mf [G4 B4 D5]q'> zq [G4 B4 D5]e' [G4 B4 D5]e' zq | dim zq [G4 Bb4 E5]q' zq [G4 C#5]q' | p [F#4 A4]q' zh. | pp [D4 A4]w | Z | ~[A3 D4 A4]h. zq |
+p2: p | D3q' zq A2q' zq | D3q' zq A2q' zq | A2q' zq E3q' zq | D3q' zq A2q' zq | Z | D3q' zq A2q' zq | F#2q' zq D3q' zq | G2q' zq D3q' zq | A2q' zq E3q' zq | D3q' zh. |
+p2: pp | zq [F3 A3]q' zq [F3 A3]e' [F3 A3]e' | zq [E3 G3]q' zq [E3 G3]q' | zq [F3 A3]q' zq [F#3 C4]q' | zq [F3 Bb3]q' zq [F3 Bb3]e' [F3 Bb3]e' | zq [E3 Bb3]q' zq [E3 Bb3]q' | [F3 A3]q' zq zq A2q' |
+p2: mp | D3q' [F#3 A3]q' A2q' [F#3 A3]q' | D3q' [F#3 A3]q' zq [F#3 A3]q' | A2q' [E3 G3]q' C#3q' [E3 G3]q' | D3q' zq A2q' zq | F#2q' [A3 C4]q' A2q' [A3 C4]q' | G2q' [D3 B3]q' D3q' [D3 B3]q' | G2q' zq A2q' zq | D3q' zh. | pp [D2 A2]w | Z | [D2 A2]h. zq |
+b: mp | D2q' zq zq A1e' D2e' | D2q' zq zq A1q' | A1q' zq zq E2e' C#2e' | D2q' zh. | zh. pp D2q' | mp D2q' zq zq A1e' D2e' | F#1q' zq zq D2q' | G1q' zq zq D2e' G1e' | A1q' zq C#2q' E2q' | D2q' zh A1q' |
+b: p | D2q. A1e D2q' A1q' | C#2q. A1e E2q' A1q' | D2q. A1e F#1q' A1q' | G1q. D2e G2q' D2q' | C2q. G1e E2q' C2q' | F2q. C2e A1q' A1q' |
+b: mp | D2q. A1e F#2q' A1q' | D2q. A1e F#2q' D2q' | C#2q. A1e E2q' A1q' | D2q. A1e F#2q' E2q' | D2q. A1e F#1q' A1q' | G1q. D2e B1q' D2q' | Bb1q. D2e A1q' C#2q' | D2q' zh. | Z | p zh. A1e' D2e' | D2q' zh. |

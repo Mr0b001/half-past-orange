@@ -1,0 +1,27 @@
+# idea: a roll call: every line of the flute is a name, and somebody answers with two notes, here!; the fourth is always late, and the piece cannot end before he has spoken
+# plan: 0 two dry chords; 3 flute calls in F, three answers, one hole, the late one; 18 the parents: D minor, the piano has the call in the tenor, slowly, bass sinking; 32.4 they jump: three bars each, F, A flat, B, D, from flute to flute; 48.5 all together in thirds; 55.7 here!
+# tune: two quick notes, two steps of a third, and a held note with its head tilted; the answer: a fourth up
+key F major
+meter 3/4
+tempo 132
+start 0.5
+hit 32.4 = 24.1
+hit 48.5 = 36.1
+hit 55.7 = 41.1
+chords: | F | C7/E | F | C7/E | Bb/D | F/C | Dm | Gm7 | Dm/A | C7 | F | C7/E | F | A7 | Dm | Dm/C | A7/C# | Dm | Dm/F | Gm/Bb | Eb/G | A7 | C7/Bb | F/A | C7/G | F | Ab/C | Eb7/Bb | Ab | B/D# | F#7/C# | B | D/F# | A7/E | C7 | F | C7/E | Bbm/Db | C7 | F | F |
+f: mf | Z2 | ( C5e D5e ) F5q' A5q' | G5h. | ( C5e D5e ) F5q' Bb5q' | A5h. | ( D5e F5e ) A5q' C6q' | ( Bb5q. A5e G5q ) | ( A5q F5q D5q | C5h ) zq | ( C5e D5e ) F5q' A5q' | ( Bb5q. G5e E5q | F5h ) zq | Z |
+f: p | Z2 | zh ( G5q | A5h G5q | F5h. ) | Z | zq ( Bb5q. G5e | E5h C#5q | Bb4q C5q E5q ) |
+f: mf | ( C5e D5e ) F5q' A5q' | ( G5q. A5e Bb5q | A5q F5q' ) zq | Z | zq. ( Eb5e Db5q | C5q ) zh | ( F#5e G#5e ) B5q' D#6q' | ( C#6q. B5e G#5q | F#5q D#5q' ) zq | Z | zq. ( A5e G5q | cresc E5h G5q ) |
+f: f | ( C5e D5e ) F5q' A5q' | ( Bb5q. A5e G5q | F5q. Db5e Bb4q ) | mf ( C5q D5q E5q | F5q' ) zh | Z |
+f2: p | Z3 | zq C5e' ze E5q' | Z | zq C5e' ze F5q' | Z | zq ze D5e' G5q' | Z4 | zq ze C5e' F5q'> | Z |
+f2: p | Z | zh ( A4q | E5h. ) | Z | zh ( A4q | D5h. ) | Z | Z | Z |
+f2: mf | Z | zq ze C5e' E5q' | zq zq ( C5e D5e | Eb5e F5e ) Ab5q' C6q' | ( Bb5q. C6e Db6q | C6q Ab5q' ) zq | Z | zq ze C#5e' E5q' | zq zq ( G4e B4e | A4e B4e ) D5q' F#5q' | ( E5q. F#5e E5q | cresc C5h Bb4q ) |
+f2: mf | ( A4e Bb4e ) C5q' F5q' | ( G5q. F5e E5q | Db5q. Bb4e F4q ) | ( E4q F4q G4q | A4q' ) zh | C5e' F5q'> ze zq |
+p: p | zq [A3 F4]q' [A3 F4]q' | zq [Bb3 E4]q' zq | zq [A3 F4]q' [A3 F4]q' | zq [Bb3 E4]q' zq | zq [Bb3 F4]q' [Bb3 F4]q' | zq [A3 F4]q' zq | zq [A3 F4]q' [A3 D4]q' | zq [Bb3 F4]h | zq [A3 F4]q' zq | zq [Bb3 E4]q' zq | zq [A3 F4]q' [A3 F4]q' | zq [Bb3 E4]q' zq | [A3 F4]q' zh | ( E4q. G4e C#4q ) |
+p: mp | ( A3q. Bb3e A3q | D4h F4q | E4q. D4e C#4q | D4h. ) | ( F4q. G4e F4q | Bb4h D4q | Eb4q. D4e Bb3q | A3h C#4q ) | p cresc ( E4e G4e C5e Bb4e G4e E4e ) |
+p: p | zq [C4 F4]q' [C4 F4]q' | zq [Bb3 E4]q' zq | ze ( A4e C5e A4e F4q' ) | zq [C4 Ab4]q' [C4 Ab4]q' | zq [Db4 G4]q' zq | ze ( C5e Ab4e Eb4e C4q' ) | zq [D#4 B4]q' [D#4 B4]q' | zq [E4 A#4]q' zq | ze ( B4e F#4e D#4e B3q' ) | zq [A3 F#4]q' [A3 F#4]q' | zq [G3 C#4]q' zq | cresc ( C4e E4e G4e Bb4e C5q' ) |
+p: mf | zq [A3 F4]q' [A3 F4]q' | zq [Bb3 E4]q' [Bb3 G4]q' | [Bb3 F4]h. | zq [Bb3 E4]q' [Bb3 E4]q' | ze ( C4e F4e A4e C5q' ) | [F4 A4]q'> zh |
+p2: p | F2h C3q' | E2h C3q' | F2h C3q' | E2h C3q' | D2h Bb2q' | C2h A2q' | D2h A2q' | G2h D3q' | A2h D2q' | C2q' zh | F2h C3q' | E2h C3q' | F2q' C3q' F2q' | A2h. |
+p2: p | D2q A2q F3q | C3h A2q | C#3h A2q | D3h A2q | F2q D3h | Bb2h G2q | G2h Bb2q | A2h. | Bb2h. |
+p2: p | A2h F2q' | G2h C3q' | F2q' zh | C3h Ab2q' | Bb2h Eb3q' | Ab2q' zh | D#3h B2q' | C#3h F#2q' | B2q' zh | F#2h D2q' | E2h A2q' | C2h. |
+p2: mf | F2h C3q' | E2h C3q' | Db2h Bb2q | C2h G2q | F2q' zh | F2q'> zh |

@@ -1,0 +1,20 @@
+# idea: there is a dance named after her and she has never heard it; the visitor dances it for his life, she listens to the end, corrects it to major and plays it herself
+# plan: 0 a tarantella in its sleep, one finger, tune deep in the piano; 9 flute dreams it; 18 the visitor: the same turn, too fast, stuck on a half step; 26.6 she thinks: G major, the dance at half speed; 38.1 snip, eight legs walk home; 44 B major, everybody on the strings; 55 the bass
+# tune: one long note, a quick turn over it, a limping step down, stop; the next bar the same, one step lower
+key B minor
+meter 12/8
+tempo 168
+start 0.5
+transpose -1
+hit 18.0 = 9.1
+hit 38.1 = 18.1
+chords: | Bm | Bm F#7 | Em Bm | F#7 | Bm | Em | F#7 Bm | C7 F#7 | Bm | C7 | Bm | C7 F#7 | G | Cmaj7 | Am7 | G/B | Gm/Bb F#7 | N | N | F#7 | B | E B | F#7/A# | B G#m7 | C7 F#7 | B |
+f: p | Z4 | F#5q. ( G5e F#5e E5e ) D5q E5e C#5q' ze | E5q. ( F#5e E5e D5e ) C#5q D5e B4q' ze | F#5q. ( G5e F#5e E5e ) D5q F#5e B5q' ze | ( A#4q. C5e B4e A#4e ) C#5q' ze zq. | mf B4e' C5e' B4e' zq. B4e' C5e' B4e' C5q' ze | zq. ( C5e B4e C5e ) E5q' ze zq. | D5e' E5e' D5e' zq. D5e' E5e' D5e' F#5q' ze | zq. ( G5e F#5e G5e ) A#5q'> ze zq. |
+f: p | Z | zh. zq. ( E5q G5e | B5h. G5q A5e E5q. ) | ( D5h. B4q D5e G4q. ) | Z | mf ( D6s C#6s A#5e' ) ze zq. zh. | Z | p zh. zq. ( C#5q E5e ) | mf F#5q. ( G#5e F#5e E5e ) D#5q E5e C#5q' ze | E5q. ( F#5e E5e D#5e ) B4q C#5e D#5q' ze | F#5q. ( G#5e F#5e E5e ) C#5q E5e A#5q' ze | B5q. ( A#5e G#5e F#5e ) D#5q F#5e B4q' ze | dim ( Bb4q. C5e Bb4e G4e ) A#4q' C#5e F#5q' ze | D#5q' ze zq. zh. |
+p: mp | F#3q. ( G3e F#3e E3e ) D3q E3e C#3q' ze | E3q. ( F#3e E3e D3e ) C#3q D3e A#2q' ze | G3q. ( A3e G3e F#3e ) D3q E3e F#3q' ze | ( A#3q. C#4e B3e A#3e ) F#3q' ze zq. | p zq. [D4 F#4]q' ze zh. | zq. [E4 G4]q' ze zq. ze G4e' B4e' | zq. [C#4 E4]q' ze zh. | zq. [E4 Bb4]q' ze zq. A#4q' ze |
+p: p | zq. [D4 F#4]e' zq zh. | [E4 Bb4]e' zq zq. zq. [E4 Bb4]e' zq | zq. [F#4 B4]e' zq zh. | [E4 Bb4]e' zq zq. zq. [E4 A#4]e' zq | mp ( B4h. D5q C5e B4q. ) | ( G4h. E5q D5e B4q. ) | ( C5h. B4q A4e G4q. ) | ( B4h. ) ( D4q G4e B4q. ) | ( Bb4h. A#4q. C#5q. ) | Z2 | pp zq. [E4 A#4]q' ze zq. [E4 A#4]q' ze |
+p: p | zq. D#4e' [F#4 B4]e' ze zq. F#4q' ze | zq. [E4 G#4]e' [G#4 B4]e' ze zq. [D#4 F#4]q' ze | zq. C#4e' [E4 A#4]e' ze zq. E4q' ze | zq. [D#4 F#4]e' [F#4 B4]e' ze zq. [D#4 G#4]q' ze | zq. [E4 Bb4]q' ze zq. [E4 A#4]q' ze | [D#4 F#4 B4]q' ze zq. zh. |
+p2: pp | Z8 | [B2 F#3]q' ze zq. [B2 F#3]q' ze zq. | [C3 G3]q' ze zq. zh. | [B2 F#3]q' ze zq. [B2 F#3]q' ze zq. | [C3 G3]q' ze zq. [F#2 C#3]q' ze zq. | G2e D3e G3e B3q. zq. ( G3q D3e ) | C3e G3e B3e E4q. zq. ( B3q G3e ) | A2e E3e G3e C4q. zq. ( G3q E3e ) | B2e D3e G3e B3q. zq. ( G3q D3e ) | Bb2e D3e G3e Bb3q. F#2e C#3e E3e A#3q. | Z8 | [B2 F#3]q' ze zq. zh. |
+b: p | B1q ze F#2q' ze B1q ze F#2q' ze | B1q ze F#2q' ze A#1q ze F#2q' ze | E2q ze B2q' ze B1q ze F#2q' ze | F#2q ze C#3q' ze F#2q' E2e' D2q' C#2e' | B1q ze F#2q' ze B2q' ze F#2q' ze | E2q ze B2q' ze G2q' ze B2q' ze | F#2q ze C#3q' ze B2q' A2e' F#2q' ze | C2q ze G2q' ze F#1q ze C#2q' ze |
+b: p | B1q' ze zq. zq. F#2q' ze | C2q' C#2e' D2q' D#2e' E2q' ze zq. | B1q' ze zq. zq. F#2q' ze | C2q' C#2e' D2q' E2e' F#2q'> ze zq. | G1h. zh. | C2h. zh. | A1h. zh. | B1h. zh. | Bb1h. F#1h. | mf F#2q'> ze zq. zh. | p ( F#2q G2e ) A#2q' ze ( F#2q E2e ) C#2q' ze | F#1q ze C#2q' ze F#2q' E2e' C#2q' ze |
+b: mp | B1q ze F#2q' ze B2q' ze F#2q' ze | E2q ze B2q' ze B1q ze D#2q' ze | A#1q ze F#2q' ze C#2q ze F#2q' ze | B1q ze F#2q' ze G#1q ze D#2q' ze | C2q ze G2q' ze F#2q' E2e' C#2q' A#1e' | B1q' ze F#2q' ze B1q'> ze zq. |

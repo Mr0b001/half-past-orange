@@ -1,0 +1,20 @@
+# idea: the neck is so long that every joke reaches her a bar late, down in the double bass; the hat reaches her at once
+# plan: 0 the brush, a rhythm; 4 flute, the keeper whistles, the bass echoes each tag late; 21 echo and tune begin to overlap; 33 snap: B flat, no flute, she chews his tune slowly and with relish; 47 the lick: flute runs home, and they end together for the first time
+# tune: off the beat, a fourth up, a hop back, then a three-note tag; the bass owns only the tag
+key A major
+meter 4/4
+tempo 118
+start 0.5
+hit 33.4 = 17.1
+chords: | A | A | A | D | E7 | A | F#m | Bm7 | E7 | A | D/F# | G#dim7 | A/E | F#7 | Bm7 | E7 | Bb | Bb | Eb | Bb/D | Gm7 | C7 | Bm7b5 E7 | A | D Dm6 | A/E E7 | A |
+f: mf | Z2 | ze ( E5e A5q. F#5e ) E5q' | ( D5e E5e F#5q' ) zh | ze ( D5e G#5q. E5e ) D5q' | ( C#5e D5e E5q' ) zh | ze ( C#5e F#5q. E5e ) C#5q' | ( B4e C#5e D5q' ) zh | ( D5q F#5q. E5e B4q ) | A4q' zq zh |
+f: mf | ze ( F#5e A5q. F#5e ) D5q' | ( F5e G#5e B5q' ) zh | ze ( E5e A5q. E5e ) C#5q' | ( E5e F#5e A#5q' ) zh | ( B5q. A5e F#5q D5q ) | ( E5q. F#5e G#5q ) zq | Z5 | p zh zq ( E5e F5e ) | ( D5h G#5h ) |
+f: f | ze ( E5e A5q. F#5e ) E5q' | ze ( F#5e B5q. A5e ) F5q' | ( E5e F#5e A5q ) ( G#5e F#5e ) B4q' | A4q' zq A5q'> zq |
+b: mf | A2q' zq E2q' zq | A2q' zq E2q' zq | mp A2q' zq E2q' zq | D2q' zq ( D2e E2e ) F#2q' | E2q' zq G#2q' zq | A2q' zq ( C#2e D2e ) E2q' | F#2q' zq C#2q' zq | B1q' zq ( B1e C#2e ) D2q' | E2q' zq E2q' zq | A1q' zq E2q' zq |
+b: mp | F#2q' zq A2q' zq | G#2q' zq ( F2e G#2e ) B2q' | E2q' zq A2q' zq | F#2q' zq ( E2e F#2e ) A#2q' | B2q' F#2q' D2q' B1q' | E2q' B1q' E2q' zq |
+b: f | Bb1q. F2e Bb2q. G2e | ( F2q D2q ) ( Eb2e F2e ) G2q | ze Eb2e A2q. G2e Eb2q | ( D2e Eb2e ) F2q zq Bb1q | ze D2e G2q. F2e D2q | ( C2e D2e ) E2q zh | mp B1q' zq E2q' zq |
+b: mf | A2q' zq E2q' zq | D2q' zq ( D2e E2e ) F2q' | E2q' zq E2q' zq | A1q' zq A2q'> zq |
+p: p | ze [C#4 E4]e' [C#4 E4]e' ze ze [C#4 E4]e' zq | ze [C#4 E4]e' [C#4 E4]e' ze zq [C#4 E4]e' ze | ze [C#4 E4]e' [C#4 E4]e' ze ze [C#4 E4]e' zq | ze [D4 F#4]e' zh. | ze [B3 D4]e' [B3 D4]e' ze ze [B3 D4]e' zq | ze [C#4 E4]e' zh. | ze [A3 C#4]e' [A3 C#4]e' ze ze [A3 C#4]e' zq | ze [A3 D4]e' zh. | ( G#4q B4q D4q ) zq | ze [C#4 E4]e' [C#4 E4]e' ze ( C#5e D5e ) E5q' |
+p: p | ze [D4 F#4]e' [D4 F#4]e' ze ze [D4 F#4]e' zq | ze [D4 F4]e' zh. | ze [C#4 E4]e' [C#4 E4]e' ze ze [C#4 E4]e' zq | ze [C#4 E4]e' zh. | [D4 F#4 A4]h zh | [D4 G#4 B4]h zh |
+p: mp | [D4 F4 Bb4]h> zh | zq [D4 F4]q zq [D4 F4]q | zh zq [Eb4 G4]q | zq [D4 F4]q ( F4e G4e Bb4q ) | zh zq [Bb3 F4]q | zq [Bb3 E4]q ( C5e Bb4e G4q ) | [A3 D4 F4]h [G#3 D4 E4]h |
+p: p | ze [C#4 E4]e' [C#4 E4]e' ze ze [C#4 E4]e' zq | ze [D4 F#4]e' zq ze [D4 F4]e' zq | zq [C#4 E4]q' zq [D4 G#4]q' | [C#4 E4]q' zq [C#4 E4 A4]q'> zq |

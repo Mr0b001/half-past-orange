@@ -1,0 +1,34 @@
+# idea: every line of this tarantella is closed by the same two stitches of the needle; the thread runs out before them, and the whole piece leans over the hole until they are sewn, very slowly, in major
+# plan: 0 cello over a running piano, F sharp minor, the pizzicato sews every line shut; 11 A major, further, the bass goes by steps; 21 the first line again, and the two stitches do not come; 25.5 only the wheel turns out; 28 D minor, the hand looks for the eye: wrong, a lick, wrong; 36 one long held note, the piano climbs past it; 42 through! 45.4 slowly on in F sharp major, stitch by stitch; 51 the last two
+# tune: two stamps and a leap of a fifth, sliding back, a dotted climb; then: stitch, stitch, a fifth down
+key F# minor
+meter 6/8
+tempo 137
+start 0.5
+hit 25.5 = 20.1
+hit 45.4 = 35.1
+chords: | F#m | F#m | Bm C#7 | C#7 | F#m | D | A C#7 | C#7 | A | E/G# | F#m | C#m | D | A/C# | Bm7 | C#7 | F#m | F#m | Bm C#7 | C#7 | N | Dm | A7 | Gm | A7 | Dm | Bb | N | C# | C#7 | D/C# | D#dim7/C# | C#7 | C#7 | F# | F# | B C#7 | A#m7 D#m | B | C#7 | C#7 F# | F# |
+s: mf | F#3q' F#3e' ( C#4q B3e ) | ( A3q B3e C#4q' ) ze | ( D4q C#4e B3q G#3e ) | ( A3q B3e G#3q' ) ze | F#3q' F#3e' ( C#4q B3e ) | cresc ( A3q B3e D4q' ) ze | ( E4q D4e C#4q B3e ) | dim ( A3q B3e G#3q' ) ze |
+s: mf | A3q' A3e' ( E4q D4e ) | ( C#4q B3e G#3q' ) ze | A3q' A3e' ( C#4q B3e ) | ( G#3q F#3e E3q' ) ze | cresc D3q' D3e' ( A3q F#3e ) | ( C#4q B3e A3q' ) ze | ( D4q C#4e B3q F#3e ) | ( G#3q. C#4q' ) ze |
+s: mf | F#3q' F#3e' ( C#4q B3e ) | ( A3q B3e C#4q' ) ze | dim ( D4q C#4e B3q G#3e ) | p ( A3q B3e G#3q. ) | Z |
+s: p | ( D3q. A3q. | G3q F3e E3q' ) ze | ( G3q. D4q. | C#4q Bb3e A3q' ) ze | ( D3q F3e A3q. | Bb3q. D4q. ) | Z |
+s: pp | C#4h._ | C#4h._ | C#4h._ | C#4h._ | C#4h._ | C#4q. zq. |
+s: mp | F#3q. ( C#4q B3e ) | ( A#3q B3e C#4q. ) | ( D#4q C#4e B3q G#3e ) | ( A#3q G#3e F#3q. ) | ( D#4q C#4e B3q. | A#3q. G#3q. ) | p ( G#3q. F#3q._ | F#3h. ) |
+v: mp | Z | zq. ze C#5e' A4e' | Z | zq. ze C#5e' F#4e' | Z | zq. ze D5e' A4e' | Z | zq. ze C#5e' F#4e' |
+v: mp | Z | zq. ze B4e' E4e' | Z | zq. ze G#4e' C#4e' | Z | zq. ze E5e' A4e' | Z | ze E#5e' ze G#4e' ze C#5e' |
+v: mf | Z | zq. ze C#5e' A4e' | Z | Z | Z |
+v: p | Z | zq. ze C#5e' G#4e' | Z | zq. ze C#5e' G4e' | Z | Z | zq. ze C#5e' Bb4e' |
+v: p | Z | Z | Z | Z | Z | mp C#5q' ze F#4q' ze |
+v: mp | Z | zq. ze C#5e' A#4e' | Z | zq. ze A#4e' D#4e' | Z | Z | C#5q. F#4q. | Z |
+p: p | ze A4e' C#5e' F#5e' C#5e' A4e' | ze A4e' C#5e' F#5e' zq | ze B4e' D5e' ze B4e' E#5e' | ze G#4e' B4e' E#5e' zq | ze C#5e' F#5e' A5e' F#5e' C#5e' | ze D5e' F#5e' A5e' zq | ze C#5e' E5e' ze B4e' E#5e' | ze G#4e' B4e' E#5e' zq |
+p: p | ( E5e' C#5e' A4e' ) ze [C#5 E5]e' ze | ( E5e' B4e' G#4e' ) ze zq | ( C#5e' A4e' F#4e' ) ze [A4 C#5]e' ze | ( G#5e' E5e' C#5e' ) ze zq | ( F#5e' D5e' A4e' ) ze [D5 F#5]e' ze | ( A5e' E5e' C#5e' ) ze zq | ze ( D5e F#5e A5q F#5e ) | [B4 E#5]q' ze [B4 E#5]q' ze |
+p: p | ze A4e' C#5e' F#5e' C#5e' A4e' | ze A4e' C#5e' F#5e' zq | dim ze B4e' D5e' ze B4e' E#5e' | pp ze G#4e' B4e' zq. | ze G#4e' ze zq. |
+p: pp | ~[A3 D4 F4]q. zq. | zq. ( G4q E4e | ~[Bb3 D4 G4]q. ) zq. | zq. ( E5q C#5e | D5q. ) zq. | ( F4q Bb4e D5q. ) | Z |
+p: pp | zq ( G#4e B4q. ) | zq ( B4e D5q. ) | zq ( A4e D5q. ) | zq ( C5e D#5q F#5e ) | cresc ze ( B4e E#5e G#5e B5e D6e ) | p ( C#6q. ) zq. |
+p: p | ~[F#4 A#4]q. zq. | zq. ( A#4e C#5e F#5e ) | [F#4 B4]q. [E#4 B4]q. | zq ( C#5e A#4q. ) | ze ( D#5e F#5e B5q. ) | [E#4 C#5]q. [E#4 B4]q. | zq. ~[F#4 A#4]q. | ze pp A#4e' C#5e' F#5e' zq |
+p2: p | F#2q. C#3q. | F#2q. C#3q' ze | B2q. C#3q. | C#3q. zq F#2e' | F#2q. A2q. | D2q. A2q' ze | A2q. C#3q. | C#2q. zq F#2e' |
+p2: p | A2q. C#3q. | ( G#2e B2e E3e ) B2q' ze | F#2q. A2q. | C#2q. G#2q' ze | D2q. F#2q. | ( C#2e E2e A2e ) C#3q' ze | B1q. D2q. | C#2q' ze C#2q' ze |
+p2: p | F#2q. C#3q. | F#2q. C#3q' ze | dim B2q. C#3q. | pp C#2q' ze G#2q' ze | C#2q' ze zq. |
+p2: pp | D2q. A2q. | A1q. zq. | G2q. D3q. | A2q. zq. | D2q. F2q. | Bb1q. F2q. | Z |
+p2: pp | [C#2 G#2]h. | [C#2 G#2]h. | [C#2 A2]h. | [C#2 A2]h. | [C#2 G#2]h. | Z |
+p2: p | [F#2 C#3]q. zq. | F#2q. C#3q. | B2q. C#3q. | A#2q. D#3q. | B2q. G#2q. | C#3q. C#2q. | pp [C#2 G#2]q. [F#2 C#3]q._ | [F#2 C#3]q. [F#1 F#2]q. |

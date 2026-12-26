@@ -1,0 +1,19 @@
+# idea: a canon for two who used to walk to school together: the bass goes in front, the kalimba follows one bar later; at every look back the canon stops and the good dog's tune of 08:04 says one note less
+# plan: 0 the bass starts, the kalimba in its footsteps; 10.4 first look: five notes of the dog in A major; 15 on, the kalimba a third higher; 23.4 second look: three notes; 30.2 the long way to the door: canon over running piano, up to the high E; 44 third look: two notes; 47 the door waits, D major, slow; 53 two dry steps, and in
+# tune: a dotted step, a leap up that stops short; each bar begins one door further
+key F# minor
+meter 4/4
+tempo 100
+start 0.5
+hit 10.4 = 5.1
+hit 23.4 = 10.1
+hit 30.2 = 13.1
+hit 44.0 = 19.1
+ped beat
+chords: | F#m | Bm | E7 | C#7 | A | D A/C# | F#m | Bm | E7 | N | Dm6 | C#7 | F#m | Bm | E7 | A | D | C#7 | N | N | D | Bm7 C#7 | F#m |
+k: mf | Z | F#4q. A4e C#5q' zq | D5q. C#5e B4q' zq | B4q. A4e G#4q' zq | C#5q' zq zh | zh zq E4e F#4e | A4q. C#5e E5q' C#5q' | D5q. C#5e B4q' F#4q' | B4q. A4e G#4q' zq | Z | zh zq ( A4e B4e ) | G#4q' F4q' zh |
+k: mf | zh zq C#4e E4e | F#4q. A4e C#5q' A4q' | cresc D5q. C#5e B4q' D5q' | C#5q. D5e E5q'> C#5q' | D5q. C#5e A4q' F#4q' | dim G#4q. A4e F4q' zq | p Z | zh zq A4e B4e | mp D5q. C#5e A4q' F#4q' | B4q. A4e G#4q' F4q' | F#4q' F#4q'> zh |
+b: mf | F#2q. A2e C#3q' zq | D3q. C#3e B2q' zq | B2q. A2e G#2q' zq | C#3q. B2e C#2q' zq | A2q' zq zh | zh C#3q' E2q' | F#2q. A2e C#3q' zq | D3q. C#3e B2q' zq | B2q. A2e G#2q' E2q' | Z | F2q' zh A2q' | C#3q. B2e C#2q' E2q' |
+b: mf | F#2q. A2e C#3q' A2q' | D3q. C#3e B2q' F#2q' | B2q. A2e G#2q' E2q' | A2q. B2e C#3q' A2q' | D3q. C#3e A2q' F#2q' | C#3q. B2e G#2q' C#2q' | Z | zh zq A2q' | D2q. F#2e A2q' D2q' | B1q' D2q' C#2q' zq | F#2q' F#2q'> zh |
+p: p | zq [A3 C#4]q' zh | zh zq [B3 D4]q' | zq [B3 D4]q' zh | zq [G#3 F4]q' zq [G#3 F4]q' | mp ze A4q' E5q' ( D5e C#5e B4e | A4q. ) ze zh | p zq [A3 C#4]q' zh | zh zq [B3 D4]q' | zq [B3 D4]q' zh | mp ze A4q' E5q' D5q. | p ~[F4 A4 B4]h. zq | zq [F4 B4]q' zq [F4 G#4]q' |
+p: p | ze C#4e F#4e A4e C#5q zq | ze D4e F#4e B4e D5q zq | ze D4e G#4e B4e E5q zq | ze E4e A4e C#5e E5q ( A5e G#5e ) | ze F#4e A4e D5e F#5q zq | ze F4e B4e C#5e F5q zq | mp ze A4q' E5q.> zq | Z | p zq ~[F#4 A4 D5]h. | [F#4 B4 D5]q' zq [F4 B4]q' zq | [F#4 A4]q' [F#4 A4]q'> zh |

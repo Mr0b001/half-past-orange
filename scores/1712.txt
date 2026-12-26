@@ -1,0 +1,25 @@
+# idea: the skipping song goes on without her; she gets one note in, then five; the third time the rope opens and the whole song is hers, in major
+# plan: 0 rope, bass slaps the ground; 3.4 the others' song in the piano; 13.3 first try, one note; 23.4 second try, five notes and nerves; 26 B flat minor, she listens to the rope from outside; 36.4 in: D major; 48 a look back over B flat; 55 out with both feet
+# tune: skip-hop up a fourth, three steps up, and down again on one leg; the third line leans on a cold E flat
+key D minor
+meter 6/8
+tempo 126
+start 0.5
+hit 23.4 = 17.1
+hit 36.4 = 26.1
+chords: | Dm | Dm | Dm | Dm | Eb | Dm | Gm | A7 | A7 | Dm | F | C7 | F | Bb | Eb | A7 | Dm | A7 | Bbm | Gb | Gb | Ebm | F7 | A7 | A7 | D | D | G | D/F# | Bm | E7 | A7 | D | Bb | Gm6 | D/A | A7 | D | D |
+k: f | Z | zq. zq A4e' | D4q' ze zq. | Z5 | zq. zq A4e' | D5q. zq. | Z | zq. zq C5e' | A4q' ze zq. | Z2 | zq. zq A4e' |
+k: f | D5q' E5e' F5q' E5e' | C#5e' zq zq. | mf ( Db4q F4e Bb4q. ) | ( Ab4q Gb4e Db4q. ) | zq. zq Db4e | ( Eb4q Gb4e Bb4q. ) | ( A4q F4e Eb4q ) ze | zq. C#4q E4e | mp G4q' A4e' zq A4e' |
+k: f | A4q' D5e' D5q' E5e' | F#5q' E5e' D5q' ze | G5q' F#5e' E5q' D5e' | D5q. A4q ze | F#4q. zq. | zq. B4e' D5e' E5e' | G5q' E5e' C#5q' A4e' | F#5q. D5q ze | mp ( D5q Bb4e F4q. ) | ( G4q Bb4e E4q. ) | Z | zq. zq A4e' | mf D5q' A4e' F#4q' A4e' | D4e' zq D5e' zq |
+b: p | D2q. A2q' A2e' | D2q. A2q' ze | D2q. A2q' A2e' | D2q. A1q' ze | Eb2q. Bb2q' ze | D2q. A2q' F2e' | G2q. D2q' ze | A2q. E2q' ze | A1q. A2q' ze |
+b: p | D2q. A2q' A2e' | F2q. C3q' ze | C2q. G2q' ze | F2q. C2q' A1e' | Bb1q. F2q' ze | Eb2q. Bb2q' ze | A2q. A1q' ze |
+b: p | D2q. A2q' ze | A1e' zq zq. | pp Bb1h. | Gb2q. zq Gb2e | Gb2q. F2q. | Eb2h. | F2q. A2q. | A2q. G2q. | cresc E2q. A1q' A1e' |
+b: mp | D2q. A2q' A2e' | D2q' A1e' D2q' ze | G2q. D3q' B2e' | F#2q. D2q' ze | B1q. F#2q' ze | E2q. B2q' ze | A2q. E2q' A1e' | D2q. A2q' ze | mp Bb1h. | G2q. E2q. | A1q. A2q' ze | A1q. A2q' ze | mf D2q. A2q' A1e' | D2e' zq D2e' zq |
+p: p | zq [F4 A4]e' zq [F4 A4]e' | zq A4e' zq. | f A4q' D5e' D5q' E5e' | F5q' E5e' D5q' ze | G5q' F5e' Eb5q' D5e' | ( D5q. A4q ) ze | Bb4q' D5e' G5q' F5e' | E5q' C#5e' A4q' ze | zq G4e' zq. |
+p: mf | zq [F4 A4]e' zq [F4 A4]e' | C5q' F5e' F5q' G5e' | ( Bb5q G5e E5q ) ze | F5q' C5e' A4q' ze | zq. Bb4q' D5e' | G5q' F5e' Eb5q' Bb4e' | ( C#5q. E5q ) ze |
+p: p | zq [F4 A4]e' zq. | G4e' zq zq. | pp zq. ( Db5q C5e ) | Bb4q. zq. | zq. ( Gb4q Ab4e ) | zq. ( Gb4q F4e ) | zq. ( C5q A4e ) | E4q. zq. | p zq G4e' zq G4e' |
+p: p | zq [F#4 A4]e' zq. | zq A4e' zq. | zq G4e' G4e' zq | ze ( D4e F#4e A4q ) ze | mf B4q' D5e' F#5q' E5e' | D5q' B4e' G#4q' ze | p zq G4e' zq G4e' | ze ( F#4e A4e D5q ) ze | pp ~[Bb3 F4]h. | [Bb3 E4]q. zq. | mp A4q' D5e' D5q' E5e' | ( E5q C#5e ) A4q' ze | zq [F#4 A4]e' zq. | F#4e' zq [F#4 A4 D5]e' zq |
+p2: pp | ze D3e' A3e' zq. | ze D3e' A3e' zq. | zq. ze D3e' A3e' | zq. ze D3e' A3e' | zq. ze Eb3e' Bb3e' | ze F3e' A3e' zq. | zq. ze G3e' D4e' | ze E3e' A3e' zq. | ze E3e' A3e' zq. |
+p2: pp | ze D3e' A3e' zq. | ( F3q A3e C4q. ) | ( E3q G3e Bb3q. ) | ( F3q A3e C4q. ) | ( D3q F3e Bb3q ) ze | ( Eb3q G3e Bb3q. ) | ze E3e' A3e' zq. |
+p2: pp | ze D3e' A3e' zq. | A3e' zq zq. | pp ( Bb2q F3e Db3q. ) | ( Gb2q Db3e Bb2q. ) | ( Gb3q Db3e Bb2q. ) | ( Eb3q Bb3e Gb3q. ) | ( F3q C4e A3q. ) | ( E3q A3e C#3q. ) | p ze E3e' A3e' zq. |
+p2: pp | ze D3e' A3e' zq. | ze D3e' A3e' zq. | ( G3q D4e B3q. ) | F#3q. A3q. | ze F#3e' B3e' zq. | ze G#3e' D4e' zq. | ze G3e' C#4e' zq. | F#3q. D3q. | pp D3h. | D3h. | p ze F#3e' A3e' zq. | ze G3e' A3e' zq. | ze F#3e' A3e' zq. | D3e' zq D3e' zq |

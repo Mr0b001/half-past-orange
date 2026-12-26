@@ -1,0 +1,24 @@
+# idea: the family tune always stops one note before its last word, and nobody at the table has ever noticed; then somebody stands in the door and has that note
+# plan: 0 soft bossa, F, accordion then piano, both end on the E and leave a hole; 20.4 a flute in the door: the F, over a chord from another house, D flat; 24.7 may I?; 27 D minor, the chairs move, the bass gives way by semitones; 41 the lid; 43.9 five bowls, five bars, the tune goes round the table and the fifth bar belongs to the guest
+# tune: a dotted reach up to a lean, a small bow, a second reach, three steps up, and no last note
+key F major
+meter 4/4
+tempo 112
+start 0.5
+hit 20.4 = 10.1
+hit 43.9 = 20.1
+chords: | F6 | Dm7 | Gm7 | C7 | F6 | D7 | Gm7 | C7 | C7 | Dbmaj7 | Gbmaj7 | F/C | Dm7 | A7/C# | F/C | Bm7b5 | Bbmaj7 | Bbm6 | C7sus4 | F6 | Dm7 | Gm7 | C7 | F6 | F6 |
+a: mf | ( A4q. C5e F5q. E5e | D5e C5e A4q' ) zh | ( Bb4e D5e G5q. F5e D5q | C5q. D5e E5q' ) zq | Z | p zh ze ( A4e C5e D5e | Bb4q' ) zq zh | Z | Z |
+a: mp | Z | Z | ( A4e C5e F5q. E5e C5q' ) | Z | zh ( G4e A4e C#5q' ) | zq ( A4e C5e F5q. E5e | D5e B4e F4q' ) zh | zh D4e' F4e' zq | Z | Z |
+a: mf | ( A4q. C5e F5q. E5e' ) | Z | ( Bb4e D5e G5q. F5e D5q' ) | Z | p zq [A4 C5]q' zh | Z |
+f: p | Z9 | F5h. zq | ( F5q. Eb5e Db5q' ) zq | Z | mp ( A4q. D5e F5q. G5e | E5e C#5e A4q' ) zh | Z | zh ze ( D5e F5e A5e_ | A5q. F5e D5q. C5e' ) | dim ( Db5e F5e G5h ) zq | Z |
+f: mf | Z | Z | Z | ( C5q. D5e E5h | F5h ) ( A5q G5q | dim F5h. ) zq |
+p: p | [A3 D4]q' ze [A3 D4]e' zq [A3 D4]e' ze | ze [C4 F4]e' zq [C4 F4]q' zq | [Bb3 F4]q' ze [Bb3 F4]e' zq [Bb3 F4]e' ze | ze [Bb3 E4]e' zq [Bb3 E4]q' zq |
+p: mf | ( A4q. C5e A5q. G5e | F#5e D5e C5q' ) zh | ( Bb4e D5e Bb5q. A5e G5q | F5q. D5e E5q' ) zq | p zq [Bb3 E4]e' ze zq [Bb3 E4]e' ze |
+p: pp | ~[F4 Ab4 C5]h. zq | zh [Bb3 Db4 F4]q' zq | p zq [C4 F4]q' zh | ze [A3 D4]e' ze [A3 D4]e' zh | ze [G3 C#4]e' ze [G3 C#4]e' zh | [A3 C4]e' ze zq zq [A3 C4]q' | ze [A3 D4]e' zq [A3 D4]q' zq | ze [A3 D4]e' ze [A3 D4]e' zh | ze [G3 Db4]e' zq [G3 Db4]q' zq | ( C4e F4e G4e Bb4e C5q ) zq |
+p: p | [A3 D4]q' ze [A3 D4]e' zh | mf ( D5e C5e A4q. ) F4e' zq | p [Bb3 F4]q' ze [Bb3 F4]e' zq [Bb3 F4]e' ze | ze [Bb3 E4]e' zq [Bb3 E4]q' zq | [A3 D4]q' ze [A3 D4]e' zq [A3 D4]e' ze | zq ~[A3 D4 G4]h. |
+p2: p | Z9 | Z10 | [F2 C3]q' zq zh | [D2 A2]q' zq zh | [G2 D3]q' zq zh | [C2 G2]q' zq zh | [F2 C3]q' zq zh | Z |
+b: mp | F2q. C2e C2q' zq | D2q. A2e A2q' C2q' | G2q. D2e D2q' zq | C2q. G2e G2q' E2q' | F2q. C2e A2q' zq | D2q. A2e F#2q' D2q' | G2q. D2e Bb2q' A2q' | C2q. G2e C2q' zq | C2q' zq zq. C2e' |
+b: p | Db2h. zq | Gb2h. zq | C2q. C2e F2q' zq | D2q. D2e A2q' zq | C#2q. C#2e A1q' zq | C2q. F2e C2q' zq | B1q. B1e F2q' zq | Bb1q. F2e D2q' zq | Bb1q. Db2e G2q' zq | C2q' zq zh |
+b: mp | F2q. C2e C2q' zq | D2q. A2e A2q' C2q' | G2q. D2e D2q' zq | C2q. G2e E2q' C2q' | F2q. C2e C2q' E2q' | p F2h. zq |
+# heard: four people have a song with a hole at the end; a stranger comes in, chairs are moved, and he fits into the hole

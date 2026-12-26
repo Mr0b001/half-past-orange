@@ -1,0 +1,30 @@
+# idea: the wind tears his song to pieces, he catches every beginning and the air has every end; only she, who does not see him, has the whole song, but for its last note, and that one he has
+# plan: 0 the song in the piano, his walk of four steps in the bass; 7.2 the pages fly: he has the beginnings, the flute snatches the leaps; 18 the other way round, G; 26 everything in the air, E minor, B flat; 35 he creeps, 37 he dives; 39.1 Ruta: the flute has the song complete and nearly alone; 47.6 she is round the corner, the last note is his, in the bass, too late; 50 he walks on, humming
+# tune: a dotted step down, then off the beat a leap of a sixth and a sigh; the second time a step higher
+key D major
+meter 4/4
+tempo 112
+start 0.4
+hit 7.2 = 4.1
+hit 39.1 = 19.1
+hit 47.6 = 23.1
+ped half
+chords: | D | A/C# | Em/B | A7 | Bm | F#7/A# | Em/G | F#7 | G | D/F# | Am6 | B7 | Em | C | Bb | A7 | G Gm | A7 | D | A/C# | Em/B | A7 | N | D D/C# | Bm A7 | D |
+p: mf | ( F#4q. E4e ) D4e' ( B4q A4e | A4q. F#4e E4q' ) zq | ( G4q. F#4e ) E4e' ( C#5q B4e ) | [C#4 G4]q'> zq zh |
+p: mf | ( D5q. C#5e ) B4e' ze zq | ( F#5q. D5e C#5q' ) zq | ( E5q. D5e ) C#5e' ze zq | ( G5q. F#5e E5q ) A#4q' |
+p: mp | zh ze ( E5q D5e' ) | zq [F#4 A4]e' ze zq ( F#5e A5e' ) | zh ze ( F#5q E5e' ) | zq [A4 D#5]e' ze zq ( B4e D#5e |
+p: mf | G4e A4e B4e E5e G5q. F#5e | E5q' ) zq ( C5e D5e E5e G5e | Bb5q. A5e F5q ) D5q' | ( E5q. C#5e A4q' ) zq | p [B3 G4]q' zq [Bb3 G4]q' zq | [C#4 G4]q' zh. |
+p: pp | zq [F#4 A4]e' ze zq [F#4 A4]e' ze | zq [E4 A4]e' ze zh | zq [E4 G4]e' ze zq [E4 G4]e' ze | zq [C#4 G4]e' ze zh | Z | mp ( F#4q. E4e ) D4e' ( B4q A4e | F#4q. D4e E4q ) C#4q' | p [D4 F#4]q' zh. |
+p2: p | zq [F#3 A3]e' ze zq [F#3 A3]e' ze | zq [E3 A3]e' ze zq [C#3 A3]e' ze | zq [G3 B3]e' ze zq [G3 B3]e' ze | Z |
+p2: p | zq [F#3 B3]e' ze [F#3 B3]e' ze zq | zq [E3 A#3]e' ze zq [E3 A#3]e' ze | zq [G3 B3]e' ze [G3 B3]e' ze zq | zq [E3 A#3]e' ze zh |
+p2: p | ze B3e' D4e' ze zq [G3 B3]e' ze | ze A3e' D4e' ze zq zq | ze C4e' E4e' ze zq [F#3 C4]e' ze | ze A3e' B3e' ze zh |
+p2: mp | [E3 B3]q' zq zq [G3 B3]q' | ze G3e C4e E4e zh | ze F3e Bb3e D4e zq [F3 Bb3]q' | ze G3e C#4e E4e zh | Z2 |
+p2: pp | Z5 | p zq [F#3 A3]e' ze zq [F#3 A3]e' ze | zq [D3 F#3]e' ze zh | Z |
+f: mf | Z3 | zs ( C#5s E5s G5s A5s C#6s E6e' ) zh | zh ze ( G5q F#5e' ) | zh zq ( F#5s A#5s C#6e' ) | zh ze ( A5q G5e' ) | zh zq ( C#6e. A#5s |
+f: mf | B5q ) zh. | Z | ( C5q. B4e ) A4e' ze zq | ( D#5q. F#5e A5q' ) zq | zh. ( B5e. G5s | E5e G5e C6q. B5e G5q' ) | zq ( F5e Bb5e D6q. C6e | A5q' ) zq ( C#6e A5e E5e C#5e | D5q' ) zh. | Z |
+f: mf | ( F#5q. E5e ) D5e' ( B5q A5e | A5q. F#5e E5q' ) zq | ( G5q. F#5e ) E5e' ( C#6q B5e | B5q. A5e G5q ) C#5q' | Z2 | pp zh ( A4e3 C#5e3 E5e3 G5q' ) | Z |
+b: mp | D3q' zq D2q' zq | C#3q' zq A2q' zq | B2q' zq E2q' zq | A1q'> zq A2e' G2e' E2e' C#2e' |
+b: mp | B1q D2q F#2q B2q | A#2q F#2q C#2q F#2q | G2q E2q B1q E2q | F#2q A#2q C#3q F#2q | G2q B2q D3q G2q | F#2q A2q D3q D2q | A2q C3q E2q A2q | B2q F#2q D#2q B1q |
+b: mp | E2q G2q B2q E3q | C3q G2q E2q C2q | Bb1q D2q F2q Bb2q | A2q E2q C#2q A1q | p G1q' zq G1q' zq | A1q' zh. |
+b: p | D2h' zh | C#2h' zh | B1h' zh | A1h' zh | zh mp D2q' zq | D3q' zq C#3q' zq | B2q' zq A2q' zq | D2q' zh. |
+# heard: a song is blown apart and chased in pieces, he hides, somebody walks past singing all of it, and he finds the last note when she is gone

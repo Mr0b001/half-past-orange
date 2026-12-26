@@ -1,0 +1,31 @@
+# idea: the hand brings autumn into the pocket, in F sharp minor, and with everything it touches it learns two more notes of March; in the end autumn itself hums it
+# plan: 0 bassoon, cold fingers; 7.5 the ticket: two notes answer; 10.5 sugar: two more; 13.5 the snowdrop: the long one; 17 warm: the whole gavotte, A major, flute; 27 the hand is gone: the gavotte in the lining, F major, half as fast, in the piano; 38.8 the hand again, and now the bassoon knows the tune; 49.5 gone; a chestnut knocks twice; one late note of March
+# tune: two short pushes from below and a dotted bud that opens and bows; every second bar it sits down
+key A major
+meter 2/4
+tempo 102
+start 0.5
+hit 7.5 = 7.1
+hit 13.5 = 12.1
+hit 17.0 = 15.1
+hit 27.0 = 23.1
+hit 38.8 = 33.1
+hit 49.5 = 42.1
+ped beat
+chords: | F#m | F#m | Bm6/D | C#7 | F#m | C#7 | A | A | N | D | C#7 | A/E | E7 | E7 | A | F#m7 | Bm7 | E7 | A/C# | D | A/E E7 | A | F | F/A | Bb | Bb | Dm | Bbm6 | F/C | Bdim7 | E7 | E7 | A | F#m7 | Bm7 | E7 | A/C# | D | Dm6 | A/E E7 | A | F#m | N | D | E7 | A | A |
+r: mf | F#2e' zq C#3e' | ( D3e C#3e ) zq | ze F#3e' ( G#3e F3e ) | F#3s' F#3s' C#3e' zq | F#2e' ze ( A3e. G#3s | F3e ) C#3e' zq | Z | zq ze C#3e' | F#3e' zq ze | Z | ze ( G#3e F3e ) C#3e' | Z | Z | p zq ( D3e E3e |
+r: mp | C#3e' ) ze zq | zq ( E3e C#3e ) | D3e' ze zq | zq ( B2e D3e | E3q' ) zq | ( D3e F#3e ) A3q' | ( E3e C#3e ) D3q' | A2e' zq ze | p Z | zq ( C3e D3e ) | Z | ze ( F3e D3e ) Bb2e' | Z | zq ( Db3e C3e ) | Z | Z | zq ( D3s D#3s E3e' ) | mf zq D3e' D#3e' |
+r: f | E3e' A3e' ( C#4e. B3s ) | ( B3e A3e ) F#3q' | mf D3e' F#3e' ( B3e. A3s ) | ( A3e G#3e ) E3q' | C#3e' E3e' ( A3e. G#3s ) | ( F#3e A3e ) D4q'> | mp ( D4e B3e ) ( G#3e F3e ) | ( E3e C#4e ) ( B3e G#3e ) | A3e' zq ze | p F#2e' zq C#3e' | Z | zq ze D3e' | ( C#4e. B3s G#3q ) | A3e' ze zq | Z |
+f: mp | Z6 | Z | Z | ze ( B5e. A5s ) A5e' | F#5e' zq ze | Z | mf ( E5e A5e C#6q_ | C#6e B5e G#5q' ) | zq ze D#5e' |
+f: mf | E5e' A5e' ( C#6e. B5s ) | ( B5e A5e ) F#5q' | D5e' F#5e' ( B5e. A5s ) | ( A5e G#5e ) E5q' | C#5e' E5e' ( A5e. G#5s ) | ( F#5e A5e ) D6q'> | ( C#6e A5e ) ( B5e G#5e ) | A5e' zq ze | Z | Z | pp zq ( F5e D5e ) | Z | Z | zq G5e' F5e' | Z | Z | Z | Z |
+f: mp | Z | zq ze ( C#6e | D6e ) B5e' zq | ze ( D5e E5e ) G#5e' | A5e' zq ze | zq ( A5s B5s A5e | F5e ) D5e' zq | zq ( D5e E5e | C#5e' ) ze zq | Z | Z | p E5e' A5e' zq | Z | Z | zq C#6q |
+p: p | Z | zq ze [A4 C#5]e' | Z | zq ze [F4 B4]e' | Z | zq [F4 B4]e' ze | mf E5e' A5e' zq | Z | Z | p ze [F#4 A4]e' zq | Z | pp ( C#4e E4e A4e E4e ) | ( D4e E4e G#4e E4e ) | [D4 G#4]e' ze zq |
+p: p | ze [C#4 E4]e' ze [E4 A4]e' | ze [C#4 E4]e' zq | ze [D4 F#4]e' ze [D4 A4]e' | [D4 G#4]e' ze ze [B3 D4]e' | ze [E4 A4]e' ze [C#4 A4]e' | ze [D4 F#4]e' zq | [C#4 A4]e' ze [D4 G#4]e' ze | [C#4 A4]e' ze zq |
+p: mp | C5q' F5q' | ( A5q. G5e ) | ( G5q F5q ) | D5q' zq | F4q' A4q' | ( Db5q. C5e ) | ( C5q A4q | B4q' ) zq | p [G#4 D5]e' ze zq | ze [G#4 D5]e' [G#4 D5]e' ze |
+p: p | ze [E4 A4]e' ze [E4 C#5]e' | ze [E4 A4]e' zq | ze [F#4 B4]e' ze [F#4 D5]e' | ze [D4 G#4]e' [D4 G#4]e' ze | ze [E4 A4]e' ze [E4 C#5]e' | ze [F#4 A4]e' zq | ze [F4 B4]e' zq | [E4 A4]e' ze [D4 G#4]e' ze | [C#4 A4]e' ze zq | Z | pp ze [C#4 F#4]e' zq | Z | zq ~[B3 D4 G#4]q | Z | [C#4 E4 A4]h |
+p2: p | F#2q' zq | F#2q' zq | D2q' zq | C#2q' zq | F#2q' zq | C#2q' zq | pp A2h | zq E3e' ze | Z | D3h | C#3q' zq | ( E2q A2q ) | ( E2q B2q ) | E2e' ze zq |
+p2: p | A2e' ze E2e' ze | F#2e' ze C#3e' ze | B2e' ze F#2e' ze | E2e' ze B2e' C3e' | C#3e' ze A2e' ze | D3e' ze D2e' ze | E2e' ze E3e' ze | A2e' ze ( G2e E2e ) |
+p2: pp | ( F2e C3e A3e C3e ) | ( A2e F3e C4q' ) | ( Bb2e F3e D4e F3e ) | ( Bb2e F3e ) Bb3q' | ( D2e A2e F3e A2e ) | ( Bb1e F2e Db3e G3e ) | ( C3e A3e F3e A3e ) | ( B2e F3e G#3q' ) | E2e' ze B2e' ze | E2e' ze zq |
+p2: p | A1e' ze E2e' ze | F#2e' ze C#2e' ze | B1e' ze F#2e' ze | E2e' ze B2e' C3e' | C#3e' ze A2e' ze | D2e' ze A2e' ze | D2e' ze G#2e' ze | E2e' ze E2e' ze | A2e' ze A1e' ze | F#2e' ze zq | Z | mp [D2 A2]e' [D2 A2]e' zq | pp E2q zq | Z | [A1 E2]h |
+g: p | Z6 | Z5 | C#6e' ze E6q' | Z2 | Z6 | Z6 | Z6 | Z6 | Z6 | Z3 |
+# heard: cold fingers feel their way into a pocket, something in there hums of spring, and they go away humming it too

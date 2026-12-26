@@ -1,0 +1,28 @@
+# idea: he reads slowly, aloud, a habanera; the wind reads the same line quicker and always takes the last word; when only one sheet is left he gets his own last note back
+# plan: 0 in the middle of a sentence, bassoon; 6 the flute says the end first; 17 the news is in E flat; 23.4 all twelve pages: the wind has the tune, he breathes inside; 32.4 one sheet: E minor, soft, he folds; 45.6 the hat: both read together, G; 54 the last word is his
+# tune: a dotted step down and back up to a long note that leans; the closing G is missing, the flute has it
+key G major
+meter 2/4
+tempo 66
+start 0.5
+hit 23.4 = 14.1
+hit 32.4 = 19.1
+hit 45.6 = 26.1
+ped beat
+chords: | G | G | D7 | G | G | E7 | Am | D7 | G | Eb | Eb | D7 | D7 | Eb | Eb | Cm | D7 | Eb D7 | N | Em | Em | C | Am6 | B7 | D7 | G | G | D7 | Eb | D7 | G |
+r: mf | ( B3e. A3s G3e B3e ) | ( D4q. C4e ) | ( A3e. G3s F#3e A3e ) | Z | ( B3e. A3s G3e B3e ) | ( E4q. D4e ) | ( C4e. B3s A3e C4e ) | Z | ( B3e. A3s G3e ) D3e' | ( Bb3e. Ab3s G3e Bb3e ) | ( Eb4q. D4e ) | ( C4e. A3s F#3e A3e ) | D4e'> D4e'> zq |
+r: mp | Z | zq Bb2e' Bb2e' | zq ze C3e' | ze D3e' zq | ( Eb3q D3q ) | Z |
+r: mp | ( G3e. F#3s E3e G3e ) | ( B3q. A3e ) | ( G3e. E3s C3e E3e ) | ( A3q F#3q ) | ( B2e. D#3s F#3e A3e ) | cresc ( C4q ze A3e ) |
+r: f | ( B3e. A3s G3e B3e ) | ( D4q. C4e ) | ( A3e. G3s F#3e A3e ) | ( G3q. Bb3e ) | ( A3e. C4s D4e F#3e ) | G3q'> zq |
+f: mf | Z2 | zq ze ( F#5s A5s | G5e' ) zs ( D5s G5s A5s B5s G5s ) | Z | zq ze ( E5s G#5s | A5e' ) zs ( E5s A5s B5s C6e ) | ( B5s A5s F#5e A5e. F#5s | G5e' ) ze zs ( D5s G5s B5s | Bb5e' ) zq ze | zq ze ( Bb5s G5s | A5e' ) zs ( F#5s A5s C6s D6e ) | cresc ( D5s E5s F#5s A5s C6q ) |
+f: f | ( Bb5e. Ab5s G5e Bb5e ) | ( Eb6q. D6e ) | ( C6e. Bb5s G5e Eb5e ) | ( A5s C6s D6s A5s F#5q ) | ( G5e Bb5e A5s F#5s D5s C5s ) | Z |
+f: p | Z | zq ze ( B4s D#5s | E5q. ) ze | zq ( E5q | D#5q ) ze ( F#5s A5s | cresc C6s A5s F#5s A5s D6q ) |
+f: f | ( D6e. C6s B5e D6e ) | ( B5q. A5e ) | ( C6e. B5s A5e C6e ) | ( Bb5q. G5e ) | ( F#5e. A5s C6e' ) ze | ze B5e' G5q' |
+p2: p | G2e. D3s G3e D3e | G2q G3e D3e | D3e. A2s D3e A2e | G2e. D3s G3q | G2e. D3s G3q | E2e. B2s E3e G#2e | A2q A3e E3e | D3e. A2s D3q | G2e. D3s G3e D3e | Eb2e. Bb2s Eb3e Bb2e | Eb2e. Bb2s Eb3e G2e | D2e. A2s D3e A2e | D2e' D2e' zq |
+p2: mf | Eb2e. Bb2s Eb3e Bb2e | Eb2e. Bb2s G3e Eb3e | C2e. G2s C3e G2e | D2e. A2s D3e A2e | Eb2q D2q | Z |
+p2: pp | E2e B2e G3q | zq B2e E3e | C3e G3e E4q | A2e E3e C4q | B2e F#3e D#4q | D3q' zq |
+p2: mp | G2e. D3s G3e D3e | G2q G3e D3e | D3e. A2s D3e A2e | Eb2e. Bb2s Eb3e Bb2e | D2e. A2s D3e' D3e' | G2q'> zq |
+p: p | Z | ze [D4 G4]e' zq | Z | ze [B3 D4]e' ze [B3 D4]e' | Z | ze [D4 G#4]e' zq | Z | ze [C4 F#4]e' ze [C4 F#4]e' | zq ze [D4 G4]e' | ze [Eb4 G4]e' zq | zq ze [Eb4 G4]e' | ze [D4 F#4]e' zq | [C4 F#4]e' [C4 F#4]e' zq |
+p: mp | ze [G4 Bb4]e' zq | ze [G4 Bb4]e' zq | ze [Eb4 G4]e' zq | ze [C4 F#4]e' zq | [Bb3 G4]q' [C4 F#4]q' | Z |
+p: pp | Z | zq [G4 B4]q | zq. [E4 G4]e' | zq [E4 F#4]q | Z | zq [C4 F#4]e' [C4 F#4]e' |
+p: p | ze [D4 G4]e' zq | Z | ze [C4 F#4]e' zq | ze [Eb4 G4]e' zq | ze [C4 F#4]e' [C4 F#4]e' ze | [B3 D4 G4]q'> zq |

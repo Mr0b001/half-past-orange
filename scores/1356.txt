@@ -1,0 +1,24 @@
+# idea: the people hurry in quavers; the elephant has a tune of crotchets and all the time in the world, and even his joke comes one bar after everybody expected it
+# plan: 0 he drinks, bassoon stamps his tune, E minor; 11 a shower for himself: the piano splashes in G; 26 drinks again, one step higher; 32.2 aim: nobody breathes; 34.3 fire, E major; 42.5 cheers, the piano steals his tune; 53 one more little squirt, wrong chord; pause; the right one
+# tune: one heavy step, a hole, two quick ones and a kick up a third; a trill in the trunk instead of an ending
+key E minor
+meter 4/4
+tempo 114
+start 0.5
+hit 34.3 = 17.1
+hit 42.5 = 21.1
+ped beat
+chords: | Em | Bm | Em | Am | B7 | G | D/F# | G/B | D7 G | C | C#dim7 | G/D | Em | F | B7 | N | E | B | A Am6 | B7 | E | G#7/B# | C#m A | F#7 B7 | E | N | E |
+r: mf | E3q'> zq ( B2e E3e ) G3q' | F#3q'> zq ( E3e D3e ) B2q' | E3q'> zq ( G3e B3e ) D4q' | ( C4q. A3e ) F#3q' zq | ( B2s C3s B2s A#2s B2e' ) ze ( D#3s E3s D#3s D3s D#3e' ) ze |
+r: pp | Z | zh zq ( D3e F#3e ) | G3h. zq | Z | ( C3q E3q G3h ) | ( E3q. G3e Bb3h ) | ( B3q G3q ) D3q' zq |
+r: mf | E3q'> zq ( B2e E3e ) G3q' | F3q'> zq ( C3e F3e ) A3q' | ( B3s C4s B3s A#3s B3e' ) ze ( D#4s E4s D#4s D4s D#4e' ) ze | zh zq B2q'> |
+r: f | E3q'> zq ( G#3e B3e ) E4q' | D#4q'> zq ( C#4e B3e ) F#3q' | ( C#4q. A3e ) ( C4q. A3e ) | ( B3e G#3e F#3e D#3e ) B2q'> zq | mf Z | zh ( G#3e F#3e ) D#3q' | Z | zh ( B2e D#3e ) F#3q' | E3q'> zh. | mp zh ( C3e F3e ) A3q'> | zq E3q'> zh |
+p: p | zq [G4 B4]q' zq [G4 B4]e' ze | zq [F#4 D5]q' zh | zq [G4 B4]q' zq [G4 B4]q' | zq [A4 E5]q' zh | zq ( F#5s A5s ) B5e' zq ( A5s B5s ) D#6e' |
+p: f | G5q' ( D5s G5s ) B5e' A5q' D5q' | A5q' ( G5s F#5s ) D5e' E5q' zq | G5q' ( B5s C6s ) D6e' C6q' A5q' | ( G5s F#5s E5s D5s ) C5e' A4e' B4q' zq | E5q' ( C5s E5s ) G5e' C6q' G5q' | ( Bb5q. G5e ) E5q' C#5q' | ( D5q B4q ) G4q' zq |
+p: p | zq [G4 B4]q' zh | zq [A4 C5]q' zh | Z2 |
+p: mp | ( E6s B5s G#5s E5s ) [G#4 B4]q' zq ( E6s B5s G#5s E5s ) | zq ( D#6s B5s F#5s D#5s ) [F#4 B4]q' zq | ( E6s C#6s A5s E5s ) zq ( E6s C6s A5s F#5s ) zq | zq [A4 D#5]q' ( F#5e A5e B5e D#6e ) |
+p: f | [G#4 E5]q'> zq ( B4e E5e ) G#5q' | ( F#5q. D#5e ) C5q' zq | E5q'> zq ( C#5e E5e ) A5q' | ( A#5q. F#5e ) ( A5q F#5q ) | [G#4 B4 E5]q'> zh. | p zh zq [C5 F5]q' | zq [B4 E5]q'> zh |
+p2: p | Z5 | zq [B3 D4]q' zq [B3 D4]q' | zq [A3 D4]q' zh | zq [B3 D4]q' zq [B3 D4]q' | zq [A3 C4]q' zq [G3 B3]q' | zq [G3 C4]q' zq [G3 E4]q' | zq [G3 Bb3]q' zh | zq [G3 B3]q' zh | Z8 |
+p2: mp | zq [G#3 B3]q' zq [G#3 B3]q' | zq [F#3 C4]q' zh | zq [G#3 C#4]q' zq [A3 C#4]q' | zq [E3 A#3]q' zq [D#3 A3]q' | Z3 |
+b: mp | E2q' zq B1q' zq | B1q' zq F#2q' zq | E2q' zq B1q' zq | A1q' zq C2q' zq | B1q' zq F#2q' zq | G1q' D2q' G2q' D2q' | F#2q' D2q' A1q' D2q' | B1q' D2q' G2q' B2q' | A2q' D2q' G1q' zq | C2q' G2q' E2q' G2q' | C#2q' G2q' E2q' zq | D2q' B1q' G1q' zq | E2q' zq B1q' zq | F2q' zq C2q' zq | B1q' zq F#2q' zq | Z |
+b: mf | E2q' B1q' E2q' G#2q' | B1q' F#2q' B2q' F#2q' | A2q' E2q' A1q' F#2q' | B1q' D#2q' B1q' zq | E2q' B1q' G#1q' B1q' | C2q' G#1q' C2q' zq | C#2q' G#1q' A1q' E2q' | F#1q' A#1q' B1q' D#2q' | E2q'> zh. | mp zh zq F1q'> | zq E1q'> zh |

@@ -1,0 +1,16 @@
+# idea: three knocks and a jump, every time a little higher, until the jump goes so high that it comes down in another country (C major) and returns with manners
+# plan: 0 three knocks, nobody opens, three knocks, jump, milonga in B; 14 it bakes: the bass has the tune; 28 knocks, knocks higher; 32.4 up there: C major, slow air; 39 back in the pan, the same tune, ornate; 51 everybody stops, the bass goes on; three knocks
+# tune: three equal upbeat knocks on one note, a leap of a fourth, a dotted fall to the third
+key B major
+meter 4/4
+tempo 104
+start 0.5
+hit 32.4 = 15.1
+ped half
+chords: | N | B | E | F#7 | F#7 | B | G#m | C#m7 | F#7 | B | E | C#7 | F#7 | F#7 | C | C | C/G | F#7 | B | E | F#7 | B | B | B |
+f: mf | ze F#5e' F#5e' F#5e' ze F#5e' F#5e' F#5e' | ( B5q. A#5e G#5q ) D#5q' | ( E5q. F#5e G#5q ) zq | zh ze C#5e' C#5e' C#5e' | ( F#5q. E5e C#5q ) A#4q' | ( C#5q. D#5e B4q ) zq | Z | p zq ( G#5e E5e C#5q ) zq | Z | zh ( D#5e F#5e B5q ) | mf ( G#5h. E5q ) | ( F5q. G#5e C#6q ) zq | zh mp cresc ze F#5e' F#5e' F#5e' | A#5q'> zq ze C#6e' C#6e' C#6e' |
+f: f | ( E6h D6q.* C6e ) | ( G5h. ) zq | mp ( E5e G5e C6q. B5e G5q ) | ( A#5q. G#5e ) mf ze F#5e' F#5e' F#5e' | ( B5q. A#5e G#5e A#5e ) D#5q' | ( E5q. F#5e G#5e A#5e B5q ) | ( C#6q. A#5e F#5q ) zq | B5q'> zh. | Z | p ze F#5e' F#5e' F#5e' B5q' zq |
+b: mp | Z | B1q. F#2q. B2q | E2q. B2q. E2q | F#2q. C#3q. F#2q | F#2q. C#3q. A#2q | B2q. F#2q. B1q | mf ze D#3e D#3e D#3e G#3q. F#3e | E3q C#3q G#2q zq | ze C#3e C#3e C#3e F#3q. E3e | D#3q B2q F#2q zq | mp E2q. B2q. E2q | C#2q. G#2q. C#3q | F#2q. C#3q. F#2q | F#2q' zq F#2q' zq |
+b: mp | C2w | E2q. C2e G1h | G1q. D2e G2q zq | F#2q' zq F#1q' zq | mf B1q. F#2q. B2q | E2q. B2q. G#2q | F#2q. C#3q. F#2q | B1q. F#2q. B2q | mf B1q' ze D#2e' F#2q' ( G#2e F#2e ) | B1q' zh. |
+p: p | Z | ze [F#3 B3 D#4]e' zq ze [F#3 B3 D#4]e' zq | ze [G#3 B3 E4]e' zq ze [G#3 B3 E4]e' zq | ze [A#3 E4]e' zq ze [A#3 E4]e' ( F#4e G4e ) | ze [A#3 E4]e' zq ze [A#3 E4]e' zq | ze [F#3 D#4]e' zq [F#3 D#4]e' ze zq | [B3 D#4]q' zh. | zh [B3 E4]e' [B3 E4]e' zq | [A#3 E4]q' zh. | zh zq [B3 D#4 F#4]q' | ze [G#3 B3 E4]e' zq ze [G#3 B3 E4]e' zq | ze [G#3 B3 F4]e' zq ze [G#3 B3 F4]e' zq | ze [A#3 E4]e' zq [A#3 E4]e' ze zq | [A#3 E4]q' zq [A#3 E4 F#4]q' zq |
+p: p | mp ~[C3 G3 E4]q ( G4e C5e E5q G5q ) | zq ( C5e G4e E4q C4q ) | zq [G3 C4 E4]q' zq [G3 C4 E4]q' | [A#3 E4]q' zq zh | mp ze [F#3 B3 D#4]e' zq ze [F#3 B3 D#4]e' ( D#4e F#4e ) | ze [G#3 B3 E4]e' zq ze [G#3 B3 E4]e' zq | ze [A#3 E4]e' [A#3 E4]e' ze ze [A#3 E4]e' zq | [D#4 F#4 B4]q'> zh. | Z | zh [F#3 D#4]q' zq |

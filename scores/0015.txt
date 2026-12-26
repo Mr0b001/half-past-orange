@@ -1,0 +1,22 @@
+# idea: whenever he turns round, the statues stop on the last note but one; the third time he sings them the missing note himself
+# plan: 0 Pylyp's walk, bassoon, G major, something giggles behind him; 8.5 the statues' gavotte in the piano over his steps; 19.2 torch: frozen on F sharp, he hums the question, nobody knows anything; 26.6 the missing G, but over E flat, they have changed the pose; bolder, the lion's tail in the left hand; 39.6 frozen, crooked; 45.5 he smiles and resolves it; he walks off with their gavotte, plaster comes in one beat late
+# tune: two dry taps before the bar, a skip down with a twist, two more taps; it always lacks its last note
+key G major
+transpose -1
+meter 4/4
+tempo 120
+start 0.5
+ped beat
+hit 19.2 = 10.3
+hit 26.6 = 14.1
+hit 39.6 = 20.3
+chords: | G | G | Am7 | D7 | G | C | Am | G/B | B7 | Am7 D7 | D7 | D7 | D7 | Eb | Ab | Fm7 | Eb/G | Eb | Fm7 | Bb7 Daug | Daug | Daug | D7 | G | G | C | D7 | G |
+r: mf | G2q' zq D3q' zq | ( B2q. A2e G2q' ) zq | C3q' zq A2q' zq | ( D3q. C3e B2q' ) zq | mp G2q' zq D3q' zq | ( C3q. B2e A2q' ) zq | A2q' zq E3q' zq | ( G3q. F#3e G3q' ) zq | B2q' zq D#3q' zq | ( C3q A2q ) D3q'> zq |
+r: mp | zh ze ( F#3s G3s F#3e D3e | C3h ) zh | ze ( A3e Bb3e A3e F#3q ) zq | ( Bb3h. G3q | Ab3h ) zh | ( C4h. Bb3q | G3h ) Bb2q' zq | Eb3q' zq G3q' zq | ( Ab3q. G3e F3q' ) zq | Bb2q' Bb2q' D3q'> zq | Z | zq D3q' zh | mf zh ( F#3e A3e C4e F#3e |
+r: mf | G3h ) D3q' D3q' | G3q' ( F#3e E3e ) D3q' B2q' | ( C3e B2e C3e D3e ) E3q' E3q' | ( F#3e E3e D3e C3e ) A2q' D3q' | G2q'> zh. |
+p: pp | Z | zh zq ( B5s A5s ) G5e' | Z | zh mp D5q' D5q' | mf G5q' ( F#5e E5e ) D5q' B4q' | ( C5e B4e C5e D5e ) E5q' E5q' | A5q' ( G5e F#5e ) E5q' C5q' | ( B4e A4e B4e C5e ) D5q' D5q' | B5q' ( A5e G5e F#5e E5e ) D#5q' | ( E5e D5e C5e A4e ) [C5 F#5]h>_ |
+p: p | [C5 F#5]w | Z | Z | mf [Eb5 G5]q'> ( F5e Eb5e ) Bb4q' G4q' | ( Ab4e G4e Ab4e Bb4e ) C5q' C5q' | p zq ( C5e D5e Eb5q' ) Ab5q' | zq ( Bb4e C5e Db5q' ) G5q' | mf Eb6q' ( D6e Db6e C6e Cb6e ) Bb5q' | ( Ab5e C5e Eb5e Ab4e ) D5e' D5e' Eb5q' | cresc ( F5e Ab5e G5e F5e ) f [Bb4 D5 F#5]h>_ |
+p: p | [Bb4 D5 F#5]w | Z | Z | Z | zq [B4 D5]q' zq [B4 D5]q' | zq [C5 E5]q' ze [C5 E5]e' [C5 G5]q' | zh zq F#5q' | mp zq [B4 D5 G5]q'> zh |
+p2: p | Z4 | zq [B3 D4]q' zq [B3 D4]q' | zq [E3 G3]q' [G3 C4]q' zq | zq [C4 E4]q' zq [A3 C4]q' | zq [B3 D4]q' [B3 D4]q' zq | zq [A3 D#4]q' zq [A3 B3]q' | zq [G3 C4]q' [D3 A3]h>_ |
+p2: pp | [D3 A3]w | Z | Z | mp Eb3q' [G3 Bb3]q' Bb2q' [G3 Bb3]q' | Ab2q' zq ( C3e Db3e D3e Eb3e ) | mf F3q' ( Eb3e D3e ) C3q' Ab2q' | ( G2e F2e G2e Ab2e ) Bb2q' Bb2q' | mp Eb2q' [G3 Db4]q' Bb2q' [G3 Db4]q' | F2q' [Ab3 C4]q' C3q' zq | [Bb2 Ab3]q' zq [Bb2 F#3]h>_ |
+p2: p | [Bb2 F#3]w | Z | Z | zq [G2 D3]q' zh | Z | Z | zq [F#3 C4]q' zh | mp zq [G2 D3]q'> zh |

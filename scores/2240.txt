@@ -1,0 +1,25 @@
+# idea: the last chord cannot end, because whenever one of them is ready to stop, another moves his note by a semitone and it is open again; the encore has the same last chord, one eighth long
+# plan: 0 last chorus, swing, bassoon, walking bass, piano answers; 12.6 the last chord: the bassoon holds one note, Teo's bow creeps down under it, the piano asks on tiptoe "finished?"; 23 only the bassoon is left, and the bow comes back in B major; 34 hush; 39 breath gone; 43 bow at its end, one pluck, silence; 45.5 encore; 54.5 the same chord, short
+# tune: a hole, three quick steps up and a bark; the same one back down
+key Ab major
+meter 4/4
+tempo 160
+swing .62
+start 0.5
+hit 12.6 = 9.1
+hit 45.5 = 31.1
+chords: | Ab | F7 | Bbm7 | Eb7 | Ab7 | Db Dbm | Bbm7 Eb7 | Ab E7 | Ab | Ab | Abmaj7/G | Ab7/Gb | Dbadd9/F | Emaj7 | Ab/Eb | N |
+chords: | B | G#m7 | Emaj7 | Bb7/D | Eb7/Db | C7/E | Fm7 | Dbmaj7 | E | Ab/Eb | N | N | N | N |
+chords: | Ab | Ab | F7 | Bbm7 | Eb7 | Ab E7 | Ab |
+r: f | ze ( Eb3e Ab3e C4e ) Eb4q'> zq | ze ( D4e C4e A3e ) F3q'> zq | ze ( F3e Bb3e Db4e ) F4q'> ze Eb4e_ | ( Eb4q. Db4e Bb3q ) G3q' | ze ( Eb3e Ab3e C4e ) Eb4q'> ze Gb4e_ | ( Gb4q F4e Db4e B3q ) Ab3q' | Bb3e' C4e' Db4e' D4e' Eb4q' G3q' | cresc Ab3e' C4e' Eb4e' F4e' ( G4q G#4q ) |
+r: f | dim Eb4w_ | Eb4w_ | p Eb4w_ | cresc Eb4w_ | Eb4w_ | mp dim Eb4w_ | Eb4w_ | pp Eb4w | mp D#4w_ | cresc D#4w_ | mf ( D#4h. E4q ) | dim ( F4h. D4q ) | ( Db4h. Bb3q ) | ( E4q. D4e C4h_ | pp C4w_ | C4w ) | B3w | C4h. zq | Z4 |
+r: f | Z | ze ( Eb3e Ab3e C4e ) Eb4q'> zq | ze ( D4e C4e A3e ) F3q'> ze Ab3e | ( Bb3q. Db4e F4q ) Db4q' | Eb4e' Db4e' Bb3e' G3e' zh | cresc Ab3e' C4e' Eb4e' F4e' ( G4q G#4q ) | f Eb4e'> ze zh. |
+s: f | Z4 | Z4 | dim Ab2w_ | Ab2w | p G2w | Gb2w | F2w | E2w | Eb2h. zq | Z | mp B2w | cresc G#2w | E3w | dim D3w | Db3w | E3w | pp F3w | Db3w | E3w | Eb3w_ | Eb3w | ( Eb3h Ab3h_ | Ab3h. ) zq | Z | Z4 | Z2 | f Ab3e'> ze zh. |
+b: mf | Ab1q C2q Eb2q C2q | F2q Eb2q C2q A1q | Bb1q Db2q F2q Ab2q | G2q F2q Eb2q G1q | Ab1q Eb2q Gb2q C2q | Db2q F2q E2q Ab2q | Bb2q F2q Eb2q Db2q | C2q Ab1q E2q B1q | f Ab1w | Z4 | Z4 | Z4 | Z4 | Z4 | mp Ab1q' zh. |
+b: mf | zh Eb2q C2q | Ab1q C2q Eb2q G2q | F2q Eb2q C2q A1q | Bb1q Db2q F2q Ab2q | G2q' zh Eb2q' | C2q' Ab1q' E2q' B1q' | f Ab1e'> ze zh. |
+p: mp | zh. ( C5e Eb5e | A5q' ) zh ( A4e C5e | F5q' ) zq [Db4 Ab4]e' ze zq | zq. [Db4 G4]e' ze ( Bb4e Db5e F5e | Eb5q' ) ze [C4 Gb4]e' zh | zh ( Ab5e E5e Db5e B4e ) | Db5e' C5e' Bb4e' Ab4e' G4q' [Db4 F4]q' | [C4 Eb4 Ab4]q' zq [D4 G#4 B4]q'> zq | f [C4 F4 Ab4 C5]w> |
+p: pp | Z | zq ze G4e' C5e' Eb5e' G5q' | zh [C4 Gb4]q' zq | zq ze F4e' Ab4e' Db5e' F5q' | zh ( G#5q D#5q | C5h ) zh | Z | ze F#4e' B4e' D#5e' F#5q' zq | zh [B3 F#4]q' zq | p ze G#4e' B4e' D#5e' G#5q' zq | zh ( F5q D5q | Db5q. Bb4e G4h ) | Z | zh. pp Ab4e' C5e' | Eb5q' zq ( F5e C5e Ab4e F4e ) | zh ( E5q B4q ) | ~[Eb4 Ab4 C5]h. zq | Z4 |
+p: mp | zq [C4 Eb4]e' ze [C4 Eb4]e' [C4 Eb4]e' ze [C4 Eb4]e' | zq. [C4 G4]e' zq ( C5e Eb5e | A5q' ) zh. | ze [Db4 Ab4]e' ze [Db4 Ab4]e' zh | zh mf G5e' F5e' Db5e' Bb4e' | [C4 Eb4 Ab4]q' zq [D4 G#4 B4]q'> zq | f [C4 F4 Ab4 C5]e'> ze zh. |
+p2: p | zq. [Gb3 C4]e' zh | zh [Eb3 A3]q' zq | zq. [Db3 Ab3]e' zh | zh [Db3 G3]q' zq | zq [Gb3 C4]e' ze ze [Gb3 C4]e' zq | zq [F3 Ab3]e' ze [E3 Ab3]q' zq | [Db3 Ab3]q' zq [Db3 G3]q' zq | [C3 Ab3]q' zq [D3 G#3]q'> zq | f [Ab2 Eb3]w> |
+p2: pp | Z3 | Z4 | [B2 F#3]w | Z3 | Z4 | Z | Z2 | Z3 |
+p2: p | Z | Z | zh [Eb3 A3]q' zq | Z | zh [Db3 G3]q' zq | [C3 Ab3]q' zq [D3 G#3]q'> zq | f [Ab2 Eb3]e'> ze zh. |

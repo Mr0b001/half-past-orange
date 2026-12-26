@@ -1,0 +1,20 @@
+# idea: the bridge is a man who croons in the bath: the tune is in the bass because nobody listens there; the cyclist who catches him at it whistles the end of the song
+# plan: 0 the bass croons in A, swing, the cables answer in the piano; 18 again, bolder, past a chord of F; 34.8 a ship: one low E, no breath; 41.7 a semitone higher, louder; 46 he sees the cyclist and stops in the middle of a word; the flute finishes it; 55 one chord
+# tune: a pickup of three, a high blue note that leans, a stroll back down
+key A major
+meter 4/4
+tempo 104
+swing .62
+start 0.4
+hit 34.8 = 16.1
+hit 41.7 = 19.1
+ped half
+chords: | A | A | A | D9 | A | F#7 | B7 | E7 | A | A7 | D | D#dim7 | A/E | F7 | E7 | N | N | N | Bb | Eb9 | Bb | Bb | F7 | Bb | Bb |
+b: f | A1q zq E2e F#2e A2q | C#3q. B2e A2q F#2q | E2q zq E2e F#2e A2q | C3q. A2e F#2q D2q | C#3e A2e zq E2e F#2e A2q | C#3q. A#2e F#2q E2q | D#2q F#2q A2q. B2e | G#2q E2q D2q B1q |
+b: f | A1q zq E2e F#2e A2q | C#3q. B2e G2q E2q | D2q F#2q A2q. B2e | C3q. A2e F#2q D#2q | E2q A2q C#3q. D3e | Eb3q. C3e A2q F2q | E2q zq B2e D3e G#2q | E1w | Z | mp zh F2e G2e Bb2q |
+b: f | D3q. C3e Bb2q G2q | Db3q. Bb2e G2q Eb2q | D3e Bb2e' zq zh | Z | p zh F2q A1q | mf Bb1q zq F2e G2e Bb2q | Bb1q'> zq zh |
+p: p | zq [C#4 E4]q' zq [C#4 E4 A4]q' | zq [C#4 E4]q' ( E4e3 A4e3 C#5e3 E5q ) | zq [C#4 E4]q' zq [C#4 E4 A4]q' | zq [F#4 C5]q' zh | zq [C#4 E4]q' zq [C#4 E4 A4]q' | zq [E4 A#4]q' ( F#4e3 A#4e3 C#5e3 E5q ) | zq [A3 D#4 F#4]q' zq [A3 D#4]q' | [G#3 D4]q' zq zh |
+p: p | zq [C#4 E4]e' [C#4 E4]e' zq [E4 A4]q' | zq [C#4 G4]q' ( G4e3 A4e3 C#5e3 E5e3 G5e3 A5e3 ) | zq [D4 F#4]q' zq [D4 F#4]e' [F#4 A4]e' | zq [C4 F#4]q' zh | zq [C#4 E4]q' zq [E4 A4]q' | zq [A3 Eb4]q' ( F4e3 A4e3 C5e3 Eb5q ) | zq [D4 G#4]q' zh | Z | pp zq ~[B4 D5 F#5]h. | ~[Bb4 D5 F5]h zh |
+p: mp | zq [D4 F4]q' zq [D4 F4 Bb4]q' | zq [Db4 G4]q' ( Eb4e3 G4e3 Bb4e3 Db5q ) | [D4 F4]q' zq zh | p zq [D4 F4]q' zq [D4 F4]q' | zq [Eb4 A4]q' zq [Eb4 A4]q' | zq [D4 F4]q' zq [D4 F4]q' | mf [D4 F4 Bb4]q'> zq zh |
+f: mp | Z3 | zh ( F#5e A5e ) C6q' | Z3 | zq ( D6q. B5e G#5q ) | Z3 | zh ( F#5e A5e C6q ) | Z | zq ( C6h A5q ) | ( G#5h. ) zq | Z3 |
+f: mf | Z2 | zh ( F5e G5e Bb5q | D6q. C6e Bb5q G5q ) | ( A5q. G5e F5h ) | zh D5e' Eb5e' F5q' | Bb5q'> zq zh |

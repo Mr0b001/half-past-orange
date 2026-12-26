@@ -1,0 +1,21 @@
+# idea: turn a tune over and minor becomes major: as long as we hang, everything falls from G to C and the bass line walks on top; the friend stands the right way up, and it is the same tune
+# plan: 0 the bass figure, five octaves too high; 2.6 kalimba, C minor, milonga, the tune goes down; 20.6 the cap falls up, A flat, and granny, plucked bass, goes after it; 32 a slip; 34 turned over: C major, the tune goes up, the bass is where a bass belongs; 43 the friend plays it upside down against it, both fit; 49.7 a wrong ceiling; 54 feet on the ground
+# tune: two knocks, a late step, and one more, always a third apart; then a lean and back
+key C minor
+meter 4/4
+tempo 107
+start 0.4
+hit 34.0 = 16.1
+chords: | Cm | Cm | Gm7 | Cm | Ab | Eb | Cm F7 | Fm | G7 | Ab | Ab/C | Db | Db/F | Bdim7 | G7 | C | Am7 | C/E | G7 | F | C/E D7 | Dm7 G7 | Ab | Fm6 G7 | C |
+k: mf | Z | G4e' G4e' ze Eb4e_ Eb4q C4q' | ( Bb3q. C4e' ) zh | Eb4e' Eb4e' ze C4e_ C4q G3q' | ( Ab3q. C4e' ) zh | Bb3e' Bb3e' ze G3e_ G3q Bb3q' | C4e' Eb4e' ze ( F4e_ F4q Eb4q ) | ( F4q. Ab4e_ Ab4q F4q ) | G4q' zh. |
+k: mp | zh ( Ab3e C4e Eb4e Ab4e | C5q' ) zh. | Db4e' Db4e' ze F4e_ F4q Ab4q' | ( Bb4q. Ab4e' ) zh | cresc ( D4q. F4e_ F4q Ab4q | G4q' ) zh. |
+k: f | C4e' C4e' ze E4e_ E4q G4q' | ( A4q. G4e' ) zh | E4e' E4e' ze G4e_ G4q C5q' | ( B4q. G4e' ) zh | mf A4e' A4e' ze C5e_ C5q A4q' | G4e' E4e' ze ( D4e_ D4q F#4q ) | ( F4q. D4e_ D4q B3q | C4q' ) zh. | mp zh G3e' B3e' D4e' ze | p E4e' ze zq C4h |
+p: p | C6e' zq G5e' zq C5q' | C6e' zq G5e' zq C5q' | Bb5e' zq F5e' zq D5q' | C6e' zq G5e' zq Eb5q' | zh ( Ab5e G5e Eb5e C5e ) | Bb5e' zq G5e' zq Eb5q' | C6e' zq A5e' zq F5q' | C6e' zq Ab5e' zq C5q' | B5e' zq G5e' ( D5e F5e B4q' ) |
+p: pp | [C4 Eb4]q. [C4 Eb4]e' zh | zh [Eb4 Ab4]q [Eb4 Ab4]q' | zq. [Ab3 F4]e' zh | zh [F4 Ab4]q [F4 Ab4]q' | cresc ze [F4 Ab4 B4]e' zq [F4 Ab4 B4]e' zq [F4 Ab4 B4]e' | [F4 G4 B4]q'> zh. |
+p: p | ze [E3 G3]e' zq zh | zh ( G5e E5e C5q' ) | ze [G3 C4]e' zq zh | zh ( G5e F5e D5q' ) | mp C6e' C6e' ze A5e_ A5q F5q' | E5e' G5e' ze ( A5e_ A5q F#5q ) | ( D5q. F5e_ F5q G5q ) | Eb5e' Eb5e' ze C5e_ C5q Ab4q' | p zq [Ab4 D5]q' zh | [G4 C5]q' zq pp ~[E4 G4 C5]h |
+p2: p | ze [Eb3 G3]e' zq [Eb3 G3]q' zq | ze [Eb3 G3]e' zq [Eb3 G3]q' zq | ze [D3 F3]e' zq [D3 G3]q' zq | ze [Eb3 G3]e' zq [Eb3 G3]q' zq | ze [C3 Eb3]e' zq [C3 Eb3]q' zq | ze [Eb3 G3]e' zq [Eb3 G3]q' zq | ze [Eb3 G3]e' zq [Eb3 A3]q' zq | ze [F3 Ab3]e' zq [C3 F3]q' zq | [D3 F3]q' zq zh |
+p2: pp | Z | Z | zq. Db3e' zh | Z | [B2 F3]w | [G2 D3]q' zh. |
+p2: p | zh zq [G3 C4]q' | ze [C3 E3]e' zq [C3 E3]q' zq | zh zq [E3 G3]q' | ze [D3 F3]e' zq [D3 F3]q' zq | ze [A3 C4]e' zq [A3 C4]q' zq | zq [G3 C4]q' zq [A3 C4]q' | zq [F3 A3]q' zq [F3 B3]q' | [Eb3 C4]h zh | Z | zq [E3 G3]q' zh |
+b: mp | Z | Z4 | Z | Z | zh. C3q' | G2q' zq zh |
+b: mf | Ab1q' zq zh | Ab2e' Ab2e' ze C3e_ C3q Eb3q' | ( Db3q. Ab2e' ) zh | F2e' F2e' ze Ab2e_ Ab2q Db3q' | ( B2q. Ab2e_ Ab2q F2q | G2e ) F2e D2e B1e' zh |
+b: mp | C2q. G2e_ G2q E2q | A1q. E2e_ E2q G2q | E2q. C2e_ C2q E2q | G1q. D2e_ D2q F2q | F2q. C2e_ C2q A1q | E2q. G2e D2q A1q | D2q. A2e G2q G1q | Ab1h zh | F2q' zq G2e' G2e' zq | C2q' G2q' C2h |

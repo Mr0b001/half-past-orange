@@ -1,0 +1,31 @@
+# idea: a tune whose last bar is the push into its first can go round for ever; twice he goes round because he misses the exit, the third time because it is lovely in there
+# plan: 0 the city walks, plucked bass; 6.7 into the door: flute, six bars once round, A major with a bright fourth; 17.9 missed it: round again, C major, piano pushes, flute tries to get out; 29.1 he stops trying: A flat, the tune at half speed, the bass lets go; 40.3 out, the walking city, two bars, he turns; 46 hole; 48.7 back in, and the tune is left turning
+# tune: a wheel: up a step, round a third, down to where it leans, and the last bar rolls back into the first
+key A lydian
+meter 4/4
+tempo 128
+start 0.5
+swing .58
+ped half
+hit 6.7 = 4.1
+hit 17.9 = 10.1
+hit 29.1 = 16.1
+hit 40.3 = 22.1
+hit 48.7 = 26.1
+chords: | A | A | E7 | A | B7/A | B7 | A | D | E7 G7 | C | D7/C | D7 | C | F | Bb9 Eb7 | Abmaj7 | Fm7 | Bb7/Ab | Bb7 | Emaj7 | E7 | A | F#m | Dm6 | E7sus4 | A | B7/A | Dm6/A | A |
+f: mf | Z | Z | zh zq ( B4e D5e | E5q. F#5e E5e C#5e ) A4q' | ( B4q. C#5e D#5q. ) B4e' | ( F#5q. G#5e F#5e D#5e ) B4q' | ( C#5q. D#5e E5q. ) C#5e' | ( A5q. G#5e F#5e D5e ) A4q' | ( B4e D5e G#5q ) ( F5e D5e B4e D5e |
+f: f | E5q'> ) zq ( G5e E5e ) C5q' | zq ( D5e E5e F#5q' ) zq | ( A5q. B5e A5e F#5e ) D5q' | zq ( E5e F#5e G5q' ) zq | ( C6q. B5e A5e F5e ) C5q' | dim ( D5e F5e Bb5q ) ( G5q Db5q |
+f: p | Eb5q. ) ze zh | zh ( C6q. Bb5e | Ab5e F5e D5q' ) zh | zh ( D5e F5e Bb5q' ) | ( G#5q. A#5e G#5q D#5q | E5q. D5e B4q' ) zq |
+f: mp | Z | Z | zh ( F5q. D5e | B4q' ) zq zh |
+f: mf | ( E5q. F#5e E5e C#5e ) A4q' | p ( B4q. C#5e D#5q. ) B4e' | ( F5q. G#5e F5e D5e ) B4q' | pp ( C#5q. D5e E5q' ) zq |
+p: p | Z | zq [C#4 E4]e' ze zq [C#4 E4]e' ze | zq [D4 G#4]e' ze zh | zq [C#4 E4]e' ze ze [C#4 E4]e' zq | zq [D#4 A4]e' ze zh | zq [D#4 A4]e' ze ze [D#4 A4]e' zq | zq [C#4 E4]e' ze zq [C#4 A4]e' ze | zq [D4 F#4]e' ze zh | [D4 G#4]e' ze zq [F4 B4]e' ze zq |
+p: mf | ( E4s G4s C5s E5s G5e' ) ze zq E4e' G4e' | ( F#4q. G4e A4q' ) zq | ( A3s D4s F#4s A4s D5e' ) ze zq F#4e' A4e' | ( E4q. F#4e G4q' ) zq | ( C4s F4s A4s C5s F5e' ) ze zq A4e' C5e' | dim [D4 Ab4]e' ze zq p [Db4 G4]q zq |
+p: p | zq ( C5h Db5q | C5q Ab4q Eb4h ) | zq ( D5h Eb5q | F5h D5q Bb4q ) | pp zq [G#3 D#4]q ze [G#3 D#4]q ze | zq [G#3 D4]q zh |
+p: p | zq [C#4 E4]e' ze zh | zq [C#4 F#4]e' ze zq [C#4 F#4]e' ze | zq [D4 F4]e' ze zh | Z |
+p: p | ( C#4s E4s A4s C#5s E5e' ) ze zh | zq [D#4 A4]e' ze ze [D#4 A4]e' zq | zq [D4 F4]e' ze zh | pp ( C#4s E4s A4s C#5s E5q ) zh |
+b: mp | A1q' C#2q' E2q' F#2q' | A2q' F#2q' E2q' C#2q' | B1q' D2q' E2q' G#2q' | A2q' zq E2q' C#2q' | A1q' zq B1q' D#2q' | F#2q' zq B1q' D#2q' | E2q' zq C#2q' A1q' | D2q' zq F#2q' A2q' | E2q' B1q' G1q' B1q' |
+b: mf | C2q' E2q' G2q' E2q' | C2q' zq D2q' F#2q' | A2q' F#2q' D2q' A1q' | C2q' zq E2q' G2q' | F2q' A2q' C3q' A2q' | dim Bb2q' F2q' Eb2q' Bb1q' |
+b: p | Ab1q. Eb2e C3h | F2q. C3e Eb3q' zq | Ab1q. Ab2e D3h | Bb1q. F2e D3q' zq | E2q. B2e G#3h | E2q' zq B1q' zq |
+b: mp | A1q' C#2q' E2q' A2q' | F#2q' E2q' C#2q' A1q' | p D2q' zq F2q' zq | E2q' zq zh |
+b: mp | A2q' zq E2q' C#2q' | p A1q' zq zq B1q' | A1q' zq F2q' zq | pp A1q' zq zh |
+# heard: people hurry by; a little wheel of a tune goes round, goes round again because it missed the door, then goes round dreaming, and after a doubtful step outside goes in once more

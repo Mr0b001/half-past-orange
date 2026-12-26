@@ -1,0 +1,19 @@
+# idea: the record sticks one note before the high one; the needle goes home, and she hums that very note as if nothing had stopped
+# plan: 0 the record: a small thin waltz in the piano, C minor; 13.7 it sticks, twice, then only two notes; 20 the needle is lifted; nothing; 23.6 the flute finds the next note, alone; 29 E flat, the cello takes the tune, they turn; 45 the dip: D flat, everything hangs, soft; 51 C major, the waltz very small; 55 the lamp goes down
+# tune: a long note, two quick ones, one step higher and long, a drop
+key C minor
+meter 3/4
+tempo 92
+start 0.5
+hit 20.0 = 11.1
+hit 29.0 = 16.1
+hit 45.0 = 24.1
+hit 51.0 = 27.1
+chords: | Cm | Cm/Eb | Fm | G7b9 | Cm/G | G7 | Cm | Cm | Cm | N | N | N | N | Fm | Bb7 | Eb | Cm7 | Ab | F7 | Bb7 | Eb/G | Ab | G7 | Db | Db | G7 | C | Fmadd9 | C |
+p: p | ( Eb5h D5e Eb5e | G5h C5q ) | ( F5h Eb5e F5e | Ab5h D5q ) | ( Eb5q. D5e C5q ) | ( B4q D5q F5q ) | ( Eb5h D5e Eb5e ) | ( Eb5h D5e Eb5e ) | pp ( Eb5h D5e Eb5e ) | zh ( D5e Eb5e' ) | zq ( G5e C6e G6q ) | Z | Z | zq [Ab4 C5]h | zq [F4 Ab4]h |
+p: p | zq ( Bb4e Eb5e G5q ) | zq [Eb4 G4]q' [G4 Bb4]q' | zq ( Ab4e C5e Eb5q ) | zq [Eb4 A4]q' zq | zq ( Ab4e Bb4e D5q ) | zq [Eb4 Bb4]q' [Eb4 Bb4]q' | zq ( Ab4e C5e ) Eb4q | zq [F4 B4]q' zq | pp ~[F4 Ab4 Db5]h. | Z | zq [F4 B4]h | zq [G4 C5]q' [G4 C5]q' | zq [Ab4 C5]h | ~[E4 G4 C5]h. |
+p2: p | C3q' [G3 C4]q' [G3 C4]q' | Eb3q' [G3 C4]q' zq | F3q' [Ab3 C4]q' [Ab3 C4]q' | G2q' [F3 B3]q' zq | G2q' [Eb3 C4]q' [Eb3 C4]q' | G2q' [F3 B3]q' zq | C3q' [G3 C4]q' [G3 C4]q' | C3q' [G3 C4]q' [G3 C4]q' | pp C3q' zh | C3q' zh | Z3 | F2h. | Bb2h. |
+p2: p | Eb2q Bb2q G3q | C3q G3h | Ab2q Eb3q C4q | F2q C3h | Bb1q F2q D3q | G2q Eb3h | Ab2q Eb3q C3q | G2q D3h | pp [Db2 Ab2]h. | Z | G2h. | C3q G3h | F2q C3h | [C2 G2]h. |
+f: p | Z12 | ( G5h C5q ) | ( F5h Eb5e F5e | Ab5h D5q ) | Z | zq ( G5q. F5e | Eb5h ) zq | zq ( A5q. G5e | F5h D5q ) | mp ( Eb5h D5e Eb5e | Ab5q. G5e F5q ) | dim ( D5h ) zq | p ( F5h Eb5e F5e | Ab5h Db5q ) | ( D5q F5q' ) zq | pp ( E5h D5e E5e | G5h C5q ) | zq E5h |
+s: p | Z14 | zh ( D3e F3e ) | mp ( G3h F3e G3e | Bb3h Eb3q ) | ( Ab3h G3e Ab3e | C4h F3q ) | ( D4q. C4e Bb3q ) | ( G3q Bb3q Eb4q ) | ( Eb4q. D4e C4q ) | dim ( B3h Ab3e G3e ) | p ( Ab3h F3q | Db3h ) zq | zq ( D3q F3q ) | pp E3h zq | zq Ab3h | G3h zq |
+# heard: an old waltz sticks in the groove, the needle lifts, silence, and two people go on with the next note

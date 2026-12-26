@@ -1,0 +1,32 @@
+# idea: her bell has rung two notes all day long and still rings them now, one beat late, because nobody has to get off; the cat, three steps and a stop, waits for the place where they are missing and lies down in it
+# plan: 0 the tower strikes six: bass, and the cat on tiptoe between the strokes; 11.8 accordion, two late notes and a lazy sentence, B flat, slow waltz; 19 the cat interrupts, sniffs, G minor; 25.3 one hop, G flat: he is in the cap, everything goes soft; 27 her tune in the plucked violin, curled up, low piano; 36 the last sun: accordion again, E flat minor sixth under it, tenderly; 46 tune together; 55 her two notes, he keeps the last word
+# tune: a missing first beat, two notes of a tram bell, a fourth down; then a slow swing up and home
+key Bb major
+meter 3/4
+tempo 96
+start 0.5
+hit 25.3 = 14.1
+rubato 4
+chords: | Bb | Bb | Eb | F7 | Gm | F7 | Bb | Eb | Cm7 | F7 | Gm | Gm | D7/F# | Gb | Gb | Bb/F | Gm7 | Cm7 | F7 | Bb | Ebm6 | Ebm6 | Bb/D | G7 | Cm7 | F7 | Bb | Ebm6 | Bb | Bb |
+# Ida
+a: mp | Z6 | zq ( Bb4q F4q | G4q. A4e Bb4q ) | zq ( C5q G4q | A4q. G4e F4q' ) | zq D5q' zq | Z | Z | Z |
+a: p | Z | Z | Z | Z | Z | zq zq F4q' | zq ( Bb4q Gb4q | C5q. Bb4e Gb4q ) | zq ( Bb4q F4q' ) | zh zq |
+a: mp | zq ( Eb5q C5q | A4q. Bb4e C5q | D5q. C5e Bb4q' ) | zq ( Bb4q Gb4q' ) | p zq ( Bb4q F4q_ | F4q' ) zh |
+# the cat
+v: p | zh Bb4q' | C5q' Bb4q' C#5q'* | Z | zh A4q' | Bb4q' A4q' C5q' | Z | Z | zh D5e' Eb5e' | Z | zh A4e' C5e' |
+v: mp | Z | G4q' A4q' G4q' | C#5q'* zh | Gb4q'> zh |
+v: p | Z | zq ( Bb4q' F4q' | G4q.' A4e' Bb4q' ) | zq C5q' G4q' | A4q.' G4e' F4q' | zq D5q' zq | Z | zh Eb5e' Db5e' | Z | mp G4q' A4q' B4q' |
+v: mp | Z | zh A4e' C5e' | Z | zh Db5e' C5e' | Z | pp zq F4q' Bb4q' |
+# the warm door
+p: pp | Z | Z | zq [G4 Bb4]q' zq | Z | Z | zq [Eb4 A4]q' [Eb4 A4]q' | zq zq [D4 F4]q' | zq [Eb4 G4]q' zq | zq [Eb4 G4]q' [Eb4 G4]q' | zq [Eb4 A4]q' zq | zq [D4 G4]q' [Bb4 D5]q' |
+p: p | zq zq [D4 G4]q' | zq [C4 F#4]q' zq | pp ~[Db4 Gb4 Bb4]h. | zq ( Bb4q Gb4q ) |
+p: pp | [D4 F4]q zh | zq zq [D4 F4]q | zq [Eb4 G4]q zq | zq zq [Eb4 A4]q | zq [D4 F4]q ( Bb4e D5e | Eb5q ) zq zq | zq [C4 Eb4]q zq | zq zq [D4 F4]q | zq [D4 F4]q zq |
+p: p | ( G4e Eb4e C4q ) zq | zq [Eb4 A4]q zq | ( F4e Bb4e F4q ) zq | zq [C4 Eb4]q zq | pp zq zq [D4 F4]q | ~[Bb3 D4 F4]h. |
+p2: pp | Z4 | Z2 | Z | Eb2q Bb2q zq | C2q G2q zq | F2q zh | G2q D3q zq | G2q zh | F#2q zh |
+p2: p | [Gb1 Db2]h. | ( Gb2q Db3q zq ) | ( F2q D3q Bb2q ) | ( G2q D3q Bb2q ) | ( C2q G2q Eb3q ) | ( F2q C3q ) zq | ( Bb1q F2q D3q ) | ( Eb2q Bb2q Gb3q ) | ( Eb2q Bb2q ) zq | ( D2q Bb2q F3q ) | ( G1q D2q F3q ) |
+p2: p | ( C2q G2q Eb3q ) | ( F2q C3q ) zq | ( Bb1q F2q D3q ) | [Eb2 Bb2]h zq | pp [Bb1 F2]h. | Z |
+# the street under the tower
+b: p | Bb1q' zh | zq zh | Eb2q' zq Bb1q' | F2q' zh | G2q' zh | F2q' zq F1q' | mp Bb1q' zq F2q' | Eb2q' zh | C2q' zq G2q' | F2q' zq A1q' | G1q' zq D2q' | Z | Z | Z |
+b: p | Z4 | Z2 | Z4 |
+b: mp | C2q' zq G2q' | F2q' zq C2q' | Bb1q' zq F2q' | Z | p Bb1q' zh | Z |
+# heard: a tower bell, tiptoe steps, a lazy tram-bell tune, one soft hop, and then everything purrs in the last sun

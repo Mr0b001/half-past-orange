@@ -1,0 +1,22 @@
+# idea: the girl on the bicycle and the girl in the puddle play the same tune, one of them upside down
+# plan: 0–19 flute, answered by its exact mirror in the piano; 19 the big puddle: both let go, long free lines in F; 32 on again, they alternate quicker; 45 puddles shrink, the tune crumbles to its triplet; 55 she stops: a question
+# tune: a triplet that jumps in early, a turn on the third, a drop of a fourth; the mirror does everything the other way
+key D dorian
+meter 4/4
+tempo 106
+start 0.3
+hit 19.4 = 9.1
+hit 32.4 = 15.1
+hit 55.0 = 25.1
+chords: | Dm7 | Dm7 | Am | Dm | Dm7 | G | Em7 | A7 | F | G | Em7 | F | G7 | A7 | Dm7 | G | C | F | Bbmaj7 | Em7b5 | A7 | Dm7 | G7 | Em7b5 A7 | A |
+f: mf | ( A4e3 D5e3 E5e3 F5q. E5e ) D5q' | ( C5q. D5e ) A4q' zq | Z2 | ( A4e3 D5e3 E5e3 F5q. G5e ) A5q' | ( G5q. A5e ) D5q' zq | ( B4e3 E5e3 G5e3 B5q. A5e ) G5q' | ( E5q. D5e ) A4q' zq |
+f: f | ( C6h. A5q ) | ( B5h G5q. A5e ) | ( G5h. E5q ) | mf ( A5q. C6e F5h ) | ( D5h G5q B5q ) | A5h zq ( E5e3 A5e3 C#6e3 |
+f: f | D6q. C6e ) A5q' zq | Z | mf ( G4e3 C5e3 E5e3 G5q. E5e ) C5q' | Z | ( F5e3 Bb5e3 C6e3 D6q. C6e ) A5q' | ( Bb5q. G5e ) E5q' zq |
+f: mp | zq ( A4e3 C#5e3 E5e3 ) G5q' zq | Z | p zh ( B4e3 D5e3 F5e3 ) zq | Z | mp E5q' ( A5h. ) |
+p: mp | Z2 | ( A4e3 E4e3 D4e3 C4q. D4e ) E4q' | ( F4q. E4e ) A4q' zq | Z4 |
+p: p | zh zq ( F4e A4e ) | zq ( D5h B4q ) | zq ( B4h D5q ) | zh ( C5q A4q ) | zq ( B4q F5h ) | zq ( E5q C#5q ) zq |
+p: mf | Z | ( D5e3 B4e3 A4e3 G4q. A4e ) B4q' | Z | ( A4e3 F4e3 E4e3 C4q. E4e ) F4q' | Z2 | Z | mp zq ( A4e3 F4e3 D4e3 ) C4q' zq | Z | p zh ( G4e3 E4e3 C#4e3 ) zq | Z |
+# a music box with one tooth missing; the gap wanders
+p2: p | D3e A3e D4e A3e E4e A3e D4e ze | D3e A3e C4e A3e ze A3e C4e A3e | A2q' zq E3q' zq | D3q' zq A2q' zq | D3e A3e D4e A3e ze A3e F4e A3e | G2e D3e B3e D3e G3e ze B3e D3e | E3e B3e D4e B3e G3e B3e ze B3e | A2q ( E3q C#4q ) zq |
+p2: p | F2q ( C3q A3q C4q ) | G2q ( D3q B3q ) zq | E2q ( B2q G3q D4q ) | F2q ( C3q A3h ) | G2q ( D3q B3q F4q ) | A2q ( E3q C#4h ) |
+p2: p | D3e A3e F4e A3e D4e ze F4e A3e | G2q' zq D3q' zq | C3e G3e E4e G3e ze G3e C4e G3e | F2q' zq C3q' zq | Bb2e F3e D4e F3e A3e F3e D4e ze | E3e Bb3e G3e ze D4e Bb3e zq | A2q' zh G3q' | D3q' zh zq | G2q' zh zq | E3q' zh A2q' | pp [A2 E3]w |

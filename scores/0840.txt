@@ -1,0 +1,25 @@
+# idea: the class does a waltz by numbers, the gull does the same figure upside down and one beat late; when the class turns round, the gull stands in front and its version is the right one
+# plan: 0 accordion, arms up, bass and piano at once; 8 the gull (flute) copies, mirrored and late; 21 arms out: C major, the sea in the piano's left hand, tune in the tenor; 32 squat, short notes; 40.1 about turn: flute leads, accordion copies late; 51 at last together, in tenths; 54.5 stork: everybody on one leg
+# tune: down, a dotted lift through the chord, a stop with the arms up; then folded in two sinking steps
+key E major
+meter 3/4
+tempo 138
+start 0.4
+hit 40.1 = 31.1
+chords: | E | E/G# | A | B7 | C#m | F#m7 | B7 | E | E | E/G# | A | A#dim7 | B7 | B7/A | E/G# | G7 | C | C | G/B | G/B | Am | Fmaj7 | Dm7 | B7 | E | C#7 | F#m | B7 | A#dim7 | B7 |
+chords: | E | E/G# | A | F#m7 | G#7 | C#m | F#m7 | B7 | E | A | B7 | E |
+a: mf | ( E4q. G#4e B4q | E5h ) zq | ( C#5q. B4e A4q | F#4h ) zq | ( E4q. G#4e C#5q | F#5h E5q ) | ( D#5q. C#5e B4q | G#4h ) zq |
+a: mf | ( E4q. G#4e B4q | E5h ) zq | ( C#5q. E5e A5q | G5h ) E5q' | ( F#5q. E5e D#5q | A4h ) zq | ( B4q. G#4e E4q | F4h ) zq |
+a: p | Z | zh ( E4q | G4h. ) | zh ( D4q | E4h A4q | C5h. ) | ( A4h F4q | D#4h. ) | mf E4q' G#4q' B4q' | E#5q' C#5q' zq | F#4q' A4q' C#5q' | D#5q' B4q' zq | [G4 E5]q'> zh | Z |
+a: mf | Z | ( E4q. G#4e B4q ) | ( A4h. ) | ( A4q. C#5e E5q ) | ( D#5h ) zq | ( C#5q. B4e G#4q ) | ( A4h. ) | ( D#5q. C#5e A4q ) | ( G#4q. B4e E5q ) | ( E5q. C#5e A4q ) | ( D#5h F#4q ) | [G#4 E5]q'> zh |
+f: mp | Z5 | zq zq ( C#6e A5e | B5q ) zh | zq ( B5q. G#5e | E5h ) zq | zq ( G#5q. E5e | C#5h ) zq | zq ( C#6q. A#5e | B5h ) zq | zq ( D#5q. F#5e | G#5h ) zq | zh ( D5q |
+f: p | E5h. ) | Z | zq ( D5q G5q | B5h. ) | Z | zq ( A5q. G5e | F5h. ) | zq ( B5q. A5e | G#5q' ) zq B5q' | zq zq G#5q' | zq zq A5q' | zq B5q' A5q' | C#6q'> zh | mp zq ( F#5e G#5e A5e B5e ) |
+f: f | ( E6q. B5e G#5q | E5h ) zq | ( A5q. C#6e E6q | C#6h ) zq | ( B#5q. D#6e G#5q | E5h ) zq | ( A5q. F#5e C#5q | D#5h ) zq | ( B5q. G#5e E5q ) | ( C#6q. A5e E5q ) | ( B5h D#5q ) | E5q'> zh |
+p: p | zq [G#3 B3]q' [G#3 B3]q' | zq zq [G#3 B3]q' | zq [A3 E4]q' [A3 E4]q' | zq zq [A3 D#4]q' | zq [G#3 C#4]q' [G#3 C#4]q' | zq zq [A3 E4]q' | zq [A3 D#4]q' [A3 D#4]q' | zq [G#3 B3]q' zq |
+p: p | ze B4e' zh | zq zq [B4 E5]q' | ze A4e' zh | zq zq [C#4 G4]q' | ze [A3 D#4]e' zq zq | zq [A3 F#4]q' zq | ze [G#3 E4]e' zq zq | [B3 F4]h. |
+p: mf | ( G4q. E4e C4q | E4h D4q ) | ( D4q. B3e G3q | D4h B3q ) | ( C4q. E4e A4q | G4h E4q ) | ( F4q. E4e D4q | A4h F#4q ) | p zq [B3 E4]q' zq | zq [B3 E#4]q' [B3 E#4]q' | zq [A3 F#4]q' zq | zq [A3 F#4]q' [A3 F#4]q' | [C#4 G4]q'> zh | Z |
+p: mp | zq [G#4 B4]q' [G#4 B4]q' | zq zq [G#4 B4]q' | ze [C#4 E4]e' zq [C#4 E4]q' | zq zq [C#4 E4]q' | zq [B#3 F#4]q' [B#3 F#4]q' | zq zq [C#4 E4]q' | ze [C#4 E4]e' zq [C#4 E4]q' | zq [A3 F#4]q' zq | zq [G#3 B3]q' [G#3 B3]q' | zq [A3 E4]q' [A3 E4]q' | zq [A3 D#4]q' zq | [G#3 B3 E4]q'> zh |
+b: mp | E2h B1q | G#2h zq | A2h E2q | B1h zq | C#2h G#2q | F#2h zq | B1h F#2q | E2h B1q |
+b: mp | E2h B1q | G#2h zq | A2h E2q | A#2h zq | B2h F#2q | A2h zq | G#2h E2q | G2h. |
+b: p | C2h. | C3h G2q | B1h. | G2h D2q | A1h. | F2h C3q | D2h A2q | B1h. | mp E2q' zq B1q' | C#2q' zh | F#2q' zq C#2q' | B1q' zh | A#1q'> zh | zq B1q' B1q' |
+b: mf | E2h B1q | G#2h zq | A2h E2q | F#2h zq | G#2h D#2q | C#2h zq | F#2h C#2q | B1h F#2q | E2h B1q | A1h E2q | B1q D#2q F#2q | E2q'> zh |

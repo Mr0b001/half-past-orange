@@ -1,0 +1,24 @@
+# idea: the washing lorry is an old minuet that scrubs every bar on the wrong beat; behind it the same tune stands on its head, clean and in major; at the end tune and reflection turn out to fit
+# plan: 0 brushes; 3.6 bassoon, A minor, stamp on two; 16 washed: C major, the piano has the tune upside down; 24 cat's paws; 26.1 the leap: a crash, a hole, and he scolds from the roof; 29 he looks down: A flat, slow, the second city; 42 bassoon and mirror together, the cat in between; 55 his three steps, washed into major, a question
+# tune: a fifth up, two quick scrubs down, a short step and a stamp that lands on the second beat, always a sour note too high
+key A minor
+transpose -1
+meter 3/4
+tempo 114
+start 0.5
+hit 26.1 = 17.1
+chords: | Am | Am | Am | E7b9 | Am/C | E7 | F | C7/E | Dm | E7 | C | G7 | C/E | F | C/G | E7 | E7 | N | Ab | Ab/C | Dbmaj7 | Bbm7b5/Db | Ab/Eb | Fm7 | Bb7/D | E7 | Am | E7b9 | Am/C | E7b9 | F | Bb/D | E7 | Am | E |
+r: mf | Z | zh E2q' | ( A2q E3q ) D3e' C3e' | B2q' F3h>* | ( E3q C3q ) B2e' A2e' | G#2q' E3h> | ( A2q A3q ) G3e' F3e' | E3q' Bb3h> | ( A3q F3q ) E3e' D3e' | ( C3q B2q ) E2q' |
+r: p | ( E3h. | D3h F3q | E3h. ) | ( F3q A3q. ) ze | ( G3h. | G#3h ) zq | f E2e'> ze zh | Z2 | p zh ( Ab2q | F3h. | E3h. | Eb3h. ) | zq ( C3q Eb3q | D3h F3q | G#3q ) zq E2q' |
+r: mf | ( A2q E3q ) D3e' C3e' | B2q' F3h>* | ( E3q C3q ) B2e' A2e' | G#2q' E3h> | ( A2q A3q ) G3e' F3e' | D3q' Bb3h> | ( G#3q E3q ) D3e' B2e' | A2q' zh | Z |
+v: p | Z5 | zh E4e' F4e' | E4q' zh | Z2 | zq E4e' F4e' E4e' ze | Z | zh D5q' | Z2 | mp zq E4e' F4e' E4q' | G#4e' ze E4e' F4e' E4e' ze |
+v: f | G#4e' B4e' E5e' G#5e'> zq | mf zq E5e' F5e' E5e' ze | mp zq Eb5e' E5e' Eb5e' ze | p C5q' zh | Z | zq ze Ab4e' Bb4e' Ab4e' | C5q' zh | Z | zh ze Ab4e' | G#4q' zq ze E4e' |
+v: p | Z | zq ze E4e' F4e' E4e' | A4q' zh | mp zh ze E5e' | F5e' E5e' ze C5e' zq | zh F5e' D5e' | B4q' zh | mp zq E4e' F4e' E4e' ze | p E4e' F#4e' E4e' G#4q' ze |
+p: p | ( E4s A4s B4s A4s ) E4e' ze zq | zq ( E4s A4s B4s A4s ) E4q' | zq [C4 E4]q' [C4 E4]q' | zh [D4 G#4]q' | zq [C4 E4]q' zq | zq [B3 D4]q' [B3 D4]q' | zq [C4 F4]q' [C4 F4]q' | zh [G4 Bb4]q' | zq [D4 F4]q' [D4 F4]q' | zh mf ( D5e F5e |
+p: mf | G5q C5q ) D5e' E5e' | F5q' B4h> | ( C5q E5q ) F5e' G5e' | A5q' C5h> | ( G5q G4q ) A4e' B4e' | ( B4q. C5e D5q ) | f [G#4 D5 E5]e'> ze zh | Z |
+p: mf | ( Eb5h Ab4q | Bb4q C5h ) | ( F5h Db5q | Bb4q Db5h ) | ( C6q. Bb5e Ab5q | G5h Eb5q ) | ( F5q. D5e Bb4q | B4q D5q ) zq |
+p: mp | ( E5q A4q ) B4e' C5e' | D5q' G#4h> | ( A4q C5q ) D5e' E5e' | F5q' B4h> | ( C5q F4q ) G4e' A4e' | ( Bb4q D5q F5q ) | ( E5q. D5e B4q ) | p zq [C4 E4]q' [C4 E4]q' | zq zq pp [B3 E4]q' |
+p2: p | A1q zh | zh E2q | A1h zq | E2h zq | C2h. | E2q zh | F2h zq | E2h zq | D2q A2q D2q | E2q zh |
+p2: p | C2e G2e E3e G3e E3e G2e | G1e D2e B2e F3e D3e B2e | E2e G2e C3e G3q. | F2e C3e A3e C4q C3e | G2e E3e C4q G3q | E2q B2q zq | f [E1 E2]e'> ze zh | Z |
+p2: pp | Ab2e Eb3e C4q. ze | C3e Ab3e Eb4h | Db2e Ab2e F3e Ab3q. | Db2e Ab2e E3e Bb3q. | Eb2e C3e Ab3e C4q. | F2e C3e Ab3e Eb4q. | D2e Bb2e F3e Ab3q. | E2h zq |
+p2: p | A1q E2q A2q | E2h zq | C2q E2q A2q | E2h zq | F2q C3q zq | D2q F2q Bb2q | E2q zq E2q | A1h. | zq zq [E2 B2]q' |

@@ -1,0 +1,20 @@
+# idea: the children cross to a gavotte, forty tonnes wait in time with it, and the smallest customer of all gets the same gavotte at half speed
+# plan: 0 the cadence first; 3 bassoon: the lorry comes, growls, stops at 9.4; 10.6 kalimba gavotte over light stride; 24 the lorry tries the tune itself (D instead of F sharp minor); 28 it starts up; 30.5 the glove again; 33 half speed, single notes; 44 he smiles: F sharp major; 54 a chord with no name
+# tune: two upbeats down a third, a jump to the long sixth, a neat turn down
+key F# minor
+meter 4/4
+tempo 99
+start 0.5
+hit 9.4 = 5.1
+hit 24.0 = 11.1
+hit 30.5 = 14.1
+hit 44.0 = 20.1
+ped beat
+chords: | C#7 F#m | F#m | F#m | F#m | N | D | C#7/G# A | Bm E7 | A | Bm7 C#7 | D | C#7 | F#m | N | Bm | F#m | C#7 F#m | C#7 | N | F# | B Bm6 | F#/C# | C#7 | N |
+k: mf | A4q'* G#4q' F#4h | Z3 | zh C#5q' A4q' | D5q'> ( C#5e B4e ) A4q' F#4q' | G#4q' ( A4e B4e ) C#5q' A4q' | F#4q' ( G#4e A4e ) B4q' G#4q' | ( A4e G#4e ) E4q' E5q' C#5q' | ( D5e C#5e ) B4q' G#4q' zq | Z3 |
+k: p | zh C#5q A4q | D5h> C#5q* B4q | A4h F#4h | G#4h A4q B4q | C#5h. zq | Z | mf F#4h G#4q* A#4q | D#5h> G#4h | C#5q A#4q F#4h | A#4q* G#4q F4h | Z |
+r: mp | Z | F#2q' zq F#2q' zq | cresc F#2q' F#2q' ( G2e F#2e ) F#2q' | ( F#2e G2e F#2e G2e F#2e E2e ) ( F#2e G2e ) | f A#1q'> zq zh | p Z | zh zq A2q' | Z | zh A2q' E2q' | zq B2q' G#2q' zq |
+r: mf | D3q'> ( C#3e B2e ) A2q' F#2q' | G#2q' ( A2e B2e ) C#3q' zq | cresc F#2q' F#2q' ( G2e F#2e ) ( F#2e G2e ) | f A#1q'> zq zh | Z4 | pp zh F#2q' zq | p ( C#4h A#3q G#3q | F#3h G#3h ) | ( A#3h. F#3q ) | G#3h. zq | Z |
+p: p | zq [G#3 B3 F4]q' zq [A3 C#4]q' | Z3 | Z | zq [F#3 A3 D4]q' zq [F#3 A3 D4]q' | zq [G#3 B3 F4]q' zq [A3 C#4 E4]q' | zq [F#3 B3 D4]q' [G#3 D4 E4]q' zq | zq [A3 C#4 E4]q' zq [A3 C#4 E4]q' | zq [A3 B3 D4]q' [G#3 B3 F4]q' zq |
+p: pp | zq [F#3 A3 D4]q' zh | zq [G#3 B3 F4]q' zh | Z2 | zh ~[F#4 B4]h | Z | zh ~[A3 C#4 F#4]h | zh ( F5q G#5q ) | Z | pp zq [A#3 C#4 F#4]q' zq [A#3 C#4 F#4]q' | zq [B3 D#4 F#4]q' zq [B3 D4 G#4]q' | zq [A#3 C#4 F#4]q' [A#3 C#4]q' zq | zq [G#3 B3]q' zq [G#3 B3]q' | ~[D3 A3 C#4 G#4 E5]w* |
+p2: p | C#3q' zq F#2q' zq | Z4 | D3q' zq A2q' zq | G#2q' zq A2q' zq | B2q' zq E2q' zq | A2q' zq C#3q' zq | B2q' zq C#3q' zq | D2q' zq zh | C#2q' zq zh | Z2 | pp ( B2q F#3q D3q F#3q ) | ( F#2q C#3q A3q C#3q ) | ( C#3q B3q ) ( F#2q C#3q ) | ( C#2q G#2q F3q ) zq | Z | p F#2q' zq C#3q' zq | B2q' zq D3q' zq | C#3q' zq F#2q' zq | C#3q' zq C#2q' zq | Z |

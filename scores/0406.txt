@@ -1,0 +1,20 @@
+# idea: the accompaniment is on time and the tune is not: the ladder strides in, sparrows pick crumbs of a tune, and only then comes the man who whistles all of it
+# plan: 0 the last two bars of the piece; 3 stride alone; 7 sparrows, crumbs; 21.9 the man: whole rag; 33 apple, in F, the cat goes the other way; 45 he is gone; 48 the cat; 53 last bars again, the cat walks on
+# tune: short-long-short, up a third and back, stopping on the flat seventh
+key C mixolydian
+meter 2/4
+tempo 85
+start 0.4
+transpose -1
+hit 21.9 = 16.1
+chords: | C/G G7 | C | C7 | C7 | C7 | Bb/C | C | D/C | F/C | C | Bb | F/A | C/G | D7 | G7 | C7 | C | C7/E | Dm7 | Bb | F/A | G7 | C | F | F/A | Fm/Ab | Bb7 | C/G | C7 | D7/F# | G7 | C7 | C | Bb F/A | C/G | N | C/G G7 | C | N |
+f: mp | Z6 | zq ( G5s A5e C6s ) | Bb5e' ze zq | Z | zq E5s F5e' zs | Z | zq ( F5s G5e A5s ) | G5e' ze zq | zq ( A5s C6s ) A5e' | Z |
+f: mf | ( G5s A5e C6s ) Bb5e' G5e' | ( E5s F5e A5s ) G5q | ( G5s A5e C6s ) Bb5e' G5e' | ( A5s G5e F5s ) D5q | ( D5s E5e G5s ) F5e' D5e' | ( F5s G5e Bb5s ) A5q | ( B5s A5e G5s ) ( F5e D5e ) | E5e' C5e' zq |
+f: mf | A5q. ( F5e | C5e D5e F5q ) | Ab5q. ( F5e | C5e D5e F5q ) | G5q. ( E5e | C6e. Bb5s A5e G5e ) | ( F#5q. A5e ) | G5q zq |
+f: p | ( G5s A5e C6s ) Bb5e' G5e' | ( E5s F5e A5s ) G5q | pp ( D5s E5e G5s ) F5e' ze | Z2 | p zq B4e' ze | C5e' ze zq | Z |
+p: p | [E4 G4 C5]q' [F4 B4]q' | [E4 G4 C5]q'> zq | Z | ze [E4 G4 Bb4]e' ze [E4 G4 Bb4]e' | ze [E4 G4 Bb4]e' ze [E4 G4]e' | ze [D4 F4 Bb4]e' ze [D4 F4 Bb4]e' | ze [E4 G4]e' zq | ze [D4 F#4 A4]e' ze [D4 F#4]e' | ze [F4 A4 C5]e' ze [F4 A4 C5]e' | ze [E4 G4 C5]e' zq |
+p: p | ze [D4 F4 Bb4]e' ze [D4 F4 Bb4]e' | ze [C4 F4 A4]e' zq | ze [E4 G4 C5]e' ze [E4 G4]e' | ze [F#4 A4 C5]e' zq | [F4 G4 B4]q' ze [F4 G4 B4]e' | pp ze [E4 G4 Bb4]e' ze [E4 Bb4]e' | ze [E4 G4]e' ze [E4 G4]e' | ze [G4 Bb4]e' ze [E4 Bb4]e' | ze [D4 F4 C5]e' zq | ze [D4 F4 Bb4]e' ze [D4 Bb4]e' | ze [C4 F4]e' ze [F4 A4]e' | ze [D4 F4 B4]e' [D4 F4 B4]e' ze | [E4 G4]e' ze ( G4s Bb4s A4s G4s ) |
+p: pp | [F4 A4]e' ze zq | ze [F4 A4 C5]e' zq | [F4 Ab4]e' ze ze [F4 C5]e' | ze [D4 F4 Ab4]e' zq | [E4 G4]e' ze zq | ze [E4 G4 Bb4]e' ze [E4 Bb4]e' | ze [D4 F#4 C5]e' zq | [D4 F4 B4]q' zq | ze [E4 G4 Bb4]e' zq | ze [E4 G4]e' zq | ze [D4 F4]e' ze [C4 F4]e' | [E4 G4]q zq | Z | p [E4 G4 C5]q' [F4 B4]q' | [E4 G4 C5]q'> zq | Z |
+p2: p | G2q' G2q' | C2q' zq | C2e' ze G2e' ze | C3e' ze G2e' ze | C2e' ze G2e' ze | C3e' ze Bb2e' ze | C3e' ze G2e' ze | C3e' ze F#2e' ze | F2e' ze C3e' ze | C3e' ze G2e' E2e' | Bb1e' ze F2e' ze | A2e' ze F2e' ze | G2e' ze C2e' ze | D2e' ze A2e' ze | G2e' A2e' B2q' |
+p2: p | C3e' ze G2e' ze | C2e' ze G2e' ze | E2e' ze C3e' ze | D2e' ze A2e' C3e' | Bb2e' ze F2e' ze | A2e' ze C3e' ze | G2e' ze B2e' D3e' | C3e' ze zq | F2q C3q | A2q F2q | Ab2q C3q | Bb2q F2q | G2q C3q | C3e' ze Bb2e' ze | F#2q A2q | G2e' ze G2q | C3e' ze G2e' ze | C2e' ze zq | Bb1e' ze A1e' ze | G1q zq | Z | G2q' G2q' | C2q' zq | Z |
+v: p | Z22 | zq G4e' A4e' | G4e' ze zq | zq F4e' G4e' | F4e' ze Ab4e' ze | zq D4e' E4e' | D4e' ze G4e' ze | Z2 | zq B4e' C5e' | B4e' ze zq | zq G4e' A4e' | mp G4e' ze zq | E5e' F5e' E5e' ze | zq G#4e' ze | Z2 | E5e' F5e' E5e' G#5e'> |

@@ -1,0 +1,22 @@
+# idea: father's sentence always falls asleep on the same word; the child reads on, wide awake, in another country; at the end it is he, asleep, who says the missing word
+# plan: 0 bassoon, a rocking sarabande in A flat, the flute prompts from under the blanket; 16.5 a second try, the book slides; 21 the flute has the book: C major, twice as quick, the bassoon snores on the third beat; 39 she yawns, his tune is hers now, he hums below; 51 he alone knows how it ends
+# tune: one step, a long lean on the second beat, a turn upward; the next bar just lies there; then a dotted slip down
+key Ab major
+meter 3/4
+tempo 90
+start 0.4
+hit 21.0 = 11.1
+rit 1
+chords: | Ab | Ab/C | Db | Eb7 | Bbm7 | Eb7/G | Ab | F7/A | Bbm7 | Eb7 | C | Am7 | D7/F# | G7 | C | E7/G# | Am | D7 | G7 | Eb7/G | Ab | Ab/C | Db | Dbm6 | Ab/Eb | Eb7 | Ab | Ab |
+r: mf | ( Eb3q Ab3q. Bb3e | C4h ) Ab3q | ( Bb3e. Ab3s F3h | Eb3h ) zq | ( F3q Bb3q. C4e | Db4h ) Bb3q | ( C4e. Bb3s Ab3h | A3h. ) | dim ( F3q Bb3q. C4e | Bb3h ) zq |
+r: p | Z | zh A2q' | Z | zh G2q' | zq zq. G2e' | zh E3q' | mp ( A2h C3q | D3h F#3q | G3h B3q | Bb3h. ) |
+r: mp | ( C3h Eb3q | Ab3h G3q | F3h Ab3q | Fb3h Db3q ) | mf ( Eb3q Ab3q. Bb3e | Db4h ) Bb3q | Ab3h. | zq p Ab2q' zq |
+f: mp | Z2 | zh ( Ab4e. Bb4s | G4h ) Bb4q' | Z | zh ( F5e. G5s | Eb5h ) C5q | ( Eb5q. F5e C5q | Db5h ) zq | Z |
+f: mf | E5e. C5s G5q' ( E5e G5e ) | ( A5q. G5e ) E5q' | F#5e. D5s A5q' ( F#5e A5e ) | ( B5q. A5e ) F5q' | E5e. G5s C6q' ( B5e G5e ) | ( B5q. G#5e ) E5q' | ( A5e C6e B5e A5e E5q ) | ( F#5q. E5e D5q ) | dim ( F5h D5q | Db5h. ) |
+f: p | ( Eb5q Ab5q. G5e | Eb5h ) C5q | ( Db5e. C5s Ab4h | Ab4h ) zq | Z | pp zq ( G4h | Ab4h. ) | Z |
+p: p | zq [C4 Eb4]q. C4e | zq ( Eb4q F4q ) | ze Db4e F4e Ab4e F4q | zq [Db4 G4]q ( F4e G4e ) | zq [Db4 F4]q. F4e | zq ( G4q Ab4q ) | ze C4e Eb4e Ab4e Gb4q | zq ( F4q Eb4q ) | zq [Db4 F4]h | mp zq ( Eb5s Db5s Bb4s G4s Eb4s Db4s Bb3s G3s ) |
+p: p | zq [E4 G4]q' [E4 G4]q' | ze [C4 G4]e' zq [C4 E4]q' | zq [C4 F#4]q' [C4 F#4]q' | ze [B3 F4]e' zq [B3 F4]q' | zq [E4 G4]q' ze [E4 G4]e' | zq [D4 G#4]q' [D4 E4]q' | ( E4q C4q E4q ) | ( F#4q. E4e C4q ) | [B3 F4]h. | [Db4 G4]h. |
+p: p | ze Eb4e C4e Eb4e Ab4q | ze Eb4e Ab4e G4e Eb4q | ze F4e Ab4e Db5e Ab4q | ze Fb4e Ab4e Db5e Bb4q | zq [C4 Eb4 Ab4]h | zq ( [Db4 G4]q [Db4 F4]q ) | pp ~[C4 Eb4 F4]h. | Z |
+p2: p | Ab2q Eb3q. Ab2e | C3q Ab3h | Db3q Ab3q. F3e | Eb3h Bb2q | Bb2q F3q. Bb2e | G2q Db3q Eb3q | Ab2q Eb3q. C3e | A2q Eb3h | Bb2h Db3q | Eb3q zh |
+p2: p | C3q' zq G2q' | A2q' E3q' zq | F#2q' zq A2q' | G2q' D3q' zq | C3q' zq B2q' | G#2q' B2q' zq | A2h G2q | F#2h A2q | G2h D3q | G2h Eb3q |
+p2: p | Ab2q Eb3h | C3q Eb3h | Db3q Ab3h | Db3q Ab3q Fb3q | Eb3h C3q | Eb2h Bb2q | ~[Ab2 Eb3]h. | Z |

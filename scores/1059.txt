@@ -1,0 +1,24 @@
+# idea: a hat on a string is a thought that goes ahead of the man: it knows his next note before he does, tugs, and waits; the one tick his watch has always missed is the hat's
+# plan: 0 a slow rag, accordion strolls in G, the pizzicato tugs into his missing tick; 14 tug of war, both at once; 25.8 he stops: ticks in the piano, always one missing, the gull tries the hat, E flat; 38 on again; 42.4 the hat bows: the longest way down there is; 48 side by side in sixths; 54 the missing tick, at last
+# tune: three even ticks with a hole for the fourth, a swing up, and a stroll down that looks round once
+key G major
+meter 4/4
+tempo 85
+start 0.4
+swing .58
+ped beat
+hit 25.8 = 10.1
+hit 42.4 = 16.1
+chords: | G | G/B E7 | Am7 | D7 | G | C C#dim7 | G/D E7 | A7 D7 | G | Eb | Eb | Ab | Abm6 | Eb/Bb D7 | G | Ab | D7 | G E7 | Am7 D7 | G |
+a: mf | G4e' G4e' ze G4e' ( B4q. D5e | C#5e D5e B4e G4e ) E4q' zq | A4e' A4e' ze A4e' ( C5q. E5e | D5e C5e A4e F#4e ) D4q' zq | G4e' G4e' ze G4e' ( B4q. D5e | E5q. G5e ) ( E5e C#5e ) A#4e' ze | ( B4e D5e B4e G4e ) ( G#4q. B4e | C#5e B4e A4e G4e ) F#4q' ( A4e F#4e | G4q' ) zq zh |
+a: p | ( [G4 Bb4]h_ [G4 Bb4]q. ) ze | Z | ( Ab4h C5q. Bb4e | Ab4h F4q. ) ze | ( G4q. Bb4e ) ( A4q F#4q ) | mf G4e' G4e' ze G4e' ( B4q. D5e | dim Eb5h_ Eb5q. ) ze |
+a: p | ( C5h A4q. F#4e | mf B4q. D5e ) ( C#5e D5e B4e G#4e | A4q. C5e ) ( E4e F#4e A4e C5e ) | B4q' zq p G4e' G4e' ze G4e' |
+v: mp | ze ze D5e' ze zh | zh ze G#4e' B4e' E5e' | ze ze E5e' ze zh | zh ze A4e' D5e' F#5e' | ze ze G5e' ze zq ze B4e' | ze C5e' E5e' ze ze C#5e' E5e' ze | zq ze G5e' zq E5e' B4e' | ze ze C#5e' E5e' zq ze C5e' | B4e' D5e' G5e' ze B5q'> zq |
+v: mf | Z | zq Bb4e' Eb5e' ze G5q'> ze | zq Eb5e' C5e' ze Ab4e' zq | zq ( B4s Cb5s ) Eb5e' ze Ab5q'> ze | zq Eb5e' Bb4e' ze C5e' D5e' ze | mp ze ze D5e' ze zh |
+v: mf | C6q> Ab5e' Eb5e' ( C5e Ab4e ) Eb4e' C4e' | p zq A3q' zh | mf G5q.' B5e' A5e' B5e' G5e' E5e' | F#5q' E5e' ze C5e' D5e' F#5e' A5e' | G5q' zq p zq G5q' |
+p: p | zq [B3 D4]e' ze zq [B3 D4]q' | zq [B3 D4]q' zq [G#3 D4]e' ze | zq [C4 E4]e' ze zq [C4 E4]q' | ze [C4 F#4]e' zq [C4 F#4]q' zq | zq [B3 D4]e' ze zq [B3 F4]q' | [C4 G4]q' zq [Bb3 G4]q' zq | zq [B3 G4]q' zq [B3 D4]q' | zq [G3 C#4]q' zq [F#3 C4]q' | [B3 D4]q' zq ze ( D4e F#4e A4e |
+p: pp | Bb4q' ) zq zh | Bb5e' Bb5e' ze Bb5e' zq Bb5q' | Ab5e' Ab5e' zq zh | zh Cb6e' Ab5e' ze Ab5e' | zh ( D5e C5e A4e F#4e ) | p zq [B3 D4]e' ze zq [B3 D4]q' | ~[Ab3 C4 Eb4]h zh |
+p: p | zh ze [F#3 C4]e' [F#3 C4]q' | mp zq [B3 D4]e' ze zq [B3 D4]q' | zq [C4 E4]q' zq [C4 F#4]q' | ~[B3 D4]q zq pp zq ze D4e |
+p2: p | G2q' zq D3q' zq | B2q' zq E2q' G#2q' | A2q' zq E2q' zq | D2q' zq A2q' F#2q' | G2q' zq B2q' G2q' | C3q' zq C#3q' zq | D3q' zq E3q' E2q' | A2q' zq D2q' zq | G2q' D2q' G1q' zq |
+p2: pp | [Eb2 Bb2]h zh | [Eb2 Bb2]h zh | [Ab1 Eb2]h zq C3q | [Ab1 Eb2]h zq B2q | Bb1q G2q D2q C3q | p G2q' zq D3q' zq | [Ab1 Ab2]h zh |
+p2: p | D2q' zq D2q' zq | mp G2q' D3q' E2q' G#2q' | A2q' E2q' D2q' F#2q' | G2q zq pp G1h |

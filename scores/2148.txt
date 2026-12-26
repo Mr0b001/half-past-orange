@@ -1,0 +1,21 @@
+# idea: the lullaby falls through the floor: the child answers it wide awake, the man below repeats it later and lower each time, until he only breathes; and his breathing rocks the singer to sleep
+# plan: 0 piano, A flat, a rocking three; 6 a kalimba: not asleep; 8 bassoon below hums it after her, a bar late; 21 he alone, D flat; 26 E major, his hand sinks, the cup slides, slower; 34.5 the cat: three plucked steps and a catch; 38 he breathes in and out on two notes, the song above loses its words; 46 she is asleep; 50 the child sings it through, wide awake
+# tune: a lean and a small turn, then down to a low bed; the last line climbs three steps home
+key Ab major
+meter 3/4
+tempo 111
+start 0.5
+hit 34.5 = 22.1
+hit 50.0 = 32.1
+chords: | Ab | Fm | Db | Eb7 | Bbm | Bbm/Db | Eb7 | Ab | Ab/C | Fm | Db | Eb7 | Db | Bbm7 | Eb7 | Ab | E | C#m | A | F#m7 | B7 | N | N | Ab | Fm | Db | Eb7 | Ab | Db | Eb7 | N | Ab | Db Eb7 | Ab | Ab |
+p: mp | ( C5q. Db5e C5q | Ab4h Eb4q ) | ( F4q. G4e Ab4q | Bb4h ) zq | ( Db5q. Eb5e Db5q | Bb4h F4q ) | ( G4q Ab4e Bb4q. | Ab4h ) zq | zq ( Eb5e C5e Ab4q ) | ( C5q. Bb4e Ab4q ) | zq ( F4e G4e Ab4q | Db5q Bb4q ) zq |
+p: p | zq ( Ab4e F4e ) zq | zh ( Db5q | C5e Bb4e G4q ) zq | ( Ab4h Eb4q ) | pp ( B4q. C#5e B4q | G#4h ) zq | ( A4q. B4e C#5q ) | zq ( E5q C#5q | dim A4q F#4q D#4q ) | Z2 |
+p: pp | ( C5q. Db5e C5q | Ab4h ) zq | ( F4q G4e Ab4q. ) | Bb4q zh | zq ( C5q Ab4q ) | ( F4h Ab4q ) | G4h zq | Z | Z | Z | zh ( Eb4q | C4h ) zq |
+p2: p | ( Ab2q Eb3e C4e Eb3q ) | ( F2q C3q Ab3q ) | ( Db3q Ab3e F3e ) zq | ( Eb2q Bb2q G3q ) | ( Bb2q F3e Db4e F3q ) | ( Db3q Bb3q ) zq | ( Eb2q Bb2e Db3e G3q ) | ( Ab2q Eb3q ) zq | ( C3q Ab3q Eb3q ) | ( F2q C3e Ab3e ) zq | ( Db2q Ab2q F3q ) | ( Eb2q Bb2q ) zq |
+p2: p | ( Db2q Ab2q ) zq | ( Bb1q F2q Ab2q ) | ( Eb2q Bb2q ) zq | ( Ab1q Eb2q ) zq | pp ( E2q B2e G#3e B2q ) | ( C#2q G#2q ) zq | ( A1q E2q C#3q ) | ( F#2q C#3q ) zq | B1h. | Z2 |
+p2: pp | ( Ab1q Eb2q ) zq | F2h zq | ( Db2q Ab2q ) zq | Eb2h zq | ( Ab1q Eb2q ) zq | Db2h zq | Eb2h zq | Z | ( Ab2q' [C4 Eb4]q' ) zq | Db3q' zq Eb2q' | ( Ab2q [C4 Eb4]q' ) zq | [Ab1 Eb2]h zq |
+r: p | Z4 | Z | ( Bb2q. C3e Bb2q ) | ( G2h ) zq | ( C3q. Db3e C3q | Ab2h ) zq | zq ( Ab2e Bb2e C3q | F3h Db3q ) | zq ( Bb2q G2q ) | mp ( F3q. Gb3e F3q | Db3h Ab2q ) | ( Bb2q. C3e Db3q | C3h ) zq | p ( G#3q. A3e G#3q | E3h ) zq | zq ( C#3q A2q | dim C#3h ) zq | ( B2h._ | B2q ) zh | Z |
+r: pp | ( Ab2h Eb3q ) | zh. | ( Ab2h F3q ) | Z | ( Ab2h Eb3q ) | Z | ( Bb2h Eb3q ) | zq ( Eb3q Ab2q ) | Z | zh Bb2q | ( Ab2h. ) | Z |
+k: p | Z3 | zq ze Eb4e' G4e' Bb4e' | Z3 | zq ze Eb4e' ( Ab4e C5e' ) | Z3 | ze G4e' Bb4e' G4e' Eb4q' | Z3 | zq C4e' Eb4e' zq | Z8 | Z | Z4 | zh ze Eb4e' | Ab4q' zh | mp C5e' C5e' Db5e' C5q' Ab4e' | F4e' G4e' Ab4e' Bb4q' G4e' | Ab4e' zq C5e' Eb5e' ze | Z |
+v: mp | Z4 | Z8 | Z4 | Z4 | Z | Eb4e' E4e' Eb4e' ze G4q'> | ze Ab4e' zh | Z4 | Z4 | Z4 |
+# heard: a lullaby upstairs, somebody downstairs humming after it and sinking into sleep, a cat that catches something just in time, a snore; and at the end a child who is wide awake

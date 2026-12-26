@@ -1,0 +1,34 @@
+# idea: the night is a cloth, and the tune is one turn of the roll; where the cloth gets a crease the tune gets one too, and somebody has to smooth it out by hand before the morning may begin
+# plan: 0 heave; 2.9 bassoon turns the roll, E minor, steps in the left hand; 12.5 piano, a lighter turn in G; 18.6 a star falls out; 19.4 rest, E flat: the same tune unrolled, twice as slow; 27 second push, light in the flute; 33 a crease; 34.4 piano strokes it flat; 38 G major, higher and quicker; 45 the rooster; 47.6 flute and bassoon turn it together, one bar apart; 54 the last turn, tied, set down
+# tune: a small quick turn round one note, two pushes, and let it roll back
+# heard: something is being rolled up turn by turn, a star drops out, one crease is smoothed, and it is day
+key E minor
+meter 2/4
+tempo 100
+start 0.5
+transpose -1
+hit 19.4 = 17.1
+hit 27.0 = 23.1
+hit 38.0 = 32.1
+chords: | Em | Em | Em | C | D7 | Am | C | Am | B7 | Em | G | Em | Am7 | D7 | D7 | D7 | Eb | Eb/G | Ab | Cm | Fm7 | B7 | Em | C | D7 | G#dim7 | Am | B7 | B7 | B7 | D7 | G | Em | Am7 | F | C | Am7 | D7 | Em | G | Em | Am7 | D7 | G | G | G |
+r: mf | E2q'> zq | zq. B2e' | ( E3s F#3s G3s F#3s ) E3e' B3e'> | ( C4e B3e ) G3q' | ( F#3s G3s A3s G3s ) F#3e' C4e'> | ( D4e C4e ) A3e' ze | ( E4q. D4e ) | ( C4e B3s A3s ) G3e' A3e' | ( B3s A3s G3s F#3s ) D#3e' F#3e' | E3q' zq |
+r: p | zq G2e' ze | Z | zq. E3e' | ( D3e F#3e ) A3e' ze | Z | Z | Z5 | zq. B2e' |
+r: f | ( E3s F#3s G3s F#3s ) E3e' B3e'> | ( C4e B3e ) G3e' E3e' | ( F#3s G3s A3s G3s ) F#3e' C4e'> | ( D4q. C4e ) | ( C4s B3s A3s B3s ) C4e' A3e' | B3s'> C4s' A#3s' zs C4s' A3s' B3e'> | Z3 |
+r: mf | ( G3s A3s B3s A3s ) G3e' D4e'> | ( E4e D4e ) B3q' | ( A3s B3s C4s B3s ) A3e' E4e'> | ( F4e E4e ) C4e' ze | f ( G4q. F#4e ) | ( E4e D4s C4s ) B3e' C4e' | mf ( D4s C4s B3s A3s ) F#3e' A3e' | G3e' ze zq |
+r: mp | Z | ( G3s A3s B3s A3s ) G3e' D4e' | ( E4e D4e ) C4e' ze | F#3e' ze D3e' ze | Z | p ( G2s A2s B2s A2s ) G2e' ze | Z |
+f: p | Z23 | zq ( E5q | F#5q. ) ze | zq ( F5q | E5q. ) ze | Z4 |
+f: mp | zq. B4e | ( G5q. F#5e | E5q ) zq | zq ( A5e G5e | E5q ) zq | Z | mf D5e' D5s' D5s' B5q>_ | ( B5e A5s G5s ) F#5e' ze |
+f: mf | ( G5s A5s B5s A5s ) G5e' D5e'> | ( E5e D5e ) B4q' | ( A5s B5s C6s B5s ) A5e' E5e' | dim ( F#5e E5s D5s ) C5e' A4e' | p B4q' zq | Z2 |
+g: p | Z15 | zq ( F#6s D6s A5s F#5s ) | D#5e' ze zq | Z29 |
+p: p | [E4 G4 B4]e'> ze zq | ze [G4 B4]e' zq | zq. [G4 B4]e' | ze [G4 C5]e' zq | zq. [A4 C5]e' | zq [A4 C5]e' ze | ze [G4 C5]e' [G4 C5]e' ze | Z | zq. [A4 D#5]e' | [G4 B4]e' ze zq |
+p: mp | ( G4s A4s B4s A4s ) G4e' D5e'> | ( E5e D5e ) B4q' | ( A4s B4s C5s B4s ) A4e' E5e'> | ( F#5q. E5e ) | ( D5e C5s B4s ) A4e' B4e' | C5e' ze zq |
+p: mp | ( Eb5e F5e G5e F5e | Eb5q Bb5q | C6q Bb5q | G5q. ) F5e | ( F5e G5e Ab5e G5e | F#5q D#5e ) ze |
+p: p | zq. [G4 B4]e' | ze [G4 C5]e' ze ze | zq. [A4 C5]e' | ze [G#4 B4]e' [G#4 B4]e' ze | ze [A4 C5]e' zq | Z | mp ( B4s C5s A#4s B4s ) B4e' ze | p ( B4e C5e A#4e B4e | C5h ) |
+p: p | zq. [B4 D5]e' | ze [G4 B4]e' ze ze | zq. [C5 E5]e' | ze [A4 C5]e' [A4 C5]e' ze | ze [G4 C5]e' ze [G4 C5]e' | ze [G4 C5]e' zq | [F#4 C5]e' ze zq | ze [G4 B4]e' [G4 B4]e' ze |
+p: p | Z | Z | Z | Z | ze ( D5s B4s ) G4e' ze | Z | ~[G4 B4 D5]h |
+p2: mp | [E1 E2]q'> zq | E2e' ze B1e' ze | E2e' ze B2e' ze | C2e' ze G2e' ze | D2e' ze A2e' ze | A1e' ze E2e' A2e' | C2e' ze G2e' ze | A1e' ze E2e' ze | B1e' ze F#2e' ze | E2e' ze B1e' ze |
+p2: p | G2e' ze D3e' ze | E2e' ze zq | A2e' ze E3e' ze | D2e' ze zq | D2e' ze F#2e' ze | D2e' ze zq |
+p2: p | ( Eb2e Bb2e G3e Bb3e ) | ( G2e Eb3e Bb3e Eb3e ) | ( Ab2e Eb3e C4e Eb4e ) | ( C3e G3e Eb4e ) ze | ( F2e C3e Ab3e C4e ) | ( B1e F#2e A3e ) ze |
+p2: mf | E2e' ze B2e' ze | C2e' ze G2e' ze | D2e' ze A2e' D3e' | E2e' ze B2e' ze | A2e' ze E2e' ze | B1e'> ze zq | Z | p B1q zq | D2q' zq |
+p2: mp | G2e' ze D3e' ze | E2e' ze B2e' ze | A2e' ze E3e' ze | F2e' ze C3e' F2e' | C2e' ze G2e' ze | A2e' ze E2e' ze | D2e' ze zq | E2e' ze B2e' ze |
+p2: p | G2e' ze D3e' ze | E2e' ze zq | A2e' ze E2e' ze | D2e' ze zq | G2e' ze D2e' ze | Z | pp [G1 D2]h |

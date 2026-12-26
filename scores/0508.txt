@@ -1,0 +1,24 @@
+# idea: the tune is an apology in five beats, and in every bar one beat is missing, where the word should be; the scissors use the hole, then the bee does, and the bee's word is the right one
+# plan: 0 piano has the tune, C major, five in a bar; 3 snip, 8.4 plop, 14 snip, 19.4 plop: one bouquet every four bars; 20 a bee turns over in her sleep exactly in the empty beat; 25 snip; 30.4 plop; 33.2 out she flies with the tune: E flat, flute; 44 she circles lower; 49.7 she sits down on a nose: nobody moves; 52 the tune, very politely; the bee has the last word
+# tune: up a chord to the sixth, a dotted sigh down, and then nothing where one expects "sorry"
+key C major
+transpose -1
+meter 5/4
+tempo 109
+ped beat
+start 0.3
+hit 33.2 = 13.1
+hit 49.7 = 19.1
+chords: | C | G7 | C | Dm7 G7 | Am | E7 | Am | Dm7 G7 | F | F#dim7 | C/G | G7 | Eb | Bb7 | Eb/G | Ab | Dm7b5 | G7 | N | C | C |
+p: mf | ( G4e C5e E5q.> D5e C5q' ) zq | zq ( B4e D5e F5q. E5e D5q' ) | ( G4e C5e E5q' ) ( G5q.> E5e C5q' ) | zq ( A4e C5e D5q. B4e G4q' ) | ( A4e C5e E5q.> D5e C5q' ) zq | zq ( B4e D5e G#5q.> F5e E5q' ) | ( C5e E5e A5q' ) ( G5e E5e C5q' ) zq | zq dim ( A4e C5e F5q. D5e B4q' ) |
+p: mp | ( A4e C5e F5q. E5e C5q' ) zq | zq ( A4e C5e Eb5q. D5e C5q' ) | ( G4e C5e E5q' ) ( D5e C5e A4q' ) zq | zq ( B4e D5e F5q' ) zq zq |
+p: p | zq [G3 Eb4]q' zq [G3 Bb3]q' zq | zq. [Ab3 D4]e' zq [Ab3 D4]q' zq | zq [G3 Eb4]q' zq ( Bb4e Ab4e G4q' ) | zq [C4 Eb4]q' zq. [C4 Eb4]e' zq | zq [C4 F4]q' zq [Ab3 D4]q' zq | zq [B3 F4]q' zh. | Z | mp zq ( G4e C5e E5q. D5e C5q' ) | p zq ~[E4 G4 C5]w |
+p2: p | C2q' zq [G2 E3]q' zq G2q' | G2q' zq [F3 B3]q' zh | C3q' zq [G3 C4]q' zq E2q' | D2q' zq [A2 F3]q' G2q' zq | A2q' zq [E3 C4]q' zq E2q' | E2q' zq [G#3 D4]q' zh | A2q' zq [C3 E3]q' zq G2q' | D2q' zq [F3 C4]q' G2q' zq |
+p2: p | F2q' zq [C3 A3]q' zh | F#2q' zq [C3 A3]q' zh | G2q' zq [E3 C4]q' zh | G1q' zq [F3 B3]q' zh |
+p2: p | Eb2q' zq Bb2q' zq G2q' | Bb1q' zq F2q' zh | G2q' zq Eb3q' zh | Ab2q' zq Eb2q' zq C2q' | D2q' zq Ab2q' zq F2q' | G1q' zq D2q' zh | Z | zh [E3 G3]q' zq G2q' | zq [C2 G2]w |
+v: mp | Z | D6s' G5s' ze zh zh | zw G4q' | Z | zw D5q' | E6s' B5s' ze zh zh | zw E5q' | Z | Z | p C6s' A5s' ze zh zh | Z2 |
+v: p | zh. ze G4e' zq | zh ze Bb4e' ze F4e' zq | Z | zh. Ab4e' ze Eb5e' ze | zh. ze Ab4e' zq | Z | Z3 |
+b: mf | Z3 | D2q'> zw | Z3 | D2q'> zw | Z3 | G1q'> zw | Z9 |
+f: p | Z7 | zw ( G5s Ab5s G5s Ab5s | G5e' ) ze zh zq ( G5s Ab5s G5s Ab5s | A5e' ) ze zw | zw ( G5s A5s G5s A5s | G5e' ) ze zq zq ( A5s B5s A5s B5s A5e B5e ) |
+f: mf | ( Bb4e Eb5e G5q.> F5e Eb5q' ) ( D5s Eb5s D5s Eb5s | F5e Ab5e D6q.> C6e Bb5q' ) ( A5s Bb5s A5s Bb5s | G5e Bb5e Eb6q' ) ( D6e C6e Bb5q' ) zq | ( C6s Bb5s Ab5s G5s Ab5q ) ( Eb5e Ab5e C6q ) ( Bb5s Ab5s G5e' ) | mp ( Ab5s G5s F5s E5s F5q ) ( D5e F5e Ab5q ) ( G5s F5s Eb5e' ) | dim ( D5e F5e B5q. G5e F5q ) ( E5s F5s E5s F5s | p G5e' ) ze zq pp ( G5s A5s G5e' ) zh | Z | ( G5s A5s G5e' ) zw |
+# heard: scissors, stems dropping into a bucket, something small that wakes in a flower, flies about with the tune, sits down on somebody, and everybody is very polite

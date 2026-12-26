@@ -1,0 +1,19 @@
+# idea: one spoke of the big wheel is a half step wrong; he strikes it again and again until the harmony turns round it and the wrong note is the best one
+# plan: 0 a hammer, rhythm without a tune; 5 refrain, flute over a stride, home through the back door; 14 he tests spokes, the flute repeats what it hears; 23 refrain in the piano; 32 the wrong spoke, E major takes it in; 43.3 a bird takes off, B flat; 47 refrain, all; 55 three taps
+# tune: two quick notes up into a leaning top note, a lazy roll back, and the second time the top note is blue
+key D major
+meter 4/4
+tempo 104
+start 0.5
+transpose -1
+hit 43.3 = 19.3
+chords: | N | N | D | D | Gm6 C7 | D | Em7 | A7 | F#m7 B7 | Em7 A7 | D | D | Gm6 C7 | D | E7 | E7/G# | Em7 | A7 | A7 Bb | Bb Eb7 | D | D | Gm6 C7 | D |
+g: mp | D6q' ze D6e' A6q' zq | D6q' ze D6e' G#6q'> zq | zh zq A6q' | Z | Z | zh D6e' ze A6e' ze | B6q' ze G6e' E6q' zq | C#6q' ze E6e' G#6q'> zq | C#7q' ze A6e' F#6q' zq | G6q' zq zh | zq A6e' ze zq D7e' ze | zh A6q' zq | zq Bb6e' ze zh | zh D6e' ze A6e' ze |
+g: mp | G#6q'> ze G#6e' zh | G#6q'> ze B6e' zh | G6q' zq zh | ze E6e' zq zh | Z | Z | p zq A6e' ze zq F#6e' ze | zh A6q' zq | zq Bb6e' ze zq G6e' ze | zh D6e' D6e' A6e' ze |
+f: mf | Z | zh. D5e F#5e | ( A5q. F#5e ) B5q' A5e' F#5e' | D5q' zq zq D5e G5e | ( Bb5q. G5e ) E5q' G5e' E5e' | F#5h zh | zh ze ( B5e G5e E5e ) | zh ze ( E5e G#5e* A5e ) | zh ze ( A5e F#5e D#5e ) | ( E5q G5q C#5q ) zq | Z | mp zh ( F#5q A5q ) | ( G5h E5h ) | ( D5h. ) zq |
+f: mf | zq G#5e' G#5e' ( B5q. G#5e ) | ( E5q. F#5e G#5h ) | ( G5q. F#5e E5q B4q ) | ( C#5q E5q G5q. E5e ) | A5q' zq f ( Bb5e C6e D6q_ | D6q. C6e Bb5q G5q ) | ( A5q. F#5e ) B5q' A5e' F#5e' | D5q' zq zq D5e G5e | ( Bb5q. G5e ) E5q' G5e' E5e' | D5q' zh. |
+p: p | Z2 | zq [A3 D4 F#4]q' zq [A3 D4 F#4]q' | zq [A3 D4 F#4]q' zq [A3 D4]q' | zq [Bb3 D4 E4]q' zq [Bb3 E4]q' | zq [A3 D4 F#4]q' [A3 D4]q' zq | zq [G3 B3 D4]q' zq [G3 D4]q' | zq [G3 C#4]q' zq [G3 C#4 E4]q' | zq [A3 C#4 E4]q' zq [A3 D#4]q' | zq [G3 B3 D4]q' zq mf ( D5e F#5e |
+p: mf | A5q. F#5e ) B5q' A5e' F#5e' | D5q' [A3 D4]q' zq ( D5e G5e | Bb5q. G5e ) E5q' G5e' E5e' | F#5q' zq ( A4e F#4e D4q ) | p zq [G#3 D4]q' [G#3 D4]q' zq | zq [B3 D4 E4]q' [B3 D4]q' zq | zq [G3 B3 D4]q' zq [G3 D4]q' | [G3 C#4]q' zq [G3 C#4 E4]q' zq | [G3 C#4]q' zq mp ze Bb3e D4e F4e | Bb4e F4e D4e Bb3e [G3 Db4]q' zq |
+p: mp | zq [A3 D4 F#4]q' zq [A3 D4 F#4]q' | zq [A3 D4 F#4]q' zq [A3 D4]q' | zq [Bb3 D4 E4]q' zq [Bb3 E4]q' | [A3 D4 F#4]q' zh. |
+p2: p | Z | zh zq A2q' | D2q' zq A2q' zq | D2q' zq F#2q' zq | G2q' zq C2q' zq | D2q' zq A2q' F#2q' | E2q' zq B2q' zq | A1q' zq E2q' zq | F#2q' zq B1q' zq | E2q' zq A1q' C#2q' | D2q' [A2 F#3]q' A1q' [A2 F#3]q' | D2q' zq F#2q' zq | G2q' [D3 Bb3]q' C2q' [E3 Bb3]q' | D2q' zq A2q' D2q' |
+p2: p | E2q' zq B2q' zq | G#2q' zq E2q' zq | E2q' zq B2q' zq | A1q' zq E2q' zq | A1q' zq [Bb1 F2]h | [Bb1 F2]h Eb2q' zq | D2q' zq A2q' zq | D2q' zq F#2q' zq | G2q' zq C2q' zq | [D2 A2]q' zh. |

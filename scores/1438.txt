@@ -1,0 +1,24 @@
+# idea: the hook itself falls: a stair of floors, G, F, E minor, C, a storey lower every two bars; from inside it is the greatest swing number in the world, from outside one tick on a bald head
+# plan: 0 it leans out three times and does not dare, the bass already walks; 12.4 it lets go, flute falls down the house; 27 past a brass band on E flat; 43 last floors, twice as fast; 48 breath held; 50.8 tick; the flute asks, the piano finishes
+# tune: one high stamp, a quick look back up, two bounces down; the answer slips under it
+key G mixolydian
+meter 4/4
+tempo 124
+swing .62
+start 0.4
+hit 12.4 = 7.1
+hit 50.8 = 27.1
+ped beat
+chords: | G | G | F/G | F/G | G | D7 | G | G/B | F | F/A | Em7 | C | Am7 | D7 | Eb | Eb | Bb7 | Bb7/D | Ab | Ab/C | Am7b5 | D7 | G F | Em C | Am7 | D7 | N | G | G |
+f: mf | D6q'> ( B5e D6e ) zh | Z | C6q'> ( A5e C6e ) ze A5e zq | Z | D6q'> zq B5q' zq | zq D5e' F#5e' ( A5q C6q ) |
+f: f | D6q'> ( B5e D6e ) ze B5e G5q' | ze E5e ( G5e E5e ) D5q zq | C6q'> ( A5e C6e ) ze A5e F5q' | ze D5e ( F5e D5e ) C5q zq | B5q'> ( G5e B5e ) ze G5e E5q' | ze C5e ( E5e C5e ) G4q' E5q' | ( A4e C5e E5e G5e ) ( F#5q. E5e ) | D5q' zq zq A5q' |
+f: mp | ( Bb5h. G5q | Eb5h. ) zq | ( Ab5h F5q D5q ) | zh zq F5q' | ( C6h. Ab5q | Eb5h ) zq Eb5q' | ( C6q. A5e Eb5h ) | cresc ( D5e F#5e A5e C6e ) ze F#5e A5q' |
+f: f | D6q'> B5e' G5e' C6q'> A5e' F5e' | B5q'> G5e' E5e' G5q'> E5e' C5e' | ( A5q. G5e E5q C5q ) | mp A4q' zh. | Z | D5q'> ( B4e D5e ) zh | Z |
+p: p | zh ze [F4 B4]e' zq | zq G4q'> ( B4e G4e ) zq | zh ze [F4 A4]e' zq | zq F4q'> ( A4e F4e ) zq | zq [D4 F4 B4]q' zq [D4 F4 B4]q' | [C4 F#4]q' zq zq [C4 F#4]q' |
+p: mp | [B3 F4]q. [B3 F4]e' zh | zq [D4 G4]q' ze [B4 F5]e' zq | [A3 E4]q. [A3 E4]e' zh | zq [C4 F4]q' ze [A4 Eb5]e' zq | [G3 D4]q. [G3 D4]e' zh | zq [E4 G4]q' ze [E4 Bb4]e' zq | [G3 C4 E4]q. [G3 C4]e' zq [F#4 C5]q' | zq [F#4 C5]e' [F#4 C5]e' zh |
+p: f | [G4 Eb5]q' [G4 Eb5]e' [G4 Eb5]e' [Ab4 F5]q' [Bb4 G5]q'> | ( G5q. F5e ) Eb5q' zq | [Ab4 F5]q' [Ab4 F5]e' [Ab4 F5]e' [Bb4 G5]q' [D5 Ab5]q'> | ( Ab5q. G5e ) F5q' zq | [C5 Ab5]q' [C5 Ab5]e' [C5 Ab5]e' [Db5 Bb5]q' [Eb5 C6]q'> | ( Bb5q. Ab5e ) Eb5q' C5q' | mf [C5 Eb5]q' zq ( A4e C5e ) Eb5q' | [F#4 C5]q' zq [F#4 C5]q' zq |
+p: mp | [B3 F4]q' zq [A3 Eb4]q' zq | [G3 D4]q' zq [E4 Bb4]q' zq | [G3 C4 E4]q. [G3 C4 E4]e' zh | [F#3 C4]q' zh. | f D4q'> zh. | Z | mf ze B3e G3q' zh |
+p2: mp | G2q' zq D2q. F2e | G1q B1q D2q F2q | G2q A2q G2q F2q | G2q C3q A2q F2q | G2q' zq F2q' zq | D2q' zq C2q B1q |
+p2: mf | G2q B2q D3q C3q | B2q A2q G2q F#2q | F2q A2q C3q Bb2q | A2q G2q F2q D#2q | E2q. B2e D3q B2q | C3q B2q G2q Bb2q | A2q C3q E3q Eb3q | D3q A2q F#2q D2q |
+p2: mf | Eb2q' Bb2q' Eb2q' Bb2q' | Eb2q' Bb2q' G2q' Eb2q' | Bb1q' F2q' Bb2q' F2q' | D2q' F2q' Bb2q' G2q' | Ab2q. Eb2e Ab1q' Eb2q' | C3q' Bb2q' Ab2q' G2q' | A2q G2q Eb2q C2q | D2q F#2q A2q C3q |
+p2: mf | G2q D2q F2q C2q | E2q B1q C2q G1q | A1q C2q E2q G2q | D2q' zh. | Z | Z | zq zq G1q' zq |

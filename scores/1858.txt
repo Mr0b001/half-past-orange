@@ -1,0 +1,26 @@
+# idea: he hangs, so his lullaby does too: every phrase begins at the ceiling and drops; only under the borrowed wing is it turned the right way up
+# plan: 0 piano, D minor, a tune that drops and dangles, the bass answers from below; 15.4 the crooked slit of sun: two high splinters, the tune blinks; 19 the yawn, bassoon; 23 it tries to go on, F, with holes; 30 the wing comes over: D major, bassoon in short breaths, the tune climbs now, a tug of war in 32; 42 B flat, one eye; 51 the wing goes back; the bass is the last one awake
+# tune: down a fourth, a little swing back up, down again and hang; then nothing but swaying
+key D minor
+meter 3/4
+tempo 97
+swing .6
+start 0.5
+hit 15.4 = 9.1
+hit 30.1 = 17.1
+hit 51.0 = 28.1
+chords: | Dm | Dm | Gm6 | A7 | Dm | Bb | Em7b5 A7 A7 | Dm | A7b9 | A7b9 | Bb | E7 | F | C7/E | Ebmaj7 | A7 | D | D | G | A7 | D/F# | Bm | Em7 | A7 | Bb | Gm6 | A7 | D | Gm6 | D |
+p: mp | ( A4q E4e F4e ) D4q_ | D4h zq | ( Bb4q F#4e G4e ) E4q_ | E4q. ( C#5e E5e' ) ze | ( D5q A4e Bb4e ) F4q | ( G4q E4e F4e ) D4q | ( Bb4e A4e ) G4e' E4e' C#4q' | D4q' zh |
+p: mf | [C#6 Bb6]e'> ze zq [E6 A6]e' ze | p zq [C#6 Bb6]e' ze zq | zq pp ( D5e C5e Bb4q | [G#4 D5]h ) zq | p ( C5q G4e A4e ) F4q' | zq ( Bb4e G4e ) E4q' | ( G4q D4e Eb4e ) Bb3q' | zh pp ( C#4e E4e |
+p: pp | F#4e A4e D5q A4e F#4e ) | ( A4e D5e F#5q ) zq | ( B4e D5e G5e D5e B4q ) | zq ( C#5e E5e G5q ) | ( A4e D5e F#5e D5e ) zq | ( B4e F#5e D5e B4e F#4q ) | zq ( G4e B4e D5e E5e ) | ( G5e E5e C#5q ) zq |
+p: p | ( F5q C5e D5e ) Bb4q_ | Bb4q ( E5q D5e Bb4e ) | ( A4q. C#5e E5q ) | pp ( D5q A4e B4e ) F#4q_ | F#4q ( Bb4q G4q | F#4h ) zq |
+p2: pp | zq [F3 A3]q' zq | zq [F3 A3]q' [F3 A3]q' | zq [E3 Bb3]q' zq | zq [G3 C#4]q' zq | zq [F3 A3]q' zq | zq [F3 Bb3]q' zq | zq [E3 G3]q' [E3 G3]q' | zq [F3 A3]q' zq |
+p2: p | [G3 C#4]e' ze zh | zq [G3 C#4]e' ze zq | Z | zq [E3 B3]h | zq [F3 A3]q' zq | zq [G3 Bb3]q' zq | zq [G3 Bb3]q' zq | Z |
+p2: pp | Z2 | zh [B3 D4]q | Z | zh [A3 D4]q | Z | zh [B3 E4]q | Z | zq [F3 D4]h | zq [G3 D4]h | zq [G3 C#4]q' zq | zq [F#3 A3 D4]h | zq [E3 Bb3]h | [D3 A3]h zq |
+b: mp | D2q' zq A2q' | D3e' ze ( A2e D3e ) F3q' | E2q' zq Bb2q' | A2e' ze ( E2e G2e ) A2q' | D2q' zq F2q' | Bb1q' zq F2q' | E2q' A2q' A1q' | ( D2q A2e G2e ) D2q' |
+b: p | zq A1q' zq | zh zq | Bb1q' zq F2q' | E2q' zh | F2q' zq C3q' | E2q' zq C2q' | Eb2q' zq Bb2q' | A2q' zq A1q' |
+b: mp | D2q zq A2q | D3q' ze A2e D2q' | G2q zq D3q | A2q ze E2e A1q | F#2q zq D3q | B1q zq F#2q | E2q ze B2e E2q | A1q zq E2q |
+b: p | Bb1q zq F2q | G1q' zq D2q | A1q' zq A1q' | D2q zq A2q | G1q zq D2q | zq ( D2e A2e ) D2q' |
+r: p | Z2 | zh ( D3e E3e | C#3q' ) zh | Z2 | Z | zh ( E3e F3e | G3q'> ) zh | Z | mp ( F4q. D4e Bb3q | G#3q. E3e D3q' ) | Z | zh ( C3e E3e | D3q' ) zh | zh mp ( A2e C#3e |
+r: mp | D3q F#3e E3e A3q' ) | zq A3e' B3e' A3e' B3e' | ( G3q B3e A3e D4q' ) | zh ( E3e G3e | A3q D4e C#4e F#4q' ) | zq ( D4e B3e F#3q' ) | ( G3q. B3e E3q' ) | zh ( E3e G3e | F3q' ) zh | zh p ( D3e E3e | G3q' ) zh | Z3 |
+# heard: a drowsy thing hangs, blinks at a ray of light, yawns enormously and is rocked asleep under a warm wing

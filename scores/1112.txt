@@ -1,0 +1,24 @@
+# idea: the front of the cloth sings one tidy sentence; the needle already goes down to somebody who knows the same sentence; turned over, it is a tango in the wrong key, and one loose thread of it hangs out at the end
+# plan: 0 the front: flute and piano, D major, neat; 19 the thread goes under: bassoon takes the tune in B minor, the flute only stitches; 31 a door in B flat; 34 the hoop is turned: E flat minor, habanera, the flute lives, the bassoon is her partner; 48 needles away, quick, back; 50.6 the front, as if nothing had been; 54 one thread, E flat, and tucked in
+# tune: a dotted step, a third up and a fall of a sixth; then two long notes that say good morning; on the back it starts after the beat
+key D major
+meter 4/4
+tempo 101
+start 0.4
+hit 34.0 = 15.1
+chords: | D | G/B | Em7 | A7 | D/F# | G | A7 | D | Bm | F#m/A | G | E7/G# | Gm | Bb7 | Ebm | Abm/Cb | Fm7b5 | Bb7 | Ebm/Gb | Cb | Bb7 A7 | D | Em7 A7 | D |
+f: mf | ( D5q. E5e F#5q A4q | B4h D5q' ) zq | ( E5q. F#5e G5q B4q | A4h C#5q' ) zq | ( F#5q. G5e A5q D5q | B5h G5q ) E5q' | ( A5q. F#5e E5q C#5q | D5h ) zh |
+f: p | zq F#5e' ze B5e' ze zq | zh ze ( C#5e F#5q' ) | zq G5e' ze D5e' ze zq | zh ze ( E5e G#5q' ) | zq D5e' ze G5e' ze zq | cresc zh ( F5e Ab5e D5e F5e ) |
+f: mf | ze ( Eb5e. F5s Gb5q Bb4q' ) ze | ( Cb5e Eb5q. ) ze Eb5e' D5e' Eb5e' | ze ( F5e. Gb5s Ab5q Cb5q' ) ze | ( Bb4e D5q. ) ze F5e' E5e' F5e' | ze ( Gb5e. Ab5s Bb5q Eb5q' ) ze | cresc ( Cb6q. Bb5e Ab5e Gb5q ) Eb5e' | mp ( F5e Eb5e D5q' ) dim ( G5e E5e C#5q' ) |
+f: mf | ( D5q. E5e F#5q A4q ) | ( B4q D5q C#5q' ) zq | p D5h zh |
+r: mp | Z4 | Z2 | Z2 | ( B3q. C#4e D4q F#3q | A3h C#4q' ) zq | ( G3q. A3e B3q D3q | E3h G#3q' ) zq | ( G3q. A3e Bb3q D3q | F3h Ab3q' ) zq |
+r: mp | Z | zh ( Eb4q. Cb4e | Ab3q' ) zh. | zh ( D4q. Ab3e | Bb3q' ) zq zh | ( Eb3q. Gb3e Cb4q ) Ab3q' | Bb3q' zq A3q' zq | Z | Z | p zq ( Eb3e* D3q' ) ze zq |
+p: p | zq ( A3e D4e ) zq F#4q | zq ( G4q F#4e E4e D4q' ) | zq ( G3e B3e ) zq E4q | zq ( E4q G4e F#4e E4q' ) | zq ( A3e D4e ) zq F#4q | zq ( D4e G4e B4q' ) zq | zq ( G4q C#4q E4q' ) | zq ( F#4e G4e A4q. F#4e ) |
+p: p | [D4 F#4]q' zq [D4 F#4]q' zq | zq ( C#5q. B4e A4q' ) | [D4 G4]q' zq [B3 G4]q' zq | zq ( B4q. A4e G#4q' ) | [D4 G4]q' zq [D4 G4]q' zq | zq [D4 F4]q' zh |
+p: p | zq. [Gb3 Bb3]e' zq [Gb3 Bb3]e' [Bb3 Eb4]e' | zq. [Ab3 Eb4]e' [Ab3 Eb4]q' zq | zq. [Ab3 Cb4]e' zq [Ab3 Cb4]e' [Cb4 Eb4]e' | zq. [Ab3 D4]e' [Ab3 D4]q' zq | zq. [Bb3 Eb4]e' zq [Bb3 Eb4]e' [Bb3 Gb4]e' | zq. [Eb4 Gb4]e' [Eb4 Gb4]q' zq | [Ab3 D4]q' zq [G3 C#4]q' zq |
+p: p | zq ( A3e D4e ) zq F#4q | zq ( G4q E4q' ) zq | zq. ~[F#4 A4]q. zq |
+p2: p | D2h A2h | B2q. D3e G3q' zq | E2h B2h | A2q E2q C#3q' zq | F#2h A2h | G2q. B2e D3q' zq | A2h E2h | D2q. A2e D3q' zq |
+p2: p | B2h F#2h | A2q E2q C#3h | G2h D3q' zq | G#2q. B2e E3h | G2q D3q Bb2q' zq | Bb1h zh |
+p2: mp | Eb2q. Bb2e Gb2q Bb2q | Cb2q. Ab2e Eb3q zq | F2q. Cb3e Ab2q Cb3q | Bb1q. F2e Ab2q zq | Gb2q. Bb2e Eb3q Bb2q | Cb2q. Gb2e Eb3q zq | Bb1q' zq A1q' zq |
+p2: p | D2h A2h | G2h A2h | D2h. zq |
+# heard: a neat little song, somebody below who knows it too, a turn of the cloth and a secret tango, and then the neat song again with one thread out of place

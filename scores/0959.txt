@@ -1,0 +1,34 @@
+# idea: his cry has only four notes, two short, one long, one down; he tries it on as a rag, as an opera, as a lullaby, always interrupted by lunch; when nobody is left it needs no style at all
+# plan: 0 rag in E, flute, stride; 7 pecks; 9 opera, C sharp minor; 15 pecks; 17 rag, piano has it, flute above; 23.1 lullaby in G, piano alone, tenor over a sinking bass, then flute; 37 rag with everybody; 47.6 the pigeon leaves in four hops; wheels; 53.6 the cry, on the wrong chord, then on the right one
+# tune: two short calls on one note and a leap of a fifth that stays, off the beat; two eighths back
+key E major
+meter 4/4
+tempo 116
+start 0.5
+hit 23.1 = 12.1
+hit 47.6 = 24.1
+hit 53.6 = 27.1
+chords: | E | C#7 | F#7 B7 | E | C#m | G#7 | A Am | E B7 | E | A | B7 | G | Em7 | C | Cm | G/D | A7 | B7 | E | C#7 | F#7 | B7 | B7 | C | Am | B7 | C E |
+f: mf | E5s' E5s' B5q.> ( G#5e E5e ) B4q' | F5s' F5s' B5q.> ( G#5e F5e ) C#5q' | ( F#5e A#5e C#6e F#5e ) ( A5e F#5e D#5e B4e ) | E5q'> zh. |
+f: mf | ( G#4e. C#5s E5q. D#5e C#5q ) | ( C5e. D#5s G#5h F#5q ) | ( E5q. C#5e ) ( C5q. A4e ) | B4q' zh. |
+f: mf | zh zq ( G#5e B5e ) | E5s' E5s' C#6q.> ( A5e E5e ) C#5q' | ( D#5q. F#5e A5h ) |
+f: p | Z4 | ( D5e. D5s B5q. A5e G5q ) | ( E5q. G5e C#5h ) | cresc ( D#5q. F#5e A5q ) B4q' |
+f: f | ( B5h G#5h ) | ( F5e G#5e C#6q ) ( B5q G#5q ) | F#5s' F#5s' C#6q.> ( A#5e F#5e ) C#5q' | ( D#5e F#5e A5e B5e ) C6q'>* zq | Z |
+f: p | Z | ( E5q. C5e A4h ) | Z | f E5s' E5s' B5q.>* G#5q' zq |
+# lunch
+v: p | Z | zq G#4e' B4e' zh | Z | mf zq B4e' B4e' zq E5e' B4e' | p zh zq E5e' G#5e' | Z | zq A4e' zq. C5e' ze | mf E5e' ze E5e' B4e' zq B4e' ze |
+v: mp | G#4e' B4e' zh. | zq A4e' C#5e' zh | zq A4e' F#4e' zq D#5e' B4e' | p zh D5e' D5e' zq | Z | zq G4e' G4e' zh | zh zq Eb5e' Eb5e' | Z | zq G4e' A4e' zh | Z |
+v: f | E5s' E5s' B5e' zq G#5e' E5e' B4q' | zq C#5e' F5e' zq G#5e' F5e' | zq A#4e' C#5e' zq E5e' F#5e' | zq D#5e' F#5e' A5q'> zq | mf B4e' B4e' zq B4e' ze zq |
+v: mp | C5e' ze E5e' ze G5e' ze C6e' ze | Z | p zh zq D#5e' ze | mf zh E5q' zq |
+p: p | zq [G#3 E4]e' ze zq [G#3 E4]e' ze | zq [F4 B4]e' ze zq [F4 B4]e' ze | zq [E4 A#4]e' ze zq [D#4 A4]e' ze | [E4 G#4]q' zh. |
+p: p | ~[E4 G#4]h zq [E4 G#4]q | ~[F#4 G#4 C5]h zq F#4q | ~[E4 A4]h ~[E4 A4]h | Z |
+p: mf | E4s' E4s' B4q.> ( G#4e E4e ) B3q' | p zq [E4 A4]e' ze zq [E4 A4]e' ze | zq [D#4 A4]e' ze [D#4 A4]q' zq |
+p: mp | ( D4e. D4s B4q. A4e G4q ) | ( G4q. E4e D4h ) | ( E4e. E4s C5q. B4e G4q ) | ( Eb4q. G4e C4h ) | p zq [B3 G4]q zq [B3 D4]q | zq [C#4 G4]q zh | zq [D#4 A4]q zq [D#4 A4]q' |
+p: mp | zq [G#4 B4]e' ze zq [E4 G#4]e' ze | zq [F4 B4]e' ze zq [F4 B4]e' ze | zq [E4 A#4]e' ze zq [E4 A#4]e' ze | zq [D#4 A4]e' ze [D#4 A4]q'> zq | Z |
+p: p | [E4 G4]q' zh. | ( C5q. A4e E4h ) | pp D#4e F#4e D#4e A4e D#4e F#4e D#4e ze | f ~[E4 G4 C5]h [E4 G#4 B4]q'> zq |
+p2: p | E2q' zq B2q' zq | C#2q' zq G#2q' zq | F#2q' zq B1q' zq | E2q' zh. |
+p2: p | C#2q G#2q E3h | C3q G#2q D#3h | A2q E3q A2q E3q | E2q' zq B1q' zq |
+p2: p | E2q' zq B2q' G#2q' | A2q' zq E2q' zq | B1q' zq F#2q' zq |
+p2: p | G2q D3q B3h | F#2q E3q G3h | E2q C3q G3h | Eb2q C3q G3h | D2q G2q B2q G2q | C#2h A2h | B1h F#2h |
+p2: mp | E2q' zq B2q' zq | C#2q' zq G#2q' zq | F#2q' zq C#2q' zq | B1q' zq B2q'> zq | Z |
+p2: p | C2q' zh. | A1h E2h | B1q' zq B1q' zq | f [C2 G2]h [E2 B2]q'> zq |

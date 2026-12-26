@@ -1,0 +1,25 @@
+# idea: a musette for a vacuum cleaner; the lamp is a listener who leaves as soon as nobody moves, so when the waltz dozes off the light goes with it, and she has to wave it back, half a step higher
+# plan: 0 bass, two bars; 2.9 accordion, first strain; 12.3 again in thirds; 21.7 the chair spins, B flat, broken chords; 27.7 feet up, the tune yawns; 31.2 dark; one arm, two notes; again; 40.6 light: G sharp minor, both accordions, fast hands; 55.5 top and bottom
+# tune: a dotted trill round the fifth, three steps down; the same one step lower, and lower, like stairs
+key G minor
+meter 3/4
+tempo 153
+start 0.5
+hit 31.2 = 27.1
+hit 40.6 = 35.1
+ped beat
+chords: | Gm | Gm | Gm | Gm | Cm | D7 | Gm | Eb | D7 | Gm | Gm | G7 | Cm | F7 | Bb | Ebmaj7 | D7 | Gm | Bb | Bb | F7 | F7 | Cm7 | F7 | Eb | D7 | N | N | N | N | N | N | N | D#7 | G#m | G#7 | C#m | F#7 | B | E | D#7 | G#m | C#m | A | D#7 | D#7 | G#m |
+a: mf | Z2 | ( D5q. C#5e D5e Eb5e ) | D5q' Bb4q' G4q' | ( C5q. B4e C5e D5e ) | C5q' A4q' zq | ( Bb4q. A4e Bb4e C5e ) | Bb4q' G4q' zq | ( A4e Bb4e A4e G4e F#4e A4e ) | G4q' zh |
+a: mf | ( D5q. C#5e D5e Eb5e ) | D5q' B4q' G4q' | ( Eb5q. D5e Eb5e F5e ) | Eb5q' C5q' A4q' | ( D5q. C#5e D5e Eb5e ) | D5q' Bb4q' G4q' | ( F#4e G4e A4e C5e Eb5e D5e ) | G5q'> zh |
+a: f | ( F5e3 D5e3 Bb4e3 ) F4q' Bb4q' | ( D5h F5q ) | ( Eb5e3 C5e3 A4e3 ) F4q' A4q' | ( C5h Eb5q ) | mp ( Eb5q. D5e Eb5e F5e ) | dim Eb5q' C5q' zq | p ( Bb4h G4q ) | ( F#4h. ) |
+a: p | Z | Z2 | zq D4e' Eb4e' zq | Z | mp zq D4e' Eb4e' D4q' | Z | cresc D#4e' E4e' D#4e' E4e' F##4e' A#4e' |
+a: f | ( D#5q. C##5e D#5e E5e ) | D#5q' B#4q' G#4q' | ( E5q. D#5e E5e F#5e ) | E5q' C#5q' A#4q' | ( D#5q. C##5e D#5e E5e ) | D#5q' B4q' G#4q' | ( F##4e G#4e A#4e C#5e E5e D#5e ) | B4q' zq G#4q' | ( E5q. D#5e E5e G#5e ) | ( C#5q E5q A5q ) | ( G5e F##5e D#5e C#5e A#4e C#5e ) | F##4q' A#4q' D#5q' | G#5q'> zh |
+a2: mp | Z10 | ( Bb4q. A4e Bb4e C5e ) | B4q' G4q' F4q' | ( C5q. B4e C5e D5e ) | C5q' A4q' F4q' | ( Bb4q. A4e Bb4e C5e ) | Bb4q' G4q' Eb4q' | C4q' zh | D5q'> zh | Z8 |
+a2: mf | Z8 | ( B4q. A#4e B4e C#5e ) | B#4q' G#4q' F#4q' | ( C#5q. B#4e C#5e D#5e ) | C#5q' A#4q' F#4q' | ( B4q. A#4e B4e C#5e ) | B4q' G#4q' E4q' | Z | G#4q' zq D#4q' | ( C#5q. B#4e C#5e E5e ) | ( A4q C#5q E5q ) | Z2 | D#5q'> zh |
+p: p | Z | zq [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 D4]q' zq | zq [C4 Eb4]q' [C4 Eb4]q' | zq [A3 C4]q' zq | zq [Bb3 D4]q' [Bb3 D4]q' | zq [Bb3 Eb4]q' zq | zq [A3 C4]q' [A3 C4]q' | zq ( G5e F#5e G5q' ) |
+p: p | zq [Bb3 D4]q' zq | zq [B3 F4]q' [B3 F4]q' | zq [C4 Eb4]q' zq | zq [A3 Eb4]q' [A3 Eb4]q' | zq [Bb3 D4]q' zq | zq [G3 Bb3]q' [G3 Bb3]q' | [C4 F#4]q' zh | zh zq |
+p: mp | zq [D4 F4]q' [D4 F4]q' | ( Bb5e F5e D5e F5e Bb5q ) | zq [Eb4 A4]q' [Eb4 A4]q' | ( A5e F5e Eb5e F5e A5q ) | p zq [Eb4 Bb4]q' zq | zq [Eb4 A4]q' zq | zq [G3 Bb3]h | ~[A3 C4]h. | Z7 | mp zq [C#4 F##4]q' [C#4 F##4]q' |
+p: mp | zq [B3 D#4]q' [B3 D#4]q' | zq [B#3 F#4]q' zq | zq [C#4 E4]q' [C#4 E4]q' | zq [A#3 E4]q' zq | zq [B3 D#4]q' [B3 D#4]q' | zq [B3 E4]q' zq | zq [C#4 F##4]q' zq | zq ( G#5e F##5e G#5q' ) | zq [C#4 E4]q' zq | [C#4 E4 A4]h. | [C#4 F##4]q' zq [C#4 F##4]q' | [C#4 F##4]q' [C#4 F##4]q' zq | [B3 D#4]q'> zh |
+b: mf | G2q D2q G1q | G2q' zh | G2q zh | D2q zh | C2q zh | D2q zh | G2q zh | Eb2q zh | D2q A1q D2q | G1q' zh |
+b: mf | G2q zh | G1q B1q D2q | C2q zh | F2q zh | Bb1q zh | Eb2q zh | D2q' zq F#2q' | G2q' F2q' D2q' | Bb1q zh | F2q zh | A1q zh | F2q zh | C2q zh | F2q zh | p Eb2h zq | D2h. | Z | pp zq D2e' D2e' zq | Z3 | p zq D2e' D2e' zq | Z | cresc D#2q A#1q D#2q |
+b: f | G#1q zh | B#1q zh | C#2q zh | F#2q zh | B1q zh | E2q zh | D#2q zh | G#1q B1q D#2q | C#2q zh | A1q zh | D#2q' C#2q' A#1q' | D#2q' D#2q' D#2q' | G#1q'> zh |

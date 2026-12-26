@@ -1,0 +1,30 @@
+# idea: the mirror is a strip two inches tall, so the tune may use four neighbouring notes and no more; only the flower that comes over the shoulder is allowed to stick out
+# plan: 0 accordion, habanera in G minor, four notes; 12.4 the flute has the same four notes in the back seat, other chords under them; 24.3 a dark tunnel, half a tone up, whispering; 31.8 the tie is lost: the tune falls into scraps, tossed to and fro; 37.8 a breath, the bass alone; 39 slowly again; 45.0 the flower: G major, the tune leaps out of its strip, accordion and flute together; 55.5 back in the strip
+# tune: a dotted lean, two taps, a long note, and three quick ones that roll into the next bar
+# heard: a small shut-in habanera, a change of clothes, a panic, and then a window opens and everybody is married
+key G minor
+meter 2/4
+tempo 80
+start 0.5
+hit 31.8 = 22.1
+hit 45.0 = 31.1
+ped half
+chords: | Gm | D7 | Gm/Bb | Ebmaj7 | Cm | Gm/Bb | D7 | Gm | Eb | Cm6 | Gm/Bb | Em7b5 | F7 | Eb | D7 | Gm | Abm | Eb/G | Abm | E7 | D7 | Gm | D7/F# | Cm6/Eb | D7 | N | Ebmaj7 | F7 | C7/E | D7 | G | C | Em | Cm6 | Am7 | G/B | D7 | G6 |
+a: mf | ( Bb4e. A4s ) Bb4e' C5e' | ( A4q. G4e' ) | ( Bb4e3 C5e3 Bb4e3 ) A4e' Bb4e' | G4q' zq | ( C5e. Bb4s ) A4e' C5e' | ( Bb4q. G4e' ) | ( A4e3 Bb4e3 A4e3 ) G4e' F#4e' | G4q' zq |
+a: p | Z | zq ze ( G4s A4s ) | Bb4e' ze zq | zq ( G4s A4s ) Bb4e' | A4e' ze zq | zq ( Bb4s A4s ) G4e' | mf ( A4e3 Bb4e3 A4e3 ) G4e' F#4e' | G4q' zq |
+a: p | ( Cb5e. Bb4s ) Cb5e' Db5e' | ( Bb4q. Ab4e' ) | Z | Z | mp ( A4e3 Bb4e3 A4e3 ) C5e' A4e' |
+a: f | ( Bb4s A4s ) ze ( Bb4s A4s ) ze | A4e' ze zq | ze ( Bb4s C5s ) Bb4e' A4e' | A4e' ze ze ze | Z | mp ( Bb4e. A4s ) Bb4e' C5e' | ( A4q. ) G4e' | cresc ( Bb4e3 A4e3 G4e3 ) A4e' Bb4e' | ( C5q A4e' ) ze |
+a: mf | ( G4e. F#4s G4e B4e ) | ( C5q. B4e' ) | ( G4e3 A4e3 G4e3 ) F#4e' G4e' | ( Eb4q' ) zq | ( E4e. G4s ) F#4e' A4e' | ( G4q. ) B4e' | mp ( A4e3 B4e3 A4e3 ) G4e' F#4e' | G4q' zq |
+f: mf | Z8 | ( Bb5e. A5s ) Bb5e' C6e' | ( A5q. G5e' ) | ( Bb5e3 C6e3 Bb5e3 ) A5e' Bb5e' | G5q' zq | ( C6e. Bb5s ) A5e' C6e' | ( Bb5q. G5e' ) | Z | Z |
+f: p | Z | zq ze ( Ab5s Bb5s ) | ( Cb6e. Bb5s ) Cb6e' Db6e' | ( Bb5q. Ab5e' ) | Z |
+f: mf | ze ( C6s Bb5s ) ze ( C6s Bb5s ) | ze A5e' ( Bb5s A5s ) G5e' | ze zq. | ( C6s Bb5s A5s C6s ) A5e' ze | Z | Z | mp zq ze ( A5s Bb5s ) | cresc ( G5e3 A5e3 Bb5e3 ) C6e' Bb5e' | A5e' ze ( C6e3 D6e3 F#6e3 ) |
+f: f | ( B5e. A5s B5e G6e ) | ( E6q. D6e' ) | ( B5e3 C6e3 B5e3 ) A5e' B5e' | ( G5q. Eb5e' ) | ( C6e. B5s ) A5e' C6e' | dim ( B5q. G5e' ) | Z | p ( B5e. A5s ) G5q |
+p: p | zq D4e' ze | ze [C4 F#4]e' zq | zq ze D4e' | ze ( Bb3s D4s G4e' ) ze | zq [Eb4 G4]e' ze | ze D4e' zq | ze F#4e' zq | zq ( D5s Bb4s G4e' ) | ze G4e' zq | ze [Eb4 G4]e' zq | zq D4e' ze | ze [D4 Bb4]e' zq | zq [Eb4 A4]e' ze | ze G4e' zq | zq F#4e' ze | ze ( G4s Bb4s D5e' ) ze |
+p: pp | ze Eb4e' zq | zq [Eb4 G4]e' ze | zq Eb4e' ze | ze [D4 G#4]e' zq | zq F#4e' ze |
+p: mp | D4e' ze G4e' ze | ze ( D5s C5s A4s F#4s D4e' ) | zq. [Eb4 G4]e' | ze F#4e' [C4 F#4 D5]e'> ze | Z | pp ze ( G4s Bb4s D5e' ) ze | ze ( A4s C5s Eb5e' ) ze | ze [E4 Bb4]e' zq | [F#4 C5]q' zq |
+p: mp | ze ( D4s G4s B4e' ) ze | ze ( G4s C5s E5e' ) ze | ze [G4 B4]e' zq | ze ( G4s A4s C5e' ) ze | zq [G4 C5]e' ze | ze D4e' zq | ze C5e' zq | zq ~[B3 E4]q |
+b: mp | G2e. D3s G2e' D2e' | D2q' D3e' C3e' | Bb2e. D3s G2e' ze | Eb2q' Bb2e' ze | C2q' C3e' G2e' | Bb2e. G2s D3e' ze | D3q' D2e' ze | G2e. D2s G2e' ze |
+b: mp | Eb2q' Bb2e' ze | C3q' Eb2e' C2e' | Bb1e. F2s G2e' ze | E2q' Bb2e' ze | F2e. C3s A2e' ze | Eb2q' G2e' ze | D2e. F#2s A2e' ze | G2e' D2e' G1e' ze |
+b: p | Ab1q' Ab2e' ze | G2q' ze Bb1e' | Ab1q' Ab2e' ze | E2q' zq | D2q' D2e' F#2e' |
+b: mf | G2e' ze D2e' ze | F#2e' ze zq | Eb2e' D2e' C2e' ze | D2e'> ze D2e'> ze | p zq Bb1e. D2s | pp Eb2q' Bb2e' ze | F2q' C3e' ze | E2q' C3e' ze | mp D2q' D3e' F#2e' |
+b: mf | G2e. D3s B2e' ze | C3q' E2e' C2e' | E2e. B2s E3e' ze | C2q' A2e' ze | A2e. E2s A1e' ze | B1q' G2e' ze | D3q' D2e' ze | G2q' G1q' |

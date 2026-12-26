@@ -1,0 +1,30 @@
+# idea: twenty children run off with a tune they have only half caught; its owner comes out last, and at her pace it turns out to be a song
+# plan: 0.4 under the bell the building fills with air: whispered fourths, higher and tighter; 7.9 the doors: flute, C major, everybody; 15 the piano grabs it, the flute shouts across; 22 F major, the bass runs with it; 26 a forgotten ball: a note that bounces quicker and lower; 32.4 Solia, kalimba alone, A flat, the same tune slowly; 41 the piano walks beside her; 47 home; 51 she stands: the fourth hangs; the ball rolls up to her foot
+# tune: skip a fourth up, a hole, skip again and land on the long note; then a dotted tumble down
+key C major
+meter 4/4
+tempo 132
+start 0.4
+hit 7.9 = 5.1
+hit 32.4 = 19.1
+hit 51.0 = 29.1
+ped half
+chords: | C | C | F/C | G7 | C | G7 | G7 | C | C/E | Dm7 | G7 | C | F | Bb7 | C/G | G7 | Am | D7 G7 | Ab | Eb7 | Eb7 | Ab | Fm | Db | G7sus4 | G7 | C/E | F G7 | Fm6 | C | C |
+k: p | zq G3e' C4e' zh | zh zq G3e' C4e' | zq A3e' C4e' zq A3e' F4e' | B3e' D4e' ze B3e' D4e' G4e' zq | Z4 |
+k: mf | zh zq G4e' E4e' | Z | zh zq F4e' D4e' | Z5 | zh. A4e' E4e' | Z |
+k: mp | ( Eb4q Ab4q. ) Eb4e ( C4e Eb4e | Db5q. C5e Bb4q ) zq | ( Eb4q Bb4q. ) Eb4e ( G4e Bb4e | Db5q. C5e Ab4q ) zq | ( Ab4q C5q. ) Ab4e ( F4e Ab4e | F5h ) ( Eb5q Db5q | C5q. D5e G4q ) zq | Z | ( G4q C5q. ) G4e ( A4e C5e | F5q. D5e B4q' ) zq | p ( C4q F4q ) zh | ( G4q C5q ) zh | Z |
+f: p | Z2 | zh. ( C5e F5e | cresc D5e F5e G5e B5e ) zq G5e' G5e' |
+f: f | G5e' C6e' ze G5e' ( B5e C6e ) E5q'> | ( D5q. E5e ) D5e' B4e' G4q' | G5e' B5e' ze G5e' ( B5e A5e ) F5q'> | ( E5q. D5e ) C5q' zq | mp zh zq E5e' G5e' | ( A5q. F5e D5q' ) zq | zq ( G5e A5e B5q' ) zq | ( G5q. E5e ) C5q' zq | f A5e' C6e' ze A5e' ( Bb5e A5e ) F5q'> | ( D5q. F5e ) Ab5e' F5e' D5q' |
+f: mf | G5e' C6e' ze G5e' E5q' zq | dim ( F5q. D5e ) B4q' zq | p zq E5e' A5e' zh | Z |
+f: p | Z | zh ( Eb5e G5e Bb5q' ) | Z | zh. ( C5e Eb5e ) | Z | zq ( Ab5q. F5e Db5q' ) | zh zq ( D5e F5e ) | mp ( G5q. F5e D5q ) zq | zh. ( C6e G5e | A5q. F5e ) D5q' zq | Z | Z | Z |
+p: pp | [E4 G4]e' zq. zh | ze [E4 G4]e' zq [E4 G4]e' zq. | [F4 A4]e' ze ze [F4 A4]e' zq [F4 A4]e' ze | cresc [F4 G4]e' ze [F4 G4]e' ze [F4 B4]e' [F4 B4]e' [F4 B4]e' [F4 B4]e' |
+p: mp | ze [E4 G4]e' ze [E4 G4]e' zq [E4 G4]e' ze | ze [F4 B4]e' zq. [F4 B4]e' ze [F4 B4]e' | ze [D4 F4]e' ze [D4 F4]e' zq [D4 F4]e' ze | ze [E4 G4]e' ze [E4 G4]e' [E4 G4]e' ze zq |
+p: f | G4e' C5e' ze G4e' ( A4e C5e ) E5q'> | ( D5q. E5e ) D5e' A4e' F4q' | G4e' D5e' ze G4e' ( B4e D5e ) F5q'> | mf ( E5q. D5e ) C5q' [E4 G4]e' ze |
+p: mp | ze [F4 A4]e' ze [F4 A4]e' zq [F4 A4]e' ze | ze [F4 Ab4]e' zq. [F4 Ab4]e' ze [D4 Ab4]e' | C5q'> zq. C5e' zq | B4e' ze B4e' B4s' B4s' G4e' zq. | p A4q'> zq. A4e' zq | F#4e' ze F#4e' F#4s' F#4s' pp D4e' zq. |
+p: pp | Z | Z | Z | Z | zh zq [F4 Ab4]q' | zq [F4 Ab4]q zq [F4 Ab4]q | p ( G4e C5e D5e C5e ) G4q' zq | ( F4e B4e D5e B4e ) G4q' zq | zq [E4 G4]e' ze zq [E4 G4]e' ze | zq [F4 A4]e' ze zq [F4 B4]e' ze | pp zh ~[D4 F4 Ab4]h | zh ~[E4 G4]h | Z |
+p2: p | Z4 | C3q' zq G3q' zq | G2q' zq D3q' zq | G2q' zq B2q' zq | C3q' zq G3q' zq | zh C3q' E3q' | D3q' zh A3q' | zq F3q' D3q' zq | E3q' zh. | F3q' zq C3q' zq | F3q' zq Bb2q' zq | Z4 |
+p2: p | ( Ab2q Eb3q C3h ) | ( G2q Db3q Bb2h ) | ( Bb2q Eb3q Db3h ) | ( Ab2q Eb3q ) C3q' zq | ( F2e C3e Ab3e C3e ) zh | ( Db2e Ab2e F3e Ab2e ) zh | ( G2e D3e C4e D3e ) G3q' zq | ( G2e D3e B3e D3e ) F3q' zq | E3q' zq C3q' zq | F2q' zq G2q' zq | ( F2q C3q ) zh | ( C2q G2q ) zh | Z |
+b: p | Z2 | F1q' zh. | G1q' zq G1q' G1e' G1e' |
+b: mf | C2q' G1q' C2q' E2q' | G2q' D2q' B1q' G1q' | D2q' G1q' B1q' D2q' | C2q' E2q' G2q' zq | mp E2q' C2q' E2q' G2q' | D2q' A1q' D2q' F2q' | G2q' D2q' B1q' G1q' | C2q' G2q' E2e' G2e' C3q' | mf F2e' A2e' ze F2e' ( G2e F2e ) C2q' | ( Bb1q. D2e ) F2e' D2e' Bb1q' | G2q' zh. | G1q' zh. | A1q' zh. | D2q' zq G1q' zq |
+b: p | Z6 | G1q' zh. | G1q' zh D2q' | E2q' zq C2q' zq | F2q' zq G2q' zq | Z | zh. C2q' | ze C2e' C2s' C2s' C2e'> zh |
+# heard: a building holds its breath, bursts, twenty voices run off, a ball bounces away, and one child walks home slowly with the real tune

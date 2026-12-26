@@ -1,0 +1,25 @@
+# idea: Dad's crocodile has a tune of fourteen notes; the child owns three of them, then seven, and in the end the whole tune is bigger than Dad
+# plan: 0 crocodile jig, bassoon, the jaws snap in the piano; 6 the child tries three notes; 9 the flute takes fright; 14 the child knows half; 20.4 the bird: G flat major, flute over rocking tenths; 34 the monster: kalimba in the cellar, piano stamps, a semitone up and once more, Dad only stammers; 49.4 the hug; a wrong note, then the right one
+# tune: a jig strut, fifth and octave up, two short hops, three steps down to a stop; the second time it climbs and snaps
+key E minor
+transpose -1
+meter 6/8
+tempo 126
+start 0.5
+hit 20.4 = 15.1
+hit 34.0 = 24.1
+hit 49.4 = 35.1
+chords: | Em | Em B7 | Em C | B7 | Em | Em | Am | Am | F#m7b5 | B7 | Em | B7 | Em | D7 | G | G/B | C | Am | D7 | G Em | Am | B7 | B7 | Em | Em | Em C | B7 | Fm | Fm | Fm Db | C7 | F#m | F#m | D7 | G | G/B | C Cm | D7 | G |
+r: mf | E2q B2e E3q' F#3e' | ( G3e F#3e E3e ) B2q' ze | E2q B2e G3q' A3e' | ( B3q A#3e ) B3q'> ze | Z2 | A2q E3e A3q' B3e' | ( C4e B3e A3e ) E3q' ze | F#2q C3e E3q' C3e' | ( B2q A#2e ) B2q'> ze | Z | zq. zq B2e' | E3q' ze ( G3e F#3e E3e ) | D3q' ze zq. |
+r: p | Z8 | zq. B2e' B2e' ze | mp zq. zq B2e' | E3e' zq zq. | zq. zq E3e' | zq. B2e' B2e' ze | zq. zq C3e' | F3e' zq zq. | zq. zq F3e' | C3e' C3e' ze C3e' zq | zq. zq C#3e' | F#3e' zq zq F#3e' | ( D4q C4e A3q F#3e ) | mf ( G3q. D3q F#3e | G3q. F3q E3e ) | ( E3q. Eb3q C3e ) | ( A2q. D3q. ) | G2q' ze zq. |
+# the child
+k: mf | Z4 | zq. E4q' F#4e' | G4q.> zq. | Z4 | E4q B3e E4q' F#4e' | ( G4e F#4e E4e ) zq. | Z6 | p zq. ( F#4e A4e C5e ) | B4q' ze zq. | zq. ( E4e A4e C5e ) | B4q' ze zq. | Z |
+k: f | E3q B3e E4q' F#4e' | ( G4e F#4e E4e ) B3q' ze | E3q B3e G4q' A4e' | ( B4q A#4e ) B4q'> ze | F3q C4e F4q' G4e' | ( Ab4e G4e F4e ) C4q' ze | F3q C4e Ab4q' Bb4e' | ( C5q B4e ) C5q'> ze | F#3q C#4e F#4q' G#4e' | ( A4e G#4e F#4e ) C#5q' ze | ( F#4e A4e C5e ) D5q'> ze | mp D4q. G4q A4e | B4q. A4q G4e | E4q. C5q G4e | A4q. F#4q G#4e'>* | G4q' ze zq. |
+# the sparrow, then the bird
+f: mp | Z6 | zq. zq E5e' | ( A5e C6e' ) ze zq. | zq. ( E5e C5e' ) ze | Z4 | zq. ( A4e C5e F#5e ) | mf ( D5q. G5q A5e | B5q. A5q G5e ) | ( E5q. C6q B5e | A5h. ) | ( F#5q A5e D6q C6e | B5q. G5q E5e ) | ( A5q B5e C6q A5e | F#5q. D#5q. ) | Z12 | p zq. ( D5e G5e B5e ) | B5q' ze zq. | C6q. ( Eb5q G5e ) | F#5q. zq. | Z |
+p: p | zq [G4 B4]e' zq. | zq [G4 B4]e' zq [A4 D#5]e' | zq. zq [E4 G4]e' | zq [D#4 A4]e' f [D#5 F#5 A5]q'> ze | p zq [G4 B4]e' zq. | zq. ( B4e E5e G5e ) | zq [A4 C5]e' zq. | zq. zq [A4 C5]e' | zq [A4 E5]e' zq. | zq [D#4 A4]e' mf [D#5 F#5 A5]q'> ze | p zq [G3 B3]e' zq. | zq. ( D#5e F#5e A5e ) | ( G5e F#5e E5e ) B4q' ze | zq [F#4 C5]e' zq. |
+p: p | zq [D4 G4]e' zq. | zq. zq [D4 G4]e' | zq [E4 G4]e' zq. | zq. ( C5e E5e G5e ) | zq [C4 F#4]e' zq. | zq. zq [E4 G4]e' | zq [C4 E4]e' zq. | ~[D#4 A4]q. zq. | pp zq. zq B3e' |
+p: mp | mp zq [E5 G5]e' zq. | zq. zq [E5 G5]e' | zq G5e' zq [E5 G5]e' | zq [D#5 A5]e' [D#5 A5]q'> ze | zq Ab5e' zq. | zq. zq [F5 Ab5]e' | zq Ab5e' zq [F5 Ab5]e' | zq [E5 Bb5]e' [E5 Bb5]q'> ze | zq [F#5 A5]e' zq A5e' | zq. zq [F#5 A5]e' | [F#5 A5 C6]q' ze zq. | p zq. [D4 G4]q. | zq. zq [D4 G4]e' | [E4 G4]q. [Eb4 G4]q. | [F#4 C5]q. zq. | [D4 G4 B4]q' ze zq. |
+p2: p | Z | zq. B1q' ze | zq. C3q' ze | B1q' ze zq. | E2q' ze B2q' ze | E2q' ze zq. | A2q' ze E2q' ze | A2q' ze C3q' ze | F#2q' ze C3q' ze | B1q' ze zq. | E2q' ze B2q' ze | B1q' ze zq. | E2q' ze G2q' ze | D2q. zq. |
+p2: p | G2e D3e B3e D3q. | B2e G3e D4e G3q D3e | C3e G3e E4e G3q. | A2e E3e C4e G3q. | D3e A3e F#4e C4q A3e | G2e D3e B3e E3q B3e | A2e E3e C4e E4q C4e | B2e F#3e A3e D#4q. | B1q. zq. |
+p2: mf | E2q' ze B1q' ze | zq. E2q' ze | E2q' ze C3q' ze | B1q' ze B1q'> ze | F2q' ze C2q' ze | zq. F2q' ze | F2q' ze Db3q' ze | C2e' C2e' C2e' C2q'> ze | F#2q' ze C#2q' ze | F#2q' ze zq. | D2q' ze zq. | p G2e D3e B3e D4q. | B2e G3e D4e G3q. | C3e G3e E4e Eb4q G3e | D2e A2e F#3e C4q. | G2q' ze zq. |

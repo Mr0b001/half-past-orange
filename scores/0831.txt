@@ -1,0 +1,18 @@
+# idea: the street dances a jig; behind the blinds the same jig, twice as slow, is her lullaby
+# plan: 0 two chords like a door; 3 piano jig, the street; 12 cello, tired falling thirds, the jig loses notes with every slat; 23 yawn, cello sings; 32 the last stripe; 34 instead of home an F: dark, warm; 45 the cello plays the jig as a cradle song, the piano rocks
+# tune: long–short up the chord to a sixth and a sigh back; answered a step lower; at the end the same notes, each twice as long
+key A mixolydian
+meter 12/8
+tempo 161
+start 0.5
+rit 2
+chords: | A G | A | G | A7 | D G | A | Em7 | D | A | F#m | Bm7 | G | D/F# | A | E7sus4 | Fmaj7 | C/E | Dm7 | Bbmaj7 | E7sus4 E7 | A | D/A | G/A | A | A |
+p: mf | ~[A3 C#4 E4]q. zq. ~[G3 B3 D4]q. zq. | ( A4q C#5e E5q C#5e ) ( F#5q. E5q. ) | ( D5q B4e G4q B4e ) D5q. zq. | ( A4q C#5e E5q F#5e ) ( G5q. E5q. ) | ( F#5q D5e B4q G4e ) A4q. zq. |
+p: mp | ( A4q C#5e E5q C#5e ) F#5q.' zq. | ( D5q B4e G4q B4e ) zh. | zh. ( A4q F#5e D5q A4e ) | C#5q. zq. zh. |
+p: p | zh. zq. ( E5q C#5e ) | D5q. zq. zh. | zq. ( G4q B4e ) D5q. zq. | zw. | pp ( A4q C#5e E5q C#5e ) F#5q. zq. | ( E5q D5e B4q D5e ) zh. |
+p: pp | ~[E4 A4 C5]w. | zq. [G4 C5]q. zh. | zq. [F4 A4 C5]q. zh. | ~[F4 A4 D5]w. | ~[E4 A4]h. ~[E4 G#4]h. | Z3 | zh. ~[A4 C#5 E5]h._ | [A4 C#5 E5]h. zh. |
+p2: p | A2q. zq. G2q. zq. | A2q E3e A3q. A2q. E3q. | G2q D3e B3q. G2q. zq. | A2q E3e C#4q. A2q. G3q. | D3q. A3q. G2q. D3q. | A2q E3e A3q. zh. | E2q B2e G3q. zh. | D2q. A2q. F#3h. | A2h. zh. |
+p2: pp | F#2q. C#3q. A3h. | B2q. F#3q. A3h. | G2q. D3q. B3h. | F#2q. D3q. A3h. | A2h. E3h. | E2h. B2h. | F2q. C3q. A3h. | E2q. C3q. G3h. | D2q. A2q. F3h. | Bb1q. F2q. D3h. | E2h. E2h. | pp A2q E3e C#4q. A2q. zq. | A2q F#3e D4q. A2q. zq. | A2q D3e B3q. A2q. zq. | A1w._ | A1h. zh. |
+s: mp | Z5 | ( E4h. C#4h. ) | ( G4h. E4h. ) | ( F#4h. D4h. ) | C#4h. zh. | mf ( A3q. C#4q. F#4h. ) | ( E4q. D4q. B3h. ) | ( B3q. D4q. G4h. ) | ( F#4q. E4q. D4h. ) |
+s: p | ( E4h. C#4h. ) | ( D4h. B3h. ) | mp ( A3q. C4q. E4h. ) | cresc ( G4h. E4h. ) | dim ( F4h. D4h. ) | ( D4h. A3h. ) | B3h. zh. |
+s: p | ( A3h C#4q E4h C#4q ) | ( F#4h. E4h. ) | ( D4h B3q G3h B3q ) | ( A3w._ | A3h. ) zh. |

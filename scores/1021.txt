@@ -1,0 +1,25 @@
+# idea: with thirty-eight degrees every guest on the curtain sings the same refrain; ship and elephant know only two chords, and the third chord is the one who brings the tea
+# plan: 0 the pulse and a thermometer joke, bass and piano; 9 the ship: refrain in the accordion, rocking three-three-two; 22.5 the elephant: refrain in heavy shoes, a trunk in the accordion; 41 a back in the curtain: everything soft, D major is somewhere near; 47 she is real; 53.6 top and bottom
+# tune: two quick steps up into a long swinging note, a higher one, and back; it always lands beside the beat
+key B minor
+meter 4/4
+tempo 107
+start 0.5
+hit 9.0 = 5.1
+hit 22.5 = 11.1
+hit 41.0 = 19.1
+hit 53.6 = 24.1
+ped half
+chords: | Bm | G | Bm | G | Bm | G | Bm | G | Bm | G | Bm | G | Bm | G | Bm | G | Bm | G | Em7 | A7 | D | A7/C# | Bm7 A7 | D | D | N |
+a: mf | Z3 | zh zq ( F#4e A4e | B4q. D5e_ D5q C#5e B4e | D5q. B4e_ B4q ) F#4e' A4e' | ( B4q. F#5e_ F#5q E5e D5e | B4h. ) F#4e' A4e' | ( B4q. D5e_ D5q C#5e B4e | G5q. F#5e D5q' ) zq |
+a: mf | Z | zh ( D5e C#5e C5e B4e | D5q' ) zh. | zh ( G5e F#5e F5e D5e | F#5q' ) zq zh | zh ( D5e C#5e C5e B4e ) | zq D5e' C#5e' D5q'> zq | ( D5h. ) zq |
+a: p | Z | ( E5h. C#5q | D5h ) zh | zq ( E5q. C#5e A4q ) | ( D5q F#5q E5q C#5q ) | ( D5h ) zh | Z2 |
+p: mp | ze [B3 D4]e' zq [B3 D4]e' zq. | ze [B3 D4]e' zq [B3 D4]e' zq F#5e' | ze [B3 D4]e' zq [B3 D4]e' zq. | ze [B3 D4]e' zq zh |
+p: p | zq. [F#3 B3 D4]e' zq [F#3 B3 D4]q' | zq. [G3 B3 D4]e' zh | zq. [F#3 B3 D4]e' zq [F#3 B3 D4]q' | zq. [G3 B3 D4]e' zq [G3 B3]q' | zq. [F#3 B3 D4]e' zq [F#3 B3 D4]q' | zq. [G3 B3 D4]e' zq B3e' D4e' |
+p: mp | zq [B3 D4 F#4]q' zq [B3 D4 F#4]q' | zq [B3 D4 G4]q' zh | zq [B3 D4 F#4]q' zq [B3 D4 F#4]q' | zq [B3 D4 G4]q' zh | zq [B3 D4 F#4]q' zq [B3 D4 F#4]e' [B3 D4 F#4]e' | zq [B3 D4 G4]q' zh | zq [B3 D4 F#4]q' zq [B3 D4 F#4]q' | [B3 D4 G4]h zq p ( F#4e A4e |
+p: mp | B4q. D5e_ D5q C#5e B4e | C#5q. A4e_ A4q ) F#4e' A4e' | ( B4q. F#5e_ F#5q E5e D5e | E5q. C#5e_ C#5q ) A4q' | ( D5q. C#5e B4q G4q ) | [F#4 A4 D5]h zh | Z2 |
+p2: mf | Z10 | B1e' D2e' F#2q. A2e' F#2q' | G2q. F#2e D2q' zq | B1e' D2e' F#2q. C#3e' B2q' | G2q. F#2e D2q' zq | B1e' D2e' F#2q. A2e' F#2q' | G2q. F#2e D2q' zq | B1e' D2e' F#2q' E2e' D2e' C#2q' | G1h. zq |
+p2: pp | E3e B3e D4e G4e B3h | A2e G3e C#4e E4e G3h | D3e A3e D4e F#4e A3h | C#3e G3e A3e E4e G3h | B2e F#3e A3q A2e E3e G3q | [D2 A2]h zh | Z2 |
+b: mf | B1e' B1q' zh ze | G1e' G1q' zh ze | B1e' B1q' zh ze | G1e' G1q' zh A1e' | mp B1q. F#2q. B1q' | G1q. D2q. G1q' | B1q. F#2q. B1q' | G1q. D2q. A1q' | B1q. F#2q. B2q' | G2q. D2q. G1q' |
+b: mp | B1q' zq F#1q' zq | G1q' zq D2q' zq | B1q' zq F#1q' zq | G1q' zq D2q' zq | B1q' zq F#1q' zq | G1q' zq D2q' zq | B1q' zq F#2q' zq | G1q' zh. |
+b: p | E2h B1h | A1h zh | D2h A1h | C#2h A1h | B1h A1h | D2h. zq | Z | Z |

@@ -1,0 +1,30 @@
+export default {
+  uk: 'Двадцять років удають дзеркало',
+  en: 'For twenty years they have pretended to be a mirror',
+  draw(g, t, k) { // two houses, number 12 and number 12, one habit
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P; const A = [k.mix(pop, pale, .7), k.mix(mid, pale, .62)];
+    k.bg(k.mix(mid, pale, .7), bg); k.box(-26, k.T, 52, k.H, k.mix(glow, pale, .55)); k.box(-26, 330, 52, 900, k.mix(soft, mid, .2));
+    // one shared timeline; after 34 the right one forgets
+    const brk = k.seg(t, 33, 34), T = s => t, wave = k.pulse(t, 35, 43.5, .7), ans = k.pulse(t, 44.5, 52.8, .8), lft = [[25.9, 32.2], [53.5, 57.2]], pass = k.seg(t, 48, 53);
+    const side = s => k.at(0, 0, 0, [s, 1], () => { const c = A[s > 0 ? 1 : 0], ink = k.dark(c, .22);
+      k.box(26, k.T, 1300, k.H * 1.2, c); k.box(26, k.T, 1300, k.H * 1.2, k.speck(k.a(ink, .3), .1)); k.box(26, k.T, 18, k.H * 1.2, k.a(ink, .5));
+      k.range(3, i => { const x = 560 + i * 280; k.range(4, j => { const y = -460 + j * 290; k.box(x, y, 120, 180, k.mix(mid, pale, .2), 6); k.box(x - 44, y, 44, 180, ink, 4); k.box(x + 120, y, 44, 180, ink, 4); k.box(x - 10, y + 180, 140, 14, pale); }); });
+      // door, number, awning, balcony
+      k.box(130, -430, 280, 600, k.mix(mid, deep, .32), [140, 140, 0, 0]); k.box(150, -410, 240, 580, k.mix(mid, deep, .5), [120, 120, 0, 0]); k.blob([[150, -410, 1], [214, -400], [196, -160], [170, 60], [150, 170, 1]], pale); k.blob([[390, -410, 1], [326, -400], [344 + 8 * k.osc(t, 7), -160], [370, 60], [390, 170, 1]], pale);
+      k.at(462, -210, 0, [s, 1], () => { k.box(-36, -30, 72, 60, pale, 10, deep, 4); k.text('12', 0, 3, 46, deep, { weight: 800 }); }); });
+    side(-1); side(1);
+    if (k.tall) k.range(4, j => { const y = [-1060, -780, 330, 640][j]; for (const s of [-1, 1]) { const c = A[s > 0 ? 1 : 0], ink = k.dark(c, .22), x = s * 268; k.box(x - 70, y, 140, 200, k.mix(mid, pale, .2), 6); k.box(x - 116, y, 46, 200, ink, 4); k.box(x + 70, y, 46, 200, ink, 4); k.box(x - 3, y, 6, 200, pale); k.box(x - 80, y + 200, 160, 14, pale); } });
+    // the two of them
+    const man2 = (s, look) => { const me = s > 0, w = k.keys(t, [[2, 0], [4, 1], [12, 1], [14, 0]]) * 1, spr = 0, seg2 = (a, b) => k.pulse(t, a, b, .8), stretch = seg2(15.5, 20), strN = seg2(15.5, 25.1), scr = seg2(20.4, 24.2), cof = seg2(26, 32), wv = me ? wave : ans * (1 - pass * .4);
+      const jit = me ? .06 : 0; let hN = [.13, -.45], hF = [-.13, -.45]; const L = (a, b, u) => k.lerp(a, b, u); const dip = k.pulse(t, 25.2, 26.6, .6) + k.pulse(t, 31.4, 33, .6) + k.pulse(t, 52.8, 54.2, .6) + k.pulse(t, 56.4, 58, .6); hN = L(hN, [.24, -.66], w); hN = L(hN, [.05, -.375], dip); hN = L(hN, [.2, -1.05], strN); hF = L(hF, [-.2, -1.05], stretch); hN = L(hN, [.08, -.98 + .015 * k.sin(t * 16)], scr); hN = L(hN, [.05, -.8], cof); hN = L(hN, [.24 + .05 * k.sin(t * 8), -1.02], wv); hN = L(hN, [.05, -.8], k.pulse(t, 53.6, 57, .8));
+      let P; k.at(0, 0, 0, [s, 1], () => { const p = k.person(268, 190, 560, { view: 'front', seed: 2, look, low: t > 25.1 && t < 33.5 || t > 52.8 ? 1 : 0, hands: [[-hN[0], hN[1]], [-hF[0], hF[1]]].reverse().map((h, i) => i ? [-k.abs(h[0]), h[1]] : [k.abs(h[0]), h[1]]), turn: k.lerp(k.lerp(0, .5, w), -.8, me ? k.seg(t, 33, 34.5) : k.seg(t, 40, 44)), gaze: [k.lerp(0, -.8, me ? k.seg(t, 32, 33.5) : k.seg(t, 38, 39)), 0], tilt: .1 * scr, mouth: [me ? k.lerp(-.1, .9, k.seg(t, 34, 36)) : k.lerp(-.1, .9, k.seg(t, 44, 46)), 'open', k.clamp(stretch * 2)], brow: me ? k.seg(t, 34, 35) * .6 : k.seg(t, 39, 40) * 1.1, eyes: k.lerp(k.blink(t), .05, k.clamp(stretch * 2)) }); P = p; });
+      return P; };
+    const l1 = { style: 'ring', hair: '#EDE7DC', skin: '#E5B79A', stache: 1, top: 'none', topC: '#E5B79A', sleeve: 'none', botC: k.mix(mid, deep, .2), bulk: 1.35 }, l2 = { ...l1, skin: '#8A5A3E', topC: '#8A5A3E' };
+    const pl = man2(-1, { ...l1, top: 'tee', topC: pale }), pr = man2(1, { ...l2, top: 'tee', topC: pale });
+    // balconies in front, watering, coffee
+    for (const s of [-1, 1]) k.at(0, 0, 0, [s, 1], () => { k.box(84, 176, 372, 26, pale, 4); k.box(84, 200, 372, 16, k.a(deep, .22)); k.box(88, -14, 364, 14, deep, 6); k.range(15, i => k.box(94 + i * 25, 0, 6, 178, deep)); const wt = k.pulse(t, 3.6, 12.4, .4); const x = 86, dro = k.seg(t, 8, 30) * 4; k.box(60, -58, 80, 60, k.mix(pop, '#B5682A', .5), [4, 4, 16, 16]); const bl = 1 + .18 * k.seg(t, 6, 16); k.range(7, i => { const a = -1.9 + i * .4; k.tube([[100, -56], [100 + k.cos(a) * 34, -86 + k.sin(a) * 30], [100 + k.cos(a) * 66 * bl, -70 + k.sin(a) * 62 * bl + 6 * k.osc(t, 6, i * .1)]], [9, 6], '#3E8E5A'); k.circle(100 + k.cos(a) * 66 * bl, -70 + k.sin(a) * 62 * bl + 6 * k.osc(t, 6, i * .1), 13 * bl, s > 0 ? glow : pop); }); if (wt > .2) k.range(8, i => { const u = k.loop(t, .7, i / 8); k.oval(158 - 40 * u, -160 + 100 * u * u, 4, 9, .3, k.a(mid, .9)); }); });
+    for (const [p, s] of [[pl, -1], [pr, 1]]) { const H = p.hands[1], h = t < 14.4 ? [s * H[0], H[1]] : [s * (268 - .13 * 560), 190 - .45 * 560], c = lft.some(([a, b]) => t > a && t < b) ? [s * H[0], H[1]] : [s * (268 - .05 * 560), 190 - .375 * 560]; k.at(h[0], h[1], 0, [s, 1], () => { k.box(-26, -10, 58, 52, mid, 8); k.line([[-26, 24], [-70, -14]], mid, 10); k.oval(-74, -18, 14, 9, -.8, k.mix(mid, deep, .3)); g.beginPath(); g.arc(8, -8, 24, k.PI, 0); g.strokeStyle = mid; g.lineWidth = 7; g.stroke(); }); k.at(c[0], c[1], 0, [s, 1], () => { k.box(-18, -30, 36, 34, '#FFFFFF', 6, k.a(deep, .4), 2); }); }
+    k.line([[-84, -250], [84, -250]], deep, 3); { const u = k.keys(t, [[45, -70], [48, -70], [53, 70], [60, 70]]); k.line([[u, -250], [u, -216]], deep, 3); k.box(u - 24, -216, 48, 34, '#B98A62', [4, 4, 14, 14]); k.circle(u - 7, -220, 11, '#E8C27A'); k.circle(u + 9, -220, 11, '#D99A4E'); } // biscuits cross the frontier
+    { const x = 0, y = -250 - 0; k.bird(k.keys(t, [[20, 900], [24, 12, 'out2'], [35, 12], [39, -900, 'in2']]), -250 + k.keys(t, [[20, -300], [24, 0], [35, 0], [39, -330]]), 62, { ...(t < 30 ? { pose: 'fly', to: 'perch', u: k.seg(t, 23.7, 24.05) } : { pose: 'perch', to: 'fly', u: k.seg(t, 35, 35.35) }), face: -1, color: '#8D97A8' }); }
+  },
+};

@@ -1,0 +1,47 @@
+export default {
+  uk: "Гроза щоразу ближче на один палець",
+  en: "With every flash the storm is one finger closer",
+  cuts: [6, 24.1, 41],
+  pops: [41.2], // the power goes: every lamp at once
+  draw(g, t, k) { // he counts the storm on his fingers: five, three, one
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, F = [6, 24, 41], th = [11.4, 27.4, 42.3], N = [5, 3, 1], X = k.mix;
+    const fl = F.reduce((a, s) => a + (t > s ? (t < s + .1 ? (t - s) / .1 : Math.exp(-(t - s - .1) * 2.2) * (.86 + .14 * k.sin((t - s) * 38))) : 0), 0), sh = th.reduce((a, s, i) => a + (t > s ? Math.exp(-(t - s) * 1.3) * (.5 + .8 * i) : 0), 0), jx = sh * 5 * k.sin(t * 43), jy = sh * 4 * k.sin(t * 51 + 1);
+    k.bg(X(X(deep, bg, .45), pale, fl * .5), X(bg, pale, fl * .5), X(X(bg2, soft, .35), pale, fl * .4));
+    k.range(10, i => { const x = -1050 + i * 235 + t * (3 + i % 3) * 1.4, y = -395 + (i % 3) * 62; k.cloud(x, y, 470 + 60 * (i % 2), X(X(mid, deep, .3 + .2 * (i % 2)), soft, fl * .6), k.a(deep, .8)); });
+    k.box(k.L, k.T, k.W, -330 - k.T, k.lin(0, -480, 0, -330, X(X(deep, bg, .3), soft, fl * .5), k.a(X(X(deep, bg, .3), soft, fl * .5), 0)));
+    // lightning: grows down, burns, flickers out
+    const bolt = (x, y, x2, y2, sd, s, w) => { const u = (t - s) / .1, a = t < s ? 0 : t < s + .35 ? 1 : k.max(0, (1 - (t - s - .35) / .8) * (.6 + .4 * k.sin((t - s) * 44))); if (a < .02) return; const n = 12, p = Array.from({ length: n }, (_, i) => i / (n - 1)).map((q, i) => [k.lerp(x, x2, q) + (i && i < n - 1 ? (k.rand(i + sd) - .5) * k.min(110, (y2 - y) * .3) : 0), k.lerp(y, y2, q)]), m = k.max(2, k.min(n, k.floor(u * n) + 1)), P = p.slice(0, m), white = k.a('#FFFFFF', a); k.glow(x2, k.lerp(y, y2, .6), 420, glow, .55 * a); k.line(P, k.a(glow, .5 * a), w * 3, { smooth: false }); k.line(P, white, w, { smooth: false }); for (const [j, d] of [[4, 1], [6, -1], [8, 1]]) if (m > j) k.line([p[j], [p[j][0] + d * 70, p[j][1] + 60], [p[j][0] + d * 85, p[j][1] + 125], [p[j][0] + d * 140, p[j][1] + 170]], white, w * .5, { smooth: false }); };
+    bolt(760, k.max(k.T, -700), 640, 90, 10, F[0], 7); bolt(20, k.max(k.T, -700), 150, 60, 34, F[1], 12);
+    const wave = (t - 41.25) * 620, tx = 350;
+    const row = (y, h, c, n, w, sd) => k.range(n, i => { const x = (i - n / 2) * w + 20 * k.rand(i + sd), H = h * (.55 + .75 * k.rand(i + sd + 40)), cc = X(c, pale, fl * .4); k.box(x, y - H, w + 3, H + 60, cc); k.box(x + w * .72, y - H, w * .28 + 3, H + 60, X(cc, deep, .2)); if (k.rand(i + sd + 80) > .5) { k.poly([[x - 7, y - H], [x + w * .45, y - H - 50], [x + w + 9, y - H]], X(k.dark(c, .16), pale, fl * .3)); k.box(x + w * .7, y - H - 44, 13, 34, k.dark(cc, .2)); } else k.box(x - 5, y - H - 7, w + 12, 10, k.dark(cc, .15), 2);
+      for (let a = 0; a < 3; a++) for (let b = 0; b < H / 46 - 1; b++) { const r = k.rand(i * 31 + a * 7 + b * 3 + sd), wx = x + 14 + a * (w - 22) / 3, wy = y - H + 18 + b * 46, off = t > 41.2 && k.abs(wx - tx) < wave - 90 * r, cs = 47 + 9 * k.rand(i * 5 + a + b * 11 + sd), cn = r > .93 ? k.seg(t, cs, cs + 1.2) : 0; k.box(wx, wy, 18, 26, r > .48 && !off ? X(glow, pop, .28 * r) : X(cc, deep, .42), [9, 9, 2, 2]); if (cn) { k.glow(wx + 9, wy + 16, 42 * cn, pop, .55 * cn); k.oval(wx + 9, wy + 16 - 2 * cn, 3.6 * cn, (8 + k.osc(t, .4, r)) * cn, 0, pale); } } });
+    k.at(jx * .3, 0, 0, 1, () => {
+      row(230, 235, X(bg, mid, .5), 24, 96, 0);
+      const tw = X(X(mid, soft, .25), pale, fl * .35), dead = t > 41.2; k.at(tx, 96, 0, 1, () => { k.poly([[-78, -190], [78, -190], [86, 420], [-86, 420]], tw); k.poly([[-78, -190], [78, -190], [86, 420], [-86, 420]], k.grain(k.a(deep, .85), -10, 0, 96, 60)); k.box(-96, -206, 192, 24, k.dark(tw, .2), 3); k.box(-88, -14, 176, 14, k.dark(tw, .15), 3); const rf = X(X(pop, deep, .5), pale, fl * .3); k.poly([[-92, -206], [0, -352], [92, -206]], rf); k.poly([[0, -352], [92, -206], [18, -206]], k.dark(rf, .28)); k.line([[0, -345], [0, -425]], X(deep, pale, fl), 5); k.circle(0, -392, 7, X(deep, pale, fl)); k.glow(0, -102, 210, glow, dead ? 0 : .5); k.circle(0, -102, 72, k.dark(tw, .3)); k.clock(0, -102, 62, { face: dead ? X(mid, soft, .6) : X(pale, glow, .45), rim: deep }); k.range(2, i => { k.box(-46 + i * 56, 40, 34, 78, X(tw, deep, .5), [17, 17, 2, 2]); }); });
+      bolt(250, k.max(k.T, -720), tx, -329, 57, F[2], 13); if (t > 41 && t < 42.2) k.range(14, i => { const u = (t - 41.05) / 1.1, a = -k.PI * k.rand(i), v = 160 + 260 * k.rand(i + 20); if (u > 0 && u < 1) k.circle(tx + k.cos(a) * v * u, -325 + k.sin(a) * v * u + 330 * u * u, 6 * (1 - u), pale); });
+      row(390, 215, X(mid, deep, .32), 16, 138, 200); });
+    k.box(k.L - 20, 385, k.W + 40, k.B, X(X(deep, mid, .42), pale, fl * .2));
+    F.forEach((_, i) => k.range(7, j => { const u = t - th[i] - .1 * j; if (u < 0 || u > 9) return; k.bird(560 - i * 60 + j * 44 - u * 125, 120 - 74 * u + 6 * u * u - j * 12, 40, { color: deep, face: -1, flap: t * 4 + j * .3 }); }));
+    k.rain({ n: 190, alpha: .3 + .3 * fl, slant: .22 });
+    // which finger are we at
+    const c = F.findIndex((s, i) => t > s && t < th[i] + 4), n = c < 0 ? 0 : (k.min(t, th[c]) - F[c] - .35), beat = c >= 0 && t < th[c] ? k.pulse(k.frac(n), 0, .55, .2) * (n > 0 ? 1 : 0) : 0, fold = c < 0 ? 1 : k.seg(t, th[c] + 1.6, th[c] + 2.6), one = k.seg(t, 53, 53.5);
+    const up = j => k.max(one * (j === 0 ? 1 : 0), c < 0 || j >= N[c] ? 0 : k.seg(n, j, j + .28, 'back') * (1 - fold)), cu = [1 - up(4), 1 - up(0), 1 - up(1), 1 - up(2), 1 - up(3)].map((v, i) => i ? v * .98 : v * .86);
+    const duck = k.keys(t, [[42.3, 0], [42.65, 1.06, 'out'], [43, 1], [47.5, 1], [50.2, 0]]), wow = F.reduce((a, s) => k.max(a, k.pulse(t, s + .15, s + 1.5, .25)), 0), boo = th.reduce((a, s) => k.max(a, k.pulse(t, s + .05, s + 1.5, .2)), 0), br = 3 * k.osc(t, 3.4);
+    k.at((k.tall ? -20 : -40) + jx, jy, 0, 1, () => {
+      const jac = '#8A3F52', sk = X('#D9A27C', pale, fl * .25);
+      k.face(-235 + 14 * wow, -70 + br + 215 * duck, 152, { look: { skin: sk, hair: '#C9CED6', style: 'ring', glasses: 1, topC: jac }, amb: .22 - .15 * fl, tilt: k.lerp(-.08 * wow + .1 * beat, .3, duck), gaze: [c >= 0 && t < th[c] && n > 0 ? .5 : 1, c >= 0 && t < th[c] && n > 0 ? .7 : -.35], mouth: duck > .3 ? -.6 : beat > .35 ? 'o' : boo > .5 ? -.4 : .25, brow: wow * 1.3 + beat * .4 - boo + (duck > .5 ? 1 : 0), eyes: boo > .4 || duck > .5 && t < 46 ? .08 : k.min(k.blink(t), 1) });
+      const wr = k.lerp([92, 208 + br - 12 * beat], [-104, 66], k.clamp(duck)), rot = k.lerp(-1.42 + .05 * beat, -2.3, k.clamp(duck));
+      // one arm: shoulder, elbow, wrist
+      const dk = k.clamp(duck), Lf = k.lerp(560, 236, dk), dir = [k.cos(rot), k.sin(rot)], el = [wr[0] - dir[0] * Lf, wr[1] - dir[1] * Lf], shd = [-170 + 14 * wow, 300 + br + 105 * duck], jc = k.mix(jac, k.ambC, k.amb * .8);
+      if (dk > .02) { k.tube([shd, [(shd[0] + el[0]) / 2, (shd[1] + el[1]) / 2], el], [150, 138, 124], k.dark(jc, .1)); k.circle(el[0], el[1], 63, jc); }
+      const nn = [-dir[1] * 400, dir[0] * 400]; k.clip([[el[0] + nn[0], el[1] + nn[1]], [el[0] + nn[0] + dir[0] * 900, el[1] + nn[1] + dir[1] * 900], [el[0] - nn[0] + dir[0] * 900, el[1] - nn[1] + dir[1] * 900], [el[0] - nn[0], el[1] - nn[1]]], () => k.hand(wr[0], wr[1], 235, { skin: sk, amb: .22 - .15 * fl, sleeve: jac, rot, flip: true, curl: duck > .02 ? cu.map(v => k.lerp(v, .22, k.clamp(duck * 1.5))) : cu }));
+    });
+    // the railing and the mug that hates thunder
+    const rail = X(X(deep, mid, .2), soft, fl * .15); k.range(24, i => { const x = -1180 + i * 104; k.tube([[x, 350], [x + 5, 420], [x, 470], [x, 1200]], [15, 26, 14, 14], rail); }); k.box(k.L, 440, k.W, k.B, rail); k.box(k.L, 432, k.W, 16, k.light(rail, .1), 4); k.range(16, i => k.line([[-1200 + i * 160, 450], [-1200 + i * 160, 1200]], k.a(deep, .5), 4)); k.box(k.L, 318, k.W, 40, rail, 8); k.box(k.L, 318, k.W, 7, k.a(pale, .3 + .4 * fl)); k.splash(320, 326, { n: 26, r: 14 });
+    const hop = th.reduce((a, s, i) => a + k.abs(k.settle(t, s + .05, 26 + 22 * i, 2.6, 3.4)), 0), mx = k.tall ? 330 : 420; k.shadow(mx + 6, 324, 60, 8, deep, .6); k.at(mx, 320 - hop, k.settle(t, th[2], .16, 3, 2.6) + k.settle(t, th[1], .08, 3, 3), 1, () => { k.line([[42, -72], [84, -62], [80, -28], [44, -22]], pop, 14); k.box(-48, -96, 96, 96, pop, [6, 6, 20, 20]); k.box(-48, -96, 96, 96, k.grain(k.dark(pop, .45), -10, -80, 56, 0), [6, 6, 20, 20]); k.oval(0, -95, 47, 9, 0, k.dark(pop, .3)); k.oval(0, -93, 40, 6, 0, '#4B2A1E'); if (hop > 4) k.range(3, i => k.circle(-16 + i * 17, -104 - hop * (.8 + .4 * i), 6, '#4B2A1E')); k.steam(0, -104, { h: 120, w: 18, alpha: .4 }); });
+    if (k.tall) { // what a phone sees above and below
+      for (const [x, n] of [[-250, 3], [250, 5]]) { k.box(x - 190, 640, 380, 130, k.mix('#7A4630', deep, .3), 10); k.box(x - 190, 640, 380, 130, k.grain(deep, x - 40, 660, x + 90, 790), 10); k.box(x - 204, 628, 408, 26, k.mix('#7A4630', mid, .3), 6); k.range(13, i => { const a = x - 176 + i * 29, h = 50 + 70 * k.rand(i + n * 9), s = 9 * k.wob(t, i + n, 1.1); k.tube([[a, 636], [a + s * .5, 636 - h * .6], [a + s, 636 - h]], [9, 8, 5], '#4E7A5C'); k.oval(a + s + 9, 636 - h * .55, 19, 9, -.5, '#4E7A5C'); if (i % 2) { k.circle(a + s, 634 - h, 21, i % 4 === 1 ? '#C4455A' : '#8A5A86'); k.circle(a + s, 634 - h, 7, k.a(pale, .8)); } }); k.range(6, i => { const u = k.loop(t, 1.5, i / 6 + n); k.oval(x - 150 + i * 60, 776 + 300 * u * u, 5, 11, 0, k.a(pale, .7 * (1 - u))); }); }
+    }
+    k.vignette(deep, .5);
+  },
+};

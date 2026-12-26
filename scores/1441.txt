@@ -1,0 +1,19 @@
+# idea: the storm makes three grand entrances and the sleeper answers each with the same tired third; the third time it gives up and rocks her; then a very small clock says two notes
+# plan: 0 her sarabande, F, flute low; 10 a flash; 13 thunder in D minor, in full costume; 18 she turns over: D flat, the same sigh; 26 flash; 28 F minor, everything it has; she sings into it, it has to go under; 41.7 it plays her lullaby itself, F major; 52.6 the clock; 55 she has heard it, and falls a third
+# tune: a breath, a long lean on the second beat, a tired third down; again, a step lower; then a yawn of a seventh
+key F major
+meter 3/4
+tempo 72
+start 0.5
+hit 28.0 = 12.1
+hit 41.7 = 17.1
+hit 52.6 = 21.1
+ped bar
+chords: | F | C7/E | Dm | Bbmaj7 | A7 | Dm | Bb A7 A7 | Dm | Db | Ab7/C | Gbmaj7 | Fm | Db Db C7 | C7 | Fm/C | C7 | F | C/E | Dm Bbm6 Bbm6 | F/C C7 C7 | F | F |
+f: mp | zq ( C5q. A4e | G4q ) ( Bb4q. G4e | F4q ) zq ( F4e E5e_ | E5q D5e C5e A4q | E4h ) zq | Z | Z | zq p ( A4q. F4e | F4q ) ( Ab4q. F4e | Eb4q ) ( Gb4q. Eb4e | Db4q ) zh | Z | Z | mf ( E5q Bb4q. G4e | F4q ) ( Ab4q. F4e | G4q ) zq ( G4e F5e |
+f: mp | A5q. G5e F5q | E5q. D5e C5q ) | ( D5e E5e F5q Db5q | C5h Bb4q | A4h ) ( F4e E5e_ | p E5q C5h ) |
+p: p | [F3 A3]h. | [E3 C4]h. | zq [F3 A3]h | ( D4q F4q ) ze f D6s A5s | dim F5s D5s A4s F4s p zq [C#4 G4]q | f [F4 A4 D5]q [A4 D5 F5]q.> E5e | [F4 Bb4 D5]q [G4 C#5 E5]q.> G5e | [A4 D5 F5]q' dim ze ( D5s A4s F4e D4e ) | pp zq [F3 Ab3 Db4]h | zq [Eb3 Gb3 C4]h | zq [F3 Bb3]q ze f Db6s Gb5s |
+p: ff | [Ab4 C5 F5]q [C5 F5 Ab5]q.> G5e | [Ab4 Db5 F5]q [Db5 F5 Ab5]q.> Bb5e | dim [G4 C5 E5]q' zh | pp zq ( Ab4e F4e C4q ) | zq [E4 Bb4]q ze mp C6s G5s | mf [F4 A4]e C4e [A4 C5]q. A4e | [E4 G4]e C4e [G4 Bb4]q. G4e | [D4 F4]e A3e ( F4e Bb4e Db5e G4e ) | dim [C4 F4]e A3e [E4 Bb4]q. G4e | p [A3 F4]q zh | zq [A3 C4 F4]h |
+p2: p | F2q C3h | E2q C3h | D2q A2h | Bb1q F2h | A1q E2h | f [D2 D3]e D2s A2s [D2 A2]h> | [Bb1 Bb2]q [A1 A2]h> | [D2 D3]q dim A2q D2q | pp Db2q Ab2h | C2q Ab2h | Gb1q Db2h |
+p2: ff | [F1 F2]e> F2s Ab2s C3s Ab2s F2s C2s [F1 F2]e C3e | [Db2 Db3]e> Db2s F2s Ab2s F2s Db2s Ab1s [C2 C3]q | dim C2e G2e C2h | pp ( C2e Db2e C2q' ) Ab2q | ( C2e Db2e C2q' ) G2q | mp F2e C3e A3q C3q | E2e C3e G3q C3q | D2e A2e Bb2q Db3q | C2e A2e C3q G2q | p F2q C3h | [F1 C2]h. |
+g: pp | Z2 | zh C6e' G5e' | Z5 | zh C6e' Ab5e' | Z5 | zh C6e' Ab5e' | Z5 | mp C6s' A5s' C6s' A5s' C6s' A5s' C6e' zq | Z |

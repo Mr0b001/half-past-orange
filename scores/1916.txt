@@ -1,0 +1,17 @@
+# idea: an invention in which black answers sooner and sooner: two bars late, one bar, half a bar, and then he is ahead; the third voice looked like a pawn all the time and is a cat
+# plan: 0 white (flute) opens; 6.2 black (bassoon) copies; 12 one bar apart, B flat; 20.5 half a bar apart, C minor; 26 black leads, D minor, white runs after; 37.4 the lamp: stop; the pawn moves: pizzicato, G major; 43 the cat has the tune, the players only stare; 54.8 two notes far apart
+# tune: a step, a quick tight turn, a jump of a fifth that leans on the half step below
+key G minor
+meter 4/4
+tempo 84
+start 0.5
+hit 37.4 = 14.1
+chords: | Gm | D7 | Gm | D7 | Bb | Bb | F7 | Cm | G7 | Dm | A7 | Eb | D7 | G | D7 | G | D7 | Em Cm | G/D D7 | G |
+f: mf | G4q' ( Bb4s A4s G4e ) D5q. C#5e | D5e' Bb4e' ( A4s Bb4s C5e ) A4q' zq | ( Bb4q. C5e D5q ) G5q' | ( F#5q. Eb5e C5q ) A4q' | Bb4q' ( D5s C5s Bb4e ) F5q. E5e | F5e' D5e' ( Bb4s C5s D5e ) F5q' zq | ( A5q. G5e F5q ) Eb5q' |
+f: mf | C5q' ( Eb5s D5s C5e ) G5q. F#5e | G5e' Eb5e' ( D5s Eb5s F5e ) D5q' zq | zq D5q' ( F5s E5s D5e ) A5q_ | cresc ( A5e G#5e ) A5e' F5e' ( E5s F5s G5e ) E5q' | zq ( G4e Bb4e Eb5q. G5e ) | f ( F#5q. Eb5e C5e A4e ) F#5q' |
+f: p | G5q'> zh. | Z | mp zh ( B4q D5q | F#5h. ) zq | ( G5q. F#5e Eb5q C5q ) | ( B4e D5e G5q. ) ze F#5q' | G5h> zh |
+r: mf | Z2 | G2q' ( Bb2s A2s G2e ) D3q. C#3e | D3e' Bb2e' ( A2s Bb2s C3e ) A2q' zq | Z | Bb2q' ( D3s C3s Bb2e ) F3q. E3e | F3e' D3e' ( C3s D3s Eb3e ) C3q' zq |
+r: mf | zh C3q' ( Eb3s D3s C3e ) | G3q. F#3e G3e' Eb3e' ( D3s Eb3s F3e ) | f D3q' ( F3s E3s D3e ) A3q. G#3e | A3e' F3e' ( E3s F3s G3e ) E3q' C#3q' | Eb3q' ( G3s F3s Eb3e ) Bb3q. A3e | ( D4q. C4e ) ( A3s Bb3s C4e ) F#3q' |
+r: p | G2q'> zh. | Z | mp ( G3h. F#3e E3e | D3h A2h ) | ( E3q B2q ) ( C3q Eb3q ) | ( D3q. B2e ) A2q' D3q' | G2h> zh |
+v: p | zh zq D4q' | zh zq Eb4e' D4e' | Z | zh zq Eb4e' D4e' | zh zq. A4e' | Z | zh zq B4e' C5e' | Z | zh zq F4e' G4e' | Z | zh zq. Bb4e' | Z | zh zq Eb5e' D5e' |
+v: mf | zq D5e' Eb5e' D5e' F#5q' ze | zq D5e' Eb5e' D5e' A5e' F#5q' | G4q' ( B4s A4s G4e ) D5q. C#5e | D5e' B4e' ( A4s B4s C5e ) A4q' zq | G4q' ( B4s A4s G4e ) Eb5q. D5e | D5e' B4e' ( A4s B4s C5e ) F#4q' zq | Z |

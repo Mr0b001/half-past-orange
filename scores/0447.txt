@@ -1,0 +1,26 @@
+# idea: two people snore in two different metres; a tired woman hums one song that fits both, and when she has put out the lamp they breathe together for the first time
+# plan: 0 bassoon breathes in, pizzicato puffs out, never at the same place; 11.7 his head sinks by half steps, 15 a snort; 15.4 Nina, cello, C major: falling thirds, and the breathing becomes her accompaniment; 30.5 a minor chord for the blanket; 34.4 lamp out: two beats of the monitor, then A flat, the piano has her song, she is already leaving; 45.5 two sleepers in step; 49 the heads sink again, 54 both jerk up
+# tune: long, short, a hole: a falling third; the same one step lower; then one wide stretch and a yawn down
+key C major
+transpose -1
+meter 12/8
+tempo 96
+start 0.5
+ped half
+hit 15.4 = 5.1
+hit 34.4 = 10.1
+chords: | C | C | Dm7/C | N | C Dm7/C | Am G/B | F C/E | Dm7 G7 | C6 Fm6 | N Ab | Ab Eb7/G | Fm7 Dm7b5 | C | N | C |
+r: mp | ( G2q C3e E3q. ) zh. | ( G2q C3e E3q. ) zh. | ( A2q D3e F3q. ) zh. | ( F3q. E3q. Eb3q. ) D3s' F3s' B3e'> ze |
+r: p | ( G2q C3e E3q. ) ( A2q D3e F3q. ) | ( C3q. E3q. ) ( D3q G3e B3q. ) | ( A2q C3e F3q. ) ( G2q C3e E3q. ) | ( F3q. A3q. ) ( G3q. F3q. ) | ( E3q G3e A3q. ) ( Ab3q. D3q. ) |
+r: pp | zh. ( Eb3q Ab3e C4q. ) | zh. ( Eb3q G3e Bb3q. ) | zh. ( D3q F3e Ab3q. ) | mp ( G2q C3e E3q. ) zh. | ( G3q. F#3q. F3q. E3q. ) | ( Eb3q. ) D3s' F3s' B3e'> ze ( G2q C3e E3q. ) |
+v: p | zh. zq. ze G4e' E4e' | zh. ze G4e' E4e' zq. | ze A4e' F4e' zq. zh. | zh. zh. |
+v: p | zq. zq G4e' zq. zq A4e' | Z | zq. zq C5e' zq. zq G4e' | Z | zh. zq. ze F4e' D4e' |
+v: pp | Z | Z | Z | p zq. zq. ze G4e' E4e' zq. | zh. zh. | zh. mp ze G4e' E4e' C4q' ze |
+s: mf | Z4 | mp ( G4h E4e ) ze ( F4h D4e ) ze | mf ( E4q G4e C5q. ) ( B4q A4e G4q. ) | mp ( A4h F4e ) ze ( G4h E4e ) ze | ( D4q F4e A4q. ) dim ( G4q. B3q. ) | mp ( E4q G4e C5q. ) ( Ab4q G4e D4q. ) |
+s: pp | Z | Z | zh. ( D4h B3e ) ze | zh. ( G3h E3e ) ze | Z | Z |
+p: pp | zq. zq [E4 G4]e' zq. zq. | zq. zq [E4 G4]e' ( G5q E5e ) zq. | zh. ( F5q D5e ) zq. | zh. zh. |
+p: p | ~[C4 E4]q. ( G4q C5e ) ~[C4 F4]q. ( A4q D5e ) | ze ( A4e C5e E5q. ) ze ( G4e B4e D5q. ) | ze ( A4e C5e F5q. ) ze ( G4e C5e E5q. ) | ze ( F4e A4e D5q. ) ze ( F4e B4e D5q. ) | ~[E4 A4]q. zq. ~[F4 Ab4 D5]q. zq. |
+p: pp | E5e' zq zq E5e' zh. | mp ( C5h Ab4e ) ze ( Bb4h G4e ) ze | ( Ab4q C5e F5q. ) ( D5q C5e Ab4q. ) | p ( G4h. ) zh. | zh. zh. | zh. pp zq. [E4 G4 C5]q. |
+p2: pp | C2e' C2q zq. C2e' C2q zq. | C2e' C2q zq. C2e' C2q zq. | C2e' C2q zq. C2e' C2q zq. | C2e' C2q zq. zh. |
+p2: p | C2q G2e E3q. C2q A2e F3q. | A1q E2e C3q. B1q G2e D3q. | F2q C3e A3q. E2q C3e G3q. | D2q A2e F3q. G1q D2e B2q. | A1q. E2q. F1q C2e Ab2q. |
+p2: pp | C2e' C2q zq. Ab1q Eb2e C3q. | Ab1q Eb2e C3q. G1q Eb2e Db3q. | F1q C2e Ab2q. D2q Ab2e F3q. | C2e' C2q zq. C2e' C2q zq. | C2e' C2q zq. C2e' C2q zq. | zh. C2e' C2q C2q. |

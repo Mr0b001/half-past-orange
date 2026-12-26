@@ -1,0 +1,16 @@
+# idea: the cards fall on the table in a rhythm of their own, and only by candlelight does somebody find the tune that belongs to it; in the dark the rhythm goes on, because hands know it
+# plan: 0 dealing, one chord, no tune; 5 gavotte, piano, a foreign half step; 24.5 tricks: the cellos and the piano take the tune from each other, the bass climbs; 40 E7; 44.1 the candle is out: only the dealing, deep down; 48.9 light, the tune in B flat by mistake, then home; 54.5 three short notes
+# tune: two dry steps before the bar, a dotted lean, a half step from another key, and it lands on the fifth
+key A minor
+meter 4/4
+tempo 101
+start 0.5
+hit 44.1 = 19.1
+chords: | Am | Am | Am | Am | Dm | E7 | Am | F Dm | Bb/D E7 | Am | C | F | G7/B | C | A7/C# | Dm | D#dim7 | E7 | N | N | Bb Bb/D | E7 | Am |
+p: p | [A3 C4 E4]q' [A3 C4 E4]e' [A3 C4 E4]e' zq [A3 C4 E4]q' | zq [A3 C4 E4]e' [A3 C4 E4]e' mf E4q' A4q' | ( C5q. B4e ) C5q' D#5q' | ( E5h A4q' ) A4q' | ( F5q. E5e ) F5q' D5q' | ( B4h E4q' ) E4q' | ( C5q. B4e ) C5q' E5q' | ( A5h F5q' ) D5q' |
+p: mf | ( D5q. Bb4e ) F4q' G#4q' | A4q' zq zh | p zq [E4 G4]e' [E4 G4]e' zq [E4 G4]q' | zh mf C5q' F5q' | ( Ab5q. G5e ) F5q' D5q' | E5q' zq zh | p zq [E4 G4]e' [E4 G4]e' zq [E4 G4]q' | zh mf D5q' F5q' | ( A5q. G#5e ) A5q' F#5q' | ( G#5h E5q' ) zq |
+p: pp | Z | zh mf F4q' Bb4q' | ( D5q. C5e ) D5q' F5q' | ( E5q. D#5e ) E5q' G#4q' | A4q' zq E5e' D#5e' E5q' |
+p2: p | A2q' zq E2q' zq | A2q' zq zh | A2q' [E3 A3]q' E2q' [E3 A3]q' | A2q' [E3 A3]q' C3q' zq | D3q' [A3 D4]q' A2q' [F3 D4]q' | E2q' [E3 G#3]q' G#2q' zq | A2q' [E3 A3]q' G2q' [E3 A3]q' | F2q' [F3 A3]q' D3q' [F3 A3]q' | D3q' [F3 Bb3]q' E3q' [E3 D4]q' | A2q' [A2 E3 C4]e' [A2 E3 C4]e' zq [A2 E3]q' |
+p2: p | C3q' zq G2q' zq | F2q' zq A2q' zq | B2q' zq G2q' zq | C3q' zq G2q' zq | C#3q' zq A2q' zq | D3q' zq A2q' zq | D#3q' zq F#2q' zq | E3h E2q' zq |
+p2: p | [A1 E2]q' [A1 E2]e' [A1 E2]e' zq [A1 E2]q' | zq [A1 E2]e' [A1 E2]e' zh | Bb2q' [F3 Bb3]q' D3q' [F3 Bb3]q' | E2q' [E3 G#3]q' E3q' [D3 G#3]q' | A2q' zq A1q' zq |
+s: mf | Z9 | zh G3q' C4q' | ( E4q. D4e ) C4q' G3q' | ( A3h F3q' ) zq | zh. G3q' | zq p ( G3e A3e ) mf A3q' C#4q' | ( E4q. D4e ) C#4q' A3q' | ( F4h D4q' ) zq | p ( C4h. A3q | B3h D4q' ) zq | Z4 | zh. A2q' |

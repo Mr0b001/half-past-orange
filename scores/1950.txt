@@ -1,0 +1,30 @@
+# idea: the soup has a plain, round tune, and salt is a blue note: he puts in one, she two, grandma three; every pinch is delicious, the sum is not
+# plan: 0 the water simmers, swing, E flat; 2.8 he, bassoon, stirs the tune and puts in one blue note at 13; 19 she, flute, the same tune in C minor, two pinches, the bassoon mutters; 33.8 grandma, accordion, G flat, broad, asks nobody, three quick pinches; 45 all three stir together; 51 the ladle: one sour chord, silence; 53.3 the tune once more with a dry mouth
+# tune: once round the pot, then two taps on the rim
+key Eb major
+meter 4/4
+tempo 104
+swing .6
+start 0.5
+ped half
+hit 19.0 = 9.1
+hit 33.8 = 15.1
+hit 51.0 = 23.1
+chords: | Eb | Eb | Eb6 | Fm7 | Bb7 | Eb | Fm7 Bb7 | Eb | Cm | Ab7 | Fm7 | G7b5 | Cm | Db7 | Gb | Gb | B | Db7 | Ebm | Fm7 Bb7 | Eb | Fm7 Bb7 | N | Eb | Eb |
+r: mf | Z | ( G3e F3e G3e Ab3e ) Bb3q' Eb3q' | ( C4e Bb3e C4e D4e ) Eb4q' Bb3q' | ( Ab3e G3e Ab3e Bb3e ) C4q' F3q' | ( D3q. F3e Ab3q' ) zq | ( G3e F3e G3e Ab3e ) Bb3q' Gb3q'>* | ( F3e Ab3e C4e Bb3e ) Ab3q' D3q' | Eb3q' zq ze Bb2e' Eb3q' |
+r: p | Z | zh. Gb3q'* | Z | zh zq ( G3e F3e | Eb3q' ) zq zh | zh ( Ab3e G3e Ab3q' ) | Z | zh zq Bb2q' | Z | zh zq F3e' Db3e' | Eb3q' zq zh |
+r: mf | ( F3e E3e F3e G3e ) Ab3q' D3q' | ( G3e F3e G3e Ab3e ) Bb3q' E3q'>* | cresc ( Ab3e G3e Ab3e Bb3e ) C4q' D4q' | f E3q'>* zq zh | Z | p Eb3q' zq zh |
+f: mf | Z7 | zh zq ( C5e D5e ) | ( Eb5e D5e Eb5e F5e ) G5q' C5q' | ( Ab5e G5e Ab5e Bb5e ) C6q' Gb5q'> | ( F5e Eb5e F5e G5e ) Ab5q' D5q' | ( B4q. D5e F5q' ) Db5q'> | ( C5e B4e C5e D5e ) Eb5q' G5q' | ( Ab5q. F5e Db5q' ) zq |
+f: p | Z | zh zq ( Gb5e F5e | Eb5q' ) zq zh | Z | zh ( Bb5e A5e Bb5q' ) |
+f: mf | ( Ab5e G5e Ab5e Bb5e ) C6q' F5q' | ( Bb5e A5e Bb5e C6e ) Eb6q' Gb5q'>* | cresc ( F5e E5e F5e Ab5e ) C6q' D6q' | f F#5q'>* zq zh | Z | zq p G5q' zh |
+a: mp | Z3 | zh zq [Ab4 C5]q' | Z3 | zh zq [G4 Bb4]q' | Z5 | zh zq mf ( Ab4e Bb4e |
+a: mf | Bb4q. Ab4e Bb4q Cb5q | Db5q. ) ze Gb4q' zq | ( Eb5q. Db5e Eb5q F5q | Gb5q' ) E5e3' E5e3' E5e3'> zh | ( Gb5q. F5e Eb5q' ) A4q'>* | zq [Ab4 C5]q' zq [Ab4 D5]q' | Z | zq [Ab4 C5]q' zq [Ab4 D5]q' | f [A4 Bb4]q'>* zq zh | p ( G4e Gb4e G4e Ab4e ) Bb4q' Gb4q'* | Z |
+p: p | zq [Bb3 Eb4]e' ze ze [Bb3 Eb4]e' zq | zq [Bb3 Eb4]q' zh | zq [C4 G4]e' ze ze [C4 G4]e' zq | zq [C4 Eb4]q' zh | zq [Ab3 D4]e' ze ze ( D5e F5e Ab5e | G5q' ) [Bb3 Eb4]e' ze zq [Bb3 Eb4]e' ze | zq [C4 Eb4]q' zq [Ab3 D4]q' | [G3 Eb4]q' zq [Bb3 G4]q' zq |
+p: p | zq [Eb4 G4]e' ze ze [Eb4 G4]e' zq | zq [Eb4 Gb4]q' zh | zq [Eb4 Ab4]e' ze ze [C4 Ab4]e' zq | zq [F4 B4]q' zh | zq [Eb4 G4]e' ze ze [Eb4 G4]e' zq | zq [F4 Ab4]e' ze [F4 Cb5]q' zq |
+p: p | zq [Bb3 Gb4]q' zq [Bb3 Gb4]e' ze | zq [Bb3 Db4]q' zh | zq [B3 Gb4]q' zq [B3 Gb4]e' ze | zq zq [Cb4 F4]e' [Cb4 F4]e' zq | zq [Bb3 Gb4]q' zq [Bb3 Gb4]q' |
+p: mp | zq ze [C4 Eb4]e' zq ze [Ab3 D4]e' | zq ze [Bb3 Eb4]e' zq ze [Bb3 Eb4]e' | cresc zq [C4 Eb4]q' zq [Ab3 D4]q' | f [G3 Db4]q'>* zq zh | Z | p [G3 Bb3 Eb4]q' zq zh |
+p2: p | Eb2q' zq Bb2q' zq | Eb2q' zq Bb2q' G2q' | C3q' zq G2q' zq | F2q' zq C3q' Ab2q' | Bb2q' zq F2q' D2q' | Eb2q' zq G2q' Bb2q' | F2q' zq Bb1q' zq | Eb2q' Bb1q' Eb2q' zq |
+p2: p | C2q' zq G2q' zq | Ab2q' zq Eb2q' C2q' | F2q' zq C3q' zq | G2q' zq Db3q' B2q' | C3q' zq G2q' Eb2q' | Db2q' zq Ab2q' zq |
+p2: p | [Gb2 Db3]h zq Bb2q' | [Gb2 Db3]h zq zq | [B1 Gb2]h zq Eb2q' | Db2q' Ab2q' zq Db2q' | Eb2h Bb2q' Gb2q' |
+p2: mp | F2q' C3q' Bb2q' F2q' | Eb2q' Bb2q' G2q' Eb2q' | F2q' Ab2q' Bb2q' Bb1q' | f [Eb2 A2]q'>* zq zh | Z | p [Eb1 Bb1]q' zq zh |
+# heard: three cooks stir the same tune, each adds a pinch, then somebody tastes it

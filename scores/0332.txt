@@ -1,0 +1,24 @@
+# idea: a canon that shrinks: the dog is one bar behind the hare, then half a bar, then a beat, then an eighth; at the very note where they are together he wakes up, and is a beat late again
+# plan: 0 asleep: question and slow echo; 9.4 the hunt, bassoon a bar behind over a sinking bass; 25 half a bar, C major; 35 one beat, B flat; 41 an eighth, together at 45; 46 nothing: it is only the rug; 48 question and echo as yesterday
+# tune: three steps of a broken chord, a stop, a shake of the ears; the hare turns where nobody expects it
+key A minor
+transpose -1
+meter 4/4
+tempo 126
+start 0.5
+hit 9.4 = 6.1
+hit 46.0 = 25.1
+ped beat
+chords: | N | N | N | N | Am | Am | Am/G# | Am7/G | F#m7b5 | F | Dm | Bm7b5 | E7 | C | F | Dm | G | C | Am | Bb | E | Am | F | E7 | N | N | N | Dm6 E7 | Am |
+f: p | ( A4q. C5e E5h_ | E5q ) zh. | ( E5q. G5e A5h_ | A5q ) zh. | Z |
+f: mf | A4e' C5e' E5q'> ( F5e E5e ) C5q' | zq A5e' E5e' C5e' D5e' E5q' | zq ( G5q. E5e ) D5e' C5e' | A4e' C5e' D5e' E5e' A4q' zq | ( F5q. A5e ) zq C5q' | D5e' F5e' A5e' B5e' D6q'> zq | ( B5q. A5e ) F5e' D5e' zq | G#5e' E5e' zq B4e' D5e' zq |
+f: mf | E5e' G5e' C6q'> zh | ( A5q. F5e ) zh | D5e' F5e' A5q'> zh | ( B5q. G5e ) zh | E5e' G5e' C6e' B5e' A5q' G5q' | A5q' zq E5e' C5e' zq | D5e' F5e' zq Bb5q' zq | G#5e' B5e' zq E5q' zq |
+f: f | A4e' C5e' E5q'> A5q'> zq | C6e' A5e' F5e' C5e' zq A5q' | G#5e' B5e' D6e' B5e' E6q'> zq | Z | p ( A4q. C5e E5h_ | E5q ) zh. | zq ( F5e D5e B4q G#4q ) | A4q' zh. |
+r: p | Z | ( A3q. C4e E4h_ | E4q ) zh. | ( E3q. G3e A3h_ | A3q ) zh. | Z |
+r: mf | A3e' C4e' E4q'> ( F4e E4e ) C4q' | zq A3e' E3e' C3e' D3e' E3q' | zq ( G3q. E3e ) D3e' C3e' | A3e' C4e' D4e' E4e' A3q' zq | ( F3q. A3e ) zq C4q' | D3e' F3e' A3e' B3e' D4q'> zq | ( B3q. A3e ) F3e' D3e' zq |
+r: mf | zh E3e' G3e' C4q'> | zh ( A3q. F3e ) | zh D3e' F3e' A3q'> | zh ( B3q. G3e ) | zh E3e' G3e' C4e' B3e' | A3q' G3q' zq E4e' C4e' | zq D4e' F4e' zq Bb3q' | zq G#3e' B3e' zq E3q' |
+r: f | ze A3e' C4e' E4e' ze A3e' zq | ze C4e' A3e' F3e' C4e' zq A3e' | G#3e' B3e' D4e' B3e' E4q'> zq | Z | Z | p ( A3q. C4e E4h ) | Z | zq A3q' zh |
+p: p | Z4 | zh zq [C4 E4]e' [C4 E4]e' | ze [C4 E4]e' ze [C4 E4]e' zq [C4 E4]q' | ze [B3 E4]e' ze [B3 E4]e' zh | ze [C4 E4]e' zq ze [C4 E4]e' ze [C4 E4]e' | ze [C4 E4]e' zq [C4 E4]q' zq | ze [A3 C4]e' ze [A3 C4]e' zq [C4 F4]q' | ze [A3 D4]e' ze [A3 D4]e' zh | ze [A3 D4]e' zq ze [A3 D4]e' ze [A3 D4]e' | ze [G#3 D4]e' ze [G#3 D4]e' zh |
+p: p | [E4 G4]q' zq zq [E4 G4]e' ze | zq [F4 A4]q' zq [C4 F4]q' | [D4 F4]q' zq zq [D4 F4]e' ze | zq [D4 G4]q' zq [B3 G4]q' | [C4 E4]q' zq [C4 E4]q' zq | zq [C4 E4]e' ze zq [C4 E4]e' ze | zq zq [D4 F4]q' zq | zq zq [D4 G#4]q' zq | mp [C4 E4]q' zq [C4 E4]q' zq | [C4 F4]q' zq [C4 F4]q' zq | [D4 G#4]q' [D4 G#4]q' [D4 G#4]q'> zq | Z3 | pp [A3 D4 F4]h [G#3 D4]h | [A3 C4]q' zh. |
+p2: p | Z2 | zh A2e' A2e' zq | zq A2e' zq A2e' zq | A2q' zq A2e' A2e' A2q' | A2q' E3q' A2q' E3q' | G#2q' E3q' G#2q' E3q' | G2q' E3q' G2q' E3q' | F#2q' C3q' F#2q' G2q' | F2q' C3q' F2q' C3q' | D3q' A2q' D3q' C3q' | B2q' F2q' B2q' F2q' | E2q' B2q' E3q' zq |
+p2: mp | C3q' zq G2q' zq | F2q' zq C3q' zq | D3q' zq A2q' zq | G2q' zq D3q' zq | C3q' B2q' A2q' G2q' | A2q' zq C3q' zq | Bb2q' zq D3q' zq | G#2q' zq E2q' zq | A2q' zq E2q' zq | F2q' zq C3q' zq | E2q' E2q' E2q'> zq | Z3 | pp D2h E2h | A2q' zh. |

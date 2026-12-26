@@ -1,0 +1,25 @@
+# idea: the mower counts to four, the daisy counts to three, and all the while she has been singing under his motor; one has to switch it off to hear it
+# plan: 0 rows in C, stride: the tune goes up the lawn and comes back backwards; 17 through the noise a flute in three; 21 the polite bulge: A flat, three whole bars counted her way; 27 rows again, she stays on top, the harmony darkens; 43.8 motor off in the middle of the row, and her note goes on; he lies down in her waltz; 56 his own three notes, very small
+# tune: long, short, two even steps, a fall; then the same row walked back from the last note to the first
+key C major
+meter 4/4
+tempo 116.5
+start 0.4
+ped half
+hit 21.0 = 11.1
+hit 43.8 = 22.1
+chords: | C | Am C/G | C/E | Am7 D7 | Dm7 | G7 | Dm7/A G7 | G7 C | F | D7/F# | Ab | Eb7 Ab | Ab Eb7 Eb7 Eb7 | G7 | C | Am C/G | F/A | Fm6/Ab | C/G | A7 | Dm7 G7 | C | G7/B Am | Am Em Em Em | F F F C/G | C/G C/G G7 G7 | G7 C C C | C |
+p: mf | C5q.> E5e D5q' C5q' | ( A4q. C5e G4q' ) zq | G4q' zq ( C5e A4q. ) | C5q' D5q' ( E5e C5q.> ) | D5q.> F5e E5q' D5q' | ( B4q. D5e A4q' ) zq | A4q' zq ( D5e B4q. ) | D5q' E5q' ( F5e E5q.> ) |
+p: mp | A4q.> C5e B4q' A4q' | ( F#4q. A4e D4q' ) zq | p zq [C4 Eb4]q' [C4 Eb4]q' zq | [Bb3 Db4]q' [Bb3 Db4]q' zq [C4 Eb4]q' | [C4 Eb4]q' zq [Db4 G4]q' [Db4 G4]q' | mp zh ( B4e D5e F5e D5e ) |
+p: mf | C5q.> E5e D5q' C5q' | ( A4q. C5e G4q' ) zq | A4q' zq ( C5e A4q. ) | Ab4q' Bb4q' ( C5e Ab4q.> ) | cresc C5q.> E5e D5q' C5q' | ( C#5q. E5e A4q' ) G4q' | f F4q' A4q' ( B4e D5e ) G5q'> |
+p: pp | Z | zh zq [C4 E4]q' | [C4 E4]q' zq [B3 G4]q' [B3 G4]q' | zq [C4 F4]q' [C4 F4]q' zq | [C4 E4]q' [C4 E4]q' zq [B3 F4]q' | [B3 F4]q' zq ( E4e D4e C4q' ) | Z |
+p2: p | zq [E3 G3]q' zq [E3 G3]q' | zq [E3 C4]q' zq [E3 C4]q' | zq [G3 C4]q' zq [G3 C4]q' | zq [G3 C4]q' zq [F#3 C4]q' | zq [F3 C4]q' zq [F3 C4]q' | zq [F3 B3]q' zq [F3 B3]q' | zq [F3 C4]q' zq [F3 B3]q' | zq [F3 B3]q' zq [E3 G3]q' |
+p2: p | zq [F3 A3]q' zq [F3 A3]q' | zq [D3 C4]q' zh | Z | Z | Z | zq [F3 B3]q' zh |
+p2: p | zq [E3 G3]q' zq [E3 G3]q' | zq [E3 C4]q' zq [E3 G3]q' | zq [F3 C4]q' zq [F3 C4]q' | zq [F3 D4]q' zq [F3 D4]q' | cresc zq [E3 G3]q' zq [E3 G3]q' | zq [G3 C#4]q' zq [G3 C#4]q' | mf zq [F3 A3]q' zq [F3 B3]q' |
+p2: pp | Z | B2q zq A2q zq | zq E3q zh | F2q zh G2q | zh G2q zq | zq C3q zh | [C3 G3]w |
+b: mf | C2q' zq G2q' zq | A2q' zq G2q' F2q' | E2q' zq C2q' zq | A1q' zq D2q' zq | D2q' zq A2q' zq | G2q' zq D2q' B1q' | A1q' zq G1q' zq | G1q' B1q' C2q' zq |
+b: mp | F2q' zq C2q' zq | F#2q' zq zh | p Ab1h. Eb2q_ | Eb2h Ab1h_ | Ab1q Eb2h. | G1q' zq G2q' zq |
+b: mf | C2q' zq G2q' zq | A2q' zq G2q' zq | A2q' zq F2q' zq | Ab2q' zq F2q' zq | G2q' zq C2q' zq | A1q' zq E2q' C#2q' | D2q' zq G2q' G1q' |
+b: mp | C2q'> zh. | Z | Z | Z | Z | Z | p C2q' zh. |
+f: p | Z4 | Z4 | ( G5h E5q ) ( F5q_ | F5q D5q ) ( Eb5h_ | mf Eb5h C5q ) ( Db5q_ | Db5q Bb4q ) ( C5q. Eb5e | Ab5q ) ( G5h Eb5q | D5h. ) zq |
+f: p | Z | zq ( G5h E5q | F5h. A5q_ | Ab5h. ) F5q | mp ( E5h. G5q_ | G5h A5q E5q | F5h. G5q_ | p G5h E5q ) ( F5q_ | F5q D5q ) ( E5q. G5e | C6q ) ( B5h G5q ) | ( A5q. F5e C5q ) ( E5q_ | E5q D5q ) ( G4q. A4e | B4q C5h._ | C5h ) zh |

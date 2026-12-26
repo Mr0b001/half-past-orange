@@ -1,0 +1,24 @@
+# idea: seven times eight is a children's song in seven; the grown man is the only one in the class who counts to eight, so he is always one late, until the goose eats his sums note by note and there is nothing left to be late with
+# plan: 0 the class (kalimba), D major, seven quavers; 8.8 he (bassoon) copies it, one quaver late, and lands on the wrong note; 17 again, further; 25.5 he looks for help, B flat, long notes, the goose waddles in the bass; 37 she reads; 40.5 she eats: the song with bites out of it, 1, 2, 4; 48.8 a blank sheet; 52 school is out; the last note is his, and it is right
+# tune: two dry taps on one note and three that curl; two taps a step lower and a long one
+key D major
+transpose -1
+meter 7/8
+tempo 126
+start 0.5
+hit 40.5 = 25.1
+hit 52.0 = 32.1
+ped half
+chords: | D | D | Em7 | D/F# | A7 | D | D | Em | G | F#7 | Bm | Bm | E7 | A7 | Dm/F | Bb | F/A | Gm7 | F | Eb | Gm/D | C#dim7 | A7 | A7 | D | Em7 | D/F# | A7 | N | N | A7 | D | Em7 A7 | D |
+k: mf | Z | A4q' A4q' ( B4e A4e F#4e ) | G4q' G4q' E4q.> | F#4q' F#4q' ( G4e F#4e D4e ) | E4q' C#4q' A3q.> | D4q' zq zq. | Z | Z | p zq G4q' zq. | Z | mf B4q' B4q' ( C#5e B4e F#4e ) | D4q' F#4q' B3q.> | E4q' E4q' ( F#4e E4e D4e ) | C#4q' E4q' A4q.> |
+k: p | Z | Z | zh ( D4e F4e A4e ) | Z | zh ( C4e F4e A4e | G4q ) zq zq. | Z | Z | zq A4q' zq. | Z | Z4 | Z | Z | zh ( E4e F#4e G4e ) |
+k: mf | A4q' A4q' ( B4e A4e F#4e ) | G4q' E4q' C#4q. | Z |
+r: mp | Z4 | Z2 | ze A3e' ze A3e' ( B3e A3e F#3e ) | ze G3e' ze G3e' G3q. | ze F#3e' ze G3e' ( A3e G3e E3e ) | A#2h_ A#2q. | Z | Z | Z | ze G3e' G3e' ze zq. |
+r: mp | ( F3h A3q. | D4h C4q. | C4q A3q F3q. ) | ( Bb3h D4q. | C4q A3q F3q. ) | ( G3h Bb3q. | Bb3q A3q G3q. ) | ( E3h Bb2q. | C#3h ) zq. | Z |
+r: mf | A3q' A3q' ( B3e A3e F#3e ) | G3q' zq E3q.> | F#3q' zq zq D3e' | zq C#3q' zq. | Z | p ze D3e' zq zq. | Z | Z | mp zh ( E3e C#3e A2e ) | p D3q' ( D2h ) ze |
+p: p | zq [F#3 A3]e' ze [F#3 A3]e' zq | zq [F#3 A3]e' ze [F#3 A3]e' zq | zq [G3 B3]e' ze [G3 B3]e' zq | zq [A3 D4]e' ze [A3 D4]e' zq | zq [G3 C#4]e' ze [G3 C#4]e' zq | zq [F#3 A3]e' ze [F#3 D4]e' zq | [D4 F#4]e' zq. zq. | [B3 E4]e' zq. zq. | [B3 D4]e' zq. zq. | zh mp [E4 A#4]e' [E4 A#4]e' ze |
+p: p | zq [D4 F#4]e' ze [D4 F#4]e' zq | zq [B3 D4]e' ze [D4 F#4]e' zq | zq [G#3 D4]e' ze [B3 D4]e' zq | zq [G3 C#4]e' ze [C#4 G4]e' zq | [A3 D4]q zq zq. | pp zq [D4 F4]q [D4 F4]q. | zq [C4 F4]q [C4 F4]q. | zq [D4 F4]q [Bb3 D4]q. | zq [C4 F4]q zq. | zq [Bb3 Eb4]q [Bb3 G4]q. | zq [D4 G4]q zq. | zq [Bb3 E4]q [G3 E4]q. | mp E5e' ze C#5e' ze ( Bb4e G4e E4e ) | p [G3 C#4]e' zh. |
+p: p | zq [F#4 A4]e' ze [F#4 A4]e' zq | mf zq [Bb4 C5 G5]e'> ze zq. | zq [G#4 A4 D5]e'> [F#4 A4]e'> zq. | [F4 G4 C5]e'> zq [F#4 G4 Bb4]e'> [F4 G4 C5]e'> [F#4 G4 Bb4]e'> ze | pp Z | Z | p zq [G3 C#4]e' ze [G3 C#4]e' zq | zq [F#3 D4]e' ze [F#3 D4]e' zq | zq [G3 B3]e' ze [G3 C#4]e' zq | pp [F#3 A3]e' zq ~[A3 D4 F#4]h |
+p2: p | D2q' zq A2q.' | D2q' zq A2q.' | E2q' zq B2q.' | F#2q' zq A2q.' | A1q' zq E2q.' | D2q' zq A2q.' | D2q' zq zq. | E2q' zq zq. | G2q' zq zq. | F#2q' zq C#2q.' | B1q' zq F#2q.' | B1q' zq D2q.' | E2q' zq B2q.' | A1q' zq E2q.' |
+p2: p | ( F2h E2q. ) | Bb1e' F2e' zq D2e' Bb1e' ze | A1e' F2e' zq C2e' A1e' ze | G1e' D2e' zq Bb1e' G1e' ze | F1e' C2e' zq A1e' F1e' ze | Eb2e' Bb2e' zq G2e' Eb2e' ze | D2e' Bb2e' zq G2e' D2e' ze | C#2e' G2e' zq E2e' C#2e' ze | mp A1q' zq zq. | Z |
+p2: p | D2q' zq A2q.' | E2q' zq B2q.' | F#2q' zq zq. | A1q' zq zq. | zq p ( A1e G#1e A1e' ) zq | Z | A1q' zq E2q.' | D2q' zq A2q.' | E2q' zq A1q.' | pp D2q' zq [D1 D2]q. |

@@ -1,0 +1,39 @@
+export default {
+  uk: 'Сусіди плещуть, коли він нарешті закінчує',
+  en: 'The neighbours clap when he finally stops',
+  draw(g, t, k) {
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P; k.bg(k.mix(bg, mid, .2), bg, bg2); if (k.tall) k.range(5, i => { const x = -330 + (i * 233 % 700) + t * (1.5 + i % 3), y = -960 + i * 115, w = 150 + 40 * (i % 3); k.tube([[x - w, y + 8], [x - w * .2, y - 8], [x + w * .5, y - 3], [x + w * 1.1, y + 9]], [3, 30, 22, 3], k.a(k.mix(pop, k.P.bg, .7), .5)); });
+    const press = i => .5 + .5 * k.clamp(3 * k.sin(t * 5.6 + i * 2.1 + 1.5 * k.sin(t * .9)), -1, 1), blow = t < 44 ? k.clamp(.5 + .9 * k.sin(t * 1.25 - 1)) * (1 - k.pulse(t, 19, 24, .5)) : 0, high = k.pulse(t, 33, 44, .6), B = k.max(k.min(1, blow) * (1 - high), high), quiet = k.seg(t, 45.5, 46.5), clapT = k.pulse(t, 47, 61, .8);
+    // house across the yard
+    k.box(60, -430, 1200, 1600, k.mix(mid, bg, .3)); k.box(60, -430, 1200, 1600, k.grain(k.a(deep, .5), 200, 100, 700, 700)); k.box(40, -450, 1240, 34, k.mix(mid, deep, .3));
+    const W = [[120, -370], [300, -370], [480, -370], [660, -370], [120, -60], [480, 240], [660, -60], [300, 240], [660, 240]];
+    W.forEach(([x, y], i) => { const shut = k.seg(t, 5 + i * 3.1, 5.5 + i * 3.1, 'in2') * (1 - k.seg(t, 45.8 + k.rand(i) * 1.6, 46.8 + k.rand(i) * 1.6, 'back')); k.box(x - 8, y - 8, 136, 206, k.mix(deep, mid, .4), 5); k.box(x, y, 120, 190, glow, 3); k.clip([[x, y], [x + 120, y], [x + 120, y + 190], [x, y + 190]], () => { const c = clapT * (.05 + .05 * k.abs(k.sin(t * 11 + i))); k.person(x + 60, y + 300, 270, { view: 'front', look: { skin: ['#E8B790', '#8A5A3E', '#D9A27C'][i % 3], hair: ['#2A1D1A', '#EDE7DC', '#B5482A', '#17121A'][i % 4], style: ['bun', 'short', 'curly', 'ring', 'bob', 'mop', 'long', 'afro', 'pony'][i], topC: [pop, '#5C7F5A', pale, '#D9A227', mid][i % 5] }, open: [clapT, clapT], hands: [1, -1].map(s => k.lerp(t < 45 ? [s * .085, -.9] : [s * .13, -.5], [s * (.02 + c * .9), -.74], t < 45 ? 0 : clapT)), mouth: clapT > .3 ? 'open' : -.8, brow: clapT > .3 ? .5 : -.8, eyes: clapT > .3 ? 1 : .2, amb: .12 }); }); for (const s of [0, 1]) { const w = 60 * k.lerp(.16, 1, shut), xx = s ? x + 120 - w + (1 - shut) * 14 : x - (1 - shut) * 14; k.box(xx, y, w, 190, k.mix('#7FB7A6', mid, .3), 3); k.range(7, j => k.line([[xx + 5, y + 18 + j * 26], [xx + w - 5, y + 18 + j * 26]], k.a(deep, .4), 4)); } });
+    // sound leaves the bell
+    const bx = 372, by = 8; k.range(5, i => { const u = k.loop(t, 1.5, i / 5); if (B > .05) k.line(k.range.length ? Array.from({ length: 9 }, (_, j) => { const a = -.62 + j * .155, r = 60 + 560 * u; return [bx + k.cos(a) * r, by + k.sin(a) * r * 1.2 + 9 * k.sin(j * 2 + t * 12) * high]; }) : [], k.a(glow, .55 * B * (1 - u)), 6 + 12 * (1 - u)); });
+    // the man
+    const X = -210, red = high, body = -8 * B, lk = { skin: k.mix('#D9A27C', '#D8434E', .45 * red), hair: '#8E8C90', style: 'ring', stache: 0, topC: pale, bulk: 1.2 };
+    k.at(X, body, -.05 * B - .06 * high + .16 * k.pulse(t, 49, 56, 1.5), 1, () => {
+      k.face(0, 0, 176, { look: lk, tilt: -.03, eyes: t < 45 ? k.lerp(k.blink(t), .12, high) * (t > 21 && t < 32 ? 1 : .75) : k.blink(t), gaze: t > 19 && t < 32 ? [1, -.35] : t > 47 ? [.8, 0] : [.3, .1], brow: high * .9 + (t > 20 && t < 32 ? .8 : 0), mouth: t < 45.5 ? 0 : .9 * quiet, amb: .14 });
+      if (k.tall) { const r = 176, c = k.mix(lk.topC, k.P.ambC, 0.112), B = [[1.46, 3.35, 1], [1.56, 4.4], [1.62, 9, 1], [-1.9, 9, 1], [-1.84, 4.4], [-1.77, 3.35, 1]].map(p => [0 + p[0] * r, 0 + p[1] * r, p[2]]); k.blob(B, c); k.blob(B, k.grain(k.a(k.dark(c, .3), .8), 0 + r * .3, 0 + r * 1.6, 0 - r * 1.6, 0 + r * 3.6)); }
+      const cheek = 30 + 58 * B + 10 * high + 3 * k.sin(t * 40) * high, sk = k.mix(k.mix(lk.skin, '#E2606A', .16 + .3 * red), k.P.ambC, .1); if (cheek > 32) { k.circle(96, 84, cheek, sk); k.circle(96, 84, cheek, k.grain(k.a('#A8404A', .55), 90, 80, 70, 84 + cheek * 1.5)); k.oval(110, 84 - cheek * .5, cheek * .25, cheek * .13, -.3, k.a(pale, .45)); }
+      k.range(3, i => { const u = k.loop(t, 1, i / 3); k.oval(-30 + i * 50, -130 - 60 * u, 5, 8, 0, k.a('#A9E2F0', high * (1 - u))); });
+    });
+    // trumpet lowers at the end
+    const low = k.seg(t, 45, 48), shake = 2 * k.sin(t * 38) * high; k.at(-52, 118 + body + 190 * low + shake, -.22 - .1 * high + .5 * low, 1, () => {
+      const br = '#E3B23C', bd = k.dark(br, .3); k.box(-14, -13, 34, 26, bd, 5); k.line([[10, 0], [330, 0]], br, 17); k.line([[60, 0], [60, 62], [250, 62], [250, 0]], br, 14, { smooth: false }); k.line([[60, 62], [40, 32], [60, 0]], br, 14);
+      k.blob([[300, -9, 1], [370, -16], [430, -84, 1], [446, 0], [430, 84, 1], [370, 16], [300, 9, 1]], br); k.blob([[300, -9, 1], [370, -16], [430, -84, 1], [446, 0], [430, 84, 1], [370, 16], [300, 9, 1]], k.grain(bd, 370, 0, 400, 90)); k.oval(434, 0, 17, 86, 0, bd); k.line([[80, -4], [320, -4]], k.a(pale, .8), 4);
+      k.range(3, i => { const p = 13 * press(i) * k.min(1, B * 3); k.box(120 + i * 38, -34, 26, 100, bd, 6); k.line([[133 + i * 38, -34], [133 + i * 38, -56 + p]], pale, 7); k.circle(133 + i * 38, -58 + p, 12, pale); });
+      // pigeon on the bell
+      const land = k.seg(t, 16, 19), hop = k.spring(t, 19, 1.5, 3), pxx = k.lerp(900, 395, land), pyy = k.lerp(-700, -62, land) - 8 * k.sin(hop * 3) * (1 - hop); if (t > 15.5) k.at(pxx, pyy, .22 + .1 * high - .5 * low, 1, () => k.bird(0, 0, 112, { pose: 'fly', to: 'perch', u: k.seg(t, 18.6, 19), flap: t * 4, face: k.turn(t, [[26, 1], [31.6, -1]], -1), tilt: .2 * k.osc(t, 3) + .5 * high - .3 * k.pulse(t, 48, 56, 1) * k.abs(k.sin(t * 5)), color: k.mix('#8D97A8', deep, .1) }));
+      const hs = { skin: k.mix('#D9A27C', '#D8434E', .2 * red), sleeve: pale, amb: .14 }; const on = k.min(1, B * 3); const ro = -.22 - .1 * high + .5 * low, OY = 118 + body + 190 * low + shake;
+      if (k.tall) { // whole arm: shoulder, elbow, forearm
+        const loc = ([x, y]) => { const a = x + 52, b = y - OY; return [a * k.cos(ro) + b * k.sin(ro), b * k.cos(ro) - a * k.sin(ro)]; }, el = [156 - 372 * k.cos(-1.46), 152 - 372 * k.sin(-1.46)], sh = loc([-215, body + 330]), c = k.mix(pale, k.P.ambC, .11), U = [sh, [k.lerp(sh[0], el[0], .5), k.lerp(sh[1], el[1], .5)], el], F = [el, [k.lerp(el[0], 156, .5), k.lerp(el[1], 152, .5)], [156 - 12 * k.cos(-1.46), 152 - 12 * k.sin(-1.46)]], a = k.atan2(el[1] - sh[1], el[0] - sh[0]), nx = -k.sin(a), ny = k.cos(a), M = U[1];
+        k.tube(U.slice(1).map(([x, y]) => [x + nx * 10, y + ny * 10]), [126, 98], k.a(deep, .16)); k.tube(U, [150, 126, 98], c); k.tube(U, [150, 126, 98], k.grain(k.dark(c, .42), M[0], M[1], M[0] + nx * 75, M[1] + ny * 75)); k.tube(F, [98, 94, 84], c); k.tube(F, [98, 94, 84], k.grain(k.dark(c, .42), F[1][0] + 8, F[1][1], F[1][0] - 56, F[1][1])); k.line([[el[0] - 34, el[1] - 34], [el[0] - 8, el[1] - 26], [el[0] + 16, el[1] - 34]], k.dark(c, .3), 5);
+        k.clip([[-200, -500], [600, -500], [600, 156], [-200, 156]], () => k.hand(156, 152, 196, { ...hs, sleeve: 0, rot: -1.46, spread: .75, side: 0, curl: [.35, ...[0, 1, 2].map(i => .16 + .2 * press(i) * on), .5] })); k.line([[110, 160], [202, 170]], k.dark(c, .25), 24);
+      } else k.hand(156, 152, 196, { ...hs, rot: -1.46, spread: .75, side: 0, curl: [.35, ...[0, 1, 2].map(i => .16 + .2 * press(i) * on), .5] });
+    });
+    // balcony rail with geraniums
+    k.box(k.L, 392, k.W, 22, deep, 6); k.range(30, i => k.line([[k.L + i * 80, 400], [k.L + i * 80, k.B]], deep, 9)); if (k.tall) { k.box(k.L, 700, k.W, 16, deep); k.box(k.L, 980, k.W, 200, k.mix(mid, deep, .6)); k.box(k.L, 968, k.W, 20, k.mix(soft, mid, .5)); } k.range(7, i => { const x = -470 + i * 46, w = 5 * k.wob(t, i, .8); k.line([[x, 400], [x + w, 352 - 14 * (i % 2)]], '#4F7A55', 7); k.circle(x + w, 346 - 14 * (i % 2), 18, '#D8434E'); k.circle(x + w + 8, 340 - 14 * (i % 2), 11, '#E9717A'); }); k.box(-496, 380, 322, 60, k.mix('#B47B4B', deep, .3), 8);
+    k.vignette(deep, .35);
+  },
+};

@@ -1,0 +1,30 @@
+# idea: a minuet on four legs: the front pair knows the steps, the back pair hears about them one beat later, and in every fourth bar the turtle trips over herself; only in the sea do all four swim together
+# plan: 0 kalimba in front, piano left hand behind; 12 crossing the street, A flat, bolder; 27.4 the kiosk: the piano bargains, E flat; 39.6 a poodle: two barks; 41.5 ducked, on tiptoe, one leg at a time; 48.6 the sea: C major in waves, the bass swims the tune; 55 one wet foot
+# tune: two stamps, a skip up to a long bow, a curl down; and then the trip, two knocks off the beat
+key C mixolydian
+meter 3/4
+tempo 126
+start 0.4
+ped beat
+hit 27.4 = 20.1
+hit 39.6 = 28.3
+chords: | C | C | Bb | Bb | C | F | Dm7 G7 | C | C | Ab | Ab | Eb/G | Db | Ab/C | Fm | Bb7 | Ab | Fm | G7 | Eb | Eb | Ab/Eb | Bb7 | Eb/G | Cm | F7 | Db7 | G7 | G7b9 | G7b9 | Cm | Db | Cm | G7 | C | Bb/C | F/C | Fm/C | C |
+k: mf | G3q' C4q' ( E4e F4e | G4h> ) E4q' | ( F4e E4e D4q ) Bb3q' | ze Bb3e' ze B3e'* C4q' | G3q' C4q' ( E4e G4e | A4h> ) F4q' | ( A4e F4e D4q ) ( F4e B3e ) | ze B3e' ze Db4e'* C4q' | Z |
+k: f | Eb4q' Ab4q' ( C5e Db5e | Eb5h> ) C5q' | ( Db5e C5e Bb4q ) G4q' | ze F4e' ze G4e' Ab4q' | Eb4q' Ab4q' ( C5e Eb5e | F5h> ) C5q' | ( D5e Bb4e Ab4q ) F4q' | ze Eb4e' ze G4e'* Ab4q' | ( C5e Ab4e F4q ) C4q' | ( B3e D4e F4e G4e ) zq |
+k: p | Z | zh Bb4q' | Z | zq Ab4e' D5e' zq | Z | zh G4q' | zq A4e' Eb5e' zq | Z | Z | Z | Z |
+k: mp | G3q' ze C4e' ze Eb4e' | Ab4q' zh | zq G3e' ze C4q' | ze B3e' ze D4e' G4q' |
+k: f | G3q' C4q' ( E4e F4e | G4q> ) ( F4e D4e ) Bb3q' | ( C4q F4q ) ( A4e C5e | Ab4q> ) ( G4e F4e D4q ) | C4q'> zq G4q' |
+p: p | zq [E4 G4]q' zq | zq [E4 G4]q' zq | zq [D4 F4]q' zq | Z | zq [E4 G4]q' zq | zq zq [F4 A4]q' | zq [F4 A4]q' [F4 B4]q' | Z | mf ( G4e C5e Eb5e G5e Bb5q' ) |
+p: mp | zq [C4 Eb4]q' zq | zq ( Ab5e G5e ) Eb5q' | zq zq [Bb3 Eb4]q' | Z | zq [C4 Eb4]q' zq | zq ( Ab5e G5e ) F5q' | zq [Ab3 D4]q' zq | Z | zq [Ab3 C4]q' zq | [B3 F4]q' zq F5q' |
+p: mf | ( G5q. F5e Eb5e D5e | Eb5q Bb4h ) | ( C5q. Db5e Eb5e F5e | D5q Ab5h ) | ( G5q. F5e Eb5e D5e | Eb5q G5h ) | ( F5q. Eb5e C5e A4e | Cb5q Ab4q F4q ) | cresc B4e' D5e' F5q' f [F4 Ab4 B4 D5]q'> |
+p: f | zq zq [F4 Ab4 B4 D5]q'> | Z | p zq [Eb4 G4]q' zq | zq zq [F4 Ab4]q' | zq [Eb4 G4]q' zq | zq ( D5e F5e ) B5q' |
+p: p | ( C6e G5e E5e G5e C5q ) | ze ( F5e Bb5e F5e D5q ) | ( A5e F5e C5e F5e A5q ) | ze ( F5e Ab5e F5e C5q ) | [E4 G4 C5]q'> zq E5q' |
+p2: mp | zq G2q' C3q' | ( E3e F3e G3q> ) zq | zq ( F3e D3e ) Bb2q' | Z | zq G2q' C3q' | ( E3e G3e A3q> ) zq | zq ( A3e F3e ) G2q' | Z | Z |
+p2: mp | zq Eb3q' Ab3q' | ( C4e Db4e Eb4q> ) zq | zq ( Db4e Bb3e ) G3q' | Z | zq Eb3q' Ab3q' | ( C4e Eb4e F4q> ) zq | zq ( D4e Bb3e ) F3q' | Z | zq ( C4e Ab3e ) F3q' | Z |
+p2: p | Eb3q [G3 Bb3]h | Eb3q [G3 Bb3]q' zq | Eb3q [Ab3 C4]h | Bb2q [F3 Ab3]q' zq | G2q [Eb3 Bb3]h | C3q [G3 Eb4]q' zq | F2q [Eb3 A3]h | Db3q [Ab3 F4]q' zq | [G2 F3]q' zq f [G2 F3]q'> |
+p2: f | zq zq [G1 G2]q'> | Z | p zq zq G3q' | zq F3e' ze Db3q' | Z | Z |
+p2: pp | [C3 G3]h. | [C3 F3]h. | [C3 A3]h. | [C3 Ab3]h zq | [C3 G3]q'> zh |
+b: mp | C2q' zq G2q' | C2q' zq G1q' | Bb1q' zq F2q' | Bb1q' zh | C2q' zq G2q' | F2q' zq C2q' | D2q' zq G1q' | C2q' zh | C2q' Bb1q' G1q' |
+b: mf | Ab1q' zq Eb2q' | Ab1q' zq C2q' | G2q' zq Eb2q' | Db2q' zh | C2q' zq Eb2q' | F2q' zq C2q' | Bb1q' zq D2q' | Ab1q' zh | F2q' zq C2q' | G2q' F2q' D2q' |
+b: p | Eb2q' zh | Eb2q' zq Bb1q' | Eb2q' zh | Bb1q' zq F2q' | G2q' zh | C2q' zq G2q' | F2q' zh | Db2q' zq Ab1q' | G1q' zh | Z | mp ze G1e' ze Ab1e' G1q' | C2q' zh | Db2q' zh | C2q' zh | G1q' A1q' B1q' |
+b: mf | ( G2q C3q ) ( E3e F3e | G3h> ) F3q | ( C3q F3q ) A3q | ( Ab3q. G3e F3q ) | C2q'> zq C2q' |

@@ -1,0 +1,21 @@
+# idea: the waltz has lost its carriage and must walk home in four; the tune still counts in three over barefoot steps
+# plan: 0 kalimba skips in threes over a bass in four, the ballroom echoes high in the piano; 20.4 she pats the pumpkin: two knocks, a doubt; 26.4 the coachman comes running: a semitone higher, walking bass, the piano has the tune low; 47.8 the bench, home key; the tune breaks off, the ballroom finishes it
+# tune: short–long, short–long, a leap of a sixth; the raised fourth sits on top like a crown put on wrongly
+key Ab lydian
+meter 4/4
+tempo 108
+start 0.5
+hit 20.4 = 10.1
+hit 26.4 = 13.1
+hit 47.8 = 23.1
+chords: | Ab | Bb/Ab | Ab | Eb/G | Fm7 | Bb7 | Dbmaj7 | Eb7 | Ab | N | N | E7 | A | B/A | A | E/G# | D | Bm7 | F#m | G | C7 | Eb7 | Ab | Bb/Ab | Dbm6 | Ab |
+k: mf | Eb4e' Ab4q Eb4e' C5q Bb4q' | F4e' Bb4q Ab4e' zh | Eb4e' Ab4q Eb4e' D5q C5q' | G4e' C5q Bb4e' zh | C4e' F4q C4e' Ab4q G4q' | D4e' Ab4q F4e' zh | F4e' C5q Ab4e' Db5q C5q' | Bb4q. G4e' zh | Eb4e' Ab4q C5e' Eb5q'> zq |
+k: p | Z | zq ze G4e' Ab4e' G4e' zq | zh zq mf E4e' G#4e' | E4e' A4q E4e' C#5q B4q' | F#4e' B4q A4e' zh | E4e' A4q E4e' D#5q C#5q' | G#4e' C#5q B4e' zh | p zq A4e' F#4e' zq A4e' ze | zq B4e' F#4e' zh | zq A4e' C#5e' zq A4e' ze | zq B4e' D5e' zh | mp E4e' Bb4q G4e' C5q Bb4q' | Db5q. Bb4e' G4e' zq. |
+k: mp | Eb4e' Ab4q Eb4e' C5q Bb4q' | F4e' Bb4q Ab4e' zh | E4e' Ab4q E4e' Bb4q> zq | Z |
+# the ballroom, a little further away each time
+p: p | Z | zh ze D5e' ( F5e Ab5e ) | zq [Ab3 C4]e' zq [Ab3 C4]e' zq | zh ze Eb5e' ( G5e Bb5e ) | zq [Ab3 Eb4]e' zq [Ab3 Eb4]e' zq | zh ze F5e' ( Ab5e D6e ) | zq [F3 Ab3]e' zq [F3 Ab3]e' zq | zh ( Db5e Bb4e ) G4q' | zq [Ab3 C4]q' zh |
+p: p | Z | zh zq ( E5e F5e ) | ( G#5q. E5e D5q ) zq | zq [A3 C#4]e' zq [A3 C#4]e' zq | zq [B3 D#4]e' zq ( D#5e F#5e B5e ) | zq [A3 C#4]e' zq [A3 C#4]e' zq | zq [B3 E4]e' zq [B3 E4]e' zq |
+p: f | A3e' D4q A3e' F#4q E4q' | B3e' F#4q D4e' zq [B3 D4]q' | C#4e' F#4q C#4e' A4q G#4q' | B3e' G4q D4e' B4q G4q' | p zq [Bb3 E4]e' zq [Bb3 E4]e' zq | zq [G3 Db4]e' zq. ( Db5e Bb4e ) | pp zq [Ab3 C4]q' zh | zh ze D5e' ( F5e Ab5e ) | zq [Ab3 E4]q' zh | mp Eb4e' Ab4q Eb4e' [C4 Ab4]q'> zq |
+b: mp | Ab1q. Eb2q. Ab2q | Ab1q' zq Eb2q' zq | Ab1q. Eb2q. Ab2q | G2q' zq Eb2q' zq | F2q. C2q. F2q | Bb1q' zq F2q Ab2q | Db2q. Ab2q. F2q | Eb2q' zq Bb1q' Db2q' | Ab1q' Eb2q' zh |
+b: mp | A1q'> A1q'> zh | zh A1q'> zq | E2q zq B2q G#2q | mf A2q C#3q B2q A2q | A2q B2q F#2q B2q | A2q E2q C#2q E2q | G#2q B2q E2q G#2q | D2q F#2q A2q F#2q | B1q D2q F#2q B2q | F#2q A2q C#3q A2q | G2q B2q D3q B2q | C2q. G2q. C2q | Eb2q. Bb1q. Db2q |
+b: p | Ab1q. Eb2q. Ab2q | Ab1q' zq Eb2q' zq | Db2q. Ab2q. E2q | Eb2q' zq Ab1q'> zq |

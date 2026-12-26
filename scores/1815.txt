@@ -1,0 +1,21 @@
+# idea: the tune puts its head out, sees somebody and ducks; every customer takes a note out of it; when the pile is gone it hides where nobody looks for a tune, in the bass
+# plan: 0 flute on tiptoe over a sly tango, D minor; 9.7 a bassoon hand takes the high note away, 17.5 another one; 19 it forgets to hide and sings, B flat; 28 a big hand comes nearer and nearer; 32 the pile falls down through all the players; laughter on one note; 37 the tune lies low in the double bass and the piano looks innocent; 46.9 picked: D major, every note in its place; one of them is still hiding
+# tune: three small notes on the spot, a look over the edge, and down again behind the others
+key D minor
+meter 4/4
+tempo 104
+start 0.5
+hit 32.0 = 15.1
+hit 46.9 = 21.1
+chords: | Dm | Dm | A7 | A7 | Dm | D7 | Gm6 | A7 | Bbmaj7 | Gm7 | C7 | F A7 | Dm | E7b5 | Dm | N | Dm | Dm | A7 | A7 | D | Bm7 | A7 | D |
+f: mf | ze A4e' Bb4e' A4e' ( F5q. E5e | D5e' ) ze A4e' ze F4q' zq | ze G4e' A4e' G4e' ( E5q. D5e | C#5e' ) ze G4e' ze E4q' zq | ze A4e' Bb4e' A4e' zh | p zq A4e' ze F#4q' zq | mf ze G4e' A4e' G4e' ( E5q. D5e | C#5e' ) ze G4e' ze zh |
+f: mf | ( F5h. E5e D5e | Bb4q. D5e G5q. F5e | E5h. ) ( D5e C5e | A4q. C5e F5q* ) E5q' | p ze A4e' Bb4e' A4e' zh | ze A4e' Bb4e' A4e' ze Bb4e' A4e' ze | f ( Bb5s A5s F5s D5s ) zq zh | Z |
+f: pp | Z | zh ze A4e' Bb4e' A4e' | Z | ze A4e' ze Bb4e' zh | mf ze A4e' B4e' A4e' ( F#5q. E5e | D5e' ) ze A4e' ze F#4q' zq | ze G4e' A4e' G4e' ( E5q. C#5e | dim D5h ) zh |
+r: mp | Z | Z | Z | zh zq G3e' G#3e' | mf A3q' zq F3q'> zq | mp ( F3e E3e D3q' ) zh | Z | mf zh E3q'> zq | Z | p zh ( Bb3q. A3e | G3q' ) zq zh | zh zq ( E3q | cresc D3q' ) zq D3q' E3q' | F3q'* G#3q' Bb3q'> zq | f zh ( Bb3s A3s F3s D3s ) A2e' ze | Z |
+r: p | Z4 | mp zh ( D3q. C#3e | B2q. A2e F#2q' ) zq | zh ( G3q. E3e | dim F#3h ) zh |
+p: p | zq [F3 A3]e' ze ze [F3 A3]e' zq | zq [F3 A3]e' ze zh | zq [G3 C#4]e' ze ze [G3 C#4]e' zq | zq [G3 C#4]e' ze zh | zq [F3 A3]e' ze zh | zq [F#3 C4]e' ze ze [F#3 C4]e' zq | zq [Bb3 E4]e' ze ze [Bb3 E4]e' zq | zq [G3 C#4]e' ze zh |
+p: p | D4e3 F4e3 A4e3 D5q' ( A4e3 F4e3 D4e3 ) zq | D4e3 G4e3 Bb4e3 zq ( Bb3e3 D4e3 F4e3 ) zq | C4e3 E4e3 Bb4e3 G4q' ( Bb3e3 C4e3 E4e3 ) zq | C4e3 F4e3 A4e3 zq [G4 C#5]q' zq | zq [F3 A3]e' ze ze [F3 A3]e' zq | zq [G#3 D4]e' ze zq [G#3 D4]e' ze | f [A3 D4 F4]q'> ( Bb4s A4s F4s D4s ) zh | p zq A4e' A4e' zq A4e' ze |
+p: p | zq [F5 A5]e' ze zq [F5 A5]e' ze | zq ( A5e F5e D5q' ) zq | zq [E5 G5]e' ze ze [E5 G5]e' zq | zq ( G5e E5e C#5q' ) zq | zq [F#3 A3]e' ze ze [F#3 A3]e' zq | zq [F#3 B3]e' ze zh | zq [G3 C#4]e' ze ze [G3 C#4]e' zq | ~[F#3 A3 D4]h zh |
+b: mp | D2q. A2e D2q' A2q' | D2q. A2e F2q' zq | A1q. E2e A2q' E2q' | A1q. E2e C#2q' zq | D2q. A2e D2q' A2q' | D2q. A2e F#2q' zq | G2q. D2e Bb1q' D2q' | A1q. E2e A1q' zq | Bb1h F2h | G1h D2h | C2h G2h | F2h A1q' zq | D2q' zq D2q' zq | Bb1q' zq E2q' zq | A1q'> zq zh | mp D2q' zq zh |
+b: mf | ze A2e' Bb2e' A2e' F3q. E3e | D3e' ze A2e' ze F2q' zq | ze G2e' A2e' G2e' E3q. D3e | C#3e' ze G2e' ze E2q' zq | mp D2q. A2e D2q' A2q' | B1q. F#2e B2q' zq | A1q. E2e A2q' C#2q' | D2q' zq p ze A2e' Bb2e' A2e' |
+# heard: somebody small keeps putting his head out while big hands take his friends, everything tumbles, and in the end he is chosen

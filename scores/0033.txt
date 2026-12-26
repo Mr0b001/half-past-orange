@@ -1,0 +1,23 @@
+# idea: the light was the sad one; when she turns the lamp off, the room goes from minor to major
+# plan: 0 sarabande, E minor: the patient tries two notes, cello; 10.5 Nina, flute, a tired falling third, twice; 20 the pillow from the left, from the right, piano, almost a dance, G; 32.4 hand in hand: both voices, one squeeze; 42.4 dark: E major, low and near, her falling third goes down the stairs, flute, cello, the last string
+# tune: a third that falls, twice, the second time one step lower, leaning on the second beat
+key E minor
+transpose -1
+meter 3/4
+tempo 72
+start 0.5
+hit 10.5 = 5.1
+hit 20.0 = 9.1
+hit 32.4 = 14.1
+hit 42.4 = 18.1
+chords: | Em | Cmaj7 | Am7 | B7 | Em | D/F# | G | B7/D# | G | D7/F# | Em7 | A9 | B7 | Am | D7 | Gmaj7 | F#m7b5 B7 B7 | E | B7/D# | Am6/C | E/B | B7 | E |
+s: mp | zq ( E3q. F#3e | G3h ) zq | zq ( G3q. A3e | B3h ) zq | p zh ( B3q | A3h ) zq | zq ( G3q B3q | A3h ) zq | Z | zh ( D4e C4e | B3h ) zq | zq ( C#4q E4q | D#4h ) zq |
+s: mp | ( E4q. C4e A3q | F#3q. A3e D4q | mf B3h B3e C4e* | dim C4q A3q' ) zq | Z | Z | p ( E3q. C3e C3q | E3h G#3q | F#3q. D#3e D#3q | E3h. ) |
+f: p | Z | zh ze E5e' | Z | zh ze ( F#5e | mp G5q. E5e E5q ) | ( F#5q. D5e D5q ) | ( E5e G5e B5q. A5e | F#5h ) zq | Z | zq ( F#5e. G5s A5q' ) | Z | zq ( G5e. F#5s E5q' ) | zh ( F#5e B5e |
+f: mp | C6q. A5e E5q | D5q F#5e A5q. | mf G5h F#5e E5e | dim E5q D#5q' ) zq | pp ( G#4q. E4e E4q ) | ( F#4q. D#4e D#4q ) | Z4 |
+p: p | zq [G3 B3]q. B4e' | zq [G3 E4]h | zq [E3 C4]q. C5e' | zq [A3 D#4]h | zq [G3 B3]h | zq [A3 D4]q. A4e' | zq [B3 D4]h | zq [A3 F#4]q. ze |
+p: mp | ( D5e. E5s D5e B4e G4q' ) | ( C5e. D5s C5e A4e F#4q' ) | ( B4e. C5s B4e G4e E4e G4e ) | ( B4e. C#5s E5q. C#5e | A4q. F#4e D#4q ) |
+p: p | zq [E4 A4]h | zh ( A4q | B4q ) zh | ze ( A4e C5e A4e' ) zq | pp zq [G#3 B3]h | zq [A3 B3]h | zq [F#3 A3]h | ze ( G#4e B4e E5q. ) | zq ( B4e. C#5s B4e A4e ) | zh. |
+p2: p | E2q B2h | C2q G2h | A1q E2h | B1q F#2h | E2q B2h | F#2q D3h | G2q D3h | D#2q B2h |
+p2: p | G2e D3e B3q zq | F#2e D3e A3q zq | E2e B2e G3q D3q | A1e E2e C#3q G3q | B1q F#2q B2q |
+p2: p | A1e E2e C3e E3e A3e E3e | D2e A2e F#3e A3e F#3q | G2e D3e B3e D3e G3e B2e | F#2q B1q' zq | pp E2q B2h | D#2q B2h | C2q A2h | B1q G#2h | B1q F#2h | p zq [E2 B2]h |

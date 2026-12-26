@@ -1,0 +1,23 @@
+# idea: the crumb is one blue note stuck to the end of a well-brushed tune; wiped off, the tune has nothing to laugh about; at the kiss the wrong note turns out to be the warmest one they own
+# plan: 0 slow fox, E major, accordion (she), and after every line the same small D natural; 16 rub, rub, gone; 21.4 clean and tender in C, cello (he) sings her tune; 32 he has an idea; 35.4 silence, the crumb is put back with two fingers; 38 both, and now she plays the crumb herself; 51 the crumb sung long and high; one last crumb
+# tune: a rest, three steps up to a lazy long note, a leap over it, and settling down; then one dry wrong tap
+key E major
+meter 4/4
+tempo 92
+swing .64
+start 0.5
+hit 35.4 = 14.1
+ped half
+chords: | E | C#m7 | F#m7 | B7 | E G#7 | C#m7 | F#7 | B7 | C | Am7 | Dm7 | G7 | C B7 | N | E | C#m7 | F#m7 | B7 | E G#7 | E7 | A E |
+a: mf | zq ( B3e E4e G#4q. F#4e | C#5q. B4e G#4q ) zq | zq ( A4e G#4e F#4q. E4e | D#4q. E4e F#4q ) zq | zq ( B3e E4e G#4q. B#4e | cresc C#5q. B4e E5q ) zq |
+a: mf | ze ( A#4e B4e A#4e B4e A#4e ) zq | dim ze ( F#4e A4e F#4e E4q D#4q ) | p G4h. zq | zh ( C5q B4q | A4h. ) zq | zh ( F4q A4q | G4h F#4h ) | Z |
+a: mf | zq ( B3e E4e G#4q. F#4e | C#5q. B4e G#4q ) zq | p zh. ze C#5e' | zq ( B4e A4e F#4q ) ze D5e' | mf zq ( B3e E4e G#4q. B#4e | f D5w | dim C#5q. C5e* B4h ) |
+s: p | Z | zh ( E3h | C#4h. ) zq | zh ( A3q B3q | G#3h B#3h | C#4h. ) zq | Z | zh ( A3q F#3q ) |
+s: mf | zq ( G3e C4e E4q. D4e | A4q. G4e E4h ) | zq ( F4e E4e D4q. C4e | B3q. C4e D4h ) | dim ( E4h D#4h ) | Z |
+s: mp | ( E3h B3q A3q | G#3h. ) zq | mf zq ( A3e G#3e F#3q. E3e | D#3q. E3e F#3q ) zq | p ( G#3h B#3h | mf B3q G#4h F#4q | dim E4h. ) zq |
+p: p | zq [G#3 B3]q' zq [G#3 B3]q' | zq [B3 E4]q' zq. mp D5e' | p zq [A3 C#4]q' zq [A3 C#4]q' | zq [A3 B3]q' zq. mp D5e' | p zq [G#3 B3]q' zq [F#3 B#3]q' | zq [B3 E4]q' zq mf D5e' D5e' |
+p: mp | D5e' ze ze D5e' zq p D5e' ze | zq pp D5e' ze zh | pp ( C4e E4e G4q ) zh | zh ( A4e G4e E4q ) | ( D4e F4e A4q ) zh | zh ( B4e A4e G4q ) | zh ze ( F#4e A4e B4e ) |
+p: mf | D5e' ze zq zq. mp D5e' | p zq [G#3 B3]q' zq [G#3 B3]q' | zq [B3 E4]q' zq mp D5e' D5e' | p zq [C#4 E4]q' [C#4 E4]q' zq | zq [A3 D#4]q' zq. mp D5e' | p zq [G#3 B3]q' zq [F#3 B#3]q' | ( G#4e B4e E5q ) ( G#4e B4e G#4q ) | ~[C#4 E4 A4]h ~[G#3 E4 G#4]q. pp D5e' |
+p2: p | E2q zq B2q zq | C#3q zq G#2q ( G2e* G#2e ) | F#2q zq C#3q zq | B2q zq F#2q ( A2e A#2e* ) | E2q zq G#2q zq | C#3q zq B2q zq | F#2q zq C#3q zq | B2q F#2q B1h |
+p2: pp | C3h G3h | A2h E3h | D3h A3h | G2h D3h | C3h B2h | Z |
+p2: p | E2q zq B2q zq | C#3q zq G#2q ( G2e* G#2e ) | F#2q zq C#3q E3q | B2q zq F#2q ( A2e A#2e* ) | E2q zq G#2q zq | D3h B2h | A2h E2h |

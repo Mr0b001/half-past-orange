@@ -1,0 +1,27 @@
+# idea: the bassoon has two holes and counts in twos, the flute has four and answers in fours; they only agree about the one button that belonged to somebody
+# plan: 0 a schottische on tiptoe, bassoon; 9 flute corrects it in G; 17 they quarrel button by button; 26 the bass goes down by semitones; 30.2 tea: B major, a face, one long line; 38 it smiles; 47 both dances at once; 55 click, click
+# tune: two dry notes, a dotted turn, a fifth that stops short; the second time the button is a sixth higher
+key E dorian
+meter 2/4
+tempo 113
+start 0.4
+transpose -1
+hit 30.2 = 29.1
+chords: | Em | Em | A | Bm | Em | A/C# | Am6 B7 | Em | G | G | C | D | G | Em | A7 | D7 | C | B7 | C | B7 | Am | Am/G | F#m7b5 | B7 | Em | Em/D | C#m7b5 | C7 | B | B | E/B | E/B | G#m | C#m7 | F#7 | F#7 | B | D#7 | G#m | E | Em | Am6/C | B7 | B7 | Em | Em | A | Bm | Em | A/C# | Am6 B7 | Em |
+r: mf | E3e' E3e' ( G3e. F#3s ) | E3e' B3q> ze | ( D4e. C#4s A3e ) C#4e' | B3e' F#3q' ze | E3e' E3e' ( G3e. F#3s ) | E3e' C#4q> ze | ( C4e. A3s B3e ) D#3e' | E3e' B2e' E3e' ze |
+r: p | Z | zq D3e' D3e' | Z3 | zq B2e' B2e' | Z | zq D3e' F#3e' | mf G3e' G3e' ( C4e. B3s ) | A3e' ze zq | G3e' G3e' ( C4e. B3s ) | A3e' ze zq | ( C4e. B3s A3e ) E3e' | G3q> zq | ( C4e. B3s A3e ) F#3e' | D#3q> zq | mp ( E3h | D3h | C#3h | C3h ) |
+r: p | Z4 | ( B3h | G#3q. C#4e | A#3h ) | Z | Z4 | ( B3h | A3q. E3e | F#3q A3q | F#3e ) ze B2e' B2e' |
+r: mf | E3e' E3e' ( G3e. F#3s ) | E3e' B3q> ze | ( D4e. C#4s A3e ) C#4e' | B3e' F#3q' ze | E3e' E3e' ( G3e. F#3s ) | E3e' C#4q> ze | ( C4e. A3s B3e ) D#3e' | E3e' E3e' zq |
+f: p | Z | zq ( E5s F#5s G5s ) E5s' | Z3 | zq ( E5s F#5s G5s ) A5s' | Z | zq ze ( D5s F#5s ) |
+f: mf | G5e' G5s' G5s' ( B5e. A5s ) | G5e' D5q> ze | ( E5e. F#5s G5e ) E5e' | F#5e' A5q' ze | G5e' G5s' G5s' ( B5e. A5s ) | G5e' E5q> ze | ( C#5e. D5s E5e ) G5e' | F#5e' D5q' ze |
+f: f | Z | ( D#5s E5s F#5s ) D#5s' B4e' ze | Z | ( D#5s E5s F#5s ) A5s' B5e' ze | Z | ( E5s F#5s G5s ) A5s' E5e' ze | Z | ( D#5s E5s F#5s ) A5s' F#5e' ze | Z3 | p zq. ( F#4e |
+f: mp | D#5q. C#5e | F#5h ) | ( G#5q. F#5e | E5q. B4e ) | ( D#5q. E5e | G#5q. F#5e | E5h | C#5q. ) ( F#5e | B5q. A#5e | G5q.* F##5e | G#5q. D#5e | E5h ) | ( G5q. F#5e | E5q. C5e | D#5h_ | D#5e ) ze zq |
+f: mf | ( B4e G5q. | F#5e E5q ) ze | ( C#5e A5q. | F#5e D5q ) ze | ( B4e G5q. | A5e E5q ) ze | ( F#5e. E5s D#5e ) F#5e' | E5e' B4e' zq |
+p: p | Z | ze [G3 B3]e' zq | Z | ze [B3 D4]e' zq | Z | ze [A3 E4]e' zq | Z | [G3 B3]e' ze zq | ze [B3 D4]e' ze [B3 D4]e' | Z | ze [C4 E4]e' zq | Z | ze [B3 D4]e' zq | Z | ze [C#4 G4]e' zq | Z |
+p: p | Z | zq [D#4 A4]e' ze | Z | zq [F#4 A4]e' ze | Z | zq [E4 A4]e' ze | Z2 | ( G4e. F#4s E4e ) B4e' | Z | ( G4e. F#4s E4e ) B4e' | ( G4e. E4s Bb4e ) ze |
+p: pp | D#4e F#4e B4q | Z | [E4 G#4]q B4q | Z | D#4e G#4e B4q | Z | E4e A#4e C#5q | Z | [D#4 F#4]q B4q | [D#4 G4]h | [D#4 G#4]q D#5q | [E4 G#4]h | [E4 G4]h | [E4 A4]h | ( D#5e. C#5s B4e ) A4e' | F#4e' ze zq |
+p: p | Z | ze [G3 B3]e' zq | Z | ze [B3 D4]e' [B3 D4]e' ze | Z | ze [A3 E4]e' zq | Z | [G3 B3]e' [G4 B4]e' zq |
+p2: p | E2q' B2q' | E2q' zq | A2q' E2q' | B2q' zq | E2q' B2q' | C#3q' zq | C3q' B2q' | E2q' zq | G2q' zq | G2q' zq | C3q' zq | D3q' zq | G2q' zq | E2q' zq | A2q' C#3q' | D3q' D2q' |
+p2: p | C3q' zq | B2q' zq | C3q' zq | B2q' zq | A2q' zq | G2q' zq | F#2q' zq | B2q' zq | E2h | D2h | C#2h | C2h |
+p2: pp | B1q F#2q | D#3h | B1q G#2q | E3h | G#1q D#2q | C#2h | F#2q C#3q | F#1h | B1q F#2q | D#2h | G#1q D#2q | E2h | E2q B2q | C2h | B1q F#2q | B1e' ze zq |
+p2: p | E2q' B2q' | E2q' zq | A2q' E2q' | B2q' zq | E2q' D2q' | C#2q' zq | C3q' B2q' | E2e' E2e' zq |

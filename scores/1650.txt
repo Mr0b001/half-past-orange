@@ -1,0 +1,25 @@
+# idea: whatever she says, somebody behind the newspaper says "yes, dear" in three notes; in the frame of the runaway the sea answers instead, that is, nobody, and there she notices that she says it herself
+# plan: 0 two chords like a door; 1.5 flute, gavotte in G; bassoon, yes, dear; 10.5 the professor: E minor, the tune in the left hand, in canon; 18.5 the diva: C major, runs, she does not let him finish; 30.5 the third pair: E flat, waves, a long flute, and an empty place, twice; 38.6 she plays his three notes; 43 hers, with a colour; 47.5 he is there and has the tune; 55 yes, dear
+# tune: three little steps up to a curtsy that leans and falls back, then a hop; the answer: down, down, and sit
+key G major
+meter 4/4
+tempo 120
+start 0.5
+hit 43.0 = 22.1
+hit 47.5 = 24.1
+chords: | G D7 | G | D7 | G | A7 D7 | Em | B7 | Em Am | F#7 B7 | C | G7 | C C#dim7 | Dm7 Fm6 | C/G G7 | G7 Bb7 | Ebmaj7 | Eb/G | Abmaj7 | Abm6 | Eb/Bb | D7 | G | D7 | G | C C#dim7 | G/D D7 | G | G |
+f: mf | zh ( B4e C5e D5q' | E5q D5q' ) ( G4e A4e B4q' | C5q A4q' ) zh | zh ( B4e C5e D5q' | G5q E5q' ) ( F#5e E5e D5q' ) | p B4q' zh. | zh. F#5q' | G5q' zq E5q' zq | ( C#5q. E5e ) D#5q' zq |
+f: f | ( G5q. A5s G5s ) E5q' C6q' | ( B5q G5q' ) ( F5e3 G5e3 F5e3 E5e3 D5e3 B4e3 ) | ( C5e E5e G5q ) ( Bb5q. A5s G5s | F5q' ) A5q' ( Ab5q. F5e ) | ( E5e3 G5e3 C6e3 E6q'> ) ( D6e3 B5e3 G5e3 F5e3 D5e3 B4e3 | dim G4q' ) zq zh |
+f: p | ( G4q Ab4q Bb4h | C5q Bb4q ) zh | ( Eb5q F5q G5h | Ab5q F5q ) zh | G5h pp ( F5e Eb5e Bb4q' ) | Z |
+f: mf | ( E5q D5q' ) ( G4e A4e B4q' | C5q A4q' ) zq ( D5e C5e | mf B4q ) zq ( B5q G5q | E5q G5q' ) ( E5e G5e Bb5q' | B5q. G5e ) ( F#5e E5e D5e C5e | B4q' ) zq p ( D5e B4e G4q' ) | Z |
+r: mp | Z | Z | zh ( F#3e A3e C4q' | B3q' G3q' ) zh | zh ( A3e G3e F#3q' ) | Z | zh ( D#3e F#3e A3q' | G3q' E3q' ) zh | Z |
+r: mp | Z | zh ( F3e A3e B3q' ) | Z | zh ( F3e Ab3e D4q' ) | Z | mf ( D4e B3e G3q' ) p ( D3e F3e Ab3q' ) | Z | Z | Z | Z | Z | Z |
+r: mf | Z | zh. ( B3e C4e | mf D4q B3q' ) ( G3e A3e B3q' | C4q G3q' ) ( G3e Bb3e E4q' | D4q. B3e ) ( A3e G3e F#3q' ) | p ( D4e B3e G3q' ) zh | D3e' G2q' ze zh |
+p: mp | [G3 B3 D4]q' [F#3 C4 D4]q' zh | p zq [B3 D4]q' zq [B3 D4]q' | zq [C4 D4]q' zq [C4 D4]q' | zq [B3 D4]q' zq [B3 D4]q' | zq [C#4 G4]q' zq [C4 F#4]q' | mp zh ( E4e F#4e G4q' | A4q F#4q' ) ( B4e C5e D#5q' | E5q B4q' ) ( C5e B4e A4q' | [A#4 E5]q. ) ze [A4 D#5]q' zq |
+p: mp | ~[E4 G4 C5]q zq [E4 G4]q' [E4 G4]q' | ~[F4 G4 B4]q zq zh | ~[E4 G4]q zq ~[E4 G4 Bb4]q zq | ~[F4 A4 D5]q zq ~[D4 F4 Ab4]q zq | [G4 C5 E5]q' zq [F4 B4 D5]q' zq | zh p ( Bb4e Ab4e F4e D4e ) |
+p: pp | ze ( G4e Bb4e D5e Eb5e D5e Bb4e G4e ) | ze ( Bb4e Eb5e G5e Bb5q G5e Eb5e ) | ze ( G4e C5e Eb5e G5e Eb5e C5e G4e ) | ze ( F4e Cb5e Eb5e Ab5q F5e Cb5e ) | ze ( G4e Bb4e Eb5e ) Bb4q zq | zq [C4 F#4 A4]q' zh |
+p: p | zq [B3 D4]q' zq ( D5e B4e ) | zq [C4 D4]q' [C4 F#4]q' zq | zq [B3 D4]q' zq [D4 G4]q' | zq [E4 G4]q' zq [E4 Bb4]q' | zq [D4 G4]q' zq [C4 F#4]q' | zq [B3 G4]q' zh | ~[G3 D4 B4]h zh |
+p2: mp | G2q' D2q' zh | p G2h D2h | F#2h D2h | G2h B2h | A2h D2q' zq | mp ( E2e F#2e G2q' ) ( A2q G2q' | F#2e G2e A2q' ) B1q' B2q' | ( G2e F#2e E2q' ) A2q' C3q' | F#2q' zq B1q' zq |
+p2: mp | C2q' zq G2q' C3q' | B1q' zq G2q' zq | C2q' E2q' C#2q' zq | D2q' F2q' [F2 C3]q' zq | [G1 G2]q' zq [G1 G2]q' zq | [G1 G2]q' zq p Bb1h |
+p2: pp | ( Eb2q Bb2q G3h ) | ( G2q Bb2q Eb3h ) | ( Ab2q Eb3q C4h ) | ( Ab2q Eb3q Cb4h ) | ( Bb1q G2q Eb3h ) | D2h zh |
+p2: p | G2h D2h | F#2h D2q' zq | G2h B2h | C3q' G2q' C#3q' G2q' | D3q' B2q' D2q' A2q' | G2h zh | [G1 D2]q' zh. |

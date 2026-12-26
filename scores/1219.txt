@@ -1,0 +1,29 @@
+# idea: the food believes that every opening of the door is the first night: the light goes on and the polonaise strikes up; in the dark they whisper about what went wrong
+# plan: 0 dark; 2 light, D major, polonaise in the piano, breaks off; 8.7 dark, tiptoe, violin and bass; 12 second try, the violin has the solo; 22 the child: E flat, skipping, and a bite is missing from the bar; 28.7 outrage; 32 fourth time, tired, left hand, another bite; 38 nobody whispers any more; 42 one violin tries, very softly; 47 the mouth opens: the whole ball at last; 52 cut, and the cadence comes out of the belly
+# tune: a stamp, two quick sixteenths up, three proud steps; and the bow at the end runs down and taps twice
+key D major
+meter 3/4
+tempo 108
+start 0.4
+hit 47.1 = 29.1
+chords: | N | D | A7/C# | D | G | Dm | A7/E | D | Em7 | Bm | F#7 | Bm | Em6 A7 | Eb | Bb7/D | Eb | Ab Bb7 | Gm | A7 | Dm | Gm/Bb | Bb | Em7b5 | A7 | N | D | A7 | A7 | D | G/B | A7/C# | N | A7 D | D |
+p: p | zh. | f [F#4 D5]e'> A4s D5s F#5e' F#5e' ( A5e G5e ) | ( G5e. F#5s ) E5e' [G4 C#5]e' ( A4e C#5e ) | [F#4 D5]e'> A4s D5s F#5e' A5e' ( D6e C#6e | mf dim B5e. A5s ) G5e' zq. | pp zh [D4 F4]e' ze | zq [C#4 G4]e' ze zq |
+p: mp | F#4e' ze zq ( D5e C#5e ) | G4e' ze zq ( G5e E5e ) | F#4e' ze F#4e' [F#4 B4]e' zq | [E4 A#4]q'> zq zq | pp zq F#4e' ze zq | zq [E4 G4]e' ze zq |
+p: mf | ( G5e' Bb5e' Eb6e' ) D6s Eb6s ( D6e Bb5e ) | ( Ab5e' F5e' D5e' ) Eb5s F5s ( G5e Ab5e ) | ( G5e' Bb5e' ) zq ( Eb6e Bb5e ) | ( C6e Ab5e ) F5e' D5e' Bb4e' ze | p zq [Bb3 D4]e' ze zq | [C#4 G4]e' ze zh |
+p: pp | zq F4q zq | zq D4q G4e' ze | zh [F4 Bb4]q | zq ( Bb4e A4e G4q ) | ( E4q C#4q ) zq | Z | Z | mp zh ( G4e E4e ) | cresc zq ( G4e C#5e E5e G5e ) |
+p: ff | [A4 A5]e'> A5s B5s A5e' [F#5 D6]e' ( C#6e B5e ) | [B4 G5]e'> G5s A5s B5e' B5e' ( D6e B5e ) | [G4 A4 E5]e'> C#5s E5s G5e' A5e' [G5 C#6]e'> ze | Z2 | pp zq [F#3 A3 D4]q' zq |
+p2: p | [D2 A2]q' zh | mf D2e' [A2 F#3]e' [A2 F#3]e' ze A2q' | C#2e' [A2 G3]e' zq [A2 G3]e' A2e' | D2e' [A2 F#3]e' ze [A2 F#3]e' A2e' D3e' | G2q' zh | pp [D2 A2]q'> zh | Z |
+p2: p | D2e' ze A2q' zq | E2e' ze B2q' zq | B1e' ze F#2e' F#2e' D2e' ze | F#2q'> zh | Z | Z |
+p2: mp | Eb2e' [Bb2 G3]e' zq Bb2e' ze | D2e' [Bb2 F3]e' zq F2e' ze | Eb2e' [Bb2 G3]e' zq G2e' ze | Ab2e' [Eb3 C4]e' Bb2e' [F3 D4]e' zq | Z | Z |
+p2: p | D3e'> A2s D3s F3e' F3e' ( A3e G3e ) | ( Bb2e. A2s ) G2e' zq. | Bb1e' F2s Bb2s D3e' D3e' zq | [E2 Bb2]q' zh | A1q' zh | Z | Z | Z | cresc A1q' A1q' zq |
+p2: f | D2e'> [A2 F#3]e' ze [A2 F#3]e' D3e' C#3e' | B1e'> [G2 D3]e' ze [G2 D3]e' G2e' B2e' | C#2e'> [A2 G3]e' ze [A2 G3]e' [A1 A2]e'> ze | Z2 | Z |
+v: p | Z | Z2 | mf zh ( A4e G4e | F#4e. D4s ) B3e' zq. | p ze D4e' F4e' ze G#4e' A4e' | ze E4e' D4e' C#4e' ze A4e' |
+v: mf | F#5e'> A4s' D5s' F#5e' A5e' F#5e' E5e' | G5e'> E5s' F#5s' G5e' B5e' G5e' E5e' | D5e'> B4s' C#5s' D5e' F#5e' B5e' A5e' | A#5e'> G5e' E5e' zq. | p ze B4e' D5e' ze E#5e' F#5e' | ze G5e' E5e' ze C#5e' Bb4e' |
+v: mp | zq [G4 Eb5]e' ze zq | zq [F4 D5]e' ze Bb4e' ze | zh G5e' G5e' | ze Eb5e' zq Ab4e' ze | mf G5e' F#5e' G5e' D5e' ze Bb4e' | A4e' E5e' G5e' ze E5e' C#5e' |
+v: p | Z | zh ze D5e' | F5e' ze D5e' ze zq | Z | zh ze C#5e' | A4e' zq. zq | pp A4e'> A4s' D5s' F#5e' F#5e' zq | ze E5e' ze C#5e' zq | cresc A4e' A4s' C#5s' E5e' E5e' zq |
+v: mf | zq A4e' ze D5q' | zq B4e' ze D5q' | zq C#5e' ze E5q' | Z2 | p zq A4q' zq |
+b: p | ze D2e' ze D2e' F2e' ze | Z4 | p D2e' zq D2e' ze F2e' | E2e' zq A2e' ze G2e' |
+b: mp | Z4 | p B1e' zq B2e' A2e' G#2e' | G2e' zq G2e' A2e' A1e' |
+b: mp | Z4 | mf G2e' G2e' ze G2e' F#2e' G2e' | A2e' ze G2e' E2e' ze C#2e' |
+b: p | Z4 | A1q' zh | D2q' zh | Z | A2e' zq. zq | cresc A2q' G2q' E2q' |
+b: f | D2q' zq zq | B1q' zq zq | C#2q' zh | mp zh ze A1e' | G2s F#2s E2s C#2s D2q' D2q' | p D2q' zh |

@@ -1,0 +1,25 @@
+# idea: the film has a great love theme, and each time it reaches for the top somebody's hair sits down in front of it; the kiss itself is only two heartbeats in the dark
+# plan: 0 the film: flute and cello, two lovers over triplets; 6.4 the hair: a fat comfortable strut low in the piano, popcorn above; 12.4 the film, higher; 18.4 hair again; 24 what did he say? cello asks, the flute has not understood either; 36 the theme a third away, G flat, cello first, up to the very top; 45.4 the kiss: dark, two heartbeats; 48.4 the happy end, a minor four, home
+# tune: a dotted sigh down a third, a leap of a sixth, and it comes down like a train slowing
+key Bb major
+meter 4/4
+tempo 80
+start 0.4
+hit 6.4 = 3.1
+hit 18.4 = 7.1
+hit 36.4 = 13.1
+hit 45.4 = 16.1
+hit 48.4 = 17.1
+ped half
+chords: | Bb | Eb | Gm | Am7b5 D7 | Bb/D | G7/B | Cm | F7 | Gm | C7/E | Cm7b5/Eb | Db7 | Gb | Cb | Ab7 | N | Bb | Eb Ebm6 | Bb |
+f: mf | ( F5q. D5e Bb5q. A5e | G5q. F5e Eb5h ) | Z | zh zq pp ( D5e Eb5e ) | mf ( F5q. D5e C6q. Bb5e | G5q. Ab5e B5q D6q' ) | Z | zh zq mp ( A4e C5e | D5q. Bb4e ) zh | zh ( G4e C5e E5q ) | ( Gb5q. Eb5e ) zq ( A4e C5e | F5q. Eb5e B4h ) |
+f: mp | zh ( Bb4e Db5e Gb5q | Eb5q. Db5e B4q Eb5q ) | mf cresc ( Ab5q. F#5e C6q Eb6q' ) | Z | mf ( F5q. D5e Bb5q. A5e | G5q. F5e Eb5q Gb5q ) | mp F5h. zq |
+s: mp | zq ( Bb3e C4e D4q F4q | Bb3q. C4e G3h ) | Z2 | zq ( Bb3e D4e F4q D4q | B3q. C4e D4q F4q' ) | Z2 | zh ( G3e Bb3e D4q | E4q. C4e ) zh | zq ( C4e Eb4e Gb4q. Eb4e | F4q. Eb4e Db4h ) |
+s: mf | ( Db4q. Bb3e Gb4q. Db4e | Eb4q. Db4e B3h ) | cresc ( C4q. Eb4e F#4q Ab4q' ) | Z | mp ( D4q. Bb3e F4h | Bb3q. C4e Bb3h ) | D4h. zq |
+p: p | ze3 D4e3 F4e3 Bb4e3 F4e3 D4e3 ze3 D4e3 F4e3 Bb4q | ze3 Bb3e3 Eb4e3 G4e3 Eb4e3 Bb3e3 ze3 G3e3 Bb3e3 Eb4q | mp ze D5s' D5s' ze G5e' zq ze Bb4e' | zq Eb5e' ze ze D5s' C5s' F#4e' ze | p ze3 F4e3 Bb4e3 D5e3 Bb4e3 F4e3 ze3 F4e3 Bb4e3 D5q | ze3 F4e3 G4e3 B4e3 G4e3 F4e3 ze3 F4e3 G4e3 B4q' | mp ze G5s' G5s' ze Eb5e' zq C5e' ze | ze A5e' zq ze Eb5s' Eb5s' zq |
+p: p | ze [G4 Bb4]e' ze [G4 Bb4]e' zq [F#4 A4]e' ze | ze [G4 Bb4]e' ze [G4 Bb4]e' zq [E4 Bb4]e' ze | ze [Gb4 Bb4]e' ze [Gb4 Bb4]e' zq [Gb4 C5]e' ze | ze [F4 B4]e' ze [F4 B4]e' ( Ab4q F4q ) | pp ze3 Bb4e3 Db5e3 Gb5e3 Db5e3 Bb4e3 zh | ze3 Ab4e3 B4e3 Eb5e3 B4e3 Ab4e3 ze3 F#4e3 B4e3 D#5q | cresc ze3 F#4e3 Ab4e3 C5e3 Ab4e3 F#4e3 Eb5e3 C5e3 Ab4e3 F#5q' | Z |
+p: p | ze3 D4e3 F4e3 Bb4e3 F4e3 D4e3 ze3 D4e3 F4e3 D5q | ze3 Bb3e3 Eb4e3 G4e3 Eb4e3 Bb3e3 ze3 C4e3 Eb4e3 Gb4q | ~[F4 Bb4 D5]h. zq |
+# the hair in front
+p2: p | Bb1q F2q D3q F2q | Eb2q Bb2q G2q Bb1q | mf G1e' Bb1e' ( D2q C#2e D2e ) G2q' | A1e' C2e' ( Eb2q D2e C2e ) F#1q' | p D2q Bb2q F3q Bb2q | B1q G2q D3q G2q' | mf C2e' Eb2e' ( G2q F#2e G2e ) C3q' | F2e' A2e' ( C3q B2e C3e ) F2q' |
+p2: mp | G2e' Bb2e' ( D3q C#3e D3e ) G2q' | E2e' G2e' ( Bb2q A2e Bb2e ) C2q' | Eb2e' Gb2e' ( Bb2q A2e Bb2e ) C2q' | Db2q Ab2q ( B2q F2q ) | p Gb1q Db2q Bb2q Db2q | B1q F#2q D#3q F#2q | Ab1q Eb2q C3q F#3q' | pp zq Bb1e' Bb1q. zq |
+p2: p | Bb1q F2q D3q F2q | Eb2q Bb2q Eb2q C3q | Bb1q F2q Bb2q zq |

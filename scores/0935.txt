@@ -1,0 +1,25 @@
+# idea: all the time a plain, tender tune lies in the cello under the curls of flute and piano; every snip of the scissors takes one layer off, until it stands there alone and the old lady knows it
+# plan: 0 flute, a fussy gavotte, busy piano, and far below, in long notes, somebody else; 7.5 snip: the flute loses its curls; 14.5 snip: piano only; 21.5 snip: a bird flies out; 28.5 two last snips, warm towel; 36 the mirror: A major, the cello alone, short-long up a sixth and three steps down; 42 the piano answers and stays with it; 53 one curl was forgotten, behind the ear
+# tune: a leap of a sixth, two steps back; again from below, higher; with beard: a hop, a turn, a flourish on each of these notes
+key F# minor
+meter 4/4
+tempo 137
+start 0.5
+hit 36.0 = 21.1
+chords: | C#m | Bm7 | Bm | F#m | E | D | E7 | F#m | C#m | Bm7 | Bm G#dim7 | F#m | E | D | E7/G# C#7 | F#m | C#7 | D | N | E7sus4 | A/E | E7 D/F# | Bm | A/C# E7 | E7/G# A7/G | D/F# Dm6/F | A/E E7 | F#m | A/E E7 | A7 | D Dm6 | A |
+f: mf | ze ( G#5s A5s G#5e' ) E5e' ( C#5s D#5s C#5s B#4s C#5e' ) E5e' | ( D5e C#5e B4e D5e ) F#5q' A5q' | ze ( F#5s G#5s F#5e' ) D5e' ( B4s C#5s B4s A#4s B4e' ) D5e' | ( A5e G#5e F#5e E5e C#5q' ) zq |
+f: mp | ze G#5e' zq E5e' ze B4e' E5e' | ( F#5e E5e D5e F#5e A5q' ) zq | ze G#5e' zq D5e' ze E5e' B4e' | ( A5q F#5q C#5q' ) zq |
+f: mp | Z4 | ze ( B5s C#6s B5e' ) ze G#5e' G#5e' zq | ( D6s C#6s B5s A5s F#5e' ) ze zq A5e' A5e' | p zh ( B5s C#6s B5s G#5s E5e' ) ze | Z | Z4 | Z4 |
+f: p | Z4 | Z2 | zh ( G#5s A5s G#5s F#5s G#5e' ) ze | Z |
+s: p | ( E3h C#4h | B3h. A3q ) | ( F#3h D4h | C#4h. B3q ) | ( G#3h E4h | D4h. C#4q | B3h G#3h | A3h. ) zq |
+s: mp | ( E3h C#4h | B3h. A3q ) | ( F#3h D4h | C#4h. B3q ) | mf ( G#3h E4h | D4h. C#4q | B3h G#3q E#3q | F#3h. ) zq | Z4 |
+s: mf | ( E3e C#4q._ C#4h | B3h. A3q ) | ( F#3e D4q._ D4h | C#4h. B3q ) | ( G#3e E4q._ E4h | D4h. C#4q | B3h G#3h | A3h. ) zq | p ( E3e C#4q._ C#4h | dim B3h ) zq zq | Z |
+s: p | A3w |
+p: p | zq [E4 G#4]e' [E4 G#4]e' zq [E4 G#4]q' | zq [D4 F#4]e' [D4 F#4]e' ze ( A4s B4s A4e' F#4e' ) | zq [D4 F#4]e' [D4 F#4]e' zq [D4 F#4]q' | zq [C#4 F#4]q' ( A4s B4s A4s G#4s F#4e' ) C#4e' |
+p: p | zq [E4 G#4]e' [E4 G#4]e' zq [E4 G#4]q' | zq [F#4 A4]q' ze ( D5s E5s D5e' A4e' ) | zq [D4 G#4]e' [D4 G#4]e' zq [D4 G#4]q' | zq [C#4 F#4]q' [C#4 F#4]q' zq |
+p: mp | ( G#4e C#5e E5e C#5e G#4q' ) zq | ( F#4e B4e D5e B4e F#4q' ) zq | ( F#4e B4e D5e B4e G#4q' ) zq | ( A4e C#5e F#5e C#5e A4q' ) zq | p zq [E4 G#4]q' zh | zq [D4 F#4]q' zh | zq [D4 E4]q' zq [C#4 E#4]q' | zq [C#4 F#4]q' zh |
+p: mp | [E#4 G#4 B4]q' zh. | [F#4 A4 D5]q' zh. | Z | pp zh ~[D4 A4 B4 E5]h | Z | Z | p ( F#4h. D4q ) | ( E4q A4e C#5e E5q G#4q ) |
+p: p | ze ( B4e D5e G#5e ) ze ( C#5e E5e G5e ) | ze ( A4e D5e F#5e ) ze ( B4e D5e F5e ) | ze ( A4e C#5e E5e ) ( D5q G#4q ) | mp ( C#5e A5q._ A5h | G#5h. F#5q | E5h ) zq ( G4e A4e ) | p ( F#4h F4h ) | pp ~[E4 A4 C#5]w |
+p2: p | C#3q' zq G#2q' zq | B2q' zq F#2q' zq | B2q' zq D3q' zq | F#2q' zq C#3q' zq | E2q' zq B2q' zq | D2q' zq A2q' zq | E2q' zq B2q' zq | F#2q' zq C#3q' zq |
+p2: p | C#3h G#2h | B2h. F#2q | B2q D3q G#2h | F#2q C#3q F#3q' zq | E2q' zq zh | D2q' zq zh | G#2q' zq C#2q' zq | F#2q' zq zh | C#2q' zh. | D2q' zh. | zh pp E2h_ | E2w |
+p2: p | Z | Z | B2h. F#2q | C#3h B2h | G#2h G2h | F#2h F2h | E2h E2h | F#2h ( C#3e F#3e A3q ) | E2h E3h | A2h C#3h | D3h D2h | pp [A2 E3]w |

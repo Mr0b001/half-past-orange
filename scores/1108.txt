@@ -1,0 +1,29 @@
+# idea: every line of the report has one slip of the finger, a half step too high; when the hands are gone the slips stand up, stretch, and were the tune all the time
+# plan: 0 one bar is one line of the page: flute dictates a dry tango in B minor, the keys tap, at each line's end the carriage runs back; the plucked violin puts in one wrong letter, then two, then four; 20.6 the violin types by itself, G major, the flute wonders; 30 she tries once more, stricter; 37.7 hands off; 40.2 B major: the same typed line, now stroked, legato, the cat strolls through it; 55 the last letter
+# tune: four dry taps on one note, a turn above them, and a slide back to the margin
+key B minor
+meter 4/4
+tempo 98
+start 1.0
+hit 37.75 = 16.1
+chords: | Bm | F#7/C# | Bm/D | F#7 | D | A7/C# | G A7 | D F#7 | G | D/F# | Em7 | F#7 | Bm | Em Gm6 | F#7 | N | B | B/D# | E | C#7 F#7 | B/F# | E Em6 | B |
+f: mf | F#5e' F#5e' F#5e' F#5e' ( G5e F#5e E5q' ) | E5e' E5e' E5e' E5e' ( F#5e E5e C#5q' ) | D5e' D5e' ( E5e F#5e ) ( B5q. A5e | F#5h ) zh |
+f: mf | A5e' A5e' A5e' A5e' ( B5e A5e F#5q' ) | G5e' G5e' G5e' G5e' ( A5e G5e E5q' ) | D5e' D5e' ( E5e G5e ) ( C#6q. A5e | dim F#5h E5q ) zq |
+f: p | ( D5h. G5q | F#5h A4h ) | ( G4h B4h | A#4h. ) zq |
+f: mf | F#5e' F#5e' F#5e' F#5e' ( G5e F#5e E5q' ) | cresc G5e' G5e' G5e' G5e' ( Bb5e A5e G5q' ) | f A#5e' A#5e' A#5e' A#5e' C#6q'> zq | Z |
+f: p | ( F#5q. G#5e F#5q. D#5e | B4h. ) ( C#5e D#5e | E5q. F#5e G#5q. B5e | A#5q G#5q E5h ) | ( F#5q. G#5e F#5q. D#5e | B4h G4h | F#4h. ) zq |
+v: mp | zh. ze A#4e' | Z | zh. ze G5e' | mf zq F#4e' G4e' F#4e' A#4e' zq |
+v: mp | zh. ze E#4e' | zh. ze A#4e' | zh. G#4e' A4e' | mf ze A#4e' B4e' A#4e' D5e' ze C#5e' ze |
+v: mf | B4e' B4e' B4e' B4e' ( C5e B4e ) A4e' B4e' | A4e' A4e' ze A4e' ( Bb4e A4e ) F#4q' | G4e' A4e' G4e' B4e' ze E5q'> ze | C#5e' D5e' C#5e' E5e' ze F#4e' G4e' A#4e' |
+v: mp | zh. ze A#4e' | zh. zq | zh. ze E#5e' | f F#5e'> ze zh. |
+v: mp | Z | zh A#4e' B4e' A#4e' D#5e' | Z | zq B#4e' C#5e' zq A#4e' C#5e' | zq A#4e' B4e' A#4e' D#5e' zq | p G#4e' ze ze B4e' G4e' ze E4e' ze | ze F##4e' G#4e' B4e' zh |
+p: p | zq [D4 F#4]q' [D4 F#4]q' ( B4s A4s F#4s E4s ) | zq [E4 A#4]q' [E4 A#4]q' zq | zq [F#4 B4]q' [F#4 B4]q' ze D4e' | zq [E4 A#4]q' zh |
+p: p | ze [F#4 A4]e' zq [F#4 A4]q' ( D5s C#5s A4s F#4s ) | ze [E4 G4]e' zq [E4 G4]q' zq | zq [D4 G4]q' [C#4 G4]q' [C#4 G4]q' | [D4 F#4]q' zq zq ( A#4s G4s F#4s E4s ) |
+p: pp | zq [B3 D4 G4]q' zh | zq [A3 D4 F#4]q' zh | zq [B3 D4 G4]q' zq [B3 D4]q' | zq [A#3 E4]q' zh |
+p: p | ze F#4s' F#4s' [D4 F#4]q' [D4 F#4]q' ( B4s A4s F#4s E4s ) | cresc ze G4s' G4s' [B3 E4]q' [Bb3 E4]q' [Bb3 E4]q' | f [E4 A#4]e' [E4 A#4]e' [E4 A#4]e' [E4 A#4]e' [E4 A#4 C#5]q'> zq | mf ( F#5s E5s C#5s A#4s F#4s E4s C#4s A#3s F#3q' ) zq |
+p: pp | zq ( B3e D#4e F#4h ) | zq ( D#4e F#4e B4h ) | zq ( B3e E4e G#4h ) | zq ( E#4e G#4e ) zq ( E4e F#4e ) | zq ( D#4e F#4e B4h ) | zq ( B3e E4e ) zq ( Bb3e E4e ) | zh [D#4 G#4 B4]h |
+p2: p | B1q.> F#2e F#2q' zq | C#2q.> F#2e F#2q' zq | D2q.> B2e F#2q' zq | F#1q'> C#2q' F#2q' zq |
+p2: p | D2q.> A2e A2q' zq | C#2q.> A2e E2q' zq | G2q.> D2e A2q' A1q' | D2q' zq F#1q' zq |
+p2: pp | G1q. D2e G2q' zq | F#1q. D2e A2q' zq | E2q. B1e G2q' zq | F#2q. C#2e F#1q' zq |
+p2: p | B1q.> F#2e B2q' zq | cresc E2q.> B1e G1q' G1q' | f F#1q'> F#2q' F#1q'> zq | Z |
+p2: pp | ( B1q F#2q B2h ) | ( D#2q B2q F#3h ) | ( E2q B2q G#3h ) | ( C#2q G#2q F#2q C#3q ) | ( F#2q D#3q B2h ) | ( E2q B2q E2q G2q ) | [B1 F#2]h zh |

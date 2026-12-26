@@ -1,0 +1,18 @@
+# idea: the hint is a little gesture, two steps and a touch; the baker finds it charming and gives it back, a beat late and two octaves lower, to everybody
+# plan: 0 the limp of the bakery, bass; 5 Omar kneads his tune, somebody points: two steps and a touch; 14 he returns the greeting; 19 the shop talks, the bass creeps down; 30.5 E flat: everybody greets everybody; 42 the breath before; 44.5 the sneeze, flour; 47 sorry, and the tune; 54 the touch
+# tune: a round figure, third up and back, that limps because the bar has five; the gesture leads into its last beat
+key G major
+meter 5/4
+tempo 129
+start 0.3
+hit 44.6 = 20.1
+chords: | N | N | G | Em | G/B | Am7 D7 | G | G D7 | G | D7/F# | G7/F | C/E | Cm/Eb | Eb | Cm | Bb7 | D7 | D7 | N | D7 | G | G | Em D7 | G |
+r: mf | Z2 | ( G3q B3q A3q ) G3q' D3q' | ( E3q. F#3e G3q ) B2h | ( G3q B3q A3q ) G3q' D3q' | ( C3q. E3e A3q ) F#3h | zh ( D3e F#3e ) G3q' zq | ( D3e F#3e ) G3q' zq ( A3q F#3q ) |
+r: mp | G3q' zq zh. | Z | zq ( D3e F#3e ) G3q' zh | Z | zh ( G3e B3e ) C4q' zq | mf ( Eb3q G3q F3q ) Eb3q' Bb2q' | ( C3q. D3e Eb3q ) G3h | zh zq ( Bb2e D3e ) Eb3q' | zq ( A2e C3e ) D3q' zh | cresc ( F#3q. G3e A3h. | f C4h. ) zh |
+r: mf | Z | p zh ( D3e F#3e ) G3q' zq | mf ( G3q B3q A3q ) G3q' D3q' | ( E3q. F#3e G3q ) ( A3q F#3q ) | G3q' zq zh. |
+p: mp | Z2 | zh zq ( D5e F#5e ) G5q' | zq [G4 B4]q' zq [G4 B4]q' zq | zq [D4 G4]q' zq ( E5e G5e ) A5q' | zq [E4 G4]q' zq zq [F#4 C5]q' | [G4 B4]q' zq zh ( G5e A5e ) | B5q' zq [D4 G4]q' zh |
+p: mf | ( B4h D5q B4q A4q ) | ( C5q. B4e A4q D5h ) | ( B4h D5q G5q F5q ) | ( E5h C5q G4h ) | ( Eb5h D5q C5h ) | mp zh zq ( Bb4e D5e ) Eb5q' | zq [Eb4 G4]q' zq [Eb4 G4]q' zq | ( Bb4e D5e ) Eb5q' zq zh | zh zq ( A4e C5e ) D5q' | zq p [C4 F#4]h [C4 D4 A4]h | Z |
+p: f | [C4 F#4 A4 D5]q'> zq p ( D6e B5e G5e E5e D5e B4e ) | Z | zq mp [D4 G4]q' zq zq [D4 G4]q' | zq [E4 G4]q' zq [F#4 C5]h | zh zq p ( D5e F#5e ) G5q' |
+b: mp | G2q' zq B2q' D3q' zq | G2q' zq B2q' D3q' D2q' | G2q' zq B2q' D3q' zq | E2q' zq B2q' E3q' D3q' | B2q' zq G2q' D3q' zq | A2q' zq E2q' D2q' A2q' | G2q' zq zh. | G2q' zq D2q' D3q' D2q' |
+b: mp | G2q' zq D3q' G2q' zq | F#2q' zq A2q' D3q' D2q' | F2q' zq G2q' B2q' zq | E2q' zq G2q' C3q' G2q' | Eb2q' zq G2q' C3q' D3q' | Eb3q' zq Bb2q' Eb2q' zq | C3q' zq G2q' C3q' C2q' | Bb2q' zq D3q' Bb2q' zq | D3q' zq A2q' D2q' zq | D2q' zq D2q' zq D2q' | Z |
+b: f | D2q> zq zh. | Z | mp G2q' zq B2q' D3q' zq | E2q' zq B2q' D3q' D2q' | G2q' zq zh. |

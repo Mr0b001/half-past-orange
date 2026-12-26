@@ -1,0 +1,18 @@
+# idea: two shy people have the same tune and never dare to have it at the same time, until both peek at once; after the fright it turns out to be in sixths
+# plan: 0 she (pizzicato) peeks; 2.9 he (kalimba) answers when she is hidden, over a beguine bass; 13 the waiter, bass alone, on tiptoe; 18 again, higher, shorter, closer; 32 G minor, the menus are read aloud: nonsense in quavers; 41.9 both the same upbeat, same note: silence; 45 D major, together; 54 done
+# tune: two quick notes up behind the menu, a long look, three steps back into hiding
+key D phrygian
+meter 4/4
+tempo 98
+start 0.5
+hit 41.9 = 18.1
+chords: | N | Dm | Dm | Eb | Dm | Dm | Dm | Eb | A7 | Dm | Gm7 | C7 | Fmaj7 | Bb | Gm | Eb | A7 | N | D | D | G Gm | D/A A7 | D |
+v: mf | zh zq ( A4e D5e ) | F5q. E5e ( Eb5e C5e ) D5q' | Z | zh zq ( Bb4e Eb5e ) | G5q. F5e ( Eb5e C5e ) D5q' | Z | p D5e' zq D5e' zq D5q' | zq. Eb5e' zh | E5q' zq zh |
+v: mf | ( A4e D5e ) F5q. E5e C5q' | zh zq ( C5e F5e ) | A5q. G5e ( E5e C5e ) D5q' | zh ( C5e F5e ) A5q' | F5q' zh. | mp D5e' D5e' Bb4e' D5e' G4e' zq. | Eb5e' Eb5e' Bb4e' Eb5e' G4e' zq. | cresc E5e' C#5e' zq G5e' E5e' zq |
+v: f | ( A4e D5e ) F5q'> zh | mf zh zq ( A4e D5e ) | F#5q. E5e ( D5e B4e ) A4q' | ( G4e B4e ) D5q. Eb5e ( D5e Bb4e ) | A4q' F#5q' ( E5e C#5e ) A4q' | [F#4 D5]q'> zh. |
+k: mf | Z | zh zq ( A3e D4e ) | F4q. E4e ( Eb4e C4e ) D4q' | Z | zh zq ( A3e D4e ) | F4q. G4e ( F4e Eb4e ) D4q' | Z2 | zh zq ( E4e A4e ) |
+k: mf | G4q' zq zh | ( Bb3e D4e ) F4q. E4e D4q' | Z | zh. ( C4e E4e ) | D4q' Bb3e' D4e' F4q' zq | mp zh Bb3e' Bb3e' D4e' Bb3e' | zh. Bb3e' Eb4e' | cresc zq C#4e' E4e' zq G4e' G4e' |
+k: f | ( A3e D4e ) F4q'> zh | mf zh zq ( F#3e A3e ) | D4q. C#4e ( B3e G3e ) F#3q' | ( B3e D4e ) B3q. Bb3e ( Bb3e G3e ) | F#3q' D4q' ( G4e E4e ) C#4q' | [D4 F#4]q'> zh. |
+b: mp | D2q zh. | D2q. A2e D3q A2q | D2q. A2e F2q A2q | Eb2q. Bb2e Eb3q Bb2q | D2q. A2e D3q C3q | D2q. A2e F2q D2q | mf ( D2e' F2e' ) A2q' zq G2e' F2e' | Eb2e' G2e' Bb2q' zq A2e' G2e' | A2q'> zq A1q' zq |
+b: mp | D2q. A2e F2q A2q | G2q. D2e Bb2q G2q | C2q. G2e E2q C2q | F2q. C3e A2q F2q | Bb1q. F2e Bb2q A2q | G2q' zq D2q' zq | Eb2q' zq Bb1q' zq | cresc A1q' A2q' A1q' A2q' |
+b: f | D2q' zq zh | mf zq A1q D2q F#2q | D2q. A2e F#2q D2q | G2q. D2e G2q Bb2q | A2q. D2e A1q C#2q | D2q'> A1q' D2q' zq |

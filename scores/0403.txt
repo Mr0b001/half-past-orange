@@ -1,0 +1,24 @@
+# idea: the moon is a tune in one piece; he rows through the middle of it, and it falls apart into single notes, each in another instrument and on another height; behind his back it puts itself together again, and his stroke has not changed once
+# plan: 0 bass rows, two beats pull, three beats glide, one bar is one stroke of the oars; the flute is the whole moon, G with a flat seventh; 14 the keel is in it: E flat, C minor, A flat, splinters in piano, flute and bells; 24 dead centre: only the stroke and two drops; 27 pieces find each other; 41 whole; 51.5 a fish tastes the rim
+# tune: a long note, a small wave up and back, and a step down; the second time the step is a tone too low
+# heard: slow oars, a round calm song that breaks into splinters when they pass through it, and grows together again
+key G mixolydian
+transpose -1
+meter 5/4
+tempo 88
+start 0.3
+hit 51.4 = 16.1
+chords: | G | Fadd9 | C | Am7 | Ebmaj7 | Cm7 | Abmaj7 | N | Am7b5 | Fadd9 | C | Am7 | G | Fadd9 | C | G | G |
+f: mp | ( B4h D5q. C5e A4q ) | ( G4h F4q. G4e A4q' ) | ( E4q. G4e C5q. B4e G4q ) | ( A4h. ) zh |
+f: mp | Bb4h zh. | zh ( F4q. G4e ) zq | zq. ( G4e C5q ) zh | Z | zh ( D5q. C5e A4q' ) | ( G4h' ) zh. | ( E4q. G4e C5q. ) ze zq | cresc ( A4q. B4e C5q. D5e E5q ) |
+f: mp | ( B4h D5q. C5e A4q ) | ( G4h F4q. G4e A4q' ) | dim ( E4q. G4e C5q. A4e B4q ) | Z | Z |
+p: pp | ~[G3 B3 D4]h zq ( D5e G5e ) zq | ~[A3 C4]h zh ( F5e C5e ) | ~[G3 C4]h zh. | zq ( E4e G4e C5q. A4e E4q ) |
+p: mp | zh D6q. C4e G5q' | G5h zh. | Eb4q. zq. zq Bb5q' | pp zh. D6e' ze A5e' ze | zq B3q zh Eb5q' | zh ( F4q. G4e D4q ) | zh zq. ( B4e G4q ) | ze ( G4e C5e E5e G5q ) ze E5e C5q |
+p: pp | ~[G3 B3 D4]h zq ( B5e G5e D5q ) | ~[A3 C4]h zq ( C5e F5e A5q' ) | ~[G3 C4]h zq ( E5e G5e ) zq | zq mp Ab4e' ze zq pp G4q zq | Z |
+p2: pp | zq ( D3e G3e ) zh. | zq ( C3e F3e ) zq zh | zq ( E3e G3e ) zq C3q zq | A2h ( E3q C3q ) zq |
+p2: pp | zq ( G3e D4e ) zh. | zq. ( Eb3e C4q ) zh | zq ( C3e G3e ) zh. | Z | zq ( Eb3e A3e ) zq C3q zq | zq. A3e C4q zh | zq ( G3e E3e ) zh. | zq ( E3e A3e ) zq F#3q zq |
+p2: pp | zq ( D3e G3e ) zq D3q zq | zq ( C3e F3e ) zq C3q zq | zq ( E3e G3e ) zh. | [G2 D3]h zh. | Z |
+b: mp | G1q. D2e G2q zh | F1q. C2e F2q zh | C2q. G2e C3q ze G2e' zq | A1q. E2e A2q zh |
+b: p | Eb2q. Bb2e Eb3q zh | C2q. G2e C3q zq G2q' | Ab1q. Eb2e Ab2q zh | D2q. A2e D3q zh | A1q. Eb2e A2q ze Eb2e' zq | F1q. C2e F2q zh | C2q. G2e C3q zh | A1q. E2e D2q ze A2e' zq |
+b: mp | G1q. D2e G2q zh | F1q. C2e F2q zq C2q' | C2q. G2e C3q zh | p G1q. D2e G2q zh | pp G2q. ze zh. |
+g: p | Z4 | Z | zh. zq D6q' | zh zq. G5e' zq | Z | zh. zq. G5e' | zq C6q' zh. | Z | Z | Z5 |

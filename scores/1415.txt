@@ -1,0 +1,22 @@
+# idea: every try is an octave jumped and every fall is the staircase playing the same octave back in small change; the fourth time he stays upstairs
+# plan: 0 off he goes, flute over rolling bass, G minor; 11 fall one, chirps from the jury; 16.8 fall two; 24 fall three: A flat, he sits, the piano hums the leap low in the tenor and thinks; 37 up again; 43 the leap holds, G major, cheers; 55 one last octave, upstairs
+# tune: a low note, its octave held across the beat, three steps down and a long rest on the bottom
+key G minor
+meter 6/8
+tempo 132
+start 0.4
+hit 11.0 = 9.1
+hit 16.8 = 13.1
+hit 23.9 = 18.1
+hit 43.3 = 32.1
+chords: | Gm | Gm | Gm | F | Eb | D7 | Gm | D7 | Eb | D7 | Gm | Cm | F#dim7 | D7 | Gm | Cm | A7 | Ab | Ab/Gb | Db/F | Fm | Eb | Bbm/Db | C7 | C7 | Cm | Am7b5 | D7 | D7 | G | G/B | C | C#dim7 | G/D | D7 | G | G/B | Cm6 | D7 | G | G |
+f: mf | ( D4q D5e_ D5q C5e ) | ( Bb4q A4e G4q. ) | ( D4q D5e_ D5q Eb5e ) | ( C5q Bb4e A4q. ) | ( G4q G5e_ G5q F5e ) | ( Eb5q D5e C5q A4e ) | cresc ( Bb4q D5e G5q A5e ) | ( Bb5q. A5q ) F#5e' |
+f: mf | G4q'> ze zq. | mp zq. D6e' D6e' ze | mf ( D4q D5e_ D5q C5e ) | ( Eb5q. G5q ) Eb5e' | F#4q'> ze zq. | mp zq. D6e' D6e' C6e' | mf ( D4q D5e_ D5q C5e ) | cresc ( Eb5q G5e C6q Bb5e ) | ( A5q. C#6q ) A5e' |
+f: p | Ab4q'> ze zq. | Z | zq. zq ( Ab5e | F5q. ) zq. | Z | zq. zq ( Db5e | E5q. ) zq. | Z | zq. ( G5q Eb5e | C5q. ) zq. |
+f: mf | ( D4q D5e_ D5q C5e ) | cresc ( A4q C5e F#5q A5e ) | ( G5q D5e B4q ) D5e' | ( D5q G5e B5q ) G5e' | f ( C5q C6e_ C6q B5e ) | ( Bb5q G5e E5q G5e ) | ( B5q. D6q. ) | ( C6q A5e F#5q D5e ) | G5e' G5e' ze ( D6q B5e ) | ( D5q D6e_ D6q B5e ) | mf ( A5q. Eb5q. ) | ( F#5q A5e C6q A5e ) | ( G4q G5e_ G5q. ) | D6e' zq G5q' ze |
+b: mp | G2q. D2q. | G1q. zq D2e' | G2q. B2q. | A2q. F2q. | Eb2q. Bb1q. | D2q. A2q. | G2q. Bb2q. | D3q. zq. | mf Eb3e' D3e' Bb2e' G2e' Eb2e' D2e' | D2q' ze zq. | mp G1q. D2q. | C2q. Eb2q. | mf C3e' A2e' F#2e' Eb2e' D2e' C2e' | D2q' ze zq. | mp G1q. Bb1q. | C2q. Eb2q. | E2q. A2q. |
+b: mf | Ab2e' Gb2e' Eb2e' C2e' Ab1q' | p Gb1q. zq. | F1q. zq Db2e | F2q. C2q. | Eb2q. zq Bb1e | Db2q. F2q. | C2q. zq G1e | C2q. zq. | C2q. G2q. | A1q. Eb2q. | mp D2q. A1q. | D2q A1e D2q F#2e | G2q. D2q. | B1q. G2q. |
+b: mf | C2q. G2q. | C#2q. G2q. | D2q. G2q. | D2q A2e D3q A2e | G2q. D2q. | B1q. D2q. | C2q. A2q. | D2q. D2q. | G2q. D2q. | G1q'> ze G2q' ze |
+p: p | zq [G3 Bb3]e' zq [G3 Bb3]e' | ze D4e G4e Bb4q. | zq [G3 Bb3]e' zq. | ze C4e F4e A4q. | zq [Bb3 Eb4]e' zq [Bb3 Eb4]e' | zq [A3 F#4]e' zq. | zq [Bb3 G4]e' zq. | [C4 F#4]e' zq [C4 F#4]e' zq | mf [Bb3 Eb4 G4]q'> ze zq. | p zq. [F#4 C5]e' [F#4 C5]e' ze | zq [Bb3 D4]e' zq. | zq [C4 G4]e' zq. | mf [C4 Eb4 A4]q'> ze zq. | p zq. [F#4 C5]e' [F#4 C5]e' ze | zq [Bb3 D4]e' zq [Bb3 D4]e' | zq [C4 G4]e' zq. | [C#4 G4]e' zq [E4 G4]e' zq |
+p: mp | f [C4 Eb4 Ab4]q'> ze zq. | mp ( Eb3q Eb4e_ Eb4q Db4e ) | ( F4q. Db4q ) Ab3e | ( C4q Ab3e F3q. ) | ( G3q G4e_ G4q F4e ) | ( Db4q. F4q Bb3e ) | ( E3q E4e_ E4q G4e ) | ( Bb4q. G4q E4e ) | ( C4q Eb4e G4q. ) | ( A3q A4e_ A4q G4e ) |
+p: p | zq [C4 F#4]e' zq. | [C4 F#4]e' zq [C4 A4]e' zq | zq [B3 D4]e' zq. | zq [D4 G4]e' zq [G4 B4]e' | mp ze E4e G4e C5q G4e | ze E4e G4e Bb4q. | ze D4e G4e B4q. | [F#4 A4]e' zq [C4 F#4]e' zq | zq [B3 G4]e' [B3 G4]q' ze | zq [D4 G4]e' zq [G4 B4]e' | ze Eb4e A4e C5q. | [C4 F#4]e' zq [F#4 C5]e' zq | zq [B3 G4]e' zq. | [B4 D5 G5]e' zq [B3 D4 G4]q' ze |

@@ -1,0 +1,33 @@
+# idea: upstairs the tune is a silk scarf, downstairs the very same tune weighs eighty-two kilos and somebody has to crank it
+# plan: 0 the magician, flute, C minor, sly; 10 abracadabra; 12 she sinks: bassoon, each bar a tone lower, the winch squeaks; 22 thump, and a bow upstairs; 24 tea below, E flat, soft shoes; 29 the rabbit falls through; 40 heave, heave, it slips, once more; 51 C major, she weighs nothing again; the bassoon sits down
+# tune: a late start, a slippery turn round one note and a drop
+key C minor
+meter 4/4
+tempo 108
+start 0.5
+hit 12.0 = 6.1
+hit 22.0 = 10.1
+hit 40.0 = 18.1
+hit 51.0 = 23.1
+hit 55.2 = 25.1
+ped half
+chords: | Cm | G7 | G7b9 | G7 Cm | Cm F#dim7 | Cm | Bbm | Abm | Ddim G7 | Cm | Eb | C7 | Fm7 | Bb7 | Eb | C7 | G7 | Cm | Bbm | Eb | Ab7 | G7 | C | G7 | C |
+f: mf | ze G5e' ( Ab5e G5e ) ( F#5e G5e ) Eb5q' | ze F5e' ( G5e F5e ) ( E5e F5e ) D5q' | ze D5e' ( Eb5e F5e ) Ab5q.> G5e' | ( F5q D5e' ) B4e' C5q' zq | zq ( C5e3 Eb5e3 F#5e3 ) C6q'> zq |
+f: p | Z4 | zh ( G5e3 C6e3 D6e3 ) Eb6q' | Z4 | Z3 | Z4 | Z |
+f: mf | ze G5e' ( A5e G5e ) ( F#5e G5e ) E5q' | ze B5e' ( C6e B5e ) ( G5q D5q' ) | p C5q' zh. |
+r: p | Z | zh zq ze G3e' | Z | Z | zh. ( Eb3e C3e ) |
+r: f | ze G3e' ( Ab3e G3e ) ( F#3e G3e ) Eb3q'> | ze F3e' ( Gb3e F3e ) ( E3e F3e ) Db3q'> | ze Eb3e' ( Fb3e Eb3e ) ( D3e Eb3e ) Cb3q'> | ( Ab2q F2q ) ( D2q G2q ) | C2q'> zh. |
+r: mp | ze Bb3e ( C4e Bb3e ) ( A3e Bb3e ) G3q' | ze C4e ( Db4e C4e ) ( B3e C4e ) E3q' | zq ( Ab3e C4e ) Eb4q. D4e | ( C4q Ab3e' ) F3e' Bb3q' zq | zh. ( G3e Eb3e ) | zh ( G3e. E3s ) C3q' | G2q' ze G2e' B2q' D3q' |
+r: f | ze Eb3e' ( F3e Eb3e ) ( D3e Eb3e ) C3q'> | ze F3e' ( Gb3e F3e ) ( E3e F3e ) Db3q'> | ze G3e' ( Ab3e G3e ) ( F3s Eb3s Db3s C3s ) Bb2q' | ze C4e' ( Db4e C4e ) ( B3e C4e ) Ab3q'> | ( B3q D4q ) G3q' zq |
+r: p | Z | zh. ( F3e D3e ) | zq ( G2q C2q' ) zq |
+p: p | zq [Eb4 G4]e' ze zq [Eb4 G4]e' ze | zq [D4 F4]e' ze zq ze [B3 F4]e' | zq [B3 F4]e' ze zq [D4 F4]e' ze | zq [D4 F4]e' ze [Eb4 G4]q' zq | ze [C4 Eb4]e' zq [F#4 A4 Eb5]q'> zq |
+p: mp | zh. ( Eb5s D5s Eb5e' ) | zh. ( Db5s C5s Db5e' ) | zh. ( Cb5s Bb4s Cb5e' ) | zq [Ab3 D4]q' zq [B3 F4]q' | zh. [Eb4 G4 C5]q' |
+p: p | zq [Eb4 G4]q' zq ze [Eb4 G4]e' | zq [E4 Bb4]q' zq ze [G4 Bb4]e' | mp ( C6e3 Ab5e3 F5e3 C5e3 Ab4e3 F4e3 ) zq [Ab4 C5]q' | p zq [D4 Ab4]q' ( F4e Ab4e ) D5q' | mf ze Bb4e' ( C5e Bb4e ) ( A4e Bb4e ) G4q' | ze C5e' ( Db5e C5e ) ( B4e C5e ) E4q' | p zq [F4 B4]q' zh |
+p: mp | zq [Eb4 G4]e' ze zq [Eb4 G4 C5]q'> | zq [F4 Bb4]e' ze zq [F4 Bb4 Db5]q'> | zq [G4 Bb4]e' ze ( Eb5s Db5s Bb4s Ab4s ) G4q' | zq [Ab4 C5]e' ze zq [Gb4 C5]q'> | cresc zq [F4 B4]q' ( G4s B4s D5s F5s G5s B5s D6s F6s ) |
+p: p | ~[E4 G4 C5]h [E4 C5]q' zq | zq [F4 G4 B4]q' zh | [E4 G4]q' zh. |
+p2: p | C3q' ze G2e' C3q' zq | B2q' ze F2e' G2q' zq | D3q' ze Ab2e' G2q' F2q' | G2q' ze G2e' C3q' zq | C3q' zq F#2q'> zq |
+p2: mf | [C2 G2]q'> zq [Eb2 C3]q' zq | [Bb1 F2]q'> zq [Db2 Bb2]q' zq | [Ab1 Eb2]q'> zq [Cb2 Ab2]q' zq | [F1 C2]q' zq [G1 D2]q' zq | [C1 G1]q'> zh. |
+p2: p | Eb2q' zq Bb2q' zq | C2q' zq G2q' E2q' | F2q' zq C3q' Ab2q' | Bb2q' zq Bb1q' D2q' | Eb2q' [Bb2 G3]q' Bb1q' [Bb2 G3]q' | C2q' [Bb2 E3]q' G2q' [Bb2 E3]q' | G2q' zq zh |
+p2: mf | [C2 C3]q'> zq G2q'> zq | [Bb1 Bb2]q'> zq F2q'> zq | [Eb2 Eb3]q'> zq zh | [Ab1 Ab2]q'> zq Eb2q'> Gb2q' | [G1 G2]q'> zq G2h |
+p2: p | C3q' zq G2q' zq | G2q' zq zh | C3q' zh. |
+# heard: a conjurer's silky tune goes through the floor, is cranked down with groans, has tea, is cranked up again and steps out as light as air

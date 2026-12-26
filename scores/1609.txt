@@ -1,0 +1,23 @@
+# idea: he struts, and the hubcap struts at once after him, a little bent; you cannot win against a mirror, you can only fall in love with it
+# plan: 0 cakewalk: flute shows off, piano copies every bar with a blue dent; 20.5 love: A flat, flute sings over triplets, the rival answers softly; 40 the twig: the mirror starts, he copies; then both together; 53 he flies off, the mirror struts on alone and gets no answer
+# tune: waits a beat, two quick notes, a proud accent, two bows down
+key C major
+meter 4/4
+tempo 108
+start 0.5
+hit 20.5 = 10.1
+hit 40.0 = 19.1
+chords: | C | C | F | G7 | G7 | C | Am D7 | G7 | G7 | Ab | Ab/C | Db | Eb7 | Ab | Fm | Db | Dm7b5 | G7 | C | A7 | Dm7 | G7 | Fm6 | G7 | C |
+f: mf | zq G4e' C5e' E5q'> ( D5e C5e ) | A4q' zh. | zq A4e' C5e' F5q'> ( E5e D5e ) | B4q' zh. | zq B4e' D5e' G5q'> ( F5e E5e ) | C5q' zq G5q' C6q'> | ( A5e G5e E5e C5e ) D5q' zq | ( E5q. D5e ) G4q' zq | zq B4e' D5e' F5q'> zq |
+f: f | ( Eb5q. C5e Ab5h ) | ( G5q. F5e Eb5h ) | ( F5q. Db5e Bb5h ) | ( Ab5q. G5e ) Eb5q' zq | ( Eb5q. C5e C6h ) | ( C6q. Bb5e Ab5q F5q ) | ( Ab5h F5q Db5q ) | dim ( F5q. Eb5e D5q C5q ) | ( B4q. C5e D5q ) zq |
+f: mf | Z | zq G4e' C#5e' E5q'> ( G5e E5e ) | f zq A4e' D5e' F5q'> ( A5e F5e ) | ( G5q. F5e ) D5q' B4q' | ( Ab5q. G5e ) F5q' D5q' | B4q' D5q' G5q' zq | ( G4e3 C5e3 E5e3 G5q ) zh |
+# the hubcap
+p: mp | zh [E4 G4]q' zq | zq G4e' C5e' E5q'> ( Eb5e C5e ) | A4q' zq [A3 C4 F4]q' zq | zq A4e' B4e' F5q'> ( D#5e D5e ) | B4q' zq [F4 B4]q' zq | zq E4e' G4e' C5q'> ( Bb4e G4e ) | zh ( A4e F#4e C4e A3e ) | zq ( E4e D4e ) B3q' zq | zq F4e' D4e' B3q'> zq |
+p: p | zh zq ( C5e Eb5e ) | zh zq ( C5e Eb5e ) | zh zq ( Db5e F5e ) | zh ( Bb4e Db5e Eb5q ) | zh zq ( Eb5e C5e ) | zh zq ( C5e Ab4e ) | zq ( Db5e F5e Ab5q ) zq | zh ( Ab4q F4q ) | F4h zh |
+p: mf | zq G4e' C5e' E5q'> ( D5e C5e ) | A4q' zq [G4 C#5]q' zq | zq F4e' A4e' D5q'> ( F5e D5e ) | ( B4q. A4e ) G4q' G4q' | ( D5q. C5e ) Ab4q' F4q' | G4q' B4q' D5q' zq | mp zh G4e' C5e' E5q'> |
+p2: p | C3q' zq G2q' zq | C3q' zq E3q' zq | F2q' zq C3q' zq | G2q' zq D3q' zq | G2q' zq B2q' zq | C3q' zq G2q' zq | A2q' zq D3q' zq | G2q' zq D3q' zq | G2q' zh. |
+p2: p | Ab2e3 Eb3e3 C4e3 Eb4e3 C4e3 Eb3e3 Ab3q zq | C3e3 Eb3e3 Ab3e3 C4e3 Ab3e3 Eb3e3 C3q zq | Db3e3 Ab3e3 Db4e3 F4e3 Db4e3 Ab3e3 F3q zq | Eb3e3 Bb3e3 Db4e3 G4e3 Db4e3 Bb3e3 G3q zq | Ab2e3 Eb3e3 C4e3 Ab4e3 Eb4e3 C4e3 Eb3q zq | F2e3 C3e3 Ab3e3 C4e3 Ab3e3 C3e3 F3q zq | Db3e3 Ab3e3 F4e3 Db4e3 Ab3e3 F3e3 Db3q zq | D3e3 Ab3e3 C4e3 F4e3 C4e3 Ab3e3 D3q zq | G2e3 D3e3 B3e3 D4e3 B3e3 D3e3 G2q zq |
+p2: mp | [E3 G3]q' zq [E3 G3]q' zq | [E3 G3]q' zq [C#3 G3]q' zq | [F3 A3]q' zq [D3 A3]q' zq | [F3 B3]q' zq [D3 F3]q' zq | [F3 Ab3]q' zq [D3 Ab3]q' zq | [F3 B3]q' zq [G2 G3]q' zq | [C3 G3]q' zh. |
+b: mp | C2q' zq G1q' zq | C2q' zq zq E2q' | F2q' zq C2q' zq | G1q' zq zq D2q' | G2q' zq D2q' zq | C2q' zq E2q' zq | A1q' zq D2q' zq | G1q' zq B1q' zq | G2q' zq zq G1q' |
+b: p | Ab1h Eb2h | C2h Ab1h | Db2h Ab1h | Eb2h Bb1h | Ab1h C2h | F2h C2h | Db2h F2h | D2h Ab1h | G1h zh |
+b: mp | C2q' zq G1q' zq | A1q' zq E2q' zq | D2q' zq A1q' zq | G1q' zq D2q' zq | Ab1q' zq F2q' zq | G2q' zq G1q' zq | C2q' zh. |

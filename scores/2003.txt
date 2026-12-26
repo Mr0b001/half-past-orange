@@ -1,0 +1,23 @@
+# idea: eighty musicians gallop through a hundred and forty bars, and every phrase of theirs stops one note too early: that note belongs to him
+# plan: 0 flute galop over a pumping piano, stops before its last note; 8 the same towards A minor, stops again; 16 the piano has it low; 24 he counts: three, two, one, not yet; 37 everybody runs again, louder; 44.8 the ting, alone, the missing C; 49 on tiptoe, now he is early, wrong, then right
+# tune: a step, two knocks, a dotted arch; after four bars a rest where the last note should be
+key Eb major
+transpose -3
+meter 4/4
+tempo 124
+start 0.5
+hit 44.8 = 24.1
+ped beat
+chords: | Eb | F7/A | Cm7 | Bb7 | Eb | Ab | Cm/G | G7 | Cm | D7/F# | Gm | F7 | Bb7 | Bb7 | B7 | B7 | C7 | F7 | Bb7 | Eb | Ab | Abm6 | Bb7 | N | N | Eb F7/A | Bb7 | N | Eb |
+f: mf | Eb5q' G5e' G5e' ( Bb5q A5e G5e ) | F5q' A5e' A5e' ( C6q. Bb5e ) | ( G5e F5e Eb5e F5e ) G5q' C5q' | ( D5q. F5e ) D5q'> zq | Eb5q' G5e' G5e' ( Bb5q C6e Bb5e ) | Ab5q' C6e' C6e' ( Eb6q. C6e ) | ( D6e C6e B5e C6e ) Eb5q' G5q' | ( F5q. Ab5e ) B5q'> zq |
+f: p | zh ( Eb5q. D5e ) | ( C5q. D5e A5h ) | zh ( Bb5q. A5e ) | ( G5q Eb5q ) A4q' zq | p ( F5w | Ab5h. ) zq | ( F#5w | A5h. ) zq | zq ( G5e' E5e' ) Bb4q' zq | zq ( A5e' F5e' ) C5q' zq | cresc zq ( Bb5e' Ab5e' F5e' D5e' ) F5q' |
+f: f | Eb5q' G5e' G5e' ( Bb5q C6e Bb5e ) | Ab5q' C6e' C6e' ( Eb6q. C6e ) | ( B5e Ab5e F5e Ab5e ) Eb6q' B5q' | ( D6q. C6e Bb5q ) D6q'> | Z | Z | p Eb5q' G5e' G5e' F5q' A5q' | ( Bb5q. F5e ) D5q' zq | Z | mp zq Bb4e' D5e' Eb5q' zq |
+p: p | zq [G3 Bb3]q' zq [G3 Bb3 Eb4]q' | zq [A3 Eb4]q' zq [A3 C4 Eb4]q' | zq [Bb3 Eb4]q' [Bb3 Eb4]q' zq | [Ab3 D4]q' zq [Ab3 D4]q'> zq | ze [G3 Bb3]e' zq ze [G3 Bb3]e' [Bb3 Eb4]q' | ze [Ab3 C4]e' zq ze [Ab3 C4]e' [C4 Eb4]q' | zq [G3 Eb4]q' zq [G3 C4]q' | [G3 F4]q' zq [G3 F4]q'> zq |
+p: f | C4q' Eb4e' Eb4e' ( G4q F4e Eb4e ) | D4q' F#4e' F#4e' ( A4q. G4e ) | ( Bb4e A4e G4e A4e ) Bb4q' D4q' | ( Eb4q. G4e ) A4q'> zq |
+# he counts: three, two, one, not yet
+p: p | [Ab3 D4]q' [Ab3 D4]q' [Ab3 D4]q' zq | [Ab3 D4]q' [Ab3 D4]q' zh | [A3 D#4]q' [A3 D#4]q' [A3 D#4]q' zq | [A3 D#4]q' zh. | ze [Bb3 E4]e' zq zh | ze [A3 Eb4]e' zq zh | cresc zq [Ab3 D4]q' [Ab3 D4]q' [Bb3 D4 Ab4]q' |
+p: mf | ze [G3 Bb3 Eb4]e' zq ze [G3 Bb3]e' [Bb3 Eb4]q' | ze [Ab3 C4 Eb4]e' zq ze [Ab3 C4]e' [C4 Eb4]q' | zq [Ab3 Cb4 F4]q' [Ab3 Cb4 F4]q' zq | [Ab3 D4 F4]q' zq [Ab3 D4 F4]q' [Bb3 D4 Ab4]q'> | Z | Z | pp zq [G3 Bb3]q' zq [A3 Eb4]q' | zq [Ab3 D4]q' zh | Z | mp zh [G3 Bb3 Eb4]q' zq |
+b: mp | Eb2q zq Bb1q zq | A1q zq F2q zq | C2q G1q C2q D2q | Bb1q zq Bb1q' zq | Eb2q zq G2q zq | Ab2q zq Eb2q zq | G2q zq G1q zq | G1q B1q D2q' zq |
+b: mf | C2q G2q C2q G2q | F#2q D2q F#2q D2q | G2q D2q G1q D2q | F2q C2q F2q' zq | mp Bb1q zh. | Z | B1q zh. | Z | C2q zq zh | F2q zq zh | Bb1q C2q D2q F2q |
+b: f | Eb2q G2q Bb2q G2q | Ab2q Eb2q Ab1q Eb2q | Ab1q B1q Eb2q F2q | Bb1q D2q F2q Bb1q' | Z2 | p Eb2q zq A1q zq | Bb1q zq zh | Z | mp zh Eb2q' zq |
+g: mf | Z23 | Eb6w | Z2 | mp zh A6q'* zq | zq Eb6h. | Z |

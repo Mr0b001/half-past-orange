@@ -1,0 +1,27 @@
+# idea: three polite steps and a fourth paw that is offended: after each shake the piano is thrown into another key and the cat walks on as if nothing had happened; in the end the pigeon has learnt to shake as well
+# plan: 0 tiptoe in A minor, pizzicato over a dry left hand; 8.1, 11.7, 15.3, 17.4 paw by paw; 19 the piano imitates the walk, low; 29.5 the pigeon: F major, the flute sings, all wide; 38.4 the walk again, the flute answers with a shake of its own; 47 both shake; 54 three steps and a stop
+# tune: three short steps on neighbours, a hole, and a stop a third higher with raised tail
+key A minor
+meter 4/4
+tempo 130
+start 0.5
+hit 8.1 = 5.1
+hit 15.3 = 9.1
+hit 29.5 = 17.1
+hit 38.4 = 22.1
+chords: | Am | Am | Dm | E7 | F7 | E7 | D#dim7 | E7 | Bb | F#dim7 | Am | F | Dm | G7 | C | C7 | F | Bb | Bbm | F/C | E7 | Am | C | Dm | Bb | F7 | E7 | Am | Dm E7 | Am | A |
+v: mf | E5e' F5e' E5e' ze G#5q'>* zq | zh A4e' C5e' E5q' | D5e' E5e' D5e' ze F5q'> zq | zh B4e' D5e' G#4q' | A4s C5s A4s C5s A4s C5s F5e'> zh | zq E5e' D5e' B4q' zq | F#4s A4s F#4s A4s F#4s A4s D#5e'> zh | zq G#4e' B4e' E5q' zq | Bb4s D5s Bb4s D5s Bb4s D5s F5e'> zh | C5s Eb5s C5s Eb5s A5e'> ze F#5q' zq |
+v: mf | E5e' F5e' E5e' ze A5q'> zq | zq C5e' A4e' F4q' zq | zh zq A5e' F5e' | D5q' zh. | zh zq G5e' E5e' | C5q' zh. |
+v: p | Z | zh zq D5e' F5e' | Db5q' zh. | zh zq C5e' A4e' | B4e' C5e' B4e' ze zh |
+v: mf | E5e' F5e' E5e' ze G#5q'>* zq | zh E5e' C5e' G4q' | D5e' E5e' D5e' ze A5q'> zq | zh F5e' D5e' Bb4q' | f A4s C5s A4s C5s A4s C5s Eb5e'> zh | zq G#4e' B4e' D5e' ze B4q' | mf C5e' D5e' C5e' ze E5q'> zq | F5e' D5e' A4q' G#4q' zq | mp E5e' F5e' E5e' ze zh | f A5q'> zh. |
+f: p | Z | zq. ( B5e C6e A5e E5q | F5h ) zh | Z | zh zq. ( Bb5e | G#5h ) zh | Z | zh zq. ( B5e | D6h ) zh | Z6 | zq mp cresc ( C5e E5e G5e Bb5q ) A5e' |
+f: mf | ( C5q. A5e A5q G5e F5e | D5q F5q Bb5h ) | ( Db5q. F5e Bb5q Ab5q ) | ( A5h. F5q | E5q D5q ) B4q' zq |
+f: mf | Z | ( G5s A5s G5s A5s G5s A5s ) E5e' zh | Z | ( F5s G5s F5s G5s F5s G5s ) D5e' zh | f zh ( C6s D6s C6s D6s ) A5e' ze | ( G#5q. B5e E5q ) zq | mf ( A5q. G5e E5q C5q | A4q D5q ) B4q' zq | mp zh ze ( C6e B5e A5e | f C#6q'> ) zh. |
+p: p | zq [C4 E4]e' ze zq E4e' ze | zq E4e' ze zh | zq [D4 F4]e' ze zq [D4 A4]e' ze | zq [D4 G#4]e' ze zh | mf [Eb4 A4]q'> zh p [C4 Eb4]e' ze | zq [D4 G#4]e' ze zq G#4e' ze | mf [F#4 C5]q'> zh. | p zq [D4 G#4]e' ze zq [D4 E4]e' ze | mf [D4 F4]q'> zh. | [Eb4 A4]q'> zh. |
+p: mp | zq [C4 E4]e' ze zq E4e' ze | zq [A3 C4]e' ze zh | D4e' E4e' D4e' ze F4q'> zq | zq G4e' F4e' D4q' B3q' | E4e' F4e' E4e' ze G4q'> zq | zq Bb3e' E4e' G4q' zq |
+p: pp | zq [F4 A4]q. ze [F4 A4]q | zq [F4 Bb4]q zq F4q | zq [F4 Bb4]q. ze [Db4 F4]q | zq [F4 C5]q zq [F4 A4]q | [D4 G#4]h zh |
+p: p | zq [C4 E4]e' ze zq E4e' ze | mf [E4 C5]q'> zh. | p zq [D4 F4]e' ze zq F4e' ze | mf [D4 Bb4]q'> zh. | [Eb4 A4]q'> zq [Eb4 C5]q'> zq | p zq [D4 G#4]e' ze zq G#4e' ze | zq [C4 E4]e' ze zq E4e' ze | F4q' zq G#4q' zq | Z | f [A4 C#5]q'> zh. |
+p2: p | A2q' zq E2q' zq | A2q' zq C3q' A2q' | D3q' zq A2q' zq | B2q' zq E2q' zq | mf F2q'> zh p Eb2q' | E2q' zq G#2q' zq | mf D#2q'> zh. | p E2q' zq B2q' G#2q' | mf Bb1q'> zh. | F#2q'> zq A2q' zq |
+p2: p | A2q' zq C3q' zq | F2q' zq C3q' A2q' | D3q' zq A2q' F2q' | G2q' zq B2q' G2q' | C3q' zq E2q' G2q' | Bb2q' zq C2q' zq |
+p2: p | F2e C3e A3e C3e F3q A2q | Bb1e F2e D3q Bb2q D3q | Bb1e F2e Db3q Bb2q F2q | C2e A2e F3e A2e C3q F3q | E2h zq G#2q' |
+p2: p | A2q' zq E2q' zq | mf C3q'> zq G2q' zq | p D3q' zq A2q' zq | mf Bb2q'> zq F2q' zq | F2q'> zq A2q' zq | p E2q' zq G#2q' B2q' | A2q' zq F#2q' E2q' | D2q' F2q' E2q' G#2q' | A2q' zq zh | f [A1 A2]q'> zh. |

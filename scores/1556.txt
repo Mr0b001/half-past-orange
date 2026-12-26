@@ -1,0 +1,22 @@
+# idea: "shall we go?" the cello asks in three steps, and on every third beat a drop says no; when at last it is dry enough they have forgotten where they were going
+# plan: 0 drops; 3 waltz, F major, cello asks; 13 he is halfway out, a flute comes down and sits on the branch; 20.6 shower, D flat; 25.5 closer together, the question twice as slow; 34 almost out; 35.6 second shower, F minor, longer; 40.6 they stay: cello and flute dance in it; 51.8 the wrong wall; 54 one drop agrees
+# tune: long-short-long, three steps up to a long note that waits; three steps down and it waits again
+key F major
+meter 3/4
+tempo 144
+start 0.5
+hit 20.6 = 17.1
+hit 35.6 = 29.1
+chords: | F | F | F | Dm | Gm7 | C7 | F/A | Abdim7 | Gm7 | C7 | F | F7 | Bb | Bbm6 | F/C | C7 | Db | Db | Gbmaj7 | Ab7 | Db | Db | Gb | Ab7 | Db/F | Edim7 | F/C | C7 | Fm | Db | Bbm6 | C7 | F | Dm | Gm7 | C7 | F7/A | Bb | Bbm6 | F/C | Dm | Db | C7sus4 | F | F |
+s: mf | Z | Z | ( C4q. D4e F4q ) | A4h zq | ( G4q. F4e D4q ) | E4h zq | ( C4q. F4e A4q ) | ( B3q. D4e Ab4q ) | ( G4h F4e D4e ) | ( E4h C4q' ) | ( C4q. D4e F4q ) | ( A4q. G4e Eb4q ) | ( D4h F4q ) | dim ( Db4h. | C4h A3q ) | G3q' zh |
+s: mp | Ab3e' F3e' Ab3e' Db4e' zq | zh Ab3e' Db4e' | zq Bb3q' F3q' | ( Ab3h. | mf Ab3q Bb3q Db4q | F4h. ) | ( Eb4q. Db4e Bb3q | C4q ) zh | ( Ab3q. Db4e F4q ) | ( E4q. G4e Bb4q ) | dim ( A4h G4q ) | E4q' zh |
+s: mp | C4q' zh | zq Db4q' Ab3q' | ( Bb3h. | G3h ) zq | mf ( C4q. D4e F4q ) | ( A4h. ) | ( G4q. F4e D4q ) | ( E4h. ) | cresc ( C4q. F4e A4q ) | f ( Bb4h A4q ) | dim ( G4q. F4e Db4q ) | ( C4h. ) | mp ( D4q. E4e F4q ) | p ( Ab4h. ) | ( C4q. D4e F4q ) | pp ( A3h._ | A3h. ) |
+f: p | Z4 | Z | zh ( G5e C5e' ) | Z | zh ( B5e F5e' ) | Z | Z | Z | zh ( C6q | D6q. Bb5e F5q ) | ( G5e F5e G5e Db5e Bb4q ) | ( C5q. F5e A5q' ) | zh C6e' C6e' |
+f: mf | ( Ab5e Bb5e Ab5e F5e Db5q' ) | ( Ab5e Bb5e Ab5e F5e Ab5q' ) | ( Bb5e Db6e Bb5e F5e Db5q' ) | p ( C5e Eb5e Gb5q ) zq | Z | zh ( Ab5q | Gb5h. | Eb5q. C5e Ab4q ) | Z | Z | ( C5q. F5e A5q ) | ( G5q' ) zh |
+f: mf | ( Ab5e Bb5e Ab5e F5e C6q' ) | ( Ab5e F5e Db5e F5e Ab5q' ) | ( G5e Bb5e G5e Db5e Bb4q' ) | dim ( C5e E5e G5e Bb5e ) zq | Z | mp zq ( C5e D5e F5e A5e | Bb5h. ) | ( G5q. A5e Bb5q ) | ( A5h. ) | mf ( D6q. C6e F5q ) | dim ( Bb5q. G5e Db5q ) | ( C5q F5q A5q ) | mp ( A5h. ) | p ( F5q. Gb5e Ab5q ) | ( G5h. ) | pp ( C5h._ | C5h. ) |
+p: p | zh C6q' | zh A5e' C6e' | zq [F4 A4]q' C6q' | zq [F4 A4]q' A5e' D6e' | zq [F4 Bb4]q' D6q' | zq [E4 Bb4]q' zq | zq [F4 A4]q' C6q' | zq [F4 B4]q' zq | zq [F4 Bb4]q' D6q' | zq ze E5e' ( G5e Bb5e ) | zq [F4 A4]q' C6q' | zq [Eb4 A4]q' zq | zq [F4 Bb4]q' [F4 Bb4]q' | zq [G4 Bb4]q' zq | zq [F4 A4]q' zq | [E4 Bb4]q' zh |
+p: mf | ( Ab6s F6s Db6s Ab5s ) F6e' Db6e' ze Ab5e' | ( F6s Db6s Ab5s F5s ) ze Db6e' Ab5e' ze | ( Db6s Bb5s Gb5s Db5s ) ze Bb5e' zq | dim ze Gb5e' zh | pp ( Db4e F4e Ab4q ) zq | ( Db4e F4e Ab4e Db5e ) zq | ( Db4e Gb4e Bb4q ) zq | ( C4e Eb4e Gb4e Ab4e ) zq | ( F4e Ab4e Db5q ) zq | ( G4e Bb4e Db5e E5e ) zq | zq [F4 A4]q' zq | [E4 Bb4]q' zh |
+p: f | ( C7s Ab6s F6s C6s Ab5s F5s C5e' ) Ab5e' C6e' | ( Ab6s F6s Db6s Ab5s F5s Db5s ) F5e' ze Db6e' | dim ( G6s Db6s Bb5s G5s ) ze Bb5e' ze Db6e' | ze G5e' ze E5e' Bb5e' ze | p zq [F4 A4]e' C6e' zq | zq [F4 A4]q' [F4 A4]q' | zq [F4 Bb4]e' D6e' zq | zq [E4 Bb4]q' zq | mp zq [Eb4 A4]q' [Eb4 A4]q' | zq [F4 Bb4]q' zq | zq [G4 Bb4]q' zq | p ze ( F4e A4e C5e ) zq | zq [F4 A4]q' D6q' | pp ~[F4 Ab4 Db5]h. | zq zq Bb5q' | ~[F4 A4 C5]h. | ze C6e' zh |
+p2: p | F2q zh | F2q zh | F2q zh | D2q A2q zq | G2q zh | C2q G2q zq | A2q zh | Ab2q zh | G2q D3q zq | C2q zh | F2q zh | F2q C3q zq | Bb1q F2q D3q | Bb1q Db3q zq | C2q zh | C2q' zh |
+p2: p | Db2h. | Db2q Ab2q zq | Gb2h. | Ab1q Eb2q zq | Db2h. | Db2q Ab2q F3q | Gb2h. | Ab1q Eb2q C3q | F2q Db3q zq | E2q Db3q zq | C2q A2q zq | C2q' zh |
+p2: mp | F1q F2q zq | Db2q Ab2q zq | Bb1q G2q zq | C2q zh | p F2q C3q C3q | D2q A2q A2q | G2q D3q D3q | C2q G2q zq | A1q F2q F2q | Bb1q F2q D3q | Bb1q G2q zq | C2q zh | D2q A2q zq | pp [Db2 Ab2]h. | [C2 G2]h. | [F1 C2]h. | Z |

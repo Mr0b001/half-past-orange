@@ -1,0 +1,26 @@
+# idea: every phrase starts in the shadow and is set down in the sun: minor, and the last chord is always major; when the light has gone the budgie still has the major third
+# plan: 0 piano, D minor, a thing is carried and put down in D major at 13; 18.2 flute, the next load, G minor to A; 28 the budgie sings; 30.5 her own steps, the bass; 33.4 she sits: B flat, the same tune at half speed, the piano sings; 48 the light climbs over the clock, the first tune in major; 55 shadow, an empty fifth, and the bird
+# tune: two short steps up, a long lift, and it is put down; the last note is the light
+key D minor
+meter 3/4
+tempo 101
+start 0.5
+hit 18.2 = 11.1
+hit 28.0 = 17.1
+hit 33.4 = 20.1
+hit 48.0 = 28.1
+chords: | Dm | Dm | Gm | A7 | Dm | F | Gm A7 A7 | D | D | D7 | Gm | Gm | Cm | D7 | Gm/Bb C7 C7 | A7 | D | G | A7 | Bb | Bb/D | Cm7 | F7 | Bb/D | Dm/F | Em7b5 | A7 | D | D | Gm6 | A7 | D5 |
+p: mp | ( A4e D5e ) ( F5q. E5e | D5q A4q' ) zq | ( Bb4e D5e ) ( G5q. F5e | E5q. D5e C#5q ) | ( A4e D5e ) ( F5q. G5e | A5q F5h ) | ( Bb5e A5e ) ( G5q E5q | F#5h ) zq | ( A5e. F#5s D5q ) zq | zq ( C5e A4e F#4q' ) |
+p: p | zq [Bb3 D4]q' [Bb3 D4]q' | ( Bb4e A4e G4e D4e' ) zq | zq [C4 Eb4]q' [C4 Eb4]q' | ( F#4e A4e C5e A4e' ) zq | zq [D4 G4]q' [E4 G4]q' | ( E4e G4e A4e C#5e' ) zq | ~[F#4 A4 D5]h zq | zq [G4 B4]q' zq | zh [G4 C#5]q' |
+p: mp | ( F4q Bb4q D5q_ | D5q. C5e Bb4q ) | ( G4q C5q Eb5q_ | Eb5q. D5e C5q ) | ( D5q. F5e Bb5q | A5q. G5e F5q ) | ( G5q. F5e E5q | dim C#5h ) zq |
+p: pp | ( A4e D5e ) ( F#5q. E5e | D5q A4q' ) zq | ( Bb4e D5e ) ( G5q. F5e | E5q. D5e C#5q ) | D4h. |
+p2: p | zq [F3 A3]q' [F3 A3]q' | zq [F3 A3]q' zq | zq [G3 D4]q' [G3 D4]q' | zq [G3 C#4]q' zq | zq [F3 A3]q' [F3 A3]q' | zq [A3 C4]q' zq | zq [G3 Bb3]q' [G3 C#4]q' | ( F#3e A3e D4q ) zq | zq [F#3 A3]q' zq | ( F#3e A3e C4q ) zq | Z6 | D3q A3h | G2q D3h | Z |
+p2: p | ( Bb2e F3e D4e F3e Bb3q ) | ( D3e F3e Bb3h ) | ( C3e G3e Eb4e G3e Bb3q ) | ( F2e C3e A3h ) | ( D3e Bb3e F3e Bb3e D4q ) | ( F2e D3e A3h ) | ( E2e Bb2e G3e D3e Bb2q ) | ( A2q G3q ) zq |
+p2: pp | D3q A3h | D3q F#3h | ( G2q Bb2q E3q ) | A2q G3h | [D2 A2]h. |
+f: p | Z6 | Z | zq ( A5e F#5e ) A5q' | Z2 |
+f: mf | ( G5e A5e ) ( Bb5q. A5e | G5q D5q' ) zq | ( Eb5e G5e ) ( C6q. Bb5e | A5q. G5e F#5q ) | ( G5e A5e ) ( Bb5q. C6e | C#6q A5h ) |
+f: mp | ( D6s E6s D6s C#6s ) A5e' ze A5e' D6e' | ( B5e. D6s ) B5e' G5e' zq | Z | Z3 | p zq ( A5e. G5s F5q ) | Z | zh ( C6q | Bb5q. A5e G5q | E5h ) zq | Z4 | pp zq F#5h |
+b: mp | D2q' zh | D2q' zq A1q' | G2q' zh | A2q' zq E2q' | D2q' zh | F2q' zq A2q' | G2q' zq A2q' | D2q' zh | D2e' F#2e' A2q' zq | D2q' zq F#2q' | G2q' zq D3q' | G2q' zh | C3q' zq G2q' | D2q' zq A2q' | Bb2q' zq C3q' | A2q' zq E2q' | D2q' zh | G2q' zh | A2q' B2q' C#3q' |
+b: p | Z8 | Z5 |
+g: pp | Z27 | zq D6e' ze D6e' ze | zq A5e' ze zq | Z3 |
+# heard: a woman carries her things one by one into a patch of sun, a budgie sings, she sits down herself, and the light walks away over the clock

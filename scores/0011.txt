@@ -1,0 +1,21 @@
+# idea: the double bass is the gentleman of the house and rides; Teo is the piano and takes the stairs
+# plan: 0 a polite minuet, three times it walks into a wall: wrong chord, wrong step; 22.4 the lift goes: the bass sings the minuet calmly, Teo runs above it, a half step higher on every landing; 46.6 at the top out of breath; 53.6 together, crisp
+# tune: a long bow on the second beat, a fourth up, then small gallant steps; the wall always comes in the third bar
+key Db major
+meter 3/4
+tempo 124
+start 0.5
+hit 22.4 = 16.1
+hit 46.6 = 32.1
+hit 53.6 = 37.1
+chords: | Db | Ab7/C | A | A | Ab7 | Db | Ab7/C | Bbm7b5 | Bbm7b5 | Ab7 | Gb | Db/F | G | G | F7 | Bbm | Bbm/Ab | Gb | F7 | Bbm | Ebm7 | Cb | F7 | Bm | Bm | F#7 | F#7 | Cm | Cm | Ab7 | Ab7 | N | Db | Gbm6 | Db/Ab | Ab7 | Db | Db |
+p: mf | Ab4q' ( Db5q. C5e ) | ( Eb5e Db5e C5e Bb4e ) Ab4q' | zq [C#4 E4 A4]q'> zq | p zq zq ( G#4e A4e | Bb4q. ) Gb4e Eb4q' | mf Ab4q' ( F5q. Eb5e ) | ( Gb5e F5e Eb5e Db5e ) C5q' | zq [Db4 Fb4 Bb4]q'> zq | p zq [Db4 Fb4 Bb4]q' zq | ( Cb5q. ) Ab4e Eb4q' | mf Bb4q' ( Gb5q. F5e ) | ( Ab5e Gb5e F5e Eb5e ) Db5q' | f zq [B3 D4 G4]q'> [B3 D4 G4]q'> | Z | p zq zq ( A4e C5e ) |
+p: mf | ze F4e Bb4e Db5e F5e' ze | ( E5e F5e ) Db5q' zq | ze Gb4e Bb4e Db5e Gb5e' ze | ( E5e Eb5e ) C5q' A4q' | ze F4e Bb4e Db5e F5e Bb5e' | Ab5e' ze Gb5e Eb5e Db5q' | ze Gb4e B4e Eb5e Gb5e' ze | ( F5e Eb5e ) C5q' A4q' |
+p: mf cresc | ze F#4e B4e D5e F#5e' ze | ( F5e F#5e ) D5q' B4q' | ze F#4e A#4e C#5e E5e' ze | ( D5e C#5e ) A#4q' F#4q' | f ze G4e C5e Eb5e G5e C6e' | Bb5e' ze G5e Eb5e C5q' | ze Ab4e C5e Eb5e Gb5e' ze | Ab5e' Gb5e' Eb5e' C5e' Ab4q' |
+p: p | zq [Eb4 Gb4]q' zq | zq [Db4 F4]q' [Db4 F4]q' | zq ( A4q. Gb4e ) | mp Ab4q' ( Db5q. C5e ) | ( Eb5e Db5e C5e Bb4e ) Ab4q' | mf Ab4q' ( F5q. Eb5e ) | [F4 Db5]q' zq [Ab3 F4 Db5]q'> |
+p2: p | Z | zq [Eb3 Gb3]q' [Eb3 Gb3]q' | [A2 E3]q'> zh | Z | zq [Gb3 C4]q' zq | zq [F3 Ab3]q' [F3 Ab3]q' | zq [Eb3 Gb3]q' [Eb3 Gb3]q' | [Bb2 Fb3]q'> zh | Z | zq [Gb3 C4]q' zq | zq [Gb3 Bb3]q' [Gb3 Bb3]q' | zq [Ab3 Db4]q' zq | [G2 D3]q'> zh | Z3 |
+p2: pp | zh [Ab3 Db4]q' | Z | zh [Eb3 A3]q' | zq [Db4 F4]q' zq | Z | zh [Eb3 Gb3]q' | zq [Eb3 A3]q' zq | zh [F#3 B3]q' | Z | zh [E3 A#3]q' | Z | zh [G3 Eb4]q' | Z | zh [Gb3 C4]q' | Z | Z2 | zq [Eb3 A3]q' zq | zq [F3 Ab3]q' [F3 Ab3]q' | zq [Gb3 C4]q' [Gb3 C4]q' | zq [F3 Ab3]q' [F3 Ab3]q' | Z |
+b: mp | Db2q zq Ab2q | C2q zh | A1q'> zh | A1q' zq A1q' | Ab1q zq Eb2q | F2q zq Db2q | C2q zq Eb2q | Bb1q'> zh | Bb1q' zh | Ab1q zq C2q | Gb2q zq Db2q | F2q zq Ab2q | G1q'> zh | mf ze G1e' G1q' zq | F1q zq F2q |
+# he rides, and sings the minuet
+b: mf | Bb2q' ( Db3q. C3e ) | Bb2e Ab2e Gb2e F2e Ab2q' | Gb2q' ( Bb2q. Ab2e ) | F2q' Eb2q' C2q' | Bb2q' ( F3q. Eb3e ) | Gb3e F3e Eb3e Db3e Bb2q' | Cb3q' ( Gb2q. Eb2e ) | F2q' A2q' C3q' | B2q' ( D3q. C#3e ) | B2e A2e G2e F#2e B1q' | F#2q' ( C#3q. B2e ) | A#2q' F#2q' G2q' | C3q' ( Eb3q. D3e ) | C3e Bb2e Ab2e G2e C2q' | Ab2q' ( Eb3q. Db3e ) | C3q' Ab2q' Eb2q' |
+b: p | Ab1q zh | Db2q zq Ab2q | mp A2q. Gb2e Eb2q | Ab2q zq F2q | Gb2q zq C2q | mf Ab2q' ( Db3q. C3e ) | Db3q' Ab2q' Db2q'> |

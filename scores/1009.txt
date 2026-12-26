@@ -1,0 +1,29 @@
+# idea: every sentence of this gavotte ends with a leap that nobody lands; the last one knows the sentence by heart, but each time he puts his foot politely back on the floor, until the wind finishes it for him
+# plan: 0 gavotte in G, flute; 8.5 first leap; bassoon says the same and steps down; 18.2, 26 two more leap, he argues in E minor; 34.3 the last ones float off over E flat; 38 alone, G minor: one, two … one, two …; 45.5 nobody; 47.4 he is in the air, and up there it is a song; 55 one, two, and no three is needed
+# tune: two short steps before the bar, a bow, two steps down; at the end of the sentence a leap of a sixth into the open
+key G major
+meter 4/4
+tempo 121
+start 0.5
+hit 8.5 = 5.1
+hit 18.2 = 10.1
+hit 26.0 = 14.1
+hit 34.3 = 18.1
+hit 47.4 = 25.1
+chords: | G | G | G/B C | G/D D7 | G | G | G/B C | G/D D7 | D7 | C | Em | B7 | Em A7 | D | B7/D# | Em | Am7 D7 | Ebmaj7 | Cm6 | Gm | Gm/F | Eb | D7 | N | G | Cm | G/D | D7 | G6 |
+f: mf | zh D5q' E5q' | ( G5q. F#5e ) E5q' D5q' | ( B4h C5e D5e E5q' ) | ( D5q. C5e ) B4q' A4q' | ( B4e D5e G5q'> ) p ( B5h_ | dim B5h ) zh | Z | zh mf F#5q' G5q' | ( A5q. G5e ) F#5q' E5q' |
+f: mf | ( E5e G5e C6h._ | dim C6q ) zh. | zh mf B4q' C5q' | ( E5q. D5e ) C#5q' B4q' | ( A4e D5e F#5q'> ) p ( D6h | dim A5h ) mf D#5q' E5q' | ( G5q. F#5e ) E5q' B4q' | cresc ( C5e D5e E5q' ) F#5q' A5q' |
+f: p | ( G5e A5e Bb5h._ | dim Bb5q G5q Eb5h | D5q ) zh. | Z | zh. pp Bb4q' | zh. A4q' | zh. cresc ( D5s E5s F#5s A5s |
+f: mf | B5h. A5e G5e ) | ( G5q. F5e Eb5q D5q ) | zh D5q' E5q' | ( F#5q. E5e ) D5q' C5q' | p B4q' zh. |
+r: mp | Z4 | zh mf D3q' E3q' | ( G3q. F#3e ) E3q' D3q' | ( B2h C3e D3e E3q' ) | ( D3q. C3e ) B2q' A2q' | G2q' zq zh |
+r: mf | zh E3q' F#3q' | ( B3q. A3e ) G3q' F#3q' | ( D#3h E3e F#3e A3q' ) | ( G3q. F#3e ) E3q' C#3q' | D3q' zq F#3q' A3q' | ( B3q. A3e ) F#3q' D#3q' | E3q' zq G3q' B3q' | cresc ( C4q. B3e ) A3q' F#3q' |
+r: p | G3q' zh. | zh D3q' Eb3q' | ( G3q. F#3e ) Eb3q' D3q' | ( Bb2h A2q' ) zq | zq D3q' Eb3q' zq | zq D3q' E3q' zq | zh pp D3q' E3q' |
+r: f | ( G3e B3e D4h._ | mf Eb4q. D4e C4q G3q ) | B3h B3q' C4q' | ( A3q. G3e ) F#3q' D3q' | p G3q' D3e' E3e' zh |
+p: p | zq [B3 D4]q' zq [B3 D4]q' | zq [B3 G4]q' zq [B3 G4]q' | zq [D4 G4]q' [E4 G4]q' zq | zq [B3 G4]q' zq [C4 F#4]q' | [B3 D4 G4]q' zq mp ( G5e F#5e D5e B4e ) | p zq [B3 D4]q' zq [B3 D4]q' | ze ( D5e B4e G4e ) zq [C4 E4]q' | zq [B3 D4]q' zq [C4 F#4]q' | zq [D4 F#4]q' zq [C4 F#4]q' |
+p: p | ze ( E4e G4e C5e E5q' ) zq | zq [G3 B3]q' zq [B3 E4]q' | zq [A3 D#4]q' zh | zq [G3 E4]q' zq [G3 C#4]q' | ze ( F#4e A4e D5e F#5q' ) zq | zq [A3 F#4]q' zq [A3 D#4]q' | zq [B3 E4]q' [B3 G4]q' zq | cresc zq [C4 E4]q' zq [C4 F#4]q' |
+p: pp | ze ( Bb4e Eb5e G5e Bb5q G5q ) | ( Eb5q C5q A4h ) | zq [Bb3 D4]q' zh | zh ( Bb4e A4e F4q' ) | zh. [Bb3 G4]q' | zh. [A3 F#4]q' | Z |
+p: mp | ze ( G4e B4e D5e G5e D5e B4e G4e ) | ze ( G4e C5e Eb5e G5e Eb5e C5e G4e ) | ze ( G4e B4e D5e G5q' ) zq | zq [C4 F#4]q' zq [C4 F#4]q' | p [B3 D4 G4]q zh. |
+p2: p | G2q' zq D2q' zq | G2q' zq D2q' zq | B1q' zq C2q' E2q' | D2q' zq D2q' F#2q' | G2q' zq G1q' zq | G1q' zq B1q' zq | B1q' zq C2q' zq | D2q' zq D2q' zq | D2q' zq A1q' D2q' |
+p2: p | C2q' G2q' C2q' zq | E2q' zq B1q' zq | B1q' zq F#2q' B1q' | E2q' zq A1q' C#2q' | D2q' A2q' D2q' zq | D#2q' zq B1q' D#2q' | E2q' zq G2q' E2q' | cresc A1q' zq D2q' D2q' |
+p2: pp | [Eb2 Bb2]w | C2h G2h | G2q' zq G2q' zq | F2q' zq F2q' zq | Eb2q' zh. | D2q' zh. | Z |
+p2: mp | G1q D2q G2q D2q | C2q G2q C3q G2q | D2q B2q G2q' zq | D2q' zq D2q' A1q' | p [G1 D2]q zh. |

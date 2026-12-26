@@ -1,0 +1,28 @@
+# idea: an orange kicked aboard has no ticket and no brakes: whenever the floor leans, the tarantella rolls to the other end, and the passengers politely lift their feet for it
+# plan: 0 two boots, bassoon; 3 the kick: flute, F, piano skips; 13 the old bassoon has it in D minor; 20 downhill, both; 25.5 the far end, D flat: it lies still, bassoon sings, flute takes the sentence over; 35 the floor leans back, chase; 40.5 the door: nobody breathes, two knocks; 44 it tips over slowly and rolls home; 55 a boot
+# tune: long–short–long up a chord like something kicked, then three quick bounces, the first one a half tone too high, and it rolls back
+key F major
+transpose -1
+meter 6/8
+tempo 145
+start 0.5
+chords: | F | F | F | G/F | Gm7 | C7 | F/A | Bb6 | C7 | F |
+chords: | Dm | Bb7/D | Dm/F | Bbmaj7 | Gm6 | C7 | F | F7/Eb | Bb/D | Ab7 |
+chords: | Db | Db | Gbmaj7 | Gbm6 | Db/Ab | Bbm7 | Ebm7 | Ab7 | Gbmaj7 | C7/G | Gm7 | C7b9 |
+chords: | N | N | N | Dbmaj7 | Dbmaj7 | Gm7b5 | C7 | F | G/F | F/A Bbm | C7 | F |
+f: | mf Z | Z | ( C5q> F5e A5q. ) | B5e' A5e' G5e' ( F5q C5e ) | ( D5q G5e Bb5q. ) | A5e' G5e' F5e' ( E5q C5e ) | ( F5q A5e C6q. ) | D6e' C6e' A5e' ( G5q D5e ) | ( E5q G5e Bb5q G5e | A5q' ) ze zq. |
+f: | p Z | ze F5e' D5e' zq. | Z | ze D5e' F5e' A5q' ze | ( Bb5q. A5q G5e | E5q. ) zq C5e' | mf ( C5e F5e A5e C6q ) A5e' | ( Eb5e F5e A5e C6q ) A5e' | cresc Bb5e' F5e' D5e' Ab5e' F5e' D5e' | dim ( Gb5q Eb5e C5q. ) |
+f: | Z | Z | Z | p zq. ( Gb5q A5e | Ab5q. F5q Db5e | F5q. Db5q Bb4e | Eb5q Gb5e F5q Eb5e | C5q. ) zq. | mf ( Bb4q Db5e F5q. ) | G5e' F5e' E5e' ( C5q E5e ) | f Bb5e' A5e' G5e' D6e'> Bb5e' G5e' | ( Db6q> Bb5e G5q E5e ) |
+f: | pp C5h._ | C5h. | Z | p ( C5q. F5q. | Ab5h. ) | ( Db5q G5e Bb5q. ) | cresc A5e' G5e' F5e' E5e' ze C5e' | f ( C5q> F5e A5q. ) | B5e' A5e' G5e' ( F5q C5e ) | ( C6q A5e Db6q Bb5e ) | mf G5e' Bb5e' E5e' ( G5q C5e ) | F5q' ze zq. |
+r: | mf F2q' ze C3q' ze | F2q' ze C3q' ze | p F2q' ze zq. | zq. ( A3q G3e | Bb3q. ) zq. | zq. ( G3q E3e | F3q. ) zq. | zq. ( Bb3q F3e | G3q. C3q. | F3q' ) ze zq A2e' |
+r: | mf ( A2q> D3e F3q. ) | G#3e' F3e' E3e' ( D3q Bb2e ) | ( D3q F3e A3q. ) | Bb3e' A3e' F3e' ( D3q Bb2e ) | ( G2q Bb2e E3q G3e | Bb3q G3e C3q' ) ze | mf zq. A2e' C3e' F3e' | zq. A2e' C3e' Eb3e' | ( D3e F3e Bb3e D4q ) Bb3e' | dim ( C4q Ab3e Gb3q. ) |
+r: | mp ( F3q. Ab3q. | Db4q. C4q Ab3e | Bb3h. | A3q Gb3e Eb3q. | p F3q. ) zq. | ( Db3q. F3q. | Gb3q. Bb3q. | Ab3q. ) zq Ab2e' | mf Gb2q' ze Db3q' ze | ( C3q E3e Bb3q. ) | f ( Bb3q G3e D3q G3e ) | E3e' G3e' Bb3e' Db4q'> ze |
+r: | Z | Z | p zq. D3e' ze Db3e' | p ( Db3h. | C3h. | Bb2h. ) | cresc ( C3q. E3q. ) | mp ( A3q. C4q A3e ) | ( G3q B3e D4q. ) | ( A3q F3e Bb2q Db3e ) | C3e' E3e' G3e' Bb3q' ze | A3q' ze F2q' ze |
+p: | p zq [A3 C4]e' zq. | zq [A3 C4]e' cresc zq ( C5s E5s ) | p zq C4e' zq. | zq B3e' zq. | zq D4e' zq. | zq E4e' zq. | zq C4e' zq F4e' | zq. ( Bb4q. ) | zq E4e' zq. | F4q' ze mp ( E5e D5e C5e |
+p: | p A4q' ) ze zq. | zq Ab4e' zq. | zq A4e' zq. | zq D4e' zq. | zq E4e' zq. | ze ( E4e G4e Bb4q. ) | mp [C4 F4]q'> ze zq. | [C4 F4]q'> ze zq. | D4q' ze Ab3q' ze | dim ( Gb4q Eb4e C4q. ) |
+p: | pp Z | ( Ab4q. F4q. ) | Z | ( A4h. ) | ze ( Db4e F4e Ab4q. ) | Z | ze ( Bb3e Db4e Gb4q. ) | Z | mp zq F4e' zq. | zq E4e' zq. | cresc zq D4e' zq G4e' | f [Bb3 E4]e' zq [Db4 G4]e'> zq |
+p: | Z | Z | p zq. zq ( C4e | Ab4q. ) zq. | zq. ( F4q Db4e | Bb3q. ) zq. | cresc zq [Bb3 E4]e' E4e' zq | mf [A3 F4]q' C4e' zq. | [B3 F4]q' D4e' zq. | [C4 F4]q' ze [Db4 F4]q' ze | [Bb3 E4]q' ze zq. | [A4 C5]q' ze zq. |
+p2: | p F2h. | Z | F2h. | Z | G2h. | C2h. | A2h. | Bb2h. | C2h. | F2q' C3e F3q' ze |
+p2: | p D2h. | D2q. Bb2q ze | F2h. | Bb1h. | G2h. | C2h. | F2q' ze zq. | Eb2q' ze zq. | D2q' ze Bb1q' ze | Ab1q. Eb2q. |
+p2: | pp ( Db2e Ab2e F3h ) | Z | ( Gb2e Db3e F3h ) | Z | ( Ab1q Ab2e Db3q. ) | ( Bb1q F2e Db3q. ) | ( Eb2q Bb2e Gb3q. ) | ( Ab1q Eb2e Gb2q. ) | p Gb2h. | C2h. | cresc G2q. Bb2q. | f C2e' zq C2e'> zq |
+p2: | pp F1e' ze F1e' zq. | Z | F1e' ze F1e' zq. | p ( Db2q. Ab2q. ) | Z | ( G1q. Db2q. ) | cresc C2q. C2q E2e | mp F2q C3e F3q. | F2q B2e D3q. | A2q. Bb1q. | C2q. G1q. | [F1 C2]q' ze zq. |

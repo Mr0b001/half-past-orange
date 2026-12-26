@@ -1,0 +1,26 @@
+export default {
+  uk: 'Тісто не любить, коли йому кажуть лежати',
+  en: 'Dough does not like being told to lie down',
+  draw(g, t, k) { // macro: dome, towel, spoon
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P, up = k.keys(t, [[0, .12], [36, .92, 'lin'], [38, 1, 'out2'], [60, 1.06, 'lin']]), H = 40 + 270 * up;
+    k.bg(k.mix(bg, mid, .2), bg, bg2); k.box(-1200, k.T, 480, 1000 + k.B, k.a(mid, .2)); if (k.tall) { k.box(-430, -960, 860, 250, k.mix(bg, mid, .42), 10); k.box(-430, -724, 860, 22, k.mix(mid, deep, .25), 6); k.range(6, i => { const x = -350 + i * 140, h = 90 + 60 * k.rand(i); k.box(x - 44, -724 - h, 88, h, k.mix([pop, soft, '#5E8F94'][i % 3], mid, .45), 14); k.box(x - 36, -740 - h, 72, 22, k.mix(mid, deep, .2), 6); }); } k.circle(330 + 60 * k.osc(t, 11), -250, 330, k.rad(330 + 60 * k.osc(t, 11), -250, 40, 330, k.a(pale, .9), k.a(soft, 0))); for (const x of [200, 470]) k.box(x, k.T, 14, 1100, k.a(mid, .2));
+    k.box(k.L, 330, k.W, k.B, k.mix(mid, bg, .3)); k.box(k.L, 330, k.W, 20, k.mix(soft, mid, .4)); k.box(k.L, 350, k.W, k.B, k.grain(k.a(deep, .5), 0, 360, 0, 800)); k.shadow(30, 420, 520, 60, deep, .5);
+    // jar of starter, jealous
+    k.at(-560, 330, 0, 1, () => { k.box(-90, -230, 180, 230, k.a(pale, .45), 26); const f = .45 + .3 * k.seg(t, 0, 50); k.box(-82, -220 * f, 164, 220 * f - 6, k.mix(soft, pale, .4), 20); k.range(8, i => k.circle(-60 + 120 * k.rand(i), -20 - 200 * f * .75 * k.rand(i + 5), 6 + 7 * k.rand(i + 9), k.a(mid, .3))); { const u = k.seg(t, 53.5, 55, 'out'), w = 5 * k.sin(t * 13) * k.pulse(t, 51, 55, .8); if (u > 0) k.blob([[-86, -226], [-92, -240 - 34 * u], [0, -262 - 60 * u], [92, -240 - 34 * u], [86, -226]], k.mix(soft, pale, .4)); k.at(w * .4, -34 * u, (w * .008) - .16 * u + .03 * u * k.osc(t, 1.7), 1, () => k.box(-96, -262, 192, 40, pop, 10)); } });
+    // dough dome with the towel on it
+    const top = x => 40 - H * Math.sqrt(k.max(0, 1 - (x / 420) ** 2)), dome = Array.from({ length: 17 }, (_, i) => { const x = -400 + i * 50; return [x, top(x) - 6 * k.wob(t, i, .3)]; });
+    const slip = k.seg(t, 38, 40.5, 'in2'), off = 230 * slip + 40 * k.seg(t, 40.5, 46), body = [[-400, 120, 1], ...dome, [400, 120, 1]];
+    k.blob(body, '#F6E2C4'); k.blob(body, k.grain('#D2A68C', 40, -120, -380, 160)); k.range(13, i => { const s = 5 + i * 3.4, a = k.clamp((t - s) / 9), x = -250 + 520 * k.rand(i + 3), y = top(x) + 30 + 60 * k.rand(i + 40), r = (14 + 20 * k.rand(i)) * k.sin(k.min(1, a * 1.02) * k.PI * .5) * (a < 1 ? 1 : k.max(0, 1 - (t - s - 9) * 1.5)); if (r > 0) { k.oval(x, y, r, r * .72, 0, '#FBEEDA', '#D9B598', 3); k.oval(x - r * .3, y - r * .25, r * .22, r * .12, 0, '#FFFFFF'); } });
+    // towel follows the dome, then slides off to the right
+    const bend = x => { const q = x < 0 ? -1 : 1, s = k.max(0, k.abs(x) - 392); return s ? [q * (392 + 62 * (1 - Math.exp(-s / 40))), k.min(top(392) - 12, 40) + s * .98] : [x, k.min(top(x) - 12, 40)]; }, tw = Array.from({ length: 21 }, (_, i) => bend(-440 + i * 44 + off * 1.15)), hem = Array.from({ length: 21 }, (_, i) => { const x = -440 + i * 44 + off * 1.15, p = bend(x), w = k.seg(k.abs(x), 370, 470, 'lin'), q = x < 0 ? -1 : 1; return [p[0] - q * 104 * w + 4 * k.sin(i * 2 + t * .8) * w, p[1] + (96 + 9 * k.sin(i * 1.7)) * (1 - w * .92)]; });
+    const T = [...tw, ...[...hem].reverse()], mm = (p, q, u) => [k.lerp(p[0], q[0], u), k.lerp(p[1], q[1], u)], towel = () => { k.blob(T, pale); k.clip(T, () => { tw.forEach((p, i) => k.line([p, hem[i]], k.a(pop, i % 4 ? .28 : .8), i % 4 ? 6 : 14, { smooth: false })); k.line(tw.map((p, i) => mm(p, hem[i], .74)), k.a(pop, .8), 9); }, true); k.blob(T, k.grain(k.a(mid, .7), 100, -200, -300, 200)); }; towel();
+    // bowl in front
+    const B = [[-440, 70, 1], [-410, 260], [-230, 412], [0, 430], [230, 412], [410, 260], [440, 70, 1]]; k.blob(B, k.mix(pop, pale, .1)); k.blob(B, k.grain(k.dark(pop, .45), 80, 120, -330, 420)); k.box(-456, 52, 912, 40, k.light(pop, .25), 20); k.line([[190, 180], [290, 140]], k.a(pale, .6), 14); k.range(9, i => k.circle(-300 + i * 75, 250 + 26 * k.sin(i * .9), 13, k.a(pale, .75))); for (const q of [-1, 1]) k.clip([[q * 338, -300], [q * 900, -300], [q * 900, 700], [q * 338, 700]], towel); // the ends hang over the rim
+    // wooden spoon riding on top
+    const sx = -60 + off, base = top(k.clamp(sx, -400, 400)) - 34, fall = k.max(0, t - 40.1), tilt = k.lerp(.05 + .03 * k.osc(t, 9), .95, k.seg(t, 38, 40.6, 'in2')), land = k.min(1, fall / .75), X = sx + 260 * land, Y = k.lerp(base, 392, land * land), bounce = fall > .75 ? 26 * k.abs(k.sin((fall - .75) * 9)) * Math.exp(-(fall - .75) * 4) : 0;
+    k.at(X, Y - bounce, k.lerp(tilt, .06, k.seg(fall, .5, 1)), 1, () => { k.tube([[-250, 4], [120, 0]], [22, 26], '#B07A4E', true); k.oval(180, 0, 92, 46, 0, '#B07A4E'); k.oval(186, -8, 66, 27, 0, '#8E5C3A'); });
+    // the finger tests, the dent comes back
+    const f = k.keys(t, [[45, 0], [48.6, 1], [49.8, 1], [53, 0]]), dent = k.keys(t, [[48, 0], [49, 1], [50, 1], [55, 0]]); if (t > 45) { const dx = -190, dy = top(dx); if (dent > 0) { k.oval(dx + 4, dy + 30, 58, 44 * dent, -.5, k.rad(dx, dy + 24, 4, 56, '#B98672', k.a('#D2A68C', 0))); } k.hand(dx - 254 - 620 * (1 - f), dy - 100 + 22 * dent - 430 * (1 - f), 300, { pose: 'point', rot: .72, skin: k.cast.omar.skin, sleeve: '#F3EFE4' }); }
+    k.vignette(mid, .4);
+  },
+};

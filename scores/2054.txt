@@ -1,0 +1,23 @@
+# idea: she pulls out one record after another, polka, tango, march, and all the time the shelf (the bass) quietly hums the song it wants
+# plan: 0 the shelf hums in A flat; 2.6 a polka in the wrong key, back into the sleeve; 6.8 a tango, back; 11 a march, back; 15 a grand waltz-song she nearly believes; 20.6 the shelf throws: bang; 23 the bass once more, alone, very innocent; 26 E major, the piano reads the label; 28.8 dust; 34 the needle, a dry beat; 38.5 the accordion has the shelf's song, she dances; 55 the shelf has the last word
+# tune: it always waits one beat, then a tiny wave on top and two lazy steps down to a long note
+key Ab major
+meter 4/4
+tempo 112
+swing .62
+start 0.5
+hit 20.6 = 10.3
+hit 38.5 = 19.1
+ped beat
+chords: | Ab | A | Bbm7 | Em | Ab | C | Bbm7 | Eb7 | Fm7 Bb7 | Ebm7 N | N | N | E | N | E/G# | Bb7 | Eb7 | Eb7 | Ab | Fm7 | Bbm7 | Eb7 | Db6 | Dbm6 Gb7 | Ab/Eb F7 | Bbm7 Eb7 | Ab |
+b: mf | zq ( C3e Db3e C3q Ab2q | F2q' ) zh. | zq ( Bb2e C3e Bb2q G2q | Eb2q' ) zh. | zq ( C3e Db3e C3q Ab2q | F2q' ) zh. | zq ( Bb2e C3e Bb2q G2q | Eb2q. ) ( F2e G2q Bb2q | Ab2q F2q Bb2q D2q | Eb2q ) zq zh |
+b: mf | Z | zq ( C3e Db3e C3q' ) Ab2q' | p Z | C#2h. zq | Z | Bb1h. zq | mp Eb2q' zq Bb1q' zq | Eb2q' G2q' Bb2q' Bb1q' |
+b: mf | Ab1q Eb2q Ab2q C3q | F2q Ab2q C3q Ab2q | Bb1q F2q Db3q Bb2q | Eb2q G2q Bb2q Db3q | Db2q Ab2q F2q Db2q | E2q Db2q Gb2q Bb2q | Eb2q Ab2q F2q A2q | Bb2q' ( Bb2e C3e Bb2q G2q | mp Ab2q' ) Ab1q' zh |
+a: mf | Z | ze A4e' C#5e' E5e' F#5q'> E5q' | Z | zq ( B4e A#4s B4s ) G4q' E4q' | Z | ze G4e' G4e' G4e' C5q' E5q' | Z | zq mp ( Bb4q G5q. F5e | cresc Eb5h D5e C5e Ab4e F4e | f Gb4q. Bb4e ) Db5q'> zq |
+a: p | Z | Z | zh zq ( B4q | C#5q. B4e E4h ) | zq ( D#4e E4e D#4q B3q ) | zh ( D4e F4e Ab4q | G4q' ) zq ze ( Bb4e C5e Bb4e | G4q' ) zh. |
+a: mf | zq ( C5e Db5e C5q Ab4q | F4h ) ze Eb4e' F4e' Ab4e' | Bb4q' ( Bb4e C5e Bb4q G4q | Eb4q. ) G4e' ze ( Eb4e Gb4e Bb4e | f Db5q. C5e Ab4e F4e ) zq | zq ( Db5e Eb5e E5q. Db5e | dim C5q. Ab4e F4q ) ze Eb4e' | mp ( Db4q F4e Ab4e ) G4q' F4q' | Eb4q' zq zh |
+p: p | zq ze [C4 Eb4]e' zh | mf ze [C#4 E4]e' zq ze [C#4 E4]e' [D4 G#4]q' | p zq ze [Db4 Ab4]e' zh | mf zq [G3 B3 E4]q'> ze [G3 B3]e' [G3 B3]q' | p zq ze [C4 Eb4]e' zh | mf zq [E4 G4]q' [E4 G4]q' [E4 G4]q' | p zq ze [Db4 Ab4]e' zh | zq [G3 Db4]q' zq [G3 Db4]q' | mp ( Ab4e C5e Eb5e G5e ) ( F5e D5e Ab4e D4e | [Gb3 Db4]q ) zq f [D3 Ab3 A3]q'> zq |
+p: pp | zh zq [D3 A3]q' | Z | p zq ( G#4e A4e G#4q E4q | C#4q. E4e ) G#4q ( C#5e3 F#5e3 B5e3 | D#6q' B5e G#5e F#5q E5q ) | zq ( F4e G4e F4q D4q | [G3 Db4]q' ) zq zq [G3 Db4]e' [G3 Db4]e' | zq [G3 Db4]q' zq ( Bb4e B4e |
+p: p | C5q' ) ze [Gb4 C5]e' zh | zq ze [Eb4 Ab4]e' zq ( C5e3 Eb5e3 Ab5e3 | F5q' ) zq [Db4 Ab4]q' zq | zq [Db4 G4]q' [Db4 G4]e' ze zq | ze [F4 Bb4]e' zq zq ( F5e Ab5e | Bb5q' ) ze [Fb4 Bb4]e' [Fb4 Bb4]q' zq | [C4 Eb4]q' zq ze [Eb4 A4]e' zq | [Db4 Ab4]q' zq zq [Db4 G4]q' | [C4 F4]q'* [C4 Eb4 Ab4]q' zh |
+p2: p | Ab1q' zh. | zq A2q' zq E2q' | Z | zq [E2 B2]q' zh | Z | zq C2q' zq G2q' | Z | zh Bb2q' zq | F2q' zq Bb1q' zq | Eb2q' zq f [D1 D2]q'> zq |
+p2: pp | Z2 | ( E2q B2q G#3q ) zq | ( C#3q G#3q E3q ) zq | ( G#2q E3q B3q ) zq | ( Bb2q F3q Ab3q ) zq | Z2 | Z9 |

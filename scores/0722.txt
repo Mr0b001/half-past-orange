@@ -1,0 +1,26 @@
+# idea: a gavotte in which every phrase must be buttoned with one dry snap; the snaps sit one hole too high, and only at the end does anybody see that a button is left over
+# plan: 0 the tune, A major, accordion; at the end of every phrase the snap, in the wrong key, B flat; 16.5 the fifth phrase comes to its end and there is no snap; again; 20.2 he looks: the piano alone goes down the row, F major, slow snaps in the bass; 27.4 undone, four quick phrases backwards; 34.6 he pulls the shirt straight, one breath; 38 the same gavotte, every snap in its own hole; 51.2 the fifth one too; 54.6 the collar
+# tune: two quick ones and a proud one, two quick ones and a step, SNAP
+key A major
+meter 4/4
+tempo 133
+start 0.5
+hit 20.2 = 12.1
+hit 34.6 = 20.1
+hit 38.0 = 22.1
+hit 51.2 = 30.1
+chords: | A | A Bb | E7 | A Bb | A F#m | D Bb | Bm7 E7 | A Bb | A F#m | Bm7 E7 | E7 | F | Dm | Bb | C7 C#7 | D | F#m | Bm7 | E7 | E7 | E7 | A | D A | E7 | F#m | A/C# D | D A | Bm7 E7 | A | E7 | A F7 | A |
+# the hands
+a: mf | zh C#5e' D5e' E5q'> | ( F#5e E5e ) C#5q' zh | B4e' C#5e' D5q'> ( E5e D5e ) B4q' | ( C#5e B4e ) A4q' zh | C#5e' D5e' E5q'> ( A5e G#5e ) F#5q' | ( F#5e D5e ) A4q' zh | D5e' C#5e' B4q'> ( D5e B4e ) G#4q' | ( B4e C#5e ) A4q' zh | mp C#5e' D5e' E5q'> ( F#5e E5e ) C#5q' | ( B4e A4e ) G#4q' zh | p ( B4e A4e ) G#4q' zh |
+a: p | Z | zh zq ( A4e F4e ) | zh D4e' F4e' zq | zh zq ( C#5e B4e ) |
+a: mp | A4q' ( C#5e B4e ) zh | F#4q' ( A4e G#4e ) zh | D4q' ( F#4e E4e ) zh | Z | Z | zh zq p E4e' G#4e' |
+a: f | C#5e' D5e' E5q'> ( F#5e E5e ) C#5q' | ( F#5e E5e ) C#5q' zq A4e' C#5e' | B4e' C#5e' D5q'> ( E5e D5e ) B4q' | ( C#5e B4e ) A4q' zq B4e' C#5e' | C#5e' D5e' E5q'> ( A5e G#5e ) F#5q' | ( F#5e D5e ) E5q' zq A4e' B4e' | D5e' C#5e' B4q'> ( D5e B4e ) G#4q' | ( B4e C#5e ) A4q' zh | p ( B4e C#5e D5e E5e ) G#5q' zq | A5q' zh. | zh p C#5e' A4e' zq |
+# the shirt; the snaps
+p: p | Z | zq [E4 A4]q' f [Bb4 D5 F5]s'> ze. zq | p zq [D4 G#4]q' zq [D4 G#4]q' | zq [E4 A4]q' f [Bb4 D5 F5]s'> ze. zq | p zq [E4 A4]q' zq [C#4 F#4]q' | zq [D4 F#4]q' f [Bb4 D5 F5]s'> ze. zq | p zq [D4 F#4]q' zq [D4 E4]q' | zq [E4 A4]q' zq f [Bb4 D5 F5]s'> ze. | p zq [E4 A4]q' zq [C#4 F#4]q' | zq [D4 E4]q' zh | Z |
+p: mp | ( C5e D5e E5q F5e E5e C5q ) | ( A4e Bb4e C5q D5q ) zq | ( Bb4e C5e D5q ) zh | ( G4e A4e Bb4q ) ( G#4e A4e B4q ) |
+p: mf | ze ( F#5e E5e D5e ) ( C#5s D5s E5s F#5s ) A5e' ze | ze ( C#5e B4e A4e ) ( G#4s A4s B4s C#5s ) F#5e' ze | zq ( A4e F#4e ) D5e' ze ( C#5e B4e ) | ( G#4q. B4e ) ( D5q E4q ) | p zh ~[D4 G#4 B4]h | zq [D4 G#4]q' zh |
+p: p | zq [E4 A4]q' zq [E4 A4]q' | zq [F#4 A4]q' f [A4 C#5 E5]s'> ze. zq | p zq [D4 G#4]q' zq ( G#5e E5e ) | zq [F#4 A4]q' f [A4 C#5 F#5]s'> ze. zq | p zq [E4 A4]q' zq [F#4 A4]q' | zq [F#4 A4]q' f [A4 C#5 E5]s'> ze. zq | p zq [D4 F#4]q' zq ( E5e D5e ) | zq [E4 A4]q' f [A4 C#5 E5]s'> ze. zq | p zq [D4 G#4]q' zq [D4 G#4]q' | f [A4 C#5 E5 A5]s'> ze. zq p ~[C4 F4 A4]q' zq | zh zq ~[C#4 E4]q |
+b: p | A1q' zq E2q' zq | A1q' zq mf Bb1s'> ze. zq | p E2q' zq B1q' zq | A1q' zq mf Bb1s'> ze. zq | p A2q' E2q' F#2q' C#2q' | D2q' zq mf Bb1s'> ze. zq | p B1q' F#2q' E2q' G#2q' | A2q' zh mf Bb1s'> ze. | p A2q' E2q' F#2q' C#2q' | B1q' E2q' zh | zh zq p E2q' |
+b: p | F2q' zq C2q' zq | D2q' zq A1q' zq | Bb1q' zq F2q' zq | C2q' zq C#2q' zq | mp D2q' zq A2s' ze. zq | F#2q' zq C#3s' ze. zq | B1q' zq F#2s' ze. zq | E2q' zq B2s' ze. zq | p E2q' zh. | zh E2q' G#2q' |
+b: p | A2q' E2q' C#2q' E2q' | D2q' F#2q' mf A2s'> ze. zq | p E2q' G#2q' B2q' G#2q' | F#2q' C#2q' mf F#2s'> ze. zq | p C#2q' E2q' D2q' F#2q' | D2q' F#2q' mf A2s'> ze. zq | p B1q' F#2q' E2q' G#1q' | A1q' E2q' mf A2s'> ze. zq | p E2q' B1q' E2q' G#2q' | mf A1s'> ze. zq p F2q' zq | zh zq A1q' |
+# heard: a polite dance, buttoned with a wrong snap after every phrase; a hole stays empty, all is undone, and then every snap fits

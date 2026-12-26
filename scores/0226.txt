@@ -1,0 +1,30 @@
+# idea: the tune itself has a leak: in every line two notes drop out of the accordion and land, plucked, one floor below; the cat steps in the puddle and has the whole tune, and now the accordion has to drip
+# plan: 0 two drops, a rocking piano; 3.5 the old man's boat song, accordion, the plucked violin holds the notes that fell out; 20.5 the floors above, E flat, piano, accordion, piano, each one lower; 30.5 a held breath, three steps and a stop; 32.5 the cat walks the tune in E minor, the accordion drips; 44.5 both, the tune whole and high; 50.5 the last note is missing: one drop falls upwards; 54.5 home, two drops
+# tune: long, short, long upwards and a hole; in the hole a drop of a fourth
+key G major
+meter 6/8
+tempo 90
+start 0.5
+transpose -1
+hit 32.4 = 17.1
+hit 50.4 = 26.1
+chords: | G | G | G | D7/F# | C | D7 | G | C | A7 | D7 | Eb | Bb7/D | Cm | G7/B | Am7b5 | B7 | Em | Em | Am | B7 | C | D7 | G | C | A7 D7 | N | D7 | G |
+# the old man
+a: mp | Z | zq. zq D4e | ( G4q A4e B4q. ) | zq. ( A4q F#4e ) | ( E4q G4e C5q. ) | zq. zq D4e | ( G4q A4e B4q D5e | E5q. ) zq. | ( C#5q B4e A4q G4e ) | F#4q.' zq. |
+a: p | Z | Z | ( Eb4q F4e G4q. ) | zq. ( F4q D4e ) | Z | Z | Z | ze E5e' B4e' zq. | Z | ze F#5e' B4e' zq. | zq. ( G4q A4e | C5q A4e ) D4q' D4e' |
+a: mf | ( G4q A4e B4q D5e | G5q. E5q ) D5e | ( C#5q E5e D5q C5e' ) | Z | p zq. ( A4q F#4e | G4q. ) zq. |
+# the drops, and the cat
+v: p | zq. ze D5e' A4e' | zq D5e' zq. | Z | mp ze D5e' A4e' zq. | Z | ze C5e' F#4e' ze A4e' ze | Z | ze G5e' E5e' zq C5e' | Z | zq. ze D5e' A4e' |
+v: p | Z | ze D5e' Ab4e' zq. | zq. ze G4e' ze | ze D5e' G4e' zq. | Z | mp B4e' C5e' B4e' D#5q' ze |
+v: mp | E4q' F#4e' G4q' ze | zq. F#4q' B3e' | A4q' B4e' C5q' ze | zq. B4e' C5e' D#5e' | E5q' D5e' C5q' ze | zq. ze F#5e' D5e' |
+v: mp | zq. ze G5e' D5e' | ze E5e' C5e' zq. | zq A4e' zq. | ze A4e' D5e' zq. | p ze A4e' D5e' F#5q' ze | zq. ze D5e' G4e' |
+# the sea, on four floors
+p: pp | ze [D4 G4]e' ze zq. | ze [D4 G4]e' ze zq [D4 G4]e' | ze [B3 D4]e' ze ze [D4 G4]e' ze | zq. ze [C4 D4]e' ze | ze [C4 E4]e' ze zq [E4 G4]e' | zq. ( F#5e D5e C5e ) | ze [B3 D4]e' ze zq [D4 G4]e' | zq [E4 G4]e' ( C5e G4e E4e ) | ze [C#4 E4]e' ze zq [C#4 E4]e' | ( C5e A4e F#4e ) zq. |
+p: mp | ( G5q Ab5e Bb5q. ) | zq. ( Ab5q F5e ) | p zq. ze C5e' Eb5e' | zq. ze B4e' ze | mp ( C5q D5e Eb5q. ) | pp ~[D#4 F#4 A4]h. |
+p: pp | ze [G4 B4]e' ze zq. | zq. zq [G4 B4]e' | ze [E5 A5]e' ze zq E5e' | [D#4 A4]q' ze zq. | ze [E4 G4]e' ze zq [E4 G4]e' | cresc ( F#4e A4e C5e ) zq. |
+p: p | ze [B3 D4]e' ze ( D5e G5e B5e | C6e G5e E5e ) zq [E4 G4]e' | ze [C#4 E4]e' ze zq [C4 F#4]e' | Z | pp zq. ~[C4 F#4]q. | ~[B3 D4 G4]h. |
+p2: p | ( G2q D3e B3q D3e ) | ( G2q D3e B3q. ) | ( G2q D3e G3q D3e ) | ( F#2q D3e A3q. ) | ( C2q G2e E3q G3e ) | ( D2q A2e F#3q. ) | ( G2q D3e G3q D3e ) | ( C2q G2e E3q. ) | ( A2q E3e G3q E3e ) | ( D2q A2e C3q ) ze |
+p2: p | ( Eb2q Bb2e G3q Bb3e ) | ( D3q. Bb2q. ) | ( C2q G2e Eb3q. ) | ( B1q G2e F3q ) ze | ( A1q G2e Eb3q G3e ) | pp B1h. |
+p2: p | E2q' ze B2q' ze | E2q' ze zq G2e' | A1q' ze E2q' ze | B1q' ze zq. | ( C2q G2e E3q. ) | ( D2q A2e C3q A2e ) |
+p2: mp | ( G2q D3e G3q D3e ) | ( C2q G2e E3q G3e ) | ( A1q E2e ) ( D2q A2e ) | Z | pp D2q. zq. | [G1 D2]h. |
+# heard: a boat song that leaks, a cat who walks off with it, and a bite on the line: one drop falls upwards

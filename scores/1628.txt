@@ -1,0 +1,23 @@
+# idea: she draws in lines, each a little higher than the last, and somebody very small repeats the end of every line; she cannot finish the fifth; afterwards the small one draws first and she follows, and the last note of all is his
+# plan: 0 pickup; 2.1 five pencil lines, piano, A minor, kalimba echoes, cello holds the paper; 18.7 the pencil stops before the last note; 20.6 contraction: a low A that will not move, the cello climbs hand over hand, one heartbeat a bar; 33.5 A major, kalimba leads, piano answers, 43 minor four; 46.9 F major, the high window; 50.5 the last note missing; 52 he says it; 53.4 the low A is back, softly, and it is A major
+# tune: a leap up to a long note and two short steps down; every line leaps one step further
+key A minor
+meter 3/4
+tempo 109
+start 0.5
+hit 20.6 = 13.1
+hit 33.5 = 21.1
+ped bar
+chords: | Am | Am | E/G# | Dm/F | Am/E | F | Dm7 | Dm6 | E7 | Am | F | E7 | Dm/A | Bb/A | Gm6/A | Edim7/A | Dm/A | Bb | Gm6 | E7 | A | E/G# | D/F# | A/E | F#m | D | Dm6 | A/E | F | F | E7 | N | A | A |
+p: mp | zh E4q | ( C5h B4e A4e | B4h ) E4q | ( D5h C5e B4e | C5h ) E4q | ( E5h D5e C5e | D5q. C5e A4q ) | ( F4q A4q B4q | G#4h ) E4q | mf ( C5h D5e E5e | F5h E5e D5e | E5q D5q B4q' ) |
+p: p | zq ( F4e A4e D5e A4e ) | zq ( F4e Bb4e D5e Bb4e ) | mp ( E4e G4e Bb4e E5e Bb4e G4e ) | cresc ( E4e G4e C#5e E5e C#5e G4e ) | mf ( F4e A4e D5e F5e D5e A4e ) | dim ( F4e Bb4e D5e Bb4e F4e ) ze | ( E4e G4e Bb4q ) zq | p ~[D4 G#4 B4]h. |
+p: pp | ~[A3 E4]h. | zh p E4q | mp ( D5h C#5e B4e | C#5h ) E4q | ( E5h D5e C#5e | D5q. C#5e A4q ) | ( F4q A4q B4q ) | ( A4q C#5q E5q ) | mf ( A5h G5e F5e | G5q. F5e C5q ) | dim ( E5h D5q | B4h ) zq | zh pp C#5q | [A4 C#5 E5]h. |
+p2: p | pp [A1 E2]h. | p A2q ( E3q C4q ) | G#2q ( E3q B3q ) | F2q ( D3q A3q ) | E2q ( C3q A3q ) | F2q ( C3q A3q ) | D2q ( A2q F3q ) | D2q B2q F3q | E2q ( B2q D3q ) | A2e E3e C4q A3q | F2e C3e A3q F3q | [E2 B2]h' zq |
+p2: p | [A1 A2]h._ | [A1 A2]h. | [A1 A2]h._ | [A1 A2]h. | [A1 A2]h. | [Bb1 F2]h. | [G1 D2]h. | [E1 B1]h. |
+p2: p | A1h. | G#2q ( E3q B3q ) | F#2q ( D3q A3q ) | E2q ( A2q C#4q ) | F#2e C#3e A3q F#3q | D2e A2e F#3q D3q | D2e A2e F3q B3q | E2q A2q C#4q | F2e C3e A3q C4q | F2e C3e A3q F3q | E2q B2q G#3q | Z | pp [A1 A2]h. | [A1 E2]h. |
+k: p | Z | Z | zq ( B3e A3e B3q ) | Z | zq ( C4e B3e C4q ) | Z | zq ( D4e C4e A3q ) | Z | zq ( B3e A3e G#3q ) | Z | zq ( A4e G4e F4q ) | zh zq |
+k: pp | A3e' A3q' ze zq | A3e' A3q' ze zq | A3e' A3q' ze zq | A3e' A3q' ze zq | A3e' A3q' ze zq | A3e' A3q' ze zq | Z | zh mp E3q |
+k: mf | ( C#4h B3e A3e | B3h ) zq | Z | zq ( C#4e B3e C#4q ) | Z | zq ( D4e C#4e A3q ) | ( D4h B3q ) | zq ( E4e C#4e A3q ) | Z | zq ( A4e G4e F4q ) | zq ( E4e D4e B3q ) | zh p A3q | A3q zh | Z |
+s: p | Z | Z | Z | ( A3h. | A3h G3q | F3h. | F3h D3q | B2h D3q | E3h. ) | ( A3h B3q | C4h A3q | G#3h' ) zq |
+s: p | ( D3q. E3e F3q ) | ( Bb3h* A3q ) | mp ( G3q. A3e Bb3q* ) | cresc ( E4h C#4q ) | mf ( F4h. ) | dim ( D4h Bb3q ) | ( G3h Bb3q ) | p ( G#3h. ) |
+s: p | ( A3h. ) | Z | Z | Z | ( C#4h B3e A3e | F#3h A3q | F3h G#3q | A3h. ) | mp ( C4h. | A3h C4q ) | dim B3h zq | Z | pp A2h._ | A2h. |

@@ -1,0 +1,28 @@
+# idea: she draws a cat on the glass, two ears, three whiskers, a tail; the boy on the other bus answers before she has finished: the piano comes in under her last note every time, with a cat of its own
+# plan: 0 the end of the song first; 5 her cat, plucked; 17.6 traffic: other buses, D minor, the bass draws; 29 his cat, piano tune and violin in the gaps; 39.6 both at once, suspended, nobody wants the light to change; 51 first bar again, alone, slower
+# tune: up and down for one ear, up and down for the other, three equal hairs, one long tail
+key F major
+meter 4/4
+tempo 98
+start 0.5
+hit 17.6 = 8.1
+hit 39.6 = 17.1
+ped half
+rit 2
+chords: | Gm7 C7sus4 | F | F | Gm7 | F/A | C7sus4 | F | Dm | Bb | Gm7 | A7 | Dm | Dbmaj7 | Bbm6 C7 | F | Gm7 | F | Gm7 | F/A | C7sus4 | Dbmaj7 | F | F |
+v: mf | Bb4e' A4e' G4q' Bb4e' G4e' C5q' | A4q' zh. | A4e' D5e' A4q' ze C5e' F5e' C5e' | D5e' D5e' D5e' ze Bb4q' G4q' | A4e' C5e' F5q' ze E5e' D5e' C5e' | Bb4q.> C5e' G4q' zq | F4q' zh. |
+v: p | zh A4e' D5e' zq | zh. D5e' F5e' | zh Bb4e' D5e' zq | zq C#5e' E5e' zq A4q' | zh. F5e' D5e' | zh Ab4e' C5e' zq | zq Db5e' Bb4e' E4q' zq |
+v: mp | zq C5e' A4e' zh | zh zq D5e' D5e' |
+v: mf | A4e' D5e' A4q' ze C5e' F5e' C5e' | D5e' D5e' D5e' ze Bb4q' G4q' | A4e' C5e' F5q' ze G5e' F5e' C5e' | Bb4q.> C5e' G4q' zq | Ab4e' C5e' F5q' zh | mp A4e' D5e' A4q' ze C5e' F5e' C5e' | A4q' zh. |
+p: mp | [D4 F4]q' zq [C4 F4]q' zq | zq [A3 C4]q' ze [A3 C4]e' zq | zq [A3 C4]q' zh | zh zq ( F5e G5e | A5q. G5e F5q ) zq | zq [Bb3 F4]q' zq ( C5e D5e | F5q. D5e C5q ) zq |
+p: p | [A3 F4]q' zq [A3 F4]q' zq | ze [Bb3 D4]e' zq [Bb3 D4]q' zq | [Bb3 F4]q' zq [Bb3 F4]q' zq | ze [G3 C#4]e' zq [G3 C#4]q' zq | [A3 F4]q' zq zq ( A4e D5e | F5q. Eb5e C5q Ab4q | G4q Bb4q ) [Bb3 E4]q' ( G4e Bb4e ) |
+p: mf | A5e F6e C6q ze A5e C6e A5e | Bb5e Bb5e Bb5e ze G5q D5q |
+p: mp | zh zq ( F5e A5e | Bb5q. A5e F5q ) zq | zh zq ( A5e C6e | D6q. C6e G5q ) zq | ( F5q. Eb5e C5q Ab4q ) | Z | [A3 C4 F4]q' zh. |
+p2: p | G2q zq C3q zq | F2q C3q zh | F2q C3q A3q zq | G2q D3q Bb3q zq | A2q F3q C4q zq | C3q G3q Bb3q zq | F2q C3q A3q zq |
+p2: p | Z7 |
+p2: p | F2e C3e A3e C3e F2q A3q | G2e D3e Bb3e D3e G2q Bb3q |
+p2: p | F2q C3q A3q zq | G2q D3q Bb3q zq | A2q F3q C4q zq | C3q G3q F3q zq | Db3q Ab3q zh | Z | F2q' zh. |
+b: mp | G2q' D2q' C2q' G2q' | F2q' zq C2q' zq | F2q zq zq C2q' | G2q zq zq D2q' | A2q zq zq F2q' | C2q zq G2q C2q' | F2q' C2q' F2q' E2q' |
+b: mf | D2e' A2e' D3q' ze C3e' A2e' F2e' | Bb2e' Bb2e' Bb2e' ze F2q' D2q' | G2e' D3e' G2q' ze Bb2e' G2e' D2e' | A2q.> E2e' C#2q' A1q' | D2e' A2e' D3q' ze C3e' A2e' F2e' | Db2q. Ab2e Db3q Ab2q | G2q. Db3e C3q' C2q' |
+b: mp | F2q zq C3q F2q' | G2q zq D3q G2q' |
+b: mp | F2q. C3e F2q C2q' | G2q. D3e G2q D2q' | A2q. F2e C3q A2q' | C3q. G2e C2q G2q' | Db3q Ab2q Db2q zq | Z | F2q' zh. |

@@ -1,0 +1,30 @@
+# idea: lift manners: every phrase is two looks at the number and one sigh; each floor is a whole tone lower and one voice fuller, until nobody breathes and only the numbers count down: four, three, two, one
+# plan: 0.4 two ticks, bass; 4 first ride, E major, flute; 11.7 ding, somebody shuffles in; 15.5 second ride, D, piano, the flute nods; 23 ding, the very large dog: bassoon; 26.8 third ride, C, the dog has the tune; 34 a tall man folds himself in; 38 all stare: four ticks, three, two, one, nothing; 45.5 doors: everybody out in E; 53 the dog last
+# tune: tick tick (look away) and a long-short sigh down a third; the fourth time the sigh goes up by mistake
+key E major
+meter 4/4
+tempo 128
+start 0.4
+ped half
+chords: | E | E | E | F#m7 B7 | E G#7 | F#m7 B7 | E | A7 | D | Em7 A7 | D F#7 | G A7 | D | G7 | C | Dm7 G7 | C E7 | F G7 | C | B7 | Em | Cmaj7 | F#m7b5 | B7 | E | F#m7 B7 | E C7 | F#m7 B7 | E | E |
+f: mf | Z2 | B4e' B4e' zq ( G#5q. E5e ) | A4e' A4e' zq ( F#5q. D#5e ) | B4e' B4e' zq ( G#5e B5e ) C6q'> | ( A5q. F#5e ) D#5e' E5e' zq | Z | zq ( G5e F#5e ) E5q' zq |
+f: p | zq ( D6e A5e ) zh | zq ( B5e G5e ) zh | zq ( D6e A5e ) zq. A#5e' | zq ( B5e D6e ) C#6q' zq | mp zq F#5s' G5s' A5e' zh | zq F5s' G5s' B5e' zq. G5e' |
+f: p | zq ( G5s A5s G5e' ) zh | Z | zq ( G5s A5s G5e' ) zh | zh zq ( D5e E5e ) | C5q' zh. | Z | Z | pp zh ( G5q. F#5e | E5q C5q ) zh | Z |
+f: f | B4e' B4e' zq ( G#5q. E5e ) | A4e' A4e' zq ( F#5q. D#5e ) | B4e' B4e' zq ( G#5e B5e ) C6q'> | mf ( A5q. F#5e ) D#5e' E5e' zq | p B4e' B4e' zq zh | Z |
+r: mf | Z12 | D2q'> zq ( A2q. F#2e ) | D2q' ze ( G2e B2q ) G2q' | G3e' G3e' zq ( E4q. C4e ) | F3e' F3e' zq ( D4q. B3e ) | G3e' G3e' zq ( D4e E4e ) G#3q'> | ( F4q. D4e ) B3e' C4e' zq |
+r: mp | Z | zh B2q'> zq | Z4 |
+r: mf | E3e' E3e' zq ( B3q. G#3e ) | C#3e' C#3e' zq ( D#3q. B2e ) | E3e' E3e' zq ( G#3e B3e ) Bb3q'> | ( C#4q. A3e ) F#3e' E3e' zq | mp zh ( G#2q. E2e ) | Z |
+g: p | Z6 | B6q G#6q zh | Z5 | A6q F#6q zh | Z5 | G6q E6q zh | Z5 | mp B6q G#6q zh | Z5 |
+p: mp | B4e' B4e' zq zh | B4e' B4e' zq ( G#4e A4e A#4e B4e ) | p ze [E4 G#4]e' [E4 G#4]e' ze zq [E4 G#4]e' ze | zq [E4 A4]e' ze [D#4 A4]q' zq | ze [E4 G#4]e' [E4 G#4]e' ze zq. [F#4 C5]e' | zq [E4 A4]e' zq. [D#4 A4]e' ze |
+p: mp | zq ( E5e D#5e C#5e B4e ) G#4e' ze | ( C#5e A4e ) ze ( C#5e E5e ) ze [G4 C#5]q' |
+p: mf | A4e' A4e' zq [A4 F#5]q. D5e | G4e' G4e' zq [G4 E5]q. C#5e | A4e' A4e' zq ( F#5e A5e ) A#5q'> | [B4 G5]q. E5e C#5e' D5e' zq | p [F#4 A4 D5]q' zh. | zh zq. [F4 B4]e' |
+p: p | ze [G4 C5]e' zq ze [G4 C5]e' zq | ze [F4 C5]e' zq ze [F4 B4]e' [F4 B4]e' ze | zq [G4 C5]e' ze zq [G#4 D5]q' | ze [A4 C5]e' zq ze [G4 B4]e' zq |
+p: mf | zq ( C6q. B5e Bb5e A5e | dim Ab5e G5e F#5e D#5e ) mf B4q'> zq | p zq ( E4e G4e B4e E5e ) B4q' | zq ( E4e G4e C5e E5e ) B4q' | pp zq ( E4e A4e C5e F#5e ) C5q' | [A3 D#4 F#4]q' zh. |
+p: mp | ze [G#4 B4]e' [G#4 B4]e' ze zq [G#4 B4]e' ze | zq [E4 A4]e' ze [D#4 A4]q' ze [D#4 A4]e' | ze [E4 G#4]e' [E4 G#4]e' ze zq. [G4 Bb4]e' | zq [E4 A4]e' zq. [D#4 A4]e' ze | Z | p ~[G#3 E4 B4]w |
+p2: p | Z8 | zh ( A3q F#3q ) | Z | zh ( A3q C#4q ) | B3q' zq G3e' F#3e' zq | Z6 | ( E3q G3q Eb3q C3q | A2q D#3q ) F#3q' zq |
+p2: pp | Z4 | p ( E3q. B3e ) zh | ( C#3q. A3e ) B2q' zq | ( E3q. B3e ) zq Bb2q' | ( A2q. E3e ) B2q' zq | Z2 |
+b: mp | E2q' zq B1q' zq | E2q' zq ze B1e' C#2e' D#2e' | E2q' zq B2q' zq | F#2q' zq B1q' ze B1e' | E2q' zq G#2q' zq | F#2q' C#2q' B1q' zq | E2q' zh. | A1q' zq ze E2e' C#2e' A1e' |
+b: mp | D2q' zq A2q' zq | E2q' zq A1q' ze A1e' | D2q' zq F#2q' zq | G2q' D2q' A1q' zq | Z | zh G1q' zq | C2q' zq G2q' zq | D2q' zq G1q' ze G1e' | C2q' zq E2q' zq | F2q' C2q' G1q' zq |
+b: mp | C2q' zh. | zh B1q'> zq | mp B2q'> B2q' B2q' B2q' | B2q' B2q' B2q' zq | B2q' B2q' zh | B2q' zh. |
+b: mf | E2q' zq B2q' G#2q' | F#2q' zq B1q' ze D#2e' | E2q' zq C2q' G2q' | F#2q' C#2q' B1q' zq | mp E2q' zh. | p E2e' E2e' zq zh |
+# heard: people get into a lift one by one, a big dog among them, stare at the numbers, count them down and burst out

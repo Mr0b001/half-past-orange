@@ -1,0 +1,22 @@
+# idea: the tune is the pullover: warm in the accordion at first, then the needles draw it away from its end, two bars, one bar, half a bar, and what he loses the flute has; when he wakes he owns three notes
+# plan: 0 the whole pullover: accordion, bass and rocking chords, the needles tick; 21 the flute has the ends, one string after the other of the accompaniment is missing; 32 D minor, a sleeve gone; 37 only the needles and the flute; 40.4 needles stop; 43 he wakes, tries his tune, F major, a cold shirt; 48.2 he gets it back as a scarf: both, in sixths
+# tune: five beats that limp three and two: a long low note, a third, then a leap and a slide down to rest
+key A major
+meter 5/4
+tempo 115
+start 0.5
+hit 40.4 = 16.1
+hit 48.2 = 19.1
+chords: | D | E7 | A | F#m | D | E7 | A/C# | A | D | E7 | A | F#m | Dm | E7 | A | N | D | F | D | E7 | A |
+a: mf | ( F#4h A4q ) ( D5q. C#5e | B4h. ) zh | ( E4h A4q ) ( C#5q. B4e | A4h F#4q ) C#4h | ( F#4h A4q ) ( D5q. C#5e | B4h. ) ( E5q D5q ) | ( E4h A4q ) ( C#5q. D5e | E5h C#5q ) A4q' zq |
+a: mp | ( F#4h A4q' ) zh | Z | ( E4h A4q' ) zh | Z | p F4h zq zh | Z | Z | Z |
+a: mp | ( F#4h A4q' ) zh | ( F4h A4q' ) zh | mf ( A4h D5q ) ( F#5q. E5e | D5h. ) zh | ( C#5h. ) zh |
+f: p | Z8 | mp zh zq ( D6q. C#6e | B5h. ) zh | zh zq ( C#6q. B5e | A5h F#5q ) C#5q' zq | ( F5h A5q ) ( D6q. C6e | B5h ) zq ( E5q F5q ) | ( E5h A5q ) ( C#6q. B5e | A5q' ) zh zh | Z | Z |
+f: mf | ( F#5h A5q ) ( D6q. C#6e | B5h. ) ( E5q G#5q | A5h. ) zh |
+p: pp | zq D6e' A5e' zq zq A5e' D6e' | zq E6e' B5e' D6e' B5e' zq B5e' ze | zq C#6e' A5e' zq zq A5e' C#6e' | zq C#6e' A5e' zq F#5e' A5e' zq | zq D6e' A5e' zq zq A5e' D6e' | zq B5e' G#5e' E6e' ze zh | zq C#6e' A5e' zq zq E5e' A5e' | zq C#6e' E6e' zq A5e' C#6e' zq |
+p: p | zq D5e' A4e' zq A4e' D5e' zq | zq E5e' B4e' zq. B4e' E5e' ze | zq C#5e' A4e' zh A4e' C#5e' | zq ze A4e' C#5e' A4e' F#4e' A4e' zq | zq D5e' A4e' zq A4e' ze zq | zq D5e' G#4e' ze B4e' D5e' ze zq | zq C#5e' A4e' zq A4e' C#5e' zq | Z | Z | pp zq [C4 F4]q' zh. |
+p: p | ze A3e D4e F#4e A4q zh | ze G#3e D4e E4e B4q zh | zh ( E4e A4e C#5h ) |
+a2: p | zq [A3 D4]q' zq zq [A3 D4]q' | zq [G#3 D4]q' [G#3 D4]q' zq [G#3 D4]q' | zq [A3 C#4]q' zq zq [A3 C#4]q' | zq [A3 C#4]q' zq [F#3 A3]q' zq | zq [A3 D4]q' zq zq [A3 D4]q' | zq [G#3 D4]q' [G#3 D4]q' zh | zq [A3 C#4]q' zq zq [A3 C#4]q' | zq [A3 C#4]q' zq zh | zq [A3 D4]q' zq zq [A3 D4]q' | zq [G#3 D4]q' zq zh | zq A3q' zq zh | Z | Z | Z4 | Z | Z | Z2 |
+b: mp | D2q zq A2q D2q zq | E2q zq B2q E2q zq | A2q zq E2q A1q zq | F#2q zq C#3q F#2q zq | D2q zq A2q D3q A2q | E2q zq B2q E2q G#2q | C#3q zq A2q E2q zq | A2q zq E2q A2q zq | D2q zq A2q D2q zq | E2q zq B2q zh | A2q zq E2q zh | F#2q zq zq zh | D2q zq zq zh | E2q zq zq zh | Z | Z |
+b: mp | D2q' zq zq zh | F2q' zq zq zh | D2q zq A2q D3q A2q | E2q zq B2q E2q G#2q | A2q' zq zh A1q' |
+# heard: a warm tune in a train is unravelled from its end while the needles tick, he wakes with three notes, and gets it back knitted for two

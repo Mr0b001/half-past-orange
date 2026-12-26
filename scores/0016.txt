@@ -1,0 +1,28 @@
+# idea: a sea that hangs crooked: every line of its shanty slides off and lands half a step beside its note; two hands push it too far, not far enough, and then it lands
+# plan: 0 the shanty at once, A major, accordion, each landing crooked, a gull slips after it; 14.5 torchlight, minor, bass steps come near; 22.5 the hands: F, too high, too low, F, the bubble comes to rest; 32 the gull tries it: right; 40.5 C major, the horizon is level, flute and accordion together; 54 he steps back, one little slip, and right
+# tune: one long rocking note, three small waves, and a drop of a fifth down the slope
+key C major
+transpose 1
+meter 6/8
+tempo 90
+start 0.5
+hit 22.5 = 12.1
+hit 40.5 = 21.1
+rit 1
+chords: | A | F7 | Bm7 | G7 | A/C# | F#m Bb | A/E E7 | Bb | Am | Fm6/Ab | E7 | F | F# | E | F | F/C | Gm7 | Bb/D | C7 | G7 | C | G/B | Dm7 | Am | C/G F6 | F6 G7 | C | C |
+a: mf | ( C#5q. B4e A4e B4e | F4q. ) zq. | ( D5q. C#5e B4e C#5e | G4q. ) zq B4e | ( E5q D5e C#5q B4e | A4q F#4e ) D5q.> | ( C#5q B4e A4e F#4e G#4e | Bb4q. ) zq. |
+a: p | Z | Z | zq. ( D4e E4e G#4e ) | mp ( A4q. G4e F4e G4e ) | mf ( A#4q. G#4e F#4e G#4e ) | mp ( G#4q. F#4e E4e F#4e ) | p ( A4q. G4e F4e G4e | C4q. ) zq. | Z | zq. zq C4e | mp ( C5q Bb4e A4q G4e | cresc F4e A4e B4e D5q. ) |
+a: mf | ( C5q. B4e A4e B4e | D4q' ) ze zq G4e | ( D5q. C5e B4e C5e | E4q' ) ze zq A4e | ( E5q D5e C5q B4e | A4q F4e B4e A4e F4e | mp E4q. ) zq. | Z |
+f: p | Z | zq. ( C5e Eb5e A5e | F#5q' ) ze zq. | zq. ( D5e F5e B5e | A5q' ) ze zq. | Z | Z | zq. ( D5e F5e Bb5e ) |
+f: mp | ( E5q. D5e C5e D5e | Ab4q. ) zq. | Z | Z | zq. ze A#5e' C#6e' | Z | Z | zq. zq D5e | mp ( Bb5q. A5e G5e A5e | D5q. ) zq. | zq. ze ( E5e G5e | F5q. ) zq G5e |
+f: mf | ( E5q. D5e C5e D5e | G4q. ) zq G4e | ( F5q. E5e D5e E5e | A4q. ) zq A4e | f ( G5q F5e E5q D5e | mf C5q A4e D5q B4e | C5q. ) zq. | Z |
+p: p | ze [C#4 E4]e' ze zq [C#4 E4]e' | ze [A3 Eb4]e' ze zq. | ze [D4 F#4]e' ze zq [B3 F#4]e' | ze [B3 F4]e' ze zq. | ze [C#4 E4]e' ze zq [E4 A4]e' | zq [A3 C#4]e' zq [D4 F4]e' | ze [A3 E4]e' ze ze [G#3 D4]e' ze | mp ze ( D4e F4e Bb3q' ) ze |
+p: pp | zq [A3 C4]e' zq [C4 E4]e' | zq [Ab3 D4]e' zq. | mp ( F4q.* E4e D4e E4e | p C4q' ) ze zq [C4 F4]e' | zq [C#4 F#4]e' ze C#5e' A#4e' | zq [B3 E4]e' zq. | zq [C4 F4]e' zq [A3 C4]e' | p ze ( F4e A4e C5q' ) ze | ze ( D4e F4e Bb4q' ) ze | ze ( F4e Bb4e D5e' ) zq | zq [E4 Bb4]e' zq [C4 E4]e' | zq [B3 F4]e' ( G4e B4e D5e ) |
+p: mp | ze [E4 G4]e' ze ( G5e E5e ) ze | ze [D4 G4]e' ze ze ( B4e D5e ) | ze [F4 A4]e' ze ( A5e F5e D5e ) | ze [C4 E4]e' ze ze ( C5e E5e ) | ze [E4 G4]e' ze zq [F4 A4]e' | zq [C4 F4]e' zq [F4 G4]e' | zq. p ( E5e D5e C5e | pp Ab4q.* G4q. ) |
+p2: p | ze E3e A3e' zq. | ze C3e A3e F3q' ze | ze F#3e A3e' zq. | ze D3e B3e G3q' ze | ze E3e A3e' zq. | ze C#3e F#3e ze F3e Bb3e | E3e' zq zq. | Bb2q. zq. |
+p2: pp | ze ( E3e A3e E3q' ) ze | ze ( C3e F3e D3q' ) ze | [E2 B2]q. zq. | mp ze C3e A3e' zq. | ze C#3e A#3e' zq. | ze B2e G#3e' zq. | p ze C3e A3e' zq C3e' | C3q. F2q. | G2q. D3q. | D3q. Bb2q. | ze G3e Bb3e' zq. | ze D3e F3e G3q' ze |
+p2: mp | ze G3e C4e' zq. | ze G3e B3e' zq. | ze A3e C4e' zq. | ze E3e A3e' zq. | ze E3e C4e' ze C3e A3e' | ze C3e A3e' ze D3e B3e' | p ~[C3 G3]q. zq. | zq. ~[C3 G3]q. |
+b: mp | A1q. E2q E2e | F1q. zq G1e | B1q. F#2q F#2e | G1q. zq B1e | C#2q. A1q B1e | F#2q. Bb1q. | E2q. E1q. | Bb1q. zq. |
+b: mp | A1q' ze zq E2e' | Ab1q' ze zq C2e' | E2q' B1e' E1q' ze | F1q. C2q C2e | F#1q. C#2q C#2e | E1q. B1q B1e | F1q. C2q. | p C2q' ze F1q' ze | G1q. D2q. | D2q. Bb1q. | mp C2q. G1q Bb1e | G1q. zq. |
+b: mf | C2q. G2q G2e | B1q. G1q A1e | D2q. A2q A2e | A1q. E2q F2e | G2q. F2q. | F1q. G1q. | mp C2q. zq. | Z |
+# heard: a slanted picture of the sea; somebody nudges it up, down, up a little, steps back, and it hangs straight

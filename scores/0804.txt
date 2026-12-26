@@ -1,0 +1,29 @@
+# Bruno's good-dog gavotte (bassoon and piano), with a love aria for a pigeon in the middle
+key D major
+meter 4/4
+tempo 96
+start 0.5
+hit 51.0 = 21.2
+hit 52.9 = 22.1
+chords: | D A7 | D | D G | Em7 A7 | D | A7b9 | F C7 | F B7 | Em | A7 | Bm | F#m7/A | G | D/F# | Em7 | A7 | D B7/D# | Em Gm6/Bb | D/A | A7 | N | D | A7 D D D |
+# Bruno: a neat tune (a fifth up, a step back), then he sings
+r: mp | D3q' A3q' ( G3e F#3e ) E3q' | ( F#3e G3e ) A3q' D3q> zq | D3q' A3q' ( B3e A3e ) G3q' | ( E3e F#3e G3e G#3e ) A3h |
+r: | Z | zq p ( A3e Bb3e ) A3q' zq | mp F3q' C4q' ( Bb3e A3e ) G3q' | ( A3e Bb3e ) C4q' ( B3q D#4q ) | E4q> zq zh | p zq A2e' A2e' zq ( A2e C#3e ) |
+r: mp cresc | ( B2h F#3q. E3e ) | ( C#3h A3q. G#3e ) | mf ( D3h B3q. A3e ) | ( A3h F#3h ) | ( G3h D4q. C#4e ) | ( C#4h. B3e A3e ) | f ( D4q. C#4e B3q D#4q ) | ( E4h. D4q ) | dim ( D4q. A3e F#3q A3q ) | p ( B3q A3h. ) |
+r: | Z | zq mp D3q' A3q' ( G3e F#3e ) | E3q' D3q> zh |
+# the pigeon: struts and pecks, does not hear the aria
+f: p | Z2 | zh zq ( A5s B5s ) A5e' | Z | mp C#6g D6q' C#6g D6q' zq C#6g D6e' D6e' | C#6g D6q' zq zh | zq ( C6e D6e ) C6q' zq | zh p zq ( F#5s G5s ) F#5e' |
+f: mp A#5g B5q' A#5g B5q' zq A#5g B5e' B5e' | G#5g A5q' zq G#5g A5e' A5e' zq | Z | p zh ( D6s E6s ) F#6e' zq | zq ( B5s C#6s ) D6e' zh | Z2 |
+f: mp | zq G#5g A5q' G#5g A5e' A5e' zq | G#5g A5q' G#5g A5e' A5e' zq zq | zh p ( E6s D6s ) C#6e' zq | zq ( A5s B5s ) A5e' zh | Z2 |
+f: mf | ( D5s F#5s A5s D6s F#6s A6s ) ze p A6e' zq. | Z |
+# piano: polite short chords, then waves under the aria
+p: p | zq [F#4 A4]q' zq [G4 C#5]q' | zq [F#4 A4]q' [F#4 A4 D5]q' zq | zq [F#4 A4]q' zq [G4 B4]q' | zq [G4 B4]q' zq [G4 C#5]q' | [F#4 A4 D5]q' zq zh | zq [G4 Bb4 C#5]q zq zq | zq [A4 C5]q' zq [Bb4 E5]q' | zq [A4 C5]q' zq [A4 D#5]q' | zq [G4 B4]q' zq zq | zq [G4 C#5]q' zq pp [G4 A4]q |
+p: pp | ze F#4e B4e D5e F#5q zq | ze E4e A4e C#5e F#5q zq | ze G4e B4e D5e G5q zq | ze F#4e A4e D5e F#5q ( A5e F#5e ) | p ze G4e B4e D5e E5q G5q | ze G4e A4e C#5e E5q G5q | ze F#4e A4e D5e F#5e B4e D#5e A5e | ze G4e B4e E5e G5e Bb4e E5e G5e | pp ze F#4e A4e D5e F#5q zq | [G4 C#5]h zh | Z | zh p [F#4 A4]q' zq | [G4 C#5]q' [F#4 A4 D5]q zh |
+p2: p | D3q' zq A2q' zq | D3q' zq D3q' A2q' | D3q' zq G2q' zq | E2q' zq A2q' zq | D3q' zq zh | A2q zq zh | F2q' zq C3q' zq | F2q' zq B2q' zq | E3q' zq zh | A2q' zq zh | pp B2w | A2w | G2w | F#2w | p E2w | A2w | F#2h D#2h | E2h Bb2h | pp A2w | A2w | Z2 | A2q' D3q zh |
+b: mp | D2q zq A1q zq | D2q zq zq A1q | D2q zq G1q zq | E2q zq A1q zq | Z | zh A1q zq | F2q zq C2q zq | F2q zq B1q zq | E2q zq zh | Z | p B1h F#2h | A1h zh | G1h D2h | F#1h zh | E1h B1h | A1h E2h | F#1h D#2h | E2h Bb1h | A1h zh | A1q zq zh | zq mf D2q> zh | Z | mp A1q D2q> zh |
+# one cello answers him from above
+s: pp | Z8 | zh G3h_ | cresc G3h ( A3q C#4q ) | p ( D4h. C#4q ) | zq ( E4q C#4h ) | ( D4h. E4q ) | mp ( F#4q. E4e D4h ) | ( B3h G3q A3q ) | ( G3h. E3q ) | ( F#3h A3q B3q ) | mf ( B4h Bb4h ) | dim ( A4h. F#4q ) | ( G4q E4q C#4h ) | Z3 |
+# Solia waves; the loop lets go; a glint
+k: mp | Z14 | p A4e' F#4e' B4q zh | Z8 |
+v: p | Z19 | zh E5e' C#5e' A4e' G4e' | E4q' zq zh | Z | zq D5q zh |
+g: pp | Z22 | zq D6q zh |

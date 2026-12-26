@@ -1,0 +1,24 @@
+# idea: two voices are the two riggers of one eyelid, one pulls from above, one pushes from below, and sleep begins on the note where they meet
+# plan: 0 the flute sinks bar by bar, the bassoon answers "ho" from below; 14 nearly shut; 17.7 it springs open, C major up to the top; 21 they look at each other; 24.5 again, C minor, the bassoon hauls first; 38 both at once, flute down, bassoon up, step by step; 47.5 they meet on one E, major; 51 the eyeball still wanders underneath; shut
+# tune: two short pulls and a long one, then the rope slides back through the hands
+key E minor
+transpose -1
+meter 5/4
+tempo 88
+start 0.4
+hit 17.7 = 6.1
+hit 47.5 = 15.1
+ped half
+chords: | Em | Bm/D | C | B7 | Em/G | C | N | Cm | Ab | Fm6 | G7 | Am | F#m7b5/C | B7 | E | C/E | E |
+f: mp | ( E5e F#5e ) G5q. ( F#5e E5q ) B4q' | ( D5e E5e ) F#5q. ( E5e D5q' ) zq | ( C5e D5e ) E5h ( D5e C5e ) G4q' | p ( B4e C5e ) D#5q. ( B4e A4q' ) zq | dim ( G4e A4e ) B4h ( G4q E4q ) | mf ( E5s G5s C6s E6e.> ) ze zh. | p zh. B4e' C5e' zq |
+f: p | zh. ( Eb5q C5q' ) | Z | mp ( C5e D5e ) F5q. ( Eb5e D5q ) C5q' | ( B4e D5e ) F5q. ( D5e B4q' ) zq |
+f: p | ( E5q. D5e C5h B4q ) | dim ( C5q. B4e A4h G4q ) | ( F#4h A4h F#4q ) | pp E4h zh. | Z2 |
+r: p | zh. ( E3q G3q' ) | zh zh ( F#3e B3e' ) | zh. ( E3e G3e C4q' ) | zh. ( D#3e F#3e A3q' ) | pp zh. ( G3q B3q ) | Z | p zq B3e' C4e' zh. |
+r: mp | ( G3e C4e ) Eb4q. ( D4e C4q ) G3q' | ( Ab3e Bb3e ) C4h ( Bb3e Ab3e ) Eb3q' | p zh. ( F3q Ab3q' ) | zh zh G3q' |
+r: p | ( A2q. B2e C3h D3q ) | ( E3q. F#3e A3h B3q ) | dim ( B3h C4h D#4q ) | pp E4h zh. | zh. ( G3q E3q ) | Z |
+p: pp | zq. [G4 B4]e' zq [G4 B4]e' ze zq | zq [F#4 B4]q' zh. | zq. [E4 G4]e' zq [E4 G4]q' zq | zq [D#4 A4]q' zq [D#4 A4]e' ze zq | zq. [E4 B4]e' zh. | mp ( C4s E4s G4s C5s E5s G5s C6e' ) zh. | Z |
+p: p | ze ( G4e C5e Eb5e G5q ) zh | ze ( Ab4e C5e Eb5e Ab5q ) zh | zq ( Ab4e F4e ) zq ( D4e F4e ) zq | zq ( G4e F4e D4q ) zh |
+p: pp | zq [E4 A4]q' zq [E4 A4]q' zq | zh [E4 A4]q' zh | zq [D#4 A4]q' zh. | zh ( B4e G#4e E4q. ) ze | zq ( G4e E4e C5e G4e E4q ) zq | ~[E4 G#4 B4]h. zh |
+p2: p | E2q ( B2e E3e ) G3q B2q zq | D2q ( B2e D3e ) F#3q zh | C2q ( G2e C3e ) E3q G2q zq | B1q ( F#2e B2e ) D#3q zh | dim G2q B2q E3q zh | mp C2e' ze zh. zq | Z |
+p2: p | C2q G2q Eb3q G2q C2q | Ab1q Eb2q C3q Eb2q zq | F2q ( C3e Ab2e ) D2q zh | G1q D2q B2q zh | A1h E2h zq | C2q zq F#2q zh | B1h. zh | pp E2q ( B2e E3e ) zh. | E2q G2q zh. | [E2 B2]w zq |
+# heard: two small workers pull something heavy down, it snaps open, they begin again, and it closes on one soft note

@@ -1,0 +1,24 @@
+# idea: one word of five notes: the lesson says it, she says it beside the note, and he, asleep, says it right, and then goes on and makes a whole waltz of it
+# plan: 0 a sleepy waltz bass; 2.3 the lesson (high piano), 4.3 she repeats (flute), the end is wrong; 7 and 9.3 again, nearly; 13 he mumbles the word, bassoon, perfect; 16.4 lesson, 18.6 almost; 24.7 E major: he talks in his sleep, five bars of a real waltz, the room dances; 37 she writes it down, one stroke a beat, he adds a word; 48.7 a breath; 51.3 she says it, a ring; 55 he smiles, two notes
+# tune: two quick little steps, a third, a leap up a fourth that rests, and one step down
+key Db major
+meter 3/4
+tempo 88
+start 0.2
+hit 4.3 = 3.1
+hit 24.7 = 13.1
+hit 37.0 = 19.1
+hit 51.2 = 26.1
+hit 55.2 = 28.1
+chords: | Db | Db/F | Gbmaj7 | Gb6 | Ab7 | Db | Db/Ab | Db | Db/F | Bbm7 | Ebm7 | Ab7 | E | C#m7 | F#m7 | A7 | E/B | Ab7 | Db | Bbm7 | Gbmaj7 | Ab7 | Db/F | Gbmaj7 | Ab7sus4 Ab7 Ab7 | Db | Gbm6 | Db |
+p: p | zq [Ab3 F4]q' zq | p ( Db6s Eb6s F6e Bb6q Ab6q ) | p zq [Bb3 F4]q' zq | zq zq ( Db6s Eb6s F6e | Bb6q Ab6q ) zq | p zq [Ab3 F4]q' zq | zq [Ab3 F4]e' ze zq | Z | p ( Db6s Eb6s F6e Bb6q Ab6q ) | p zq [Bb3 Db4]q' zq | zq zq ( Db5e Bb4e | C5q' ) zh |
+p: p | zq [G#3 B3 E4]q' [G#3 B3 E4]q' | zq [G#3 C#4 E4]q' zq | zq [A3 C#4 E4]q' [A3 C#4 E4]q' | ze ( C#5s E5s A5e G5e E5e C#5e | B4q' ) [G#3 E4]q' [G#3 E4]q' | zq [Gb3 C4 Eb4]q' zq |
+p: p | F4q' Bb4q' Ab4q' | F4q' Ab4q' Db5q'> | ze C5e' Bb4q' Db5q' | ( Eb5q. Db5e ) Ab4q' | zq [Ab3 F4]q' zq | zq [Bb3 F4]q' [Bb3 Db4]q' | [Db4 Gb4]q [C4 Gb4]q zq | ~[F4 Ab4 Db5]h. | zq ~[Bbb3 Db4 Eb4]h | pp ~[Ab3 F4]h. |
+p2: p | Db2q ( Ab2e F3e Ab2q ) | F2q ( Db3e Ab3e ) zq | Gb2q ( Db3e Bb3e Db3q ) | Gb2q Eb3q zq | Ab2q ( Eb3e C4e Gb3q ) | Db2q ( Ab2e F3e ) zq | Ab1q F3q' zq | Db2q zh | F2q ( Db3e Ab3e ) zq | Bb1q ( F2e Db3e F2q ) | Eb2q Bb2q zq | Ab1q ( Eb2e Gb2e C3q' ) |
+p2: mp | E2q' B2q' B2q' | C#2q' G#2q' E2q' | F#2q' C#3q' C#3q' | A1q' G2q' E2q' | B1q' G#2q' E2q' | p Ab1q' Eb2q zq | Db2q' zh | Bb1q' zq Db2q' | Gb1q' zq Eb2q' | Ab1q' Eb2q' zq | F2q ( Db3e Ab3e ) zq | Gb2q Db3q zq | Ab1q Ab2q zq | Db2q ( Ab2e F3e Ab3q ) | Gb2q zh | pp [Db2 Ab2]h. |
+f: mp | Z2 | ( Db5s Eb5s F5e C6q* ) A5q'* | Z | zq ( Db5s Eb5s F5e Bb5q | A5q'* ) zh | Z2 | Z | ( Db5s Eb5s F5e ) Bb5q G5q'* | ( Gb5q. F5e ) Bb4q' | Z |
+f: p | Z2 | zq zq ( G#5e E5e | C#5q' ) zh | Z2 | zh ( Ab4e Bb4e | Db5q. Eb5e ) F5q' | zq ( Db5s Eb5s F5e Gb5q | F5e Eb5e C5q' ) zq | Z | zh ( F5e Ab5e | Gb5q. Eb5e C5q ) | mp ( Db5s Eb5s F5e Bb5q Ab5q_ | Ab5q ) ( Gb5e Eb5e ) Db5q' | Z |
+r: p | Z4 | Z | zh ( Db3s Eb3s F3e | mp Bb3q Ab3q' ) zq | Z4 | Z |
+r: mf | ( E3s F#3s G#3e ) C#4q B3q' | ( G#3e B3e E4q. ) D#4e | ( C#4s D#4s E4e ) F#4q B3q' | ( A3e C#4e ) G4q.> F#4e | mp ( E4e C#4e B3q' ) zq | Z4 | zh p ( Db3s Eb3s F3e |
+r: p | Bb3q Ab3q' ) zq | Z4 | ze ( Bb3e Ab3q ) zq |
+# heard: a lesson says a word, a woman says it wrong three times, a sleeping man says it right and waltzes off with it, and at last she has it

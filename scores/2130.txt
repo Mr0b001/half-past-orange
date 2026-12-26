@@ -1,0 +1,32 @@
+# idea: a man alone in the dark looks for a note; as soon as he has it, it is no longer his: the piano answers with it, the horn takes it, everyone has a bar of it, and when the lamps go out it is still in the room
+# plan: 0 the bass feels its way, three false starts, a breath; 10.9 the first note, D, long, and the tune, bass alone with a few brushed chords; 20 lamp two: the piano has it; 26 lamp three: the bassoon is the horn, the piano comments; 35 E flat major, one bar each, passed from hand to hand; 44 all together; 53 dark: only the first note, in the bass, then the others breathe it
+# tune: one long note held over nothing, then a lazy curl that falls a fourth, and a push before the beat
+key G minor
+meter 3/4
+tempo 120
+start 0.5
+swing .64
+hit 10.9 = 8.1
+hit 20.0 = 14.1
+hit 26.0 = 18.1
+hit 53.0 = 36.1
+ped half
+chords: | N | N | N | N | N | N | N | Gm | Gm | Cm7 | D7 | Gm6 | A7 D7 D7 | Gm | Em7b5 | Cm7 | D7 | Gm | Gm/F | Cm/Eb | D7 | Bb | A7 D7 D7 | Eb | Gm7 | Ab | Bb7 | Eb | D7 | Gm | Gm/F | Em7b5 | Cm7 | A7b5/Eb | D7 | Gm | Gm |
+b: p | G2q.> A2e Bb2q' | zq ze G1e D2q' | Z | A2q.> ( Bb2e C3e ) A2e' | zq F#2q' ze D2e' | zq ( A2e C3e ) C#3q'> | Z |
+b: mf | D3h.> | zq ( F3e D3e ) C3q' | ( Bb2q. G2e_ G2q ) | C3h> ( Bb2e A2e ) | Bb2q. D3e E3q' | ( C#3e A2e ) D2q' zq |
+b: mp | G2q Bb2q D3q | E3q. D3e Bb2q | C3q G2q Eb2e C2e | D2q F#2q A2q' | G2q D3q ze Bb2e | F2q. D3e Bb2q | Eb2q G2q C3q | D3q ze A2e F#2q' | Bb2q F2q D2e F2e | A2q' D2q F#2q' |
+b: mp | Eb2q zq ze Bb2e | mf Bb2h.> | ( D3e C3e ) Ab2q Eb2q | mp Bb2q zq D2q' | mf ( Eb2q G2e Bb2e ) Eb3q' | mp D3q C3q A2q |
+b: mp | G2q D3q ze Bb2e | F2q D3q Bb2q | E2q. Bb2e D3q | C2q G2q C3q' | Eb2q. A2e Eb3q' | dim D2q' zh | p D3h.> | Z |
+p: pp | Z | Z | zh [Bb3 D4]e' ze | Z | Z | Z | zq ze [F#3 C4]e' zq |
+p: p | Z | zh [F3 Bb3]e' ze | zq ze [Eb4 G4]e' zq | zq [C4 F#4]e' ze zq | zh [E4 G4]e' ze | zq [F#3 C4]e' ze ( A4e C5e ) |
+p: mf | D5h.> | zq ( F5e D5e ) C5q' | ( Bb4q. G4e_ G4q ) | C5h> ( Bb4e A4e ) |
+p: p | [Bb3 D4]q' zq ( G4e Bb4e | D5q' ) zh | zq [G4 C5]e' ze ( Eb5e D5e | C5e A4e ) F#4q' zq | zq ze [D4 F4]e' zq | [C#4 G4]e' ze ( F#5e Eb5e C5e A4e ) |
+p: mf | Bb4h.> | p zq [D4 F4]e' ze zq | zq [C5 Eb5]e' ze zq | mf ( F5q. D5e C5e Ab4e ) | p zq [G4 Bb4]e' ze zq | zq ( C5e A4e F#4e A4e ) |
+p: f | D5h.> | zq ( F5e D5e ) C5q' | ( Bb4q. D5e G5q ) | ( Eb5q. D5e C5e G4e ) | ( A4e Eb5e G5q. ) F5e | dim F#5q' zh | Z | pp ~[Bb3 D4 A4]h. |
+p2: pp | Z13 | p zq [Bb3 D4]e' ze zq | zq [G3 Bb3]e' ze zq | zq ze [G3 Bb3]e' zq | zq [F#3 C4]e' ze zq | Z20 |
+r: mp | Z13 | Z | zh ( E3e G3e' ) | Z | zh ( F#3e A3e ) |
+r: mf | D4h.> | zq ( F4e D4e ) C4q' | ( Bb3q. G3e_ G3q' ) | C4h> ( Bb3e A3e ) | ( Bb3q. D4e F4q' ) | ( E4e C#4e ) D4q' zq |
+r: mf | Z | Z | C4h.> | p ( Bb3q. Ab3e F3q' ) | zq ze ( G3e Bb3e Eb4e ) | mf ( D4q. C4e A3q' ) |
+r: p | ( Bb3q. A3e G3q' ) | ( D3h F3q' ) | zq ( G3e Bb3e E4q' ) | ( G3q. Bb3e Eb4q' ) | ( C4q. A3e Eb3q' ) | dim D3q' zh | Z | pp zq D4h |
+g: p | Z13 | Z | Z | zh ze D6e' | Z | Z6 | zq Bb6e' ze zq | Z3 | zh ze G6e' | Z | Z8 |
+# heard: a man finds one long note in the dark, and it goes from hand to hand through a small club until the lamps are put out

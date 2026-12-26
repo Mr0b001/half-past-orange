@@ -1,0 +1,33 @@
+# idea: the shadow sings her skipping rhyme too, but it needs longer: as long as she does, then twice as long, then four times; both are always the same tune, and at mother's lamp they are the same size again
+# plan: 0 kalimba skips, C minor, cello repeats it a bar later; 9.5 lamp, alone; 10.6 E flat, cello has the rhyme at half speed under her; 20.4 lamp; 21.5 F minor, the shadow puts on airs, a tango lady; 31.3 lamp, breath; 32.4 C major, four times as slow, the great role, high cello over moving piano, she skips on below it; 49.4 mother: same tune, same length, hand in hand; 54.9 one step
+# tune: hop, hop, land; a quick turn and a step back; hop, hop, a higher landing; and down the stairs
+key D minor
+transpose -2
+meter 2/4
+tempo 110
+start 0.5
+hit 9.5 = 9.1
+hit 20.4 = 19.1
+hit 31.3 = 29.1
+hit 49.4 = 46.1
+chords: | Dm | C | Bb | Dm | Dm/F | C/E | Bb | A7 | N | F | C7/G | Bbmaj7 | C7 | F/A | Gm7 | Dm7 | F | D7 | N | Gm | Gm/F | Cm7 | D7 | Gm | Eb | D7 | Gm | A7 | N | D | D/F# | A | D7/C | G | Em7 | C | A7 | D/F# | Bm7 | G | E7 | D/A | F#7/A# | Bb | A7sus4 | D | A7 | G | D | D | D |
+k: mf | D4e' F4e' A4q | ( G4s A4s G4e ) E4q' | F4e' D4e' Bb4q | ( A4e F4e ) D4q' | ze D4e' zq | zq E4e' G4e' | F4q' zq | ze E4e' C#4q' | p D4e' F4e' zq |
+k: mp | F4e' A4e' C5q | ( Bb4s C5s Bb4e ) G4q' | A4e' F4e' D5q | ( C5e Bb4e ) G4q' | zq F4e' A4e' | D5q' zq | A4e' F4e' D5q | ( C5e A4e ) F4q' | Z | p D4e' F#4e' zq |
+k: p | Z | zq D4e' D4e' | Z | zq ( D4s Eb4s D4e' ) | zq G4e' Bb4e' | zq zq | zq ( A4s Bb4s A4e' ) | G4e' G4e' zq | Z | D4e' F4e' zq |
+k: p | Z | D4e' F#4e' A4q' | Z | ze D4e' F#4q' | ( G4s A4s G4e ) E4q' | Z | E4e' G4e' C5q' | Z | Z | F#4e' D4e' B4q' | Z | zq ze E4e' | F#4e' D4e' A4q' | Z | ze D4e' F4q' | ( G4s A4s G4e ) E4q' |
+k: mf | D4e' F#4e' A4q | ( G4s A4s G4e ) E4q' | F#4e' D4e' B4q | ( A4e F#4e ) D4q' | Z | p zq D4q |
+s: mp | Z4 | D3e' F3e' A3q | ( G3s A3s G3e ) E3q' | F3e' D3e' Bb3q | ( A3e G3e ) E3q' | Z |
+s: mp | ( F3q A3q | C4h ) | ( Bb3e C4e Bb3q | G3h ) | ( A3q F3q | D4h ) | ( C4q A3q | F3q. ) ze | Z | Z |
+s: mf | ( G3q. Bb3e | D4q. ) C#4s D4s | ( Eb4e. D4s C4e Bb3e | A3q F#3q' ) | ( Bb3q. G3e | Eb4q. ) D4s Eb4s | ( D4e. C4s Bb3e A3e | G3q ) G2q' | Z | pp zq ( A3q |
+s: mf | D4h | F#4h | A4h_ | A4h ) | ( G4q A4q | G4h | E4h_ | E4q ) ze ( E4e | F#4h | D4q. E4e | cresc B4h_ | B4h ) | dim ( A4h | F#4h | D4h_ | D4q. ) ze |
+s: mp | F#3e' D3e' ( F#4q | E4s F#4s E4e ) C#4q' | D4e' B3e' G4q | ( F#4e D4e ) F#3q' | Z | p [D3 A3]h |
+p: p | ze [F4 A4]e' zq | ze [E4 G4]e' zq | ze [D4 F4]e' zq | Z | ze [F4 A4]e' zq | ze [E4 G4]e' zq | ze [D4 F4]e' zq | [C#4 G4]e' ze zq | Z |
+p: pp | ze ( C5e A4e C5e ) | ze ( E5e C5q ) | ze ( D5e A4e D5e ) | ze ( E5e Bb4q ) | ( F5q C5q ) | ze ( D5e Bb4e D5e ) | ze ( F5e C5e F5e ) | ze ( C5e A4e' ) ze | p [F#4 A4 C5]q' zq | Z |
+p: p | ze [Bb3 D4]e' ze [Bb3 D4]e' | ze [Bb3 D4]e' zq | ze [Bb3 G4]e' ze [Bb3 G4]e' | ze [C4 F#4]e' zq | ze [Bb3 D4]e' ze [Bb3 D4]e' | ze [Bb3 G4]e' zq | ze [C4 F#4]e' ze [C4 F#4]e' | [Bb3 D4]e' ze zq | [C#4 G4]q' zq | Z |
+p: p | ze ( A4e D5e F#5e ) | ze ( A5e F#5q ) | ze ( C#5e E5e A5e ) | zq ( C5e D5e ) | ( B4q D5q ) | ( E5q. B4e ) | ze ( C5e E5e G5e ) | ze ( C#5e E5q ) | cresc ze ( A4e D5e F#5e ) | ze ( D5e F#5q ) | ze ( D5e G5e B5e ) | ( D6q G#5e E5e ) | dim ze ( D5e F#5e A5e ) | ze ( C#5e E5e A#4e ) | pp ( D5e F5e Bb5q ) | ( D5q G4q ) |
+p: p | ze [F#4 A4]e' zq | ze [E4 G4]e' zq | ze [D4 G4]e' zq | ze [F#4 A4]e' zq | D5e' F#5e' A5q' | pp [F#4 A4 D5]h |
+p2: p | D2e' ze A2e' ze | C2e' ze zq | Bb1e' ze F2e' ze | D2e' ze zq | F2e' ze A2e' ze | E2e' ze zq | Bb1e' ze F2e' ze | A1e' ze zq | Z |
+p2: p | F2q C3q | G2q E3q | Bb1q F2q | C2q G2q | A1q F2q | G2q D3q | D2q A2q | F2q' zq | D2q' zq | Z |
+p2: p | G2e. D3s G3e D3e | F2e' ze zq | C2e. G2s Eb3e G2e | D2e' ze zq | G2e. D3s G3e D3e | Eb2e' ze zq | D2e. A2s F#3e A2e | G2e' ze zq | A1q' zq | Z |
+p2: p | D2e A2e F#3q | F#2e D3e A3q | A1e E2e C#3q | C2q F#3q | B1q. G2e | E2q G3q | C2e G2e E3q | A1e G2e C#3q | F#2q A3q | B1q. F#2e | G1e D2e B2q | E2e B2e G#3q | A1q D3q | A#1q. F#2e | Bb1e F2e D3q | A1e E2e D3q |
+p2: p | D2e' ze A2e' ze | A1e' ze zq | G1e' ze D2e' ze | D2e' ze zq | Z | [D2 A2]h |

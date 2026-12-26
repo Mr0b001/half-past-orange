@@ -1,0 +1,30 @@
+# idea: the same record on two decks, one of them runs late; each push of a finger takes one step out of the gap, and where the gap closes the floor falls in; at the very end the second record is late again, by one note
+# plan: 0 deck one alone, flute, A flat, kick in the bass; 9 deck two under it, bassoon, three steps late; 16.2 a push: two late; 20 a push: one late, they stumble over each other's heels; 26 everything out; 28 one song, two octaves; 38 the piano alone, E major, half as fast; 48 both decks again, new harmony; 54 one step late
+# tune: two hops down, a hole, a push up to the sixth; then a turn that lands on the wrong side of the beat
+key Ab major
+meter 4/4
+tempo 122
+start 0.5
+hit 28.0 = 15.1
+hit 38.0 = 20.1
+hit 48.0 = 25.1
+chords: | Ab | Bbm7 | Ab | Eb7sus4 | Ab | Bbm7 | Fm7 | Eb7sus4 | Ab | Dbmaj7 | Fm7 | Eb7sus4 | Eb7sus4 | N | Ab | Bbm7 | Fm7 | Db | Eb7sus4 | E | A | F#m7 | B7 | Eb7 | Ab | E | Eb7sus4 | Ab |
+# deck one
+f: mf | Eb5e' C5e' ze Eb5e' ze F5e' Ab5q' | ze ( F5e Eb5e C5e ) Bb4q' zq | Eb5e' C5e' ze Eb5e' ze F5e' ( Ab5e C6e | Bb5q. Ab5e ) F5q' zq | Eb5e' C5e' ze Eb5e' ze F5e' Ab5q' | zh Bb4e' C5e' zq | Eb5e' C5e' ze Eb5e' zh | ( Bb5q. Ab5e ) F5q' zq |
+f: mf | Eb5e' C5e' ze Eb5e' ze F5e' Ab5q' | ze ( F5e Eb5e C5e ) Db5q' zq | Eb5e' C5e' ze Eb5e' ze F5e' ( Ab5e C6e | Bb5q' ) zq Bb5e' ze Ab5e' ze | cresc F5e' ze Eb5e' ze F5e' ze Ab5e' ze | Bb5e'> ze zq zh |
+f: f | Eb5e' C5e' ze Eb5e' ze F5e' Ab5q' | ze ( F5e Eb5e C5e ) Bb4q' ( C5e Db5e ) | Eb5e' C5e' ze Eb5e' ze F5e' ( Ab5e C6e | Db6q. Ab5e ) F5q' ze ( Ab5e | Bb5q. Ab5e ) F5q' zq | Z4 | p zh ( Bb4e C5e Db5q |
+f: f | Eb5e' ) C5e' ze Eb5e' ze F5e' Ab5q' | ze ( G#5e E5e B4e ) G#4q' zq | ( Bb4q. Db5e ) F5q' ( Ab5e Bb5e | Ab5q'> ) zq zh |
+# deck two
+r: mp | Z4 | zh zq. Eb3e' | C3e' ze Eb3e' ze F3e' Ab3q' ze | zq Eb3e' C3e' ze Eb3e' ze F3e' | Ab3q' zq ze ( F3e Eb3e' ) ze |
+r: p | zq Eb3e' C3e' ze Eb3e' ze F3e' | Ab3q' ze ( F3e Eb3e C3e ) Db3q' | mf ze Eb3e' C3e' ze Eb3e' ze F3e' ( Ab3e | Bb3q' ) ze Bb3e' ze Ab3e' ze F3e' | cresc ze Eb3e' ze F3e' ze Ab3e' ze Bb3e' | Bb3e'> ze zq zh |
+r: mp | Eb3e' C3e' ze Eb3e' ze F3e' Ab3q' | ze ( F3e Eb3e C3e ) Bb2q' ( C3e Db3e ) | Eb3e' C3e' ze Eb3e' ze F3e' ( Ab3e C4e | Db4q. Ab3e ) F3q' ze ( Ab3e | Bb3q. Ab3e ) F3q' zq | Z4 | Z |
+r: mp | Ab3e' Eb3e' ze C4e' ze Db4e' C4q' | ze ( B3e G#3e E3e ) B2q' zq | ( G3q. Bb3e ) Db4q' ( C4e Bb3e | p ze ) Ab2e' zq zh |
+p: p | ze [C4 Eb4]e' zq zq [C4 Eb4]q' | zq. [Db4 F4]e' zh | ze [C4 Eb4]e' zq zq [C4 Eb4]q' | zq. [Db4 Eb4]e' zq [Db4 Eb4]e' ze | Z | zq [Ab4 Db5]q' zh | zh [Ab4 C5]q' zq | Z | Z | zh zq [Ab4 C5]q' | Z4 |
+p: p | [C4 Eb4]e' ze ze [C4 Eb4]e' zh | [Db4 F4]e' ze ze [Db4 F4]e' zh | [C4 Eb4]e' ze ze [C4 Eb4]e' zq [C4 Eb4]q' | [Db4 F4]e' ze ze [Db4 F4]e' zh | [Db4 Eb4]q' zq zh |
+p: mp | B4q' G#4q ze ( B4e C#5q | E5q. C#5e ) A4q' zq | ( A4e B4e C#5q ) ze E5e' ( G#5e E5e | F#5q. D#5e ) B4q' ( A4e B4e | p Db5q. Bb4e ) G4q' zq |
+p: p | zq. [C4 Eb4]e' zh | [B3 E4]e' ze ze [B3 E4]e' zh | zq [Db4 Eb4]q' zq [Db4 Eb4]q' | [C4 Eb4]q' zq zh |
+p2: p | Z19 | E3e' B3e' ze E3e' ze G#3e' B3q' | A2e' E3e' ze A3e' zq C#3q' | F#2e' C#3e' ze E3e' ze A3e' C#3q' | B2e' F#3e' ze A3e' zq B2q' | Eb3q' zq zh | Z4 |
+b: mp | Ab1q. Eb2e zq Ab2q' | Bb1q. F2e zh | Ab1q. Eb2e zq Ab2q' | Eb2q. Bb2e zq G2q' | mp Ab1q. Eb2e zq Ab2q' | Bb1q. F2e zh | F2q. C3e zq Ab2q' | Eb2q. Bb1e zh | Ab1q. Eb2e zq Ab2q' | Db2q. Ab2e zh | F2q. C3e zq Ab2q' | Eb2q' zq Eb2q' zq | cresc Eb2q' Eb2q' Eb2q' Eb2q' | Eb2e'> ze zq zh |
+b: mf | Ab1q> Ab2e' Eb2e' zq C3q' | Bb1q> Bb2e' F2e' zq Ab2q' | F2q> F2e' C2e' zq Ab2q' | Db2q> Db3e' Ab2e' ze F2e' Db2q' | Eb2q'> zq zh | Z4 | p zh Eb2q' G2q' |
+b: mp | Ab1q> Ab2e' Eb2e' zq C3q' | E2q> E2e' B1e' zq G#2q' | Eb2q> Eb2e' Bb1e' zq G2q' | Ab1q' zq zh |
+# heard: one tune chases itself, each push brings it closer, and suddenly there is only one record

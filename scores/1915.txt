@@ -1,0 +1,23 @@
+# idea: the city is a barrel organ that has not been paid: it begins its foxtrot again and again and runs down; one coin, and it plays the whole tune, a half step higher than anybody ordered
+# plan: 0 the works idle, three notes, stop; 6 four notes; 10 five, and it sags; 15 the piano looks for the coin in its pockets, minor; 27 tap, tap, tap; 31.2 the coin falls: B major, organ, stride, everything lit; 46.5 one bulb still owes, the organ sticks; 49 coin number two; 54 long unison
+# tune: two quick notes and a hop, a long top note that spills over the bar, three crumbs down
+key Bb major
+meter 4/4
+tempo 126
+start 0.4
+hit 31.2 = 17.1
+ped beat
+chords: | Bb | Bb | Bb | Bb | Bb | Bb | Edim7 | Gm | Gm/F | Ebmaj7 | Bb/D | Cm7 | Ebm6 | F7 | F7 | F7 | B | G#m | B/D# | C#m7 | F#7 | B/D# G#7 | C#m7 | F#7 B | B | B | C7 | F#7 | B |
+a: mf | Z | ( F4e G4e ) Bb4q' zh | Z | ( F4e G4e ) Bb4q' D5q' zq | Z | ( F4e G4e ) Bb4q' ( D5q. C5e | B4q. Bb4e A4e Ab4e G4q ) | Z4 | Z | Z4 |
+a: f | ( F#4e G#4e ) B4q' ( D#5q. C#5e_ | C#5q B4e G#4e ) F#4q' zq | ( F#4e G#4e ) B4q' ( F#5q. E5e_ | E5q D#5e C#5e ) G#4q' zq | ( G#4e A#4e ) C#5q' ( E5q. D#5e_ | D#5q C#5e B4e ) D#5q' F#5q' | ( G#5q. F#5e E5q C#5q ) | F#4q' A#4q' B4q' zq |
+a: mf | ( F#4e G#4e ) B4q' zh | ( F#4e G#4e ) B4q' ( D#5q. D5e | C#5q. C5e B4q Bb4q ) | f ( F#4e G#4e ) A#4q' C#5q' E5q' | B4w |
+p: p | zq [D4 F4]e' [D4 F4]e' zq [D4 F4]q' | zq [D4 F4]e' [D4 F4]e' zh | zq [D4 F4]e' [D4 F4]e' zq [D4 F4]q' | zq [D4 F4]q' zh | zq [D4 F4]e' [D4 F4]e' zq [D4 F4]q' | zq [D4 F4]q' zq [D4 F4]q' | [E4 Bb4]q' zq zh |
+p: mp | zq. D4e ( G4q. A4e | Bb4q A4q F4h ) | zq. D4e ( G4q. Bb4e | D5q C5q Bb4h ) | ( G4q. A4e Bb4q Eb5q | C5q. Bb4e Gb4h ) | cresc ( A4q C5q ) ze A4e' C5e' Eb5e' | mf [A4 Eb5]q'> zq [A4 Eb5]q'> zq | [A4 Eb5]q'> zq ze f C5e' D5e' E5e' |
+p: mf | zq [D#4 F#4]q' zq [D#4 F#4]q' | zq [B3 D#4]q' zq [B3 D#4]q' | zq [D#4 F#4]q' zq [D#4 F#4]e' [D#4 F#4]e' | zq [E4 G#4]q' ( B5e G#5e E5q' ) | zq [E4 A#4]q' zq [E4 A#4]q' | zq [D#4 F#4]q' zq [F#4 B4]q' | zq [E4 B4]q' zq [E4 G#4]q' | [E4 A#4]q' zq [D#4 F#4]q' ( D#6e B5e ) |
+p: p | zq [D#4 F#4]e' [D#4 F#4]e' zq [D#4 F#4]q' | zq [D#4 F#4]q' zq [D#4 F#4]q' | [E4 G4 Bb4]q' zq zh | mf zq [E4 A#4]q' [E4 A#4]q' [E4 A#4]q' | [B4 B5]w |
+p2: p | Bb2q' zq F2q' zq | Bb2q' zq zh | Bb2q' zq F2q' zq | Bb2q' zq zh | Bb2q' zq F2q' zq | Bb2q' zq F2q' zq | [G2 E3]q' zq zh | G2q D3q Bb3q D3q | F2q D3q Bb3q zq | Eb2q Bb2q G3q Bb2q | D2q Bb2q F3q zq | C2q G2q Eb3q G2q | Eb2q Bb2q Gb3h | F2h zh | F2q'> zq F2q'> zq | F2q'> zq zh |
+p2: mf | B1q' F#2q' B2q' F#2q' | G#2q' D#3q' G#2q' F#2q' | D#2q' B2q' F#2q' B1q' | C#2q' G#2q' C#3q' G#2q' | F#2q' C#3q' F#2q' E2q' | D#2q' B2q' G#2q' B#2q' | C#2q' G#2q' E2q' C#2q' | F#2q' C#2q' B1q' zq |
+p2: p | B2q' zq F#2q' zq | B2q' zq F#2q' zq | [C2 G2]q' zq zh | mf F#2q' zq F#1q' zq | [B1 B2]w |
+# the coin: it is heard before it is found
+g: p | zh F6e. F6s F6q' | zh zq F6q' | Z | zh zq F6e' F6e' | zh F6e. F6s F6q' | Z8 | Z | mp F6q' zq F6q' zq | F6q' zh. |
+g: p | mf F#6q' zq zh | Z | zh zq. F#6e' | Z | zh F#6e. F#6s F#6q' | Z | zh zq B5q' | Z | Z | zh zq F#6q' | mp E6e. E6s E6q' zh | Z2 |

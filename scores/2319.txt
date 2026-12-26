@@ -1,0 +1,21 @@
+# idea: five beats to the bar, and on the fifth everybody listens: there another torch goes out; the tune waits for its last note, and the sky sings it, a semitone from where they looked
+# plan: 0 piano, a hushed tune in A flat lydian, five moving lights in the left hand, every bar one fewer; 16.5 flute, the grown-ups, F minor; 25 low piano; 33 only the tune, bare; 38 one child cannot find his switch: kalimba fumbles, the flute hushes; 47 click; stars; 49 the tune, and it waits; 53.2 the star: E major runs down the sky, then home
+# tune: a step up to the home note, a dot, two steps more, and a silence; the answer sinks the same way
+key Ab lydian
+meter 5/4
+tempo 74
+start 0.5
+hit 53.2 = 14.1
+chords: | Ab | Bb/Ab | Ab | Gm7 | Fm7 | Bb7/D | Dbmaj7 | Eb7sus4 | Fm | N | N | N | N | E |
+p: p | ( Eb4q Ab4q. Bb4e C5q ) zq | ( D5q Bb4q. Ab4e F4q ) zq | ( Eb4q Ab4q. C5e Eb5q ) zq | ( D5q C5q. G4e Bb4q ) zq |
+p: pp | zq ze [Ab4 C5]e' zh. | zq. [Ab4 D5]e' zh ( Bb4e C5e ) | mp ( Ab4q Db5q. Eb5e F5q ) zq | ( Eb5q Db5q. Bb4e Ab4q ) zq | pp ( Eb4q Ab4q. Bb4e C5q ) zq |
+p: pp | zh zh Bb5e' ze | zh. ze Eb6e' zq | Z | ( Eb4q Ab4q. Bb4e_ ) Bb4q zq | p ~[G#4 B4]h. ~[Ab4 C5]h |
+p2: p | Ab2e Eb3e C4e Ab3e Eb3e C4e Ab3e Eb3e zq | Ab2e F3e D4e Bb3e F3e D4e Bb3q zq | Ab2e Eb3e C4e Ab3e zq Eb3e C4e zq | G2e D3e Bb3e F3e zq D3q zq |
+p2: pp | F2e C3e Ab3e Eb4e zq C4q zq | D2e Bb2e Ab3e F4e zh. | Db2e Ab2e F3e Db4e zq Ab3q zq | Eb2e Bb2e Ab3q zh. | F2q zh. zq |
+p2: pp | Z3 | Z | p ~[E2 B2 E3]h. pp ~[Ab2 Eb3]h |
+f: pp | Z | zh zh ( Ab5e F5e | Eb5q' ) zh zh | zh zh ( Bb4e B4e |
+f: mp | C5q F5q. G5e Ab5q' ) zq | ( F5q D5q. C5e Bb4q' ) zq | zh zh pp ( Ab5e G5e | F5q' ) zh zh | Z | zq. ( D5e Bb4q' ) zh | zh ( D5e. D5s Bb4q' ) zq | Z | Z | zh. zq p C5q |
+k: p | Z | zh zh C4e' ze | zh zh ze G3e' | zh zh Bb3s' G3s' ze | zh zh C4e' ze | zh. zq ze Bb3e' | Z | zh zh Eb4s' Bb3s' ze |
+k: mp | zh zh ze G4s' Bb4s' | ( C5e. G4s ) Bb4e' ze ( G4s Bb4s C5e' ) zq ze G4s' Bb4s' | C5e' G4e' ze ( Bb4s C5s ) zq Bb4e' G4e' ( Bb4s C5s D5e' ) | ( Bb4s C5s ) G4e' F4e' ze p Eb4e' ze zh | Z2 |
+g: pp | Z13 | ( G#6s E6s B5s G#5s ) E5q zh. |
+# heard: lights go out one by one in a hush, one little nuisance fumbles and is shushed, and in the dark a star falls

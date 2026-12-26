@@ -1,0 +1,20 @@
+# idea: the radio is a punctual bossa, the wasp keeps strict time, the honey crosses every bar line without looking; at the end the honey lands exactly on the one, and it is the others who are late
+# plan: 0 the radio's jingle, F major, piano; 2 cello, glued over each bar, dripping in half steps; the wasp, plucked, dry, on the beat; 20 D flat, the radio sings something slow, the honey thickens under it; 37.8 the thread breaks: one drop hangs on a B natural, only a tick goes on; 41.7 it falls; 50 the wrong door, D flat; 53 on time
+# tune: a note that begins before its bar and will not let go, a sixth up, the same again, then four half steps down like something sticky
+key F major
+meter 4/4
+tempo 120
+start 0.5
+hit 37.8 = 20.1
+chords: | F6 | F6 | Gm7 | C7 | F6 | D7 | Gm7 | Gb7 | F6 | Fm7 Bb7 | Dbmaj7 | Dbmaj7 | Ebm7 | Ab7 | Fm7 | Bbm7 | Gb | C7sus4 | C7 | N | N | F6 | D7/F# | Gm7 | C7 | Db7 | F6 | F6 |
+s: mf | zh zq. ( C4e_ | C4q. A4e_ A4q G4e F4e_ | F4q. E4e Eb4q D4e Bb3e_ | Bb3h. ) ze ( C4e_ | C4q. D4e_ D4q F4e A4e_ | A4q. C5e_ C5q B4e Bb4e_ | Bb4q. A4e Ab4q G4e E4e_ | E4h. ) zq | ze ( C4e A4q. G4e F4e D4e_ | D4q C4h. ) |
+s: p | zq. ( Ab3e_ Ab3h_ | Ab3q. C4e_ C4q Bb3e Ab3e_ | Ab3q. Gb3e_ Gb3h_ | Gb3h. ) ze ( Eb4e_ | Eb4q. Ab4e_ Ab4q G4e Ab4e | F4q. Db4e_ Db4q C4e Bb3e_ | Bb3h. Db4q | cresc C4h_ C4e D4e E4e F4e | mf G4q. A4e Bb4q ) ( Bb4e B4e_ | dim B4w_ | pp B4h. B4q ) |
+s: f | ( C5q. A4e_ A4q G4e F4e_ | F4q. D4e_ D4q C4e A3e_ | A3e Bb3q G4e_ G4q F4e E4e_ | E4q. Bb3e_ Bb3h ) | mf ( Ab3q. Db4e_ Db4q Cb4q | C4h. ) zq | F3q' zh. |
+v: mp | Z | zq F5e' E5e' zq F5e' E5e' | Z | C5e' B4e' C5e' E5q' zq. | Z | zq F#5e' F5e' F#5e' D5e' zq | Z | zh Bb4e' Db5e' E5q' | Z | zq Eb5e' D5e' Eb5e' C5e' Ab4q' | Z | Z | p zq Bb4e' A4e' Bb4e' Gb4e' zq | Z | Z | zq F5e' E5e' F5e' Db5e' zq | Z | Z |
+v: mp | G4e' Bb4e' zq C5e' E5e' zq | pp D5q' zq D5q' zq | D5q' zq ze D5e' C#5e' D5e' | mf zq C5e' B4e' C5e' A4e' zq | D5e' C5e' ze F#4e' zq A4e' C5e' | Z | zq E5e' Eb5e' E5e' C5e' zq | ze Ab4e' zq F4e' Ab4e' zq | Z | p zh C5e' B4e' C5q' |
+p: mf | [A4 C5]e' C5e' ze A4e' ze C5e' D5q' | p zq [A4 D5]e' ze zh | ze [Bb4 D5]e' zq [Bb4 F5]e' ze zq | zh zq [E4 Bb4]e' ze | mp [A4 C5]e' C5e' ze A4e' zh | p zq. [C5 F#5]e' zh | ze [Bb4 F5]e' zq [Bb4 D5]e' ze zq | zh. [Bb4 E5]e' ze | [A4 D5]e' ze zq zq [A4 C5]e' ze | mp ( Eb5q Ab5e G5e F5q Ab5q ) |
+p: mf | ( F5q. C5e_ C5q Ab4e Bb4e | C5q. Ab5e_ Ab5q F5e Eb5e ) | ( Gb5q. F5e Db5q Bb4e Gb4e | C5h ) ze ( Eb5e F5e Gb5e | Ab5q. Eb5e_ Eb5q C5e Eb5e | Db5q. Bb4e_ Bb4h ) | p ze [Bb4 Db5]e' zq [Bb4 Gb5]e' ze zq | cresc zq [Bb4 F5]e' ze ze [Bb4 F5]e' zq | [Bb4 E5]e' zq. ze [Bb4 E5]e' zq | Z | Z |
+p: p | ze D5e' zq ze [A4 D5]e' zq | F#5e' ze zq ze [A4 C5]e' zq | mf [Bb4 F5]e' F5e' ze D5e' ze F5e' G5q' | p ze [Bb4 E5]e' zh. | [Cb5 F5]e' ze zq ze [Ab4 F5]e' zq | mf [A4 C5]e' C5e' ze A4e' ze C5e' D5q' | p zq. [A4 D5]e' zh |
+p2: p | F2q. C3e_ C3q A2q | F2q. C3e_ C3q F2q | G2q. D3e_ D3q G2q | C2q. G2e_ G2q E2q | F2q. C3e A2q F2q | D2q. A2e_ A2q F#2q | G2q. D3e_ D3q Bb2q | Gb2q. Db3e Bb2q Gb2q | F2q. C3e_ C3q A2q | F2h Bb2h |
+p2: p | ( Db2e Ab2e F3q Ab2q C3q ) | Db2q. Ab2e F3h | ( Eb2e Bb2e Gb3q Bb2q Db3q ) | Ab1q. Eb2e C3h | ( F2e C3e Ab3q C3q Eb3q ) | Bb1h Db3h | Gb1h Bb2h | cresc C2q. G2e_ G2h | C2q. E2e G2q Bb2q | Z | Z |
+p2: mp | F2q. C3e_ C3q A2q | F#2q. C3e D3q A2q | G2q. D3e Bb2q G2q | C2q. G2e_ G2q C2q | Db2q. Ab2e_ Ab2q Db2q | F2q. C3e_ C3q F2q | F2q' zh. |

@@ -1,0 +1,24 @@
+# idea: every phrase of the flute ends one beat before the piano finishes it: she points, the wind obeys a little late
+# plan: 0 already in the middle of a phrase, very soft, piano one chord in two bars; 11 waltz wakes, second beat early; 24 she gathers a ball: rising diminished door, tighter; 32.6 lets it go: G major, wide; 42 a pigeon loses the thread; 48.4 D again, calm; 52 first bars slower, flute alone
+# tune: a slow hand: two bars on one note, a turn over the top, a sinking of a fifth
+key D major
+meter 3/4
+tempo 172
+start 0.4
+hit 32.6 = 32.1
+hit 48.4 = 47.1
+chords: | N | A7 | A7 | D | D | G | G#dim7 | A7 | A7 | D | D | D | D#dim7 | Em | Em | A7 | A7 | D | D | F#m | A#dim7 | Bm | Bm | D | D#dim7 | Em | F#7 | G | G#dim7 | A7sus4 | A7 | G | G | Gm | Gm | D/A | B7 | E7 | E7 | A7 | A7 | Bb | Bb | Eb | A7 | A7 | D | D#dim7 | Em | A7 | N | N | N | D |
+f: mp | ( F#5q E5q C#5q | E5h. | A4h. | F#4h. ) | Z | zq ( B4q D5q | F5h. | E5h C#5q ) | A4h zq | Z |
+f: mf | ( F#5h._ | F#5q G5q F#5q | C5h. | B4h. ) | ( G5h._ | G5q A5q G5q | C#5h. | D5h ) zq | ( A5h. | A5q B5q A5q | E5h. | D5h. ) | zh zq |
+f: mp | ( A4q D5q F#5q | A5h. ) | ( B4q E5q G5q | A#5h. ) | cresc ( B4q G5q B5q | D6h. | D6q E6q D6q | C#6h. ) |
+f: f | ( B5h._ | B5q C6q B5q | Bb5h. | G5h. ) | ( F#5q A5q D6q | D#6h. | E6h D6q | B5h G#5q | A5h. | G5h ) zq | mf D6q' zq Bb5q' | F5q' zh | zq Eb5q' G5q' | dim ( E5h. | C#5h. ) |
+f: p | ( F#5h._ | F#5h. | E5h G5q | C#5h. ) | mp ( F#5q E5q C#5q | E5h. | A4h. | D5h. ) |
+p: pp | Z | zq [G3 C#4]h | Z | zq [F#3 D4]h | Z | [G3 B3 D4]h. | Z | zq [G3 C#4]h | Z | p zq [F#3 A3 D4]q' [F#3 A3 D4]q' |
+p: p | [F#3 A3]q' [F#3 A3 D4]q' zq | zq [F#3 A3 D4]q' zq | zq [F#3 A3 C4]q' [F#3 A3 C4]q' | [G3 B3]q' [G3 B3 E4]q' zq | zq [G3 B3 E4]q' [G3 B3 E4]q' | ( E4q D4q C#4q ) | [G3 C#4]q' [G3 C#4 E4]q' zq | zq ( F#4q A4q ) | zq [F#3 D4]q' zq | [A3 C#4 F#4]q' [A3 C#4 F#4]q' zq | zq [G3 C#4 E4]q' [G3 C#4]q' | [F#3 B3 D4]q' [F#3 B3 D4]q' zq | zq ( D4q C#4q ) |
+p: p | [F#3 A3 D4]h. | [F#3 A3 C4]h. | [G3 B3 E4]h. | [A#3 C#4 E4]h. | cresc zq [B3 D4 G4]h | zq [B3 D4 F4]h | zq [D4 E4 A4]h | [C#4 E4 G4]q [C#4 E4 G4]q [C#4 G4]q |
+p: mf | ze D4e G4e B4e D5q | zq G4q D4q | ze D4e G4e Bb4e D5q | zq Bb4q G4q | ze F#4e A4e D5e F#5q | zq [D#4 A4]q' [D#4 A4]q' | ze D4e G#4e B4e E5q | zq [D4 G#4]q' zq | ze E4e G4e C#5e E5q | [C#4 G4]q' [C#4 G4]q' zq | mp zq [D4 F4]q' zq | [D4 F4 Bb4]q' zq [D4 F4]q' | zq [Eb4 G4]q' zq | zq [C#4 G4]h | zq ( G4q E4q ) |
+p: p | zq [F#4 A4]h | [F#4 A4 C5]h. | zq [E4 G4 B4]h | zq [C#4 G4]h | Z3 | Z |
+p2: pp | Z | A2h. | Z | D3h. | Z | G2h. | G#2h. | A2h. | Z | p D2h. |
+p2: p | Z | D2q zh | D#2q zh | E2q zh | B2q zh | A2q zh | E2q zh | D2q zh | A2q zh | F#2q zh | A#2q zh | B2q zh | Z | D2h. | D#2h. | E2h. | F#2h. | G2h. | G#2h. | A2h. | A1h. |
+p2: mf | G2h. | D3h zq | G2h. | Bb2h zq | A2h. | B2h zq | E2h. | B2h zq | A2h. | C#3h zq | Bb1q zh | zq D3q' zq | Eb2q zh | A2h. | Z |
+p2: p | D2h. | D#2h. | E2h. | A2h. | Z3 | pp [D2 A2]h. |

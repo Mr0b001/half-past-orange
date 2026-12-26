@@ -1,0 +1,30 @@
+# idea: the marble still knows the counting song of the child who lost it; it counts to five and rolls, and the last number is always further than it thought: in the end the chestnut says it, very low
+# plan: 0 kalimba, C major, one two three four fiiive; the piano hangs the fifth upside down in the glass; 10 the piano sings the reflection, the rail hums; 19.6 it rolls, faster; 24.4 bump: A flat instead of C, the chestnut hums the song in brown; 34 the trolley: the bass takes the song to work, C minor; 43.5 the song again under a falling leaf; 52.2 the leaf lies, five is missing, the chestnut says it
+# tune: long, short, one, and a drop of a fifth to stand on
+key C major
+transpose -1
+meter 5/4
+tempo 126
+start 0.5
+hit 24.4 = 11.1
+hit 52.2 = 23.1
+chords: | C | G7/B | Am7 | G7 C | C/E | F | Fm6 | C/G G7 | Am7 | D7 G7 | Ab | Ab | Eb7/G | Fm G7 | Cm | G7/B | Ab | Fm6 G7 | C | Em/B | Am D7 | Dm7 G7 | C | C |
+k: mp | E4q. F4e G4q' C4h | D4q. E4e F4q' B3h | cresc C4q. D4e E4e G4e A4h | dim G4q. E4e D4q' C4h |
+k: p | zh. ( G4e E4e ) C4q' | zh. ( A4e F4e ) C4q' | zh. zq F4e' D4e' | zh. B3e' D4e' zq |
+k: mp | mf E4e. F4s G4e C4e' E4e. F4s G4e C4e' zq | F#4e. G4s A4e D4e' G4e. A4s B4e D5e' ( F5e E5e ) | mf C4q'> zh. zq | Z |
+k: p | zh. zq ( G4e Db4e ) | Z | Z | zh. ( G4e F4e ) D4q' | Z | zh. ( F4e D4e ) B3q' |
+k: mf | E4q. F4e G4q' C4h | D4q. E4e G4q' B4h | C4q. D4e E4e A4e C5h | dim A4q. F4e D4q' B3h | p E4q. F4e G4q' zh | Z |
+p: pp | zh. ( C5q G5q ) | zh. ( B4q F5q ) | zh. ( C5e E5e A5q ) | zh. ( E5e D5e C5q' ) |
+p: mp | ( E5q. D5e C5q G5h ) | ( A5q. G5e F5q C6h ) | dim ( Ab5q. G5e F5q D5h ) | ( E5q. G5e D5q B4h ) |
+p: pp | zh ( G5e E5e ) zh | zh ( C6e A5e ) zh | mp [C4 Eb4]q' zh pp ( Eb5e C5e Ab4q ) |
+p: mp | ( C4q. Db4e Eb4q Ab3h ) | ( Bb3q. C4e Db4q G3h ) | ( Ab3q. Bb3e C4q ) ( B3q D4q' ) |
+p: p | ze [Eb4 G4]e' zq [Eb4 G4]q' ze [Eb4 G4]e' zq | ze [D4 F4]e' zq [D4 F4]q' zh | cresc ze [Eb4 Ab4]e' zq [Eb4 Ab4]q' ze ( C5e Eb5e Ab5e ) | dim ze [D4 Ab4]e' zq [D4 Ab4]q' zh |
+p: pp | zh ( G5e E5e C5q G4q ) | zh ( G5e E5e D5q G4q ) | zh ( C6e A5e F#5q D5q ) | zh ( A5e F5e D5q F4q ) | ~[C5 E5]h. zh | ~[G4 C5 E5]h. zh |
+p2: p | C3q ( G3e E3e G3q ) C3q G2q' | B2q ( G3e F3e G3q ) G2q D3q' | A2q ( G3e E3e G3q ) C3q E3q' | G2q ( F3e D3e F3q ) C3q zq |
+p2: p | E2q ( C3e G3e C4q ) G3q C3q' | F2q ( C3e A3e C4q ) A3q F3q' | F2q ( C3e Ab3e C4q ) Ab3q D3q' | G2q ( C3e E3e G3q ) F3q D3q' |
+p2: p | A2q' zq A2q' zq A2q' | cresc D2q' zq F#2q' G2q' zq | mp [Ab1 Eb2]q> zh. zq | p Ab2h Eb3q Ab2h | G2h Db3q Eb2h | F2h C3q G2h |
+p2: p | Z4 | C3q ( G3e E3e ) zq C3q G2q' | B2q ( G3e E3e ) zq B2q E2q' | A2q ( E3e C3e ) zq D3q A2q' | D2q ( A2e F3e ) zq G2q zq | C2h. mp C3h | pp [C2 G2]h. zh |
+b: p | Z2 | A1h. C2h | G1h. C2h | C2h. zh | F1h. C2q' F2q' | F1h. D2h | G1h. G1q' zq |
+b: p | cresc A1q' A1q' zq A1q' A1q' | D2q' D2q' zq G1q' G1q' | mp Ab1q'> zh. zq | p Ab1h. zh | Z | F1h. G1h |
+b: mf | Eb2q. F2e G2q' C2q' G1q' | D2q. Eb2e F2q' B1q' G1q' | cresc C2q. D2e Eb2q' Ab2q' G2q' | dim F2q. D2e Ab1q' G1h |
+b: p | C2h. C2h | B1h. E2h | A1h. D2h | D2h. G1h | C2h. zh | Z |

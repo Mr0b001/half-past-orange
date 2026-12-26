@@ -1,0 +1,19 @@
+# idea: a tired sigh is a falling third; an orange is the same third thrown up into the air and caught, and somebody who sighs with an orange in the hand cannot keep it up
+# plan: 0 bassoon sighs in C minor, slow swing, the piano drags one shoe; 17 the flute lets one third rise: the smell; 24.8 E major, a third away: flute throws the third up, bassoon still sighs underneath and begins to catch; 43.7 tram: two bell notes over one held breath; 46 sigh and orange face to face; 53 the bassoon ends its sigh upwards
+# tune: long, short and stay, a third down; a breath; then a turn that sinks to the floor. The orange: long, short and stay, a third up
+key C minor
+meter 4/4
+tempo 100
+start 0.5
+swing .62
+hit 24.8 = 11.1
+hit 43.8 = 19.1
+chords: | Cm7 | Cm/Bb | Gm7 | G7 | Cm | Abmaj7 | Fm7 G7 | C | Fm7 | G7 | E | C#m7 | F#m7 | B7 | E/G# | A | Am6 | G7 | N | Abmaj7 | C/G | Fm6 G7 | C |
+r: mf | ( Eb4q. C4e_ C4h ) | zq. ( D4e Eb4e D4e C4e G3e ) | ( D4q. Bb3e_ Bb3h ) | zq. ( C4e D4e C4e B3e G3e ) | ( Eb4q. C4e_ C4q ) ( Eb4e F4e | cresc G4q.> Eb4e C4q ) zq | dim ( Ab3q C4e Eb4e D4e C4e B3e D4e ) | mp C4h. zq |
+r: mp | ( Ab3q. F3e_ F3h ) | ( D4q. B3e_ B3h ) | p zh ( B3q. G#3e_ | G#3h ) zh | zh ( C#4q. A3e_ | A3h F#3h ) | zh ( E3e G#3e B3q | mp C#4h E4h ) | ( E4q. C4e_ C4h ) | dim ( B3h. D4q | pp C4w ) | mp ( Eb4q. C4e_ C4h_ | C4h. ) zq | ( Ab3q. F3e ) ( G3q B2q ) | p ( C3q. E3e_ E3h ) |
+f: p | Z4 | Z | zh. ( G4e C5e | Eb5h D5h ) | zq. ( C5e E5h_ | E5q ) zq ( Ab4q. C5e_ | C5q D5q B4h ) |
+f: mf | ( E5q. G#5e_ G#5h ) | zq. ( F#5e G#5e B5e C#6e B5e ) | ( F#5q. A5e_ A5h ) | zq. ( G#5e A5e C#6e B5e F#5e ) | ( E5q. G#5e_ G#5q ) ( B5e C#6e | cresc E6q.> C#6e A5q ) zq | dim ( C6q. A5e F#5q E5q | mp F5q D5q B4h ) | Z | Z | mp ( C5q. E5e_ E5h ) | ( F5q. D5e ) ( B4e D5e G5q ) | dim ( E5w ) |
+p: p | zq [G4 Bb4]q' zh | ze [G4 C5]e' zq zh | zq [F4 Bb4]q' zq [F4 Bb4]e' ze | zq [F4 B4]e' ze zh | zq [G4 C5]q' ze [G4 C5]e' zq | ze [Ab4 C5]e' zq zq ( Eb5e C5e ) | zq [Ab4 C5]e' ze zq [F4 B4]e' ze | zq [G4 C5]q zh | zq [Ab4 C5]q' zh | zq [F4 B4]q' zq ( B4e D#5e ) |
+p: pp | ze ( G#4e B4e E5e ) zq [G#4 B4]q' | ze ( E4e G#4e C#5e ) zq [E4 G#4]q' | ze ( A4e C#5e E5e ) zq [A4 C#5]q' | zq [A4 D#5]q' zq [A4 D#5]e' ze | ze ( G#4e B4e E5e ) zh | ze ( A4e C#5e E5e A5e E5e C#5e A4e ) | zq [A4 C5]q' zq [A4 C5]e' ze | ze ( F4e B4e D5e ) zh | mp A5e' E5e' zq A5e' E5e' zq | p zq [G4 C5]q' zh | zq [G4 C5]q' zh | zq [Ab4 C5]q' zq [F4 B4]q' | pp ze ( C5e E5e G5e A5e C6q. ) |
+p2: p | C2q. G2e_ G2q Eb3q | Bb1q. G2e_ G2q zq | G1q. D2e_ D2q Bb2q | G1q. D2e F2q G2q | C2q. G2e Eb3q Bb2q | Ab1q. Eb2e C3q zq | F2q Ab2q G2q B1q | C2q. G2e E3h | F1q. C2e_ C2q Ab2q | G1q. D2e_ D2q B2q |
+p2: p | E2q B2q G#3q B2q | C#2q G#2q E3q zq | F#2q C#3q A2q C#3q | B1q F#2q D#3q A2q | G#2q B2q E3q zq | A1q E2q C#3q A2q | A1q. E2e C3q zq | G1h. zq | Z | Ab1q. Eb2e_ Eb2q C3q | G1q. E2e_ E2q C3q | F1q C2q G1q D2q | C2w |

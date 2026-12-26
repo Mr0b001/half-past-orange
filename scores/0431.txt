@@ -1,0 +1,29 @@
+# idea: thunder is only a lullaby played much too slowly: the key turns the spring, and the same tune goes at a quarter of the speed, at half, and at last at its own; the ladybird had known it in her sleep
+# plan: 0 the sleeping ladybird hums, kalimba, C major, does not get to the end; 9.1 the key: the same notes giant, low piano and cello, one to a bar; 17 half as slow, bass climbing by half steps, more and more clicks; 28 the ride: right speed, everybody; 39.4 A flat, piano; 45.1 from outside: small and giant at the same time; 55 the last note belongs to the thunder
+# tune: a dotted rock on one note, a sixth up and stay; the same rock one step lower
+key C major
+transpose -1
+meter 2/4
+tempo 84
+start 0.5
+hit 9.1 = 7.1
+hit 28.0 = 20.1
+hit 45.1 = 32.1
+chords: | C | C | G/B | Am | F | C/E | Em/G | Am | G7 | E7 | Am/C | Am/C | C/E | Em | F | B7/F# | G | Am | G7/B | C | C/E | G/B | Am | F | C/E | Dm7 G7 | C | Ab | Ab/C | Db | G7 | C | Am7 | G | Am | F | C/E | G7 | C |
+k: mp | ( G4e. A4s G4e E4e ) | C5q. ze | ( B4e. C5s B4e G4e ) | A4q. ze | ( A4e. B4s C5e A4e ) | ( E5q. D5e ) | Z4 | Z3 | Z3 | Z3 |
+k: f | ( G4e. A4s G4e E4e ) | C5q. G4e' | ( B4e. C5s B4e G4e ) | A4q' ze E4e' | ze A4e' C5e' F5e' | E5e' ze zq | ze D5e' B4e' G4e' | C5e' G4e' E4e' ze | mp Z | zq ze Ab4e' | F4e' Ab4e' Db5q' | Z |
+k: mf | ( G4e. A4s G4e E4e ) | C5q. ze | ( B4e. C5s B4e G4e ) | A4q. ze | ( A4e. B4s C5e A4e ) | ( E5q. D5e ) | ( B4e G4e A4e B4e ) | Z |
+s: p | Z4 | Z2 | mf G2h | A2h | G2h | E2h | C3h_ | C3q zq | mp ( G3q. A3e | G3q E3q ) | C4h | ( B3q. C4e | B3q G3q ) | A3h | cresc ( B3e D4e F4e G4e ) |
+s: mp | E4q. ( D4e | C4e E4e G3q ) | ( D4q. B3e | C4q E3q ) | ( A3e. B3s C4e A3e ) | ( E4q. G3e ) | ( F3e A3e B3e D4e ) | C4q. ze | pp Ab3h | ( C4q Eb4q ) | Db4h | ( B3q D4q ) |
+s: pp | G3h | A3h | G3h | E3h | C4h_ | C4h | B3h | C3h |
+p: pp | zq ze [G3 C4]e' | zq [G3 E4]e' ze | zq ze [G3 D4]e' | zq [A3 E4]e' ze | zq ze [A3 F4]e' | zq [G3 C4]e' ze |
+p: p | ( B3s E3s G3s B3s E4s B3s G3s E3s ) | ze ( E3s A3s C4s E4s C4s A3s ) | ( B3s F3s G3s B3s D4s B3s ) ze | ze ( D4s B3s G#3s E3s G#3s B3s ) | ( C4s A3s E3s A3s C4e ) ze | zq ze C5e' |
+p: p | zq ze C5e' | zq B4e' B4e' | ze C5e' ze C5e' | ze D#5e' ze D#5s' D#5s' | D5e' D5e' ze D5s' D5s' | E5s' E5s' ze E5s' E5s' E5e' | cresc F5s' F5s' F5e' F5s' F5s' F5s' F5s' |
+p: pp | ze [E5 G5]e' ze [E5 G5]e' | ze [E5 G5]e' zq | ze [D5 G5]e' ze [D5 G5]e' | zq [C5 E5]e' ze | mf ( A5e. B5s C6e A5e ) | ( E6q. D6e ) | ( A5e F5e G5e B5e ) | C6e' G5e' E5e' ze |
+p: mp | ( Eb5e. F5s Eb5e C5e ) | Ab5q. G5e | ( F5e. Gb5s F5e Db5e ) | dim ( B4e D5e F5e G5e ) |
+p: pp | zq [E4 G4]e' ze | zq zq | zq [D4 G4]e' ze | zq zq | zq [F4 A4]e' ze | zq [G4 C5]e' ze | zq [F4 D5]e' ze | zq ~[G4 C5 E5]q |
+p2: pp | C3e' ze zq | E3e' ze zq | B2e' ze zq | A2e' ze zq | F2e' ze zq | E2e' ze zq | mf [G1 G2]h> | [A1 A2]h> | [G1 G2]h> | [E1 E2]h> | [C2 C3]h> | Z |
+p2: p | E2q. E3e' | E2q. E3e' | F2q. F3e' | F#2q. F#3e' | G2q G3e' G2e' | A2q A3e' A2e' | cresc B2e' B3e' B2e' B3e' |
+p2: mp | C2e' G3e' G2e' G3e' | E2e' G3e' C3e' G3e' | B1e' G3e' G2e' G3e' | A1e' E3e' C2e' E2e' | F2e' C3e' A2e' C3e' | E2e' C3e' G2e' C3e' | D2e' A2e' G2e' D2e' | C2e' G2e' C3e' ze |
+p2: p | Ab2e Eb3e C4e Eb3e | C3e Ab3e Eb4q | Db3e Ab3e F4e Ab3e | G2e D3e B3q |
+p2: pp | C3h | zh | B2h | zh | F2h | E2h | G2h | p [C1 C2]h> |

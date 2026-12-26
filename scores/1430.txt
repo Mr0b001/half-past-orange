@@ -1,0 +1,24 @@
+# idea: a very correct minuet is stacked upon one low G; somebody wants exactly that G, and as soon as it is out everything above it sinks by half a step
+# plan: 0.5 the minuet, G, flute on top, layer on layer; 6.5 the bassoon bends down to the lowest note and tries it, politely; 17 a colleague walks by, whistles the tune in E flat, sees nothing; 24.5 the tug: the bass goes down by semitones, the tune leans over; 32.8 it is out: the pile sinks, no bass at all; 38 on the paper there is only the tune, bare, very friendly; 48.4 the low notes go back one by one; 52 the minuet stands; 55 one page slides from the top
+# tune: bow, step-step, bow; and a little trill of the wrist on the third beat
+key G major
+meter 3/4
+tempo 118
+start 0.5
+hit 32.8 = 22.1
+hit 38.0 = 25.1
+hit 48.4 = 32.1
+chords: | G | D7/F# | Em | D7 | G | C | Am7 D7 | G | C#dim7 | D7 | G | Eb | Bb7/D | Eb | Ab | D7 | G7/F | C/E | Cm/Eb | G/D | C#dim7 | N | F#7 | F#7 | N | G | N | Em | C | A7 | D7 | G | D7/F# | Em C | D7 G | G |
+f: mf | ( D5q. G5e ) B5q' | ( A5e G5e F#5e E5e ) D5q' | ( E5q. G5e ) B5q' | ( A5s B5s A5e ) F#5q' zq | ( D5q. G5e ) B5q' | ( C6e B5e A5e G5e ) E5q' | ( A5q F#5e E5e C5e A4e ) | B4q' zh | p zq G5e' ze Bb5e' ze | zq F#5e' ze A5e' ze | G5q' zh |
+f: mf | ( Bb4q. Eb5e ) G5q' | ( F5e Eb5e D5e C5e ) Bb4q' | ( C5q. Eb5e ) G5q' | ( F5s G5s F5e ) Eb5q' ( C5e Eb5e | mp F#5q' ) zh | Z | zq zq ( G5e E5e | Eb5q' ) zh | zq ( D5e G5e B5q ) | mf ( Bb5q. G5e E5q | f Bb5q.> A5e G#5e G5e ) | ( dim F#5q. E5e C#5q | A#4h ) zq |
+f: p | Z | zh ( B4e D5e | mp E5q. D5e B4q' ) | Z | ( E5q. G5e ) C6q' | ( B5e A5e G5e E5e ) C#5q' | ( D5q. E5e F#5q' ) | mf ( D5q. G5e ) B5q' | ( A5e G5e F#5e E5e ) D5q' | ( G5q. B5e ) A5e' G5e' | ( A5e F#5e ) G5q' zq | pp ( D6s B5s G5s E5s D5e' ) ze zq |
+r: mp | Z4 | zh G2q' | Z | zq zq D3q' | zq G2q' G2q' | ( G2e A2e Bb2q' ) zq | ( A2q. C3e ) D3q' | zq B2e' A2e' G2q' | Z |
+r: p | Z | Z | zq ( C3q Eb3q | D3q' ) zq A2q' | mf ( F2q. G2e B2q' ) | ( E2q. G2e C3q' ) | ( Eb2q. G2e C3q' ) | ( D2q. G2e B2q' ) | cresc ( C#2q. E2e G2q' ) | f ( C2q G2e G3q.> ) | Z | Z |
+r: mp | Z4 | Z | p zq ( G3e E3e C#3q' ) | zq ( C3e B2e A2q' ) | mp G2q' zh | F#2q' zh | E2q' zq C3q' | D3q' G2q' zq | Z |
+p: p | zq [G4 B4]q' [G4 B4]q' | zq [C4 F#4]q' zq | zq [G4 B4]q' [E4 G4]q' | zq [C4 F#4]q' ze C4e' | zq [B3 G4]q' [B3 G4]q' | zq [E4 G4]q' zq | zq [C4 G4]q' [C4 F#4]q' | mf ( G4q. B4e ) D5q' | mp ( C#5e Bb4e G4e E4e ) zq | ( C5e A4e F#4e D4e ) zq | p zq [D4 B4]q' zq |
+p: p | zq [Eb4 G4]q' [Eb4 G4]q' | zq [D4 Ab4]q' zq | zq [Eb4 G4]q' Bb4q' | zq [C4 Ab4]q' zq | zq [C4 F#4]q' [C4 F#4]q' | mp ( D5q. F5e ) B5q' | ( C5q. E5e ) G5q' | ( C5q. Eb5e ) G5q' | zq [D4 G4]q' [D4 G4]q' | zq [E4 G4]q' [Bb4 E5]q' | f [E4 Bb4 E5]q'> ze ( C#6s A5s E5s C#5s Bb4s G4s ) | p [E4 A#4]h zq | [E4 A#4]q zh |
+p: mp | ( D4q. G4e ) B4q' | ( A4e G4e F#4e E4e ) D4q' | ( E4q. G4e ) B4q' | ( A4s B4s A4e ) G4q' zq | p zq [E4 G4]q' zq | zq [E4 G4]q' zq | zq [C4 F#4]q' [C4 F#4]q' | zq [G4 B4]q' zq | zq [C4 F#4]q' zq | zq [E4 G4]q' [E4 G4]q' | [C4 F#4]q' [B3 D4 G4]q zq | Z |
+p2: p | G2q' D3q' zq | F#2q' D3q' A2q' | E2q' B2q' zq | D2q' A2q' F#2q' | G2q' D3q' zq | C2q' G2q' zq | A2q' D2q' zq | G2q' zh | C#2q' G2q' zq | D2q' A2q' zq | G2q' zq D2q' |
+p2: p | Eb2q' Bb2q' G2q' | D2q' Bb2q' zq | Eb2q' Bb2q' zq | Ab1q' Eb2q' Ab2q' | D2q' A2q' zq | F2q' zh | E2q' zq C2q' | Eb2q' zh | D2q' zq B1q' | C#2q' zq E2q' | f C2q'> zh | Z | Z |
+p2: p | Z | Z | Z | Z | C3q' G2q' zq | A2q' zq E2q' | D2q' zh | G2q' D2q' zq | F#2q' D2q' zq | E2q' C2q' zq | D2q' G1q zq | Z |
+# heard: a stiff little minuet on a tall pile, somebody drags the lowest note out, it all sags with a sigh, and he puts it back as if nothing had happened

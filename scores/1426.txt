@@ -1,0 +1,16 @@
+# idea: the orange always leaves the hand before the bar line; the drivers learn it, one of them a triplet too heavy, and the light is forgotten in a key a tritone away
+# plan: 0–2 the piano nods; 2 flute, every throw a triplet that arrives early; 21 bassoon behind the wheel tries it, the flute shows him; 31 B flat, all eyes up; 40 home, both; 49 green: everything stops in mid-air; 52 the basket and three short notes
+# tune: three rising notes thrown over the bar line, the fruit hangs for a dotted beat, falls in two steps
+key E minor
+meter 4/4
+tempo 102
+start 0.05
+hit 49.6 = 22.1
+chords: | Em | Em | D | D | Em | Am | G/B | B7 | Em | C | D | G | B7 | Bb | Bb | Am7 | B7 | Em | D | Am | F#m7b5 B7 | N | Em | Em |
+f: mf | zh zq ( B4e3 E5e3 G5e3 | B5q. A5e G5q E5q | F#5q D5q ) zq ( A4e3 D5e3 F#5e3 | A5q. G5e F#5q D5q | E5h ) zq ( E5e3 A5e3 B5e3 | C6q. B5e A5q E5q | G5q D5q ) zq ( F#5e3 A5e3 C6e3 | B5q. A5e F#5q D#5q | E5h ) zh |
+f: mp | zq E5e' G5e' C6q' zq | zq D5e' F#5e' A5q' zq | zq. ( B5e D6q ) zq | zh zq cresc ( F#5e3 A5e3 C6e3 | f D6q. C6e Bb5q F5q | D5h ) zq ( F5e3 A5e3 C6e3 | mf E6q. D6e C6q A5q | F#5q A5q ) zq ( B4e3 E5e3 G5e3 | B5q. A5e G5q E5q | F#5q D5q ) zq ( E5e3 A5e3 B5e3 | C6q. B5e A5q C6q | A5q F#5q D#5q ) ( B4e3 E5e3 G5e3 | B5h ) zh | Z | mp zq. E5e' G5e' B5e' zq |
+r: mf | Z8 | zh zq ( C3e3 E3e3 G3e3 | A3q. G3e E3q C3q | D3q F#3q ) zq ( D3e3 G3e3 A3e3 | B3q. A3e G3q D3q | D#3q F#3q ) B3q' zq |
+r: mp | zq D3q' F3q' Bb3q' | zq D3q' F3h | ( E3h G3h | F#3h D#3h ) | mp ( G3q. A3e B3q G3q | A3q F#3q ) zq D3q | ( E3q. G3e A3q E3q | C4q A3q B3q ) zq | Z | mf ( E3q. D3e B2q G2q | E2q' ) zq zh |
+p: p | zq [G3 B3]q' zq. [G3 B3 E4]e' | zq [G3 B3 E4]q' zq [G3 B3]q' | zq. [F#3 A3 D4]e' zh | zq [F#3 A3 D4]q' zq [F#3 A3]q' | zq. [G3 B3 E4]e' zh | zq [A3 C4 E4]q' zq [A3 C4]q' | zq. [B3 D4 G4]e' zh | zq [A3 D#4 F#4]q' zq [A3 D#4]q' | ze [G3 B3 E4]q. zh |
+p: p | [E4 G4]q. [E4 G4]e' zh | ze [D4 F#4 A4]e' zq [F#4 A4]h | [D4 G4]q. [D4 G4]e' zh | [D#4 F#4 A4]h zh | Bb3e D4e F4e Bb4e D5q zq | Bb3e D4e F4e D4e Bb3h | C4e E4e G4e C5e E5q zq | [A3 D#4 F#4]h. zq | zq [G3 B3 E4]q' zq [G3 B3]q' | zq. [F#3 A3 D4]e' zh | zq [A3 C4 E4]q' zq [A3 C4]q' | [A3 C4 E4]h [A3 D#4 F#4]h | Z | pp ze [G3 B3 E4]q. zh | [G3 B3]q zq zh |
+p2: p | E2q. B2q. E2q | E2q. B2q. zq | D2q. A2q. D2q | D2q. A2q. zq | E2q. B2q. E2q | A1q. E2q. zq | B1q. G2q. B1q | B1q. F#2q. zq | E2q. B2q. zq | C2q. G2q. C2q | D2q. A2q. zq | G2q. D2q. G1q | B1q. F#2q. zq | [Bb1 F2]w | [Bb1 F2]w | [A1 E2]w | B1h B2h | E2q. B2q. E2q | D2q. A2q. zq | A1q. E2q. A1q | F#2h B1h | Z | E2q. B2q. E2q | E2q zq zh |

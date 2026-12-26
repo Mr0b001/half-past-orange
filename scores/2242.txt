@@ -1,0 +1,23 @@
+# idea: a tune too wide for the door: four times it runs up and bumps on the same note; then it is played thin side first, upside down, and simply goes
+# plan: 0 the bass, tune at once, bump at 5; the door answers in two dry chords; 9.5 second try, louder, bump at 14; 19 turned, scratching, piano imitates; 26.4 a last stupid bump; 31 through: B flat major, bass sings the tune mirrored, piano dances; 48 the light goes out behind him; a strange chord rings
+# tune: a run-up of a fourth, a wide leap to the seventh, three stubborn knocks; mirrored it falls down like stairs
+key Bb minor
+meter 4/4
+tempo 106
+start 0.4
+ped beat
+hit 5.2 = 3.1
+hit 14.1 = 7.1
+hit 26.4 = 12.1
+hit 31.0 = 14.1
+chords: | Bbm | Bbm Ebm | E7 | F7 | Bbm | Bbm Ebm | E7 | F7 | Gb | Ebm F7 | Gb F7 | E7 | F7sus4 F7 | Bb | Ab/Bb | Eb/Bb | Bb | Bb/D Ab7 | Gm7 Gb7 | Bb/F F7 | Bb | Ab/Bb | Bb | Bbmaj7/E |
+b: f | F2e' Bb2e' Ab2q> ( Gb2e F2e ) Db2q' | F2e' Bb2e' Db3q Bb2e' Gb2e' Eb2q' | E2q'> E2q'> E2q'> zq | Z | F2e' Bb2e' Ab2q> ( Gb2e F2e ) Db2q' | F2e' Bb2e' Db3e' Db3e' Eb3q Gb2q' | E2q'> E2q'> zq E2q'> |
+b: mp | zh zq F2e' A2e' | Bb2q' zq Gb2e' F2e' zq | Eb2q' zh C2e' A1e' | Gb2q' Db2q' F2e' F2e' zq | f E2q'> E2e'> E2e'> zh | Z |
+b: f | ( Bb2q. C3e ) D3q> ( F2e G2e ) | ( Ab2q. Bb2e ) C3e' Ab2e' Eb2q' | ( G2q. Bb2e ) Eb3q> ( D3e C3e ) | ( Bb2q F2q D2q ) F2e' G2e' | D2q. F2e Ab2q Eb3e' C3e' | ( Bb2q. G2e ) Gb2q> E3e' Db3e' | ( D3q Bb2q ) F2e' A2e' C3q' | Bb2q' zq mp F2e' D2e' Bb1q' |
+b: p | Ab1q. Eb2e Ab2q C3q | Bb2q' F2q' Bb1q' zq | E2w |
+p: mf | zq [Db4 F4]q' zh | zq [Db4 F4]q' zq [Eb4 Gb4]e' ze | zh. [G#4 D5]q'> | [G#4 D5]q'> zq p [A4 Eb5]q' [A4 Eb5]q' | zq [Db4 F4]q' ze [Db4 F4]e' zq | zq [Db4 F4]q' zq [Eb4 Gb4 Bb4]q' | zq mf [G#4 D5]q'> zq zq |
+p: mp | [A4 Eb5]q' [A4 Eb5]q' zh | ( Db5e F5e ) Eb5q> ( Db5e Bb4e ) Gb4q' | ( Gb5e Eb5e ) C5q' ( A4e C5e ) Eb5q' | ( Bb5e F5e ) Db5q' ( C5e A4e ) F4q' | zh zq f [G#4 D5]e'> [G#4 D5]e'> | p ( Bb4q C5q ) ( Eb5e C5e A4e F4e ) |
+p: mf | ze [D4 F4 Bb4]e' zq ze [D4 F4 Bb4]e' [D4 F4]q' | ze [Eb4 Ab4 C5]e' zq ze [Eb4 Ab4 C5]e' zq | ze [G4 Bb4 Eb5]e' zq ze [G4 Bb4 Eb5]e' [G4 Bb4]q' | zq ( Bb5e A5e ) F5e' D5e' zq | ze [F4 Bb4 D5]e' zq [Gb4 C5 Eb5]q' ze [Gb4 C5]e' | ze [F4 Bb4 D5]e' zq [E4 Bb4 Db5]q' ze [E4 Bb4]e' | ( F5e D5e Bb4e D5e ) ( Eb5e C5e A4e ) ze |
+p: mp | ( F5q. G5e ) Ab5q> ( D5e Bb4e ) | ( C5q. Eb5e ) Ab5e' Eb5e' C5q' | p ( Bb4q. F4e ) D4q' zq | pp ~[A3 D4 F4 Bb4]w |
+p2: p | Z2 | zh. [B2 E3]q'> | [B2 E3]q'> zq [F2 C3]q' zq | Z2 | zq [B2 E3]q'> zh | [F2 C3]q' zh. | Gb3q' [Bb3 Db4]q' zq [Bb3 Db4]q' | Eb3q' [Gb3 Bb3]q' zq F3q' | Gb3q' zq F3q' zq | zh zq [B2 E3]e'> [B2 E3]e'> | [F2 C3]h [F2 Eb3]h |
+p2: p | Z3 | [Bb2 F3]q' zq [Bb2 F3]q' zq | Z2 | F3q' zq [F2 C3]q' zq | [Bb2 F3]q' zq [Bb2 F3]q' zq | [Ab2 Eb3]q' zh. | Z | ~[E2 Bb2 F3]w |

@@ -1,0 +1,29 @@
+# idea: a tired soft-shoe for the last shift: whatever gets a verse is carried off with it, first the sky, then the moon, then the bass; the sleeper in the bed hums on because nobody carries him away
+# plan: 0 bassoon hums the song, B major, bass and piano shuffle; the giraffe answers with a long neck, flute; 14 the sky rolls up: E major, flute has the song, piano rolls; 27 the moon rides down on ropes: E flat major, the song at half speed; 35.5 A flat minor, crates and trolleys; 44 the stage is empty, no bass: bassoon and a few chords; 53 minor four, a yawn; 55 the bed
+# tune: two steps up into a lazy dotted fall, a stop on the fifth; everybody knows it and nobody hurries
+key C major
+transpose -1
+meter 4/4
+tempo 110
+swing .62
+start 0.5
+hit 14.0 = 7.1
+hit 27.0 = 13.1
+hit 44.0 = 21.1
+chords: | C | C Am7 | C/G | Dm7 G7 | C/E | C7 | F Dm7 | F/C | Gm7 C7 | F | F Dm7 | F#m7b5 B7 | E | C#m7 | E/B | B7 | Am | F | Dm6 | E7 G7 | C Am7 | C/G | Dm7 G7 | C | Fm6 | C |
+r: mf | zq C3e' ze zq ( G2e C3e | E3q. D3e C3e A2q. | G2q' ) zh ( A2e C3e | D3q. C3e D3e F3q. | E3q' ) zh ( E3e F3e | G3q. E3e C3e Bb2q.' ) |
+r: p | zq A2q' zq F2q' | zq A2q' C3q' zq | zq Bb2q' zq G2q' | zq A2q' F2q' zq | zq C3q' zq A2q' | ( C3q. B2e A2q' ) zq |
+r: p | Z | zh zq ( E3e F#3e | G#3q. F#3e E3q' ) zq | zh zq ( B2e D3e |
+r: mp | E3q. D3e C3e A2q. | A2q' ) zh ( A2e C3e | D3q. C3e B2e A2q. | G#2q' ) zq B2q' ( G2e C3e | mf E3q. D3e C3e A2q. | G2q' ) zh ( A2e C3e | D3q. C3e B2e D3q. | C3q' ) zh. | pp zq ( C3q. Ab2e F2q' ) | zq C2h. |
+f: p | Z | Z | zq ( E5e D5e C5q' ) zq | Z | ze ( G4e C5e E5e G5q. E5e | C5q' ) zh ( C5e F5e |
+f: mf | A5q. G5e F5e D5q. | C5q' ) zh ( D5e F5e | G5q. F5e G5e Bb5q. | A5q' ) zh ( A5e B5e | C6q. A5e F5e D5q. | dim E5q. F#5e A5q' ) zq |
+f: p | ( G#5h. F#5q | E5h C#5q' ) zq | ( B4h. C#5q | D#5h' ) zh |
+f: p | zq E5e' ze C5e' ze zq | Z | zq F5e' ze D5e' B4e' zq | Z | Z | zh ( G5e E5e C5q' ) | Z | zq ( G5e E5e C5q. A4e | Ab4q' ) zh. | Z |
+p: p | zq [E4 G4]e' ze zq [E4 G4]e' ze | zq [E4 G4]e' ze ze [C4 G4]e' zq | zq [E4 G4]e' ze zh | zq [F4 A4]e' ze zq [F4 B4]e' ze | ze [E4 G4]e' zq zq [E4 G4]e' ze | zq [E4 Bb4]e' ze [E4 Bb4]e' ze zq |
+p: mp | ze ( C4e F4e A4e ) ze ( D4e F4q' ) | ze ( C4e F4e A4e C5q' ) zq | ze ( D4e G4e Bb4e ) ze ( E4e Bb4q' ) | ze ( C4e F4e A4e F5q' ) zq | ze ( C4e F4e A4e ) zq ( D4e A4e' ) | [E4 A4]q' zq [D#4 A4]q' zq |
+p: pp | zq ( E5e B4e G#4e E4e B3q' ) | zq ( C#5e G#4e E4q' ) zq | ze ( G#4e E4e B3e ) zq ( E4e G#4e | A4e F#4e D#4e B3e ) zh |
+p: p | zq [C4 E4]e' ze [C4 E4]e' ze zq | ze [C4 A4]e' zq ze [C4 A4]e' zq | zq [F4 B4]e' ze zh | [D4 G#4]q' zq [F4 B4]q' zq | pp [E4 G4]q. zq. [E4 G4]q | ze [E4 G4]q. zh | ~[F4 A4]h ~[F4 B4]h | zh [E4 G4]h | ( Ab4q. D5e C5h ) | ~[E4 G4 C5]h. zq |
+p2: pp | Z6 | Z6 | Z6 | Z2 | C2h A1h | G1h zh | D2h G1h | C2h zh | F1h. zq | Z |
+b: mp | C2q' zq G1q' zq | C2q' zq A1q' G1q' | G1q' zq B1q' C2q' | D2q' zq G1q' zq | E2q' zq C2q' zq | C2q' C2e' D2e' E2q' zq | F2q' zq D2q' zq | C2q' zq A1q' C2q' | G1q' zq C2q' zq | F1q' zq C2q' E2q' | F2q' zq D2q' zq | F#2q' zq B1q' zq |
+b: p | E2q' zh. | C#2q' zh G#1q' | B1q' zh. | B1q' zq D#2q' zq | A1q' zq E2q' zq | F1q' zq C2q' zq | D2q' zq A1q' zq | E2q' zq G1q' zq | Z6 |
+# heard: a weary song is packed up piece by piece, the sky, the moon, the band; the last man on the bed yawns one deep note

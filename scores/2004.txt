@@ -1,0 +1,34 @@
+# idea: it is one kolomyika all the time; with every piece of costume it loses weight, until a king's march is light enough to be a letter
+# plan: 0 the king leaves: bassoon in boots, G minor; 12 crown off: the flute picks the tune up, its first stamp is missing; 22 the robe swings on without him: E flat, the bassoon sings the same notes slowly; 34 cap on: B flat, flute light and quick, bassoon runs beside it; 44 jacket, bag: a canon, one bar apart, half dressed; 49 a door into E flat; 53 out into the light, on a chord that has to run on
+# tune: a stamp, a leap of a fifth, back in steps, two stamps
+key G minor
+meter 2/4
+tempo 120
+start 0.5
+hit 22.4 = 23.1
+hit 44.4 = 45.1
+ped beat
+chords: | Gm | Gm | Eb | D | F | F | A7 | D7 Gm | Gm | Gm/F | Eb | D | Gm | Gm | Cm | D7 | F | F/A | A7 | D7 | Bb7 | Bb7/D | Eb | Fm7/Eb | Eb | Eb | Cm | G/B | Abm/Cb | Abm/Cb | Eb/Bb | Gb | F7 | F7 | Bb | Bb | Bb/D | F7 | F7/A | F7 | C7 | F7 | Eb | D7 | Gm | Gm | Gm | Gm | Eb | Eb | A7 | D7 | G | G | G9 |
+# the king, going
+r: f | G2q'> D3e' C3e' | ( Bb2e A2e ) G2q' | ( Bb2q D3e Eb3e ) | D3q'> D2q'> | F2q'> C3e' Bb2e' | ( A2e G2e ) F2q' | ( G2q Bb2e C#3e ) | D3q'> G2q'> | mf G3q'> D4e' C4e' | ( Bb3e A3e ) G3q' | ( Bb3q D4e Eb4e ) | D4q'> zq |
+r: mp | Z3 | zq D3e' C3e' | A2q' zq | Z | zq E3e' C#3e' | D3q' zq | zq ( Bb2e D3e | F3q Ab3q ) |
+# the robe, without a king
+r: mf | ( Eb3q Bb3q_ | Bb3e Ab3q F3e | G3q. Eb3e | Bb3h ) | ( C4q G3q_ | G3e F3e D3e B2e ) | ( Ab3q Eb4q_ | Eb4q B3e Ab3e ) | ( Bb3q. G3e | F#3q Bb3q | A3h_ | A3q ) zq |
+r: mp | zq F3e' D3e' | Bb2q' zq | Z | zq C3e' ze | F2q' zq | Z | zq E3e' ze | F3q' zq | Bb2e' G2e' zq | F#2e' A2e' C3e' ze |
+r: mf | Z | G3q'> D4e' C4e' | ( Bb3e A3e ) G3q' | ( Bb3q C4e D4e ) | Eb3q'> Bb3e' Ab3e' | ( G3e F3e ) Eb3q' | ( G3q Bb3e C#4e ) | D4q'> D3q'> | ( B3q G3e D3e ) | B2e' D3e' G3q' | G2q'> zq |
+# crown off
+f: mf | Z7 | zq D5s' Eb5s' D5e' | Z | zh | Z | zq D5e' F#5e' | zq D5e' C5e' | ( Bb4e A4e ) G4q' | ( Bb4q D5e Eb5e ) | D5q'> zq | zq C5e' Bb4e' | ( A4e G4e ) F4q' | ( G4q Bb4e C#5e ) | D5q'> F#5q' | F5h | p ( Ab5q F5q ) |
+f: p | Z3 | zq ( Bb4e Eb5e | G5h ) | zh | zq ( Ab4e B4e | Eb5h ) | zq ( Bb4e Eb5e | C#5h | C5h_ | C5e ) mf F5e' Eb5e' C5e' |
+# cap on
+f: mf | Bb4q'> F5e' Eb5e' | ( D5e C5e ) Bb4q' | ( D5q F5e G5e ) | F5q'> F4q' | A4q'> Eb5e' D5e' | ( C5e Bb4e ) A4q' | ( Bb4q D5e E5e ) | F5q' ze F5e' | ( G5e F5e Eb5e D5e ) | C5e' D5e' Eb5e' F#5e' |
+f: f | G5q'> D5e' C5e' | ( Bb4e A4e ) G4q' | ( Bb4q D5e Eb5e ) | D5q'> G5q' | Eb5q'> Bb5e' Ab5e' | ( G5e F5e ) Eb5q' | ( G5q Bb5e C#6e ) | D6q'> D5q' | ( B5q G5e D5e ) | B4e' D5e' G5q' | A5q'> zq |
+p: mp | zq ze [Bb3 D4]e' | Z | zq ze Eb4e' | zq [A3 D4]q'> | zq ze F4e' | Z | zq ze [C#4 E4]e' | [F#3 C4]q' [G3 Bb3]q' | Z | Z | Z | [F#3 C4]q'> zq |
+p: p | [Bb3 D4]q'> zq | Z | Z | [C4 F#4]e' ze zq | [A3 C4]q'> zq | Z | Z | [C4 F#4]e' ze zq | ( D4q Ab4q ) | ( D5q Ab4e F4e ) |
+p: p | ze G4e Bb4e Eb5e | ze C5q. | ze G4e Eb5q | D5q Bb4q | ze G4e C5q | ze B4q. | ze Ab4e Eb5q | ze Ab4q. | ze G4e Eb5q | ze F#4q. | ze A4e C5q | [A4 Eb5]q' zq |
+p: p | zq ze [D4 F4]e' | Z | Z | Eb4e' ze zq | zq ze [Eb4 F4]e' | Z | Z | Eb4e' ze zq | Z | [F#4 C5]q' zq |
+p: mp | Z | Z | zq ze [Bb3 D4]e' | Z | mf [G3 Eb4]q'> zq | zq ze [Bb3 Eb4]e' | [C#4 E4]q'> zq | [F#3 C4]q'> [F#4 C5]q' | zq ze [B3 D4]e' | Z | ~[F3 B3 D4 A4]h |
+p2: mp | G1q'> D2q' | G1q' zq | Eb2q'> zq | D2q'> zq | F1q'> C2q' | Z | A1q'> zq | D2q' G1q' | G1q'> D2q' | F1q' zq | Eb2q'> zq | D2q'> zq |
+p2: p | G2q' zq | Z | C2q' zq | Z | F2q' zq | Z | A2q' zq | D2q' zq | ( Bb1q F2q | D2q Bb2q ) |
+p2: p | Eb2h | Eb2q C3q | Eb2h | Eb2q Bb2q | C2h | B1h | B1h | B1q Ab2q | Bb1h | Gb1q Db2q | F1h | F2q' zq |
+p2: p | Bb1q' zq | Z | D2q' zq | F2q' zq | A1q' zq | Z | C2q' zq | F2q' zq | Eb2q' Bb1q' | D2q' zq |
+p2: mp | G1q'> zq | Z | G1q' zq | F2q' F1q' | mf Eb1q'> Bb1q' | Eb2q' zq | A1q'> zq | D2q'> zq | G1q' zq | Z | G1h |

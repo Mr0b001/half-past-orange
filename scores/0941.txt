@@ -1,0 +1,24 @@
+# idea: every phrase of this milonga is dry, it stops one note before its end; what is missing is the oil
+# plan: 0–5 the joke: a phrase without its last note, twice; 5–23 dry milonga, the hole at every cadence; 23 one tomato, one onion, falling from above; 38 the oil: a single thread of melody, no rests; 44 mixed, half a step higher; 51 the missing note at last, the bass eats on
+# tune: a dotted leap of a fourth up to a half-step sigh; it always stops on the leading tone
+key F# minor
+meter 4/4
+tempo 103
+start 0.5
+hit 37.7 = 17.1
+hit 44.5 = 20.1
+chords: | C#7 | C#7 | F#m | F#m | C#7 | C#7 | Bm | F#m | D G#7 | C#7 | A | E/G# | F#m | D | Bm | C#7 | F#m | D | C#7 D7 | Gm | Cm | D7 | Gm | Gm |
+p: mf | zq ( C#5e G#5e ) ( G#5e F#5e ) F5e' ze | Z |
+p: mf | zq C#5e. F#5s ( F#5e G#5e ) A5e' G#5e' | ( F#5e C#5e ) zq A4e. C#5s ( B4e A4e ) | ( G#4e B4e ) ze F5e zq ( G#5e F#5e ) | F5q' zq zh |
+p: mf | zq F#5e. B5s ( B5e C#6e ) D6e' C#6e' | ( A5e F#5e ) zq C#5e. F#5s ( E5e C#5e ) | ( D5e F#5e ) A5e' ze ( G#5e F#5e ) D#5e' C5e' | F5q' zq zh |
+p: mp | zq ( E5s C#5s A4e ) zh | zh ( B5s G#5s E5e ) zq | ( C#6s A5s F#5e ) zq zq. C#5e' | zq [D5 F#5]e' zq. [F#5 A5]e' ze | ( D5e F#5e B5q ) ( A5e G#5e F#5q ) | ~[F5 B5]h zh |
+p: f | ( C#6h. B5e A5e | A5q. G#5e F#5q A5q | G#5h A5q C6q ) |
+p: f | [D5 D6]q G5e. D6s ( D6e C6e ) Bb5e' A5e' | ( G5e Eb5e ) ze C5e ( Eb5e F5e ) G5e' Eb5e' | ( F#5e A5e ) C6e' ze ( Eb6e D6e ) C6e' F#5e' | [Bb4 D5 G5]q> zq zh | Z |
+p2: p | Z | zq. C#3e' zq ze G#3e' | ze [A3 C#4]e' zq ze [A3 C#4]e' zq | ze [A3 C#4]e' zq zh | ze [G#3 B3]e' zq ze [B3 F4]e' zq | Z |
+p2: p | ze [B3 D4]e' zq ze [B3 F#4]e' zq | ze [A3 C#4]e' zq zh | ze [A3 D4]e' zq ze [C4 F#4]e' zq | Z |
+p2: p | [A2 E3]q zq zh | [G#2 E3]q zq zh | [F#2 C#3]q zq zh | [D3 A3]q zq zh | B2q zq D3q zq | C#3h zh |
+p2: p | F#2e C#3e A3e C#4e A3e C#3e A3q | D3e A3e F#4e A3e D4e A3e F#3q | C#3e G#3e F4e B3e D3e A3e F#4e C4e |
+p2: mp | ze [Bb3 D4]e' zq [Bb3 G4]e' ze [Bb3 D4]e' ze | ze [G3 C4]e' zq ze [Eb3 C4]e' ze [G3 C4]e' | [A3 C4]e' ze [A3 F#4]e' ze zq [C4 F#4]q' | [G2 D3 Bb3]q> zq zh | Z |
+b: mp | Z2 | F#2q. C#2q. F#2q | F#2q. C#2q. A1q | C#2q. G#1q. C#2q | C#2q' zq zq G#1q' | B1q. F#2q. B2q | F#2q. C#2q. E2q | D2q. A2e G#2q G#1q | C#2q' zq zh |
+b: p | Z4 | zh zq F#2q | G#1h C#2q' zq | p F#2w | D2w | C#2h D2h |
+b: mf | G2q. D2q. G1q | C2q. G2q. Eb2q | D2q. A2q. D2q | G1q> zq zh | mp G2q. D2q. G1q' |

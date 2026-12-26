@@ -1,0 +1,26 @@
+# idea: he stamps and grumbles, the garden decorates him, and each decoration makes his grumble a little prouder than he would admit
+# plan: 0 the grumble, B flat minor, stamping on the wrong foot; 12.5 a petal lands on him; 15 the garden sings, he mutters under it; 19.7 the grumble again, louder; 24.4 the leaf hat: A major, flattered; 31.6 a nose: he is a ball, the bass sniffs at his tune, huge and slow; 34.6 ouch!; 37 off again, garden and grumble together; 55 he has the last word, the garden has the major third
+# tune: a step, a turn, a step and an offended stamp on four; then a sigh that breaks into short complaints
+key A minor
+transpose 1
+meter 4/4
+tempo 100
+start 0.5
+hit 31.6 = 14.1
+hit 36.6 = 16.1
+chords: | Am | Dm E7 | C | F E7 | Am G | C | F | Dm E7 | Am | Dm E7 | Ab | Bbm7/Db | E7 | N | N | Am | Am | Dm E7 | C | F E7 | Am/C | Dm6 E7 | A |
+r: mf | A2q' ( C3e B2e ) A2q' E3q'> | ( F3q. E3e ) D3e' C3e' B2q' | C3q' ( E3e D3e ) C3q' G3q'> | ( A3q. G#3e ) F3e' D3e' E3q' | ( A3q. C4e ) B3e' A3e' G3q' | mp zh ze G2e' C3q'> | zq ( A2e C3e ) F3q' zq | ( F3e E3e ) D3e' ze zq ( D3e E3e ) |
+r: f | A3q' ( C4e B3e ) A3q' E3q'> | ( F3q. E3e ) D3e' C3e' B2q' | p zq ( C3e Bb2e Ab2q' ) Eb3q | ( F3q. Eb3e ) Db3e' C3e' Bb2q' | mp ( B2q' D3e C3e ) B2q' zq |
+r: mp | f E3s'> zs ze zq zh | Z | mf zh zq ( E3e G#3e ) |
+r: mf | A3q' ( C4e B3e ) A3q' E3q'> | ( F3q. E3e ) D3e' C3e' B2q' | C3q' ( E3e D3e ) C3q' G3q'> | ( A3q. G#3e ) F3e' D3e' E3q' | A3q' ( C4e B3e ) A3q' E3q'> | dim ( F3q. D3e ) B2e' G#2e' E3q' | mp A2q' zq A2e' ze zq |
+# petals, a drip, a shiver
+v: p | Z5 | E5q' C5e' G4e' ze E4e' zq | Z4 | zq ze Eb5e' C5q' zq | Z | Z | ze B4e'* zq C5e'* zq. | Z | Z | Z2 | zq ze G5e' E5q' zq | Z4 |
+# the garden
+p: p | Z | zh zq ( B5e G#5e | E5q' ) zq zh | zh zq ( D6e B5e | C6q' ) zq zh | zh ( G5e E5e C5q' ) | mf ( A4q. C5e F5q E5q | D5q. F5e G#5q' ) zq | Z | zh zq ( B5e G#5e' ) | mp ~[C5 Eb5 Ab5]q. ( Bb5e C6q Ab5q | F5q. Ab5e Bb5q' ) zq | zq [D4 G#4]q' zq [D4 G#4]q' |
+p: p | Z | f zh [F5 B5]e'>* ze zq | Z | mp zh ( E5q. A5e | F5q. A5e G#5q E5q | G5q. E5e C5q' ) ( D5e E5e | F5q. C5e B4q E5q | C5q. E5e A5q G5q | F5q. A5e G#5q' ) zq | pp zq ~[C#5 E5]q zh |
+p2: p | zq [C4 E4]q' zq [C4 E4]q' | zq [A3 D4]q' zq [G#3 D4]q' | zq [E4 G4]q' zq [E4 G4]q' | zq [C4 F4]q' zq [D4 G#4]q' | zq [E4 A4]q' zq [D4 G4]q' | zq [E3 G3]q' zh | F2e C3e A3q zq C3q' | D2e A2e F3q E2e B2e G#3q | zq [E4 A4]q' zq [E4 A4]q' | zq [A3 D4]q' zq [G#3 D4]q' | Ab2e Eb3e C4q zq Eb3q' | Db3e Ab3e Db4q zq F3q' | Z |
+p2: p | Z | Z | Z | zq [C4 E4]q' zq [C4 E4]q' | zq [A3 D4]q' zq [G#3 D4]q' | zq [E3 G3]q' zq [E4 G4]q' | zq [C4 F4]q' zq [B3 D4]q' | zq [E4 A4]q' zq [C4 E4]q' | zq [A3 D4]q' zq [G#3 D4]q' | Z |
+# his feet, and the nose of the dog
+b: mf | A1q' zq E2q' zq | D2q' zq E2q' zq | C2q' zq G1q' zq | F1q' zq E1q' E2q' | A1q' zq G1q' zq | C2q' zq zh | p F1q' zq C2q' zq | D2q' zq E2q' zq | mf A1q' zq E2q' zq | D2q' zq E2q' E1q' | mp Ab1q' zq Eb2q' zq | Db2q' zq Bb1q' zq | E2q' zq E1q' zq |
+b: mp | zq A1q. ( C2e B1q | A1q ) E2e' ze ( E2e' D2e' C2e' A1e' ) | mf A1q' zq E2q' zq | A1q' zq E2q' zq | D2q' zq E2q' zq | C2q' zq G1q' zq | F1q' zq E1q' E2q' | C2q' zq A1q' zq | D2q' zq E2q' zq | mp A1q' zq zh |
+# heard: somebody small and cross marches to work, flowers fall on him, something big sniffs and is pricked, and he marches on, secretly in a better mood

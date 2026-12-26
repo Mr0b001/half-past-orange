@@ -1,0 +1,25 @@
+# idea: every boat ends the same evening song by bumping twice on its own last note; the blue one bumps in the wrong berth, so the pale one arrives at the end of the song and the note is taken
+# plan: 0 piano, B flat, first boat, two bumps; 8.7 flute, a second boat, G minor on the way; 17 a third, bassoon; 21 the blue one: bassoon in G flat, broad and happy, two bumps; 31 the pale one, flute, the first song again, and before the last note: bump bump, taken; it asks once more, softly; 40.7 it tries G flat: it fits; 44.4 the whole harbour; 52 two notes about the blue one, home
+# tune: a dotted rocking on one note and a glide down a sixth, a turn below; at the end two small bumps
+key Bb major
+meter 6/8
+tempo 90
+start 0.5
+hit 21.0 = 11.1
+hit 31.0 = 16.1
+hit 44.4 = 23.1
+rit 2
+chords: | Bb | Eb Bb | F7 | Cm7 Bb | Gm | Cm | F7 | Bb | Cm7 | F7 Db7 | Gb | Cb Gb | Db7 | Cb Gb | Gb | Bb | Eb Bb | F7 | Cm7 N | Cm7 N | Gb | Cb Gb | Gm | Cm | F7 | Bb | Gb | Bb |
+p: mf | ( D5e. Eb5s D5e ) ( Bb4q F4e ) | ( G4e. A4s Bb4e ) F4q. | ( C5e. D5s C5e ) ( A4q F4e ) | ( G4q A4e ) Bb4e' Bb4e' ze | p zq. ze ( G4e Bb4e | C5q' ) ze ze ( Eb4e G4e | A4q' ) ze zq. | ze ( D4e F4e Bb4q' ) ze | zq. ( G4q Eb4e ) | zq. ( F4e Ab4e B4e ) |
+p: p | zq. ze ( Db5e Gb5e | Eb5q' ) ze ze ( Bb4e Db5e ) | ze ( Ab4e Db5e F5q' ) ze | zq. ( Bb4e Db5e Gb5e ) | ( Bb5q Gb5e Db5q' ) ze | p ze ( F4e Bb4e ) zq. | zq. ze ( Bb4e D5e ) | ze ( Eb4e A4e ) zq. | Z | Z |
+p: pp | ze ( Db4e Gb4e Bb4q ) ze | zq. ze ( Bb4e Db5e ) | mf ( D5e. Eb5s D5e ) ( G5q F5e ) | ( Eb5e. D5s C5e ) G4q. | ( F4e. A4s C5e ) ( Eb5q A4e ) | Bb4e' Bb4e' ze zq. | Z | pp ~[D4 F4 Bb4]q. zq. |
+p2: p | Bb1q F2e D3q F2e | Eb2q Bb2e D2q Bb2e | F2q C3e Eb3q C3e | C2q G2e Bb1q' ze | G1q D2e Bb2e D3e G3e | C2q G2e Eb3e G3q | F2q C3e A3e Eb3q | Bb1e F2e Bb2e D3q' ze | C2q G2e Eb3q' ze | F2q C3e Db2q Ab2e |
+p2: p | Gb1q Db2e Bb2e Db3e Gb3e | Cb2q Gb2e Gb1q Db2e | Db2e Ab2e F3e Cb3q ze | Cb2q Gb2e Gb1q' ze | Gb2e Db3e Bb3e Gb3q' ze | Bb1q F2e D3q F2e | Eb2q Bb2e D2q Bb2e | F2q C3e Eb3q C3e | C2q G2e zq. | C2q G2e zq. |
+p2: pp | Gb1q Db2e Bb2q Db2e | Cb2q Gb2e Gb1q Db2e | mp G1q D2e Bb2e D3e G3e | C2q G2e Eb3e G3q | F2q C3e A3e Eb3q | Bb1e F2e D3e Bb2q' ze | p Gb1q. zq. | [Bb1 F2]q. zq. |
+f: mp | Z3 | zq. zq Bb4e' | mf ( D5e. Eb5s D5e ) ( G5q F5e ) | ( Eb5e. D5s C5e ) G4q. | ( A4e. C5s Eb5e ) ( G5q F5e ) | ( D5q C5e ) Bb4e' Bb4e' ze | Z | Z |
+f: p | Z | zq. ze Db5e' Db5e' | Z | Z | zq. zq F5e' | mf ( D5e. Eb5s D5e ) ( Bb4q F4e ) | ( G4e. A4s Bb4e ) F4q. | ( C5e. D5s C5e ) ( A4q F4e ) | ( G4q A4e ) zq. | p ( G4q A4e ) zq. |
+f: pp | ( Bb4e. Cb5s Bb4e ) ( Gb4q Db5e ) | p ( Ab4q Bb4e ) Gb4e' Gb4e' ze | p ( Bb5e. C6s Bb5e ) ( D6q Bb5e ) | ( G5e. F5s Eb5e ) C5q. | ( C5e. Eb5s F5e ) ( A5q C5e ) | D5e' D5e' ze zq. | Z | pp zq. F5q. |
+r: mp | Z | zq. ( D3e. Eb3s F3e ) | Z | zq. Bb2e' Bb2e' ze | Z | zq. ( Eb3q D3e | C3q' ) ze zq. | zq. D3e' D3e' ze | mf ( Eb3e. F3s Eb3e ) ( C4q Bb3e ) | ( A3q G3e ) F3e' F3e' ze |
+r: mf | ( Bb3e. Cb4s Bb3e ) ( Gb3q Db3e ) | ( Eb3e. F3s Gb3e ) Db3q. | ( Ab3e. Bb3s Ab3e ) ( F3q Db3e ) | ( Eb3q F3e ) Gb3e' Gb3e' ze | zq. zq Gb2e' | Z | Z | Z | mp zq. Gb3e' Gb3e' ze | p zq. Gb3e' ze ze |
+r: p | Z | zq. Bb2e' Bb2e' ze | mp ( G3e. A3s G3e ) ( Bb3q D4e ) | ( C4e. Bb3s G3e ) Eb3q. | ( A3e. C4s A3e ) ( F3q Eb3e ) | F3e' F3e' ze zq. | p zq. Gb3e' Gb3e' ze | pp ( F3q D3e Bb2q' ) ze |
+# heard: boats rock home and bump twice, one sits on somebody else's last note, and the other politely finds his own a third away

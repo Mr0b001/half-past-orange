@@ -1,0 +1,15 @@
+# idea: whoever goes down to August is followed by himself, one step behind; only in the sun do the two walk side by side
+# plan: 0 upbeat in a cold hall; 3 canon, flute and then the piano an octave lower, one bar late, the bass climbs while he goes down; 21 August: G major, no canon, waves; 34 a minor four, a summer is over; 42 up again, the follower is only half a bar behind; 55 the first note, one voice
+# tune: from the fifth to a long home note, a climb to the high fifth, a dotted walk back to the sixth
+key Eb major
+meter 4/4
+tempo 92
+start 0.5
+hit 21.2 = 9.1
+hit 47.4 = 19.1
+chords: | N | Eb | Eb/G | Eb/Bb | Ab | Fm/Ab | Bb7 | Bb7/D | G | Em7 | C | Cm6/Eb | G/D | Ab | Fm7 | Bb7 | Eb | Eb/G | Eb/Bb | Ab | Bb7sus4 | N |
+f: mf | zh zq ( Bb4q | Eb5h. G5q | Bb5h G5q F5q ) | ( Eb5q. F5e G5q C5q | C5h. Bb4q ) | ( Ab5q. G5e F5q Eb5q | D5h F5h ) | ( F5q Ab5q. G5e F5q ) | f ( B5h. A5q | G5q. A5e B5q D6q ) | ( C6h. G5q | A5q. G5e Eb5h ) | mf ( D5h G5q B5q ) | ( C6h Ab5h ) | ( Ab5q. G5e F5q C5q | D5h. ) p ( Bb4q | mp Eb5h. G5q | Bb5h G5q F5q ) | ( Eb5q. F5e G5q C5q | C5h. ) zq | zh zq p ( Bb4q | Eb5w ) |
+p: mp | Z | zh zq ( Bb3q | Eb4h. G4q | Bb4h G4q F4q ) | ( Eb4q. F4e G4q C4q | C4h. Bb3q ) | ( Ab4q. G4e F4q Eb4q | D4h F4h ) | p zq B3e D4e G4e D4e B4q | zq [B3 E4]q zq G4q | ze G3e C4e E4e G4h | zq [A3 C4]q zq G4q | ze G3e B3e D4e G4h | pp zq ( C4q Eb4h ) | [Ab3 C4]h Eb4h | [Ab3 D4]h. zq | mp zh Eb4h_ | Eb4q G4q ( Bb4h | G4q F4q ) ( Eb4q. F4e | G4q C4q C4h ) | [Bb3 Eb4 F4]h. zq | Z |
+# steps on the stair
+b: mp | Eb2q' zq Bb1q' zq | Eb2q' zq G2q' zq | G2q' zq Bb2q' Bb1q' | Bb2q' zq G2q' zq | Ab2q' zq Eb2q' zq | F2q' zq Ab2q' Bb2q' | Bb1q' zq D2q' zq | D2q' F2q' Bb2q' zq | Z8 | Eb2q' zq Bb1q' zq | G2q' zq Eb2q' G2q' | Bb2q' zq G2q' zq | Ab2q' zq F2q' Ab2q' | Bb1q' zq zh | Eb2q' zq zh |
+p2: p | Z8 | G2q D3h. | E2q B2h. | C2q G2h. | Eb2q C3h. | D2q B2h. | [Ab1 Eb2]w | F2h C3h | Bb1h. zq | Z6 |

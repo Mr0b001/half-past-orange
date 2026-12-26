@@ -1,0 +1,36 @@
+# idea: everybody moves up a little, and the whole song moves up a half step to make room; when the crab asks for one more half step, nobody moves
+# plan: 0 the piano stirs the soup, F major, drops from a crack in the violin; 10.9 a wet dog trots in, bassoon; 16 move up; 17.6 he shakes himself; 19.5 G flat, his song, and the flute comes with wet feet; 30.2 move up; 32 G major, all under one boat; 45.4 the crab, violin, alone, in A flat; the bench stays in G; he digs himself down to it by half steps; 55 one chord for all
+# tune: once round the pot and up to the spoon; a long sip, and down
+key F major
+meter 3/4
+tempo 104
+start 0.5
+hit 17.6 = 11.1
+hit 30.2 = 18.1
+hit 45.4 = 27.1
+ped half
+chords: | F | Dm | Gm | C7 | F/A | Bb | Gm7 | Dm | C7 | Db7 | Db7 | Gb | Ebm | Abm7 | Db7 | Gb/Bb | Cb | D7 | G | Em | Am | D7 | G/B | C | G/D | D7 | N | G | N | G/D | D7 | G/D D7 | G |
+p: mp | ( A4e Bb4e A4e G4e ) C5q | ( A4q. F4e ) D4q' | ( G4e A4e G4e F4e ) Bb4q | ( G4q. E4e ) C4q' | ( A4e Bb4e C5e D5e ) F5q> | ( D5q. C5e ) Bb4q' |
+p: p | zq [D4 F4]e' ze zq | zq [D4 A4]e' ze zq | zq [E4 Bb4]e' ze zq | cresc [F4 Ab4]e' ze [F4 Ab4]e' ze [F4 Cb5]e' ze | mf ( F5s Ab5s Cb6s Ab5s ) F5e' ze ( Db5s F5s Ab5e' ) |
+p: p | zq [Bb4 Db5]e' ze zq | zq [Bb4 Eb5]e' ze [Gb4 Bb4]e' ze | zq [Cb5 Eb5]e' ze zq | zq ( F4e Ab4e Cb5e Db5e ) | zq Db5e' ze zq | zq [Eb5 Gb5]e' ze zq | cresc [F#4 A4]e' ze [F#4 C5]e' ze [A4 D5]e' ze |
+p: mp | ze ( D4e G4e B4e ) G4e' ze | ze ( E4e G4e ) B3e' zq | ze ( C4e E4e A4e ) E4e' ze | zq [C4 F#4]e' ze zq | ze ( D4e G4e B4e ) D4e' ze | zq [E4 G4]e' ze zq | zq G4e' ze zq | p zq [C4 F#4]e' ze zq |
+p: pp | Z | zq [B3 D4]e' ze [B3 D4]e' ze | Z | zq [B3 D4]e' ze [B3 D4]e' ze | p ( A4e B4e A4e F#4e ) C5q | ( B4q. G4e ) F#4q | pp ~[B3 D4 G4]h. |
+p2: p | F2q C3q zq | D2q A2q zq | G2q D3q zq | C2q G2q Bb2q' | A2q F3q zq | Bb1q F2q D3q' |
+p2: p | G2q' zh | D2q' zq A2q' | C2q' zq G2q' | Db2q' zq F2q' | mf Db2e' ze zh |
+p2: p | Gb2q Db3q zq | Eb2q Bb2q zq | Ab2q Eb3q zq | Db2q Ab2q zq | Bb2q Gb3q zq | Cb2q Gb2q zq | D2q' zq F#2q' |
+p2: p | G2q' zq D3q' | E2q' zq B2q' | A2q' E3q' zq | D2q' zq A2q' | B2q' zq G2q' | C3q' G2q' zq | D2q' zq B2q' | D2q' zh |
+p2: pp | Z | G2q' zh | Z | D2q' zh | D2q A2q zq | D2h D2q | [G1 D2]h. |
+v: p | zh ze A5e' | Z | zq ze F5e' zq | Z | zh ze A5e' | zh ze D5e' | Z | zq A4e' ze D5e' ze | Z | zh ze Ab5e' | mf zq ze Cb5s' Ab5s' F5e' ze |
+v: p | Db5e' ze zh | Z | zh ze Eb5e' | Z | Z | zh Gb5e' ze | Z |
+v: p | zq ze D5e' zq | zh E5e' ze | Z | ze F#5e' ze A5e' zq | Z | zh E5e' G5e' | zq ze B4e' zq | Z |
+v: mp | ze Eb5s' Eb5s' C5e' ze Ab4e' ze | Z | mf ze Eb5s' Eb5s' C5e' ze Ab4s' Bb4s' C5e' | Z | p ze Eb5s' D5s' zq C5s' B4s' ze | ze Bb4s' A4s' zq ze Ab4e' | pp G4e' ze zh |
+r: p | Z4 | Z | zh ze A2e' |
+r: mf | ( Bb2e D3e ) Bb3e' ze A3e' G3e' | ( A3e G3e F3e E3e ) D3e' ze | ( G2e C3e ) Bb3e' ze G3e' E3e' | ( F3q Gb3e G3e Ab3e' ) ze | f ( F3s Gb3s F3s Gb3s ) Ab3e' ze ( F3s Eb3s Db3e' ) |
+r: mp | ( Bb3e Cb4e Bb3e Ab3e ) Db4q | ( Bb3q. Gb3e ) Eb3q' | ( Ab3e Bb3e Ab3e Gb3e ) Cb4q | ( Ab3q. F3e ) Db3q' | p ( Bb3e Db4e ) Db4e' ze zq | ( Gb3e Eb3e ) Cb3e' ze zq | cresc zq ( C3e D3e F#3e ) A3e' |
+r: mp | G3e' ze zq B2e' D3e' | ( G3e F#3e E3e ) B2e' zq | C3e' ze zq ( A3e G3e | F#3e ) D3e' zq ( C4e A3e | B3e ) G3e' zq ( B3e D4e | E4q. D4e ) C4e' ze | ( B3e G3e ) D3e' ze G3e' ze | p ( F#3q. E3e ) D3q' |
+r: pp | Z | ze B2e' D3e' ze zq | Z | ze B2e' D3e' ze zq | Z | zh ( C3e A2e | G2q. ) ze zq |
+f: p | Z4 | Z4 | Z3 |
+f: p | Z3 | zh Ab5e' F5e' | mp Gb5e' ze Db5e' ze F5e' ze | ( Eb5e Gb5e ) Bb5e' ze zq | cresc A5e' ze C6e' ze ( A5e F#5e ) |
+f: mf | ( B4e C5e B4e A4e ) D5q | ( B4q. G4e ) E4e' ze | ( A4e B4e A4e G4e ) C5q | ( A4q. F#4e ) D4e' ze | ( B4e C5e D5e E5e ) G5q> | ( E5q. D5e ) C5q' | ( B4e D5e G5e F#5e ) E5q | dim ( D5q. C5e ) A4q' |
+f: pp | Z4 | Z3 |
+# heard: a warm little song, every wet guest pushes it up a half step, and a small sharp stranger at the end is not allowed to

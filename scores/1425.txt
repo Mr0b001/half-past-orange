@@ -1,0 +1,18 @@
+# idea: the report is typed, always one eighth after the beat; the fan reads it aloud, turns the page too early and in the end cannot do without the refrain
+# plan: 0–4 the end of the refrain first; 5 refrain in the piano over a three-three-two bass, the flute blows into every rest; 22 the flute reads it itself; 31 the great gust: A flat, long flying line over waves; 40 a paperweight, half speed, asleep; 48 refrain together; 55 everybody has stopped, the fan has not
+# tune: two knocks after the beat, a step down and back, and a drop of a sixth, like the carriage of a typewriter
+key C major
+meter 4/4
+tempo 112
+start 0.4
+hit 31.1 = 15.1
+hit 48.3 = 23.1
+chords: | Dm7 G7 | C | C | F | Dm7 G7 | C | C | Bb | F/A | G7sus4 | Am | D7 | Fm6 | G7 | Abmaj7 | Eb/G | Fm7 | Bb7 | C/G | F/G | G7 | N | C | Bb | Dm7 G7 | C |
+p: mf | ze G5e' F5e E5e ( D5q. B4e | C5h ) zh | ze E5e' E5e D5e ( E5q G4q ) | ze F5e' F5e E5e ( F5q A4q ) | ze G5e' F5e E5e ( D5q. B4e | C5h ) zh | ze E5e' E5e D5e ( E5q C5q ) | ze F5e' F5e D5e ( F5q Bb4q ) | ze A5e' G5e F5e ( E5q. C5e | D5h ) zh |
+p: p | zq [C5 E5]q zq. [C5 E5]e' | zq [C5 F#5]q zh | zq [Ab4 D5]q zq. [Ab4 D5]e' | [F4 B4 D5]h zh | Ab4e C5e Eb5e C5e Ab4e C5e Eb5q | G4e Bb4e Eb5e Bb4e G4h | Ab4e C5e F5e C5e Ab4e C5e Eb5q | F4e Bb4e D5h zq |
+p: mp | ( E4q. D4e E4q G3q ) | ( F4q. E4e F4q A3q ) | ( G4q. F4e D4q B3q | pp G3w ) | mf ze E5e' E5e D5e ( E5q G4q ) | ze F5e' F5e D5e ( F5q Bb4q ) | ze G5e' F5e E5e ( D5q. B4e | C5q ) zq zh |
+p2: p | [F3 A3]q. [F3 B3]q. zq | zq. [E3 G3]q. zq | ze [E3 G3]q. zq [E3 G3]q | ze [F3 A3]q. zh | ze [F3 A3]q. zq [F3 B3]q | zq. [E3 G3]h+e | ze [E3 G3]q. zq [E3 G3]q | ze [D3 F3]q. zh | ze [C3 F3]q. zq [C3 A3]q | zq. [F3 C4]h+e |
+p2: p | A2q. E3q. C4q | D3q. A3q. C4q | F2q. C3q. Ab3q | G2q. D3q. zq | [Ab2 Eb3]w | [G2 Eb3]w | [F2 C3]w | [Bb2 F3]h. zq | G2h zh | G2h zh | G2h G1h | Z | ze [E3 G3]q. zq [E3 G3]q | ze [D3 F3]q. zq [D3 F3]q | [F3 A3]q. [F3 B3]q. zq | [E3 G3]q zq zh |
+f: mp | Z | zq. ( G5e A5e C6e ) zq | Z2 | Z | zq. ( G5e A5e C6e ) D6q' | Z2 | Z | zq. ( D5e E5e G5e C6q ) | mf ze C6e' C6e B5e ( C6q E5q ) | ze C6e' C6e B5e ( A5q F#5q ) | ze D6e' D6e C6e ( Ab5q F5q | G5h ) cresc ( G5e A5e B5e D6e |
+f: mf | C6h. Bb5e Ab5e | G5h Eb5h ) | ( F5q. G5e Ab5q C6q | Bb5h ) zh | Z3 | zh p ( G4e A4e C5q ) | mf ze G5e' G5e F5e ( G5q E5q ) | ze D6e' D6e Bb5e ( D6q F5q ) | ze B5e' A5e G5e ( F5q. D5e | E5q ) ( G5e A5e C6q' ) zq |
+b: mf | D2q. G2q. zq | C2q. G2q. C2q | C2q. G2q. C2q | F2q. C2q. F2q | D2q. G2q. G1q | C2q. G2q. zq | C2q. G2q. C2q | Bb1q. F2q. Bb1q | A1q. F2q. A1q | G1q. D2q. G2q | Z4 | Ab1h Eb2h | G1h Eb2h | F1h C2h | Bb1h zh | mf G1q> zq zh | Z3 | C2q. G2q. C2q | Bb1q. F2q. Bb1q | D2q. G2q. G1q | C2q zq zh |

@@ -1,0 +1,16 @@
+# idea: a tango for two who stand with their backs to the same partner: she (cello) is always early, he (bass) answers one bar late, into the next harmony; when he is on time at last she has gone, and her upbeat arrives after the end
+# plan: 0 tango, G minor, piano and bass; 2 cello asks, bass answers late, the fountain spills between them; 19.9 E flat: for five bars they dance together and neither knows; 30.6 she stops, one bar of air; 34 he asks her question himself; 37 her bicycle, spokes, her phrase further and further away; 45.6 he plays both halves, on time, alone; 47.7 the pigeon goes too; 54 G major, and she
+# tune: a hurried triplet before the bar, a long accent, three steps down; the answer is four steps down in the dark
+key G minor
+meter 4/4
+tempo 112
+start 0.6
+ped beat
+chords: | Gm | Gm | Gm | Cm | Cm | D7 | D7 | Gm | Cm6/Eb D7 | Eb | Bb/D | Cm7 | F7 | Bb D7/F# | Gm | N | Gm | Ebmaj7 | Cm7 | Am7b5 | D7 | Gm | Cm6 | D7 | Eb | G |
+s: mf | zh zq ( D4e3 F#4e3 A4e3 | Bb4q.> A4e G4q' ) D4q' | zh zq ( Eb4e3 G4e3 Bb4e3 | C5q.> Bb4e G4q' ) Eb4q' | zh zq ( A3e3 D4e3 F#4e3 | A4q.> C5e Bb4q'* ) F#4q' | zh ( Eb4e D4e C4e A3e | Bb3q. D4e G4q' ) zq | ( Eb4q. D4e C4q F#4q ) |
+s: mf | ( G4h. Eb4e F4e | D4h. ) ( Bb3q | cresc Eb4q. F4e G4q C5q | A4h ) zq ( F4q | f Bb4q. C5e A4q F#4q | G4q'> ) zq zh | Z2 | mp zh zq ( D4e3 F4e3 G4e3 | Bb4q.> G4e Eb4q' ) zq | pp zh zq ( C4e3 Eb4e3 G4e3 | A4q' ) zq zh | Z4 | p zq ( D4e3 G4e3 A4e3 B4h ) |
+b: mp | G2q.> D3e G2q' D2q' | G2q.> D3e G2q' zq | mf zq ( G3q F3q* Eb3q | D3q'* ) zq p C3q' G2q' | mf zq ( C3q Bb2q* A2q | G2q'* ) zq p D2q' A2q' | mf zq ( F#3q Eb3q* D3q | C3q'* ) zq p G2q' D2q' | Eb2q' zq D2q' zq |
+b: mp | Eb2q G2q Bb2h | D2q ( F2q Bb2q D3q ) | C3q Eb3q G3h | F2q A2q ( C3q Eb3q ) | D3q F2q F#2q D2q | f G2h.> zq | mf zh zq ( D2e3 F#2e3 A2e3 | Bb2q.> A2e G2q' ) D2q' | p Eb2q' zq Bb2q' zq | C2q' zq G2q' zq | mf zq ( Eb3q D3q* C3q | A2q' ) zq zh | mf ( Bb2q.> A2e G2q' ) D2q' | ( Eb3q D3q C3q A2q | D2q' ) zq zq ( F#2e D2e | Eb2q.> Bb2e Eb2q' ) zq | G2q'> zh. |
+p: p | zq [Bb3 D4]q' [Bb3 D4]q' zq | zq [Bb3 D4]q' zq [Bb3 D4]e' [Bb3 D4]e' | ( G5e D5e Bb4e G4e ) zh | zq [G3 C4]q' zq [G3 C4]q' | ( G5e Eb5e C5e G4e ) zh | zq [F#3 C4]q' zq [F#3 C4]e' [F#3 C4]e' | ( A5e F#5e Eb5e C5e ) zh | zq [Bb3 D4]q' [Bb3 D4]q' zq | zq [G3 C4]q' zq [F#3 C4]q' |
+p: p | ze ( Bb4e Eb5e G5e Bb5e G5e Eb5e ) ze | ze ( Bb4e D5e F5e ) zh | ze ( G4e C5e Eb5e G5e Eb5e C5e ) ze | ze ( A4e C5e Eb5e F5q ) zq | cresc ze ( Bb4e D5e F5e ) ze ( A4e C5e D5e ) | f [G4 Bb4 D5]q'> zh. | Z | p zq [Bb3 D4]q' zq [Bb3 D4]q' | pp ( G5s D5s Bb4s G4s Bb4s D5s G5e ) zh | ( G5s Eb5s C5s G4s C5s Eb5s G5e ) zq ( Bb5s G5s Eb5e ) | ( G5s Eb5s C5s A4s Eb5e ) ze zh | zq ( F#5s A5s C6e' ) zh | Z | mp zh ( C5s Eb5s G5s A5s C6e' ) ze | ( F#5s A5s C6s D6s ) zq zh | p zq [G3 Bb3]q' zq [G3 Bb3 Eb4]q' | [B3 D4 G4]q' zh. |
+p2: p | Z2 | [G2 D3]q' zh. | Z | [C2 G2]q' zh. | Z | [D2 A2]q' zh. | Z7 | f [G1 G2]q'> zh. | Z2 | pp [Eb2 G3]h zh | [C2 G2 Eb3]h zh | [A1 Eb2]h zh | [D2 C3]q' zh. | Z | [C3 Eb3]q' zh. | [D3 F#3]q' zh. | Z2 |

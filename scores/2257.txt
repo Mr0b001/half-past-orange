@@ -1,0 +1,22 @@
+# idea: two parties of fish sing the same three notes, the flute with a major third, the piano with a minor one; when the lamp goes out there is only one moon and only one third
+# plan: 0 the boat: bass alone; 4 the debate over a soft bossa, claim and counter-claim; 16 all talk at once; 27.2 the lamp off: the bass alone on one note, then unison in the dark, B major; 40 bossa again, polite now, in thirds; 48 a third opinion jumps; 53 the flute breaks off, the piano ends
+# tune: long third, quick neighbour, back, then a cheeky seventh above; the objection comes a semitone lower
+key Db mixolydian
+meter 4/4
+tempo 121
+start 0.4
+hit 27.2 = 14.1
+hit 47.8 = 24.1
+chords: | Db7 | Db7 | Db | Dbmaj7/C | Db7/B | Gb/Bb | Gbm/A | Db/Ab | Eb7 | Ab7 | Dbm | Dbm7/B | Bbm7b5 Ab7 | N | B | B | E | Emaj7 | F#7 | Ab7 | Db | Dbmaj7/C | Db7/B | Gb/Bb | Gbm/A Ab7 | Db7 | Db |
+f: mf | Z2 | ( F5q. Gb5e ) F5e' B5e_ B5q | ( Ab5e F5e ) C5q' zh | ( F5q. Gb5e ) F5e' B5e_ B5q | ( Bb5q. Gb5e Db5q ) zq | zh zq ( C#5e E5e | F5q. Gb5e ) F5e' Ab5e_ Ab5q | ( G5q. F5e ) Eb5q' Bb5q' | ( C6q. Bb5e Gb5q ) zq |
+f: f | zq F5e'* F5e' ze F5e'* zq | zq Ab5e' F5e'* ze Db5e' zq | ( E5q. Db5e ) ( C5e Eb5e Gb5q ) | Z |
+f: mp | ( D#5q. E5e ) D#5e' A5e_ A5q | ( F#5q. D#5e B4h ) | ( G#5q. A5e ) G#5e' D#6e_ D#6q | ( B5q. G#5e E5h ) | ( C#5e E5e A#5q. ) G#5e F#5q | ( F#5q. Eb5e C5q ) zq |
+f: mf | ( F5q. Gb5e ) F5e' B5e_ B5q | ( Ab5e F5e ) C5q' zh | ( F5q. Gb5e ) F5e' B5e_ B5q | f ( Db6e Bb5e Gb5e Bb5e ) Db6q'> zq | mp ( C#6e A5e F#5q ) ( C5e Eb5e ) Gb5q' | ( F5q. Gb5e ) F5q' zq | Z |
+p: p | Z | zh zq. [F4 B4]e' | [F4 Ab4]e' zq [F4 Ab4]e' zh | mf ( E5q. Gb5e ) E5e' B5e_* B5q | p [F4 Ab4]e' zq [F4 Ab4]e' zh | zh mf ze ( Db5e E5e Gb5e ) | ( E5q. Gb5e ) E5e' A5e_ A5q | p [F4 Ab4]e' zq [F4 Ab4]e' zq [F4 Ab4]e' ze | zq [G4 Db5]e' zq [G4 Db5]e' zq | [Gb4 C5]e' zq [Gb4 C5]e' ze E5e' Eb5e' C5e' |
+p: p | E5e' E5e' ze E5e' zq E5e' ze | E5e' ze zq E5e' ze Ab5e' E5e' | [Db4 E4]q' zq [C4 Gb4]q' zq | Z |
+p: pp | ze ( F#4e B4e D#5e F#5e D#5e B4e F#4e ) | ze ( F#4e B4e D#5e ) F#5q zq | ze ( G#4e B4e E5e G#5e E5e B4e G#4e ) | ze ( G#4e B4e D#5e ) G#5q zq | ze ( E4e A#4e C#5e E5e C#5e A#4e E4e ) | p [Gb4 C5]e' zq [Gb4 C5]e' zq [Gb4 C5]q' |
+p: mp | ( Db5q. Eb5e ) Db5e' Ab5e_ Ab5q | ( F5e Db5e ) Ab4q' zq [F4 Ab4]e' ze | ( Db5q. Eb5e ) Db5e' Ab5e_ Ab5q | [Gb4 Bb4 Db5]q' zq zq ( Bb5e Gb5e ) | ( E5e C#5e A4q ) [Gb4 C5]q' zq | zh ze ( B5e Ab5e F5e | Db5q' ) zq [F4 Ab4]q' zq |
+b: mf | Db2q. Ab2e Ab2q. Db3e | B2q. Ab2e Ab2q Eb2q | Db2q. Ab2e Ab2q. Db2e | C2q. Ab2e Ab2q. C2e | B1q. Ab2e Ab2q. B1e | Bb1q. Gb2e Gb2q Bb2q | A2q. F#2e F#2q. A2e | Ab2q. Db3e Db3q Ab2q |
+b: mp | Eb2q. Bb2e Bb2q. Eb2e | Ab2q. Eb2e C2q Ab1q | Db2q. Ab2e Ab2q. Db2e | B1q. Ab2e Ab2q. B1e | Bb1q. E2e Ab1q C2q | p B1h. F#2q |
+b: p | B1q. F#2e F#2q. B1e | B1q. F#2e B2h | E2q. B2e B2q. E2e | E2q. B2e G#2h | F#2q. C#3e C#3q A#2q | mp Ab2q. Eb2e C2q Ab1q |
+b: mf | Db2q. Ab2e Ab2q. Db2e | C2q. Ab2e Ab2q. C2e | B1q. Ab2e Ab2q. B1e | Bb1q. Gb2e Gb2q Bb1q | A1q. F#2e Ab1q Eb2q | Db2q. Ab2e Ab2q. Db2e | zq Ab2q' Db2q' zq |

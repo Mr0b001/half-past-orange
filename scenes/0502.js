@@ -1,0 +1,26 @@
+export default {
+  uk: 'Один із них сьогодні ще не прокинувся',
+  en: 'One of these two is not awake yet',
+  draw(g, t, k) { // nose to nose
+    const { bg, bg2, deep, mid, soft, glow, pop, pale } = k.P;
+    k.bg(k.mix(bg, deep, .3), bg, bg2); // awning stripes and a bulb behind them
+    k.range(17, i => k.poly([[-1100 + i * 140, k.T], [-1030 + i * 140, k.T], [-1010 + i * 128, -290], [-1070 + i * 128, -290]], k.a(i % 2 ? pop : pale, .42))); k.range(17, i => k.circle(-1040 + i * 128, -290, 31, k.a(i % 2 ? pop : pale, .42)));
+    const sw = .05 * k.osc(t, 5); k.at(60, -480, sw, 1, () => { k.line([[0, -600], [0, 150]], deep, 5); k.box(-14, 140, 28, 30, deep, 6); k.circle(0, 194, 30, k.mix(glow, pale, .5)); k.glow(0, 194, 420, glow, .55); });
+    k.range(4, i => k.oval(-600 + i * 420 + 60 * k.osc(t, 31, i * .3), 250 + (i % 2) * 60, 380, 80, 0, k.a(soft, .16)));
+    k.box(k.L, 330, k.W, k.B, k.mix(mid, deep, .4)); k.range(26, i => { const x = -1000 + i * 82; k.poly([[x, 330 + 24 * k.rand(i)], [x + 60, 300 + 26 * k.rand(i + 9)], [x + 112, 350], [x + 60, 420], [x - 8, 400]], k.mix(pale, bg2, .25 + .5 * k.rand(i + 50))); });
+    const wide = k.seg(t, 34.6, 35.2, 'out') * (1 - k.seg(t, 44, 47)), sleepy = k.keys(t, [[0, .75], [6, .3], [8, .3], [9, .62], [15, .15], [18, .12], [19, .5], [27, 0], [32.6, 0], [33.4, .55]]), back = 62 * k.spring(t, 34.7, 1.1, 3.2) - 62 * k.seg(t, 44, 48), sip = k.seg(t, 48, 51) * (1 - k.seg(t, 55, 57.5) * .6);
+    k.at(k.tall ? -40 : 0, 0, 0, k.tall ? .82 : 1, () => {
+      const nod = k.keys(t, [[0, .02], [7, .16], [8.6, .02], [16, .2], [18.6, .03], [27, .24], [32.6, .26], [33.6, .05]]);
+      k.face(-268 - back, -10 + 16 * nod, 188, { look: { skin: '#D79C78', hair: '#5B4038', style: 'short', beard: 1, hat: 'beanie', hatC: '#3E7D8C', topC: '#E2C04B', top: 'coat' }, view: 'side', face: 1, amb: .12, tilt: nod - .12 * wide + .1 * sip, eyes: wide > .4 ? 1.35 : sleepy * k.blink(t), gaze: [.7, .1], brow: k.lerp(-.2, 1, wide), mouth: wide > .5 ? 'o' : sip > .3 ? .5 : -.1 });
+      // the fish: enormous, silver, dignified
+      const fx = 34 + 10 * k.osc(t, 6), fy = 28 + 8 * k.osc(t, 4.4), gape = k.keys(t, [[21, 0], [22, .8], [23.4, 0], [30, 0], [31, 1], [32.2, 0], [41, 0], [41.8, .7], [43, 0]]), wink = k.keys(t, [[34, 1], [34.3, 0], [34.8, 0], [35.1, 1], [53, 1], [53.3, 0], [54, 0], [54.4, 1]]);
+      k.hand(330 + fx, 365 + fy, 270, { rot: -k.PI / 2 - .12, curl: [.2, .25, .2, .25, .3], skin: '#D79C78', sleeve: '#E2C04B', amb: .12 });
+      k.at(fx, fy, .035 * k.osc(t, 5.2), 1, () => { const B = [[-52, 10, 1], [40, -112], [190, -168], [420, -170], [700, -120], [1000, -70, 1], [1000, 110, 1], [700, 150], [420, 176], [190, 158], [46, 92 + 12 * gape], [-30, 46 + 26 * gape, 1], [14, 26]]; const c = k.mix('#8FA3BE', mid, .3); k.poly([[330, -160], [430, -270], [560, -230], [640, -130]], k.dark(c, .22)); k.line([[430, -262], [410, -160]], k.dark(c, .4), 5); k.line([[500, -246], [490, -150]], k.dark(c, .4), 5); k.blob(B, c); k.clip(B, () => { k.oval(420, 170, 620, 120, 0, k.a(pale, .75)); for (let r = 0; r < 6; r++) for (let i = 0; i < 9; i++) { const x = 262 + i * 66 + (r % 2) * 33, y = -140 + r * 40; k.oval(x, y, 34, 27, 0, null, k.a(deep, .22), 4); } }, true); k.blob(B, k.grain(k.a(k.dark(c, .5), .85), 200, 20, 260, -210)); k.line([[214, -160], [252, -60], [240, 60], [192, 156]], k.dark(c, .4), 9); k.blob([[252, 20], [350, 10], [392, 66], [300, 96]], k.dark(c, .28)); k.line([[-44, 14], [14, 26], [48, 52]], k.dark(c, .55), 7); if (gape > .05) k.blob([[-44, 16, 1], [16, 26], [-28, 44 + 24 * gape, 1]], '#5E2438');
+        k.circle(98, -38, 47, k.mix(glow, pale, .3)); k.circle(98, -38, 47, null, k.dark(c, .45), 7); k.circle(92 - 8 * wide, -38, 25, '#1c1826'); k.circle(84, -48, 8, '#fff'); if (wink < .98) k.clip(q => q.arc(98, -38, 51, 0, k.TAU), () => { k.box(40, -95, 120, 62 * (1 - wink) + 2, c); k.box(40, 20 - 60 * (1 - wink), 120, 70, c); if (wink < .1) k.line([[54, -36], [98, -26], [142, -36]], deep, 7); }); });
+
+      if (sip > 0) k.at(k.lerp(-330, -128, sip) - back, k.lerp(640, 180, sip), -.35 * k.seg(t, 51, 53) * (1 - k.seg(t, 54.5, 56)), 1, () => { k.steam(0, -56, { h: 130, w: 26, alpha: .6 }); k.oval(0, -54, 54, 11, 0, k.dark(pale, .2)); k.oval(0, -52, 45, 7, 0, '#6A4030'); const M = [[-54, -54, 1], [54, -54, 1], [50, 40], [34, 72], [-34, 72], [-50, 40]]; k.blob(M, pale); k.blob(M, k.grain(k.a(mid, .7), 0, -40, 66, 90)); k.box(-54, -34, 108, 12, k.a(pop, .8)); k.tube([[-260, 560], [-190, 230]], [130, 100], k.mix('#E2C04B', k.ambC, .1)); { const r = -1.02, c = k.cos(r), n = k.sin(r), X = .62 * 178, Y = .1 * 178; k.hand(-2 - X * c + Y * n, 22 - X * n - Y * c, 178, { curl: [.5, .62, .66, .72, .78], skin: '#D79C78', sleeve: '#E2C04B', rot: r, amb: .12 }); } });
+    });
+    if (k.tall) { k.box(k.L, 640, k.W, 700, k.mix('#7A5A66', bg, .25)); k.box(k.L, 640, k.W, 700, k.grain(k.a(deep, .8), 0, 660, 0, 1060)); k.box(k.L, 622, k.W, 26, k.mix(soft, mid, .3), 5); k.range(6, i => k.line([[-500 + i * 200, 654], [-500 + i * 200, 1100]], k.a(deep, .3), 5)); k.range(24, i => { const x = -520 + i * 44; k.poly([[x - 30, 630], [x - 14, 590 + 20 * k.rand(i)], [x + 18, 584 + 20 * k.rand(i + 5)], [x + 34, 630]], k.mix(pale, bg2, .15 + .4 * k.rand(i + 9))); }); }
+    k.vignette(deep, .55);
+  },
+};

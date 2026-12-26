@@ -1,0 +1,29 @@
+# idea: grandmother's footsteps: the hunter may only move while the clock is talking; whenever it takes a breath she is furniture, until the clock stops one beat early
+# plan: 0 the clock chatters, G major, dry piano with a few bells, and stops for breath; 3 the bassoon creeps under it; 11 she leads, it only ticks; 20 minor, both hurry; 29 the clock stops too soon: one wrong note of the bassoon, alone; 31.5 E flat: she sings it back to sleep; 41 over a low D it swells and shakes; 50.7 caught, nothing; 53 the clock's tune in the bassoon's pocket
+# tune: the clock: tick, tick, tick-a-tock, breath. The hunter: three half steps on tiptoe and a hop
+key G major
+transpose -1
+meter 2/4
+tempo 96
+start 0.5
+hit 29.0 = 24.1
+hit 50.7 = 41.1
+ped half
+chords: | G | D7/F# | Am | G | G | D7/F# | Em | A7 D7 | G | D7 | Am | E7/G# | Am | C#dim7 | G/D | D7 | G | D7/F# | Gm | Eb | Cm | A7 | D7 | N | N | Eb | Bb/D | Cm | Gm | Ab | Eb/G | F7 | D7 | Gm/D | Ebmaj7/D | D7 | G#dim7/D | Gm/D | D7 | D7b9 | N | N | G | Cm6/G D7 | G |
+g: pp | G6e' ze zq | Z | A6e' ze zq | Z | G6e' D6e' G6s' A6s' B6e' | Z | B6e' ze zq | Z |
+g: p | Z | zq A6e' D6e' | Z | zq B6e' E6e' | Z | zq A6s' Bb6s' G6e' | Z | zq F#6s' E6s' D6e' | G6e' ze zq | Z | G6e' ze zq | Z | C6e' ze C6s' D6s' Eb6e' | Z | Z | Z | Z |
+g: pp | Z | zq D6e' Bb5e' | Z | zq Bb5e' G5e' | Z | Z | Z | zq F#5e' D5e' | G6e' D6e' zq | Z | cresc A6s' D6s' ze zq | B6s' F6s' ze zq | D6e' ze D6e' ze | p D6e' D6e' zq | Z | Z | Z | Z | p zq zs D6s' D6e' | Z |
+r: p | Z | Z | ( C3e B2e C3e ) ze | ( D3e C#3e ) zq | ( D3e D#3e E3e ) G3e' | F#3e' ze zq | ( G3e F#3e E3e ) B2e' | ( C#3e E3e D3e ) ze |
+r: mf | ( D3e D#3e E3e ) G3e' | ( F#3q. ) ze | ( E3e F3e F#3e ) A3e' | ( G#3q. ) ze | ( A3e B3e C4e ) E4e' | ( E4e C#4e Bb3e G3e ) | ( B3e G3e D3e ) G3e' | ( F#3e A3e C4e ) ze |
+r: p | G2e' B2e' D3e' ze | ( F#3e E3e D3e ) ze | G2e' Bb2e' D3e' G3e' | ( Bb3e G3e Eb3e ) ze | cresc ( G2e B2e C3e ) Eb3e' | ( G3e E3e C#3e ) E3e' | D3e' F#3e' A3e' C4e' | f Eb4h>_ | dim Eb4h |
+r: p | ( G3e. Ab3s Bb3e Eb4e | D4q. ) Bb3e | ( C4e. D4s Eb4e G3e | Bb3q. ) G3e | ( Ab3e. Bb3s C4e Eb4e | Eb4q. ) Bb3e | ( C4e A3e F3e A3e | F#3q. ) ze | Z | ( D3e Eb3e D3e ) ze | ( A3e Bb3e C4e ) ze | ( D4e C#4e D4e ) ze | p cresc ( D3e D#3e E3e F3e | F#3e G3e G#3e A3e ) | mp ( C4e Eb4e F#4e ) ze | ff G3e'> zq. | Z | mp G3e' D3e' G3s' A3s' B3e' | ( C4e Eb4e D4e ) F#3e' | G3e' ze G2e' ze |
+p: mf | G5e' D5e' G5s' A5s' B5e' | A5e' D5e' zq | A5e' E5e' A5s' B5s' C6e' | B5e' G5e' zq | p G5e' D5e' ze B5e' | C6e' A5e' zq | mf B5e' G5e' E5e' G5e' | E5e' C#5e' D5e' ze |
+p: p | ze [D4 G4]e' zq | ze A4e' ze F#4e' | ze E4e' zq | ze [D4 B4]e' zq | ze E4e' ze C5e' | zq ze Bb4e' | ze D5e' zq | C5e' ze zq |
+p: mf | G5e' D5e' G5s' A5s' B5e' | A5e' D5e' zq | G5e' D5e' G5s' A5s' Bb5e' | G5e' Eb5e' zq | cresc C5e' G4e' C5s' D5s' Eb5e' | E5e' A4e' E5s' F#5s' G5e' | F#5e' A5e' C6e' ze | Z | pp zq F#5e' D5e' |
+p: pp | ( Eb4e Bb4e G4e Bb4e ) | F4q zq | ( G4e C5e Eb5e C5e ) | D5q zq | ( C5e Eb5e Ab5e Eb5e ) | G5q zq | ( Eb5e C5e A4e C5e ) | ( D5e C5e A4q ) |
+p: p | ze G4e' ze G4e' | mp G5e' D5e' G5s' A5s' Bb5e' | cresc A5s' D5s' ze A5s' D5s' ze | B5s' F5s' ze B5s' F5s' ze | D5s Eb5s D5s C#5s D5e' ze | mf D5s F#5s A5s C6s A5e' ze | f Eb5e' F#5e' [A5 C6]e' ze | ff [B3 D4 G4 B4]e'> zq. | Z | p ze ( B4e D5e G5e ) | ze [Eb4 A4]e' ze [C4 F#4]e' | [B3 G4]e' ze [B3 D4]e' ze |
+p2: p | G2e' ze zq | F#2e' ze zq | A2e' ze zq | G2e' ze zq | G2e' ze D3e' ze | F#2e' ze zq | E2e' ze B2e' ze | A2e' ze D2e' ze |
+p2: p | G2q' B2q' | D3e' ze A2e' ze | C3q' A2q' | G#2e' ze E2e' ze | A2q' C3q' | C#3e' ze zq | D3q' B2q' | D2e' ze zq |
+p2: p | G1e' ze zq | F#2e' ze zq | G2e' ze zq | Eb2e' ze zq | C2e' ze zq | A1e' ze zq | D2e' ze D2e' ze | Z | Z |
+p2: pp | Eb2h | D2q. Bb1e | C2h | G2q. D2e | Ab1h | G1q. Bb1e | F2q Eb2q | D2h |
+p2: p | D2e' ze zq | D2e' ze zq | D2e' ze D2e' ze | D2e' ze zq | cresc D2e' ze D2e' ze | D2e' ze D2e' D2e' | f D2e' D2e' D2e' ze | ff [G1 D2]e'> zq. | Z | p G2h | [G2 Eb3]q [D2 C3]q | G2e' ze G1e' ze |

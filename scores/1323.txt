@@ -1,0 +1,21 @@
+# idea: whenever the cello reaches the note the flute was sitting on, the flute has already moved one step farther; the only one who arrives is a cyclist who was not looking for water
+# plan: 0 a road beguine, E minor, the bass sinking by semitones; cello asks, flute always a little higher; 22 out of the shimmer rides a dotted piano tune in G that melts into F and E flat; 38 both at once, a tenth apart, the longest reach; 50 arrived: but the chord is C and nobody is there; three ducks turn back
+# tune: a rest, two short steps and a reach that hangs over the middle of the bar, then it lets go
+key E minor
+meter 4/4
+tempo 90
+start 0.5
+hit 22.0 = 9.1
+chords: | Em | Em/D | C#m7b5 | Cmaj7 | Am7 | F#m7b5 B7 | Em | B7 | G | D/F# | F | C/E | Eb | B7/D# | Em | Em/D | C#m7b5 | Cmaj7 | F#m7b5 B7 | C | Em |
+s: mf | zq ( B2e E3e G3q. F#3e | E3h ) zh | zq ( C#3e E3e B3q. A3e | G3h ) zh | zq ( E3e A3e C4q. B3e | A3q F#3q ) D#3q' zq | zq ( E3e B3e E4q. D4e | B3q. A3e F#3q D#3q ) |
+s: p | E3q' zh. | Z | ( A3h F3h | G3h E3h ) | ( G3h Bb3h | A3h F#3q ) zq |
+s: mf | zq ( B2e E3e G3q. F#3e | G3q B3q. A3e G3q ) | zq ( E3e G3e C#4q. B3e | G3q ) ( B3e E4e G4h_ | G4e F#4e E4q D#4q B3q | E4w ) | Z |
+f: mp | Z | zq ( E5e F#5e B5q. A5e | G5h ) zh | zq ( E5e G5e C6q. B5e | A5h ) zh | zh ( A5q. F#5e | G5q E5q ) zh | zh ze ( F#5e A5e B5e |
+f: p | B5h ) zh | Z | zh ( C6q. A5e | G5h ) zh | zh ( Bb5q. G5e | F#5h ) zh |
+f: mf | zq ( E5e G5e B5q. A5e | G5q. F#5e E5h ) | zq ( G5e B5e E6q. D6e | B5q. A5e G5h | A5q. G5e F#5q A5q | G5q' ) zh. | Z |
+p: p | ze [G4 B4]q' ze zq [G4 B4]q' | ze [G4 B4]q' ze zh | ze [G4 B4]q' ze zq [E4 G4]q' | ze [E4 B4]q' ze zh | ze [G4 C5]q' ze zq [G4 C5]q' | ze [E4 A4]q' ze [D#4 A4]q' zq | ze [G4 B4]q' ze zq [G4 B4]q' | ze [D#4 A4]q' ze zh |
+p: mf | ( B4e. C5s D5q' ) ( G5q. F#5e | E5e. F#5s D5q' ) ( A4q. B4e | A4e. Bb4s C5q' ) ( F5q. E5e | D5e. E5s C5q' ) ( G4q. A4e | G4e. Ab4s Bb4q' ) ( Eb5q. D5e | D#5q. C#5e B4q ) zq |
+p: p | ze [G4 B4]q' ze zq [G4 B4]q' | ze B4e E5e B4e G4q zq | ze [G4 B4]q' ze zq [E4 G4]q' | ze B4e E5e C5e G4q zq | ze [E4 A4]q' ze [D#4 A4]q' zq | mp ( E4e G4e C5e E5e ) G5h | ze E5e' D5e' ze B4q' zq |
+p2: p | E2q. B2e E3q B2q | D2q. B2e E3q zq | C#2q. G2e E3q G2q | C2q. G2e E3q zq | A2q. E3e C3q A2q | F#2q C3q B2q zq | E2q. B2e G3q E2q | B1q. F#2e A2q B1q |
+p2: p | G2q' [D3 B3]q' D2q' [D3 B3]q' | F#2q' [D3 A3]q' zq D3q' | F2q' [C3 A3]q' C2q' [C3 A3]q' | E2q' [C3 G3]q' zq C3q' | Eb2q' [Bb2 G3]q' Bb1q' [Bb2 G3]q' | D#2q' [B2 A3]q' B1q zq |
+p2: p | E2q. B2e E3q B2q | D2e B2e E3e B2e zq D2q | C#2q. G2e E3q G2q | C2e G2e E3e G2e zq C2q | F#2q C3q B1q F#2q | C2q. G2e E3h | zh E2q' zq |

@@ -1,0 +1,29 @@
+# idea: whose nose is it? every grown-up sings the question and stops one note too early, because the last note is the nose; the baby always has it: two small notes, down a third
+# plan: 0 his word; 2.8 mother, flute; 13 Lev bends down, low piano, E minor; 22.5 the aunt, high, C major; 31 a child asks twice as fast, E flat; 39.5 the moon, G minor, slow and embarrassed, never finishes; 48.4 he grabs: all together; 54 a chord without a nose
+# tune: late after the bass, three curling triplets, a leap with a dotted fall; the same a step lower, and the last note is missing
+key G major
+meter 2/4
+tempo 67
+start 1.0
+transpose -1
+hit 2.8 = 2.1
+hit 13.0 = 8.1
+hit 48.4 = 28.1
+ped beat
+chords: | N | G | C | Am7 | D7 | G | D7 | Em | D | Am | B7 | C | C | F | G7 | G7 | Eb | Eb | Ab | Bb7 | D7 | Gm | Eb | Cm | Cm | Am7b5 | D7 | G | C | Am7 D7 | Eb7b5 |
+f: mf | Z | ze ( D5e E5e3 D5e3 B4e3 ) | ( G5e. F#5s E5q ) | ze ( C5e D5e3 C5e3 A4e3 ) | F#4e' ze zq | ze ( D5e E5e3 D5e3 B4e3 ) | ( A5e. G5s F#5q' ) |
+f: p | Z | zq ( F#5e D5e ) | Z | zq ( A4e B4e ) | mp cresc ( C5q E5q ) | mf ze ( G5e A5e3 G5e3 E5e3 ) | ( C6e. B5s A5q ) | ze ( D5e F5e3 D5e3 B4e3 ) | G4e' ze zq |
+f: mp | Z | zq G5e' Eb5e' | Z | zq Ab5e' F5e' | A5e' F#5e' D5q' | Z | Z | pp ( G5h | Eb5q. C5e ) | A4h | Z |
+f: f | ze ( D5e E5e3 D5e3 B4e3 ) | ( G5e. F#5s E5q ) | ze ( C5e D5e3 C5e3 A4e3 ) | F#5e' G5e'> zq |
+k: mf | G4q' E4q' | Z | zq G4e' E4e' | Z | zq G4e' E4e' | zq B4e' G4e' | zq zq | zq zq | Z | zq E4e' C4e' | zq B4e' G4e' | Z | zq G4e' E4e' | Z | Z | zq G4e' E4e' |
+k: mf | zs Bb3s' C4s' Bb3s' G3e' Eb4e' | D4s' C4s' Bb3e' zq | zs C4s' Eb4s' C4s' Ab3e' F4e' | Eb4s' D4s' Bb3e' zq | zq A4e' F#4e' | Z2 | Z | p zq Eb4e' C4e' | Z | Z |
+k: f | G4e' E4e' zq | zq G4e' E4e' | zq A4e' F#4e' | zq G4e' E4e' |
+p: p | zq [G4 E5]q' | ze [G4 B4]e' ze [G4 B4]e' | ze [G4 C5]e' [G4 C5]e' ze | ze [E4 G4]e' ze [E4 G4]e' | [C4 A4]e' [C4 A4]e' zq | ze [G4 B4]e' ze [G4 B4]e' | ze [C5 F#5]e' [A4 C5]e' ze |
+p: mf | ze ( E4e F#4e3 E4e3 B3e3 ) | ( A4e. G4s F#4q ) | ze ( C4e D4e3 C4e3 A3e3 ) | D#4e' ze zq | p ze [E4 G4]e' [E4 G4]q' |
+p: p | [E4 G4 C5]e' ze ze [E4 G4 C5]e' | ze [F4 A4 C5]e' ze [F4 A4]e' | [F4 B4]e' ze ze [F4 B4]e' | ze [F4 B4]e' zq | [Eb4 G4]e' zq [Eb4 G4]e' | ze [Eb4 G4]e' [Eb4 G4]e' ze | [Eb4 Ab4]e' zq [Eb4 Ab4]e' | ze [D4 Ab4]e' [D4 Ab4]e' ze | ze [F#4 C5]e' zq |
+p: mp | zq ( D4q | Eb4e D4e Bb3q ) | ( G4q. F4e | Eb4h ) | ( C4e D4e C4e A3e | F#4q' ) zq |
+p: mp | ze [G4 B4]e' ze [G4 B4]e' | [G4 C5]e' [G4 C5]e' ze [G4 C5]e' | ze [E4 G4]e' ze [F#4 C5]e' | ~[Db4 G4 A4]q'* zq |
+p2: p | Z | G2e. D3s G3e D3e | C3e. G2s E3e G2e | A2e. E3s G3e E3e | D3e. A2s F#2e A2e | G2e. D3s G3e B2e | D3e. A2s D2q' | E2e. B2s E3e B2e | D2e. A2s D3e A2e | A1e. E2s A2e E2e | B1e. F#2s B2e A2e | C3e. G2s C2q' |
+p2: p | C2e' G2e' C3e' G2e' | F2e' C3e' A2e' C3e' | G2e' D3e' B2e' D3e' | G1e. D2s G2q' | Eb2q' Bb2q' | G2q' Eb2q' | Ab2q' Eb3q' | Bb2q' F2q' | D2e. A2s D3q' |
+p2: pp | G2e3 D3e3 Bb3e3 G3e3 D3e3 Bb2e3 | Eb2e3 Bb2e3 G3e3 Bb3q | C2e3 G2e3 Eb3e3 C4e3 G3e3 Eb3e3 | C3e3 G3e3 C4e3 G3q | A2e3 Eb3e3 G3e3 Eb3e3 C3e3 A2e3 | D2q' zq |
+p2: mp | G2e. D3s G3e D3e | C3e. G2s E3e G2e | A2e. E3s D3e A2e | [Eb2 Bb2]q' zq |

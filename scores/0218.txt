@@ -1,0 +1,30 @@
+# idea: in every room the snail leaves one light on, and the light goes on sounding; when it looks back out of the door, the whole house is lit
+# plan: 0 a slow little evening song, G major, piano and soft plucked steps; 8 it draws itself in, the phrase gets shorter and shorter; 14 first room (flute), one light, D; 24 C major, piano, two lights; 34 E flat, flute low, three lights; 44 G minor, the narrowest coil; 52 all the lights at once, G major; the last three notes of the song
+# tune: three steps up a spiral, a lean over the edge, three more steps, and rest
+key G major
+transpose -1
+meter 3/4
+tempo 90
+start 0.5
+hit 14.0 = 8.1
+hit 52.0 = 27.1
+chords: | G | D7/F# | Em7 | G/D | C | G/B | Am7 D7 | G | D7/F# | Em7 | G/D | G | C | G/B | Fmaj7/A | C/G | C/G | Eb | Bb/D | Cm7 | Eb/Bb | Ebmaj7/Bb | Gm | Cm6 | D7b9 | D7sus4 D7 | G | G |
+p: mp | ( G4q. A4e B4q | D5q. C5e A4q' ) | ( B4q. C5e D5q | G4h ) zq | ( E5q. D5e C5q | B4q. A4e G4q' ) | p ( C5q A4q' ) zq |
+p: pp | zq D6q' zq | zh. | zq ( B4e D5e ) zq | zh ( D5e B4e | D6h ) zq |
+p: mp | ( C5q. D5e E5q | G5q. F5e D5q' ) | ( E5q. F5e G5q | C5h ) zq | pp zq D6q ( G5q |
+p: pp | G5q' ) zq D6q' | zh. | zq G5q' zq | zq D6q' ( G5e Bb4e | D6q G5q Bb5q ) |
+p: mp | ( G4q. A4e Bb4q | D5q.* C5e A4q' ) | p ( F#4q. G4e A4q | zq G4q F#4q' ) |
+p: p | ~[G4 B4 D5 G5]q ( B5e D6e G6q | pp D6q' ) zq ~[B3 D4 G4]q |
+p2: p | G2q D3h | F#2q D3h | E2q B2q G3q' | D2q B2h | C2q G2q E3q' | B1q G2q D3q' | A1q G2q F#2q' |
+p2: pp | G2q D3q B3q' | F#2q D3q A3q' | E2q B2q G3q' | D2q B2h | G2q D3h | C2q G2q E3q' | B1q G2q D3q' | A1q F2q C3q' | G2q C3q E3q' | G2q zh |
+p2: pp | Eb2q Bb2q G3q' | D2q Bb2q F3q' | C2q G2q Eb3q' | Bb1q G2h | Bb1q zh | G2q D3h | Eb2q C3h | D2q C3h | D2q A2q C3q' | G2q D3h | [G1 D2]h. |
+# the night over the leaf
+f: mp | Z6 | Z | ( G4q. A4e B4q | D5q. C5e A4q' ) | ( B4q. C5e D5q | G4q' ) zh | Z |
+f: p | Z | zh ( B4q | C5q. A4e F4q' ) | Z | Z |
+f: mp | ( Eb5q. F5e G5q | Bb5q. Ab5e F5q' ) | ( G5q. F5e Eb5q | Bb4q' ) zh | Z |
+f: p | zh ( C5q | Eb5q. D5e C5q | A4q' ) zh | mp zh ( D5q | B4h* A4q | G4h ) zq |
+# small steps
+b: p | G2q' zh | zh. | E2q' zq G2q' | D2q' zh | C2q' zh | B1q' zh | A1q' zh | G1q' zh | zh. | E2q' zh | D2q' zq F#2q' | G2q' zh | C2q' zh | zh. | F2q' zh | C2q' zh | zh. | Eb2q' zh | zh. | C2q' zh | Bb1q' zh | zh. | G2q' zh | C2q' zh | D2q' zh | zh. | G1q' zh | Z |
+# the lamps
+g: pp | Z6 | Z | D6q' zh | Z | Z | Z | zh. | Z | Z | Z | Z | Z | Z | Z | Z | Z | Z | zh D6q' | zq G5q' zq | zh D6q' | Z | mp D6q' zh | Z |
+# heard: something small and slow goes home, lights one lamp after another up a winding house, and at last every window shines

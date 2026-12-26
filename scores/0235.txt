@@ -1,0 +1,21 @@
+# idea: a slow rag for a street that is one yard too long: in the middle the tune is laid in pleats, the same word two beats, one beat, half a beat long, and afterwards it fits, and nobody can hear the seam
+# plan: 0 flute, a slow rag in G, the needle ticks off the beat; 14.9 the piano has the street, E minor; 24.2 the pleat: the last word folded smaller and smaller; 31.4 the street again, shorter, the piano sings under it in tenths; 42 a lane in E flat; 51 snip, in the middle of a word; 52.8 the piano ties the knot
+# tune: two small steps up, a step that comes too early and leans, and a slow slide home; every house begins one window higher
+key G major
+transpose -1
+meter 2/4
+tempo 66
+start 0.5
+hit 24.2 = 14.1
+hit 51.0 = 29.1
+ped beat
+chords: | G | Em | D7 | G/B | C | Cm6 | G/D A7/C# | D7 | Em | B7/D# | G/D | A7/C# | C D7 | G | G7 | C | D7 | G | B7/D# | Em | G7/D | C | Cm6 | Eb | Ab | G/D | A7 | D7 | N | G | G |
+f: mf | ze D5s E5s ( G5s B5e A5s | G5e. E5s D5q ) | ze C5s D5s ( F#5s A5e G5s | F#5e. D5s B4q ) | ze E5s G5s ( B5s C6e B5s | A5e. G5s Eb5q ) | ( D5s G5e D5s ) ( E5s G5e C#5s | D5q. ) ze |
+f: p | Z | zq ze ( B4s D#5s | G5q' ) zq | zq ( G5s E5e C#5s | E5q D5q' ) | mp ( G5s B5e A5s G5e. E5s ) | ( G5s B5e A5s ) G5s' ze. | ( G5e A5s G5s ) ( G5s A5s G5e' ) | p A5s' G5s' ze zq |
+f: mf | ze D5s E5s ( G5s B5e A5s | F#5e. D#5s B4q ) | ze E5s F#5s ( G5s B5e C6s | D6e. B5s G5q ) | dim ze E5s G5s ( B5s C6e B5s | A5e. G5s Eb5q ) | p ze Eb5s F5s ( G5s Bb5e Ab5s | G5e. Eb5s C5q ) | mp ( D5s G5e D5s ) ( B4s D5e B4s | C#5s E5e G5s ) A5e' ze | ze D5s E5s ( F#5s A5e. ) | G5s' ze. zq | Z | pp ( D5q B5q ) |
+p: p | ze [B3 D4]e' ze [B3 D4]e' | ze [B3 G4]e' ze ( G4s B4s ) | ze [C4 F#4]e' ze [C4 F#4]e' | ze [D4 G4]e' ze ( D4s G4s ) | ze [C4 G4]e' ze [E4 G4]e' | ze [C4 Eb4]e' ze ( A4s G4s ) | ze [B3 G4]e' ze [A3 E4]e' | ( F#4s A4e F#4s ) ( D4s C4s D4e' ) |
+p: mf | ze E4s F#4s ( G4s B4e A4s | F#4e. D#4s B3e' ) ze | ze G4s A4s ( B4s D5e C#5s | A4e. G4s E4e' ) ze | ( E4s G4e C5s ) ( B4s A4e F#4s ) | p ze [B3 D4]e' ze [B3 D4]e' | [B3 F4]e' ze zs [B3 F4]s' ze | [C4 E4]e' [C4 E4]e' zs [C4 E4]s' [C4 E4]e' | [C4 F#4]e' ze ( D5s C5s A4s F#4s ) |
+p: p | ( B4e. C5s D5s G4e F#4s | A4e. F#4s D#4q ) | ( G4e. A4s B4s G4e A4s | B4e. G4s F4q ) | ze [E4 G4]e' ze [E4 G4]e' | ze [Eb4 G4]e' zq | pp ( Bb4s G4s Eb4s G4s ) ( Bb4s G4s Eb4e' ) | ( C5s Ab4s Eb4s Ab4s C5e' ) ze | p ze [B3 G4]e' ze [B3 G4]e' | ze [A3 G4]e' zq | ze [C4 F#4]e' ze [C4 F#4]e' | Z | mp ( G4s B4e A4s G4e. E4s | [B3 D4]q ) zq |
+p2: p | G2e' zq D2e' | E2e' ze B2e' ze | D2e' zq A2e' | B1e' ze G2e' ze | C2e' zq G2e' | C2e' ze Eb2e' ze | D2e' ze C#2e' ze | D2q D2e' ze |
+p2: p | E2e B2e G3e B2e | D#2e B2e A3q | D2e B2e G3e B2e | C#2e A2e G3q | C2e G2e D2e A2e | G2e' zq G2e' | F2e' ze zs F2s' ze | E2e' ze zs E2s' ze | D2e' ze zq |
+p2: p | G2e D3e G3e D3e | D#2e B2e A3q | E2e B2e G3e B2e | D2e B2e F3q | C2e G2e E3e G2e | C2e G2e A2q | pp Eb2q Bb2q | Ab1q Eb2q | p D2e' ze B1e' ze | C#2e' ze A1e' ze | D2e' zq D2e' | Z | p [G1 D2]q zq | pp [G1 D2]h |

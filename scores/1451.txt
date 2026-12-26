@@ -1,0 +1,19 @@
+# idea: thunder itself only makes him bark inside; the silence before it is the monster. So the milonga stops at each flash and is quite brave again right after the bang
+# plan: 0 bass, two bars; 4.6 Bruno begins his fifth, proud; 7 flash: everybody stops, one bass heartbeat; 11.5 milonga, bigger than before; 24 stop; 27 again, G minor, faster excuses; 43 the longest stop, five seconds, heart; 48 the tune from inside a crate, small; bass has the last word
+# tune: a fifth up, one step back, syncopated; then a boast up to B flat that sits down on E
+key C mixolydian
+meter 4/4
+tempo 98
+start 0.5
+hit 11.5 = 5.3
+hit 27.0 = 11.4
+hit 48.2 = 20.3
+chords: | C | C | C Bb | N | N C | C | Bb | Gm7 | F | C N | N | Gm | Gm/F | Eb | Bb/D | F/A | C7 | F C7 | N | N C | Bb | C | C |
+r: mf | Z | zh zq ( G2e B2e ) | ( C3e G3q F3e ) G3q' zq | Z | zh zq f ( G2e B2e ) | ( C3e G3q F3e ) G3q' ( E3e F3e ) | ( G3e Bb3q A3e ) F3q' D3q' | ( G3q. F3e D3e Bb2e ) D3q' | ( F3e A3q G3e F3e E3e D3e B2e ) | C3q' zq zh |
+r: mf | zh zq zq | ( D3e G3q F#3e ) G3q' ( A3e Bb3e ) | ( A3e D4q C4e ) Bb3q' F3q' | ( G3q. Bb3e C4e Bb3e G3q ) | cresc ( F3e Bb3q A3e ) ( D4e C4e Bb3e F3e ) | f ( C4q. A3e F3q' ) A3q' | ( E4q. D4e C4e Bb3e G3q ) | ( A3e C4q F3e ) E3q' zq |
+r: p | Z | zh zq pp ( G2e B2e ) | ( D3e F3q E3e ) D3q' zq | ( C3e G3q F3e ) G3q' zq | Z |
+b: mp | C2q. G2q. E2q | C2q. G2q. Bb2q | C2q. G2q. zq | pp zh C2e' C2q' ze | zq C2e' C2e' mp C2q. G2e | C2q. G2q. E2q | Bb1q. F2q. D2q | G2q. D2q. Bb1q | F2q. C2q. A1q | C2q zq pp C2e' C2e' zq |
+b: mp | C2e' C2e' zq zq G1q | G2q. D2q. Bb1q | F2q. D2q. F2q | Eb2q. Bb2q. G2q | D2q. Bb1q. D2q | A1q. F2q. C2q | C2q. G2q. Bb2q | F2q. C2e C2q' zq | pp zh. C2e' C2e' |
+b: p | zq C2e' C2q' ze zq | Bb1q. F2q. D2q | C2q. G2q. G1q | zq mp G1q' C2h> |
+p: p | Z2 | ze [E4 G4]e' zq ze [D4 F4]e' zq | Z | zh ze [E4 Bb4]e' zq | ze [E4 G4]e' zq ze [E4 G4]e' [E4 G4]q' | ze [D4 F4]e' zq ze [F4 Bb4]e' zq | zq ze [D4 F4]e' ze [D4 G4]e' zq | [C4 F4]e' zq [C4 F4]e' ze [C4 F4]e' zq | [E4 G4]q' zq zh |
+p: p | Z | ze [D4 Bb4]e' zq ze [D4 Bb4]e' zq | ze [D4 Bb4]e' zq [D4 Bb4]e' ze ( D5e C5e ) | ze [Eb4 G4]e' ze [Eb4 G4]e' zh | ze [F4 Bb4]e' zq ze [F4 Bb4]e' zq | ze [F4 A4]e' ze [F4 A4]e' zq ( C5e F5e ) | ze [E4 Bb4]e' zq ze [E4 Bb4]e' zq | [F4 A4]q' zq [E4 Bb4]q' zq | Z | pp zh. ~[E4 G4 C5]q | ze [D4 F4]e' zq zh | zq ( E5e G5e ) zh | Z |

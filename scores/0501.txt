@@ -1,0 +1,28 @@
+# idea: five men, five beats: the tune is passed along the chain, one beat to each; when the crate does not come, the smallest one, who was never counted, turns out to be the sixth
+# plan: 0 the chain: bass, bassoon, piano, one beat each; 4.7 the bassoon sings the work song in five; 9 and 18 the kalimba rolls a cheeky handful across the last beat; 22 E minor, the piano has the song; 33.2 a hand is empty: one bar of nothing; 35.4 E flat: the melon rolls, kalimba alone, the plucked bass runs after it; 46.8 caught; 48 the chain again, and the kalimba is now one of its links; 55 it has rolled away again
+# tune: heave, and a hop, three stamped steps; then set it down on two long notes
+key G major
+transpose -1
+meter 5/4
+tempo 138
+start 0.4
+hit 33.2 = 16.1
+hit 48.2 = 23.1
+hit 54.4 = 26.1
+ped beat
+chords: | G | G | G | Cmaj7/G D7 | G | Em7 A7 | Am7 D7 | G | G7/F | C/E Cm/Eb | Em | B7/D# | Em/D | C#m7b5 | C D7 | N | N | Eb | Ab | Bb7 | Eb | D7 | G | Cmaj7/G D7 | Em7 Am7 | G |
+b: mf | G1q'> zh. zq | G1q'> zh. D2q' | G1q'> zq D2q' zq B1q' | C2q'> zq G1q' D2q' zq | G1q'> zq D2q' zq B1q' | E2q'> zq B1q' A1q' zq | A1q'> zq E2q' D2q' zq | G1q'> zq D2q' G2q' zq |
+b: p | F2q'> zq D2q' zq F2q' | E2q'> zq C2q' Eb2q' zq | E2q'> zq B1q' zq E2q' | D#2q'> zq B1q' zq D#2q' | D2q'> zq B1q' zq D2q' | C#2q'> zq G1q' zq C#2q' | C2q'> zq G1q' D2q' D2q' |
+b: mp | Z | zh. zq Bb1q' | Eb2q' zq Bb1q' ( Eb2e F2e G2q' ) | Ab2q' zq Eb2q' ( Ab1e Bb1e C2q' ) | Bb1q' D2q' F2q' ( Ab2e F2e D2q' ) | Eb2q' G2q' Bb2q' Eb2q' zq | D2q' zq zq f D2q'> zq |
+b: mp | G1q'> zq D2q' zq B1q' | C2q'> zq G1q' D2q' zq | E2q'> zq B1q' A1q' D2q' | G1q'> zq G1q' zh |
+r: mf | zq D3q' zh. | zq D3q' zh ze D3e | G3q.> A3e B3q' D4q' B3q' | ( A3h G3q F#3q ) ze D3e | G3q.> A3e B3q' D4q' E4q' | ( D4h B3q C#4q ) ze E3e | A3q.> B3e C4q' A3q' F#3q' | ( G3h D3q B2q ) zq |
+r: p | zq B2q' zh. | zq G3q' zq ( Eb3h | E3h ) zh. | ( F#3h A3q ) zh | ( G3h B3q ) zh | ( G3h E3q ) zh | cresc ( E3h G3q ) F#3q' A3q' | Z | mp zq ( C3q B2q ) zh | Z | Z | Z | zh. mp ( Bb3q G3q | F#3q' ) zh f D3q'> ze D3e |
+r: mp | G3q.> A3e B3q' D4q' B3q' | ( A3h G3q F#3q ) ze D3e | G3q.> B3e D4q' ( C4q A3q ) | G3q' zq G2q' zh |
+k: mp | zh. zh | zh. zh | zh. zh | zh. zq ( A4e F#4e | D4q' ) zh zh | zh. zq ( E4e C#4e | A3q' ) zh. zq | zh zq ( D4e E4e G4e B4e |
+k: mp | F4q' ) zh. zq | zh. zq ( G4e Eb4e | B3q' ) zh. zq | Z | zh. zq ( F#4e G4e | E4q' ) zh. zq | Z | Z | zh mf D4e' F4e' ( Ab4q F4e D4e |
+k: mf | ( Eb4q ) G4e' Bb4e' G4e' Eb4e' ze C4e' Bb3q' | ( C4q ) Eb4e' Ab4e' Eb4e' C4e' ze Bb3e' Ab3q' | ze D4e' F4e' ( Ab4q G4e ) F4e' D4e' Bb3q' | Eb4e' G4e' ( Bb4q. G4e ) Eb4e' C4e' Bb3e' G3e' | F#3e' A3e' C4q' ze D4e' f [D4 F#4]q'> zq |
+k: mf | zq ze B4e' zh ( D4e B3e | C4q' ) zh ze ( A4e F#4e D4e | B3q' ) zq ( D4e B3e ) ( E4e C4e A3e F#3e | G3q' ) zq mp ( B4e G4e D4e B3e ) zq |
+p: mf | zh [B3 D4]q' [D4 G4]q' [G4 B4]q' | zh [B3 D4]q' [D4 G4]q' [G4 B4]q' | p zq [B3 D4]q' zq [D4 G4]q' zq | zq [E4 G4]q' zh [C4 F#4]q' | zq [B3 D4]q' zq [D4 G4]q' zq | zq [D4 G4]q' zh [C#4 G4]q' | zq [C4 E4]q' zh [C4 F#4]q' | zq [B3 D4]q' zq zh |
+p: p | zq [B3 G4]q' zq mf ( B4e C5e D5e F5e | E5q.> ) D5e C5q' Eb5q' ze B4e | E5q.> F#5e G5q' B5q' G5q' | ( F#5h D#5q B4q ) ze B4e | E5q.> F#5e G5q' B5q' G5q' | ( E5h C#5q B4q ) G4q' | cresc ( C5q E5q G5q ) F#5q' C5q' | Z | Z |
+p: pp | zq [G4 Bb4]q' zq zh | zq [Ab4 C5]q' zq zh | zq [Ab4 D5]q' zq zh | zq [G4 Bb4]q' zq mp ( Ab4q A4q | C5q' ) zh f [F#4 A4 C5]q'> zq |
+p: pp | zq [B3 D4]q' zq [D4 G4]q' [G4 B4]q' | zq G4q' zh F#4q' | zq [D4 G4]q' zq E4q' F#4q' | [B3 D4 G4]q' zh zh |

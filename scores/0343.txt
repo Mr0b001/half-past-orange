@@ -1,0 +1,32 @@
+# idea: the child sings so as not to be afraid, a song for one; in the second dark the song comes back from the armchair, an octave lower, and it knows all the words
+# plan: 0 dark, E flat minor, something breathes in and out, bassoon; the child's song, kalimba; 18 lamp: E flat major, the song hops, the breathing is a creaking chair; 26 dark: B minor, now the chair sings; 35 lamp, quickly, major again; 41 dark, they sing together, a third apart; 49.5 it smiles: C flat major; 54 the light third at last
+# tune: three-four; a step round one note, a leap to a trembling semitone, down again as on cellar stairs, and it stops short
+key E minor
+transpose -1
+meter 3/4
+tempo 98
+start 0.5
+hit 18.0 = 10.1
+hit 26.0 = 14.1
+hit 35.0 = 19.1
+hit 41.0 = 22.1
+chords: | Em | Em | Em/G | Am7 | B7 | Em | Am | B7 | Em | E | E/G# | A | B7 | Cm | Cm/Eb | Fm | G7 | G7 | E | A | B7 | Em | Em/G | Am7 | B7 | Cmaj7 | Am6 | B7 | E |
+k: mp | Z | E4q' ( G4e F#4e ) E4q' | B4q. A#4e B4q' | C5q' ( B4e A4e ) G4q' | F#4h' zq | E4q' ( G4e F#4e ) E4q' | C5q. B4e C5q' | B4q' ( A4e F#4e ) D#4q' | E4q' zh |
+k: mf | E4q' ( G#4e F#4e ) E4q' | B4q. A#4e B4q' | C#5q' ( B4e A4e ) G#4e' ze | F#4e' ze D#4q' zq |
+k: p | Z | zh G4e' G4e' | Z | Z | Z |
+k: mf | E4q' ( G#4e F#4e ) E4q' | C#5q. B4e C#5q' | B4q' ( A4e F#4e ) D#4e' ze |
+k: p | Z | Z | mf C5q' ( B4e A4e ) G4q' | F#4h' zq | E4q' ( G4e F#4e ) E4q' | Z | mp B4q' ( A4e F#4e ) D#4q' | zh G#4q' |
+r: p | ( B2h C3q | B2q' ) zh | ( E3h F3q* | E3q' ) zh | ( B2h C3q* | B2q' ) zh | Z | zq ( A2q G2q | F#2q E2q' ) zq |
+r: mp | E3e' ze B2e' ze G#2e' ze | E3e' ze B2e' ze zq | A2e' zq C#3e' E3e' ze | B2q' B2q' zq |
+r: mf | C3q' ( Eb3e D3e ) C3q' | G3q. F#3e G3q' | Ab3q' ( G3e F3e ) Eb3q' | D3h zq | cresc ( D3q. B2e G2q' ) |
+r: mp | E3e' ze B2e' ze zq | A2e' ze C#3e' E3e' zq | B2q' zq zq |
+r: p | E3q' ( G3e F#3e ) E3q' | B3q. A#3e B3q' | A3q' ( G3e F#3e ) E3q' | D#3h' zq | C3q' ( E3e D3e ) C3q' | ( C4q. B3e A3q' ) | F#3q' ( D#3e C#3e ) B2q' | E3h. |
+p: pp | zq [G4 B4]q' zq | zh [B4 E5]e' ze | zq [B4 E5]q' zq | zq [E5 G5]e' ze zq | ze ( D#5e F#5e A5e B5q' ) | zh [B4 E5]e' ze | zq [E5 A5]e' ze [E5 A5]e' ze | zq [D#5 F#5]q' zq | ze ( G4e B4e E5e G5q' ) |
+p: mp | zq [B4 E5]e' ze [B4 E5]e' ze | zq [E5 G#5]e' ze zq | zq [E5 A5]e' ze [E5 A5]e' ze | [A4 D#5]e' ze [A4 D#5]e' ze zq |
+p: pp | ( C5e Eb5e G5q' ) zq | zq [Eb4 C5]e' ze zq | ( C5e F5e Ab5q' ) zq | zq [F4 B4]e' ze [F4 B4]e' ze | cresc ( B4e D5e F5e Ab5e G5q' ) |
+p: mp | zq [B4 E5]e' ze [B4 E5]e' ze | zq [E5 A5]e' ze zq | zq [D#5 F#5]e' ze zq |
+p: pp | zq [G4 B4]q' zq | zq ( E5e G5e ) zq | zq [E5 A5]e' ze zq | ze ( D#5e F#5e A5e B5q' ) | zq [B4 E5]q' zq | ze ( E5e A5e C6e E6q' ) | zq [D#5 F#5]q' zq | ~[B4 E5]h. |
+p2: pp | E2h. | E2h zq | G2h. | A1h zq | B1h. | E2h zq | A1h. | B1h zq | E2q' zh |
+p2: p | E2q' zh | G#2q' zh | A2q' zh | B1q' zh | pp C2h. | Eb2h zq | F2h. | G1h zq | G1h zq | p E2q' zh | A1q' zh | B1q' zh |
+p2: pp | E2h zq | G2h. | A1h zq | B1h. | C2h zq | A1h. | B1h zq | [E2 B2]h. |
+# heard: a child sings in the dark, the lamp shows a chair; in the dark the chair sings the same song, and at last they sing it together

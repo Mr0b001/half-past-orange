@@ -1,0 +1,33 @@
+# idea: the gargoyle's gulp and the cat's lullaby are the same three notes; as long as she carries, he may only swallow them, each time a little higher
+# plan: 0 he hums the tune with full cheeks, bassoon, A minor; 12 first kitten, plucked violin, the gulp; 24 second, F major, flute, the warm dry niche; 36 third, her breath gets short; 48 nothing but the gulp, higher, higher; 55 the mouth opens; 56 A major, wet
+# tune: a dotted rock on one note, a drop, and a small step on tiptoe: something hangs from a mouth and swings
+key A minor
+meter 6/8
+tempo 90
+start 0.5
+hit 12.0 = 7.1
+hit 24.0 = 13.1
+hit 36.0 = 19.1
+hit 48.0 = 25.1
+hit 56.0 = 29.1
+ped half
+chords: | Am | Dm6 | F | E7 | E7 | E7 | Am | Dm6/F | F | E7 | Dm6/F Am | E7 Am | F | Dm7 | Bb | C7 | F Bbm6 | Am/E E7 | Am | Dm | F | E7b9 | Bm7b5 Am | E7 Am | N | N | N | N | A |
+# the gargoyle
+r: mf | ( E3e. F3s E3e ) C3q' A2e' | ( B2e. C3s D3e ) A2q' ze | ( C3e. D3s C3e ) A2q' F2e' | ( E2q. G#2q' ) ze | Z | p zq. ( E3e. F3s E3e' ) | Z3 | zq. ( E3e. F3s E3e' ) | Z2 | Z3 | zq. ( G3e. Ab3s G3e' ) | Z2 | Z3 | zq. ( G#3e. A3s G#3e' ) | Z2 |
+r: mp | ( B3e. C4s B3e' ) zq. | zq. ( C4e. Db4s C4e' ) | cresc ( D4e. Eb4s D4e' ) ze D4e' D4e' | ( E4q._ E4e' ) zq | mf A2q. zq. |
+# the cat
+v: mp | Z4 | ze G#4e' B4e' D5q' ze | ze D5e' B4e' G#4q' ze | E5e. F5s E5e' C5q' A4e' | B4e. C5s D5e' A4q' ze | C5e. D5s C5e' A4q' F4e' | E4e' G#4e' B4e' E5q.> | D5e. C5s B4e' C5q' A4e' | B4e' G#4e' E4e' A4q' ze |
+v: p | Z | zq. ze A4e' F4e' | Z | ze C5e' E5e' zq. | Z2 |
+v: mp | E5e. F5s E5e' C5q' A4e' | zq D5e' A4q' ze | C5e. D5s C5e' A4q' F4e' | E4e' G#4e' B4e' F5q.> | E5e. D5s B4e' C5q' A4e' | zq E4e' A4q' ze | Z | p zq E4e' zq. | Z | Z | Z |
+# the pigeon, and the dry corner
+f: p | Z2 | zq. ( E5q C5e | B4q' ) ze zq. | Z6 | Z | zq. ( E5q G5e |
+f: mf | A5e. Bb5s A5e F5q ) C5e' | ( D5e. E5s F5e C5q. ) | ( Bb4e. C5s D5e F5q A5e | G5q. E5q' ) ze | ( F5e. G5s A5e Db6q. | C6q A5e G#5q' ) ze |
+f: p | Z | zq. ( A5e. G5s F5e' ) | Z | Z | Z | zq. zq ( B5e | C6q.> A5q' ) ze | Z | ( D5s F5s A5s D6s F6e' ) zq. | Z | Z |
+p: p | zq. ze [E4 A4]e' ze | zq. zq [D4 F4]e' | zq [C4 F4]e' zq. | zq. ( G#4e B4e D5e' ) | zq [D4 G#4]e' zq. | Z | pp ze [C4 E4]e' ze zq [C4 E4]e' | zq [D4 F4]e' ze [D4 F4]e' ze | ze [C4 F4]e' ze zq. | zq. [D4 G#4]q' ze | zq [D4 F4]e' zq [C4 E4]e' | ze [D4 G#4]e' ze [C4 E4]q' ze |
+p: pp | zq. [C4 F4]q ze | zq. [F4 A4]q ze | zq. zq [D4 F4]e | zq [G4 Bb4]e zq. | zq. [F4 Bb4]q. | zq. [D4 G#4]q' ze |
+p: p | ze [C4 E4]e' [C4 E4]e' zq. | ze [D4 F4]e' ze zq [D4 F4]e' | zq [C4 F4]e' ze [C4 F4]e' ze | ze [D4 G#4]e' ze zq. | ze [D4 F4]e' ze ze [C4 E4]e' ze | zq [D4 G#4]e' [C4 E4]q' ze | pp zq. ze E6e' ze | Z | Z |
+p: mf | zq. ( F6t E6t D6t C6t B5t A5t G#5t F5t E5t D5t B4t G#4t | [E4 A4 C#5]h. ) |
+p2: p | A1q' ze zq. | D2q' ze F2q' ze | F1q' ze zq. | E1q. zq. | E2q' ze zq. | E2q' ze G#2q' ze | A2q' E3e' A2q' ze | F2q' D3e' F2q' ze | F2q' ze C3q' ze | E2q' B2e' zq. | F2q' A2e' C3q' ze | E2q' ze A2q' E2e' |
+p2: pp | ( F2e C3e A3e F3q' ) ze | ( D2e A2e F3e C4q' ) ze | ( Bb1e F2e D3e Bb3q' ) ze | ( C2e G2e E3e ) zq. | ( F2e C3e A3e Bb1e F2e Db3e ) | ( E2e C3e A3e E2q' ) ze |
+p2: p | A2q' ze E3q' C3e' | D3q' A2e' F2q' ze | F2q' C3e' A2q' ze | E2q' ze zq. | D3q' B2e' C3q' A2e' | E2q' ze A2q' ze | pp E2q. zq. | Z | F2q. zq. | Z | mf [A1 E2]h. |
+# heard: full cheeks hum, a cat carries something small three times, everybody is dry, and then he may let go

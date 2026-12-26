@@ -1,0 +1,27 @@
+# idea: the magician's polka is brilliant and always loses its last note; grandmother has been playing the same tune all evening, twice as slow, and the last note is in her sleeve
+# plan: 0 bass first; 3 the polka, kalimba, falls into a hole; 14.5 first trick, nothing; 16 again, piano, showier, the same hole; 28.4 second disaster: he sweats in half steps, the cello knits the slow tune; 41.4 she draws; 44.4 the missing note: G major, everybody; 55 the hole once more, and she fills it
+# tune: a kick from the fifth, two quick steps, down again with a stamp
+key G minor
+meter 2/4
+tempo 112
+start 0.5
+hit 14.5 = 14.1
+hit 28.4 = 27.1
+hit 44.4 = 42.1
+ped beat
+chords: | Gm | Gm | Gm | D7 | D7 | Gm | Gm | Cm | D7 | N | Eb | Cm | D7 | N | Gm | D7 | D7 | Gm | Gm | Cm | D7 | N | Gm | F | Eb | D7 | N |
+chords: | Gm | Gm | D7 | D7 | D7 | D7 | Gm | Gm | Gm | Gm/Bb | Cm | Gm/D | D7 | D7 | G | D7 | D7 | G | G | C | D7 | G | C | D7 | G |
+k: mf | Z2 | D4e' G4s' A4s' Bb4e' G4e' | A4e' F#4e' D4q'> | D4e' A4s' Bb4s' C5e' A4e' | Bb4e' G4e' D4q'> | G4e' Bb4s' C5s' D5e' G5e' | F5e' Eb5e' C5q'> | Bb4s' A4s' G4e' A4e' F#4e' | Z | mp zq Bb4e' ze | Eb5e' zq. | Z | Z |
+k: mp | zq ze D4s' D4s' | Z | Z | zq ze G4s' G4s' | Z | ze Eb5e' zq | Z | Z | zq D5e' ze | C5e' zq. | zq Bb4e' ze | A4e' zq. | Z | Z4 | p zq A4e' ze | Z | zq G4e' ze | Z | zq Bb4e' ze | Z2 | Z3 |
+k: f | D4e' G4s' A4s' B4e' G4e' | A4e' F#4e' D4q'> | D4e' A4s' B4s' C5e' A4e' | B4e' G4e' D4q'> | G4e' B4s' C5s' D5e' G5e' | E5e' D5e' C5q'> | B4s' A4s' G4e' A4e' F#4e' | G4q'> zq | Z | B4s' A4s' G4e' A4e' F#4e' | zq G4q'> |
+s: p | Z14 | ( D4h | C4q A3q ) | ( F#3q. A3e | Bb3h ) | ( D4q. Bb3e | G3q C4q ) | F#3q' zq | Z | ( Bb3q. D4e | C4q A3q ) | ( G3q Bb3q | A3h ) | Z |
+s: mf | ( D3q G3e A3e | Bb3q. G3e ) | ( A3q F#3q | D3q. ) ze | ( D3q A3e Bb3e | C4q. A3e ) | ( Bb3q G3q | D3q. ) ze | cresc ( G3q Bb3e C4e | D4q. G4e ) | ( F4e Eb4e C4q ) | mf ( Bb3e A3e G3q ) | ( A3h | F#3h ) |
+s: f | G3q'> zq | mf ( C4q A3q | F#3q C4q ) | ( B3q. D4e ) | ( D4q. G4e | E4q C4q ) | ( D4q. C4e | B3q ) zq | ( E4q. C4e | A3q ) zq | G3q.> ze |
+p: p | Z2 | ze D4e' zq | ze C4e' zq | ze F#4e' zq | ze Bb3e' zq | ze D4e' ze Bb3e' | ze [C4 Eb4]e' zq | ze [C4 F#4]e' ze C4e' | mf zq ( D5s E5s F#5s A5s | Bb5e' ) G5e' Eb5q' | ( C5s D5s Eb5s G5s ) C6q' | ( A5s F#5s D5s C5s ) A4e' ze | zq [A4 C5 Eb5 F#5]q'> |
+p: f | D5e' G5s' A5s' Bb5e' G5e' | A5e' F#5e' D5q'> | D5e' A5s' Bb5s' C6e' A5e' | Bb5e' G5e' D5q'> | G5e' Bb5s' C6s' D6e' G6e' | F6e' Eb6e' C6q'> | Bb5s' A5s' G5e' A5e' F#5e' | Z | mf ( D5s G5s Bb5e ) D5e' Bb4e' | ( C5s F5s A5e ) C5e' A4e' | ( Bb4s Eb5s G5e ) Bb4e' G4e' | ( A4s D5s F#5e ) A5q'> | [G#4 D5 F5]q'> zq |
+p: p | ze Bb4e' zq | ze A4e' ze Bb4e' | zq A4e' ze | ze G#4e' ze A4e' | ze F#4e' zq | ze G4e' ze F#4e' | ze G4e' zq | zq G#4e' A4e' | ze Bb4e' zq | ze B4e' zq | C5e' zq. | Z | Z | Z |
+p: mf | zq ze D5e' | zq ( D6s C6s A5e ) | zq ze F#5e' | zq ( D6s B5s G5e ) | zq ze B4e' | ze [C5 E5]e' ( G6s E6s C6e ) | ze D5e' ze C5e' | B4e' ze ( B5s D6s G6e ) | E6e' C6e' G5q' | [C5 D5]e' ze [C5 D5]e' ze | zq [B4 D5]q'> |
+p2: mp | G2e' ze D3e' ze | G2e' ze D2e' F#2e' | G2q' D3q' | A2q' zq | F#2e' ze D3e' ze | G2q' zq | G2e' ze Bb2e' ze | C3e' ze G2e' ze | D3e' ze D2e' ze | Z | Eb2q' zq | C2q' zq | D2q' zq | Z |
+p2: p | G2e' D4e' D3e' Bb3e' | A2q' zq | F#2e' C4e' D3e' C4e' | G2q' zq | G2e' D4e' Bb2e' ze | C3e' G3e' G2e' ze | D3e' C4e' D2e' ze | Z | G2e' ze D3e' ze | F2e' ze C3e' ze | Eb2e' ze Bb2e' ze | D2e' ze A2e' ze | [D2 D3]q'> zq |
+p2: pp | G2q' zq | Z | F#2q' zq | zq D3q' | D2q' zq | Z | G2q' zq | zq D3q' | G2q' zq | Bb2q' zq | C3q' zq | D3q zq | D2h_ | D2h |
+p2: mp | G2q' zq | A2e' ze D3e' ze | F#2q' zq | G2e' ze D3e' ze | G2q' zq | C3q' zq | D3e' ze D2e' ze | G2q' zq | C3e' ze E3e' ze | D3e' ze D2e' ze | zq [G1 G2]q'> |

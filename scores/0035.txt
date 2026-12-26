@@ -1,0 +1,21 @@
+# idea: through the ceiling comes only the rhythm of his song, on one dead note; she hangs a tune on it, and when we hear the real one it is the tune she guessed
+# plan: 0 knuckles on dead keys, the bass finds the ground; 8 flute dresses the rhythm, a slow swing; 24 she doubts, E minor; 29.5 his headphones open: B flat, full stride, she sings above it; 45 back home, both; 53 only the knuckles, and one last chord
+# tune: a rhythm first: long, short, hole, stroke; then after a hole a short, a stroke and a rest; each line begins a step lower
+key G major
+meter 4/4
+tempo 118
+start 0.5
+transpose -1
+swing .62
+hit 29.5 = 15.1
+chords: | N | N | G | G | G | Em7 | Am7 | D7 | G/B | E7 | Am7 | D7 | Em | F7 | Bb | Bb | Cm7 | F7 | Bb/D | G7 | Ebm6 | D7 | G | Eb | Am7 D7 | G | N | G |
+p: mp | D4q. D4e' zq D4q' | ze D4e' D4q' D4q' zq | D4q. D4e' zq D4q' | ze D4e' D4q' D4q' zq | p [B3 D4]q. [B3 D4]e' zq [B3 D4]q' | ze [B3 D4]e' [B3 D4]q' zh | [C4 E4]q. [C4 E4]e' zh | ze [C4 D4]e' [C4 F#4]q' zq [C4 F#4]q' | zq [B3 D4]q' ze [B3 D4]q. | ze [B3 D4]e' zq [B3 D4]q' zq | [C4 E4]q. [C4 E4]e' zq [E4 G4]q' | [C4 F#4]e' [C4 F#4]e' [C4 F#4]q' ze ( A4e B4e D5e ) | [G4 B4]h zq [G4 B4]q' | ze [Eb4 A4]q. [Eb4 A4]q' zq |
+p: f | [D5 F5]q. [Bb4 D5]e' zq [Eb5 G5]q' | ze [D5 F5]e' [Bb4 D5]q' Bb4q zq | [C5 Eb5]q. [A4 C5]e' zq [D5 F5]q' | ze [C5 Eb5]e' [A4 C5]q' F4q zq | [Bb4 D5]q. [D5 F5]e' zq [Eb5 G5]q' | ze ( F5e D5q B4h ) | mf ( C5q. Eb5e Gb5h | F#5q. D5e C5q' ) zq |
+p: p | ze [B3 D4]e' zq ze [B3 D4]e' [B3 D4]q' | zq [Bb3 D4]q. [Bb3 D4]e' zq | [C4 E4]q. [C4 E4]e' [C4 F#4]q' zq | ze ( D4e G4e B4e D5q' ) zq | mp D4q. D4e' zq D4q' | mf [G3 B3 D4]q' zq zh |
+p2: mp | Z14 | Bb2q' [F3 Bb3]q' F2q' [F3 Bb3]q' | Bb2q' [F3 Bb3]q' D2q' zq | C2q' [Eb3 Bb3]q' G2q' [Eb3 Bb3]q' | F2q' [Eb3 A3]q' C2q' zq | D2q' [F3 Bb3]q' Bb2q' [F3 Bb3]q' | G2q' [F3 B3]q' D2q' zq | Eb2q ( Bb2q Gb3q C4q ) | D2q ( A2q F#3q ) zq | Z6 |
+b: mp | Z2 | G2q' zq D2q' zq | G2q' zq B1q' D2q' | G2q' zq B2q' G2q' | E2q' zq G2q' zq | A2q' zq E2q' A2q' | D2q' zq F#2q' A2q' | B2q' zq G2q' zq | E2q' zq G#2q' B2q' | A2q' G2q' E2q' C2q' | D2q' zq D2q' zq | E2q' B2q' G2q' E2q' | F2q. F2e' zq A2q' |
+b: p | Bb1q' zq D2q' zq | F2q' zq D2q' Bb1q' | C2q' zq Eb2q' zq | F2q' zq C2q' zq | D2q' zq F2q' zq | G2q' zq B1q' D2q' | Eb2q' zq Eb2q' zq | D2q' zq zh |
+b: mp | G2q' zq B2q' G2q' | Eb2q' zq G2q' Bb2q' | A2q' E2q' D2q' F#2q' | G2q' D2q' B1q' zq | Z | G1q' zq zh |
+f: mf | Z3 | zh zq D5q' | D5q. B4e' zq E5q' | ze D5e' B4q' G4q zq | C5q. A4e' zq D5q' | ze C5e' A4q' F#4q zq | B4q. G4e' zq D5q' | ze B4e' D5q' G#4q zq | ( A4q. C5e E5q G5q' ) | F#5e' E5e' D5q' zh | ( E5q. D5e B4q' ) G5q' | ( F5q. Eb5e C5q' ) zq |
+f: mp | Z | zh ( D6q C6q | A5h. ) zq | zh ( C6q A5q | Bb5h. ) zq | zh ( G5q B5q | C6h. Bb5q | A5q. F#5e D5q' ) zq |
+f: mf | D5q. B4e' zq E5q' | ze D5e' Bb4q' G4q zq | C5q. A4e' zq E5e' F#5e' | ( G5h. ) zq | Z | G5q' zq zh |

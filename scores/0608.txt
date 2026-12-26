@@ -1,0 +1,19 @@
+# idea: five boats wake with the same enormous yawn, each a step higher, because the water lifts the bass by a step; it is so catching that the gull yawns too; the youngest yawns the wrong way round, upwards
+# plan: 0 a thin tongue of water; 3.4 gull, unimpressed; 6.3 first yawn, cello, G minor; 12 second, 18 third, 24 fourth; 27 the gull yawns; 29.5 high water, D flat, she sings to the sleeper under her; 38.6 off she goes; 41.5 the youngest: three quick steps up and a leap, G major, all rock; 53 the gull still has something to say
+# tune: a long note, a seventh down to another one, mouth wide open, then the jaw shuts in three small steps
+key G minor
+transpose -1
+meter 9/8
+tempo 93
+start 0.5
+hit 38.6 = 14.1
+chords: | Gm | Gm | Gm | Gm6 | D7/A | D7/A | Bbmaj7 | Gm/Bb | Cm7 | F7/C | Dbmaj7 | Dbmaj7 | D7 | D7 | G | Em7 | Cm6 | G/D | G |
+s: mf | Z2 | ( G3q. A2q. Bb2e A2e G2e | D3q. ) zh. | ( A3q. B2q. C3e B2e A2e | D3q. ) zh. | mf ( Bb3q. C3q. D3e C3e Bb2e | G3q. D3q. ) zq. | ( C4q. D3q. Eb3e D3e C3e | F3q. ) zh. |
+s: pp | ( Db3h. F3q. | Ab3h. ) zq. | p ( F#3h. A3q. | C4q. ) zh. | mf ( G3e A3e B3e ) G4q.> D4q' ze | ( E3e F#3e G3e ) E4q.> B3q' ze | ( C3q. A3q. G3e Eb3e C3e | D3q. B3q. A3q G3e | p G3q. ) zh. |
+f: mp | Z | zq. zq. A5e' ze G5e' | D5q' ze zh. | zq. ( G5e. A5s Bb5e A5q. ) | Z | zq. A5e' ze G5e' F#5q' ze | Z | zq. ( D5e. F5s G5e Bb5q. ) | Z | ( Eb6q. F5q. G5e F5e Eb5e ) |
+f: p | ( Ab5q. F5q. Eb5e F5e Ab5e | C6q. Bb5e Ab5e F5e Ab5q. ) | ( A5h. F#5q. ) | mf D5e' F#5e' A5e' ( C6e A5e C6e D6q' ) ze | B5q' ze zq. ( D5e G5e A5e | B5q. ) ( G5q E5e G5q E5e |
+f: mf | Eb5q. ) zq. A5e' ze G5e' | ( B4e D5e G5e B5q. A5q F#5e | p G5q. ) A5e' ze G5e' D5q' ze |
+p: pp | Z | zq. ze ( D4e Eb4e D4q. ) | ze ( Bb3e D4e ) zq. ze ( Bb3e D4e ) | ze ( Bb3e E4e D4q. ) zq. | ze ( C4e D4e ) F#4q ze ze ( D4e F#4e ) | ze ( C4e F#4e A4q. ) zq. | p ze ( D4e F4e A4q F4e D4q. ) | ( G4e F4e D4e Bb3q. ) zq. | ze ( Eb4e G4e Bb4q G4e D4q. ) | ze ( Eb4e A4e C5q A4e Eb4q. ) |
+p: pp | [F4 Ab4 C5]h. zq. | ze ( Ab4e C5e F5q. ) ze ( C5e Ab4e ) | ze ( F#4e A4e C5q. ) ze ( A4e F#4e ) | mp cresc [F#4 C5]e' zq [F#4 C5]e' zq [A4 C5]e' [A4 C5]e' [A4 D5]e' | mf ze [B3 G4]e' [B3 G4]e' ze [B3 G4]e' [B3 G4]e' ze [D4 B4]e' ze | p ze [B3 G4]e' [B3 G4]e' zq. ze [B3 E4]e' [B3 E4]e' | ze ( Eb4e A4e C5q. ) zq. | ze ( G4e B4e D5q B4e ) [C4 F#4]q. | pp ~[B3 D4 G4]q. zh. |
+p2: p | ( G2e D3e Bb2e D3q. ) zq. | ( G2e D3e Bb2e D3q. ) zq. | G1q. ( D2q. D3q. ) | ( G2e D3e Bb2e E3q. ) zq. | ( A1q. F#2q. A2q. ) | ( A2e D3e F#3e A3q. ) zq. | ( Bb1e F2e D3e F3q. D3q. ) | ( Bb2e D3e G3e Bb3q. ) zq. | ( C2e G2e Eb3e G3q. G2q. ) | ( C2e F2e C3e Eb3q. C3q. ) |
+p2: pp | ( Db2e Ab2e F3e C4q. Ab3q. ) | ( Db2e Ab2e F3e Ab3q. F3q. ) | ( D2e A2e F#3e A3q. F#3q. ) | mp cresc D2e' zq D2e' zq D2e' A2e' C3e' | mf G2q D3e B2q D3e G2q D3e | p E2q B2e G2q B2e E2q B2e | ( C2e G2e Eb3e G3q. A1q. ) | D2q. B2q. D2q. | G1q. zh. |

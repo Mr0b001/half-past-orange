@@ -1,0 +1,37 @@
+# idea: every smile is the same curve, down and up again, and two turns of the screw; the third time the curve hangs upside down, the last time the screw goes half a tone too far, and that one starts to laugh
+# plan: 0 the belt, piano alone, five beats, A major; 6.6 smile one; 16.2 smile two, violin plucks the curve, bassoon turns the screws; 25.8 the belt slows: F major, the curve hangs down, soft; 35.4 A major, all of them; 43.4 the screw goes to A sharp; 45 the crooked one: the tune slides over a wrong bass and dances; 54 two turns, right this time, nearly
+# tune: down the chord and up again in one swing, a little higher every time; then two short turns on one note
+key A major
+meter 5/4
+tempo 126
+start 0.4
+hit 6.6 = 4.1
+hit 16.2 = 8.1
+hit 25.8 = 12.1
+hit 35.4 = 16.1
+hit 45.0 = 20.1
+ped beat
+chords: | A | A | E7 | A | Bm7 | A/C# D6 | E7 A | A | Bm7 | F#7/A# Bm7 | E7 A | F | C/E | Dm7 | Bb E7 | A | Bm7 | A/C# D6 | E7 N | F#7 | Bm | Bm7b5 | E7 | A |
+p: mp | zq [C#4 E4]e' ze zq [C#4 E4]e' [C#4 E4]e' zq | ( E5e. C#5s A4e ) C#5e' E5q' zh | zq [D4 G#4]e' ze zq ( B4e G#4e E4e' ) ze |
+p: mf | ( E5e. C#5s A4e ) C#5e' E5q' ( F#5e G#5e ) E5q' | ( F#5e. D5s B4e ) D5e' F#5q' G#5q'> zq | ( A5e. E5s C#5e ) E5e' A5q' ( B5e A5e F#5e D5e ) | ( E5e. D5s B4e ) G#4e' B4e' ze A4q'> A4q'> |
+p: p | zq [C#4 E4]e' ze zq [C#4 E4]q' zq | zq [D4 F#4]e' ze zh. | zq [E4 A#4]e' ze zq [D4 F#4]e' ze ( D5s B4s F#4e' ) | zq [D4 G#4]e' ze zq [C#4 E4]q' [C#4 E4]q' |
+p: p | ( A4q C5q. A4e F4q' ) zq | ( G4q C5q. G4e E4q' ) zq | ( A4q D5q. A4e F4q ) ( G4e A4e ) | cresc ( Bb4q D5q F5e D5e ) [E4 G#4]e' [E4 G#4]e' [G#4 B4]q' |
+p: mf | ( E5e. C#5s A4e ) C#5e' E5q' ( F#5e G#5e ) E5q' | ( F#5e. D5s B4e ) D5e' F#5q' G#5q'> zq | ( A5e. E5s C#5e ) E5e' A5q' ( B5e A5e F#5e D5e ) | ( E5e. D5s B4e ) G#4e' B4q' A4q'> A#4q'> |
+p: mp | zq [E4 A#4]e' [E4 A#4]e' ze [E4 A#4]e' zh | zq [F#4 B4]e' ze ( B4s D5s F#5e' ) ze [F#4 B4]e' zq | ( F5e. D5s B4e ) D5e' F5q' ( A5e F5e ) D5q' | ( E5e. D5s B4e ) G#4e' B4q' zh | p A4q'> A4q'> zq ~[C#4 E4 A4 C#5]h |
+p2: p | A2q' zq E2q' zh | A2q' zq E2q' zq C#2q' | E2q' zq B2q' zq G#2q' |
+p2: p | A2q' E3q' zq E2q' zq | B2q' F#3q' zq E3q' zq | C#3q' A3q' zq D3q' F#3q' | E2q' zq E3q' A2q' A2q' |
+p2: p | A2q' zq E2q' zq C#2q' | B1q' zq F#2q' zh | A#1q' zq F#2q' B1q' F#2q' | E2q' zq B1q' A1q' A1q' |
+p2: p | F2h C3h. | E2h C3h. | D2h A2h. | Bb1h F2q E2q' zq |
+p2: mp | A2q' E3q' E2q' zq C#3q' | B2q' F#3q' zq E3q' zq | C#3q' A3q' zq D3q' F#3q' | E2q' zq E3q' A2q' zq |
+p2: mp | F#2q' zq C#3q' F#2q' C#3q' | B1q' zq F#2q' zq B2q' | B1q' [F3 A3]q' zq D2q' [F3 A3]q' | E2q' zq B2q' E2q' zq | p zh. [A1 E2]h |
+v: mp | Z3 | Z | zh. zq B4e' B4e' | Z | zh zq E5q' E5q' |
+v: mf | E5e' ze A4e' C#5e' E5q' F#5e' G#5e' E5q' | F#5e' ze B4e' D5e' F#5q' G#5q'> zq | A#5e' ze C#5e' E5e' A#5q' B5e' ze F#5e' D5e' | E5e' ze B4e' G#4e' B4e' ze A4q'> A4q'> |
+v: p | zh. zq F4e' A4e' | Z | Z | zh. B4e' B4e' D5q' |
+v: mp | Z | zh. B4e' B4e' E5q' | Z | zh zq E5q' E#5q' |
+v: mf | F#5e' ze C#5e' E5e' A#5q' G#5e' F#5e' C#5q' | D5e' ze B4e' D5e' F#5q' B5q'> zq | Z | G#5e' ze E5e' D5e' G#4q' A4q'> A#4q'> | p Z |
+r: mp | Z3 | Z4 |
+r: mp | zh. zq ( E3e C#3e | D3q' ) zq zh. | zh zq ( D3e F#3e B3e A3e | G#3q' ) zq zq A2q'> A2q'> |
+r: mp | ( C4q. A3e F3q' ) zh | ( E3q G3e C4e G3q' ) zh | ( F3q. A3e D4q' ) zh | ( D4e Bb3e F3q' G#3q' ) zh |
+r: mf | zh. zq ( C#3e E3e | F#3q' ) zq zq B2e' B2e' zq | zh zq ( D3e F#3e B3e A3e | G#3q' ) zq zq A2q'> A#2q'> |
+r: mf | ( C#4e. A#3s F#3e ) A#3e' C#4q' zh | ( D4e. B3s F#3e ) B3e' D4q' ( C#4e B3e ) F#3q' | ze A3q' F3e' zq ( D3e F3e ) A3q' | G#3q' zq zq A2q'> A2q'> | p Z |
+# heard: a belt that limps in five, the same smile screwed on with two turns, again and again, one of them half a tone too high, and that one dances

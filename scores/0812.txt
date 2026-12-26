@@ -1,0 +1,29 @@
+# idea: a rag made of the gaps between other people's heels: the pigeon always pecks where nobody steps; in the end he lets himself be driven
+# plan: 0 flute pecks, plucked bass walks, E major; 7.4 a heel comes down on his beat: one foot stays in the air; 9.8 on; 14.8 the big feet go by, bassoon, C sharp minor, he darts between them; 22.4 a crumb: C major, tiptoe; 29.6 peck, peck, peck; 34 the pram, bassoon and bass; 40.1 crouch, up; 40.8 he rides: A major, the same tune joined up, on rolling triplets; 51.5 out of sight, the street walks on; 54.6 one more heel, and he is not there
+# tune: peck-peck, a skip up, a long look; peck-peck, and away between two heels
+# heard: somebody small skips between big feet, freezes, finds a crumb, and leaves the crowd on wheels
+key E major
+meter 2/4
+tempo 100
+start 0.5
+hit 22.4 = 19.1
+hit 40.8 = 34.1
+ped half
+chords: | E | C#7 | F#7 | B7 | E | E7 | A | Am6 | E/B | B7 | E | E G#7 | C#m | G#7/D# | C#m | F#7 | F#m7b5 | B7 | C | A7 | Dm7 | G7 | C | C | Fm6 | B7 | B7 | C#m | A | F#7/A# | B7 | B7 | N | A | F#7 | B7 | E | A | A#dim7 | E/B B7 | E | C#7 | F#7 B7 | E | E | E |
+f: mf | B4s' B4s' E5e' ( G#5q_ | G#5s ) F#5s' E5e' C#5s' E5e' C#5s' | A#4s' A#4s' E5e' ( F#5q_ | F#5s ) E5s' D#5e' B4e' ze | B4s' B4s' E5e' ( G#5q_ | G#5s ) A5s' B5e' G#5e' ze | f C#6h>_ | mp C#6e C6e' ze ( B5s A5s |
+f: f | G#5s' ) E5s' G#5e' B5e' G#5e' | ( A5s G#5s F#5e' ) D#5e' F#5e' | E5e' ze zq | Z | ze G#5s' G#5s' ( C#6e B#5e' ) | ze G#5s' F#5s' D#5e' ze | ze E5s' G#5s' ( C#6e G#5e' ) | ze A#5s' G#5s' ( F#5e E5e' ) | zs C6s' A5s' F#5s' E5e' ze | D#5e' ze zq |
+f: p | G4s' G4s' C5e' ( E5q_ | E5s ) D5s' C#5e' ze A4e' | F4s' F4s' C5e' ( D5q_ | D5s ) C5s' B4e' ze G4e' | zq E5e' E5e' | zq G5e' G5e' | zq Ab5e' Ab5e' | mp ( A5s G5s F#5e' ) zq | Z |
+f: p | zq ze C#5e' | zq ze E5e' | zq ze ( E5s F#5s ) | A5e' ze zq | p D#5s' D#5s' zq F#5s' F#5s' | mp cresc zq ( B4s D#5s F#5s A5s ) |
+f: mf | ( E5e A5e C#6q_ | C#6e B5e A#5e ) F#5e | ( D#5e F#5e B5q_ | B5e A5e G#5e ) E5e | ( E5e A5e C#6q_ | C#6e E6e C#6e ) G5e | ( G#5q A5e F#5e | E5q. ) B4e | dim ( E5e G#5e C#6q | B5e A5e D#5q | E5e' ) ze zq | Z | Z |
+b: mp | E2e' ze B2e' ze | C#2e' ze G#2e' ze | F#2e' ze C#3e' ze | B1e' ze F#2e' B2e' | E2e' ze B2e' ze | D2e' ze E2e' G#2e' | f A1q'> zq | Z | mp B1e' ze G#2e' ze | B1e' ze F#2e' ze | E2e' ze B2e' ze | E2e' ze G#2e' B#2e' |
+b: mp | C#3e' ze G#2e' ze | D#2e' ze G#2e' ze | C#2e' ze G#2e' ze | F#2e' ze A#2e' ze | C3e' ze F#2e' ze | B1e' ze zq | p C2e' zq. | A2e' ze E2e' ze | D2e' zq. | G1e' ze D2e' ze | C2e' zq. | E2e' zq. | F2e' zq. | B1e' ze zq | ze B1e' ze F#2e' |
+b: mf | C#2q' G#2q' | A1q' E2q' | A#1q' F#2q' | B1q' F#2q' | B1e' ze zq | Z | A2q' E2e' A2e' | F#2q' C#2e' F#2e' | B2q' F#2e' B1e' | E2q' B2e' G#2e' | A2q' E2e' A2e' | A#2q' E2e' A#2e' | B2q' B1q' |
+b: mp | E2q' B2e' E2e' | C#2q' G#2q' | F#2q' B1q' | p E2e' ze B2e' ze | E2e' ze B1e' ze | pp E2e' ze zq |
+r: p | Z6 | Z4 | zq ze ( B2s D#3s | E3e' ) ze G#3e' ze | ( C#3q G#3e ) F#3e' | ( D#3e E3e ) C3e' ze | ( C#3q G#3e ) B3e' | ( A#3e G#3e ) E3e' C#3e' | ( A3q F#3e' ) ze | B2e' ze zq | Z8 | zq ze ( B2e |
+r: mp | C#3q G#3q | A3e' E3e' ( C#3e E3e ) | ( F#3q C#4q ) | B3e' F#3e' D#3e' ze | p B2e' ze zq | Z | Z4 | Z6 | p zq ze ( B2s D#3s | E3e' ) ze G#2e' ze | Z |
+p: p | ze [G#4 B4]e' ze [E4 G#4]e' | ze [E4 B4]e' zq | ze [E4 A#4]e' zq | Z | ze [G#4 B4]e' ze [E4 G#4]e' | ze [G#4 D5]e' zq | mf [E4 A4 C#5]q'> zq | Z | p ze [G#4 B4]e' zq | Z |
+p: p | mf B4s' B4s' E5e' ( G#5q_ | G#5s ) F#5s' E5e' B#4e' ze | p ze [E4 G#4]e' ze ze | Z | ze [E4 G#4]e' ze ze | Z | ze [E4 A4]e' zq | [D#4 A4]e' ze zq |
+p: pp | Z | ze [E4 G4]e' zq | Z | ze [F4 B4]e' zq | ze [E4 G4]e' zq | ze [E4 C5]e' zq | ze [F4 D5]e' zq | ze [D#4 A4]e' zq | Z |
+p: p | ze [E4 G#4]e' zq | Z | ze [E4 A#4]e' zq | Z | [D#4 A4]e' ze zq | Z |
+p: p | ( A3e3 E4e3 A4e3 C#5q ) | ( A#3e3 E4e3 F#4e3 A#4e3 F#4e3 E4e3 ) | ( B3e3 D#4e3 A4e3 F#4q ) | ze ( E4e G#4e3 B4e3 G#4e3 ) | ( A3e3 E4e3 A4e3 C#5e3 A4e3 E4e3 ) | ( G4e3 E4e3 C#4e3 A#3q ) | ze [E4 G#4]e' ( F#4e3 D#4e3 A3e3 ) |
+p: p | ( G#3e3 B3e3 E4e3 G#4q ) | ( G#3e3 E#4e3 G#4e3 B4q ) | ze [C#4 E4]e' ze [D#4 A4]e' | ze [G#4 B4]e' ze [E4 G#4]e' | mp B4s' B4s' E5e' zq | pp ze [E4 G#4]e' zq |

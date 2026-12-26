@@ -1,0 +1,22 @@
+# idea: the accompaniment is the tray: seven short chords in every bar, then six, five, four: somebody buys one all the time; Omar kneads the same turn over it and does not look up
+# plan: 0 the tune at once over a full tray; 9 C sharp minor, five buns; 18 Omar himself: the bass has the kneading tune, the flute only asks; 28 A minor light, three buns, long flute; 37 the tune again, two buns, the bass walks because there is room; 48 the last bun; 53.3 sparrows; the shutter
+# tune: a dotted turn round one note, a drop, and the hand is already at the next one
+key E major
+meter 4/4
+tempo 104
+swing .58
+start 0.5
+hit 53.3 = 24.1
+ped none
+chords: | E | C#m7 | F#m7 | B7 | C#m | G#7 | A | B7 | E | E/D | A/C# | Am/C | Am | F | Am | B7 | E | C#m7 | F#m7 | B7 | G#7 C#m | F#7 | B7 | E |
+f: mf | ( G#5e. A5s G#5e F#5e ) B4q' zq | ( G#5e. A5s G#5e F#5e ) C#5q' E5q' | ( A5e. B5s A5e G#5e ) E5e' C#5e' zq | ( F#5q. D#5e ) B4q' zq | ( E5e. F#5s E5e D#5e ) G#4q' C#5q' | ( D#5e. E5s D#5e C5e ) G#5q' zq | ( C#6q. B5e ) A5q' E5q' | ( F#5e. G#5s F#5e D#5e ) B4q' zq |
+f: mp | zh zq ( B5e G#5e ) | E5q' zq zh | zh zq ( C#6e A5e ) | E5q' zq ze ( E5e A5e B5e | C6q. B5e A5q E5q ) | ( A5q. G5e F5q ) zq | ( E5e. F5s E5e D5e ) C5q' A5q' | ( B5q. A5e F#5q D#5q' ) |
+f: mf | ( G#5e. A5s G#5e F#5e ) B4q' zq | ( G#5e. A5s G#5e F#5e ) C#5q' E5q' | ( A5e. B5s C#6e A5e ) E5q' zq | ( F#5e. G#5s F#5e D#5e ) A4q' zq | ( G#5e. A5s G#5e F#5e ) E5q' zq | ( E5e. F#5s E5e C#5e ) A#4q' zq | mp ( D#5q. E5e F#5q' ) zq | f ( E6s D#6s B5s ) zs ( C#6s B5s G#5s ) zs E5q'> zq |
+b: mp | E2q' zq B2q' zq | C#2q' zq G#2q' zq | F#2q' zq C#2q' zq | B1q' zq F#2q' zq | C#2q' zq G#2q' zq | G#1q' zq D#2q' zq | A1q' zq E2q' A#1q' | B1q' F#2q' B2q' D#2q' |
+b: mf | ( G#2e. A2s G#2e F#2e ) E2q' zq | ( G#2e. A2s G#2e E2e ) D2q' zq | ( E2e. F#2s E2e D2e ) C#2q' A2q' | ( E2e. F2s E2e D2e ) C2q' zq | mp A1q' zq E2q' zq | F2q' zq C2q' zq | A2q' zq C2q' zq | B1q' zq F#2q' D#2q' |
+b: mp | E2q' G#2q' B2q' zq | C#3q' B2q' G#2q' E2q' | F#2q' A2q' C#3q' zq | B2q' A2q' F#2q' D#2q' | G#1q' G#2q' C#2q' zq | F#2q' zq C#2q' zq | B1q' zq zq B1q' | zh E2q'> zq |
+p: p | [B3 E4]e' E4e' [B3 E4]e' ze E4e' [G#3 E4]e' E4e' [B3 E4]e' | E4e' [B3 E4]e' ze E4e' [C#4 E4]e' E4e' [B3 E4]e' E4e' | [A3 E4]e' E4e' [A3 E4]e' ze E4e' [A3 E4]e' E4e' [A3 E4]e' |
+p: p | [A3 D#4]e' D#4e' ze [A3 D#4]e' F#4e' ze [A3 D#4]e' D#4e' | [G#3 C#4]e' ze C#4e' [G#3 E4]e' C#4e' ze [G#3 C#4]e' C#4e' | [F#3 C4]e' C4e' ze [F#3 D#4]e' C4e' [F#3 C4]e' ze C4e' | [A3 C#4]e' ze E4e' [A3 C#4]e' ze E4e' ze [A3 C#4]e' | D#4e' ze [A3 D#4]e' ze F#4e' [A3 D#4]e' ze D#4e' |
+p: p | [B3 E4]e' ze [B3 G#4]e' ze zq [B3 E4]e' [B3 E4]e' | ze [B3 E4]e' ze [B3 G#4]e' zq. [B3 E4]e' | [C#4 E4]e' ze [C#4 A4]e' ze zq ze [C#4 E4]e' | ze [C4 E4]e' zq [C4 A4]e' zq. |
+p: pp | ze [C4 E4]e' zq ze [C4 E4]e' ze [C4 E4]e' | ze [C4 F4]e' zq. [A3 F4]e' zq | zq [C4 E4]e' ze zq [C4 E4]e' ze | ze [A3 D#4]e' zq zh |
+p: p | zq [B3 E4]e' ze zq [G#3 B3]e' ze | zq. [B3 E4]e' zq [B3 E4]e' ze | zq [A3 E4]e' ze zq [C#4 E4]e' ze | zq. [A3 D#4]e' zq [A3 D#4]e' ze | zq [F#3 C4]e' ze zh | zq [A#3 E4]e' ze zh | zq [A3 D#4]e' ze zh | zh f [G#3 B3 E4]q'> zq |

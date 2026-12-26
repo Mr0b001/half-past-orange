@@ -1,0 +1,12 @@
+# idea: a wrong number is a duet: he has the big sweeping aria nobody ever let him sing, and the voice in the receiver only has to answer in the rests
+# plan: 0 the ringing, again and again, a broom answers and stops each time a note higher; 20.4 he lifts it: silence, the aria; 37 they laugh in A flat; 44 the aria again, now the voice sings along; 54 it rings again
+# tune: a sixth up to a long note, two sinking steps, a sigh; each line begins one step higher
+key C major
+meter 4/4
+tempo 72
+start 0.4
+chords: | Csus2 | Csus2 | Am7 | Fmaj9 | G7sus4 | G7sus4 | C | Am7 | Dm7 | G7 | F | Ab | Fm6/Ab | C/G | Dm7 G7 | C | N |
+f: mp | ( E5e G5e E5e G5e E5q' ) zq | zh ( E5e G5e E5e G5e | E5q' ) zh. | ( E5e G5e E5e G5e E5q' ) zq | zh ( D5e F5e D5e F5e | D5q' ) zh. | Z | p zh zq ( E5e D5e ) | Z | zh ( D5e E5e F5q ) | Z | mp ( C5q Eb5h Ab5q | F5h D5h ) | ( E5h. F5q ) | ( F5q. E5e D5h ) | ( G5q. F5e E5h ) | pp ( E5e G5e E5e G5e E5h ) |
+r: mp | Z | ( G2e A2e C3e D3e E3q' ) zq | zh ( G2e A2e C3e E3e | F3q' ) zh. | ( G2e A2e C3e F3e G3q' ) zq | zh zq G3q' | mf ( G3q E4h D4q ) | ( C4q. B3e A3h ) | ( A3q F4h E4q ) | ( D4q. C4e B3h ) | ( C4q F4q. E4e C4q ) | ( Eb4h. C4q ) | ( D4q. C4e Ab3h ) | ( G3q E4h D4q ) | ( C4q A3q B3h ) | dim C4h. zq | Z |
+p: pp | [D4 G4]w | Z | [C4 G4]w | Z | [C4 F4]w | Z | zq [G4 C5]q zq [G4 C5]q | zh [E4 A4]h | zq [F4 A4]h zq | zq [F4 B4]h zq | zq [F4 A4]q zq [A4 C5]q | Z | zh [F4 Ab4]h | zq [G4 C5]q zq [G4 C5]q | zq [F4 A4]q zq [F4 B4]q | zq ( G4q E4h ) | Z |
+p2: p | C3w | Z | A2w | F2w | G2w | Z | C2e G2e E3e G2e C3h | A2e E3e G3e E3e C3h | D2e A2e F3e A2e D3h | G2e D3e F3e D3e G2h | F2e C3e A3e C3e F2h | Ab2e Eb3e C4e Eb3e Ab2h | Ab2h ( D3q C3q ) | G2e E3e G3e E3e C3h | D2q A2q G2q D3q | C2q ( G2q E3h ) | Z |

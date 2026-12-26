@@ -1,0 +1,26 @@
+# idea: he kneads the same round phrase whenever he thinks; the rival's bun answers in B major, where he has never been, and afterwards his own phrase tastes of it
+# plan: 0 bassoon kneads, the flute smells good from the bag; 17 knock, squeeze: single beats, the bass climbs in half steps; 34 the bite: B major, the flute sings over running piano, he says nothing; 43 two bars of tenor agreement; 45 his phrase with her leap in it, both; 55 a question: how much butter?
+# tune: a round turn in one hand, then two knocks on the crust and a heavy landing
+key G minor
+meter 6/8
+tempo 96
+start 0.5
+hit 17.4 = 10.1
+hit 34.0 = 19.1
+chords: | Gm | Gm | D7/F# | D7 | Eb | Cm | A7 | D7 | Gm | D7 | Eb7 | Edim7 | F7 | F#dim7 | Gm | G#dim7 | F#7 | F#7 | B | G#m | E | C#m7 F#7 | B/D# | D7 | Gm | Cm7 | F7 | Bb Eb | Am7b5 | D |
+r: mf | ( G3q Bb3e A3q G3e ) | D4q' D4e' G3q ze | ( F#3q A3e G3q F#3e ) | C4q' C4e' D3q ze | ( Bb3q D4e C4q Bb3e ) | Eb4q' Eb4e' G3q ze | ( G3q Bb3e A3q E3e ) | F#3q' F#3e' D3q ze | ( G3q Bb3e A3q G3e ) |
+r: mp | D3q' D3e' zq. | Eb3q' Eb3e' zq Db4e' | zq. ( G3q Bb3e | A3q' ) ze zq Eb4e' | zq. ( A3q C4e | Bb3q' ) ze zq. | zq. ( D4q B3e | A#3q. ) zq. | Z |
+r: p | Z3 | zq. zq ( C#4e | D#4q. B3q F#3e ) | ( F#3q A3e C4q A3e ) |
+r: mf | ( G3q D4e C4q Bb3e ) | Eb4q' Eb4e' G3q ze | ( F3q C4e Bb3q A3e ) | D4q' D4e' ( Eb4q Bb3e ) | ( C4q Eb4e D4q C4e ) | A3q' A3e' D3q' ze |
+f: p | Z | zq. ze ( D5e Eb5e | D5q. ) zq. | zq. ze ( F#5e G5e | F5q. ) zq. | zq. ( G5q Eb5e | C#5q. E5q. ) | zq. ze ( A5e Bb5e | A5q G5e D5q. ) |
+f: mp | zq. F#5q' F#5e' | G5q' zq ze Db5e' | ( Bb5q A5e G5q E5e ) | zq. zq Eb5e' | ( C6q B5e A5q F#5e ) | zq. zq ( G5e | F5q D5e B4q. ) | p ( C#5q E5e F#5q. | cresc A#5q. C#6q ) ze |
+f: f | ( F#5q. D#6q B5e ) | ( A#5q B5e G#5q. ) | ( E5q. C#6q G#5e ) | ( F#5q G#5e E5q C#5e ) | ( D#5q F#5e B5q. ) | dim ( A5q F#5e D5q. ) |
+f: mf | ( Bb4q D5e G5q D5e ) | ( C5q Eb5e Bb5q. ) | ( A5q G5e Eb5q C5e ) | ( F5q Bb5e G5q. ) | ( Eb5q G5e C6q A5e ) | F#5q' F#5e' A5q' ze |
+p: p | zq [Bb3 D4]e' zq. | zq. zq [D4 G4]e' | zq [C4 D4]e' zq. | zq. zq [F#4 C5]e' | zq [Bb3 Eb4]e' zq. | zq. zq [Eb4 G4]e' | zq [C#4 E4]e' zq. | zq. zq [F#4 C5]e' | zq [Bb3 D4]e' zq [Bb3 D4]e' |
+p: p | [F#4 C5]q' [F#4 C5]e' zq. | [G4 Db5]q' [G4 Db5]e' zq. | [G4 Bb4]q. zq. | [A4 Eb5]q' [A4 Eb5]e' zq. | [F#4 A4]q. zq. | [G4 D5]q' [G4 D5]e' zq. | [F4 B4]q. zq. | pp ( C#4q E4e A#4q. ) | cresc ( E4e A#4e C#5e E5e C#5e A#4e ) |
+p: p | F#4e B4e D#5e B4e F#4q | G#4e B4e D#5e B4e G#4q | E4e G#4e B4e G#4e E4q | E4e G#4e C#5e A#4e E4q | [F#4 B4]q. zq. | [F#4 C5]q. zq. |
+p: p | zq [D4 G4]e' zq G4e' | zq [Eb4 G4]e' zq. | zq [Eb4 A4]e' zq A4e' | zq [D4 F4]e' zq [Eb4 G4]e' | [Eb4 G4]q. zq. | [F#4 A4]q' [F#4 A4]e' ~[F#4 A4 D5]q' ze |
+p2: p | G2q. D3q. | G2q. zq. | F#2q. D3q. | D2q. zq. | Eb2q. Bb2q. | C3q. zq. | A2q. E2q. | D2q. zq D2e | G2q. D3q. |
+p2: p | D2q. zq. | Eb2q. zq. | E2q. Bb2q. | F2q. zq. | F#2q. C3q. | G2q. zq. | G#2q. D3q. | pp F#2q. C#3q. | F#2q. F#2q. |
+p2: p | B2q. F#3q. | G#2q. D#3q. | E2q. B2q. | C#3q. F#2q. | D#3q ( F#3e B3q F#3e ) | D3q. A2q. |
+p2: p | G2q. D3q. | C3q. G2q. | F2q. C3q. | Bb2q. Eb2q. | A2q. Eb3q. | D3q' D3e' D2q' ze |

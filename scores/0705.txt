@@ -1,0 +1,28 @@
+# idea: there is only one warm aria in the house; whoever has the water has the tune, and it is always stolen on the best note
+# plan: 0 a bassoon sings opera in the shower, A major; 14.9 where the last note belongs comes ice: the flute upstairs goes on with his tune; he shivers below; 27.2 he knocks on the pipe, short short long, and the pipe is the band: F major, she sings on; 37 the knocks get into her tune, D minor, E; 45.1 ice for her on her best note: he has it back, broad and pleased; 53.3 one drop too cold
+# tune: a proud long note that leans down two steps, a small swallow, and a great swing up to the next one
+key A major
+meter 12/8
+tempo 175
+start 0.5
+hit 14.9 = 8.1
+hit 27.2 = 14.1
+hit 45.1 = 23.1
+ped half
+chords: | A | A | D | E7 | A | Bm | E7 | N | A | D | E7 | F#m | Bm E7 | F | F | Bb | C7 | Dm | Dm Bm7b5 | A/E | F#m Bm | E7 | N | A | D Dm | A/E E7 | A |
+r: mf | zh. zq. zq E3e | ( C#4h. B3q* A3e ) E3q' E3e | ( F#3q. A3q. D4h. ) | ( D4q C#4e B3q. ) G#3q' E3e zq. | ( C#4h. E4q C#4e ) A3q' A3e | ( D4h. F#4q D4e ) B3q' B3e | cresc ( D4q. B3q D4e E4h.> ) |
+r: f | G4e'> ze F#4e' zq. zh. | p zh. A2e' ze A2e' zq. | zh. A2e' ze A2e' A2e' zq | zh. G#2e' ze G#2e' zq. | F#2e' ze F#2e' zq. zq. ( C#3q A2e ) | mp zh. zq. E3e' E3e' E3e' |
+r: mf | F3q'> F3e' F3q.' zh. | F3q'> F3e' F3q.' zq. C3e' C3e' C3e' | F3q'> F3e' D3q.' zh. | E3q'> E3e' G3q.' zq. C3e' C3e' C3e' | F3q'> F3e' D3q.' zh. | F3q'> F3e' A3q.' zq. B2e' B2e' B2e' | E3q'> E3e' C#3q.' zh. | F#3q'> F#3e' A3q.' B2q'> B2e' D3q.' | cresc E3e' E3e' E3e' G#3q.' B3q.' zq. |
+r: mf | Z | f ( C#4h. B3q* A3e ) E3q' E3e | mf ( F#3q. A3q. D4q. ) ( A3q F3e ) | ( E3q. A3q C#4e ) ( B3q. G#3q. ) | A3h. A2q.' zq. |
+f: mp | Z | zh. zh. | zh. zq. ( F#5q A5e | G#5q.' ) zq. zh. | Z | zh. zq. ( D5q F#5e | E5q.' ) zq. zh. |
+f: mf | zh. zq. zq E5e | ( C#6h. B5q* A5e ) E5q' E5e | ( F#5q. A5q. D6h. ) | ( D6q C#6e B5q. ) G#5q' E5e zq. | ( C#6h. E6q C#6e ) A5q' F#5e | ( D6q B5e F#5q. ) ( G#5q. B5q ) C5e |
+f: mf | ( A5h. G5q* F5e ) C5q' C5e | ( F5q. A5q. C6h. ) | ( D6h. Bb5q F5e ) D5q' D5e | ( E5q. G5q. Bb5q. ) zq A5e | ( F5q A5e D6q. ) ( D6q C6e A5q. ) | ( F5q A5e D6q. ) ( B5q. F5q. ) | ( E5h. A5q C#6e ) E6q.' | ( C#6q A5e F#5q. ) ( D5q F#5e B5q. ) | cresc ( G#5q B5e D6q. ) ( D6q C#6e D6q.> ) |
+f: f | F6e'> ze E6e' zq. zh. | Z | p zh. zq. zq ( F5e | E5q.' ) zq. zh. | zh. zq. Bb5e'* A5e' ze |
+p: p | ~[C#4 E4 A4]q.' zq. zh. | zq [E4 A4]e' zq [E4 A4]e' zq [E4 A4]e' zq. | zq [F#4 A4]e' zq. zq [F#4 A4]e' zq. | zq [D4 G#4]e' zq [D4 G#4]e' zq. ( G#4e B4e D5e ) | zq [E4 A4]e' zq [E4 A4]e' zh. | zq [F#4 B4]e' zq. zq [F#4 B4]e' zq. | zq [G#4 B4]e' zq [G#4 B4]e' [G#4 D5]e' [G#4 D5]e' [G#4 D5]e' zq. |
+p: f | [Bb4 Eb5 F#5]e'> zq zq. zh. | p ( E4e A4e C#5e E5q. ) zq [E4 A4]e' zq. | ( F#4e A4e D5e F#5q. ) zh. | zq [D4 G#4]e' zq [D4 G#4]e' zh. | ( C#4e F#4e A4e C#5q. ) zq [C#4 A4]e' zq. | zq [D4 F#4]e' zq [D4 F#4]e' [D4 G#4]q.' zq. |
+p: p | zq. ( C4e F4e A4e ) zq [C4 F4]e' zq. | zq. ( C4e F4e A4e C5q. ) zq. | zq. ( D4e F4e Bb4e ) zq [D4 F4]e' zq. | zq. ( E4e G4e Bb4e C5q. ) zq. | zq. [F4 A4]q.' zq [F4 A4]e' zq. | zq. [F4 A4]q.' zq [D4 A4]e' zq. | zq. [E4 A4]q.' zq [E4 A4]e' zq. | zq. [C#4 A4]q.' zq. [D4 F#4]q.' | cresc [D4 G#4]e' zq [D4 G#4]e' zq [E4 B4]e' [E4 B4]e' [E4 B4]e' zq. |
+p: f | [Eb5 F#5 Bb5]e'> zq zq. zq. p ( E5e C#5e A4e ) | mp ( E4e A4e C#5e E5q. ) zq [E4 A4]e' zq. | p ( F#4e A4e D5e ) zq [F#4 A4]e' ( F4e A4e D5e ) zq. | zq [E4 A4]e' zq. zq [D4 G#4]e' zq. | zq [C#4 E4]e' zq. zh. |
+p2: mp | A2q.' zq. zh. | A2q. zq. E2q. zq. | D2q. zq. A2q. zq. | E2q. zq. B1q. zq. | A2q. zq. C#3q. zq. | B2q. zq. F#2q. zq. | E2q. zq. E2q.' zq. |
+p2: mp | Z | p A2q. zq. E3q. zq. | D3q. zq. A2q. F#2q. | E2q. zq. B2q. zq. | F#2q. zq. C#3q. zq. | B2q. zq. E2q. zq. | F2q. zh. C3q. | F2q. zq. A2q. zq. | Bb2q. zh. F2q. | C2q. zq. G2q. E2q. | D2q. zh. A2q. | D2q. zq. B1q. zq. | E2q. zq. E2q. zq. | F#2q. zq. B1q. zq. | cresc E2q. zq. E2q.' zq. |
+p2: mp | Z | [A1 E2]q. zq. E2q. zq. | D2q. zq. D2q. zq. | E2q. zq. E2q. zq. | [A1 E2]q. zq. zh. |
+# heard: a man sings opera in the shower, an ice cold shock, upstairs a lady goes on with his aria, he hammers on the pipe until it is her turn to scream

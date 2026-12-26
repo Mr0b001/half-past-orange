@@ -1,0 +1,22 @@
+# idea: the family drops its tune note by note; the youngest picks up exactly the notes that are missing, until he is the only one who has a tune at all
+# plan: 0 piano has the whole tune, plucked bass limps along, E minor; 17 holes appear and the kalimba fills them, one tune in two pockets; 34 he carries nearly all, the bass climbs in semitones; 42.6 everybody stops; 45 he alone, all of it, in G major over the sea; 53 E flat, then home
+# tune: rest, two hops, a long leaning note and its step back; an answer of two short notes
+key E minor
+meter 4/4
+tempo 114
+start 0.5
+hit 42.6 = 21.1
+chords: | Em | Em | Am | D7 | G | C | F#m7b5 B7 | Em | Em | Em | Am | D7 | G | C | F#m7b5 B7 | Em | C | C#dim7 | G/D | D#dim7 | N | Cmaj7 | G | Am7 | D7 | Ebmaj7 | G |
+p: mf | zq E4e' G4e' ( C5q. B4e ) | G4q' B4e' zq. zq | zq A4e' C5e' ( E5q. D5e ) | ( C5e B4e ) A4q' F#4q' zq | zq G4e' B4e' ( E5q. D5e ) | B4q' G4e' zq. zq | ( A4e G4e F#4e E4e ) D#4q' F#4q' | E4q' zh. |
+p: mp | zq E4e' G4e' zh | G4q' B4e' zq. zq | zq A4e' zq. zq | ( C5e B4e ) zh. | zq G4e' zq. zq | B4q' zh. | zh zq [D#4 A4]q' | zq [G4 B4]e' zq. zq |
+p: p | ze [E5 G5]e' zq [E5 G5]e' zq. | [E5 G5]e' zq. zh | ze [D5 G5]e' zq [D5 G5]e' zq. | cresc [C5 F#5]e' zq. [C5 F#5]e' ze [C5 F#5]e' ze | Z7 |
+p2: p | zq [G3 B3]q' zq [G3 B3]q' | zq [G3 B3]q' zh | zq [A3 C4]q' zq [A3 C4]q' | zq [F#3 C4]q' zq [F#3 C4]q' | zq [G3 B3]q' zq [G3 B3]q' | zq [G3 C4]q' zh | zq [A3 C4]q' zq [A3 B3]q' | zq [G3 B3]q' zh |
+p2: p | [G3 B3]q' zh. | zh [G3 B3]q' zq | [A3 C4]q' zh. | zh [F#3 C4]q' zq | [G3 B3]q' zh. | zh [G3 C4]q' zq | [A3 C4]q' zq [A3 B3]q' zq | Z | Z5 |
+# the sea
+p2: pp | C3q ( G3q E4h ) | G2q ( D3q B3h ) | A2q ( E3q C4h ) | D3q ( A3q C4h ) | ~[Eb3 Bb3 D4]w | G2q' zh. |
+k: mf | Z8 | zh ( C5q. B4e ) | zh zq ( E4e F#4e ) | zq ze C5e' ( E5q. D5e ) | zq A4q' F#4q' zq | zq ze B4e' ( E5q. D5e ) | zq G4e' zq. ( E4e G4e ) | ( A4e G4e F#4e E4e ) D#4q' F#4q' | E4q' zh. |
+k: f | zq C4e' E4e' ( G4q. A4e ) | ( Bb4q. A4e ) G4e' E4e' zq | zq D4e' G4e' ( B4q. C5e ) | ( C5q. B4e ) A4e' F#4e' D#4e' ze | Z |
+k: mf | zq G4e B4e ( E5q. D5e ) | B4q G4e zq. zq | zq A4e C5e ( E5q. D5e ) | ( C5e B4e A4e F#4e ) D4q F#4q | mp G4h. zq | D5e' B4e' G4q' zh |
+b: mp | E2q' zq B1q' zq | E2q. G2e B2q' zq | A2q' zq E2q' zq | D2q. F#2e A2q' zq | G2q' zq D2q' zq | C2q. E2e G2q' zq | F#2q' C3q' B2q' A2q' | G2q' F#2q' E2q' D2q' |
+b: mp | E2q. B1e E2q' zq | E2q' zq G2q' zq | A1q. E2e A2q' zq | D2q' zq F#2q' zq | G2q. D2e G1q' zq | C2q' zq E2q' zq | F#2q' zq B1q' zq | E2q' zq D2q' zq |
+b: mp | C2q' G2q' C2q' G2q' | C#2q' G2q' C#2q' G2q' | D2q' G2q' D2q' G2q' | D#2q' A2q' D#2q' zq | mf E2q'> zh. | Z5 | mp zq D2q' G1q'> zq |

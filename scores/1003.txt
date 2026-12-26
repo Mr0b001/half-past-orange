@@ -1,0 +1,30 @@
+# idea: the waiter lays his rag like cutlery, piece by piece; the wind plays the same tune without lifting a finger, and with it goes the cloth
+# plan: 0 piano rag, D major; the accordion breathes in under the rests; 11.5 the wind has the tune, G major, the waiter puts weights on the off-beats; 21 tug of war, one bar each; 30 the cloth is up: B flat, no floor, the tune at a quarter of the speed; 45 five things put back, one by one; 51.4 the last four bars, both together
+# tune: a pick-up that jumps over the beat, up the chord, and drops one sixth into its place
+key D major
+meter 2/4
+tempo 98
+start 0.5
+hit 30.0 = 25.1
+hit 44.9 = 37.1
+hit 51.4 = 42.1
+ped beat
+rit 1
+chords: | D | D | A7 | Em7 | D | D | G E7 | D/A A7 | D | G | D7 | Am7 | G | G | C A7 | G/D D7 | G | B7 | Em | A7 | D | D/F# | Gm | F7 | Bb | Bb | Gm | Gm | Eb | Eb | Cm7 | F7 | Bb | Gm6/Bb | A7 | A7 | D/A | D/A | A7 | A7 | A7 | D | G E7 | D/A A7 | D |
+p: mf | zq ze ( F#4s G4s ) | A4s' D5e F#5s ( A5e F#5e ) | G5s' E5e C#5s A4q' | B4s' E5e G5s ( B5e> G5e ) | A5s' F#5e D5s A4q' | A4s' D5e F#5s ( A5e F#5e ) | ( B5e.> A5s G5e E5e ) | F#5s' A5e D5s ( E5e C#5e ) | D5q' zq |
+p: p | ze [G3 B3]e' zq | ze [F#3 C4]e' zq | zq ze [G3 C4]e' | ze [G3 B3]e' ( D6e G5e' ) | zq ze [G3 B3]e' | ze [G3 C4]e' ze C#4e' | ze [G3 B3]e' ze C4e' | G3e' ze zq |
+p: mf | D#5s' F#5e A5s ( F#5e D#5e ) | Z | C#5s' E5e G5s ( E5e C#5e ) | p ze [F#3 A3]e' zq | mf A4s' D5e F#5s ( A5e F#5e ) | p ze [G3 Bb3]e' zq | f [A4 Eb5]e' [A4 Eb5]e' [A4 Eb5]e'> ze |
+p: pp | [D4 Bb4]h | ze ( D5s F5s Bb5q ) | [D4 Bb4]h | ze ( Bb4s D5s G5q ) | G4h | ze ( Eb5s G5s Bb5q ) | Eb4h | ze ( C5s Eb5s A5q ) | [D4 F4]h | E4h | C#4h | Z |
+p: mp | A4s' D5e' zs zq | zq ze F#5s' A5s' | G5s' E5e C#5s' zq | zq ( G5s E5s C#5e' ) | cresc A4q' ( G#4s A4s B4s C#5s ) | f A4s' D5e F#5s ( A5e F#5e ) | ( B5e.> A5s G5e E5e ) | dim F#5s' A5e D5s ( E5e C#5e ) | D5q' pp [F#5 A5]q |
+p2: p | Z | ze [F#3 A3]e' zq | ze [G3 A3]e' zq | ze [G3 B3]e' ze B3e' | ze [F#3 A3]e' zq | zq ze [F#3 A3]e' | ze [G3 B3]e' ze G#3e' | ze A3e' zq | F#3e' ze zq | Z8 |
+p2: p | ze [A3 B3]e' zq | Z | ze [G3 A3]e' zq | Z | ze [F#3 A3]e' zq | Z | Z | Z12 | Z | Z | p zq [E3 G3]q' | Z | Z | zq ze [F#3 A3]e' | ze [G3 B3]e' ze G#3e' | ze [F#3 A3]e' zq | pp [D3 A3]h |
+a: mp | Z2 | zq p ( C#4e E4e | G4q. ) ze | zq cresc ( F#4e A4e | D5q. ) ze | zq ( G#4e B4e | D5q C#5q | A4q. ) mf ( C#4s D4s |
+a: mf | D4s G4e B4s D5e B4e ) | ( C5s A4e F#4s D4q ) | ( E4s A4e C5s E5e> C5e ) | dim ( D5s B4e G4s D4q ) | mf ( D4s G4e B4s D5e B4e ) | ( E5e.> D5s C#5e G4e ) | ( B4s D5e G4s A4e F#4e ) | ( G4q. ) ze |
+a: mf | Z | ( E4s G4e B4s E5e B4e ) | Z | ( D4s F#4e A4s D5e A4e ) | Z | cresc ( D4s G4e Bb4s D5e G5e ) | ( A5q Eb5e C5e' ) |
+a: mp | ( F4e Bb4q D5e | F5h ) | ( G5q. F5e | D5h ) | ( G4e Bb4q Eb5e | G5h ) | ( F5q. Eb5e | C5q A4q ) | p ( Bb4e D5q. | Bb4q G4q ) | dim ( G4h | E4q. ) ze |
+a: p | Z4 | zq cresc ( C#4e E4e ) | p ( F#4q. A4e ) | ( B4e G4e G#4e D5e ) | dim ( D5q C#5q | A4h ) |
+b: mp | D2q' A1q' | D2q' A1q' | C#2q' A1q' | E2q' B1q' | D2q' F#2q' | D2q' A1q' | G1q' E2e' G#1e' | A1q' A1q' | D2q' zq |
+b: mp | G1q' D2q' | F#1q' D2q' | A1q' E2q' | B1q' G1q' | G1q' D2q' | C2q' A1e' C#2e' | D2q' F#1q' | G1q' A1q' |
+b: mf | B1q' D#2q' | E2q' B1q' | A1q' C#2q' | D2q' A1q' | F#1q' D2q' | cresc G1q' Bb1q' | F1q'> zq |
+b: p | Z | zq F2e' Bb1e' | Z | zq D2e' G1e' | Eb2q. Bb1e | Eb2h | C2q. G1e | F1q A1q | Bb1h | Bb1h | A1h | A1q' zq |
+b: p | zq A1q' | Z | zq A1q' | E2q' A1q' | cresc A1q' A1q' | mf D2q' A1q' | G1q' E2e' G#1e' | dim A1q' A2e' A1e' | D2h |

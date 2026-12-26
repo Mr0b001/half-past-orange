@@ -1,0 +1,21 @@
+# idea: a march for people who must put their feet on one line: the tune has only three notes' width, because the shade is half a person wide; the giant has all the room there is, and only an umbrella gives the tune its sky
+# plan: 0 one note, its echo; 2.6 the narrow march, flute, piano stride with sly answers; 13 the bass wants to pass, C and D; 22 the giant: bass alone in octaves, E major, everybody breathes in; 33 a chord nobody expects; 36.6 the umbrella opens: the tune leaps an octave; 40 wide march; 53 narrow again; top and bottom
+# tune: a dotted step on one note, back, two quick ones; G, A, B and nothing else until the umbrella
+key E minor
+meter 4/4
+tempo 111
+start 0.5
+hit 22.2 = 11.1
+hit 39.9 = 19.1
+ped beat
+chords: | Em | Em | D | Em | Em | D | Em | C | Am7 | B7 | E | E | A | E | C | F | B7 | B7 | Em | D | G | Em | C | Am7 B7 | Em | Em |
+f: mf | B4q'> zh. | B4e. A4s B4q' G4e' A4e' B4q' | A4e. G4s A4q'> zh | B4e. A4s B4q' G4e' A4e' B4q' | G4q'> zq zq. B4e' | A4e. B4s A4q' B4e' G4e' A4q' | B4q'> zh. | G4e. A4s G4q' B4e' A4e' G4q' | A4e. B4s A4q' G4e' A4e' G4q' | A4q' B4q'> zh |
+f: p | Z | zh zq G#4e' A4e' | B4q'* zh. | Z | G4e. A4s G4q' zh | A4e. G4s A4q' zh | mf zh ( B4s D#5s F#5s A5s ) B5q> | ( A5q. F#5e D#5e B4e ) zq |
+f: f | B4e. A4s B4q' E5e' G5e' B5q' | A5e. F#5s D5q'> zh | B4e. A4s B4q' G5e' B5e' D6q' | B5q'> G5e' E5e' zq. B5e' | C6e. B5s G5q' E5e' G5e' C6q' | A5e. G5s E5q' D#5e' F#5e' B5q' | p B4e. A4s B4q' G4e' A4e' B4q' | G4q'> zh. |
+p: mp | zh B5q' zq | zq [G3 B3]q' zq [G3 B3]q' | zq [F#3 D4]q' ( F#5s G5s ) F#5e' D5q' | zq [G3 B3]q' zq [G3 B3]q' | zq [G3 E4]q' ( G5s A5s ) G5e' E5q' | zq [F#3 D4]q' zq [F#3 D4]q' | zq [G3 E4]q' B5e' G5e' E5q' | zq [G3 E4]q' zq [G3 E4]q' | zq [G3 C4]q' zq [E4 A4]q' | zq [A3 D#4]q' ( B4s D#5s F#5s A5s ) B5q' |
+p: pp | zh zq [G#3 B3]q' | Z | zh [A3 E4]q' zq | zh zq [G#3 B3]q' | mp zh ( E5s G5s ) E5e' C5q' | zh ( A5s C6s ) A5e' F5q' | [A3 D#4]q' zh. | Z |
+p: mp | zq [G3 E4]q' zq [G3 B3]q' | zq [F#3 D4]q' ( D5s F#5s ) A5e' D6q' | zq [G3 D4]q' zq [B3 D4]q' | zq [G3 E4]q' ( B4s D5s ) E5e' G5q' | zq [G3 E4]q' zq [C4 E4]q' | zq [G3 C4]q' zq [A3 D#4]q' | zq pp B5e' A5e' G5e' A5e' B5q' | zq mf E6q'> zh |
+b: mf | Z | E2q' zq B1q' zq | D2q' zq A1q' F#1q' | E2q' zq B1q' zq | E2q' zq G2q' E2q' | D2q' zq A1q' zq | E2q' zq B1q' D2q' | C2q' zq G2q' zq | A1q' E2q' C2q' A1q' | B1q' zq B1q' D#2q' |
+# the giant
+b: f | E1q'> E2q' ( B1e C#2e ) E2q' | G#2e. F#2s E2q' B1q' zq | A1q'> A2q' ( E2e F#2e ) A2q' | G#2e. F#2s E2q' B1q' E1q' | mf C2q' G2q' ( E2e D2e ) C2q' | F2q' C3q' ( A2e G2e ) F2q' | mp B1q' zq B1q' zq | B1q' F#2q' A2q' F#2q' |
+b: mf | E2q' B2q' E2q' G2q' | D2q' A2q' F#2q' D2q' | G2q' D2q' B1q' G1q' | E2q' B1q' E2q' G2q' | C2q' G2q' C3q' G2q' | A1q' E2q' B1q' D#2q' | p E2q' zq B1q' zq | zq mf E1q'> zh |

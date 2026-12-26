@@ -1,0 +1,25 @@
+# idea: the voice on the radio says goodnight, and every time the very last note is lost between the stations; the hand turns the knob only for that one note
+# plan: 0 in mid-sentence, flute over a rocking piano, G flat; 21.6 the last note does not come; 24.6 the voice slides off, half a step too high, and another station plays the same tune as a foxtrot in shoes (bassoon, D major); 35.4 found again, warmer; 46.6 volume down, one bar of nothing, the piano remembers; 52 a whisper, and at 55 the lost note at last
+# tune: long, short, a lift and a sinking, then it waits; the last step home is missing
+key G major
+transpose -1
+meter 4/4
+tempo 80
+start 0.6
+hit 24.6 = 9.1
+hit 35.4 = 13.1
+hit 46.6 = 17.1
+chords: | G | D/F# | Am7 | Em7 | Cmaj7 | Cm6 | G/D D7 | D7 | Ab | Eb | Cm7 F7 | Bb7 D7 | G | Bm7 | Cm6 | G/D D7 | N | G | D7 | G |
+# the voice
+f: mf | ( D5q. B4e ) ( E5q D5e B4e ) | A4h zq ( G4e A4e ) | ( C5q. A4e ) ( D5q C5e A4e ) | B4h zq ( D5e E5e ) | ( G5q. E5e ) ( F#5q E5e D5e ) | ( Eb5q. C5e A4q' ) ( G4e A4e ) | ( B4q. D5e C5q A4e F#4e' ) | p zh ( C5q A4e F#4e' ) |
+f: pp | ( Eb5q. C5e ) ( F5q Eb5e C5e' ) | Z2 | zh zq mp ( B4e C5e ) |
+f: mf | ( D5q. B4e ) ( E5q D5e B4e ) | ( F#5q. E5e D5q' ) ( B4e D5e ) | ( G5q. Eb5e ) ( C5q A4e C5e ) | dim ( B4q. D5e C5q A4e F#4e' ) | Z2 | pp ( C5q. B4e A4q F#4q' ) | G4h. zq |
+# the other station
+r: mp | Z9 | ( Bb3e G3e' ) ze C4e' ( Bb3e G3e' ) F3q' | ( Eb4e C4e' ) ze D4e' ( C4e A3e' ) F3q' | dim ( D4e Bb3e' ) ze F3e' D3q' zq | Z4 | Z | Z | Z | pp ze ( D3e G3h ) zq |
+p: p | zq [B3 D4]q' ze [B3 D4]e' zq | zq [A3 D4]q' ( D6e A5e F#5q' ) | zq [C4 E4]q' ze [C4 E4]e' zq | zq [B3 D4]q' ( E6e B5e G5q' ) | zq [B3 E4]q' ze [B3 E4]e' zq | zq [C4 Eb4]q' zq [A3 Eb4]q' | zq [B3 D4]q' zq [C4 F#4]q' | ( F#5e A5e C6q' ) zh |
+p: pp | zh ( G5s* Ab5s G5s* Ab5s G5e'* ) ze | p zq [G4 Bb4]q' zq [G4 Bb4]q' | zq [G4 Bb4]q' ze [A4 Eb5]e' zq | zq [F4 Ab4]q' [F#4 C5]q' zq |
+p: p | zq [B3 D4]q' ze [B3 D4]e' ( G5e B5e | D6q' ) [B3 D4]q' zq [A3 D4]q' | zq [C4 Eb4]q' ze [C4 Eb4]e' zq | zq [B3 D4]q' zq [C4 F#4]q' | Z | pp ( D4q. B3e ) ( E4q D4e B3e | A3q' ) zq zq [C4 D4]q' | ~[B3 D4]h. zq |
+p2: p | G2e D3e G3q zq D3q' | F#2e D3e F#3q zq D3q' | A2e E3e G3q zq E3q' | E2e B2e G3q zq B2q' | C2e G2e E3q zq G2q' | Eb2e C3e G3q zq C3q' | D2e B2e G3q D2e A2e F#3q | D2h zh |
+p2: p | Ab2q. Eb3e C4q zq | Eb2q' zq Bb1q' zq | C2q' zq F2q' zq | Bb1q' zq D2q' zq |
+p2: p | G2e D3e G3e D3e G2q D3q' | B1e F#2e D3q zq F#2q' | C2e G2e Eb3e G2e A2q Eb3q' | D2e B2e G3q D2e A2e F#3q' | Z | pp G2q D3q G3q zq | D2q A2q F#3q' zq | G2h. zq |
+# heard: a goodnight always loses its last word in the static, a dance band gets in the way, and when the volume is almost gone the word arrives

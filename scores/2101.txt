@@ -1,0 +1,28 @@
+# idea: the tune climbs from string to string towards one top note, and just when it leans on it, it is not there any more; the other three say good evening and play round the hole
+# plan: 0 the bow, low, F minor, a step higher in every phrase, dry plucked chords and a piano that limps; 13 the second string, A flat; 24 the thread frays, B flat minor, the piano trembles; 34.1 snap; dust falls, very high; the player tries what is left: G, D, A, nothing; 43 again from the start, and at the top a hole, which the piano fills, very softly, one beat late; 55 they get away with it
+# tune: a dotted jump of a fourth and up a third, a dotted sigh back; each time one string higher
+key F minor
+meter 4/4
+tempo 93
+start 0.5
+hit 34.1 = 14.1
+hit 43.0 = 17.1
+ped beat
+chords: | Fm | C7/E | Fm | Bbm6 C7 | Fm | Ab | Eb7/G | Ab | C7 | Bbm | Fm/Ab | Gm7b5 C7 | Dbmaj7 C7 | N | N | N | Fm | C7/E | Db | Gm7b5 C7 | Fm |
+# the bow
+s: mf | ( C3e. F3s Ab3q' ) ( G3e. F3s E3q' ) | ze ( E3e G3e Bb3e ) ( Ab3e. G3s G3q' ) | ( F3e. Ab3s C4q' ) ( Bb3e. Ab3s F3q' ) | ( Db3e F3e Bb3e. Ab3s ) G3q' zq |
+s: mf | zh ( F3e. Ab3s C4q' ) | ( Eb3e. Ab3s C4q' ) ( Bb3e. Ab3s Eb3q' ) | ze ( G3e Bb3e Db4e ) ( C4e. Bb3s G3q' ) | ( Ab3e. C4s Eb4q ) ( Db4e. C4s Ab3q' ) | zq ( Bb3e. C4s ) ( E4q G3q' ) |
+s: mf | ( F3e. Bb3s Db4q' ) ( C4e. Bb3s F3q' ) | cresc ( Ab3e. C4s F4q' ) ( Eb4e. C4s Ab3q' ) | ( Bb3e. Db4s F4q ) ( E4e. F4s G4q ) | f ( Ab4q.> F4e ) ( E4e. F4s G4q ) | Z | Z | Z |
+s: mp | ( C3e. F3s Ab3q' ) ( G3e. F3s E3q' ) | ze ( E3e G3e Bb3e ) ( Ab3e. G3s C3q' ) | ( F3e. Ab3s Db4q' ) zh | ( Bb3e. Ab3s G3q' ) ( E3e. G3s C3q' ) | p F3q' zq zh |
+# the other three, plucked
+v: p | zq ze C4e' zq ze G4e' | Z | zq ze F4e' zq Ab4e' ze | zh zq G4e' E4e' | F4e' ze C5e' Ab4e' zh | zh. ze C5e' | Bb4e' ze zh. | zh zq Eb4e' C4e' | mp E4e' G4e' ze C5e' Bb4e' ze zq |
+v: mp | zq ze F4e' zq ze Db5e' | zh zq C5e' ze | zq Db5e' ze zq E5e' ze | F5e' ze zq C5e' ze Bb4e' ze | f [G4 D5 A5]s'> ze. zq zh | Z | p G3q' D4q' A4q' zq |
+v: p | zq ze C4e' zq ze G4e' | Z | zh Db5e' ze F4e' ze | zh zq Bb4e' E4e' | Ab4e' ze C5e' ze zh |
+# the piano, limping; then the dust
+p: p | [F4 Ab4]e' ze zq zq [E4 Bb4]e' ze | zq [G4 C5]e' ze zq ze [E4 C5]e' | zq [Ab4 C5]e' [Ab4 C5]e' zh | [Db4 G4]q' zq ( E4e G4e C5q' ) | Z | zq ( Ab4e C5e Eb5q' ) zq | zq [G4 Db5]e' ze zq ze [G4 Eb5]e' | zq ( C5e Eb5e Ab5q' ) zq | ( E5e. F5s G5q' ) zh |
+p: p | zq ( Bb4s Db5s Bb4s Db5s F5q' ) zq | cresc zq ( Ab4s C5s Ab4s C5s ) ze ( F5s C5s Ab4q' ) | mp ( Bb4s Db5s Bb4s Db5s F5q' ) ( Bb4s E5s Bb4s E5s G5q' ) | mf ( Ab4s Db5s F5s Db5s Ab5q' ) ( G4s C5s E5s C5s Bb5q' ) | pp ze ( C7e3 Ab6e3 F6e3 Eb6e3 C6e3 Ab5e3 F5e ) zq | zq ( Bb6e G6e E6q. ) ze | zh zq. ppp E5e |
+p: pp | ze [F4 Ab4]e' zq zq [E4 Bb4]e' ze | zq [G4 C5]e' ze zq ze [E4 C5]e' | zq. ze p ( Ab5q. G5e ) | zq [F4 Db5]e' ze [E4 Bb4]e' ze zq | zq. ( E5e F5h ) |
+p2: p | F2q' zq C2q' zq | E2q' zq ze C2e' E2q' | F2q' C3q' zq F2q' | Bb1q' zq C2q' zq | F2q' ze C3e' Ab2q' zq | Ab1q' Eb2q' zq C3q' | G1q' zq Eb2q' zq | Ab1q' ze Eb2e' C3q' zq | C2q' zq E2q' G2q' |
+p2: mp | Bb1q' F2q' zq Bb2q' | Ab1q' F2q' ze C3e' zq | G1q' Db2q' C2q' G2q' | Db2q' Ab2q' C2q' C1q' | f [Db1 Db2]s'> ze. zq zh | Z | Z |
+p2: p | F2q' zq C2q' zq | E2q' zq ze C2e' zq | Db2q' Ab2q' zq F2q' | G1q' zq C2q' zq | zq. ze ~[F1 C2]h |
+# heard: a bow leans harder and harder on a tune until a string bursts; three open strings are tried, and the tune goes on with somebody else whispering its best note

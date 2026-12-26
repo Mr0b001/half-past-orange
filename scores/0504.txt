@@ -1,0 +1,23 @@
+# idea: a polka that always knows where its foot will come down, until the foot comes down on the thumb; after that the landing is left empty, out of respect
+# plan: 0.8 bassoon runs, the stamp lands on the first beat of every second bar; 12.8 the piano runs in octaves above; 18.8 the ink pad, soft; 21.8 on, in F, full of himself; 31.7 the thumb: a chord from next door, silence; 34.8 D flat, tender, the thumb is looked at; 43.5 the polka again, a hole where the stamp was; 54.6 signed: a strange chord that rings
+# tune: a hole of a sixteenth, three quick steps up, two hops, and a landing
+key D dorian
+meter 2/4
+tempo 80
+start 0.8
+transpose -1
+hit 31.7 = 22.1
+hit 54.6 = 37.1
+chords: | Dm | Dm | G | Am | G | Dm | C | Dm | Dm | A7 | Dm | Bb | Bb | A7 | F | F | Bb | C7 | F | G7 | C7 | Db7 | N | Db | Bbm | Ebm7 | Ab7 | Db | A7 | Dm | Dm | G | Am | Bb | Dm/A | A7 | Eb/D | Eb/D |
+r: mf | zs A2s D3s E3s F3e' E3e' | D3q'> ze C4e' | ( B3s A3s G3e ) B3e' D4e' | A3q'> ze A3e' | ( D4e. C4s ) B3e' G3e' | ( A3e. G3s F3e' ) D3e' | ( E3s F3s G3e ) C4e' E3e' | D3q'> zq |
+r: p | F3e' ze A3e' ze | G3e' ze E3e' ze | F3e' ze A3e' ze | D3e' ze F3e' ze | ( D3q. F3e | E3q C#3q ) |
+r: mf | zs C3s F3s G3s A3e' C4e' | F3q'> ze F4e' | ( D4s C4s Bb3e ) D4e' F4e' | ( E4e. D4s ) C4e' Bb3e' | ( A3e. Bb3s C4e' ) A3e' | ( B3e. C4s D4e' ) B3e' | ( C4s B3s C4s E4s ) G4e' ze | f Db3e'> ze zq | Z |
+r: p | ( F3e. Gb3s Ab3q | Db4q. ) Bb3e | ( Gb3e. Ab3s Bb3q | C4q. ) Ab3e | ( F3e. Ab3s Db4q | C#4q ) zq | mf zs A2s D3s E3s F3e' E3e' | zq ze C4e' | ( B3s A3s G3e ) B3e' D4e' | zq ze A3e' | ( D4e. C4s ) Bb3e' G3e' | ( A3e. Bb3s A3e' ) F3e' | ( E3s F3s G3e ) C#3e' A2e' | D3h_ | D3q zq |
+p: p | ze [F4 A4]e' ze [F4 A4]e' | mf [D4 F4 A4]q'> zq | p ze [G4 B4]e' ze [G4 B4]e' | mf [C4 E4 A4]q'> zq | p ze [G4 B4]e' ze [F4 B4]e' | mf [D4 F4 A4]q'> zq | p ze [E4 G4]e' ze [E4 C5]e' | mf [D4 F4 A4]q'> zq |
+p: mf | zs [A4 A5]s [D5 D6]s [E5 E6]s [F5 F6]e' A5e' | ( G5e. F5s ) E5e' C#5e' | zs A4s D5s F5s A5e' D6e' | ( Bb5e. A5s ) F5e' D5e' | pp ze [D4 F4]q. | ze [C#4 G4]q. |
+p: p | ze [A3 C4]e' ze [A3 F4]e' | mf [C4 F4 A4]q'> zq | p ze [F4 Bb4]e' ze [F4 Bb4]e' | mf [G4 Bb4 C5]q'> zq | p ze [F4 A4]e' ze [F4 C5]e' | mf [F4 G4 B4]q'> zq | p ze [E4 G4]e' [G4 Bb4 C5]e' ze | f [F4 Ab4 B4 Db5]e'> ze zq | Z |
+p: pp | ze Ab4e Db5q | ze Bb4e Db5q | ze Bb4e Eb5q | ze C5e ( Gb5e F5e ) | ze Ab4e Db5q | mp zs A4s C#5s E5s G5e' E5e' | p ze [F4 A4]e' ze [F4 A4]e' | ze pp A5e' zq | p ze [G4 B4]e' ze [G4 B4]e' | ze pp A5e' zq | p ze [F4 Bb4]e' ze [E4 Bb4]e' | ze [F4 A4]e' ze [F4 A4]e' | ze [E4 G4]e' ze [G4 C#5]e' | mf ~[G4 Bb4 Eb5 G5]h_ | [G4 Bb4 Eb5 G5]h |
+p2: p | D2e' zq. | mf [D2 D3]q'> A2e' ze | p G2e' ze D2e' ze | mf [A1 A2]q'> E2e' ze | p G2e' ze B2e' ze | mf [D2 D3]q'> A2e' ze | p C3e' ze G2e' ze | mf [D2 D3]q'> D2e' ze |
+p2: p | D3e' [A3 D4]e' A2e' [A3 D4]e' | C#3e' [A3 E4]e' A2e' [A3 E4]e' | D3e' [A3 D4]e' F3e' [A3 D4]e' | Bb2e' [F3 D4]e' D3e' ze | pp Bb1h | A1h |
+p2: p | F2e' ze C3e' ze | mf [F2 F3]q'> C3e' A2e' | p Bb2e' ze F2e' ze | mf [C2 C3]q'> G2e' E2e' | p F2e' ze A2e' ze | mf [G1 G2]q'> D3e' B2e' | p C3e' ze C2e' ze | f [Db2 Db3]e'> ze zq | Z |
+p2: pp | [Db2 Ab2]h | [Bb1 F2]h | [Eb2 Bb2]h | [Ab1 Eb2]q ( Ab2e C3e ) | Db3q Ab2q | mp A2e' ze A1e' ze | p D2e' ze A2e' ze | D2e' zq. | G2e' ze D2e' ze | A1e' zq. | Bb1e' ze G2e' ze | A2e' ze D2e' ze | A1e' ze A2e' ze | mf [D2 A2]h_ | [D2 A2]h |

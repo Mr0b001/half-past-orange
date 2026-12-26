@@ -1,0 +1,22 @@
+# idea: she does not mind the dogs at all: somebody has to clap on two and four; when they lie down, tired, her blues has no floor any more, and she stops and waits for the bark
+# plan: 0 Kefir's blues, A minor, plucked over bass and piano; 5.6 left dog on two, right dog on four, like a drummer; 22.7 she sits down to wash: the dogs have the tune now and get better and better; 30 on, higher, D minor; 39.7 tired: barks late, then one long sigh; 44.6 the same tune with holes where the dogs were; she listens; 52 one bark out of a dream; good, home
+# tune: short long, a hole, up to a crooked fourth and into the fifth; then a lazy tumble that comes in off the beat
+key A minor
+meter 4/4
+tempo 98.4
+start 0.71
+swing .63
+ped half
+chords: | Am | Am7 | Am | A7 | Dm7 | Dm7/F | Am | F7 | E7 | Am | Am/G | F7 E7 | Dm7 | Dm7 G7 | Cmaj7 F7 | Bm7b5 E7 | Am | Am | Am | F7 | E7 | N | Am6 |
+v: mf | A4e' C5e' ze A4e' D#5q' E5q' | ze D5e' C5e' A4e' G4q' zq | A4e' C5e' ze A4e' D#5q' E5q' | ze G5e' E5e' C#5e' A4q' zq | D5e' F5e' ze D5e' G#5q' A5q' | ze G5e' F5e' D5e' C5q' zq | A4e' C5e' ze A4e' D#5q' E5q' | ze D#5e' C5e' A4e' F4q' zq | G#4e' B4e' ze D5e' C5e' B4e' G#4e' E4e' |
+v: mf | A4q' zh. | Z | zh. p ze E5e' | mf D5e' F5e' ze D5e' G#5q' A5q' | ze G5e' F5e' D5e' B4q' zq | G4e' B4e' ze G4e' ze C5e' Eb5q' | dim ze D5e' B4e' A4e' G#4q' zq | mp A4e' C5e' ze A4e' D#5q' E5q' | Z |
+v: p | A4e' C5e' ze A4e' D#5q' zq | ze Eb5e' C5e' A4e' zh | G#4e' B4e' ze D5e' zh | Z | zq. A4e' C5e' ze zq |
+r: mf | Z | Z | zq D#3g E3e' ze zq G#2g A2e' ze | zq D#3g E3e' ze zq G#2g A2e' ze | zq E3g F3e' ze zq G#2g A2e' ze | zq E3g F3e' ze zq G#2g A2e' ze | zq D#3g E3e' ze zq G#2g A2e' ze | zq D#3g Eb3e' ze zq G#2g A2e' A2e' | zq D#3g E3e' ze zq A#2g B2e' ze |
+r: mf | zq D#3g E3e' E3e' ze A2e' ze A2e' | zq E3e' G3e' ( G#3e A3e ) E3e' C3e' | ze A2e' C3e' Eb3e' E3e' ze B2e'> ze | mp zq E3g F3e' ze zq G#2g A2e' ze | zq E3g F3e' ze zq A#2g B2e' ze | zq D#3g E3e' ze zq G#2g A2e' ze | dim zq E3g F3e' ze zq. B2e' | p zq. E3e' zh | ze ( E3e D#3e D3e C3q A2q ) |
+r: pp | Z | Z | Z | zh ze D#3g E3e' zq | zh. A2e' ze |
+b: mf | A1q C2q E2q G2q | A2q G2q E2q C2q | A1q C2q E2q G2q | A2q E2q C#2q A1q | D2q F2q A2q C3q | F2q A2q D3q D#2q | E2q C2q A1q C2q | F2q C2q A1q F1q | E1q G#1q B1q E2q |
+b: mp | A1q' zh. | G2q' zh. | F2q' zq E2q' zq | mf D2q F2q A2q C3q | D3q A2q G2q B1q | C2q E2q F2q A1q | dim B1q F2q E2q G#1q | p A1q zq E2q zq | A1h. zq |
+b: p | A1q' zq E2q' zq | F2q' zq C2q' zq | E2q' zq B1q' zq | E1q' zh. | zh E2q' A1q' |
+p: p | zq. [G3 C4]e' zh | zq. [G3 C4]e' zq. [G3 C4]e' | Z | zq. [G3 C#4]e' zh | zq. [F3 C4]e' zh | zq. [A3 D4]e' zq. [A3 D4]e' | Z | zq. [Eb4 A4]e' zh | [D4 G#4]q' zh. |
+p: mp | zh ze ( C5e D5e D#5e | E5q' ) zh ze G5e' | ( Eb5e C5e A4q' ) [D4 G#4 C5]q' zq | p zq. [F4 A4]e' zh | zq. [F4 C5]e' zq [F4 B4]e' ze | zq. [E4 B4]e' zq [Eb4 A4]e' ze | zq. [D4 A4]e' ( E5e3 D5e3 B4e3 G#4q ) | zq. [G3 C4]e' zh | pp zh [E4 G4 C5]h |
+p: pp | Z | zh. [Eb4 A4]q' | zh. [D4 G#4]q' | ( E5q.* D#5e E5q' ) zq | ~[F#4 B4 E5]q zq [C4 F#4]h |

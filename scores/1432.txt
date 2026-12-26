@@ -1,0 +1,27 @@
+# idea: a weathercock is still a cock: he strikes up his crow, gets as far as the last note but one, and without any wind he does not know what comes next
+# plan: 0 deadpan flute over plucked bass, C major, twice up to the leading note and a hole; 16.5 three real birds hurry past, high piano; 24.5 one slow full turn through four keys, a small third each; 33 he looks straight at us: two dots, nothing; 37 he tries it in minor, then A flat, piano; 47.4 the leading note again; 49.4 the gust: the last note at last, a semitone wrong, then right
+# tune: cock-a-doodle: a dotted kick up the chord to a long note that leans over, and a last note that is missing
+key C major
+meter 3/4
+tempo 90
+start 0.5
+hit 33.0 = 17.1
+hit 49.4 = 25.1
+ped half
+chords: | C | F/A | C/G | D7/F# | Dm/F | G7/F | G | G7 | C | Dm | G7 | C | C | Eb | Gb | A7 | N | N | Ab/C | Ab | Ab | Db/Ab | Dm7 | G7 | G7 | Db C | C | C |
+f: mp | G4e. C5s E5q. D5e | C5e. A4s G4q' zq | mf G4e. C5s E5q. F5e | F#5q'> zh | mp A4e. D5s F5q. E5e | D5e. B4s A4q' zq | mf B4e. D5s G5q. A5e | B5q'> zh |
+f: p | Z2 | zh G4e. C5s | E5e' ze zh | ( G4e. C5s E5h ) | ( Eb5q. D5e Bb4q ) | mp ( Db5e. Gb5s Bb5q. Ab5e ) | ( G5q. E5e C#5q' ) |
+f: pp | Z2 | G4e. C5s Eb5q. D5e* | C5e. Ab4s G4q'* zq | Z | zh ( Eb5e. F5s | p cresc A4e. D5s F5q. A5e | mf B5h' ) zq |
+f: f | ( G5t A5t B5t C6t D6t E6t F6t G6t ) ( F6s D6s B5s G5s ) B5e' ze | Db6q.> C6e_ C6q | p G4e. C5s E5q' zq | Z |
+b: mp | C2q' zq G2e' ze | A2q' zh | G2q' zq E2e' ze | F#2q' zq p D2q' | mp F2q' zq A2e' ze | F2q' zh | G2q' D2q' B1e' ze | zh p G1q' |
+b: p | C2e' ze G2e' ze E2e' ze | D2e' ze A2e' ze zq | B1e' ze D2e' G2e' ze D2e' | C2e' ze zh | C2q' zh | Eb2q' zq Bb1e' ze | Gb2q' zh | A1q' zq E2e' ze |
+b: p | Z2 | C2q' zq Eb2e' ze | Ab1q' zh | Ab1q' zq Eb2e' ze | zq Db2q' Ab1q' | D2q' zq A2e' ze | G2q' zh |
+b: mf | G1e'> ze D2e' ze G2e' ze | Db2q.' C2q.' | p zq G2e' ze C2e' ze | pp zq C2q' zq |
+p: p | zq [E3 G3 C4]q' zq | zq [F3 A3 C4]e' ze zq | zq [E3 G3 C4]q' ze C4e' | zh pp [A3 C4]e' ze | p zq [F3 A3 D4]q' zq | zq [G3 B3]e' ze zq | zq [G3 B3 D4]e' [G3 B3]e' zq | Z |
+p: p | zq ( G5e3 C6e3 E6e3 ) D6e' ze | ( A5e3 D6e3 F6e3 ) E6e' ze ( C6s D6s C6s A5s ) | mp ( G5e. B5s D6e ) B5e' ( B5e3 D6e3 G6e3 ) | dim E6e' ze C6e' ze G5e' ze |
+p: pp | ze G3e C4e E4e C4e G3e | ze Bb3e Eb4e G4e Eb4q | ze Db4e Gb4e Bb4e Gb4e Db4e | ze C#4e E4e G4e zq | Z2 | zq [Eb4 Ab4]q' zq | Z | p Eb5e. Ab5s C6q. Bb5e* | Ab5e. F5s Eb5q' zq | zq [F3 C4]e' ze [F3 C4]e' ze | zq [F3 B3]q' zq |
+p: f | ( D4t F4t G4t B4t D5t F5t G5t B5t ) D6q'> zq | mf [Ab4 Db5 F5]q.' [G4 C5 E5]q.' | pp zh [E3 G3 C4]e' ze | zq ~[E4 G4 C5]h |
+p2: pp | Z8 | zh G4e' ze | ze A4e' ze A4e' zq | ze G4e' zh | ze G4e' ze E4e' zq | C3q. G3e E3q | Eb3h Bb2q | Gb2q. Db3e Bb2q | A2h G2q | [C2 G2]h.* | Z3 | pp ze Ab3e Eb4e C4e Ab3q | ze Ab3e Db4e F4e zq | Z2 |
+p2: mf | ( G2t B2t D3t F3t G3t ) zt zs zh | Z | Z | pp [C2 G2]h. |
+g: pp | Z16 | zq C6e' ze C6e' ze | Z | Z | zq C6e' ze C6e' ze | Z4 | Z4 |
+# heard: a cock on a roof begins to crow, forgets the last note, stares at you, and a puff of wind says it for him

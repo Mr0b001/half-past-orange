@@ -1,0 +1,20 @@
+# idea: everybody runs, she rocks: one lazy sentence lifts her a little higher on every wave; she draws breath in the middle of a word and blows the rest of it into the air
+# plan: 0 barcarolle, wet feet patter away on the piano; 2.7 bassoon sings, a gull cries far off; 20.5 piano takes the sentence; 26 a breath, nothing; 27 the fountain, A flat, flute above it; 36 quiet water; 38.7 the gull glides down, 41 it lands; 43 it walks about on her tune; 53 both asleep, the last word an octave higher than before
+# tune: a slow rock upwards, low, middle, long; then three small steps over the crest and down
+key F major
+meter 6/8
+tempo 81
+start 0.5
+hit 27.0 = 13.1
+hit 41.0 = 19.1
+hit 53.0 = 24.1
+chords: | F | F | F/A | Dm | G7/B | Bb | Bbm6 | F/C | C7 | F | A7/C# | Dm Eb7 | Ab | Db | Bbm7 | Bbm6/Db | C7 | C7 | F | F | G7/B | Bb | Bbm6 | F/C C7 | F |
+r: mp | Z | ( C3q F3e A3q. ) | ( G3e A3e Bb3e A3q F3e ) | ( D3q A3e C4q. ) | ( B3e C4e D4e B3q G3e ) | mf ( F3q Bb3e D4q. ) | ( Db4e C4e Bb3e G3q. ) | dim ( A3q. C4q F3e ) | ( G3q. E3q. ) | p ( F3q. C3q. ) | ( E3q. G3q. ) | cresc ( F3e G3e A3e Bb3e' ) zq |
+r: p | Z | Z | ( Db4q. Ab3q. ) | ( Bb3q. G3q. ) | mp ( E3q G3e C4q. ) | ( Bb3q. G3q. ) | mf F2q'> ze zq. | p ( A3q. F3q. ) | ( B3e C4e D4e B3q G3e ) | mp ( D3q F3e Bb3q. ) | dim ( Bb3q. Db4q. ) | p ( A3q C4e E4q C4e ) | pp ( F4h. ) |
+f: p | Z | Z | zq. ze ( C6e A5e ) | Z | zq. ze ( D6e B5e ) | Z | zq. zq ( Bb4e | C5q. A5q F5e ) | ( E5q. C5q. ) | Z | ( E5q. C#5q. ) | cresc ( D5q A4e Eb5e' ) zq |
+f: mf | ( Eb5q Ab5e C6q. ) | ( Bb5e Ab5e F5e Db5q. ) | ( Db5q F5e Ab5q. ) | dim ( G5e F5e Db5e Bb4q. ) | Z | p ( C6q Bb5e G5e E5e C#5e | mf D5s C5s ) F4e' ze zq C5e' | mf C5e' ze F5e' A5q. | F5e' ze D5e' B4q' G4e' | mf F5e' ze Bb5e' ( D6q. | Db6e C6e Bb5e G5q. ) | p ( F5e G5e F5e Bb4q. ) | pp ( A4h. ) |
+p: p | F5s' A5s' ze C5s' F5s' A5s' C6s' ze zs A5s' | ze A5s' C6s' ze zq. | zq. ( F5e C5e ) ze | ze F5s' A5s' ze zq. | zq. ( D5e F4e ) ze | ze ( F4e Bb4e D5q. ) | ze ( G4e Bb4e Db5q. ) | ze ( F4e A4e C5q. ) | ze ( E4e G4e Bb4q ) C5e |
+p: mp | ( C5q F5e A5q. ) | ( G5e A5e Bb5e A5q E5e ) | cresc ( F5q A5e G5e' ) zq | mp ( Ab4s C5s Eb5s Ab5s C6s Eb6s Ab6e Eb6e ) ze | ( Db5s F5s Ab5s Db6s F6s Ab6s ) ( F6e Db6e ) ze | p ( F6s Db6s Bb5s Ab5s F5s Db5s Bb4e ) zq | ( G5s Db5s Bb4s G4s ) ze zq. | pp zq. [E4 Bb4]q. | ~[E4 G4 Bb4]h. |
+p: p | [A4 C5]q' ze zq. | zq. ( C5e A4e F4e ) | zq. ( F4e D5e B4e ) | ze ( F4e Bb4e D5e Bb4e F4e ) | ze ( G4e Bb4e Db5e Bb4e G4e ) | pp ~[F4 A4 C5]q. ~[E4 G4 Bb4]q. | ~[F4 A4 C5]h. |
+p2: p | F2e C3e A3e F3q C3e | F2e C3e A3e F3q C3e | A2e F3e C4e A3q. | D2e A2e F3e D3q A2e | B1e G2e F3e D3q. | Bb1e F2e D3e Bb2q F2e | Bb1e G2e Db3e Bb2q. | C2e F2e C3e A3q. | C2e G2e E3e C3q G2e | F2e C3e A3e C3q. | C#2e A2e G3e E3q. | cresc D2e A2e F3e Eb2e' zq |
+p2: p | Ab1e Eb2e C3e Ab3q Eb3e | Db2e Ab2e F3e Ab3q Ab2e | Bb1e F2e Db3e Ab3q. | Db2e Bb2e G3e Bb2q. | pp C2q. G2q. | C2h. | mf F1q'> ze zq. | p F2e C3e F3e C3q. | B1e G2e D3e F3q. | Bb1e F2e D3e F3q D3e | Bb1e G2e Db3e G3q. | pp C2q. C2q. | [F1 C2]h. |

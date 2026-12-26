@@ -1,0 +1,22 @@
+# idea: the echo bends one note, and the harmony believes the echo; as soon as he is quiet it sings the verse he never knew
+# plan: 0 he strolls and whistles, dotted, the bass is his feet; the tiles answer half a bar late, one note wrong; 21.4 he stands: no steps, the echo alone in E flat, wide; 38.5 he tries its verse, low, walking again; 46.3 E major: his tune and its verse at the same time; 55 he stops, the echo goes on and still gets it wrong
+# tune: two dotted skips up and a leap over them, then home; the echo stretches the skips into long steps
+key E minor
+meter 4/4
+tempo 112
+start 0.4
+transpose 1
+hit 21.4 = 11.1
+hit 38.5 = 19.1
+hit 46.3 = 23.1
+chords: | Em | Em | Am7 | B7 | Em | Em/D | Cmaj7 | F#m7b5 B7 | Em | F#m7b5 B7 | Eb | Eb/G | Ab | Abm6 | Eb/Bb | C7 | F#m7b5 | B7 | Em | C/G | Am | F#m7b5 B7 | E | C#m7 | A Am6 | E/B B7 | E |
+f: mf | ( E5e. F#5s G5e. E5s B5q. A5e | F#5q G5h ) zq | ( A5e. B5s C6e. A5s E5q. G5e | F#5h ) zh | ( E5e. F#5s G5e. E5s B5q. A5e | F#5q G5h ) zq | ( C6q. B5e G5q E5q | A5q F#5q D#5h ) | ( E5e. F#5s G5e. E5s B5h | A5q F#5q ) E5q' zq |
+f: p | Z8 | mp ( G4q. F#4e E4e. F#4s G4e. B4s | C5h B4h ) | ( A4q. G4e F#4e. G4s A4e. C5s | E5h D#5h ) |
+f: mf | ( E5e. F#5s G#5e. E5s B5q. A5e | F#5q G#5h ) zq | ( C#6q. B5e A5q F#5q | G#5h F#5h ) | E5q' zq zh |
+p: p | ze [G3 B3]e' zq ze [G3 B3]e' zq | zh pp ( E5e. F#5s G#5e. E5s | C6q ) zq p ze [G3 C4]e' zq | zh pp ( A5e. B5s C6e. A5s | E6q ) zq p ze [G3 B3]e' zq | zh pp ( E5e. F#5s G5e. E5s | G5q ) zq p [G3 E4]q' zq | zh ze [A3 D#4]e' [A3 D#4]q' | ze [G3 B3]e' zq pp ( E5e. F#5s G5e. E5s | B5h ) zq p ( E5e. F#5s |
+p: mp | G5q. F5e Eb5e. F5s G5e. Bb5s | C6h Bb5h ) | ( Ab5q. G5e F5e. G5s Ab5e. C6s | mf Eb6h Cb6h ) | dim ( Bb5q. G5e Eb5q G5q | E5h G5h ) | p ( A5q. F#5e E5q C5q | D#5h. ) zq |
+p: pp | zq ( E5q B5h ) | zq ( E5q G5h ) | zq ( E5q A5h ) | zh ( F#5q A5q ) | mp ( G#4q. F#4e E4e. F#4s G#4e. B4s | C#5h B4h ) | ( E5q. C#5e C5q A4q | B4h A4h ) | p [G#3 B3 E4]q' zq ( E5e. F#5s C6q ) |
+p2: pp | Z10 | mp Eb2e Bb2e G3e Bb3e G3h | G2e Eb3e Bb3e Eb3e Bb3h | Ab2e Eb3e C4e Eb3e C4h | Ab2e Eb3e Cb4e F3e Cb4h | Bb2e G3e Eb4e G3e Bb3h | C2e G2e E3e Bb3e G3h | F#2e C3e A3e E3e C3h | B1e F#2e D#3e A3e B2h |
+p2: p | Z4 | zq [E3 B3]q' zq [E3 B3]q' | zq [E3 G#3]q' zq [E3 B3]q' | zq [E3 A3]q' zq [F#3 C4]q' | zq [E3 G#3]q' zq [D#3 A3]q' | Z |
+b: mp | E2q' B1q' E2q' G2q' | E2q' D2q' C#2q' B1q' | A1q' C2q' E2q' A2q' | B2q' A2q' F#2q' D#2q' | E2q' B1q' E2q' F#2q' | D2q' E2q' D2q' B1q' | C2q' E2q' G2q' E2q' | F#2q' C2q' B1q' D#2q' | E2q' G2q' B2q' G2q' | F#2q' B1q' E2q' zq | Z8 |
+b: mp | E2q' B1q' E2q' F#2q' | G2q' E2q' C2q' G1q' | A1q' C2q' E2q' A2q' | F#2q' C2q' B1q' D#2q' | E2q' B1q' E2q' G#2q' | C#2q' E2q' G#2q' C#2q' | A1q' C#2q' C2q' A1q' | B1q' E2q' B1q' D#2q' | E2q' zq zh |

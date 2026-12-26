@@ -1,0 +1,17 @@
+# idea: he counts four beats in every bar; she has leapt a sixth and is past him before he gets to three
+# plan: 0 his feet, bass and left hand; 4.7 she passes: flute march with a short-long leap; 21 she is gone, he puffs in F minor, the count has holes, the flute's leap only in his head (piano); 37 here she comes again, in A flat this time; 46 both at once; 53 minor to the last bar, then suddenly major
+# tune: short–long, a sixth up; two steps down and a dry one; the same a step lower; dotted steps up the hill
+key F major
+meter 4/4
+tempo 111
+start 0.4
+transpose -1
+hit 37.0 = 18.1
+chords: | F | F | F | C7 | F Dm | G7 C7 | F | Bbm6 Eb7 | F/C C7 | F | Fm | Fm | Db | C7 | Fm | Bbm7 | G7b5 C7 | Ab | Eb7 | Ab Fm | Bbm7 Eb7 | Ab | Bbm6 C7 | Fm | Db C7 | F |
+f: mf | Z2 | C5e' A5q.> ( G5e F5e ) D5q' | Bb4e' G5q.> ( F5e E5e ) C5q' | ( A4e. Bb4s C5e. F5s ) A5q' F5q' | ( G5e. A5s G5e. D5s ) E5q' zq | C5e' A5q.> ( G5e F5e ) D6q' | ( Db6e. C6s Bb5e. Ab5s ) G5q' Eb5q' | C5e' F5q. ( A5e G5e ) E5q' | F5q' zh. |
+f: p | Z5 | zh ( F5e Ab5e C6q | B5h ) Bb5q' zq | f Eb5e' C6q.> ( Bb5e Ab5e ) F5q' | Db5e' Bb5q.> ( Ab5e G5e ) Eb5q' | ( C5e. Db5s Eb5e. Ab5s ) C6q' Ab5q' | ( Bb5e. C6s Bb5e. F5s ) G5q' zq | Eb5e' C6q.> ( Bb5e Ab5e ) Eb6q' | ( Db6e. C6s Bb5e. G5s ) E5q' zq | mf C5e' Ab5q. ( G5e F5e ) C5q' | Db5e' F5q. ( E5e G5e ) C5q' | A5q'> zh. |
+p: p | Z | ze [A3 C4]e' ze [A3 C4]e' ze [A3 C4]e' ze [A3 C4]e' | ze [A3 C4 F4]e' ze [A3 C4 F4]e' zq [A3 C4]q' | ze [Bb3 E4]e' ze [Bb3 E4]e' zq [Bb3 E4]q' | ze [A3 C4 F4]e' ze [A3 C4 F4]e' ze [A3 D4 F4]e' zq | ze [B3 F4]e' zq ze [Bb3 E4]e' ze [Bb3 E4]e' | ze [A3 C4 F4]e' ze [A3 C4 F4]e' zq [A3 C4]q' | ze [Bb3 Db4 G4]e' zq ze [Bb3 Db4 G4]e' zq | ze [A3 C4 F4]e' zq ze [Bb3 E4]e' zq | [A3 C4 F4]q' mf ze ( C4e A4q. ) ze |
+p: mp | ( G4e F4e ) C4q' zh | C4e' Ab4q. ( G4e F4e ) zq | Db4e' F4q. zh | zq ( E4e G4e Bb4q. G4e ) | zq ( Ab4e G4e F4q ) zq | C4e' Db5q. ( C5e Bb4e ) Ab4q' | ( G4q F4q ) E4q' zq |
+p: p | ze [Ab3 C4 Eb4]e' ze [Ab3 C4 Eb4]e' zq [Ab3 C4]q' | ze [G3 Db4]e' ze [G3 Db4]e' zq [G3 Db4]q' | ze [Ab3 C4 Eb4]e' ze [Ab3 C4 Eb4]e' ze [Ab3 C4 F4]e' zq | ze [Ab3 Db4 F4]e' zq ze [G3 Db4]e' ze [G3 Db4]e' | mf C4e' Ab4q.> ( G4e F4e ) Eb4q' | [Bb3 Db4 G4]q' zq [Bb3 E4]q' zq | p ze [Ab3 C4 F4]e' ze [Ab3 C4 F4]e' zq [Ab3 C4]q' | ze [Ab3 Db4 F4]e' zq ze [Bb3 E4]e' zq | mf [A3 C4 F4]q'> zh. |
+b: mp | F2q' C2q' F2q' C2q' | F2q' C2q' F2q' A2q' | F2q' zq C2q' zq | C2q' zq G2q' zq | F2q' zq D2q' zq | G2q' zq C2q' E2q' | F2q' zq C2q' zq | Bb1q' zq Eb2q' zq | C2q' zq C2q' zq | F2q' C2q' F1q' zq |
+b: p | F2q' zq zq C2q' | F2q' zh. | Db2q' zq Ab2q' zq | C2q' zq zh | F2q' zq zq C2q' | Bb1q' zq zh | G2q' zq C2q' Eb2q' | mf Ab2q' zq Eb2q' zq | Eb2q' zq Bb2q' zq | Ab2q' zq F2q' zq | Bb2q' zq Eb2q' G2q' | Ab2q' Eb2q' Ab2q' C3q' | Bb2q' zq C3q' zq | F2q' C2q' F2q' C2q' | Db2q' zq C2q' E2q' | F1q'> zh. |

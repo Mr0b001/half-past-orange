@@ -1,0 +1,20 @@
+# idea: the old man is a clock with one tick missing; the girl hears exactly where the hole is and puts her best note into it
+# plan: 0 tune at once, tick tick (F!) tick; 9 bass walks, she finds the hole again; 18 the hole moves, F minor, grandfathers lean in, she still finds it; 28 the ticks come closer; 33 mate: one chord, one bar of no clock at all; 37 he starts to tick again, unsure; 41 he bows: the clock has her tune, she ticks for him; 54 crisp
+# tune: an upbeat C, a jump that lands in the silent third beat, a hop down; second half slides home with the bass
+key F major
+meter 4/4
+tempo 112
+start 0.5
+hit 33.0 = 16.1
+hit 41.0 = 20.1
+ped none
+chords: | F | C7 | F | Gm7 C7 F F | F | A7 | Bb Bbm | F/C C7 F F | Fm | Db | Bbm | C7 | Fm | Ab7 | Db C7 | Dbmaj7 | N | C7 | C7 | F | C7 | F | Gm7 C7 F F | A7 | Bb Bbm | F |
+a: mf | zq ze C5e F5e'> C5e A4q' | Bb4e' G4e E4q' G5q'> zq | zq ze C5e A5e'> F5e C5q' | D5e Bb4e G4e E4e F4q' zq | zq ze C5e F5e'> C5e A4q' | C#5e' A4e E4q' A5q'> zq | zq ze D5e F5e'> D5e Db5q' | C5e A4e Bb4e G4e F4q' zq |
+a: mf | ze C5e Ab5q'> F5e' C5e Ab4q' | zq ze Ab4e F5q'> Db5q' | ze Db5e F5q'> Db5e' Bb4e F4q' | zq ze G4e E5q'> C5q' | cresc C5e F5q'> C5e Ab4q' C5q'> | ze Eb5e Gb5q'> Eb5e Gb5e Ab5q' | F5e Ab5q'> F5e E5e G5q'> E5e |
+a: ff | [F5 Ab5]q'> zh. | Z | p zq zh G4e' G4e' | zq zh Bb4e' Bb4e' | mp C5q' C5q' F5q'> C5q' | C5q' C5q' G5q'> C5q' | C5q' C5q' A5q'> C5q' | D5e Bb4e G4e E4e F4q' zq | mf zq ze E5e A5e'> E5e C#5q' | zq ze D5e F5e'> D5e Db5q' | F5q' C5q' F4q' zq |
+p: p | A4q' A4q' zq A4q' | G4q' G4q' zq G4q' | A4q' A4q' zq A4q' | Bb4q' Bb4q' zq [F4 A4]q' | [F4 A4]q' [F4 A4]q' zq [F4 A4]q' | [E4 G4]q' [E4 G4]q' zq [E4 G4]q' | [F4 Bb4]q' [F4 Bb4]q' zq [F4 Bb4]q' | [F4 A4]q' [E4 Bb4]q' ze [F4 A4]e' [F4 A4]q' |
+p: p | [F4 Ab4]q' zq [F4 Ab4]q' [F4 Ab4]q' | [F4 Ab4]q' [F4 Ab4]q' zq [F4 Ab4]q' | [F4 Bb4]q' zq [F4 Bb4]q' [F4 Bb4]q' | [E4 Bb4]q' [E4 Bb4]q' zq [E4 Bb4]q' | cresc [F4 Ab4]e' ze [F4 Ab4]e' [F4 Ab4]e' ze [F4 Ab4]e' [F4 Ab4]q' | [Gb4 C5]e' ze [Gb4 C5]e' [Gb4 C5]e' ze [Gb4 C5]e' [Gb4 C5]q' | [F4 Ab4]e' [F4 Ab4]e' ze [F4 Ab4]e' [E4 Bb4]e' [E4 Bb4]e' ze [E4 Bb4]e' |
+p: ff | [F4 Ab4 C5]q'> zh. | pp zh zq C4q' | zq C4q' zh | C4q' C4q' zh | mf zq ze C4e F4e'> C4e A3q' | Bb3e' G3e E3q' G4q'> zq | zq ze C4e A4e'> F4e C4q' | D4e Bb3e G3e E3e F3q' zq | p [G4 C#5]q' [G4 C#5]q' zq [G4 C#5]q' | [F4 Bb4]q' [F4 Bb4]q' zq [F4 Bb4]q' | [A4 C5]q' [G4 Bb4]q' [F4 A4]q' zq |
+b: mp | F2q' C3q' zq C3q' | G2q' C3q' zq C2q' | F2q' C3q' zq A2q' | G2q' C3q' F2q' C2q' | F2q A2q C3q A2q | A2q G2q E2q C#2q | D2q F2q Bb2q Db3q | C3q C2q F2q G2q |
+b: mp | F2q' zq Ab2q' C3q' | Db3q' Ab2q' zq F2q' | Bb2q' zq Db3q' F2q' | C3q' G2q' zq E2q' | cresc F2e' ze F2e' C3e' ze C3e' Ab2q' | Ab2e' ze Ab2e' Eb3e' ze Eb3e' C3q' | Db3q' Ab2q' C3q' C2q' |
+b: ff | Db2q'> zh. | Z | Z | p zh zq C2q' | mp F2q' zq C3q' zq | C3q' zq G2q' zq | F2q' zq A2q' zq | Bb2q' C3q' F2q' G2q' | A2q C#3q E3q G2q | Bb2q D3q Bb2q Db3q | C3q' C2q' F2q' zq |

@@ -1,0 +1,27 @@
+# idea: the tune leans on the last long note of every bar; when the wind goes, the long note is simply not there and everybody falls into the hole; the gust from the other side puts the long note first
+# plan: 0 one note, its echo; 2.8 dance 2+2+3 in D, flute; 12 bassoon in B minor, the wind swells; 21.3 nothing to lean on: three tumbles, then a gull glides in B flat; 38 E flat, 3+2+2, the same tune pushed from the other side; 53 top and bottom
+# tune: two quick steps, a hop, a long lean upwards; after the gust the lean comes first
+key D major
+meter 7/8
+tempo 179
+start 0.5
+hit 21.3 = 19.1
+hit 38.0 = 33.1
+chords: | N | N | D | Em | A7 | D | D | G | A7 | D | Bm | A7 | F#7 | Bm | G | A7 | Bm | A7 | N | N | Dm | Dm | Bb | Gm | Cm7 | F7 | Bb | Eb | Em7b5 | A7 | Bb7 | Bb7 |
+chords: | Eb | Fm | Bb7 | Eb | Eb | Ab | Bb7 | Eb | Eb | Eb | Abm | Fm7 | Bb7 | N | Eb |
+f: mf | A5h+q. | Z | ( D5e E5e ) F#5q' A5q.> | ( G5e F#5e ) E5q' B5q.> | ( A5e G5e ) F#5e' D5e' E5q. | F#5q' A4q' D5q.' | ( D5e E5e ) F#5q' A5q.> | ( B5e A5e ) G5q' D6q.> | ( C#6e B5e ) A5e' E5e' G5q. | F#5q' E5q' D5q.' |
+f: mp | zh ( D5e E5e F#5e | G5q' ) zq zq. | Z | zh cresc ( B4e D5e F#5e | B5h G5q. | A5h C#6q. | D6h B5q. | C#6h ) E5q.> | Z | Z | f ( A5e F5e ) D5q' zq. | Z |
+f: mp | ( D5e F5e ) Bb5h+e | ( A5e G5e ) D5h+e | ( G5q Bb5q ) C6q. | ( A5h G5e F5e Eb5e ) | ( D5e F5e ) D6h+e | ( C6e Bb5e ) G5h+e | ( Bb5q A5q ) G5q. | ( E5h C#5q. ) | Z | cresc ( F5q. G5q Ab5q ) |
+f: f | Bb5q.> ( Eb5e F5e ) G5q' | C6q.> ( Ab5e G5e ) F5q' | F5q. ( Bb5e Ab5e ) G5e' Eb5e' | Eb5q. G5q' Bb4q' | Bb5q.> ( Eb5e F5e ) G5q' | Eb6q.> ( C6e Bb5e ) Ab5q' | Ab5q. ( D6e C6e ) Bb5e' F5e' | Eb5q.' zh | Z | Bb5q.> ( Eb5e F5e ) G5q' | Z | Ab5q.> ( C5e Eb5e ) F5q' | ( D5e F5e Ab5e ) D6q'> zq | Z | Eb6q.'> zh |
+r: mp | Z7 | zh ( B2e C#3e D3e | E3q' ) zq A2q.' | D3q.' zh |
+r: mf | ( B2e C#3e ) D3q' F#3q.> | ( E3e D3e ) C#3q' G3q.> | ( F#3e E3e ) D3e' B2e' C#3q. | D3q' F#2q' B2q.' | ( G2e A2e ) B2q' D3q. | ( A2e B2e ) C#3q' E3q. | cresc ( B2e C#3e ) D3q' F#3q. | ( C#3e D3e ) E3q' G3q.> |
+r: f | zq ( F3e D3e ) A2q.' | Z | Z | zq. D2h' |
+r: p | Z | ( G2e A2e ) Bb2q' zq. | Z | ( F2e G2e ) A2q' zq. | Z | ( Eb3e F3e ) G3q' zq. | Z | ( A2e B2e ) C#3q' zq. | cresc ( Bb2e C3e D3e ) F3q' Ab3q' | Bb3h+q. |
+r: mp | Eb3q.' zh | ( F3q. Ab3h ) | D3q.' ( F3q D3q ) | Eb3q.' zh | ( G3q. Bb3h ) | ( Ab3q. Eb3h ) | Bb2q.' ( D3q F3q ) | Eb3q.' G2q' Bb2q' | mf ( Eb3e F3e ) G3q' Bb3q.> | Z | ( Ab2e Bb2e ) Cb3q' Eb3q.> | Z | Bb2q. Bb2q' zq | Z | Eb2q.'> zh |
+p: p | Z | mp A3h+q. | p zq [F#4 A4]q' zq. | zq G4q' zq. | zh. G4e' | Z | zq [F#4 A4]q' ze D4q' | zq G4q' zq. | zq E4q' ze G4q' | zh [D4 F#4]q.' |
+p: p | Z4 | cresc B3e' ze D4e' ze B3e' ze ze | C#4e' ze E4e' ze C#4e' ze ze | D4e' ze F#4e' ze zq. | [C#4 G4]e' ze [C#4 G4]e' ze zq. | Z | mf zq. ( A4e F4e ) D4q' | Z | Z |
+p: pp | zh F4q. | Z | zh Eb4q. | Z | zh D4q. | Z | zh D4q. | Z | mp D4q.' D4q' D4q' | [D4 F4]q.' [D4 F4]q' [D4 F4]q' |
+p: mp | zq. [G3 Bb3]q' zq | zq. [Ab3 C4]q' zq | zq. Ab3q' D4q' | Z | zq. [G3 Bb3]q' zq | zq. [Ab3 C4]q' zq | zq. Ab3q' D4q' | Z | Z | zq. Bb4q' zq | zh Eb4q.' | zq. C5q' zq | [Ab3 D4]q.' zq zq | Z | [G4 Bb4]q.' zh |
+p2: p | Z2 | D2h A2q.' | E2h B2q.' | A2h C#3q.' | D3q' zq D2q.' | D2h A2q.' | G2h D3q.' | A2h E2q.' | D2h zq. | B1h F#2q.' | A1h E2q.' | F#1h C#2q.' | B1h zq. | G1h D2q. | A1h E2q. | B1h F#2q. | A1h A2q.'> | Z4 |
+p2: p | Bb1q ( F2q Bb2q. ) | G1h Bb2q. | C2q ( G2q Eb3q. ) | F2h A2q. | Bb1q ( F2q Bb2q. ) | Eb2h G2q. | E2q ( Bb2q D3q. ) | A1q ( E2q G2q. ) | Bb1h+q. | Z |
+p2: mp | Eb2q.' Bb2h | F2q.' C3h | Bb1h+q. | Eb2q.' Bb2h | G2h+q. | Ab2q.' C3h | Bb2q.' F2h | Eb2q.' zh | Eb2h zq. | Eb2q.' zh | Ab1h zq. | F2q.' zh | Bb1q.' Bb1q' zq | Z | [Eb1 Eb2]q.'> zh |

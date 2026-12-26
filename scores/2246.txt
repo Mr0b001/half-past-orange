@@ -1,0 +1,24 @@
+# idea: he lifts his hat on one, she winks on two, for twenty years never together; when his current fails she has to lift the hat for him, and at the very end hat and wink fall on the same beat
+# plan: 0 habanera in the piano; 2.2 bassoon hat, flute wink; 14.5 he stutters; 19.8 dark: the flute sings his line, D flat; 33.6 he is back, F major; 40.5 a woman passes, both look like signs; 47.5 the tune in tenths; 55 together
+# tune: two quick notes up into a held one that leans over the beat, a nod, and a step back
+key F minor
+meter 2/4
+tempo 68
+start 0.4
+hit 19.8 = 12.1
+hit 33.6 = 20.1
+chords: | Fm | Fm | Db7 | Gm7b5 | C7 | Fm7 | Db | Gb | C7 | C7 | Fm | Db | Db/F | Gb | Gbm6 | Db/Ab | Edim7 | C7sus4 | C7 | F | Dm7 | Gm7 | C7 | F7/A | Bb | B7 | C7sus4 | F | Dm7 | Gm7 C7 | Db7 | F |
+r: mf | Z | ( F3s Ab3s C4e_ C4e ) Bb3e' | ( Ab3q F3e' ) ze | ( G3s Bb3s Db4e_ Db4e ) C4e' | ( Bb3q G3e' ) ze | ( Ab3s C4s F4e_ F4e ) Eb4e' | ( Db4q Ab3e' ) ze | ( Gb3s Bb3s Db4e_ Db4e ) Bb3e' | E3e' ze zs E3s' ze | zs E3s' ze zq | F3e'> zq. |
+r: p | Z4 | zq zs E3s' ze | Z | E3s' ze. zq | mp zs E3s' E3e' ( G3e3 Bb3e3 C4e3 ) |
+r: f | ( F3s A3s C4e_ C4e ) Bb3e' | ( A3q F3e' ) ze | ( G3s Bb3s D4e_ D4e ) C4e' | ( Bb3q E3e' ) ze | ( A3s C4s F4e_ F4e ) Eb4e' | D4e' zq. | Z | Z | mf ( F3s A3s C4e_ C4e ) Bb3e' | ( A3e. G3s F3q ) | ( G3s Bb3s D4e ) ( C4e E3e ) | ( F3q. Ab3e ) | A3q'> zq |
+f: f | Z2 | zq G5g Ab5e' F5e' | Z | zq C6g Db6e' Bb5e' | Z | zq Eb5g F5e' Ab5e' | Z | zq C6g Bb5e' G5e' | zq ze C6g Bb5e' | zq ze Ab5e' |
+f: mf | ( F5s Ab5s C6e_ C6e ) Bb5e' | ( Ab5q F5e' ) ze | ( Gb5s Bb5s Db6e_ Db6e ) Bb5e' | ( A5q. Eb5e ) | ( Ab5e. F5s Db5q ) | ( E5s G5s Bb5e_ Bb5q ) | ( Bb5e3 Ab5e3 G5e3 F5q ) | E5q' zq |
+f: mp | Z | zq G5g A5e' F5e' | Z | zq C6g Db6e' Bb5e' | Z | zq A5g Bb5e' F5e' | Z | Z | mf ( A5s C6s F6e_ F6e ) D6e' | ( C6e. Bb5s A5q ) | ( Bb5s D6s F6e ) ( E6e Bb5e ) | ( Ab5q. B5e ) | C6q'> zq |
+p: p | ze [Ab3 C4]e' ze [Ab3 C4]e' | ze C4e' zq | ze [Ab3 Cb4]e' zq | ze [Bb3 Db4]e' zq | ze [Bb3 E4]e' zq | ze [Ab3 C4]e' ( C5e3 Eb5e3 C5e3 ) | ze [Ab3 F4]e' zq | ze [Bb3 Db4]e' ( Bb4e3 Db5e3 Bb4e3 ) | ze [Bb3 E4]e' ze [Bb3 E4]e' | mp ( Db5e3 Bb4e3 G4e3 ) ( E4e3 G4e3 Bb4e3 ) | [Ab3 C4]e' zq. |
+p: pp | ze ( Ab4e Db5e F5e ) | Z | ze ( Bb4e Db5e Gb5e ) | ze ( A4e Eb5q ) | Z | ze ( Bb4e Db5e G5e ) | Z | ze [Bb3 E4]e' ze [Bb3 E4]e' |
+p: p | ze [A3 C4]e' ze [A3 C4]e' | ze [A3 C4]e' ( C5e3 F5e3 C5e3 ) | ze [Bb3 D4]e' ze [Bb3 D4]e' | ze [Bb3 E4]e' ( Bb4e3 E5e3 Bb4e3 ) | ze [C4 Eb4]e' zq | mp [D4 F4]e' zs F5s' D5e' Bb4e' | ze D#5s' F#5s' A5e' F#5e' | ( F5e G5s F5s ) C5e' Bb4e' |
+p: p | ze [A3 C4]e' zq | ze [C4 F4]e' ( D5e3 C5e3 A4e3 ) | ze [Bb3 D4]e' ze [Bb3 E4]e' | ~[F4 Ab4 Cb5]q. ze | [A3 C4 F4]q'> zq |
+p2: p | F2e. C3s F3e C3e | F2e. C3s F3e C3e | Db2e. Ab2s F3e Ab2e | G2e. Db3s F3e Db3e | C2e. G2s E3e G2e | F2e. C3s Eb3q | Db2e. Ab2s F3e Ab2e | Gb2e. Db3s Gb3q | C2e. G2s E3e G2e | C2q' zq | F2e' C2e' F1e' ze |
+p2: pp | Db2q Ab2q | F2q Db3q | Gb2q Db3q | Gb2q Eb3q | Ab2e. Eb3s F3e Db3e | G2q E3q | C2e. G2s F3e G2e | C2e. G2s E3e G2e |
+p2: mp | F2e. C3s F3e C3e | D2e. A2s F3e A2e | G2e. D3s F3e D3e | C2e. G2s E3e G2e | A2e. Eb3s F3q | Bb2e' F2e' Bb1e' ze | B1e' F#2e' D#3e' ze | C2e' G2e' C3e' ze |
+p2: mp | F2e. C3s F3e C3e | D2e. A2s F3e A2e | G2e. D3s C3e G2e | Db2q. ze | F2q'> zq |

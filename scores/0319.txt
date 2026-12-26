@@ -1,0 +1,26 @@
+# idea: the admiral upstairs has a shanty, the sea downstairs has a dream; the biscuit is the treaty by which both tunes fit on top of each other
+# plan: 0 sea, a kick; 2 kalimba shanty, E minor, the bassoon kicks into its long notes; 15 G major, the piano sings what the lower brother dreams, bassoon under it; 28 storm in C minor; 32 the feet stop: bassoon asks in E flat, very politely; 42 over a low C both tunes at once; 53 E major, one last kick
+# tune: a leap of a fifth, held; then a tumble of three back down and a stamp
+key E minor
+transpose -1
+meter 6/8
+tempo 108
+start 0.5
+hit 32.0 = 20.1
+chords: | Em | Em | Em | D | D/F# | C | B7 | Em | D7 | G | D/F# | Em | C | Am | Cm6 | G/D | D7 | Cm | Bb7 | Eb | Bb/D | Cm | Abm6/Cb | Am7b5 | B7 | Cmaj7 | D/C | Em/B | C/A | Am7 | B7 | E | E |
+k: mf | zq. zq B3e | ( E4q B4e B4q. ) | A4e' G4e' F#4e' E4q' B3e | ( D4q A4e A4q. ) | G4e' F#4e' E4e' D4q' ze |
+k: mf | ( C4q G4e G4q A4e | B4q A4e F#4q D#4e ) | E4q' E4e' E4q' ze | Z | zq. zq B3e' | D4q' zq. ze | zq. zq B3e' | E4q' zq. ze | Z | zq. ( Eb4q G4e ) | D4q' zq. ze | zq. zq G3e |
+k: f | ( C4q G4e G4q. ) | F4e' Eb4e' D4e' Bb3q' ze | Z | zq. p ( D4e F4e Bb4e ) | Z | zq. ( Ab3e Cb4e F4e ) | Eb4q' zq. ze | zq. zq A4e |
+k: f | ( B4q. A4q G4e | A4q. F#4q D4e | G4q. F#4q E4e | E4q. ) zq E4e | ( C4q E4e A4q G4e | F#4q A4e D#4q. ) | E4q' B4e' B4q. | A4e' G#4e' F#4e' E4q' ze |
+r: mp | zq. ze B2e' E3e' | zq. ze G3e' E3e' | Z | zq. ze F#3e' D3e' | ( B3q. A3q ) ze | zq. ze E3e' C3e' | ( D#3q. F#3q A3e ) | ( G3e F#3e E3e B2q ) ze | ( A3q. C4q. |
+r: p | B3q. D4q B3e | A3q. F#3q. | G3q. B3q G3e | E3q. ) zq. | ( A3q. C4q B3e | A3q G3e Eb3q. | D3q. B3q. | A3q C4e F#3q. ) |
+r: f | ze G3e' Eb3e' zq. | ze F3e' D3e' Bb2q' ze | p ( G4q. F4q Eb4e | F4q. D4q Bb3e ) | ( Eb4q. D4q C4e | Cb4q. Ab3q. ) | ( C4q Eb4e D4q C4e | B3q A3e F#3q ) ze |
+r: p | ( E3q B3e B3q. ) | A3e' G3e' F#3e' D3q' B2e | ( E3q B3e B3q. ) | A3e' G3e' F#3e' E3q' ze | ( A3q. C4q. | B3q A3e F#3q. ) | ( G#3q. B3q. ) | mp ze B2e' ze E2q' ze |
+p: p | ze [G3 E4]q zq. | ze E4q zq. | ze [B3 E4]q ze G4q | ze [F#3 D4]q zq. | ze A3q ze D4q | ze [G3 E4]q zq. | ze [A3 D#4]q zq. | ze B3q zq. | zq. zq mf ( D5e |
+p: mf | B5q. A5q G5e | A5q. F#5q D5e | G5q. F#5q E5e | E5q. ) zq ( E5e | C5q E5e A5q G5e | cresc G5q. Eb5q C5e | dim B4q D5e G5q. | F#5q E5e C5q. ) |
+p: mf | ze [Eb4 G4]e' [Eb4 G4]e' ze [Eb4 C5]e' [Eb4 C5]e' | [D4 Ab4 Bb4]q'> zq. ze | pp zq. ze [G3 Eb4]q | zq. ze [F3 D4]q | zq. ze [G3 Eb4]q | zq. ze [Ab3 F4]q | zq. ze [G4 C5]q | ze ( D#4e F#4e A4q. ) |
+p: pp | ze ( G4e E5e D5q. ) | ze A4q zq. | ze ( G4e E5e B4q. ) | ze G4q zq. | ze ( G4e C5e E5q. ) | ze [A4 D#5]q zq. | p ze [G#4 E5]q ze E5q | zq [G#4 B4 E5]e' [G#3 B3 E4]q' ze |
+p2: p | E2q B2e E3q. | E2q. B2q. | E2q. G2q. | D2q A2e D3q. | F#2q. D3q. | C2q. G2q. | B1q. B2q. | E2q B2e E3q. | D2q. C3q. |
+p2: p | G2e D3e G3e B3q. | F#2e D3e A3e D3q. | E2e B2e G3e B3q. | C2e G2e E3e G3q. | A1e E2e C3e E3q. | A1e Eb2e C3e G3e Eb3e C3e | D2e B2e G3e D3q. | D2e A2e F#3e A2q. |
+p2: mf | C2e' G2e' C3e' ze G2e' Eb2e' | Bb1q'> zq. ze | pp Eb2q. Bb2q. | D2q. Bb2q. | C2q. G2q. | Cb2q. Ab2q. | A1q. Eb2q. | B1q. F#2q. |
+p2: pp | C2q G2e E3q. | C2q. F#3q. | B1q G2e E3q. | A1q. C3q. | A1q E2e C3q. | B1q. F#2q. | p E2q B2e G#3q. | E2q' ze E1q' ze |

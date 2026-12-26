@@ -1,0 +1,19 @@
+# idea: a slow blues at the bottom of a tea glass: the tune always sinks a little before the beat, the sugar cubes answer with two drops, and the spoon goes on when the music has already gone
+# plan: 0 piano over plucked bass, slow swing; 24 the sugar house: F, B flat, the tune climbs over its own roof and slides in; 41 the spoon: bass and pizzicato alone; 45 the blues again, shorter; 53 the bass stirs on by itself
+# tune: a long note that slips down a step, a hole, and a hook that arrives before the bar line and sinks a fourth
+key A dorian
+meter 4/4
+tempo 84
+swing .62
+start 0.5
+transpose -1
+hit 45.0 = 16.1
+chords: | Am7 | Am7 | D9 | D9 | Cmaj7 | Am7 | D7 Em7 | Am7 | Fmaj7 | Fmaj7 | Bb | Bb7 | Bm7b5 | E7 | N | Am7 | Am7 | D7 Em7 | Am7 |
+p: mp | ( E5q. D5e ) zq ( B4e D5e_ | D5e A4q. ) zh | ( E5q. D5e ) zq ( F#5e G5e_ | G5e E5q. ) zh | ( C5q. B4e ) zq ( G4e B4e_ | B4e A4q. ) zh | ( F#4e A4e C5q ) ( B4e G4e ) E4q | A4h zh |
+p: mf | ( A5q. G5e ) zq ( F5e E5e_ | E5e C5q. ) zh | ( F5q. D5e ) zq ( Bb4e D5e_ | D5e Ab4q. ) zh | ( D5e F5e A5q ) ( G5e F5e ) D5q | dim ( B4q. G#4e E4q ) zq | Z | mp ( E5q. D5e ) zq ( B4e D5e_ | D5e A4q. ) zh | ( F#4e A4e C5q ) ( B4e G4e ) E4q | A4q' zh. |
+p2: p | zq [G3 C4]q. ze zq | zq [G3 C4]q' zq [G3 C4]q' | zq [F#3 C4]q. ze zq | zq [F#3 C4]q' zh | zq [E3 G3]q. ze zq | zq [G3 C4]q' zq [G3 C4]q' | [F#3 C4]h [G3 B3]q zq | zq [G3 C4]q' zh |
+p2: p | zq [A3 C4]q. ze zq | zq [A3 C4]q' zq [A3 C4]q' | zq [F3 Bb3]q. ze zq | zq [F3 Ab3]q' zh | zq [A3 D4]q. ze zq | zq [G#3 D4]q' zh | Z | zq [G3 C4]q. ze zq | zq [G3 C4]q' zh | [F#3 C4]h [G3 B3]q zq | [G3 C4]q' zh. |
+b: mp | A1q zq E2q G2q | A2q zq E2q zq | D2q zq A2q C3q | D3q zq A2q zq | C3q zq G2q E2q | A2q zq E2q zq | D2q F#2q E2q G2q | A2q G2q E2q C2q | F2q zq C2q E2q | F2q zq A2q zq | Bb2q zq F2q D2q | Bb1q zq D2q zq | B1q D2q F2q A2q | G#2q zq E2q zq |
+b: mp | A2q E2q G2q A2q | A1q zq E2q G2q | A2q zq E2q zq | D2q F#2q E2q G2q | A2q E2q G2q A2q |
+# sugar
+v: p | Z | zh zq E5e' A4e' | Z | zh ze A4e' D5q' | Z | zh zq C5e' E5e' | Z | zq E5e' A4e' zq C5q' | Z | zh ze A4e' C5q' | Z | zh D5e' Bb4e' zq | Z | zh zq G#4e' B4e' | zq E5e' A4e' zq E5e' A4e' | Z | zh zq E5e' A4e' | Z | zq E5e' A4e' zh |

@@ -1,0 +1,30 @@
+# idea: the bar has five seats; the sixth chirp always gets in with its elbow; the pigeon sits on all five, and when everybody has moved up, his one note fills the last gap
+# plan: 0 flute, five short chirps and an elbow, F major, five-four over plucked bass; 17 the pigeon, bassoon, the same tune three times as wide, chirps pushed to the edge; 33.5 all look up: D flat, the tune whispered; 43.7 the pigeon loses his balance; 47.8 all six fit; 54 his seat
+# tune: two, one, two, and an elbow: the highest note comes too early and pushes
+key F major
+meter 5/4
+tempo 144
+start 0.5
+hit 17.0 = 9.1
+hit 33.5 = 17.1
+hit 43.7 = 22.1
+hit 47.8 = 24.1
+ped half
+chords: | F | Dm7 | Bb | C7 | F/A | Bb | C7 | F | F | F/A | Bb | C7 | F/A | Bb | C7 | F | Dbmaj7 | Gb | Bbm7 | Ebm7 | C7 | C7 | C7 | F | Dm7 | C7 | F |
+f: mf | C5e' D5e' F5q' D5e' C5e' ze A5e> G5q' | ( F5e D5e ) C5q' A4q' zh | C5e' D5e' F5q' D5e' C5e' ze Bb5e> A5q' | ( G5e E5e ) D5q' C5q' zq ( A4e Bb4e | C5q. A5e G5q ) F5q' zq | ( D5q. Bb5e A5q ) G5q' zq | ( G5e E5e C5e E5e ) G4q' ze D5e E5q' | F5q'> zq C5e' D5e' zh |
+f: p | zh. ze C6e' A5q' | zq C6e' A5e' zh. | zh. ze D6e' Bb5q' | zq ze E5e' G5q' zh | zh. zq C5e' D5e' | F5q' zq zh. | zh. ze Bb5e' G5q' | zq A5e' C6e' zh. |
+f: p | ( Ab4e Bb4e Db5q. ) Bb4e' Ab4e' ( F5e_ F5q | Eb5q. Db5e Bb4q ) Ab4q' zq | ( Ab4e Bb4e Db5q. ) Bb4e' Ab4e' ( Gb5e_ Gb5q | F5q. Eb5e Db5q ) Bb4q' zq | zh ( G4e Bb4e E5q' ) zq | zh. ( G5e Ab5e G5q' ) | mp C5e' C5e' zq C5e' C5e' C5e' ze E5q' |
+f: mf | C5e' D5e' F5q' D5e' C5e' ze A5e> G5q' | ( F5e D5e ) C5q' A4q' ze ( A4e C5e D5e ) | C5e' D5e' E5q' G5e' E5e' ze Bb5e> G5q' | F5q' zh. zq |
+r: mf | Z6 | Z | zh. ( C3e B2e C3q' ) |
+r: f | ( C3q D3q ) F3q.> E3e D3q' | ( C3q. A2e A3q. G3e ) F3q' | ( D3q F3q ) Bb3q.> A3e F3q' | ( G3q. E3e C3q. D3e ) E3q' | ( A2q C3q A3q. G3e ) E3q' | ( D3q F3q D4q. C4e ) Bb3q' | ( G3q. A3e Bb3q E3q ) C3q' | F3q'> zq F2q'> zh |
+r: p | Z | zh. ( Bb2e Db3e Gb3q' ) | Z | zh. ( Gb3e Eb3e Bb2q' ) | zh. zq ( B3e. C4s | mf C4s B3s Bb3s A3s Ab3s G3s Gb3s F3s E3q' ) zh | zh. ( C3e Db3e C3q' ) |
+r: mf | zh. A3e' ze C3q' | zh. F3e' zq. | zh. E3e' ze C3q' | zq ze C3e' F2q'> zh |
+p: p | zq [A3 C4]e' ze zq [A3 F4]q' zq | zq [F4 A4]q' zh. | zq [Bb3 D4]q' zq ze [Bb3 F4]e' zq | zq [Bb3 E4]q' zq [Bb3 E4]q' zq | ze [C4 F4]e' zq [C4 F4]q' zq [C4 F4]q' | zq [D4 F4]q' zh. | zq [Bb3 E4]q' ze [Bb3 E4]e' zh | [A3 C4]q' zq zh. |
+p: p | zq [A4 C5]q' zq [A4 C5]q' zq | zq [F4 C5]q' zh. | zq [F4 Bb4]q' zq ze [F4 D5]e' zq | zq [E4 Bb4]q' zh [E4 Bb4]q' | zq [F4 A4]q' zq [F4 C5]q' zq | zq [F4 Bb4]q' zh. | ze [E4 Bb4]e' zq [E4 Bb4]q' zh | [F4 A4]q' zq zh. |
+p: pp | zq F4e' Ab4e' zq C5e' Ab4e' zq | zq Gb4e' Bb4e' zh. | zq F4e' Db5e' zq F4e' Bb4e' zq | zq Gb4e' Db5e' zq Bb4e' Gb4e' zq | zq [E4 Bb4]q' zh. | Z | p zq [E4 Bb4]q' zq ze [E4 Bb4]e' zq |
+p: p | zq [A3 C4]q' zq [A3 F4]q' zq | zq [F4 A4]q' ze [F4 A4]e' zh | zq [Bb3 E4]q' zh [Bb3 E4]q' | [A3 C4]q' zq [A3 F4]q' zh |
+b: mp | F2q' zq A2q' C3q' zq | D3q' zq A2q' F2q' zq | Bb2q' zq F2q' Bb2q' D3q' | C3q' G2q' E2q' C2q' zq | A2q' zq C3q' F2q' zq | Bb2q' D3q' zq G2q' A2q' | C3q' zq G2q' C2q' zq | F2q' zq zh. |
+b: mp | F2q' zh C2q' zq | A2q' zh F2q' zq | Bb1q' zh F2q' zq | C2q' zh G2q' E2q' | A2q' zq zh. | Bb2q' zh F2q' zq | C2q' zh E2q' zq | Z |
+b: p | Db2q' zh Ab2q' zq | Gb2q' zh Db3q' zq | Bb2q' zh F2q' zq | Eb2q' zh Bb2q' zq | C2q' zh. zq | Z | C3q' zq G2q' E2q' C2q' |
+b: mp | F2q' zq A2q' C3q' zq | D3q' zq A2q' F2q' zq | C2q' E2q' G2q' Bb2q' C3q' | zh F2q'> zh |
+# heard: small birds push along a bench, something fat sits down on them, all look up for a moment, and in the end there is a seat for everybody

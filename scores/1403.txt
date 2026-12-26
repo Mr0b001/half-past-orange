@@ -1,0 +1,23 @@
+# idea: every phrase puts a card on the house and leaves out the last note, C, because C would be breathing out
+# plan: 0 a waltz with held breath, C major, flute over a sparse piano, a necklace ticks (glockenspiel); 14 a hand on the necklace; second storey, A minor, piano and plucked violin; 26 the tray tips, A flat, a glass trembles; 34 the last card, note by note, higher; 44.3 nobody breathes: silence; 46.3 everybody does: the cards flutter down; a giggle; 51 the tune once more, and now the C
+# tune: a long step, a short one, a foot on top; then one note that hovers and does not come home
+key C major
+meter 3/4
+tempo 92
+start 0.5
+hit 14.0 = 8.1
+hit 26.2 = 14.1
+hit 46.3 = 24.1
+chords: | C | G/B | Am | Em | F | C/E | Dm7 G7 | G7 | Am | E7/G# | C/G | D7/F# | F E7 | Ab | Ab/C | Db | Bbm7 Eb7 | C/G | Am | F | Fm | G7sus4 | N | N | C | F Fm | G7 | C |
+f: mf | ( E5q. F5e ) G5q' | ( D5h B4e ) ze | ( C5q. D5e ) E5q' | B4h zq | ( A4q. B4e ) C5q' | ( G5h E5e ) ze | ( D5q. E5e ) F5q' | p B4q. ze zq |
+f: p | Z | zh ( G#5e B5e' ) | Z | zq ( D5e F#5e A5e' ) ze | Z | mf ( G5q. Ab5e ) G5q' | ( Eb5h C5e ) ze | ( Ab5q. Bb5e ) Ab5q' | ( F5q. Eb5e Db5e ) ze |
+f: p | E5q' zh | ( E5q. F5e ) zq | ( A5h ) zq | ( Ab5q. Bb5e ) zq | pp B5h ze ze | Z | mp zq ( G5q E5q | D5q ) mf zq E5e' E5e' | ( A5q. G5e ) ( Ab5e F5e ) | mp ( D5q. E5e B4q ) | C5h zq |
+v: p | Z7 | zq G4e' ze B4e' ze | Z | zq B4e' ze zq | zh ze E4e' | Z | zh G#4e' ze | zq zq Eb4e' ze | zq ze Ab4e' zq | Z | zq zq G4e' ze |
+v: p | zq G4e' ze zq | zh A4e' ze | zq ze C5e' zq | Z | zq zq D5e' ze | Z | Z | mp ze G4e' G4e' B4e' ze C5e' | ze A4e' zq zq | zh ze F4e' | p zq zs E4s' G4e' C4e' ze |
+g: pp | zh ze E6e' | zq ze D6e' zq | zh ze E6e' | zq ze D6e' zq | zh ze C6e' | zq ze E6e' zq | zh ze D6e' | Z | Z5 | Z | zq ( Eb6s C6s Eb6s C6s Eb6e' ) ze | zh ( F6s Db6s F6s Db6s ) | Eb6e' ze zh | Z11 |
+p: p | zq [E4 G4]q' zq | zq D4q' zq | zq [C4 E4]q' [C4 E4]q' | zq [B3 G4]q' zq | zq [C4 F4]q' zq | zq C4q' [G4 C5]q' | zq [F4 A4]q' zq | [F4 G4]q' zh |
+p: mf | ( C5q. D5e ) E5q' | ( B4h G#4e ) ze | ( E5q. F5e ) G5q' | ( A5h F#5e ) ze | ( A5q. G5e ) G#5q' | p zq [C4 Eb4]q' zq | zq [C4 Ab4]q' zq | [F4 Ab4]q' zq [F4 Ab4]q' | zq Db4q' [Db4 G4]q' |
+p: pp | zq [E4 C5]q' zq | zh [E4 A4]q' | zq [C4 F4]q' zq | zh [C4 F4]q' | [C4 F4 G4]q' zh | Z | mp ( B6s G6s E6s ) zs ( D6s B5s ) zs G5s dim ( A5s E5s C5s A4s | F4s D4s ) ze zq p [E4 G4]q' | zq [C4 F4]q' [C4 F4]q' | zq [F4 G4]q' zq | [E4 G4]h zq |
+p2: p | C3h. | B2h zq | A2h. | E2h zq | F2h. | E2h zq | D2h G2q | G2q' zh | A2h. | G#2h zq | G2h E2q | F#2h zq | F2h E2q |
+p2: p | Ab2h Bb2q | C3h zq | Db3q' zq Ab2q' | Bb2h Eb2q | pp G2q' zh | A2h zq | F2h zq | F2q' zh | G1q' zh | Z | zq zq zs zs C3s A2s | p C2h zq | F2q' zq F2q' | G2h G1q | C2h. |
+# heard: something is built with bated breath, a glass trembles on a tray, total silence, a sigh, and everything flutters down among giggles

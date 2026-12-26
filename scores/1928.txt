@@ -1,0 +1,22 @@
+# idea: every car sings the same happy road song up the spine and brakes on the same sore note, an A that is not in the key; pressed long enough, it gives way, and the song gets to its end for the first time
+# plan: 0 the first car, kalimba, E flat; 8 brakes: A, a horn, father groans; 10.5 the next one, 15.5 a flute overtakes and brakes in the same place; 20.5 kneading: father has the song himself, slow, C minor, and the A goes under everything; 38.5 it lets go: A flat, the whole song, legato; 48.5 one car parks, he sleeps, the horn is very polite now
+# tune: a hop up through the chord, a lean on the sixth, and brakes
+key Eb major
+meter 4/4
+tempo 96
+swing .62
+start 0.5
+hit 38.5 = 16.1
+chords: | Eb6 | Bb7 | Eb6 | A7b5 | Eb6 | Fm7 Bb7 | Cm7 | A7b5 | Cm | G7 | Bb7 | Eb | Cm7 | F7/A | A7b5 | Abmaj7 | Bb7 | Cm7 | Fm7 Bb7 | Eb6 | Ab | Eb |
+k: mf | ze Eb4e' G4e' Bb4e' C5q. Bb4e' | Ab4e' Bb4e' ze F4e_ F4q' zq | ze Eb4e' G4e' Bb4e' C5q. Bb4e' | A4q'> zq A4e' A4e' zq | ze Eb4e' G4e' Bb4e' C5q. Bb4e' | Ab4e' G4e' ze F4e_ F4q' zq | Z | p zh ze A4e' A4e' ze |
+k: p | Z | Z | Z4 | Z | Z4 | zh ze Eb4e' G4e' Bb4e' | C5q. Bb4e' Ab4e' G4e' zq | pp Eb4q' zq Bb4e' Bb4e' zq |
+f: mp | Z | Z | Z | zh zq Eb5e' Eb5e' | Z | zh ze Bb4e' D5e' F5e' | mf ze Eb5e' G5e' Bb5e' ( C6q. Bb5e | A5q'> ) zq zh | Z7 |
+f: mf | ( C5e Eb5e G5e Ab5e_ Ab5q. G5e | F5e Ab5e D5h ) zq | ( Eb5e G5e Bb5e C6e_ C6q. Bb5e | Ab5e G5e F5q. Eb5e D5q | dim Eb5h ) zh | Z | Z |
+r: mp | Z | Z | Z | zq ( Eb4e D4e C#4q' ) zq | Z | zh ze ( D3e F3e Ab3e | G3q' ) zq zh | mf zq ( Eb4e D4e C#4q' ) zq |
+r: mf | ze ( C3e Eb3e G3e Ab3q. G3e | F3e Eb3e D3h ) zq | ze ( D3e F3e Ab3e Bb3q. Ab3e | G3e F3e Eb3h ) zq | cresc ze ( Eb3e G3e Bb3e C4q. Bb3e | A3h. ) A3q' | f ( A3q. B3e A3q. G3e | dim Bb3h ) zh | Z4 | pp zh Eb3h_ | Eb3h zh |
+p: p | zq [G3 C4]e' ze zq [G3 C4]e' ze | zq [Ab3 D4]e' ze zh | zq [G3 C4]e' ze ze [G3 C4]e' zq | mp [G3 C#4]q'> zq zh | p zq [G3 C4]e' ze ze [G3 C4]e' zq | zq [Ab3 C4]e' ze zq [Ab3 D4]e' ze | zq [Bb3 Eb4]e' ze ze [Bb3 Eb4]e' zq | mp [G3 C#4]q'> zq zh |
+p: p | ( G4e Ab4e G4e F#4e G4q' ) zq | ( G4e F4e D4e F4e G4q' ) zq | ze ( Ab4e Bb4e Ab4e G4e Ab4e ) zq | ( Bb4e Ab4e G4e Ab4e Bb4q' ) zq | cresc ze ( C5e Bb4e C5e D5e Eb5e ) zq | ( C5e B4e C5e D5e Eb5q ) [C5 Eb5]q' | mf ( C#5e D5e Eb5e D5e C#5e D5e Eb5e G5e ) |
+p: p | ze C4e Eb4e G4e Eb4e C4e G3q | ze Ab3e D4e F4e D4e Ab3e F3q | ze Bb3e Eb4e G4e Eb4e Bb3e G3q | ze Ab3e C4e Eb4e D4e Ab3e F3q | [G3 C4]h zh | zq [C4 Eb4]q zh | pp ~[Bb3 Eb4 G4]h. zq |
+p2: p | Eb2q' Bb2q' G2q' Bb2q' | Bb1q' F2q' D2q' F2q' | Eb2q' Bb2q' C3q' Bb2q' | A2q'> zq A2q' zq | Eb2q' G2q' Bb2q' G2q' | F2q' Ab2q' Bb2q' D2q' | C2q' G2q' Eb2q' G2q' | A2q'> zq zq A2q' |
+p2: p | C2q. C2e' G2q' zq | B1q. B1e' G2q' zq | Bb1q. Bb1e' F2q' zq | Eb2q. Eb2e' Bb1q' zq | cresc C2q. C2e' G2q' zq | A1q. A1e' F2q' A1q' | mf A1q. A1e' A1q' A1e' A1e' | p Ab1h Eb2h | Bb1h F2h | C2h G2h | F2h Bb1h | Eb2h Bb2q' zq | Ab1h zh | pp [Eb2 Bb2]h. zq |
+# heard: toy cars drive up singing and brake at the same sore place, somebody groans and is kneaded, it gives, and he falls asleep
