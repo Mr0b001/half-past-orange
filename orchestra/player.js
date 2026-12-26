@@ -148,9 +148,11 @@ export function createOrchestra(ac,{base,out=ac.destination,read}={}){ // read(p
     if(!sampleRate)throw Error('Q2 score exceeds decoded memory budget: '+id);
     if(!decoders.has(sampleRate))decoders.set(sampleRate,new OfflineAudioContext(2,1,sampleRate));
     const decoder=decoders.get(sampleRate);
-    for(const [key,len] of jobs){
+    // Six downloads run ahead of the decoder: on a slow line one at a time took many seconds.
+    const coming=new Map(),fetchFrom=i=>{for(const [key] of jobs.slice(i,i+6))if(!coming.has(key)){const p=read('samples/'+key+'.m4a');p.catch(()=>{});coming.set(key,p);}};
+    for(const [i,[key,len]] of jobs.entries()){
       if(slots.get(id)!==slot)return;
-      const ab=await read('samples/'+key+'.m4a');
+      fetchFrom(i);const ab=await coming.get(key);coming.delete(key);
       if(slots.get(id)!==slot)return;
       const full=await decoder.decodeAudioData(ab);
       if(slots.get(id)!==slot)return;
