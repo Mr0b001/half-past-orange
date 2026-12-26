@@ -12,7 +12,7 @@ by [Edwin Novak](https://github.com/edwin0912-00)
 ![Web Audio](https://img.shields.io/badge/Web%20Audio-404%20real%20recordings-7A3E6B?style=flat-square)
 ![Dependencies](https://img.shields.io/badge/page-no%20dependencies-2F6F6B?style=flat-square)
 
-[Try it](#try-it) · [Follow the orange](#follow-the-orange) · [How it works](#how-it-works) · [Entry map](#entry-map) · [Limits](#limits) · [Українською](README.uk.md)
+**[Open the clock](https://clock.artpoint.club)** · [Try it](#try-it) · [Follow the orange](#follow-the-orange) · [How it works](#how-it-works) · [Entry map](#entry-map) · [Limits](#limits) · [Українською](README.uk.md)
 
 </div>
 
@@ -29,7 +29,9 @@ Open it at 08:51 and you see 08:51. A minute later that scene is gone until tomo
 
 ## Try it
 
-You need Node.js 20 or newer. From the project folder:
+Open [clock.artpoint.club](https://clock.artpoint.club). It works on a phone too.
+
+To run it yourself you need Node.js 20 or newer. From the project folder:
 
 ```bash
 npm ci
@@ -42,10 +44,12 @@ Open `http://127.0.0.1:1440`. The page starts silent; press **S** for music.
 | --- | --- |
 | `←` `→` | One minute back or forward |
 | `M` | The whole day on one map |
+| `P` | Follow somebody through the day |
 | `S` | Music on or off |
 | `F` | Full screen |
 | `L` | English or Ukrainian |
 | `#2014` | Opens 20:14 |
+| `#kefir/0715` | Walks with Kefir from 07:15. Also `bruno`, `ruta`, `orange` |
 | `?at=11:59:30` | Starts the clock at another time |
 
 `npm run build` packs everything, music included, into one offline file: `dist/half-past-orange.html`.
@@ -54,11 +58,13 @@ Open `http://127.0.0.1:1440`. The page starts silent; press **S** for music.
 
 It is late September in a southern port city without a name. The same people live through the same day, so scenes hours apart belong together. An orange travels from hand to hand through 50 of them, and nothing else in the city is pure orange.
 
+You do not have to wait for the next meeting. **Follow…** walks with Kefir, Bruno, Ruta and Teo or the orange, minute by minute. When one of them is in the scene, a quiet line says when they are back.
+
 | Wait for | What happens |
 | --- | --- |
 | 06:50, 07:15 … 11:11 | Kefir, a white cat, has seven breakfasts in seven homes |
 | 08:05 → 19:26 | Bruno the dog runs after a pigeon and is found eleven hours later |
-| 09:12 … 20:36 | A courier and a double bass player miss each other nine times. Then comes 23:11 |
+| 09:12 … 20:36 | Ruta, a courier, and Teo, a double bass player, miss each other nine times. Then comes 23:11 |
 | 12:00 | The shadows hide under their people |
 | 15:22 → 21:42 | Tram 14 skips every stop, and the city grows by one person |
 | 20:14 | Hanna and Jozef dance in the kitchen, as they do every day |
@@ -121,12 +127,13 @@ r: mp | D3q' A3q' ( G3e F#3e ) E3q' | ( F#3e G3e ) A3q' D3q> zq |
 | Part | Path | Role |
 | --- | --- | --- |
 | Page and clock | [`index.html`](index.html), [`engine.js`](engine.js) | Time, keys, map, language, frame loop |
+| Walks | [`stories.js`](stories.js) | Who can be followed, and through which minutes |
 | Drawing kit | [`kit.js`](kit.js) | People, animals, hands, light, weather. Guide: [`docs/KIT.md`](docs/KIT.md) |
 | Scenes | [`scenes/`](scenes) | 1,440 files, one per minute |
 | Scores | [`scores/`](scores) | 1,440 text files. Language: [`docs/SCORES.md`](docs/SCORES.md) |
 | Score compiler | [`score-tools/score.mjs`](score-tools/score.mjs) | Text to notes |
 | Orchestra | [`orchestra/player.js`](orchestra/player.js) | Plays the notes with recorded instruments |
-| City sounds | [`sound.js`](sound.js) | Wind, rain, birds, crickets, the tower bell |
+| Sound | [`sound.js`](sound.js) | Starts the music; the tower bell and the flap of the clock |
 | Checks | [`tools/check-scenes.mjs`](tools/check-scenes.mjs) | Run by `npm test` |
 
 `npm test` draws every scene on a wide and a tall canvas. It fails when a pixel stays unpainted, when nothing moves, when the same second gives two different pictures, or when the player holds other notes than the score files.

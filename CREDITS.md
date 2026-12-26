@@ -11,7 +11,7 @@ The orchestra plays 404 short recordings of real instruments. They were trimmed,
 | [FreePats Button Accordion HN](https://freepats.zenvoid.org/Organ/accordion.html), a Hohner recorded by Jeff Stauffer, edited by michael02022, with Piotr Barz | 17 | CC0 1.0 |
 | [University of Iowa Musical Instrument Samples](https://theremin.music.uiowa.edu/MIS.html), Lawrence Fritts | 21 | Free to use in any project, without restrictions |
 
-Wind, rain, sea, crickets, birds, thunder and the tower bell are synthesised in `sound.js`.
+The tower bell and the flap of the clock are synthesised in `sound.js`.
 
 ## Fonts
 

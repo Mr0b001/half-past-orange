@@ -4,7 +4,8 @@
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;overflow:hidden;background:var(--deep,#07121f);color:var(--ink,#e9e3cf);font-family:Vollkorn,Georgia,serif}
 #c{position:fixed;inset:0;width:100%;height:100%;display:block}
-#hud{position:fixed;inset:auto 0 0 0;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:clamp(18px,3.4vmin,44px);padding-bottom:max(clamp(16px,3vmin,38px),env(safe-area-inset-bottom));pointer-events:none;color:var(--ink);transition:color .5s}
+#hud{position:fixed;inset:auto 0 0 0;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:clamp(18px,3.4vmin,44px);padding-bottom:max(clamp(16px,3vmin,38px),env(safe-area-inset-bottom));pointer-events:none;color:var(--ink);}
+.ready #hud{transition:color .5s}
 #now{max-width:min(34em,64vw);transition:opacity .28s}
 #now.swap{opacity:0}
 #time{display:block;font-size:clamp(52px,10.5vmin,128px);line-height:.86;font-weight:500;letter-spacing:-.015em}
@@ -32,12 +33,42 @@ button:focus-visible{outline:2px solid currentColor;outline-offset:-2px}
 #peek canvas{width:100%;display:block;aspect-ratio:16/9}
 #peek figcaption{padding:9px 13px 11px;font-size:16px;line-height:1.25}
 #peek figcaption b{font-weight:600;margin-right:.4em}
+#hello,#who{font:600 clamp(16px,2.1vmin,21px)/1.25 "Sofia Sans Condensed",sans-serif;margin-bottom:.75em}
+#hello{display:none}
+.fresh:not(.tale) #hello{display:block}
+#line{display:none;height:2px;margin-top:14px;width:clamp(120px,26vmin,310px);background:color-mix(in srgb,var(--ink) 24%,transparent)}
+.fresh #line,.tale #line{display:block}
+#run{display:block;height:100%;background:var(--ink);transform:scaleX(0);transform-origin:0 0}
+#hint{display:block;padding:0;min-height:0;margin-top:0;max-height:0;overflow:hidden;opacity:0;white-space:normal;text-align:left;line-height:1.25;border-radius:4px;text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px;transition:opacity .8s,max-height .5s,margin .5s}
+#hint.on{opacity:1;max-height:3em;margin-top:.8em;pointer-events:auto}
+#hint:hover{background:none;text-decoration-thickness:2px}
+#next{background:var(--ink);color:var(--paper);padding-inline:20px}
+#next:hover{background:color-mix(in srgb,var(--ink) 86%,var(--paper))}
+.tale #followb,.tale #full,.tale #lang{display:none}
+.idle.fresh #bar:not(:focus-within) button,.idle.tale #bar:not(:focus-within) :is(#next,#leave){opacity:1;pointer-events:auto}
+#bar button:not(#back,#next){background:color-mix(in srgb,var(--paper) 68%,transparent)}
+#bar button:not(#back,#next):hover{background:var(--paper)}
+.silent:not(.tale) #bar #snd{background:var(--ink);color:var(--paper)}
+.silent.tale #bar #snd{color:var(--ink)}
+#follow{position:fixed;inset:0;z-index:2;display:flex;align-items:flex-end;color:var(--ink);background:color-mix(in srgb,var(--deep) 30%,transparent)}
+#follow section{width:100%;max-height:100%;overflow:auto;background:var(--paper);padding:clamp(18px,3.4vmin,44px);padding-bottom:max(clamp(18px,3.4vmin,44px),env(safe-area-inset-bottom))}
+#whom{font-size:clamp(24px,4vmin,42px);font-weight:500;line-height:1.1;margin-bottom:.6em}
+#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,30px)}
+#cards button{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;min-width:0;padding:0;text-align:left;white-space:normal;border-radius:6px}
+#cards button:hover{background:none}
+#cards button:hover b{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:2px}
+#cards button:focus-visible{outline-offset:5px}
+#cards canvas{display:block;width:100%;aspect-ratio:16/9;border-radius:6px}
+#cards b{display:block;font:500 clamp(20px,2.7vmin,28px)/1.15 Vollkorn,serif;margin:.55em 0 .2em}
+#cards span{display:block;font-weight:500;font-size:clamp(16px,1.9vmin,19px);line-height:1.3}
 @media (max-aspect-ratio:1/1){
+  #cards{grid-template-columns:1fr 1fr;gap:20px 14px}
+  .idle #bar:not(:focus-within) :is(#mapb,#followb){opacity:1;pointer-events:auto}
   #hud{flex-direction:column-reverse;align-items:stretch;gap:10px}
   #now{max-width:none}
-  #bar{justify-content:flex-start;margin-left:-10px;flex-wrap:wrap;gap:0}
+  #bar{justify-content:flex-start;flex-wrap:wrap;gap:6px}
   #bar button{padding-inline:10px}
-  #bar #back,.silent #bar #snd{padding-inline:18px;margin-right:6px}
+  #bar :is(#back,#next),.silent #bar #snd{padding-inline:18px}
   #rows{display:block;flex:none}
   .hr{grid-template-columns:34px 1fr;margin-bottom:10px}
   .hr b{align-self:start;padding-top:8px}

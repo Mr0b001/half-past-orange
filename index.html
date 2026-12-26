@@ -22,15 +22,19 @@
 <body>
 <canvas id="c" role="img" aria-live="off"></canvas>
 <div id="hud">
-  <div id="now"><time id="time"></time><p id="title"></p></div>
+  <div id="now"><p id="hello"></p><p id="who" hidden></p><time id="time"></time><div id="line"><i id="run"></i></div><p id="title"></p><button id="hint" tabindex="-1"></button></div>
   <nav id="bar">
     <button id="back" hidden></button>
+    <button id="next" hidden></button>
+    <button id="leave" hidden></button>
+    <button id="followb"></button>
     <button id="mapb"></button>
     <button id="snd" aria-pressed="false"></button>
     <button id="lang"></button>
     <button id="full"></button>
   </nav>
 </div>
+<div id="follow" role="dialog" aria-labelledby="whom" hidden><section><h2 id="whom"></h2><div id="cards"></div></section></div>
 <div id="map" hidden>
   <header><p id="lead"></p><button id="close"></button></header>
   <div id="rows"></div>

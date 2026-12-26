@@ -47,7 +47,6 @@ const FAR={k:-5,a:-6,g:-4,v:-3.5,f:-4,s:-1.5}; // dB above 4.5 kHz: a close micr
 const FADE={r:.05,f:.06,s:.1,a:.05,v:.07,b:.1,k:.16,g:.3,p:.11}; // time constant after the end of a note
 const TONE={b:[['lowshelf',80,-3.5],['peaking',270,5,.8]],a:[['peaking',2200,-5,.7]],s:[['peaking',2600,-2.5,.8]],f:[['peaking',3200,-2,.8]]}; // the string of the bass, not only its thump (it must be a note on a phone too); less edge for reed, bow and high flute
 const SEAT={r:.91,f:.92,v:.73,k:.72,s:1.29,a:.65,b:.9,p:1.26}; // last balance by ear of the blind listener
-const AIR=10**(-62/20); // the hall itself, very quiet: never digital silence
 const CENTS={r:5,f:4,s:5,v:6,b:5,a:1}; // people play almost, never exactly, in tune
 function eventsFor(score,bank){
   const used=new Map(),events=[];let count=0;
@@ -88,19 +87,6 @@ export function createOrchestra(ac,{base,out=ac.destination,read}={}){ // read(p
   const offline=typeof ac.startRendering==='function';
   const {room,master,wallsOf}=mixer(ac,out);
   const slots=new Map(),tracks=new Set(),cache=new Map(),hours=new Map(),decoders=new Map();
-  let still;
-  function airOf(){ // seven seconds of an empty hall, a loop without a seam
-    if(still)return still;
-    let seed=41;const w=()=>(seed=(Math.imul(seed,1664525)+1013904223)|0)/2147483648,rate=ac.sampleRate,b=ac.createBuffer(2,Math.round(rate*7),rate),cut=[90,420,2400].map(hz=>1-Math.exp(-2*Math.PI*hz/rate)),f=Math.round(rate*.5);
-    for(let ch=0;ch<2;ch++){
-      const a=b.getChannelData(ch);let x1=0,x2=0,x3=0,sum=0;
-      for(let i=0;i<a.length;i++){const n=w();x1+=cut[0]*(n-x1);x2+=cut[1]*(n-x2);x3+=cut[2]*(n-x3);a[i]=(5*x1+2.2*(x2-x1)+.42*(x3-x2)+.015*(n-x3))*(1+.22*Math.sin(4*Math.PI*i/a.length+ch*1.9)+.14*Math.sin(10*Math.PI*i/a.length+ch));}
-      for(let i=0;i<f;i++){const u=i/f;a[i]=a[i]*Math.sqrt(u)+a[a.length-f+i]*Math.sqrt(1-u);}
-      for(let i=0;i<a.length;i++)sum+=a[i]*a[i];
-      const g=AIR/Math.sqrt(sum/a.length);for(let i=0;i<a.length;i++)a[i]*=g;
-    }
-    return still=b;
-  }
   let active=null,bank,ids=new Set(),scheduled=0,peak=0;
   const root=read?null:new URL(String(base||new URL('./',import.meta.url)).replace(/\/?$/,'/'),import.meta.url);
   read||=async path=>{
@@ -210,14 +196,6 @@ export function createOrchestra(ac,{base,out=ac.destination,read}={}){ // read(p
     function finish(){
       if(track.nodes.size||track.more)return;
       bus.disconnect();hall.disconnect();track.near.forEach(n=>n.disconnect());tracks.delete(track);
-    }
-    { // the air of the hall is there before the first note and stays a little after the last one
-      const src=ac.createBufferSource(),g=ac.createGain(),from=ac.currentTime,last=slot.events.reduce((m,e)=>Math.max(m,e.end),0),till=Math.max(from+1.2,origin+Math.min(59.95,last+3.2));
-      src.buffer=airOf();src.loop=true;src.loopEnd=src.buffer.duration-.5;
-      g.gain.setValueAtTime(0,from);g.gain.linearRampToValueAtTime(1,from+.9);g.gain.setValueAtTime(1,Math.max(from+.95,till-2.6));g.gain.linearRampToValueAtTime(0,till);
-      src.connect(g).connect(master);track.near.push(g);track.nodes.add(src);
-      src.onended=()=>{track.nodes.delete(src);src.disconnect();finish();};
-      src.start(from,(origin%6+6)%6);src.stop(till);
     }
     function note(e,part,now){
       const {sample,weight}=part,buf=cache.get(sample.file);if(!buf)return;
