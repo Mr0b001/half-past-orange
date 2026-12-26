@@ -1,10 +1,11 @@
 // node tools/check-scenes.mjs [HH | HHMM …] [--shard=1/4]
 // Every scene must load, have two titles of its own, fill the whole picture on a wide screen and on a phone,
 // move, and be a pure function of time: the same second drawn twice gives the same picture.
-import fs from 'node:fs'; import { env, createCanvas, ROOT } from './env.mjs'; import { createKit } from '../kit.js';
+import fs from 'node:fs'; import { env, createCanvas, ROOT } from './env.mjs'; import { createKit } from '../kit.js'; import v8 from 'node:v8'; import vm from 'node:vm';
+v8.setFlagsFromString('--expose-gc'); const gc = vm.runInNewContext('gc'), breathe = () => new Promise(r => setImmediate(r)); // pictures live outside the JS heap: without this pause they pile up to many gigabytes
 const args = process.argv.slice(2), want = args.filter(a => /^\d+$/.test(a)), [part, of] = (args.find(a => a.startsWith('--shard='))?.slice(8) || '1/1').split('/').map(Number);
 const all = fs.readdirSync(ROOT + '/scenes').filter(f => /^\d{4}\.js$/.test(f)).map(f => f.slice(0, 4)).sort();
-const ids = all.filter(id => !want.length || want.some(w => id.startsWith(w))).filter((_, i) => i % of === part - 1), bad = [], titles = {};
+const ids = all.filter(id => !want.length || want.some(w => id.startsWith(w))).filter((_, i) => i % of === part - 1), bad = [], titles = {}; let peak = 0;
 if (!ids.length) { console.error('no scenes match'); process.exit(2); }
 if (all.length !== 1440) bad.push(`there are ${all.length} scenes, not 1440`);
 const FORBIDDEN = /Math\.random|\bDate\b|performance\.|document\.|window\.|fetch\(|\bimport\s|require\(|setTimeout|requestAnimationFrame|localStorage/;
@@ -20,5 +21,6 @@ for (const id of ids) {
       if (clear) bad.push(`${id} ${shot.w}×${shot.h}: ${clear} pixels are not painted`); if (a.equals(b)) bad.push(`${id} ${shot.w}×${shot.h}: nothing moves`); if (!a.equals(again)) bad.push(`${id} ${shot.w}×${shot.h}: not a pure function of time`);
     }
   } catch (e) { bad.push(`${id} ${e.message}`); }
+  gc(); await breathe(); const mb = process.memoryUsage().rss / 1e6; peak = Math.max(peak, mb); if (mb > 3000) { console.error(`stopped at ${id}: ${Math.round(mb)} MB of memory`); process.exit(3); }
 }
-console.log(`${ids.length} scenes checked, ${bad.length} problems`); if (bad.length) { console.log(bad.join('\n')); process.exit(1); }
+console.log(`${ids.length} scenes checked, ${bad.length} problems, at most ${Math.round(peak)} MB of memory`); if (bad.length) { console.log(bad.join('\n')); process.exit(1); }
